@@ -3,7 +3,8 @@ Estado: **programado** (confirmado por Christian, 25/11).
 **Programación propuesta:** domingo 29/11/2026, 19:00 (Europe/Madrid).
 **Miniatura:** `MINIATURAS/baraja_54_dias.jpg` (25/11): imagen de Christian (naipe en el asfalto + silueta) sin la franja «SE ENTREGÓ ÉL MISMO» (repetía el título) y con «54 DÍAS» grande (54 en rojo).
 
-**Título:** Mató a 6 PERSONAS y nadie lo encontró… hasta que SE ENTREGÓ
+**Título:** El ASESINO DE LA BARAJA: nadie lo encontró… hasta que SE ENTREGÓ él mismo
+(29/11, antes de publicar: se añade el apodo del caso —AP-001 del canal: rinden los casos españoles con nombre o apodo— y se acorta para que el giro quepa en móvil. Antes: «Mató a 6 PERSONAS y nadie lo encontró… hasta que SE ENTREGÓ».)
 
 **Descripción:**
 3 de julio de 2003. Un hombre entra en una comisaría de Puertollano y dice que es el asesino al que busca media España. Al principio nadie le cree. Horas después, da detalles que solo conocían los investigadores.
