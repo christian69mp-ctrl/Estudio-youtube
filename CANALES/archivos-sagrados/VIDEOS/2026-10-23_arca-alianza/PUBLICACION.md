@@ -3,7 +3,8 @@ Estado: **programado** (confirmado por Christian, 25/11).
 **Programación propuesta:** martes 01/12/2026, 19:00 (Europe/Madrid).
 **Miniatura:** elegida 25/11 — arca dorada iluminada en una cámara de piedra + «¿DÓNDE ESTÁ?». Descartada «SU PODER ES REAL Y SECRETO»: afirma como hecho una creencia (contra los límites del canal) y mezcla dos arcas y un querubín infantil.
 
-**Título:** Dicen que solo UN HOMBRE puede ver el OBJETO más SAGRADO de la Biblia 🕯️
+**Título:** El ARCA DE LA ALIANZA: dicen que solo UN HOMBRE en el mundo puede verla 🕯️
+(29/11: se nombra el objeto —búsqueda y reconocimiento—, misma lógica que el apodo en la baraja. Antes: «Dicen que solo UN HOMBRE puede ver el OBJETO más SAGRADO de la Biblia 🕯️».)
 (Cambiado 25/11: el anterior terminaba en «¿dónde está hoy?», igual que la miniatura.)
 
 **Descripción:**

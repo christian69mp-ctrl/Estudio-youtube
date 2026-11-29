@@ -3,7 +3,8 @@ Estado: **programado** (confirmado por Christian, 25/11).
 **Programación propuesta:** jueves 03/12/2026, 19:00 (Europe/Madrid).
 **Miniatura:** elegida 25/11 — Roma actual fotorrealista (Coliseo intacto, rascacielos, monorraíl) + «¿Y SI ROMA NO CAYÓ?». Descartada «ASÍ SERÍA EL MUNDO HOY!»: repite el título, le falta «¡», estilo ilustración recargado y elementos de fantasía.
 
-**Título:** ¿Hablarías LATÍN? Así sería tu VIDA HOY si el imperio siguiera en pie 🏛️
+**Título:** Si el IMPERIO ROMANO no hubiera caído, ¿hablarías LATÍN hoy? 🏛️
+(29/11: se nombra el Imperio romano —búsqueda— y se acorta. Antes: «¿Hablarías LATÍN? Así sería tu VIDA HOY si el imperio siguiera en pie 🏛️».)
 (Cambiado 25/11: el anterior empezaba igual que el texto de la miniatura.)
 
 **Descripción:**
