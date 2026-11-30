@@ -38,3 +38,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Estado: aprobada (Christian).
 - Qué: Jager Explica deja la animación: vídeo normal (imágenes reales/de archivo, recreaciones realistas). ~~En algunos momentos, una persona sin animar~~ (corregido por Christian el mismo día): **sin personaje y sin persona/presentador.**
 - Sustituye a: animación 3D cartoon y «personaje del canal como guía» (ESTILO, IDENTIDAD, D-TONO en lo visual). El tono divertido se mantiene.
+
+## D-MINI-JE — 2026-11-30 — Estilo de miniatura de Jager Explica (formato sin personaje)
+- Ganadora: Falso vacío «TODO TERMINA» (271, la más vista). Las del personaje animado quedan fuera por D-FORMATO (vídeo normal, sin personaje).
+- Patrón: imagen épica a toda la pantalla (espacio, mundo alterado), texto corto abajo o arriba en blanco/amarillo.
+- Roma («¿Y SI ROMA NO CAYÓ?»): encaja (Roma actual épica + texto abajo).

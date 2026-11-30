@@ -40,3 +40,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 ### D-SHORTS — 2026-10-26 — Sin Shorts
 - Estado: aprobada (Christian). No se publican Shorts en este canal; la audiencia se busca solo para vídeos largos. Ver D-ESTUDIO-005.
 - Sustituye a: «Shorts: pendiente de confirmar» (ESTRATEGIA) y a la recomendación de Shorts de enlace.
+
+## D-MINI-JC — 2026-11-30 — Estilo de miniatura propio de HistoriasProhibidas
+- Estado: aprobada (Christian: cada canal con su estilo según sus miniaturas ganadoras).
+- Ganadoras (API, 30/11): Viuda Negra «TODO ERA MENTIRA» (8.570), La España Maldita «NADIE HABLÓ» (3.143), Rosa Peral «¿QUIÉN EMPEZÓ?» (554), Alcalá «NADIE LO SABÍA» (416).
+- Patrón: **rostro humano grande** (expresivo, inquietante o engañosamente amable) ocupando un lado; escena española reconocible al fondo (pueblo, coche quemado, arcón); frase de 2–3 palabras sobre **secreto, mentira o silencio** («TODO ERA MENTIRA», «NADIE HABLÓ», «NADIE LO SABÍA»), en blanco + amarillo/rojo, tipografía gruesa algo desgastada. Rostros siempre ficticios cuando se trata de personas reales (no imitar al autor ni a víctimas).
+- Sustituye a: miniaturas tipo Código Mafia propuestas para la baraja («54 DÍAS», «SU FIRMA»).

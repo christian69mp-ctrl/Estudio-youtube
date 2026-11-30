@@ -33,3 +33,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 ### D-SHORTS — 2026-10-26 — Sin Shorts
 - Estado: aprobada (Christian). Solo vídeos largos en este canal. Ver D-ESTUDIO-005.
 - Sustituye a: «Shorts: pendiente de confirmar» (ESTRATEGIA).
+
+## D-MINI-AS — 2026-11-30 — Estilo de miniatura de Archivos Sagrados
+- Ganadoras (pocas, 30/11): Rapto «¿Y SI OCURRE?» (186), Gigantes «¿QUIÉNES ERAN?».
+- Patrón: escena bíblica épica y cinematográfica (luz dorada, figura o hecho sobrenatural grande); **pregunta** de 2–3 palabras a la izquierda en dos líneas, blanco + **rojo**, tipografía gruesa desgastada.
+- Arca («¿DÓNDE ESTÁ?»): encaja (pregunta + escena épica); opcional poner «ESTÁ?» en rojo para igualar el estilo.

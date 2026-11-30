@@ -33,3 +33,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 ### D-SHORTS — 2026-10-26 — Sin Shorts
 - Estado: aprobada (Christian). Solo vídeos largos en este canal. Ver D-ESTUDIO-005.
 - Sustituye a: «Shorts: pendiente de confirmar» (ESTRATEGIA).
+
+## D-MINI-JA — 2026-11-30 — Estilo de miniatura propio de Jager Aviación
+- Estado: aprobada (Christian: «en Jager Aviación tienen que ser las miniaturas como hace 5 o 6 vídeos… como la de TODOS DORMIDOS»).
+- Ganadoras del canal (API, 30/11): Helios 522 «TODOS DORMIDOS» (1.959 vistas, el largo más visto), Germanwings «¡ABRE LA PUERTA!» (655), Andes «72 DÍAS SOLOS» (351).
+- Patrón: avión completo y grande, centrado, a toda la imagen; a menudo **vista en corte (cutaway) del fuselaje** que enseña el interior (pasajeros, cabina, tripulación) donde está el drama; paisaje real del suceso (nubes, montañas); librea del avión reconocible; texto **arriba, centrado, en una línea**, 2–3 palabras de situación/emoción (blanco, a veces rojo o amarillo), tipografía gruesa; sin panel lateral de texto. Flecha roja opcional apuntando al detalle.
+- Sustituye a: el uso del patrón de Código Mafia (AP-004, panel de texto lateral) en JAL 123 y Spanair. Ese patrón es SOLO de Código Mafia.

@@ -69,3 +69,9 @@
 - Por qué: 'Ndrangheta retiene 8:50 de media en ~25 min (~35 %); en ~16 min, esa misma duración sería ~55 % [HIPÓTESIS: la duración media absoluta puede variar con el vídeo más corto]. Objetivo: monetizar cuanto antes (faltan suscriptores, no horas [DATO CHRISTIAN]).
 - Sustituye a: D-ESTUDIO-008 (2.900–3.100 palabras).
 - Alcance: todos los canales [supuesto: mismo alcance que D-ESTUDIO-008]; aplicado ya a los 10 guiones de PX-02 (v3).
+
+### D-ESTUDIO-010 — 2026-11-30 — Cada canal, su propio estilo de miniatura
+- Estado: aprobada (Christian: «no pueden ser todos los canales en el mismo estilo de miniaturas»).
+- Qué: el patrón AP-004 (cara ficticia + 2 palabras con lugar en amarillo, panel lateral) es SOLO de Código Mafia. Cada canal usa el estilo de sus propias miniaturas ganadoras: ver D-MINI-JA, D-MINI-JC, D-MINI-AS, D-MINI-JE en el DECISIONES.md de cada canal.
+- Por qué: JAL 123 («SIN COLA», estilo CM) y la baraja («54 DÍAS») arrancaron con CTR 2,3–2,4 %; las miniaturas que mejor han funcionado en esos canales tienen otro lenguaje visual.
+- Regla de trabajo: antes de proponer una miniatura de un canal, revisar sus ganadoras (API + vidIQ get_images) y su D-MINI.
