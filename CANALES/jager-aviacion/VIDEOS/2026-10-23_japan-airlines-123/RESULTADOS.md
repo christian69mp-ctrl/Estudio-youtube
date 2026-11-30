@@ -10,3 +10,6 @@
 - Se cambia SOLO el título: «Volaron 32 MINUTOS sin poder controlar el avión | Japan Airlines 123 ✈️» → «Una REPARACIÓN de 1978 derribó este BOEING 747 | Japan Airlines 123 ✈️». Se mantiene la miniatura «SIN COLA».
 - Por qué: cambiar una sola cosa permite saber qué funcionó; la miniatura es la parte más fuerte (imagen clara) y el título nuevo añade el misterio de la causa sin repetirla (miniatura = efecto, título = causa).
 - Siguiente revisión: 48 h (29/11 19:00). Si el CTR sigue < 3 %, cambiar también la miniatura a «32 MINUTOS SIN CONTROL» (con el título nuevo no se repite).
+
+## Cambio 2 — 2026-11-30 · miniatura «SIN MANDOS» (estilo propio del canal, D-MINI-JA)
+- 78 vistas a ~2,5 días con «SIN COLA» (estilo Código Mafia) y título de la reparación. Se sube `MINIATURAS/jal123_sin_mandos.jpg` (747 en corte, texto arriba centrado). Título sin cambios. Revisar a las 48 h del cambio.
