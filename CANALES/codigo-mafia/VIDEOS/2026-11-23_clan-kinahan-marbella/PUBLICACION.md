@@ -1,0 +1,23 @@
+# PUBLICACIÓN — Clan Kinahan (PX-02 · 1)
+Estado: listo para programar. **Propuesta: viernes 04/12/2026, 19:00.**
+**Miniatura:** «EN MARBELLA» (estilo Código Mafia, AP-004).
+
+**Título:** El CÁRTEL que EE. UU. buscaba por 5 MILLONES vivía en España 🇪🇸
+
+**Descripción:**
+Agosto de 2026. Un avión del Gobierno irlandés aterriza en Dublín con un hombre por el que Estados Unidos ofrecía hasta cinco millones de dólares: Daniel Kinahan. Durante años, según la policía, su organización tuvo una de sus bases en la Costa del Sol.
+
+Te contamos cómo una familia de Dublín se instaló entre Marbella y Estepona, cómo salió de la gran operación española de 2010, la guerra con los Hutch que dejó 18 muertos, su salto al boxeo mundial y por qué, al final, no lo atrapó la policía, sino un tratado de extradición.
+
+Daniel Kinahan está acusado, no condenado, y niega ser un jefe criminal.
+
+🔔 Suscríbete a Código Mafia: cada semana, una mafia con conexión española, contada con datos y separando lo probado de lo que no.
+
+Las imágenes son recreaciones ilustrativas.
+
+#Kinahan #Marbella #CodigoMafia
+
+**Etiquetas:** clan kinahan, daniel kinahan, kinahan marbella, cartel kinahan, mafia irlandesa, costa del sol mafia, marbella narcotrafico, kinahan hutch, regency hotel, mtk global, tyson fury kinahan, extradicion dubai, mafias en españa, codigo mafia, crimen organizado
+
+**Comentario fijado:** ¿Sabías que el cártel Kinahan tuvo su base en la Costa del Sol? ☀️ ¿Por qué crees que tantas mafias eligen esa zona: el clima, los puertos o algo más? 👇
+**Pantalla final:** 'Ndrangheta («La MAFIA más PODEROSA de Italia se ESCONDÍA en España») + Suscribirse + lista «Mafias en España».
