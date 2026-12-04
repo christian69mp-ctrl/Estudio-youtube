@@ -1,6 +1,6 @@
 # PUBLICACIÓN — Operación Nécora (PX-02 · 2)
 Estado: listo para programar. **Propuesta: domingo 06/12/2026, 19:00.**
-**Miniatura:** «EN GALICIA» (estilo Código Mafia, AP-004).
+**Miniatura:** `MINIATURAS/necora_en_galicia.jpg` (04/12): fondo generado por Christian en Gemini + texto «EN GALICIA» montado en local (AP-004).
 
 **Título:** La OPERACIÓN que inspiró FARIÑA: el día que cayeron los NARCOS gallegos 🚤
 
