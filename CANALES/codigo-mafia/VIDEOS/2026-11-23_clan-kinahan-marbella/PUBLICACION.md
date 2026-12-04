@@ -1,6 +1,6 @@
 # PUBLICACIÓN — Clan Kinahan (PX-02 · 1)
 Estado: listo para programar. **Propuesta: viernes 04/12/2026, 19:00.**
-**Miniatura:** «EN MARBELLA» (estilo Código Mafia, AP-004).
+**Miniatura:** `MINIATURAS/kinahan_en_marbella.jpg` (04/12): fondo generado con Gemini 3 Pro Image vía ElevenLabs (variante 4 de 4) + texto «EN MARBELLA» montado en local. Patrón AP-004 (como 'Ndrangheta): cara ficticia mirando a cámara, Puerto Banús de noche, coche de policía, maletín de billetes de 500 €, guantes de boxeo (guiño a MTK).
 
 **Título:** El CÁRTEL que EE. UU. buscaba por 5 MILLONES vivía en España 🇪🇸
 
