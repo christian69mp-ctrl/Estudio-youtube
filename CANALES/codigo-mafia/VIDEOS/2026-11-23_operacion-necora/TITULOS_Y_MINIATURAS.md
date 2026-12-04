@@ -5,3 +5,6 @@
 
 **Comentario fijado (publicarlo y fijarlo nada más salir el vídeo):**
 > Si eres de Galicia o tienes familia allí: ¿cómo se recuerda hoy aquella época en tu pueblo? ¿Se habla de ello o se prefiere callar? 👇
+
+## v2 — fondo para generar en Gemini (texto «EN GALICIA» se añade en local) · 04/12
+Horizontal 16:9 YouTube thumbnail background, photorealistic cinematic night photo, NO TEXT anywhere. Location: a Galician estuary (ría) in the Rías Baixas at night in the late 1980s: dark water, mussel rafts (bateas), a fast black speedboat (planeadora) at a small stone pier unloading wrapped rectangular bales, green-and-white coast guard lights blurred in the distance, and an old stone Galician manor house (pazo) with lit windows on the hill behind. Subject on the RIGHT half of the frame: a fictional Galician man about 55 years old, 1980s style, slicked-back grey hair, thick moustache, gold chain, dark leather jacket over an open shirt, standing on the pier and staring straight into the camera with a cold, proud expression; invented face that does not resemble any real person. The LEFT 45% of the image is darker and less busy (dark water and night sky) so large text can be placed there later. High contrast, sharp subject, mobile-readable composition. No logos, no flags, no real people.

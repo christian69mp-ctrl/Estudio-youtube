@@ -17,3 +17,5 @@ Estados: `planificado` (fecha objetivo) · `programado` (confirmado por Christia
 | 2026-11-29 | 19:00 | Jager Crime (HistoriasProhibidas) | El ASESINO DE LA BARAJA: nadie lo encontró… hasta que SE ENTREGÓ él mismo | largo | programado | Propuesta 25/11; miniatura «54 DÍAS» lista; confirmado por Christian 25/11 |
 | 2026-12-01 | 19:00 | Archivos Sagrados | El ARCA DE LA ALIANZA: dicen que solo UN HOMBRE en el mundo puede verla 🕯️ | largo | programado | Propuesta 25/11; miniatura «¿DÓNDE ESTÁ?» elegida; confirmado por Christian 25/11 |
 | 2026-12-03 | 19:00 | Jager Explica | Si el IMPERIO ROMANO no hubiera caído, ¿hablarías LATÍN hoy? 🏛️ | largo | programado | Propuesta 25/11; miniatura «¿Y SI ROMA NO CAYÓ?» elegida; confirmado por Christian 25/11 |
+| 2026-12-04 | 19:00 | Código Mafia | El CÁRTEL que EE. UU. buscaba por 5 MILLONES vivía en España 🇪🇸 (Kinahan) | largo | programado | Confirmado por Christian 04/12; lista «Mafias en España» |
+| 2026-12-06 | 19:00 | Código Mafia | La OPERACIÓN que inspiró FARIÑA: el día que cayeron los NARCOS gallegos 🚤 (Nécora) | largo | planificado | Propuesta 04/12; anuncia Kinahan al final |
