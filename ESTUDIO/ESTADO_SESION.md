@@ -48,3 +48,9 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 - Christian confirma: Alcasec **programado** para el dom 06/12 a las 19:00, con A/B de 3 miniaturas. Nécora pasa al jue 10/12 a las 19:00.
 - **Siguiente paso concreto:** el 06/12 a las 19:00, publicar y fijar el comentario (`PUBLICACION.md`). El 08/12 (48 h), datos de Studio: impresiones, CTR, retención (sobre todo los 3 primeros minutos, por AP-006) y miniatura ganadora de la A/B. Con eso se actualiza AP-006 (¿desaparece el «es todo lo mismo»?) y se registra el resultado en `RESULTADOS.md`.
 - Para el próximo vídeo de montaje propio: D-ESTUDIO-013/014 y PROTOCOLOS §12.
+
+## 2026-12-05 (noche) — Código Mafia: Lotería de Navidad (CM-I018)
+- Tema aprobado por Christian («haz el de la lotería»). Proyecto: `CANALES/codigo-mafia/VIDEOS/2026-12-05_narcos-loteria-navidad/` con `FICHA.md`, `INVESTIGACION.md`, `GUION.md` (v1, ~1.700 palabras ≈ 11–12 min).
+- **Guion v1 pendiente de aprobación.** Dudas abiertas: vídeo de pantalla final (propuesto «ASÍ LIMPIABAN EL DINERO», confirmar título; ajustar la última frase marcada [PENDIENTE]); ¿ampliar a ~14 min con otro caso?
+- Fecha propuesta: dom 13/12/2026 19:00 (sin confirmar).
+- Siguiente paso: aprobación del guion → voz ElevenLabs (Santiago, eleven_v4, ~10.000 créditos) → montaje con Pixabay + Gemini y reglas anti-repetición.
