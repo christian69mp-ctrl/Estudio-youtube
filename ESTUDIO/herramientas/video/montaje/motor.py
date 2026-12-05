@@ -94,7 +94,8 @@ MOVS = ['in', 'det', 'izq', 'out', 'det', 'der', 'in2', 'sube']
 
 def ken_burns(src, u, D, mov, foco=(0.5, 0.5), seed=0):
     sw, sh = src.size
-    k = ease(u / max(D, 0.01)) * 0.6 + (u / max(D, 0.01)) * 0.4
+    q = min(max(u / max(D, 0.01), 0.0), 1.0)
+    k = ease(q) * 0.6 + q * 0.4
     zmax = sw / W
     if mov == 'in':
         z = 1.04 + 0.16 * k
@@ -107,7 +108,7 @@ def ken_burns(src, u, D, mov, foco=(0.5, 0.5), seed=0):
         r = random.Random(seed); foco = (r.uniform(0.3, 0.7), r.uniform(0.35, 0.65))
     else:
         z = 1.18
-    z = min(z, zmax)
+    z = max(min(z, zmax), 1.0)
     cw, ch = sw / z, sh / z
     fx, fy = foco
     cx = fx * sw; cy = fy * sh

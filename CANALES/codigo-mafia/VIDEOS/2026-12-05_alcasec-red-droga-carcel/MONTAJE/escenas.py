@@ -152,7 +152,7 @@ def construir(L):
         V('sfx', 'Sí, has oído bien', dur=0.5, p=dict(n='scratch')),
         V('sello', 'Un carné hecho por él', dur=2.4, p=dict(texto='HECHO POR ÉL', y=540, color=YEL)),
         V('sellos', 'suspende el examen práctico', dur=3.0, p=dict(items=[('SUSPENSO', 560, 330, -9), ('SUSPENSO', 1360, 520, 7), ('SUSPENSO', 900, 760, -3)], stagger=0.42, size=96)),
-        V('sello', 'el examen es opcional', dur=2.4, p=dict(texto='EXAMEN: OPCIONAL', y=540, color=YEL, rot=4)),
+        V('sello', 'el examen es opcional', dur=1.6, p=dict(texto='EXAMEN: OPCIONAL', y=540, color=YEL, rot=4)),
         V('encuesta', 'Ahora te pregunto a ti', hasta='Pero lo grande todavía',
           p=dict(titulo='¿TÚ QUÉ OPINAS?', ops=[('A', 'Que trabaje para la policía o el Estado'), ('B', 'Hay líneas sin vuelta atrás')])),
         # BORRASKA
