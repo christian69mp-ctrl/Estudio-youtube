@@ -45,7 +45,14 @@ alcasec, alcasec detenido, alcasec cárcel, alcasec droga, hacker alcasec, josé
 - Prompt Gemini:
   > Fotografía cinematográfica realista, 16:9, pasillo de una prisión de noche, dos agentes de la Policía Nacional de espaldas escoltando a un preso esposado con sudadera gris y capucha puesta, todos de espaldas a cámara, sin caras visibles. Luces azules de policía reflejadas en el suelo brillante. Colores desaturados verde azulado, alto contraste. Zona izquierda oscura y despejada para texto. Sin texto, sin letras, sin logotipos.
 
-## Hecho
+## Miniatura v2 (2026-12-05) — RECOMENDADA, sustituye a A
+- Motivo del cambio (Christian): en A no se apreciaba la imagen y el texto tapaba lo único que se veía.
+- Composición: hacker con capucha de espaldas frente a sus pantallas (G6, espejada) visto **a través de barrotes** desenfocados en primer plano; luz azul/roja de policía en las esquinas; texto **DESDE SU / CELDA** en la zona oscura izquierda, sin tapar a la figura.
+- Con el título «El hacker Alcasec, detenido en la cárcel por una red de droga»: el título dice qué y a quién; la miniatura enseña la contradicción (sigue frente a sus pantallas, pero entre rejas) y el texto la remata.
+- Archivo: `MINIATURAS/mini_v2_hacker_celda.jpg` · script `MONTAJE/miniatura_v2.py`.
+- Figura sin cara, imagen sintética: no se presenta como foto de Alcasec.
+
+## Hecho (sustituido)
 - **A montada ya con G15** (móvil escondido bajo la litera, imagen del propio vídeo): `MINIATURAS/mini_A_desde_la_celda.jpg` (1280×720). Script: `ESTUDIO/herramientas/video/montaje/miniatura.py imagen salida "LÍNEA 1" "LÍNEA 2"`.
 
 ## Siguiente paso
