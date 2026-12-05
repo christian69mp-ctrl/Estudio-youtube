@@ -2,6 +2,14 @@
 from motor import YEL, RED, WHT, GRN
 
 REC = 'RECREACIÓN · IMAGEN GENERADA'
+import os
+LOGO = os.path.abspath(os.path.join(os.path.dirname(__file__), '../../../MARCA/marca_agua_codigo_mafia.png'))
+
+LLAMADAS = {'droga': 'DROGA', 'hacker': 'HACKER', 'móvil': 'MÓVIL', 'contenedores': 'CONTENEDORES', 'cocaína': 'COCAÍNA',
+            'identidad': 'SUPLANTACIÓN', 'préstamo': 'PRÉSTAMO A TU NOMBRE', 'fortuna': 'UNA FORTUNA', 'sobredosis': 'SOBREDOSIS',
+            'folios': 'FOLIOS', 'intranet': 'INTRANET', 'narcotráfico': 'NARCOTRÁFICO', 'dosis': 'DOSIS DESCONOCIDA',
+            'leyenda': 'LEYENDA', 'oficina': 'OFICINA', 'fuga': 'RIESGO DE FUGA', 'materia': 'MATERIA PRIMA',
+            'datos': 'DATOS', 'visitas': 'VISITAS', 'emprender': 'EMPRENDER', 'falló': 'FALLO DEL SISTEMA'}
 
 CLAVES = ['alcasec', 'droga', 'celda', 'madre', 'novia', 'móvil', 'puerto', 'contenedores', 'datos', 'hacker',
           'borraska', 'wayra', 'estremera', 'intoxicaciones', 'veintiocho', 'noventa', 'dieciocho', 'cárcel']
@@ -12,18 +20,18 @@ def construir(L):
     E = lambda en, img, **k: dict(en=en, img=img, **k)
     esc = [
         # --- GANCHO
-        E('Un preso controla', 'G1', mov='in', foco=(0.62, 0.62), rec=REC, plano=9),
+        E('Un preso controla', ['G1', 'G15', 'G14', 'G1'], mov='in', foco=(0.62, 0.62), rec=REC, plano=0.9, tr='flash'),
         E('Y ese preso es el hacker', 'G6', mov='in2', foco=(0.45, 0.4)),
-        E('Cuatro de diciembre de 2026', 'G1', oscuro=0.5, plano=9),
+        E('Cuatro de diciembre de 2026', 'G1', oscuro=0.5, plano=3.4),
         E('La Policía Nacional entra', 'G16', mov='der', rec=REC),
         E('No viene a traer', 'G5', mov='in'),
         E('Viene a detener a uno', 'G3', mov='in2'),
-        E('Se llama José Luis', 'G2', oscuro=0.3, plano=9),
+        E('Se llama José Luis', 'G2', oscuro=0.3, plano=3.4),
         E('El chaval que, con dieciocho', 'G6', mov='in'),
         E('El que, según lo publicado', 'G7', mov='in2'),
         E('Llevaba meses en prisión', 'G3', mov='out'),
         E('Y aun así, según la policía', 'G5', mov='in2'),
-        E('Ese mismo día detuvieron', 'G16', oscuro=0.55, rec=REC, plano=9),
+        E('Ese mismo día detuvieron', 'G16', oscuro=0.55, rec=REC, plano=3.4),
         E('Y según la policía, la droga no era', 'G4', mov='in'),
         E('Algo que afecta a un puerto', 'G17', mov='in2'),
         E('Hoy vas a ver cómo', ['G6', 'G3']),
@@ -38,18 +46,18 @@ def construir(L):
         E('José Luis Huertas es un chaval', ['G2', 'G6']),
         E('Durante un tiempo, su historia', ['G6', 'G2']),
         E('Pero hay una línea muy fina', 'G7'),
-        E('Octubre de 2022', 'G7', oscuro=0.35, plano=12),
+        E('Octubre de 2022', 'G7', oscuro=0.35, plano=3.4),
         E('Imagínate lo que significa', 'G6', mov='in2'),
         E('Es como si alguien se colara', 'G8', mov='in'),
-        E('Y aquí viene la parte que lo hizo', 'G7', oscuro=0.3, plano=7),
+        E('Y aquí viene la parte que lo hizo', 'G7', oscuro=0.3, plano=3.4),
         E('Y aquí conviene pararse', 'G2', mov='in'),
-        E('Porque con tu nombre', 'G2', oscuro=0.5, plano=20),
+        E('Porque con tu nombre', 'G2', oscuro=0.5, plano=3.4),
         E('Y una base de datos con millones', 'G12', mov='in2'),
-        E('Ese mismo año, según la prensa', 'G6', oscuro=0.4, plano=8),
-        E('Y a partir de ahí empezó', 'G16', oscuro=0.5, rec=REC, plano=20),
+        E('Ese mismo año, según la prensa', 'G6', oscuro=0.4, plano=3.4),
+        E('Y a partir de ahí empezó', 'G16', oscuro=0.5, rec=REC, plano=3.4),
         E('Y hasta una, según la prensa', 'G9', mov='in2', foco=(0.4, 0.5), rec='RECREACIÓN · CARNÉ GENÉRICO'),
         E('Hay gente que suspende', 'G9', mov='izq', rec='RECREACIÓN · CARNÉ GENÉRICO'),
-        E('Ahora te pregunto a ti', 'G6', oscuro=0.45, plano=30),
+        E('Ahora te pregunto a ti', 'G6', oscuro=0.45, plano=3.4),
         # --- BORRASKA
         E('Pero lo grande todavía', 'G10', mov='in'),
         E('Y según la acusación, detrás', 'G12', mov='in2'),
@@ -74,12 +82,12 @@ def construir(L):
         E('Según la investigación, en la celda de Alcasec', 'G15', mov='in2', foco=(0.42, 0.72)),
         E('Es como encerrar a un pirómano', 'G15', mov='out'),
         E('Y según la policía, desde esa celda', ['G3', 'G15']),
-        E('Cuatro de diciembre de 2026. La Policía Nacional lanza', 'G16', oscuro=0.5, rec=REC, plano=14),
-        E('Y en la lista hay nombres', 'G16', oscuro=0.6, plano=40),
+        E('Cuatro de diciembre de 2026. La Policía Nacional lanza', 'G16', oscuro=0.5, rec=REC, plano=3.4),
+        E('Y en la lista hay nombres', 'G16', oscuro=0.6, plano=3.4),
         E('Y aquí hay que ser muy claros', 'G10', oscuro=0.2),
         # --- PUERTO
         E('Pero todavía falta lo más sorprendente', 'G4', mov='in'),
-        E('Según la investigación, Alcasec no se habría', 'G4', oscuro=0.4, plano=10),
+        E('Según la investigación, Alcasec no se habría', 'G4', oscuro=0.4, plano=3.4),
         E('Y algunos medios hablan también', 'G5'),
         E('Insisto', 'G17', mov='in2'),
         E('Un preso, sin salir de su celda', ['G3', 'G4']),
@@ -87,9 +95,9 @@ def construir(L):
         E('Durante años, para eso necesitaban', ['G5', 'G17']),
         E('Que baste con alguien capaz', 'G2', mov='in2'),
         # --- RECAPITULACIÓN, HUMOR Y CIERRE
-        E('Recapitulemos', 'G3', oscuro=0.55, plano=40),
-        E('Hagamos aquí nuestro pequeño', 'G18', mov='in', plano=7),
-        E('Pero, fuera de la broma', 'G13', mov='in', plano=10),
+        E('Recapitulemos', 'G3', oscuro=0.55, plano=3.4),
+        E('Hagamos aquí nuestro pequeño', 'G18', mov='in', plano=3.4),
+        E('Pero, fuera de la broma', 'G13', mov='in', plano=3.4),
         E('Y hay otra pregunta', ['G15', 'G3']),
         E('Los teléfonos móviles en las cárceles', ['G15', 'G18']),
         E('Esas son preguntas', ['G5', 'G1']),
@@ -99,7 +107,7 @@ def construir(L):
         E('Ahora queda lo más importante', 'G10', mov='in'),
         E('Pero una cosa ya está clara', 'G3', mov='in2'),
         E('Si esta historia te ha volado', 'G2', mov='in'),
-        E('te dejo aquí la historia', 'G12', oscuro=0.3, plano=30),
+        E('te dejo aquí la historia', 'G12', oscuro=0.3, plano=3.4),
     ]
 
     V = lambda tipo, en, **k: dict(tipo=tipo, en=en, **k)
@@ -124,7 +132,7 @@ def construir(L):
         V('candado', 'Algo que afecta a un puerto', t1=None, p=dict(abre=puerto_rev - puerto_on + 0.6)),
         V('rotulo', 'miles de contenedores', dur=2.4, p=dict(lineas=[('MILES DE CONTENEDORES', YEL)], y=420, size=110)),
         V('rotulo', 'Te lo cuento en unos minutos', dur=2.0, p=dict(lineas=['TE LO CUENTO', ('EN UNOS MINUTOS', YEL)], y=380, size=100, stagger=0.25)),
-        V('rotulo', 'Bienvenido a Código Mafia', dur=2.0, p=dict(lineas=[('CÓDIGO MAFIA', WHT)], y=420, size=150)),
+        V('logo', 'Bienvenido a Código Mafia', dur=2.8, off=-0.15, p=dict(ruta=LOGO)),
         V('etiqueta', 'Un aviso rápido', hasta='Y si te gustan', p=dict(texto='CAUSA SECRETA · NADIE HA SIDO JUZGADO')),
         V('suscribir', 'suscríbete, que es gratis', dur=4.2),
         # QUIÉN ES
@@ -132,7 +140,7 @@ def construir(L):
         V('etiqueta', 'Octubre de 2022', dur=4, p=dict(texto='OCTUBRE 2022 · SEGÚN LO PUBLICADO', color=YEL)),
         V('cita', 'Y eso qué es', dur=1.5, p=dict(lineas=[('¿Y ESO QUÉ ES?', YEL)], y=440)),
         V('esquema', 'Pues una herramienta del Consejo', hasta='Imagínate lo que significa', p=dict(titulo='PUNTO NEUTRO JUDICIAL', pie='Consejo General del Poder Judicial', intruso=t('Datos que, en teoría') - t('Pues una herramienta del Consejo'))),
-        V('rotulo', 'y encima dejara su firma', dur=2.2, p=dict(lineas=[('Y DEJA SU FIRMA', YEL)], y=420, size=120)),
+        V('sello', 'y encima dejara su firma', dur=2.4, p=dict(texto='FIRMADO: ALCASEC', y=540, color=YEL, rot=-5)),
         V('contador', 'noventa por ciento', desde=t('Y aquí viene la parte que lo hizo'), dur=2.8, p=dict(n=90, sufijo=' %', pie='DE LOS ESPAÑOLES', size=300, y=170)),
         V('cita', 'Nueve de cada diez', dur=1.8, p=dict(lineas=[('9 DE CADA 10', YEL)], y=420, size=150)),
         V('sello', 'también los tuyos', dur=2.2, p=dict(texto='TAMBIÉN LOS TUYOS', y=540)),
@@ -141,7 +149,10 @@ def construir(L):
         V('linea_det', 'Y a partir de ahí empezó', hasta='Y hasta una, según la prensa',
           p=dict(titulo='UNA RELACIÓN INTENSA CON LA POLICÍA', stagger=0.9,
                  hitos=[('2022', 'Punto Neutro Judicial'), ('+6', 'detenciones (según medios)'), ('CARNÉ', 'hecho por él (según la prensa)'), ('2025', 'Operación Borraska'), ('2026', 'Estremera')])),
+        V('sfx', 'Sí, has oído bien', dur=0.5, p=dict(n='scratch')),
         V('sello', 'Un carné hecho por él', dur=2.4, p=dict(texto='HECHO POR ÉL', y=540, color=YEL)),
+        V('sellos', 'suspende el examen práctico', dur=3.0, p=dict(items=[('SUSPENSO', 560, 330, -9), ('SUSPENSO', 1360, 520, 7), ('SUSPENSO', 900, 760, -3)], stagger=0.42, size=96)),
+        V('sello', 'el examen es opcional', dur=2.4, p=dict(texto='EXAMEN: OPCIONAL', y=540, color=YEL, rot=4)),
         V('encuesta', 'Ahora te pregunto a ti', hasta='Pero lo grande todavía',
           p=dict(titulo='¿TÚ QUÉ OPINAS?', ops=[('A', 'Que trabaje para la policía o el Estado'), ('B', 'Hay líneas sin vuelta atrás')])),
         # BORRASKA
@@ -160,6 +171,8 @@ def construir(L):
         V('capitulo', 'En Estremera empezó a pasar', dur=2.4, p=dict(num='CAPÍTULO 3', titulo='LO QUE PASABA EN ESTREMERA')),
         V('numero', 'Veintiocho En una prisión', dur=3.0, p=dict(n='28', pie='INTOXICACIONES')),
         V('etiqueta', 'Y no voy a explicar', dur=4, p=dict(texto='ESTO NO ES UN MANUAL', color=YEL)),
+        V('rotulo', 'Por si se aburre', dur=1.8, p=dict(lineas=[('POR SI SE ABURRE', YEL)], y=420, size=120)),
+        V('gameover', 'jugando al Candy Crush', dur=2.4, p=dict(texto='GAME OVER', pie='no era un juego')),
         V('sello', 'Un móvil En manos', dur=2.2, p=dict(texto='UN MÓVIL', y=430)),
         V('mapa', 'Cuatro de diciembre de 2026. La Policía Nacional lanza', hasta='Y en la lista hay nombres',
           p=dict(puntos=[(-3.7, 40.42, 'MADRID'), (-3.8, 43.46, 'CANTABRIA')], lineas=True, titulo='OPERACIÓN WAYRA', t_titulo=0.6, foco=(-3.7, 40.3), zoom=0.1, s=70, stagger=1.2)),
@@ -178,7 +191,11 @@ def construir(L):
         V('cronologia', 'Recapitulemos', hasta='Hagamos aquí nuestro pequeño',
           p=dict(items=[('2022', 'Entra en el Punto Neutro Judicial'), ('+6', 'Detenciones y un carné casero'), ('2025', 'Borraska, junto al ex nº 2 de Interior'), ('2025', 'Prisión provisional en Estremera'), ('2026', 'Red de droga desde la celda (según la policía)')],
                  tiempos=[t(x, cro) - cro for x in ['Un chaval que con dieciocho', 'Que acumula detenciones', 'Que en 2025 cae', 'Que entra en prisión', 'Y que, según la policía']])),
-        V('rotulo', 'Si existiera un premio', dur=3.2, p=dict(lineas=['PREMIO AL EMPRENDEDOR', ('MÁS INOPORTUNO', YEL)], y=360, size=110, stagger=0.35)),
+        V('cita', 'más capas que una cebolla', dur=2.0, p=dict(lineas=['MÁS CAPAS', ('QUE UNA CEBOLLA', YEL)], y=380, size=110)),
+        V('lista', 'Hay gente que en prisión aprende', hasta='Si existiera un premio',
+          p=dict(titulo='EN PRISIÓN SE PUEDE…', items=[('Aprender a leer', True), ('Sacar el graduado', True), ('Taller de carpintería', True), ('Montar otro negocio', False)],
+                 tiempos=[t(x, t('Hay gente que en prisión')) - t('Hay gente que en prisión aprende') for x in ['aprende a leer', 'saca el graduado', 'taller de carpintería', 'decide que la cárcel']])),
+        V('trofeo', 'Si existiera un premio', dur=3.8, p=dict(lineas=['PREMIO AL EMPRENDEDOR', ('MÁS INOPORTUNO', YEL)])),
         V('numero', 'Veintiocho intoxicaciones', dur=3.2, p=dict(n='28', pie='PERSONAS INTOXICADAS')),
         V('cita', 'Cómo llega un teléfono', dur=3.0, p=dict(lineas=['¿CÓMO LLEGA UN MÓVIL', ('A SU CELDA?', YEL)], y=380, size=110)),
         V('rotulo', 'ya no queda nada de leyenda', dur=2.4, p=dict(lineas=[('SIN LEYENDA', YEL)], y=420, size=130)),
@@ -196,7 +213,9 @@ def construir(L):
         ('Pero lo grande todavía', 'tension'), ('Y si has llegado hasta aquí', 'relato'), ('En Estremera empezó a pasar', 'carcel'),
         ('Veintiocho En una prisión', 'silencio_corto'), ('En una prisión. Donde', 'carcel'),
         ('Pero todavía falta lo más sorprendente', 'revelacion'), ('Recapitulemos', 'relato'),
-        ('Hagamos aquí nuestro pequeño', 'humor'), ('Pero, fuera de la broma', 'serio'),
+        ('Hagamos aquí nuestro pequeño', 'humor'),
+        ('Sí, has oído bien', 'humor'), ('Ahora te pregunto a ti', 'suave'),
+        ('Es como encerrar a un pirómano', 'humor'), ('Los investigadores le acusan', 'carcel'), ('Pero, fuera de la broma', 'serio'),
         ('Volvamos al principio', 'gancho_suave'), ('Si esta historia te ha volado', 'final'),
     ]
     cues = []

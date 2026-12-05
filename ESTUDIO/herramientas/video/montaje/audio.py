@@ -329,8 +329,8 @@ def riser(dur=1.6):
 def componer_efectos(mo, dur):
     N = int(dur * SR); fx = np.zeros((N, 2))
     for i, p in enumerate(mo.planos):
-        if p['corte'] and p['t0'] > 0.5:
-            poner(fx, p['t0'] - 0.25, whoosh(0.5, i % 2 == 0), 0.22, pan=0.4 if i % 2 else -0.4)
+        if p['corte'] and p['t0'] > 0.5 and p.get('tr') in ('whip', None):
+            poner(fx, p['t0'] - 0.25, whoosh(0.5, i % 2 == 0), 0.24, pan=0.4 if i % 2 else -0.4)
     for ev in mo.ev:
         t0, t1, tp, pr = ev['t0'], ev['t1'], ev['tipo'], ev.get('p', {})
         if tp == 'sello':
@@ -375,7 +375,122 @@ def componer_efectos(mo, dur):
                 poner(fx, t0 + pr['abre'], clic(), 1.0); poner(fx, t0 + pr['abre'] + 0.05, golpe(), 0.5)
     # golpe inicial sobre la primera frase
     poner(fx, 0.3, golpe(), 0.8)
+    fx = efectos_v2(mo, fx)
     return reverb(fx, 1.2, 0.18, 7000)
+
+
+
+
+# ---------------------------------------------------------------- efectos v2: ambientes y gags
+def zumbido(dur):
+    n = int(dur * SR); t = np.arange(n) / SR
+    s = sum(np.sin(2 * np.pi * 100 * k * t) / k ** 1.3 for k in range(1, 8)) * (0.8 + 0.2 * np.sin(2 * np.pi * 0.7 * t))
+    return s * 0.05
+
+
+def viento(dur):
+    n = int(dur * SR); t = np.arange(n) / SR
+    return filtro(RNG.normal(0, 1, n), 80, 700) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.13 * t + 1)) * 0.25
+
+
+def sirena(dur):
+    n = int(dur * SR); t = np.arange(n) / SR
+    f = np.where((t % 1.2) < 0.6, 660, 880)
+    s = np.sin(2 * np.pi * np.cumsum(f) / SR)
+    return filtro(s, 300, 1800) * 0.05 * np.minimum(1, t / 1.0) * np.minimum(1, (dur - t) / 1.0)
+
+
+def datos_bips(dur):
+    y = np.zeros(int(dur * SR)); t = 0.1
+    while t < dur - 0.1:
+        b = tono(RNG.choice([1760, 2093, 2637, 3136]), 0.05, (1,), tau=0.015) * 0.18
+        i = int(t * SR); y[i:i + len(b)] += b[:len(y) - i]; t += RNG.uniform(0.12, 0.5)
+    return y
+
+
+def bocina(dur=2.5):
+    n = int(dur * SR); t = np.arange(n) / SR
+    s = sum(np.sin(2 * np.pi * 73 * k * t) / k for k in range(1, 10))
+    return filtro(s, 40, 600) * np.minimum(1, t / 0.3) * np.minimum(1, (dur - t) / 0.6) * 0.06
+
+
+def scratch():
+    n = int(0.45 * SR); t = np.arange(n) / SR
+    f = 300 + 1500 * np.abs(np.sin(2 * np.pi * 2.6 * t))
+    return filtro(RNG.normal(0, 1, n), 200, 4000) * np.sin(np.pi * t / 0.45) * 0.5 * (0.5 + 0.5 * np.sin(2 * np.pi * np.cumsum(f) / SR))
+
+
+def fanfarria():
+    y = np.zeros(int(1.6 * SR))
+    for i, m in enumerate([62, 66, 69, 74]):
+        b = tono(hz(m), 1.2 - i * 0.2, (1, .5, .3, .2), tau=0.35); j = int(i * 0.12 * SR)
+        y[j:j + len(b)] += b[:len(y) - j] * 0.35
+    return y
+
+
+def game_over():
+    y = np.zeros(int(1.4 * SR))
+    for i, m in enumerate([72, 67, 64, 60]):
+        n = int(0.28 * SR); t = np.arange(n) / SR
+        b = np.sign(np.sin(2 * np.pi * hz(m) * t)) * env(n, 0.002, 0.2) * 0.12; j = int(i * 0.3 * SR)
+        y[j:j + n] += b[:len(y) - j]
+    return y
+
+
+def ding(ok=True):
+    return tono(1568 if ok else 220, 0.4, (1, .3) if ok else (1, .8, .6, .4), tau=0.15 if ok else 0.25) * (0.35 if ok else 0.25)
+
+
+def efectos_v2(mo, fx):
+    from motor import AMB
+    for i, p in enumerate(mo.planos):
+        d = p['t1'] - p['t0']; tipo = AMB.get(p['img'])
+        tr = p.get('tr', 'mezcla')
+        if p['t0'] > 0.5:
+            if tr == 'glitch':
+                poner(fx, p['t0'], glitch(0.2), 0.45)
+            elif tr == 'zoom':
+                poner(fx, p['t0'] - 0.2, whoosh(0.45, True), 0.2)
+            elif tr == 'flash':
+                poner(fx, p['t0'], suma(ruido(0.25, 1000, 9000, 0.05), bombo(0.3, 120, 50, 0.08)), 0.35)
+            elif not p['corte'] and tr != 'corte':
+                poner(fx, p['t0'] - 0.15, whoosh(0.3), 0.07)
+        if not p['corte']:
+            continue
+        # duración de la escena completa (hasta el siguiente corte)
+        j = i + 1
+        while j < len(mo.planos) and not mo.planos[j]['corte']:
+            j += 1
+        fin = mo.planos[j - 1]['t1']; dd = fin - p['t0']
+        if tipo == 'fluor':
+            poner(fx, p['t0'], zumbido(dd), 0.5)
+        elif tipo == 'puerto':
+            poner(fx, p['t0'], viento(dd), 0.5)
+            if dd > 4:
+                poner(fx, p['t0'] + 0.8, bocina(), 0.6, pan=0.6)
+        elif tipo == 'digital':
+            poner(fx, p['t0'], datos_bips(dd), 0.45)
+        elif tipo == 'policia':
+            poner(fx, p['t0'], sirena(dd), 0.55, pan=-0.5)
+    for ev in mo.ev:
+        t0, tp, pr = ev['t0'], ev['tipo'], ev.get('p', {})
+        if tp == 'logo':
+            poner(fx, t0 - 1.2, riser(1.2), 0.35); poner(fx, t0, golpe(), 1.0); poner(fx, t0, glitch(0.3), 0.6)
+        elif tp == 'sellos':
+            for k in range(len(pr['items'])):
+                poner(fx, t0 + k * pr.get('stagger', 0.4), sello_sfx(), 0.85)
+        elif tp == 'lista':
+            for k, (txt, ok) in enumerate(pr['items']):
+                poner(fx, t0 + pr['tiempos'][k], ding(ok), 1.0)
+        elif tp == 'trofeo':
+            poner(fx, t0, fanfarria(), 0.9)
+        elif tp == 'gameover':
+            poner(fx, t0, game_over(), 1.0)
+        elif tp == 'llamada':
+            poner(fx, t0, pop(), 0.35); poner(fx, t0 - 0.1, whoosh(0.25), 0.1)
+        elif tp == 'sfx' and pr.get('n') == 'scratch':
+            poner(fx, t0 - 0.35, scratch(), 0.8)
+    return fx
 
 
 # ---------------------------------------------------------------- mezcla
@@ -413,12 +528,14 @@ def mezclar(mo, sal, carpeta_audio):
             loc = os.path.join(carpeta_audio, nombre)
     if loc:
         v = leer(loc); i = int(0.35 * SR); voz[i:i + len(v)] = v[:N - i]
-        vad = vad_linea(mo, N)
+        e = np.abs(voz).max(axis=1); B = int(0.02 * SR)
+        nb = len(e) // B; eb = e[:nb * B].reshape(nb, B).max(axis=1)
+        vad = np.repeat((eb > 0.03).astype(float), B); vad = np.pad(vad, (0, N - len(vad)))
     else:   # animática: muestra real en los primeros segundos + duck según la línea estimada
         v = leer(os.path.join(carpeta_audio, 'muestra_voz_santiago.mp3')); i = int(0.35 * SR); voz[i:i + len(v)] = v[:N - i]
         vad = vad_linea(mo, N)
     env_ = suavizar(vad)[:, None]
-    g_mus = 0.55 - 0.40 * env_          # música baja bajo la voz, sube en los huecos
+    g_mus = 0.50 - 0.34 * env_          # música baja bajo la voz, sube en los huecos
     mix = voz * 1.0 + mus[:N] * g_mus + fx[:N] * (0.85 - 0.25 * env_)
     ruta = os.path.join(sal, 'mezcla.wav'); guardar(ruta, mix * 0.8)
     final = os.path.join(sal, 'alcasec_montaje.mp4')

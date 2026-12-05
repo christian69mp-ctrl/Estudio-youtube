@@ -1,0 +1,31 @@
+[dramatically] Un preso controla una red de droga desde dentro de la cárcel. [pause] Y ese preso… es el hacker más famoso de España.
+
+[serious] Cuatro de diciembre de 2026. Cárcel de Estremera, en Madrid. La Policía Nacional entra en la prisión. No viene a traer a un nuevo preso. Viene a detener a uno que YA está dentro.
+
+Se llama José Luis Huertas. Pero en internet todo el mundo le conoce por otro nombre: [pause] Alcasec. El chaval que, con dieciocho años, según la investigación, se coló en una de las bases de datos más delicadas de la justicia española. El que, según lo publicado, presumía de tener los datos del noventa por ciento de los españoles.
+
+Llevaba meses en prisión provisional por una causa de robo y venta de datos. [slowly] Encerrado. Vigilado. Sin ordenador.
+
+[dramatically] Y aun así, según la policía, desde su celda dirigía una red para meter droga en la cárcel.
+
+Ese mismo día detuvieron también a su madre. Y a su novia. [surprised] Y a un colaborador de un programa de televisión que ve media España cada noche.
+
+Y según la policía, la droga no era lo único que se movía desde esa celda. [whispers] Hay algo más. [serious] Algo que afecta a un puerto por el que pasan miles de contenedores. Te lo cuento en unos minutos.
+
+Hoy vas a ver cómo un chaval pasó de hackear al Estado a ser detenido otra vez sin salir de la cárcel.
+
+[warmly] Bienvenido a Código Mafia. Hoy no hay capos con traje ni lanchas en la ría. [mischievously] Hoy hay un teclado. Y una celda.
+
+[clears throat] Un aviso rápido: esta causa es secreta y nadie ha sido juzgado por ella, así que todo lo de la droga son acusaciones de la policía, no hechos probados. Y si te gustan estas historias contadas con datos y con mala leche, suscríbete, que es gratis y nos ayuda muchísimo. Cada semana destapamos un caso así. [mischievously] Y quédate, porque lo del puerto es lo más inquietante de toda esta historia.
+
+[curious] Para entender esta historia, primero hay que entender quién es Alcasec. Y para eso tenemos que volver unos años atrás.
+
+José Luis Huertas es un chaval español que, siendo muy joven, se hizo un nombre en internet como Alcasec. Y en ciertos foros, ese nombre empezó a sonar mucho antes de que lo conociera el gran público.
+
+Durante un tiempo, su historia parecía la de un genio incomprendido. Uno de esos chavales que encuentran fallos de seguridad donde nadie los ve. Pero hay una línea muy fina entre encontrar un fallo y aprovecharlo. [serious] Y según la justicia, Alcasec la cruzó varias veces.
+
+Octubre de 2022. Según la información publicada, con solo dieciocho años, Alcasec consigue acceder al Punto Neutro Judicial. [curious] ¿Y eso qué es? Pues una herramienta del Consejo General del Poder Judicial que conecta a los juzgados con información de otras administraciones. Datos de ciudadanos. Datos fiscales. Datos que, en teoría, solo puede consultar la justicia.
+
+Imagínate lo que significa. Un chaval de dieciocho años, desde su casa, dentro de uno de los sistemas más protegidos del Estado. Es como si alguien se colara en la cámara acorazada del Banco de España… [chuckles] y encima dejara su firma en la pared.
+
+Y aquí viene la parte que lo hizo famoso. Según lo publicado, Alcasec presumía de tener acceso a los datos del noventa por ciento de los españoles. Nueve de cada diez. [softly] Probablemente, también los tuyos.

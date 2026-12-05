@@ -1,2 +1,3 @@
 CANALES/*/VIDEOS/*/MONTAJE/SALIDA/
 __pycache__/
+CANALES/*/VIDEOS/*/AUDIO/*.wav

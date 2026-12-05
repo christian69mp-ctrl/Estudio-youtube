@@ -27,7 +27,11 @@ MEDIDAS = [(0.0, 3.49), (3.89, 6.86), (7.54, 9.73), (10.15, 11.81), (12.40, 14.5
 def linea():
     texto = open(os.path.join(VID, 'LOCUCION_EDITOR.txt')).read()
     al = os.path.join(VID, 'AUDIO', 'alineacion.json')
-    if os.path.exists(al):
+    voces = [os.path.join(VID, 'AUDIO', f'voz_{i}.mp3') for i in range(1, 5)]
+    if all(os.path.exists(v) for v in voces):
+        bl = [open(os.path.join(VID, 'AUDIO', f'bloque_{i}.txt')).read() for i in range(1, 5)]
+        fs = LT.construir_desde_audio(bl, voces, hueco=0.35, inicio=0.35)
+    elif os.path.exists(al):
         fs = LT.construir(texto, alineacion=json.load(open(al)))
     else:
         fs = LT.construir(texto, medidos=MEDIDAS)
@@ -37,7 +41,7 @@ def linea():
 def motor():
     L = linea()
     esc, ev, cues, golpes = ES.construir(L)
-    return M.Motor(L, M.Banco(os.path.join(VID, 'IMAGENES')), esc, ev, claves=ES.CLAVES, golpes=golpes), cues
+    return M.Motor(L, M.Banco(os.path.join(VID, 'IMAGENES')), esc, ev, claves=ES.CLAVES, golpes=golpes, llamadas=ES.LLAMADAS), cues
 
 
 def _trozo(args):

@@ -89,7 +89,7 @@ class Banco:
         return self.cache[nombre]
 
 
-MOVS = ['in', 'izq', 'out', 'der', 'in2', 'sube']
+MOVS = ['in', 'det', 'izq', 'out', 'det', 'der', 'in2', 'sube']
 
 
 def ken_burns(src, u, D, mov, foco=(0.5, 0.5), seed=0):
@@ -102,6 +102,9 @@ def ken_burns(src, u, D, mov, foco=(0.5, 0.5), seed=0):
         z = 1.10 + 0.20 * k
     elif mov == 'out':
         z = 1.24 - 0.17 * k
+    elif mov == 'det':
+        z = 1.30 + 0.10 * k
+        r = random.Random(seed); foco = (r.uniform(0.3, 0.7), r.uniform(0.35, 0.65))
     else:
         z = 1.18
     z = min(z, zmax)
@@ -262,7 +265,11 @@ def tarjetas(img, u, D, p):
             continue
         k = ease((u - ti) / 0.35)
         x = x0 + i * (cw + gap); y = y0 + 80 * (1 - k)
-        d.rounded_rectangle([x, y, x + cw, y + ch], radius=24, fill=(16, 19, 25, int(235 * k)), outline=(80, 88, 100, int(255 * k)), width=3)
+        tis = p.get('tiempos', [])
+        activo = tis and i == max([j for j, tj in enumerate(tis) if tj <= u] or [0])
+        if activo:
+            y -= 18 * (0.5 + 0.5 * math.sin(u * 5))
+        d.rounded_rectangle([x, y, x + cw, y + ch], radius=24, fill=(16, 19, 25, int(235 * k)), outline=(YEL if activo else (80, 88, 100)) + (int(255 * k),), width=8 if activo else 3)
         silueta(d, x + cw / 2, y + 260, 1.35)
         d.text((x + cw / 2, y + 418), '?', font=F(FK, 70), fill=(90, 96, 108, 255), anchor='mm')
         texto(d, rol, F(FK, 64), y + 460, WHT, x=x + (cw - min(tw(rol, F(FK, 64)), cw - 40)) / 2, ancho_max=cw - 40, stroke=4)
@@ -533,13 +540,233 @@ def cita(img, u, D, p):
     return pegar(img, L, fade(u, D, 0.01, 0.25))
 
 
+
+# ---------------------------------------------------------------- nuevas animaciones (v2)
+_LOGOS = {}
+
+
+def logo(img, u, D, p):
+    if p['ruta'] not in _LOGOS:
+        _LOGOS[p['ruta']] = Image.open(p['ruta']).convert('RGBA')
+    lg = _LOGOS[p['ruta']]
+    d = ImageDraw.Draw(img, 'RGBA')
+    d.rectangle([0, 0, W, H], fill=(0, 0, 0, int(170 * fade(u, D, 0.15, 0.35))))
+    k = ease_back(u / 0.4); sc = 2.4 - 1.4 * k if u < 0.4 else 1 + 0.02 * math.sin(u * 3)
+    sz = int(470 * sc)
+    l2 = lg.resize((sz, sz), Image.BILINEAR)
+    cx, cy = W // 2, 430
+    # aro giratorio
+    L, dl = capa()
+    for i in range(3):
+        r = 280 + i * 22 + 10 * math.sin(u * 4 + i)
+        a0 = (u * 120 * (1 if i % 2 else -1) + i * 60) % 360
+        dl.arc([cx - r, cy - r, cx + r, cy + r], a0, a0 + 230, fill=(RED if i == 1 else YEL) + (200,), width=6)
+    img = pegar(img, L, fade(u, D, 0.2, 0.35))
+    if u < 0.35:   # glitch RGB
+        off = int(30 * (1 - u / 0.35))
+        r, g, b, a = l2.split()
+        l2 = Image.merge('RGBA', (r.transform(l2.size, Image.AFFINE, (1, 0, off, 0, 1, 0)), g, b.transform(l2.size, Image.AFFINE, (1, 0, -off, 0, 1, 0)), a))
+    al = fade(u, D, 0.01, 0.35)
+    if al < 1:
+        l2.putalpha(l2.getchannel('A').point(lambda v: int(v * al)))
+    img.paste(l2, (cx - sz // 2, cy - sz // 2), l2)
+    L, dl = capa()
+    if u > 0.3:
+        kk = ease((u - 0.3) / 0.35)
+        texto(dl, 'CÓDIGO MAFIA', F(FK, 130), 760 + 40 * (1 - kk), WHT, stroke=8)
+        lw = 700 * kk
+        dl.rectangle([W / 2 - lw / 2, 920, W / 2 + lw / 2, 928], fill=RED + (255,))
+    return pegar(img, L, al)
+
+
+def sellos(img, u, D, p):
+    for i, (txt, x, y, rot) in enumerate(p['items']):
+        ti = i * p.get('stagger', 0.4)
+        if u >= ti:
+            img = sello(img, u - ti, D - ti, {'texto': txt, 'x': x, 'y': y, 'rot': rot, 'size': p.get('size', 110), 'color': p.get('color', RED)})
+    return img
+
+
+def lista(img, u, D, p):
+    L, d = capa()
+    d.rectangle([0, 0, W, H], fill=(5, 7, 10, 170))
+    if p.get('titulo'):
+        texto(d, p['titulo'], F(FK, 80), 150, YEL, ancho_max=W - 200)
+    for i, (txt, ok) in enumerate(p['items']):
+        ti = p['tiempos'][i] if 'tiempos' in p else i * 0.6
+        if u < ti:
+            continue
+        k = ease_back((u - ti) / 0.3); y = 330 + i * 140; x = 520 - 80 * (1 - k)
+        d.rounded_rectangle([x, y, x + 90, y + 90], radius=16, outline=WHT + (255,), width=5)
+        if ok:
+            d.line([(x + 18, y + 48), (x + 40, y + 70), (x + 76, y + 20)], fill=GRN + (255,), width=12)
+        else:
+            d.line([(x + 18, y + 18), (x + 72, y + 72)], fill=RED + (255,), width=12); d.line([(x + 72, y + 18), (x + 18, y + 72)], fill=RED + (255,), width=12)
+        d.text((x + 130, y + 45), txt, font=F(FK, 64), fill=(WHT if ok else RED) + (255,), anchor='lm')
+    return pegar(img, L, fade(u, D, 0.2, 0.3))
+
+
+def trofeo(img, u, D, p):
+    L, d = capa()
+    d.rectangle([0, 0, W, H], fill=(0, 0, 0, 120))
+    k = ease_back(u / 0.45); cx = W / 2; cy = 400 + 60 * (1 - k)
+    oro = (235, 185, 40, 255); osc = (170, 120, 20, 255)
+    s = 1.0 + 0.03 * math.sin(u * 5)
+    d.pieslice([cx - 150 * s, cy - 230 * s, cx + 150 * s, cy + 70 * s], 0, 180, fill=oro)
+    d.rectangle([cx - 150 * s, cy - 230 * s, cx + 150 * s, cy - 80 * s], fill=oro)
+    d.arc([cx - 230 * s, cy - 200 * s, cx - 110 * s, cy - 40 * s], 90, 270, fill=oro, width=22)
+    d.arc([cx + 110 * s, cy - 200 * s, cx + 230 * s, cy - 40 * s], 270, 90, fill=oro, width=22)
+    d.rectangle([cx - 30 * s, cy + 60 * s, cx + 30 * s, cy + 140 * s], fill=osc)
+    d.rectangle([cx - 120 * s, cy + 140 * s, cx + 120 * s, cy + 190 * s], fill=oro)
+    for i in range(8):   # destellos
+        ang = u * 1.5 + i * math.pi / 4; r = 300 + 20 * math.sin(u * 6 + i)
+        x, y = cx + r * math.cos(ang), cy - 60 + r * math.sin(ang) * 0.6
+        a = int(255 * abs(math.sin(u * 4 + i)))
+        d.line([(x - 14, y), (x + 14, y)], fill=(255, 240, 150, a), width=4); d.line([(x, y - 14), (x, y + 14)], fill=(255, 240, 150, a), width=4)
+    if u > 0.4:
+        for i, ln in enumerate(p['lineas']):
+            txt, col = (ln, WHT) if isinstance(ln, str) else ln
+            texto(d, txt, F(FK, 86), 650 + i * 100, col, ancho_max=W - 200)
+    return pegar(img, L, fade(u, D, 0.01, 0.3))
+
+
+def gameover(img, u, D, p):
+    L, d = capa()
+    d.rectangle([0, 0, W, H], fill=(0, 0, 0, int(200 * fade(u, D, 0.05, 0.3))))
+    if int(u * 4) % 2 == 0 or u > 1.2:
+        ft = F(FM, 210); txt = p.get('texto', 'GAME OVER')
+        w = tw(txt, ft)
+        d.text(((W - w) / 2 + 12, 330 + 12), txt, font=ft, fill=(80, 0, 0, 255))
+        d.text(((W - w) / 2, 330), txt, font=ft, fill=RED + (255,))
+    if u > 0.7 and p.get('pie'):
+        texto(d, p['pie'], F(FM, 60), 640, WHT, stroke=0, sombra=False)
+    return pegar(img, L)
+
+
+def llamada(img, u, D, p):
+    L, d = capa()
+    k = ease_back(u / 0.22)
+    txt = p['texto']; ft = F(FK, int(78 * (0.6 + 0.4 * k)))
+    w = tw(txt, ft); lado = p.get('lado', 0)
+    x = 150 if lado == 0 else W - 150 - w; y = p.get('y', 230)
+    rot = Image.new('RGBA', (int(w + 80), 140), (0, 0, 0, 0)); rd = ImageDraw.Draw(rot)
+    rd.rectangle([0, 10, w + 80, 130], fill=(YEL if p.get('color') != 'rojo' else RED) + (240,))
+    rd.text((40, 70), txt, font=ft, fill=(10, 10, 10, 255) if p.get('color') != 'rojo' else WHT + (255,), anchor='lm')
+    rot = rot.rotate(-4 if lado == 0 else 4, expand=True, resample=Image.BICUBIC)
+    L.paste(rot, (int(x - 40), int(y)), rot)
+    return pegar(img, L, fade(u, D, 0.01, 0.2))
+
+
+# ---------------------------------------------------------------- ambiente animado por tipo de imagen
+AMB = {'G1': 'policia', 'G16': 'policia', 'G3': 'fluor', 'G5': 'fluor', 'G13': 'fluor', 'G14': 'fluor', 'G15': 'fluor', 'G18': 'fluor',
+       'G2': 'digital', 'G6': 'digital', 'G7': 'digital', 'G12': 'digital', 'G4': 'puerto', 'G17': 'puerto'}
+_CACHE_AMB = {}
+
+
+def _codigo_tira():
+    if 'codigo' not in _CACHE_AMB:
+        rng = random.Random(5); ft = F(FM, 26)
+        tira = Image.new('RGBA', (W, H * 2), (0, 0, 0, 0)); dd = ImageDraw.Draw(tira)
+        for c in range(0, W, 46):
+            if rng.random() < 0.45:
+                continue
+            y0 = rng.randint(0, H * 2)
+            for j in range(rng.randint(8, 30)):
+                ch = rng.choice('01ABCDEF<>/#$%')
+                a = max(20, 140 - j * 6)
+                dd.text((c, (y0 + j * 30) % (H * 2)), ch, font=ft, fill=(80, 255, 140, a))
+        _CACHE_AMB['codigo'] = tira
+    return _CACHE_AMB['codigo']
+
+
+def _niebla():
+    if 'niebla' not in _CACHE_AMB:
+        rng = np.random.default_rng(9)
+        n = rng.random((27, 48)).astype(np.float32)
+        im = Image.fromarray((n * 255).astype(np.uint8), 'L').resize((W * 2, H), Image.BICUBIC).filter(ImageFilter.GaussianBlur(40))
+        a = im.point(lambda v: int(max(0, v - 90) * 0.55))
+        fog = Image.new('RGBA', (W * 2, H), (200, 210, 225, 0)); fog.putalpha(a)
+        _CACHE_AMB['niebla'] = fog
+    return _CACHE_AMB['niebla']
+
+
+def _particulas():
+    if 'part' not in _CACHE_AMB:
+        rng = random.Random(4)
+        _CACHE_AMB['part'] = [(rng.random(), rng.random(), rng.uniform(0.01, 0.04), rng.uniform(1.5, 4), rng.random() * 6) for _ in range(55)]
+    return _CACHE_AMB['part']
+
+
+def ambiente(im, t, nombre):
+    tipo = AMB.get(nombre)
+    if tipo == 'policia':
+        if 'pol' not in _CACHE_AMB:
+            x = np.linspace(0, 1, W, dtype=np.float32)[None, :].repeat(H, 0)
+            _CACHE_AMB['pol'] = (np.clip(1 - x * 1.6, 0, 1) ** 1.5, np.clip(x * 1.6 - 0.6, 0, 1) ** 1.5)
+        f = (math.sin(t * 7) + 1) / 2; az, ro = _CACHE_AMB['pol']
+        a = np.asarray(im).astype(np.float32)
+        a += (az * 0.22 * f)[..., None] * (np.array([30, 80, 255], np.float32) - a) * 0.9
+        a += (ro * 0.20 * (1 - f))[..., None] * (np.array([255, 30, 40], np.float32) - a) * 0.9
+        im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    elif tipo == 'fluor':
+        h = (int(t * 14) * 2654435761) % 1000 / 1000
+        if h < 0.05:
+            im = oscurecer(im, 0.35)
+        elif h < 0.09:
+            im = oscurecer(im, 0.15)
+    elif tipo == 'digital':
+        tira = _codigo_tira(); y = int(t * 90) % H
+        im.paste(tira.crop((0, y, W, y + H)), (0, 0), tira.crop((0, y, W, y + H)))
+        d = ImageDraw.Draw(im, 'RGBA'); yb = int((t * 260) % (H + 200)) - 100
+        d.rectangle([0, yb, W, yb + 6], fill=(120, 255, 170, 40))
+    elif tipo == 'puerto':
+        fog = _niebla(); x = int(t * 25) % W
+        im.paste(fog.crop((x, 0, x + W, H)), (0, 0), fog.crop((x, 0, x + W, H)))
+    # polvo en suspensión (todas)
+    d = ImageDraw.Draw(im, 'RGBA')
+    for (px, py, v, r, ph) in _particulas():
+        x = (px * W + math.sin(t * 0.3 + ph) * 40) % W; y = (py * H - t * v * H) % H
+        a = int(70 + 60 * math.sin(t + ph))
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, max(0, a)))
+    return im
+
+
+# ---------------------------------------------------------------- transiciones variadas
+def tr_glitch(a, b, k):
+    base = b if k > 0.5 else a
+    amt = 1 - abs(k - 0.5) * 2
+    out = base.copy(); rng = random.Random(int(k * 1000))
+    for _ in range(int(18 * amt)):
+        y = rng.randint(0, H - 60); hh = rng.randint(6, 60); dx = rng.randint(-120, 120)
+        out.paste(base.crop((0, y, W, y + hh)), (dx, y))
+    r, g, bb = out.split()
+    r = r.transform(out.size, Image.AFFINE, (1, 0, int(20 * amt), 0, 1, 0))
+    bb = bb.transform(out.size, Image.AFFINE, (1, 0, -int(20 * amt), 0, 1, 0))
+    return Image.merge('RGB', (r, g, bb))
+
+
+def tr_zoom(a, b, k):
+    z = 1 + 0.35 * ease(k); cw, ch = W / z, H / z
+    a2 = a.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+    z2 = 1.18 - 0.18 * ease(k); cw, ch = W / z2, H / z2
+    b2 = b.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+    return Image.blend(a2, b2, ease(k))
+
+
+def tr_flash(a, b, k):
+    m = Image.blend(a, b, 1.0 if k > 0.5 else 0.0)
+    return Image.blend(m, Image.new('RGB', (W, H), (255, 255, 255)), max(0, 1 - abs(k - 0.5) * 2) * 0.85)
+
+
 ANIM = dict(sello=sello, rotulo=rotulo, mapa=mapa, terminal=terminal, contador=contador, tarjetas=tarjetas,
             candado=candado, suscribir=suscribir, esquema=esquema, iconos=iconos, linea_det=linea_det,
             encuesta=encuesta, nombre=nombre, numero=numero, acceso=acceso, cronologia=cronologia,
-            capitulo=capitulo, etiqueta=etiqueta, recreacion=recreacion, pantalla_final=pantalla_final, cita=cita)
+            capitulo=capitulo, etiqueta=etiqueta, recreacion=recreacion, pantalla_final=pantalla_final, cita=cita,
+            logo=logo, sellos=sellos, lista=lista, trofeo=trofeo, gameover=gameover, llamada=llamada,
+            sfx=lambda img, u, D, p: img)
 
 # eventos que provocan zoom de impacto / destello
-IMPACTO = {'sello', 'numero', 'contador'}
+IMPACTO = {'sello', 'numero', 'contador', 'logo', 'gameover'}
 SIN_SUB = {'rotulo', 'cita', 'contador', 'numero', 'capitulo', 'encuesta', 'pantalla_final'}
 
 
@@ -588,7 +815,7 @@ def dibujar_sub(img, t, trz, claves):
 
 # ---------------------------------------------------------------- motor
 class Motor:
-    def __init__(self, linea, banco, escenas, eventos, claves=(), golpes=(), duracion=None, subtitulos=False):
+    def __init__(self, linea, banco, escenas, eventos, claves=(), golpes=(), duracion=None, subtitulos=False, llamadas=None):
         self.L = linea; self.B = banco; self.subtitulos = subtitulos
         self.claves = {_norm(c) for c in claves}
         self.trz = trozos(linea)
@@ -607,20 +834,30 @@ class Motor:
             imgs = e.get('img', [])
             if isinstance(imgs, str):
                 imgs = [imgs]
-            n = max(1, round(D / e.get('plano', 4.3))) if imgs else 1
+            n = max(1, round(D / e.get('plano', 2.6))) if imgs else 1
             h = int(hashlib.md5(str(e['t0']).encode()).hexdigest(), 16)
             for j in range(n):
                 a = e['t0'] + D * j / n; b = e['t0'] + D * (j + 1) / n
                 mov = e.get('mov') if (e.get('mov') and j == 0) else MOVS[(h + j) % len(MOVS)]
                 self.planos.append(dict(t0=a, t1=b, img=imgs[j % len(imgs)] if imgs else None, mov=mov,
                                         foco=e.get('foco', (0.5, 0.5)), oscuro=e.get('oscuro', 0.0),
-                                        corte=(j == 0), seed=h % 100 + j, rec=e.get('rec')))
+                                        corte=(j == 0), seed=h % 100 + j, rec=e.get('rec'),
+                                        tr=self._tr(i, j, imgs[j % len(imgs)] if imgs else None, e)))
         # eventos
         self.ev = []
         for ev in eventos:
             t0 = ev['t'] if 't' in ev else linea.t(ev['en'], ev.get('desde', 0)) + ev.get('off', 0)
             t1 = linea.t(ev['hasta'], t0) if 'hasta' in ev else t0 + ev.get('dur', 3.0)
             self.ev.append(dict(ev, t0=t0, t1=t1))
+        if llamadas:
+            ult = -99; lado = 0
+            for (w, s0, e0, _) in linea.words:
+                key = _norm(w)
+                if key in llamadas and s0 - ult > 5.0:
+                    if any(ev['t0'] - 1.0 < s0 < ev['t1'] + 0.5 for ev in self.ev if ev['tipo'] not in ('candado', 'etiqueta')):
+                        continue
+                    self.ev.append(dict(tipo='llamada', t0=s0, t1=s0 + 1.5, p={'texto': llamadas[key], 'lado': lado, 'y': 200 if lado == 0 else 260}))
+                    ult = s0; lado = 1 - lado
         for p in self.planos:
             if p['rec']:
                 self.ev.append(dict(tipo='recreacion', t0=p['t0'], t1=p['t1'], p={'texto': p['rec']}))
@@ -632,10 +869,20 @@ class Motor:
         rng = np.random.default_rng(3)
         self.grano = [rng.normal(0, 2.2, (H, W, 1)).astype(np.float32) for _ in range(6)]
 
+    def _tr(self, i, j, img, e):
+        if j > 0:
+            return ['corte', 'mezcla', 'zoom', 'corte'][(i + j) % 4]
+        if e.get('tr'):
+            return e['tr']
+        if AMB.get(img) == 'digital':
+            return 'glitch'
+        return ['whip', 'zoom', 'flash', 'whip', 'glitch', 'corte'][i % 6]
+
     def _plano_img(self, p, t):
         if p['img'] is None:
             return Image.new('RGB', (W, H), BG)
         im = ken_burns(self.B.get(p['img']), t - p['t0'], p['t1'] - p['t0'], p['mov'], p['foco'], p['seed'])
+        im = ambiente(im, t, p['img'])
         if p['oscuro']:
             im = oscurecer(im, p['oscuro'])
         return im
@@ -648,11 +895,21 @@ class Motor:
         else:
             idx = len(self.planos) - 1
         p = self.planos[idx]; im = self._plano_img(p, t)
-        TR = 0.22 if p['corte'] else 0.35
-        if idx > 0 and t - p['t0'] < TR:
+        tipo = p.get('tr', 'mezcla')
+        TR = {'whip': 0.24, 'glitch': 0.2, 'zoom': 0.3, 'flash': 0.16, 'corte': 0.0, 'mezcla': 0.3}[tipo]
+        if idx > 0 and TR and t - p['t0'] < TR:
             q = self.planos[idx - 1]; prev = self._plano_img(q, t)
             k = (t - p['t0']) / TR
-            im = whip(prev, im, k, 1 if idx % 2 else -1) if p['corte'] else Image.blend(prev, im, ease(k))
+            if tipo == 'whip':
+                im = whip(prev, im, k, 1 if idx % 2 else -1)
+            elif tipo == 'glitch':
+                im = tr_glitch(prev, im, k)
+            elif tipo == 'zoom':
+                im = tr_zoom(prev, im, k)
+            elif tipo == 'flash':
+                im = tr_flash(prev, im, k)
+            else:
+                im = Image.blend(prev, im, ease(k))
         return im
 
     def frame(self, t):

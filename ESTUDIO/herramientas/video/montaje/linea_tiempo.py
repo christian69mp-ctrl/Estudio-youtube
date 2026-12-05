@@ -88,3 +88,86 @@ class Linea:
 
     def guardar(self, ruta):
         json.dump(self.fs, open(ruta, 'w'), ensure_ascii=False, indent=1)
+
+
+# ---------------------------------------------------------------- alineación con audio real (sin API)
+def silencios(audio, db=-38, minimo=0.16):
+    import subprocess
+    out = subprocess.run(['ffmpeg', '-hide_banner', '-i', audio, '-af', f'silencedetect=n={db}dB:d={minimo}', '-f', 'null', '-'],
+                         capture_output=True, text=True).stderr
+    s = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', out)]
+    e = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', out)]
+    return list(zip(s, e[:len(s)]))
+
+
+def duracion(audio):
+    import subprocess
+    return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', audio],
+                                capture_output=True, text=True).stdout)
+
+
+def _alinear(frs, dur, sil):
+    """Asigna a cada frontera entre frases un silencio, minimizando el error de duración relativa (DP)."""
+    import math
+    sil = [x for x in sil if x[0] > 0.3 and x[1] < dur - 0.2]
+    n = len(frs); m = len(sil)
+    chars = [len(f['texto']) for f in frs]
+    habla = dur - sum(e - s for s, e in sil)
+    rate = sum(chars) / max(habla, 1)
+    ini0 = 0.0
+    INF = 1e18
+    # dp[i][j]: frontera i (tras la frase i) en el silencio j
+    dp = [[INF] * m for _ in range(n - 1)]; bk = [[-1] * m for _ in range(n - 1)]
+
+    def coste(i, a, b, largo):
+        d = max(b - a, 0.2); esp = chars[i] / rate
+        return math.log(d / esp) ** 2 - 0.25 * min(largo, 0.8)
+    for j in range(m):
+        dp[0][j] = coste(0, ini0, sil[j][0], sil[j][1] - sil[j][0])
+    for i in range(1, n - 1):
+        for j in range(i, m):
+            best = INF; arg = -1
+            for k in range(i - 1, j):
+                if dp[i - 1][k] >= INF:
+                    continue
+                c = dp[i - 1][k] + coste(i, sil[k][1], sil[j][0], sil[j][1] - sil[j][0])
+                if c < best:
+                    best, arg = c, k
+            dp[i][j] = best; bk[i][j] = arg
+    if n == 1:
+        return [(ini0, dur)]
+    # última frase
+    best = INF; arg = -1
+    for j in range(m):
+        if dp[n - 2][j] < INF:
+            c = dp[n - 2][j] + coste(n - 1, sil[j][1], dur, 0)
+            if c < best:
+                best, arg = c, j
+    js = [arg]
+    for i in range(n - 2, 0, -1):
+        js.append(bk[i][js[-1]])
+    js = js[::-1]
+    spans = []; a = ini0
+    for i in range(n):
+        b = sil[js[i]][0] if i < n - 1 else dur
+        spans.append((a, b)); a = sil[js[i]][1] if i < n - 1 else dur
+    return spans
+
+
+def construir_desde_audio(bloques_txt, audios, hueco=0.35, inicio=0.35):
+    """bloques_txt: textos con etiquetas [tag]; audios: mp3 por bloque. Devuelve frases con tiempos absolutos
+    (se asume que la locución final es la concatenación de los bloques con `hueco` s entre ellos, empezando en `inicio`)."""
+    todas = []; off = inicio; p_base = 0
+    for txt, au in zip(bloques_txt, audios):
+        limpio = re.sub(r'\[[^\]]+\]\s*', '', txt)
+        frs = frases(limpio)
+        for f in frs:
+            f['p'] += p_base
+        p_base = frs[-1]['p'] + 1
+        dur = duracion(au)
+        spans = _alinear(frs, dur, silencios(au))
+        for f, (a, b) in zip(frs, spans):
+            f['ini'], f['fin'] = round(a + off, 3), round(b + off, 3)
+            f['palabras'] = _palabras(f, f['ini'], f['fin'])
+        todas += frs; off += dur + hueco
+    return todas
