@@ -52,3 +52,9 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Interpretación: AP-004 se generalizó a partir de UN vídeo; repetirlo hizo que las miniaturas parecieran iguales (Kinahan 3,4 %). El patrón más probado del canal es: objeto o escena protagonista que cuenta la historia + frase de 2–4 palabras de secreto, cómo o cifra («ASÍ…», «NO DEBERÍAS…», «X MILLONES OCULTOS»).
 - Nivel: patrón repetido (4 vídeos).
 - Aplicación: rotar 4 formatos y no repetir el del vídeo anterior: (1) objeto/escena + «ASÍ…», (2) pantalla/prueba + frase prohibida, (3) cifra + detención, (4) cara + lugar (solo de vez en cuando).
+
+### AP-006 — Pocas imágenes para un vídeo largo = sensación de «otra vez lo mismo» antes del minuto 3 (2026-12-05)
+- Vídeo: Alcasec (montaje propio, 14:41). Evidencia: 18 imágenes para 318 planos; G3 sale 38 veces, G6 31, G2 29; en los 3 primeros minutos, 68 planos con solo 13 imágenes; la misma imagen suele repetirse en planos seguidos (solo cambia el movimiento). Un espectador de prueba (padre de Christian) se cansa antes del min 3: «¿otra vez? Es todo el rato lo mismo» [DATO CHRISTIAN].
+- Interpretación: el movimiento y los efectos no sustituyen a imágenes nuevas; el ojo reconoce la foto aunque cambie el encuadre.
+- Nivel: indicio (1 vídeo, 1 espectador; sin datos de retención aún).
+- Aplicación propuesta (pendiente de aprobar): ~1 imagen nueva cada 15–20 s (≈45–60 por vídeo de 15 min), cada una máx. 2–3 apariciones y nunca dos planos seguidos; ≥ 30 % del tiempo en clips de vídeo o gráficos a pantalla completa.
