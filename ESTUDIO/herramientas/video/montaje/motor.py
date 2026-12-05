@@ -124,9 +124,12 @@ class Banco:
         return self.ccache[key]
 
 
-def asignar(planos, pool, hueco=90.0, max_usos=3, avisos=None):
+def asignar(planos, pool, hueco=90.0, max_usos=3, avisos=None, afines=None, comodin=()):
     """Rellena planos con 'tema' y sin imagen eligiendo del pool [{'id','temas':[...]}]:
-    nunca la misma en planos seguidos, ≥ `hueco` s entre usos, ≤ `max_usos` usos; prefiere la menos usada."""
+    nunca la misma en planos seguidos, ≥ `hueco` s entre usos, ≤ `max_usos` usos; prefiere la menos usada.
+    Si el tema se agota, antes de relajar las reglas prueba temas `afines` ({tema: [temas]}) y piezas `comodin`
+    (temas genéricos que encajan casi en cualquier frase: noche, ciudad…)."""
+    afines = afines or {}
     usos = {}; ultimo = {}
     for p in planos:
         if p.get('img'):
@@ -136,11 +139,20 @@ def asignar(planos, pool, hueco=90.0, max_usos=3, avisos=None):
         if p.get('img') or not p.get('tema'):
             prev = p.get('img') or prev; continue
         temas = p['tema'] if isinstance(p['tema'], (list, tuple)) else [p['tema']]
-        cand = [a['id'] for a in pool if set(temas) & set(a['temas'])] or [a['id'] for a in pool]
+        ext = set(temas) | {a for t in temas for a in afines.get(t, [])}
+        niveles = [[a['id'] for a in pool if set(temas) & set(a['temas'])],
+                   [a['id'] for a in pool if ext & set(a['temas'])],
+                   [a['id'] for a in pool if (ext | set(comodin)) & set(a['temas'])]]
+        niveles = [n for n in niveles if n] or [[a['id'] for a in pool]]
+
         def ok(i, gap, mx):
             return i != prev and p['t0'] - ultimo.get(i, -1e9) >= gap and usos.get(i, 0) < mx
+        el = []
         for gap, mx in ((hueco, max_usos), (hueco / 2, max_usos + 1), (20, 99), (0, 999)):
-            el = [i for i in cand if ok(i, gap, mx)]
+            for nv, cand in enumerate(niveles):
+                el = [i for i in cand if ok(i, gap, mx)]
+                if el:
+                    break
             if el:
                 break
         if gap < hueco and avisos is not None:
@@ -881,7 +893,8 @@ def dibujar_sub(img, t, trz, claves):
 
 # ---------------------------------------------------------------- motor
 class Motor:
-    def __init__(self, linea, banco, escenas, eventos, claves=(), golpes=(), duracion=None, subtitulos=False, llamadas=None, pool=None):
+    def __init__(self, linea, banco, escenas, eventos, claves=(), golpes=(), duracion=None, subtitulos=False, llamadas=None, pool=None,
+                 max_plano=None, hueco=90.0, max_usos=3, afines=None, comodin=()):
         self.L = linea; self.B = banco; self.subtitulos = subtitulos
         self.claves = {_norm(c) for c in claves}
         self.trz = trozos(linea)
@@ -901,6 +914,8 @@ class Motor:
             if isinstance(imgs, str):
                 imgs = [imgs]
             n = max(1, round(D / e.get('plano', 2.6))) if (imgs or e.get('tema')) else 1
+            if max_plano:                       # garantía: ningún plano más largo que max_plano (p. ej. 2 s)
+                n = max(n, math.ceil(D / max_plano))
             h = int(hashlib.md5(str(e['t0']).encode()).hexdigest(), 16)
             mixto = bool(imgs and e.get('tema'))      # img fija en el primer plano y el resto del tema
             for j in range(n):
@@ -923,11 +938,13 @@ class Motor:
                 i0 = bisect.bisect_left(inicios, p['t0'])
                 cand = [inicios[x] for x in (i0 - 1, i0) if 0 <= x < len(inicios)]
                 mejor = min(cand, key=lambda x: abs(x - p['t0']))
-                if abs(mejor - p['t0']) <= 0.6 and self.planos[k - 1]['t0'] + 0.8 < mejor < p['t1'] - 0.8:
+                lim = max_plano or 1e9
+                if (abs(mejor - p['t0']) <= 0.6 and self.planos[k - 1]['t0'] + 0.8 < mejor < p['t1'] - 0.8
+                        and mejor - self.planos[k - 1]['t0'] <= lim and p['t1'] - mejor <= lim):
                     p['t0'] = mejor; self.planos[k - 1]['t1'] = mejor
         self.avisos = []
         if pool:
-            self.usos = asignar(self.planos, pool, avisos=self.avisos)
+            self.usos = asignar(self.planos, pool, hueco=hueco, max_usos=max_usos, avisos=self.avisos, afines=afines, comodin=comodin)
             rec = {a['id']: a.get('rec') for a in pool}
             for p in self.planos:
                 if p['tema'] is not None:

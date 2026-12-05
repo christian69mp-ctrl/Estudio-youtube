@@ -104,7 +104,7 @@ Y el entonces consejero de Seguridad del Gobierno vasco contó un detalle que no
 
 En 2025, la Audiencia de Bizkaia lo condenó a seis años y medio de prisión por tráfico de drogas, y el Tribunal Superior vasco confirmó la condena. Eso sí, en lo publicado sobre la sentencia la lotería ya no aparece. Así que quedémonos con lo que es seguro: cincuenta y cuatro kilos de cocaína y un policía que, según su propio Gobierno, prefería los premios ya cantados.
 
-Tercer caso, y este es el más de manual. Mallorca.
+Siguiente caso, y este es el más de manual. Mallorca.
 
 Aquí hay que ir con cuidado, porque todavía no hay sentencia: es la acusación de la Fiscalía, pendiente de juicio.
 
