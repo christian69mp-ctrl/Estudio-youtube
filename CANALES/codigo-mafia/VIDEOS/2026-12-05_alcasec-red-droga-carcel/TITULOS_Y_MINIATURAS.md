@@ -57,3 +57,10 @@ alcasec, alcasec detenido, alcasec cárcel, alcasec droga, hacker alcasec, josé
 
 ## Siguiente paso
 Christian aprueba A o genera B/C en Gemini → Claude compone el texto y entrega los JPG 1280×720.
+
+## Prueba A/B (05/12/2026, noche) — D-ESTUDIO-012
+- **A:** `mini_v2_hacker_celda.jpg`, «DESDE SU CELDA» (la que aporta Christian; idéntica a la v2).
+- **B:** `mini_B_movil_escondido.jpg`, «UN MÓVIL / ESCONDIDO», G15 espejada: el móvil iluminando la celda.
+- **C:** `mini_C_28_intoxicados.jpg`, «28 / INTOXICADOS», G13 espejada: la enfermería vacía.
+- Cada una lleva un gancho distinto y ninguna repite el título. Script: `MONTAJE/miniaturas_ab.py`. Imágenes sintéticas, sin caras.
+- Regla: no se cambia ninguna miniatura a ojo durante la prueba; se queda la que gane.

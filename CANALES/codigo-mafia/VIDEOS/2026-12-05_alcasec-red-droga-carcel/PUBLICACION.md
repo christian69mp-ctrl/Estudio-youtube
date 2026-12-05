@@ -3,7 +3,7 @@ Estado: listo para programar (pendiente de que Christian lo programe; nada publi
 ~~Propuesta: sábado 05/12/2026, 19:00~~ → **Fecha objetivo: lunes 07/12/2026, 19:00** (pendiente de Christian) — es noticia del 04/12 y la búsqueda cae en pocos días; no choca con Nécora (dom 06/12, 19:00). Si prefieres no juntar dos vídeos seguidos, la alternativa es lunes 07/12, 19:00 (perdiendo frescura).
 
 **Vídeo:** `MONTAJE/SALIDA/alcasec_montaje.mp4` (14:40, 1080p; versión final con voz y sincronía Whisper).
-**Miniatura:** la que aporta Christian (05/12 noche) [PENDIENTE de recibir]; alternativa: `MINIATURAS/mini_v2_hacker_celda.jpg`.
+**Miniaturas (prueba A/B):** A `MINIATURAS/mini_v2_hacker_celda.jpg` · B `mini_B_movil_escondido.jpg` · C `mini_C_28_intoxicados.jpg`.
 
 **Título:** El hacker Alcasec, detenido en la cárcel por una red de droga
 
