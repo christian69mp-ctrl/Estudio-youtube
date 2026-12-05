@@ -92,3 +92,8 @@
 - Qué: en todo vídeo de montaje propio, la base visual son clips y fotos de **Pixabay**. **Gemini** se usa solo para lo que Pixabay no tenga (escenas concretas del caso, interiores de prisión, etc.) y **solo cuando esté disponible**; si falla (cuota, facturación, error), el vídeo se monta igualmente con Pixabay y las imágenes G que ya existan, sin esperar a Gemini. Procedimiento: `PROTOCOLOS.md` §12.
 - Por qué: AP-006 (repetición de imágenes) exige más de 100 piezas por vídeo; Pixabay las da gratis y sin bloqueo, y Gemini está hoy en el nivel gratuito, con cuota 0 de imagen (HTTP 429, 05/12/2026).
 - Alcance: todos los canales con montaje propio (primero Alcasec, Código Mafia).
+
+### D-ESTUDIO-014 — 2026-12-05 — Alcasec (versión final) es el listón mínimo de montaje
+- Estado: aprobada (Christian: «excelente resultado; a partir de ahora siempre así o mejor, siempre hay que mejorar»).
+- Qué: todo vídeo de montaje propio sale como mínimo con lo del vídeo de Alcasec: más de 100 piezas visuales distintas (D-ESTUDIO-013), locución completa sincronizada palabra a palabra (Whisper), ritmo de 1,4 s en el gancho, 1,8 s en las revelaciones y 2,3 s en el resto, cortes al inicio de palabra, rótulos que no se pisan, rótulo de recreación en el material sintético y voz comprobada en tres puntos antes de entregar. En cada vídeo se intenta subir el listón con al menos una mejora concreta, apuntada en su `PRODUCCION.md`.
+- Referencia: `CANALES/codigo-mafia/VIDEOS/2026-12-05_alcasec-red-droga-carcel/PRODUCCION.md`; procedimiento en `PROTOCOLOS.md` §12.

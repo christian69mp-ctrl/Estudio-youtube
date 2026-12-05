@@ -1,9 +1,9 @@
 # PUBLICACIÓN — Alcasec (CM-I017)
 Estado: listo para programar (pendiente de que Christian lo programe; nada publicado).
-**Propuesta: hoy, sábado 05/12/2026, 19:00** — es noticia del 04/12 y la búsqueda cae en pocos días; no choca con Nécora (dom 06/12, 19:00). Si prefieres no juntar dos vídeos seguidos, la alternativa es lunes 07/12, 19:00 (perdiendo frescura).
+~~Propuesta: sábado 05/12/2026, 19:00~~ → **Fecha objetivo: lunes 07/12/2026, 19:00** (pendiente de Christian) — es noticia del 04/12 y la búsqueda cae en pocos días; no choca con Nécora (dom 06/12, 19:00). Si prefieres no juntar dos vídeos seguidos, la alternativa es lunes 07/12, 19:00 (perdiendo frescura).
 
-**Vídeo:** `MONTAJE/SALIDA/alcasec_montaje.mp4` (14:41, 1080p).
-**Miniatura:** `MINIATURAS/mini_v2_hacker_celda.jpg` («DESDE SU CELDA»).
+**Vídeo:** `MONTAJE/SALIDA/alcasec_montaje.mp4` (14:40, 1080p; versión final con voz y sincronía Whisper).
+**Miniatura:** la que aporta Christian (05/12 noche) [PENDIENTE de recibir]; alternativa: `MINIATURAS/mini_v2_hacker_celda.jpg`.
 
 **Título:** El hacker Alcasec, detenido en la cárcel por una red de droga
 
@@ -17,13 +17,13 @@ La causa es secreta y nadie ha sido juzgado: todo lo que contamos son acusacione
 
 ⏱️ Capítulos
 0:00 Detenido en la cárcel
-1:46 Quién es Alcasec
+1:50 Quién es Alcasec
 4:58 Operación Borraska
 7:13 Lo que pasaba en Estremera
 9:13 El puerto
-10:34 Recapitulemos
-11:46 Las 28 intoxicaciones
-14:01 Siguiente caso
+10:35 Recapitulemos
+11:40 Las 28 intoxicaciones
+14:14 Siguiente caso
 
 🔔 Suscríbete a Código Mafia: cada semana, un caso real de crimen organizado en España.
 
@@ -45,6 +45,6 @@ alcasec, alcasec detenido, alcasec carcel, alcasec droga, hacker alcasec, jose l
 **Ajustes:** Contenido alterado o sintético → **Sí** (imágenes y voz generadas con IA de hechos reales). Idioma: español (España). Subtítulos: automáticos de YouTube.
 
 ## Notas de veracidad
-- Capítulos calculados de la línea de tiempo del montaje (voz real alineada); comprobar en la vista previa por si se desplazan 1–2 s.
+- Capítulos calculados de la línea de tiempo exacta (Whisper, palabra a palabra), 05/12 noche.
 - Datos de la descripción: titulares del 04/12 (Telecinco, Madrid Actual, Noticias de Navarra, La Fuente de la Dueña), ver `TITULOS_Y_MINIATURAS.md`.
 - «Contenido alterado o sintético = Sí»: [INTERPRETACIÓN] de la política de YouTube para recreaciones realistas de hechos reales; confirmar en Studio al subir.
