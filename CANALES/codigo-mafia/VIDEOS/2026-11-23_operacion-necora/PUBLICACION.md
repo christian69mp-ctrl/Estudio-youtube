@@ -28,3 +28,5 @@ Las imágenes son recreaciones ilustrativas.
 - A · `MINIATURAS/necora_A_planeadora.jpg` — formato 1: planeadora con fardos + «ASÍ ENTRABA LA COCAÍNA».
 - B · `MINIATURAS/necora_en_galicia.jpg` — formato 4: narco + «EN GALICIA».
 - C · `MINIATURAS/necora_B_intocables.jpg` — formato 4 con frase: narco + «ERAN INTOCABLES».
+
+**05/12:** Christian solo puede subir una miniatura al programar (sin «Probar y comparar» en ese momento). Se elige A · «ASÍ ENTRABA LA COCAÍNA» (formato 1, el del vídeo más visto del canal). Activar la prueba con B y C desde el ordenador tras publicar, si aparece la opción.
