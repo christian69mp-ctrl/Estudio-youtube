@@ -1,4 +1,4 @@
-# GUION — Alcasec (v1, 2026-12-05)
+# GUION — Alcasec (v2, 2026-12-05 · gancho y CTA reforzados)
 
 Un preso controla una red de droga desde dentro de la cárcel. Y ese preso es el hacker más famoso de España.
 
@@ -12,11 +12,13 @@ Y aun así, según la policía, desde su celda dirigía una red para meter droga
 
 Ese mismo día detuvieron también a su madre. Y a su novia. Y a un colaborador de un programa de televisión que ve media España cada noche.
 
-Hoy te cuento cómo un chaval pasó de hackear al Estado a ser detenido otra vez sin salir de la cárcel.
+Y según la policía, la droga no era lo único que se movía desde esa celda. Hay algo más. Algo que afecta a un puerto por el que pasan miles de contenedores. Te lo cuento en unos minutos.
+
+Hoy vas a ver cómo un chaval pasó de hackear al Estado a ser detenido otra vez sin salir de la cárcel.
 
 Bienvenido a Código Mafia. Hoy no hay capos con traje ni lanchas en la ría. Hoy hay un teclado. Y una celda.
 
-Un aviso rápido: esta causa es secreta y nadie ha sido juzgado por ella, así que todo lo de la droga son acusaciones de la policía, no hechos probados. Y si te gustan estas historias contadas con datos y con mala leche, suscríbete, que es gratis y nos ayuda muchísimo. Quédate hasta el final, porque la policía sospecha que desde esa celda no solo se movía droga. También se habría entrado en el sistema informático de un puerto.
+Un aviso rápido: esta causa es secreta y nadie ha sido juzgado por ella, así que todo lo de la droga son acusaciones de la policía, no hechos probados. Y si te gustan estas historias contadas con datos y con mala leche, suscríbete, que es gratis y nos ayuda muchísimo. Cada semana destapamos un caso así. Y quédate, porque lo del puerto es lo más inquietante de toda esta historia.
 
 Para entender esta historia, primero hay que entender quién es Alcasec. Y para eso tenemos que volver unos años atrás.
 
@@ -110,4 +112,4 @@ Volvamos al principio. Cuatro de diciembre de 2026. Cárcel de Estremera. La pol
 
 Ahora queda lo más importante: lo que decida la justicia. La jueza tiene previsto tomarle declaración más adelante. Y hasta que haya una sentencia, todo esto son acusaciones. Pero una cosa ya está clara: a Alcasec no le hizo falta salir de la cárcel para volver a meterse en problemas.
 
-Si quieres ver otro caso de un genio de la informática que se pasó al otro lado, te dejo aquí la historia del búnker digital del mayor estafador de España. Te espero allí.
+Si esta historia te ha volado la cabeza, suscríbete ahora: cada semana traemos un caso real de crimen organizado en España, y el próximo ya está en camino. Y si quieres ver otro genio de la informática que se pasó al otro lado, te dejo aquí la historia del búnker digital del mayor estafador de España. Te espero allí.
