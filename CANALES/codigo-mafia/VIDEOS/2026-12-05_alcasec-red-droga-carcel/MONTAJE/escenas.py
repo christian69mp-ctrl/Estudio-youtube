@@ -2,7 +2,7 @@
 from motor import YEL, RED, WHT, GRN
 
 REC = 'RECREACIÓN · IMAGEN GENERADA'
-import os
+import os, json
 LOGO = os.path.abspath(os.path.join(os.path.dirname(__file__), '../../../MARCA/marca_agua_codigo_mafia.png'))
 
 LLAMADAS = {'droga': 'DROGA', 'hacker': 'HACKER', 'móvil': 'MÓVIL', 'contenedores': 'CONTENEDORES', 'cocaína': 'COCAÍNA',
@@ -13,6 +13,37 @@ LLAMADAS = {'droga': 'DROGA', 'hacker': 'HACKER', 'móvil': 'MÓVIL', 'contenedo
 
 CLAVES = ['alcasec', 'droga', 'celda', 'madre', 'novia', 'móvil', 'puerto', 'contenedores', 'datos', 'hacker',
           'borraska', 'wayra', 'estremera', 'intoxicaciones', 'veintiocho', 'noventa', 'dieciocho', 'cárcel']
+
+
+# Reparto anti-repetición (AP-006): cada imagen G se traduce a un tema y el motor elige del pool
+# (clips y fotos de Pixabay en MATERIAL/ + imágenes G), sin repetir en planos seguidos y espaciando usos.
+# Familias: cada G abre varios temas afines para que haya material suficiente sin salirse del sentido de la frase.
+DIGITAL = ['hacker', 'datos', 'servidores']
+TEMA_G = {'G1': ['carcel', 'vigilancia', 'celda'], 'G2': DIGITAL, 'G3': ['celda', 'carcel'], 'G4': ['puerto'],
+          'G5': ['celda', 'carcel'], 'G6': DIGITAL, 'G7': DIGITAL + ['vigilancia'], 'G10': ['justicia', 'ciudad'],
+          'G11': ['justicia', 'papeles'], 'G12': DIGITAL, 'G13': ['hospital', 'celda'], 'G14': ['papeles', 'celda'],
+          'G15': ['movil', 'celda'], 'G16': ['policia', 'ciudad', 'carretera', 'vigilancia'], 'G17': ['puerto', 'vigilancia']}
+FIJAS = {'G8', 'G9', 'G18'}        # comparación de la cámara acorazada, carné genérico y chiste de la «oficina»
+TEMA_FIJAS = {'G8': DIGITAL, 'G9': ['papeles', 'policia'], 'G18': ['celda', 'movil']}
+GANCHO = ['G1', 'px339863', 'pf6571362', 'G14', 'px238392', 'G15']
+
+
+def pool(vid):
+    cat = json.load(open(os.path.join(vid, 'MATERIAL', 'catalogo.json')))
+    p = [dict(id=x['id'], temas=x['temas'], rec=REC if x['tipo'] == 'ia' or x.get('sintetico') else None) for x in cat]
+    return p + [dict(id=g, temas=TEMA_G[g][:1], rec=REC) for g in TEMA_G]
+
+
+def a_tema(esc):
+    for e in esc:
+        imgs = [e['img']] if isinstance(e['img'], str) else list(e['img'])
+        if e['en'] == 'Un preso controla':
+            e['img'] = GANCHO; continue
+        if all(i in FIJAS for i in imgs):
+            e['tema'] = TEMA_FIJAS[imgs[0]]; continue
+        e['tema'] = list(dict.fromkeys(t for i in imgs if i in TEMA_G for t in TEMA_G[i]))
+        e.pop('img'); e.pop('rec', None); e.pop('foco', None)
+    return esc
 
 
 def construir(L):
@@ -110,6 +141,8 @@ def construir(L):
         E('te dejo aquí la historia', 'G12', oscuro=0.3, plano=3.4),
     ]
 
+    esc = a_tema(esc)
+
     V = lambda tipo, en, **k: dict(tipo=tipo, en=en, **k)
     puerto_on = t('Algo que afecta a un puerto')
     puerto_rev = t('Pero todavía falta lo más sorprendente')
@@ -191,7 +224,7 @@ def construir(L):
         V('cronologia', 'Recapitulemos', hasta='Hagamos aquí nuestro pequeño',
           p=dict(items=[('2022', 'Entra en el Punto Neutro Judicial'), ('+6', 'Detenciones y un carné casero'), ('2025', 'Borraska, junto al ex nº 2 de Interior'), ('2025', 'Prisión provisional en Estremera'), ('2026', 'Red de droga desde la celda (según la policía)')],
                  tiempos=[t(x, cro) - cro for x in ['Un chaval que con dieciocho', 'Que acumula detenciones', 'Que en 2025 cae', 'Que entra en prisión', 'Y que, según la policía']])),
-        V('cita', 'más capas que una cebolla', dur=2.0, p=dict(lineas=['MÁS CAPAS', ('QUE UNA CEBOLLA', YEL)], y=380, size=110)),
+        # «más capas que una cebolla»: sin rótulo, caería encima de la cronología
         V('lista', 'Hay gente que en prisión aprende', hasta='Si existiera un premio',
           p=dict(titulo='EN PRISIÓN SE PUEDE…', items=[('Aprender a leer', True), ('Sacar el graduado', True), ('Taller de carpintería', True), ('Montar otro negocio', False)],
                  tiempos=[t(x, t('Hay gente que en prisión')) - t('Hay gente que en prisión aprende') for x in ['aprende a leer', 'saca el graduado', 'taller de carpintería', 'decide que la cárcel']])),

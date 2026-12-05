@@ -109,3 +109,12 @@ Herramienta genérica: `ESTUDIO/herramientas/video/montaje/` (`linea_tiempo.py`,
 1. Guardar el audio como `AUDIO/locucion.mp3` y la alineación por caracteres como `AUDIO/alineacion.json`.
 2. `cd MONTAJE && python3 montar.py linea && REHACER_MUSICA=1 python3 montar.py audio && python3 montar.py video && python3 montar.py final`.
 3. Revisar y entregar `MONTAJE/SALIDA/alcasec_montaje.mp4`.
+
+## Re-montaje anti-repetición (05/12/2026, AP-006)
+
+- **Material nuevo:** `MATERIAL/catalogo.json` → 101 piezas de Pixabay (58 clips de vídeo + 43 fotos), elegidas a mano sobre hojas de contactos; descartadas las que no encajaban (Alcatraz, vacas, cromas, librea «POLICE» legible, dólares, dibujos, y caras reconocibles de particulares en contexto delictivo, que la licencia de Pixabay no permite). Clips y fotos **no van a git**; se recuperan con `python3 ESTUDIO/herramientas/video/material/pixabay.py <carpeta_vídeo> restaurar`.
+- **Sintético marcado:** 9 clips de Pixabay etiquetados por su autor como «ai generated» llevan `sintetico: true` y salen con el rótulo «RECREACIÓN · IMAGEN GENERADA», igual que las G. El descargador ya veta material IA, cromas y dibujos en búsquedas nuevas.
+- **Reparto:** `escenas.py` traduce cada G a una familia de temas (cárcel, celda, digital, justicia, policía, puerto, móvil, papeles, hospital) y el motor elige del pool sin repetir en planos seguidos, ≥ 90 s entre usos (mínimo real 45 s en 3 tramos) y ≤ 4 usos. G8, G9 y G18 siguen fijas, pero solo en el primer plano de su escena.
+- **Resultado:** 318 planos con **122 imágenes/clips distintos** (antes: 18); máximo 4 apariciones por pieza (antes: G3 ×38).
+- **Corregido de paso:** gráficos centrales que se pisaban (p. ej. sello «EN PRISIÓN» sobre el contador del 90 %). Ahora el motor corta el anterior cuando entra el siguiente; se quita el rótulo «más capas que una cebolla», que caía encima de la cronología.
+- **Gemini:** la clave funciona, pero la cuenta está en el nivel gratuito con cuota 0 para modelos de imagen (HTTP 429, «check your plan and billing»). Este montaje no lo ha necesitado.

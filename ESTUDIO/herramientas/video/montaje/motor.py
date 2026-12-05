@@ -117,7 +117,7 @@ class Banco:
         k = k if k < n else 2 * n - 2 - k
         key = (nombre, k)
         if key not in self.ccache:
-            if len(self.ccache) > 400:
+            if len(self.ccache) > 120:
                 self.ccache.clear()
             im = Image.open(os.path.join(d, fs[k])).convert('RGB')
             self.ccache[key] = self._grado(ImageOps.fit(im, (int(W * 1.08), int(H * 1.08)), Image.BILINEAR))
@@ -149,6 +149,10 @@ def asignar(planos, pool, hueco=90.0, max_usos=3, avisos=None):
         i = el[0]; p['img'] = i; usos[i] = usos.get(i, 0) + 1; ultimo[i] = p['t1']; prev = i
     return usos
 
+
+CENTRALES = {'contador', 'sello', 'rotulo', 'cita', 'numero', 'sellos', 'tarjetas', 'iconos', 'esquema', 'encuesta', 'linea_det',
+             'cronologia', 'lista', 'trofeo', 'gameover', 'capitulo', 'acceso', 'terminal', 'mapa', 'llamada', 'suscribir', 'logo'}
+CONVIVEN = {('mapa', 'cita')}
 
 MOVS = ['in', 'det', 'izq', 'out', 'det', 'der', 'in2', 'sube']
 
@@ -898,19 +902,25 @@ class Motor:
                 imgs = [imgs]
             n = max(1, round(D / e.get('plano', 2.6))) if (imgs or e.get('tema')) else 1
             h = int(hashlib.md5(str(e['t0']).encode()).hexdigest(), 16)
+            mixto = bool(imgs and e.get('tema'))      # img fija en el primer plano y el resto del tema
             for j in range(n):
                 a = e['t0'] + D * j / n; b = e['t0'] + D * (j + 1) / n
                 mov = e.get('mov') if (e.get('mov') and j == 0) else MOVS[(h + j) % len(MOVS)]
-                self.planos.append(dict(t0=a, t1=b, img=imgs[j % len(imgs)] if imgs else None, mov=mov,
-                                        foco=e.get('foco', (0.5, 0.5)), oscuro=e.get('oscuro', 0.0),
-                                        corte=(j == 0), seed=h % 100 + j, rec=e.get('rec'), tema=None if imgs else e.get('tema'),
-                                        tr=self._tr(i, j, imgs[j % len(imgs)] if imgs else None, e), i=i, j=j, j_tr=not e.get('tr')))
+                img = (imgs[0] if j == 0 else None) if mixto else (imgs[j % len(imgs)] if imgs else None)
+                self.planos.append(dict(t0=a, t1=b, img=img, mov=mov,
+                                        foco=e.get('foco', (0.5, 0.5)) if j == 0 or not mixto else (0.5, 0.5), oscuro=e.get('oscuro', 0.0),
+                                        corte=(j == 0), seed=h % 100 + j, rec=e.get('rec') if (j == 0 or not mixto) else None,
+                                        tema=e.get('tema') if img is None else None,
+                                        tr=self._tr(i, j, img, e), i=i, j=j, j_tr=not e.get('tr')))
         self.avisos = []
         if pool:
             self.usos = asignar(self.planos, pool, avisos=self.avisos)
+            rec = {a['id']: a.get('rec') for a in pool}
             for p in self.planos:
-                if p['tema'] is not None and p['j_tr']:
-                    p['tr'] = self._tr(p['i'], p['j'], p['img'], {})
+                if p['tema'] is not None:
+                    p['rec'] = p['rec'] or rec.get(p['img'])   # imagen generada → rótulo de recreación
+                    if p['j_tr']:
+                        p['tr'] = self._tr(p['i'], p['j'], p['img'], {})
         # eventos
         self.ev = []
         for ev in eventos:
@@ -926,6 +936,12 @@ class Motor:
                         continue
                     self.ev.append(dict(tipo='llamada', t0=s0, t1=s0 + 1.5, p={'texto': llamadas[key], 'lado': lado, 'y': 200 if lado == 0 else 260}))
                     ult = s0; lado = 1 - lado
+        # dos gráficos centrales a la vez se tapan: el anterior se corta cuando entra el siguiente
+        # (excepto los pensados para convivir: mapa + cita inferior)
+        cen = sorted([e for e in self.ev if e['tipo'] in CENTRALES], key=lambda e: e['t0'])
+        for a, b in zip(cen, cen[1:]):
+            if b['t0'] < a['t1'] and (a['tipo'], b['tipo']) not in CONVIVEN:
+                a['t1'] = max(a['t0'] + 0.3, b['t0'])
         for p in self.planos:
             if p['rec']:
                 self.ev.append(dict(tipo='recreacion', t0=p['t0'], t1=p['t1'], p={'texto': p['rec']}))

@@ -58,3 +58,4 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Interpretación: el movimiento y los efectos no sustituyen a imágenes nuevas; el ojo reconoce la foto aunque cambie el encuadre.
 - Nivel: indicio (1 vídeo, 1 espectador; sin datos de retención aún).
 - Aplicación propuesta (pendiente de aprobar): ~1 imagen nueva cada 15–20 s (≈45–60 por vídeo de 15 min), cada una máx. 2–3 apariciones y nunca dos planos seguidos; ≥ 30 % del tiempo en clips de vídeo o gráficos a pantalla completa.
+- Aplicado en el re-montaje del 05/12/2026: 122 piezas distintas (clips y fotos de Pixabay + G), máx. 4 apariciones, nunca en planos seguidos. Sin validar: falta que lo vea de nuevo un espectador y, tras publicar, la curva de retención.

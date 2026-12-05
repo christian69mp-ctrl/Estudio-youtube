@@ -41,7 +41,9 @@ def linea():
 def motor():
     L = linea()
     esc, ev, cues, golpes = ES.construir(L)
-    return M.Motor(L, M.Banco(os.path.join(VID, 'IMAGENES')), esc, ev, claves=ES.CLAVES, golpes=golpes, llamadas=ES.LLAMADAS), cues
+    mat = os.path.join(VID, 'MATERIAL')
+    banco = M.Banco(os.path.join(VID, 'IMAGENES'), clips=os.path.join(mat, 'clips'), extra=[os.path.join(mat, 'fotos')])
+    return M.Motor(L, banco, esc, ev, claves=ES.CLAVES, golpes=golpes, llamadas=ES.LLAMADAS, pool=ES.pool(VID)), cues
 
 
 def _trozo(args):
@@ -60,6 +62,11 @@ if __name__ == '__main__':
         from PIL import Image
         for s in sys.argv[2:]:
             Image.fromarray(mo.frame(float(s))).save(os.path.join(SAL, f'foto_{float(s):07.2f}.jpg'), quality=88)
+    elif cmd == 'reparto':
+        mo, _ = motor()
+        print(len(mo.planos), 'planos ·', len({p['img'] for p in mo.planos}), 'imágenes/clips distintos')
+        print('máx. usos:', sorted(mo.usos.items(), key=lambda x: -x[1])[:8])
+        print('\n'.join(mo.avisos) or 'sin avisos')
     elif cmd == 'video':
         mo, _ = motor()
         t0 = float(sys.argv[2]) if len(sys.argv) > 2 else 0.0

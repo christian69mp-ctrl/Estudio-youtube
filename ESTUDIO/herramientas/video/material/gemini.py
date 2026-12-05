@@ -13,7 +13,7 @@ BASE = 'https://generativelanguage.googleapis.com/v1beta/models/'
 def _post(url, body):
     h = {'Content-Type': 'application/json'}
     if KEY:
-        h['x-goog-api-key'] = KEY
+        url += ('&' if '?' in url else '?') + 'key=' + KEY   # el formulario seguro no admite su cabecera
     return json.load(urllib.request.urlopen(urllib.request.Request(url, json.dumps(body).encode(), h), timeout=180))
 
 
