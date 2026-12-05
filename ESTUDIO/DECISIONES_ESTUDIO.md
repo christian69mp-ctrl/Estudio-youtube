@@ -75,3 +75,14 @@
 - Qué: el patrón AP-004 (cara ficticia + 2 palabras con lugar en amarillo, panel lateral) es SOLO de Código Mafia. Cada canal usa el estilo de sus propias miniaturas ganadoras: ver D-MINI-JA, D-MINI-JC, D-MINI-AS, D-MINI-JE en el DECISIONES.md de cada canal.
 - Por qué: JAL 123 («SIN COLA», estilo CM) y la baraja («54 DÍAS») arrancaron con CTR 2,3–2,4 %; las miniaturas que mejor han funcionado en esos canales tienen otro lenguaje visual.
 - Regla de trabajo: antes de proponer una miniatura de un canal, revisar sus ganadoras (API + vidIQ get_images) y su D-MINI.
+
+### D-ESTUDIO-011 — 2026-12-05 — Todo el esfuerzo a Código Mafia hasta monetizar
+- Estado: aprobada (Christian: «Sí»; a propuesta tras los malos resultados del resto de canales).
+- Qué: no se encargan más vídeos largos a Pixelido para Jager Aviación, Jager Explica, Archivos Sagrados ni HistoriasProhibidas. Lo ya producido se publica sin más gasto. Código Mafia publica los 10 de PX-02 (3 por semana, orden de `ORDEN_PUBLICACION_PX-02.md`). Jager Stickman se gestiona en su propio chat.
+- Por qué: CM es el único canal con tracción en largos ('Ndrangheta ~7 % CTR; canal ×3 en vistas y ×4 en horas en un mes) y le faltan ~640 suscriptores para monetizar; los demás largos: CTR 0,4–2,4 % (Roma 1,1 % con 2,7 k impresiones).
+- Punto de control: 19/12/2026 (≈ 6 vídeos de PX-02): suscriptores por cada 1.000 vistas (ref. ~2) y CTR medio. Si no mejoran, replantear.
+
+### D-ESTUDIO-012 — 2026-12-05 — Toda miniatura nueva sale con prueba A/B de YouTube
+- Estado: aprobada (Christian: «hay que hacer algo con miniaturas y título»).
+- Qué: cada vídeo nuevo se publica con 3 miniaturas en «Probar y comparar» (misma imagen o distinta, cambiando el gancho del texto), y la que gane se queda. Nada de cambiar miniaturas a ojo durante la prueba. Cada miniatura nueva cambia algo de estilo respecto al vídeo anterior (evitar miniaturas gemelas).
+- Por qué: las decisiones a ojo (mías) han fallado en varios canales; YouTube decide con datos reales de tiempo de visualización.
