@@ -1,11 +1,14 @@
 import sys, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 src, out, l1, l2 = sys.argv[1:5]
+Z = float(sys.argv[5]) if len(sys.argv) > 5 else 1.08   # zoom
+AX = float(sys.argv[6]) if len(sys.argv) > 6 else 0.15  # ancla horizontal 0-1
+AY = float(sys.argv[7]) if len(sys.argv) > 7 else 0.6   # ancla vertical 0-1
 W,H=1280,720
 im=Image.open(src).convert('RGB')
-s=max(W/im.width,H/im.height)*1.08
+s=max(W/im.width,H/im.height)*Z
 im=im.resize((int(im.width*s),int(im.height*s)),Image.LANCZOS)
-x0=int((im.width-W)*0.15); y0=int((im.height-H)*0.6)
+x0=int((im.width-W)*AX); y0=int((im.height-H)*AY)
 im=im.crop((x0,y0,x0+W,y0+H))
 im=ImageEnhance.Color(im).enhance(0.75); im=ImageEnhance.Contrast(im).enhance(1.15)
 a=np.asarray(im).astype(np.float32)

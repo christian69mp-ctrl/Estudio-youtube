@@ -4,15 +4,27 @@ Estado: **propuesto** (2026-12-05). Nada aprobado ni publicado.
 
 ## Criterio aplicado
 - D-MINI v2 + AP-005: rotar formato; el anterior de PX-02 fue cara + lugar (AP-004) → aquí **no** se usa cara.
-- Título y miniatura complementarios: la miniatura dice **cómo** (desde la celda, con un móvil); el título dice **la paradoja** (detenido estando ya preso) y lleva el nombre buscable.
+- Título y miniatura complementarios: el título lleva **lo que se busca** (quién + qué: hacker Alcasec, detenido, cárcel, droga); la miniatura añade **el cómo** que el título no dice (desde la celda, con un móvil escondido) → juntos: «¿cómo se monta una red de droga desde una celda?».
 - Veracidad: causa secreta y sin juicio → nada en título/miniatura afirma como hecho lo que es acusación. Figura siempre sin cara: no es Alcasec ni se presenta como foto real.
 
-## Título
-**Recomendado:** `Alcasec: lo detienen estando YA en la cárcel`  (44 caracteres)
+## Título (v2, 2026-12-05 — orientado a búsqueda; sustituye a la v1)
+Fuentes de los términos: titulares del 04/12 [HECHO]: Telecinco («Alcasec hackeaba desde su celda la red del Puerto de Barcelona…»), Madrid Actual («Policía atribuye a 'Alcasec' dirección de red de droga»), Noticias de Navarra («habría hackeado la intranet de un puerto»), La Fuente de la Dueña («red de tráfico de drogas en la cárcel de Estremera presuntamente liderada por… Alcasec»). vidIQ sin créditos: sin volúmenes medidos → elección por [INTERPRETACIÓN] de los términos que repiten los titulares: **Alcasec · hacker · detenido · cárcel · droga**.
 
-Alternativas (para «Probar y comparar» si lo usas):
-1. `Alcasec montó una red… sin salir de la cárcel`
-2. `Detienen a Alcasec dentro de prisión (y su madre cae con él)`
+**Recomendado:** `El hacker Alcasec, detenido en la cárcel por una red de droga` (61 caracteres; las 5 palabras clave caben antes del corte en móvil).
+
+Alternativas:
+1. `Alcasec dirigía una red de droga desde la cárcel, según la policía`
+2. `Alcasec: detenido en prisión por meter droga en folios`
+
+Descartado: poner «El Hormiguero» / Anas Andaloussi en el título. Atrae búsquedas, pero él fue detenido solo por falsedad documental y quedó libre: en el título sugeriría que está en la red de droga. Va en descripción y etiquetas, con su contexto.
+
+~~v1: `Alcasec: lo detienen estando YA en la cárcel`~~ (sustituido: no contiene «droga» ni «hacker», lo que la gente busca).
+
+## Descripción (primeras líneas, las que salen en búsqueda)
+El hacker Alcasec (José Luis Huertas) ha sido detenido dentro de la cárcel de Estremera. Según la Policía Nacional, desde su celda dirigía una red que metía droga en la prisión impregnada en folios, tras 28 intoxicaciones entre los internos. La policía también sospecha que hackeó la intranet de un puerto español. Operación Wayra: su madre y su novia, entre los detenidos; Anas Andaloussi, colaborador de El Hormiguero, detenido por falsedad documental y puesto en libertad. La causa es secreta y nadie ha sido juzgado.
+
+## Etiquetas
+alcasec, alcasec detenido, alcasec cárcel, alcasec droga, hacker alcasec, josé luis huertas, estremera, cárcel de estremera, operación wayra, droga en folios, puerto hackeado, anas andaloussi, el hormiguero detenido, policía nacional, código mafia
 
 ## Miniatura — 3 variantes (formatos distintos)
 
