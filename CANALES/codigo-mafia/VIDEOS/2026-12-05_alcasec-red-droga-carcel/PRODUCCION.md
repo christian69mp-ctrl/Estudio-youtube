@@ -3,7 +3,7 @@
 ## Reglas de montaje para retener y convertir
 1. **0:00–0:08 super gancho:** primera frase sobre negro con golpe de sonido; en el segundo 1 ya hay imagen (cárcel de noche) y rótulo «UN PRESO · UNA RED DE DROGA · DESDE LA CELDA». Nada de logo ni intro.
 2. **Cambio visual cada 3–5 s** (imagen nueva, zoom, rótulo, mapa, gráfico). Ninguna imagen fija más de 6 s.
-3. **Subtítulos palabra a palabra** (tiempos de ElevenLabs), 2–3 palabras en pantalla, la palabra clave en amarillo.
+3. **Sin subtítulos incrustados** (los pone YouTube automáticamente; decisión de Christian 05/12/2026). La información clave va en rótulos grandes puntuales.
 4. **Zoom de impacto** (+8 % en 0,15 s) en cada cifra o nombre clave: 18 años, 90 %, 28 intoxicaciones, móvil, madre, puerto.
 5. **Bucle abierto visible:** a 1:08 aparece un icono de «PUERTO 🔒» en la esquina superior derecha que se queda hasta que se resuelve (≈10:00). Recordatorio a 6:00 («lo del puerto, en breve»).
 6. **Suscripción:** animación de botón «SUSCRIBIRSE» + campana a 1:40 (aviso inicial), 7:40 (mitad) y 15:15 (final), siempre sobre imagen en movimiento, nunca pantalla fija.

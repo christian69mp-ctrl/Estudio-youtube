@@ -588,8 +588,8 @@ def dibujar_sub(img, t, trz, claves):
 
 # ---------------------------------------------------------------- motor
 class Motor:
-    def __init__(self, linea, banco, escenas, eventos, claves=(), golpes=(), duracion=None):
-        self.L = linea; self.B = banco
+    def __init__(self, linea, banco, escenas, eventos, claves=(), golpes=(), duracion=None, subtitulos=False):
+        self.L = linea; self.B = banco; self.subtitulos = subtitulos
         self.claves = {_norm(c) for c in claves}
         self.trz = trozos(linea)
         self.dur = duracion or (linea.fin + 21)
@@ -675,7 +675,7 @@ class Motor:
         for ev in self.ev:
             if ev['tipo'] == 'candado' and ev['t0'] <= t < ev['t1']:
                 img = candado(img, t - ev['t0'], ev['t1'] - ev['t0'], ev.get('p', {}))
-        if not any(ev['t0'] <= t < ev['t1'] for ev in self.ev if ev['tipo'] in SIN_SUB):
+        if self.subtitulos and not any(ev['t0'] <= t < ev['t1'] for ev in self.ev if ev['tipo'] in SIN_SUB):
             img = dibujar_sub(img, t, self.trz, self.claves)
         a = np.asarray(img).astype(np.float32)
         a = a * self.vig + self.grano[int(t * 12) % 6]
