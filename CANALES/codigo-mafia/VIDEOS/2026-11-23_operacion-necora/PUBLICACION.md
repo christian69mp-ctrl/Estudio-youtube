@@ -23,3 +23,8 @@ Las imágenes son recreaciones ilustrativas.
 **Pantalla final:** Clan Kinahan (el guion lo anuncia; por eso Kinahan sale antes) + Suscribirse.
 
 **Lista de reproducción:** Mafias en España.
+
+**Prueba A/B («Probar y comparar», D-ESTUDIO-012 / D-MINI v2) — 3 formatos distintos:**
+- A · `MINIATURAS/necora_A_planeadora.jpg` — formato 1: planeadora con fardos + «ASÍ ENTRABA LA COCAÍNA».
+- B · `MINIATURAS/necora_en_galicia.jpg` — formato 4: narco + «EN GALICIA».
+- C · `MINIATURAS/necora_B_intocables.jpg` — formato 4 con frase: narco + «ERAN INTOCABLES».
