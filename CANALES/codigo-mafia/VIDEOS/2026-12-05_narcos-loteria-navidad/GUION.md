@@ -1,5 +1,5 @@
 # GUION v1 — Los narcos y la Lotería de Navidad (CM-I018)
-> 2026-12-05 · ~2.150 palabras ≈ 14–15 min con la voz de Santiago. Datos y fuentes en `INVESTIGACION.md`.
+> 2026-12-05 · ~1.700 palabras ≈ 11–12 min con la voz de Santiago. Datos y fuentes en `INVESTIGACION.md`.
 > Etiquetas internas entre corchetes solo para producción; no se locutan.
 
 ---

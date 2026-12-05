@@ -1,5 +1,5 @@
 # FICHA — Los narcos y la Lotería de Navidad (CM-I018)
-- Canal: Código Mafia · ~14–15 min · producción propia (guion Claude + voz ElevenLabs + montaje por código con Pixabay/Gemini).
+- Canal: Código Mafia · ~11–12 min · producción propia (guion Claude + voz ElevenLabs + montaje por código con Pixabay/Gemini).
 - Estado: **en guion** (v1, 2026-12-05). Aprobado el tema por Christian (05/12: «haz el de la lotería»).
 - Promesa: por qué a un narco le interesa un décimo premiado, casos reales en España y cómo lo detecta Hacienda.
 - Gancho: Operación Ronaldo (La Bañeza, 03/12/2026): más de 500 décimos de Navidad hallados en una red de marihuana — el mismo pueblo que ganó El Gordo 2025.
