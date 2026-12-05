@@ -43,3 +43,8 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 - Hecho: versión final con locución completa (reconstruida desde voz_1..4), sincronía palabra a palabra con Whisper y ritmo más rápido. Comprobado en 3 puntos (1:00, 7:10, 13:20): la voz dice lo que espera el guion, con menos de 0,1 s de desfase. 14:40, 1080p. **Enviado a Christian** (sustituye al de las 20:16, que no tenía voz después de los 26 s).
 - **Siguiente paso concreto:** Christian revisa y decide si se programa el lunes 07/12 a las 19:00 (A/B de 3 miniaturas, D-ESTUDIO-012). Estado: `en producción` → `listo` cuando lo apruebe.
 - Si el contenedor se recicla: `pixabay.py <carpeta> restaurar`; luego `montar.py video`, `REHACER_MUSICA=1 montar.py audio`, `montar.py final` (la sincronía está en git, en `AUDIO/palabras_whisper.json`).
+
+## 2026-12-05 (cierre) — Alcasec programado
+- Christian confirma: Alcasec **programado** para el dom 06/12 a las 19:00, con A/B de 3 miniaturas. Nécora pasa al jue 10/12 a las 19:00.
+- **Siguiente paso concreto:** el 06/12 a las 19:00, publicar y fijar el comentario (`PUBLICACION.md`). El 08/12 (48 h), datos de Studio: impresiones, CTR, retención (sobre todo los 3 primeros minutos, por AP-006) y miniatura ganadora de la A/B. Con eso se actualiza AP-006 (¿desaparece el «es todo lo mismo»?) y se registra el resultado en `RESULTADOS.md`.
+- Para el próximo vídeo de montaje propio: D-ESTUDIO-013/014 y PROTOCOLOS §12.
