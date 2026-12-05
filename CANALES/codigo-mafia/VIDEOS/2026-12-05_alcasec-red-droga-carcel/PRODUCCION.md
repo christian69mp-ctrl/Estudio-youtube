@@ -92,5 +92,5 @@ Carpeta: `IMAGENES/` (procesadas, listas para montaje) · `IMAGENES/originales/`
 | G14 | ✅ | Sin indicación de método. |
 | G15 | ✅ con retoque | Texto inventado de la pantalla del móvil difuminado. |
 | G16 | ✅ | Matrícula ya difuminada; rótulos «POLICÍA NACIONAL» visibles → «Recreación» en pantalla. |
-| G17 | ⏳ pendiente | Si no llega, se sustituye por recorte/zoom de G4. |
-| G18 | ⏳ pendiente | Escena de humor (celda-oficina). Sin ella se pierde el remate visual del minuto 12. |
+| G17 | ✅ | Grúa con haz de luz; sin texto. |
+| G18 | ✅ con retoque | Cartel «ABIERTO/OPEN» se deja (es el chiste). Palabra inventada «FILES» bajo «EXPEDIENTES» difuminada. |
