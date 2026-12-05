@@ -2,7 +2,7 @@
 Estado: **programado** (04/12). **Propuesta: viernes 04/12/2026, 19:00.**
 **Miniatura:** `MINIATURAS/kinahan_en_marbella.jpg` (04/12): fondo generado con Gemini 3 Pro Image vía ElevenLabs (variante 4 de 4) + texto «EN MARBELLA» montado en local. Patrón AP-004 (como 'Ndrangheta): cara ficticia mirando a cámara, Puerto Banús de noche, coche de policía, maletín de billetes de 500 €, guantes de boxeo (guiño a MTK).
 
-**Título:** El CÁRTEL que EE. UU. buscaba por 5 MILLONES vivía en España 🇪🇸
+**Título:** Estados Unidos ofrecía 5 MILLONES por este HOMBRE… y vivía en ESPAÑA 🇪🇸 (desde 05/12; antes «El CÁRTEL que EE. UU. buscaba por 5 MILLONES vivía en España 🇪🇸», CTR 3,4 % a 10 h)
 
 **Descripción:**
 Agosto de 2026. Un avión del Gobierno irlandés aterriza en Dublín con un hombre por el que Estados Unidos ofrecía hasta cinco millones de dólares: Daniel Kinahan. Durante años, según la policía, su organización tuvo una de sus bases en la Costa del Sol.
