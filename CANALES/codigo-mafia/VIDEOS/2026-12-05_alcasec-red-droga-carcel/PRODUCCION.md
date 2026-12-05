@@ -118,3 +118,10 @@ Herramienta genérica: `ESTUDIO/herramientas/video/montaje/` (`linea_tiempo.py`,
 - **Resultado:** 318 planos con **122 imágenes/clips distintos** (antes: 18); máximo 4 apariciones por pieza (antes: G3 ×38).
 - **Corregido de paso:** gráficos centrales que se pisaban (p. ej. sello «EN PRISIÓN» sobre el contador del 90 %). Ahora el motor corta el anterior cuando entra el siguiente; se quita el rótulo «más capas que una cebolla», que caía encima de la cronología.
 - **Gemini:** la clave funciona, pero la cuenta está en el nivel gratuito con cuota 0 para modelos de imagen (HTTP 429, «check your plan and billing»). Este montaje no lo ha necesitado.
+
+## Sincronización exacta y ritmo (05/12/2026, noche)
+
+- **Fallo detectado:** el vídeo entregado a las 20:16 **no tenía locución** después de los primeros 26 s. `AUDIO/locucion.wav` no está en git (los .wav se excluyen) y se perdió al reciclarse la máquina; la mezcla usó en silencio la muestra «Santiago». Corregido: `montar.py final` reconstruye la locución desde `voz_1..4.mp3` y se para con error si no hay voz.
+- **Sincronía palabra a palabra:** transcripción local con Whisper (`faster-whisper`, modelo small) → `AUDIO/palabras_whisper.json` (en git). El guion empareja con la transcripción en el 97,6 % de las palabras; el resto se interpola. La línea de tiempo anterior (por silencios) se desviaba más de 1,35 s en el 10 % de las frases, y hasta 8,7 s.
+- **Ritmo:** planos de 1,4 s en el gancho, 1,8 s en las revelaciones (28 intoxicaciones, el puerto) y 2,3 s en el resto (antes 2,6 s); cortes pegados al inicio de palabra. 374 planos, 119 piezas distintas, máximo 5 usos.
+- Entorno: se permitieron los hosts de Hugging Face para descargar el modelo (aprobado por Christian).

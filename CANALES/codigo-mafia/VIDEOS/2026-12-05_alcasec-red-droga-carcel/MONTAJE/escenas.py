@@ -34,6 +34,21 @@ def pool(vid):
     return p + [dict(id=g, temas=TEMA_G[g][:1], rec=REC) for g in TEMA_G]
 
 
+# Ritmo (segundos por plano): gancho rápido, revelaciones algo más rápidas, resto ágil.
+# Las escenas con 'plano' explícito (mapas, cronologías, chistes) lo conservan.
+RITMO = [('Un preso controla', 1.4), ('Bienvenido a Código Mafia', 2.3), ('se registraron veintiocho casos', 1.8),
+         ('Según la investigación, en la celda de Alcasec', 2.3), ('Pero todavía falta lo más sorprendente', 1.8),
+         ('Recapitulemos', 2.3)]
+
+
+def ritmo(esc):
+    marcas = dict(RITMO); actual = 2.3
+    for e in esc:
+        actual = marcas.get(e['en'], actual)
+        e.setdefault('plano', actual)
+    return esc
+
+
 def a_tema(esc):
     for e in esc:
         imgs = [e['img']] if isinstance(e['img'], str) else list(e['img'])
@@ -141,7 +156,7 @@ def construir(L):
         E('te dejo aquí la historia', 'G12', oscuro=0.3, plano=3.4),
     ]
 
-    esc = a_tema(esc)
+    esc = ritmo(a_tema(esc))
 
     V = lambda tipo, en, **k: dict(tipo=tipo, en=en, **k)
     puerto_on = t('Algo que afecta a un puerto')

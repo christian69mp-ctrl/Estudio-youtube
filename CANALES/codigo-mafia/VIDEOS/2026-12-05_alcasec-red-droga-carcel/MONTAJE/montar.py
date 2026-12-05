@@ -28,9 +28,13 @@ def linea():
     texto = open(os.path.join(VID, 'LOCUCION_EDITOR.txt')).read()
     al = os.path.join(VID, 'AUDIO', 'alineacion.json')
     voces = [os.path.join(VID, 'AUDIO', f'voz_{i}.mp3') for i in range(1, 5)]
+    pw = os.path.join(VID, 'AUDIO', 'palabras_whisper.json')
     if all(os.path.exists(v) for v in voces):
         bl = [open(os.path.join(VID, 'AUDIO', f'bloque_{i}.txt')).read() for i in range(1, 5)]
-        fs = LT.construir_desde_audio(bl, voces, hueco=0.35, inicio=0.35)
+        if os.path.exists(pw):      # tiempos exactos palabra a palabra (transcripción Whisper)
+            fs = LT.construir_desde_whisper(bl, voces, json.load(open(pw)), hueco=0.35, inicio=0.35)
+        else:
+            fs = LT.construir_desde_audio(bl, voces, hueco=0.35, inicio=0.35)
     elif os.path.exists(al):
         fs = LT.construir(texto, alineacion=json.load(open(al)))
     else:
@@ -87,5 +91,17 @@ if __name__ == '__main__':
         AU.componer(mo, cues, SAL)
     elif cmd == 'final':
         import audio as AU
+        loc = os.path.join(VID, 'AUDIO', 'locucion.wav')
+        voces = [os.path.join(VID, 'AUDIO', f'voz_{i}.mp3') for i in range(1, 5)]
+        if not os.path.exists(loc):
+            if not all(os.path.exists(v) for v in voces):
+                sys.exit('ERROR: no hay locución (AUDIO/locucion.wav ni voz_1..4.mp3); no se mezcla un vídeo sin voz')
+            # mismos huecos que la línea de tiempo: 0,35 s entre bloques (el 0,35 inicial lo pone la mezcla)
+            ins = sum((['-i', v] for v in voces), [])
+            fc = ''.join(f'[{i}:a]aresample=44100,aformat=channel_layouts=stereo[a{i}];' for i in range(4))
+            fc += '[4:a]asplit=3[s0][s1][s2];[a0][s0][a1][s1][a2][s2][a3]concat=n=7:v=0:a=1[o]'
+            subprocess.run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-f', 'lavfi', '-t', '0.35', '-i', 'anullsrc=r=44100:cl=stereo',
+                            '-filter_complex', fc, '-map', '[o]', loc], check=True)
+            print('locución reconstruida desde voz_1..4')
         mo, _ = motor()
         AU.mezclar(mo, SAL, os.path.join(VID, 'AUDIO'))

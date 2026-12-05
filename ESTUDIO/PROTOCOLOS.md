@@ -213,7 +213,9 @@ Cada cambio necesita hipótesis. Registro en `CANALES/[id]/METRICAS/experimentos
 3. **Material sintético:** lo que su autor etiqueta como «ai generated» lleva `sintetico: true` y sale con el rótulo «RECREACIÓN · IMAGEN GENERADA», igual que las imágenes de Gemini.
 4. **Gemini como complemento** (`gemini.py`, clave `GEMINI_API_KEY`), solo para lo que no haya en Pixabay. Si da error (cuota, facturación), se sigue sin él: el vídeo no espera a Gemini. Apuntar en el `PRODUCCION.md` del vídeo qué faltó, por si se completa más adelante.
 5. **Mínimos de variedad (AP-006):** más de 100 piezas distintas por vídeo de unos 15 min, como mucho 3–4 apariciones por pieza, nunca dos planos seguidos con la misma, y comprobarlo con `montar.py reparto` antes de renderizar.
-6. Clips y fotos no van a git; el `MATERIAL/catalogo.json` sí. Para recuperarlos: `pixabay.py <carpeta_vídeo> restaurar`.
+6. **Sincronía:** transcribir la voz con Whisper (`faster-whisper`, palabra a palabra) y montar sobre esos tiempos; guardar `AUDIO/palabras_whisper.json` en git.
+7. **Antes de entregar:** comprobar que el vídeo final lleva la locución completa (escuchar al menos tres puntos repartidos: inicio, mitad y final). Ningún vídeo sale sin esa comprobación.
+8. Clips y fotos no van a git; el `MATERIAL/catalogo.json` sí. Para recuperarlos: `pixabay.py <carpeta_vídeo> restaurar`.
 
 ## PLANTILLAS
 

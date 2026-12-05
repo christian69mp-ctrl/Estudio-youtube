@@ -912,6 +912,19 @@ class Motor:
                                         corte=(j == 0), seed=h % 100 + j, rec=e.get('rec') if (j == 0 or not mixto) else None,
                                         tema=e.get('tema') if img is None else None,
                                         tr=self._tr(i, j, img, e), i=i, j=j, j_tr=not e.get('tr')))
+        # cortes internos de cada escena pegados al inicio de la palabra más cercana (±0,6 s): el corte cae con la voz
+        inicios = [w[1] for w in linea.words]
+        if inicios:
+            import bisect
+            for k in range(1, len(self.planos)):
+                p = self.planos[k]
+                if p['j'] == 0:
+                    continue
+                i0 = bisect.bisect_left(inicios, p['t0'])
+                cand = [inicios[x] for x in (i0 - 1, i0) if 0 <= x < len(inicios)]
+                mejor = min(cand, key=lambda x: abs(x - p['t0']))
+                if abs(mejor - p['t0']) <= 0.6 and self.planos[k - 1]['t0'] + 0.8 < mejor < p['t1'] - 0.8:
+                    p['t0'] = mejor; self.planos[k - 1]['t1'] = mejor
         self.avisos = []
         if pool:
             self.usos = asignar(self.planos, pool, avisos=self.avisos)

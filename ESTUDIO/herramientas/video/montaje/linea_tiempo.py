@@ -171,3 +171,50 @@ def construir_desde_audio(bloques_txt, audios, hueco=0.35, inicio=0.35):
             f['palabras'] = _palabras(f, f['ini'], f['fin'])
         todas += frs; off += dur + hueco
     return todas
+
+
+# ---------------------------------------------------------------- alineación exacta con transcripción (Whisper)
+def _n(w):
+    return re.sub(r'[^\wáéíóúñü]', '', w.lower())
+
+
+def construir_desde_whisper(bloques_txt, audios, palabras, hueco=0.35, inicio=0.35):
+    """Como construir_desde_audio, pero con tiempos palabra a palabra de una transcripción
+    (palabras: {bloque: [(palabra, ini, fin), ...]} con tiempos relativos a cada audio).
+    Las palabras del guion que la transcripción no reconoce igual (cifras, nombres) se interpolan entre vecinas."""
+    import difflib
+    todas = []; off = inicio; p_base = 0
+    for b, (txt, au) in enumerate(zip(bloques_txt, audios), 1):
+        frs = frases(re.sub(r'\[[^\]]+\]\s*', '', txt))
+        for f in frs:
+            f['p'] += p_base
+        p_base = frs[-1]['p'] + 1
+        ws = [w for f in frs for w in f['texto'].split()]
+        tr = palabras[str(b)] if str(b) in palabras else palabras[b]
+        sm = difflib.SequenceMatcher(None, [_n(w) for w in ws], [_n(x[0]) for x in tr], autojunk=False)
+        t = [None] * len(ws)
+        for a, c, n in sm.get_matching_blocks():
+            for k in range(n):
+                t[a + k] = (tr[c + k][1], tr[c + k][2])
+        dur = duracion(au)
+        # interpolación de huecos
+        k = 0
+        while k < len(ws):
+            if t[k] is None:
+                j = k
+                while j < len(ws) and t[j] is None:
+                    j += 1
+                a0 = t[k - 1][1] if k > 0 else 0.0
+                b0 = t[j][0] if j < len(ws) else dur
+                pesos = [len(w) + 2 for w in ws[k:j]]; tot = sum(pesos); x = a0
+                for q, pz in zip(range(k, j), pesos):
+                    d = (b0 - a0) * pz / tot; t[q] = (x, x + d); x += d
+                k = j
+            k += 1
+        q = 0
+        for f in frs:
+            n = len(f['texto'].split())
+            f['palabras'] = [[w, round(s + off, 3), round(e + off, 3)] for w, (s, e) in zip(f['texto'].split(), t[q:q + n])]
+            f['ini'] = f['palabras'][0][1]; f['fin'] = f['palabras'][-1][2]; q += n
+        todas += frs; off += dur + hueco
+    return todas
