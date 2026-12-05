@@ -94,3 +94,18 @@ Carpeta: `IMAGENES/` (procesadas, listas para montaje) · `IMAGENES/originales/`
 | G16 | ✅ | Matrícula ya difuminada; rótulos «POLICÍA NACIONAL» visibles → «Recreación» en pantalla. |
 | G17 | ✅ | Grúa con haz de luz; sin texto. |
 | G18 | ✅ con retoque | Cartel «ABIERTO/OPEN» se deja (es el chiste). Palabra inventada «FILES» bajo «EXPEDIENTES» difuminada. |
+
+## Montaje por código (05/12/2026)
+
+Herramienta genérica: `ESTUDIO/herramientas/video/montaje/` (`linea_tiempo.py`, `motor.py`, `audio.py`). Específico del vídeo: `MONTAJE/escenas.py` y `MONTAJE/montar.py`.
+
+- **Todo va anclado a frases del guion**, no a minutos. Al llegar la voz se regenera la línea de tiempo y escenas, rótulos, música y efectos se recolocan solos.
+- **Línea de tiempo actual:** primeros 26 s medidos sobre la muestra «Santiago»; resto estimado (≈15,9 min de voz). [PENDIENTE] sustituir por la alineación de ElevenLabs.
+- **Música original compuesta por código** (re menor, sin derechos de terceros): gancho con latido y pulso, sintonía en «Bienvenido», relato, tensión (PNJ y Borraska), cárcel (latido lento + metal), silencio de 0,9 s antes de «Veintiocho», revelación del puerto con metales e impacto, humor (pizzicato) en el «homenaje al talento», serio sin música 14 s y luego piano, cierre.
+- **Efectos sintetizados:** barrido en cada cambio de escena, golpe + sello, clics de contador, tecleo en terminal, clic + campana en suscribir, subida antes de cada capítulo, latido en el «28».
+- **Mezcla:** música baja bajo la voz y sube en los huecos (ducking automático), normalizado a −14 LUFS.
+
+### Pasos cuando llegue la voz de ElevenLabs
+1. Guardar el audio como `AUDIO/locucion.mp3` y la alineación por caracteres como `AUDIO/alineacion.json`.
+2. `cd MONTAJE && python3 montar.py linea && REHACER_MUSICA=1 python3 montar.py audio && python3 montar.py video && python3 montar.py final`.
+3. Revisar y entregar `MONTAJE/SALIDA/alcasec_montaje.mp4`.
