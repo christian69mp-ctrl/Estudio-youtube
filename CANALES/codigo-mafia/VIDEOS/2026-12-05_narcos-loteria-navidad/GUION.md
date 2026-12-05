@@ -1,5 +1,5 @@
-# GUION v1 — Los narcos y la Lotería de Navidad (CM-I018)
-> 2026-12-05 · ~1.700 palabras ≈ 11–12 min con la voz de Santiago. Datos y fuentes en `INVESTIGACION.md`.
+# GUION v2 — Los narcos y la Lotería de Navidad (CM-I018)
+> 2026-12-05 · v2 aprobada por Christian (v1 + dos casos verificados, Ceuta y el ertzaina, y la pantalla final del policía antidroga) · ~2.250 palabras ≈ 14 min con la voz de Santiago. Datos y fuentes en `INVESTIGACION.md`.
 > Etiquetas internas entre corchetes solo para producción; no se locutan.
 
 ---
@@ -56,7 +56,9 @@ De repente, ese dinero ya tiene una historia: «me tocó la lotería».
 
 El narco pierde dinero en la operación, sí. Paga más de lo que recibe. Pero le da igual. Para él no es un gasto: es el precio de la lavandería. Paga por convertir billetes que no puede usar en dinero que sí puede enseñar.
 
-Visto así, parece el plan perfecto. Pero tiene un fallo. Y ese fallo tiene nombre y apellidos: Agencia Tributaria.
+Es como pagar a un desconocido para que te preste su coartada. «¿Dónde estabas la noche del sorteo?» «Pues mira, comprándole el décimo a un señor que no conozco, pagando en billetes de cincuenta que tampoco sé de dónde han salido». Contado así, la verdad, suena regular.
+
+Visto desde fuera, parece el plan perfecto. Pero tiene un fallo. Y ese fallo tiene nombre y apellidos: Agencia Tributaria.
 
 ---
 
@@ -94,6 +96,14 @@ Según la justicia, este agente colaboró con una organización de narcotráfico
 
 Fue condenado. Y en mayo de 2026 el Tribunal Supremo confirmó su expulsión del cuerpo. Un guardia civil, una pastelería y dos premios de lotería. Si fuera una película, dirías que el guion es exagerado.
 
+Y no es el único agente con mala suerte… o con demasiada. Bilbao, septiembre de 2022.
+
+La Ertzaintza detiene a uno de sus propios agentes. En su casa encuentran más de cincuenta y cuatro kilos de cocaína. Cincuenta y cuatro. Una cantidad que, en la calle, vale millones.
+
+Y el entonces consejero de Seguridad del Gobierno vasco contó un detalle que nos interesa mucho: según la investigación, el agente blanqueaba el dinero de la droga comprando boletos de lotería ya premiados.
+
+En 2025, la Audiencia de Bizkaia lo condenó a seis años y medio de prisión por tráfico de drogas, y el Tribunal Superior vasco confirmó la condena. Eso sí, en lo publicado sobre la sentencia la lotería ya no aparece. Así que quedémonos con lo que es seguro: cincuenta y cuatro kilos de cocaína y un policía que, según su propio Gobierno, prefería los premios ya cantados.
+
 Tercer caso, y este es el más de manual. Mallorca.
 
 Aquí hay que ir con cuidado, porque todavía no hay sentencia: es la acusación de la Fiscalía, pendiente de juicio.
@@ -104,11 +114,29 @@ La acusación habla también de transferencias a una cuenta en Lituania disfraza
 
 Y hay más. En una sentencia de 2019, el Tribunal Supremo analizó un caso en el que se habían metido en una sociedad ciento ochenta mil euros procedentes del cobro de una serie de décimos. Para los jueces, aquello no era suerte. Era una pieza más del blanqueo.
 
-Fíjate en el patrón. En todos los casos, el premio, que debía ser la coartada perfecta, acabó siendo una prueba más.
+Fíjate en el patrón. En todos estos casos, el premio, que debía ser la coartada perfecta, acabó siendo una prueba más.
 
 ---
 
-## CAPÍTULO 5 — POR QUÉ ES UNA MALA IDEA (INCLUSO PARA UN NARCO)
+## CAPÍTULO 5 — CEUTA: SEISCIENTOS EUROS POR LA SUERTE
+
+Y ahora, el caso más reciente. Y el que mejor explica cómo funciona esto por dentro. Ceuta.
+
+Veintidós de diciembre de 2025. El mismo sorteo en el que La Bañeza se llevó El Gordo. En Ceuta toca un quinto premio, el veinticinco mil cuatrocientos doce. Seis mil euros por décimo. Lo había repartido una asociación de la Policía Local de la ciudad, que había comprado sus décimos en una administración de Madrid. Una alegría normal de Navidad. Fotos, cava, abrazos.
+
+Pero unos meses después, ese número aparece en otro sitio. En las escuchas de una investigación por narcotráfico. La de los narcotúneles de Ceuta: túneles excavados bajo la frontera para pasar droga desde Marruecos.
+
+En esas conversaciones, según la investigación, se hablaba de algo muy concreto: de la necesidad de comprar décimos premiados. Y la UDEF, la unidad de la Policía Nacional que persigue los delitos económicos, empezó a tirar del hilo.
+
+Lo que sospechan los investigadores es exactamente el truco que te he contado. Un décimo que vale seis mil euros se habría pagado a unos seis mil seiscientos. Seiscientos euros de propina por la suerte. Para el que vende, un buen negocio: cobra más de lo que le ha tocado. Para el que compra, seiscientos euros por tener seis mil limpios y con papeles.
+
+La causa está en la Audiencia Nacional. Ha habido detenciones, entre ellas la de un policía local, que quedó en libertad con cargos, y la de un intermediario. Y sigue abierta: los investigadores todavía intentan saber cuántos décimos pudieron cambiar de manos.
+
+Aquí también hay que ser claros: nadie ha sido juzgado por esto. Y la inmensa mayoría de los que celebraron aquel premio en Ceuta no tienen nada que ver con ninguna investigación. Pero el caso enseña algo importante. El truco no necesita El Gordo. Le basta con un premio pequeño, muchos décimos y alguien dispuesto a vender su suerte.
+
+---
+
+## CAPÍTULO 6 — POR QUÉ ES UNA MALA IDEA (INCLUSO PARA UN NARCO)
 
 Si lo piensas, el truco tiene un problema de fondo. Para que funcione, necesitas a otra persona: el ganador de verdad. Alguien que sabe perfectamente lo que ha hecho y a quién se lo ha vendido.
 
@@ -120,9 +148,13 @@ Además, el dinero no desaparece por arte de magia. El narco paga en efectivo un
 
 Y luego está el detalle que más gracia me hace. Hay gente que juega toda la vida y no le toca ni el reintegro. Y luego está el narco que, según la acusación, tiene una suerte tremenda justo cuando necesita justificar un chalé. Si existiera un premio a la suerte más sospechosa del país, habría mucha competencia en los juzgados.
 
+Recapitulemos lo que hemos visto. En Algeciras, unos premios que coincidían con un complejo hostelero. En Granada, un guardia civil con una pastelería y dos premios. En Bilbao, un ertzaina con cincuenta y cuatro kilos de cocaína en casa. En Mallorca, un cupón de la ONCE que, según la Fiscalía, pagó una vivienda. Y en Ceuta, décimos de Navidad que se habrían vendido con propina.
+
+Cinco historias distintas, la misma idea de fondo. Y el mismo final, o el mismo camino hacia él: el premio que tenía que limpiar el dinero acabó señalándolo.
+
 ---
 
-## CAPÍTULO 6 — VOLVAMOS A LA BAÑEZA
+## CAPÍTULO 7 — VOLVAMOS A LA BAÑEZA
 
 Volvamos al principio. A La Bañeza.
 
@@ -144,4 +176,4 @@ Porque el dinero sucio puede cambiar de forma, de manos y hasta de décimo. Pero
 
 Ahora te toca a ti. ¿Comprarías tu décimo en La Bañeza después de todo esto? ¿O te parece que ya ha gastado toda su suerte? Déjamelo en los comentarios.
 
-Y si quieres ver otra forma en la que el narco intenta limpiar su dinero, te dejo aquí otro caso del canal. [PENDIENTE: frase final según el vídeo de la pantalla final, confirmar cuál] Suscríbete, que el próximo caso ya está en camino. Te espero allí.
+Y si quieres ver qué pasa cuando el que tenía que perseguir ese dinero era un policía antidroga, te dejo aquí esa historia: así limpiaban el dinero. Suscríbete, que el próximo caso ya está en camino. Te espero allí.
