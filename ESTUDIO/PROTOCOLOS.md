@@ -206,6 +206,15 @@ Cada cambio necesita hipótesis. Registro en `CANALES/[id]/METRICAS/experimentos
 
 ---
 
+## 12. Material visual para montaje propio (D-ESTUDIO-013, 2026-12-05)
+
+1. **Pixabay primero** (`ESTUDIO/herramientas/video/material/pixabay.py`, clave `PIXABAY_API_KEY`): buscar por tramos del guion (cárcel, celda, policía, digital, justicia, puerto, móvil, papeles, hospital, ciudad…), preferir **clips de vídeo** a fotos, y revisar siempre en hoja de contactos antes de usar.
+2. **Descartar:** contenido que no corresponde (otra cosa con la misma palabra), cromas y dibujos, rótulos o logotipos legibles que contradigan el relato (p. ej. «POLICE» de EE. UU.), moneda extranjera, y **caras reconocibles de particulares en contexto delictivo** (la licencia de Pixabay lo prohíbe).
+3. **Material sintético:** lo que su autor etiqueta como «ai generated» lleva `sintetico: true` y sale con el rótulo «RECREACIÓN · IMAGEN GENERADA», igual que las imágenes de Gemini.
+4. **Gemini como complemento** (`gemini.py`, clave `GEMINI_API_KEY`), solo para lo que no haya en Pixabay. Si da error (cuota, facturación), se sigue sin él: el vídeo no espera a Gemini. Apuntar en el `PRODUCCION.md` del vídeo qué faltó, por si se completa más adelante.
+5. **Mínimos de variedad (AP-006):** más de 100 piezas distintas por vídeo de unos 15 min, como mucho 3–4 apariciones por pieza, nunca dos planos seguidos con la misma, y comprobarlo con `montar.py reparto` antes de renderizar.
+6. Clips y fotos no van a git; el `MATERIAL/catalogo.json` sí. Para recuperarlos: `pixabay.py <carpeta_vídeo> restaurar`.
+
 ## PLANTILLAS
 
 ### A. FICHA.md de un vídeo

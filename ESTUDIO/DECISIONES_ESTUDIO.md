@@ -86,3 +86,9 @@
 - Estado: aprobada (Christian: «hay que hacer algo con miniaturas y título»).
 - Qué: cada vídeo nuevo se publica con 3 miniaturas en «Probar y comparar» (misma imagen o distinta, cambiando el gancho del texto), y la que gane se queda. Nada de cambiar miniaturas a ojo durante la prueba. Cada miniatura nueva cambia algo de estilo respecto al vídeo anterior (evitar miniaturas gemelas).
 - Por qué: las decisiones a ojo (mías) han fallado en varios canales; YouTube decide con datos reales de tiempo de visualización.
+
+### D-ESTUDIO-013 — 2026-12-05 — Material visual del montaje propio: Pixabay primero, Gemini como complemento
+- Estado: aprobada (Christian: «si no puedes con Gemini utilizas Pixabay y cuando puedas complementarte con Gemini lo haces; apúntalo para hacer vídeos a partir de ahora»).
+- Qué: en todo vídeo de montaje propio, la base visual son clips y fotos de **Pixabay**. **Gemini** se usa solo para lo que Pixabay no tenga (escenas concretas del caso, interiores de prisión, etc.) y **solo cuando esté disponible**; si falla (cuota, facturación, error), el vídeo se monta igualmente con Pixabay y las imágenes G que ya existan, sin esperar a Gemini. Procedimiento: `PROTOCOLOS.md` §12.
+- Por qué: AP-006 (repetición de imágenes) exige más de 100 piezas por vídeo; Pixabay las da gratis y sin bloqueo, y Gemini está hoy en el nivel gratuito, con cuota 0 de imagen (HTTP 429, 05/12/2026).
+- Alcance: todos los canales con montaje propio (primero Alcasec, Código Mafia).
