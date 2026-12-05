@@ -6,7 +6,7 @@ así que al cambiar la voz todo se recoloca solo.
 import math, random, os, subprocess, hashlib
 from functools import lru_cache
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
+from PIL import ImageOps, Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 W, H, FPS = 1920, 1080, 30
 FB = '/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf'
@@ -69,24 +69,85 @@ def pegar(img, L, alpha=1.0):
 
 # ---------------------------------------------------------------- imágenes
 class Banco:
-    def __init__(self, carpeta, escala=1.32):
-        self.c = carpeta; self.cache = {}; self.escala = escala
+    """Fotos (carpeta/NOMBRE.jpg, o varias carpetas) y clips (carpeta_clips/NOMBRE/f_0001.jpg + fps.txt)."""
+    def __init__(self, carpeta, escala=1.32, clips=None, extra=()):
+        self.cs = [carpeta] + list(extra); self.cache = {}; self.escala = escala
+        self.clips = clips; self.ccache = {}; self.cmeta = {}
+
+    def es_clip(self, nombre):
+        return bool(self.clips) and os.path.isdir(os.path.join(self.clips, str(nombre)))
+
+    @staticmethod
+    def _grado(im):
+        im = ImageEnhance.Contrast(im).enhance(1.12)
+        im = ImageEnhance.Color(im).enhance(0.88)
+        im = ImageEnhance.Brightness(im).enhance(0.92)
+        a = np.asarray(im).astype(np.int16)
+        lum = a.mean(axis=2, keepdims=True)
+        sombra = np.clip((110 - lum) / 110, 0, 1)
+        a = a + (sombra * np.array([-6, 2, 10])).astype(np.int16)
+        return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
     def get(self, nombre):
         if nombre not in self.cache:
-            im = Image.open(os.path.join(self.c, nombre + '.jpg')).convert('RGB')
+            ruta = next((os.path.join(c, nombre + '.jpg') for c in self.cs if os.path.exists(os.path.join(c, nombre + '.jpg'))), None)
+            if ruta is None:
+                raise FileNotFoundError(nombre)
+            im = Image.open(ruta).convert('RGB')
             sw, sh = int(W * self.escala), int(H * self.escala)
-            im = im.resize((sw, sh), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 2))
-            im = ImageEnhance.Contrast(im).enhance(1.12)
-            im = ImageEnhance.Color(im).enhance(0.88)
-            im = ImageEnhance.Brightness(im).enhance(0.92)
-            # tinte frío en sombras (look Código Mafia)
-            a = np.asarray(im).astype(np.int16)
-            lum = a.mean(axis=2, keepdims=True)
-            sombra = np.clip((110 - lum) / 110, 0, 1)
-            a = a + (sombra * np.array([-6, 2, 10])).astype(np.int16)
-            self.cache[nombre] = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+            im = ImageOps.fit(im, (sw, sh), Image.LANCZOS).filter(ImageFilter.UnsharpMask(2, 60, 2))
+            self.cache[nombre] = self._grado(im)
         return self.cache[nombre]
+
+    def meta(self, nombre):
+        if nombre not in self.cmeta:
+            d = os.path.join(self.clips, nombre)
+            fs = sorted(f for f in os.listdir(d) if f.endswith('.jpg'))
+            fps = float(open(os.path.join(d, 'fps.txt')).read()) if os.path.exists(os.path.join(d, 'fps.txt')) else 15.0
+            self.cmeta[nombre] = (d, fs, fps)
+        return self.cmeta[nombre]
+
+    def duracion_clip(self, nombre):
+        d, fs, fps = self.meta(nombre); return len(fs) / fps
+
+    def frame(self, nombre, u):
+        d, fs, fps = self.meta(nombre)
+        n = len(fs); k = int(u * fps)
+        k = k % (2 * n - 2) if n > 1 else 0        # ida y vuelta si el plano es más largo que el clip
+        k = k if k < n else 2 * n - 2 - k
+        key = (nombre, k)
+        if key not in self.ccache:
+            if len(self.ccache) > 400:
+                self.ccache.clear()
+            im = Image.open(os.path.join(d, fs[k])).convert('RGB')
+            self.ccache[key] = self._grado(ImageOps.fit(im, (int(W * 1.08), int(H * 1.08)), Image.BILINEAR))
+        return self.ccache[key]
+
+
+def asignar(planos, pool, hueco=90.0, max_usos=3, avisos=None):
+    """Rellena planos con 'tema' y sin imagen eligiendo del pool [{'id','temas':[...]}]:
+    nunca la misma en planos seguidos, ≥ `hueco` s entre usos, ≤ `max_usos` usos; prefiere la menos usada."""
+    usos = {}; ultimo = {}
+    for p in planos:
+        if p.get('img'):
+            usos[p['img']] = usos.get(p['img'], 0) + 1; ultimo[p['img']] = p['t1']
+    prev = None
+    for p in planos:
+        if p.get('img') or not p.get('tema'):
+            prev = p.get('img') or prev; continue
+        temas = p['tema'] if isinstance(p['tema'], (list, tuple)) else [p['tema']]
+        cand = [a['id'] for a in pool if set(temas) & set(a['temas'])] or [a['id'] for a in pool]
+        def ok(i, gap, mx):
+            return i != prev and p['t0'] - ultimo.get(i, -1e9) >= gap and usos.get(i, 0) < mx
+        for gap, mx in ((hueco, max_usos), (hueco / 2, max_usos + 1), (20, 99), (0, 999)):
+            el = [i for i in cand if ok(i, gap, mx)]
+            if el:
+                break
+        if gap < hueco and avisos is not None:
+            avisos.append(f"{p['t0']:.1f}s tema {temas}: faltan imágenes (hueco relajado a {gap:.0f}s)")
+        el.sort(key=lambda i: (usos.get(i, 0), ultimo.get(i, -1e9)))
+        i = el[0]; p['img'] = i; usos[i] = usos.get(i, 0) + 1; ultimo[i] = p['t1']; prev = i
+    return usos
 
 
 MOVS = ['in', 'det', 'izq', 'out', 'det', 'der', 'in2', 'sube']
@@ -816,7 +877,7 @@ def dibujar_sub(img, t, trz, claves):
 
 # ---------------------------------------------------------------- motor
 class Motor:
-    def __init__(self, linea, banco, escenas, eventos, claves=(), golpes=(), duracion=None, subtitulos=False, llamadas=None):
+    def __init__(self, linea, banco, escenas, eventos, claves=(), golpes=(), duracion=None, subtitulos=False, llamadas=None, pool=None):
         self.L = linea; self.B = banco; self.subtitulos = subtitulos
         self.claves = {_norm(c) for c in claves}
         self.trz = trozos(linea)
@@ -832,18 +893,24 @@ class Motor:
         self.planos = []
         for i, e in enumerate(esc):
             D = e['t1'] - e['t0']
-            imgs = e.get('img', [])
+            imgs = e.get('img') or []
             if isinstance(imgs, str):
                 imgs = [imgs]
-            n = max(1, round(D / e.get('plano', 2.6))) if imgs else 1
+            n = max(1, round(D / e.get('plano', 2.6))) if (imgs or e.get('tema')) else 1
             h = int(hashlib.md5(str(e['t0']).encode()).hexdigest(), 16)
             for j in range(n):
                 a = e['t0'] + D * j / n; b = e['t0'] + D * (j + 1) / n
                 mov = e.get('mov') if (e.get('mov') and j == 0) else MOVS[(h + j) % len(MOVS)]
                 self.planos.append(dict(t0=a, t1=b, img=imgs[j % len(imgs)] if imgs else None, mov=mov,
                                         foco=e.get('foco', (0.5, 0.5)), oscuro=e.get('oscuro', 0.0),
-                                        corte=(j == 0), seed=h % 100 + j, rec=e.get('rec'),
-                                        tr=self._tr(i, j, imgs[j % len(imgs)] if imgs else None, e)))
+                                        corte=(j == 0), seed=h % 100 + j, rec=e.get('rec'), tema=None if imgs else e.get('tema'),
+                                        tr=self._tr(i, j, imgs[j % len(imgs)] if imgs else None, e), i=i, j=j, j_tr=not e.get('tr')))
+        self.avisos = []
+        if pool:
+            self.usos = asignar(self.planos, pool, avisos=self.avisos)
+            for p in self.planos:
+                if p['tema'] is not None and p['j_tr']:
+                    p['tr'] = self._tr(p['i'], p['j'], p['img'], {})
         # eventos
         self.ev = []
         for ev in eventos:
@@ -882,7 +949,11 @@ class Motor:
     def _plano_img(self, p, t):
         if p['img'] is None:
             return Image.new('RGB', (W, H), BG)
-        im = ken_burns(self.B.get(p['img']), t - p['t0'], p['t1'] - p['t0'], p['mov'], p['foco'], p['seed'])
+        if self.B.es_clip(p['img']):
+            src = self.B.frame(p['img'], t - p['t0'] + p['seed'] * 0.37 % max(self.B.duracion_clip(p['img']) - (p['t1'] - p['t0']), 0.01))
+            im = ken_burns(src, t - p['t0'], p['t1'] - p['t0'], 'in' if p['seed'] % 2 else 'out', (0.5, 0.5), p['seed'])
+        else:
+            im = ken_burns(self.B.get(p['img']), t - p['t0'], p['t1'] - p['t0'], p['mov'], p['foco'], p['seed'])
         im = ambiente(im, t, p['img'])
         if p['oscuro']:
             im = oscurecer(im, p['oscuro'])
