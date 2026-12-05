@@ -46,3 +46,9 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Hipótesis: adelantar el CTA de suscripción a ~3–4 min y la pregunta de comentarios a ~5–6 min aumenta suscriptores y comentarios.
 - Cómo probarlo: aplicarlo en PX-02 y comparar suscriptores por cada 1.000 vistas y comentarios con 'Ndrangheta.
 - Dato 2026-11-25: 'Ndrangheta = ~97 % del tráfico desde exploración (público frío), +4 suscriptores con ~1,85 k vistas (≈ 2/1.000). Referencia a batir en PX-02.
+
+### AP-005 — Las miniaturas que más han funcionado en el canal son de OBJETO/ESCENA + frase de secreto, no de cara + lugar (2026-12-05)
+- Evidencia (API 05/12): Policía antidroga 27.112 vistas («ASÍ LIMPIABAN EL DINERO»: cámara acorazada desbordada de billetes y un hombre de espaldas) · Telegram 11.737 («NO DEBERÍAS VER ESTO»: móvil con la app) · Búnker digital 5.462 («EL REY DEL TIMO»: sala de pantallas) · Cripto Marbella 2.658 («17 MILLONES OCULTOS»: caja fuerte con dinero + detenido esposado por la Policía Nacional en Marbella). 'Ndrangheta 3.134 («EN IBIZA», cara + lugar) es el único éxito del patrón AP-004.
+- Interpretación: AP-004 se generalizó a partir de UN vídeo; repetirlo hizo que las miniaturas parecieran iguales (Kinahan 3,4 %). El patrón más probado del canal es: objeto o escena protagonista que cuenta la historia + frase de 2–4 palabras de secreto, cómo o cifra («ASÍ…», «NO DEBERÍAS…», «X MILLONES OCULTOS»).
+- Nivel: patrón repetido (4 vídeos).
+- Aplicación: rotar 4 formatos y no repetir el del vídeo anterior: (1) objeto/escena + «ASÍ…», (2) pantalla/prueba + frase prohibida, (3) cifra + detención, (4) cara + lugar (solo de vez en cuando).

@@ -69,3 +69,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: cada guion abre con una frase-golpe (≤ 25 palabras) que confirma la promesa de título y miniatura antes de la escena; en las solicitudes a Pixelido, reglas de edición para los primeros 30 s (sin intro/logo/fundido, imagen de la miniatura en 3–5 s, planos de 2–4 s, rótulos y música desde el segundo 0, cambio visual cada 5–8 s, gráficos animados en cifras).
 - Por qué: retención de 'Ndrangheta: 76 % a los 0:30 (buena), mayor caída 0:30–1:45; repunte con humor (min 7) y escalón en cifras (min 12).
 - Aplicado a: PX-02 v5 (Kinahan, Nécora, Mocro, Emperador, Garbanzos, Hells Angels, Narcosubmarino, Charlines; Troika y Malaya ya abrían con el golpe).
+
+### D-MINI v2 — 2026-12-05 — Rotación de formatos de miniatura (sustituye a usar siempre AP-004)
+- Estado: aprobada (Christian: «parecen todas iguales y vamos de mal en peor»).
+- Qué: cada vídeo usa uno de los 4 formatos de AP-005, distinto del vídeo anterior; dentro de «Probar y comparar», las 3 variantes también cambian de formato, no solo de texto.
+- Sustituye a: aplicar AP-004 (cara + «EN lugar») a todos los vídeos de PX-02.
