@@ -630,7 +630,7 @@ class Motor:
         r = np.sqrt(((vx - W / 2) / (W / 2)) ** 2 + ((vy - H / 2) / (H / 2)) ** 2)
         self.vig = np.clip(1 - 0.42 * np.clip(r - 0.55, 0, None) ** 1.6, 0, 1)[..., None].astype(np.float32)
         rng = np.random.default_rng(3)
-        self.grano = [rng.normal(0, 4.0, (H, W, 1)).astype(np.float32) for _ in range(6)]
+        self.grano = [rng.normal(0, 2.2, (H, W, 1)).astype(np.float32) for _ in range(6)]
 
     def _plano_img(self, p, t):
         if p['img'] is None:
@@ -670,7 +670,10 @@ class Motor:
                     amp = 14 * (1 - dt / 0.3); sx = int(math.sin(dt * 90) * amp); sy = int(math.cos(dt * 70) * amp)
         if z > 1.001 or sx or sy:
             cw, ch = W / z, H / z
-            x0 = (W - cw) / 2 + sx; y0 = (H - ch) / 2 + sy
+            x0 = min(max((W - cw) / 2 + sx, 0), W - cw); y0 = min(max((H - ch) / 2 + sy, 0), H - ch)
+            if z <= 1.001:
+                z = 1.03; cw, ch = W / z, H / z
+                x0 = min(max((W - cw) / 2 + sx, 0), W - cw); y0 = min(max((H - ch) / 2 + sy, 0), H - ch)
             img = img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
         for ev in self.ev:
             if ev['tipo'] == 'candado' and ev['t0'] <= t < ev['t1']:
@@ -678,7 +681,7 @@ class Motor:
         if self.subtitulos and not any(ev['t0'] <= t < ev['t1'] for ev in self.ev if ev['tipo'] in SIN_SUB):
             img = dibujar_sub(img, t, self.trz, self.claves)
         a = np.asarray(img).astype(np.float32)
-        a = a * self.vig + self.grano[int(t * 12) % 6]
+        a = a * self.vig + self.grano[int(t * 4) % 6]
         # destello en golpes
         for g in self.golpes:
             if 0 <= t - g < 0.12:

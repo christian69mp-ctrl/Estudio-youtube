@@ -43,7 +43,7 @@ def motor():
 def _trozo(args):
     i, t0, t1 = args
     mo, _ = motor()
-    return mo.render(os.path.join(SAL, f'parte_{i:02d}.mp4'), t0, t1, crf=21)
+    return mo.render(os.path.join(SAL, f'parte_{i:02d}.mp4'), t0, t1, crf=23)
 
 
 if __name__ == '__main__':
