@@ -519,7 +519,7 @@ def suavizar(v, at=0.05, re=0.35):
     return np.repeat(out, B)[:len(v)]
 
 
-def mezclar(mo, sal, carpeta_audio):
+def mezclar(mo, sal, carpeta_audio, nombre='alcasec_montaje.mp4'):
     mus = leer(os.path.join(sal, 'musica.wav')); fx = leer(os.path.join(sal, 'efectos.wav'))
     N = max(len(mus), len(fx)); voz = np.zeros((N, 2))
     loc = None
@@ -538,7 +538,7 @@ def mezclar(mo, sal, carpeta_audio):
     g_mus = 0.50 - 0.34 * env_          # música baja bajo la voz, sube en los huecos
     mix = voz * 1.0 + mus[:N] * g_mus + fx[:N] * (0.85 - 0.25 * env_)
     ruta = os.path.join(sal, 'mezcla.wav'); guardar(ruta, mix * 0.8)
-    final = os.path.join(sal, 'alcasec_montaje.mp4')
+    final = os.path.join(sal, nombre)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(sal, 'video_mudo.mp4'), '-i', ruta,
                     '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', final], check=True)
     print('final', final)

@@ -1,0 +1,58 @@
+# PUBLICACIÓN — Los narcos y la Lotería de Navidad (CM-I018)
+Estado: **listo** (pendiente de revisión de Christian). **No publicado ni programado.**
+Fecha propuesta: domingo 13/12/2026, 19:00, antes del sorteo del 22/12 [propuesta; la decide Christian].
+
+**Vídeo:** `MONTAJE/SALIDA/loteria_montaje.mp4` (no va a git; se regenera con `montar.py`).
+**Miniaturas (prueba A/B, D-ESTUDIO-012 y D-MINI v2):** A `MINIATURAS/mini_A_500_decimos.jpg` («500 DÉCIMOS», formato cifra) · B `mini_B_asi_lavan.jpg` («ASÍ LAVAN EL DINERO», objeto + «ASÍ…») · C `mini_C_suerte_comprada.jpg` («SUERTE COMPRADA», frase). Fondos de Pixabay (pf174132, px3819, pf7850299).
+
+**Título:** Por qué los NARCOS compran décimos PREMIADOS de la Lotería 🎟️
+
+Alternativas:
+1. `500 DÉCIMOS en casa de una red de droga: el truco de los NARCOS con la Lotería` (más largo; el «en casa de» exige cuidado: el hallazgo está en investigación)
+2. `El truco de los NARCOS con la Lotería de Navidad (y por qué Hacienda los pilla)`
+
+**Descripción:**
+```
+Más de 500 décimos de la Lotería de Navidad escondidos en una vivienda durante una operación contra una red de marihuana en La Bañeza (León), a dos semanas del sorteo. Los investigadores sospechan que podrían estar relacionados con el blanqueo; está en investigación y nadie ha sido juzgado.
+
+¿Por qué a un narco le interesa comprar un décimo premiado? Te explicamos el truco, por qué Hacienda acaba viéndolo y los casos reales en España: la pareja condenada en Algeciras, el guardia civil de la pastelería en Granada, el ertzaina de los 54 kilos en Bilbao, el cupón de la ONCE de Mallorca (pendiente de juicio) y los décimos de Navidad que la UDEF investiga en Ceuta.
+
+Aquí no contamos cómo se hace un delito: contamos cómo pillan a quien lo hace. Los casos sin sentencia firme se presentan como acusaciones o investigaciones, con presunción de inocencia. El Gordo de La Bañeza de 2025 no tiene ninguna relación con la operación.
+
+⏱️ Capítulos
+0:00 500 décimos en La Bañeza
+1:35 El problema del narco: demasiado dinero
+2:36 El truco del décimo premiado
+4:02 Lo que ve Hacienda
+5:16 Los casos: Algeciras, Granada, Bilbao y Mallorca
+8:32 Ceuta: 600 euros de propina
+10:26 Por qué es mala idea
+11:56 Volvemos a La Bañeza
+
+🔔 Suscríbete a Código Mafia: cada semana, un caso real de crimen organizado en España.
+
+📚 Fuentes: Policía Nacional y prensa (Diario de León, ileon, Telecinco, EFE, Europa Press) sobre la Operación Ronaldo; Agencia Tributaria (gravamen de premios); TSJ de Andalucía (Algeciras); Tribunal Supremo (Granada, STS 501/2019); Audiencia de Bizkaia y TSJPV (Bilbao); Fiscalía, eldiario.es y Mallorcadiario (Mallorca); RTVCE, El Faro de Ceuta y El Pueblo de Ceuta (Ceuta).
+
+🎞️ Imágenes y vídeos: Pixabay. Gracias a 12019, 32215527, 422737, Abbeylein, adege, aghyadnajjar, AHAHase, Alexas_Fotos, AlexKopeykin, andrepazleal, angelolucas, Animateon, anncapictures, ArrowMedia, ARTXROOM, AymaneJed, baoway, bearinthenorth, bellergy, Bergadder, BlenderTimer, bulkbuddy, c1n3ma, caelan, Carlos_Bonilla_Miranda, Chikilino, ChiniGaray, chrisjmit, chuduyen215, cipnt, clinthilbert, conte_public, Coverr-Free-Footage, Daniel_B_photos, Daniel_Nebreda, ddzphoto, diegoattorney, Dimitri_K, drgbzt, Eaktas06, Edyttka1388, Efraimstochter, ELG21, Engin_Akyurt, Erin_Hinterland, falco, Falkenpost, FindingFootage, flutie8211, fotoblend, Frabull, franky1st, FreeCreativeStuff, fugas3, Gam-Ol, garciabilbao1, geralt, gouv, HAROLDPH, Hucklebarry, Ichigo121212, Iconikmg, igorovsyannykov, iha31, image4you, JACLOU-DL, javierAlamo, jeffjacobs1990, jessica45, jessiegarciasmith, JillWellington, Joe_hackney, jorono, JoshuaWoroniecki, JoteF, JRByron, Julius_Silver, klimkin, Kmeel_com, kurairex, Leolo212, leovenezian, Life-Of-Vids, LionFive, luciusfelix, LVER, magicmore, Makalu, manolofranco, MarandaP, MarcusFriedrich, marinadrian, mariya_m, MASTERSYSTEM60, Matias_Luge, Matthias_Groeneveld, MaxMedyk, McZerrill, MehmetFaal1991, mephala1980, mignic, Miki8585, moerschy, Mohamed_hassan, MolnarSzabolcsErdely, Monoar_CGI_Artist, MuhammadAhmad10, mwitt1337, Natures_Embrace, newarta, NickyPe, nuwaus, OleksandrPidvalnyi, olenchic, olga-green, osmo_create, overjupiter, pcjvdwiel, Pexels, Phile-Rain, pictavio, PicturalU, PIRO4D, ptrabattoni, PublicDomainPictures, QuinceCreative, quocvo_net, Radds, RafaLujan, RafterJr72, RainMeditateHub, reijotelaranta, RomanDiesel, Roque_dg, rperucho, SAHN_VIT, Samueles, SamuelFJohanns, Schluesseldienst, Schäferle, sergeitokmakov, shotput, Skylent, spoot, starroom, StartupStockPhotos, stevepb, StudioFriluma, succo, suju-foto, Suraajm20, Sushuti, TeeFarm, TeoMax, TerapiasNaturales, TheDigitalWay, thenickmurphy, Tho-Ge, tiburi, Tolmachev_Alexander, tommyvideo, u_1nl4askhcx, u_bjyc1i1rm9, VariousPhotography, wal_172619, Weed-Seeds, WhiteHatDesigner, wonderlandwoo, yasmin00, Zh55, ИльяБантос.
+
+Voz narrada con IA. Las imágenes son ilustrativas y no muestran a las personas ni los lugares reales del caso.
+
+#LoteriaDeNavidad #Narcos #CodigoMafia
+```
+
+**Etiquetas** (391 caracteres):
+```
+loteria de navidad, narcos loteria, blanqueo loteria, decimo premiado, comprar decimo premiado, la bañeza, operacion ronaldo, decimos narcos, el gordo, hacienda premios loteria, blanqueo de capitales, narcotrafico españa, ceuta loteria, udef ceuta, narcotunel ceuta, ertzaina cocaina, guardia civil pasteleria, el charly la tamara, cupon once blanqueo, crimen organizado españa, codigo mafia
+```
+
+**Comentario fijado:**
+> 500 décimos escondidos a dos semanas del sorteo… ¿Comprarías tu décimo en La Bañeza después de esto, o crees que ya ha gastado toda su suerte? 🎟️👇
+
+**Pantalla final (últimos ~20 s):** «El POLICÍA ANTIDROGAS que PROTEGÍA a los NARCOS en España» (https://youtu.be/dUcXsIlF1E8), que es el que anuncia la locución («así limpiaban el dinero»), más el botón Suscribirse.
+**Lista de reproducción:** Mafias en España.
+**Ajustes:** Contenido alterado o sintético → **Sí** (voz generada con IA) [INTERPRETACIÓN de la política de YouTube; confirmar en Studio]. Idioma: español (España). Subtítulos: automáticos de YouTube (no van incrustados).
+
+## Notas de veracidad
+- Capítulos calculados de la línea de tiempo exacta (Whisper palabra a palabra).
+- La Bañeza: el vínculo de los décimos con el blanqueo es **sospecha en investigación**. Mallorca: **acusación pendiente de juicio**. Ceuta: **investigación abierta**, sin juicio. Bilbao: condena por tráfico de drogas; lo publicado sobre la sentencia no menciona la lotería (el guion lo dice).
+- Créditos completos de Pixabay (pieza, autor, enlace): `CREDITOS.md`.

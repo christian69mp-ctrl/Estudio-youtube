@@ -54,3 +54,8 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 - **Guion v1 pendiente de aprobación.** Dudas abiertas: vídeo de pantalla final (propuesto «ASÍ LIMPIABAN EL DINERO», confirmar título; ajustar la última frase marcada [PENDIENTE]); ¿ampliar a ~14 min con otro caso?
 - Fecha propuesta: dom 13/12/2026 19:00 (sin confirmar).
 - Siguiente paso: aprobación del guion → voz ElevenLabs (Santiago, eleven_v4, ~10.000 créditos) → montaje con Pixabay + Gemini y reglas anti-repetición.
+
+## 2026-12-05 (madrugada) — Lotería de Navidad terminada (CM-I018)
+- Hecho, autorizado por Christian de principio a fin: guion v2 (más Ceuta y el ertzaina; pantalla final del policía antidroga), voz ElevenLabs Santiago v4 (13.894 créditos), 213 piezas de Pixabay, montaje con sus reglas (0 planos de más de 2 s, máx. 3 usos, al menos 90 s entre usos, nunca en planos seguidos), logo, sin subtítulos. Vídeo de 14:09, voz comprobada en 3 puntos. **Entregados** el vídeo, las 3 miniaturas A/B y `PUBLICACION.md`.
+- **Siguiente paso concreto:** Christian revisa y decide la fecha (propuesta: dom 13/12 a las 19:00). No publicar ni programar sin su confirmación.
+- Mejoras pendientes para el próximo vídeo: ver «Pendiente de mejorar» en `PRODUCCION.md` del proyecto.

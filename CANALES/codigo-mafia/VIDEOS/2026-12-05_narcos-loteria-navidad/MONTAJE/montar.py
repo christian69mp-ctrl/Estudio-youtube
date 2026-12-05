@@ -113,4 +113,4 @@ if __name__ == '__main__':
                             '-filter_complex', fc, '-map', '[o]', loc], check=True)
             print('locución reconstruida desde voz_1..4')
         mo, _ = motor()
-        AU.mezclar(mo, SAL, os.path.join(VID, 'AUDIO'))
+        AU.mezclar(mo, SAL, os.path.join(VID, 'AUDIO'), 'loteria_montaje.mp4')
