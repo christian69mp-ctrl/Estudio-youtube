@@ -69,3 +69,28 @@
 - **G16** Varios coches patrulla de la Policía Nacional (sin matrículas ni logotipos legibles) en una calle de noche con luces azules.
 - **G17** Grúas pórtico cargando un contenedor de noche en un puerto, haz de luz, sensación de vigilancia.
 - **G18** Celda de prisión convertida en «oficina»: portátil, cables y un cartel de «abierto» improvisado, tono irónico y cinematográfico.
+
+## Estado de imágenes Gemini (05/12/2026)
+
+Carpeta: `IMAGENES/` (procesadas, listas para montaje) · `IMAGENES/originales/` (tal cual llegaron de Gemini). 1408x768; en montaje se escalan a 1920x1080 con movimiento lento (Ken Burns), lo que oculta la falta de resolución.
+
+| # | Estado | Notas |
+|---|---|---|
+| G1 | ✅ recibida | Letrero inventado «CENTRO PENITENCIARIO…» difuminado. Coches con librea policial: rótulo «Recreación» en pantalla. |
+| G2 | ✅ | — |
+| G3 | ✅ | — |
+| G4 | ✅ | — |
+| G5 | ✅ | Números de celda repetidos (C-103 ×2); irrelevante en movimiento. |
+| G6 | ✅ | Rostro no visible. |
+| G7 | ✅ | — |
+| G8 | ✅ | — |
+| G9 | ✅ con retoque | Campos en inglés inventados difuminados; cara ya borrosa. Rótulo «Recreación — carné genérico». |
+| G10 | ✅ | Sin letreros. |
+| G11 | ✅ | Bandera con escudo deformado; en penumbra no se lee. |
+| G12 | ✅ | Etiquetas «EVIDENCE» inventadas: usar con desenfoque de profundidad en montaje. |
+| G13 | ✅ | — |
+| G14 | ✅ | Sin indicación de método. |
+| G15 | ✅ con retoque | Texto inventado de la pantalla del móvil difuminado. |
+| G16 | ✅ | Matrícula ya difuminada; rótulos «POLICÍA NACIONAL» visibles → «Recreación» en pantalla. |
+| G17 | ⏳ pendiente | Si no llega, se sustituye por recorte/zoom de G4. |
+| G18 | ⏳ pendiente | Escena de humor (celda-oficina). Sin ella se pierde el remate visual del minuto 12. |
