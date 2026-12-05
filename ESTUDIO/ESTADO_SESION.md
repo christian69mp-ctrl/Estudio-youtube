@@ -38,3 +38,8 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 - Norma nueva: D-ESTUDIO-013 + PROTOCOLOS §12 (Pixabay es la base; Gemini complementa cuando funcione). Gemini: hoy cuota 0 de imagen (nivel gratuito, falta activar facturación).
 - **Siguiente paso concreto:** que Christian revise el vídeo (o se lo enseñe otra vez a su padre). Si da el visto bueno, decide si se programa el lunes 07/12 a las 19:00 (miniatura v2 y `PUBLICACION.md` listos; A/B de 3 miniaturas según D-ESTUDIO-012). Si el contenedor se ha reciclado: `pixabay.py <carpeta> restaurar` y luego `montar.py video/audio/final`.
 - Estado del proyecto: `en producción` → pasa a `listo` cuando Christian lo apruebe.
+
+## 2026-12-05 (noche) — Alcasec terminado
+- Hecho: versión final con locución completa (reconstruida desde voz_1..4), sincronía palabra a palabra con Whisper y ritmo más rápido. Comprobado en 3 puntos (1:00, 7:10, 13:20): la voz dice lo que espera el guion, con menos de 0,1 s de desfase. 14:40, 1080p. **Enviado a Christian** (sustituye al de las 20:16, que no tenía voz después de los 26 s).
+- **Siguiente paso concreto:** Christian revisa y decide si se programa el lunes 07/12 a las 19:00 (A/B de 3 miniaturas, D-ESTUDIO-012). Estado: `en producción` → `listo` cuando lo apruebe.
+- Si el contenedor se recicla: `pixabay.py <carpeta> restaurar`; luego `montar.py video`, `REHACER_MUSICA=1 montar.py audio`, `montar.py final` (la sincronía está en git, en `AUDIO/palabras_whisper.json`).
