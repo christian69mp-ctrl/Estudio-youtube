@@ -523,9 +523,9 @@ def mezclar(mo, sal, carpeta_audio, nombre='alcasec_montaje.mp4'):
     mus = leer(os.path.join(sal, 'musica.wav')); fx = leer(os.path.join(sal, 'efectos.wav'))
     N = max(len(mus), len(fx)); voz = np.zeros((N, 2))
     loc = None
-    for nombre in ('locucion.wav', 'locucion.mp3'):
-        if os.path.exists(os.path.join(carpeta_audio, nombre)):
-            loc = os.path.join(carpeta_audio, nombre)
+    for fichero in ('locucion.wav', 'locucion.mp3'):
+        if os.path.exists(os.path.join(carpeta_audio, fichero)):
+            loc = os.path.join(carpeta_audio, fichero)
     if loc:
         v = leer(loc); i = int(0.35 * SR); voz[i:i + len(v)] = v[:N - i]
         e = np.abs(voz).max(axis=1); B = int(0.02 * SR)

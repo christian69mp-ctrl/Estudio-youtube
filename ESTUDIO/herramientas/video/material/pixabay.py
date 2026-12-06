@@ -15,6 +15,16 @@ KEY = os.environ.get('PIXABAY_API_KEY')
 VETO = ('ai generated', 'green screen', 'chroma', 'greenscreen', 'cartoon', 'animation', 'illustration', '3d', 'render')
 
 
+def croma(ruta):
+    """Fracción de píxeles de fondo croma (verde o azul puro) en una imagen."""
+    import numpy as np
+    from PIL import Image
+    a = np.asarray(Image.open(ruta).convert('RGB').resize((96, 54))).astype(int)
+    g = (a[..., 1] > 150) & (a[..., 0] < 120) & (a[..., 2] < 120) & (a[..., 1] - a[..., 0] > 80)
+    b = (a[..., 2] > 150) & (a[..., 0] < 80) & (a[..., 1] < 120) & (a[..., 2] - a[..., 0] > 100)
+    return max(g.mean(), b.mean())
+
+
 def _vetado(h):
     tags = h.get('tags', '').lower()
     return any(v in tags for v in VETO)
@@ -60,6 +70,9 @@ def videos(vid, q, temas, n=3, max_s=14):
                         'fps=15,scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080', '-q:v', '4',
                         os.path.join(dest, 'f_%04d.jpg')], check=True)
         os.remove(tmp); open(os.path.join(dest, 'fps.txt'), 'w').write('15')
+        fs = sorted(f for f in os.listdir(dest) if f.endswith('.jpg'))
+        if max(croma(os.path.join(dest, f)) for f in fs[::max(1, len(fs) // 6)]) > 0.6:   # croma sin etiquetar
+            shutil.rmtree(dest); print('vetado por croma:', cid); continue
         cat.append(dict(id=cid, tipo='clip', temas=temas, busqueda=q, origen=h['pageURL'], autor=h.get('user', ''),
                         fuente='Pixabay', dur=dur, tags=h.get('tags', '')))
         hechos += 1; print('clip', cid, dur, 's', h['pageURL'])
@@ -79,6 +92,8 @@ def fotos(vid, q, temas, n=3):
         fid = f"pf{h['id']}"
         dest = os.path.join(vid, 'MATERIAL', 'fotos'); os.makedirs(dest, exist_ok=True)
         _bajar(h['largeImageURL'], os.path.join(dest, fid + '.jpg'))
+        if croma(os.path.join(dest, fid + '.jpg')) > 0.6:
+            os.remove(os.path.join(dest, fid + '.jpg')); print('vetado por croma:', fid); continue
         cat.append(dict(id=fid, tipo='foto', temas=temas, busqueda=q, origen=h['pageURL'], autor=h.get('user', ''), fuente='Pixabay', tags=h.get('tags', '')))
         hechos += 1; print('foto', fid, h['pageURL'])
     _guardar(c, cat); return hechos
