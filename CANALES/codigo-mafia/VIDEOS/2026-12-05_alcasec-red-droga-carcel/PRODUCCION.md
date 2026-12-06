@@ -125,3 +125,7 @@ Herramienta genérica: `ESTUDIO/herramientas/video/montaje/` (`linea_tiempo.py`,
 - **Sincronía palabra a palabra:** transcripción local con Whisper (`faster-whisper`, modelo small) → `AUDIO/palabras_whisper.json` (en git). El guion empareja con la transcripción en el 97,6 % de las palabras; el resto se interpola. La línea de tiempo anterior (por silencios) se desviaba más de 1,35 s en el 10 % de las frases, y hasta 8,7 s.
 - **Ritmo:** planos de 1,4 s en el gancho, 1,8 s en las revelaciones (28 intoxicaciones, el puerto) y 2,3 s en el resto (antes 2,6 s); cortes pegados al inicio de palabra. 374 planos, 119 piezas distintas, máximo 5 usos.
 - Entorno: se permitieron los hosts de Hugging Face para descargar el modelo (aprobado por Christian).
+
+## Clip con croma (06/12/2026)
+- El vídeo publicado contiene un clip de Pixabay (px276520, siluetas de una detención) con el fondo verde de croma sin recortar, en 4:05 y 8:35 (≈ 2–3 s cada vez).
+- **Decisión de Christian (06/12): se deja como está** (no se recorta ni se vuelve a subir). El clip se ha quitado del catálogo y `pixabay.py` ya veta los cromas automáticamente.
