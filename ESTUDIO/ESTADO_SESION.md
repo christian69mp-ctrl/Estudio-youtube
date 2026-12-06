@@ -63,3 +63,10 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 ## 2026-12-06 — Vulchan (CM-I019), en producción
 - Guion v1 aprobado (bloques en `AUDIO/bloque_1..4.txt`, con la locución ya corregida). Material de Pixabay descargándose.
 - **Bloqueo:** ElevenLabs sin créditos (quedan 2.215; hacen falta unos 13.500). Flujo `sjh5W13xdeSaiUqwAKdp`, voz Santiago `E2QlXxgvzGjoBViEdH8g`, eleven_v4. En cuanto haya créditos: generar los 4 bloques (1 toma cada uno), y seguir con Whisper, montaje, miniaturas y publicación, como en la Lotería.
+
+## 2026-12-06 (tarde) — Vulchan terminado y Lotería corregida
+- Alcasec **publicado** el 06/12 solo con la miniatura «DESDE SU CELDA» (sin A/B). Contiene un clip con croma (4:05 y 8:35): Christian decide dejarlo.
+- Clip con croma (px276520) quitado de los tres catálogos; `pixabay.py` veta cromas por análisis de fotogramas. **Lotería re-renderizada y re-entregada** (14:09; sin croma, voz comprobada).
+- **Vulchan entregado:** vídeo de 13:38 con las animaciones nuevas (D-ESTUDIO-015), 3 miniaturas A/B y `PUBLICACION.md`. No publicado ni programado.
+- Norma nueva: D-ESTUDIO-015 + PROTOCOLOS §13 (cada vídeo mejor que el anterior; lista de retención y animación).
+- **Siguiente paso concreto:** Christian revisa Lotería y Vulchan y decide las fechas (Lotería: propuesta dom 13/12, 19:00). 08/12: datos de Alcasec a las 48 h (sin A/B).
