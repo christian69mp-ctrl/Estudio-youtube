@@ -1,5 +1,5 @@
-# GUION v1 — La mafia del combustible: Operación Vulchan (CM-I019)
-> 2026-12-06 · v1 pendiente de aprobación de Christian · ~2.240 palabras ≈ 13,5–14 min con la voz de Santiago. Datos y fuentes en `INVESTIGACION.md`.
+# GUION v1 (aprobado) — La mafia del combustible: Operación Vulchan (CM-I019)
+> 2026-12-06 · v1 aprobada por Christian el 06/12 («hazlo»); pantalla final: búnker digital; se mantiene el caso hidrocarburos · ~2.240 palabras ≈ 13,5–14 min con la voz de Santiago. Datos y fuentes en `INVESTIGACION.md`.
 > Todo lo de Vulchan es presunto: no hay juicio. Nivel comprensión, sin manual.
 
 ---
@@ -160,9 +160,9 @@ Primero, porque ese dinero es tuyo. El IVA lo pagas tú cada vez que repostas. S
 
 Segundo, porque este fraude permite vender combustible más barato de lo que sería posible pagando todos los impuestos. Y eso hace mucho daño a las empresas y gasolineras que sí pagan. Compiten contra alguien que juega con trampa.
 
-Ojo, y esto es importante: que una gasolinera sea barata no significa que haga nada ilegal. Hay muchas formas honradas de tener buenos precios. El problema no es el precio bajo: es el precio imposible.
-
 Y no solo a las gasolineras. También a los transportistas, a las empresas de autobuses o a cualquier negocio que compre mucho combustible a proveedores que sí cumplen. Cuando el mercado está lleno de precios imposibles, el honrado parece caro.
+
+Ojo, y esto es importante: que una gasolinera sea barata no significa que haga nada ilegal. Hay muchas formas honradas de tener buenos precios. El problema no es el precio bajo: es el precio imposible.
 
 Y tercero, porque esto nos dice algo sobre el crimen organizado de hoy. El mafioso del siglo veintiuno no siempre lleva pistola. A veces lleva una sociedad limitada, un administrador de paja y un buen programa de facturas.
 
@@ -170,7 +170,7 @@ Y tercero, porque esto nos dice algo sobre el crimen organizado de hoy. El mafio
 
 ## CIERRE
 
-Recapitulemos. Una red que, según la investigación, se quedó con ciento cincuenta y tres millones del IVA del combustible en cuatro años. Diecinueve detenidos en tres países. Veintidós inmuebles, doscientas noventa y cuatro cuentas y productos bancarios y sesenta y dos coches bloqueados. Y detrás, una larga lista de operaciones, de Drake al caso hidrocarburos, que demuestran que esto no es un caso aislado.
+Recapitulemos. Una red que, según la investigación, se habría quedado con ciento cincuenta y tres millones del IVA del combustible en cuatro años. Diecinueve detenidos en tres países. Veintidós inmuebles, doscientas noventa y cuatro cuentas y productos bancarios y sesenta y dos coches bloqueados. Y detrás, una larga lista de operaciones, de Drake al caso hidrocarburos, que demuestran que esto no es un caso aislado.
 
 La próxima vez que llenes el depósito, mira el tique. Esos quince euros de IVA son de todos. Y hay gente dispuesta a montar una empresa fantasma solo para quedárselos.
 

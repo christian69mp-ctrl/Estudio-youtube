@@ -59,3 +59,7 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 - Hecho, autorizado por Christian de principio a fin: guion v2 (más Ceuta y el ertzaina; pantalla final del policía antidroga), voz ElevenLabs Santiago v4 (13.894 créditos), 213 piezas de Pixabay, montaje con sus reglas (0 planos de más de 2 s, máx. 3 usos, al menos 90 s entre usos, nunca en planos seguidos), logo, sin subtítulos. Vídeo de 14:09, voz comprobada en 3 puntos. **Entregados** el vídeo, las 3 miniaturas A/B y `PUBLICACION.md`.
 - **Siguiente paso concreto:** Christian revisa y decide la fecha (propuesta: dom 13/12 a las 19:00). No publicar ni programar sin su confirmación.
 - Mejoras pendientes para el próximo vídeo: ver «Pendiente de mejorar» en `PRODUCCION.md` del proyecto.
+
+## 2026-12-06 — Vulchan (CM-I019), en producción
+- Guion v1 aprobado (bloques en `AUDIO/bloque_1..4.txt`, con la locución ya corregida). Material de Pixabay descargándose.
+- **Bloqueo:** ElevenLabs sin créditos (quedan 2.215; hacen falta unos 13.500). Flujo `sjh5W13xdeSaiUqwAKdp`, voz Santiago `E2QlXxgvzGjoBViEdH8g`, eleven_v4. En cuanto haya créditos: generar los 4 bloques (1 toma cada uno), y seguir con Whisper, montaje, miniaturas y publicación, como en la Lotería.
