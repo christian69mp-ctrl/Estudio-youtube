@@ -79,17 +79,17 @@ Este es el estrecho de McMurdo: un brazo de mar helado, ancho y plano, de varias
 
 [V] Iconos de las dos bases en la isla de Ross: McMurdo (EE. UU.) y Scott Base (Nueva Zelanda).
 
-En esa misma isla están la base estadounidense de McMurdo y la neozelandesa Scott Base. Es la puerta de entrada al continente, el sitio que todos los pasajeros querían ver desde el aire. Y, para llegar hasta allí, el camino natural es ese gran pasillo de hielo plano: el estrecho.
+En esa misma isla están la base estadounidense de McMurdo y la neozelandesa Scott Base. Es la puerta de entrada al continente, y uno de los grandes atractivos del vuelo. Y, para llegar hasta allí, el camino natural es ese gran pasillo de hielo plano: el estrecho.
 
 [V] Animación: línea verde bajando por el centro del estrecho. Etiqueta «RUTA DE LA REUNIÓN, 9 NOV.».
 
-El 9 de noviembre, diecinueve días antes, Collins y Cassin asistieron a la reunión informativa del vuelo. El plan que les enseñaron bajaba justo por aquí, por el centro del estrecho, a unos cuarenta kilómetros al oeste del volcán. Hielo plano, sin montañas en el camino.
+El 9 de noviembre, diecinueve días antes, la tripulación asistió a la reunión informativa del vuelo. El plan que les enseñaron bajaba justo por aquí, por el centro del estrecho, a unos cuarenta kilómetros al oeste del volcán. Hielo plano, sin montañas en el camino.
 
 Y esa ruta tenía una historia curiosa: era fruto de un error. Al pasar la ruta al ordenador, alguien había tecleado mal una coordenada, y la línea había quedado desplazada hacia el estrecho. Un error, sí. Pero un error que no tenía ninguna montaña delante.
 
 [V] Recreación suave: un mapa desplegado sobre una mesa de cocina, un lápiz trazando la línea. Rótulo RECREACIÓN.
 
-Según contó su familia, Collins se llevó la ruta a casa y la dibujó en un mapa para enseñar a sus hijas por dónde iba a volar.
+La víspera del vuelo, en su casa, Collins comprobó la ruta sobre un mapa. Incluso la había trazado para enseñar a sus hijas por dónde iba a volar.
 
 Lo que no podía saber es que, cuando despegara, esa línea ya no iba a ser verdad.
 
@@ -107,7 +107,7 @@ Visto desde una oficina, era una corrección. Visto desde una cabina, era otra r
 
 [V] Reloj animado: de la madrugada al despegue. Iconos: ordenador de tierra → datos cargados en el avión → cabina.
 
-Piénsalo un segundo. Los pilotos no tenían por qué revisar cada número de la ruta contra la reunión de diecinueve días antes: los datos venían del ordenador de la propia aerolínea, los mismos de siempre. Se cargaron en el avión antes de salir, y el vuelo despegó de Auckland con normalidad. Nada en la cabina indicaba que el destino final de esa línea había cambiado.
+Piénsalo un segundo. Los pilotos no tenían por qué revisar cada número de la ruta contra la reunión de diecinueve días antes: los datos venían del ordenador de la propia aerolínea, como siempre. Se cargaron en el avión antes de salir, y el vuelo despegó de Auckland con normalidad. Nada en la cabina indicaba que el destino final de esa línea había cambiado.
 
 [V] Pantalla dividida: a la izquierda, el mapa que conoce Collins (línea verde). A la derecha, la ruta que lleva el avión (línea roja). Las dos con el mismo título: «VUELO 901».
 
@@ -209,9 +209,9 @@ Error del piloto. Caso cerrado. O eso parecía, porque el informe dejaba sin res
 
 Para muchas familias, y para muchos pilotos, aquello no cuadraba. ¿Cómo que no estaban seguros de su posición? El sistema de navegación les decía exactamente dónde estaban. El problema es que les decía la verdad sobre una ruta que no era la que ellos conocían.
 
-Uno de los que no se lo creyó fue Gordon Vette, un piloto veterano que empezó a investigar por su cuenta y a cuestionar el informe en público.
+Uno de los que no se lo creyó fue Gordon Vette, un piloto veterano que cuestionó el informe y defendió a la tripulación.
 
-Y no fue el único. La presión fue tal que el Gobierno tomó una decisión excepcional: crear una Comisión Real. Una segunda investigación, presidida por un juez.
+Y no fue el único. Al final, el Gobierno tomó una decisión excepcional: crear una Comisión Real. Una segunda investigación, presidida por un juez.
 
 [V] Rótulo explicativo animado: «COMISIÓN REAL = investigación pública independiente, con poder para llamar a declarar».
 
@@ -284,7 +284,7 @@ Si quieres ver qué pasa cuando, al contrario, la máquina sí falla y los pilot
 ---
 
 ## Pendiente antes de generar la voz
-1. «Según contó su familia, Collins dibujó la ruta en casa para sus hijas»: buscar segunda fuente. Si no aparece, se quita la frase.
-2. Altura del Erebus (≈ 3.794 m): confirmar. La locución dice «casi cuatro mil metros».
+1. ~~Anécdota de Collins~~ → confirmada con dos fuentes (NZHistory: comprobó la ruta en un mapa en casa la víspera; erebus.co.nz: la trazaba para enseñarla a sus hijas). Frase ajustada.
+2. ~~Altura del Erebus~~ → 3.794 m (Smithsonian GVP; Wikipedia actual da 3.792 m). «Casi cuatro mil metros» es correcto.
 3. Marcas de tiempo calculadas a 152 palabras/min (ritmo de las voces de Pixelido). Recalibrar con la primera toma de Pepe García.
 4. Extensión: 2.341 palabras de locución (≈ 15:24). Objetivo D-ESTUDIO-009: 2.350–2.500.

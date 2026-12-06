@@ -1,0 +1,33 @@
+[serious] La madrugada del vuelo, horas antes del despegue, en la sección de navegación de la aerolínea alguien se dio cuenta de que el último punto de la ruta no estaba donde debía. Y lo corrigió en el ordenador.
+
+Ese cambio movió el final de la ruta más de cuarenta kilómetros hacia el este. La nueva línea ya no bajaba por el estrecho. Pasaba exactamente por encima del monte Erebus.
+
+Visto desde una oficina, era una corrección. Visto desde una cabina, era otra ruta completamente distinta. Y a la tripulación no se le avisó.
+
+Piénsalo un segundo. Los pilotos no tenían por qué revisar cada número de la ruta contra la reunión de diecinueve días antes: los datos venían del ordenador de la propia aerolínea, como siempre. Se cargaron en el avión antes de salir, y el vuelo despegó de /ˈɔːklənd/ con normalidad. Nada en la cabina indicaba que el destino final de esa línea había cambiado.
+
+[dramatically] Así que aquella mañana de noviembre había dos vuelos 901. Uno en la cabeza de los pilotos, bajando por un estrecho de hielo plano. Y otro en la memoria del avión, apuntando a un volcán.
+
+Pero hay algo que hay que entender para ver por qué nadie desconfió.
+
+El DC-10 llevaba navegación inercial. Sin mirar al suelo y sin depender de nada de fuera, el sistema mide cada aceleración, cada giro, y calcula en todo momento dónde está el avión. Conectado al piloto automático, el avión sigue la ruta cargada como si fuera sobre raíles.
+
+Y en estos vuelos funcionaba de maravilla. La tripulación tenía motivos para confiar en él.
+
+[softly] El sistema no se equivocó en nada. Llevó el avión, con una precisión impecable, hacia el sitio equivocado.
+
+Después de horas sobre el océano, el avión llegó a la Antártida. Pero el tiempo no acompañaba: había un techo de nubes sobre la zona de McMurdo.
+
+Los pasajeros habían pagado por ver el hielo. Desde arriba de las nubes no se veía nada.
+
+Así que Collins pidió bajar. Desde la base de McMurdo le autorizaron a seguir en visual, y el avión descendió dando vueltas, aprovechando un claro entre las nubes, hasta quedar por debajo.
+
+Allí abajo, la visibilidad era buena. Por encima, un techo gris y uniforme. Por debajo, la nieve. Y el avión, a menos de quinientos metros, volvió a la ruta del ordenador. La roja.
+
+Los pilotos creían estar entrando en el estrecho, con kilómetros de hielo plano por delante. Por las ventanillas, los pasajeros hacían fotos.
+
+Para ellos era el momento del viaje. Muchos llevaban cámaras y carretes preparados para este instante. Abajo, el blanco infinito. Arriba, el techo gris. Y en la cabina, una tripulación con miles de horas de vuelo, mirando un paisaje que coincidía con lo que esperaban encontrar.
+
+[curious] Y aquí viene la pregunta que lo cambia todo: si había buena visibilidad, si el aire estaba limpio y tenían una montaña de casi cuatro mil metros delante… ¿cómo es posible que nadie en la cabina la viera?
+
+[warmly] Antes de contestarte, una pregunta para ti: en su lugar, ¿te habrías fiado del sistema de navegación o de lo que veías por la ventana? Déjamelo en los comentarios, porque la respuesta no es tan fácil como parece.

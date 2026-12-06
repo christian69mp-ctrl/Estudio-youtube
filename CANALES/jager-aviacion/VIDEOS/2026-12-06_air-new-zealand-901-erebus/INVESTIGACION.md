@@ -8,12 +8,12 @@ Fecha: 2026-12-06. Las páginas oficiales (nzhistory.govt.nz) y Wikipedia no se 
 - [HECHO] Altitud del impacto: 1.467 pies (≈ 447 m) sobre el nivel del mar. Fuente: Aviation Safety Network.
 - Hora: 12:49 o 12:50 (hora de Nueva Zelanda) según la fuente → en el guion, «a las doce y cincuenta». Fuente: [Universidad de Canterbury](https://ir.canterbury.ac.nz/server/api/core/bitstreams/d4844cf4-0003-47fc-8d1a-0ae50ab86323/content).
 - Vuelo turístico sin escalas desde Auckland a la Antártida y vuelta por Christchurch [HECHO, Wikipedia]. Air New Zealand los operaba desde 1977 [HECHO, varias fuentes]. Número de vuelos anteriores: [PENDIENTE], no se usa.
-- Erebus: unos 3.794 m [PENDIENTE de comprobar en fuente; en el guion «casi cuatro mil metros»].
+- [HECHO] Erebus: 3.794 m ([Smithsonian GVP](https://volcano.si.edu/volcano.cfm?vn=390020)); Wikipedia actual: 3.792 m. En el guion: «casi cuatro mil metros».
 
 ## Tripulación
 - Capitán Jim Collins [HECHO: erebus.co.nz, nzgeo]. Primer oficial Greg Cassin, 37 años, 7.934 h de vuelo, 1.361 en DC-10 [HECHO: Universidad de Canterbury]. Mecánicos de vuelo: Gordon Brooks y Nick Moloney [PENDIENTE: solo Moloney aparece en las fuentes leídas]. No se nombra a Brooks en la locución.
 - Comentarista a bordo: Peter Mulgrew [HECHO, varias fuentes].
-- Collins dibujó la ruta en un mapa en casa para enseñar a sus hijas adónde iba [una fuente: [nzgeo](https://www.nzgeo.com/stories/erebus/) / erebus.co.nz]. En la locución: «según contó su familia» → [PENDIENTE de segunda fuente; si no se confirma, se quita].
+- [HECHO] La víspera del vuelo, Collins comprobó la ruta sobre un mapa en su casa ([NZHistory](https://nzhistory.govt.nz/culture/erebus-disaster/crash-of-flight-901)); trazaba la ruta para enseñar a sus hijas adónde iba ([erebus.co.nz](https://www.erebus.co.nz/Background/The-Flight-Path-Controversy)). Chippindale pidió ver un atlas de Collins que este habría llevado a la reunión (no se usa).
 
 ## La ruta y el cambio de coordenadas (núcleo del vídeo)
 - [HECHO] Sesión informativa del 9 de noviembre: el plan de vuelo que se enseñó a la tripulación iba por el estrecho de McMurdo, unas 27 millas náuticas al oeste del Erebus, por un error de tecleo al informatizar la ruta. Fuente: [erebus.co.nz](https://www.erebus.co.nz/Background/The-Flight-Path-Controversy).
