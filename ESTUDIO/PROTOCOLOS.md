@@ -217,6 +217,21 @@ Cada cambio necesita hipótesis. Registro en `CANALES/[id]/METRICAS/experimentos
 7. **Antes de entregar:** comprobar que el vídeo final lleva la locución completa (escuchar al menos tres puntos repartidos: inicio, mitad y final). Ningún vídeo sale sin esa comprobación.
 8. Clips y fotos no van a git; el `MATERIAL/catalogo.json` sí. Para recuperarlos: `pixabay.py <carpeta_vídeo> restaurar`.
 
+## 13. Listón creciente: cada vídeo mejor que el anterior (D-ESTUDIO-015)
+
+**Guion (retención):**
+1. Gancho en los primeros 10 s: dato o imagen que choca, sin presentación.
+2. Antes del minuto 1: promesa concreta de lo que se va a ver, con al menos un bucle abierto que no se cierra hasta el último tercio.
+3. Cada 60–90 s, un nuevo enganche: giro, cifra, pregunta o «y aquí viene lo mejor».
+4. Pregunta de comentarios antes de la mitad. Nada de despedidas largas: la pantalla final se anuncia en una frase.
+5. Comprobar el guion contra el anterior: ¿tiene más giros y menos tramos explicativos seguidos de más de 40 s?
+
+**Montaje:**
+1. Todo lo de §12 (material, variedad, sincronía, voz comprobada).
+2. Cada explicación tiene su esquema animado (flujos, mapas con cámara, comparativas). Nada de rótulos estáticos cuando algo se puede enseñar en movimiento.
+3. Bucle abierto visible (candado), avance «En este vídeo» y barra de capítulos.
+4. Al menos **una animación o recurso nuevo** respecto al vídeo anterior, apuntado en `PRODUCCION.md`.
+
 ## PLANTILLAS
 
 ### A. FICHA.md de un vídeo

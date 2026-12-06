@@ -163,8 +163,9 @@ def asignar(planos, pool, hueco=90.0, max_usos=3, avisos=None, afines=None, como
 
 
 CENTRALES = {'contador', 'sello', 'rotulo', 'cita', 'numero', 'sellos', 'tarjetas', 'iconos', 'esquema', 'encuesta', 'linea_det',
-             'cronologia', 'lista', 'trofeo', 'gameover', 'capitulo', 'acceso', 'terminal', 'mapa', 'llamada', 'suscribir', 'logo'}
-CONVIVEN = {('mapa', 'cita')}
+             'cronologia', 'lista', 'trofeo', 'gameover', 'capitulo', 'acceso', 'terminal', 'mapa', 'llamada', 'suscribir', 'logo',
+             'mapa2', 'flujo', 'carrusel', 'avance'}
+CONVIVEN = {('mapa', 'cita'), ('mapa2', 'cita')}
 
 MOVS = ['in', 'det', 'izq', 'out', 'det', 'der', 'in2', 'sube']
 
@@ -375,7 +376,10 @@ def candado(img, u, D, p, abs_t=None):
     if not abierto:
         d.line([lx + 18, ly - 24, lx + 18, ly - 6], fill=WHT + (int(255 * k),), width=7)
     d.rounded_rectangle([lx - 28 * pul, ly - 8, lx + 28 * pul, ly + 32], radius=7, fill=(YEL if not abierto else GRN) + (int(255 * k),))
-    d.text((x + 100, y + 22), 'PUERTO', font=F(FK, 48), fill=WHT + (int(255 * k),))
+    txt = p.get('texto', 'PUERTO'); fz = F(FK, 48)
+    if tw(txt, fz) > 200:
+        fz = F(FK, 48 * 200 / tw(txt, fz))
+    d.text((x + 100, y + 22 + (48 - fz.size) // 2), txt, font=fz, fill=WHT + (int(255 * k),))
     return pegar(img, L, fade(u, D, 0.01, 0.6))
 
 
@@ -836,11 +840,238 @@ def tr_flash(a, b, k):
     return Image.blend(m, Image.new('RGB', (W, H), (255, 255, 255)), max(0, 1 - abs(k - 0.5) * 2) * 0.85)
 
 
+# ---------------------------------------------------------------- animaciones v2 (vídeo Vulchan, 06/12/2026)
+def _flecha(d, a, b, col, w=6, k=1.0, punta=18):
+    """Línea de a→b dibujada hasta la fracción k, con punta."""
+    x = a[0] + (b[0] - a[0]) * k; y = a[1] + (b[1] - a[1]) * k
+    d.line([a, (x, y)], fill=col, width=w)
+    if k > 0.05:
+        ang = math.atan2(b[1] - a[1], b[0] - a[0])
+        p1 = (x - punta * math.cos(ang - 0.45), y - punta * math.sin(ang - 0.45))
+        p2 = (x - punta * math.cos(ang + 0.45), y - punta * math.sin(ang + 0.45))
+        d.polygon([(x, y), p1, p2], fill=col)
+
+
+def mapa2(img, u, D, p):
+    """Mapa con cámara animada: arranca en España entera y viaja/acerca al foco; rutas que se dibujan con punto
+    viajero; puntos que aparecen con rebote; flechas hacia el exterior con partículas.
+    p: puntos [(lon, lat, etiqueta)], foco (lon,lat), zoom (multiplicador final), rutas [(i, j)], externos [(i, ang_grados, etiqueta)],
+       titulo, t_titulo, stagger, cam (s de viaje)."""
+    L, d = capa()
+    al = fade(u, D, 0.35, 0.35)
+    d.rectangle([0, 0, W, H], fill=(6, 9, 14, int(232 * al)))
+    # retícula sutil
+    for gx in range(0, W, 80):
+        d.line([(gx, 0), (gx, H)], fill=(40, 60, 80, int(40 * al)), width=1)
+    for gy in range(0, H, 80):
+        d.line([(0, gy), (W, gy)], fill=(40, 60, 80, int(40 * al)), width=1)
+    cam = ease(u / p.get('cam', 3.0))
+    s0 = p.get('s', 62); s = s0 * (1 + (p.get('zoom', 2.0) - 1) * cam)
+    fo = p.get('foco', (-3.7, 40.2))
+    lon_c = -3.7 + (fo[0] + 3.7) * cam; lat_c = 40.2 + (fo[1] - 40.2) * cam
+    cx = W / 2 - (lon_c + 3.7) * s; cy = H / 2 + 40 + (lat_c - 40.2) * s * 1.25
+    pts = [proj(lo, la, cx, cy, s) for lo, la in SP]
+    d.polygon(pts, fill=(24, 33, 44, int(255 * al)))
+    d.line(pts, fill=(120, 155, 185, int(255 * al)), width=4)
+    P = [proj(lo, la, cx, cy, s) for lo, la, _ in p['puntos']]
+    st = p.get('stagger', 0.7); t0p = p.get('t_puntos', 0.6)
+    for (i, j) in p.get('rutas', []):
+        ti = t0p + max(i, j) * st + 0.2
+        if u > ti:
+            k = ease((u - ti) / 0.9)
+            for q in range(24):          # trazo discontinuo
+                a0, a1 = q / 24, (q + 0.55) / 24
+                if a0 > k:
+                    break
+                a1 = min(a1, k)
+                pa = (P[i][0] + (P[j][0] - P[i][0]) * a0, P[i][1] + (P[j][1] - P[i][1]) * a0)
+                pb = (P[i][0] + (P[j][0] - P[i][0]) * a1, P[i][1] + (P[j][1] - P[i][1]) * a1)
+                d.line([pa, pb], fill=YEL + (int(255 * al),), width=6)
+            v = (u - ti) * 0.6 % 1
+            if k >= 1:
+                bx = P[i][0] + (P[j][0] - P[i][0]) * v; by = P[i][1] + (P[j][1] - P[i][1]) * v
+                d.ellipse([bx - 11, by - 11, bx + 11, by + 11], fill=WHT + (int(255 * al),))
+    for (i, ang, lab) in p.get('externos', []):
+        ti = t0p + i * st + 0.4
+        if u > ti:
+            k = ease((u - ti) / 0.7); a = math.radians(ang)
+            lg = p.get('largo', 560)
+            fin = (P[i][0] + math.cos(a) * lg, P[i][1] - math.sin(a) * lg)
+            _flecha(d, P[i], fin, RED + (int(255 * al),), w=7, k=k, punta=24)
+            for m in range(3):
+                v = ((u - ti) * 0.5 + m / 3) % 1
+                bx = P[i][0] + (fin[0] - P[i][0]) * v * k; by = P[i][1] + (fin[1] - P[i][1]) * v * k
+                d.ellipse([bx - 7, by - 7, bx + 7, by + 7], fill=YEL + (int(255 * al),))
+            if k > 0.6:
+                fz = F(FK, 56); lx = min(fin[0] + 24, W - 40 - tw(lab, fz))
+                texto(d, lab, fz, int(fin[1] - 34), WHT, x=int(lx), stroke=5)
+    for i, (lo, la, lab) in enumerate(p['puntos']):
+        ti = t0p + i * st
+        if u < ti:
+            continue
+        ex, ey = P[i]; b = ease_back((u - ti) / 0.45)
+        for r0 in range(3):
+            r = ((u - ti) * 70 + r0 * 45) % 135
+            d.ellipse([ex - r, ey - r, ex + r, ey + r], outline=RED + (int(255 * (1 - r / 135) * al),), width=5)
+        rr = 16 * b
+        d.ellipse([ex - rr, ey - rr, ex + rr, ey + rr], fill=RED + (int(255 * al),), outline=WHT + (int(255 * al),), width=3)
+        if lab:
+            fz = F(FK, int(56 * min(1, b)))
+            if fz.size > 8:
+                texto(d, lab, fz, int(ey - 44), WHT, x=int(ex + 30), stroke=5)
+    if p.get('titulo') and u > p.get('t_titulo', 0.3):
+        a = ease((u - p.get('t_titulo', 0.3)) / 0.4)
+        texto(d, p['titulo'], F(FK, 100), int(60 - 40 * (1 - a)), YEL, ancho_max=W - 820)
+    return pegar(img, L, 1.0)
+
+
+def _icono(d, kind, x, y, r, col):
+    """Iconos simples: persona, surtidor, edificio, banco, fantasma, euro."""
+    if kind == 'persona':
+        d.ellipse([x - r * .35, y - r * .9, x + r * .35, y - r * .2], fill=col)
+        d.rounded_rectangle([x - r * .65, y - r * .1, x + r * .65, y + r * .8], radius=int(r * .4), fill=col)
+    elif kind == 'surtidor':
+        d.rounded_rectangle([x - r * .5, y - r * .8, x + r * .3, y + r * .8], radius=int(r * .12), fill=col)
+        d.rectangle([x - r * .35, y - r * .6, x + r * .15, y - r * .2], fill=(20, 26, 34))
+        d.line([(x + r * .3, y - r * .3), (x + r * .7, y - r * .1), (x + r * .7, y + r * .5)], fill=col, width=max(3, int(r * .12)))
+    elif kind == 'edificio':
+        d.rectangle([x - r * .7, y - r * .5, x + r * .7, y + r * .8], fill=col)
+        d.polygon([(x - r * .85, y - r * .5), (x, y - r * .95), (x + r * .85, y - r * .5)], fill=col)
+        for c in (-.45, -.15, .15, .45):
+            d.rectangle([x + r * c - r * .07, y - r * .35, x + r * c + r * .07, y + r * .65], fill=(20, 26, 34))
+    elif kind == 'fantasma':
+        d.pieslice([x - r * .7, y - r * .9, x + r * .7, y + r * .5], 180, 360, fill=col)
+        d.rectangle([x - r * .7, y - r * .2, x + r * .7, y + r * .5], fill=col)
+        for c in (-.47, 0, .47):
+            d.polygon([(x + r * c - r * .23, y + r * .5), (x + r * c, y + r * .85), (x + r * c + r * .23, y + r * .5)], fill=col)
+        for c in (-.25, .25):
+            d.ellipse([x + r * c - r * .12, y - r * .45, x + r * c + r * .12, y - r * .2], fill=(20, 26, 34))
+    elif kind == 'empresa':
+        d.rectangle([x - r * .6, y - r * .9, x + r * .6, y + r * .8], fill=col)
+        for fy in (-.7, -.35, 0, .35):
+            for fx in (-.3, .3):
+                d.rectangle([x + r * fx - r * .12, y + r * fy, x + r * fx + r * .12, y + r * fy + r * .2], fill=(20, 26, 34))
+
+
+def flujo(img, u, D, p):
+    """Diagrama animado de flujo de dinero entre nodos.
+    p: nodos [(etiqueta, icono)], pasos [(i, j, ficha, t)], fantasma (índice, t) → el nodo se desvanece y deja '?',
+       vacio (índice, t, texto) → sello sobre el nodo, titulo."""
+    L, d = capa()
+    al = fade(u, D, 0.3, 0.35)
+    d.rectangle([0, 0, W, H], fill=(6, 9, 14, int(210 * al)))
+    n = len(p['nodos']); xs = [W * (i + 1) / (n + 1) for i in range(n)]; y = H / 2 + 40; r = 92
+    fan = p.get('fantasma'); vac = p.get('vacio')
+    for i, (lab, ico) in enumerate(p['nodos']):
+        ti = 0.2 + i * 0.25
+        if u < ti:
+            continue
+        b = ease_back((u - ti) / 0.4); a = al
+        if fan and i == fan[0] and u > fan[1]:
+            a = al * max(0.12, 1 - (u - fan[1]) / 0.8)
+        x = xs[i]; rr = r * b
+        d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=(26, 34, 46, int(255 * a)), outline=(YEL if ico != 'fantasma' else GRY) + (int(255 * a),), width=5)
+        _icono(d, ico, x, y, rr * .62, WHT + (int(255 * a),))
+        texto(d, lab, F(FK, 46), int(y + r + 26), WHT if a > 0.5 else GRY, x=int(x - tw(lab, F(FK, 46)) / 2), stroke=4)
+        if fan and i == fan[0] and u > fan[1] + 0.5:
+            texto(d, '?', F(FK, 150), int(y - 95), RED, x=int(x - 40), stroke=6)
+    for (i, j, ficha, t) in p['pasos']:
+        if u < t:
+            continue
+        k = ease((u - t) / 1.0)
+        a0 = (xs[i] + r * 1.05, y); a1 = (xs[j] - r * 1.05, y)
+        _flecha(d, a0, a1, (120, 155, 185, int(255 * al)), w=6, k=1.0 if u > t + 1 else k, punta=20)
+        if u < t + 1.4:
+            bx = a0[0] + (a1[0] - a0[0]) * k; by = y - 150 - 40 * math.sin(math.pi * k)
+            d.ellipse([bx - 50, by - 50, bx + 50, by + 50], fill=YEL + (int(255 * al),), outline=(0, 0, 0, int(255 * al)), width=4)
+            fz = F(FK, 34)
+            d.text((bx - tw(ficha, fz) / 2, by - 21), ficha, font=fz, fill=(0, 0, 0, int(255 * al)))
+    if vac and u > vac[1]:
+        k = ease_back((u - vac[1]) / 0.35); x = xs[vac[0]]
+        fz = F(FK, int(64 * k))
+        if fz.size > 8:
+            w = tw(vac[2], fz)
+            d.rounded_rectangle([x - w / 2 - 22, y - r - 120, x + w / 2 + 22, y - r - 30], radius=14, outline=RED + (255,), width=6)
+            d.text((x - w / 2, y - r - 115), vac[2], font=fz, fill=RED + (255,))
+    if p.get('titulo'):
+        texto(d, p['titulo'], F(FK, 80), 70, YEL, ancho_max=W - 820)
+    return pegar(img, L, 1.0)
+
+
+def carrusel(img, u, D, p):
+    """Tiovivo del fraude: países en círculo y una ficha de IVA que da vueltas sumando en cada parada.
+    p: paises [..], titulo, ficha, contador_pie."""
+    L, d = capa()
+    al = fade(u, D, 0.3, 0.35)
+    d.rectangle([0, 0, W, H], fill=(6, 9, 14, int(215 * al)))
+    pa = p['paises']; n = len(pa); cx, cy, R = W / 2, H / 2 + 60, 330
+    giro = u * 0.9
+    for i, nom in enumerate(pa):
+        ti = 0.15 * i
+        if u < ti:
+            continue
+        b = ease_back((u - ti) / 0.4); ang = -math.pi / 2 + 2 * math.pi * i / n
+        x = cx + R * math.cos(ang); y = cy + R * 0.55 * math.sin(ang)
+        rr = 70 * b
+        d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=(26, 34, 46, int(255 * al)), outline=YEL + (int(255 * al),), width=5)
+        fz = F(FK, 34)
+        if b > 0.5:
+            d.text((x - tw(nom, fz) / 2, y - 20), nom, font=fz, fill=WHT + (int(255 * al),))
+    d.ellipse([cx - R, cy - R * 0.55, cx + R, cy + R * 0.55], outline=(120, 155, 185, int(140 * al)), width=3)
+    if u > 0.6:
+        ang = -math.pi / 2 + giro * 2 * math.pi / 3
+        x = cx + R * math.cos(ang); y = cy + R * 0.55 * math.sin(ang)
+        d.ellipse([x - 38, y - 38, x + 38, y + 38], fill=YEL + (int(255 * al),), outline=(0, 0, 0, int(255 * al)), width=4)
+        fz = F(FK, 28); f = p.get('ficha', 'IVA')
+        d.text((x - tw(f, fz) / 2, y - 17), f, font=fz, fill=(0, 0, 0, int(255 * al)))
+        vueltas = int(max(0, (u - 0.6)) * 0.9 * n / 3)
+        txt = f"+{vueltas} × IVA"
+        texto(d, txt, F(FK, 90), int(cy - 50), RED, stroke=6)
+    if p.get('titulo'):
+        texto(d, p['titulo'], F(FK, 84), 60, YEL, ancho_max=W - 820)
+    return pegar(img, L, 1.0)
+
+
+def progreso(img, u, D, p):
+    """Barra de capítulos (abajo): muestra en qué capítulo estamos y cuánto queda. p: caps [..], actual (índice)."""
+    L, d = capa()
+    al = fade(u, D, 0.3, 0.5)
+    caps = p['caps']; n = len(caps); x0, x1, y = 120, W - 120, H - 70; gap = 8
+    w = (x1 - x0 - gap * (n - 1)) / n
+    for i, c in enumerate(caps):
+        xa = x0 + i * (w + gap)
+        col = YEL if i == p['actual'] else ((200, 200, 200) if i < p['actual'] else (70, 78, 90))
+        d.rounded_rectangle([xa, y, xa + w, y + 12], radius=6, fill=col + (int(235 * al),))
+        if i == p['actual']:
+            fz = F(FB, 30)
+            d.text((xa + w / 2 - tw(c, fz) / 2, y - 44), c, font=fz, fill=WHT + (int(255 * al),), stroke_width=3, stroke_fill=(0, 0, 0, int(255 * al)))
+    return pegar(img, L, 1.0)
+
+
+def avance(img, u, D, p):
+    """«En este vídeo»: lista rápida de lo que viene (retención). p: items [..], titulo, stagger."""
+    L, d = capa()
+    al = fade(u, D, 0.25, 0.35)
+    st = p.get('stagger', 0.55)
+    texto(d, p.get('titulo', 'EN ESTE VÍDEO'), F(FK, 60), 150, YEL)
+    for i, it in enumerate(p['items']):
+        ti = 0.2 + i * st
+        if u < ti:
+            continue
+        k = ease((u - ti) / 0.35); y = 260 + i * 120
+        x = 260 - 120 * (1 - k)
+        d.rounded_rectangle([x, y, W - 260, y + 96], radius=16, fill=(0, 0, 0, int(185 * al * k)), outline=YEL + (int(220 * al * k),), width=3)
+        d.text((x + 34, y + 22), f'{i + 1}', font=F(FK, 50), fill=YEL + (int(255 * al * k),))
+        d.text((x + 100, y + 24), it, font=F(FK, 46), fill=WHT + (int(255 * al * k),))
+    return pegar(img, L, 1.0)
+
+
 ANIM = dict(sello=sello, rotulo=rotulo, mapa=mapa, terminal=terminal, contador=contador, tarjetas=tarjetas,
             candado=candado, suscribir=suscribir, esquema=esquema, iconos=iconos, linea_det=linea_det,
             encuesta=encuesta, nombre=nombre, numero=numero, acceso=acceso, cronologia=cronologia,
             capitulo=capitulo, etiqueta=etiqueta, recreacion=recreacion, pantalla_final=pantalla_final, cita=cita,
             logo=logo, sellos=sellos, lista=lista, trofeo=trofeo, gameover=gameover, llamada=llamada,
+            mapa2=mapa2, flujo=flujo, carrusel=carrusel, progreso=progreso, avance=avance,
             sfx=lambda img, u, D, p: img)
 
 # eventos que provocan zoom de impacto / destello

@@ -138,26 +138,34 @@ def construir(L):
         # GANCHO
         V('contador', 'Noventa euros, por ejemplo', dur=2.4, p=dict(n=90, sufijo=' €', pie='UN DEPÓSITO', size=230, y=250, dur=0.6)),
         V('contador', 'unos quince no son gasolina', dur=2.6, p=dict(n=15, sufijo=' €', pie='SON IVA', pie2='ejemplo con IVA del 21 %', size=260, y=220, dur=0.5)),
-        V('mapa', 'Uno de diciembre de 2026', dur=3.4, p=dict(puntos=[(*TARRAGONA, 'TARRAGONA'), (*MALTA_LL, 'MALTA →'), (*BULGARIA_LL, 'BULGARIA →')],
-                                                         titulo='01 / 12 / 2026', t_titulo=0.2, foco=(-3.5, 40.0), zoom=0.1, s=70, stagger=0.5)),
-        V('contador', 'Trescientos cincuenta agentes', dur=2.4, p=dict(n=350, sufijo=' AGENTES', size=190, y=300, dur=0.6)),
+        V('mapa2', 'Uno de diciembre de 2026', hasta='Según la investigación, la red se habría quedado',
+          p=dict(puntos=[(*TARRAGONA, 'TARRAGONA')], externos=[(0, 28, 'BULGARIA'), (0, -38, 'MALTA')], largo=520, titulo='01/12/2026 · 350 AGENTES',
+                 t_titulo=0.2, foco=(-1.0, 40.6), zoom=1.5, cam=3.0, s=62, t_puntos=2.0, stagger=2.2)),
         V('numero', 'ciento cincuenta y tres millones de euros de IVA', dur=3.0, p=dict(n='153 M€', pie='DE IVA · SEGÚN LA INVESTIGACIÓN')),
         V('rotulo', 'Sin pistolas, sin lanchas', dur=3.2, p=dict(lineas=['SIN PISTOLAS.', 'SIN LANCHAS.', ('SOLO PAPELES.', YEL)], y=300, size=120, stagger=0.7)),
+        V('avance', 'Hoy te explico', hasta='Bienvenido a Código Mafia',
+          p=dict(titulo='EN ESTE VÍDEO', items=['El truco del IVA (sin manual)', '153 M€: la Operación Vulchan', 'Un capitán de la Guardia Civil, investigado', 'Cómo Hacienda cierra el grifo'], stagger=0.9)),
+        V('candado', 'cerrarle el grifo', t1=None, p=dict(texto='EL GRIFO')),
         V('logo', 'Bienvenido a Código Mafia', dur=2.8, off=-0.15, p=dict(ruta=LOGO)),
         V('suscribir', 'suscríbete, que cada semana', dur=4.2),
         # CAP 1
         V('capitulo', 'Empecemos por entender', dur=2.4, p=dict(num='CAPÍTULO 1', titulo='EL DINERO QUE NO ES DE NADIE')),
-        V('tarjetas', 'Lo pagas tú, pero no se lo das', hasta='Y ahí está la tentación',
-          p=dict(items=[('TÚ', 'PAGAS'), ('EMPRESA', 'COBRA'), ('HACIENDA', 'RECIBE')],
-                 tiempos=[t(x, t('El IVA es un impuesto curioso')) - t('Lo pagas tú, pero no se lo das') for x in ['Lo pagas tú', 'Se lo das a la empresa', 'tiene que ingresarlo después']])),
+        V('flujo', 'Lo pagas tú, pero no se lo das', hasta='Y ahí está la tentación',
+          p=dict(titulo='ASÍ DEBERÍA IR EL IVA', nodos=[('TÚ', 'persona'), ('EMPRESA', 'empresa'), ('HACIENDA', 'edificio')],
+                 pasos=[(0, 1, 'IVA', t('Se lo das a la empresa') - t('Lo pagas tú, pero no se lo das')),
+                        (1, 2, 'IVA', t('tiene que ingresarlo después') - t('Lo pagas tú, pero no se lo das'))])),
         V('sello', 'el dinero desaparece con ella', dur=2.2, p=dict(texto='DESAPARECE', y=540)),
         V('rotulo', 'Por eso se habla de la mafia', dur=2.8, p=dict(lineas=['LA MAFIA', ('DEL COMBUSTIBLE', YEL)], y=330, size=130, stagger=0.35)),
         # CAP 2
         V('capitulo', 'Te lo explico sin entrar', dur=2.4, p=dict(num='CAPÍTULO 2', titulo='EL TRUCO')),
         V('etiqueta', 'porque esto no es un manual', dur=4, p=dict(texto='ESTO NO ES UN MANUAL', color=YEL)),
         V('rotulo', 'llamados depósitos fiscales', dur=2.6, p=dict(lineas=['DEPÓSITO', ('FISCAL', YEL)], y=340, size=140, stagger=0.3)),
-        V('cita', 'nunca lo ingresan', dur=2.0, p=dict(lineas=['NUNCA', ('LO INGRESAN', YEL)], y=380, size=120)),
-        V('sello', 'ya no hay nadie', dur=2.2, p=dict(texto='NO HAY NADIE', y=540)),
+        V('flujo', 'Y aquí entran en escena', hasta='Es como el amigo que en la cena',
+          p=dict(titulo='EL TRUCO (ESQUEMA, SIN DETALLES)', nodos=[('DEPÓSITO', 'edificio'), ('FANTASMA', 'fantasma'), ('CLIENTE', 'surtidor'), ('HACIENDA', 'edificio')],
+                 pasos=[(0, 1, 'LITROS', t('compran el combustible a la salida') - t('Y aquí entran en escena')),
+                        (2, 1, 'IVA', t('Lo cobran a sus clientes') - t('Y aquí entran en escena'))],
+                 fantasma=(1, t('ya no hay nadie') - t('Y aquí entran en escena')),
+                 vacio=(3, t('nunca lo ingresan') - t('Y aquí entran en escena'), '0 €'))),
         V('cita', 'que yo pago la cuenta', dur=2.4, p=dict(lineas=[('«YO PAGO LA CUENTA»', YEL)], y=420)),
         V('sello', 'usaban facturas falsas', dur=2.4, p=dict(texto='FACTURAS FALSAS', y=540, color=RED, rot=-4)),
         # CAP 3
@@ -167,6 +175,8 @@ def construir(L):
                  hitos=[('2021', 'combustible importado'), ('DEPÓSITO', 'un único depósito fiscal'), ('VENTA', 'sociedades intermediarias'), ('IVA', 'sin ingresar'), ('2024', '+153 M€')])),
         V('contador', 'casi diez millones de depósitos', dur=3.0, p=dict(n=10, sufijo=' MILLONES', pie='DE DEPÓSITOS LLENOS', size=200, y=250, dur=0.6)),
         V('etiqueta', 'La investigación la llevó', dur=5, p=dict(texto='UCO · AGENCIA TRIBUTARIA · EUROPOL · EUROJUST', color=YEL)),
+        V('mapa2', 'Diecisiete registros en domicilios', hasta='Y aquí viene la parte que más duele',
+          p=dict(puntos=[(*TARRAGONA, 'TARRAGONA')], titulo='17 REGISTROS · 7 PROVINCIAS', t_titulo=0.2, foco=TARRAGONA, zoom=2.4, cam=2.2, s=62, t_puntos=1.0)),
         V('contador', 'Diecinueve detenidos', dur=2.6, p=dict(n=19, sufijo=' DETENIDOS', pie='ESPAÑA · BULGARIA · MALTA', size=200, y=250, dur=0.5)),
         V('lista', 'Los investigadores bloquearon', hasta='Porque a este tipo de redes',
           p=dict(titulo='BLOQUEADOS', items=[('22 inmuebles', True), ('294 productos bancarios', True), ('62 vehículos', True)],
@@ -182,6 +192,7 @@ def construir(L):
         V('rotulo', 'Cae una red, aparece otra', dur=2.6, p=dict(lineas=['CAE UNA RED.', ('APARECE OTRA.', YEL)], y=340, size=120, stagger=0.4)),
         # CAP 5
         V('capitulo', 'Y si hay un caso de este tipo', dur=2.4, p=dict(num='CAPÍTULO 5', titulo='EL CASO HIDROCARBUROS')),
+        V('mapa2', 'Lo investiga el juez Santiago Pedraz', dur=3.2, p=dict(puntos=[(-3.70, 40.42, 'AUDIENCIA NACIONAL')], titulo='MADRID', t_titulo=0.2, foco=(-3.7, 40.42), zoom=1.8, cam=2.0, s=62, t_puntos=0.8)),
         V('nombre', 'el empresario Víctor de Aldama', dur=4, p=dict(nombre='VÍCTOR DE ALDAMA', cargo='Investigado · presunción de inocencia')),
         V('numero', 'más de doscientos millones de euros', dur=3.0, p=dict(n='+200 M€', pie='SEGÚN LA INVESTIGACIÓN')),
         V('etiqueta', 'Presuntos, insisto', dur=4, p=dict(texto='INVESTIGADOS, NO CONDENADOS')),
@@ -191,7 +202,8 @@ def construir(L):
         V('cita', 'A veces aparece gente muy conocida', dur=2.4, p=dict(lineas=['GENTE MUY CONOCIDA', ('EN LA FOTO', YEL)], y=380, size=110)),
         # CAP 6
         V('capitulo', 'Y si esto te parece grande', dur=2.4, p=dict(num='CAPÍTULO 6', titulo='EL CARRUSEL EUROPEO')),
-        V('rotulo', 'fraude carrusel', dur=2.6, p=dict(lineas=['FRAUDE', ('CARRUSEL', YEL)], y=340, size=140, stagger=0.3)),
+        V('carrusel', 'Hay una versión de este fraude', hasta='El caso más grande que ha investigado',
+          p=dict(titulo='FRAUDE CARRUSEL (ESQUEMA)', paises=['A', 'B', 'C', 'D', 'E', 'F'], ficha='IVA')),
         V('numero', 'dos mil doscientos millones', dur=3.0, p=dict(n='2.200 M€', pie='CASO ADMIRAL · ESTIMACIÓN DE LA FISCALÍA EUROPEA')),
         V('lista', 'La red habría usado', hasta='Según Europol, este tipo',
           p=dict(titulo='CASO ADMIRAL', items=[('~9.000 empresas', True), ('+600 personas', True), ('+30 países', True)],
@@ -219,6 +231,17 @@ def construir(L):
         V('suscribir', 'Suscríbete, que el próximo caso', dur=4.2),
         V('pantalla_final', 'te dejo aquí la historia', dur=40),
     ]
+
+    # bucle abierto: el candado «EL GRIFO» se queda desde el gancho hasta que se resuelve en el capítulo 7
+    on = t('cerrarle el grifo'); abre = t('Así que Hacienda copió')
+    for e in ev:
+        if e['tipo'] == 'candado':
+            e.pop('t1', None); e['p']['abre'] = abre - on; e['dur'] = abre - on + 4.0
+    # barra de capítulos: aparece 4,5 s con cada capítulo
+    CAPS = ['IVA', 'TRUCO', 'VULCHAN', 'HISTORIA', 'HIDROCARBUROS', 'EUROPA', 'GRIFO', 'TÚ']
+    caps = [e for e in ev if e['tipo'] == 'capitulo']
+    for i, c in enumerate(caps):
+        ev.append(dict(tipo='progreso', en=c['en'], dur=4.5, p=dict(caps=CAPS, actual=i)))
 
     musica = [
         ('Piensa en la última vez', 'gancho'), ('Bienvenido a Código Mafia', 'sintonia'), ('Empecemos por entender', 'relato'),
