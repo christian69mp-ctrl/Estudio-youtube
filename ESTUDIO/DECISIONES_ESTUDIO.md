@@ -102,3 +102,8 @@
 - Estado: aprobada (Christian: «cada vídeo debe ser mejor que el anterior en todo: guion pensado para retener y que la gente no abandone en los primeros minutos y seguir manteniéndolos enganchados hasta el final, más edición, más animaciones, las explicaciones con los mapas más curradas y más animadas; siempre se debe mejorar todo respecto al anterior»).
 - Qué: cada vídeo nuevo supera al anterior en **guion** (retención), **edición**, **animaciones** y **explicaciones visuales** (mapas y esquemas). Las mejoras de cada vídeo se apuntan en su `PRODUCCION.md` («Mejoras respecto al anterior»), y el siguiente parte de ahí. Lista de control en `PROTOCOLOS.md` §13.
 - Aplicado por primera vez en Vulchan (CM-I019): mapas con cámara animada, rutas y flechas con partículas; esquema animado del flujo del dinero; tiovivo animado del fraude carrusel; bucle abierto en pantalla; avance «En este vídeo»; barra de capítulos.
+
+### D-ESTUDIO-016 — 2026-12-06 — Código Mafia hasta fin de año; el resto de canales, desde enero de 2027
+- Estado: aprobada (Christian: «seguimos con Código Mafia, y cuando empecemos año nuevo haremos más vídeos para otros canales»).
+- Qué: confirma D-ESTUDIO-011 hasta el 31/12/2026: todos los vídeos de producción propia son de Código Mafia. Desde enero de 2027 se retoman vídeos para los demás canales, cada uno en su propio chat y con sus propios archivos (recomendación de Claude, para no mezclar contexto).
+- El punto de control de D-ESTUDIO-011 (19/12/2026) se mantiene.
