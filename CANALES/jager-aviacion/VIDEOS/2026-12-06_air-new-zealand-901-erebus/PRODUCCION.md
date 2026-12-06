@@ -6,7 +6,7 @@ Montaje propio por código, estilo «expediente de vuelo» de Jager Aviación (D
 - ElevenLabs, **Pepe García** (`7LgubCiTdepr3xQCpZtv`), eleven_v4, con etiquetas; 4 bloques (`AUDIO/bloque_1..4.txt`), 1 toma cada uno.
 - Flujo `Nbt0PPD2PRmZZM6MfB1Y`. Generaciones: b1 `ao0BnKj2QChAq3qmMvg8` (223,4 s, sesión `PKJjYNrW0pti36dx15xk`), b2 `JIJREiFHSTD7HaXdbR5u` (187,4 s, `Rap5tMYpHKoObkURx5gM`), b3 `j53b1mtuc9OWzryHMiof` (224,3 s, `SFGh6PtStgtUGXIgop8g`), b4 `Xkme1JvmeLnfIieAoyRm` (199,0 s, `Ro8Mcjw8ydJzXv8SQ1Ca`).
 - Total: 834 s (13:54) · **13.315 créditos**. Ritmo real de la voz: ≈ 165 palabras/min (más rápido que las 152 de Pixelido).
-- **Bloqueo (06/12):** la descarga de los mp3 desde `elevenlabsusercontent.com` la rechaza el control de permisos de la sesión. Pendiente de que Christian la autorice. Las URL firmadas caducan: se vuelven a pedir con `creative_get_flow_run_status` (flujo y sesiones de arriba) y se guardan como `AUDIO/voz_1..4.mp3`.
+- Descarga autorizada por Christian (06/12). `AUDIO/voz_1..4.mp3` y `AUDIO/palabras_whisper.json` en git. Coincidencia voz-guion (Whisper): 96–99 % por bloque.
 
 ## Material
 - Pixabay por temas (`MATERIAL/catalogo.json`; clips y fotos no van a git; recuperar con `pixabay.py <carpeta> restaurar`). Descarga en curso.
@@ -16,7 +16,21 @@ Montaje propio por código, estilo «expediente de vuelo» de Jager Aviación (D
 - Música y efectos: `audio_ja.py` (mi menor modal, cuerdas agudas, motores, chelo, piano; campanilla, bips, aviso genérico, aire, golpe grave).
 - Escenas: `MONTAJE/escenas.py` · montaje: `MONTAJE/montar.py` (linea → reparto → video → audio → final).
 
+## Resultado (06/12/2026)
+- Vídeo: `MONTAJE/SALIDA/erebus_montaje.mp4` (no va a git) · 14:16 · 1080p · **enviado a Christian**.
+- 486 planos, 188 piezas distintas (Pixabay, revisadas en hoja de contactos: 282 descartadas en `MATERIAL/revision.json`), 0 planos > 2 s, 0 repeticiones seguidas, 0 reusos a < 90 s, máx. 3 usos.
+- Voz comprobada en el vídeo final en tres puntos (1:00, 7:00, 13:00): dice lo que espera el guion, en su sitio.
+- Suscripción en el 1:41 (después del 1:30, D-ESTUDIO-019). Capítulos: 1:50, 3:44, 5:22, 6:51, 9:04, 10:36, 11:33.
+
+## Mejoras respecto al anterior (D-ESTUDIO-015) — primer vídeo con el estilo propio de Jager Aviación
+Todo el paquete visual y sonoro es nuevo (D-ESTUDIO-020): cartas aeronáuticas con cámara, telemetría, caja negra, progreso de vuelo, informes, esquemas animados (inercial, whiteout, vista de cabina, alarma, espiral), transiciones por nubes/horizonte/blanco, música y efectos propios.
+
+## Pendiente de mejorar (próximo vídeo del canal)
+- Contornos de costa más detallados en las cartas (ahora esquemáticos).
+- Revisión de material: el descargador sobrescribe el catálogo; los descartes van en `revision.json` (no tocar el catálogo a mano).
+- Recreaciones propias (Gemini) cuando haya cuota: avión en vuelo bajo las nubes, cabina de los 70.
+
 ## Siguiente paso
-1. Descargar `voz_1..4.mp3` → Whisper (`AUDIO/palabras_whisper.json`) → `montar.py linea` y `reparto` (comprobar > 100 piezas, máx. 3 usos, ≥ 90 s).
-2. Fotogramas de control, render, música y mezcla; voz comprobada en tres puntos.
-3. Miniaturas A/B (D-MINI-JA) y `PUBLICACION.md`.
+1. Christian revisa el vídeo.
+2. Miniaturas: Christian genera las imágenes con `MINIATURAS/PROMPT_GEMINI.txt`; revisión y, si hace falta, texto por código (`MONTAJE/miniaturas.py`).
+3. Con su visto bueno: estado `listo` (reserva para enero de 2027). Fecha: la decide Christian.

@@ -24,4 +24,4 @@ Actualizado: 2026-10-23
 - Propuestos (IDEAS): JA-I005 Erebus (recomendado), JA-I006 Qantas 32, JA-I007 Concorde.
 - Bloqueos: créditos de ElevenLabs (CM los gasta también); conector de ElevenLabs sin permiso para consultar el saldo; voz del canal por elegir (Javier era de Pixelido).
 - Tema elegido: Erebus (JA-I005) → `VIDEOS/2026-12-06_air-new-zealand-901-erebus/`, guion v1 escrito. Voz: Pepe García (D-VOZ-JA).
-- Siguiente paso: Christian aprueba el guion v1 → voz ElevenLabs → Pixabay → montaje.
+- 06/12: Erebus montado (14:16) y enviado. Pendiente: revisión de Christian y miniaturas (prompt Gemini en `MINIATURAS/PROMPT_GEMINI.txt`).
