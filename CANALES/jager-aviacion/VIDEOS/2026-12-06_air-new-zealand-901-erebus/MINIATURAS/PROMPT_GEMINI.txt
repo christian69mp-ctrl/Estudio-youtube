@@ -1,0 +1,9 @@
+Genera 4 imágenes, una detrás de otra, todas con exactamente la misma escena, el mismo avión y el mismo encuadre. Solo cambia el texto de arriba.
+
+ESCENA (igual en las 4): miniatura de YouTube 16:9, 1280x720, render 3D hiperrealista y cinematográfico. Un avión trirreactor de fuselaje ancho de los años 70 (dos motores bajo las alas y un tercer motor en la base de la deriva de cola), blanco con una franja azul de librea genérica, sin logotipos ni nombre de aerolínea, grande y centrado ocupando casi todo el ancho de la imagen, volando nivelado y muy bajo bajo un techo de nubes gris y uniforme, sobre una llanura de nieve blanca de la Antártida. Delante del avión, a la derecha, la ladera de un enorme volcán nevado que se funde con el cielo blanco y casi no se distingue (efecto whiteout), con una flecha roja fina señalándola. El fuselaje se muestra en vista de corte (cutaway): una sección abierta deja ver la cabina de pilotos con tres tripulantes mirando al frente, tranquilos, y la cabina de pasajeros con filas de pasajeros mirando por las ventanillas con cámaras de fotos. Luz difusa, sin sombras sobre la nieve, paleta fría azul y blanca. Franja superior despejada para el texto. Sin personas reconocibles, sin fuego, sin restos.
+
+TEXTO: arriba, centrado, en una sola línea, letras muy grandes y gruesas de palo seco condensada, con contorno negro grueso, legible en un móvil pequeño.
+- Imagen 1: «NO LO VIERON» (NO LO en blanco, VIERON en amarillo).
+- Imagen 2: «RUTA CAMBIADA» (RUTA en blanco, CAMBIADA en rojo).
+- Imagen 3: «TODO BLANCO» (TODO en blanco, BLANCO en azul cian).
+- Imagen 4: la misma escena SIN ningún texto.
