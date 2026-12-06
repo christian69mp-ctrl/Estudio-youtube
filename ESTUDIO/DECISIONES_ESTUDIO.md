@@ -119,3 +119,11 @@
 - Qué: desde el 06/12/2026 se producen vídeos de los demás canales en una sesión separada, solo para ese trabajo. Se publican a partir de enero de 2027. Código Mafia sigue en su propia sesión y es el único canal que publica en diciembre.
 - Sustituye en parte a D-ESTUDIO-016, que dejaba los demás canales para enero. Información nueva: Christian quiere tener vídeos de reserva cuando empiece enero.
 - Reglas: §4 de CLAUDE.md (canales separados). Las dos sesiones escriben en el mismo repositorio: `git pull --rebase` antes de cada push, y cada sesión toca solo los archivos de su canal y su parte de `ESTUDIO/`.
+
+### D-ESTUDIO-019 — 2026-12-06 — Retención: blindar el primer minuto y medio y ninguna caída brusca en la curva
+- Estado: aprobada (Christian: «debemos mantener la retención el primer minuto y medio y no ver más bajadas bruscas en el gráfico de retención; apúntalo para todos los canales, es súper importante»).
+- Qué: en todos los canales, todo guion y todo montaje se diseñan para que (1) la curva se mantenga lo más plana posible hasta el 1:30 y (2) no haya caídas bruscas en ningún punto del vídeo. Es requisito de entrega, no una mejora opcional. Procedimiento y lista de control: `PROTOCOLOS.md` §14.
+- Definición de trabajo [supuesto, ajustable con datos]: «caída brusca» = pérdida de 5 o más puntos de audiencia en menos de 15 s, fuera de los primeros 30 s.
+- Consecuencia: antes del 1:30 no va nada sin historia: ni bienvenida larga, ni petición de suscripción, ni aviso legal de más de una frase. La suscripción pasa a después del 1:30, unida a un bucle abierto. Esto ajusta en todos los canales la «suscripción temprana» de D-ESTUDIO-009 y la D-CTA v2 de Código Mafia (la sesión de Código Mafia debe aplicarlo en sus próximos guiones).
+- Seguimiento: a las 48 h de cada publicación, curva de retención de Studio. Se apunta el % al 0:30 y al 1:30, y cada caída brusca con su minuto y su causa probable en el `RESULTADOS.md` del vídeo y en el `APRENDIZAJES.md` del canal. El siguiente guion evita esa causa.
+- Alcance: todos los canales.

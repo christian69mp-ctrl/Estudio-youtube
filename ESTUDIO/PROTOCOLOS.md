@@ -235,6 +235,36 @@ Antes de proponer cualquier tema, buscar noticias de las últimas 24–48 h (mod
 3. Bucle abierto visible (candado), avance «En este vídeo» y barra de capítulos.
 4. Al menos **una animación o recurso nuevo** respecto al vídeo anterior, apuntado en `PRODUCCION.md`.
 
+## 14. Retención: primer minuto y medio y curva sin caídas bruscas (D-ESTUDIO-019)
+
+Requisito de entrega en todos los canales. Un guion o un montaje que no pase esta lista no se entrega.
+
+**Guion, 0:00–1:30 (el tramo más importante del vídeo):**
+1. 0:00–0:10: entrar en el momento de máxima tensión o con el dato más fuerte. Sin saludo, sin contexto previo y sin «hoy vamos a ver».
+2. Antes del 0:20: la pregunta del vídeo y la promesa concreta de responderla.
+3. Antes del 0:30: un bucle abierto fuerte que no se cierra hasta el último tercio.
+4. Hacia el 0:45 y el 1:15: dos minirrevelaciones o giros, para que el espectador sienta que el vídeo ya le está dando algo.
+5. Nada sin historia antes del 1:30: ni bienvenida de más de una frase, ni petición de suscripción, ni aviso legal de más de una frase, ni explicación técnica de más de 15 s seguidos.
+6. El paso del gancho al cuerpo no puede sonar a «empieza la introducción»: se entra en el relato con una imagen o un hecho, no con el contexto general.
+
+**Guion, resto del vídeo (para que no haya caídas bruscas):**
+1. Ningún tramo explicativo de más de 40 s seguidos sin una imagen mental, un dato nuevo o una pregunta.
+2. Los cambios de capítulo nunca suenan a final: cada uno termina con una pregunta o un «pero» que se resuelve después.
+3. Nada de recapitulaciones largas ni de frases de cierre en mitad del vídeo («y así fue como…», «en resumen…»).
+4. La suscripción va después del 1:30, en una frase, unida a un bucle abierto. La pregunta de comentarios, antes de la mitad. La pantalla final se anuncia en una frase, justo antes del final real, nunca antes.
+5. El final cierra la pregunta del gancho y deja una última idea. Nada de despedidas.
+
+**Montaje:**
+1. En los primeros 90 s, el plano cambia cada 1,4 s como mucho (D-ESTUDIO-014), con el mejor material del vídeo y con movimiento: no se reservan los mejores planos para el final.
+2. Sin silencios de más de 0,6 s, sin pantallas estáticas de más de 3 s y sin bajones de música en los cambios de capítulo.
+3. Los rótulos de capítulo no paran el vídeo: duran 2 s como mucho y la voz sigue.
+4. Revisar el vídeo final buscando expresamente los puntos que podrían provocar una caída (cambios de capítulo, explicaciones técnicas, cambios de música) y apuntarlos en `PRODUCCION.md`.
+
+**Tras publicar (a las 48 h):**
+1. Pedir a Christian la curva de retención de Studio. Apuntar en `RESULTADOS.md` el % al 0:30 y al 1:30.
+2. Cada caída de 5 o más puntos en menos de 15 s (fuera de los primeros 30 s): minuto, qué se decía y qué se veía, y la causa probable. Se registra en `APRENDIZAJES.md` del canal (hipótesis → indicio → patrón).
+3. El siguiente guion de ese canal se revisa contra esas causas antes de entregarlo.
+
 ## PLANTILLAS
 
 ### A. FICHA.md de un vídeo
