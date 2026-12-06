@@ -107,3 +107,8 @@
 - Estado: aprobada (Christian: «seguimos con Código Mafia, y cuando empecemos año nuevo haremos más vídeos para otros canales»).
 - Qué: confirma D-ESTUDIO-011 hasta el 31/12/2026: todos los vídeos de producción propia son de Código Mafia. Desde enero de 2027 se retoman vídeos para los demás canales, cada uno en su propio chat y con sus propios archivos (recomendación de Claude, para no mezclar contexto).
 - El punto de control de D-ESTUDIO-011 (19/12/2026) se mantiene.
+
+### D-ESTUDIO-017 — 2026-12-06 — Avisar siempre de las noticias más recientes para posibles vídeos
+- Estado: aprobada (Christian: «a partir de ahora debes avisarme de las noticias más recientes posibles para posibles temas de vídeos»).
+- Qué: al empezar cada sesión de trabajo y siempre que se proponga un tema, Claude busca primero noticias de las últimas 24–48 h (operaciones policiales, Audiencia Nacional, crimen organizado con conexión española) y las presenta antes que los temas atemporales, con fecha, fuentes y riesgos. Las candidatas se apuntan en `IDEAS.md` como `bruta`.
+- Pendiente: tarea programada diaria (09:22 Europe/Madrid) para avisar aunque no haya sesión abierta. Intento bloqueado por el control de permisos el 06/12; hace falta que Christian la autorice.

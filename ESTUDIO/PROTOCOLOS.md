@@ -217,6 +217,9 @@ Cada cambio necesita hipótesis. Registro en `CANALES/[id]/METRICAS/experimentos
 7. **Antes de entregar:** comprobar que el vídeo final lleva la locución completa (escuchar al menos tres puntos repartidos: inicio, mitad y final). Ningún vídeo sale sin esa comprobación.
 8. Clips y fotos no van a git; el `MATERIAL/catalogo.json` sí. Para recuperarlos: `pixabay.py <carpeta_vídeo> restaurar`.
 
+## 12b. Noticias del día (D-ESTUDIO-017)
+Antes de proponer cualquier tema, buscar noticias de las últimas 24–48 h (modo extended; Policía Nacional, Guardia Civil, Vigilancia Aduanera, UCO, UDEF, Audiencia Nacional) y presentarlas primero, con fecha, dos fuentes y riesgos (presunción de inocencia, víctimas, menores). Apuntar las candidatas en `IDEAS.md` como `bruta`.
+
 ## 13. Listón creciente: cada vídeo mejor que el anterior (D-ESTUDIO-015)
 
 **Guion (retención):**
