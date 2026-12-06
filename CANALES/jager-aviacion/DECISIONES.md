@@ -45,3 +45,10 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: dentro de D-ESTUDIO-018, la sesión de reserva para otros canales trabaja **solo Jager Aviación**. Se producen vídeos de montaje propio (D-ESTUDIO-013/014/015) para publicar desde enero de 2027. Nada se publica ni se programa sin confirmación de Christian.
 - Sustituye a: —
 - Alcance: canal
+
+### D-VOZ-JA — 2026-12-06 — Voz de ElevenLabs para el montaje propio: Pepe García
+- Estado: aprobada (Christian: «la mejor que creas tú para este tipo de nicho»).
+- Qué: los vídeos de montaje propio de Jager Aviación usan la voz **Pepe García – Spain Spanish** (`7LgubCiTdepr3xQCpZtv`), voz grave y cálida de narración documental y épica. Modelo: eleven_v4, como en Código Mafia.
+- Por qué: es distinta de Santiago (Código Mafia), así que los canales no suenan igual, y su registro de documental encaja con el tono D-TONO (formal pero entretenido, con tensión).
+- Sustituye a: la voz Javier de Pixelido (D-ESTUDIO-007) para este canal en el montaje propio. Lo que ya montó Pixelido no cambia.
+- Alcance: canal

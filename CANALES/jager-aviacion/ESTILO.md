@@ -17,7 +17,7 @@ Anterior: Documental, preciso y tenso sin dramatismo artificial. Términos técn
 - A evitar: pendiente de recopilar.
 
 ## Locución
-- **Voz: Javier** (Pixelido; fija para siempre, D-ESTUDIO-007, 2026-11-04).
+- **Voz (montaje propio): Pepe García**, ElevenLabs `7LgubCiTdepr3xQCpZtv` (D-VOZ-JA, 06/12/2026). Antes: Javier de Pixelido (D-ESTUDIO-007), sustituida para el montaje propio.
 - Ritmo real calibrado (2026-11-23): ≈ 150–155 palabras/min con la voz de Pixelido → 3.000 palabras ≈ 20 min.
 
 ## Miniaturas
