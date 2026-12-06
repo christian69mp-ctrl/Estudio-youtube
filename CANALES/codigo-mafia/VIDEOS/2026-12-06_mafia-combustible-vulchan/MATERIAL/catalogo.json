@@ -1,31 +1,5 @@
 [
  {
-  "id": "px175",
-  "tipo": "clip",
-  "temas": [
-   "gasolinera"
-  ],
-  "busqueda": "gas station",
-  "origen": "https://pixabay.com/videos/id-175/",
-  "autor": "Republica",
-  "fuente": "Pixabay",
-  "dur": 8,
-  "tags": "gas station, fuel, petrol station, buttons, pressing button, hand, touch, select, choice, octane"
- },
- {
-  "id": "px200682",
-  "tipo": "clip",
-  "temas": [
-   "gasolinera"
-  ],
-  "busqueda": "gas station",
-  "origen": "https://pixabay.com/videos/id-200682/",
-  "autor": "JuliusH",
-  "fuente": "Pixabay",
-  "dur": 14,
-  "tags": "charging plug, e auto, electric car, charging station, e mobility, electric mobility, automobile, electricity, gas station, e-mobile, charging cable"
- },
- {
   "id": "px159708",
   "tipo": "clip",
   "temas": [
@@ -36,7 +10,8 @@
   "autor": "harshpunnoose123",
   "fuente": "Pixabay",
   "dur": 8,
-  "tags": "road, cars, night, vehicle, petrol station, gas station, street"
+  "tags": "road, cars, night, vehicle, petrol station, gas station, street",
+  "sintetico": false
  },
  {
   "id": "px35190",
@@ -49,136 +24,2574 @@
   "autor": "maroceditor",
   "fuente": "Pixabay",
   "dur": 6,
-  "tags": "gas station, morocco, casablanca, total, africa"
- },
- {
-  "id": "px182631",
-  "tipo": "clip",
-  "temas": [
-   "gasolinera"
-  ],
-  "busqueda": "gas station",
-  "origen": "https://pixabay.com/videos/id-182631/",
-  "autor": "Arash0111",
-  "fuente": "Pixabay",
-  "dur": 14,
-  "tags": "gas station, burning gas station, crud gas station, blue screen"
+  "tags": "gas station, morocco, casablanca, total, africa",
+  "sintetico": false
  },
  {
   "id": "px159710",
   "tipo": "clip",
   "temas": [
-   "gasolinera"
+   "gasolinera",
+   "noche"
   ],
   "busqueda": "fuel pump",
   "origen": "https://pixabay.com/videos/id-159710/",
   "autor": "harshpunnoose123",
   "fuente": "Pixabay",
   "dur": 11,
-  "tags": "road, fuel station, petrol pump, night road, night, highway, vehicle, car"
- },
- {
-  "id": "px41826",
-  "tipo": "clip",
-  "temas": [
-   "gasolinera"
-  ],
-  "busqueda": "fuel pump",
-  "origen": "https://pixabay.com/videos/id-41826/",
-  "autor": "LadislavBur",
-  "fuente": "Pixabay",
-  "dur": 14,
-  "tags": "construction, crane, truck, building, concrete pump, basements"
- },
- {
-  "id": "px236",
-  "tipo": "clip",
-  "temas": [
-   "gasolinera"
-  ],
-  "busqueda": "fuel pump",
-  "origen": "https://pixabay.com/videos/id-236/",
-  "autor": "NASA-Imagery",
-  "fuente": "Pixabay",
-  "dur": 14,
-  "tags": "rocket launch, thrusters, nasa, space ship, rocket, space travel, power, space, explore, science, technology, boosters, usa, lift-off, gravitation, gravity, speed, accelerate, acceleration, fuel, altitude, astronautics, space exploration, propulsion, jets, fire, flame, heat"
- },
- {
-  "id": "px41828",
-  "tipo": "clip",
-  "temas": [
-   "gasolinera"
-  ],
-  "busqueda": "fuel pump",
-  "origen": "https://pixabay.com/videos/id-41828/",
-  "autor": "LadislavBur",
-  "fuente": "Pixabay",
-  "dur": 14,
-  "tags": "construction, city, crane, building, concrete pump, basements, truck"
- },
- {
-  "id": "px217668",
-  "tipo": "clip",
-  "temas": [
-   "gasolinera"
-  ],
-  "busqueda": "fuel pump",
-  "origen": "https://pixabay.com/videos/id-217668/",
-  "autor": "Kaffeesüchtig",
-  "fuente": "Pixabay",
-  "dur": 7,
-  "tags": "dragonfly, insect, nature, wood, wing, beautiful, 4k, pumps"
+  "tags": "road, fuel station, petrol pump, night road, night, highway, vehicle, car",
+  "sintetico": false
  },
  {
   "id": "px2165",
   "tipo": "clip",
   "temas": [
-   "gasolinera"
+   "carretera"
   ],
   "busqueda": "refueling car",
   "origen": "https://pixabay.com/videos/id-2165/",
   "autor": "VariousPhotography",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "car, road, transportation, vehicle, driving, car on road, transport, drive, highway, speed, car driving, traffic, auto, car road, automobile, journey, blurred, motor, motion, modern, driving car, wheel, street, time lapse, time, lapse"
- },
- {
-  "id": "px184734",
-  "tipo": "clip",
-  "temas": [
-   "gasolinera"
-  ],
-  "busqueda": "refueling car",
-  "origen": "https://pixabay.com/videos/id-184734/",
-  "autor": "santosjesus90",
-  "fuente": "Pixabay",
-  "dur": 10,
-  "tags": "car, desert, driving, drone, sand, arial, tajikistan"
+  "tags": "car, road, transportation, vehicle, driving, car on road, transport, drive, highway, speed, car driving, traffic, auto, car road, automobile, journey, blurred, motor, motion, modern, driving car, wheel, street, time lapse, time, lapse",
+  "sintetico": false
  },
  {
   "id": "px336253",
   "tipo": "clip",
   "temas": [
-   "gasolinera"
+   "carretera"
   ],
   "busqueda": "refueling car",
   "origen": "https://pixabay.com/videos/id-336253/",
   "autor": "slava_film",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "traffic, city, stop, road, car, bridge, river, urban"
+  "tags": "traffic, city, stop, road, car, bridge, river, urban",
+  "sintetico": false
  },
  {
   "id": "px19627",
   "tipo": "clip",
   "temas": [
-   "gasolinera"
+   "carretera",
+   "noche"
   ],
   "busqueda": "refueling car",
   "origen": "https://pixabay.com/videos/id-19627/",
   "autor": "JoteF",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "street, traffic, cars, city, night, view, car, skyscrapers, quick, vehicle, dynamics, transport, technology, speed, modern, luxury"
+  "tags": "street, traffic, cars, city, night, view, car, skyscrapers, quick, vehicle, dynamics, transport, technology, speed, modern, luxury",
+  "sintetico": false
+ },
+ {
+  "id": "px7338",
+  "tipo": "clip",
+  "temas": [
+   "barco",
+   "puerto"
+  ],
+  "busqueda": "tanker truck",
+  "origen": "https://pixabay.com/videos/id-7338/",
+  "autor": "wastedgeneration",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "ship, freight ship, tanker, river, ocean, istanbul, bosphorus, sea, nature, vessel, boat",
+  "sintetico": false
+ },
+ {
+  "id": "px47516",
+  "tipo": "clip",
+  "temas": [
+   "camiones"
+  ],
+  "busqueda": "tanker truck",
+  "origen": "https://pixabay.com/videos/id-47516/",
+  "autor": "LadislavBur",
+  "fuente": "Pixabay",
+  "dur": 11,
+  "tags": "garbage truck, road, garbage, house, bins, recycle, plastic, waste, truck, environment",
+  "sintetico": false
+ },
+ {
+  "id": "px143479",
+  "tipo": "clip",
+  "temas": [
+   "camiones",
+   "nave"
+  ],
+  "busqueda": "tanker truck",
+  "origen": "https://pixabay.com/videos/id-143479/",
+  "autor": "u_t230tq6rtc",
+  "fuente": "Pixabay",
+  "dur": 9,
+  "tags": "road, cargo, trailer, truck",
+  "sintetico": false
+ },
+ {
+  "id": "px67364",
+  "tipo": "clip",
+  "temas": [
+   "refineria"
+  ],
+  "busqueda": "oil refinery",
+  "origen": "https://pixabay.com/videos/id-67364/",
+  "autor": "ChristianBodhi",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "oil refinery, gasoline, petroleum, industrial, petrol, pipeline, energy, fuel, pollution, environment, production, chemistry, petrochemical, oil, refinery, climate change, sustainability, clean energy, renewable energy, environmental",
+  "sintetico": false
+ },
+ {
+  "id": "px330501",
+  "tipo": "clip",
+  "temas": [
+   "refineria",
+   "noche"
+  ],
+  "busqueda": "oil refinery",
+  "origen": "https://pixabay.com/videos/id-330501/",
+  "autor": "Solarselle77",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "industrial night photography, oil refinery complex, blue hour cityscape, factory illumination, water surface reflections, smokestacks at twilight, urban industrial landscape, orange and blue color palette, heavy industry at night, coastal industrial zone, illuminated plant structures, atmospheric industrial scene, long exposure water, chemical plant lighting, modern industrial architecture, harbor industrial view, nighttime pollution, city lights backdrop, dramatic industrial skyline, mirror-like water reflections, industrial tourism photography, petroleum refinery, twilight industrial scene, cyan and amber contrast, working factory at night",
+  "sintetico": false
+ },
+ {
+  "id": "px79147",
+  "tipo": "clip",
+  "temas": [
+   "barco"
+  ],
+  "busqueda": "oil tanker ship",
+  "origen": "https://pixabay.com/videos/id-79147/",
+  "autor": "extemporalist",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "tanker, ship, cargo, forest, clouds, mountains, bay, british columbia",
+  "sintetico": false
+ },
+ {
+  "id": "px230054",
+  "tipo": "clip",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "port cranes",
+  "origen": "https://pixabay.com/videos/id-230054/",
+  "autor": "zephylwer0",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "port, crane, ship, industry, holland, netherlands, rotterdam, water, flow, horizon",
+  "sintetico": false
+ },
+ {
+  "id": "px129250",
+  "tipo": "clip",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "port cranes",
+  "origen": "https://pixabay.com/videos/id-129250/",
+  "autor": "Engin_Akyurt",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "crane, container, port, ship, transport, cargo, freight, boat, work, morning, evening, dock, trade, transfer",
+  "sintetico": false
+ },
+ {
+  "id": "px129249",
+  "tipo": "clip",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "port cranes",
+  "origen": "https://pixabay.com/videos/id-129249/",
+  "autor": "Engin_Akyurt",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "crane, container, port, ship, transport, cargo, freight, boat, work, morning, nature, evening, dock, trade, transfer",
+  "sintetico": false
+ },
+ {
+  "id": "px87146",
+  "tipo": "clip",
+  "temas": [
+   "papeles"
+  ],
+  "busqueda": "documents office",
+  "origen": "https://pixabay.com/videos/id-87146/",
+  "autor": "tolomedia43",
+  "fuente": "Pixabay",
+  "dur": 6,
+  "tags": "file, documents, office, paperwork",
+  "sintetico": false
+ },
+ {
+  "id": "px34258",
+  "tipo": "clip",
+  "temas": [
+   "papeles"
+  ],
+  "busqueda": "documents office",
+  "origen": "https://pixabay.com/videos/id-34258/",
+  "autor": "thenickmurphy",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "writing, journal, notes, diary, typewriter, desk, office, write, notebook, note, writer, book, paper, pen, work, business, notepad, document, journalism, schedule, typing, working, feminine",
+  "sintetico": false
+ },
+ {
+  "id": "px11018",
+  "tipo": "clip",
+  "temas": [
+   "carretera"
+  ],
+  "busqueda": "police lights",
+  "origen": "https://pixabay.com/videos/id-11018/",
+  "autor": "VariousPhotography",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "road, autobahn, motorway, highway, transportation, car, traffic, travel, asphalt, speed, motion, transport, line, drive, direction, vehicle, light, police car",
+  "sintetico": false
+ },
+ {
+  "id": "px21845",
+  "tipo": "clip",
+  "temas": [
+   "europa"
+  ],
+  "busqueda": "european union flag",
+  "origen": "https://pixabay.com/videos/id-21845/",
+  "autor": "waterlettuce",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "scotland, edinburgh, european union, protest, brexit, referendum, vote, flag, people, united kingdom, movement",
+  "sintetico": false
+ },
+ {
+  "id": "px21846",
+  "tipo": "clip",
+  "temas": [
+   "europa"
+  ],
+  "busqueda": "european union flag",
+  "origen": "https://pixabay.com/videos/id-21846/",
+  "autor": "waterlettuce",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "man, flag, scotland, edinburgh, european union, princes street, protest, referendum, vote, people, demonstration, united kingdom, movement",
+  "sintetico": false
+ },
+ {
+  "id": "px8131",
+  "tipo": "clip",
+  "temas": [
+   "carrusel"
+  ],
+  "busqueda": "carousel",
+  "origen": "https://pixabay.com/videos/id-8131/",
+  "autor": "glorydays2012pro",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "carousel, clouds, dresden, saxony, germany, pleasure, folk festival, fair, heaven",
+  "sintetico": false
+ },
+ {
+  "id": "px3834",
+  "tipo": "clip",
+  "temas": [
+   "carrusel"
+  ],
+  "busqueda": "carousel",
+  "origen": "https://pixabay.com/videos/id-3834/",
+  "autor": "tmeier1964",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "fair, folk festival, break dance, carousel, fairground, ride, hype",
+  "sintetico": false
+ },
+ {
+  "id": "px38559",
+  "tipo": "clip",
+  "temas": [
+   "carrusel",
+   "noche"
+  ],
+  "busqueda": "merry go round",
+  "origen": "https://pixabay.com/videos/id-38559/",
+  "autor": "OlenaTs",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "merry-go-round, people, fun, nightlife, festival, sweden",
+  "sintetico": false
+ },
+ {
+  "id": "px1037",
+  "tipo": "clip",
+  "temas": [
+   "carrusel"
+  ],
+  "busqueda": "merry go round",
+  "origen": "https://pixabay.com/videos/id-1037/",
+  "autor": "Coverr-Free-Footage",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "merry-go-round, carousel, amusement park, fun ride, entertainment, merry, horse, carnival, childhood, round, leisure, fair, vintage, holiday, circus, joy, happiness, recreation, attraction, roundabout, fairground, enjoyment, happy, play, funfair",
+  "sintetico": false
+ },
+ {
+  "id": "px197",
+  "tipo": "clip",
+  "temas": [
+   "electronica",
+   "papeles"
+  ],
+  "busqueda": "smartphones electronics",
+  "origen": "https://pixabay.com/videos/id-197/",
+  "autor": "Life-Of-Vids",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "notebook, ultrabook, typing, writing, laptop, home office, office, electronic device, letters, program, mobile, hands, man, work, business, luxury, apple macbook, smartphone, iphone 6, display, screen, monitor",
+  "sintetico": false
+ },
+ {
+  "id": "px8255",
+  "tipo": "clip",
+  "temas": [
+   "electronica"
+  ],
+  "busqueda": "smartphones electronics",
+  "origen": "https://pixabay.com/videos/id-8255/",
+  "autor": "Coverr-Free-Footage",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "iphone, photo, photography, pictures, smartphone, app, touchscreen, device, electronics, record",
+  "sintetico": false
+ },
+ {
+  "id": "px48087",
+  "tipo": "clip",
+  "temas": [
+   "cena"
+  ],
+  "busqueda": "restaurant dinner friends",
+  "origen": "https://pixabay.com/videos/id-48087/",
+  "autor": "Peggy_Marco",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "beach, dinner, table, dinner on the beach, decorated table, waiting for friends, waiting for guests, summer, restaurant, sea, view, clouds, sky, sunset",
+  "sintetico": false
+ },
+ {
+  "id": "px1192",
+  "tipo": "clip",
+  "temas": [
+   "cena"
+  ],
+  "busqueda": "restaurant dinner friends",
+  "origen": "https://pixabay.com/videos/id-1192/",
+  "autor": "Vimeo-Free-Videos",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "restaurant, buffet, cuisine, dinner, lunch, food, dining, meal, delicious, restaurant food, fresh, service, banquet, dish, catering, tasty, gourmet, decorative, luxury, prepared, gourmet food, appetizer, 133411649",
+  "sintetico": false
+ },
+ {
+  "id": "px132072",
+  "tipo": "clip",
+  "temas": [
+   "bar",
+   "noche"
+  ],
+  "busqueda": "bar night",
+  "origen": "https://pixabay.com/videos/id-132072/",
+  "autor": "jadeallencook",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "union, downtown, night, san jose, california, city, urban, bar",
+  "sintetico": false
+ },
+ {
+  "id": "px132071",
+  "tipo": "clip",
+  "temas": [
+   "bar",
+   "noche"
+  ],
+  "busqueda": "bar night",
+  "origen": "https://pixabay.com/videos/id-132071/",
+  "autor": "jadeallencook",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "bar, square, san pedro square, san jose, california, night, city, downtown",
+  "sintetico": false
+ },
+ {
+  "id": "px122508",
+  "tipo": "clip",
+  "temas": [
+   "bar"
+  ],
+  "busqueda": "bar night",
+  "origen": "https://pixabay.com/videos/id-122508/",
+  "autor": "Engin_Akyurt",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "latte, coffee, cafe, restaurant, drink, glass, cream, shop, trip, chocolate, cup, espresso, cappuccino, night, bar",
+  "sintetico": false
+ },
+ {
+  "id": "px53582",
+  "tipo": "clip",
+  "temas": [
+   "camiones",
+   "carretera"
+  ],
+  "busqueda": "trucks highway",
+  "origen": "https://pixabay.com/videos/id-53582/",
+  "autor": "dlabiebrzy",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "highway, traffic, cars, road, transportation, truck, speed",
+  "sintetico": false
+ },
+ {
+  "id": "px8357",
+  "tipo": "clip",
+  "temas": [
+   "camiones"
+  ],
+  "busqueda": "trucks highway",
+  "origen": "https://pixabay.com/videos/id-8357/",
+  "autor": "Matthias_Groeneveld",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "freeway, highway, traffic, cars, sun, truck, dashcam, passing trucks, transport, transportation, vehicle, logistic, road, sunny day, sunny, light, driving, weather",
+  "sintetico": false
+ },
+ {
+  "id": "px8359",
+  "tipo": "clip",
+  "temas": [
+   "camiones"
+  ],
+  "busqueda": "trucks highway",
+  "origen": "https://pixabay.com/videos/id-8359/",
+  "autor": "Matthias_Groeneveld",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "driving, rain, freeway, highway, traffic, cars, truck, dashcam, passing trucks, transport, transportation, vehicle, logistic, road, heavy rain, rainy day, weather, travel, heavy",
+  "sintetico": false
+ },
+ {
+  "id": "px70856",
+  "tipo": "clip",
+  "temas": [
+   "camiones",
+   "carretera"
+  ],
+  "busqueda": "trucks highway",
+  "origen": "https://pixabay.com/videos/id-70856/",
+  "autor": "mds524680",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "highway, road, car, transportation, vehicle, asphalt, aerial, view, drive, driving, fast, flight, flying, freeway, journey, transport, truck, worker, aerial view",
+  "sintetico": false
+ },
+ {
+  "id": "px142755",
+  "tipo": "clip",
+  "temas": [
+   "autobus"
+  ],
+  "busqueda": "bus",
+  "origen": "https://pixabay.com/videos/id-142755/",
+  "autor": "KIMDAEJEUNG",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "bus, riding, passenger, race, city bus, republic of korea",
+  "sintetico": false
+ },
+ {
+  "id": "px38590",
+  "tipo": "clip",
+  "temas": [
+   "autobus"
+  ],
+  "busqueda": "bus",
+  "origen": "https://pixabay.com/videos/id-38590/",
+  "autor": "KIMDAEJEUNG",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "street, bus, village bus, stop, city, road, people, transportation, travel, car",
+  "sintetico": false
+ },
+ {
+  "id": "px173623",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro money",
+  "origen": "https://pixabay.com/videos/id-173623/",
+  "autor": "olenchic",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "euro, money, finance, currency, business, print",
+  "sintetico": false
+ },
+ {
+  "id": "px3819",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro money",
+  "origen": "https://pixabay.com/videos/id-3819/",
+  "autor": "Alexas_Fotos",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "money laundering, banknotes, washing money, cling, smilies, euro, money, currency",
+  "sintetico": false
+ },
+ {
+  "id": "px64212",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro money",
+  "origen": "https://pixabay.com/videos/id-64212/",
+  "autor": "SamuelFJohanns",
+  "fuente": "Pixabay",
+  "dur": 6,
+  "tags": "money, euro, currency, inflation, wealth, cash, dollar bill, seem, success, business",
+  "sintetico": false
+ },
+ {
+  "id": "px4853",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro money",
+  "origen": "https://pixabay.com/videos/id-4853/",
+  "autor": "klimkin",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "money, euro, finance, salary, cash, economy, income, bank, profit, business, check",
+  "sintetico": false
+ },
+ {
+  "id": "px204306",
+  "tipo": "clip",
+  "temas": [
+   "banco"
+  ],
+  "busqueda": "bank",
+  "origen": "https://pixabay.com/videos/id-204306/",
+  "autor": "Natures_Embrace",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "market, values, stock, exchange, financial, graphics, silver, currency, company, economy, banking, bank, euro, payment, bitcoin",
+  "sintetico": false
+ },
+ {
+  "id": "px13477",
+  "tipo": "clip",
+  "temas": [
+   "banco",
+   "papeles"
+  ],
+  "busqueda": "bank",
+  "origen": "https://pixabay.com/videos/id-13477/",
+  "autor": "andrepazleal",
+  "fuente": "Pixabay",
+  "dur": 8,
+  "tags": "billet, bank, debt, pen",
+  "sintetico": false
+ },
+ {
+  "id": "px136458",
+  "tipo": "clip",
+  "temas": [
+   "hospital"
+  ],
+  "busqueda": "hospital",
+  "origen": "https://pixabay.com/videos/id-136458/",
+  "autor": "twawer2000",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "dialysis, machine, blood wash, hospital, Germany, Lower Saxony, Langenhagen",
+  "sintetico": false
+ },
+ {
+  "id": "px40353",
+  "tipo": "clip",
+  "temas": [
+   "hospital"
+  ],
+  "busqueda": "hospital",
+  "origen": "https://pixabay.com/videos/id-40353/",
+  "autor": "AlexKopeykin",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "medicine, doctor, the medicine, hospital, laboratory, medical, healthcare, scientist, clinic, health, disease, technician",
+  "sintetico": false
+ },
+ {
+  "id": "px18083",
+  "tipo": "clip",
+  "temas": [
+   "carretera"
+  ],
+  "busqueda": "highway night",
+  "origen": "https://pixabay.com/videos/id-18083/",
+  "autor": "paulmaunders",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "motorway, highway, road, speed, traffic, freeway, transport, transportation, mobility, motion, vehicles, night, highways",
+  "sintetico": false
+ },
+ {
+  "id": "px231994",
+  "tipo": "clip",
+  "temas": [
+   "carretera",
+   "noche"
+  ],
+  "busqueda": "highway night",
+  "origen": "https://pixabay.com/videos/id-231994/",
+  "autor": "AdisResic",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "road, highway, lights, light strips, night, city, landscape",
+  "sintetico": false
+ },
+ {
+  "id": "px87884",
+  "tipo": "clip",
+  "temas": [
+   "carretera",
+   "noche"
+  ],
+  "busqueda": "highway night",
+  "origen": "https://pixabay.com/videos/id-87884/",
+  "autor": "MagicTV",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "highway, road, traffic, vehicles, flow, night, lighting, traffic jam, cars, urban",
+  "sintetico": false
+ },
+ {
+  "id": "px53902",
+  "tipo": "clip",
+  "temas": [
+   "coche"
+  ],
+  "busqueda": "car driving",
+  "origen": "https://pixabay.com/videos/id-53902/",
+  "autor": "xat-ch",
+  "fuente": "Pixabay",
+  "dur": 5,
+  "tags": "traffic, city traffic, drone, transportation, crowd, driving, megalopolis, city, street, urban, car, sun, evening, sunset, schaffhausen, switzerland, live wallpaper",
+  "sintetico": false
+ },
+ {
+  "id": "px187831",
+  "tipo": "clip",
+  "temas": [
+   "coche"
+  ],
+  "busqueda": "car driving",
+  "origen": "https://pixabay.com/videos/id-187831/",
+  "autor": "redzy",
+  "fuente": "Pixabay",
+  "dur": 7,
+  "tags": "car, road, trees, forest, autumn, driving, fall, season, nature",
+  "sintetico": false
+ },
+ {
+  "id": "px11490",
+  "tipo": "clip",
+  "temas": [
+   "coche"
+  ],
+  "busqueda": "car driving",
+  "origen": "https://pixabay.com/videos/id-11490/",
+  "autor": "invisiblepower",
+  "fuente": "Pixabay",
+  "dur": 11,
+  "tags": "car, driving, sunset, sunlight, lens, flare, drone, aerial, above, top view, travel, croatia, island, forest, road, street, transportation, vehicle, drive, journey, cinematic, smooth, motion, lifestyle, freedom, countryside, adventure, summer, trip, vacation, landscape",
+  "sintetico": false
+ },
+ {
+  "id": "px162047",
+  "tipo": "clip",
+  "temas": [
+   "justicia"
+  ],
+  "busqueda": "courthouse",
+  "origen": "https://pixabay.com/videos/id-162047/",
+  "autor": "Eaktas06",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "judgment, justice, judge, courthouse, tribunal",
+  "sintetico": false
+ },
+ {
+  "id": "px72883",
+  "tipo": "clip",
+  "temas": [
+   "justicia"
+  ],
+  "busqueda": "courthouse",
+  "origen": "https://pixabay.com/videos/id-72883/",
+  "autor": "Sapphoto",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "courthouse, building, government, architecture, law, court, landmark, justice, legal, courtroom, historic, city, politics, judge, indiana, symbol, america, flag, country, dusk, sunset, street",
+  "sintetico": false
+ },
+ {
+  "id": "px23008",
+  "tipo": "clip",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "warehouse",
+  "origen": "https://pixabay.com/videos/id-23008/",
+  "autor": "bellergy",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "container terminal, harbor, container, cargo, port, export, shipping, terminal, industry, logistics, ship, transport, harbour, warehouse",
+  "sintetico": false
+ },
+ {
+  "id": "px154950",
+  "tipo": "clip",
+  "temas": [
+   "nave"
+  ],
+  "busqueda": "warehouse",
+  "origen": "https://pixabay.com/videos/id-154950/",
+  "autor": "AlexKopeykin",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "employee, entrepreneur, cement, loader, man, uniform, driver, cargo, warehouse, pallets, electric car, building, industry, repair, accounting",
+  "sintetico": false
+ },
+ {
+  "id": "pf1839760",
+  "tipo": "foto",
+  "temas": [
+   "gasolinera"
+  ],
+  "busqueda": "gas station",
+  "origen": "https://pixabay.com/photos/filling-station-gas-gas-station-1839760/",
+  "autor": "Pexels",
+  "fuente": "Pixabay",
+  "tags": "filling station, gas, gas station, gasoline station, night, lighting, illuminated, gas, gas station, gas station, gas station, gas station, gas station",
+  "sintetico": false
+ },
+ {
+  "id": "pf7908694",
+  "tipo": "foto",
+  "temas": [
+   "gasolinera"
+  ],
+  "busqueda": "gas station",
+  "origen": "https://pixabay.com/photos/old-petrol-pump-automotive-7908694/",
+  "autor": "photoeightyeight",
+  "fuente": "Pixabay",
+  "tags": "old, petrol, pump, automotive, petrol station, abandoned, decay, old, petrol, petrol, petrol, petrol, pump, petrol station, petrol station, petrol station, abandoned, abandoned, abandoned, abandoned, abandoned, decay",
+  "sintetico": false
+ },
+ {
+  "id": "pf1596622",
+  "tipo": "foto",
+  "temas": [
+   "gasolinera"
+  ],
+  "busqueda": "gas station",
+  "origen": "https://pixabay.com/photos/fuel-pump-energy-gas-pump-1596622/",
+  "autor": "IADE-Michoko",
+  "fuente": "Pixabay",
+  "tags": "fuel, pump, energy, gas pump, gas station, diesel fuel, car wallpapers, gasoline, unleaded, refinery, car, road, breakdown, full, gun, tank, auto",
+  "sintetico": false
+ },
+ {
+  "id": "pf10409792",
+  "tipo": "foto",
+  "temas": [
+   "gasolinera",
+   "combustible"
+  ],
+  "busqueda": "fuel nozzle",
+  "origen": "https://pixabay.com/photos/pump-fuel-tank-oil-winter-nozzle-10409792/",
+  "autor": "FernandoZ",
+  "fuente": "Pixabay",
+  "tags": "pump, fuel, tank, oil, winter, nozzle, rubber, hand, dirty, cold, steel, liquid, industry, furry, insulation, work, iron, hands, hard work, clothing",
+  "sintetico": false
+ },
+ {
+  "id": "pf6999637",
+  "tipo": "foto",
+  "temas": [
+   "gasolinera"
+  ],
+  "busqueda": "fuel nozzle",
+  "origen": "https://pixabay.com/photos/fuel-gas-station-refueling-gas-6999637/",
+  "autor": "Engin_Akyurt",
+  "fuente": "Pixabay",
+  "tags": "fuel, gas station, refueling, gas, gasoline, gasoline station, car wallpapers, car",
+  "sintetico": false
+ },
+ {
+  "id": "pf2157211",
+  "tipo": "foto",
+  "temas": [
+   "gasolinera"
+  ],
+  "busqueda": "fuel nozzle",
+  "origen": "https://pixabay.com/photos/refuel-gas-station-gas-pump-petrol-2157211/",
+  "autor": "andreas160578",
+  "fuente": "Pixabay",
+  "tags": "refuel, gas station, gas pump, petrol, fuel, automobile, diesel, fuel pump, gasoline price, sale, gas station, gas station, gas station, gas pump, gas pump, petrol, petrol, petrol, petrol, petrol, fuel, fuel, fuel",
+  "sintetico": false
+ },
+ {
+  "id": "pf5925098",
+  "tipo": "foto",
+  "temas": [
+   "gasolinera"
+  ],
+  "busqueda": "fuel nozzle",
+  "origen": "https://pixabay.com/photos/gas-pump-petrol-stations-refuel-5925098/",
+  "autor": "superanton",
+  "fuente": "Pixabay",
+  "tags": "gas pump, petrol stations, refuel, petrol, diesel, fuel, gas, tank, fuel pump, traffic, gas pump, petrol, petrol, petrol, petrol, petrol, diesel, fuel pump",
+  "sintetico": false
+ },
+ {
+  "id": "pf3613522",
+  "tipo": "foto",
+  "temas": [
+   "refineria"
+  ],
+  "busqueda": "oil refinery",
+  "origen": "https://pixabay.com/photos/refinery-oil-industry-silhouette-3613522/",
+  "autor": "SatyaPrem",
+  "fuente": "Pixabay",
+  "tags": "refinery, oil, industry, silhouette, oil refinery, energy, factory, architecture, tube, factory building, wesseling, industrial plant, chemistry, chemical plant, refinery, refinery, refinery, refinery, oil, oil, oil, oil refinery, oil refinery, oil refinery, oil refinery, oil refinery, factory, factory, factory, chemical plant, chemical plant, chemical plant",
+  "sintetico": false
+ },
+ {
+  "id": "pf3613526",
+  "tipo": "foto",
+  "temas": [
+   "refineria"
+  ],
+  "busqueda": "oil refinery",
+  "origen": "https://pixabay.com/photos/refinery-oil-industry-gas-3613526/",
+  "autor": "SatyaPrem",
+  "fuente": "Pixabay",
+  "tags": "refinery, oil, industry, gas, silhouette, oil refinery, crude oil, mineral oil, factory, architecture, production, petrochemicals, cables, pipeline, chemical, fuel, industrial plant, refinery, gas, oil refinery, crude oil, crude oil, crude oil, crude oil, crude oil, pipeline",
+  "sintetico": false
+ },
+ {
+  "id": "pf2251247",
+  "tipo": "foto",
+  "temas": [
+   "refineria"
+  ],
+  "busqueda": "oil refinery",
+  "origen": "https://pixabay.com/photos/refinery-oil-refinery-oil-industry-2251247/",
+  "autor": "michaelmep",
+  "fuente": "Pixabay",
+  "tags": "refinery, oil refinery, oil, industry, mineral oil, refinery, refinery, refinery, refinery, oil refinery, oil refinery, oil refinery, oil refinery, oil refinery",
+  "sintetico": false
+ },
+ {
+  "id": "pf9448741",
+  "tipo": "foto",
+  "temas": [
+   "refineria"
+  ],
+  "busqueda": "oil refinery",
+  "origen": "https://pixabay.com/photos/nature-industry-sunrise-trees-9448741/",
+  "autor": "Tho-Ge",
+  "fuente": "Pixabay",
+  "tags": "nature, industry, sunrise, trees, chimneys, exhaust, environmental protection",
+  "sintetico": false
+ },
+ {
+  "id": "pf1388933",
+  "tipo": "foto",
+  "temas": [
+   "cisterna"
+  ],
+  "busqueda": "tanker truck",
+  "origen": "https://pixabay.com/photos/tank-truck-truck-tractor-rest-stop-1388933/",
+  "autor": "hpgruesen",
+  "fuente": "Pixabay",
+  "tags": "tank truck, truck, tractor, rest stop, semi-trailer, break, races, truck stop, turned off, long-distance haulage, liquids, logistics, transport, highway, trailer, truck, truck, truck, truck, truck, trailer, trailer",
+  "sintetico": false
+ },
+ {
+  "id": "pf722200",
+  "tipo": "foto",
+  "temas": [
+   "cisterna"
+  ],
+  "busqueda": "tanker truck",
+  "origen": "https://pixabay.com/photos/tank-tank-truck-truck-transport-722200/",
+  "autor": "Erdenebayar",
+  "fuente": "Pixabay",
+  "tags": "tank, tank truck, truck, transport, gasoline, tanker, heavy, vehicle, chemical, usa, america, blue truck, truck, truck, truck, truck, truck, tanker",
+  "sintetico": false
+ },
+ {
+  "id": "pf4588501",
+  "tipo": "foto",
+  "temas": [
+   "cisterna"
+  ],
+  "busqueda": "tanker truck",
+  "origen": "https://pixabay.com/photos/truck-lorry-tanker-vehicle-4588501/",
+  "autor": "rmpublishing",
+  "fuente": "Pixabay",
+  "tags": "truck, lorry, tanker, vehicle, transportation, highway, driving, travel, delivery, highway truck, cartage, haulage, wheels, traffic, transport, gray truck, truck, truck, truck, truck, truck, highway truck, highway truck, cartage, haulage, haulage, haulage",
+  "sintetico": false
+ },
+ {
+  "id": "pf5015840",
+  "tipo": "foto",
+  "temas": [
+   "deposito"
+  ],
+  "busqueda": "oil storage tanks",
+  "origen": "https://pixabay.com/photos/oil-storage-tank-crude-oil-5015840/",
+  "autor": "Capt-M",
+  "fuente": "Pixabay",
+  "tags": "oil storage tank, crude oil, oil terminal, tank farm, oil refinery, kuwait flag, tower, al ahmadi port, oil industry, fuel oil, jetty, blue farm, blue industry, crude oil, crude oil, crude oil, crude oil, crude oil, oil terminal, tank farm, oil refinery, oil refinery",
+  "sintetico": false
+ },
+ {
+  "id": "pf406908",
+  "tipo": "foto",
+  "temas": [
+   "deposito"
+  ],
+  "busqueda": "oil storage tanks",
+  "origen": "https://pixabay.com/photos/tanks-petrochemistry-silos-406908/",
+  "autor": "Life-Of-Pix",
+  "fuente": "Pixabay",
+  "tags": "tanks, petrochemistry, silos, containers, industrial, factory, industry, white, round, tall, distillation, production, storage, manufacturing, oil, tank, stairs, railing, steps, tanks, petrochemistry, petrochemistry, distillation, distillation, distillation, manufacturing, manufacturing, manufacturing, manufacturing, manufacturing, tank, tank",
+  "sintetico": false
+ },
+ {
+  "id": "pf1584098",
+  "tipo": "foto",
+  "temas": [
+   "deposito",
+   "noche"
+  ],
+  "busqueda": "oil storage tanks",
+  "origen": "https://pixabay.com/photos/port-arthur-texas-night-evening-1584098/",
+  "autor": "12019",
+  "fuente": "Pixabay",
+  "tags": "port arthur, texas, night, evening, industry, refinery, oil, architecture, illuminated, factory, industrial, lights, lighting, reflections, panorama, hdr, petroleum, petrochemical, storage, blue light, blue night, blue industry, blue lights, texas, texas, industry, industry, industry, refinery, refinery, refinery, factory, factory, factory, factory, factory, industrial, petroleum, petroleum, petroleum, petrochemical, petrochemical",
+  "sintetico": false
+ },
+ {
+  "id": "pf3136455",
+  "tipo": "foto",
+  "temas": [
+   "tarragona"
+  ],
+  "busqueda": "tarragona",
+  "origen": "https://pixabay.com/photos/romanesque-cloister-monastery-3136455/",
+  "autor": "SLPix",
+  "fuente": "Pixabay",
+  "tags": "romanesque, cloister, monastery, tarragona, catalonia, spain, architecture, church, bow, abbey, cistercian, romanesque, romanesque, romanesque, cloister, monastery, monastery, monastery, monastery, monastery, tarragona, tarragona, tarragona, tarragona, spain, spain, spain, spain, abbey",
+  "sintetico": false
+ },
+ {
+  "id": "pf3139066",
+  "tipo": "foto",
+  "temas": [
+   "tarragona"
+  ],
+  "busqueda": "tarragona",
+  "origen": "https://pixabay.com/photos/monastery-corridor-tarragona-3139066/",
+  "autor": "SLPix",
+  "fuente": "Pixabay",
+  "tags": "monastery, corridor, tarragona, catalonia, spain, architecture, travel, pillar, bow, stone, wall, old, stone wall, historical, cloister, tarragona, tarragona, tarragona, tarragona, tarragona, pillar, cloister",
+  "sintetico": false
+ },
+ {
+  "id": "pf3761204",
+  "tipo": "foto",
+  "temas": [
+   "tarragona"
+  ],
+  "busqueda": "tarragona",
+  "origen": "https://pixabay.com/photos/wall-castle-tower-architecture-3761204/",
+  "autor": "VMonte13",
+  "fuente": "Pixabay",
+  "tags": "wall, castle, tower, architecture, fortress, stone, ruin, historically, montblanc, tarragona, spain, montblanc, tarragona, tarragona, tarragona, tarragona, tarragona",
+  "sintetico": false
+ },
+ {
+  "id": "pf3747114",
+  "tipo": "foto",
+  "temas": [
+   "tarragona"
+  ],
+  "busqueda": "tarragona",
+  "origen": "https://pixabay.com/photos/amphitheater-tarragona-rome-3747114/",
+  "autor": "makamuki0",
+  "fuente": "Pixabay",
+  "tags": "amphitheater, tarragona, rome, roman architecture, mediterranean, world heritage, tarraco, sand, tarragona, tarragona, tarragona, tarragona, tarragona",
+  "sintetico": false
+ },
+ {
+  "id": "pf6762897",
+  "tipo": "foto",
+  "temas": [
+   "malta"
+  ],
+  "busqueda": "valletta malta",
+  "origen": "https://pixabay.com/photos/boat-sea-ocean-coast-shore-6762897/",
+  "autor": "Hobbyfotography",
+  "fuente": "Pixabay",
+  "tags": "boat, sea, nature, ocean, coast, shore",
+  "sintetico": false
+ },
+ {
+  "id": "pf1910173",
+  "tipo": "foto",
+  "temas": [
+   "malta"
+  ],
+  "busqueda": "valletta malta",
+  "origen": "https://pixabay.com/photos/malta-harbor-sunset-sky-sea-1910173/",
+  "autor": "user32212",
+  "fuente": "Pixabay",
+  "tags": "malta, harbor, sunset, sky, sea, mediterranean, bay, valletta, water, blue, valetta, maltese, ship, port, blue sky, sunrise, island, walls, old, travel, cruise, boats, holiday, nature, evening, clouds",
+  "sintetico": false
+ },
+ {
+  "id": "pf3878952",
+  "tipo": "foto",
+  "temas": [
+   "malta"
+  ],
+  "busqueda": "valletta malta",
+  "origen": "https://pixabay.com/photos/malta-valletta-shopping-3878952/",
+  "autor": "MICHOFF",
+  "fuente": "Pixabay",
+  "tags": "malta, valletta, shopping, architecture, sandstone, tourism, malta, malta, valletta, valletta, valletta, valletta, valletta, Valletta, Malta, Port Region",
+  "sintetico": false
+ },
+ {
+  "id": "pf10382134",
+  "tipo": "foto",
+  "temas": [
+   "bulgaria"
+  ],
+  "busqueda": "sofia bulgaria",
+  "origen": "https://pixabay.com/photos/architecture-cathedral-10382134/",
+  "autor": "wal_172619",
+  "fuente": "Pixabay",
+  "tags": "architecture, cathedral, alexander nevsky, bulgaria, orthodox, sofia, golden dome, orthodox church, european architecture, religion, historical, christianity, tourism, religious buildings, tourist attraction, notable building, vault, important landmark",
+  "sintetico": false
+ },
+ {
+  "id": "pf3339667",
+  "tipo": "foto",
+  "temas": [
+   "bulgaria"
+  ],
+  "busqueda": "sofia bulgaria",
+  "origen": "https://pixabay.com/photos/architecture-travel-building-3339667/",
+  "autor": "Pàtrocle",
+  "fuente": "Pixabay",
+  "tags": "architecture, travel, building, tourism, darling, famous, religion, cathedral, facade, historical, stone, reference point, tourist, monument, outdoors, city, bulgaria, sofia, bulgaria, sofia, sofia, sofia, sofia, sofia, Bulgaria, Sofia City Province, Sofia",
+  "sintetico": false
+ },
+ {
+  "id": "pf7850299",
+  "tipo": "foto",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro banknotes",
+  "origen": "https://pixabay.com/photos/banknotes-currency-finance-euro-7850299/",
+  "autor": "fotoblend",
+  "fuente": "Pixabay",
+  "tags": "banknotes, currency, finance, euro, investment, inflation, loan, corruption, bribes, money, wealth, cash, business, savings, euro, money, money, money, money, money",
+  "sintetico": false
+ },
+ {
+  "id": "pf1510597",
+  "tipo": "foto",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro banknotes",
+  "origen": "https://pixabay.com/photos/the-last-shirt-dollar-bill-20-euro-1510597/",
+  "autor": "Alexas_Fotos",
+  "fuente": "Pixabay",
+  "tags": "the last shirt, dollar bill, 20 euro, folded, gift, money, currency, euro, cash, reserve, folding technique, money, euro, euro, euro, euro, euro",
+  "sintetico": false
+ },
+ {
+  "id": "pf496229",
+  "tipo": "foto",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro banknotes",
+  "origen": "https://pixabay.com/photos/money-cash-bills-currency-496229/",
+  "autor": "angelolucas",
+  "fuente": "Pixabay",
+  "tags": "money, cash, bills, currency, bank notes, euro, wealth, money, money, money, money, money",
+  "sintetico": false
+ },
+ {
+  "id": "pf761599",
+  "tipo": "foto",
+  "temas": [
+   "papeles",
+   "hacienda"
+  ],
+  "busqueda": "invoice receipt",
+  "origen": "https://pixabay.com/photos/accounting-report-credit-card-761599/",
+  "autor": "777546",
+  "fuente": "Pixabay",
+  "tags": "accounting, report, credit card, payment, charge, calculator, pen, math, finance, commerce, percentage, tax, refund, documents, business, insurance, accounting, accounting, accounting, accounting, accounting, report, payment, calculator, math, math, math, finance, tax, tax, refund, insurance, insurance",
+  "sintetico": false
+ },
+ {
+  "id": "pf5610295",
+  "tipo": "foto",
+  "temas": [
+   "papeles",
+   "tique"
+  ],
+  "busqueda": "invoice receipt",
+  "origen": "https://pixabay.com/photos/cash-register-printer-receipt-store-5610295/",
+  "autor": "AS_Photography",
+  "fuente": "Pixabay",
+  "tags": "cash register, printer, receipt, store, sale, bookkeeping, hotel, restaurant, order, vat, clean, sum, tax office, control, computer, accountancy, cash register, printer, receipt, receipt, receipt, receipt, receipt, vat",
+  "sintetico": false
+ },
+ {
+  "id": "pf1016299",
+  "tipo": "foto",
+  "temas": [
+   "papeles",
+   "hacienda"
+  ],
+  "busqueda": "invoice receipt",
+  "origen": "https://pixabay.com/photos/bookkeeper-accountant-office-coffee-1016299/",
+  "autor": "cloudhoreca",
+  "fuente": "Pixabay",
+  "tags": "bookkeeper, accountant, office, coffee, calculator, keyboard, pen, usb drive, invoice, company, paperwork, administration, accounting, work, desk, profit, paper, mouse, document, financial, finance, business, accountant, invoice, invoice, invoice, administration, administration, administration, administration, administration, accounting, accounting, accounting",
+  "sintetico": false
+ },
+ {
+  "id": "pf4655049",
+  "tipo": "foto",
+  "temas": [
+   "policia"
+  ],
+  "busqueda": "guardia civil",
+  "origen": "https://pixabay.com/photos/helicopter-aircraft-transport-4655049/",
+  "autor": "Chikilino",
+  "fuente": "Pixabay",
+  "tags": "helicopter, aircraft, transport, flight, rescue, emergency, aviation, propeller, safety, helicopter, helicopter, helicopter, helicopter, helicopter",
+  "sintetico": false
+ },
+ {
+  "id": "pf5302389",
+  "tipo": "foto",
+  "temas": [
+   "policia"
+  ],
+  "busqueda": "guardia civil",
+  "origen": "https://pixabay.com/photos/helicopter-propeller-rotor-drone-5302389/",
+  "autor": "Chikilino",
+  "fuente": "Pixabay",
+  "tags": "helicopter, propeller, rotor, drone, nature, aircraft, aviation, flight, fly, sky, air, flywheel, steering wheel, transport, pilot",
+  "sintetico": false
+ },
+ {
+  "id": "pf1489825",
+  "tipo": "foto",
+  "temas": [
+   "carrusel"
+  ],
+  "busqueda": "carousel horses",
+  "origen": "https://pixabay.com/photos/horse-carousel-ride-childhoood-1489825/",
+  "autor": "JessicaChristian",
+  "fuente": "Pixabay",
+  "tags": "horse, carousel, ride, hd wallpaper, childhoood, nature, carousel horse, fair, fog, field, 4k wallpaper",
+  "sintetico": false
+ },
+ {
+  "id": "pf168125",
+  "tipo": "foto",
+  "temas": [
+   "carrusel"
+  ],
+  "busqueda": "carousel horses",
+  "origen": "https://pixabay.com/photos/carousel-carnival-amusement-ride-168125/",
+  "autor": "44833",
+  "fuente": "Pixabay",
+  "tags": "carousel, carnival, amusement ride, merry-go-round, roundabout, funfair, amusement park, carousel, carousel, carousel, carousel, carousel, carnival, carnival, carnival, merry-go-round",
+  "sintetico": false
+ },
+ {
+  "id": "pf1492099",
+  "tipo": "foto",
+  "temas": [
+   "carrusel",
+   "noche"
+  ],
+  "busqueda": "carousel horses",
+  "origen": "https://pixabay.com/photos/carnival-carousel-ferris-wheel-1492099/",
+  "autor": "harutmovsisyan",
+  "fuente": "Pixabay",
+  "tags": "carnival, carousel, ferris wheel, merry-go-round, amusement rides, amusement park, park, motion, night, georgia, carnival, carnival, carnival, carnival, carnival, ferris wheel",
+  "sintetico": false
+ },
+ {
+  "id": "pf1265254",
+  "tipo": "foto",
+  "temas": [
+   "europa"
+  ],
+  "busqueda": "european parliament",
+  "origen": "https://pixabay.com/photos/european-parliament-strasbourg-patio-1265254/",
+  "autor": "hpgruesen",
+  "fuente": "Pixabay",
+  "tags": "european parliament, strasbourg, patio, houses of parliament, architecture, building, sightseeing, entrance, eu, ue, europe, european union, deputies, offices, management, alsace, european parliament, european union, european union, european union, european union, european union",
+  "sintetico": false
+ },
+ {
+  "id": "pf5180626",
+  "tipo": "foto",
+  "temas": [
+   "europa"
+  ],
+  "busqueda": "european parliament",
+  "origen": "https://pixabay.com/photos/the-european-parliament-in-strasbourg-5180626/",
+  "autor": "Endzeiter",
+  "fuente": "Pixabay",
+  "tags": "the european parliament in strasbourg, eu parliament, european parliament, strasbourg, 1 avenue du président, robert schuman, 67000 strasbourg, france, architecture, european city, deputies, building, alsace, historical, city, houses, property, european parliament, european parliament, european parliament, european parliament, european parliament, strasbourg",
+  "sintetico": false
+ },
+ {
+  "id": "pf5414752",
+  "tipo": "foto",
+  "temas": [
+   "europa"
+  ],
+  "busqueda": "european parliament",
+  "origen": "https://pixabay.com/photos/europe-palace-europe-flags-germany-5414752/",
+  "autor": "USA-Reiseblogger",
+  "fuente": "Pixabay",
+  "tags": "europe palace, europe, flags, germany, star, flag, eu, europe flag, european, eu flag, strasbourg, european union flag, country, euro flag, states of america, international, euro states, blow, eu, eu, eu, eu, eu, eu flag, eu flag, strasbourg, strasbourg, strasbourg, strasbourg, strasbourg",
+  "sintetico": false
+ },
+ {
+  "id": "pf3952068",
+  "tipo": "foto",
+  "temas": [
+   "ciudad"
+  ],
+  "busqueda": "madrid audiencia",
+  "origen": "https://pixabay.com/photos/madrid-city-road-sky-clouds-3952068/",
+  "autor": "c1n3ma",
+  "fuente": "Pixabay",
+  "tags": "madrid, city, nature, road, sky, clouds, building, urban, capital, street, cars",
+  "sintetico": false
+ },
+ {
+  "id": "pf719066",
+  "tipo": "foto",
+  "temas": [
+   "justicia"
+  ],
+  "busqueda": "gavel",
+  "origen": "https://pixabay.com/photos/hammer-books-law-dish-lawyer-719066/",
+  "autor": "succo",
+  "fuente": "Pixabay",
+  "tags": "hammer, books, law, dish, lawyer, paragraphs, regulation, court of justice, a book, §, code, law books, judge, order, rule, disposal, auction, law, law, law, law, law, lawyer, lawyer",
+  "sintetico": false
+ },
+ {
+  "id": "pf802301",
+  "tipo": "foto",
+  "temas": [
+   "justicia"
+  ],
+  "busqueda": "gavel",
+  "origen": "https://pixabay.com/photos/hammer-libra-dish-justice-law-802301/",
+  "autor": "succo",
+  "fuente": "Pixabay",
+  "tags": "hammer, libra, dish, justice, law, jurisdiction, paragraph, order, regulation, judge, justice, law, law, law, law, law, judge",
+  "sintetico": false
+ },
+ {
+  "id": "pf3577254",
+  "tipo": "foto",
+  "temas": [
+   "justicia"
+  ],
+  "busqueda": "gavel",
+  "origen": "https://pixabay.com/photos/gavel-hammer-justice-legal-judge-3577254/",
+  "autor": "QuinceCreative",
+  "fuente": "Pixabay",
+  "tags": "gavel, hammer, justice, legal, judge, auction, law, court, golden gavel, bid, symbol, judgment, mallet, verdict, sentence, legislation, authority, courthouse, decisions, punishment, gavel, justice, legal, legal, legal, judge, law, law, law, law, law, court",
+  "sintetico": false
+ },
+ {
+  "id": "pf580342",
+  "tipo": "foto",
+  "temas": [
+   "combustible"
+  ],
+  "busqueda": "receipt fuel",
+  "origen": "https://pixabay.com/photos/flame-gas-gas-flame-blue-hot-ring-580342/",
+  "autor": "Magnascan",
+  "fuente": "Pixabay",
+  "tags": "flame, gas, gas flame, blue, hot, ring, burner, danger, fire, propane, kitchen, cook, cooking, burning, butane, energy, heat, power, stove, warm, oven, domestic, fossil fuel, gas, gas, gas, gas, gas",
+  "sintetico": false
+ },
+ {
+  "id": "pf10229948",
+  "tipo": "foto",
+  "temas": [
+   "lujo"
+  ],
+  "busqueda": "luxury car",
+  "origen": "https://pixabay.com/photos/sports-car-luxury-car-classic-car-10229948/",
+  "autor": "alandsmann",
+  "fuente": "Pixabay",
+  "tags": "sports car, luxury car, classic car, retro design, blue car, convertible, exhaust, wheels, antique, collector car, taillights, expensive, rubber tires, paint, vintage, brand, asphalt road, outdoors, city, focus on car",
+  "sintetico": false
+ },
+ {
+  "id": "pf788747",
+  "tipo": "foto",
+  "temas": [
+   "lujo"
+  ],
+  "busqueda": "luxury car",
+  "origen": "https://pixabay.com/photos/auto-car-cadillac-oldtimer-788747/",
+  "autor": "JOEBU-ART",
+  "fuente": "Pixabay",
+  "tags": "auto, car, cadillac, oldtimer, car wallpapers, automotive, vehicle, american, classic, retro, vintage, automobile, old car",
+  "sintetico": false
+ },
+ {
+  "id": "pf4097480",
+  "tipo": "foto",
+  "temas": [
+   "lujo"
+  ],
+  "busqueda": "luxury car",
+  "origen": "https://pixabay.com/photos/oldtimer-ferrari-auto-retro-4097480/",
+  "autor": "pixel2013",
+  "fuente": "Pixabay",
+  "tags": "oldtimer, ferrari, auto, retro, automotive, classic, vehicle, vintage, nostalgia, luxury, old, style, old school, steering wheel, speedometer, ferrari, ferrari, auto, vintage, luxury, luxury, luxury, luxury, luxury",
+  "sintetico": false
+ },
+ {
+  "id": "pf389271",
+  "tipo": "foto",
+  "temas": [
+   "lujo"
+  ],
+  "busqueda": "villa pool",
+  "origen": "https://pixabay.com/photos/large-home-residential-house-389271/",
+  "autor": "GregoryButler",
+  "fuente": "Pixabay",
+  "tags": "large home, residential, house, architecture, modern, luxury, swimming pool, facade, house facade, exteriors, house exteriors, luxury house, real estate, expensive, upscale, design, lifestyle, house, house, house, house, house, real estate, real estate",
+  "sintetico": false
+ },
+ {
+  "id": "pf5055009",
+  "tipo": "foto",
+  "temas": [
+   "lujo"
+  ],
+  "busqueda": "villa pool",
+  "origen": "https://pixabay.com/photos/pool-house-luxury-swim-that-blue-5055009/",
+  "autor": "Engin_Akyurt",
+  "fuente": "Pixabay",
+  "tags": "pool, house, luxury, swim, that, blue, villa, design, architectural, architecture, external, housing, swimming, pool, pool, pool, pool, pool",
+  "sintetico": false
+ },
+ {
+  "id": "pf4555818",
+  "tipo": "foto",
+  "temas": [
+   "lujo"
+  ],
+  "busqueda": "villa pool",
+  "origen": "https://pixabay.com/photos/villa-property-bedroom-house-4555818/",
+  "autor": "innokurnia",
+  "fuente": "Pixabay",
+  "tags": "villa, property, bedroom, house, architecture, residence, residential, luxury, bali, travel, indoor, design, tropic, interior, room, modern, decor, lifestyle, apartment, living, home, furniture, pool, villa, villa, villa, villa, villa, property, bali, bali, bali, bali, pool",
+  "sintetico": false
+ },
+ {
+  "id": "pf1562445",
+  "tipo": "foto",
+  "temas": [
+   "policia"
+  ],
+  "busqueda": "police spain",
+  "origen": "https://pixabay.com/photos/mounted-police-policeman-horse-1562445/",
+  "autor": "bearinthenorth",
+  "fuente": "Pixabay",
+  "tags": "mounted police, nature, policeman, horse, madrid, area, plaza major"
+ },
+ {
+  "id": "pf6398127",
+  "tipo": "foto",
+  "temas": [
+   "policia"
+  ],
+  "busqueda": "police spain",
+  "origen": "https://pixabay.com/photos/car-police-car-police-cops-road-6398127/",
+  "autor": "baoway",
+  "fuente": "Pixabay",
+  "tags": "car, police car, car wallpapers, police, cops, road, travel"
+ },
+ {
+  "id": "px276520",
+  "tipo": "clip",
+  "temas": [
+   "policia"
+  ],
+  "busqueda": "id:276520",
+  "origen": "https://pixabay.com/videos/id-276520/",
+  "autor": "Mohamed_hassan",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "silhouette, police, officer, arrest, custody, law enforcement, crime, justice, man, uniform, green background, authority, security, legal, capture, enforcement, prisoner, suspect, handcuffs, chroma key, green screen"
+ },
+ {
+  "id": "pf7922915",
+  "tipo": "foto",
+  "temas": [
+   "policia"
+  ],
+  "busqueda": "police tape",
+  "origen": "https://pixabay.com/photos/police-policeman-safety-cast-7922915/",
+  "autor": "fugas3",
+  "fuente": "Pixabay",
+  "tags": "police, policeman, safety, cast, deployed, reach, surprise",
+  "sintetico": false
+ },
+ {
+  "id": "px123839",
+  "tipo": "clip",
+  "temas": [
+   "hacienda",
+   "inspector"
+  ],
+  "busqueda": "magnifying glass",
+  "origen": "https://pixabay.com/videos/id-123839/",
+  "autor": "Matias_Luge",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "magnifying glass, modelling, hobby, handcraft, paint brush, adhesive, seat, plastic",
+  "sintetico": false
+ },
+ {
+  "id": "pf424566",
+  "tipo": "foto",
+  "temas": [
+   "hacienda",
+   "inspector"
+  ],
+  "busqueda": "magnifying glass",
+  "origen": "https://pixabay.com/photos/magnifier-newspaper-history-glass-424566/",
+  "autor": "shotput",
+  "fuente": "Pixabay",
+  "tags": "magnifier, newspaper, history, glass, optics, observation, magnification, newspaper, newspaper, observation, observation, observation, observation, observation",
+  "sintetico": false
+ },
+ {
+  "id": "pf450691",
+  "tipo": "foto",
+  "temas": [
+   "inspector"
+  ],
+  "busqueda": "magnifying glass",
+  "origen": "https://pixabay.com/photos/magnifying-glass-enlargement-enlarge-450691/",
+  "autor": "422737",
+  "fuente": "Pixabay",
+  "tags": "magnifying glass, enlargement, enlarge, focus, glittering, metal, wood, noble, elegant, focus, focus, focus, focus, focus",
+  "sintetico": false
+ },
+ {
+  "id": "pf1590455",
+  "tipo": "foto",
+  "temas": [
+   "inspector"
+  ],
+  "busqueda": "fingerprint",
+  "origen": "https://pixabay.com/photos/data-security-keyboard-computer-1590455/",
+  "autor": "TheDigitalWay",
+  "fuente": "Pixabay",
+  "tags": "data, security, keyboard, computer, laptop, portable, fingerprint, burglary, stolen identity, password, virus, anonymous, data, security, security, security, fingerprint, fingerprint, fingerprint, fingerprint, fingerprint, anonymous",
+  "sintetico": false
+ },
+ {
+  "id": "px339863",
+  "tipo": "clip",
+  "temas": [
+   "inspector"
+  ],
+  "busqueda": "id:339863",
+  "origen": "https://pixabay.com/videos/id-339863/",
+  "autor": "flutie8211",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "surveillance, monitoring, camera, control, technology, watch, privacy, spy, recording, security, protection, guard, secure, safety, recognition, searching, search, investigation, find, discovery"
+ },
+ {
+  "id": "px107773",
+  "tipo": "clip",
+  "temas": [
+   "inspector"
+  ],
+  "busqueda": "id:107773",
+  "origen": "https://pixabay.com/videos/id-107773/",
+  "autor": "Animateon",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "camera, lens, cctv, focus, security, protection"
+ },
+ {
+  "id": "px345428",
+  "tipo": "clip",
+  "temas": [
+   "hacienda",
+   "banco"
+  ],
+  "busqueda": "server room",
+  "origen": "https://pixabay.com/videos/id-345428/",
+  "autor": "WhiteHatDesigner",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "technology, data, digital, cyberspace, server, network, futuristic, sci-fi, internet, computing, database, future, ai, glowing, abstract, matrix, tunnel, hallway, cyber, tech, information, system, connection, server room"
+ },
+ {
+  "id": "px377885",
+  "tipo": "clip",
+  "temas": [
+   "hacienda"
+  ],
+  "busqueda": "server room",
+  "origen": "https://pixabay.com/videos/id-377885/",
+  "autor": "mignic",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "servers, computers, it, busines, server room, technology"
+ },
+ {
+  "id": "pf2160321",
+  "tipo": "foto",
+  "temas": [
+   "hacienda"
+  ],
+  "busqueda": "server room",
+  "origen": "https://pixabay.com/photos/server-space-the-server-room-dark-2160321/",
+  "autor": "Schäferle",
+  "fuente": "Pixabay",
+  "tags": "server, space, the server room, dark, led, shining, mystical, template, artificially, neon, gray, basement, cellar, fog, flash, hardware, computer, data, to process, coloured, garish, tube, cold, light, seem to be, work, processing, satellite, connection, clever, nerd, professional, cabinets, server cabinets, it, information, technology, server, server, server, server, server, data"
+ },
+ {
+  "id": "px164603",
+  "tipo": "clip",
+  "temas": [
+   "papeles",
+   "inspector"
+  ],
+  "busqueda": "archive files",
+  "origen": "https://pixabay.com/videos/id-164603/",
+  "autor": "luciusfelix",
+  "fuente": "Pixabay",
+  "dur": 11,
+  "tags": "archive, old files, history, library",
+  "sintetico": false
+ },
+ {
+  "id": "px349087",
+  "tipo": "clip",
+  "temas": [
+   "papeles"
+  ],
+  "busqueda": "signing documents",
+  "origen": "https://pixabay.com/videos/id-349087/",
+  "autor": "MuhammadAhmad10",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "file, folder, document, cabinet, archive, spreadsheet, paper, law, libra, justice, weigh, judge, paragraph, balance",
+  "sintetico": false
+ },
+ {
+  "id": "pf2284501",
+  "tipo": "foto",
+  "temas": [
+   "papeles",
+   "inspector"
+  ],
+  "busqueda": "documents desk",
+  "origen": "https://pixabay.com/photos/meeting-business-architect-office-2284501/",
+  "autor": "mwitt1337",
+  "fuente": "Pixabay",
+  "tags": "meeting, business, architect, office, team, plan, blueprints, teamwork, group, people, project, workplace, table, desk, meeting, meeting, meeting, business, business, business, business, business, architect, office, office, office, office, team, team, teamwork, project, workplace",
+  "sintetico": false
+ },
+ {
+  "id": "px29431",
+  "tipo": "clip",
+  "temas": [
+   "ciudad",
+   "madrid"
+  ],
+  "busqueda": "madrid night",
+  "origen": "https://pixabay.com/videos/id-29431/",
+  "autor": "Carlos_Bonilla_Miranda",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "easter, madrid, christmas, night, city, cars, plaza, spain, parties, colorful, decoration, congrats"
+ },
+ {
+  "id": "px217381",
+  "tipo": "clip",
+  "temas": [
+   "ciudad",
+   "madrid"
+  ],
+  "busqueda": "spain",
+  "origen": "https://pixabay.com/videos/id-217381/",
+  "autor": "u_bjyc1i1rm9",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "flag, city, spain",
+  "sintetico": false
+ },
+ {
+  "id": "pf3021998",
+  "tipo": "foto",
+  "temas": [
+   "ciudad",
+   "noche"
+  ],
+  "busqueda": "night city spain",
+  "origen": "https://pixabay.com/photos/madrid-spain-road-plaza-del-callao-3021998/",
+  "autor": "Julius_Silver",
+  "fuente": "Pixabay",
+  "tags": "madrid, spain, road, plaza del callao, espana, españa, gran vía, city, dusk, urban, skyscraper, traffic, europe, capital city, madrid, madrid, madrid, madrid, madrid, spain, spain",
+  "sintetico": false
+ },
+ {
+  "id": "pf1999645",
+  "tipo": "foto",
+  "temas": [
+   "ciudad",
+   "noche"
+  ],
+  "busqueda": "night city spain",
+  "origen": "https://pixabay.com/photos/madrid-spain-torres-skyline-1999645/",
+  "autor": "jessiegarciasmith",
+  "fuente": "Pixabay",
+  "tags": "madrid, spain, torres, skyline, leaderboard, skyscraper, night, city, tourism, madrid, madrid, madrid, madrid, madrid",
+  "sintetico": false
+ },
+ {
+  "id": "px62216",
+  "tipo": "clip",
+  "temas": [
+   "trato"
+  ],
+  "busqueda": "handshake",
+  "origen": "https://pixabay.com/videos/id-62216/",
+  "autor": "drgbzt",
+  "fuente": "Pixabay",
+  "dur": 6,
+  "tags": "handshake, greeting, hello, deal, thanks, trust, welcome",
+  "sintetico": false
+ },
+ {
+  "id": "px387411",
+  "tipo": "clip",
+  "temas": [
+   "trato"
+  ],
+  "busqueda": "briefcase",
+  "origen": "https://pixabay.com/videos/id-387411/",
+  "autor": "Mohamed_hassan",
+  "fuente": "Pixabay",
+  "dur": 13,
+  "tags": "business meeting, silhouettes, team, office window, sunset, discussion, corporate, colleagues, briefcase, professional, communication, strategy, work, partnership, leadership, executive",
+  "sintetico": false
+ },
+ {
+  "id": "pf3213924",
+  "tipo": "foto",
+  "temas": [
+   "trato",
+   "papeles"
+  ],
+  "busqueda": "documents desk",
+  "origen": "https://pixabay.com/photos/teamwork-cooperation-brainstorming-3213924/",
+  "autor": "Mohamed_hassan",
+  "fuente": "Pixabay",
+  "tags": "teamwork, cooperation, brainstorming, business, finance, office, team, partners, flat lay, meeting, collaboration, corporation, management, support, team building, unity, teamwork, business, business, business, business, business, office, office, team, team, meeting",
+  "sintetico": false
+ },
+ {
+  "id": "px254922",
+  "tipo": "clip",
+  "temas": [
+   "justicia"
+  ],
+  "busqueda": "gavel",
+  "origen": "https://pixabay.com/videos/id-254922/",
+  "autor": "Mohamed_hassan",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "law, justice, courtroom, legal system, authority, decision-making, governance, gavel"
+ },
+ {
+  "id": "px54904",
+  "tipo": "clip",
+  "temas": [
+   "justicia"
+  ],
+  "busqueda": "gavel",
+  "origen": "https://pixabay.com/videos/id-54904/",
+  "autor": "tommyvideo",
+  "fuente": "Pixabay",
+  "dur": 13,
+  "tags": "law, court, auction, legal, gavel, lawyer, judge, justice, regulation, right, paragraph, rule, symbol, crime, books, attorney, paragraphs, clause, hammer"
+ },
+ {
+  "id": "pf898931",
+  "tipo": "foto",
+  "temas": [
+   "justicia"
+  ],
+  "busqueda": "courtroom",
+  "origen": "https://pixabay.com/photos/courtroom-benches-seats-law-898931/",
+  "autor": "12019",
+  "fuente": "Pixabay",
+  "tags": "courtroom, benches, seats, law, justice, lighting, wood, wooden, inside, indoors, architecture, jury, trial, courtroom, courtroom, courtroom, courtroom, courtroom, law, law"
+ },
+ {
+  "id": "pf1587300",
+  "tipo": "foto",
+  "temas": [
+   "justicia"
+  ],
+  "busqueda": "courtroom",
+  "origen": "https://pixabay.com/photos/judge-hammer-judgement-court-1587300/",
+  "autor": "Daniel_B_photos",
+  "fuente": "Pixabay",
+  "tags": "judge, hammer, judgement, court, council, crime, law, gavel, auction, tribunal, verdict, brown law, judge, judge, judge, court, court, court, court, law, law, law, law, law, gavel, auction, tribunal"
+ },
+ {
+  "id": "px238392",
+  "tipo": "clip",
+  "temas": [
+   "prision"
+  ],
+  "busqueda": "id:238392",
+  "origen": "https://pixabay.com/videos/id-238392/",
+  "autor": "Engin_Akyurt",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "fence, thorny, razor blade, sharp, barrier, anger, metal, security, protection, obstacle, wall, sky, prison, prisoner, captivity"
+ },
+ {
+  "id": "pf553836",
+  "tipo": "foto",
+  "temas": [
+   "prision"
+  ],
+  "busqueda": "prison cell",
+  "origen": "https://pixabay.com/photos/prison-prison-cell-jail-crime-553836/",
+  "autor": "Ichigo121212",
+  "fuente": "Pixabay",
+  "tags": "prison, prison cell, jail, crime, prisoner, criminal, cage, bar, justice, metal, law, sentence, security, lockup, locked, dark, closed, convict, captivity, penitentiary, imprisonment, alcatraz, san francisco, gray dark"
+ },
+ {
+  "id": "pf840062",
+  "tipo": "foto",
+  "temas": [
+   "prision"
+  ],
+  "busqueda": "jail bars",
+  "origen": "https://pixabay.com/photos/defense-attorney-defense-lawyer-840062/",
+  "autor": "diegoattorney",
+  "fuente": "Pixabay",
+  "tags": "defense attorney, defense lawyer, criminal defense lawyer"
+ },
+ {
+  "id": "px133501",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro banknotes",
+  "origen": "https://pixabay.com/videos/id-133501/",
+  "autor": "MASTERSYSTEM60",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "banknote, euro, silver, bank, 20 euro, bce, state, inflation, cash",
+  "sintetico": false
+ },
+ {
+  "id": "px133502",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro",
+  "origen": "https://pixabay.com/videos/id-133502/",
+  "autor": "MASTERSYSTEM60",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "europe, european central bank, money printing, inflation, bce, euro, recession, crash, silver, european flag, flag, quantitative easing",
+  "sintetico": false
+ },
+ {
+  "id": "px164394",
+  "tipo": "clip",
+  "temas": [
+   "dinero",
+   "lujo"
+  ],
+  "busqueda": "safe vault",
+  "origen": "https://pixabay.com/videos/id-164394/",
+  "autor": "Dimitri_K",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "gold, wealth, rich, fort, money, investment, finance, currency, economy, bank, treasure, golden, greed, safe, vault, reserve",
+  "sintetico": false
+ },
+ {
+  "id": "pf1005479",
+  "tipo": "foto",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro",
+  "origen": "https://pixabay.com/photos/money-banknotes-euro-banknote-1005479/",
+  "autor": "moerschy",
+  "fuente": "Pixabay",
+  "tags": "money, banknotes, euro, banknote, paper money, seem, lots, stack, euro sign, financial world, finance, currency, pay, blurred, 50 euro, 100 euro, 10 euro, 20 euro, euro, euro, euro, euro, euro",
+  "sintetico": false
+ },
+ {
+  "id": "px114254",
+  "tipo": "clip",
+  "temas": [
+   "lujo"
+  ],
+  "busqueda": "keys house",
+  "origen": "https://pixabay.com/videos/id-114254/",
+  "autor": "Kmeel_com",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "door, handle, entry, wood, house, inside, closed, key, wall",
+  "sintetico": false
+ },
+ {
+  "id": "pf6688945",
+  "tipo": "foto",
+  "temas": [
+   "lujo"
+  ],
+  "busqueda": "house keys",
+  "origen": "https://pixabay.com/photos/real-estate-homeownership-homebuying-6688945/",
+  "autor": "OleksandrPidvalnyi",
+  "fuente": "Pixabay",
+  "tags": "real estate, homeownership, homebuying, home, house, mortgage, investment, property, home insurance, home loan, apartment, housing, concept, real estate, real estate, real estate, real estate, real estate, mortgage, property",
+  "sintetico": false
+ },
+ {
+  "id": "px211152",
+  "tipo": "clip",
+  "temas": [
+   "lujo"
+  ],
+  "busqueda": "luxury villa",
+  "origen": "https://pixabay.com/videos/id-211152/",
+  "autor": "nuwaus",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "swimming pool, house, hotel, villa, outdoor, pool, water, nature, resort, vacation, leisure, architecture, interior, apartment, luxury, landscape",
+  "sintetico": false
+ },
+ {
+  "id": "px143861",
+  "tipo": "clip",
+  "temas": [
+   "lujo"
+  ],
+  "busqueda": "luxury villa",
+  "origen": "https://pixabay.com/videos/id-143861/",
+  "autor": "32215527",
+  "fuente": "Pixabay",
+  "dur": 5,
+  "tags": "house, villa, architecture, luxury home, modern, building, garden, mansion, sunny, window",
+  "sintetico": false
+ },
+ {
+  "id": "px47158",
+  "tipo": "clip",
+  "temas": [
+   "papeles",
+   "electronica"
+  ],
+  "busqueda": "keys house",
+  "origen": "https://pixabay.com/videos/id-47158/",
+  "autor": "Engin_Akyurt",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "computer, laptop, keyboard, to write, research, screen, keys, study, project, internet, technology, cafe, house, office, work, glasses, table, woman, girl, hands, fingers",
+  "sintetico": false
+ },
+ {
+  "id": "px2988",
+  "tipo": "clip",
+  "temas": [
+   "papeles",
+   "electronica"
+  ],
+  "busqueda": "online banking",
+  "origen": "https://pixabay.com/videos/id-2988/",
+  "autor": "starroom",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "ipad, imac, tablet, desktop, iphone, monitor, computer, display, mobile, network, technology, banking, paying, payment, people, retail, system, transaction, business, app, hand, buy, electronics, high-definition, industry, movie, search, analytics, youtube, office space, small business, ecommerce, e-learning, online shopping, information, data, digital marketing",
+  "sintetico": false
+ },
+ {
+  "id": "pf849825",
+  "tipo": "foto",
+  "temas": [
+   "papeles",
+   "electronica"
+  ],
+  "busqueda": "documents desk",
+  "origen": "https://pixabay.com/photos/student-typing-keyboard-text-849825/",
+  "autor": "StartupStockPhotos",
+  "fuente": "Pixabay",
+  "tags": "student, typing, keyboard, text, startup, people, students, office, strategy, work, technology, company, corporate, communication, young, plan, marketing, computer, design, professional, planning, internet, project, laptop, presentation, web, display, monitor, screen, digital, electronic, pc, modern, student, office, work, work, work, marketing, computer, computer, computer, computer, computer, laptop, laptop, laptop",
+  "sintetico": false
+ },
+ {
+  "id": "px13441",
+  "tipo": "clip",
+  "temas": [
+   "noche",
+   "ciudad"
+  ],
+  "busqueda": "night traffic",
+  "origen": "https://pixabay.com/videos/id-13441/",
+  "autor": "adege",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "lights, houses, streets, sissach, sissacher flue, snow, snow landscape, night, time lapse, timelapse, daybreak, move, vehicles, night shot, light traces, landscape, wintry, winter landscape, outlook, new zealand, traffic, strassem traffic, blue hour",
+  "sintetico": false
+ },
+ {
+  "id": "px3134",
+  "tipo": "clip",
+  "temas": [
+   "noche",
+   "ciudad"
+  ],
+  "busqueda": "city lights night",
+  "origen": "https://pixabay.com/videos/id-3134/",
+  "autor": "Life-Of-Vids",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "city, night, lights, urban, cityscape, skyline, architecture, skyscraper, downtown, business, metropolitan, evening, america, dark, live wallpaper",
+  "sintetico": false
+ },
+ {
+  "id": "px169445",
+  "tipo": "clip",
+  "temas": [
+   "electronica"
+  ],
+  "busqueda": "smartphone dark",
+  "origen": "https://pixabay.com/videos/id-169445/",
+  "autor": "magicmore",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "smart phone, mobile phone, scrolling, photos, night, cellphone, phone, online, social media, browsing, internet, app, application, screen, dark room"
+ },
+ {
+  "id": "px204527",
+  "tipo": "clip",
+  "temas": [
+   "electronica"
+  ],
+  "busqueda": "text message phone",
+  "origen": "https://pixabay.com/videos/id-204527/",
+  "autor": "conte_public",
+  "fuente": "Pixabay",
+  "dur": 8,
+  "tags": "smartphone, cellphone, text, message, woman, discuss, technology"
+ },
+ {
+  "id": "px38084",
+  "tipo": "clip",
+  "temas": [
+   "electronica"
+  ],
+  "busqueda": "phone hand night",
+  "origen": "https://pixabay.com/videos/id-38084/",
+  "autor": "mephala1980",
+  "fuente": "Pixabay",
+  "dur": 8,
+  "tags": "woman, phone, smartphone, technology, mobile, telephone, cellphone, person, female, wireless, device, media, communication, people, holding, business"
+ },
+ {
+  "id": "px14900",
+  "tipo": "clip",
+  "temas": [
+   "banco"
+  ],
+  "busqueda": "data network",
+  "origen": "https://pixabay.com/videos/id-14900/",
+  "autor": "cipnt",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "network, internet, data, switch, router, cabinet, ethernet, equipment, connection, server, cable, rack, networking, lan, technology"
+ },
+ {
+  "id": "px47802",
+  "tipo": "clip",
+  "temas": [
+   "electronica",
+   "banco"
+  ],
+  "busqueda": "data network",
+  "origen": "https://pixabay.com/videos/id-47802/",
+  "autor": "ChristianBodhi",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "matrix, computer, network, communication, code, software, programming, technology, web, security, tech, networking, information, data, digital, social network, artificial intelligence"
+ },
+ {
+  "id": "pf2665795",
+  "tipo": "foto",
+  "temas": [
+   "gasolinera",
+   "noche"
+  ],
+  "busqueda": "petrol station",
+  "origen": "https://pixabay.com/photos/gas-station-night-time-night-2665795/",
+  "autor": "chapay",
+  "fuente": "Pixabay",
+  "tags": "gas station, night time, night, black time, gas station, gas station, gas station, gas station, gas station",
+  "sintetico": false
+ },
+ {
+  "id": "pf6999638",
+  "tipo": "foto",
+  "temas": [
+   "gasolinera",
+   "combustible"
+  ],
+  "busqueda": "petrol station",
+  "origen": "https://pixabay.com/photos/fuel-gas-station-refueling-gas-6999638/",
+  "autor": "Engin_Akyurt",
+  "fuente": "Pixabay",
+  "tags": "fuel, gas station, refueling, gas, gasoline, car wallpapers, gasoline station, car",
+  "sintetico": false
+ },
+ {
+  "id": "pf4402755",
+  "tipo": "foto",
+  "temas": [
+   "gasolinera"
+  ],
+  "busqueda": "fuel pump",
+  "origen": "https://pixabay.com/photos/fuel-bowser-petrol-bowser-4402755/",
+  "autor": "photographybyrobd",
+  "fuente": "Pixabay",
+  "tags": "fuel-bowser, petrol-bowser, gas-station, fuel-station, old, street, town, travel, power, sign, fuel-pump, highway, automobile, gasoline, garage, drive, abandoned, transportation, vintage, car, car wallpapers, rusty, road",
+  "sintetico": false
+ },
+ {
+  "id": "pf4402756",
+  "tipo": "foto",
+  "temas": [
+   "gasolinera"
+  ],
+  "busqueda": "fuel pump",
+  "origen": "https://pixabay.com/photos/fuel-bowser-petrol-bowser-4402756/",
+  "autor": "photographybyrobd",
+  "fuente": "Pixabay",
+  "tags": "fuel-bowser, petrol-bowser, gas-station, car wallpapers, fuel-station, old, street, town, travel, power, sign, fuel-pump, highway, automobile, gasoline, garage, drive, abandoned, transportation, vintage, car, rusty, road",
+  "sintetico": false
+ },
+ {
+  "id": "pf4803197",
+  "tipo": "foto",
+  "temas": [
+   "barco"
+  ],
+  "busqueda": "oil tanker ship",
+  "origen": "https://pixabay.com/photos/ship-vessel-boat-sail-nautical-4803197/",
+  "autor": "papazachariasa",
+  "fuente": "Pixabay",
+  "tags": "ship, vessel, boat, sail, nautical, sea, ocean, sailboat, water, nature, maritime, blue, marine, travel, commercial, board, cargo, port, horizon",
+  "sintetico": false
+ },
+ {
+  "id": "pf7338168",
+  "tipo": "foto",
+  "temas": [
+   "barco"
+  ],
+  "busqueda": "oil tanker ship",
+  "origen": "https://pixabay.com/photos/cargo-ship-sunset-sea-ship-ocean-7338168/",
+  "autor": "analogicus",
+  "fuente": "Pixabay",
+  "tags": "cargo ship, sunset, sea, ship, ocean, freighter ship, transport, technology, nature, coast, container ship, logistics",
+  "sintetico": false
+ },
+ {
+  "id": "pf7706269",
+  "tipo": "foto",
+  "temas": [
+   "barco"
+  ],
+  "busqueda": "oil tanker ship",
+  "origen": "https://pixabay.com/photos/cargo-ship-sunset-sea-ship-ocean-7706269/",
+  "autor": "analogicus",
+  "fuente": "Pixabay",
+  "tags": "cargo ship, sunset, sea, ship, ocean, transport, technology, coast, nature, logistics, freighter, afterglow",
+  "sintetico": false
+ },
+ {
+  "id": "pf4426675",
+  "tipo": "foto",
+  "temas": [
+   "barco",
+   "puerto"
+  ],
+  "busqueda": "oil tanker ship",
+  "origen": "https://pixabay.com/photos/ships-the-transport-of-the-fuel-oil-4426675/",
+  "autor": "Marcos-Photographer",
+  "fuente": "Pixabay",
+  "tags": "ships, the transport of the fuel, oil, petroleum, the refinery, fuel, gas, power, commercial, technology, dock, tanker, industry, charge, porto, transport, industrial, petroleum, petroleum, petroleum, petroleum, petroleum",
+  "sintetico": false
+ },
+ {
+  "id": "pf7416758",
+  "tipo": "foto",
+  "temas": [
+   "barco",
+   "deposito"
+  ],
+  "busqueda": "oil terminal",
+  "origen": "https://pixabay.com/photos/houses-fjord-sea-mountains-tanker-7416758/",
+  "autor": "Bernhard_Schuermann",
+  "fuente": "Pixabay",
+  "tags": "houses, fjord, sea, mountains, tanker, tank farm, nature, norway, scandinavia",
+  "sintetico": false
+ },
+ {
+  "id": "pf5143272",
+  "tipo": "foto",
+  "temas": [
+   "deposito",
+   "puerto"
+  ],
+  "busqueda": "oil terminal",
+  "origen": "https://pixabay.com/photos/rotterdam-cargo-port-container-5143272/",
+  "autor": "ValeriiIavtushenko",
+  "fuente": "Pixabay",
+  "tags": "rotterdam, cargo, port, container, freight, industry, export, shipping, logistics, delivery, trade, logistic, import, ship, transport, loading, sky, sea, transportation, water, vessel, maritime, shipment, cranes, netherlands, nature, blue industry",
+  "sintetico": false
+ },
+ {
+  "id": "pf81536",
+  "tipo": "foto",
+  "temas": [
+   "deposito"
+  ],
+  "busqueda": "oil terminal",
+  "origen": "https://pixabay.com/photos/persian-gulf-walkway-sky-clouds-81536/",
+  "autor": "12019",
+  "fuente": "Pixabay",
+  "tags": "persian gulf, walkway, sky, clouds, sea, ocean, water, military, navy, oil, terminals, nature, processing, flow, industry, buildings",
+  "sintetico": false
+ },
+ {
+  "id": "pf3174093",
+  "tipo": "foto",
+  "temas": [
+   "deposito",
+   "noche"
+  ],
+  "busqueda": "oil terminal",
+  "origen": "https://pixabay.com/photos/sunset-industry-sea-ship-water-3174093/",
+  "autor": "hakbar1982",
+  "fuente": "Pixabay",
+  "tags": "sunset, industry, sea, ship, water, energy, sky, boat, evening, harbor, pier, fuel, transportation system, petroleum, dusk, nature, dawn, pollution, river, watercraft, refinery, brown energy, brown boat, brown pollution, brown industry",
+  "sintetico": false
+ },
+ {
+  "id": "pf3578297",
+  "tipo": "foto",
+  "temas": [
+   "cisterna",
+   "camiones"
+  ],
+  "busqueda": "tank truck",
+  "origen": "https://pixabay.com/photos/peterbilt-truck-tractor-tanker-3578297/",
+  "autor": "ElyPenner",
+  "fuente": "Pixabay",
+  "tags": "peterbilt, truck, tractor, tanker, transport, blue, smoke, industrial, commercial, chrome, freight, road, crude, oil, lorry, cargo, diesel, peterbilt, peterbilt, peterbilt, peterbilt, truck, truck, truck, truck, truck, tractor, tractor, tanker, tanker, tanker, diesel, diesel, diesel, diesel",
+  "sintetico": false
+ },
+ {
+  "id": "pf602567",
+  "tipo": "foto",
+  "temas": [
+   "cisterna",
+   "camiones"
+  ],
+  "busqueda": "tank truck",
+  "origen": "https://pixabay.com/photos/truck-semi-trailer-usa-602567/",
+  "autor": "chrissharkman",
+  "fuente": "Pixabay",
+  "tags": "truck, semi-trailer, usa, towing vehicle, red, yellow, violet, summer, sunny, traffic, carriage of goods, nature, tank truck, transport, parking spot",
+  "sintetico": false
+ },
+ {
+  "id": "pf1181063",
+  "tipo": "foto",
+  "temas": [
+   "cisterna"
+  ],
+  "busqueda": "tank truck",
+  "origen": "https://pixabay.com/photos/truck-road-highway-desert-1181063/",
+  "autor": "janeb13",
+  "fuente": "Pixabay",
+  "tags": "truck, road, highway, desert, nature, transport",
+  "sintetico": false
+ },
+ {
+  "id": "pf7768312",
+  "tipo": "foto",
+  "temas": [
+   "deposito"
+  ],
+  "busqueda": "pipeline",
+  "origen": "https://pixabay.com/photos/pipe-system-tube-construction-site-7768312/",
+  "autor": "Kranich17",
+  "fuente": "Pixabay",
+  "tags": "pipe system, tube, construction site, light, cable, industry, system, connection, flow through, embarrassed, plug-in system, round, circles, channel, industry, industry, industry, industry, industry, circles, circles",
+  "sintetico": false
+ },
+ {
+  "id": "pf9562428",
+  "tipo": "foto",
+  "temas": [
+   "deposito",
+   "refineria"
+  ],
+  "busqueda": "pipeline",
+  "origen": "https://pixabay.com/photos/industry-port-rhine-ship-9562428/",
+  "autor": "Tho-Ge",
+  "fuente": "Pixabay",
+  "tags": "industry, port, rhine, ship, industrial port, cologne",
+  "sintetico": false
+ },
+ {
+  "id": "pf6226244",
+  "tipo": "foto",
+  "temas": [
+   "deposito",
+   "refineria",
+   "noche"
+  ],
+  "busqueda": "pipeline",
+  "origen": "https://pixabay.com/photos/sunset-factory-buildings-6226244/",
+  "autor": "tasukaran",
+  "fuente": "Pixabay",
+  "tags": "sunset, factory, buildings, nature, illuminated, industrial, industrial plant, pollution",
+  "sintetico": false
+ },
+ {
+  "id": "pf7026489",
+  "tipo": "foto",
+  "temas": [
+   "refineria",
+   "noche"
+  ],
+  "busqueda": "refinery night",
+  "origen": "https://pixabay.com/photos/factory-industrial-production-7026489/",
+  "autor": "yamabon",
+  "fuente": "Pixabay",
+  "tags": "factory, industrial, production, manufacture, air pollution, factory, factory, manufacture, manufacture, air pollution, air pollution, air pollution, air pollution, air pollution",
+  "sintetico": false
+ },
+ {
+  "id": "pf1769429",
+  "tipo": "foto",
+  "temas": [
+   "refineria",
+   "noche"
+  ],
+  "busqueda": "refinery night",
+  "origen": "https://pixabay.com/photos/plant-night-view-industrial-pipe-1769429/",
+  "autor": "koshinuke_mcfly",
+  "fuente": "Pixabay",
+  "tags": "plant, night view, nature, industrial, pipe, refinery, building",
+  "sintetico": false
+ },
+ {
+  "id": "pf7527769",
+  "tipo": "foto",
+  "temas": [
+   "refineria",
+   "noche"
+  ],
+  "busqueda": "refinery night",
+  "origen": "https://pixabay.com/photos/industrial-plant-rain-mist-night-7527769/",
+  "autor": "tasukaran",
+  "fuente": "Pixabay",
+  "tags": "industrial plant, rain, mist, night, nature, lights, evening",
+  "sintetico": false
+ },
+ {
+  "id": "pf4668541",
+  "tipo": "foto",
+  "temas": [
+   "refineria",
+   "noche"
+  ],
+  "busqueda": "refinery night",
+  "origen": "https://pixabay.com/photos/night-view-panorama-plant-4668541/",
+  "autor": "Kanenori",
+  "fuente": "Pixabay",
+  "tags": "night view, panorama, plant, oil-related plant, nature, architecture, metal, osaka bay shore area, japan",
+  "sintetico": false
+ },
+ {
+  "id": "pf406905",
+  "tipo": "foto",
+  "temas": [
+   "refineria"
+  ],
+  "busqueda": "petrochemical",
+  "origen": "https://pixabay.com/photos/industry-industrial-fabric-chimneys-406905/",
+  "autor": "Life-Of-Pix",
+  "fuente": "Pixabay",
+  "tags": "industry, industrial, fabric, chimneys, manufacturing, factory, manufacture, power plant, pollution, production, environment, technology, engineering, refinery, petrochemical, chemistry, construction, chemical, machines, equipment, cranes, metal, steel, structures, blue technology, blue construction, blue plant, blue plants, blue metal, blue power, blue pollution, blue chemistry, blue industry, manufacturing, manufacturing, manufacturing, manufacturing, manufacturing, factory, manufacture, power plant, power plant, power plant, refinery, refinery, petrochemical, chemical",
+  "sintetico": false
+ },
+ {
+  "id": "pf1593842",
+  "tipo": "foto",
+  "temas": [
+   "refineria",
+   "noche"
+  ],
+  "busqueda": "petrochemical",
+  "origen": "https://pixabay.com/photos/factory-night-smoke-industry-plant-1593842/",
+  "autor": "ClickerHappy",
+  "fuente": "Pixabay",
+  "tags": "factory, night, smoke, industry, plant, industrial, metal, technology, production, manufacturing, nature, environment, tower, steel, construction, gas, power, business, energy, chemical, chemistry, building, chimney, petrochemical, pollution, oil, storage, rails",
+  "sintetico": false
+ },
+ {
+  "id": "pf525119",
+  "tipo": "foto",
+  "temas": [
+   "refineria"
+  ],
+  "busqueda": "petrochemical",
+  "origen": "https://pixabay.com/photos/industry-industrial-plant-525119/",
+  "autor": "127071",
+  "fuente": "Pixabay",
+  "tags": "industry, industrial plant, petrochemicals, refinery, environmental pollution, tube, industrial park, sasol, brunsbüttel germany, industry, industry, industry, industry, industry, refinery, refinery, refinery, refinery",
+  "sintetico": false
+ },
+ {
+  "id": "pf331992",
+  "tipo": "foto",
+  "temas": [
+   "combustible",
+   "gasolinera"
+  ],
+  "busqueda": "diesel fuel",
+  "origen": "https://pixabay.com/photos/refuel-automobile-gas-station-331992/",
+  "autor": "goiwara",
+  "fuente": "Pixabay",
+  "tags": "refuel, automobile, gas station, energy, gas pump, petrol, fuel, diesel, gas station, gas station, petrol, petrol, diesel, diesel, diesel, diesel, diesel",
+  "sintetico": false
+ },
+ {
+  "id": "pf996617",
+  "tipo": "foto",
+  "temas": [
+   "combustible"
+  ],
+  "busqueda": "diesel fuel",
+  "origen": "https://pixabay.com/photos/petrol-gasoline-diesel-gas-996617/",
+  "autor": "ClickerHappy",
+  "fuente": "Pixabay",
+  "tags": "petrol, gasoline, diesel, gas, car wallpapers, automotive, prices, oil, fuel, industry, station, energy, petroleum, auto, pump, benzine, gas station, car, nozzle, oil and gas, gas pump, refueling, pollution, oil and gas industry, motor, service, environment",
+  "sintetico": false
+ },
+ {
+  "id": "pf4978824",
+  "tipo": "foto",
+  "temas": [
+   "combustible",
+   "gasolinera"
+  ],
+  "busqueda": "diesel fuel",
+  "origen": "https://pixabay.com/photos/gas-station-gas-pump-refuel-diesel-4978824/",
+  "autor": "planet_fox",
+  "fuente": "Pixabay",
+  "tags": "gas station, gas pump, refuel, diesel, fuel pump, fuel, tank, gasoline price, gas station, gas station, gas station, gas station, gas station, gas pump, diesel, diesel, diesel, fuel, fuel, fuel, fuel",
+  "sintetico": false
+ },
+ {
+  "id": "pf385506",
+  "tipo": "foto",
+  "temas": [
+   "hacienda",
+   "papeles"
+  ],
+  "busqueda": "tax",
+  "origen": "https://pixabay.com/photos/calculator-calculation-insurance-385506/",
+  "autor": "stevepb",
+  "fuente": "Pixabay",
+  "tags": "calculator, calculation, insurance, finance, accounting, pen, fountain pen, investment, office, work, taxes, calculator, insurance, insurance, finance, finance, finance, finance, finance, accounting, accounting, accounting, investment, taxes",
+  "sintetico": false
+ },
+ {
+  "id": "pf948603",
+  "tipo": "foto",
+  "temas": [
+   "hacienda",
+   "dinero"
+  ],
+  "busqueda": "tax",
+  "origen": "https://pixabay.com/photos/coins-currency-investment-insurance-948603/",
+  "autor": "stevepb",
+  "fuente": "Pixabay",
+  "tags": "coins, currency, investment, insurance, cash, banking, financial, business, money, success, save money concept, save money, savings, stack of money, investment concept, commerce, money background, pen, biro, ballpoint, finance, office, economy, tax, investment, insurance, insurance, insurance, money, money, money, money, money, money background, finance, economy, tax, tax, tax",
+  "sintetico": false
+ },
+ {
+  "id": "pf1015125",
+  "tipo": "foto",
+  "temas": [
+   "papeles",
+   "hacienda"
+  ],
+  "busqueda": "accounting documents",
+  "origen": "https://pixabay.com/photos/coins-calculator-budget-1015125/",
+  "autor": "stevepb",
+  "fuente": "Pixabay",
+  "tags": "coins, calculator, budget, household budget, money, cash, currency, saving, accounting, market, calculation, earning, planning, income, finance, shopping, cost of living, inflation, spending, financial planning, save money concept, business, save money, saving money, food shopping, thrift, balance, careful, manage, budget, budget, budget, money, money, inflation, inflation, inflation, inflation, inflation",
+  "sintetico": false
+ },
+ {
+  "id": "pf1680905",
+  "tipo": "foto",
+  "temas": [
+   "papeles"
+  ],
+  "busqueda": "accounting documents",
+  "origen": "https://pixabay.com/photos/new-year-calculator-calculation-1680905/",
+  "autor": "stevepb",
+  "fuente": "Pixabay",
+  "tags": "new year, calculator, calculation, insurance, finance, accounting, pen, investment, office, work, taxes, business, graphs, money, financial, tax, analysis, planning, return, income, economy, paperwork",
+  "sintetico": false
+ },
+ {
+  "id": "pf1428230",
+  "tipo": "foto",
+  "temas": [
+   "papeles"
+  ],
+  "busqueda": "accounting documents",
+  "origen": "https://pixabay.com/photos/ledger-accounting-business-money-1428230/",
+  "autor": "cpastrick",
+  "fuente": "Pixabay",
+  "tags": "ledger, accounting, business, money, balance, financial, debits, payments, finance, recording, receipts, paperwork, retro, records, old, brown business, brown money, brown finance, brown balance, brown company, brown retro, brown accounting, brown old, ledger, ledger, ledger, accounting, accounting, accounting, accounting, accounting",
+  "sintetico": false
+ },
+ {
+  "id": "pf730681",
+  "tipo": "foto",
+  "temas": [
+   "oficina",
+   "fantasma"
+  ],
+  "busqueda": "empty office",
+  "origen": "https://pixabay.com/photos/office-sitting-room-executive-730681/",
+  "autor": "MagicDesk",
+  "fuente": "Pixabay",
+  "tags": "office, sitting room, executive, business, desk, workplace, furniture, corporate, table, office interiors, interior design, interior decoration, office furniture, office, office, office, office, office",
+  "sintetico": false
+ },
+ {
+  "id": "pf2181920",
+  "tipo": "foto",
+  "temas": [
+   "oficina",
+   "fantasma"
+  ],
+  "busqueda": "empty office",
+  "origen": "https://pixabay.com/photos/bricks-chairs-classroom-empty-2181920/",
+  "autor": "Pexels",
+  "fuente": "Pixabay",
+  "tags": "bricks, chairs, classroom, empty, office, room, tables, wall, brick walls, office, office, office, office, office",
+  "sintetico": false
+ },
+ {
+  "id": "pf2181916",
+  "tipo": "foto",
+  "temas": [
+   "oficina",
+   "fantasma"
+  ],
+  "busqueda": "empty office",
+  "origen": "https://pixabay.com/photos/chairs-empty-office-room-table-2181916/",
+  "autor": "Pexels",
+  "fuente": "Pixabay",
+  "tags": "chairs, empty, office, room, table, windows, furniture, meeting room, conference room, interior design, minimalist, minimalistic, interior decoration, office, office, office, office, office",
+  "sintetico": false
  }
 ]
