@@ -197,7 +197,7 @@ def carta(img, u, D, p):
     for c in p['capas']:
         tipo = c[0]
         if tipo == 'ruta':
-            _, pts, col, t0, t1, etiq, dashed = c
+            _, pts, col, t0, t1, etiq, dashed = c[:7]
             k = cl((u - t0) / max(t1 - t0, 0.01))
             if k <= 0:
                 continue
@@ -221,8 +221,8 @@ def carta(img, u, D, p):
             for q in seg[1:-1]:
                 tri(d, q[0], q[1], 16, col)
             if etiq and k > 0.3:
-                ex, ey = seg[0] if len(c) < 8 else seg[0]
-                lx, ly = seg[1][0] + 30, seg[1][1] - 70
+                dx, dy = c[7] if len(c) > 7 else (30, -70)
+                lx, ly = seg[1][0] + dx, seg[1][1] + dy
                 a_ = int(255 * cl((k - 0.3) / 0.3))
                 for i, ln in enumerate(etiq.split('\n')):
                     d.text((lx, ly + i * 34), ln, font=F(B6B if i == 0 else B6, 28 if i == 0 else 24), fill=col + (a_,))
@@ -323,7 +323,9 @@ def telemetria(img, u, D, p):
         parp = 255 if (int(u * 4) % 2 == 0 or rest > 2) else 140
         d.text((W - 540, 182), f"T−00:{int(math.ceil(rest)):02d}", font=F(B6B, 84), fill=RED + (parp,))
     if p.get('fecha'):
-        d.text((110, H - 150), p['fecha'], font=F(B6B, 40), fill=CYAN + (255,))
+        ft = F(B6B, 40); wf = tw(p['fecha'], ft)
+        d.rectangle([90, H - 166, 130 + wf, H - 96], fill=NAVY + (200,))
+        d.text((110, H - 150), p['fecha'], font=ft, fill=CYAN + (255,))
     return pegar(img, L, a)
 
 
@@ -868,8 +870,11 @@ class MotorJA(M.Motor):
             z = 1.02; cw, ch = W / z, H / z
             x0 = min(max((W - cw) / 2 + sx, 0), W - cw); y0 = min(max((H - ch) / 2 + sy, 0), H - ch)
             img = img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+        central = any(e['t0'] - 0.2 <= t < e['t1'] + 0.2 for e in self.ev if e['tipo'] in M.CENTRALES)
         for ev in self.ev:
             if ev['tipo'] in ('cajanegra', 'progreso') and ev['t0'] <= t < ev['t1']:
+                if ev['tipo'] == 'cajanegra' and central and not (0 <= t - ev['t0'] - ev['p'].get('abre', 1e9) < 3.0):
+                    continue
                 img = M.ANIM[ev['tipo']](img, t - ev['t0'], ev['t1'] - ev['t0'], ev.get('p', {}))
         a = np.asarray(img).astype(np.float32)
         a = a * self.vig + self.grano[int(t * 4) % 6] * 0.6

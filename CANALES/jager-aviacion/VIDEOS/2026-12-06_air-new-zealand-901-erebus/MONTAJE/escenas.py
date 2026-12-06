@@ -24,8 +24,11 @@ COMODIN = ['antartida', 'hielo', 'nubes', 'aereo', 'avion', 'blanco']
 
 def pool(vid):
     cat = json.load(open(os.path.join(vid, 'MATERIAL', 'catalogo.json')))
-    return [dict(id=x['id'], temas=x['temas'], rec=REC if (x['tipo'] == 'ia' or x.get('sintetico')) else None)
-            for x in cat if not x.get('descartado')]
+    rv = os.path.join(vid, 'MATERIAL', 'revision.json')     # revisión en hoja de contactos (descartes y temas corregidos)
+    rv = json.load(open(rv)) if os.path.exists(rv) else {'descartes': [], 'retemas': {}}
+    fuera = set(rv['descartes'])
+    return [dict(id=x['id'], temas=rv['retemas'].get(x['id'], x['temas']), rec=REC if (x['tipo'] == 'ia' or x.get('sintetico')) else None)
+            for x in cat if x['id'] not in fuera and not x.get('descartado')]
 
 
 # ritmo: 1,4 s en el gancho, 1,8 s en revelaciones, 2,0 s (máx. del motor) en el resto
@@ -161,7 +164,7 @@ def construir(L):
                         ('volcan', J.EREBUS, ('MONTE EREBUS', 'volcán activo'), 6.5), ('base', J.MCMURDO, 'McMURDO · SCOTT BASE', 9.0)])),
         V('ja_carta', 'El 9 de noviembre', hasta='La víspera del vuelo',
           p=dict(cams=[(0, 166.6, -77.5, 650)], capas=[('costa', J.VICTORIA, 0), ('isla', J.ROSS, 0), ('volcan', J.EREBUS, ('EREBUS',), 0),
-                                                         ('base', J.MCMURDO, 'McMURDO', 0), ('ruta', J.RUTA_REUNION, J.CYAN, 1.5, 4.0, 'RUTA DE LA REUNIÓN\n9 NOV 1979', False),
+                                                         ('base', J.MCMURDO, 'McMURDO', 0), ('ruta', J.RUTA_REUNION, J.CYAN, 1.5, 4.0, 'RUTA DE LA REUNIÓN\n9 NOV 1979', False, (-400, -40)),
                                                          ('cota', (165.3, -77.53), J.EREBUS, '≈ 40 km', 6.5)])),
         V('ja_etiqueta', 'alguien había tecleado mal una coordenada', dur=4.0, p=dict(texto='ERROR DE TECLEO AL INFORMATIZAR LA RUTA')),
         V('ja_rotulo', 'esa línea ya no iba a ser verdad', dur=3.0, p=dict(lineas=['ESA LÍNEA', ('YA NO ERA VERDAD', J.MAG)], y=360, size=130, stagger=0.5)),
@@ -169,7 +172,7 @@ def construir(L):
         V('ja_capitulo', 'La madrugada del vuelo', dur=2.4, p=dict(titulo='LA MADRUGADA', sub='PUNTO DE RUTA 2 · NOCHE')),
         V('ja_carta', 'Ese cambio movió', hasta='Visto desde una oficina',
           p=dict(cams=[(0, 166.6, -77.5, 650)], capas=[('costa', J.VICTORIA, 0), ('isla', J.ROSS, 0), ('volcan', J.EREBUS, ('MONTE EREBUS',), 0),
-                                                         ('ruta', J.RUTA_REUNION, J.CYAN, 0, 0.3, 'RUTA DE LA REUNIÓN', False),
+                                                         ('ruta', J.RUTA_REUNION, J.CYAN, 0, 0.3, 'RUTA DE LA REUNIÓN', False, (-400, -40)),
                                                          ('ruta', J.RUTA_CARGADA, J.MAG, 1.0, 3.2, 'RUTA CARGADA\n28 NOV · MADRUGADA', True),
                                                          ('cota', (165.3, -77.53), J.EREBUS, '+40 km', 3.4)])),
         V('ja_etiqueta', 'Y a la tripulación no se le avisó', dur=4.0, p=dict(texto='LA TRIPULACIÓN NO FUE INFORMADA', color=J.RED)),
@@ -217,7 +220,7 @@ def construir(L):
           p=dict(izq='CONSPIRACIÓN', der='CAUSA:\nCAMBIO DE RUTA SIN AVISO', cae='izq', titulo='CONSEJO PRIVADO · 1983')),
         V('ja_carta', 'Los pilotos no fueron perfectos', hasta='Y el vuelo 901 dejó huella',
           p=dict(cams=[(0, 166.6, -77.5, 650)], capas=[('costa', J.VICTORIA, 0), ('isla', J.ROSS, 0), ('volcan', J.EREBUS, ('EREBUS',), 0),
-                 ('ruta', J.RUTA_REUNION, J.CYAN, 0, 0.6, 'LO QUE LES ENSEÑARON', False), ('ruta', J.RUTA_CARGADA, J.MAG, 3.0, 4.5, 'LO QUE LLEVABA EL AVIÓN', True),
+                 ('ruta', J.RUTA_REUNION, J.CYAN, 0, 0.6, 'LO QUE LES ENSEÑARON', False, (-420, 40)), ('ruta', J.RUTA_CARGADA, J.MAG, 3.0, 4.5, 'LO QUE LLEVABA EL AVIÓN', True, (60, -120)),
                  ('texto', (1180, 860), '+ DESCENSO BAJO LAS NUBES  + WHITEOUT', J.AMB, 7.0, 34)])),
         V('ja_rotulo', 'Hoy, un avión que vuela', dur=3.2, p=dict(lineas=['HOY, EL AVISO', ('LLEGA MUCHO ANTES', J.CYAN)], y=360, size=130, stagger=0.5)),
         # CIERRE
