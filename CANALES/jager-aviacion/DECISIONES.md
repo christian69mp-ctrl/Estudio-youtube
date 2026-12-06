@@ -39,3 +39,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Ganadoras del canal (API, 30/11): Helios 522 «TODOS DORMIDOS» (1.959 vistas, el largo más visto), Germanwings «¡ABRE LA PUERTA!» (655), Andes «72 DÍAS SOLOS» (351).
 - Patrón: avión completo y grande, centrado, a toda la imagen; a menudo **vista en corte (cutaway) del fuselaje** que enseña el interior (pasajeros, cabina, tripulación) donde está el drama; paisaje real del suceso (nubes, montañas); librea del avión reconocible; texto **arriba, centrado, en una línea**, 2–3 palabras de situación/emoción (blanco, a veces rojo o amarillo), tipografía gruesa; sin panel lateral de texto. Flecha roja opcional apuntando al detalle.
 - Sustituye a: el uso del patrón de Código Mafia (AP-004, panel de texto lateral) en JAL 123 y Spanair. Ese patrón es SOLO de Código Mafia.
+
+### D-SESION-JA — 2026-12-06 — Sesión propia solo para Jager Aviación
+- Estado: aprobada (Christian: «Este chat será solo para generar vídeos de Jager Aviación»).
+- Qué: dentro de D-ESTUDIO-018, la sesión de reserva para otros canales trabaja **solo Jager Aviación**. Se producen vídeos de montaje propio (D-ESTUDIO-013/014/015) para publicar desde enero de 2027. Nada se publica ni se programa sin confirmación de Christian.
+- Sustituye a: —
+- Alcance: canal

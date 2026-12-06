@@ -16,3 +16,11 @@ Actualizado: 2026-10-23
 
 ## Bloqueos
 - Sin datos de YouTube Studio (impresiones, CTR, retención, fuentes de tráfico).
+
+## 2026-12-06 — Sesión propia (D-SESION-JA)
+- Objetivo: reserva de vídeos de montaje propio para publicar desde enero de 2027.
+- Publicados desde octubre: Japan Airlines 123 (27/11; CTR 2,4 %, 7:18 de media, 1.º de 10).
+- Pendiente: Spanair JK5022 (guion v1 de octubre; ¿lo montó Pixelido? [PENDIENTE]).
+- Propuestos (IDEAS): JA-I005 Erebus (recomendado), JA-I006 Qantas 32, JA-I007 Concorde.
+- Bloqueos: créditos de ElevenLabs (CM los gasta también); conector de ElevenLabs sin permiso para consultar el saldo; voz del canal por elegir (Javier era de Pixelido).
+- Siguiente paso: Christian elige tema y voz.
