@@ -32,3 +32,23 @@ Anterior: Documental, preciso y tenso sin dramatismo artificial. Términos técn
 
 ## Base común (preferencias generales de Christian)
 Miniaturas limpias y legibles en móvil; título y miniatura complementarios; shorts sin introducción.
+
+## Estilo de montaje (D-ESTUDIO-020, 2026-12-06) — identidad propia, nada de Código Mafia
+Idea: **«expediente de vuelo»**. El espectador ve el accidente como lo vería un investigador: cartas aeronáuticas, instrumentos de cabina, datos de vuelo y el informe técnico. Limpio, preciso, frío; la tensión la pone el dato, no el efecto.
+
+| Elemento | Jager Aviación | Código Mafia (prohibido aquí) |
+|---|---|---|
+| Paleta | Azul noche `#0B1B2B`, cian de instrumento `#3FD0FF`, magenta de ruta `#FF3FD2` (la línea de rumbo de las pantallas de navegación), ámbar de aviso `#FFB000`; rojo solo para alarma o impacto | Negro, rojo y amarillo |
+| Tipografía | **B612** (la fuente de las cabinas de Airbus, licencia libre) para datos y rótulos técnicos; **Barlow Condensed** para títulos | Inter Black / ExtraBold |
+| Mapas | Carta aeronáutica: fondo azul noche, retícula de latitud y longitud, puntos de ruta como triángulos, ruta en magenta, cámara que vuela por el mapa con inclinación 3D | Mapa plano con rutas discontinuas y punto viajero |
+| Bucle abierto | **Caja negra**: icono naranja de la grabadora en una esquina, con la pregunta; se abre cuando se resuelve | Candado |
+| Capítulos | **Barra de progreso de vuelo**: un avión pequeño avanza por una línea de ruta; cada capítulo es un punto de ruta de cinco letras, como los puntos de ruta reales (LINEA, NOCHE, HIELO…) | Barra de capítulos `progreso` |
+| Datos en pantalla | **Telemetría**: altitud, hora y cuenta atrás (T−00:06) con estética de instrumento, solo con datos verificados | Contador gigante, sellos |
+| Informes | Fichas de informe técnico (cabecera de organismo genérica, sin logotipos reales), texto que se subraya en cian | Sellos rojos girados, carpetas |
+| Transiciones | Paso a través de nubes, horizonte artificial que gira, fundido por blanco (*whiteout*); nunca *whip* | *Whip* |
+| Recreaciones | Rótulo «RECREACIÓN · IMAGEN GENERADA» en B612, esquina inferior izquierda, cian. Telemetría o datos del suceso sobre una foto real de otro lugar → «IMAGEN ILUSTRATIVA» | Mismo texto, otra tipografía y posición |
+| Sonido | Zumbido de motores y cabina, campanillas de aviso genéricas, música ambiental amplia (pads, cuerdas graves); nunca audios reales de cabina recreados | Su propia mezcla |
+| Pantalla final | «PRÓXIMO VUELO» con tarjeta de embarque | «SIGUIENTE CASO» |
+
+Ritmo y densidad: los de D-ESTUDIO-014 (1,4 s gancho, 1,8 s revelaciones, 2,3 s resto) y PROTOCOLOS §13–14. Cada vídeo del canal añade al menos un recurso nuevo **dentro de este estilo**.
+Fuentes: `ESTUDIO/herramientas/video/fuentes/` (B612 y Barlow Condensed, licencia OFL).

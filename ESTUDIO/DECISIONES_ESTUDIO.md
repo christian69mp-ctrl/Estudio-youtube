@@ -127,3 +127,11 @@
 - Consecuencia: antes del 1:30 no va nada sin historia: ni bienvenida larga, ni petición de suscripción, ni aviso legal de más de una frase. La suscripción pasa a después del 1:30, unida a un bucle abierto. Esto ajusta en todos los canales la «suscripción temprana» de D-ESTUDIO-009 y la D-CTA v2 de Código Mafia (la sesión de Código Mafia debe aplicarlo en sus próximos guiones).
 - Seguimiento: a las 48 h de cada publicación, curva de retención de Studio. Se apunta el % al 0:30 y al 1:30, y cada caída brusca con su minuto y su causa probable en el `RESULTADOS.md` del vídeo y en el `APRENDIZAJES.md` del canal. El siguiente guion evita esa causa.
 - Alcance: todos los canales.
+
+### D-ESTUDIO-020 — 2026-12-06 — Cada canal, su propio estilo de montaje y su propia voz
+- Estado: aprobada (Christian: «este canal debe estar editado diferente a Código Mafia, diferente estilo, igual o más edición; cada canal personalizado con su estilo y su voz; ninguno tiene que sonar igual y ningún vídeo debe parecerse ni un poco, solo los del mismo canal en el estilo de edición»).
+- Qué: cada canal tiene una identidad de montaje propia y reconocible (paleta, tipografías, transiciones, gráficos y animaciones, mapas, rótulos, recurso de bucle abierto, barra de capítulos, música, sonido, pantalla final) y su propia voz. Ningún recurso visual ni sonoro de un canal se reutiliza en otro con el mismo aspecto. Entre vídeos del mismo canal, el estilo se repite (es la marca); el contenido no.
+- Nivel de edición: igual o mayor que el del último vídeo de Código Mafia (D-ESTUDIO-014/015), con los mismos mínimos de ritmo, variedad (AP-006), sincronía y retención (D-ESTUDIO-019).
+- Dónde se define: sección «Estilo de montaje» del `ESTILO.md` de cada canal. El motor de montaje es común (código), pero cada canal usa su propio módulo de estilo; los recursos de Código Mafia (sellos, terminal, candado, «SIGUIENTE CASO», paleta rojo/amarillo, Inter Black, transición *whip*) son solo de Código Mafia.
+- Amplía: D-ESTUDIO-010 (miniaturas propias por canal) al montaje y la voz. Para la voz: D-VOZ-JA en Jager Aviación.
+- Alcance: todos los canales.

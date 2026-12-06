@@ -1,6 +1,7 @@
 # GUION v1 — Air New Zealand 901, monte Erebus
 
 Estado: **v1, pendiente de aprobación de Christian.**
+Estilo de montaje: «expediente de vuelo» (`ESTILO.md`, D-ESTUDIO-020); nada de recursos de Código Mafia.
 Formato: las líneas que empiezan por `[V]` son indicaciones de montaje; el resto es locución. Datos y fuentes en `INVESTIGACION.md`.
 Retención (D-ESTUDIO-019, PROTOCOLOS §14): gancho a los 0:00, pregunta antes del 0:20, bucle abierto antes del 0:30, minirrevelaciones hacia el 0:45 y el 1:15, suscripción después del 1:30, ningún capítulo termina como un final.
 
@@ -8,7 +9,7 @@ Retención (D-ESTUDIO-019, PROTOCOLOS §14): gancho a los 0:00, pregunta antes d
 
 ## 0:00 — GANCHO
 
-[V] Negro. Viento antártico. Se abre a hielo blanco infinito, cámara rasante muy rápida (planos de 1,4 s). Rótulo pequeño: 28 · 11 · 1979.
+[V] Negro. Viento antártico. Se abre a hielo blanco infinito, cámara rasante muy rápida (planos de 1,4 s). Telemetría en B612: «28 NOV 1979 · 12:50 NZST».
 
 Veintiocho de noviembre de 1979. Un DC-10 con 257 personas a bordo vuela a menos de quinientos metros sobre la Antártida.
 
@@ -26,7 +27,7 @@ Y no lo ven. No por la niebla: las fotos de los propios pasajeros muestran el ai
 
 Esta es la historia del vuelo 901 de Air New Zealand. Un accidente con dos investigaciones oficiales que llegaron a conclusiones opuestas. Una culpó a los pilotos. La otra acusó a la aerolínea de mentir.
 
-[V] Dos carpetas enfrentadas: «INFORME 1980» / «COMISIÓN REAL 1981». Candado animado (bucle abierto).
+[V] Dos carpetas enfrentadas: «INFORME 1980» / «COMISIÓN REAL 1981». Aparece la caja negra naranja en la esquina con la pregunta «¿QUIÉN TENÍA RAZÓN?» (bucle abierto).
 
 Al final de este vídeo vas a saber cuál de las dos tenía razón. Y por qué un juez terminó escribiendo una frase que en Nueva Zelanda todavía se recuerda: «una letanía orquestada de mentiras».
 
@@ -62,7 +63,7 @@ Si te gustan los casos en los que un detalle diminuto lo cambia todo, suscríbet
 
 ## ~2:02 · CAPÍTULO 1 — LA LÍNEA EN EL MAPA
 
-[V] Barra de capítulos: 1 · La línea en el mapa. Rótulo de 2 s, la voz no para.
+[V] Barra de progreso de vuelo: punto de ruta 1 · La línea en el mapa. Rótulo de 2 s, la voz no para.
 
 Air New Zealand ofrecía estos vuelos desde 1977. Aquel miércoles, el avión era un McDonnell Douglas DC-10-30, matrícula ZK-NZP. A bordo, 237 pasajeros y 20 tripulantes.
 
@@ -94,7 +95,7 @@ Lo que no podía saber es que, cuando despegara, esa línea ya no iba a ser verd
 
 ## ~4:02 · CAPÍTULO 2 — LA MADRUGADA
 
-[V] Barra de capítulos: 2 · La madrugada. Oficina de noche, ordenadores antiguos, luz de flexo (Pixabay).
+[V] Barra de progreso de vuelo: punto de ruta 2 · La madrugada. Oficina de noche, ordenadores antiguos, luz de flexo (Pixabay).
 
 La madrugada del vuelo, horas antes del despegue, en la sección de navegación de la aerolínea alguien se dio cuenta de que el último punto de la ruta no estaba donde debía. Y lo corrigió en el ordenador.
 
@@ -124,7 +125,7 @@ El sistema no se equivocó en nada. Llevó el avión, con una precisión impecab
 
 ## ~5:55 · CAPÍTULO 3 — SOBRE EL HIELO
 
-[V] Barra de capítulos: 3 · Sobre el hielo. Nubes desde arriba, mar helado, primeras montañas (Pixabay, Antártida).
+[V] Barra de progreso de vuelo: punto de ruta 3 · Sobre el hielo. Nubes desde arriba, mar helado, primeras montañas (Pixabay, Antártida).
 
 Después de horas sobre el océano, el avión llegó a la Antártida. Pero el tiempo no acompañaba: había un techo de nubes sobre la zona de McMurdo.
 
@@ -154,7 +155,7 @@ Antes de contestarte, una pregunta para ti: en su lugar, ¿te habrías fiado del
 
 ## ~7:35 · CAPÍTULO 4 — BLANCO SOBRE BLANCO
 
-[V] Barra de capítulos: 4 · Blanco sobre blanco. Ladera nevada con cielo cubierto: sin sombras, sin horizonte (Pixabay).
+[V] Barra de progreso de vuelo: punto de ruta 4 · Blanco sobre blanco. Ladera nevada con cielo cubierto: sin sombras, sin horizonte (Pixabay).
 
 La respuesta tiene nombre: *whiteout*. Y no es niebla.
 
@@ -192,13 +193,13 @@ Pero el verdadero choque, el que todavía divide a Nueva Zelanda, empezó despu�
 
 ## ~9:58 · CAPÍTULO 5 — EL PRIMER VEREDICTO
 
-[V] Barra de capítulos: 5 · El primer veredicto. Documentos mecanografiados, sellos, una máquina de escribir (Pixabay).
+[V] Barra de progreso de vuelo: punto de ruta 5 · El primer veredicto. Documentos mecanografiados, una máquina de escribir (Pixabay).
 
 La recuperación, en el hielo y al pie del volcán, fue durísima. Se la llamó Operación Overdue. Y mientras tanto, empezó la investigación oficial.
 
 La dirigió Ron Chippindale, inspector jefe de accidentes aéreos. Su informe se publicó en mayo de 1980.
 
-[V] Carpeta 1 se abre: «INFORME CHIPPINDALE · 1980». Sello rojo: «ERROR DEL PILOTO».
+[V] Carpeta 1 se abre: «INFORME CHIPPINDALE · 1980». Línea de la conclusión subrayada en cian: «ERROR DEL PILOTO».
 
 Y su conclusión fue clara: la causa principal estaba en las decisiones de la tripulación. Según el informe, los pilotos siguieron volando bajo, hacia una zona donde no se distinguía bien ni el suelo ni el horizonte, sin estar seguros de su posición.
 
@@ -218,7 +219,7 @@ Una Comisión Real es la herramienta más seria que tiene un país como Nueva Ze
 
 ## ~11:40 · CAPÍTULO 6 — EL JUEZ
 
-[V] Barra de capítulos: 6 · El juez. Sala de audiencias de madera, mazo, estanterías de libros (Pixabay).
+[V] Barra de progreso de vuelo: punto de ruta 6 · El juez. Sala de audiencias de madera, mazo, estanterías de libros (Pixabay).
 
 El juez se llamaba Peter Mahon. Y empezó por donde el primer informe había pasado de puntillas: la ruta.
 
@@ -234,7 +235,7 @@ Los pilotos quedaban exculpados.
 
 Pero el juez no se quedó ahí. Durante la comisión había escuchado los testimonios de directivos y empleados de la aerolínea. Y escribió que lo que había oído no era una simple serie de errores.
 
-[V] La frase aparece sola, en blanco sobre negro, centrada. Se abre el candado del bucle.
+[V] La frase aparece sola, en blanco sobre negro, centrada. La caja negra de la esquina se abre (se cierra el bucle).
 
 Lo llamó «una letanía orquestada de mentiras».
 
@@ -244,7 +245,7 @@ La frase tuvo consecuencias. Hubo cambios en la dirección de la aerolínea. Y l
 
 ## ~12:43 · CAPÍTULO 7 — ENTONCES, ¿QUIÉN TENÍA RAZÓN?
 
-[V] Barra de capítulos: 7 · Quién tenía razón. Balanza animada.
+[V] Barra de progreso de vuelo: punto de ruta 7 · Quién tenía razón. Balanza animada.
 
 El caso llegó hasta el Consejo Privado, en Londres, la última instancia judicial para Nueva Zelanda en aquella época. Y el 20 de octubre de 1983 dictó sentencia.
 
@@ -276,7 +277,7 @@ Cuarenta años después, el 28 de noviembre de 2019, la primera ministra de Nuev
 
 Y queda la lección más incómoda del vuelo 901. Aquel día, ninguna máquina falló. El avión hizo exactamente lo que le dijeron que hiciera. Lo que falló fue algo mucho más simple: una información que no llegó a quien la necesitaba.
 
-[V] Pantalla final: Japan Airlines 123 a la izquierda.
+[V] Pantalla final «PRÓXIMO VUELO»: tarjeta de embarque con Japan Airlines 123.
 
 Si quieres ver qué pasa cuando, al contrario, la máquina sí falla y los pilotos luchan treinta y dos minutos por salvar el avión, el vídeo de Japan Airlines 123 está aquí al lado.
 
