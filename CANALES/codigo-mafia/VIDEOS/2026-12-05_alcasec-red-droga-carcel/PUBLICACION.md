@@ -1,5 +1,5 @@
 # PUBLICACIÓN — Alcasec (CM-I017)
-Estado: **programado** para el dom 06/12/2026 a las 19:00 (confirmado por Christian el 05/12).
+Estado: **publicado** el dom 06/12/2026 a las 19:00 (Christian confirma la subida el 06/12). **Miniatura única: A «DESDE SU CELDA»** (sin prueba A/B; B y C quedan sin usar).
 ~~Propuesta: sábado 05/12/2026, 19:00~~ → ~~lunes 07/12~~ → **Fecha: domingo 06/12/2026, 19:00** (decidida por Christian el 05/12; Nécora pasa al jueves 10/12). Estado: **programado** (confirmado por Christian el 05/12) — es noticia del 04/12 y la búsqueda cae en pocos días; no choca con Nécora (dom 06/12, 19:00). Si prefieres no juntar dos vídeos seguidos, la alternativa es lunes 07/12, 19:00 (perdiendo frescura).
 
 **Vídeo:** `MONTAJE/SALIDA/alcasec_montaje.mp4` (14:40, 1080p; versión final con voz y sincronía Whisper).
