@@ -164,8 +164,8 @@ def asignar(planos, pool, hueco=90.0, max_usos=3, avisos=None, afines=None, como
 
 CENTRALES = {'contador', 'sello', 'rotulo', 'cita', 'numero', 'sellos', 'tarjetas', 'iconos', 'esquema', 'encuesta', 'linea_det',
              'cronologia', 'lista', 'trofeo', 'gameover', 'capitulo', 'acceso', 'terminal', 'mapa', 'llamada', 'suscribir', 'logo',
-             'mapa2', 'flujo', 'carrusel', 'avance'}
-CONVIVEN = {('mapa', 'cita'), ('mapa2', 'cita')}
+             'mapa2', 'flujo', 'carrusel', 'avance', 'mapa3', 'ficha'}
+CONVIVEN = {('mapa', 'cita'), ('mapa2', 'cita'), ('mapa3', 'cita')}
 
 MOVS = ['in', 'det', 'izq', 'out', 'det', 'der', 'in2', 'sube']
 
@@ -366,7 +366,7 @@ def candado(img, u, D, p, abs_t=None):
     k = ease(u / 0.5)
     abre = p.get('abre')  # tiempo relativo en el que se abre
     abierto = abre is not None and u >= abre
-    x, y = W - 360, 50
+    x, y = W - 360, p.get('y', 50)
     pul = 1 + 0.06 * math.sin(u * 4) if not abierto else 1
     d.rounded_rectangle([x, y, x + 310, y + 96], radius=48, fill=(0, 0, 0, int(170 * k)), outline=(YEL if not abierto else GRN) + (int(255 * k),), width=4)
     lx, ly = x + 52, y + 50
@@ -1066,12 +1066,177 @@ def avance(img, u, D, p):
     return pegar(img, L, 1.0)
 
 
+
+# ---------------------------------------------------------------- mapa con costa real (Natural Earth) y ficha policial
+_GEO = {}
+
+
+def _geo():
+    if not _GEO:
+        import json as _j
+        d = _j.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'datos', 'geo_iberia_atlantico.json')))
+        for k in ('iberia_tierra', 'iberia_fronteras', 'atlantico_tierra'):
+            _GEO[k] = [(np.array(pl, dtype=np.float64), (min(q[0] for q in pl), min(q[1] for q in pl), max(q[0] for q in pl), max(q[1] for q in pl))) for pl in d[k]]
+    return _GEO
+
+
+def _cam(u, keys):
+    """keys: [(t, lon, lat, ancho_grados)] → interpolación suave entre fotogramas clave."""
+    if u <= keys[0][0]:
+        return keys[0][1:]
+    for a, b in zip(keys, keys[1:]):
+        if u <= b[0]:
+            k = ease((u - a[0]) / max(1e-6, b[0] - a[0]))
+            la = math.log(a[3]) + (math.log(b[3]) - math.log(a[3])) * k     # zoom logarítmico (sin tirones)
+            return (a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k, math.exp(la))
+    return keys[-1][1:]
+
+
+def _bez(a, b, c, t):
+    return ((1 - t) ** 2 * a[0] + 2 * (1 - t) * t * c[0] + t * t * b[0], (1 - t) ** 2 * a[1] + 2 * (1 - t) * t * c[1] + t * t * b[1])
+
+
+def mapa3(img, u, D, p):
+    """Mapa con costa real y cámara por fotogramas clave (de España entera a una ría, o del Caribe a Galicia).
+    p: cam [(t, lon, lat, ancho_grados)], capa 'iberia'|'atlantico', titulo, sub,
+       textos [(lon, lat, texto, t, tamaño, color)], puntos [(lon, lat, etiqueta, t)], zonas [(lon, lat, radio_km, etiqueta, t)],
+       rutas [dict(a=(lon,lat), b=(lon,lat), t=, dur=, curva=0.25, etiqueta=, col=)]"""
+    G = _geo(); L, d = capa(); al = fade(u, D, 0.35, 0.35)
+    lonc, latc, ancho = _cam(u, p['cam'])
+    sx = W / ancho; sy = sx / max(0.3, math.cos(math.radians(latc)))
+    P = lambda lo, la: (W / 2 + (lo - lonc) * sx, H / 2 + 30 - (la - latc) * sy)
+    # mar con degradado y retícula de meridianos/paralelos
+    d.rectangle([0, 0, W, H], fill=(4, 9, 17, int(248 * al)))
+    paso = next(v for v in (0.1, 0.25, 0.5, 1, 2, 5, 10, 20) if v * sx >= 110)
+    lo0 = math.floor((lonc - ancho) / paso) * paso
+    for i in range(int(2 * ancho / paso) + 2):
+        x = P(lo0 + i * paso, 0)[0]
+        d.line([(x, 0), (x, H)], fill=(40, 80, 120, int(38 * al)), width=1)
+    alto = H / sy; la0 = math.floor((latc - alto) / paso) * paso
+    for i in range(int(2 * alto / paso) + 2):
+        y = P(0, la0 + i * paso)[1]
+        d.line([(0, y), (W, y)], fill=(40, 80, 120, int(38 * al)), width=1)
+    vis = (lonc - ancho * 0.7, latc - alto * 0.7, lonc + ancho * 0.7, latc + alto * 0.7)
+    tierra = G['atlantico_tierra'] if p.get('capa') == 'atlantico' else G['iberia_tierra']
+    for arr, bb in tierra:
+        if bb[2] < vis[0] or bb[0] > vis[2] or bb[3] < vis[1] or bb[1] > vis[3]:
+            continue
+        xs = W / 2 + (arr[:, 0] - lonc) * sx; ys = H / 2 + 30 - (arr[:, 1] - latc) * sy
+        pts = list(zip(xs.tolist(), ys.tolist()))
+        if len(pts) > 2:
+            d.polygon(pts, fill=(44, 58, 74, int(255 * al)))
+            d.line(pts, fill=(70, 130, 180, int(90 * al)), width=9)
+            d.line(pts, fill=(150, 195, 230, int(255 * al)), width=3)
+    if p.get('capa') != 'atlantico':
+        for arr, bb in G['iberia_fronteras']:
+            if bb[2] < vis[0] or bb[0] > vis[2] or bb[3] < vis[1] or bb[1] > vis[3]:
+                continue
+            pts = [P(x, y) for x, y in arr.tolist()]
+            for q in range(0, len(pts) - 1, 2):
+                d.line([pts[q], pts[q + 1]], fill=(200, 200, 210, int(150 * al)), width=3)
+    for (lo, la, txt, t, sz, col) in p.get('textos', []):
+        if u > t:
+            a = ease((u - t) / 0.5); x, y = P(lo, la)
+            d.text((x, y), txt, font=F(FB, sz), fill=col + (int(200 * a * al),), anchor='mm')
+    for (lo, la, rkm, lab, t) in p.get('zonas', []):
+        if u > t:
+            k = ease_back((u - t) / 0.6); x, y = P(lo, la); r = rkm / 111.0 * sy * k
+            d.ellipse([x - r, y - r, x + r, y + r], fill=YEL + (int(40 * al),), outline=YEL + (int(230 * al),), width=5)
+            if lab and k > 0.5:
+                texto(d, lab, F(FK, 50), int(y - r - 70), YEL, x=int(x - tw(lab, F(FK, 50)) / 2), stroke=5)
+    for rt in p.get('rutas', []):
+        if u < rt['t']:
+            continue
+        a = P(*rt['a']); b = P(*rt['b']); col = rt.get('col', RED)
+        mx, my = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2; dx, dy = b[0] - a[0], b[1] - a[1]
+        c = (mx - dy * rt.get('curva', 0.25), my + dx * rt.get('curva', 0.25))
+        k = ease((u - rt['t']) / rt.get('dur', 2.0)); n = 60
+        for q in range(n):
+            t0, t1 = q / n, (q + 0.6) / n
+            if t0 > k:
+                break
+            d.line([_bez(a, b, c, t0), _bez(a, b, c, min(t1, k))], fill=col + (int(255 * al),), width=7)
+        hx, hy = _bez(a, b, c, k)
+        d.ellipse([hx - 13, hy - 13, hx + 13, hy + 13], fill=WHT + (int(255 * al),), outline=col + (int(255 * al),), width=4)
+        if k >= 1:
+            for m in range(4):
+                v = ((u - rt['t'] - rt.get('dur', 2.0)) * 0.35 + m / 4) % 1
+                bx, by = _bez(a, b, c, v)
+                d.ellipse([bx - 7, by - 7, bx + 7, by + 7], fill=YEL + (int(255 * al),))
+        if rt.get('etiqueta') and k > 0.5:
+            ex, ey = _bez(a, b, c, 0.5)
+            texto(d, rt['etiqueta'], F(FK, 52), int(ey - 80), WHT, x=int(ex - tw(rt['etiqueta'], F(FK, 52)) / 2), stroke=5)
+    for pt in p.get('puntos', []):
+        lo, la, lab, t = pt[:4]; izq = len(pt) > 4 and pt[4]
+        if u < t:
+            continue
+        ex, ey = P(lo, la); b = ease_back((u - t) / 0.45)
+        for r0 in range(3):
+            r = ((u - t) * 70 + r0 * 45) % 135
+            d.ellipse([ex - r, ey - r, ex + r, ey + r], outline=RED + (int(255 * (1 - r / 135) * al),), width=5)
+        rr = 16 * b
+        d.ellipse([ex - rr, ey - rr, ex + rr, ey + rr], fill=RED + (int(255 * al),), outline=WHT + (int(255 * al),), width=3)
+        if lab and b > 0.3:
+            fz = F(FK, 54); x0 = ex + 30
+            if izq or x0 + tw(lab, fz) > W - 40:
+                x0 = ex - 30 - tw(lab, fz)
+            d.rounded_rectangle([x0 - 14, ey - 78, x0 + tw(lab, fz) + 14, ey - 8], radius=10, fill=(8, 10, 14, int(200 * al)))
+            texto(d, lab, fz, int(ey - 76), WHT, x=int(x0), stroke=0, sombra=False, anchor_x='l')
+    if p.get('titulo') and u > p.get('t_titulo', 0.3):
+        a = ease((u - p.get('t_titulo', 0.3)) / 0.4)
+        yt = p.get('titulo_y', H - 260 if p.get('titulo_abajo') else 50)
+        xd = dict(x=W - 80, anchor_x='r') if p.get('titulo_der') else {}
+        texto(d, p['titulo'], F(FK, 96), int(yt - 40 * (1 - a)), YEL, ancho_max=W - 200, **xd)
+        if p.get('sub'):
+            texto(d, p['sub'], F(FB, 46), int(yt + 120 - 40 * (1 - a)), WHT, ancho_max=W - 200, **xd)
+    # escala aproximada en km
+    km = next(v for v in (1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000) if v / 111.0 * sy >= 140)
+    lpx = km / 111.0 * sy
+    d.line([(W - 80 - lpx, H - 70), (W - 80, H - 70)], fill=WHT + (int(220 * al),), width=5)
+    d.text((W - 80 - lpx / 2, H - 100), f'{km} km', font=F(FS, 34), fill=WHT + (int(220 * al),), anchor='mm')
+    return pegar(img, L, 1.0)
+
+
+def ficha(img, u, D, p):
+    """Ficha/expediente que entra por la derecha; los campos se escriben uno a uno y acaba con un sello.
+    p: titulo, campos [(clave, valor)], sello, stagger, t_sello"""
+    L, d = capa(); al = fade(u, D, 0.01, 0.35)
+    k = ease(u / 0.45); w, h = 900, 120 + 92 * len(p['campos']) + 40
+    x = W - 70 - w + int((1 - k) * (w + 120)); y = (H - h) // 2 + 20
+    d.rectangle([0, 0, W, H], fill=(0, 0, 0, int(110 * al)))
+    d.rounded_rectangle([x + 14, y + 16, x + w + 14, y + h + 16], radius=14, fill=(0, 0, 0, int(140 * al)))
+    d.rounded_rectangle([x, y, x + w, y + h], radius=14, fill=(236, 230, 214, int(250 * al)))
+    d.rectangle([x, y, x + w, y + 96], fill=RED + (int(255 * al),))
+    d.text((x + 36, y + 48), p.get('titulo', 'EXPEDIENTE'), font=F(FK, 52), fill=WHT + (int(255 * al),), anchor='lm')
+    st = p.get('stagger', 0.55)
+    for i, (cl, va) in enumerate(p['campos']):
+        ti = 0.5 + i * st
+        if u < ti:
+            continue
+        yy = y + 130 + i * 92
+        d.text((x + 36, yy), cl.upper(), font=F(FS, 28), fill=(110, 100, 90, int(255 * al)))
+        n = int(len(va) * min(1, (u - ti) / 0.45))
+        d.text((x + 36, yy + 32), va[:n], font=F(FM, 40), fill=(20, 20, 24, int(255 * al)))
+        d.line([(x + 36, yy + 84), (x + w - 36, yy + 84)], fill=(190, 180, 165, int(255 * al)), width=2)
+    ts = p.get('t_sello', 0.5 + len(p['campos']) * st + 0.3)
+    if p.get('sello') and u > ts:
+        b = ease_back((u - ts) / 0.35); fz = F(FK, 62); fz = F(FK, int(62 * min(1, 600 / tw(p['sello'], fz))))
+        sw = int(tw(p['sello'], fz) + 80)
+        S = Image.new('RGBA', (sw, 130), (0, 0, 0, 0)); sd = ImageDraw.Draw(S)
+        sd.rounded_rectangle([6, 6, sw - 6, 124], radius=16, outline=RED + (235,), width=8)
+        sd.text((sw / 2, 65), p['sello'], font=fz, fill=RED + (235,), anchor='mm')
+        S = S.rotate(-7, expand=True, resample=Image.BICUBIC)
+        sc = 2 - min(1, b); S = S.resize((int(S.width * sc), int(S.height * sc)), Image.BICUBIC)
+        L.paste(S, (x + w - S.width + 40, y + h - S.height // 2 + 10), S)
+    return pegar(img, L, 1.0)
+
+
 ANIM = dict(sello=sello, rotulo=rotulo, mapa=mapa, terminal=terminal, contador=contador, tarjetas=tarjetas,
             candado=candado, suscribir=suscribir, esquema=esquema, iconos=iconos, linea_det=linea_det,
             encuesta=encuesta, nombre=nombre, numero=numero, acceso=acceso, cronologia=cronologia,
             capitulo=capitulo, etiqueta=etiqueta, recreacion=recreacion, pantalla_final=pantalla_final, cita=cita,
             logo=logo, sellos=sellos, lista=lista, trofeo=trofeo, gameover=gameover, llamada=llamada,
-            mapa2=mapa2, flujo=flujo, carrusel=carrusel, progreso=progreso, avance=avance,
+            mapa2=mapa2, flujo=flujo, carrusel=carrusel, progreso=progreso, avance=avance, mapa3=mapa3, ficha=ficha,
             sfx=lambda img, u, D, p: img)
 
 # eventos que provocan zoom de impacto / destello

@@ -1,43 +1,44 @@
 # GUION v1 — Sito Miñanco, detenido otra vez (CM-I020)
 > 2026-12-06 · v1 pendiente de aprobación de Christian · ~2.200 palabras ≈ 13–14 min con la voz de Santiago. Fuentes en `INVESTIGACION.md`.
 > Primer guion con la lista de retención de PROTOCOLOS §13: gancho en 10 s, dos bucles abiertos antes del minuto 1 (se cierran en los capítulos 2 y 5), un giro cada 60–90 s y pregunta de comentarios antes de la mitad.
-> La operación de hoy está abierta y la condena de Mito no es firme: presunción de inocencia siempre.
+> v1.1 (07/12): redactado para publicarse días después de la detención (sin «hoy»); datos actualizados con EFE 07/12. Antes de publicar, comprobar si ya ha pasado ante la jueza y ajustar.
+> La operación del 6 de diciembre está abierta y la condena de Mito no es firme: presunción de inocencia siempre.
 
 ---
 
 ## GANCHO
 
-Tiene setenta y un años. Una condena de diecisiete años de cárcel. Y hoy, la policía ha vuelto a llamar a su puerta.
+Tiene setenta y un años. Una condena de diecisiete años de cárcel. Y la policía le ha vuelto a detener.
 
-Seis de diciembre de 2026. Cambados, Pontevedra. Agentes de la Policía Nacional y de Vigilancia Aduanera entran en una casa del centro del pueblo. Y también registran un astillero en A Guarda, en la frontera con Portugal.
+Seis de diciembre de 2026. Un astillero en A Guarda, Pontevedra, junto a la desembocadura del Miño, en la frontera con Portugal. Agentes de la Policía Nacional y de Vigilancia Aduanera le detienen allí mientras, según EFE, supervisaba la recogida de un alijo de cocaína.
 
-Hay una docena de detenidos. Y, según las primeras informaciones, unas cinco toneladas de cocaína intervenidas.
+Más de cinco toneladas, según esa misma agencia. Y otros diez detenidos.
 
-Y entre los detenidos hay un nombre que en Galicia no necesita presentación. José Ramón Prado Bugallo. Sito Miñanco. El narco que inspiró la serie *Fariña*.
+Y el hombre detenido en ese astillero tiene un nombre que en Galicia no necesita presentación. José Ramón Prado Bugallo. Sito Miñanco. El narco que inspiró la serie *Fariña*.
 
 Y aquí viene lo que no cuadra. Hace solo dos meses y medio, la Audiencia Nacional le condenó a diecisiete años de prisión. Así que la pregunta es obvia: ¿qué hacía Sito Miñanco en la calle?
 
-Te lo explico en unos minutos. Y también te voy a contar cómo el hombre al que llamaron el rey de la coca acabó, durante un tiempo, trabajando en un aparcamiento de Algeciras. Porque esa historia explica mucho de lo que ha pasado hoy.
+Te lo explico en unos minutos. Y también te voy a contar cómo el hombre al que llamaron el rey de la coca acabó, durante un tiempo, trabajando en un aparcamiento de Algeciras. Porque esa historia explica mucho de lo que ha pasado ahora.
 
-Bienvenido a Código Mafia. Aquí no contamos cómo se hace un delito: contamos cómo pillan a quien lo hace. Y si te gustan estas historias, suscríbete, que cada semana destapamos un caso real de crimen organizado en España. Y hoy, literalmente, la historia se está escribiendo mientras grabamos.
+Bienvenido a Código Mafia. Aquí no contamos cómo se hace un delito: contamos cómo pillan a quien lo hace. Y si te gustan estas historias, suscríbete, que cada semana destapamos un caso real de crimen organizado en España. Y esta vez, literalmente, la historia se está escribiendo mientras grabamos.
 
 ---
 
-## CAPÍTULO 1 — LO QUE HA PASADO HOY
+## CAPÍTULO 1 — LO QUE HA PASADO
 
 Empecemos por lo que sabemos. Y también por lo que todavía no sabemos, porque la operación sigue abierta.
 
 La han llevado a cabo la Policía Nacional y el Servicio de Vigilancia Aduanera. Según la agencia EFE, han participado unidades especiales como el GRECO y la UDYCO, que son los grupos que la policía dedica al crimen organizado y a la droga.
 
-Hubo registros en una vivienda familiar de Miñanco en el centro de Cambados y en un astillero de A Guarda, en la desembocadura del Miño, justo en la frontera con Portugal.
+Hubo cinco registros. En A Guarda, donde le detuvieron. En Ribeira, al otro lado de la ría de Arousa. Y en Cambados, su pueblo, donde los agentes le llevaron a la casa familiar para registrarla en su presencia.
 
-¿Qué se buscaba en ese astillero? De momento, no se ha contado. Y aquí no vamos a especular. Pero si conoces un poco la historia del narcotráfico gallego, sabes que en las rías los barcos siempre han sido parte de la historia.
+Cómo llegó esa droga hasta el astillero, de momento, no se ha contado. La causa está bajo secreto de sumario y la dirige una jueza de Cambados. Algunos medios publican que se investiga una posible conexión con una organización del Este de Europa. Pero eso, hoy por hoy, es una línea de investigación, no un hecho. Y aquí no vamos a especular.
 
 Y fíjate en quién participa. Vigilancia Aduanera no es una policía cualquiera: depende de la Agencia Tributaria, es decir, de Hacienda, y tiene sus propias patrulleras, helicópteros y aviones. Es la gente que vigila el mar. Así que cuando ves a Aduanas en una operación de droga en Galicia, normalmente el mar tiene algo que ver.
 
-La cifra de cocaína todavía baila. EFE y otros medios hablan de unas cinco toneladas. Otros, simplemente, de varias toneladas. Para que te hagas una idea, cinco toneladas son cinco mil kilos. Una cantidad que solo mueven organizaciones muy grandes.
+La cifra de cocaína todavía baila. EFE habla de más de cinco toneladas. Otros medios, de unas seis. Para que te hagas una idea, cinco toneladas son cinco mil kilos. Una cantidad que solo mueven organizaciones muy grandes.
 
-Y una cosa más: los detenidos todavía no han pasado ante el juez. Así que lo que hoy sabemos es lo que dicen los investigadores. Todos tienen derecho a la presunción de inocencia. Incluido él.
+Y una cosa más: cuando grabamos este vídeo, los detenidos todavía no habían pasado ante la jueza. Así que lo que sabemos es, sobre todo, lo que cuentan los investigadores. Todos tienen derecho a la presunción de inocencia. Incluido él.
 
 Pero, claro, hay una pregunta que todo el mundo se está haciendo. Y es la primera que te prometí responder.
 
@@ -57,9 +58,9 @@ Entonces, ¿por qué no estaba en prisión? Pues por una razón muy sencilla, au
 
 En España, cuando un tribunal te condena, puedes recurrir. Una sentencia de la Audiencia Nacional puede revisarse en apelación, y después todavía puede llegar al Tribunal Supremo. Y mientras esos recursos no se resuelvan, la condena no es definitiva. Su defensa recurrió. Y mientras tanto, según EFE, Miñanco seguía en libertad, a la espera de que se decidiera si entraba o no en la cárcel.
 
-Es decir: un hombre condenado a diecisiete años, pero todavía no condenado del todo. Esperando en casa. En Cambados.
+Es decir: un hombre condenado a diecisiete años, pero todavía no condenado del todo. Esperando fuera de la cárcel.
 
-Y según la investigación de hoy, esa espera no habría sido precisamente tranquila. Pero eso, de nuevo, tendrá que demostrarse.
+Y según la nueva investigación, esa espera no habría sido precisamente tranquila. Pero eso, de nuevo, tendrá que demostrarse.
 
 Así que ya tienes la respuesta a la primera pregunta. Pero queda la segunda, la del aparcamiento. Y para llegar ahí, y para entender cómo un hombre de setenta y un años puede volver a estar en el centro de una operación así, tenemos que volver muy atrás. Hasta un pueblo de pescadores. Y hasta unas cajetillas de tabaco.
 
@@ -89,7 +90,7 @@ Pero antes de llegar a ese aparcamiento, hay que entender el mundo del que salí
 
 ## CAPÍTULO 4 — LA GALICIA DE FARIÑA
 
-Doce de junio de 1990. El juez Baltasar Garzón dirige una gran redada contra las redes gallegas que habían pasado del tabaco al hachís y a la cocaína. Se llamó Operación Nécora. Hubo detenciones y procesados por toda la costa, y también algunos colombianos.
+Doce de junio de 1990. El juez Baltasar Garzón dirige una gran redada contra las redes gallegas que habían pasado del tabaco al hachís y a la cocaína. Se llamó Operación Nécora. Hubo detenidos y procesados por toda la costa, entre ellos varios colombianos.
 
 Fue un golpe histórico. Para muchos, era la primera vez que el Estado entraba de verdad en las rías contra los clanes. Pero el final no fue el que muchos esperaban. Cuando llegó la sentencia, en 1994, hubo absoluciones, y parte de la prensa de la época habló de decepción.
 
@@ -99,7 +100,7 @@ Veinticinco años después, en 2015, Nacho Carretero publica *Fariña*, el libro
 
 ¿Y sabes qué pasó? Que el libro voló de las librerías. Las ventas se dispararon. Y poco después, la Audiencia Provincial levantó el secuestro.
 
-Y aquí viene la coincidencia. Ese mismo mes, febrero de 2018, mientras España discutía si se podía leer o no un libro sobre los narcos gallegos, la policía detenía en Algeciras a uno de sus protagonistas reales.
+Y aquí viene la coincidencia. Ese mismo febrero de 2018, solo dos semanas antes de que España empezara a discutir si se podía leer o no un libro sobre los narcos gallegos, la policía detenía en Algeciras a uno de sus protagonistas reales.
 
 Porque, mientras la leyenda llegaba a las librerías y a la televisión, el Sito Miñanco real estaba viviendo otra historia muy distinta. Y aquí es donde aparece ese aparcamiento de Algeciras.
 
@@ -149,23 +150,23 @@ Si existiera un récord a la jubilación más movida de Galicia, este año tendr
 
 Bueno. ¿Y qué va a pasar a partir de ahora?
 
-Lo primero: los detenidos de hoy tendrán que pasar a disposición judicial. Un juez decidirá si quedan en libertad, con o sin medidas, o si entran en prisión provisional.
+Lo primero: la jueza de Cambados decidirá si los detenidos quedan en libertad, con o sin medidas, o si entran en prisión provisional. Es posible que, cuando veas este vídeo, ya lo haya decidido. Si es así, te lo dejo en el comentario fijado.
 
 Lo segundo: habrá que ver qué peso tiene esta nueva operación en el recurso de la Operación Mito. Son dos causas distintas. Pero es difícil imaginar que a un tribunal le resulte indiferente que alguien condenado a diecisiete años, a la espera de un recurso, vuelva a ser detenido en una operación así.
 
-Y lo tercero: falta saber muchas cosas. Cuánta droga había exactamente. De dónde venía. Qué papel tenía cada detenido. Y qué tiene que ver ese astillero de A Guarda.
+Y lo tercero: falta saber muchas cosas. Cuánta droga había exactamente. De dónde venía. Qué papel tenía cada detenido. Y para qué se usaba ese astillero de A Guarda.
 
-Y hay otra cosa que conviene recordar. La Operación Mito tardó más de ocho años en llegar a sentencia. Y la Nécora, cuatro. La justicia contra el narcotráfico es lenta, porque son causas enormes, con decenas de acusados, escuchas, dinero que hay que seguir por medio mundo. Así que esta nueva operación, la de hoy, probablemente tardará años en resolverse.
+Y hay otra cosa que conviene recordar. La Operación Mito tardó más de ocho años en llegar a sentencia. Y la Nécora, cuatro. La justicia contra el narcotráfico es lenta, porque son causas enormes, con decenas de acusados, escuchas, dinero que hay que seguir por medio mundo. Así que esta nueva operación probablemente tardará años en resolverse.
 
-Lo que sí sabemos es que el narcotráfico gallego no es una historia del pasado. Hoy, seis de diciembre de 2026, uno de sus nombres más conocidos ha vuelto a la primera página. Más de cuarenta años después de que empezara todo.
+Lo que sí sabemos es que el narcotráfico gallego no es una historia del pasado. El seis de diciembre de 2026, uno de sus nombres más conocidos ha vuelto a la primera página. Más de cuarenta años después de que empezara todo.
 
 ---
 
 ## CIERRE
 
-Recapitulemos. Un contrabandista de tabaco de Cambados que pasó a la cocaína. Más de veinte años en prisión, en distintos periodos. Un vigilante de parking en Algeciras que, según la Audiencia Nacional, seguía dirigiendo una organización. Una condena de diecisiete años que todavía no es firme. Y, hoy, una nueva detención con unas cinco toneladas de cocaína sobre la mesa.
+Recapitulemos. Un contrabandista de tabaco de Cambados que pasó a la cocaína. Más de veinte años en prisión, en distintos periodos. Un vigilante de parking en Algeciras que, según la Audiencia Nacional, seguía dirigiendo una organización. Una condena de diecisiete años que todavía no es firme. Y, ahora, una nueva detención en un astillero, con más de cinco toneladas de cocaína sobre la mesa.
 
-Insisto una última vez: la operación de hoy acaba de empezar, y todos los detenidos tienen derecho a la presunción de inocencia. Iremos viendo qué se confirma.
+Insisto una última vez: esta operación acaba de empezar, y todos los detenidos tienen derecho a la presunción de inocencia. Iremos viendo qué se confirma.
 
 Pero una cosa está clara. Hay historias que la televisión da por terminadas. Y la realidad, simplemente, sigue rodando.
 

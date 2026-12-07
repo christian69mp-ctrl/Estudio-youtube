@@ -102,7 +102,7 @@ def fotos(vid, q, temas, n=3):
 def restaurar(vid):
     """Vuelve a descargar todo lo de Pixabay que figura en catalogo.json y falta en disco (clips y fotos no van a git)."""
     c, cat = _cat(vid)
-    for x in [x for x in cat if x.get('fuente') == 'Pixabay']:
+    for x in [x for x in cat if x.get('fuente') == 'Pixabay' and not x.get('vetado')]:
         hecho = (os.path.isdir(os.path.join(vid, 'MATERIAL', 'clips', x['id'])) if x['tipo'] == 'clip'
                  else os.path.exists(os.path.join(vid, 'MATERIAL', 'fotos', x['id'] + '.jpg')))
         if hecho:

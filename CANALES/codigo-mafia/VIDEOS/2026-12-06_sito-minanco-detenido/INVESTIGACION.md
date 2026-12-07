@@ -27,3 +27,13 @@
 ## No usar
 - Nombres de otros detenidos de hoy o de familiares.
 - Especulaciones sobre qué se hacía en el astillero (narcolanchas, semisumergibles): no consta.
+
+## Actualización 07/12/2026
+| Dato | Fuente |
+|---|---|
+| Detenido en un astillero de A Guarda «mientras supervisaba la recogida de un alijo de más de cinco toneladas de cocaína» [HECHO, según EFE] | Infobae/EFE 07/12 https://www.infobae.com/espana/agencias/2026/12/07/la-operacion-contra-sito-minanco-incluyo-cinco-registros-en-cambados-a-guarda-y-ribeira/ · Canal Sur https://www.canalsur.es/noticias/espana/detenido-narcotraficante-sito-minanco-supervisaba_1_1459475.html |
+| Cinco registros: casa familiar de Cambados (le llevaron a presenciarlo), A Guarda y al menos uno en Ribeira | Diario de Santiago https://www.diariodesantiago.es/galicia/la-operacion-contra-sito-minanco-incluyo-cinco-registros-en-cambados-a-guarda-y-ribeira/ |
+| Otros diez detenidos (fuentes consultadas por EFE); Pontevedra Viva habla de unas seis toneladas | Infobae/EFE · Pontevedra Viva https://www.pontevedraviva.com/es/general/operacion-sito-minanco-cinco-registros-cambados-guarda-ribeira_523469_102.html |
+| Secreto de sumario; magistrada del Tribunal de Instancia de Cambados; el 07/12 aún no habían pasado a disposición judicial (el juzgado no había recibido el atestado, según TSXG) | Infobae/EFE; resumen de búsqueda 07/12 |
+| Titulares sobre posible conexión con una organización del Este de Europa — [PENDIENTE], solo como «línea de investigación según algunos medios» | El Debate https://www.eldebate.com/espana/galicia/20261207/organizacion-criminal-este-europa-detras-alijo-cocaina-cayo-sito-minanco_489434.html · Teleprensa · El Boletín (no leídos completos: dominio bloqueado) |
+| Canal Sur: recurso de Mito pendiente «en el Supremo» — no usado en el guion (se dice solo «recurso pendiente») | Canal Sur |
