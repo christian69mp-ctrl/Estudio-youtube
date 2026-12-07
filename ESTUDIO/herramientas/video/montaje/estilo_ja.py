@@ -536,7 +536,11 @@ def ficha_avion(img, u, D, p):
     L, d = capa(); a = fade(u, D, 0.3, 0.4)
     d.rectangle([0, 0, W, H], fill=(6, 16, 28, int(205 * a)))
     k = ease(cl(u / 0.6))
-    dc10_perfil(d, 640 - 200 * (1 - k), 560, 500, ICE, int(255 * k))
+    import vuelo_ja as _V
+    spr = _V.avion_sprite(980)
+    if k < 1:
+        spr = spr.copy(); spr.putalpha(spr.getchannel('A').point(lambda v: int(v * k)))
+    L.alpha_composite(spr, (int(140 - 200 * (1 - k)), 300))
     d.line([(150, 720), (1130, 720)], fill=CYAN + (180,), width=2)
     d.text((140, 170), p.get('titulo', ''), font=F(BCX, 80), fill=WHT + (255,))
     for i, (et, va) in enumerate(p['filas']):
@@ -820,10 +824,34 @@ def tr_blanco(a, b, k):
 
 
 TR_DUR = {'nubes': 0.5, 'horizonte': 0.35, 'blanco': 0.6, 'mezcla': 0.3, 'corte': 0.0}
+TR_FUNCS = {'nubes': tr_nubes, 'horizonte': tr_horizonte, 'blanco': tr_blanco}
 
 
 # ------------------------------------------------------------------ motor con identidad propia
 class MotorJA(M.Motor):
+    LLENAS = set()      # escenas a pantalla completa (las registra vuelo_ja): el fondo que tapan no gasta material
+
+    def __init__(self, *a, **k):
+        super().__init__(*a, **k)
+        pool = k.get('pool')
+        if pool and self.LLENAS:
+            llenas = [e for e in self.ev if e['tipo'] in self.LLENAS]
+            tapado = lambda p: any(e['t0'] <= p['t0'] + 0.05 and p['t1'] - 0.05 <= e['t1'] for e in llenas)
+            temas = {}
+            for p in self.planos:
+                if p.get('tema') is None and p.get('img') and not any(p['img'] == x['id'] for x in pool):
+                    continue          # imagen fija de la escena
+                if p.get('tema') is not None or any(p.get('img') == x['id'] for x in pool):
+                    temas[id(p)] = p.get('tema') or [t for x in pool if x['id'] == p['img'] for t in x['temas']][:2]
+            for p in self.planos:
+                if id(p) in temas:
+                    p['tema'] = temas[id(p)]; p['img'] = None
+                    if tapado(p):
+                        p['tema'] = None; p['tapado'] = True
+            self.avisos = []
+            self.usos = M.asignar(self.planos, pool, hueco=k.get('hueco', 90.0), max_usos=k.get('max_usos', 3), avisos=self.avisos,
+                                  afines=k.get('afines'), comodin=k.get('comodin', ()))
+
     def _tr(self, i, j, img, e):
         if j > 0:
             return ['corte', 'mezcla', 'corte', 'corte'][(i + j) % 4]
@@ -852,7 +880,7 @@ class MotorJA(M.Motor):
         tipo = p.get('tr', 'mezcla'); TR = TR_DUR.get(tipo, 0.3)
         if idx > 0 and TR and t - p['t0'] < TR:
             prev = self._plano_img(self.planos[idx - 1], t); k = (t - p['t0']) / TR
-            im = {'nubes': tr_nubes, 'horizonte': tr_horizonte, 'blanco': tr_blanco}.get(tipo, lambda a, b, k: Image.blend(a, b, ease(k)))(prev, im, k)
+            im = TR_FUNCS.get(tipo, lambda a, b, k: Image.blend(a, b, ease(k)))(prev, im, k)
         return im
 
     def frame(self, t):

@@ -34,3 +34,10 @@ Todo el paquete visual y sonoro es nuevo (D-ESTUDIO-020): cartas aeronáuticas c
 1. Christian revisa el vídeo.
 2. Miniaturas: Christian genera las imágenes con `MINIATURAS/PROMPT_GEMINI.txt`; revisión y, si hace falta, texto por código (`MONTAJE/miniaturas.py`).
 3. Con su visto bueno: estado `listo` (reserva para enero de 2027). Fecha: la decide Christian.
+
+## v2 (07/12/2026) — tras la valoración de Christian (AP-JA-001, D-MONTAJE-JA-2)
+- Animación propia por código (`vuelo_ja.py`): avión de perfil (trirreactor de los 70, librea genérica) volando con paralaje sobre océano, mar de nubes y llanura de nieve bajo techo gris, con volcán y whiteout regulables; vista por el parabrisas con «rayos X» que dibujan el volcán escondido (3.794 m); cabina con horizonte artificial, altímetro, alerta de terreno y las alturas cantadas (500, 400, potencia); terminal ámbar de los 70 con la ruta y el cambio de madrugada; mapa en la mesa de casa trazado a lápiz (y tachado); ventanilla con fotos (obturador); palabras clave con golpe.
+- Logo del canal (`MARCA/logo_piloto.png`, recortado del avatar): el piloto vuela su avión y «pasa página» en cada capítulo (transición `logo`, con pasada de avión en sonido) y remolca la pancarta «JAGER AVIACIÓN» en la bienvenida (1:41).
+- Hook (0:00–0:31) plano a plano: vuelo bajo las nubes con fecha y datos → vista de cabina «PLANA / SEGURA» → rayos X del volcán → «NO LO VEN» → ventanilla con fotos → terminal con la ruta cambiada → «NADIE SE LO DIJO».
+- 63 % del vídeo con animación a pantalla completa; el material real solo donde enseña lo que se dice (135 piezas visibles distintas, 0 repeticiones seguidas, 0 reusos a < 90 s, máx. 3 usos). El fondo tapado por animaciones ya no gasta material (MotorJA).
+- Sonido nuevo: pasada de avión (Doppler), obturador, tecleo, motores bajo cada escena de vuelo, avisos en cabina.

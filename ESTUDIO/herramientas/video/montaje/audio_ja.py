@@ -165,10 +165,36 @@ def clic_mecanico():
     return np.stack([ruido(0.06, 1500, 6000, 0.01), ruido(0.06, 1500, 6000, 0.012)], 1) * 0.25
 
 
+def pasada_avion(dur=1.6, gan=1.0):
+    """Pasada de avión (efecto Doppler): zumbido que sube y baja de tono con ruido de chorro."""
+    n = int(dur * SR); t = np.arange(n) / SR; k = t / dur
+    f = 210 * (1.25 - 0.5 * k)
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    env_ = np.exp(-((k - 0.5) / 0.22) ** 2)
+    zum = (np.sin(ph) * 0.4 + np.sin(2 * ph) * 0.2)[:, None]
+    chorro = filtro(R.normal(0, 1, (n, 2)), 200, 4000, 0.3) * 0.6
+    pan = np.stack([1 - k, k], 1)
+    return (zum + chorro) * env_[:, None] * pan * 0.35 * gan
+
+
+def obturador():
+    a = np.stack([ruido(0.03, 2000, 9000, 0.008), ruido(0.03, 2000, 9000, 0.008)], 1) * 0.5
+    y = np.zeros((int(0.2 * SR), 2)); poner(y, 0, a); poner(y, 0.07, a * 0.7); return y
+
+
+def tecleo_suave(dur):
+    y = np.zeros((int(dur * SR) + SR // 10, 2)); t = 0.0
+    while t < dur:
+        poner(y, t, np.stack([ruido(0.02, 1500, 5000, 0.006)] * 2, 1) * 0.12); t += R.uniform(0.07, 0.16)
+    return y
+
+
 def componer_efectos(mo, dur):
     N = int(dur * SR); fx = np.zeros((N, 2))
     for p in mo.planos:                     # aire en las transiciones por nubes y blanco
-        if p.get('tr') in ('nubes', 'blanco'):
+        if p.get('tr') == 'logo':
+            poner(fx, max(0, p['t0'] - 0.1), pasada_avion(1.6, 1.0))
+        elif p.get('tr') in ('nubes', 'blanco'):
             poner(fx, max(0, p['t0'] - 0.3), aire(0.9 if p['tr'] == 'nubes' else 1.4, 0.8))
         elif p.get('tr') == 'horizonte':
             poner(fx, max(0, p['t0'] - 0.2), aire(0.6, 0.5))
@@ -188,6 +214,22 @@ def componer_efectos(mo, dur):
             poner(fx, t0, aire(0.5, 0.5))
         elif tp == 'cajanegra':
             poner(fx, t0, clic_mecanico()); poner(fx, t0 + e['p'].get('abre', 1e9), clic_mecanico())
+        elif tp == 'vj_palabra':
+            poner(fx, t0, golpe_grave(0.45)); poner(fx, max(0, t0 - 0.25), aire(0.4, 0.6))
+        elif tp == 'vj_bienvenida':
+            poner(fx, t0, pasada_avion(min(4.5, e['t1'] - t0), 1.1))
+        elif tp == 'vj_terminal':
+            poner(fx, t0 + 0.3, tecleo_suave(min(5.0, e['t1'] - t0 - 0.5)))
+        elif tp == 'vj_ventanilla':
+            for tf in e['p'].get('flashes', []):
+                poner(fx, t0 + tf, obturador())
+        elif tp == 'vj_vuelo':
+            poner(fx, t0, motores(int(min(8.0, e['t1'] - t0) * SR), t0, 1.6) * np.linspace(1, 0.2, int(min(8.0, e['t1'] - t0) * SR))[:, None])
+        elif tp == 'vj_cabina':
+            if e['p'].get('alarma') is not None:
+                poner(fx, t0 + e['p']['alarma'], aviso_terreno(min(5.0, e['t1'] - t0 - e['p']['alarma']), 0.9))
+            for (tc, _) in e['p'].get('cantos', []):
+                poner(fx, t0 + tc, bips(2, 1.2))
         elif tp == 'ja_final':
             poner(fx, t0, campanilla(0.8))
     for g in mo.golpes:
