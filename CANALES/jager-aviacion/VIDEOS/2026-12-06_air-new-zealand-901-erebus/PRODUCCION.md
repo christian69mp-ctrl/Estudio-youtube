@@ -43,3 +43,4 @@ Todo el paquete visual y sonoro es nuevo (D-ESTUDIO-020): cartas aeronáuticas c
 - Sonido nuevo: pasada de avión (Doppler), obturador, tecleo, motores bajo cada escena de vuelo, avisos en cabina.
 - Render v2 terminado (07/12): `MONTAJE/SALIDA/erebus_montaje.mp4` (14:16, 1080p; la v1 queda como `erebus_montaje_v1.mp4`, fuera de git). Voz comprobada en el vídeo final en tres puntos (0:20, 7:00, 13:10): correcta y en su sitio. **Enviado a Christian.**
 - Siguiente paso: valoración de Christian de la v2; miniaturas (Gemini); con su visto bueno, estado `listo` (reserva para enero de 2027).
+- **07/12: v2 aprobada por Christian** → estado `listo`. Para los siguientes: D-MONTAJE-JA-3 (ninguna pantalla de código quieta más de 3–4 s).

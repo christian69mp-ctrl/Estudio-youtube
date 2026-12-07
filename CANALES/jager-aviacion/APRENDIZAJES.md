@@ -31,3 +31,9 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Interpretación: el material genérico de Pixabay (montañas, hielo y nubes que no son el suceso) se percibe como relleno; los esquemas animados no bastan si el fondo entre ellos es genérico. La voz (Pepe García) y el diseño sonoro funcionan.
 - Limitaciones: valoración de una persona, antes de publicar; sin datos de retención.
 - Nivel: indicio (criterio del dueño del canal). Aplicado en Erebus v2 y en D-MONTAJE-JA-2.
+
+### AP-JA-002 — 2026-12-07 — Erebus v2 aprobado; las pantallas de código no pueden quedarse quietas mucho tiempo
+- Canal / vídeo: Jager Aviación · Erebus v2 (14:16).
+- Evidencia [DATO CHRISTIAN]: «Esto ya es otra cosa, este me gusta más… las pantallas hechas con código a veces duran demasiado tiempo estáticamente; eso puede cansar la vista o aburrir». Da la v2 por buena.
+- Interpretación: la animación propia funciona (frente a la v1 de Pixabay genérico), pero algunas escenas (terminal, informes, esquemas, cabina) se sostienen 8–20 s con poco movimiento.
+- Nivel: indicio. Aplicado como regla en D-MONTAJE-JA-3.

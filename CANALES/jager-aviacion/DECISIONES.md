@@ -62,3 +62,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
   4. **Más dinamismo**: palabras clave animadas en pantalla, golpes de cámara sincronizados, cambios de escala, efectos de sonido en cada animación.
 - Sustituye a: el reparto por temas de Pixabay como base visual de D-ESTUDIO-013 **para este canal** (Pixabay pasa a complemento).
 - Alcance: canal.
+
+### D-MONTAJE-JA-3 — 2026-12-07 — Ninguna pantalla de código quieta: cambio visual cada 3–4 s
+- Estado: aprobada (Christian, al aprobar Erebus v2; AP-JA-002).
+- Qué: en los próximos vídeos, ninguna escena animada por código se mantiene más de **3–4 s sin un cambio visual claro** (corte a otro encuadre, movimiento de cámara, zoom a un detalle, nuevo elemento que entra, cambio de escena). Las escenas largas se trocean en planos con cámara distinta o se alternan con material real que enseñe lo mismo. Al revisar fotogramas antes del render, se comprueba también la duración de cada escena de código.
+- Amplía: D-MONTAJE-JA-2.
+- Alcance: canal.

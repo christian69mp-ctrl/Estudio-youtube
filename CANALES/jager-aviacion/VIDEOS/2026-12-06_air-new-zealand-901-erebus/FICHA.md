@@ -1,7 +1,7 @@
 # FICHA — Air New Zealand 901, monte Erebus (1979)
 
 - Canal: Jager Aviación · Idea: JA-I005
-- Estado: **en producción** → vídeo montado y enviado a Christian (06/12/2026); pasa a `listo` cuando lo apruebe. Tema aprobado el 06/12.
+- Estado: **listo** (v2 aprobada por Christian el 07/12/2026: «este ya está bien así»). Reserva para publicar desde enero de 2027; fecha sin decidir. Falta: miniaturas A/B (Gemini).
 - Destino: reserva para publicar desde enero de 2027 (D-ESTUDIO-018). Sin fecha. No se programa sin confirmación.
 - Promesa: les cambiaron la ruta la madrugada del vuelo sin avisarles, y una ilusión óptica escondió el volcán; dos investigaciones oficiales llegaron a conclusiones opuestas.
 - Pregunta del vídeo: ¿quién tuvo la culpa: los pilotos o la aerolínea?
@@ -9,4 +9,4 @@
 - Voz: Pepe García (ElevenLabs, `7LgubCiTdepr3xQCpZtv`), D-VOZ-JA.
 - Extensión: 2.350–2.500 palabras (D-ESTUDIO-009). Retención: PROTOCOLOS §13 y §14 (D-ESTUDIO-019).
 - Pantalla final: Japan Airlines 123 (publicado 27/11/2026).
-- Siguiente paso: revisión de Christian + miniaturas (Gemini).
+- Siguiente paso: miniaturas (Christian genera con `MINIATURAS/PROMPT_GEMINI.txt`) y fecha de publicación.
