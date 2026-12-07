@@ -3,7 +3,7 @@ Estado: **listo** (pendiente de revisión de Christian). **No publicado ni progr
 **Fecha recomendada:** después del vídeo de la Nécora (jue 10/12), porque la pantalla final lleva a ese vídeo. Antes de publicar, comprobar si los detenidos ya han pasado ante la jueza: si es así, ponerlo en el comentario fijado (la locución lo anuncia) y, si cambia algo importante, regenerar el bloque 1 o el 4.
 
 **Vídeo:** `MONTAJE/SALIDA/sito_montaje.mp4` (no va a git; se regenera con `montar.py`).
-**Miniaturas (prueba A/B, D-ESTUDIO-012; formatos rotados según D-MINI v2, distintos de Vulchan):** ver `MINIATURAS/`.
+**Miniaturas (prueba A/B, D-ESTUDIO-012; formatos rotados según D-MINI v2, distintos de Vulchan):** A `MINIATURAS/mini_A_5_toneladas.jpg` («5 TONELADAS», cifra + luz de policía, recomendada) · B `mini_B_jubilado.jpg` («¿JUBILADO?», frase + hombre de espaldas) · C `mini_C_17_anos.jpg` («17 AÑOS Y EN LA CALLE», cifra + barrotes).
 
 **Título:** SITO MIÑANCO, detenido OTRA VEZ a los 71: el narco que inspiró FARIÑA 🚤
 
@@ -11,7 +11,7 @@ Alternativas:
 1. `El narco de FARIÑA, DETENIDO otra vez: 5 TONELADAS y una condena sin firmar`
 2. `Condenado a 17 años… y DETENIDO otra vez: la historia de SITO MIÑANCO`
 
-**Descripción:**
+**Descripción** (3981 caracteres):
 ```
 El 6 de diciembre de 2026, la Policía Nacional y Vigilancia Aduanera detuvieron a José Ramón Prado Bugallo, «Sito Miñanco», en un astillero de A Guarda (Pontevedra), según EFE mientras supervisaba la recogida de un alijo de más de cinco toneladas de cocaína. Hubo cinco registros en A Guarda, Ribeira y Cambados y otros diez detenidos. Dos meses y medio antes, la Audiencia Nacional le había condenado a 17 años por la Operación Mito, una sentencia que todavía no es firme.
 
@@ -33,7 +33,7 @@ Aquí no contamos cómo se hace un delito: contamos cómo pillan a quien lo hace
 
 📚 Fuentes: EFE (vía Infobae, 06–07/12/2026), Canal Sur, Diario de Santiago, Pontevedra Viva y Estrella Digital (detención de 2026); Audiencia Nacional y EFE (sentencia de la Operación Mito, 23/09/2026); El Español (reportaje de 2016); Fundación Garzón y prensa de la época (Operación Nécora); The Objective y El Independiente (secuestro de «Fariña», 2018).
 
-🎞️ Imágenes y vídeos: Pixabay. Gracias a [CRÉDITOS — se rellena con CREDITOS.md].
+🎞️ Imágenes y vídeos: Pixabay. Gracias a 11912656, 12019, 18368956, 2567670, 32215527, 3593622, 652234, adege, Afzaal0001, AHAHase, Alexas_Fotos, algooalguien, analogicus, AndreaCorzo, angelolucas, bellergy, Bernhard_Schuermann, BlenderTimer, BMeyendriesch, borystr74, c1n3ma, caelan, ceparedonda, christels, ChristopherPluta, Coverr-Free-Footage, Daniel_B_photos, Daniel_Nebreda, DaniloAcosta, daniloriba, davidfoxx, DeltaWorks, diegoattorney, dimitrisvetsikas1969, Drone_Aventura, ds_30, Eaktas06, ELG21, Elsemargriet, Engin_Akyurt, Exceptional_3D, extemporalist, falco, Falkenpost, flutie8211, fotoblend, Frabull, FreeCreativeStuff, fugas3, GlauchauCity, GreenCardShow, Gylfi, GymD, harambewashere2016, HieuNghiaMini, hugodotvideo, ianvanderlinde, Ichigo121212, Iconikmg, image4you, j7126, janamathes, javierAlamo, javlemus, Jesehab, jessiegarciasmith, Josh_Malic, JoteF, juanferden, Julius_Silver, jvpoza0, Kanenori, Karlosman, KIMDAEJEUNG, klimkin, Kmeel_com, kurairex, LadislavBur, lawlaw91, Life-Of-Vids, LionFive, lithepictures, LVER, Makalu, manfredrichter, manolofranco, MarcelloRabozzi, Marcos-Photographer, MarcusFriedrich, Maria_Briones, mariancroitoru, marinadrian, Mario_Krimer, markosspyromilios, MASTERSYSTEM60, matlevesque, Matthias_Groeneveld, McPix22, milivigerova, mivservices, MLTD, Mohamed_hassan, mrpixel000, MuhammadAhmad10, Myriams-Fotos, NakNakNak, NatureViewdaBeau, NicholasDeloitteMedia, Nick_the_Photographer, NickyPe, ninosouza, olenchic, opollophotography, outlinez, papazachariasa, pcjvdwiel, Peggy_Marco, Pexels, Phile-Rain, Photoshot, Pic_Panther, Prettysleepy, quangnaruto, QuinceCreative, quocvo_net, Radds, Roque_dg, sadekhusein, SamuelFJohanns, Sapphoto, SBN74, sergeigussev, sergeitokmakov, shantararam, sick-street-photography, sitoruiz, soundsrelaxing89, Spacemonkii, stevepb, succo, TBIT, teolaza, Thomas-Ritter, tmeier1964, Tolmachev_Alexander, tommyvideo, TonyDias7, Trek_Jason, u_0z9uzdkpqb, u_bjyc1i1rm9, ValeriiIavtushenko, vanna44, VariousPhotography, vjgalaxy, wal_172619, wastedgeneration, wonderlandwoo, Wowa84, zephylwer0, Zh55, ИльяБантос.
 
 Voz narrada con IA. Las imágenes son ilustrativas y no muestran a las personas ni los lugares reales del caso. Los mapas son esquemáticos.
 
