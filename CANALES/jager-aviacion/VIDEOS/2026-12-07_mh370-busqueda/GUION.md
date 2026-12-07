@@ -74,7 +74,7 @@ A la una y diecinueve, el control de Kuala Lumpur pidió a la tripulación que l
 
 [V] Radar civil animado: el punto con etiqueta «MH370» se queda sin etiqueta y se apaga.
 
-Nunca llamaron a Ho Chi Minh. Hacia la una y veintiuno, pasado IGARI, el transpondedor dejó de responder. El transpondedor es el aparato que le dice al radar civil quién eres y a qué altura vuelas. Sin él, en las pantallas de control, el avión prácticamente desaparece.
+Nunca llamaron a Ho Chi Minh. Hacia la una y veintiuno, pasado IGARI, el transpondedor dejó de responder. Si lo apagó alguien o dejó de funcionar, es una de las preguntas que la investigación no ha podido contestar. El transpondedor es el aparato que le dice al radar civil quién eres y a qué altura vuelas. Sin él, en las pantallas de control, el avión prácticamente desaparece.
 
 Pero había alguien más mirando el cielo esa noche.
 
@@ -162,7 +162,7 @@ La búsqueda submarina, dirigida por Australia, rastreó ciento veinte mil kiló
 
 [V] Animación: robot submarino (perfil de torpedo) que barre el fondo con un abanico de sonar; la imagen del fondo se va dibujando en franjas.
 
-En 2018, una empresa privada, Ocean Infinity, lo intentó con robots submarinos, que recorren el fondo de forma autónoma y lo «dibujan» con sonar, franja a franja. Y con un trato poco habitual: solo cobraría si lo encontraba. Rastreó otros ciento doce mil kilómetros cuadrados. Tampoco apareció.
+En 2018, una empresa privada, Ocean Infinity, lo intentó con robots submarinos, que recorren el fondo de forma autónoma y lo «dibujan» con sonar, franja a franja. Y con un trato poco habitual: solo cobraría si lo encontraba. Rastreó otros ciento doce mil kilómetros cuadrados. Tampoco apareció. Sumando las dos búsquedas, más de doscientos treinta mil kilómetros cuadrados de fondo marino revisados: casi la mitad de la superficie de España. Y nada.
 
 ¿Cómo puede esconderse un avión de más de sesenta metros de largo? Porque el fondo del océano es oscuro, enorme y abrupto. Y porque, si el arco es correcto, el avión puede estar a muchos kilómetros a un lado o al otro de la línea.
 
@@ -174,7 +174,7 @@ Antes de seguir, cuéntamelo en los comentarios: ¿crees que el MH370 aparecerá
 
 [V] Transición del piloto. Punto de ruta 5 · RESTO. Playa (material real) → mapa del océano Índico con la isla de la Reunión marcada.
 
-En julio de 2015, más de un año después, en una playa de la isla de la Reunión, en el océano Índico, apareció una pieza de avión.
+En julio de 2015, casi año y medio después, en una playa de la isla de la Reunión, en el océano Índico, apareció una pieza de avión. Había tardado todo ese tiempo en cruzar el océano, a la deriva, empujada por las corrientes.
 
 [V] Animación: ala del 777 con el flaperón resaltado en cian, que se separa. Rótulo: «FLAPERÓN · ALA DERECHA».
 
@@ -251,6 +251,7 @@ Y si quieres ver otro avión que siguió volando cuando ya nadie lo controlaba, 
 ---
 
 ## Pendiente antes de generar la voz
+0. Extensión: ≈ 2.260 palabras de locución. Con el ritmo real de Pepe García (≈ 165 palabras/min) da unos 13:40 de voz. Algo por debajo del mínimo de D-ESTUDIO-009 (2.350): se completa si Christian lo pide.
 1. Confirmar 227 pasajeros + 12 tripulantes (la locución solo dice 239).
 2. Confirmar «hacia las 2:25» de la reconexión al satélite (una fuente) → la locución dice «poco después».
 3. «Casi lo mismo que Andalucía y Cataluña juntas» (≈ 87.600 + 32.100 ≈ 119.700 km² frente a 120.000) → confirmar superficies oficiales.
