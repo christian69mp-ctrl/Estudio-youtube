@@ -41,3 +41,5 @@ Todo el paquete visual y sonoro es nuevo (D-ESTUDIO-020): cartas aeronáuticas c
 - Hook (0:00–0:31) plano a plano: vuelo bajo las nubes con fecha y datos → vista de cabina «PLANA / SEGURA» → rayos X del volcán → «NO LO VEN» → ventanilla con fotos → terminal con la ruta cambiada → «NADIE SE LO DIJO».
 - 63 % del vídeo con animación a pantalla completa; el material real solo donde enseña lo que se dice (135 piezas visibles distintas, 0 repeticiones seguidas, 0 reusos a < 90 s, máx. 3 usos). El fondo tapado por animaciones ya no gasta material (MotorJA).
 - Sonido nuevo: pasada de avión (Doppler), obturador, tecleo, motores bajo cada escena de vuelo, avisos en cabina.
+- Render v2 terminado (07/12): `MONTAJE/SALIDA/erebus_montaje.mp4` (14:16, 1080p; la v1 queda como `erebus_montaje_v1.mp4`, fuera de git). Voz comprobada en el vídeo final en tres puntos (0:20, 7:00, 13:10): correcta y en su sitio. **Enviado a Christian.**
+- Siguiente paso: valoración de Christian de la v2; miniaturas (Gemini); con su visto bueno, estado `listo` (reserva para enero de 2027).
