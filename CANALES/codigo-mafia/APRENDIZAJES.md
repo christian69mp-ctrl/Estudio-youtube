@@ -59,3 +59,9 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Nivel: indicio (1 vídeo, 1 espectador; sin datos de retención aún).
 - Aplicación propuesta (pendiente de aprobar): ~1 imagen nueva cada 15–20 s (≈45–60 por vídeo de 15 min), cada una máx. 2–3 apariciones y nunca dos planos seguidos; ≥ 30 % del tiempo en clips de vídeo o gráficos a pantalla completa.
 - Aplicado en el re-montaje del 05/12/2026: 122 piezas distintas (clips y fotos de Pixabay + G), máx. 4 apariciones, nunca en planos seguidos. Sin validar: falta que lo vea de nuevo un espectador y, tras publicar, la curva de retención.
+
+### AP-007 — Noticia de última hora + nombre propio buscado en el título = arranque muy superior (2026-12-07)
+- Vídeo: Alcasec (publicado 06/12 19:00, dos días después de la detención). Evidencia: 1,7 k vistas a 19,5 h, CTR 5,8 %, 5:41 de media (14:40) [DATO CHRISTIAN]; el mejor arranque anterior ('Ndrangheta) rondaba ~350 vistas a ~1,5 días con CTR mayor.
+- Interpretación: el salto viene de las impresiones (demanda de búsqueda/actualidad), no del CTR. El título llevaba las 5 palabras de los titulares (hacker, Alcasec, detenido, cárcel, droga).
+- Nivel: hipótesis (1 vídeo; faltan fuentes de tráfico).
+- Qué lo confirmaría: fuentes de tráfico con peso alto de «Búsqueda de YouTube» y términos con «alcasec»; repetir con otro tema de actualidad (p. ej. Lotería de Navidad antes del 22/12).
