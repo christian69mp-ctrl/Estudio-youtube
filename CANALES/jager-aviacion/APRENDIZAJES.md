@@ -24,3 +24,10 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Interpretación: la audiencia captada con Shorts no se traslada a los largos.
 - Limitación: sin datos de Studio (fuentes de tráfico, tipo de suscriptor).
 - Nivel: indicio. Ha motivado D-ESTUDIO-005 (sin Shorts en Código Mafia y Jager Crime).
+
+### AP-JA-001 — 2026-12-07 — Erebus v1: edición «muy básica y poco entretenida» (valoración de Christian)
+- Canal / vídeo: Jager Aviación · `2026-12-06_air-new-zealand-901-erebus` (v1, 14:16, sin publicar).
+- Evidencia [DATO CHRISTIAN]: «muy básica edición y muy poco entretenido; lo único bueno es la voz y los efectos de sonido de avión». Pide planos más acordes con lo que se narra y menos relleno, más código y más animaciones, más dinamismo, hook visual muy cuidado, y el logo del canal (el piloto) como transición o volando en un avión para «pasar página» y en la bienvenida.
+- Interpretación: el material genérico de Pixabay (montañas, hielo y nubes que no son el suceso) se percibe como relleno; los esquemas animados no bastan si el fondo entre ellos es genérico. La voz (Pepe García) y el diseño sonoro funcionan.
+- Limitaciones: valoración de una persona, antes de publicar; sin datos de retención.
+- Nivel: indicio (criterio del dueño del canal). Aplicado en Erebus v2 y en D-MONTAJE-JA-2.

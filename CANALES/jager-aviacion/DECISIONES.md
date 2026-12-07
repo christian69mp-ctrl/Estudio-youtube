@@ -52,3 +52,13 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Por qué: es distinta de Santiago (Código Mafia), así que los canales no suenan igual, y su registro de documental encaja con el tono D-TONO (formal pero entretenido, con tensión).
 - Sustituye a: la voz Javier de Pixelido (D-ESTUDIO-007) para este canal en el montaje propio. Lo que ya montó Pixelido no cambia.
 - Alcance: canal
+
+### D-MONTAJE-JA-2 — 2026-12-07 — Montaje v2: animación por código como base, logo del canal como transición, hook visual cinematográfico
+- Estado: aprobada (Christian, tras ver Erebus v1; AP-JA-001).
+- Qué:
+  1. **Planos acordes con la narración**: cada frase que describe algo concreto del suceso (el avión, la cabina, la ruta, el descenso, la ladera, el ordenador, el mapa de casa, los informes) se cuenta con una **escena animada por código** hecha a medida (avión en vuelo con paralaje, cabina e instrumentos, mapas, terminal de la época, etc.). El material de Pixabay solo entra cuando enseña exactamente lo que se dice; nada de paisajes genéricos de relleno.
+  2. **Logo del canal (el piloto)**: transición de capítulo con el piloto volando un avión que cruza la pantalla y «pasa página» con su estela, y bienvenida del canal con el avión remolcando una pancarta «JAGER AVIACIÓN». Logo en `CANALES/jager-aviacion/MARCA/`.
+  3. **Hook visual** (0:00–0:30) construido plano a plano sobre cada frase, con el mejor movimiento del vídeo.
+  4. **Más dinamismo**: palabras clave animadas en pantalla, golpes de cámara sincronizados, cambios de escala, efectos de sonido en cada animación.
+- Sustituye a: el reparto por temas de Pixabay como base visual de D-ESTUDIO-013 **para este canal** (Pixabay pasa a complemento).
+- Alcance: canal.
