@@ -10,10 +10,16 @@
 - Canal: **405 subs (+39 desde la captura anterior)** · 11,1 k vistas y 590 h en 28 días (el doble que el día anterior).
 - ≈ 5–6 suscriptores por cada 1.000 vistas nuevas [INTERPRETACIÓN, aproximado: no todos los subs vienen de este vídeo]; 'Ndrangheta: ≈ 2/1.000 (AP-003).
 
+### Fuentes y suscriptores (45 h, 08/12 16:26) [DATO CHRISTIAN]
+- Impresiones: **27,5 k** (curva aún subiendo) · CTR 5,6 %.
+- Cómo lo encuentran (vistas desde la publicación): **Funciones de exploración 89,6 %** · Búsqueda de YouTube 7,6 % · Sugeridos 1,2 % · Otras funciones 1,1 % · Otros 0,5 %.
+- Suscriptores ganados con este vídeo: **+43** (≈ 6 por cada 1.000 vistas).
+
 ## Lectura [INTERPRETACIÓN]
+- **Corrección:** el motor NO es la búsqueda (7,6 %), sino la **página principal / Explorar** (89,6 %). YouTube lo enseña a gente que no lo buscaba porque el tema de actualidad + miniatura/título dan clic (5,6 %) y quien entra se queda (~40 %).
 - 45 h: el vídeo **acelera** en vez de aplanarse: YouTube lo está ampliando (lo contrario del techo de ~900 impresiones de AP-003). CTR y duración media se mantienen estables con 4 veces más público → la audiencia nueva también se queda.
 - Mejor arranque registrado del canal: 'Ndrangheta, el referente de PX-02, tenía ~350 vistas a ~1,5 días (AP-003); Alcasec lleva ~5 veces más en menos tiempo.
-- El CTR (5,8 %) es bueno pero no superior al de 'Ndrangheta (6,5–8,4 %): la diferencia de vistas apunta más al **tema de actualidad con nombre buscado** (más impresiones) que a la miniatura. Por confirmar con las fuentes de tráfico (Búsqueda de YouTube vs. Explorar/Sugeridos).
+- ~~La diferencia de vistas apunta al nombre buscado~~ (refutado por las fuentes de tráfico del 08/12): la diferencia está en las **impresiones en Explorar** (27,5 k a 45 h), no en la búsqueda.
 - 39 % de vídeo visto en 14:40 es aceptable; falta la curva para ver dónde cae (D-ESTUDIO-019: primer minuto y medio).
 
 ## Pendiente
