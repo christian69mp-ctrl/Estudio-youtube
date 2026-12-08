@@ -63,5 +63,6 @@ Niveles: hipótesis · indicio · patrón repetido.
 ### AP-007 — Noticia de última hora + nombre propio buscado en el título = arranque muy superior (2026-12-07)
 - Vídeo: Alcasec (publicado 06/12 19:00, dos días después de la detención). Evidencia: 1,7 k vistas a 19,5 h, CTR 5,8 %, 5:41 de media (14:40) [DATO CHRISTIAN]; el mejor arranque anterior ('Ndrangheta) rondaba ~350 vistas a ~1,5 días con CTR mayor.
 - Interpretación: el salto viene de las impresiones (demanda de búsqueda/actualidad), no del CTR. El título llevaba las 5 palabras de los titulares (hacker, Alcasec, detenido, cárcel, droga).
-- Nivel: hipótesis (1 vídeo; faltan fuentes de tráfico).
+- Actualización 08/12 (45 h): 7,0 k vistas, CTR 5,6 %, 5:48 de media, canal +39 subs en ~26 h [DATO CHRISTIAN]; sigue acelerando.
+- Nivel: hipótesis reforzada (1 vídeo; faltan fuentes de tráfico).
 - Qué lo confirmaría: fuentes de tráfico con peso alto de «Búsqueda de YouTube» y términos con «alcasec»; repetir con otro tema de actualidad (p. ej. Lotería de Navidad antes del 22/12).
