@@ -37,3 +37,11 @@
 | Secreto de sumario; magistrada del Tribunal de Instancia de Cambados; el 07/12 aún no habían pasado a disposición judicial (el juzgado no había recibido el atestado, según TSXG) | Infobae/EFE; resumen de búsqueda 07/12 |
 | Titulares sobre posible conexión con una organización del Este de Europa — [PENDIENTE], solo como «línea de investigación según algunos medios» | El Debate https://www.eldebate.com/espana/galicia/20261207/organizacion-criminal-este-europa-detras-alijo-cocaina-cayo-sito-minanco_489434.html · Teleprensa · El Boletín (no leídos completos: dominio bloqueado) |
 | Canal Sur: recurso de Mito pendiente «en el Supremo» — no usado en el guion (se dice solo «recurso pendiente») | Canal Sur |
+
+## Actualización 08/12/2026
+| Dato | Fuente |
+|---|---|
+| Sito Miñanco y otros 13 detenidos pasan a disposición judicial en Cambados (jueza de guardia; instruye la plaza 3; secreto) | Infobae/EFE 08/12 https://www.infobae.com/espana/agencias/2026/12/08/sito-minanco-y-otros-13-detenidos-en-una-operacion-en-cambados-pasan-a-a-disposicion-judicial/ |
+| Se acoge a su derecho a no declarar | Estrella Digital 08/12 https://www.estrelladigital.es/espana/tribunales/sito-minanco-no-declara-jueza-guardia-cambados-derecho-no-declarar/20261208112000454803.html |
+| La jueza «enviará a prisión provisional» a Sito, según fuentes jurídicas — [PENDIENTE] de auto confirmado; no usado en la voz | Estrella Digital 08/12 https://www.estrelladigital.es/espana/tribunales/sito-minanco-prision-provisional-jueza-cambados-auto/20261208144656454812.html |
+| Voz corregida (bloque 1): «otros diez» → «otros trece» y párrafo de la jueza; original en `AUDIO/voz_1_v1_10detenidos.mp3` | — |

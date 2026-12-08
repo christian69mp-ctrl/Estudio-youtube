@@ -141,7 +141,7 @@ def construir(L):
                  textos=[(-9.45, 42.05, 'OCÉANO ATLÁNTICO', 1.2, 40, AZUL), (-8.35, 41.82, 'PORTUGAL', 2.6, 40, GRIS), (-8.1, 42.2, 'GALICIA', 2.6, 46, GRIS)],
                  puntos=[(*A_GUARDA, 'A GUARDA', 3.0)])),
         V('numero', 'Más de cinco toneladas', dur=2.6, p=dict(n='+5 T', pie='DE COCAÍNA · SEGÚN EFE')),
-        V('contador', 'otros diez detenidos', dur=2.0, p=dict(n=10, sufijo=' DETENIDOS MÁS', size=170, y=260, dur=0.5)),
+        V('contador', 'otros trece detenidos', dur=2.0, p=dict(n=13, sufijo=' DETENIDOS MÁS', size=170, y=260, dur=0.5)),
         V('ficha', 'Y el hombre detenido en ese astillero', hasta='Y aquí viene lo que no cuadra',
           p=dict(titulo='EXPEDIENTE', campos=[('Nombre', 'José Ramón Prado Bugallo'), ('Alias', 'Sito Miñanco'), ('Nacido', 'Cambados, 1955'),
                                               ('Inspiró', 'la serie «Fariña»')], sello='DETENIDO 06/12/2026', stagger=0.9)),
@@ -167,6 +167,7 @@ def construir(L):
         V('cita', 'Algunos medios publican', dur=4.6, p=dict(lineas=['¿CONEXIÓN CON EL ESTE DE EUROPA?', ('LÍNEA DE INVESTIGACIÓN, NO UN HECHO', YEL)], y=360, size=80)),
         V('rotulo', 'depende de la Agencia Tributaria', dur=3.4, p=dict(lineas=['VIGILANCIA ADUANERA', ('= HACIENDA', YEL), 'PATRULLERAS · HELICÓPTEROS · AVIONES'], y=290, size=96, stagger=0.6)),
         V('contador', 'cinco toneladas son cinco mil kilos', dur=2.6, p=dict(n=5000, sufijo=' KG', pie='5 TONELADAS', size=230, y=230, dur=0.8)),
+        V('etiqueta', 'se acogió a su derecho a no declarar', dur=4, p=dict(texto='08/12 · NO DECLARA ANTE LA JUEZA · SEGÚN LA PRENSA', color=YEL)),
         V('etiqueta', 'Todos tienen derecho a la presunción', dur=5, p=dict(texto='PRESUNCIÓN DE INOCENCIA · OPERACIÓN ABIERTA')),
         # CAP 2
         V('capitulo', 'Veintitrés de septiembre de 2026', dur=2.4, p=dict(num='CAPÍTULO 2', titulo='¿CÓMO ESTABA EN LA CALLE?')),

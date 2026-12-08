@@ -12,7 +12,7 @@ Tiene setenta y un años. Una condena de diecisiete años de cárcel. Y la polic
 
 Seis de diciembre de 2026. Un astillero en A Guarda, Pontevedra, junto a la desembocadura del Miño, en la frontera con Portugal. Agentes de la Policía Nacional y de Vigilancia Aduanera le detienen allí mientras, según EFE, supervisaba la recogida de un alijo de cocaína.
 
-Más de cinco toneladas, según esa misma agencia. Y otros diez detenidos.
+Más de cinco toneladas, según esa misma agencia. Y otros trece detenidos.
 
 Y el hombre detenido en ese astillero tiene un nombre que en Galicia no necesita presentación. José Ramón Prado Bugallo. Sito Miñanco. El narco que inspiró la serie *Fariña*.
 
@@ -38,7 +38,7 @@ Y fíjate en quién participa. Vigilancia Aduanera no es una policía cualquiera
 
 La cifra de cocaína todavía baila. EFE habla de más de cinco toneladas. Otros medios, de unas seis. Para que te hagas una idea, cinco toneladas son cinco mil kilos. Una cantidad que solo mueven organizaciones muy grandes.
 
-Y una cosa más: cuando grabamos este vídeo, los detenidos todavía no habían pasado ante la jueza. Así que lo que sabemos es, sobre todo, lo que cuentan los investigadores. Todos tienen derecho a la presunción de inocencia. Incluido él.
+Y una cosa más: el día ocho, Sito Miñanco pasó ante la jueza de guardia de Cambados y, según la prensa, se acogió a su derecho a no declarar. Cuando grabamos este vídeo, la jueza todavía no había decidido si entraba en prisión provisional. Así que lo que sabemos es, sobre todo, lo que cuentan los investigadores. Todos tienen derecho a la presunción de inocencia. Incluido él.
 
 Pero, claro, hay una pregunta que todo el mundo se está haciendo. Y es la primera que te prometí responder.
 

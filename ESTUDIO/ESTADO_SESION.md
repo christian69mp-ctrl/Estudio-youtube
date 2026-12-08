@@ -73,7 +73,7 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 
 ## 2026-12-07 — Código Mafia · Sito Miñanco (CM-I020) · listo
 - Guion v1.1 aprobado («Sigue con el de Sito Miñanco»), actualizado con EFE 07/12 (detenido en el astillero de A Guarda; 5 registros; otros 10 detenidos; secreto de sumario) y sin «hoy».
-- Producido: voz (4 bloques, 13:25), Whisper, 233 piezas de Pixabay curadas, 470 planos / 208 piezas sin repeticiones; animaciones nuevas `mapa3` (costa real, Natural Earth) y `ficha`; dos candados. Vídeo `MONTAJE/SALIDA/sito_montaje.mp4` (13:47), verificado (voz en 3 puntos, sin croma). Miniaturas A «5 TONELADAS» / B «¿JUBILADO?» / C «17 AÑOS Y EN LA CALLE». `PUBLICACION.md`, `CREDITOS.md`, `PRODUCCION.md`.
+- Producido: voz (4 bloques, 13:25), Whisper, 233 piezas de Pixabay curadas, 470 planos / 208 piezas sin repeticiones; animaciones nuevas `mapa3` (costa real, Natural Earth) y `ficha`; dos candados. Vídeo `MONTAJE/SALIDA/sito_montaje.mp4` (13:56), verificado (voz en 3 puntos, sin croma). Miniaturas A «5 TONELADAS» / B «¿JUBILADO?» / C «17 AÑOS Y EN LA CALLE». `PUBLICACION.md`, `CREDITOS.md`, `PRODUCCION.md`.
 - Alcasec a 19,5 h: 1,7 K vistas, CTR 5,8 %, 5:41 de media (registrado en `METRICAS/registro_metricas.csv`).
 - Chat aparte creado para los demás canales (D-ESTUDIO-018).
 - **Siguiente paso concreto:** Christian revisa Sito y decide fecha (después del 10/12, porque la pantalla final lleva a la Nécora). Antes de publicar: comprobar si los detenidos pasaron ante la jueza y completar el comentario fijado. 08/12 ≥ 19:00: capturas de Alcasec a 48 h (fuentes, retención, impresiones).
