@@ -77,3 +77,4 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 - Alcasec a 19,5 h: 1,7 K vistas, CTR 5,8 %, 5:41 de media (registrado en `METRICAS/registro_metricas.csv`).
 - Chat aparte creado para los demás canales (D-ESTUDIO-018).
 - **Siguiente paso concreto:** Christian revisa Sito y decide fecha (después del 10/12, porque la pantalla final lleva a la Nécora). Antes de publicar: comprobar si los detenidos pasaron ante la jueza y completar el comentario fijado. 08/12 ≥ 19:00: capturas de Alcasec a 48 h (fuentes, retención, impresiones).
+- 2026-12-08: aplicar **AP-008** al guion de la Lotería antes de grabar la voz: bienvenida en una frase, sin bloque de aviso + suscríbete en el primer minuto (suscripción tras ~3–4 min), historia antes de 1:00, promesa abierta del gancho cumplida al final (los 500 décimos de La Bañeza).

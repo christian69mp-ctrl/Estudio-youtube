@@ -66,3 +66,9 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Consecuencia práctica: el título no necesita estar pensado para SEO; necesita que alguien que no buscaba nada quiera hacer clic (personaje conocido + situación absurda). La miniatura y el título deben funcionar en el feed.
 - Nivel: indicio (1 vídeo).
 - Qué lo confirmaría: otro tema de actualidad (Lotería de Navidad antes del 22/12) con Explorar > 70 % y >3 k vistas a 48 h.
+
+### AP-008 — La pérdida grande está en los 2 primeros minutos; el bloque de «bienvenida + aviso + suscríbete» cae justo ahí (2026-12-08)
+- Vídeo: Alcasec. Evidencia [DATO CHRISTIAN, curva a 45 h; intermedios leídos del gráfico]: 74 % a 0:30 → ~66 % a 1:00 → ~50 % a 2:10; luego meseta suave hasta ~35 %. Entre 1:12 y 1:50 hay 38 s sin historia (anuncio, bienvenida, aviso legal, suscríbete, «quédate»). Repunte en 9:13, cuando se cumple la promesa del puerto anunciada en el gancho.
+- Interpretación: la mitad del público se pierde antes de que empiece la historia; el resto del vídeo retiene bien. La promesa abierta en el gancho funciona.
+- Aplicación (hipótesis por probar desde el próximo vídeo): bienvenida en una sola frase; aviso legal integrado en la narración donde toque (no en bloque al principio); **primera petición de suscripción después del primer pago de historia (~3–4 min)**; entrar en la historia antes de 1:00; mantener una promesa abierta desde el gancho que se cumpla en el último tercio.
+- Nivel: indicio (1 vídeo con curva). Comparar con la curva del próximo vídeo propio.

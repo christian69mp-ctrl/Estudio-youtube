@@ -15,6 +15,12 @@
 - Cómo lo encuentran (vistas desde la publicación): **Funciones de exploración 89,6 %** · Búsqueda de YouTube 7,6 % · Sugeridos 1,2 % · Otras funciones 1,1 % · Otros 0,5 %.
 - Suscriptores ganados con este vídeo: **+43** (≈ 6 por cada 1.000 vistas).
 
+### Curva de retención (45 h) [DATO CHRISTIAN; valores intermedios leídos del gráfico por Claude, ±3 puntos]
+- Media 5:46 (39,3 %). **74 % sigue a 0:30** («lo habitual», según YouTube).
+- Caída fuerte hasta ~66 % a ~1:00 y ~50 % a ~2:10; después, descenso suave y sin caídas bruscas hasta ~35 % a 14:00; caída final en la llamada a la acción y la pantalla final (14:01).
+- Pequeño repunte hacia ~9:10 = «Pero todavía falta lo más sorprendente» (9:13): la promesa del puerto, anunciada desde el gancho, retiene.
+- Tramo 1:12–1:50 (38 s sin historia: «Hoy vas a ver…», bienvenida, aviso legal, petición de suscripción, «quédate porque lo del puerto…») cae dentro de la zona de pérdida fuerte.
+
 ## Lectura [INTERPRETACIÓN]
 - **Corrección:** el motor NO es la búsqueda (7,6 %), sino la **página principal / Explorar** (89,6 %). YouTube lo enseña a gente que no lo buscaba porque el tema de actualidad + miniatura/título dan clic (5,6 %) y quien entra se queda (~40 %).
 - 45 h: el vídeo **acelera** en vez de aplanarse: YouTube lo está ampliando (lo contrario del techo de ~900 impresiones de AP-003). CTR y duración media se mantienen estables con 4 veces más público → la audiencia nueva también se queda.
