@@ -43,3 +43,8 @@ AVOID: any visible face, recognizable real people, police insignia or readable t
 
 Si Gemini escribe mal el texto: pedirle la misma imagen **sin texto** («same image, no text at all») y el texto lo pongo yo con `miniatura_texto.py`.
 Prueba A/B recomendada (D-ESTUDIO-012): G1 vs G2 vs miniatura A por código.
+
+## Resultado Gemini (08/12, generadas por Christian)
+- `mini_G1_5_toneladas_gemini.jpg` — «5 TONELADAS»: cifra + hombre mayor esposado de espaldas, barca y fardos. Formato 3 (cifra + detención), el patrón de «17 MILLONES OCULTOS».
+- `mini_G2_jubilado_gemini.jpg` — «¿JUBILADO?»: jubilado en un banco de espaldas, puerto cálido frente a lancha, fardos y luces de policía. Formato 2 (frase), nuevo en el canal.
+- **Decisión de Claude (08/12):** prueba A/B «Probar y comparar» con G1 vs G2 (dos variantes). Si solo se pone una: G1. Descripción: mantener «Miniatura: recreación generada con IA».
