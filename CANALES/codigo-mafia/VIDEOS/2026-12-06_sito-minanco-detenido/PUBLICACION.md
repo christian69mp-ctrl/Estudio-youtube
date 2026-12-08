@@ -47,7 +47,7 @@ sito miñanco, sito miñanco detenido, fariña, narcos gallegos, narcotrafico ga
 
 **Comentario fijado** (actualizar con la decisión de la jueza si ya se conoce):
 > 71 años, una condena de 17 sin firmar y otra detención. ¿Series como Fariña ayudan a entender el narcotráfico o convierten a los narcos en ídolos? 👇
-> Actualización: [PENDIENTE — decisión de la jueza de Cambados, con fecha y fuente].
+> 🔴 Actualización (08/12): la jueza ha decretado prisión provisional sin fianza para Sito Miñanco, según The Objective y Esdiario, por riesgo de fuga, de reiteración delictiva y de destrucción de pruebas. Presunción de inocencia para todos los detenidos.
 
 **Pantalla final (últimos ~20 s):** del 09 al 11/12, «El hacker Alcasec…»; desde el 11/12, «La OPERACIÓN que inspiró FARIÑA…» (la anuncia la locución) + Suscribirse.
 **Lista de reproducción:** Mafias en España.

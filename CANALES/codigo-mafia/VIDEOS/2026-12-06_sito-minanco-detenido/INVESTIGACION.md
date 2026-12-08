@@ -45,3 +45,4 @@
 | Se acoge a su derecho a no declarar | Estrella Digital 08/12 https://www.estrelladigital.es/espana/tribunales/sito-minanco-no-declara-jueza-guardia-cambados-derecho-no-declarar/20261208112000454803.html |
 | La jueza «enviará a prisión provisional» a Sito, según fuentes jurídicas — [PENDIENTE] de auto confirmado; no usado en la voz | Estrella Digital 08/12 https://www.estrelladigital.es/espana/tribunales/sito-minanco-prision-provisional-jueza-cambados-auto/20261208144656454812.html |
 | Voz corregida (bloque 1): «otros diez» → «otros trece» y párrafo de la jueza; original en `AUDIO/voz_1_v1_10detenidos.mp3` | — |
+| 08/12: prisión provisional sin fianza (riesgo de fuga, reiteración, destrucción de pruebas) | The Objective https://theobjective.com/espana/tribunales/2026-12-08/juez-prision-provisional-sin-fianza-sito-minanco/ · Esdiario https://www.esdiario.com/galicia/261208/205048/sito-minanco-vuelve-prision-fianza-gran-alijo-cocaina.html |
