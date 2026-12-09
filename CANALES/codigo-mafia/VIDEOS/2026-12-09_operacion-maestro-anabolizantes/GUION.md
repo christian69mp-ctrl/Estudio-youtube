@@ -1,25 +1,25 @@
-# GUION v1 — Operación Maestro: los laboratorios clandestinos de anabolizantes (CM-I022)
-> 2026-12-09 · v1 pendiente de aprobación de Christian · fuentes en `INVESTIGACION.md`.
+# GUION v2 — Operación Maestro: los laboratorios clandestinos de anabolizantes (CM-I022)
+> 2026-12-09 · v2 (retención, D-ESTUDIO-019 / PROTOCOLOS §14: suscripción después del 1:30, bienvenida en una frase, finales de capítulo con pregunta o «pero», cierre corto) pendiente de aprobación de Christian · fuentes en `INVESTIGACION.md`.
 > Retención: gancho en 10 s; bucles abiertos: «¿qué había detrás de una tienda de cosméticos?» → cap. 2; «¿cómo saber si lo que compras por internet es legal?» → cap. 7; pregunta de comentarios antes de la mitad.
 > Sin dosis, sin recetas de fabricación, sin marcas de producto. Presunción de inocencia. La muerte del joven: solo lo que dice la Guardia Civil.
 
 ---
 
-## GANCHO
+## GANCHO (0:00–1:30, D-ESTUDIO-019)
 
-Una empresa en Melilla quiere vender cosméticos por internet. Cremas, productos de belleza. Nada raro.
+Un joven muere después de consumir unas sustancias. Según la Guardia Civil, salieron de un laboratorio clandestino. Y ese laboratorio se escondía detrás de una tienda de cosméticos.
 
-Pero la Guardia Civil empieza a mirar de cerca. Y detrás de esa empresa encuentra, según la investigación, dos laboratorios clandestinos. Uno en Málaga. Otro en Sevilla.
+¿Cómo acaba un producto así en manos de cualquiera? Te lo voy a explicar. Y al final te enseño lo que dice la Agencia del Medicamento para saber si una farmacia de internet es legal. Porque esto no va solo de narcos. Va de lo que cualquiera puede comprar con un clic.
 
-¿Y qué salía de esos laboratorios? Anabolizantes. Hormonas. Dopantes. Y hasta un fármaco experimental para adelgazar que no está autorizado como medicamento.
+A dos de los detenidos se les atribuye un homicidio. Y no eran dos personas solas: detrás había, según los investigadores, una red con laboratorios en Málaga y en Sevilla.
 
-Más de trescientos treinta y dos mil comprimidos intervenidos. Siete litros y medio de hormona del crecimiento. Unos tres millones de euros en sustancias.
+Más de trescientos treinta y dos mil comprimidos. Siete litros y medio de hormona del crecimiento. Unos tres millones de euros.
 
-Y una muerte. Un joven que, según la Guardia Civil, consumió productos de esta organización. A dos de los detenidos se les atribuye un homicidio.
+Y entre lo que fabricaban, no solo había anabolizantes para ganar músculo. También un fármaco para adelgazar que ni siquiera está autorizado como medicamento.
 
-Hoy te cuento cómo funcionaba esta red, cómo la pillaron… y algo que te puede servir a ti: cómo saber si un medicamento que ves en internet es legal o no. Porque esto no va solo de narcos. Va de lo que cualquiera puede acabar comprando con un clic.
+Todo empezó con una tienda online de cremas. En Melilla.
 
-Bienvenido a Código Mafia. Aquí no contamos cómo se hace un delito: contamos cómo pillan a quien lo hace. Y si te gustan estas historias, suscríbete, que cada semana destapamos un caso real de crimen organizado en España.
+Esto es Código Mafia.
 
 ---
 
@@ -37,7 +37,7 @@ Y ahí la operación cambia de dimensión. Porque detrás de la tienda no había
 
 La operación se bautizó como Operación Maestro. La dirigió la Policía Judicial de la Comandancia de Melilla, con apoyo de unidades de Mallorca, Albacete, Sevilla y Málaga. Y la causa la lleva un juzgado de Málaga.
 
-¿Pero qué se fabricaba exactamente en esos laboratorios? Esa es la primera pregunta. Y la respuesta es más amplia de lo que parece.
+¿Pero qué se fabricaba exactamente en esos laboratorios? Porque la lista es mucho más larga de lo que parece.
 
 ---
 
@@ -55,7 +55,9 @@ En total, más de trescientos treinta y dos mil comprimidos. Siete litros y medi
 
 Además de los dos laboratorios, la Guardia Civil localizó dos centros logísticos. Es decir: no se trataba de alguien fabricando pastillas en la cocina de su casa. Era, según los investigadores, una estructura organizada, con producción, almacén y distribución.
 
-Así que ya sabes qué había detrás de esa tienda de cosméticos. La pregunta ahora es otra: ¿por qué alguien arriesga tanto por esto?
+Así que ya sabes qué había detrás de esa tienda de cosméticos. Y al final del vídeo te digo cómo no caer en algo así: si te interesan estos casos, suscríbete, que cada semana destapamos uno.
+
+Pero antes, la pregunta incómoda: ¿quién compra todo esto?
 
 ---
 
@@ -89,7 +91,9 @@ Y luego está la salud. La Sociedad Española de Médicos Generales y de Familia
 
 Y señalan algo más: muchos pacientes no reconocen que los toman. Llegan a la consulta por síntomas que parecen no tener nada que ver. Acné fuerte. Tensión alta siendo jóvenes. Cambios de humor. Problemas hormonales.
 
-Es decir: no hablamos de algo que solo afecta a deportistas de élite. Hablamos de gente normal, en gimnasios normales, que cree que lo tiene todo controlado.
+Es decir: no hablamos de algo que solo afecta a deportistas de élite. Hablamos de gente normal, que cree que lo tiene todo controlado.
+
+Y en este caso, según la Guardia Civil, alguien pagó el precio más alto.
 
 ---
 
@@ -103,7 +107,9 @@ No sabemos su nombre. No sabemos su edad. Y tampoco se ha dicho qué producto co
 
 Pero este dato cambia por completo la dimensión del caso. Porque ya no hablamos solo de un negocio ilegal o de un problema de dopaje. Hablamos, según la investigación, de una vida.
 
-Y recuerda: todo esto todavía tiene que demostrarse ante un juez. Los detenidos e investigados tienen derecho a la presunción de inocencia.
+Todo esto tiene que demostrarse ante un juez: presunción de inocencia para todos los detenidos e investigados.
+
+Pero ¿cómo se llega desde una tienda de cremas en Melilla hasta dos laboratorios en la península?
 
 ---
 
@@ -119,13 +125,11 @@ Y todo empezó con algo tan aparentemente inocente como una tienda de cosmético
 
 Ese es un patrón que se repite en muchos casos de este canal. Las grandes organizaciones casi nunca caen por un golpe espectacular. Caen por un detalle. Una empresa que no cuadra. Un envío. Un papel. Alguien que mira dos veces donde los demás miraron una.
 
-En este caso, ese detalle estaba en Melilla. Y de ahí, a dos laboratorios en la península.
+En este caso, ese detalle estaba en Melilla. Y ahora, lo que te prometí al principio.
 
 ---
 
 ## CAPÍTULO 7 — CÓMO PROTEGERTE
-
-Y ahora, la parte que te prometí al principio. Porque esto te puede servir.
 
 La Agencia Española de Medicamentos y Productos Sanitarios, la AEMPS, lo explica así.
 
@@ -143,12 +147,8 @@ Es decir: si un producto para adelgazar o para ganar músculo te parece demasiad
 
 ## CIERRE
 
-Recapitulemos. Una empresa de cosméticos en Melilla. Detrás, según la Guardia Civil, dos laboratorios clandestinos en Málaga y Sevilla. Anabolizantes, hormonas, dopantes y un fármaco experimental para adelgazar.
+Una tienda de cremas en Melilla. Dos laboratorios clandestinos. Y una muerte que, según la Guardia Civil, se atribuye a dos de los detenidos.
 
-Más de trescientos treinta y dos mil comprimidos. Siete litros y medio de hormona del crecimiento. Unos tres millones de euros. Ocho detenidos y treinta y siete investigados en once provincias.
+La próxima vez que veas un anuncio de una pastilla milagrosa, acuérdate de este caso: detrás de muchas de esas promesas no hay controles sanitarios, ni nadie que responda si algo sale mal.
 
-Y una muerte que, según la Guardia Civil, se atribuye a dos de los detenidos.
-
-La próxima vez que veas un anuncio de una pastilla milagrosa, acuérdate de este caso. Porque detrás de muchas de esas promesas no hay controles sanitarios. Ni nadie que responda si algo sale mal.
-
-Y si quieres ver otra historia de cómo una red escondía su negocio detrás de algo que parecía normal, te dejo aquí la mafia del combustible: ciento cincuenta y tres millones del IVA de tu gasolina. Suscríbete, que el próximo caso ya está en camino. Te espero allí.
+Y si quieres ver otra red que escondía su negocio detrás de algo que parecía normal, te dejo aquí la mafia del combustible. Te espero allí.

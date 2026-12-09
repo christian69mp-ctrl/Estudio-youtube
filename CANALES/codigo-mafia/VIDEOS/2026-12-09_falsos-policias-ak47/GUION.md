@@ -1,25 +1,25 @@
-# GUION v1 — Los falsos policías del AK-47 (CM-I021)
-> 2026-12-09 · v1 pendiente de aprobación de Christian · fuentes en `INVESTIGACION.md`.
+# GUION v2 — Los falsos policías del AK-47 (CM-I021)
+> 2026-12-09 · v2 (retención, D-ESTUDIO-019 / PROTOCOLOS §14: suscripción después del 1:30, bienvenida en una frase, finales de capítulo con pregunta o «pero», cierre sin recapitulación larga) pendiente de aprobación de Christian · fuentes en `INVESTIGACION.md`.
 > Retención (PROTOCOLOS §13): gancho en 10 s; dos bucles abiertos antes del minuto 1 («¿por qué un narco se disfraza de policía?» → cap. 2; «¿cómo los encontraron?» → cap. 4); giro cada 60–90 s; pregunta de comentarios antes de la mitad.
 > Sin juicio: presunción de inocencia. Sin manual: no se explica cómo se hace un vuelco ni cómo se imita a la policía.
 
 ---
 
-## GANCHO
+## GANCHO (0:00–1:30, D-ESTUDIO-019)
 
-Chalecos policiales. Uniformes. Luces de emergencia. Equipos de radio.
+Chalecos de policía. Uniformes. Luces de emergencia. Equipos de radio. Y un fusil de asalto AK-47.
 
-Todo eso apareció en unos registros en Málaga a principios de diciembre de 2026. Pero no era material de la policía. Era, según los investigadores, el disfraz de una banda.
+Todo eso aparece en unos registros en Málaga. Y ninguno de los que vivían allí era policía.
 
-Y junto al disfraz, un subfusil. Un fusil de asalto AK-47. Y más de tres mil kilos de hachís.
+¿Para qué querría una banda de narcos vestirse de policía? En unos minutos lo vas a entender. Y vas a ver cómo los agentes le siguieron el rastro desde una calle de Ceuta hasta un escondite en la Costa del Sol.
 
-Diez detenidos. Nueve ya en prisión. Y una pregunta que lo cambia todo: ¿para qué querría un narcotraficante vestirse de policía?
+Porque todo empezó con un asesinato. A tiros, en plena calle, en Ceuta. Y las armas que aparecieron en Málaga podrían ser las de ese crimen. Eso todavía está por confirmar, y llegaremos ahí.
 
-La respuesta es más inquietante de lo que parece. Porque, según la investigación, esta banda no solo vendía droga. La robaba. A otros narcos.
+Diez detenidos. Nueve ya en prisión. Y más de tres mil kilos de hachís.
 
-Y todo empezó con un asesinato. En plena calle, en Ceuta. Así que hoy te cuento quiénes eran, por qué se disfrazaban, y cómo la policía consiguió seguirles el rastro desde Ceuta hasta un apartamento de Málaga.
+Pero lo que más preocupa a la policía no es la droga. Es lo que, según la investigación, hacía esta banda con ella. No solo la vendía. La robaba. A otros narcos. Disfrazada de lo único que esos narcos temen de verdad: la policía.
 
-Bienvenido a Código Mafia. Aquí no contamos cómo se hace un delito: contamos cómo pillan a quien lo hace. Y si te gustan estas historias, suscríbete, que cada semana destapamos un caso real de crimen organizado en España.
+Esto es Código Mafia.
 
 ---
 
@@ -37,7 +37,7 @@ La respuesta les llevó a cruzar el mar. Hasta la Costa del Sol.
 
 Ceuta y Algeciras están separadas por el Estrecho de Gibraltar. Alrededor de una hora de ferri. Y para muchas redes del narcotráfico, esa franja de agua no es una frontera. Es una carretera.
 
-Pero antes de llegar a Málaga, hay que entender a qué se dedicaba, según la policía, esta banda. Porque ahí está la clave de todo.
+Pero antes de llegar a Málaga hay una pregunta. ¿Qué tipo de negocio necesita un AK-47 y un uniforme de policía?
 
 ---
 
@@ -60,6 +60,8 @@ No vamos a entrar en detalles, porque esto no es un manual. Pero el truco no es 
 Así que ya tienes la respuesta a la primera pregunta. Se disfrazaban de policía porque, en este negocio, el uniforme es la llave que abre todas las puertas.
 
 Y piensa en lo que eso significa para la policía de verdad. Y para cualquier conductor que, una noche, ve unas luces azules por el retrovisor.
+
+Ahora queda la otra pregunta: si esas armas son las del crimen de Ceuta. Si te gustan estos casos, suscríbete, porque aquí no dejamos ninguna pregunta sin responder. Y esta, la respondemos en unos minutos.
 
 ---
 
@@ -105,15 +107,17 @@ Nueve de ellos han ingresado en prisión. Y la policía no descarta más detenci
 
 La lista de delitos que se les atribuyen es larguísima: homicidio, pertenencia a organización criminal, robo con violencia, detención ilegal, tráfico de drogas, robo de vehículos y tenencia de armas de guerra.
 
-Y hay un detalle más que la policía tendrá que confirmar en el laboratorio: si esas armas que se han encontrado son las que se usaron aquel día en Ceuta. De momento, los investigadores dicen que podrían estar vinculadas al asesinato. Pero eso, como todo en este caso, tendrá que demostrarse en un juicio.
+¿Y las armas? Aquí está la respuesta que te debía, y es más honesta que espectacular: los investigadores dicen que podrían estar vinculadas al asesinato de Ceuta. Pero tendrá que confirmarlo el laboratorio. Y, como todo en este caso, demostrarse en un juicio.
+
+Pero hay algo que no necesita confirmación. Y es el mapa.
 
 ---
 
 ## CAPÍTULO 5 — EL ESTRECHO
 
-Para entender por qué un asesinato en Ceuta termina con detenidos en Málaga, hay que mirar el mapa.
+Ceuta es una ciudad española en el norte de África. Pero para entender por qué un asesinato allí termina con detenidos en Málaga, hay que mirar el mapa entero.
 
-Ceuta es una ciudad española en el norte de África. Al otro lado, Algeciras. Y a lo largo de la costa, Marbella, Málaga, la Axarquía.
+Al otro lado del agua, Algeciras. Y a lo largo de la costa, Marbella, Málaga, la Axarquía.
 
 Es una zona clave para el tráfico de hachís hacia Europa. Y no es casualidad: el Estrecho es muy estrecho. Valga la redundancia. En su punto más cercano, apenas catorce kilómetros separan Europa de África.
 
@@ -135,7 +139,7 @@ Y la tendencia viene de lejos. Según un análisis publicado por Escudo Digital,
 
 Así que cuando aparece un AK-47 en una operación en Málaga, ya no es una rareza. Es una señal de hacia dónde va el negocio.
 
-Y las bandas de vuelcos son parte de esa historia. En mayo de 2025, por ejemplo, la policía desmanteló otras dos bandas dedicadas a robar droga en la Costa del Sol. En los registros aparecieron drones, armas de guerra y seiscientos kilos de marihuana. Una de ellas, según la información publicada, estaba dirigida por un veterano narcotraficante francés asentado en la zona.
+Y las bandas de vuelcos son parte de esa historia. Pero hay algo de este caso que va más allá de las armas. En mayo de 2025, por ejemplo, la policía desmanteló otras dos bandas dedicadas a robar droga en la Costa del Sol. En los registros aparecieron drones, armas de guerra y seiscientos kilos de marihuana. Una de ellas, según la información publicada, estaba dirigida por un veterano narcotraficante francés asentado en la zona.
 
 ---
 
@@ -149,18 +153,14 @@ Y pone en peligro a los agentes de verdad. Porque, en una situación de tensión
 
 Por eso este tipo de operaciones son tan importantes. No es solo quitar tres toneladas de hachís de la calle. Es quitar de la circulación un AK-47, un subfusil y un armario lleno de uniformes falsos.
 
-Y una cosa más, que nunca está de más recordar: los detenidos todavía no han sido juzgados. Todo lo que te he contado es lo que dice la investigación policial. Todos tienen derecho a la presunción de inocencia.
+Los detenidos todavía no han sido juzgados: todo esto es lo que dice la investigación, y tienen derecho a la presunción de inocencia.
 
 ---
 
 ## CIERRE
 
-Recapitulemos. Un asesinato a tiros en una calle de Ceuta, en marzo. Meses de investigación. Y en diciembre, diez detenidos en Málaga, nueve de ellos en prisión.
+Así que ya sabes por qué una banda de narcos querría vestirse de policía. Porque, según la investigación, su negocio no era vender. Era robar a quien no puede denunciar.
 
-En los registros, según la policía: chalecos, uniformes, luces de emergencia, equipos de radio, fardos falsos. Un subfusil y un AK-47. Y más de tres mil kilos de hachís.
+Un asesinato en Ceuta. Un AK-47 en Málaga. Y una pregunta que solo responderá el laboratorio.
 
-Una banda que, según los investigadores, vivía de robar a otros narcos. Disfrazada de lo que más temían esos narcos: la policía.
-
-La próxima vez que veas en las noticias la palabra «vuelco», ya sabrás lo que significa. Y lo peligroso que es.
-
-Y si quieres ver otra historia de cómo la policía le sigue el rastro a un narco durante años, te dejo aquí el caso de Sito Miñanco: el hombre que inspiró Fariña, detenido otra vez a los setenta y un años. Suscríbete, que el próximo caso ya está en camino. Te espero allí.
+Y si quieres ver cómo la policía le sigue el rastro a un narco durante años, te dejo aquí el caso de Sito Miñanco, detenido otra vez a los setenta y un años. Te espero allí.
