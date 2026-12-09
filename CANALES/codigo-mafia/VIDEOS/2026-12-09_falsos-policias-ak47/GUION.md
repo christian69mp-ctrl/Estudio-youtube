@@ -1,6 +1,6 @@
 # GUION v2 — Los falsos policías del AK-47 (CM-I021)
-> 2026-12-09 · v2 (retención, D-ESTUDIO-019 / PROTOCOLOS §14: suscripción después del 1:30, bienvenida en una frase, finales de capítulo con pregunta o «pero», cierre sin recapitulación larga) pendiente de aprobación de Christian · fuentes en `INVESTIGACION.md`.
-> Retención (PROTOCOLOS §13): gancho en 10 s; dos bucles abiertos antes del minuto 1 («¿por qué un narco se disfraza de policía?» → cap. 2; «¿cómo los encontraron?» → cap. 4); giro cada 60–90 s; pregunta de comentarios antes de la mitad.
+> 2026-12-09 · v2 (retención, D-ESTUDIO-019 / PROTOCOLOS §14: suscripción después del 1:30, bienvenida en una frase, finales de capítulo con pregunta o «pero», cierre sin recapitulación larga; ajustado a AP-008, curva de Alcasec) pendiente de aprobación de Christian · fuentes en `INVESTIGACION.md`.
+> Retención (PROTOCOLOS §13): gancho en 10 s; dos bucles abiertos antes del minuto 1 («¿por qué se disfrazan?» → cap. 2; «¿son las armas del crimen?» → final del cap. 6, último tercio); giro cada 60–90 s; pregunta de comentarios antes de la mitad.
 > Sin juicio: presunción de inocencia. Sin manual: no se explica cómo se hace un vuelco ni cómo se imita a la policía.
 
 ---
@@ -11,13 +11,13 @@ Chalecos de policía. Uniformes. Luces de emergencia. Equipos de radio. Y un fus
 
 Todo eso aparece en unos registros en Málaga. Y ninguno de los que vivían allí era policía.
 
-¿Para qué querría una banda de narcos vestirse de policía? En unos minutos lo vas a entender. Y vas a ver cómo los agentes le siguieron el rastro desde una calle de Ceuta hasta un escondite en la Costa del Sol.
+¿Para qué querría una banda de narcos vestirse de policía? Y ¿cómo llegaron los agentes desde una calle de Ceuta hasta su escondite en la Costa del Sol?
 
-Porque todo empezó con un asesinato. A tiros, en plena calle, en Ceuta. Y las armas que aparecieron en Málaga podrían ser las de ese crimen. Eso todavía está por confirmar, y llegaremos ahí.
+Porque todo empezó con un asesinato a tiros en Ceuta. Y las armas de Málaga podrían ser las de ese crimen. Al final del vídeo te cuento qué se sabe.
 
-Diez detenidos. Nueve ya en prisión. Y más de tres mil kilos de hachís.
+Diez detenidos. Nueve en prisión. Más de tres mil kilos de hachís.
 
-Pero lo que más preocupa a la policía no es la droga. Es lo que, según la investigación, hacía esta banda con ella. No solo la vendía. La robaba. A otros narcos. Disfrazada de lo único que esos narcos temen de verdad: la policía.
+Y según la investigación, esta banda no solo vendía droga. La robaba. A otros narcos. Disfrazada de policía.
 
 Esto es Código Mafia.
 
@@ -61,7 +61,7 @@ Así que ya tienes la respuesta a la primera pregunta. Se disfrazaban de policí
 
 Y piensa en lo que eso significa para la policía de verdad. Y para cualquier conductor que, una noche, ve unas luces azules por el retrovisor.
 
-Ahora queda la otra pregunta: si esas armas son las del crimen de Ceuta. Si te gustan estos casos, suscríbete, porque aquí no dejamos ninguna pregunta sin responder. Y esta, la respondemos en unos minutos.
+Ahora queda la otra pregunta: si esas armas son las del crimen de Ceuta. Si te gustan estos casos, suscríbete, porque aquí no dejamos ninguna pregunta sin responder. Y esta, la respondemos al final.
 
 ---
 
@@ -107,9 +107,7 @@ Nueve de ellos han ingresado en prisión. Y la policía no descarta más detenci
 
 La lista de delitos que se les atribuyen es larguísima: homicidio, pertenencia a organización criminal, robo con violencia, detención ilegal, tráfico de drogas, robo de vehículos y tenencia de armas de guerra.
 
-¿Y las armas? Aquí está la respuesta que te debía, y es más honesta que espectacular: los investigadores dicen que podrían estar vinculadas al asesinato de Ceuta. Pero tendrá que confirmarlo el laboratorio. Y, como todo en este caso, demostrarse en un juicio.
-
-Pero hay algo que no necesita confirmación. Y es el mapa.
+Pero falta la pregunta que te hice al principio: ¿son esas armas las del crimen de Ceuta? Antes de responder, hay que mirar el mapa.
 
 ---
 
@@ -153,7 +151,7 @@ Y pone en peligro a los agentes de verdad. Porque, en una situación de tensión
 
 Por eso este tipo de operaciones son tan importantes. No es solo quitar tres toneladas de hachís de la calle. Es quitar de la circulación un AK-47, un subfusil y un armario lleno de uniformes falsos.
 
-Los detenidos todavía no han sido juzgados: todo esto es lo que dice la investigación, y tienen derecho a la presunción de inocencia.
+Y ahora sí, la respuesta que te debía. ¿Son las armas de Málaga las del asesinato de Ceuta? Los investigadores dicen que podrían estar vinculadas. Pero tendrá que confirmarlo el laboratorio y, como todo en este caso, demostrarse en un juicio. Los detenidos tienen derecho a la presunción de inocencia.
 
 ---
 

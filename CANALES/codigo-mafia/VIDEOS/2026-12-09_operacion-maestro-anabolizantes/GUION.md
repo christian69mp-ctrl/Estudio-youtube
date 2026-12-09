@@ -1,5 +1,5 @@
 # GUION v2 — Operación Maestro: los laboratorios clandestinos de anabolizantes (CM-I022)
-> 2026-12-09 · v2 (retención, D-ESTUDIO-019 / PROTOCOLOS §14: suscripción después del 1:30, bienvenida en una frase, finales de capítulo con pregunta o «pero», cierre corto) pendiente de aprobación de Christian · fuentes en `INVESTIGACION.md`.
+> 2026-12-09 · v2 (retención, D-ESTUDIO-019 / PROTOCOLOS §14: suscripción después del 1:30, bienvenida en una frase, finales de capítulo con pregunta o «pero», cierre corto; ajustado a AP-008, curva de Alcasec) pendiente de aprobación de Christian · fuentes en `INVESTIGACION.md`.
 > Retención: gancho en 10 s; bucles abiertos: «¿qué había detrás de una tienda de cosméticos?» → cap. 2; «¿cómo saber si lo que compras por internet es legal?» → cap. 7; pregunta de comentarios antes de la mitad.
 > Sin dosis, sin recetas de fabricación, sin marcas de producto. Presunción de inocencia. La muerte del joven: solo lo que dice la Guardia Civil.
 
@@ -9,13 +9,11 @@
 
 Un joven muere después de consumir unas sustancias. Según la Guardia Civil, salieron de un laboratorio clandestino. Y ese laboratorio se escondía detrás de una tienda de cosméticos.
 
-¿Cómo acaba un producto así en manos de cualquiera? Te lo voy a explicar. Y al final te enseño lo que dice la Agencia del Medicamento para saber si una farmacia de internet es legal. Porque esto no va solo de narcos. Va de lo que cualquiera puede comprar con un clic.
+¿Cómo acaba algo así en manos de cualquiera? Y al final te enseño cómo saber, según la Agencia del Medicamento, si una farmacia de internet es legal. Porque esto va de lo que cualquiera puede comprar con un clic.
 
-A dos de los detenidos se les atribuye un homicidio. Y no eran dos personas solas: detrás había, según los investigadores, una red con laboratorios en Málaga y en Sevilla.
+A dos de los detenidos se les atribuye un homicidio. Y detrás, según los investigadores, había laboratorios en Málaga y Sevilla: más de trescientos treinta y dos mil comprimidos y unos tres millones de euros.
 
-Más de trescientos treinta y dos mil comprimidos. Siete litros y medio de hormona del crecimiento. Unos tres millones de euros.
-
-Y entre lo que fabricaban, no solo había anabolizantes para ganar músculo. También un fármaco para adelgazar que ni siquiera está autorizado como medicamento.
+Y no solo anabolizantes. También un fármaco para adelgazar que ni siquiera está autorizado.
 
 Todo empezó con una tienda online de cremas. En Melilla.
 
