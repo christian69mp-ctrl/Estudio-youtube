@@ -29,7 +29,7 @@ Ceuta. Marzo de 2026. Una calle de la ciudad. Varias personas encapuchadas se ac
 
 La víctima tenía treinta años. Era ceutí, aunque vivía en Algeciras, al otro lado del Estrecho.
 
-Un asesinato así, en plena calle y con armas de fuego, no es una pelea que se va de las manos. Tiene todos los ingredientes de un ajuste de cuentas. Y eso es lo que hace que la investigación no se quede en Ceuta.
+Un asesinato así, en plena calle y con armas de fuego, no es una pelea que se va de las manos. Tiene toda la pinta de algo planeado. Y eso es lo que hace que la investigación no se quede en Ceuta.
 
 Porque los investigadores empiezan a tirar del hilo. ¿Quién tenía motivos? ¿Quién tenía armas? ¿Y adónde había ido esa gente después de disparar?
 
@@ -113,7 +113,7 @@ Pero falta la pregunta que te hice al principio: ¿son esas armas las del crimen
 
 ## CAPÍTULO 5 — EL ESTRECHO
 
-Ceuta es una ciudad española en el norte de África. Pero para entender por qué un asesinato allí termina con detenidos en Málaga, hay que mirar el mapa entero.
+Ceuta es una ciudad española en el norte de África. Y por eso un asesinato allí puede acabar con detenidos en Málaga.
 
 Al otro lado del agua, Algeciras. Y a lo largo de la costa, Marbella, Málaga, la Axarquía.
 
@@ -137,19 +137,19 @@ Y la tendencia viene de lejos. Según un análisis publicado por Escudo Digital,
 
 Así que cuando aparece un AK-47 en una operación en Málaga, ya no es una rareza. Es una señal de hacia dónde va el negocio.
 
-Y las bandas de vuelcos son parte de esa historia. Pero hay algo de este caso que va más allá de las armas. En mayo de 2025, por ejemplo, la policía desmanteló otras dos bandas dedicadas a robar droga en la Costa del Sol. En los registros aparecieron drones, armas de guerra y seiscientos kilos de marihuana. Una de ellas, según la información publicada, estaba dirigida por un veterano narcotraficante francés asentado en la zona.
+Y las bandas de vuelcos son parte de esa historia. En mayo de 2025, por ejemplo, la policía desmanteló otras dos bandas dedicadas a robar droga en la Costa del Sol. En los registros aparecieron drones, armas de guerra y seiscientos kilos de marihuana. Una de ellas, según la información publicada, estaba dirigida por un veterano narcotraficante francés asentado en la zona.
 
 ---
 
 ## CAPÍTULO 6 — EL UNIFORME
 
-Hay un aspecto de este caso que va más allá de los narcos. Y es el uniforme.
+Pero hay algo de este caso que va más allá de las armas. Y es el uniforme.
 
 Cuando una banda se hace pasar por policía, no solo engaña a otros delincuentes. Erosiona algo que nos afecta a todos: la confianza en que unas luces azules significan lo que significan.
 
 Y pone en peligro a los agentes de verdad. Porque, en una situación de tensión, un narco que no sabe si está ante policías reales o ante una banda rival puede reaccionar disparando.
 
-Por eso este tipo de operaciones son tan importantes. No es solo quitar tres toneladas de hachís de la calle. Es quitar de la circulación un AK-47, un subfusil y un armario lleno de uniformes falsos.
+Por eso este tipo de operaciones son tan importantes. No es solo quitar tres toneladas de hachís de la calle. Es quitar de la circulación un AK-47, un subfusil y un montón de uniformes falsos.
 
 Y ahora sí, la respuesta que te debía. ¿Son las armas de Málaga las del asesinato de Ceuta? Los investigadores dicen que podrían estar vinculadas. Pero tendrá que confirmarlo el laboratorio y, como todo en este caso, demostrarse en un juicio. Los detenidos tienen derecho a la presunción de inocencia.
 

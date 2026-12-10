@@ -164,7 +164,7 @@ def asignar(planos, pool, hueco=90.0, max_usos=3, avisos=None, afines=None, como
 
 CENTRALES = {'contador', 'sello', 'rotulo', 'cita', 'numero', 'sellos', 'tarjetas', 'iconos', 'esquema', 'encuesta', 'linea_det',
              'cronologia', 'lista', 'trofeo', 'gameover', 'capitulo', 'acceso', 'terminal', 'mapa', 'llamada', 'suscribir', 'logo',
-             'mapa2', 'flujo', 'carrusel', 'avance', 'mapa3', 'ficha'}
+             'mapa2', 'flujo', 'carrusel', 'avance', 'mapa3', 'ficha', 'evidencias'}
 CONVIVEN = {('mapa', 'cita'), ('mapa2', 'cita'), ('mapa3', 'cita')}
 
 MOVS = ['in', 'det', 'izq', 'out', 'det', 'der', 'in2', 'sube']
@@ -1231,12 +1231,47 @@ def ficha(img, u, D, p):
     return pegar(img, L, 1.0)
 
 
+
+
+def evidencias(img, u, D, p):
+    """Mesa de pruebas: tarjetas numeradas (marcadores amarillos de evidencia) que caen una a una sobre un fondo oscuro.
+    p: titulo, items [(texto, subtexto)], tiempos (rel.), cols"""
+    L, d = capa(); al = fade(u, D, 0.3, 0.35)
+    d.rectangle([0, 0, W, H], fill=(8, 10, 14, int(225 * al)))
+    for gy in range(0, H, 60):
+        d.line([(0, gy), (W, gy)], fill=(40, 46, 56, int(60 * al)), width=1)
+    its = p['items']; n = len(its); cols = p.get('cols', min(3, n)); rows = (n + cols - 1) // cols
+    cw, ch = 520, 250; gx, gy = 40, 50
+    x0 = (W - (cols * cw + (cols - 1) * gx)) // 2; y0 = 250 + (H - 250 - (rows * ch + (rows - 1) * gy)) // 2
+    ts = p.get('tiempos') or [0.4 + i * 0.7 for i in range(n)]
+    for i, (tx, sub) in enumerate(its):
+        if u < ts[i]:
+            continue
+        k = ease_back(min(1, (u - ts[i]) / 0.4)); r, c = divmod(i, cols)
+        x = x0 + c * (cw + gx); y = y0 + r * (ch + gy) - int(60 * (1 - k))
+        d.rounded_rectangle([x + 10, y + 12, x + cw + 10, y + ch + 12], radius=16, fill=(0, 0, 0, int(150 * al)))
+        d.rounded_rectangle([x, y, x + cw, y + ch], radius=16, fill=(28, 32, 40, int(245 * al)), outline=(80, 88, 100, int(255 * al)), width=3)
+        # marcador de evidencia (triángulo amarillo con número)
+        mx, my = x + 70, y + 70
+        d.polygon([(mx - 44, my + 34), (mx + 44, my + 34), (mx, my - 44)], fill=YEL + (int(255 * al),))
+        d.text((mx, my + 8), str(i + 1), font=F(FK, 46), fill=(10, 10, 10, int(255 * al)), anchor='mm')
+        fz = F(FK, 54); fz = F(FK, int(54 * min(1, (cw - 170) / max(1, tw(tx, fz)))))
+        d.text((x + 140, y + 60), tx, font=fz, fill=WHT + (int(255 * al),), anchor='lm')
+        if sub:
+            fs = F(FS, 34); fs = F(FS, int(34 * min(1, (cw - 60) / max(1, tw(sub, fs)))))
+            d.text((x + 30, y + 170), sub, font=fs, fill=GRY + (int(255 * al),), anchor='lm')
+    if p.get('titulo'):
+        a = ease(u / 0.4)
+        texto(d, p['titulo'], F(FK, 92), int(70 - 40 * (1 - a)), YEL, ancho_max=W - 820)
+    return pegar(img, L, 1.0)
+
+
 ANIM = dict(sello=sello, rotulo=rotulo, mapa=mapa, terminal=terminal, contador=contador, tarjetas=tarjetas,
             candado=candado, suscribir=suscribir, esquema=esquema, iconos=iconos, linea_det=linea_det,
             encuesta=encuesta, nombre=nombre, numero=numero, acceso=acceso, cronologia=cronologia,
             capitulo=capitulo, etiqueta=etiqueta, recreacion=recreacion, pantalla_final=pantalla_final, cita=cita,
             logo=logo, sellos=sellos, lista=lista, trofeo=trofeo, gameover=gameover, llamada=llamada,
-            mapa2=mapa2, flujo=flujo, carrusel=carrusel, progreso=progreso, avance=avance, mapa3=mapa3, ficha=ficha,
+            mapa2=mapa2, flujo=flujo, carrusel=carrusel, progreso=progreso, avance=avance, mapa3=mapa3, ficha=ficha, evidencias=evidencias,
             sfx=lambda img, u, D, p: img)
 
 # eventos que provocan zoom de impacto / destello

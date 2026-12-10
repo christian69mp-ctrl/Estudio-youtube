@@ -23,7 +23,7 @@ Esto es Código Mafia.
 
 ## CAPÍTULO 1 — UNA TIENDA EN MELILLA
 
-Todo empieza lejos de Málaga y de Sevilla. En Melilla.
+Melilla. Lejos de Málaga y de Sevilla.
 
 Allí, la Policía Judicial de la Guardia Civil detecta una empresa que pretendía vender productos cosméticos a través de internet.
 
@@ -61,7 +61,7 @@ Pero antes, la pregunta incómoda: ¿quién compra todo esto?
 
 ## CAPÍTULO 3 — EL NEGOCIO
 
-La respuesta corta: porque hay demanda. Y porque mueve mucho dinero: solo en este caso, según la Guardia Civil, unos tres millones de euros en sustancias.
+La respuesta corta: más gente de la que crees. Y mueve mucho dinero: solo en este caso, según la Guardia Civil, unos tres millones de euros en sustancias.
 
 Piensa en quién puede estar buscando estas sustancias. Alguien que quiere ganar músculo rápido. Alguien que quiere perder peso sin esperar a un médico. Alguien que no quiere pasar por una consulta para pedir una receta.
 
