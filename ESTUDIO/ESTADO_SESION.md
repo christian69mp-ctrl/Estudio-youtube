@@ -78,3 +78,8 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 - Chat aparte creado para los demás canales (D-ESTUDIO-018).
 - **Siguiente paso concreto:** Christian revisa Sito y decide fecha (después del 10/12, porque la pantalla final lleva a la Nécora). Antes de publicar: comprobar si los detenidos pasaron ante la jueza y completar el comentario fijado. 08/12 ≥ 19:00: capturas de Alcasec a 48 h (fuentes, retención, impresiones).
 - 2026-12-08: aplicar **AP-008** al guion de la Lotería antes de grabar la voz: bienvenida en una frase, sin bloque de aviso + suscríbete en el primer minuto (suscripción tras ~3–4 min), historia antes de 1:00, promesa abierta del gancho cumplida al final (los 500 décimos de La Bañeza).
+
+## 2026-12-10 — Código Mafia · CM-I021 (falsos policías AK-47) y CM-I022 (Operación Maestro) · listos
+- Guiones v2.1 aprobados («Si»), ajustados a AP-008 (curva de Alcasec). Producidos y verificados: `falsos_policias_montaje.mp4` (10:50) y `operacion_maestro_montaje.mp4` (9:29). Megaprompts de miniatura (G1/G2) en `TITULOS_Y_MINIATURAS.md`; `PUBLICACION.md` y `CREDITOS.md` en cada proyecto. Nueva animación `evidencias` en el motor.
+- Calendario propuesto (sin confirmar): Vulchan mar 15/12; AK-47 jue 17/12; Maestro sáb 19 o dom 20/12; todo 19:00.
+- **Siguiente paso concreto:** Christian revisa los dos vídeos, genera las miniaturas con Gemini y confirma fechas. 11/12: tras publicar la Nécora, cambiar la pantalla final de Sito a la Nécora.
