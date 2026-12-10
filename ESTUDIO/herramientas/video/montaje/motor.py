@@ -1186,9 +1186,9 @@ def mapa3(img, u, D, p):
         a = ease((u - p.get('t_titulo', 0.3)) / 0.4)
         yt = p.get('titulo_y', H - 260 if p.get('titulo_abajo') else 50)
         xd = dict(x=W - 80, anchor_x='r') if p.get('titulo_der') else {}
-        texto(d, p['titulo'], F(FK, 96), int(yt - 40 * (1 - a)), YEL, ancho_max=W - 200, **xd)
+        texto(d, p['titulo'], F(FK, 96), int(yt - 40 * (1 - a)), YEL, ancho_max=W - 200 if xd else W - 820, **xd)
         if p.get('sub'):
-            texto(d, p['sub'], F(FB, 46), int(yt + 120 - 40 * (1 - a)), WHT, ancho_max=W - 200, **xd)
+            texto(d, p['sub'], F(FB, 46), int(yt + 120 - 40 * (1 - a)), WHT, ancho_max=W - 200 if xd else W - 820, **xd)
     # escala aproximada en km
     km = next(v for v in (1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000) if v / 111.0 * sy >= 140)
     lpx = km / 111.0 * sy
@@ -1241,7 +1241,7 @@ def evidencias(img, u, D, p):
     for gy in range(0, H, 60):
         d.line([(0, gy), (W, gy)], fill=(40, 46, 56, int(60 * al)), width=1)
     its = p['items']; n = len(its); cols = p.get('cols', min(3, n)); rows = (n + cols - 1) // cols
-    cw, ch = 520, 250; gx, gy = 40, 50
+    gx, gy = 40, 50; cw = int(min(520, (W - 160 - (cols - 1) * gx) / cols)); ch = 250 if cw >= 400 else 210
     x0 = (W - (cols * cw + (cols - 1) * gx)) // 2; y0 = 250 + (H - 250 - (rows * ch + (rows - 1) * gy)) // 2
     ts = p.get('tiempos') or [0.4 + i * 0.7 for i in range(n)]
     for i, (tx, sub) in enumerate(its):
@@ -1255,7 +1255,7 @@ def evidencias(img, u, D, p):
         mx, my = x + 70, y + 70
         d.polygon([(mx - 44, my + 34), (mx + 44, my + 34), (mx, my - 44)], fill=YEL + (int(255 * al),))
         d.text((mx, my + 8), str(i + 1), font=F(FK, 46), fill=(10, 10, 10, int(255 * al)), anchor='mm')
-        fz = F(FK, 54); fz = F(FK, int(54 * min(1, (cw - 170) / max(1, tw(tx, fz)))))
+        fz = F(FK, 54); fz = F(FK, int(54 * min(1, (cw - 160) / max(1, tw(tx, fz)))))
         d.text((x + 140, y + 60), tx, font=fz, fill=WHT + (int(255 * al),), anchor='lm')
         if sub:
             fs = F(FS, 34); fs = F(FS, int(34 * min(1, (cw - 60) / max(1, tw(sub, fs)))))

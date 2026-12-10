@@ -896,7 +896,8 @@
   "fuente": "Pixabay",
   "tags": "police, policeman, safety, cast, deployed, reach, surprise",
   "sintetico": false,
-  "reutilizado_de": "2026-12-06_sito-minanco-detenido"
+  "reutilizado_de": "2026-12-06_sito-minanco-detenido",
+  "vetado": true
  },
  {
   "id": "px138315",
@@ -971,7 +972,8 @@
   "dur": 14,
   "tags": "lights, houses, streets, sissach, sissacher flue, snow, snow landscape, night, time lapse, timelapse, daybreak, move, vehicles, night shot, light traces, landscape, wintry, winter landscape, outlook, new zealand, traffic, strassem traffic, blue hour",
   "sintetico": false,
-  "reutilizado_de": "2026-12-06_sito-minanco-detenido"
+  "reutilizado_de": "2026-12-06_sito-minanco-detenido",
+  "vetado": true
  },
  {
   "id": "px19627",
@@ -1886,7 +1888,8 @@
   "autor": "tommyvideo",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "pills, medicine, pharmacy, health, medication, medical, supplement, prescription, healthcare, pharmaceutical, capsules, tablets, cure, addiction, medicament"
+  "tags": "pills, medicine, pharmacy, health, medication, medical, supplement, prescription, healthcare, pharmaceutical, capsules, tablets, cure, addiction, medicament",
+  "vetado": true
  },
  {
   "id": "px377600",
@@ -1912,7 +1915,8 @@
   "autor": "tommyvideo",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "pill, tablet, medicine, medication, pharmaceutical, prescription, pharmacy, healthcare, medical, treatment, dosage, computer-generated, monochrome, gray, black-background, arrangement, row, pattern, geometric, close-up, perspective"
+  "tags": "pill, tablet, medicine, medication, pharmaceutical, prescription, pharmacy, healthcare, medical, treatment, dosage, computer-generated, monochrome, gray, black-background, arrangement, row, pattern, geometric, close-up, perspective",
+  "vetado": true
  },
  {
   "id": "px26732",
@@ -1940,7 +1944,8 @@
   "autor": "Engin_Akyurt",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "glass, water, effervescent, bubble, fizz, dissolving, liquid, drink, medicine, healthcare, hydration, transparent, clear, carbonation, solution, remedy, pharmacy, close-up, still-life, tabletop"
+  "tags": "glass, water, effervescent, bubble, fizz, dissolving, liquid, drink, medicine, healthcare, hydration, transparent, clear, carbonation, solution, remedy, pharmacy, close-up, still-life, tabletop",
+  "vetado": true
  },
  {
   "id": "px197874",
@@ -1954,7 +1959,8 @@
   "autor": "olenchic",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "brain, head, pain, the medicine, biology, pharmacy, anatomy, health"
+  "tags": "brain, head, pain, the medicine, biology, pharmacy, anatomy, health",
+  "vetado": true
  },
  {
   "id": "px164369",
@@ -1968,7 +1974,8 @@
   "autor": "Dimitri_K",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "dna, science, biology, medical, medicine, pharmacy, health, molecule, biological, loop, neurons"
+  "tags": "dna, science, biology, medical, medicine, pharmacy, health, molecule, biological, loop, neurons",
+  "vetado": true
  },
  {
   "id": "px111538",
@@ -1981,7 +1988,8 @@
   "autor": "mrpixel000",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "covid-19, vaccine, vaccination, vial, syringe, money, banknote, currency, euro, dollar, healthcare, medicine, pharmaceutical, pandemic, immunization, cost, finance, economy, reflection, still life"
+  "tags": "covid-19, vaccine, vaccination, vial, syringe, money, banknote, currency, euro, dollar, healthcare, medicine, pharmaceutical, pandemic, immunization, cost, finance, economy, reflection, still life",
+  "vetado": true
  },
  {
   "id": "px143379",
@@ -2163,7 +2171,8 @@
   "autor": "belalhossainseo",
   "fuente": "Pixabay",
   "dur": 8,
-  "tags": "online activity, e commerce, online, internet, shopping, technology, computer, laptop, education, job, smartphone, payment, marketing, e-learning, webinar"
+  "tags": "online activity, e commerce, online, internet, shopping, technology, computer, laptop, education, job, smartphone, payment, marketing, e-learning, webinar",
+  "vetado": true
  },
  {
   "id": "px233043",
@@ -2176,7 +2185,8 @@
   "autor": "belalhossainseo",
   "fuente": "Pixabay",
   "dur": 6,
-  "tags": "online business, business, online, marketing, technology, e-commerce, office, computer, laptop, ecommerce, internet, team, meeting, shopping, podcast, success"
+  "tags": "online business, business, online, marketing, technology, e-commerce, office, computer, laptop, ecommerce, internet, team, meeting, shopping, podcast, success",
+  "vetado": true
  },
  {
   "id": "px19849",
@@ -2203,7 +2213,8 @@
   "autor": "caelan",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "Monaco, street, pedestrian-street, tourist, crowd, shopping, travel, architecture, historic, alley, Europe, Mediterranean, storefront, walking, smartphone, photography, summer, colorful, urban, destination"
+  "tags": "Monaco, street, pedestrian-street, tourist, crowd, shopping, travel, architecture, historic, alley, Europe, Mediterranean, storefront, walking, smartphone, photography, summer, colorful, urban, destination",
+  "vetado": true
  },
  {
   "id": "px26022",
@@ -2231,7 +2242,8 @@
   "autor": "Artur_nntt",
   "fuente": "Pixabay",
   "dur": 5,
-  "tags": "e-commerce, online shopping, shopping cart, customer, store, retail, mobile app, smartphone, payment, money, order, business, trade, internet, website, communication, chat, phone call, user, infographic, icon, white background"
+  "tags": "e-commerce, online shopping, shopping cart, customer, store, retail, mobile app, smartphone, payment, money, order, business, trade, internet, website, communication, chat, phone call, user, infographic, icon, white background",
+  "vetado": true
  },
  {
   "id": "px332263",
@@ -2244,7 +2256,8 @@
   "autor": "flutie8211",
   "fuente": "Pixabay",
   "dur": 5,
-  "tags": "conveyor, factory, industry, metal, machine, plant, industrial, machinery, packages, packaging, box, parcel, delivery, cardboard, carton, shipping, container, cargo, freight, marketing, business, copy space"
+  "tags": "conveyor, factory, industry, metal, machine, plant, industrial, machinery, packages, packaging, box, parcel, delivery, cardboard, carton, shipping, container, cargo, freight, marketing, business, copy space",
+  "vetado": true
  },
  {
   "id": "px19829",
@@ -2270,7 +2283,8 @@
   "autor": "padrinan",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "robot, robotic arm, conveyor, package, cardboard box, warehouse, automation, logistics, shipping, sorting, gripper, industrial, technology, parcel, delivery, transport, factory, motion graphic, orange, assembly line"
+  "tags": "robot, robotic arm, conveyor, package, cardboard box, warehouse, automation, logistics, shipping, sorting, gripper, industrial, technology, parcel, delivery, transport, factory, motion graphic, orange, assembly line",
+  "vetado": true
  },
  {
   "id": "px388479",
@@ -2283,7 +2297,8 @@
   "autor": "Suraajm20",
   "fuente": "Pixabay",
   "dur": 10,
-  "tags": "christmas, delivery, gift, parcel, holiday, doorstep, shopping, ribbon, festive, wreath, door, hands, packaging, winter, retail, lights, porch, evergreen, december, seasonal"
+  "tags": "christmas, delivery, gift, parcel, holiday, doorstep, shopping, ribbon, festive, wreath, door, hands, packaging, winter, retail, lights, porch, evergreen, december, seasonal",
+  "vetado": true
  },
  {
   "id": "px154950",
@@ -2309,7 +2324,8 @@
   "autor": "mariancroitoru",
   "fuente": "Pixabay",
   "dur": 9,
-  "tags": "harbor, port, cargo ship, crane, waterway, aerial view, fog, industrial, shipping, dock, warehouse, maritime, logistics, river, cityscape, shipyard, mist, waterfront, industrial port, freight"
+  "tags": "harbor, port, cargo ship, crane, waterway, aerial view, fog, industrial, shipping, dock, warehouse, maritime, logistics, river, cityscape, shipyard, mist, waterfront, industrial port, freight",
+  "vetado": true
  },
  {
   "id": "px208160",
@@ -2361,7 +2377,8 @@
   "autor": "FreeVideoMotion",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "cosmetics, cream, beautiful wallpaper, sun cream, make up, summer, tone, shade, women, fashion, pattern, background"
+  "tags": "cosmetics, cream, beautiful wallpaper, sun cream, make up, summer, tone, shade, women, fashion, pattern, background",
+  "vetado": true
  },
  {
   "id": "px117113",
@@ -2387,7 +2404,8 @@
   "autor": "adege",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "flower, scabious, bloom, blossom, plant, wildflower, purple, green, petal, flower-head, time-lapse, growth, botanical, macro, top-down, symmetry, inflorescence, bud, opening, isolated, cream-background, studio"
+  "tags": "flower, scabious, bloom, blossom, plant, wildflower, purple, green, petal, flower-head, time-lapse, growth, botanical, macro, top-down, symmetry, inflorescence, bud, opening, isolated, cream-background, studio",
+  "vetado": true
  },
  {
   "id": "px143376",
@@ -2439,7 +2457,8 @@
   "autor": "TBIT",
   "fuente": "Pixabay",
   "dur": 10,
-  "tags": "electrocardiogram, ECG, heart rate, heartbeat, pulse, cardiac monitor, medical monitor, waveform, heart rhythm, pulse line, cardiology, healthcare, vital sign, diagnostics, medical technology, blue glow, glowing line, digital display, grid, signal"
+  "tags": "electrocardiogram, ECG, heart rate, heartbeat, pulse, cardiac monitor, medical monitor, waveform, heart rhythm, pulse line, cardiology, healthcare, vital sign, diagnostics, medical technology, blue glow, glowing line, digital display, grid, signal",
+  "vetado": true
  },
  {
   "id": "px144006",
@@ -2478,7 +2497,8 @@
   "autor": "Engin_Akyurt",
   "fuente": "Pixabay",
   "dur": 7,
-  "tags": "digital scale, bathroom scale, weighing, weight, body weight, measurement, weigh-in, foot, digital display, LCD, blue light, darkness, low light, close-up, health, fitness, diet, weight loss, electronic device, personal scale"
+  "tags": "digital scale, bathroom scale, weighing, weight, body weight, measurement, weigh-in, foot, digital display, LCD, blue light, darkness, low light, close-up, health, fitness, diet, weight loss, electronic device, personal scale",
+  "vetado": true
  },
  {
   "id": "px212433",
@@ -2491,7 +2511,8 @@
   "autor": "43413641",
   "fuente": "Pixabay",
   "dur": 11,
-  "tags": "snake, reptile, scales, animal, python, viper, anaconda, poisonous, head, venomous, scale, poison, cold-blooded, wild, australia, jungle, dangerous, wildlife, nature"
+  "tags": "snake, reptile, scales, animal, python, viper, anaconda, poisonous, head, venomous, scale, poison, cold-blooded, wild, australia, jungle, dangerous, wildlife, nature",
+  "vetado": true
  },
  {
   "id": "px67506",
@@ -2504,7 +2525,8 @@
   "autor": "Engin_Akyurt",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "snake, reptile, serpent, wildlife, animal, coiled, scale, patterned, brown, rock, stone, habitat, camouflage, close-up, head, terrarium, foliage, nature, predator, exotic animal, texture, scale pattern, brown color"
+  "tags": "snake, reptile, serpent, wildlife, animal, coiled, scale, patterned, brown, rock, stone, habitat, camouflage, close-up, head, terrarium, foliage, nature, predator, exotic animal, texture, scale pattern, brown color",
+  "vetado": true
  },
  {
   "id": "px133541",
@@ -2569,6 +2591,972 @@
   "autor": "PaulLiger",
   "fuente": "Pixabay",
   "dur": 13,
-  "tags": "Iberian ham, cured ham, ham leg, ham slicing, ham carver, carving knife, ham holder, food, Spanish cuisine, tapas, deli, restaurant, traditional, artisan, hand, cutting, interior, window, cafe, patio, Seville, Andalusia, Spain, close-up"
+  "tags": "Iberian ham, cured ham, ham leg, ham slicing, ham carver, carving knife, ham holder, food, Spanish cuisine, tapas, deli, restaurant, traditional, artisan, hand, cutting, interior, window, cafe, patio, Seville, Andalusia, Spain, close-up",
+  "vetado": true
+ },
+ {
+  "id": "px27166",
+  "tipo": "clip",
+  "temas": [
+   "mar"
+  ],
+  "busqueda": "malaga",
+  "origen": "https://pixabay.com/videos/id-27166/",
+  "autor": "ph369229",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "sunset, sea, bay, coastline, mountain, hill, silhouette, citylight, reflection, dusk, horizon, orange, twilight, evening, landscape, Malaga, Spain, coastal-city, water, shoreline, cloud"
+ },
+ {
+  "id": "px27163",
+  "tipo": "clip",
+  "temas": [
+   "mar"
+  ],
+  "busqueda": "malaga",
+  "origen": "https://pixabay.com/videos/id-27163/",
+  "autor": "ph369229",
+  "fuente": "Pixabay",
+  "dur": 7,
+  "tags": "sunset, sea, bay, sky, cloud, reflection, horizon, landscape, dusk, evening, mountain, city, coastline, harbor, water, calm, orange, blue, twilight, Málaga"
+ },
+ {
+  "id": "px64020",
+  "tipo": "clip",
+  "temas": [
+   "malaga"
+  ],
+  "busqueda": "malaga",
+  "origen": "https://pixabay.com/videos/id-64020/",
+  "autor": "mariafernandezvalero",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "moutains, snow, malaga, cadiz andalucia landscape",
+  "vetado": true
+ },
+ {
+  "id": "px184738",
+  "tipo": "clip",
+  "temas": [
+   "policia"
+  ],
+  "busqueda": "police car",
+  "origen": "https://pixabay.com/videos/id-184738/",
+  "autor": "santosjesus90",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "police car, highway, emergency vehicle, driving, road, law",
+  "vetado": true
+ },
+ {
+  "id": "px98176",
+  "tipo": "clip",
+  "temas": [
+   "policia"
+  ],
+  "busqueda": "police car",
+  "origen": "https://pixabay.com/videos/id-98176/",
+  "autor": "MagicTV",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "traffic, intersection, night, city, bus, public transport, pedestrian, crosswalk, traffic-police, directing, car, motorcycle, traffic-light, time-lapse, motion-blur, urban, crowd, street, neon, illuminated-sign, vehicle"
+ },
+ {
+  "id": "px31961",
+  "tipo": "clip",
+  "temas": [
+   "policia"
+  ],
+  "busqueda": "police car",
+  "origen": "https://pixabay.com/videos/id-31961/",
+  "autor": "Expatsiam",
+  "fuente": "Pixabay",
+  "dur": 13,
+  "tags": "taxi, Bangkok, Thailand, traffic, car, road, night, traffic-police, traffic-cone, pedestrian, crosswalk, wet-road, tuk-tuk, urban, commute, headlight, sidewalk, streetlight, traffic-jam, travel",
+  "vetado": true
+ },
+ {
+  "id": "px30089",
+  "tipo": "clip",
+  "temas": [
+   "europa"
+  ],
+  "busqueda": "europe map",
+  "origen": "https://pixabay.com/videos/id-30089/",
+  "autor": "caelan",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "australia, map, geography, earth, world, globe, asia, africa, global, europe, planet, international, compass, continent, cartography, south, antarctica, ocean, sea, country, continents",
+  "vetado": true
+ },
+ {
+  "id": "px301957",
+  "tipo": "clip",
+  "temas": [
+   "europa"
+  ],
+  "busqueda": "europe map",
+  "origen": "https://pixabay.com/videos/id-301957/",
+  "autor": "Swkclicks",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "islamabad, pakistan, building, lahore, landscape, skyscrapers, tourism, nature, road, downtown, urban, europe, muslim, sky, clouds, religion, mountains, national, map, islamic, flag",
+  "vetado": true
+ },
+ {
+  "id": "px108251",
+  "tipo": "clip",
+  "temas": [
+   "europa"
+  ],
+  "busqueda": "europe map",
+  "origen": "https://pixabay.com/videos/id-108251/",
+  "autor": "TrebbieGeo",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "Ukraine, Ukrainian flag, map, Ukraine map, zoom, zoom-in, satellite imagery, topographic map, geography, Eastern Europe, Europe, country, border, national symbol, blue, yellow, Black Sea, Crimea, landmass, cartography",
+  "vetado": true
+ },
+ {
+  "id": "px304598",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "credit card payment",
+  "origen": "https://pixabay.com/videos/id-304598/",
+  "autor": "flutie8211",
+  "fuente": "Pixabay",
+  "dur": 9,
+  "tags": "credit card, money, card, payment, credit, finance, business, bank, banking, shopping, financial, pay, currency, paying, debit, shuffling, shuffle, raising, lowering",
+  "vetado": true
+ },
+ {
+  "id": "px178648",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "credit card payment",
+  "origen": "https://pixabay.com/videos/id-178648/",
+  "autor": "olenchic",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "money, dollars, finance, currency, business, success, wealth, cash, credit",
+  "vetado": true
+ },
+ {
+  "id": "px31782",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "credit card payment",
+  "origen": "https://pixabay.com/videos/id-31782/",
+  "autor": "Expatsiam",
+  "fuente": "Pixabay",
+  "dur": 13,
+  "tags": "metro, Bangkok, Thailand, public transport, passenger, fare gate, turnstile, ticket, travel card, contactless payment, tap, commute, station, entry, commuter, urban, access control, green, scanner, queue",
+  "vetado": true
+ },
+ {
+  "id": "pf4978343",
+  "tipo": "foto",
+  "temas": [
+   "melilla"
+  ],
+  "busqueda": "melilla",
+  "origen": "https://pixabay.com/photos/melilla-africa-spain-fortress-4978343/",
+  "autor": "jkijewski",
+  "fuente": "Pixabay",
+  "tags": "melilla, africa, spain, fortress, cannon, melilla, cannon, cannon, cannon, cannon, cannon"
+ },
+ {
+  "id": "pf4978340",
+  "tipo": "foto",
+  "temas": [
+   "melilla"
+  ],
+  "busqueda": "melilla",
+  "origen": "https://pixabay.com/photos/melilla-africa-spain-marina-4978340/",
+  "autor": "jkijewski",
+  "fuente": "Pixabay",
+  "tags": "melilla, africa, spain, marina, melilla, melilla, melilla, melilla, melilla"
+ },
+ {
+  "id": "pf4978341",
+  "tipo": "foto",
+  "temas": [
+   "melilla"
+  ],
+  "busqueda": "melilla",
+  "origen": "https://pixabay.com/photos/melilla-africa-spain-fortress-4978341/",
+  "autor": "jkijewski",
+  "fuente": "Pixabay",
+  "tags": "melilla, africa, spain, fortress, melilla, melilla, melilla, melilla, melilla"
+ },
+ {
+  "id": "pf4978344",
+  "tipo": "foto",
+  "temas": [
+   "melilla"
+  ],
+  "busqueda": "melilla",
+  "origen": "https://pixabay.com/photos/melilla-africa-spain-rocks-4978344/",
+  "autor": "jkijewski",
+  "fuente": "Pixabay",
+  "tags": "melilla, africa, spain, rocks"
+ },
+ {
+  "id": "pf867855",
+  "tipo": "foto",
+  "temas": [
+   "pastillas"
+  ],
+  "busqueda": "pills",
+  "origen": "https://pixabay.com/photos/hypertension-high-blood-pressure-867855/",
+  "autor": "stevepb",
+  "fuente": "Pixabay",
+  "tags": "hypertension, high blood pressure, heart disease, illness, medication, medicine, cardiology, healthcare, treatment, health, disease, diagnosis, hypertension, medicine, healthcare, health, health, health, health, health"
+ },
+ {
+  "id": "pf1539191",
+  "tipo": "foto",
+  "temas": [
+   "pastillas"
+  ],
+  "busqueda": "pills",
+  "origen": "https://pixabay.com/photos/thermometer-medications-tablets-1539191/",
+  "autor": "stevepb",
+  "fuente": "Pixabay",
+  "tags": "thermometer, medications, tablets, medicine, cure, pharmacy, medical, capsules, pharmaceutical, pharmacology, medical drugs, pills, prescription, prescription drugs, healthcare, pharmacist, temperature, antibiotics"
+ },
+ {
+  "id": "pf1853400",
+  "tipo": "foto",
+  "temas": [
+   "pastillas"
+  ],
+  "busqueda": "pills",
+  "origen": "https://pixabay.com/photos/medications-tablets-medicine-cure-1853400/",
+  "autor": "Pexels",
+  "fuente": "Pixabay",
+  "tags": "medications, tablets, medicine, cure, pharmaceutical, pharmacy, pharmacology, medical, medical drugs, pills, prescription, prescription drugs"
+ },
+ {
+  "id": "pf1079838",
+  "tipo": "foto",
+  "temas": [
+   "pastillas"
+  ],
+  "busqueda": "pills",
+  "origen": "https://pixabay.com/photos/capsules-pills-health-medicine-1079838/",
+  "autor": "stevepb",
+  "fuente": "Pixabay",
+  "tags": "capsules, pills, health, medicine, medication, vitamins, pharmaceutical, healthcare, supplements, omega oils, omega acids, nutrition, fish oil, omega-3, omega-6, translucent, wellness, remedy, medical, pills, health, health, health, medicine, medicine, medicine, medicine, medicine, medication, vitamins, vitamins, vitamins, vitamins, supplements, supplements, supplements, fish oil, fish oil, medical"
+ },
+ {
+  "id": "pf506432",
+  "tipo": "foto",
+  "temas": [
+   "pastillas",
+   "jeringuilla"
+  ],
+  "busqueda": "anabolic steroids",
+  "origen": "https://pixabay.com/photos/medicine-anabolic-injection-506432/",
+  "autor": "skc9569055975",
+  "fuente": "Pixabay",
+  "tags": "medicine, anabolic, injection, healthcare, anabolic, anabolic, anabolic, anabolic, anabolic",
+  "vetado": true
+ },
+ {
+  "id": "pf3306821",
+  "tipo": "foto",
+  "temas": [
+   "pastillas",
+   "jeringuilla"
+  ],
+  "busqueda": "anabolic steroids",
+  "origen": "https://pixabay.com/photos/doping-medicine-pill-capsule-3306821/",
+  "autor": "jorono",
+  "fuente": "Pixabay",
+  "tags": "doping, medicine, pill, capsule, stupidity"
+ },
+ {
+  "id": "pf3306819",
+  "tipo": "foto",
+  "temas": [
+   "pastillas",
+   "jeringuilla"
+  ],
+  "busqueda": "anabolic steroids",
+  "origen": "https://pixabay.com/photos/doping-medicine-pill-capsule-3306819/",
+  "autor": "jorono",
+  "fuente": "Pixabay",
+  "tags": "doping, medicine, pill, capsule, stupidity"
+ },
+ {
+  "id": "pf2815641",
+  "tipo": "foto",
+  "temas": [
+   "laboratorio"
+  ],
+  "busqueda": "laboratory glassware",
+  "origen": "https://pixabay.com/photos/laboratory-analysis-chemistry-2815641/",
+  "autor": "jarmoluk",
+  "fuente": "Pixabay",
+  "tags": "laboratory, analysis, chemistry, research, chemist, lab, phd, diagnostics, hospital, test tubes, medical, doctor, medic, tests, treatment, diagnostician, health, experiments, examination, examine, researcher, blue health, blue hospital, blue medical, blue doctors, blue research, blue lab, blue test, blue laboratory, blue chemistry, laboratory, laboratory, laboratory, laboratory, chemistry, research, research, research, research, research, lab, lab, lab, hospital, hospital, medical, medical, doctor, doctor, doctor, health, health"
+ },
+ {
+  "id": "pf1729445",
+  "tipo": "foto",
+  "temas": [
+   "laboratorio"
+  ],
+  "busqueda": "laboratory glassware",
+  "origen": "https://pixabay.com/photos/pharmacy-isolated-health-medicine-1729445/",
+  "autor": "garten-gg",
+  "fuente": "Pixabay",
+  "tags": "pharmacy, isolated, health, medicine, bottle, chemistry, science, laboratory, mix, vial"
+ },
+ {
+  "id": "pf217041",
+  "tipo": "foto",
+  "temas": [
+   "laboratorio"
+  ],
+  "busqueda": "laboratory glassware",
+  "origen": "https://pixabay.com/photos/laboratory-apparatus-equipment-217041/",
+  "autor": "PublicDomainPictures",
+  "fuente": "Pixabay",
+  "tags": "laboratory, apparatus, equipment, experiment, research, chemistry, pharmaceutical, laboratory, laboratory, laboratory, experiment, research, chemistry, chemistry, chemistry, chemistry, chemistry"
+ },
+ {
+  "id": "pf217043",
+  "tipo": "foto",
+  "temas": [
+   "laboratorio"
+  ],
+  "busqueda": "laboratory glassware",
+  "origen": "https://pixabay.com/photos/lab-research-chemistry-test-217043/",
+  "autor": "PublicDomainPictures",
+  "fuente": "Pixabay",
+  "tags": "lab, research, chemistry, test, experiment, many, pharmaceutical, white, medical, liquid, test-mixer, pharmacology, laboratory, chemical, analyze, microbiology, filled, test tube, glass, lab, lab, lab, lab, research, chemistry, chemistry, chemistry, chemistry, chemistry, experiment, medical, laboratory, laboratory, laboratory, chemical, chemical, chemical"
+ },
+ {
+  "id": "pf8287535",
+  "tipo": "foto",
+  "temas": [
+   "farmacia"
+  ],
+  "busqueda": "pharmacy",
+  "origen": "https://pixabay.com/photos/medicine-pills-medication-bottle-8287535/",
+  "autor": "kravaivan11",
+  "fuente": "Pixabay",
+  "tags": "medicine, cool backgrounds, desktop backgrounds, full hd wallpaper, pills, hd wallpaper, 4k wallpaper 1920x1080, free background, wallpaper 4k, laptop wallpaper, windows wallpaper, wallpaper hd, medication, bottle, background, tablets, pharmacy, pharmaceutical, mac wallpaper, free wallpaper, healthcare, supplements, 4k wallpaper, beautiful wallpaper, packaging, antibiotics"
+ },
+ {
+  "id": "pf3069032",
+  "tipo": "foto",
+  "temas": [
+   "farmacia"
+  ],
+  "busqueda": "pharmacy",
+  "origen": "https://pixabay.com/photos/pill-gel-capsule-medicine-health-3069032/",
+  "autor": "stevepb",
+  "fuente": "Pixabay",
+  "tags": "pill, gel capsule, medicine, health, cure, vitamin supplements, medication, pharmacy, treatment, prescription, pharmaceutical, remedy, healthcare, medical, sick, dose, medicament"
+ },
+ {
+  "id": "pf7661774",
+  "tipo": "foto",
+  "temas": [
+   "farmacia"
+  ],
+  "busqueda": "pharmacy",
+  "origen": "https://pixabay.com/photos/vitamins-pills-pharmacy-medication-7661774/",
+  "autor": "Ri_Ya",
+  "fuente": "Pixabay",
+  "tags": "vitamins, pills, pharmacy, medication, macro, in a box, colorful meds, supplements, pharma, microelements, health, benefit from, aid, capsules, medical, omega 3, fish oil, mood raising, medicine, pill, in store, healthcare, capsule, pharmaceutical"
+ },
+ {
+  "id": "pf595529",
+  "tipo": "foto",
+  "temas": [
+   "gimnasio"
+  ],
+  "busqueda": "gym dumbbells",
+  "origen": "https://pixabay.com/photos/physiotherapy-weight-training-595529/",
+  "autor": "stevepb",
+  "fuente": "Pixabay",
+  "tags": "physiotherapy, weight training, dumbbells, exercise balls, weight loss, workout, health, gym, therapist, physiotherapist, healthcare, fitness, wellness, rehabilitation, healing, therapeutic, weight loss, weight loss, workout, health, gym, gym, gym, gym, gym, fitness, fitness, fitness"
+ },
+ {
+  "id": "pf828726",
+  "tipo": "foto",
+  "temas": [
+   "gimnasio"
+  ],
+  "busqueda": "gym dumbbells",
+  "origen": "https://pixabay.com/photos/training-muscles-arms-blonde-828726/",
+  "autor": "scottwebb",
+  "fuente": "Pixabay",
+  "tags": "training, muscles, arms, blonde, bar bells, workout, fitness, exercise, sport, gym, strong, young, woman, person, healthy, lifestyle, body, fit, muscular, studio, athlete, equipment, strength, female, active, power, mirror, blue fitness, blue gym, blue exercise, blue training, blue healthy, blue workout, blue sports, blue body, blue mirror, blue power, fitness, gym, gym, gym, gym, gym, mirror"
+ },
+ {
+  "id": "pf2604149",
+  "tipo": "foto",
+  "temas": [
+   "gimnasio"
+  ],
+  "busqueda": "gym dumbbells",
+  "origen": "https://pixabay.com/photos/man-exercise-fitness-gym-dumbbells-2604149/",
+  "autor": "StockSnap",
+  "fuente": "Pixabay",
+  "tags": "man, exercise, fitness, gym, dumbbells, workout, weightlifting, exercise, fitness, gym, gym, gym, gym, gym, workout"
+ },
+ {
+  "id": "pf2189247",
+  "tipo": "foto",
+  "temas": [
+   "cosmeticos"
+  ],
+  "busqueda": "cosmetics",
+  "origen": "https://pixabay.com/photos/girl-model-fashion-portrait-woman-2189247/",
+  "autor": "xusenru",
+  "fuente": "Pixabay",
+  "tags": "girl, model, fashion, portrait, woman, makeup, cosmetics, blonde woman, hair, blonde, modeling, pose, posing, female, young woman, girl, girl, model, fashion, fashion, woman, woman, makeup, makeup, cosmetics, hair, hair, hair, hair, hair",
+  "vetado": true
+ },
+ {
+  "id": "pf1281830",
+  "tipo": "foto",
+  "temas": [
+   "cosmeticos"
+  ],
+  "busqueda": "cosmetics",
+  "origen": "https://pixabay.com/photos/woman-girl-model-face-lips-makeup-1281830/",
+  "autor": "Pexels",
+  "fuente": "Pixabay",
+  "tags": "woman, girl, model, face, lips, makeup, beauty, lipstick, hair, beautiful, make up"
+ },
+ {
+  "id": "pf3096664",
+  "tipo": "foto",
+  "temas": [
+   "cosmeticos"
+  ],
+  "busqueda": "cosmetics",
+  "origen": "https://pixabay.com/photos/woman-portrait-face-skin-make-up-3096664/",
+  "autor": "Gromovataya",
+  "fuente": "Pixabay",
+  "tags": "woman, portrait, face, skin, make-up, fashion, eyes, look, seductive, sensual, lips, person, model, girl, young, adult, makeup, glamour, female, beautiful, elegance, skincare, portrait, face, face, face, face, face, skin, person, model, girl, girl, makeup, makeup, makeup",
+  "vetado": true
+ },
+ {
+  "id": "pf10563358",
+  "tipo": "foto",
+  "temas": [
+   "paquete"
+  ],
+  "busqueda": "parcel boxes",
+  "origen": "https://pixabay.com/photos/christmas-gifts-gifts-woman-10563358/",
+  "autor": "haruudu",
+  "fuente": "Pixabay",
+  "tags": "christmas gifts, gifts, woman, shopping, winter, christmas, december, gift boxes, nature, walking, snow, winter clothing, scarf, festive, pastel colors, joy, balance, trees, cozy",
+  "vetado": true
+ },
+ {
+  "id": "pf2484036",
+  "tipo": "foto",
+  "temas": [
+   "paquete"
+  ],
+  "busqueda": "parcel boxes",
+  "origen": "https://pixabay.com/photos/parcels-packages-delivery-box-2484036/",
+  "autor": "harshahars",
+  "fuente": "Pixabay",
+  "tags": "parcels, packages, delivery, box, service, shipping, cardboard, post, cargo, shipment, mail, transportation, business, packaging, courier, postal, order, goods, pack, distribution, retail, transport, purchase, group of boxes, delivery, box, box, box, box, box, packaging",
+  "vetado": true
+ },
+ {
+  "id": "pf4532460",
+  "tipo": "foto",
+  "temas": [
+   "paquete"
+  ],
+  "busqueda": "parcel boxes",
+  "origen": "https://pixabay.com/photos/online-shopping-amazon-shop-4532460/",
+  "autor": "Preis_King",
+  "fuente": "Pixabay",
+  "tags": "online shopping, amazon, shop, shopping, e commerce, to buy, online, internet, shopping cart, web, e business, purchasing, trade, sale, business, were, online shopping, online shopping, online shopping, amazon, amazon, amazon, amazon, amazon"
+ },
+ {
+  "id": "pf786180",
+  "tipo": "foto",
+  "temas": [
+   "sevilla"
+  ],
+  "busqueda": "sevilla",
+  "origen": "https://pixabay.com/photos/sevilla-tower-building-architecture-786180/",
+  "autor": "bogitw",
+  "fuente": "Pixabay",
+  "tags": "sevilla tower, building, architecture, tower, facade, office, office building, high-rise, high-rise building, perspective, torre cajasol, skyscraper, spain, seville, building, building, building, building, building, tower, tower, tower, office, office, office, office, office building, office building, spain, spain, seville"
+ },
+ {
+  "id": "pf768207",
+  "tipo": "foto",
+  "temas": [
+   "sevilla"
+  ],
+  "busqueda": "sevilla",
+  "origen": "https://pixabay.com/photos/seville-evening-atmosphere-light-768207/",
+  "autor": "bogitw",
+  "fuente": "Pixabay",
+  "tags": "seville, evening atmosphere, light, sightseeing, building, lighting, metropol parasol, seville, seville, seville, seville, seville"
+ },
+ {
+  "id": "pf5046910",
+  "tipo": "foto",
+  "temas": [
+   "sevilla"
+  ],
+  "busqueda": "sevilla",
+  "origen": "https://pixabay.com/photos/sevilla-culture-colorful-andalusia-5046910/",
+  "autor": "LuciaGarzaron",
+  "fuente": "Pixabay",
+  "tags": "sevilla, culture, colorful, andalusia, spain, brown culture, sevilla, sevilla, sevilla, sevilla, sevilla, andalusia, spain",
+  "vetado": true
+ },
+ {
+  "id": "px45675",
+  "tipo": "clip",
+  "temas": [
+   "pastillas"
+  ],
+  "busqueda": "capsules medicine",
+  "origen": "https://pixabay.com/videos/id-45675/",
+  "autor": "chuduyen215",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "pharmaceutical, capsule, medicine, green, conveyor-belt, production-line, manufacturing, factory, pharmaceutical-industry, automation, machinery, industrial, conveyor, sorting, healthcare, drug, medical, close-up, pill, stainless-steel"
+ },
+ {
+  "id": "px40948",
+  "tipo": "clip",
+  "temas": [
+   "pastillas"
+  ],
+  "busqueda": "capsules medicine",
+  "origen": "https://pixabay.com/videos/id-40948/",
+  "autor": "MarandaP",
+  "fuente": "Pixabay",
+  "dur": 9,
+  "tags": "capsule, pill, medicine, medication, pharmaceutical, pharmacy, treatment, dosage, supplement, vitamin, red, beige, white-background, isolated, close-up, macro, scattered, capsule-shell, healthcare, drug, pharmaceutical-industry"
+ },
+ {
+  "id": "px88236",
+  "tipo": "clip",
+  "temas": [
+   "pastillas"
+  ],
+  "busqueda": "capsules medicine",
+  "origen": "https://pixabay.com/videos/id-88236/",
+  "autor": "Digital_Expert",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "capsule, pill, medicine, medication, pharmaceutical, drug, healthcare, treatment, dosage, pharmacy, prescription, pharmacology, medical, red, blue, white, pile, falling, bouncing, close-up, macro, motion",
+  "vetado": true
+ },
+ {
+  "id": "px45678",
+  "tipo": "clip",
+  "temas": [
+   "pastillas"
+  ],
+  "busqueda": "capsules medicine",
+  "origen": "https://pixabay.com/videos/id-45678/",
+  "autor": "chuduyen215",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "pharmaceutical, capsule, medicine, pill, production, manufacturing, machine, machinery, conveyor, sorting, automation, factory, industrial, healthcare, pharmacy, green, stainless-steel, tube, close-up, process"
+ },
+ {
+  "id": "px50315",
+  "tipo": "clip",
+  "temas": [
+   "farmacia"
+  ],
+  "busqueda": "medicine bottles",
+  "origen": "https://pixabay.com/videos/id-50315/",
+  "autor": "DtheDelinquent",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "man, medication, pill, pill-bottle, medicine, prescription, sitting, thinking, contemplation, worried, pensive, outdoor, park, grass, sunglasses, jeans, striped-shirt, casual, daylight, healthcare",
+  "vetado": true
+ },
+ {
+  "id": "px50318",
+  "tipo": "clip",
+  "temas": [
+   "farmacia"
+  ],
+  "busqueda": "medicine bottles",
+  "origen": "https://pixabay.com/videos/id-50318/",
+  "autor": "DtheDelinquent",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "woman, medication, pill, pill bottle, sitting, grass, park, outdoors, alone, contemplation, distress, sadness, mental health, depression, anxiety, treatment, prescription medicine, loneliness, green grass, gray jacket, red shirt",
+  "vetado": true
+ },
+ {
+  "id": "px4315",
+  "tipo": "clip",
+  "temas": [
+   "farmacia"
+  ],
+  "busqueda": "medicine bottles",
+  "origen": "https://pixabay.com/videos/id-4315/",
+  "autor": "bottlein",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "milk, bottle, pouring, organic milk, almond milk, drink, white, glass, dairy, calcium, product, fresh, liquid, natural, indoors, ingredient, breakfast",
+  "vetado": true
+ },
+ {
+  "id": "px189681",
+  "tipo": "clip",
+  "temas": [
+   "farmacia"
+  ],
+  "busqueda": "medicine bottles",
+  "origen": "https://pixabay.com/videos/id-189681/",
+  "autor": "olenchic",
+  "fuente": "Pixabay",
+  "dur": 7,
+  "tags": "medicine, blood flow, disease, health",
+  "vetado": true
+ },
+ {
+  "id": "px74254",
+  "tipo": "clip",
+  "temas": [
+   "laboratorio"
+  ],
+  "busqueda": "microscope scientist",
+  "origen": "https://pixabay.com/videos/id-74254/",
+  "autor": "PolishSights",
+  "fuente": "Pixabay",
+  "dur": 11,
+  "tags": "microscope, laboratory, research, science, scientist, medicine, healthcare, equipment, optics, eyepiece, hand, computer, keyboard, typing, analysis, experiment, technology, focusing, close-up, clinical",
+  "vetado": true
+ },
+ {
+  "id": "px86260",
+  "tipo": "clip",
+  "temas": [
+   "laboratorio"
+  ],
+  "busqueda": "microscope scientist",
+  "origen": "https://pixabay.com/videos/id-86260/",
+  "autor": "lumosajans",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "microscope, scientist, man, laboratory, research, science, observation, biology, medical, equipment, eyepiece, close-up, profile, analysis, precision, optical, experiment, clinical, focus, technology, microscopy"
+ },
+ {
+  "id": "px192281",
+  "tipo": "clip",
+  "temas": [
+   "laboratorio"
+  ],
+  "busqueda": "microscope scientist",
+  "origen": "https://pixabay.com/videos/id-192281/",
+  "autor": "SciQuestYT",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "scientist, laboratory, research, space, science, technology, discussion"
+ },
+ {
+  "id": "px262464",
+  "tipo": "clip",
+  "temas": [
+   "laboratorio"
+  ],
+  "busqueda": "microscope scientist",
+  "origen": "https://pixabay.com/videos/id-262464/",
+  "autor": "EqualStock",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "scientist, laboratory, lab, blue-collar"
+ },
+ {
+  "id": "px27693",
+  "tipo": "clip",
+  "temas": [
+   "paquete"
+  ],
+  "busqueda": "courier parcel delivery",
+  "origen": "https://pixabay.com/videos/id-27693/",
+  "autor": "Ceos_Stock",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "matrix, code, thematrix, glitch, software, data, networking, virus, communication, programming, technology, web, delivery, network",
+  "vetado": true
+ },
+ {
+  "id": "px1023",
+  "tipo": "clip",
+  "temas": [
+   "paquete"
+  ],
+  "busqueda": "courier parcel delivery",
+  "origen": "https://pixabay.com/videos/id-1023/",
+  "autor": "Coverr-Free-Footage",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "pedestrian, sidewalk, street, traffic, car, taxi, delivery truck, walking, urban, city, storefront, commute, street life, motion blur, low angle, daytime, vehicle, yellow, pavement, commercial district",
+  "vetado": true
+ },
+ {
+  "id": "px8764",
+  "tipo": "clip",
+  "temas": [
+   "paquete"
+  ],
+  "busqueda": "courier parcel delivery",
+  "origen": "https://pixabay.com/videos/id-8764/",
+  "autor": "Eeasyc",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "truck, lorry, freight, delivery, transport, logistics, warehouse, loading-dock, box-truck, trailer, cargo, commercial-vehicle, driving, road, industrial, distribution, red, white, out-of-focus, motion-blur"
+ },
+ {
+  "id": "px21437",
+  "tipo": "clip",
+  "temas": [
+   "paquete"
+  ],
+  "busqueda": "courier parcel delivery",
+  "origen": "https://pixabay.com/videos/id-21437/",
+  "autor": "lizmavor",
+  "fuente": "Pixabay",
+  "dur": 11,
+  "tags": "London, England, street, traffic, bus, double-decker bus, red bus, public transport, van, delivery van, road, city, urban, vehicle, traffic sign, lane marking, leafless tree, moving, commute, British",
+  "vetado": true
+ },
+ {
+  "id": "px137909",
+  "tipo": "clip",
+  "temas": [
+   "internet"
+  ],
+  "busqueda": "typing laptop night",
+  "origen": "https://pixabay.com/videos/id-137909/",
+  "autor": "jadeallencook",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "man, home office, computer, typing, keyboard, monitor, desk, microphone, houseplant, red flower, focused, remote work, workspace, wooden desk, notebook, pen, smartwatch, seated, long hair, night"
+ },
+ {
+  "id": "px10822",
+  "tipo": "clip",
+  "temas": [
+   "internet"
+  ],
+  "busqueda": "typing laptop night",
+  "origen": "https://pixabay.com/videos/id-10822/",
+  "autor": "Coverr-Free-Footage",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "keyboard, typing, finger, hand, computer, laptop, close-up, technology, office, work, input, text, data, internet, communication, business, computer-keyboard, writing, digital, desktop, productivity"
+ },
+ {
+  "id": "px1028",
+  "tipo": "clip",
+  "temas": [
+   "internet"
+  ],
+  "busqueda": "typing laptop night",
+  "origen": "https://pixabay.com/videos/id-1028/",
+  "autor": "Coverr-Free-Footage",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "woman, student, laptop, typing, study, homework, education, learning, home, interior, table, armchair, electric fan, concentration, computer, window, daylight, work, remote work, vintage, green, sitting"
+ },
+ {
+  "id": "px203260",
+  "tipo": "clip",
+  "temas": [
+   "internet"
+  ],
+  "busqueda": "typing laptop night",
+  "origen": "https://pixabay.com/videos/id-203260/",
+  "autor": "Natures_Embrace",
+  "fuente": "Pixabay",
+  "dur": 5,
+  "tags": "woman, computer, laptop, typing, work, desk, business, marketing, communication, texting, cup, espresso, coffee, professional"
+ },
+ {
+  "id": "px120417",
+  "tipo": "clip",
+  "temas": [
+   "medico"
+  ],
+  "busqueda": "hospital corridor",
+  "origen": "https://pixabay.com/videos/id-120417/",
+  "autor": "Florian_Delee",
+  "fuente": "Pixabay",
+  "dur": 13,
+  "tags": "abandoned sanatorium, hospital, ruin, urbex, drone, aerial view, concrete building, graffiti, decay, long building, corridor, architecture, forest, overgrown, exploration, France, Aincourt, institutional building, exterior, drone flyover",
+  "vetado": true
+ },
+ {
+  "id": "px116429",
+  "tipo": "clip",
+  "temas": [
+   "medico"
+  ],
+  "busqueda": "hospital corridor",
+  "origen": "https://pixabay.com/videos/id-116429/",
+  "autor": "Florian_Delee",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "sanatorium, hospital, abandoned, corridor, hallway, ruin, abandoned building, urban exploration, graffiti, decay, derelict, interior, architecture, rubble, window, daylight, long corridor, eerie, old building, Aincourt",
+  "vetado": true
+ },
+ {
+  "id": "px846",
+  "tipo": "clip",
+  "temas": [
+   "medico"
+  ],
+  "busqueda": "hospital corridor",
+  "origen": "https://pixabay.com/videos/id-846/",
+  "autor": "klimkin",
+  "fuente": "Pixabay",
+  "dur": 13,
+  "tags": "library, book, bookshelf, aisle, corridor, window, interior, architecture, education, knowledge, reading, study, literature, shelf, daylight, modern, quiet, empty, perspective, ceiling light",
+  "vetado": true
+ },
+ {
+  "id": "px3593",
+  "tipo": "clip",
+  "temas": [
+   "medico"
+  ],
+  "busqueda": "hospital corridor",
+  "origen": "https://pixabay.com/videos/id-3593/",
+  "autor": "Life-Of-Vids",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "moving-walkway, travelator, airport, terminal, corridor, transport, passenger, traveler, motion, perspective, low-angle, symmetry, vanishing-point, architecture, modern, interior, glass, ceiling, conveyor, journey",
+  "vetado": true
+ },
+ {
+  "id": "px135160",
+  "tipo": "clip",
+  "temas": [
+   "gimnasio"
+  ],
+  "busqueda": "fitness dumbbell",
+  "origen": "https://pixabay.com/videos/id-135160/",
+  "autor": "blackmarketmusic",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "gym, personal trainer, woman, man, dumbbell, triceps extension, strength training, fitness, workout, exercise, spotting, coaching, weightlifting, arm, muscle, indoor, athletic, fitness equipment, health, active lifestyle"
+ },
+ {
+  "id": "px148197",
+  "tipo": "clip",
+  "temas": [
+   "gimnasio"
+  ],
+  "busqueda": "fitness dumbbell",
+  "origen": "https://pixabay.com/videos/id-148197/",
+  "autor": "blackmarketmusic",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "woman, personal trainer, gym, dumbbell, one-arm row, strength training, workout, exercise, fitness, weightlifting, back muscle, coaching, proper form, athlete, sportswear, exercise bench, fitness equipment, indoor, muscle building, healthy lifestyle"
+ },
+ {
+  "id": "px135156",
+  "tipo": "clip",
+  "temas": [
+   "gimnasio"
+  ],
+  "busqueda": "fitness dumbbell",
+  "origen": "https://pixabay.com/videos/id-135156/",
+  "autor": "blackmarketmusic",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "gym, fitness, workout, exercise, squat, strength training, group training, dumbbell, weight training, mirror, reflection, sportswear, woman, man, indoor, gym equipment, exercise class, active lifestyle, physical training, athlete"
+ },
+ {
+  "id": "px135159",
+  "tipo": "clip",
+  "temas": [
+   "gimnasio"
+  ],
+  "busqueda": "fitness dumbbell",
+  "origen": "https://pixabay.com/videos/id-135159/",
+  "autor": "blackmarketmusic",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "gym, fitness, workout, personal-training, trainer, lunge, split-squat, bench, dumbbell, strength-training, exercise, plank, push-up, woman, man, sportswear, indoor, weight-training, balance, coaching"
+ },
+ {
+  "id": "px234416",
+  "tipo": "clip",
+  "temas": [
+   "laboratorio"
+  ],
+  "busqueda": "chemical liquid",
+  "origen": "https://pixabay.com/videos/id-234416/",
+  "autor": "Animateon",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "molecule, biochemistry, biology, biotechnology, blue, chemical, chemistry, connection, energy, floating, flying, beautiful wallpaper, gas, h2, hydrogen, liquid, medical, o2, physics, scientific, background",
+  "vetado": true
+ },
+ {
+  "id": "px22315",
+  "tipo": "clip",
+  "temas": [
+   "laboratorio"
+  ],
+  "busqueda": "chemical liquid",
+  "origen": "https://pixabay.com/videos/id-22315/",
+  "autor": "Jacques_Barrette",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "abstract, liquid, bubble, oil, droplet, beautiful wallpaper, amber, brown, macro, close-up, microscopy, science, chemical-reaction, fluid, organic, texture, pattern, movement, laboratory, cell-like, background"
+ },
+ {
+  "id": "px53946",
+  "tipo": "clip",
+  "temas": [
+   "laboratorio"
+  ],
+  "busqueda": "chemical liquid",
+  "origen": "https://pixabay.com/videos/id-53946/",
+  "autor": "AlexKopeykin",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "chemistry, laboratory, experiment, Erlenmeyer flask, chemical reaction, liquid, yellow solution, reagent, pouring, mixing, science, glassware, laboratory equipment, bottle, hand, demonstration, education, color change, chemical, close-up, yellow",
+  "vetado": true
+ },
+ {
+  "id": "px216230",
+  "tipo": "clip",
+  "temas": [
+   "laboratorio"
+  ],
+  "busqueda": "chemical liquid",
+  "origen": "https://pixabay.com/videos/id-216230/",
+  "autor": "AlexKopeykin",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "chemistry, science, laboratory, physics, experiment, scientist, energy, equipment, chemical, biology, test tube, chemist, medical, liquid, pharmacy, pharmaceutical"
  }
 ]

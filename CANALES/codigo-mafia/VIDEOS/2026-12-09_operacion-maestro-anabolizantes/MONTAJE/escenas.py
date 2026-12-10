@@ -22,7 +22,7 @@ AFINES = {'laboratorio': ['pastillas', 'jeringuilla'], 'pastillas': ['laboratori
           'corazon': ['medico'], 'bascula': ['gimnasio'], 'melilla': ['puerto', 'mar'], 'sevilla': ['malaga'], 'malaga': ['sevilla'],
           'policia': ['justicia', 'noche'], 'justicia': ['policia', 'papeles'], 'europa': ['policia'], 'dinero': ['internet'],
           'prision': ['justicia'], 'noche': ['policia'], 'puerto': ['mar'], 'periodico': ['papeles'], 'papeles': ['justicia']}
-COMODIN = ['pastillas', 'laboratorio', 'internet', 'farmacia', 'gimnasio', 'paquete', 'noche', 'policia']
+COMODIN = ['pastillas', 'laboratorio', 'internet', 'farmacia', 'gimnasio', 'paquete', 'noche', 'policia', 'medico', 'cosmeticos', 'mar', 'sevilla', 'melilla', 'almacen', 'jeringuilla']
 
 
 def pool(vid):
@@ -103,7 +103,7 @@ def construir(L):
         E('Y cuarto: si ves una web', ['internet', 'movil']),
         E('Es decir: si un producto', ['bascula', 'gimnasio', 'pastillas']),
         # CIERRE
-        E('Una tienda de cremas en Melilla', ['cosmeticos', 'laboratorio', 'noche'], oscuro=0.4),
+        E('Melilla. Dos laboratorios clandestinos', ['cosmeticos', 'laboratorio', 'noche'], oscuro=0.4),
         E('La próxima vez que veas', ['movil', 'internet', 'pastillas']),
         E('Y si quieres ver otra red', ['noche', 'laboratorio', 'pastillas', 'farmacia', 'internet', 'almacen', 'paquete', 'gimnasio'], oscuro=0.35),
     ]
@@ -157,7 +157,7 @@ def construir(L):
         # CAP 4
         V('capitulo', 'Si piensas que esto es algo raro', dur=2.0, p=dict(num='CAPÍTULO 4', titulo='NO ES UN CASO AISLADO')),
         V('mapa3', 'Cada año, Europol coordina', hasta='España participó',
-          p=dict(capa='atlantico', cam=[(0, -5, 45, 40), (2.5, 2, 47, 30)], titulo='SHIELD · EUROPOL', sub='abril–noviembre 2025',
+          p=dict(capa='atlantico', cam=[(0, -5, 45, 40), (2.5, 2, 47, 30)], titulo='SHIELD · EUROPOL', sub='abril–noviembre 2025', titulo_der=True, titulo_y=800,
                  puntos=[(4.89, 52.37, 'EUROPOL · LA HAYA', 0.6), (-3.70, 40.42, 'ESPAÑA', 1.4)])),
         V('contador', 'tres mil trescientas cincuenta y cuatro', dur=2.4, p=dict(n=3354, sufijo=' DETENIDOS', pie='EN EUROPA · SHIELD', size=190, y=250, dur=0.8)),
         V('numero', 'más de tres millones de pastillas', dur=2.2, p=dict(n='+3 M', pie='PASTILLAS CONFISCADAS', size=380)),
@@ -165,7 +165,7 @@ def construir(L):
         V('lista', 'Y luego está la salud', hasta='Y señalan algo más',
           p=dict(titulo='LO QUE PREOCUPA A LOS MÉDICOS', items=[('Riesgo cardiovascular en jóvenes', True), ('Arterias que envejecen antes', True), ('Problemas del corazón y trombos', True)],
                  tiempos=[r(x, 'Y luego está la salud') for x in ['a largo plazo', 'arterias', 'problemas en el']])),
-        V('etiqueta', 'Y luego está la salud', dur=4, p=dict(texto='SOCIEDAD ESPAÑOLA DE MÉDICOS GENERALES Y DE FAMILIA (SEMG)')),
+        V('etiqueta', 'Y señalan algo más', dur=4, p=dict(texto='SOCIEDAD ESPAÑOLA DE MÉDICOS GENERALES Y DE FAMILIA (SEMG)')),
         # CAP 5
         V('capitulo', 'Hay una parte de esta historia', dur=2.0, p=dict(num='CAPÍTULO 5', titulo='UNA MUERTE')),
         V('ficha', 'Según la Guardia Civil, un joven murió', hasta='Pero este dato cambia',
@@ -185,9 +185,9 @@ def construir(L):
                  tiempos=[r(x, 'Primero: en España') for x in ['Primero', 'Segundo', 'Y tiene que aparecer', 'Y cuarto']])),
         V('rotulo', 'Es decir: si un producto', dur=4.0, p=dict(lineas=['DEMASIADO BUENO,', 'DEMASIADO BARATO…', ('NO ES LO QUE DICE', RED)], y=290, size=110, stagger=0.9)),
         # CIERRE
-        V('cronologia', 'Una tienda de cremas en Melilla', hasta='La próxima vez que veas',
+        V('cronologia', 'Melilla. Dos laboratorios clandestinos', hasta='La próxima vez que veas',
           p=dict(items=[('MELILLA', 'una tienda online de cremas'), ('MÁLAGA · SEVILLA', 'dos laboratorios clandestinos'), ('UNA MUERTE', 'homicidio atribuido a 2 detenidos')],
-                 tiempos=[0.2, r('Dos laboratorios', 'Una tienda de cremas en Melilla'), r('Y una muerte', 'Una tienda de cremas en Melilla')])),
+                 tiempos=[0.0, 0.4, r('Y una muerte', 'Melilla. Dos laboratorios clandestinos')])),
         V('pantalla_final', 'te dejo aquí la mafia del combustible', dur=30),
     ]
     on = t('Y al final te enseño'); abre = t('La Agencia Española de Medicamentos y Productos')
@@ -204,7 +204,7 @@ def construir(L):
         ('Y ahí la operación cambia', 'tension'), ('¿Pero qué se fabricaba', 'relato'), ('Pero antes, la pregunta incómoda', 'relato'),
         ('Y ahora te pregunto a ti', 'suave'), ('Si piensas que esto es algo raro', 'tension'), ('Y luego está la salud', 'serio'),
         ('Hay una parte de esta historia', 'suave'), ('Pero ¿cómo se llega', 'tension'), ('La Agencia Española de Medicamentos y Productos', 'relato'),
-        ('Es decir: si un producto', 'humor'), ('Una tienda de cremas en Melilla', 'relato'), ('Y si quieres ver otra red', 'final'),
+        ('Es decir: si un producto', 'humor'), ('Melilla. Dos laboratorios clandestinos', 'relato'), ('Y si quieres ver otra red', 'final'),
     ]
     cues = sorted((t(en), m) for en, m in musica)
     golpes = [t('Un joven muere'), t('ni siquiera está autorizado'), t('alguien pagó el precio más alto')]
