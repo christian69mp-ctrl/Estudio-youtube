@@ -46,8 +46,10 @@ Voz narrada con IA. Las imágenes son ilustrativas y no muestran a las personas 
 loteria de navidad, decimos de loteria, narcos loteria, marihuana la bañeza, la bañeza, decimos escondidos, policia decimos loteria, decimo premiado, comprar decimo premiado, blanqueo loteria, el gordo, el gordo 2026, hacienda premios loteria, blanqueo de capitales, narcotrafico españa, ceuta loteria, udef ceuta, guardia civil pasteleria, cupon once blanqueo, crimen organizado españa, codigo mafia
 ```
 
-**Comentario fijado:**
-> 500 décimos escondidos a dos semanas del sorteo… ¿Comprarías tu décimo en La Bañeza después de esto, o crees que ya ha gastado toda su suerte? 🎟️👇
+**Comentario fijado (v2, 13/12/2026):**
+> Te toca un décimo de 6.000 € y un desconocido te ofrece 6.600 € en efectivo por él. ¿Aceptarías? 🎟️ (En el capítulo 10:26 te explico por qué puede salirte carísimo.) 👇
+
+Sustituye a la v1 («¿Comprarías tu décimo en La Bañeza…?»): la pregunta nueva sale del truco central del vídeo (caso de Ceuta, 6.000 → 6.600) y no asocia al pueblo con el delito.
 
 **Pantalla final (últimos ~20 s):** «El POLICÍA ANTIDROGAS que PROTEGÍA a los NARCOS en España» (https://youtu.be/dUcXsIlF1E8), que es el que anuncia la locución («así limpiaban el dinero»), más el botón Suscribirse.
 **Lista de reproducción:** Mafias en España.
