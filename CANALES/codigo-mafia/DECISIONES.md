@@ -74,3 +74,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Estado: aprobada (Christian: «parecen todas iguales y vamos de mal en peor»).
 - Qué: cada vídeo usa uno de los 4 formatos de AP-005, distinto del vídeo anterior; dentro de «Probar y comparar», las 3 variantes también cambian de formato, no solo de texto.
 - Sustituye a: aplicar AP-004 (cara + «EN lugar») a todos los vídeos de PX-02.
+
+### D-LOT-TIT v2 — 2026-12-13 — Título de Lotería en clave de escena (sustituye al título v1)
+- Estado: propuesta de Claude a petición de Christian («título acorde con la miniatura para el mejor resultado»); la aplica él al subir.
+- Qué: «La POLICÍA buscaba MARIHUANA y encontró DÉCIMOS de LOTERÍA (a 2 semanas del GORDO) 🎟️»; descripción que abre con la escena; hashtags #LoteriaDeNavidad #Narcos #ElGordo.
+- Por qué: AP de Alcasec (alcance desde el feed con situación absurda y concreta). El título cuenta la escena; la miniatura A pone la cifra y la B el porqué, sin repetirse.
+- Sustituye a: «Por qué los NARCOS compran décimos PREMIADOS de la Lotería 🎟️».

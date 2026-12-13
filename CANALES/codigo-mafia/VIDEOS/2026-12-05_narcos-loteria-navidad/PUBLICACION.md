@@ -5,7 +5,8 @@ Fecha propuesta: domingo 13/12/2026, 19:00, antes del sorteo del 22/12 [propuest
 **Vídeo:** `MONTAJE/SALIDA/loteria_montaje.mp4` (no va a git; se regenera con `montar.py`).
 **Miniaturas (prueba A/B, D-ESTUDIO-012 y D-MINI v2):** A `MINIATURAS/mini_A_500_decimos.jpg` («500 DÉCIMOS», formato cifra) · B `mini_B_asi_lavan.jpg` («ASÍ LAVAN EL DINERO», objeto + «ASÍ…») · C `mini_C_suerte_comprada.jpg` («SUERTE COMPRADA», frase). Fondos de Pixabay (pf174132, px3819, pf7850299).
 
-**Título:** Por qué los NARCOS compran décimos PREMIADOS de la Lotería 🎟️
+**Título (v2, 13/12/2026):** La POLICÍA buscaba MARIHUANA y encontró DÉCIMOS de LOTERÍA (a 2 semanas del GORDO) 🎟️
+Sustituye a «Por qué los NARCOS compran décimos PREMIADOS de la Lotería 🎟️» (v1). Motivo: AP de Alcasec (el alcance llega del feed con situación absurda y concreta, no de búsqueda); el título cuenta la escena y la miniatura completa: A pone la cifra («500 DÉCIMOS»), B el porqué («ASÍ LAVAN EL DINERO»).
 
 Alternativas:
 1. `500 DÉCIMOS en casa de una red de droga: el truco de los NARCOS con la Lotería` (más largo; el «en casa de» exige cuidado: el hallazgo está en investigación)
@@ -13,9 +14,9 @@ Alternativas:
 
 **Descripción:**
 ```
-Más de 500 décimos de la Lotería de Navidad escondidos en una vivienda durante una operación contra una red de marihuana en La Bañeza (León), a dos semanas del sorteo. Los investigadores sospechan que podrían estar relacionados con el blanqueo; está en investigación y nadie ha sido juzgado.
+Más de 60 agentes entran en varias casas de La Bañeza (León) buscando marihuana. La encuentran: más de 1.700 plantas. Pero en una vivienda aparece algo que no estaba en la orden: más de 500 décimos de la Lotería de Navidad, a dos semanas del sorteo. Los investigadores sospechan que podrían estar relacionados con el blanqueo; está en investigación y nadie ha sido juzgado.
 
-¿Por qué a un narco le interesa comprar un décimo premiado? Te explicamos el truco, por qué Hacienda acaba viéndolo y los casos reales en España: la pareja condenada en Algeciras, el guardia civil de la pastelería en Granada, el ertzaina de los 54 kilos en Bilbao, el cupón de la ONCE de Mallorca (pendiente de juicio) y los décimos de Navidad que la UDEF investiga en Ceuta.
+¿Por qué a un narco le interesa comprar un décimo premiado, y pagar MÁS de lo que vale? Te explicamos el truco, por qué Hacienda acaba viéndolo y los casos reales en España: la pareja condenada en Algeciras, el guardia civil de la pastelería en Granada, el ertzaina de los 54 kilos en Bilbao, el cupón de la ONCE de Mallorca (pendiente de juicio) y los décimos de Navidad que la UDEF investiga en Ceuta.
 
 Aquí no contamos cómo se hace un delito: contamos cómo pillan a quien lo hace. Los casos sin sentencia firme se presentan como acusaciones o investigaciones, con presunción de inocencia. El Gordo de La Bañeza de 2025 no tiene ninguna relación con la operación.
 
@@ -37,7 +38,7 @@ Aquí no contamos cómo se hace un delito: contamos cómo pillan a quien lo hace
 
 Voz narrada con IA. Las imágenes son ilustrativas y no muestran a las personas ni los lugares reales del caso.
 
-#LoteriaDeNavidad #Narcos #CodigoMafia
+#LoteriaDeNavidad #Narcos #ElGordo
 ```
 
 **Etiquetas** (391 caracteres):
