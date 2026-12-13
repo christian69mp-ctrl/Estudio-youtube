@@ -1,5 +1,5 @@
 # PUBLICACIÓN — Operación Spider (CM-I024)
-Estado: **en producción**. No publicado ni programado.
+Estado: **listo**. No publicado ni programado. Fecha propuesta: mar 15/12, 19:00 [pendiente de Christian].
 
 **Vídeo:** `MONTAJE/SALIDA/operacion_spider_montaje.mp4` (no va a git; se regenera con `montar.py`).
 **Miniaturas:** megaprompts de Gemini en `TITULOS_Y_MINIATURAS.md` (G1 «SE VENDÍAN PLAZAS», G2 «¿QUIÉN MANDA AQUÍ?»).
