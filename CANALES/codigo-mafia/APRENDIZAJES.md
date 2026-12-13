@@ -53,6 +53,8 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Nivel: patrón repetido (4 vídeos).
 - Aplicación: rotar 4 formatos y no repetir el del vídeo anterior: (1) objeto/escena + «ASÍ…», (2) pantalla/prueba + frase prohibida, (3) cifra + detención, (4) cara + lugar (solo de vez en cuando).
 
+- **Actualización 13/12/2026 (prueba A/B de Sito Miñanco):** «5 TONELADAS» (cifra + escena) 52 % frente a «¿JUBILADO?» (pregunta sobre la persona) 47 % del tiempo de visualización. Evidencia: Studio, prueba finalizada, 4 d tras publicar. Limitación: una sola prueba, diferencia de 5 puntos, ~640 visualizaciones. Nivel: **indicio** a favor de la cifra. Próxima prueba que lo confirmaría o refutaría: Spider (G1 escena «SE VENDÍAN PLAZAS» frente a G2 pregunta «¿QUIÉN MANDA AQUÍ?").
+
 ### AP-006 — Pocas imágenes para un vídeo largo = sensación de «otra vez lo mismo» antes del minuto 3 (2026-12-05)
 - Vídeo: Alcasec (montaje propio, 14:41). Evidencia: 18 imágenes para 318 planos; G3 sale 38 veces, G6 31, G2 29; en los 3 primeros minutos, 68 planos con solo 13 imágenes; la misma imagen suele repetirse en planos seguidos (solo cambia el movimiento). Un espectador de prueba (padre de Christian) se cansa antes del min 3: «¿otra vez? Es todo el rato lo mismo» [DATO CHRISTIAN].
 - Interpretación: el movimiento y los efectos no sustituyen a imágenes nuevas; el ojo reconoce la foto aunque cambie el encuadre.

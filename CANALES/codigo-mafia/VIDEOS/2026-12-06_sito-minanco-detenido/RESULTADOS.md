@@ -8,6 +8,7 @@ Publicado: 09/12/2026 19:00 · 13:56 · prueba A/B «5 TONELADAS» vs «¿JUBILA
 | 11/12 07:50 | 36 | — | 8,3 % | 185 | 6:29 | 46,5 % |
 | 12/12 07:35 | 61 | — | — | 303 | — | — |
 | 12/12 17:38 | ~70 | — | — | — | 6:52 | **49,2 %** |
+| 13/12 20:14 | ~97 (4 d 1 h) | — | 5,4 % | 638 | 6:31 | 46,8 % |
 Fuentes (22 h): exploración 48,0 %, búsqueda 41,6 %, canal 2,6 %, sugeridos 2,6 %, otros 5,2 %.
 
 ## Curva de retención (12/12) [valores intermedios leídos del gráfico por Claude, ±3 puntos]
@@ -20,3 +21,8 @@ Fuentes (22 h): exploración 48,0 %, búsqueda 41,6 %, canal 2,6 %, sugeridos 2,
 ## Lectura [INTERPRETACIÓN]
 - El vídeo retiene (49 % de 13:56); el problema es el alcance: YouTube lo enseña poco (274 impresiones a 22 h frente a ~27.500 de Alcasec a 45 h).
 - El guion de Sito todavía tenía el bloque de bienvenida y suscripción antes del 1:30 (se escribió antes de AP-008); la caída 0:30–1:30 vuelve a aparecer en ese tramo. Los guiones de CM-I021/022 ya lo quitan.
+
+## Prueba A/B de miniaturas (finalizada, captura de Christian 13/12 20:14)
+- **«5 TONELADAS» 52 %** frente a **«¿JUBILADO?» 47 %** (cuota de tiempo de visualización; criterio de YouTube). Ganadora: «5 TONELADAS», ya visible para todos.
+- [INTERPRETACIÓN] Diferencia pequeña (5 puntos); YouTube la da por buena («todo ha funcionado bien»), pero no es una ventaja grande. Indicio a favor del formato cifra/objeto (AP-005) frente al formato pregunta sobre persona.
+- 4 d 1 h: 638 visualizaciones, CTR 5,4 %, duración media 6:31; puesto 5 de 10.
