@@ -41,9 +41,9 @@ Voz narrada con IA. Las imágenes son ilustrativas y no muestran a las personas 
 #LoteriaDeNavidad #Narcos #ElGordo
 ```
 
-**Etiquetas** (391 caracteres):
+**Etiquetas** (v2, 13/12/2026; 400 caracteres):
 ```
-loteria de navidad, narcos loteria, blanqueo loteria, decimo premiado, comprar decimo premiado, la bañeza, operacion ronaldo, decimos narcos, el gordo, hacienda premios loteria, blanqueo de capitales, narcotrafico españa, ceuta loteria, udef ceuta, narcotunel ceuta, ertzaina cocaina, guardia civil pasteleria, el charly la tamara, cupon once blanqueo, crimen organizado españa, codigo mafia
+loteria de navidad, decimos de loteria, narcos loteria, marihuana la bañeza, la bañeza, decimos escondidos, policia decimos loteria, decimo premiado, comprar decimo premiado, blanqueo loteria, el gordo, el gordo 2026, hacienda premios loteria, blanqueo de capitales, narcotrafico españa, ceuta loteria, udef ceuta, guardia civil pasteleria, cupon once blanqueo, crimen organizado españa, codigo mafia
 ```
 
 **Comentario fijado:**
