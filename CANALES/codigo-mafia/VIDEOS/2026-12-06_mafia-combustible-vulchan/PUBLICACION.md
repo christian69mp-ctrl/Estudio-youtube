@@ -1,5 +1,6 @@
 # PUBLICACIÓN — La mafia del combustible: Operación Vulchan (CM-I019)
 Estado: **listo** (pendiente de revisión de Christian). **No publicado ni programado.** Fecha: la decide Christian.
+Fecha planificada (D-CAL-DIC, 13/12): **sáb 19/12/2026, 19:00**. Pasa a «programado» cuando Christian lo programe en Studio.
 
 **Vídeo:** `MONTAJE/SALIDA/vulchan_montaje.mp4` (no va a git; se regenera con `montar.py`).
 **Miniaturas (prueba A/B, D-ESTUDIO-012 y D-MINI v2):** A `MINIATURAS/mini_A_asi_desaparece.jpg` («ASÍ DESAPARECE EL IVA», objeto + «ASÍ…», recomendada) · B `mini_B_153_millones.jpg` («153 MILLONES», cifra) · C `mini_C_mira_tu_tique.jpg` («MIRA TU TIQUE», frase).

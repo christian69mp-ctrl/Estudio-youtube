@@ -86,3 +86,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: miniatura B «ASÍ LAVAN EL DINERO», que no repite «DÉCIMOS» del título.
 - Seguimiento: si el CTR a 24 h está claramente por debajo del ~5 %, añadir la prueba con la A desde Studio en ordenador o cambiar a la A.
 - Sustituye a: recomendación de A como principal con prueba A/B.
+
+### D-CAL-DIC — 2026-12-13 — Orden de publicación del 15 al 21/12 (decidido por Claude con delegación de Christian)
+- Estado: aprobada por delegación («Organiza la subida de vídeos como tú creas que mejor va a funcionar», 13/12).
+- Qué: mar 15 Spider · jue 17 AK-47 · sáb 19 Vulchan · lun 21 Maestro; 19:00, cada 48 h. Nada el 22/12 (sorteo, la Lotería es la protagonista) ni el 24–25/12.
+- Por qué: (1) lo más actual primero, porque caduca (Spider es de esta semana); (2) 48 h entre vídeos para que cada uno tenga su ventana de prueba sin solaparse con el anterior; (3) Maestro anuncia en la locución el vídeo de la mafia del combustible, así que Vulchan tiene que estar publicado antes; (4) se alternan temas (puertos → banda armada → fraude fiscal → anabolizantes) para no repetir promesa seguida.
+- Sustituye a: propuesta del 10/12 (Vulchan mar 15, AK-47 jue 17, Maestro sáb 19 o dom 20), no confirmada.

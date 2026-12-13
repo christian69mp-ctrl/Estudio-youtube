@@ -1,5 +1,6 @@
 # PUBLICACIÓN — Los falsos policías del AK-47 (CM-I021)
 Estado: **listo** (pendiente de revisión de Christian). **No publicado ni programado.**
+Fecha planificada (D-CAL-DIC, 13/12): **jue 17/12/2026, 19:00**. Pasa a «programado» cuando Christian lo programe en Studio.
 **Fecha propuesta:** jue 17/12/2026, 19:00 (después de Vulchan, mar 15/12)
 
 **Vídeo:** `MONTAJE/SALIDA/falsos_policias_montaje.mp4` (no va a git; se regenera con `montar.py`).
