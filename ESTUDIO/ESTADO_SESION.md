@@ -83,3 +83,7 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 - Guiones v2.1 aprobados («Si»), ajustados a AP-008 (curva de Alcasec). Producidos y verificados: `falsos_policias_montaje.mp4` (10:50) y `operacion_maestro_montaje.mp4` (9:29). Megaprompts de miniatura (G1/G2) en `TITULOS_Y_MINIATURAS.md`; `PUBLICACION.md` y `CREDITOS.md` en cada proyecto. Nueva animación `evidencias` en el motor.
 - Calendario propuesto (sin confirmar): Vulchan mar 15/12; AK-47 jue 17/12; Maestro sáb 19 o dom 20/12; todo 19:00.
 - **Siguiente paso concreto:** Christian revisa los dos vídeos, genera las miniaturas con Gemini y confirma fechas. 11/12: tras publicar la Nécora, cambiar la pantalla final de Sito a la Nécora.
+
+## 2026-12-13 — Lotería programada
+- Lotería (CM-I018) **programada** por Christian para hoy dom 13/12, 19:00. Título v2 «La POLICÍA buscaba MARIHUANA y encontró DÉCIMOS de LOTERÍA (a 2 semanas del GORDO) 🎟️», miniatura B «ASÍ LAVAN EL DINERO» sin A/B (iPad), comentario fijado v2, etiquetas v2. Guion anterior a AP-008: sirve de comparación frente a AK-47 y Maestro.
+- **Siguiente paso concreto:** lun 14/12 ~19:00 → captura de CTR e impresiones a 24 h; si CTR claramente < ~5 %, añadir prueba con la A desde Studio escritorio. Pendiente que Christian confirme fechas: Vulchan mar 15/12, AK-47 jue 17/12, Maestro sáb 19 o dom 20/12; y miniaturas Gemini de AK-47/Maestro.

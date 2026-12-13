@@ -1,5 +1,5 @@
 # PUBLICACIÓN — Los narcos y la Lotería de Navidad (CM-I018)
-Estado: **listo** (pendiente de revisión de Christian). **No publicado ni programado.**
+Estado: **programado** para dom 13/12/2026, 19:00 (confirmado por Christian el 13/12).
 Fecha propuesta: domingo 13/12/2026, 19:00, antes del sorteo del 22/12 [propuesta; la decide Christian].
 
 **Vídeo:** `MONTAJE/SALIDA/loteria_montaje.mp4` (no va a git; se regenera con `montar.py`).
