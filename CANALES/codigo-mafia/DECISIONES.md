@@ -80,3 +80,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: «La POLICÍA buscaba MARIHUANA y encontró DÉCIMOS de LOTERÍA (a 2 semanas del GORDO) 🎟️»; descripción que abre con la escena; hashtags #LoteriaDeNavidad #Narcos #ElGordo.
 - Por qué: AP de Alcasec (alcance desde el feed con situación absurda y concreta). El título cuenta la escena; la miniatura A pone la cifra y la B el porqué, sin repetirse.
 - Sustituye a: «Por qué los NARCOS compran décimos PREMIADOS de la Lotería 🎟️».
+
+### D-LOT-MINI — 2026-12-13 — Lotería sale con la miniatura B, sin prueba A/B
+- Estado: decidido por Christian al subir (desde el iPad no se puede configurar «Probar y comparar»).
+- Qué: miniatura B «ASÍ LAVAN EL DINERO», que no repite «DÉCIMOS» del título.
+- Seguimiento: si el CTR a 24 h está claramente por debajo del ~5 %, añadir la prueba con la A desde Studio en ordenador o cambiar a la A.
+- Sustituye a: recomendación de A como principal con prueba A/B.

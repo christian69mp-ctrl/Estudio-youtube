@@ -5,6 +5,8 @@ Fecha propuesta: domingo 13/12/2026, 19:00, antes del sorteo del 22/12 [propuest
 **Vídeo:** `MONTAJE/SALIDA/loteria_montaje.mp4` (no va a git; se regenera con `montar.py`).
 **Miniaturas (prueba A/B, D-ESTUDIO-012 y D-MINI v2):** A `MINIATURAS/mini_A_500_decimos.jpg` («500 DÉCIMOS», formato cifra) · B `mini_B_asi_lavan.jpg` («ASÍ LAVAN EL DINERO», objeto + «ASÍ…») · C `mini_C_suerte_comprada.jpg` («SUERTE COMPRADA», frase). Fondos de Pixabay (pf174132, px3819, pf7850299).
 
+**Miniatura usada (13/12/2026, [DATO CHRISTIAN]):** B «ASÍ LAVAN EL DINERO», sola, sin prueba A/B (desde el iPad no se puede configurar «Probar y comparar»). Elegida por no repetir el título («DÉCIMOS»).
+
 **Título (v2, 13/12/2026):** La POLICÍA buscaba MARIHUANA y encontró DÉCIMOS de LOTERÍA (a 2 semanas del GORDO) 🎟️
 Sustituye a «Por qué los NARCOS compran décimos PREMIADOS de la Lotería 🎟️» (v1). Motivo: AP de Alcasec (el alcance llega del feed con situación absurda y concreta, no de búsqueda); el título cuenta la escena y la miniatura completa: A pone la cifra («500 DÉCIMOS»), B el porqué («ASÍ LAVAN EL DINERO»).
 
