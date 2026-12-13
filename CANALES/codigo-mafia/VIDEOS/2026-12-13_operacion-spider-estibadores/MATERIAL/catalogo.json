@@ -1826,7 +1826,8 @@
   "autor": "MaxMedyk",
   "fuente": "Pixabay",
   "dur": 11,
-  "tags": "meeting, business, hello, office, people, handshake, partnership"
+  "tags": "meeting, business, hello, office, people, handshake, partnership",
+  "vetado": true
  },
  {
   "id": "px62216",
@@ -2079,7 +2080,8 @@
   "autor": "chayka1270",
   "fuente": "Pixabay",
   "dur": 7,
-  "tags": "dustbin, the bags with waste, dumpster, yard, rubbish, waste, bag, dirt, container, disposal, environment, dump, the canning bath, dirty, city, ecology, plastic, disposable, street, steel, box, old, lid, road, outside"
+  "tags": "dustbin, the bags with waste, dumpster, yard, rubbish, waste, bag, dirt, container, disposal, environment, dump, the canning bath, dirty, city, ecology, plastic, disposable, street, steel, box, old, lid, road, outside",
+  "vetado": true
  },
  {
   "id": "px218920",
@@ -2092,7 +2094,8 @@
   "autor": "GreenCardShow",
   "fuente": "Pixabay",
   "dur": 9,
-  "tags": "military vehicle, Humvee, armored vehicle, military truck, army, defense, transport, off-road, wheel, tire, grille, windshield, shipping container, storage yard, parked, outdoor, industrial, tactical vehicle, military surplus, beige"
+  "tags": "military vehicle, Humvee, armored vehicle, military truck, army, defense, transport, off-road, wheel, tire, grille, windshield, shipping container, storage yard, parked, outdoor, industrial, tactical vehicle, military surplus, beige",
+  "vetado": true
  },
  {
   "id": "px56044",
@@ -2105,7 +2108,8 @@
   "autor": "Kh_gangdoo",
   "fuente": "Pixabay",
   "dur": 12,
-  "tags": "railway, rail yard, rail track, freight train, freight wagon, cargo container, rail depot, aerial view, drone, transport, logistics, city, cityscape, Busan, South Korea, train station, railway infrastructure, industrial area, high-rise building, road, blue roof, cargo"
+  "tags": "railway, rail yard, rail track, freight train, freight wagon, cargo container, rail depot, aerial view, drone, transport, logistics, city, cityscape, Busan, South Korea, train station, railway infrastructure, industrial area, high-rise building, road, blue roof, cargo",
+  "vetado": true
  },
  {
   "id": "px47514",
@@ -2118,13 +2122,15 @@
   "autor": "LadislavBur",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "aerial, drone, recycling, waste, container, bin, plastic, truck, storage, yard, sorting, stockpile, overhead, industrial, outdoor, gravel, vegetation, environment, collection, gray"
+  "tags": "aerial, drone, recycling, waste, container, bin, plastic, truck, storage, yard, sorting, stockpile, overhead, industrial, outdoor, gravel, vegetation, environment, collection, gray",
+  "vetado": true
  },
  {
   "id": "px198982",
   "tipo": "clip",
   "temas": [
-   "contenedores"
+   "puerto",
+   "barco"
   ],
   "busqueda": "container yard",
   "origen": "https://pixabay.com/videos/id-198982/",
@@ -2144,7 +2150,8 @@
   "autor": "TRAPHITHO",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "bird, nature, yard, colombia"
+  "tags": "bird, nature, yard, colombia",
+  "vetado": true
  },
  {
   "id": "px120382",
@@ -2305,7 +2312,8 @@
   "autor": "Jari-Lobo",
   "fuente": "Pixabay",
   "dur": 8,
-  "tags": "amethyst, crystal, purple, closeup, mineral, geology, amethyst quartz, quartz"
+  "tags": "amethyst, crystal, purple, closeup, mineral, geology, amethyst quartz, quartz",
+  "vetado": true
  },
  {
   "id": "px71125",
@@ -2318,6 +2326,1243 @@
   "autor": "Engin_Akyurt",
   "fuente": "Pixabay",
   "dur": 8,
-  "tags": "salad, tomato, lettuce, leafy-green, red-bell-pepper, vegetable, fresh-food, healthy-eating, vegan, vegetarian, raw-food, nutrition, meal, lunch, food-container, plastic-container, wooden-table, close-up, placing, topping, colorful, green, red"
+  "tags": "salad, tomato, lettuce, leafy-green, red-bell-pepper, vegetable, fresh-food, healthy-eating, vegan, vegetarian, raw-food, nutrition, meal, lunch, food-container, plastic-container, wooden-table, close-up, placing, topping, colorful, green, red",
+  "vetado": true
+ },
+ {
+  "id": "px41501",
+  "tipo": "clip",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "worker safety vest",
+  "origen": "https://pixabay.com/videos/id-41501/",
+  "autor": "AlexKopeykin",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "roadwork, road repair, construction worker, excavator, backhoe loader, shovel, digging, urban street, construction site, safety vest, hard hat, manual labor, teamwork, infrastructure, pavement, gravel, heavy machinery, street maintenance, worker, building"
+ },
+ {
+  "id": "px67460",
+  "tipo": "clip",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "worker safety vest",
+  "origen": "https://pixabay.com/videos/id-67460/",
+  "autor": "AlexKopeykin",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "construction worker, wheelbarrow, shovel, sand, shoveling, loading, construction, worksite, safety vest, manual labor, building, pile, outdoor, laborer, construction material, transport, tool, sunlight, renovation, builder, filling wheelbarrow",
+  "vetado": true
+ },
+ {
+  "id": "px19657",
+  "tipo": "clip",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "worker safety vest",
+  "origen": "https://pixabay.com/videos/id-19657/",
+  "autor": "JoteF",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "construction, construction site, building, foundation, concrete, excavation, crane, tower crane, worker, architecture, engineering, aerial view, drone, urban, infrastructure, rebar, formwork, soil, safety vest, development",
+  "vetado": true
+ },
+ {
+  "id": "px135892",
+  "tipo": "clip",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "worker safety vest",
+  "origen": "https://pixabay.com/videos/id-135892/",
+  "autor": "TRAPHITHO",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "construction worker, construction site, concrete, concrete slab, cement, rebar, hard hat, safety vest, shovel, teamwork, building, manual labor, infrastructure, outdoor, mountain, Colombia, concrete pouring, concrete leveling, formwork, worksite",
+  "vetado": true
+ },
+ {
+  "id": "px85351",
+  "tipo": "clip",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "worker safety vest",
+  "origen": "https://pixabay.com/videos/id-85351/",
+  "autor": "AlexKopeykin",
+  "fuente": "Pixabay",
+  "dur": 9,
+  "tags": "construction worker, construction, concrete, concrete leveling, concrete screed, construction site, safety vest, protective clothing, construction machinery, construction equipment, paving, floor, cement, wet concrete, renovation, outdoor work, stone wall, worker, leveling, manual operation, construction work",
+  "vetado": true
+ },
+ {
+  "id": "px42923",
+  "tipo": "clip",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "worker safety vest",
+  "origen": "https://pixabay.com/videos/id-42923/",
+  "autor": "chuduyen215",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "construction site, construction worker, building, scaffold, concrete, steel frame, rebar, formwork, hard hat, safety vest, teamwork, manual labor, building site, unfinished building, high-angle view, overhead view, construction work, industrial, architecture, plank, Vietnam, Phu Tho, Vinh Phuc",
+  "vetado": true
+ },
+ {
+  "id": "px135851",
+  "tipo": "clip",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "industrial worker helmet",
+  "origen": "https://pixabay.com/videos/id-135851/",
+  "autor": "messden",
+  "fuente": "Pixabay",
+  "dur": 8,
+  "tags": "welder, welding, welding-helmet, spark, metal, steel, fabrication, industry, industrial-worker, protective-clothing, glove, workshop, machine, smoke, arc-welding, metalworking, craftsmanship, repair, darkness, blue-light",
+  "vetado": true
+ },
+ {
+  "id": "px135849",
+  "tipo": "clip",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "industrial worker helmet",
+  "origen": "https://pixabay.com/videos/id-135849/",
+  "autor": "messden",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "welder, welding, steel, metal, spark, welding-helmet, factory, workshop, industry, manufacturing, worker, protective-clothing, arc-welding, metalworking, fabrication, craftsmanship, equipment, dark, labor, sparks, workplace",
+  "vetado": true
+ },
+ {
+  "id": "px78331",
+  "tipo": "clip",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "industrial worker helmet",
+  "origen": "https://pixabay.com/videos/id-78331/",
+  "autor": "AlexKopeykin",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "factory, worker, manufacturing, railway wheel, steel wheel, industrial machinery, overhead crane, hoist, lifting, heavy industry, production, metalworking, transport, safety helmet, workwear, factory floor, material handling, equipment, movement, engineering",
+  "vetado": true
+ },
+ {
+  "id": "px62138",
+  "tipo": "clip",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "industrial worker helmet",
+  "origen": "https://pixabay.com/videos/id-62138/",
+  "autor": "GodrayTV",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "worker, man, running, industrial, factory, machinery, corridor, tunnel, helmet, safety-vest, back-view, tracking-shot, motion-blur, monochrome, black-and-white, interior, metal, labor, safety, dramatic",
+  "vetado": true
+ },
+ {
+  "id": "px37071",
+  "tipo": "clip",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "industrial worker helmet",
+  "origen": "https://pixabay.com/videos/id-37071/",
+  "autor": "MarcosDaMata",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "welding, welder, metalworking, metal frame, steel, workshop, industry, welding helmet, protective clothing, electric arc, spark, smoke, fabrication, welding work, safety, glove, heat, blue light, metal structure, worker, yellow enclosure",
+  "vetado": true
+ },
+ {
+  "id": "px202559",
+  "tipo": "clip",
+  "temas": [
+   "camion"
+  ],
+  "busqueda": "lorry container",
+  "origen": "https://pixabay.com/videos/id-202559/",
+  "autor": "useche360",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "scrap metal, recycling, waste, recycling facility, scrapyard, aerial view, overhead, industrial, machinery, crane, excavator, conveyor, metal, waste sorting, salvage, truck, container, environment, sustainability, material recovery",
+  "vetado": true
+ },
+ {
+  "id": "px50751",
+  "tipo": "clip",
+  "temas": [
+   "camion"
+  ],
+  "busqueda": "lorry container",
+  "origen": "https://pixabay.com/videos/id-50751/",
+  "autor": "thuanvo",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "rain, rainy weather, road, traffic, vehicle, truck, semi truck, container, car, pickup truck, umbrella, roadside, forest, tree, wet pavement, water spray, driving, overcast, power line, tropical",
+  "vetado": true
+ },
+ {
+  "id": "px45830",
+  "tipo": "clip",
+  "temas": [
+   "camion"
+  ],
+  "busqueda": "lorry container",
+  "origen": "https://pixabay.com/videos/id-45830/",
+  "autor": "emilianofls",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "airplane, passenger-aircraft, airport, Buenos Aires, Argentina, airport-apron, ground-handling, ground-crew, jet-engine, fuel-truck, baggage-cart, cargo-container, cargo-loader, service-vehicle, safety-vest, aircraft-servicing, aviation, airport-worker, concrete, cityscape",
+  "vetado": true
+ },
+ {
+  "id": "px11987",
+  "tipo": "clip",
+  "temas": [
+   "camion"
+  ],
+  "busqueda": "lorry container",
+  "origen": "https://pixabay.com/videos/id-11987/",
+  "autor": "chayka1270",
+  "fuente": "Pixabay",
+  "dur": 7,
+  "tags": "tap, box, move, mirror, glass, blue nebo, unloading, transfer, moving, transportation, arrow, tower, sling, hitch, chain, industry, building, cargo, heavy, machine, business, equipment, hook, transport, climb, delivery, technique, container, steel, metal, logistics, truck, rope, loading, weight, engineer, storage, structure, up, import",
+  "vetado": true
+ },
+ {
+  "id": "px215751",
+  "tipo": "clip",
+  "temas": [
+   "oficina",
+   "papeles"
+  ],
+  "busqueda": "desk lamp documents night",
+  "origen": "https://pixabay.com/videos/id-215751/",
+  "autor": "G3Remote",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "man, office, businessman, laptop, typing, computer, paperwork, document, desk, desk lamp, overtime, late-night, work, business, professional, tired, concentration, finance, accounting, coffee, window, indoor, white shirt, necktie",
+  "vetado": true
+ },
+ {
+  "id": "px273927",
+  "tipo": "clip",
+  "temas": [
+   "oficina",
+   "papeles"
+  ],
+  "busqueda": "desk lamp documents night",
+  "origen": "https://pixabay.com/videos/id-273927/",
+  "autor": "DespiertaYa",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "businessman, typing, laptop, office, desk, keyboard, work, professional, employee, paperwork, document, file, computer, workplace, business, technology, necktie, shirt, focused, desk lamp, coffee cup",
+  "vetado": true
+ },
+ {
+  "id": "px170068",
+  "tipo": "clip",
+  "temas": [
+   "oficina",
+   "papeles"
+  ],
+  "busqueda": "desk lamp documents night",
+  "origen": "https://pixabay.com/videos/id-170068/",
+  "autor": "ugotronic74",
+  "fuente": "Pixabay",
+  "dur": 8,
+  "tags": "office, man, employee, work, laptop, computer, desk, document, paperwork, telephone, business, workplace, seated, office chair, window, daylight, interior, shirt, glasses, professional, work desk, work environment"
+ },
+ {
+  "id": "px11186",
+  "tipo": "clip",
+  "temas": [
+   "oficina",
+   "papeles"
+  ],
+  "busqueda": "desk lamp documents night",
+  "origen": "https://pixabay.com/videos/id-11186/",
+  "autor": "klimkin",
+  "fuente": "Pixabay",
+  "dur": 11,
+  "tags": "kerosene lantern, oil lamp, lantern, kerosene, flame, glow, illumination, vintage, antique, rustic, firewood, woodpile, warmth, darkness, close-up, still life, camping, emergency light, brown, night",
+  "vetado": true
+ },
+ {
+  "id": "px277093",
+  "tipo": "clip",
+  "temas": [
+   "papeles"
+  ],
+  "busqueda": "folder documents",
+  "origen": "https://pixabay.com/videos/id-277093/",
+  "autor": "fspik",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "human hand, robot hand, collaboration, human-robot interaction, digital interface, holographic display, checkmark, artificial intelligence, robotics, automation, technology, innovation, futuristic office, business, digital transformation, icon, document, folder, reaching, blue light",
+  "vetado": true
+ },
+ {
+  "id": "px200525",
+  "tipo": "clip",
+  "temas": [
+   "papeles"
+  ],
+  "busqueda": "folder documents",
+  "origen": "https://pixabay.com/videos/id-200525/",
+  "autor": "danielandradecerv",
+  "fuente": "Pixabay",
+  "dur": 5,
+  "tags": "classified, folder, case-file, investigation, crime, evidence, handgun, pistol, weapon, magnifying-glass, photograph, photo, wooden-desk, top-view, detective, police, security, forensic, mystery, flat-lay, document",
+  "vetado": true
+ },
+ {
+  "id": "px164603",
+  "tipo": "clip",
+  "temas": [
+   "papeles"
+  ],
+  "busqueda": "folder documents",
+  "origen": "https://pixabay.com/videos/id-164603/",
+  "autor": "luciusfelix",
+  "fuente": "Pixabay",
+  "dur": 11,
+  "tags": "archive, file, folder, document, record, library, shelf, storage, retrieval, hand, search, catalog, paperwork, historical, organization, label, binder, close-up, office, repository"
+ },
+ {
+  "id": "px104280",
+  "tipo": "clip",
+  "temas": [
+   "papeles"
+  ],
+  "busqueda": "folder documents",
+  "origen": "https://pixabay.com/videos/id-104280/",
+  "autor": "Photoman61",
+  "fuente": "Pixabay",
+  "dur": 7,
+  "tags": "retro, computer, interface, dialog-box, file-copy, file-transfer, progress-bar, download, folder, document, desktop, software, technology, icon, window, data, digital, black-background, pixelated, copying, nostalgia",
+  "vetado": true
+ },
+ {
+  "id": "px10822",
+  "tipo": "clip",
+  "temas": [
+   "oficina"
+  ],
+  "busqueda": "typing laptop office",
+  "origen": "https://pixabay.com/videos/id-10822/",
+  "autor": "Coverr-Free-Footage",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "keyboard, typing, finger, hand, computer, laptop, close-up, technology, office, work, input, text, data, internet, communication, business, computer-keyboard, writing, digital, desktop, productivity"
+ },
+ {
+  "id": "px232538",
+  "tipo": "clip",
+  "temas": [
+   "oficina"
+  ],
+  "busqueda": "typing laptop office",
+  "origen": "https://pixabay.com/videos/id-232538/",
+  "autor": "Darioguzben",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "typing, hand, keyboard, computer, technology, work, office, writing, digital, hardware, electronics, close-up, white, manicure, fingernail, ring, productivity, data-entry, desk, finger, keyboard-typing"
+ },
+ {
+  "id": "px1046",
+  "tipo": "clip",
+  "temas": [
+   "oficina"
+  ],
+  "busqueda": "typing laptop office",
+  "origen": "https://pixabay.com/videos/id-1046/",
+  "autor": "Coverr-Free-Footage",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "keyboard, typing, hand, computer, mouse, notebook, pen, writing, espresso, coffee, glass, desk, workspace, office, work, study, productivity, technology, business, wooden surface, close-up, home office"
+ },
+ {
+  "id": "px3188",
+  "tipo": "clip",
+  "temas": [
+   "oficina"
+  ],
+  "busqueda": "typing laptop office",
+  "origen": "https://pixabay.com/videos/id-3188/",
+  "autor": "Coverr-Free-Footage",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "computer keyboard, typing, computer, keyboard, finger, hand, white, technology, office, work, communication, internet, input, text, data, close-up, shallow-focus, fast, desktop, digital"
+ },
+ {
+  "id": "px4853",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro money",
+  "origen": "https://pixabay.com/videos/id-4853/",
+  "autor": "klimkin",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "money, euro, finance, salary, cash, economy, income, bank, profit, business, check"
+ },
+ {
+  "id": "px144452",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro money",
+  "origen": "https://pixabay.com/videos/id-144452/",
+  "autor": "Rich123454",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "money, cash, banknote, currency, dollar, euro, wealth, rich, man, counting, holding, luxury, finance, prosperity, gold-chain, green-jacket, portrait, relaxation, wall, fashion, paper-money, financial-success, money-pile, luxury-lifestyle",
+  "vetado": true
+ },
+ {
+  "id": "px133502",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro money",
+  "origen": "https://pixabay.com/videos/id-133502/",
+  "autor": "MASTERSYSTEM60",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "euro, banknote, currency, cash, money, pile, falling, European Union, European flag, star, inflation, quantitative easing, central bank, economy, recession, blue, paper money, twenty-euro banknote, stack, abundance",
+  "vetado": true
+ },
+ {
+  "id": "px173623",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro money",
+  "origen": "https://pixabay.com/videos/id-173623/",
+  "autor": "olenchic",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "euro, banknote, money, currency, finance, business, printing, printing press, paper, cash, production, manufacturing, industry, roller, machinery, close-up, motion, yellow, economy, ink",
+  "vetado": true
+ },
+ {
+  "id": "px138315",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro money",
+  "origen": "https://pixabay.com/videos/id-138315/",
+  "autor": "NickyPe",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "coin, euro, currency, money, finance, savings, cash, coin pile, falling coin, payment, economy, wealth, investment, banking, budget, metal, gold color, copper color, close-up, accumulation"
+ },
+ {
+  "id": "px5132",
+  "tipo": "clip",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro money",
+  "origen": "https://pixabay.com/videos/id-5132/",
+  "autor": "tommyvideo",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "coins, money, euros, business, gold, beautiful wallpaper, falling, background",
+  "vetado": true
+ },
+ {
+  "id": "px50621",
+  "tipo": "clip",
+  "temas": [
+   "dinero",
+   "corrupcion"
+  ],
+  "busqueda": "envelope money",
+  "origen": "https://pixabay.com/videos/id-50621/",
+  "autor": "Hassas_Arts",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "cash, money, envelope, dollar, banknote, paper-money, hand, payment, salary, income, savings, finance, budget, business, deposit, cash-counting, office, laptop, calculator, close-up, US dollar",
+  "vetado": true
+ },
+ {
+  "id": "px15129",
+  "tipo": "clip",
+  "temas": [
+   "dinero",
+   "corrupcion"
+  ],
+  "busqueda": "envelope money",
+  "origen": "https://pixabay.com/videos/id-15129/",
+  "autor": "sanaramedeiros",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "businessman, suit, cash, banknote, briefcase, passport, envelope, conceal, bribery, corruption, money, desk, office, hand, transaction, theft, fraud, luxury, close-up, watch, statue, secret, manipulation",
+  "vetado": true
+ },
+ {
+  "id": "px208082",
+  "tipo": "clip",
+  "temas": [
+   "dinero",
+   "corrupcion"
+  ],
+  "busqueda": "envelope money",
+  "origen": "https://pixabay.com/videos/id-208082/",
+  "autor": "olenchic",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "US dollar, dollar bill, money, currency, cash, banknote, finance, wealth, business, falling, flying, money rain, black background, abundance, economy, investment, payment, fortune, paper money, floating",
+  "vetado": true
+ },
+ {
+  "id": "px20857",
+  "tipo": "clip",
+  "temas": [
+   "dinero",
+   "corrupcion"
+  ],
+  "busqueda": "envelope money",
+  "origen": "https://pixabay.com/videos/id-20857/",
+  "autor": "RoyBuri",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "pay, money, dollar, hands, currency, bank note, finance, business, paper money, cash and cash equivalents, bank, seem, award, pension, loose change, flowers, counterfeit money",
+  "vetado": true
+ },
+ {
+  "id": "px198900",
+  "tipo": "clip",
+  "temas": [
+   "detenido"
+  ],
+  "busqueda": "prison cell",
+  "origen": "https://pixabay.com/videos/id-198900/",
+  "autor": "Roque_dg",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "attorney, justice, law, legal, face, cell, arrested, punishment, prison, condemn, guilty, offender"
+ },
+ {
+  "id": "px219972",
+  "tipo": "clip",
+  "temas": [
+   "carcel"
+  ],
+  "busqueda": "prison cell",
+  "origen": "https://pixabay.com/videos/id-219972/",
+  "autor": "olenchic",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "sperm, spermatozoon, sperm cell, swimming, fertilization, reproduction, fertility, biology, microscopic, microscopy, cell, gamete, male reproductive cell, movement, flagellum, fluid, particle, light ray, teal, bacterium, microworld",
+  "vetado": true
+ },
+ {
+  "id": "px136798",
+  "tipo": "clip",
+  "temas": [
+   "carcel"
+  ],
+  "busqueda": "prison cell",
+  "origen": "https://pixabay.com/videos/id-136798/",
+  "autor": "merlinlightpainting",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "abstract, red-blood-cell, blood-cell, microscopic, cellular, biology, bloodstream, medical, science, fluid, floating, motion, glowing, neon, red, magenta, purple, black, beautiful wallpaper, texture, background",
+  "vetado": true
+ },
+ {
+  "id": "px218979",
+  "tipo": "clip",
+  "temas": [
+   "carcel"
+  ],
+  "busqueda": "barbed wire fence",
+  "origen": "https://pixabay.com/videos/id-218979/",
+  "autor": "19168820",
+  "fuente": "Pixabay",
+  "dur": 7,
+  "tags": "barbed wire, wire fence, metal, twisted wire, barb, fence, grass, grass stalk, seed head, wild grass, meadow, field, plant, nature, close-up, macro, sharp, barrier, freedom, green, shallow depth of field"
+ },
+ {
+  "id": "px135009",
+  "tipo": "clip",
+  "temas": [
+   "carcel"
+  ],
+  "busqueda": "barbed wire fence",
+  "origen": "https://pixabay.com/videos/id-135009/",
+  "autor": "Kmeel_com",
+  "fuente": "Pixabay",
+  "dur": 9,
+  "tags": "barbed wire, fence, wire, metal, rust, fence post, wood, pasture, grassland, countryside, rural, boundary, security, protection, danger, sharp, barb, close-up, shallow depth of field, green, grass, sunlight, sky, agriculture, landscape",
+  "vetado": true
+ },
+ {
+  "id": "px312750",
+  "tipo": "clip",
+  "temas": [
+   "carcel"
+  ],
+  "busqueda": "barbed wire fence",
+  "origen": "https://pixabay.com/videos/id-312750/",
+  "autor": "flowerrock",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "cow, cattle, brown cow, pasture, farm, livestock, bovine, meadow, wire fence, barbed wire, rural, countryside, grass, tree, sunlight, standing, looking at camera, turning, animal, agriculture, outdoors",
+  "vetado": true
+ },
+ {
+  "id": "px338520",
+  "tipo": "clip",
+  "temas": [
+   "policia"
+  ],
+  "busqueda": "police siren night",
+  "origen": "https://pixabay.com/videos/id-338520/",
+  "autor": "doktorkleinmusic",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "police car, vintage, headlight, flashing beacon, night, darkness, fog, dust, road, vehicle, patrol, emergency, siren, front view, driving, cinematic, mystery, suspense, horror, atmosphere",
+  "vetado": true
+ },
+ {
+  "id": "px338612",
+  "tipo": "clip",
+  "temas": [
+   "policia"
+  ],
+  "busqueda": "police siren night",
+  "origen": "https://pixabay.com/videos/id-338612/",
+  "autor": "doktorkleinmusic",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "police car, police, pursuit, emergency light, night, city, urban, road, driving, motion blur, speed, patrol, law enforcement, vehicle, siren, red light, blue light, front view, cinematic, traffic",
+  "vetado": true
+ },
+ {
+  "id": "px290317",
+  "tipo": "clip",
+  "temas": [
+   "policia"
+  ],
+  "busqueda": "police siren night",
+  "origen": "https://pixabay.com/videos/id-290317/",
+  "autor": "doktorkleinmusic",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "police car, patrol car, rain, wet road, city, night, traffic, emergency light, headlight, reflection, driving, motion blur, water spray, urban, avenue, skyscraper, siren, asphalt, cinematic, speed, front view, red light",
+  "vetado": true
+ },
+ {
+  "id": "px276544",
+  "tipo": "clip",
+  "temas": [
+   "policia"
+  ],
+  "busqueda": "police siren night",
+  "origen": "https://pixabay.com/videos/id-276544/",
+  "autor": "doktorkleinmusic",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "police car, emergency response, flashing light, rain, night, city, wet road, reflection, sedan, vehicle, headlight, siren, urban, traffic, front view, motion, cinematic, blue light, red light, storm, asphalt, vertical video, dramatic, law enforcement, AI-generated",
+  "vetado": true
+ },
+ {
+  "id": "px2176",
+  "tipo": "clip",
+  "temas": [
+   "camaras"
+  ],
+  "busqueda": "port security fence",
+  "origen": "https://pixabay.com/videos/id-2176/",
+  "autor": "TBIT",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "security, data security, data backup, access data, information security, data retention, encrypted, sensitive data, confidentiality, availability, castle, password, privacy policy, secured, unsecured, personality rights",
+  "vetado": true
+ },
+ {
+  "id": "px28860",
+  "tipo": "clip",
+  "temas": [
+   "camaras"
+  ],
+  "busqueda": "port security fence",
+  "origen": "https://pixabay.com/videos/id-28860/",
+  "autor": "FreeCreativeStuff",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "night, city, urban, traffic, car, headlight, taillight, bokeh, blur, chain-link fence, fence, light, road, red, yellow, white, dark, abstract, defocus, foreground, cinematic"
+ },
+ {
+  "id": "px49346",
+  "tipo": "clip",
+  "temas": [
+   "camaras"
+  ],
+  "busqueda": "port security fence",
+  "origen": "https://pixabay.com/videos/id-49346/",
+  "autor": "Matthias_Groeneveld",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "abandoned, outbuilding, brick, brick wall, window, chain-link fence, wire mesh, decay, derelict, weathered, dirty glass, old building, exterior, forest, woodland, overgrown, neglect, ruin, security fence, slow pan"
+ },
+ {
+  "id": "px20466",
+  "tipo": "clip",
+  "temas": [
+   "camaras"
+  ],
+  "busqueda": "port security fence",
+  "origen": "https://pixabay.com/videos/id-20466/",
+  "autor": "Matthias_Groeneveld",
+  "fuente": "Pixabay",
+  "dur": 9,
+  "tags": "window, chain-link fence, old, weathered, wood, windowsill, glass, dirt, crack, abandoned, decay, building, wall, brick, texture, close-up, rustic, neglect, security, exterior"
+ },
+ {
+  "id": "px218536",
+  "tipo": "clip",
+  "temas": [
+   "camaras"
+  ],
+  "busqueda": "surveillance monitor",
+  "origen": "https://pixabay.com/videos/id-218536/",
+  "autor": "zeshdo",
+  "fuente": "Pixabay",
+  "dur": 8,
+  "tags": "hacker, mask, hoodie, computer, monitor, workstation, cybersecurity, anonymity, technology, network, code, digital, internet, server, surveillance, screen, data, dark, blue, cybercrime",
+  "vetado": true
+ },
+ {
+  "id": "px201748",
+  "tipo": "clip",
+  "temas": [
+   "camaras"
+  ],
+  "busqueda": "surveillance monitor",
+  "origen": "https://pixabay.com/videos/id-201748/",
+  "autor": "conte_public",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "hacker, hood, computer, keyboard, monitor, typing, coding, cybersecurity, cybercrime, data, security, technology, desktop, computer-tower, green-light, dark-room, anonymous, network, surveillance, digital",
+  "vetado": true
+ },
+ {
+  "id": "px192304",
+  "tipo": "clip",
+  "temas": [
+   "camaras"
+  ],
+  "busqueda": "surveillance monitor",
+  "origen": "https://pixabay.com/videos/id-192304/",
+  "autor": "DavidGallie",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "AI-generated, man, human body, laboratory, futuristic, science fiction, cyberpunk, computer, monitor, server, cable, wire, medical experiment, examination table, technology, digital, data, blue light, lying down, surveillance",
+  "vetado": true
+ },
+ {
+  "id": "px244742",
+  "tipo": "clip",
+  "temas": [
+   "camaras"
+  ],
+  "busqueda": "surveillance monitor",
+  "origen": "https://pixabay.com/videos/id-244742/",
+  "autor": "Italcad",
+  "fuente": "Pixabay",
+  "dur": 5,
+  "tags": "radar, radar screen, radar sweep, scanning, screen, display, green, electronics, technology, signal, detection, surveillance, navigation, interface, control panel, concentric circle, reticle, pulse, monitor, circular radar, military",
+  "vetado": true
+ },
+ {
+  "id": "px202987",
+  "tipo": "clip",
+  "temas": [
+   "escucha"
+  ],
+  "busqueda": "telephone wiretap",
+  "origen": "https://pixabay.com/videos/id-202987/",
+  "autor": "Natures_Embrace",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "smartphone, mobile-phone, touchscreen, typing, texting, hand, finger, communication, messaging, digital-device, technology, screen, close-up, wireless, internet, social-media, browsing, wooden-table, indoors, connection"
+ },
+ {
+  "id": "px174003",
+  "tipo": "clip",
+  "temas": [
+   "escucha"
+  ],
+  "busqueda": "telephone wiretap",
+  "origen": "https://pixabay.com/videos/id-174003/",
+  "autor": "Amorn_mimi",
+  "fuente": "Pixabay",
+  "dur": 11,
+  "tags": "woman, smartphone, mobile-phone, texting, typing, touchscreen, communication, social-media, internet, online, technology, application, browsing, connection, yellow, blouse, hand, close-up, outdoor, lifestyle",
+  "vetado": true
+ },
+ {
+  "id": "px61704",
+  "tipo": "clip",
+  "temas": [
+   "escucha"
+  ],
+  "busqueda": "telephone wiretap",
+  "origen": "https://pixabay.com/videos/id-61704/",
+  "autor": "Engin_Akyurt",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "telephone, internet, technology, information, social media, quarantine, house, human, epidemic, disease, relax, to watch, covid-19, virus, health, corona, at home, comfortable, screen, night, winter, cold, flu, depression, stress",
+  "vetado": true
+ },
+ {
+  "id": "px108946",
+  "tipo": "clip",
+  "temas": [
+   "escucha"
+  ],
+  "busqueda": "old phone",
+  "origen": "https://pixabay.com/videos/id-108946/",
+  "autor": "mootlak",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "telephone, rotary-dial, vintage, retro, antique, black, handset, dial, telephone-cord, communication, analog, landline, old-fashioned, nostalgia, close-up, indoor, desk, still-life, low-light, shallow-depth-of-field"
+ },
+ {
+  "id": "px92864",
+  "tipo": "clip",
+  "temas": [
+   "escucha"
+  ],
+  "busqueda": "old phone",
+  "origen": "https://pixabay.com/videos/id-92864/",
+  "autor": "Surprising_Media",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "street performer, microphone, singing, selfie, smartphone, woman, man, smile, interaction, street music, public square, old town, historic building, brick, cafe, tourism, entertainment, outdoor, candid, photography",
+  "vetado": true
+ },
+ {
+  "id": "px108941",
+  "tipo": "clip",
+  "temas": [
+   "escucha"
+  ],
+  "busqueda": "old phone",
+  "origen": "https://pixabay.com/videos/id-108941/",
+  "autor": "mootlak",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "candle, flame, antique, vintage, nostalgia, old-photo, child-portrait, photograph, rotary-phone, telephone, dial, still-life, dim-light, warm-light, flicker, dark, retro, memory, interior, close-up",
+  "vetado": true
+ },
+ {
+  "id": "px198896",
+  "tipo": "clip",
+  "temas": [
+   "juzgado"
+  ],
+  "busqueda": "law books",
+  "origen": "https://pixabay.com/videos/id-198896/",
+  "autor": "Roque_dg",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "justice, Lady Justice, statue, scales of justice, law, legal system, balance, judge, lawyer, justice symbol, blindfold, sword, book, law book, library, bronze, close-up, fairness, equality, judiciary"
+ },
+ {
+  "id": "px198886",
+  "tipo": "clip",
+  "temas": [
+   "juzgado"
+  ],
+  "busqueda": "law books",
+  "origen": "https://pixabay.com/videos/id-198886/",
+  "autor": "Roque_dg",
+  "fuente": "Pixabay",
+  "dur": 6,
+  "tags": "man, suit, lawyer, justice, law, legal, scales-of-justice, balance, book, law-book, gavel, court, courtroom, legal-system, profession, reading, open-book, desk, white-background, concept, male-lawyer"
+ },
+ {
+  "id": "px198894",
+  "tipo": "clip",
+  "temas": [
+   "juzgado"
+  ],
+  "busqueda": "law books",
+  "origen": "https://pixabay.com/videos/id-198894/",
+  "autor": "Roque_dg",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "lawyer, legal-advice, consultation, client, law, legal, office, library, book, guidebook, meeting, advice, solicitor, counselor, man, suit, professional, document, business, discussion, legal-consultation",
+  "vetado": true
+ },
+ {
+  "id": "px184069",
+  "tipo": "clip",
+  "temas": [
+   "mar"
+  ],
+  "busqueda": "mediterranean sea",
+  "origen": "https://pixabay.com/videos/id-184069/",
+  "autor": "Radds",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "sea, coast, wave, Mallorca, Spain, aerial-view, drone-footage, nature, ocean, rocky-shore, Mediterranean-Sea, shoreline, cliff, turquoise-water, surf, sea-foam, bay, coastal-landscape, island, seascape"
+ },
+ {
+  "id": "px323513",
+  "tipo": "clip",
+  "temas": [
+   "mar"
+  ],
+  "busqueda": "mediterranean sea",
+  "origen": "https://pixabay.com/videos/id-323513/",
+  "autor": "D-GM",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "Monaco, Monte Carlo, Port Hercule, aerial view, drone, marina, yacht, harbor, boat, Mediterranean Sea, sea, cityscape, coastline, waterfront, luxury, architecture, Europe, cloudy, bay, travel"
+ },
+ {
+  "id": "px367098",
+  "tipo": "clip",
+  "temas": [
+   "mar"
+  ],
+  "busqueda": "mediterranean sea",
+  "origen": "https://pixabay.com/videos/id-367098/",
+  "autor": "Leolo212",
+  "fuente": "Pixabay",
+  "dur": 8,
+  "tags": "beach, sand, region de murcia, san pedro del pinatar, morning, coast, sea, mediterranean, bike, drone, aereal, dune, landscape, nature"
+ },
+ {
+  "id": "px187355",
+  "tipo": "clip",
+  "temas": [
+   "mar"
+  ],
+  "busqueda": "mediterranean sea",
+  "origen": "https://pixabay.com/videos/id-187355/",
+  "autor": "Leolo212",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "ocean, sea, waves, sunset, sunrise, water, coast, beach, murcia, mediterranean, calm, peaceful, nature, landscape"
+ },
+ {
+  "id": "px213953",
+  "tipo": "clip",
+  "temas": [
+   "noche"
+  ],
+  "busqueda": "spain city night",
+  "origen": "https://pixabay.com/videos/id-213953/",
+  "autor": "Frabull",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "city, night, aerial, drone, Maspalomas, Gran Canaria, Spain, Canary Islands, hotel, resort, building, swimming pool, road, streetlight, traffic, illumination, tourism, travel, panorama, urban"
+ },
+ {
+  "id": "px119182",
+  "tipo": "clip",
+  "temas": [
+   "noche"
+  ],
+  "busqueda": "spain city night",
+  "origen": "https://pixabay.com/videos/id-119182/",
+  "autor": "RomanDiesel",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "Puerto Banús, Spain, Andalusia, Marbella, night, aerial view, drone, harbor, marina, yacht, boat, sea, coast, cityscape, waterfront, city light, illumination, street, hotel, architecture, travel"
+ },
+ {
+  "id": "px3936",
+  "tipo": "clip",
+  "temas": [
+   "noche"
+  ],
+  "busqueda": "spain city night",
+  "origen": "https://pixabay.com/videos/id-3936/",
+  "autor": "tiburi",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "festival, Barcelona, Spain, street, crowd, pyrotechnics, spark, firework, fire, smoke, night, celebration, urban, event, light, silhouette, tradition, public, streetlight, movement",
+  "vetado": true
+ },
+ {
+  "id": "px119183",
+  "tipo": "clip",
+  "temas": [
+   "noche"
+  ],
+  "busqueda": "spain city night",
+  "origen": "https://pixabay.com/videos/id-119183/",
+  "autor": "RomanDiesel",
+  "fuente": "Pixabay",
+  "dur": 8,
+  "tags": "Puerto Banús, Spain, night, aerial-view, drone, marina, yacht, boat, harbor, sea, waterfront, city-light, road, illumination, Marbella, Andalusia, coast, travel, tourism, top-down, Mediterranean"
+ },
+ {
+  "id": "pf496229",
+  "tipo": "foto",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro banknotes",
+  "origen": "https://pixabay.com/photos/money-cash-bills-currency-496229/",
+  "autor": "angelolucas",
+  "fuente": "Pixabay",
+  "tags": "money, cash, bills, currency, bank notes, euro, wealth, money, money, money, money, money"
+ },
+ {
+  "id": "pf7850299",
+  "tipo": "foto",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro banknotes",
+  "origen": "https://pixabay.com/photos/banknotes-currency-finance-euro-7850299/",
+  "autor": "fotoblend",
+  "fuente": "Pixabay",
+  "tags": "banknotes, currency, finance, euro, investment, inflation, loan, corruption, bribes, money, wealth, cash, business, savings, euro, money, money, money, money, money"
+ },
+ {
+  "id": "pf1642989",
+  "tipo": "foto",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro banknotes",
+  "origen": "https://pixabay.com/photos/cashbox-money-currency-cash-box-1642989/",
+  "autor": "Alexas_Fotos",
+  "fuente": "Pixabay",
+  "tags": "cashbox, money, currency, cash box, finance, money box, euro, cash, money, money, money, money, money, euro, euro, cash"
+ },
+ {
+  "id": "pf1027103",
+  "tipo": "foto",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro banknotes",
+  "origen": "https://pixabay.com/photos/taxes-tax-evasion-police-handcuffs-1027103/",
+  "autor": "Alexas_Fotos",
+  "fuente": "Pixabay",
+  "tags": "taxes, tax evasion, police, handcuffs, fraud, tax consultant, finance, money, tax return, invoice, income tax, wealth, income tax return, form, files, bureaucracy, tax office, criminal, country, theft, jail, detention, penal institution, lock up, to arrest, cop, law enforcement officers, fun, taxes, taxes, police, police, police, police, police, fraud, fraud, fraud, income tax, income tax, theft, jail, jail, jail"
+ },
+ {
+  "id": "pf1510597",
+  "tipo": "foto",
+  "temas": [
+   "dinero"
+  ],
+  "busqueda": "euro banknotes",
+  "origen": "https://pixabay.com/photos/the-last-shirt-dollar-bill-20-euro-1510597/",
+  "autor": "Alexas_Fotos",
+  "fuente": "Pixabay",
+  "tags": "the last shirt, dollar bill, 20 euro, folded, gift, money, currency, euro, cash, reserve, folding technique, money, euro, euro, euro, euro, euro"
+ },
+ {
+  "id": "pf6670684",
+  "tipo": "foto",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "container terminal",
+  "origen": "https://pixabay.com/photos/port-ship-water-sea-crane-freight-6670684/",
+  "autor": "smartschwarz",
+  "fuente": "Pixabay",
+  "tags": "port, ship, water, nature, sea, crane, freight, export, import, charge, logistics, container"
+ },
+ {
+  "id": "pf3552869",
+  "tipo": "foto",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "container terminal",
+  "origen": "https://pixabay.com/photos/container-shipping-container-ship-3552869/",
+  "autor": "wasi1370",
+  "fuente": "Pixabay",
+  "tags": "container, shipping, container ship, msc carouge, cargo ship, container handling, terminal, port, container terminal, container transshipment point, loading, hamburg, elbe, port industry, port cranes, technology, handling equipment, container, shipping, container ship, container ship, container ship, cargo ship, cargo ship, cargo ship, cargo ship, cargo ship",
+  "vetado": true
+ },
+ {
+  "id": "pf7370411",
+  "tipo": "foto",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "container terminal",
+  "origen": "https://pixabay.com/photos/port-loading-container-transport-7370411/",
+  "autor": "makabera",
+  "fuente": "Pixabay",
+  "tags": "port, loading, container, transport, supply chain, ship, crane, hamburg, container terminal, terminal, freight, logistics, supply chain, supply chain, supply chain, supply chain, supply chain"
+ },
+ {
+  "id": "pf2879154",
+  "tipo": "foto",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "container terminal",
+  "origen": "https://pixabay.com/photos/container-port-loading-stacked-2879154/",
+  "autor": "distelAPPArath",
+  "fuente": "Pixabay",
+  "tags": "container, port, loading, stacked, container terminal, container handling, freight, transshipment point, germany, to dye, heaven, clouds, hdr, contrast, nature, high dynamic range, multicoloured"
+ },
+ {
+  "id": "pf3857611",
+  "tipo": "foto",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "container terminal",
+  "origen": "https://pixabay.com/photos/container-container-port-port-3857611/",
+  "autor": "652234",
+  "fuente": "Pixabay",
+  "tags": "container, container port, port, freight, transport, carrier, delivery, traffic, logistics, were, storage, import, export, shipment, trade, metal, rust, stole, stacked, transshipment point, truck, crane, container crane, workers, people, container, delivery, logistics, logistics, logistics, logistics, logistics, export, trade, truck, truck"
+ },
+ {
+  "id": "pf1016218",
+  "tipo": "foto",
+  "temas": [
+   "detenido"
+  ],
+  "busqueda": "handcuffs",
+  "origen": "https://pixabay.com/photos/cop-policewoman-colleagues-fun-1016218/",
+  "autor": "Alexas_Fotos",
+  "fuente": "Pixabay",
+  "tags": "cop, policewoman, colleagues, fun, figure, police, funny, law enforcement officers, handcuffs, baton, uniform, cap, police car, police, police, police, police, police",
+  "vetado": true
+ },
+ {
+  "id": "pf986047",
+  "tipo": "foto",
+  "temas": [
+   "detenido"
+  ],
+  "busqueda": "handcuffs",
+  "origen": "https://pixabay.com/photos/policewoman-police-police-car-986047/",
+  "autor": "Alexas_Fotos",
+  "fuente": "Pixabay",
+  "tags": "policewoman, police, police car, figure, fun, handcuffs, uniform, cap, police, police, police, police, police",
+  "vetado": true
+ },
+ {
+  "id": "pf1886402",
+  "tipo": "foto",
+  "temas": [
+   "detenido"
+  ],
+  "busqueda": "handcuffs",
+  "origen": "https://pixabay.com/photos/freedom-sky-hands-handcuffs-clouds-1886402/",
+  "autor": "lechenie-narkomanii",
+  "fuente": "Pixabay",
+  "tags": "freedom, sky, hands, handcuffs, clouds, man, thief, hiv, aids, liberation, nature, hope, a man in handcuffs, hands in handcuffs, hands on the sky background, olimpijka, thief in handcuffs, happiness, relief, addiction, drug dependence, freedom from drugs, drug addiction, alcoholic, dependent"
+ },
+ {
+  "id": "pf898931",
+  "tipo": "foto",
+  "temas": [
+   "juzgado"
+  ],
+  "busqueda": "courtroom",
+  "origen": "https://pixabay.com/photos/courtroom-benches-seats-law-898931/",
+  "autor": "12019",
+  "fuente": "Pixabay",
+  "tags": "courtroom, benches, seats, law, justice, lighting, wood, wooden, inside, indoors, architecture, jury, trial, courtroom, courtroom, courtroom, courtroom, courtroom, law, law"
+ },
+ {
+  "id": "pf802301",
+  "tipo": "foto",
+  "temas": [
+   "juzgado"
+  ],
+  "busqueda": "courtroom",
+  "origen": "https://pixabay.com/photos/hammer-libra-dish-justice-law-802301/",
+  "autor": "succo",
+  "fuente": "Pixabay",
+  "tags": "hammer, libra, dish, justice, law, jurisdiction, paragraph, order, regulation, judge, justice, law, law, law, law, law, judge"
+ },
+ {
+  "id": "pf7499911",
+  "tipo": "foto",
+  "temas": [
+   "juzgado"
+  ],
+  "busqueda": "courtroom",
+  "origen": "https://pixabay.com/photos/gavel-justice-judge-courtroom-7499911/",
+  "autor": "sergeitokmakov",
+  "fuente": "Pixabay",
+  "tags": "gavel, justice, judge, courtroom, lawsuit, law, lawyer, regulation, statute, themis, libra, balance, equilibrium, peace, war, gavel, gavel, judge, courtroom, courtroom, courtroom, courtroom, lawsuit, lawsuit, lawsuit, law, law, lawyer, lawyer, lawyer, lawyer, lawyer"
+ },
+ {
+  "id": "pf8030174",
+  "tipo": "foto",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "harbor worker",
+  "origen": "https://pixabay.com/photos/old-man-working-portrait-close-up-8030174/",
+  "autor": "HieuNghiaMini",
+  "fuente": "Pixabay",
+  "tags": "old man, working, portrait, close up, countryside, adult, black and white, old man, old man, old man, old man, old man, working, working, working, adult",
+  "vetado": true
+ },
+ {
+  "id": "pf2018508",
+  "tipo": "foto",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "harbor worker",
+  "origen": "https://pixabay.com/photos/container-faucet-port-mesh-plain-2018508/",
+  "autor": "HesselVisser",
+  "fuente": "Pixabay",
+  "tags": "container, faucet, port, mesh plain, rotterdam, cargo, ship, transport, container ship, transportation, cargo crane, logistics, container, container, cargo, cargo, logistics, logistics, logistics, logistics, logistics"
+ },
+ {
+  "id": "pf3124294",
+  "tipo": "foto",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "harbor worker",
+  "origen": "https://pixabay.com/photos/construction-site-working-sea-3124294/",
+  "autor": "dimitrisvetsikas1969",
+  "fuente": "Pixabay",
+  "tags": "construction site, working, sea, heavy machines, nature, sky, machine, sunset, afternoon"
+ },
+ {
+  "id": "pf3665771",
+  "tipo": "foto",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "harbor worker",
+  "origen": "https://pixabay.com/photos/tugboat-harbor-boat-work-crew-bay-3665771/",
+  "autor": "Thoxuan99",
+  "fuente": "Pixabay",
+  "tags": "tugboat, harbor, boat, work crew, bay, water industrial, port, transportation, tug, transport, maritime, shipping, blue work, blue boat, blue industry, tugboat, tugboat, tugboat, tugboat, tugboat",
+  "vetado": true
  }
 ]
