@@ -53,7 +53,8 @@
   "autor": "bellergy",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "container, container terminal, cargo ship, cargo, port, shipping, logistics, crane, dock, night, aerial view, hyperlapse, cityscape, Hong Kong, bridge, waterfront, illumination, water, trade, transportation, port city, night view"
+  "tags": "container, container terminal, cargo ship, cargo, port, shipping, logistics, crane, dock, night, aerial view, hyperlapse, cityscape, Hong Kong, bridge, waterfront, illumination, water, trade, transportation, port city, night view",
+  "vetado": true
  },
  {
   "id": "px141044",
@@ -81,7 +82,8 @@
   "autor": "conghuynh8",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "container ship, port, cargo, container, port crane, gantry crane, shipping, logistics, cargo ship, cargo terminal, cargo yard, water, dock, trade, industry, waterfront, aerial view, drone, overhead view, container terminal"
+  "tags": "container ship, port, cargo, container, port crane, gantry crane, shipping, logistics, cargo ship, cargo terminal, cargo yard, water, dock, trade, industry, waterfront, aerial view, drone, overhead view, container terminal",
+  "vetado": true
  },
  {
   "id": "px23215",
@@ -109,7 +111,8 @@
   "autor": "postcardtrip",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "shipping container, container yard, port, cargo, freight, logistics, container handler, crane, gantry crane, transport, shipping, dock, import, export, industry, maritime, vehicle, truck, movement, overcast, stacking"
+  "tags": "shipping container, container yard, port, cargo, freight, logistics, container handler, crane, gantry crane, transport, shipping, dock, import, export, industry, maritime, vehicle, truck, movement, overcast, stacking",
+  "vetado": true
  },
  {
   "id": "px23008",
@@ -137,7 +140,8 @@
   "autor": "Afzaal0001",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "container ship, cargo ship, tugboat, river, shipping, freight, container, inland waterway, logistics, trade, import, export, aerial view, drone, navigation, vessel, wake, shoreline, daylight, colorful container"
+  "tags": "container ship, cargo ship, tugboat, river, shipping, freight, container, inland waterway, logistics, trade, import, export, aerial view, drone, navigation, vessel, wake, shoreline, daylight, colorful container",
+  "vetado": true
  },
  {
   "id": "px23759",
@@ -179,7 +183,8 @@
   "autor": "MLTD",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "shipping container, container terminal, port, cargo, freight, logistics, straddle carrier, gantry crane, cargo ship, container yard, harbor, transportation, supply chain, global trade, import, export, industrial, truck, loading, maritime"
+  "tags": "shipping container, container terminal, port, cargo, freight, logistics, straddle carrier, gantry crane, cargo ship, container yard, harbor, transportation, supply chain, global trade, import, export, industrial, truck, loading, maritime",
+  "vetado": true
  },
  {
   "id": "px174459",
@@ -193,7 +198,8 @@
   "autor": "SonDiem168",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "seaport, harbor, container terminal, container, crane, cargo ship, shipping, bay, sea, mountain, coastline, peninsula, boat, aerial view, drone, aerial footage, Vietnam, Da Nang, Tien Sa Port, maritime transport, logistics"
+  "tags": "seaport, harbor, container terminal, container, crane, cargo ship, shipping, bay, sea, mountain, coastline, peninsula, boat, aerial view, drone, aerial footage, Vietnam, Da Nang, Tien Sa Port, maritime transport, logistics",
+  "vetado": true
  },
  {
   "id": "px216314",
@@ -249,7 +255,8 @@
   "autor": "useche360",
   "fuente": "Pixabay",
   "dur": 11,
-  "tags": "scrap metal, recycling, scrapyard, port, cargo ship, aerial view, industrial, waste, metal, crane, excavator, loading, cargo, dock, machinery, transport, waterfront, overhead, recycling plant, heavy equipment"
+  "tags": "scrap metal, recycling, scrapyard, port, cargo ship, aerial view, industrial, waste, metal, crane, excavator, loading, cargo, dock, machinery, transport, waterfront, overhead, recycling plant, heavy equipment",
+  "vetado": true
  },
  {
   "id": "px11011",
@@ -291,7 +298,8 @@
   "autor": "Radds",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "container ship, cargo ship, aerial view, port, seaport, shipping container, cargo, crane, dock, freight, logistics, maritime, transport, international trade, vessel, water, wake, departure, Southampton, United Kingdom, magenta"
+  "tags": "container ship, cargo ship, aerial view, port, seaport, shipping container, cargo, crane, dock, freight, logistics, maritime, transport, international trade, vessel, water, wake, departure, Southampton, United Kingdom, magenta",
+  "vetado": true
  },
  {
   "id": "px59268",
@@ -347,7 +355,8 @@
   "autor": "zephylwer0",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "ship, container, sea, water, cargo ship, container ship, logistics, were, traffic, transport"
+  "tags": "ship, container, sea, water, cargo ship, container ship, logistics, were, traffic, transport",
+  "vetado": true
  },
  {
   "id": "px203404",
@@ -361,7 +370,8 @@
   "autor": "TungArt7",
   "fuente": "Pixabay",
   "dur": 8,
-  "tags": "containers, cargo, shipping shipping, freight, port, transport, export export, ship, industry, transportation, business, industrial, storage, stack stack, import, logistics logistics, trade, warehouse, delivery, harbor, metal, goods, dock, sea"
+  "tags": "containers, cargo, shipping shipping, freight, port, transport, export export, ship, industry, transportation, business, industrial, storage, stack stack, import, logistics logistics, trade, warehouse, delivery, harbor, metal, goods, dock, sea",
+  "vetado": true
  },
  {
   "id": "px336377",
@@ -417,7 +427,8 @@
   "autor": "NickyPe",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "red-crowned crane, Japanese crane, crane, bird, pair, wildlife, plumage, feather, wing-flap, forest, woodland, foliage, tree, nature, habitat, long-leg, red-crown, white-plumage, black-feather, bird-behavior"
+  "tags": "red-crowned crane, Japanese crane, crane, bird, pair, wildlife, plumage, feather, wing-flap, forest, woodland, foliage, tree, nature, habitat, long-leg, red-crown, white-plumage, black-feather, bird-behavior",
+  "vetado": true
  },
  {
   "id": "px243268",
@@ -431,7 +442,8 @@
   "autor": "Kanenori",
   "fuente": "Pixabay",
   "dur": 13,
-  "tags": "night view, port town, sea, urban, kobe, japan"
+  "tags": "night view, port town, sea, urban, kobe, japan",
+  "vetado": true
  },
  {
   "id": "px255909",
@@ -457,7 +469,8 @@
   "autor": "RafterJr72",
   "fuente": "Pixabay",
   "dur": 5,
-  "tags": "yacht, Hawaii, harbor, marina, Honolulu, skyline, cityscape, waterfront, boat, sailboat, mast, evening, twilight, reflection, water, high-rise, building, cloud, coastal, travel, dock"
+  "tags": "yacht, Hawaii, harbor, marina, Honolulu, skyline, cityscape, waterfront, boat, sailboat, mast, evening, twilight, reflection, water, high-rise, building, cloud, coastal, travel, dock",
+  "vetado": true
  },
  {
   "id": "px262479",
@@ -470,7 +483,8 @@
   "autor": "EqualStock",
   "fuente": "Pixabay",
   "dur": 12,
-  "tags": "blue-collar workers, textile, cotton, worker, factory worker"
+  "tags": "blue-collar workers, textile, cotton, worker, factory worker",
+  "vetado": true
  },
  {
   "id": "px178049",
@@ -483,7 +497,8 @@
   "autor": "NickyPe",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "honeybee, insect, beehive, beekeeping, swarm, colony, worker bee, flight, crawling, hive entrance, wood, pollinator, close-up, macro, wildlife, striped, yellow-black, landing, nature, bee, apiculture"
+  "tags": "honeybee, insect, beehive, beekeeping, swarm, colony, worker bee, flight, crawling, hive entrance, wood, pollinator, close-up, macro, wildlife, striped, yellow-black, landing, nature, bee, apiculture",
+  "vetado": true
  },
  {
   "id": "px40816",
@@ -502,7 +517,7 @@
   "id": "px84633",
   "tipo": "clip",
   "temas": [
-   "estibador"
+   "mar"
   ],
   "busqueda": "dock worker",
   "origen": "https://pixabay.com/videos/id-84633/",
@@ -522,7 +537,8 @@
   "autor": "bianhpro1st",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "street, man, worker, vietnam, life"
+  "tags": "street, man, worker, vietnam, life",
+  "vetado": true
  },
  {
   "id": "px40813",
@@ -535,7 +551,8 @@
   "autor": "AlexKopeykin",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "work, worker, repair, workers, builder, people, business, industry, professional, building, employee, person, construction"
+  "tags": "work, worker, repair, workers, builder, people, business, industry, professional, building, employee, person, construction",
+  "vetado": true
  },
  {
   "id": "px262468",
@@ -548,7 +565,8 @@
   "autor": "EqualStock",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "blue-collar workers, worker, textile, cotton"
+  "tags": "blue-collar workers, worker, textile, cotton",
+  "vetado": true
  },
  {
   "id": "px33014",
@@ -561,7 +579,8 @@
   "autor": "Airvideopl",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "port, yachts, water, sea, boat, marina, ship, regatta, sailboat, reflection, ships, sailing, summer, travel, drone, with drone, from above"
+  "tags": "port, yachts, water, sea, boat, marina, ship, regatta, sailboat, reflection, ships, sailing, summer, travel, drone, with drone, from above",
+  "vetado": true
  },
  {
   "id": "px17310",
@@ -574,7 +593,8 @@
   "autor": "kieutruongphoto",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "wasp, paper-wasp, wasp-nest, paper-nest, insect, colony, worker, macro, close-up, wildlife, nature, animal, wing, antenna, crawling, hexagon, brood-cell, social-insect, yellow, brown"
+  "tags": "wasp, paper-wasp, wasp-nest, paper-nest, insect, colony, worker, macro, close-up, wildlife, nature, animal, wing, antenna, crawling, hexagon, brood-cell, social-insect, yellow, brown",
+  "vetado": true
  },
  {
   "id": "px154950",
@@ -678,12 +698,14 @@
   "autor": "miukia_aki",
   "fuente": "Pixabay",
   "dur": 5,
-  "tags": "truck, camion, lorry, van, 2d, anime, screen, green, lampshade, effects"
+  "tags": "truck, camion, lorry, van, 2d, anime, screen, green, lampshade, effects",
+  "vetado": true
  },
  {
   "id": "px254465",
   "tipo": "clip",
   "temas": [
+   "noche",
    "camion"
   ],
   "busqueda": "truck highway night",
@@ -745,7 +767,8 @@
   "autor": "HazarMan",
   "fuente": "Pixabay",
   "dur": 10,
-  "tags": "file, folder, office, business, document, archive, file folder, bureaucracy, management, paper"
+  "tags": "file, folder, office, business, document, archive, file folder, bureaucracy, management, paper",
+  "vetado": true
  },
  {
   "id": "px349087",
@@ -773,7 +796,8 @@
   "autor": "chuduyen215",
   "fuente": "Pixabay",
   "dur": 12,
-  "tags": "woman, office, laptop, computer, business, work, businesswoman, colleague, teamwork, collaboration, document, paperwork, desk, workplace, administration, review, communication, window, modern-office, file"
+  "tags": "woman, office, laptop, computer, business, work, businesswoman, colleague, teamwork, collaboration, document, paperwork, desk, workplace, administration, review, communication, window, modern-office, file",
+  "vetado": true
  },
  {
   "id": "px273922",
@@ -787,7 +811,8 @@
   "autor": "DespiertaYa",
   "fuente": "Pixabay",
   "dur": 12,
-  "tags": "teamwork, team, meeting, presentation, presenter, office, business, collaboration, discussion, workplace, laptop, tablet, document, paper, technology, communication, conference, training, coffee, camera"
+  "tags": "teamwork, team, meeting, presentation, presenter, office, business, collaboration, discussion, workplace, laptop, tablet, document, paper, technology, communication, conference, training, coffee, camera",
+  "vetado": true
  },
  {
   "id": "px8256",
@@ -857,7 +882,8 @@
   "autor": "peterperhac",
   "fuente": "Pixabay",
   "dur": 8,
-  "tags": "medical professional, healthcare, clinic, office, woman, telephone, phone call, paperwork, writing, computer, desk, medical record, administration, patient care, filing cabinet, document, glasses, daylight, workplace, organization"
+  "tags": "medical professional, healthcare, clinic, office, woman, telephone, phone call, paperwork, writing, computer, desk, medical record, administration, patient care, filing cabinet, document, glasses, daylight, workplace, organization",
+  "vetado": true
  },
  {
   "id": "px87146",
@@ -877,8 +903,7 @@
   "id": "px159674",
   "tipo": "clip",
   "temas": [
-   "oficina",
-   "papeles"
+   "estibador"
   ],
   "busqueda": "filing cabinet",
   "origen": "https://pixabay.com/videos/id-159674/",
@@ -904,7 +929,7 @@
   "id": "px6782",
   "tipo": "clip",
   "temas": [
-   "oficina"
+   "noche"
   ],
   "busqueda": "office building night",
   "origen": "https://pixabay.com/videos/id-6782/",
@@ -924,7 +949,8 @@
   "autor": "Kanenori",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "skyscraper, full moon, moonrise, nightscape, city, Osaka, Japan, timelapse, skyline, cloud, night, urban, architecture, office building, construction crane, illuminated, building, dark sky, Umeda, Umeda Sky Building, moonlight"
+  "tags": "skyscraper, full moon, moonrise, nightscape, city, Osaka, Japan, timelapse, skyline, cloud, night, urban, architecture, office building, construction crane, illuminated, building, dark sky, Umeda, Umeda Sky Building, moonlight",
+  "vetado": true
  },
  {
   "id": "px246618",
@@ -937,7 +963,8 @@
   "autor": "Kanenori",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "Tokyo Station, Marunouchi, Tokyo, Japan, railway station, historic building, red brick, cityscape, skyscraper, office building, night, evening, illumination, plaza, pedestrian, crowd, urban, architecture, tourism, wide angle"
+  "tags": "Tokyo Station, Marunouchi, Tokyo, Japan, railway station, historic building, red brick, cityscape, skyscraper, office building, night, evening, illumination, plaza, pedestrian, crowd, urban, architecture, tourism, wide angle",
+  "vetado": true
  },
  {
   "id": "px198901",
@@ -989,7 +1016,8 @@
   "autor": "Kathanhero",
   "fuente": "Pixabay",
   "dur": 10,
-  "tags": "office, desk, meeting, consultation, paperwork, document, signing, writing, pen, laptop, calculator, finance, insurance, business, advisor, client, teamwork, discussion, professional, indoor"
+  "tags": "office, desk, meeting, consultation, paperwork, document, signing, writing, pen, laptop, calculator, finance, insurance, business, advisor, client, teamwork, discussion, professional, indoor",
+  "vetado": true
  },
  {
   "id": "px98176",
@@ -1002,7 +1030,8 @@
   "autor": "MagicTV",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "traffic, intersection, night, city, bus, public transport, pedestrian, crosswalk, traffic-police, directing, car, motorcycle, traffic-light, time-lapse, motion-blur, urban, crowd, street, neon, illuminated-sign, vehicle"
+  "tags": "traffic, intersection, night, city, bus, public transport, pedestrian, crosswalk, traffic-police, directing, car, motorcycle, traffic-light, time-lapse, motion-blur, urban, crowd, street, neon, illuminated-sign, vehicle",
+  "vetado": true
  },
  {
   "id": "px31961",
@@ -1015,7 +1044,8 @@
   "autor": "Expatsiam",
   "fuente": "Pixabay",
   "dur": 13,
-  "tags": "taxi, Bangkok, Thailand, traffic, car, road, night, traffic-police, traffic-cone, pedestrian, crosswalk, wet-road, tuk-tuk, urban, commute, headlight, sidewalk, streetlight, traffic-jam, travel"
+  "tags": "taxi, Bangkok, Thailand, traffic, car, road, night, traffic-police, traffic-cone, pedestrian, crosswalk, wet-road, tuk-tuk, urban, commute, headlight, sidewalk, streetlight, traffic-jam, travel",
+  "vetado": true
  },
  {
   "id": "px224155",
@@ -1041,7 +1071,8 @@
   "autor": "doktorkleinmusic",
   "fuente": "Pixabay",
   "dur": 10,
-  "tags": "police car, emergency light, red light, blue light, night, New York City, Times Square, Manhattan, traffic, street, skyscraper, billboard, taxi, motion blur, driving, urban, roadway, police, car roof, point of view"
+  "tags": "police car, emergency light, red light, blue light, night, New York City, Times Square, Manhattan, traffic, street, skyscraper, billboard, taxi, motion blur, driving, urban, roadway, police, car roof, point of view",
+  "vetado": true
  },
  {
   "id": "px302857",
@@ -1054,7 +1085,8 @@
   "autor": "Pixvault",
   "fuente": "Pixabay",
   "dur": 8,
-  "tags": "car, sedan, car accident, wreck, highway, night, rain, wet-road, police-light, emergency-light, red-light, blue-light, shattered-windshield, open-hood, open-door, headlight, debris, reflection, traffic, night-scene"
+  "tags": "car, sedan, car accident, wreck, highway, night, rain, wet-road, police-light, emergency-light, red-light, blue-light, shattered-windshield, open-hood, open-door, headlight, debris, reflection, traffic, night-scene",
+  "vetado": true
  },
  {
   "id": "px7315",
@@ -1080,7 +1112,8 @@
   "autor": "santosjesus90",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "police car, police, law enforcement, patrol, driving, road, urban street, vehicle, police patrol car, side view, tracking shot, low angle, motion blur, traffic, tree, sunset, police lettering, urban setting, side mirror, evening light, cinematic"
+  "tags": "police car, police, law enforcement, patrol, driving, road, urban street, vehicle, police patrol car, side view, tracking shot, low angle, motion blur, traffic, tree, sunset, police lettering, urban setting, side mirror, evening light, cinematic",
+  "vetado": true
  },
  {
   "id": "px148301",
@@ -1093,7 +1126,8 @@
   "autor": "MasterTux",
   "fuente": "Pixabay",
   "dur": 8,
-  "tags": "blue light, police, barrier, crime, accident, detection, examination"
+  "tags": "blue light, police, barrier, crime, accident, detection, examination",
+  "vetado": true
  },
  {
   "id": "px342152",
@@ -1145,7 +1179,8 @@
   "autor": "ClickingLoop",
   "fuente": "Pixabay",
   "dur": 10,
-  "tags": "euro, banknote, cash, money, bundle, stack, falling, pile, currency, finance, wealth, saving, investment, income, economy, transaction, isolated, black-background, green, hundred-euro"
+  "tags": "euro, banknote, cash, money, bundle, stack, falling, pile, currency, finance, wealth, saving, investment, income, economy, transaction, isolated, black-background, green, hundred-euro",
+  "vetado": true
  },
  {
   "id": "px64212",
@@ -1184,7 +1219,8 @@
   "autor": "Hassas_Arts",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "money, cash, dollar, banknote, currency, counting, counting money, hand, woman, finance, payment, income, wage, savings, budget, transaction, close-up, finger, manicure, paper money, US dollar"
+  "tags": "money, cash, dollar, banknote, currency, counting, counting money, hand, woman, finance, payment, income, wage, savings, budget, transaction, close-up, finger, manicure, paper money, US dollar",
+  "vetado": true
  },
  {
   "id": "px50628",
@@ -1197,7 +1233,8 @@
   "autor": "Hassas_Arts",
   "fuente": "Pixabay",
   "dur": 8,
-  "tags": "money, cash, US dollar, banknote, hundred-dollar bill, counting, hand, wooden table, finance, income, salary, payment, currency, savings, budget, transaction, cash stack, paper money, overhead view, manual counting, handling money"
+  "tags": "money, cash, US dollar, banknote, hundred-dollar bill, counting, hand, wooden table, finance, income, salary, payment, currency, savings, budget, transaction, cash stack, paper money, overhead view, manual counting, handling money",
+  "vetado": true
  },
  {
   "id": "px109146",
@@ -1210,7 +1247,8 @@
   "autor": "RoyBuri",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "cash, money, banknote, US dollar, counting, man, hand, finance, saving, wealth, currency, stack, budget, income, investment, payment, business, close-up, home, candle, counting money"
+  "tags": "cash, money, banknote, US dollar, counting, man, hand, finance, saving, wealth, currency, stack, budget, income, investment, payment, business, close-up, home, candle, counting money",
+  "vetado": true
  },
  {
   "id": "px172891",
@@ -1223,7 +1261,8 @@
   "autor": "rashed7671",
   "fuente": "Pixabay",
   "dur": 9,
-  "tags": "cash, money, currency, US dollar, banknote, dollar bill, counting, counting money, payment, cash exchange, transaction, hand, close-up, finance, paper money, ten-dollar bill, hundred-dollar bill, wristwatch, indoor, person"
+  "tags": "cash, money, currency, US dollar, banknote, dollar bill, counting, counting money, payment, cash exchange, transaction, hand, close-up, finance, paper money, ten-dollar bill, hundred-dollar bill, wristwatch, indoor, person",
+  "vetado": true
  },
  {
   "id": "px72883",
@@ -1236,7 +1275,8 @@
   "autor": "Sapphoto",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "courthouse, government, justice, law, architecture, historic, landmark, Indiana, United States, flag, dusk, sunset, twilight, street, car, traffic, tree, red brick, tower, dome, neoclassical, civic building, exterior"
+  "tags": "courthouse, government, justice, law, architecture, historic, landmark, Indiana, United States, flag, dusk, sunset, twilight, street, car, traffic, tree, red brick, tower, dome, neoclassical, civic building, exterior",
+  "vetado": true
  },
  {
   "id": "px338238",
@@ -1249,7 +1289,8 @@
   "autor": "rimonislam01",
   "fuente": "Pixabay",
   "dur": 8,
-  "tags": "justice, balance, balance scale, law, judiciary, legal system, digital justice, binary code, data, technology, marble column, gold, computer, cyber law, ethics, equality, fairness, courthouse, blue light, concept"
+  "tags": "justice, balance, balance scale, law, judiciary, legal system, digital justice, binary code, data, technology, marble column, gold, computer, cyber law, ethics, equality, fairness, courthouse, blue light, concept",
+  "vetado": true
  },
  {
   "id": "px222168",
@@ -1262,7 +1303,8 @@
   "autor": "Creative_Spark",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "cloud, sunrise, timelapse, Courthouse Butte, Arizona, landscape, nature, travel, outdoors, red-rock, butte, rock-formation, sandstone, desert, sky, dawn, cloudscape, wilderness, scenic, Sedona"
+  "tags": "cloud, sunrise, timelapse, Courthouse Butte, Arizona, landscape, nature, travel, outdoors, red-rock, butte, rock-formation, sandstone, desert, sky, dawn, cloudscape, wilderness, scenic, Sedona",
+  "vetado": true
  },
  {
   "id": "px162047",
@@ -1327,7 +1369,8 @@
   "autor": "Sid74",
   "fuente": "Pixabay",
   "dur": 12,
-  "tags": "clouds, home from a bar, house"
+  "tags": "clouds, home from a bar, house",
+  "vetado": true
  },
  {
   "id": "px126334",
@@ -1340,7 +1383,8 @@
   "autor": "Kmeel_com",
   "fuente": "Pixabay",
   "dur": 5,
-  "tags": "bar, boats, applause, cocktail, drink, feast, restaurant, woman"
+  "tags": "bar, boats, applause, cocktail, drink, feast, restaurant, woman",
+  "vetado": true
  },
  {
   "id": "px3625",
@@ -1353,7 +1397,8 @@
   "autor": "Coverr-Free-Footage",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "sushi, conveyor-belt-sushi, conveyor-belt, nigiri, salmon, shrimp, rice, Japanese-cuisine, seafood, raw-fish, restaurant, chef, plate, food, movement, dining, meal, food-preparation, gloved-hand, sushi-bar"
+  "tags": "sushi, conveyor-belt-sushi, conveyor-belt, nigiri, salmon, shrimp, rice, Japanese-cuisine, seafood, raw-fish, restaurant, chef, plate, food, movement, dining, meal, food-preparation, gloved-hand, sushi-bar",
+  "vetado": true
  },
  {
   "id": "px204420",
@@ -1366,7 +1411,8 @@
   "autor": "conte_public",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "man, call, smartphone, smile, laugh, conversation, communication, talking, listening, beard, portrait, mobile-phone, phone-call, happiness, dark-background, copy-space, technology, close-up, casual-clothing, studio"
+  "tags": "man, call, smartphone, smile, laugh, conversation, communication, talking, listening, beard, portrait, mobile-phone, phone-call, happiness, dark-background, copy-space, technology, close-up, casual-clothing, studio",
+  "vetado": true
  },
  {
   "id": "px86866",
@@ -1379,7 +1425,8 @@
   "autor": "atiqurrahman0047",
   "fuente": "Pixabay",
   "dur": 10,
-  "tags": "man, home office, laptop, mobile phone, phone call, remote work, working from home, seated, armchair, relaxed, indoor, window, houseplant, coffee mug, casual clothing, beard, technology, communication, workspace, multitasking"
+  "tags": "man, home office, laptop, mobile phone, phone call, remote work, working from home, seated, armchair, relaxed, indoor, window, houseplant, coffee mug, casual clothing, beard, technology, communication, workspace, multitasking",
+  "vetado": true
  },
  {
   "id": "px204421",
@@ -1392,13 +1439,14 @@
   "autor": "conte_public",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "man, smartphone, phone-call, anger, frustration, unhappy, conversation, speaking, listening, stress, emotion, portrait, dark-background, studio, beard, curly-hair, black-jacket, red-phone, close-up, dramatic-lighting"
+  "tags": "man, smartphone, phone-call, anger, frustration, unhappy, conversation, speaking, listening, stress, emotion, portrait, dark-background, studio, beard, curly-hair, black-jacket, red-phone, close-up, dramatic-lighting",
+  "vetado": true
  },
  {
   "id": "px7269",
   "tipo": "clip",
   "temas": [
-   "escucha"
+   "oficina"
   ],
   "busqueda": "phone call",
   "origen": "https://pixabay.com/videos/id-7269/",
@@ -1418,7 +1466,8 @@
   "autor": "seyhmuskino",
   "fuente": "Pixabay",
   "dur": 5,
-  "tags": "team, person, podcast, microphone, headphone, laptop, recording, interview, discussion, conversation, audio, studio, coffee cup, table, teamwork, communication, technology, indoor, daylight, professional, host, guest, broadcast, videocast"
+  "tags": "team, person, podcast, microphone, headphone, laptop, recording, interview, discussion, conversation, audio, studio, coffee cup, table, teamwork, communication, technology, indoor, daylight, professional, host, guest, broadcast, videocast",
+  "vetado": true
  },
  {
   "id": "px121113",
@@ -1444,6 +1493,831 @@
   "autor": "olenchic",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "microphone, guitar, recording studio, music, headphones, mixing console, sound, music production, audio equipment, audio mixer, compact disc, dramatic lighting, red, orange, silhouette, close-up, still life, atmospheric, recording, musical instrument"
+  "tags": "microphone, guitar, recording studio, music, headphones, mixing console, sound, music production, audio equipment, audio mixer, compact disc, dramatic lighting, red, orange, silhouette, close-up, still life, atmospheric, recording, musical instrument",
+  "vetado": true
+ },
+ {
+  "id": "px142363",
+  "tipo": "clip",
+  "temas": [
+   "camaras"
+  ],
+  "busqueda": "security camera",
+  "origen": "https://pixabay.com/videos/id-142363/",
+  "autor": "31963655",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "computer screen, surveillance, location tracking, digital interface, user interface, data visualization, target identification, personal profile, geolocation, digital map, radar, monitoring, security, futuristic interface, technology, database, cybersecurity, tactical display, camera feed, digital world map, teal",
+  "vetado": true
+ },
+ {
+  "id": "px173103",
+  "tipo": "clip",
+  "temas": [
+   "camaras"
+  ],
+  "busqueda": "security camera",
+  "origen": "https://pixabay.com/videos/id-173103/",
+  "autor": "spacetrip",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "astronaut, spacesuit, robot, spacecraft, space station, science fiction, futuristic, surveillance, overhead view, security camera, glowing orb, energy portal, blue light, helmet, zero gravity, space interior, hologram, technology, reaching, heads-up display, artificial intelligence",
+  "vetado": true
+ },
+ {
+  "id": "px209464",
+  "tipo": "clip",
+  "temas": [
+   "camaras"
+  ],
+  "busqueda": "security camera",
+  "origen": "https://pixabay.com/videos/id-209464/",
+  "autor": "smaj_83",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "rain, rainfall, storm, flood, floodwater, water, courtyard, historic-building, dome, palace, architecture, covered-walkway, walkway, overcast, greenery, shrub, tree, security-camera, urban, monsoon",
+  "vetado": true
+ },
+ {
+  "id": "px62713",
+  "tipo": "clip",
+  "temas": [
+   "carcel"
+  ],
+  "busqueda": "security camera",
+  "origen": "https://pixabay.com/videos/id-62713/",
+  "autor": "Matthias_Groeneveld",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "barbed wire, fence, wooden post, sunlight, golden hour, backlighting, lens flare, countryside, field, grass, tree, branch, silhouette, landscape, boundary, security, nature, camera pan, horizon, warm light"
+ },
+ {
+  "id": "px137819",
+  "tipo": "clip",
+  "temas": [
+   "trufas"
+  ],
+  "busqueda": "valencia spain",
+  "origen": "https://pixabay.com/videos/id-137819/",
+  "autor": "ferrisdrone",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "waterfall, gorge, rocky-cliff, mountain, hill, forest, pine, vegetation, landscape, aerial-view, drone, nature, stream, water, Spain, Valencia, Villalonga, Safor, sunlight, Mediterranean"
+ },
+ {
+  "id": "px386790",
+  "tipo": "clip",
+  "temas": [
+   "mar"
+  ],
+  "busqueda": "valencia spain",
+  "origen": "https://pixabay.com/videos/id-386790/",
+  "autor": "Javier_RTG",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "sea, cloud, beach, darling, costa, nature, sand, olive, valencia, spain"
+ },
+ {
+  "id": "px336512",
+  "tipo": "clip",
+  "temas": [
+   "valencia"
+  ],
+  "busqueda": "valencia spain",
+  "origen": "https://pixabay.com/videos/id-336512/",
+  "autor": "Playroom26",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "canyon, reservoir, lake, river, cliff, limestone, mountain, forest, pine, water, aerial, drone, landscape, nature, Spain, Valencia, gorge, wilderness, cloudy, travel",
+  "vetado": true
+ },
+ {
+  "id": "px198062",
+  "tipo": "clip",
+  "temas": [
+   "valencia"
+  ],
+  "busqueda": "valencia spain",
+  "origen": "https://pixabay.com/videos/id-198062/",
+  "autor": "LaDoncella",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "Valencia, Spain, modern architecture, science museum, cultural complex, landmark, tourism, futuristic, white building, reflecting pool, bridge, exterior, urban, travel, daylight, visitor, lawn, water, wide shot, City of Arts and Sciences"
+ },
+ {
+  "id": "px199001",
+  "tipo": "clip",
+  "temas": [
+   "mar"
+  ],
+  "busqueda": "valencia spain",
+  "origen": "https://pixabay.com/videos/id-199001/",
+  "autor": "Matthias_Groeneveld",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "sunrise, ocean, sea, beach, wave, shoreline, wet sand, reflection, sunlight, cloud, horizon, dawn, coastal landscape, low tide, rock, tranquil, nature, Lanzarote, Canary Islands, Spain"
+ },
+ {
+  "id": "px58398",
+  "tipo": "clip",
+  "temas": [
+   "barcelona"
+  ],
+  "busqueda": "barcelona port",
+  "origen": "https://pixabay.com/videos/id-58398/",
+  "autor": "marinadrian",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "boat, sea, beach, coast, summer, port, city, tourism, barcelona, spain, catalunya, travel"
+ },
+ {
+  "id": "px3943",
+  "tipo": "clip",
+  "temas": [
+   "barcelona",
+   "mar"
+  ],
+  "busqueda": "barcelona port",
+  "origen": "https://pixabay.com/videos/id-3943/",
+  "autor": "tiburi",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "sailboat, harbor, ship, hull, boat, water, sea, Barcelona, Spain, port, sailing, maritime, vessel, transport, tourism, waterfront, small-boat, green-boat, passenger, ripple"
+ },
+ {
+  "id": "px382926",
+  "tipo": "clip",
+  "temas": [
+   "barcelona"
+  ],
+  "busqueda": "barcelona port",
+  "origen": "https://pixabay.com/videos/id-382926/",
+  "autor": "zephylwer0",
+  "fuente": "Pixabay",
+  "dur": 9,
+  "tags": "spain, catalonia, city, barcelona, sightseeing, building, architecture, port, water, rambla de mar"
+ },
+ {
+  "id": "px29224",
+  "tipo": "clip",
+  "temas": [
+   "barcelona"
+  ],
+  "busqueda": "barcelona port",
+  "origen": "https://pixabay.com/videos/id-29224/",
+  "autor": "caelan",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "cathedral, bell tower, Gothic architecture, Barcelona, Spain, church, tower, stone building, historic, medieval, landmark, religion, Catholic, city, old town, street, facade, blue sky, sunlight, tilt-up, travel, tourism"
+ },
+ {
+  "id": "px16995",
+  "tipo": "clip",
+  "temas": [
+   "barcelona"
+  ],
+  "busqueda": "barcelona city",
+  "origen": "https://pixabay.com/videos/id-16995/",
+  "autor": "tiburi",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "Barcelona, Spain, city, aerial-view, street, avenue, intersection, traffic, car, bus, public-transport, road, building, architecture, cityscape, tree, boulevard, urban, Europe, daylight"
+ },
+ {
+  "id": "px214888",
+  "tipo": "clip",
+  "temas": [
+   "barcelona"
+  ],
+  "busqueda": "barcelona city",
+  "origen": "https://pixabay.com/videos/id-214888/",
+  "autor": "Tbabai",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "skyscraper, office building, architecture, facade, glass, window, city, Barcelona, Spain, sky, cloud, blue sky, modern, urban, perspective, low angle, upward view, business district, tower, geometric, modern architecture",
+  "vetado": true
+ },
+ {
+  "id": "px214571",
+  "tipo": "clip",
+  "temas": [
+   "barcelona"
+  ],
+  "busqueda": "barcelona city",
+  "origen": "https://pixabay.com/videos/id-214571/",
+  "autor": "Tbabai",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "Barcelona, Spain, aerial view, drone, roundabout, traffic, road, car, bus, taxi, city, urban, plaza, landmark, tower, architecture, pedestrian, intersection, daytime, travel, Venetian tower"
+ },
+ {
+  "id": "px215920",
+  "tipo": "clip",
+  "temas": [
+   "trufas"
+  ],
+  "busqueda": "oak forest",
+  "origen": "https://pixabay.com/videos/id-215920/",
+  "autor": "Moviemacker",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "spider, arachnid, oak tree, oak leaf, leaf, branch, foliage, green, wildlife, nature, forest, woodland, close-up, macro, crawling, camouflage, small animal, garden, plant, natural habitat"
+ },
+ {
+  "id": "px127522",
+  "tipo": "clip",
+  "temas": [
+   "trufas"
+  ],
+  "busqueda": "oak forest",
+  "origen": "https://pixabay.com/videos/id-127522/",
+  "autor": "Bernard_Townsend",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "leaves, oak, tree, branch, sunshine, sun, flare, lens flare, summer, outdoors, wilderness, green, ecology, environment, park, branches, woodland, woods, forest, nature"
+ },
+ {
+  "id": "px56476",
+  "tipo": "clip",
+  "temas": [
+   "trufas"
+  ],
+  "busqueda": "oak forest",
+  "origen": "https://pixabay.com/videos/id-56476/",
+  "autor": "Matthias_Groeneveld",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "forest, tree, pine, oak, path, road, fog, mist, sunrise, dawn, morning, meadow, grass, sunlight, landscape, nature, woodland, tranquil, rural, perspective"
+ },
+ {
+  "id": "px143884",
+  "tipo": "clip",
+  "temas": [
+   "regalos"
+  ],
+  "busqueda": "gift box",
+  "origen": "https://pixabay.com/videos/id-143884/",
+  "autor": "JawadAliKhan",
+  "fuente": "Pixabay",
+  "dur": 7,
+  "tags": "Christmas, gift, gift box, present, ribbon, bow, red, green, holiday, celebration, decoration, festive, bokeh, close-up, still life, wrapping, Christmas light, pine cone, tabletop, seasonal, package"
+ },
+ {
+  "id": "px5183",
+  "tipo": "clip",
+  "temas": [
+   "regalos"
+  ],
+  "busqueda": "gift box",
+  "origen": "https://pixabay.com/videos/id-5183/",
+  "autor": "tommyvideo",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "gift, presents, christmas, holiday, gift box, gift boxes, happy, surprise, ribbon, wrapped",
+  "vetado": true
+ },
+ {
+  "id": "px139834",
+  "tipo": "clip",
+  "temas": [
+   "regalos"
+  ],
+  "busqueda": "gift box",
+  "origen": "https://pixabay.com/videos/id-139834/",
+  "autor": "Placidplace",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "Christmas, Christmas tree, candle, candlelight, gift, gift box, snowfall, snow, winter, festive, holiday, decoration, red, window, flame, cozy, interior, evergreen, fairy light, ornament"
+ },
+ {
+  "id": "px46284",
+  "tipo": "clip",
+  "temas": [
+   "corrupcion"
+  ],
+  "busqueda": "handshake business",
+  "origen": "https://pixabay.com/videos/id-46284/",
+  "autor": "huchideng0769",
+  "fuente": "Pixabay",
+  "dur": 7,
+  "tags": "handshake, business, hello, agreement, partnership, cooperation, negotiation, business deal, trust, greeting, suit, hand, arm, company, professional, success, collaboration, handclasp, close-up, formal, gesture, alliance, business relationship, business meeting"
+ },
+ {
+  "id": "px46282",
+  "tipo": "clip",
+  "temas": [
+   "corrupcion"
+  ],
+  "busqueda": "handshake business",
+  "origen": "https://pixabay.com/videos/id-46282/",
+  "autor": "huchideng0769",
+  "fuente": "Pixabay",
+  "dur": 7,
+  "tags": "business, handshake, businesswoman, man, colleague, smile, suit, white, meeting, networking, partnership, agreement, greeting, professional, office, lobby, teamwork, negotiation, communication, collaboration, hello, corporate, success"
+ },
+ {
+  "id": "px211204",
+  "tipo": "clip",
+  "temas": [
+   "corrupcion"
+  ],
+  "busqueda": "handshake business",
+  "origen": "https://pixabay.com/videos/id-211204/",
+  "autor": "MaxMedyk",
+  "fuente": "Pixabay",
+  "dur": 11,
+  "tags": "meeting, business, hello, office, people, handshake, partnership"
+ },
+ {
+  "id": "px62216",
+  "tipo": "clip",
+  "temas": [
+   "corrupcion"
+  ],
+  "busqueda": "handshake business",
+  "origen": "https://pixabay.com/videos/id-62216/",
+  "autor": "drgbzt",
+  "fuente": "Pixabay",
+  "dur": 6,
+  "tags": "handshake, business, agreement, partnership, trust, greeting, deal, cooperation, negotiation, collaboration, teamwork, professional, suit, hand, welcome, respect, success, corporate, hello, connection, transaction, meeting, gratitude"
+ },
+ {
+  "id": "px16160",
+  "tipo": "clip",
+  "temas": [
+   "mar"
+  ],
+  "busqueda": "night sea waves",
+  "origen": "https://pixabay.com/videos/id-16160/",
+  "autor": "Macb3t",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "storm, ocean, lightning, wave, thundercloud, night, dark, blue, rough sea, horizon, seascape, weather, water, cloud, turbulent, tempest, lightning bolt, dramatic, nature, stormy sky"
+ },
+ {
+  "id": "px6435",
+  "tipo": "clip",
+  "temas": [
+   "mar"
+  ],
+  "busqueda": "night sea waves",
+  "origen": "https://pixabay.com/videos/id-6435/",
+  "autor": "Vimeo-Free-Videos",
+  "fuente": "Pixabay",
+  "dur": 10,
+  "tags": "full moon, moonlight, ocean, sea, night, horizon, reflection, ripple, wave, cloud, star, night sky, seascape, water, lunar, blue, tranquil, dreamlike, nature, moon reflection"
+ },
+ {
+  "id": "px147996",
+  "tipo": "clip",
+  "temas": [
+   "mar"
+  ],
+  "busqueda": "night sea waves",
+  "origen": "https://pixabay.com/videos/id-147996/",
+  "autor": "u_9akpgfw036",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "moon, full moon, ocean, sea, wave, water, night, moonlight, reflection, horizon, night sky, star, seascape, nature, tranquility, serene, darkness, blue, ripple, moonlit"
+ },
+ {
+  "id": "pf6631117",
+  "tipo": "foto",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "container port",
+  "origen": "https://pixabay.com/photos/container-ship-container-transport-6631117/",
+  "autor": "dendoktoor",
+  "fuente": "Pixabay",
+  "tags": "container ship, container transport, seagoing vessel, boat, vessel, freighter, means of transport sea containers, transport, container ship, container ship, container ship, container ship, container ship, boat, vessel, transport, transport"
+ },
+ {
+  "id": "pf7418239",
+  "tipo": "foto",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "container port",
+  "origen": "https://pixabay.com/photos/port-container-ship-night-7418239/",
+  "autor": "LoboStudioHamburg",
+  "fuente": "Pixabay",
+  "tags": "port, container ship, night, cargo ship, freighter ship, ship, evening, hamburg, waltershofer hafen, germany, evening atmosphere, port, port, container ship, container ship, container ship, cargo ship, cargo ship, cargo ship, cargo ship, ship, ship, ship, ship, ship"
+ },
+ {
+  "id": "pf1845350",
+  "tipo": "foto",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "container port",
+  "origen": "https://pixabay.com/photos/port-pier-cargo-containers-crate-1845350/",
+  "autor": "Pexels",
+  "fuente": "Pixabay",
+  "tags": "port, pier, cargo containers, crate, export, freight, import, shipping industry, industry, outdoors, shipping containers, storage, warehouse, port, port, port, port, port, export, freight, import, industry, industry, warehouse, warehouse, warehouse",
+  "vetado": true
+ },
+ {
+  "id": "pf6849995",
+  "tipo": "foto",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "container port",
+  "origen": "https://pixabay.com/photos/hamburg-port-ship-container-6849995/",
+  "autor": "Niklas9416",
+  "fuente": "Pixabay",
+  "tags": "hamburg, port, ship, container, logistics, export, crane, transport, elbe, port, port, ship, container, logistics, logistics, logistics, logistics, logistics, export"
+ },
+ {
+  "id": "pf5708691",
+  "tipo": "foto",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "dock worker",
+  "origen": "https://pixabay.com/photos/workers-people-boats-ships-pier-5708691/",
+  "autor": "shouravsheikh",
+  "fuente": "Pixabay",
+  "tags": "workers, people, boats, ships, pier, port, coal workers, shipping, shipping port, crossing bridge, wooden plank, workers, workers, workers, workers, workers, port",
+  "vetado": true
+ },
+ {
+  "id": "pf5970480",
+  "tipo": "foto",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "dock worker",
+  "origen": "https://pixabay.com/photos/fisherman-old-man-net-senior-5970480/",
+  "autor": "suhkryfoto017",
+  "fuente": "Pixabay",
+  "tags": "fisherman, old man, net, senior, elderly, aged, man, conical hat, job, work, sitting, pose, portrait, fisherman, fisherman, fisherman, old man, old man, old man, old man, old man, job",
+  "vetado": true
+ },
+ {
+  "id": "pf8802456",
+  "tipo": "foto",
+  "temas": [
+   "estibador"
+  ],
+  "busqueda": "dock worker",
+  "origen": "https://pixabay.com/photos/man-chains-ocean-dhaka-bangladesh-8802456/",
+  "autor": "Rabeebur",
+  "fuente": "Pixabay",
+  "tags": "man, chains, ocean, dhaka, bangladesh, nature, river, young, boat, sea, landscape",
+  "vetado": true
+ },
+ {
+  "id": "pf2057745",
+  "tipo": "foto",
+  "temas": [
+   "trufas"
+  ],
+  "busqueda": "truffle",
+  "origen": "https://pixabay.com/photos/valentines-day-chocolates-candies-2057745/",
+  "autor": "JillWellington",
+  "fuente": "Pixabay",
+  "tags": "valentine's day, chocolates, candies, confections, confectionery, sweets, bonbons, heart, love, valentine, red, romance, romantic, gift, valentine's day, valentine's day, valentine's day, valentine's day, valentine's day, chocolates, chocolates, chocolates, sweets, heart, love, love, valentine, valentine, gift",
+  "vetado": true
+ },
+ {
+  "id": "pf693645",
+  "tipo": "foto",
+  "temas": [
+   "trufas"
+  ],
+  "busqueda": "truffle",
+  "origen": "https://pixabay.com/photos/cake-pops-pastries-food-dessert-693645/",
+  "autor": "Hans",
+  "fuente": "Pixabay",
+  "tags": "cake pops, pastries, food, dessert, sweet, lolly, chocolate, chocolate praline, balls, nibble, candy, tasty, delicious, confectionery, chocolate, chocolate, chocolate, chocolate, chocolate, candy",
+  "vetado": true
+ },
+ {
+  "id": "pf849825",
+  "tipo": "foto",
+  "temas": [
+   "papeles"
+  ],
+  "busqueda": "office documents",
+  "origen": "https://pixabay.com/photos/student-typing-keyboard-text-849825/",
+  "autor": "StartupStockPhotos",
+  "fuente": "Pixabay",
+  "tags": "student, typing, keyboard, text, startup, people, students, office, strategy, work, technology, company, corporate, communication, young, plan, marketing, computer, design, professional, planning, internet, project, laptop, presentation, web, display, monitor, screen, digital, electronic, pc, modern, student, office, work, work, work, marketing, computer, computer, computer, computer, computer, laptop, laptop, laptop"
+ },
+ {
+  "id": "pf3196481",
+  "tipo": "foto",
+  "temas": [
+   "papeles"
+  ],
+  "busqueda": "office documents",
+  "origen": "https://pixabay.com/photos/laptop-office-hand-writing-3196481/",
+  "autor": "AymaneJed",
+  "fuente": "Pixabay",
+  "tags": "laptop, office, hand, writing, business, document, contract, paper, education, work, notebook, data, pen, meeting, recruitment, agreement, paperwork, office, business, business, business, business, business, contract, contract, education, work, meeting, meeting"
+ },
+ {
+  "id": "pf3213924",
+  "tipo": "foto",
+  "temas": [
+   "papeles"
+  ],
+  "busqueda": "office documents",
+  "origen": "https://pixabay.com/photos/teamwork-cooperation-brainstorming-3213924/",
+  "autor": "Mohamed_hassan",
+  "fuente": "Pixabay",
+  "tags": "teamwork, cooperation, brainstorming, business, finance, office, team, partners, flat lay, meeting, collaboration, corporation, management, support, team building, unity, teamwork, business, business, business, business, business, office, office, team, team, meeting"
+ },
+ {
+  "id": "pf3183847",
+  "tipo": "foto",
+  "temas": [
+   "valencia"
+  ],
+  "busqueda": "port of valencia",
+  "origen": "https://pixabay.com/photos/sky-water-bridge-reflection-3183847/",
+  "autor": "moshehar",
+  "fuente": "Pixabay",
+  "tags": "sky, water, bridge, reflection, nature, architecture, outdoors, city, tourism, travel, valencia"
+ },
+ {
+  "id": "pf1047436",
+  "tipo": "foto",
+  "temas": [
+   "valencia"
+  ],
+  "busqueda": "port of valencia",
+  "origen": "https://pixabay.com/photos/americas-cup-valencia-spanish-team-1047436/",
+  "autor": "MiguelCC",
+  "fuente": "Pixabay",
+  "tags": "america's cup, valencia, spanish team, valencia, valencia, valencia, valencia, valencia",
+  "vetado": true
+ },
+ {
+  "id": "pf389661",
+  "tipo": "foto",
+  "temas": [
+   "valencia"
+  ],
+  "busqueda": "port of valencia",
+  "origen": "https://pixabay.com/photos/sailors-boat-vessel-mexico-389661/",
+  "autor": "MargaritaMorales",
+  "fuente": "Pixabay",
+  "tags": "sailors, boat, vessel, mexico, valencia, cuauhtémoc ship, port",
+  "vetado": true
+ },
+ {
+  "id": "px11843",
+  "tipo": "clip",
+  "temas": [
+   "contenedores"
+  ],
+  "busqueda": "container yard",
+  "origen": "https://pixabay.com/videos/id-11843/",
+  "autor": "chayka1270",
+  "fuente": "Pixabay",
+  "dur": 7,
+  "tags": "dustbin, the bags with waste, dumpster, yard, rubbish, waste, bag, dirt, container, disposal, environment, dump, the canning bath, dirty, city, ecology, plastic, disposable, street, steel, box, old, lid, road, outside"
+ },
+ {
+  "id": "px218920",
+  "tipo": "clip",
+  "temas": [
+   "contenedores"
+  ],
+  "busqueda": "container yard",
+  "origen": "https://pixabay.com/videos/id-218920/",
+  "autor": "GreenCardShow",
+  "fuente": "Pixabay",
+  "dur": 9,
+  "tags": "military vehicle, Humvee, armored vehicle, military truck, army, defense, transport, off-road, wheel, tire, grille, windshield, shipping container, storage yard, parked, outdoor, industrial, tactical vehicle, military surplus, beige"
+ },
+ {
+  "id": "px56044",
+  "tipo": "clip",
+  "temas": [
+   "contenedores"
+  ],
+  "busqueda": "container yard",
+  "origen": "https://pixabay.com/videos/id-56044/",
+  "autor": "Kh_gangdoo",
+  "fuente": "Pixabay",
+  "dur": 12,
+  "tags": "railway, rail yard, rail track, freight train, freight wagon, cargo container, rail depot, aerial view, drone, transport, logistics, city, cityscape, Busan, South Korea, train station, railway infrastructure, industrial area, high-rise building, road, blue roof, cargo"
+ },
+ {
+  "id": "px47514",
+  "tipo": "clip",
+  "temas": [
+   "contenedores"
+  ],
+  "busqueda": "container yard",
+  "origen": "https://pixabay.com/videos/id-47514/",
+  "autor": "LadislavBur",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "aerial, drone, recycling, waste, container, bin, plastic, truck, storage, yard, sorting, stockpile, overhead, industrial, outdoor, gravel, vegetation, environment, collection, gray"
+ },
+ {
+  "id": "px198982",
+  "tipo": "clip",
+  "temas": [
+   "contenedores"
+  ],
+  "busqueda": "container yard",
+  "origen": "https://pixabay.com/videos/id-198982/",
+  "autor": "D-GM",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "river, buildings, container ship, container, ship, boat, city, aerial, drone, urban, sunshine, water, shanghai, pudong, cargo, freight, logistics, china"
+ },
+ {
+  "id": "px24767",
+  "tipo": "clip",
+  "temas": [
+   "contenedores"
+  ],
+  "busqueda": "container yard",
+  "origen": "https://pixabay.com/videos/id-24767/",
+  "autor": "TRAPHITHO",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "bird, nature, yard, colombia"
+ },
+ {
+  "id": "px120382",
+  "tipo": "clip",
+  "temas": [
+   "puerto",
+   "noche"
+  ],
+  "busqueda": "harbor night",
+  "origen": "https://pixabay.com/videos/id-120382/",
+  "autor": "jodywhiteley",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "cityscape, Tokyo, Japan, bridge, suspension bridge, Rainbow Bridge, waterfront, skyline, night, lightning, thunderstorm, storm cloud, harbor, reflection, illumination, turquoise, city, water, architecture, night skyline, night city"
+ },
+ {
+  "id": "px263199",
+  "tipo": "clip",
+  "temas": [
+   "puerto",
+   "noche"
+  ],
+  "busqueda": "harbor night",
+  "origen": "https://pixabay.com/videos/id-263199/",
+  "autor": "conghuynh8",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "city, cityscape, skyscraper, building, skyline, river, waterfront, bridge, boat, harbor, road, traffic, night, dusk, reflection, light, timelapse, urban, purple, orange, night skyline"
+ },
+ {
+  "id": "px213815",
+  "tipo": "clip",
+  "temas": [
+   "puerto",
+   "noche"
+  ],
+  "busqueda": "harbor night",
+  "origen": "https://pixabay.com/videos/id-213815/",
+  "autor": "Kanenori",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "Tokyo, Japan, cityscape, Tokyo-Bay, Rainbow-Bridge, suspension-bridge, waterfront, skyline, night, dusk, twilight, timelapse, boat, illuminated, reflection, urban, architecture, harbor, cloud, travel"
+ },
+ {
+  "id": "px21640",
+  "tipo": "clip",
+  "temas": [
+   "puerto",
+   "noche"
+  ],
+  "busqueda": "harbor night",
+  "origen": "https://pixabay.com/videos/id-21640/",
+  "autor": "Engin_Akyurt",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "Istanbul, Turkey, ferry, passenger-ship, boat, Bosphorus, lighthouse, harbor, sea, water, night, dusk, travel, tourism, reflection, wave, illuminated, maritime, cityscape, twilight"
+ },
+ {
+  "id": "px197283",
+  "tipo": "clip",
+  "temas": [
+   "puerto",
+   "noche"
+  ],
+  "busqueda": "harbor night",
+  "origen": "https://pixabay.com/videos/id-197283/",
+  "autor": "Kanenori",
+  "fuente": "Pixabay",
+  "dur": 13,
+  "tags": "industrial area, factory, chimney, smoke, night, coast, harbor, water, reflection, pollution, emission, power plant, refinery, environment, climate change, industrial skyline, light, steam, waterfront, energy production"
+ },
+ {
+  "id": "px3713",
+  "tipo": "clip",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "shipping port aerial",
+  "origen": "https://pixabay.com/videos/id-3713/",
+  "autor": "bellergy",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "cruise ship, passenger ship, ship, harbor, Hong Kong, aerial, drone, wake, sea, coast, city skyline, waterfront, tourism, travel, vessel, deck, swimming pool, funnel, mountain, white, blue sky, port, cityscape"
+ },
+ {
+  "id": "px59267",
+  "tipo": "clip",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "shipping port aerial",
+  "origen": "https://pixabay.com/videos/id-59267/",
+  "autor": "mariancroitoru",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "port, harbor, cargo ship, crane, dock, aerial view, industrial port, shipping, maritime trade, logistics, warehouse, waterfront, port terminal, waterway, cityscape, coastal, freight, red ship, haze, industry"
+ },
+ {
+  "id": "px48342",
+  "tipo": "clip",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "shipping port aerial",
+  "origen": "https://pixabay.com/videos/id-48342/",
+  "autor": "mariancroitoru",
+  "fuente": "Pixabay",
+  "dur": 11,
+  "tags": "port, aerial view, industrial port, waterway, river, channel, cargo terminal, shipping, logistics, dock, quay, factory, industrial plant, silo, storage tank, warehouse, chimney, infrastructure, coastline, industrial landscape, industrial zone, drone"
+ },
+ {
+  "id": "px48347",
+  "tipo": "clip",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "shipping port aerial",
+  "origen": "https://pixabay.com/videos/id-48347/",
+  "autor": "mariancroitoru",
+  "fuente": "Pixabay",
+  "dur": 11,
+  "tags": "cargo ship, harbor, sea, water, port, maritime, shipping, vessel, pier, breakwater, aerial view, wake, navigation, coastline, horizon, calm water, red hull, transport, seascape, industrial"
+ },
+ {
+  "id": "px197281",
+  "tipo": "clip",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "shipping port aerial",
+  "origen": "https://pixabay.com/videos/id-197281/",
+  "autor": "Kanenori",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "port, harbor, Osaka Bay, Japan, aerial, timelapse, sunset, twilight, nightfall, city light, ship, cargo ship, sea, coastline, industrial, waterfront, terminal, cloud, landscape, illumination"
+ },
+ {
+  "id": "px273652",
+  "tipo": "clip",
+  "temas": [
+   "puerto"
+  ],
+  "busqueda": "shipping port aerial",
+  "origen": "https://pixabay.com/videos/id-273652/",
+  "autor": "Life_Notes",
+  "fuente": "Pixabay",
+  "dur": 9,
+  "tags": "aerial-view, drone, harbor, fishing-port, fishing-boat, boat, dock, pier, quay, harbor-basin, turquoise-water, coastal-city, waterfront, coastline, Taiwan, Keelung, Badouzi, ship, port, aerial-photography"
+ },
+ {
+  "id": "px150875",
+  "tipo": "clip",
+  "temas": [
+   "contenedores"
+  ],
+  "busqueda": "container closeup",
+  "origen": "https://pixabay.com/videos/id-150875/",
+  "autor": "Jari-Lobo",
+  "fuente": "Pixabay",
+  "dur": 8,
+  "tags": "amethyst, crystal, purple, closeup, mineral, geology, amethyst quartz, quartz"
+ },
+ {
+  "id": "px71125",
+  "tipo": "clip",
+  "temas": [
+   "contenedores"
+  ],
+  "busqueda": "container closeup",
+  "origen": "https://pixabay.com/videos/id-71125/",
+  "autor": "Engin_Akyurt",
+  "fuente": "Pixabay",
+  "dur": 8,
+  "tags": "salad, tomato, lettuce, leafy-green, red-bell-pepper, vegetable, fresh-food, healthy-eating, vegan, vegetarian, raw-food, nutrition, meal, lunch, food-container, plastic-container, wooden-table, close-up, placing, topping, colorful, green, red"
  }
 ]
