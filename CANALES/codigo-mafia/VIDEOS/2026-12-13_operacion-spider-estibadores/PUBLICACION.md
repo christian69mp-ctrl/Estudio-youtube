@@ -1,0 +1,50 @@
+# PUBLICACIÓN — Operación Spider (CM-I024)
+Estado: **en producción**. No publicado ni programado.
+
+**Vídeo:** `MONTAJE/SALIDA/operacion_spider_montaje.mp4` (no va a git; se regenera con `montar.py`).
+**Miniaturas:** megaprompts de Gemini en `TITULOS_Y_MINIATURAS.md` (G1 «SE VENDÍAN PLAZAS», G2 «¿QUIÉN MANDA AQUÍ?»).
+
+**Título:** 60.000 € por una PLAZA en el PUERTO: la trama NARCO que ha llevado a PRISIÓN al jefe de la contratación 🚢
+
+**Descripción:**
+```
+9 de diciembre de 2026: la Policía Nacional entra en las oficinas del puerto de Valencia. No busca cocaína: busca papeles. Según una conversación intervenida, una plaza de estibador podía costar 60.000 euros. Dos días después, el presidente del Centro Portuario de Empleo —y vicepresidente de CSP Spain, filial de Cosco— entra en prisión provisional. La misma semana, en Barcelona: 5.000 kilos de cocaína y estibadores detenidos.
+
+¿Por qué un narco pagaría por un trabajo en el puerto? ¿Quién controla de verdad los puertos de España? Te lo cuento con lo que se sabe de la operación Spider y te doy mi respuesta al final. Quiero la tuya en los comentarios.
+
+Aquí no contamos cómo se hace un delito: contamos cómo pillan a quien lo hace. La causa es secreta, nadie ha sido juzgado y todos los investigados tienen derecho a la presunción de inocencia. La inmensa mayoría de los estibadores no tiene nada que ver con estos hechos.
+
+⏱️ Capítulos
+0:00 60.000 € por una plaza
+1:23 La araña: el puerto de los dos clanes
+2:34 ¿Por qué un narco quiere un estibador?
+3:57 ¿Quién vendía las plazas?
+5:17 ¿Hasta dónde llegaba?
+6:48 ¿Y Barcelona?
+7:40 ¿Quién controla los puertos?
+
+📚 Fuentes: Ministerio del Interior / Policía Nacional (fase 1, 2025); eldiario.es (conversaciones intervenidas, informes de la Udyco, comunicado de CSP Spain); El Español; El Mercantil; EFE / Infobae; El Debate; Canarias7; La Gaceta de Canarias; COPE (Barcelona); Infobae (sueldos de Randstad y datos de la EUDA).
+
+🎞️ Imágenes y vídeos: Pixabay (créditos completos en CREDITOS.md del proyecto).
+
+Voz narrada con IA. Las imágenes son ilustrativas y no muestran a las personas ni los lugares reales del caso.
+
+#Narcotráfico #PuertoDeValencia #CodigoMafia
+```
+
+**Etiquetas:**
+```
+operacion spider, puerto de valencia, estibadores, narcoestibadores, narcos puerto valencia, centro portuario de empleo, cosco, cosco valencia, gustavo ferrer, estiba valencia, puerto de barcelona cocaina, narcotrafico españa, cocaina contenedores, crimen organizado españa, cartel de los balcanes, corrupcion puerto, codigo mafia
+```
+
+**Comentario fijado:**
+> Si pudieras cambiar UNA sola cosa para que los narcos no puedan comprar plazas en los puertos, ¿cuál sería? 🚢👇 (Yo te doy mi respuesta en el 7:40.)
+
+**Pantalla final:** «El POLICÍA ANTIDROGAS que PROTEGÍA a los NARCOS en España» (https://youtu.be/dUcXsIlF1E8), que es el que anuncia la locución, más el botón Suscribirse.
+**Lista de reproducción:** Mafias en España.
+**Ajustes:** Contenido alterado o sintético → **Sí** (voz generada con IA). Idioma: español (España).
+
+## Notas de veracidad
+- Capítulos calculados con la línea de tiempo exacta (Whisper palabra a palabra).
+- Ferrer: prisión provisional (TSJCV/medios); la empresa dice que lo investigado se refiere a su papel en el CPEV. El dirigente sindical detenido en Tenerife no se nombra.
+- 60.000 €: conversación intervenida publicada por eldiario.es e indicio de la Udyco; no es un hecho probado.
