@@ -28,4 +28,4 @@ Texto grande arriba a la izquierda, tipografía condensada muy gruesa con contor
 Alto contraste, viñeta, composición sencilla con un único punto de atención (la puerta abierta).
 ```
 
-Recomendación: prueba A/B con G1 y G2 desde Studio en ordenador. Si solo puedes subir una (iPad): **G1**, que no repite la cifra del título y explica la trama de un vistazo.
+Recomendación: prueba A/B con G1 y G2 desde Studio web en modo escritorio (vale el iPad). Si solo puedes subir una: **G1**, que no repite la cifra del título y explica la trama de un vistazo.
