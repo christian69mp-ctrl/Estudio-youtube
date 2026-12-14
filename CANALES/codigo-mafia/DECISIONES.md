@@ -92,3 +92,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: mar 15 Spider · jue 17 AK-47 · sáb 19 Vulchan · lun 21 Maestro; 19:00, cada 48 h. Nada el 22/12 (sorteo, la Lotería es la protagonista) ni el 24–25/12.
 - Por qué: (1) lo más actual primero, porque caduca (Spider es de esta semana); (2) 48 h entre vídeos para que cada uno tenga su ventana de prueba sin solaparse con el anterior; (3) Maestro anuncia en la locución el vídeo de la mafia del combustible, así que Vulchan tiene que estar publicado antes; (4) se alternan temas (puertos → banda armada → fraude fiscal → anabolizantes) para no repetir promesa seguida.
 - Sustituye a: propuesta del 10/12 (Vulchan mar 15, AK-47 jue 17, Maestro sáb 19 o dom 20), no confirmada.
+
+### D-LOT-MINI v2 — 2026-12-14 — Lotería: nueva miniatura «¿SUERTE?» (sustituye a la idea de probar la A)
+- Estado: propuesta de Claude por delegación de Christian («lo que tú creas mejor»).
+- Qué: se mantiene el título; nueva miniatura D «¿SUERTE?» (décimos en manos enguantadas sobre la mesa de pruebas, junto a la marihuana), en A/B contra la B.
+- Por qué: CTR 4,0 % a 29 h; la B es abstracta y la A repite el título (Christian). «¿SUERTE?» añade la sospecha que el título no dice y, en forma de pregunta, no afirma lo que sigue en investigación.
+- Sustituye a: prueba A/B con la A «500 DÉCIMOS» (14/12).
