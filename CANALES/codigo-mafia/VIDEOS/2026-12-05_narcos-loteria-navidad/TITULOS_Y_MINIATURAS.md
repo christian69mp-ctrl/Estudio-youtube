@@ -9,3 +9,4 @@ Texto enorme a la izquierda, tipografía condensada muy gruesa con contorno negr
 Alto contraste, viñeta suave, un único punto de atención (los décimos en las manos enguantadas).
 ```
 Uso: prueba A/B «¿SUERTE?» frente a la B actual. Si no se puede hacer prueba, sustituir la B por esta.
+Generada por Christian en Gemini (14/12): `MINIATURAS/mini_D_suerte_gemini.jpg` (1280×720). Revisada: sin logotipos oficiales, texto legible en móvil; imagen sintética (no es foto del caso).
