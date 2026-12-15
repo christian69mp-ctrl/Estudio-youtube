@@ -91,3 +91,4 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 - 13/12 (tarde): **CM-I024 Operación Spider listo** (vídeo 9:20 entregado; guion v2; voz 3 bloques; 139 piezas Pixabay curadas, sin logotipos de navieras; verificado). Paquete en PUBLICACION.md; megaprompts G1/G2 en TITULOS_Y_MINIATURAS.md. **Siguiente:** Christian decide fecha (propuesta mar 15/12 19:00, desplazando Vulchan) y genera miniaturas en Gemini. Lun 14/12: CTR de Lotería a 24 h.
 - 13/12: calendario 15–21/12 decidido por delegación (D-CAL-DIC): Spider 15, AK-47 17, Vulchan 19, Maestro 21. Pendiente de Christian: miniaturas Gemini de Spider (antes del 15), AK-47 y Maestro; programar en Studio.
 - 14/12: Christian usará Studio web en modo escritorio desde el iPad para pruebas A/B y pantallas finales (no necesita ordenador).
+- 15/12: calendario retrasado un día por Christian (D-CAL-DIC v2): Spider mié 16, AK-47 vie 18, Vulchan dom 20, Maestro mié 23.

@@ -1,6 +1,6 @@
 # PUBLICACIÓN — Operación Maestro: los laboratorios clandestinos de anabolizantes (CM-I022)
 Estado: **listo** (pendiente de revisión de Christian). **No publicado ni programado.**
-Fecha planificada (D-CAL-DIC, 13/12): **lun 21/12/2026, 19:00**. Pasa a «programado» cuando Christian lo programe en Studio.
+Fecha planificada (D-CAL-DIC v2, 15/12): **mié 23/12/2026, 19:00**. Pasa a «programado» cuando Christian lo programe en Studio.
 **Fecha propuesta:** sáb 19 o dom 20/12/2026, 19:00
 
 **Vídeo:** `MONTAJE/SALIDA/operacion_maestro_montaje.mp4` (no va a git; se regenera con `montar.py`).

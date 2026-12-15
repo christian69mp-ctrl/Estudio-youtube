@@ -98,3 +98,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: se mantiene el título; nueva miniatura D «¿SUERTE?» (décimos en manos enguantadas sobre la mesa de pruebas, junto a la marihuana), en A/B contra la B.
 - Por qué: CTR 4,0 % a 29 h; la B es abstracta y la A repite el título (Christian). «¿SUERTE?» añade la sospecha que el título no dice y, en forma de pregunta, no afirma lo que sigue en investigación.
 - Sustituye a: prueba A/B con la A «500 DÉCIMOS» (14/12).
+
+### D-CAL-DIC v2 — 2026-12-15 — Todo el calendario se retrasa un día (decisión de Christian)
+- Qué: mié 16 Spider · vie 18 AK-47 · dom 20 Vulchan · mié 23 Maestro (19:00). Se mantienen 48 h entre vídeos, nada el 22 (sorteo) ni el 24–25.
+- Por qué (Christian): dejar respirar al canal tras la Lotería y no dar sensación de subir por subir. [INTERPRETACIÓN de Claude] No hay prueba de que YouTube penalice la frecuencia; el beneficio real es dar a la Lotería 72 h sin competencia interna antes del sorteo.
+- Sustituye a: D-CAL-DIC (15, 17, 19, 21).
