@@ -38,3 +38,6 @@ Line 2: "PASTILLAS" in pure white
 AVOID: faces, real insignia or crests, brands, readable labels, extra words, watermarks, cartoon/3D look, red outlines, clutter, spelling mistakes.
 ```
 Si Gemini escribe mal el texto: «same image, no text at all» y lo pongo yo. Prueba A/B: G1 vs G2.
+
+## Versión v2 de los prompts (15/12/2026, para Nano Banana 3)
+Cambio: ninguna miniatura repite palabras del título (criterio de Christian tras la Lotería). Prompts completos en el bloque del vídeo dentro de `ESTUDIO/PROMPTS_MINIATURAS_2026-12-15.md`.

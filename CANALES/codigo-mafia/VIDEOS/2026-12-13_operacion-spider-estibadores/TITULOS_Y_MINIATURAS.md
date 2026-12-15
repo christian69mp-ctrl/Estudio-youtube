@@ -29,3 +29,6 @@ Alto contraste, viñeta, composición sencilla con un único punto de atención 
 ```
 
 Recomendación: prueba A/B con G1 y G2 desde Studio web en modo escritorio (vale el iPad). Si solo puedes subir una: **G1**, que no repite la cifra del título y explica la trama de un vistazo.
+
+## Versión v2 de los prompts (15/12/2026, para Nano Banana 3)
+Cambio: ninguna miniatura repite palabras del título (criterio de Christian tras la Lotería). Prompts completos en el bloque del vídeo dentro de `ESTUDIO/PROMPTS_MINIATURAS_2026-12-15.md`.
