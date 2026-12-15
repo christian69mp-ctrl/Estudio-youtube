@@ -31,3 +31,4 @@ Muse ha creado `Canales · Oficina Jager` (https://drive.google.com/drive/folder
 - Se suben a un repositorio PRIVADO creado a petición de Christian: https://github.com/christian69mp-ctrl/codigo-mafia-entregas (git LFS; carpeta por mes, p. ej. `2026-12/1_spider_mie-16-12.mp4`).
 - Para ello se permitieron en el entorno de Claude los hosts lfs.github.com, github-cloud.githubusercontent.com y github-cloud.s3.amazonaws.com.
 - Cada carpeta de vídeo en Drive lleva `video_<nombre>.txt` con el enlace. Christian descarga desde Safari (GitHub con sesión iniciada) y lo sube a Drive, o Jager lo coge de GitHub si tiene acceso.
+- Decisión de Christian (15/12/2026): se usa GitHub LFS mientras la cuota mensual lo permita. Si GitHub bloquea subidas o descargas, Claude envía el vídeo por el chat y Christian lo sube a Drive a mano hasta que se renueve la cuota el mes siguiente. Señal de bloqueo: el push de LFS falla por cuota o la descarga da error; Claude lo avisa en cuanto lo vea.
