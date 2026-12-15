@@ -145,3 +145,8 @@
 - Qué: además del vídeo largo de YouTube, Claude prepara Reels verticales para TikTok e Instagram y los deja en Drive (`04 · Reels` / `03 · TikTok` del canal) con su texto; Muse los publica.
 - Alcance: TikTok e Instagram. **YouTube sigue sin Shorts** (D-ESTUDIO-005 se mantiene para YouTube salvo que Christian diga lo contrario).
 - Sustituye en parte a: D-ESTUDIO-005 («solo vídeos largos; no se hacen Shorts»), que ya no aplica a TikTok/Instagram.
+
+### D-ESTUDIO-022 — 2026-12-16 — Protocolo Muse como norma común (megaprompt de Christian)
+- Qué: el megaprompt de Christian se guarda en `ESTUDIO/PROTOCOLO_MUSE.md` y se enlaza desde `CLAUDE.md` §5 para todos los chats. Fichas con canal y @usuario, audiencia y demás campos del formato.
+- Corrige: D-ESTUDIO-021 en lo que toca a Código Mafia (no tiene TikTok ni Instagram: no se hacen Reels de Código Mafia).
+- Pendiente de Christian: si La Ruleta Caliente y «Oficina 3D · Personal» entran en este estudio (choca con CLAUDE.md §0) y qué chat hace la prueba de los demás canales (D-ESTUDIO-018).

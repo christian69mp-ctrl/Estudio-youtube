@@ -58,6 +58,7 @@ Cada canal es una marca independiente. **Nunca** mezcles entre canales: audienci
 | Título y miniatura | `IDENTIDAD.md`, `ESTILO.md`, `APRENDIZAJES.md`, `VIDEOS/[id]/FICHA.md` |
 | Investigación y guion | `ESTILO.md`, `VIDEOS/[id]/FICHA.md`, `INVESTIGACION.md` |
 | Métricas y experimentos | `CANALES/[id]/METRICAS/`, `APRENDIZAJES.md`, `VIDEOS/[id]/RESULTADOS.md` |
+| Publicación con Muse (Jager): carpetas de Drive, fichas, órdenes | `ESTUDIO/PROTOCOLO_MUSE.md`, `ESTUDIO/FLUJO_MUSE.md` |
 | Cambios de criterio | `CANALES/[id]/DECISIONES.md` (canal) · `ESTUDIO/DECISIONES_ESTUDIO.md` (organización general) |
 
 Proyecto de vídeo: `CANALES/[id]/VIDEOS/[AAAA-MM-DD_slug]/` con **solo** los archivos necesarios (`FICHA.md`, `INVESTIGACION.md`, `GUION.md`, `TITULOS_Y_MINIATURAS.md`, `PUBLICACION.md`, `SHORTS.md`, `RESULTADOS.md`). La fecha del nombre es la de creación del proyecto.
