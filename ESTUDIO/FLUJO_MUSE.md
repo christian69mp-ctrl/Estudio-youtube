@@ -20,3 +20,9 @@ Muse ha creado `Canales · Oficina Jager` (https://drive.google.com/drive/folder
 - Las 4 subcarpetas de vídeo y las instrucciones se han movido a `Código Mafia › 01 · Cola de publicación`.
 - Christian (15/12): a partir de ahora Claude deja en Drive todo lo necesario (vídeo, miniaturas, textos) para que Muse publique en YouTube y suba Reels a TikTok e Instagram.
 - Límite técnico: Claude solo puede subir a Drive archivos de hasta ~7 MB (conector de Drive; la API directa responde 401/403). Los vídeos largos (200–400 MB) los tiene que subir Christian; los Reels cortos comprimidos (< 7 MB) sí los puede subir Claude.
+
+## Órdenes de cambio (15/12/2026, a petición de Christian)
+- Buzón: `Canales · Oficina Jager › 00 · Órdenes de Claude para Jager` (12uUlvs_1rRx60wOW1RN10MCQATXXykjh), con `0 · PROTOCOLO DE ÓRDENES (léelo, Jager).txt`.
+- Claude, al ver métricas malas, deja `ORDEN_AAAA-MM-DD_<vídeo>.txt` (ESTADO: PENDIENTE, dato, lectura, cambio propuesto). Jager avisa a Christian al momento; Christian aprueba o no; Jager deja `RESPUESTA_…txt` y le dice a Christian que avise a Claude. Claude prepara el cambio y deja «INSTRUCCIONES PARA JAGER»; Jager lo aplica y deja `HECHO_…txt`.
+- Revisión automática: tarea programada diaria a las 21:13 (Madrid), id trig_01895P2nEFLFVxNxsVooc1u5, que vuelve a esta sesión de Claude.
+- Nada se cambia en YouTube sin el «APROBADO» de Christian.
