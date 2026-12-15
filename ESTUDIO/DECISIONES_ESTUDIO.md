@@ -135,3 +135,8 @@
 - Dónde se define: sección «Estilo de montaje» del `ESTILO.md` de cada canal. El motor de montaje es común (código), pero cada canal usa su propio módulo de estilo; los recursos de Código Mafia (sellos, terminal, candado, «SIGUIENTE CASO», paleta rojo/amarillo, Inter Black, transición *whip*) son solo de Código Mafia.
 - Amplía: D-ESTUDIO-010 (miniaturas propias por canal) al montaje y la voz. Para la voz: D-VOZ-JA en Jager Aviación.
 - Alcance: todos los canales.
+
+### D-ESTUDIO-020 — 2026-12-15 — Programación delegada en Muse («Jager») vía Google Drive
+- Qué: Claude deja en Drive (`Código Mafia · Cola de publicación`) una subcarpeta por vídeo con ficha, miniaturas e instrucciones; Christian añade el .mp4 (y las miniaturas de Gemini); Muse programa en Studio, publica el comentario fijado, pone la pantalla final y deja capturas a 24/48 h. Ver `ESTUDIO/FLUJO_MUSE.md`.
+- Por qué: Christian quiere automatizar la subida («quiero automatizar todo entre tú y Muse»). Limitación: el conector de Drive de Claude no sube archivos de más de ~7 MB, así que el vídeo lo sube Christian.
+- Regla que se mantiene: un vídeo pasa a «programado» solo con confirmación (HECHO.txt de Muse o captura de Christian).

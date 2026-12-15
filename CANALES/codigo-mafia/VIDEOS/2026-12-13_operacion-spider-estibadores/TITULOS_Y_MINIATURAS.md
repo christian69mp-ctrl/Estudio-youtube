@@ -2,7 +2,7 @@
 > 13/12/2026 · propuesta de Claude, pendiente de Christian. Regla: título y miniatura complementarios (el título lleva la cifra; la miniatura, la escena o la pregunta). Sin caras reales, sin logotipos de Cosco ni de la Policía, nada que parezca una foto real del caso.
 
 ## Título recomendado
-**60.000 € por una PLAZA en el PUERTO: la trama NARCO que ha llevado a PRISIÓN al jefe de la contratación 🚢**
+**60.000 € por una PLAZA en el PUERTO: el jefe de la contratación, en PRISIÓN 🚢**
 - Situación concreta y absurda (pagar por un trabajo) + consecuencia (prisión), como pedía el aprendizaje de Alcasec (alcance desde el feed).
 - «Prisión» sin «condenado»: es prisión provisional; la descripción y el vídeo lo dicen.
 

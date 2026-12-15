@@ -5,7 +5,7 @@ Fecha planificada (D-CAL-DIC v2, 15/12): **mié 16/12/2026, 19:00**. Pasa a «pr
 **Vídeo:** `MONTAJE/SALIDA/operacion_spider_montaje.mp4` (no va a git; se regenera con `montar.py`).
 **Miniaturas:** megaprompts de Gemini en `TITULOS_Y_MINIATURAS.md` (G1 «SE VENDÍAN PLAZAS», G2 «¿QUIÉN MANDA AQUÍ?»).
 
-**Título:** 60.000 € por una PLAZA en el PUERTO: la trama NARCO que ha llevado a PRISIÓN al jefe de la contratación 🚢
+**Título:** 60.000 € por una PLAZA en el PUERTO: el jefe de la contratación, en PRISIÓN 🚢
 
 **Descripción:**
 ```
