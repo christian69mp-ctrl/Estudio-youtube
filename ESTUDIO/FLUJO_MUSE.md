@@ -26,3 +26,8 @@ Muse ha creado `Canales · Oficina Jager` (https://drive.google.com/drive/folder
 - Claude, al ver métricas malas, deja `ORDEN_AAAA-MM-DD_<vídeo>.txt` (ESTADO: PENDIENTE, dato, lectura, cambio propuesto). Jager avisa a Christian al momento; Christian aprueba o no; Jager deja `RESPUESTA_…txt` y le dice a Christian que avise a Claude. Claude prepara el cambio y deja «INSTRUCCIONES PARA JAGER»; Jager lo aplica y deja `HECHO_…txt`.
 - Revisión automática: tarea programada diaria a las 21:13 (Madrid), id trig_01895P2nEFLFVxNxsVooc1u5, que vuelve a esta sesión de Claude.
 - Nada se cambia en YouTube sin el «APROBADO» de Christian.
+
+## Vídeos largos (15/12/2026)
+- Se suben a un repositorio PRIVADO creado a petición de Christian: https://github.com/christian69mp-ctrl/codigo-mafia-entregas (git LFS; carpeta por mes, p. ej. `2026-12/1_spider_mie-16-12.mp4`).
+- Para ello se permitieron en el entorno de Claude los hosts lfs.github.com, github-cloud.githubusercontent.com y github-cloud.s3.amazonaws.com.
+- Cada carpeta de vídeo en Drive lleva `video_<nombre>.txt` con el enlace. Christian descarga desde Safari (GitHub con sesión iniciada) y lo sube a Drive, o Jager lo coge de GitHub si tiene acceso.
