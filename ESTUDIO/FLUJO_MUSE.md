@@ -13,3 +13,10 @@
 
 ## Estado
 - «planificado» en el calendario hasta que Muse deje `HECHO.txt` en la carpeta del vídeo con el enlace y la hora programada; entonces Claude lo pasa a «programado» (delegación de Christian, 15/12).
+
+## Actualización 15/12/2026 — estructura de Muse
+Muse ha creado `Canales · Oficina Jager` (https://drive.google.com/drive/folders/1KVYnHId_CLajgKaoTUUFEFUpwM7WZHkx), una carpeta por canal con: `01 · Cola de publicación`, `02 · YouTube`, `03 · TikTok`, `04 · Reels`, `05 · Guiones y miniaturas`, `06 · Publicados`, `07 · Recursos`.
+- Código Mafia: https://drive.google.com/drive/folders/1Nf8RCfk__i9mbuV9HE_hrkdYmftauLBm · Cola: 1A-9ZpAvo4w0c-uhbhbuT5Pc3nyEh3mId · TikTok: 1RIzcBPEEBRTiCoE9g-AIEjmggCxg9DHL · Reels: 1uXpoyI766IY8AVFg3F7bMHr0i95L18jv.
+- Las 4 subcarpetas de vídeo y las instrucciones se han movido a `Código Mafia › 01 · Cola de publicación`.
+- Christian (15/12): a partir de ahora Claude deja en Drive todo lo necesario (vídeo, miniaturas, textos) para que Muse publique en YouTube y suba Reels a TikTok e Instagram.
+- Límite técnico: Claude solo puede subir a Drive archivos de hasta ~7 MB (conector de Drive; la API directa responde 401/403). Los vídeos largos (200–400 MB) los tiene que subir Christian; los Reels cortos comprimidos (< 7 MB) sí los puede subir Claude.

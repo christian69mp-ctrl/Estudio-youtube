@@ -93,3 +93,4 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 - 14/12: Christian usará Studio web en modo escritorio desde el iPad para pruebas A/B y pantallas finales (no necesita ordenador).
 - 15/12: calendario retrasado un día por Christian (D-CAL-DIC v2): Spider mié 16, AK-47 vie 18, Vulchan dom 20, Maestro mié 23.
 - 15/12: flujo con Muse/Jager montado en Drive (D-ESTUDIO-020). Spider: título acortado a 77 caracteres (el anterior pasaba de 100). Pendiente de Christian: subir los 4 .mp4 a sus carpetas y las miniaturas Gemini de Spider (hoy), AK-47 y Maestro.
+- 15/12: Muse creó «Canales · Oficina Jager» en Drive; cola de Código Mafia movida allí. Reels TikTok/IG aprobados por Christian (D-ESTUDIO-021). Pendiente: Christian sube los 4 .mp4 largos (Claude no puede subir > 7 MB); Claude prepara Reels.

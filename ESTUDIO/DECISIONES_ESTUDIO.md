@@ -140,3 +140,8 @@
 - Qué: Claude deja en Drive (`Código Mafia · Cola de publicación`) una subcarpeta por vídeo con ficha, miniaturas e instrucciones; Christian añade el .mp4 (y las miniaturas de Gemini); Muse programa en Studio, publica el comentario fijado, pone la pantalla final y deja capturas a 24/48 h. Ver `ESTUDIO/FLUJO_MUSE.md`.
 - Por qué: Christian quiere automatizar la subida («quiero automatizar todo entre tú y Muse»). Limitación: el conector de Drive de Claude no sube archivos de más de ~7 MB, así que el vídeo lo sube Christian.
 - Regla que se mantiene: un vídeo pasa a «programado» solo con confirmación (HECHO.txt de Muse o captura de Christian).
+
+### D-ESTUDIO-021 — 2026-12-15 — Reels para TikTok e Instagram (decisión de Christian)
+- Qué: además del vídeo largo de YouTube, Claude prepara Reels verticales para TikTok e Instagram y los deja en Drive (`04 · Reels` / `03 · TikTok` del canal) con su texto; Muse los publica.
+- Alcance: TikTok e Instagram. **YouTube sigue sin Shorts** (D-ESTUDIO-005 se mantiene para YouTube salvo que Christian diga lo contrario).
+- Sustituye en parte a: D-ESTUDIO-005 («solo vídeos largos; no se hacen Shorts»), que ya no aplica a TikTok/Instagram.
