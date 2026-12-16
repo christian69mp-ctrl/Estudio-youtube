@@ -7,9 +7,9 @@ PERFILES
 - Instagram: @laruletacaliente
 (Mismo archivo para los dos.)
 
-FECHA Y HORA (Europe/Madrid) — PROPUESTA, la confirma Christian
-- TikTok: jueves 17-12-2026 a las 22:00
-- Instagram (Reel): jueves 17-12-2026 a las 22:15
+FECHA Y HORA (Europe/Madrid) — fijada por Christian (16/12): todo empieza el miércoles 16-12 a las 19:00
+- TikTok: miércoles 16-12-2026 a las 19:00
+- Instagram (Reel): miércoles 16-12-2026 a las 19:00
 
 ARCHIVO DE VÍDEO
 - ruleta_01_gira.mp4 · vertical 1080x1920 · 16 s · música y efectos ya incluidos (no añadir música de la app).

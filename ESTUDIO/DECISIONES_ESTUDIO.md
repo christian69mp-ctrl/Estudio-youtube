@@ -167,3 +167,9 @@
 - Qué: (1) hoy se deja en Drive un vertical de prueba por perfil, con ficha, para que Muse lo programe tras el ok de Christian; si no existe, se produce. (2) Los largos de YouTube los sube Christian el 17/12 desde el PC en privado a Studio y Muse los configura. (3) Si la prueba sale bien, un vertical diario por perfil.
 - Quién hace cada vertical: Aviación (TikTok @jageraviacion + IG @jager_aviacion) y La Ruleta Caliente (@laruletacaliente ×2) → chat Operaciones Muse. Stickman → su chat (10 ya hechos). Oficina 3D · Personal (@elputojager + @elputochriis) → chat de la oficina (10 reels ya hechos, carpeta «Reels oficina»).
 - [PENDIENTE] «para cada canal»: si incluye Shorts en los canales de YouTube que no son Stickman, choca con D-ESTUDIO-005; se pregunta antes de hacerlos.
+
+### D-ESTUDIO-026 — 2026-12-16 — Las subidas empiezan el miércoles 16/12 a las 19:00; los verticales de la web, desde Operaciones Muse
+- Estado: aprobada (Christian: «Tú desde aquí, y todo debe empezar a subirse miércoles a las 19»).
+- Qué: (1) la prueba de verticales arranca hoy, miércoles 16/12 a las 19:00 (Europe/Madrid); fichas y carpetas de Drive actualizadas. (2) Los verticales de La Ruleta Caliente los hace el chat Operaciones Muse, no el chat «Página web de videochat».
+- Sustituye a: las horas propuestas del jueves 17/12 (D-ESTUDIO-025).
+- [PENDIENTE] si «todo» incluye que los largos de YouTube empiecen hoy, en vez de en enero (D-ESTUDIO-018).
