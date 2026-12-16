@@ -25,3 +25,8 @@ Actualizado: 2026-10-23
 - Bloqueos: créditos de ElevenLabs (CM los gasta también); conector de ElevenLabs sin permiso para consultar el saldo; voz del canal por elegir (Javier era de Pixelido).
 - Tema elegido: Erebus (JA-I005) → `VIDEOS/2026-12-06_air-new-zealand-901-erebus/`, guion v1 escrito. Voz: Pepe García (D-VOZ-JA).
 - 07/12: **Erebus v2 aprobado → listo** (reserva para enero de 2027). Pendiente: miniaturas (prompt en `MINIATURAS/PROMPT_GEMINI.txt`) y fecha. Siguiente: próximo vídeo del canal aplicando D-MONTAJE-JA-2 y -3.
+
+## 2026-12-16 — Verticales TikTok/IG (chat Operaciones Muse)
+- Serie Erebus en vertical, un vídeo al día a las 19:00 (@jageraviacion + @jager_aviacion): 01 gancho (16/12) · 02 El avión no falló (17/12) · 03 La corrección de madrugada (18/12) · 04 Whiteout (19/12) · 05 Seis segundos (20/12) · 06 Letanía de mentiras (21/12).
+- Código: `VIDEOS/2026-12-06_air-new-zealand-901-erebus/VERTICAL/` (montar_vertical.py, montar_verticales.py). Fichas en `VERTICAL/FICHAS/`.
+- Siguiente tanda (22/12 →): de MH370 cuando esté producido, o de otro vídeo del canal.
