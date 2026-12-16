@@ -44,3 +44,9 @@ Todo el paquete visual y sonoro es nuevo (D-ESTUDIO-020): cartas aeronáuticas c
 - Render v2 terminado (07/12): `MONTAJE/SALIDA/erebus_montaje.mp4` (14:16, 1080p; la v1 queda como `erebus_montaje_v1.mp4`, fuera de git). Voz comprobada en el vídeo final en tres puntos (0:20, 7:00, 13:10): correcta y en su sitio. **Enviado a Christian.**
 - Siguiente paso: valoración de Christian de la v2; miniaturas (Gemini); con su visto bueno, estado `listo` (reserva para enero de 2027).
 - **07/12: v2 aprobada por Christian** → estado `listo`. Para los siguientes: D-MONTAJE-JA-3 (ninguna pantalla de código quieta más de 3–4 s).
+
+## Vertical 01 para TikTok/Instagram (16/12/2026, chat Operaciones Muse)
+- `VERTICAL/montar_vertical.py`: gancho 0–43,4 s («…acusó a la aerolínea de mentir») en 9:16, con título, subtítulos palabra a palabra (B612, palabra activa en ámbar) y cierre «¿Quién tenía razón?» → `VERTICAL/SALIDA/aviacion_01_erebus.mp4` (47 s, 4,3 MB; no va a git).
+- Para renderizar solo el gancho se descargaron las piezas de Pixabay de ese tramo. Las fotos de Pixabay (`/get/`) dieron 429 de Cloudflare durante un rato. Dos piezas sin restaurar (px32975, px142647) se sustituyeron **solo en el vertical** por fotos de la Antártida del propio catálogo (pf17129…). El montaje largo no cambia.
+- Ojo: `pixabay.py restaurar` borra la entrada del catálogo antes de bajar; si la descarga falla, el catálogo pierde la entrada. Se restauró desde git. Mejora pendiente: no tocar el catálogo hasta que la descarga termine bien.
+- Drive: Jager Aviación › 01 · Cola de publicación › «1 · Erebus (vertical) · jue 17-12 19h» (MP4 + ficha). Propuesta: jue 17/12, TikTok 19:00 · IG 19:15. Pendiente del ok de Christian.

@@ -156,3 +156,14 @@
 - Límite: el chat de Código Mafia sigue siendo solo de Código Mafia (D-ESTUDIO-018).
 - Sustituye a: CLAUDE.md §0 «exclusivamente canales de YouTube».
 - Pendiente: crear `CANALES/la-ruleta-caliente/` y `CANALES/oficina-3d-personal/` (IDENTIDAD, ESTADO_ACTUAL…) desde el chat que los lleve.
+
+### D-ESTUDIO-024 — 2026-12-16 — Jager Stickman: Shorts en YouTube y Reels en Instagram; sin TikTok (decisión de Christian)
+- Estado: aprobada (Christian, chat Operaciones Muse: «no hay TikTok para Stickman […] solo YouTube Shorts y Reels para Instagram»).
+- Qué: los verticales de Jager Stickman van a YouTube Shorts (@JagerStickman) y a Instagram Reels (@jagerstickman). No hay TikTok de Stickman; Jager (Muse) ya lo sabe y no usa las horas de TikTok de sus fichas.
+- Sustituye en parte a: D-ESTUDIO-005 (sin Shorts en YouTube) **solo para Jager Stickman**. Para los demás canales de YouTube sigue sin haber Shorts.
+
+### D-ESTUDIO-025 — 2026-12-16 — Prueba de verticales ya; largos mañana; si funciona, un vertical al día por perfil (decisión de Christian)
+- Estado: aprobada (Christian: «el contenido en vertical lo vamos a dejar ahora preparado para realizar una prueba en cada perfil o canal. Y si funciona, haremos un contenido vertical para cada día, para cada canal y perfil»).
+- Qué: (1) hoy se deja en Drive un vertical de prueba por perfil, con ficha, para que Muse lo programe tras el ok de Christian; si no existe, se produce. (2) Los largos de YouTube los sube Christian el 17/12 desde el PC en privado a Studio y Muse los configura. (3) Si la prueba sale bien, un vertical diario por perfil.
+- Quién hace cada vertical: Aviación (TikTok @jageraviacion + IG @jager_aviacion) y La Ruleta Caliente (@laruletacaliente ×2) → chat Operaciones Muse. Stickman → su chat (10 ya hechos). Oficina 3D · Personal (@elputojager + @elputochriis) → chat de la oficina (10 reels ya hechos, carpeta «Reels oficina»).
+- [PENDIENTE] «para cada canal»: si incluye Shorts en los canales de YouTube que no son Stickman, choca con D-ESTUDIO-005; se pregunta antes de hacerlos.

@@ -96,3 +96,10 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 - 15/12: Muse creó «Canales · Oficina Jager» en Drive; cola de Código Mafia movida allí. Reels TikTok/IG aprobados por Christian (D-ESTUDIO-021). Pendiente: Christian sube los 4 .mp4 largos (Claude no puede subir > 7 MB); Claude prepara Reels.
 - 15/12 21:13 (revisión programada): los 4 .mp4 largos ya están en Drive › Código Mafia › 02 · YouTube (subidos por Christian/Jager a las 21:09–21:12). Aún sin HECHO.txt de Jager ni capturas de métricas; ninguna orden creada. Notas de GitHub en las carpetas de vídeo renombradas como OBSOLETO.
 - 16/12: creado el chat «Operaciones Muse · Oficina Jager» (session_015JFJBADpqTkyW8MBA2NBnS) para la prueba de los demás canales, la web y lo personal.
+
+## 2026-12-16 — Chat Operaciones Muse: prueba de verticales
+- Christian: los largos de YouTube los sube él el 17/12 desde el PC (privado en Studio; Muse configura). Ahora, un vertical de prueba por perfil; si funciona, un vertical al día por perfil (D-ESTUDIO-025). Stickman: Shorts + Reels IG, sin TikTok (D-ESTUDIO-024).
+- Hecho y subido a Drive (MP4 + ficha): Aviación «Erebus» (TikTok+IG, jue 17/12 19:00/19:15) y La Ruleta Caliente «Gira la ruleta» (TikTok+IG, jue 17/12 22:00/22:15). Orden para Jager: `00 · Órdenes… › ORDEN_2026-12-16_prueba-verticales.txt`.
+- Stickman: sus verticales ya están en Drive (chat de Stickman). Oficina 3D: 10 reels del chat de la oficina; su cola de Drive está vacía. El vertical de oficina que hice por error, retirado (a la papelera).
+- Creadas `CANALES/la-ruleta-caliente/` y `CANALES/oficina-3d-personal/`.
+- **Siguiente paso concreto:** ok de Christian a las fichas → Muse programa. 17/12: fichas de los 5 largos (Spanair o Erebus, Urquijo, Anillos, Manuscritos; Stickman su chat) cuando Christian confirme qué MP4 sube. 18–19/12: HECHO.txt y capturas a 24/48 h.
