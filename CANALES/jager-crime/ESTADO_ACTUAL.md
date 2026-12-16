@@ -1,6 +1,6 @@
 # ESTADO ACTUAL — Jager Crime
 
-Actualizado: 2026-10-23
+Actualizado: 2026-12-16 (chat propio del canal)
 
 - Situación del canal: **Activo** [DATO CHRISTIAN, 2026-10-22].
 - Proyecto activo: ninguno. Los dos guiones del PED-01 están listos.
@@ -18,3 +18,10 @@ Actualizado: 2026-10-23
 
 ## Bloqueos
 - Sin datos de YouTube Studio (impresiones, CTR, retención, fuentes de tráfico).
+
+## 2026-12-16 — Arranque del chat de HistoriasProhibidas
+- Público (API, 16/12): 193 subs · 33.149 vistas · 37 vídeos. Último largo: «El ASESINO DE LA BARAJA» (29/11): 50 vistas a 17 días. Tor (05/11): 223. Caso Sala (25/10): 31. Viuda Negra sigue en 8.570.
+- Urquijo: guion v1 en Pixelido (PX-01). [PENDIENTE] si existe el MP4 terminado y si es el largo de prueba del 17/12.
+- Cola de Drive (Historias Prohibidas › 01 · Cola de publicación): vacía.
+- Propuesto: guía de estilo diferenciada (`GUIA_ESTILO_PROPUESTA.md`) y siguiente vídeo JC-I003 Puerto Hurraco. **No se produce nada hasta que Christian lo apruebe.**
+- Publicación de largos de producción propia: desde enero de 2027 (D-ESTUDIO-018), salvo que Christian diga otra cosa.

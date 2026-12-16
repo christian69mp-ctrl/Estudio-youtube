@@ -46,3 +46,10 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Ganadoras (API, 30/11): Viuda Negra «TODO ERA MENTIRA» (8.570), La España Maldita «NADIE HABLÓ» (3.143), Rosa Peral «¿QUIÉN EMPEZÓ?» (554), Alcalá «NADIE LO SABÍA» (416).
 - Patrón: **rostro humano grande** (expresivo, inquietante o engañosamente amable) ocupando un lado; escena española reconocible al fondo (pueblo, coche quemado, arcón); frase de 2–3 palabras sobre **secreto, mentira o silencio** («TODO ERA MENTIRA», «NADIE HABLÓ», «NADIE LO SABÍA»), en blanco + amarillo/rojo, tipografía gruesa algo desgastada. Rostros siempre ficticios cuando se trata de personas reales (no imitar al autor ni a víctimas).
 - Sustituye a: miniaturas tipo Código Mafia propuestas para la baraja («54 DÍAS», «SU FIRMA»).
+
+### D-ESTILO-HP — 2026-12-16 — Guía de estilo diferenciada de Código Mafia
+- Estado: **propuesta** (pendiente de Christian).
+- Qué: identidad «El expediente» (`GUIA_ESTILO_PROPUESTA.md`): voz femenina, paleta papel/sepia/rojo lacre sin amarillo, serif + máquina de escribir, croquis a tinta, hemeroteca recreada, pestañas de archivo, módulo `estilo_hp.py`. Ajusta D-MINI-JC: fuera el amarillo y el panel lateral.
+- Por qué: regla de Christian (16/12) de que el canal no se parezca a ningún otro; D-MINI-JC compartía amarillo y fórmula con Código Mafia. Voz Berto (D-ESTUDIO-007) era de Pixelido, que ya no produce para este canal (D-ESTUDIO-011).
+- Sustituiría a: D-MINI-JC (en color y composición) y a la voz Berto de D-ESTUDIO-007 para este canal.
+- Alcance: canal.
