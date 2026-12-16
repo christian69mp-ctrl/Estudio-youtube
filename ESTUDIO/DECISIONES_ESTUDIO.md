@@ -173,3 +173,15 @@
 - Qué: (1) la prueba de verticales arranca hoy, miércoles 16/12 a las 19:00 (Europe/Madrid); fichas y carpetas de Drive actualizadas. (2) Los verticales de La Ruleta Caliente los hace el chat Operaciones Muse, no el chat «Página web de videochat».
 - Sustituye a: las horas propuestas del jueves 17/12 (D-ESTUDIO-025).
 - [PENDIENTE] si «todo» incluye que los largos de YouTube empiecen hoy, en vez de en enero (D-ESTUDIO-018).
+
+### D-ESTUDIO-027 — 2026-12-16 — Todo el contenido vertical se hace en el chat Operaciones Muse; los largos, en el chat de cada canal
+- Estado: aprobada (Christian: «en este chat generaremos todo el contenido en vertical de todos los canales y perfiles. Y los vídeos largos se generarán en el chat de cada canal correspondiente»).
+- Qué: el chat Operaciones Muse produce y deja en Drive (con ficha y orden para Muse) todos los verticales:
+  - Jager Aviación: TikTok @jageraviacion e IG @jager_aviacion.
+  - La Ruleta Caliente: TikTok e IG @laruletacaliente (vídeos y fotos).
+  - Oficina 3D · Personal: TikTok @elputojager e IG @elputochriis.
+  - Jager Stickman: YouTube Shorts @JagerStickman e IG @jagerstickman (sin TikTok, D-ESTUDIO-024).
+  Los chats de cada canal hacen solo los largos de YouTube.
+- Límites que siguen vigentes: sin Shorts en los canales de YouTube que no son Stickman (D-ESTUDIO-005). Código Mafia no tiene TikTok ni IG, así que no lleva verticales (D-ESTUDIO-022).
+- Lo ya entregado por otros chats se mantiene: Stickman (su cola en Drive) y los 10 reels de la oficina (hasta el 25/12). Desde la siguiente tanda, los hace este chat.
+- Sustituye en parte a: D-ESTUDIO-011 («Jager Stickman se gestiona en su propio chat»), solo en lo vertical; y a D-001 de oficina-3d-personal (la producción de reels pasa a este chat).
