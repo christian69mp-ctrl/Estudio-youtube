@@ -150,3 +150,9 @@
 - Qué: el megaprompt de Christian se guarda en `ESTUDIO/PROTOCOLO_MUSE.md` y se enlaza desde `CLAUDE.md` §5 para todos los chats. Fichas con canal y @usuario, audiencia y demás campos del formato.
 - Corrige: D-ESTUDIO-021 en lo que toca a Código Mafia (no tiene TikTok ni Instagram: no se hacen Reels de Código Mafia).
 - Pendiente de Christian: si La Ruleta Caliente y «Oficina 3D · Personal» entran en este estudio (choca con CLAUDE.md §0) y qué chat hace la prueba de los demás canales (D-ESTUDIO-018).
+
+### D-ESTUDIO-023 — 2026-12-16 — El estudio también lleva la web y el contenido personal (decisión de Christian)
+- Qué: el ámbito (CLAUDE.md §0) pasa de «solo canales de YouTube» a todo el contenido de Christian: canales de YouTube, perfiles de TikTok/Instagram, la web La Ruleta Caliente y «Oficina 3D · Personal». Cada uno, proyecto separado.
+- Límite: el chat de Código Mafia sigue siendo solo de Código Mafia (D-ESTUDIO-018).
+- Sustituye a: CLAUDE.md §0 «exclusivamente canales de YouTube».
+- Pendiente: crear `CANALES/la-ruleta-caliente/` y `CANALES/oficina-3d-personal/` (IDENTIDAD, ESTADO_ACTUAL…) desde el chat que los lleve.

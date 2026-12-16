@@ -4,7 +4,8 @@
 
 ## 0. Ámbito
 
-Este repositorio es **exclusivamente** el centro de operaciones de los canales de YouTube de Christian. No contiene ni debe contener material de otros proyectos.
+Este repositorio es el centro de operaciones del contenido de Christian (D-ESTUDIO-023, 16/12/2026): sus canales de YouTube, sus perfiles de TikTok e Instagram, la web **La Ruleta Caliente** (solo contenido promocional apto para plataformas; servicio 18+) y el contenido **Oficina 3D · Personal** (@elputojager / @elputochriis). No contiene material de otros proyectos.
+Cada uno es un proyecto separado (§4). Publicación con Muse: `ESTUDIO/PROTOCOLO_MUSE.md`.
 
 - `ESTUDIO/`: visión de conjunto, protocolos, calendario, bandeja y estado de sesión.
 - `CANALES/[id]/`: identidad, estrategia, estilo, estado, ideas, aprendizajes, decisiones, métricas y proyectos de vídeo de cada canal.

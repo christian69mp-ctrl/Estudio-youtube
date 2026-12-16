@@ -123,3 +123,7 @@ Mantener todo ordenado, sin mezclar canales, trabajando profesionalmente, y mone
 5. **Paso 4 (YouTube):** Christian sube el vídeo en privado a Studio y Jager configura. Sustituye a la idea de que Jager suba el MP4 desde Drive.
 6. **Límite técnico de Claude:** solo puede subir a Drive archivos de hasta ~7 MB; los MP4 largos se envían por el chat y Christian los sube (ESTUDIO/FLUJO_MUSE.md).
 7. **Fichas:** desde ahora incluyen «Canal exacto (nombre y @usuario)» y «Audiencia: no es para niños», además de lo que ya llevaban.
+
+### Resolución de Christian (16/12/2026)
+- Nota 1: **la web y lo personal entran en el estudio** (D-ESTUDIO-023; CLAUDE.md §0 actualizado).
+- Nota 2: **el chat de Código Mafia es solo para Código Mafia.** Los demás canales, la web y lo personal se llevan en sus propios chats (o en «Operaciones Muse»).
