@@ -102,4 +102,5 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 - Hecho y subido a Drive (MP4 + ficha): Aviación «Erebus» y La Ruleta Caliente «Gira la ruleta» (TikTok+IG, mié 16/12 19:00, D-ESTUDIO-026). Orden para Jager: `00 · Órdenes… › ORDEN_2026-12-16_prueba-verticales.txt`.
 - Stickman: sus verticales ya están en Drive (chat de Stickman). Oficina 3D: 10 reels del chat de la oficina; su cola de Drive está vacía. El vertical de oficina que hice por error, retirado (a la papelera).
 - Creadas `CANALES/la-ruleta-caliente/` y `CANALES/oficina-3d-personal/`.
-- **Siguiente paso concreto:** ok de Christian a las fichas → Muse programa. 17/12: fichas de los 5 largos (Spanair o Erebus, Urquijo, Anillos, Manuscritos; Stickman su chat) cuando Christian confirme qué MP4 sube. 18–19/12: HECHO.txt y capturas a 24/48 h.
+- 16/12 01:50: Oficina 3D, reels 1–5 en la cola (uno al día 16–20/12 a las 19:00). Orden única para Muse: ORDEN_2026-12-16_programar-verticales.txt (solo verticales: Aviación, Ruleta, Oficina, Stickman).
+- **Siguiente paso concreto:** el «APROBADO» de Christian a Muse → Muse programa. 17/12: fichas de los 5 largos (Spanair o Erebus, Urquijo, Anillos, Manuscritos; Stickman su chat) cuando Christian confirme qué MP4 sube. 18–19/12: HECHO.txt y capturas a 24/48 h.
