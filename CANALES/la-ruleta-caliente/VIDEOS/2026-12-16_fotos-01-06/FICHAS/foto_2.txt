@@ -10,21 +10,23 @@ FECHA Y HORA (Europe/Madrid)
 - TikTok: viernes 18-12-2026 a las 13:00
 - Instagram: viernes 18-12-2026 a las 13:00
 
-ARCHIVO
-- foto_2.jpg (en esta carpeta; original de Christian: IMG_4087). Formato vertical; en Instagram, publicar a 4:5 sin cortar los botones «Siguiente»/«Parar».
+ARCHIVOS (en esta carpeta)
+- TikTok: foto_2_tiktok.jpg (vertical completa).
+- Instagram: foto_2_instagram.jpg (ya recortada a 4:5; publicar sin volver a recortar).
+(Origen: IMG_4088 de Christian, ampliada por Claude.)
 
 CAPTION TIKTOK (copiar exacto)
-A veces te toca un dúo. Gira y descúbrelo. Solo mayores de 18. Imagen ilustrativa creada con IA. Web en el perfil.
+Sé amable: aquí las burlas y el acoso están prohibidos. Solo mayores de 18. Imagen ilustrativa creada con IA. Web en el perfil.
 #laruletacaliente #videochat #mayoresde18
 
 CAPTION INSTAGRAM (copiar exacto)
-A veces te toca un dúo. Gira y descúbrelo. Solo mayores de 18. Imagen ilustrativa creada con IA. Enlace en la bio.
+Sé amable: aquí las burlas y el acoso están prohibidos. Solo mayores de 18. Imagen ilustrativa creada con IA. Enlace en la bio.
 #laruletacaliente #videochat #mayoresde18
 
 AJUSTES
 - Personas generadas con IA: activar la etiqueta de IA en TikTok («Contenido generado por IA») y en Instagram («Hecho con IA»). Obligatorio.
 - Sin menciones ni ubicación. Comentarios activados.
-- Comentario fijado (en los dos): «¿Mejor uno o un dúo?»
+- Comentario fijado (en los dos): «Buen rollo siempre.»
 
 AVISO
 Si TikTok o Instagram limitan o retiran esta foto o cualquier publicación de La Ruleta Caliente, no se publican las siguientes: Jager avisa a Christian.

@@ -14,4 +14,5 @@ Actualizado: 2026-12-16
 
 - Código: `VIDEOS/2026-12-16_verticales-02-07/MONTAJE/montar.py` (reutiliza el estilo del 01). Fichas en `VIDEOS/2026-12-16_verticales-02-07/FICHAS/`.
 - Regla: si TikTok o IG limitan o retiran alguno, se para la serie y se habla con Christian.
+- Fotos (personas con IA, etiqueta obligatoria): F1–F5, del 17 al 21/12 a las 13:00 (`VIDEOS/2026-12-16_fotos-01-06/`; orden ORDEN_2026-12-16_ruleta-fotos). IMG_4087 descartada (maqueta rota).
 - Siguiente: ver cómo funciona el 01 (24/48 h) antes de la siguiente tanda (23/12 en adelante).
