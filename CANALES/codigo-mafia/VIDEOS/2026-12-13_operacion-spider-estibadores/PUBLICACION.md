@@ -1,5 +1,5 @@
 # PUBLICACIÓN — Operación Spider (CM-I024)
-Estado: **listo**. No publicado ni programado. Fecha propuesta: mar 15/12, 19:00 [pendiente de Christian].
+Estado: **programado** (HECHO.txt de Jager, 15/12 21:17): https://youtu.be/6goC_-DVr_8 · 16/12/2026 19:00 · A/B con G1 y G2 · lista Mafias en España · pantalla final Policía antidroga. Publicación a las 19:00 [PENDIENTE de confirmar con captura].
 Fecha planificada (D-CAL-DIC v2, 15/12): **mié 16/12/2026, 19:00**. Pasa a «programado» cuando Christian lo programe en Studio.
 
 **Vídeo:** `MONTAJE/SALIDA/operacion_spider_montaje.mp4` (no va a git; se regenera con `montar.py`).
