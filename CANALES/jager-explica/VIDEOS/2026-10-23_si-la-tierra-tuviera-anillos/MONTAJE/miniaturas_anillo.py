@@ -48,9 +48,9 @@ else:
     poly=[(0,0),(826,0),(826,300),(790,260),(745,240),(700,262),(655,262),(610,300),(560,292),(545,300),(505,345),(450,400),(412,405),(330,320),(262,262),(240,245),(160,205),(60,175),(0,195)]
     m=Image.new('L',(W,H),0); ImageDraw.Draw(m).polygon(poly,fill=255); cielo=np.array(m.filter(ImageFilter.GaussianBlur(2)))/255
     xs=np.arange(W); fade=np.clip((xs-150)/140,0,1)*np.clip((826-xs)/70,0,1); cielo*=fade[None,:]
-    arco=capa_anillo(520,1180,1230,1390,0.8,7,(255,245,225),0.95)
+    arco=capa_anillo(520,1180,1230,1390,0.8,7,(255,250,235),1.0)
     a=np.array(arco).astype(float); a[...,3]*=cielo; arco=Image.fromarray(a.astype(np.uint8),'RGBA')
-    im=Image.fromarray((arr*0.82).astype(np.uint8)).convert('RGBA')
+    im=Image.fromarray((arr*0.62).astype(np.uint8)).convert('RGBA')
     im.alpha_composite(arco.filter(ImageFilter.GaussianBlur(1.2)))
-    g=arco.filter(ImageFilter.GaussianBlur(18)); im.alpha_composite(Image.blend(Image.new('RGBA',(W,H),(0,0,0,0)),g,0.6))
+    g=arco.filter(ImageFilter.GaussianBlur(18)); im.alpha_composite(Image.blend(Image.new("RGBA",(W,H),(0,0,0,0)),g,0.9))
     im=im.convert('RGB'); texto(im,'¿DESDE ESPAÑA?',150,(40,520)); im.save('mini_B_desde_espana.jpg',quality=93)

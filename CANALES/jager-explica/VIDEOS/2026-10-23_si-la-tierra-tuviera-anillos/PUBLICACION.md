@@ -57,3 +57,9 @@ Las imágenes son recreaciones ilustrativas. La parte especulativa del vídeo se
 ## Comprobación de datos (bloques «esto es ciencia» del vídeo)
 - Monash 2024 (466 millones de años, 21 cráteres a menos de 30° del ecuador, hipótesis): verificado el 23/10 (`INVESTIGACION.md`). Hoy no se ha podido volver a abrir la fuente porque el entorno no tiene acceso a esa web.
 - Fallos de pronunciación de la voz de Pixelido, que no cambian los datos: «Christian Higgens» (Huygens), «límite de Rch» (Roche), «Monch» (Monash), «búos» (búhos), y «los anillos de Saturno podrían ser eternos», cuando la idea es lo contrario. Christian decide si se quedan así.
+
+## Revisión de enganche (D-ESTUDIO-029, 17/12)
+- **Título + miniatura, una sola promesa:** el título hace la pregunta «¿y si…?» (con las palabras que se buscan). Las miniaturas añaden el conflicto, sin repetir el título: A «¿YA PASÓ?» (insinúa la hipótesis de Monash) y B «¿DESDE ESPAÑA?» (cómo se vería encima de tu casa). Título sin cambios. [INTERPRETACIÓN] Meter la cifra «466 millones» en el título lo convertiría en otra promesa (ciencia real, no «¿y si…?»), y el vídeo es sobre todo especulación.
+- **Miniatura B corregida (17/12):** escena más oscura y anillo más brillante, para que haya un solo foco a tamaño de móvil.
+- **Primeros 30 s del borrador (no se vuelve a montar):** arranca con la escena del anillo sobre España y la pregunta en la primera frase. La bienvenida va hacia el minuto 1, en una frase. Suscripción hacia el minuto 6, unida a un bucle abierto («ahora vamos a imaginar…»). Pregunta para comentar a mitad del vídeo, que el comentario fijado repite. Cumple con el protocolo, salvo la bienvenida, que va antes del 1:30.
+- Mejora aplicada respecto a la anterior (Roma): título con las palabras que se buscan desde el principio y A/B de 2 miniaturas.
