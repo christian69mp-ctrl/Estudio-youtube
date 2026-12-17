@@ -7,3 +7,4 @@ Actualizado: 2026-12-16
 - Las 5 carpetas duplicadas que creó Claude están en la papelera.
 - Antes de programar, Christian revisa las NOTAS de los reels 4 (valoración en euros), 5 (foto real suya) y 10 (mejor con comentarios reales).
 - Orden para Muse: `00 · Órdenes… › ORDEN_2026-12-16_programar-verticales.txt`.
+- 17/12: reel 11 «Especial Navidad» (44 s) del chat de la oficina, sáb 26/12 a las 19:00; orden ORDEN_2026-12-17_oficina-11-especial-navidad. Pendiente de ese chat: el vídeo «mientras duermo» (esperando a que se recarguen los créditos de ElevenLabs).
