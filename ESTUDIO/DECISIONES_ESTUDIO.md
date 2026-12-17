@@ -192,3 +192,8 @@
 - Sustituye a: D-ESTUDIO-016 y D-ESTUDIO-018 en lo de «los demás canales publican desde enero».
 - Prompts de cada chat: `ESTUDIO/PROMPTS_CHATS_2026-12-17.md` (versiones completas para pegar en `ESTUDIO/PROMPTS_CHATS/`). Se crean chats nuevos para Jager Explica y Archivos Sagrados.
 - Avisos que hay que aclarar con Christian: noticias aprobadas o no (los documentos de Jager se contradicen); no reutilizar guiones ya publicados (baraja, Roma, Arca); TikTok de La Ruleta Caliente parado por la advertencia del 17/12.
+
+### D-ESTUDIO-029 — 2026-12-17 — Enganchar a la audiencia es la prioridad n.º 1 en todos los canales y perfiles
+- Estado: aprobada (Christian: «Tenemos que ir mejorando todo lo que no hacemos bien y que se vea una mejora en los vídeos, en todos los canales y perfiles. Debemos ir mejorando ya y enganchando a la audiencia. Es lo más importante»).
+- Qué: reglas comunes en `ESTUDIO/PROTOCOLO_ENGANCHE.md` (segundo 0 en verticales, primeros 30 s y conversión en largos, medición a las 24 y 48 h y una «mejora aplicada» por pieza). Cada chat lo aplica en su canal sin mezclar estilos (D-ESTUDIO-020).
+- No se prometen cifras (CLAUDE.md §1): se miden y se mejoran.

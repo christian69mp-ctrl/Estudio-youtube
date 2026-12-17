@@ -23,7 +23,7 @@ Entrega de cada vídeo: una carpeta propia en la «01 · Cola de publicación» 
 - 2 miniaturas para «Probar y comparar».
 Si el borrador YA está subido a YouTube Studio, solo hace falta la ficha y las miniaturas: no se vuelve a montar.
 Nada se publica sin el «APROBADO» de Christian. Jager (Muse) programa exactamente lo que pone la ficha. No inventes datos: verifica cada noticia en su fuente y enlaza las fuentes en la descripción.
-Retención (D-ESTUDIO-019): curva plana hasta el 1:30 y sin caídas bruscas. Estilo de montaje y voz propios de tu canal (D-ESTUDIO-020).
+PRIORIDAD N.º 1, ENGANCHE (D-ESTUDIO-029): aplica ESTUDIO/PROTOCOLO_ENGANCHE.md en cada pieza y apunta la «mejora aplicada respecto a la anterior». Retención (D-ESTUDIO-019): curva plana hasta el 1:30 y sin caídas bruscas. Estilo de montaje y voz propios de tu canal (D-ESTUDIO-020).
 ElevenLabs puede estar sin créditos: comprueba el saldo antes de grabar. Si no llega, deja el guion aprobado y avisa.
 Git: haz git pull --rebase antes de cada push y toca solo los archivos de tu canal y tu entrada en ESTUDIO/ESTADO_SESION.md.
 Cuando termines cada cosa, avisa al chat «Operaciones Muse» (session_015JFJBADpqTkyW8MBA2NBnS) con send_message, para que deje la orden a Jager.
