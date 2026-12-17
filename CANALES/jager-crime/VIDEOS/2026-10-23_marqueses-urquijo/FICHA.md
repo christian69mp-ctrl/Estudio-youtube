@@ -19,3 +19,4 @@
 - 2026-10-23 — guion v1 + LOCUCION_EDITOR.txt.
 
 - 2026-10-31: enviado a Pixelido en el pedido PX-01 (estado: en producción, fase guion).
+- 2026-12-17: el vídeo existe (Pixelido, `01_Urquijo.mp4`) y está como borrador «01 Urquijo» en Studio. Ficha de publicación hecha (`FICHA_PUBLICACION_urquijo.txt`) y subida a Drive › Historias Prohibidas › 01 · Cola › «1 · Urquijo · sáb 19-12 19h», con miniatura A (Pixelido TA-1446). Miniatura B pendiente (Gemini da 429 desde aquí; prompt en la ficha). Fecha propuesta: sáb 19/12 19:00. Pendiente del «APROBADO» de Christian.

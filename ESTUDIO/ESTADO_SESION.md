@@ -116,3 +116,7 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 - Anillos (borrador de Studio «Tierra Anillos Pixelido», 20/12 19:00): ficha en borrador en `CANALES/jager-explica/VIDEOS/2026-10-23_si-la-tierra-tuviera-anillos/PUBLICACION.md` y miniaturas A «¿YA PASÓ?» y B «¿DESDE ESPAÑA?» (Pixabay más anillo dibujado por código; Gemini sigue con error 429). **No está en Drive todavía.**
 - Pendiente de Christian: duración exacta del borrador (para los capítulos), lista de reproducción, visto bueno de las miniaturas; si Lewisuchus está aprobada o no (la orden de Drive de las 20:31 dice que sí; la de las 22:00 dice «sin decidir»); 2 temas largos; estilo de montaje y voz (D-ESTUDIO-020).
 - Bloqueo: este entorno no llega a monash.edu, doi.org, nasa.gov, eso.org ni crossref, así que no puede verificar fuentes científicas nuevas (Lewisuchus).
+
+## 2026-12-17 (noche) — Historias Prohibidas (chat del canal)
+- Ficha de «01 Urquijo» en Drive (Historias Prohibidas › 01 · Cola › «1 · Urquijo · sáb 19-12 19h»): ficha + miniatura A (Pixelido). Miniatura B pendiente: Gemini responde 429; prompt en la ficha para Christian. Sin capítulos (no hay marcas de tiempo del montaje de Pixelido).
+- Propuestos 3 largos nuevos (23, 27 y 30/12): Puerto Hurraco (JC-I003), Fago (JC-I006) y El Arropiero (JC-I007). Pendiente del ok de Christian a cada tema y a la guía de estilo «El expediente».

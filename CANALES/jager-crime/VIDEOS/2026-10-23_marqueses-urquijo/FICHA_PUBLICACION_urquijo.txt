@@ -1,0 +1,58 @@
+FICHA DE PUBLICACIÓN · YouTube · HistoriasProhibidas · «01 Urquijo»
+Preparada por Claude el 17/12/2026. ESTADO: PENDIENTE DEL «APROBADO» DE CHRISTIAN. Sin ese ok no se programa.
+
+CANAL EXACTO: HistoriasProhibidas · @HistoriasProhibidas-s5h
+VÍDEO: el borrador «01 Urquijo» que ya está en YouTube Studio (archivo original 01_Urquijo.mp4, montado por Pixelido). No se vuelve a subir.
+PROGRAMACIÓN: sábado 19/12/2026 a las 19:00 (Europe/Madrid). Visibilidad: programado (nunca público al momento).
+
+MINIATURAS («Probar y comparar»):
+- A: urquijo_miniatura_A_pixelido.jpg (está en esta carpeta).
+- B: urquijo_miniatura_B_otros.jpg. [PENDIENTE] La genera Christian en Gemini con el prompt del final de esta ficha y la deja en esta carpeta.
+- Si el 19/12 a las 18:00 solo está la A, se programa solo con la A y la B se añade a la prueba cuando llegue.
+
+TÍTULO (copiar tal cual):
+Lo CONDENARON por matar a los MARQUESES… ¿pero estaba SOLO? | Caso Urquijo
+
+DESCRIPCIÓN (copiar tal cual, desde la línea siguiente hasta «#truecrime»):
+1 de agosto de 1980. Somosaguas, Madrid. Los marqueses de Urquijo mueren a tiros mientras duermen en su chalet. A la mañana siguiente, según las crónicas del caso, alguien ordena lavar los cuerpos antes de que llegue la policía.
+
+Su yerno, Rafael Escobedo, fue condenado a 53 años de prisión. Pero la sentencia dejó cinco palabras que nadie ha podido borrar: «solo o en compañía de otros». Su mejor amigo huyó a Brasil y nunca fue juzgado. Otro hombre fue condenado por encubrirlo. Y Escobedo murió en prisión en 1988 sin dejar de decir que era inocente.
+
+Reconstruimos el caso separando lo que se demostró, lo que se sospechó y lo que nunca se aclaró. Con respeto a las víctimas, María Lourdes de Urquijo y Manuel de la Sierra.
+
+¿Crees que actuó solo aquella noche? Te leo en los comentarios.
+
+📌 Siguiente caso: La VIUDA NEGRA de VALENCIA → https://youtu.be/X22TEmEPZSs
+
+Fuentes consultadas:
+- Economist & Jurist, «1980: asesinato de los marqueses de Urquijo»: https://www.economistjurist.es/articulos-juridicos-destacados/1980-asesinato-de-los-marqueses-de-urquijo
+- El Debate, «Cinco incógnitas del asesinato de los marqueses de Urquijo» (11/07/2022): https://www.eldebate.com/gente/20220711/cinco-incognitas-asesinato-marqueses-urquijo.html
+- Periódico de Ibiza, muerte de López Roberts (09/06/2014): https://www.periodicodeibiza.es/sucesos/ultimas/2014/06/09/126088/muere-lopez-roberts-encubridor-del-crimen-marqueses-urquijo.html
+
+Las imágenes son recreaciones ilustrativas. Narración con voz sintética.
+
+#casourquijo #truecrime #crimenesdeespaña
+
+ETIQUETAS (copiar tal cual):
+caso urquijo, marqueses de urquijo, crimen de los marqueses de urquijo, rafael escobedo, somosaguas 1980, solo o en compañía de otros, javier anastasio, crimenes de españa, true crime español, casos reales españa, crimen sin resolver, historias prohibidas, documental crimen
+
+CAPÍTULOS: este vídeo NO lleva capítulos (no tengo las marcas de tiempo del montaje de Pixelido y no se ponen a ojo). No añadir capítulos.
+LISTA DE REPRODUCCIÓN: ninguna.
+CONTENIDO ALTERADO O SINTÉTICO / USO DE IA: SÍ (voz generada y escenas recreadas).
+AUDIENCIA: No, no es contenido creado para niños.
+IDIOMA DEL VÍDEO Y DEL TÍTULO: español (España).
+PANTALLA FINAL: vídeo «La VIUDA NEGRA de VALENCIA… La HISTORIA REAL que ATERRORIZÓ a ESPAÑA» (https://youtu.be/X22TEmEPZSs) + botón Suscribirse. (El propio vídeo termina recomendando ese caso.)
+
+COMENTARIO FIJADO (publicar y fijar cuando el vídeo sea público):
+«Solo o en compañía de otros». Más de 40 años después, nadie más ha sido juzgado por aquellos disparos. ¿Crees que Rafi Escobedo actuó solo aquella noche? 👇
+
+MEJORA APLICADA RESPECTO AL ANTERIOR (El asesino de la baraja, 29/11: CTR 2,3 % a las 15 h y 50 visualizaciones a los 17 días):
+- Título con el nombre del caso y una sola contradicción concreta (condena + «¿estaba solo?»), en vez de un relato largo.
+- Pregunta de comentarios en la descripción y repetida en el comentario fijado, la misma que hace el vídeo a mitad.
+- Pantalla final al vídeo del canal con más audiencia (Viuda Negra), que es el que anuncia el propio vídeo.
+- Dos miniaturas en «Probar y comparar» desde el primer minuto.
+- Límite: el montaje es de Pixelido y no se toca. Arranca con el gancho correcto («cinco palabras…»), pero dice «Bienvenido a Historias Prohibidas» antes del minuto y pide la suscripción a mitad del vídeo. Se medirá la retención al 0:30 y al 1:30 y se corregirá en los vídeos propios.
+
+PROMPT PARA LA MINIATURA B (Gemini, copiar tal cual):
+Miniatura de YouTube 16:9, 1280x720, estilo fotografía cinematográfica de true crime español de 1980, grano de película. A la derecha, ocupando casi la mitad de la imagen, el rostro grande de un hombre ficticio de unos 50 años con traje oscuro de los años 80, medio rostro en sombra, mirada seria e inquietante; no se parece a ninguna persona real. A la izquierda, de noche y algo desenfocado, un chalet elegante de las afueras de Madrid con piscina iluminada y una sola ventana encendida en la primera planta; junto a la valla, dos siluetas oscuras de espaldas, una nítida y otra difuminada. Tonos fríos desaturados con un único detalle rojo en la ventana. Arriba a la izquierda, texto enorme ¿Y LOS OTROS? en blanco con la palabra OTROS en amarillo, tipografía muy gruesa algo desgastada, con los dos signos de interrogación. Composición limpia, un solo foco, alto contraste, legible en un móvil pequeño. Sin sangre, sin logotipos, sin más texto.
+Revisión: texto exacto «¿Y LOS OTROS?» con los dos signos; rostro ficticio; sin texto inventado en el fondo; legible en móvil. Nombre del archivo: urquijo_miniatura_B_otros.jpg.
