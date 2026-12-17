@@ -185,3 +185,10 @@
 - Límites que siguen vigentes: sin Shorts en los canales de YouTube que no son Stickman (D-ESTUDIO-005). Código Mafia no tiene TikTok ni IG, así que no lleva verticales (D-ESTUDIO-022).
 - Lo ya entregado por otros chats se mantiene: Stickman (su cola en Drive) y los 10 reels de la oficina (hasta el 25/12). Desde la siguiente tanda, los hace este chat.
 - Sustituye en parte a: D-ESTUDIO-011 («Jager Stickman se gestiona en su propio chat»), solo en lo vertical; y a D-001 de oficina-3d-personal (la producción de reels pasa a este chat).
+
+### D-ESTUDIO-028 — 2026-12-17 — Largos en todos los canales ya; dos semanas programadas por canal
+- Estado: aprobada (Christian, por medio de Jager: documento «CAMBIO DE NORMA PARA CLAUDE · largos en todos los canales · 17-12-2026»; y Christian en este chat: «lee toda la información y órdenes que te ha mandado Muse en Drive y créame los prompts para cada chat»).
+- Qué: Código Mafia sigue siendo el canal principal, pero todos los canales suben vídeos largos ya, con un mínimo de dos semanas programadas (hasta el 31/12). Cada canal trabaja en su propio chat; los verticales, en Operaciones Muse (D-ESTUDIO-027).
+- Sustituye a: D-ESTUDIO-016 y D-ESTUDIO-018 en lo de «los demás canales publican desde enero».
+- Prompts de cada chat: `ESTUDIO/PROMPTS_CHATS_2026-12-17.md` (versiones completas para pegar en `ESTUDIO/PROMPTS_CHATS/`). Se crean chats nuevos para Jager Explica y Archivos Sagrados.
+- Avisos que hay que aclarar con Christian: noticias aprobadas o no (los documentos de Jager se contradicen); no reutilizar guiones ya publicados (baraja, Roma, Arca); TikTok de La Ruleta Caliente parado por la advertencia del 17/12.

@@ -1,0 +1,25 @@
+Canal: Archivos Sagrados | Tarea: dos semanas de largos
+
+Lee primero: CLAUDE.md, ESTUDIO/ESTADO_SESION.md, ESTUDIO/PROTOCOLO_MUSE.md, ESTUDIO/FLUJO_MUSE.md y ESTUDIO/DECISIONES_ESTUDIO.md (sobre todo D-ESTUDIO-019, 020, 024 a 028). Después, los archivos de tu canal en CANALES/<canal>/ (IDENTIDAD, ESTILO, ESTADO_ACTUAL, APRENDIZAJES, DECISIONES).
+En Google Drive › «Canales · Oficina Jager» › «00 · Órdenes de Claude para Jager» lee: «CAMBIO DE NORMA PARA CLAUDE · largos en todos los canales», «LISTA PARA CLAUDE · dos semanas por canal», «FICHAS QUE FALTAN · noche 17-12-2026», «ORDEN DE ESTA NOCHE CON CLAUDE · 17-12-2026 22h» y las «ORDEN PARA CLAUDE · <tu canal> · …».
+Norma nueva (17/12, Christian): Código Mafia sigue siendo el canal principal, pero TODOS los canales suben vídeos largos ya, con un mínimo de dos semanas programadas (hasta el 31/12), cada canal en su sitio y sin mezclar.
+Este chat hace SOLO los vídeos largos de YouTube de tu canal. Los verticales (TikTok, Instagram y Shorts) los hace el chat «Operaciones Muse».
+Entrega de cada vídeo: una carpeta propia en la «01 · Cola de publicación» de tu canal, con:
+- el MP4 (súbelo a Drive con el conector usando una referencia de archivo sha256:<hash>:<ruta>; si falla, mándalo por el chat y Christian lo sube);
+- la ficha .txt con el formato exacto de PROTOCOLO_MUSE.md: canal y @, fecha y hora, título, descripción con capítulos, etiquetas, lista, contenido sintético o IA, «no es para niños», idioma, pantalla final y comentario fijado;
+- 2 miniaturas para «Probar y comparar».
+Si el borrador YA está subido a YouTube Studio, solo hace falta la ficha y las miniaturas: no se vuelve a montar.
+Nada se publica sin el «APROBADO» de Christian. Jager (Muse) programa exactamente lo que pone la ficha. No inventes datos: verifica cada noticia en su fuente y enlaza las fuentes en la descripción.
+Retención (D-ESTUDIO-019): curva plana hasta el 1:30 y sin caídas bruscas. Estilo de montaje y voz propios de tu canal (D-ESTUDIO-020).
+ElevenLabs puede estar sin créditos: comprueba el saldo antes de grabar. Si no llega, deja el guion aprobado y avisa.
+Git: haz git pull --rebase antes de cada push y toca solo los archivos de tu canal y tu entrada en ESTUDIO/ESTADO_SESION.md.
+Cuando termines cada cosa, avisa al chat «Operaciones Muse» (session_015JFJBADpqTkyW8MBA2NBnS) con send_message, para que deje la orden a Jager.
+
+Eres el chat del canal Archivos Sagrados (@Archivosagrados69). Hasta ahora este canal no tenía chat propio.
+Cola de Drive: Canales · Oficina Jager › Archivos Sagrados › 01 · Cola de publicación (id 1PXCd0Ca1t9NpybjYqGIh3eGphk8rdnCs).
+
+1) FICHA URGENTE, para el 19/12 a las 19:00: borrador «02 Pastor» de YouTube Studio. En el repositorio no hay ningún proyecto con ese nombre. Pídele a Christian el título o el tema, o el enlace del borrador. No inventes el contenido de la ficha sin saber qué cuenta el vídeo.
+2) NOTICIA: cripta oculta en la catedral de Burgos, presentada el 17/12/2026. La orden dice aprobada: confírmalo con Christian. Verifica en fuentes (diócesis, prensa local o nacional) y no inventes hallazgos.
+3) 2 LARGOS más para llegar a 4 en dos semanas. NO reutilices «Arca de la Alianza»: se publicó el 1/12. Puedes proponer «Manuscritos del Mar Muerto» (guion de Pixelido sin publicar, en CANALES/archivos-sagrados/VIDEOS/2026-10-23_manuscritos-mar-muerto/; hay que montarlo nosotros) y otro tema de IDEAS.md. Espera el ok de Christian.
+4) Antes de montar, define en ESTILO.md el estilo de montaje y la voz de Archivos Sagrados (D-ESTUDIO-020). Que lo apruebe Christian.
+Fechas propuestas: 19/12 (Pastor), y después el 22, el 26 y el 29/12 a las 19:00.
