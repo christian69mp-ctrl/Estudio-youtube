@@ -17,7 +17,7 @@ ARCHIVO DE VÍDEO
 MINIATURAS — «Probar y comparar»
 - A: pastor_A_2000-anos-ocultos.jpg — jarra de barro rota con un rollo dentro, en una cueva del desierto; texto «2.000 AÑOS OCULTOS» (la aprobada el 23/10, D-ESTUDIO-003).
 - B: pastor_B_se-venden.jpg — recorte de periódico antiguo con el anuncio rodeado en rojo y un rollo encima; texto «SE VENDEN» (es el conflicto con el que arranca el vídeo: el anuncio de 1954)
-- [PENDIENTE] Faltan las imágenes: los prompts están en TITULOS_Y_MINIATURAS.md (A) y en la nota del final (B).
+- Las dos están en esta carpeta: JPG de 1280x720 y de menos de 300 KB. Fondo generado con IA y texto añadido aparte.
 
 TÍTULO (copiar exacto)
 Una PIEDRA en una cueva reveló la BIBLIA de hace 2.000 años
