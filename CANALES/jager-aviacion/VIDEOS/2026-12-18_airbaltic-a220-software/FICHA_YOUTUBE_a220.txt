@@ -1,0 +1,59 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo) — BORRADOR: falta el MP4 (voz bloqueada por falta de créditos de ElevenLabs)
+Proyecto: Jager Aviación — airBaltic A220, el software apagó los dos motores
+Preparado por Claude (chat Jager Aviación) el 18/12/2026. NO programar sin el ok de Christian.
+
+CANAL
+- Jager Aviación · @jageraviacion
+
+FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
+- Martes 29-12-2026 a las 19:00 · PROGRAMADO [propuesta; la confirma Christian]
+
+ARCHIVO DE VÍDEO
+- airbaltic_a220_montaje.mp4 (pendiente)
+
+MINIATURAS — «Probar y comparar»
+- A: «NO FUE EL PILOTO» (bimotor genérico en la pista con los dos motores apagados, sin humo, y código en rojo superpuesto)
+- B: «APAGADOS» (cabina con los dos indicadores de motor a cero)
+
+TÍTULO (copiar exacto)
+Los pilotos NO apagaron los motores: lo hizo el software | airBaltic A220 ✈️
+
+DESCRIPCIÓN (copiar exacta)
+11 de julio de 2021. Un Airbus A220 de airBaltic con 91 personas a bordo aterriza en Copenhague… y sus dos motores se apagan a la vez. Nadie en la cabina los paró.
+
+Cinco años después, el informe final de la Junta de Seguridad del Transporte de Canadá (TSB) explica por qué: un error en el software de los motores había decidido en pleno descenso que los dos estaban fuera de control. Y como los dos llevaban el mismo programa, la redundancia desapareció.
+
+En este vídeo: qué vio el software, por qué los pilotos no podían impedirlo, qué falló en la certificación y cómo se corrigió.
+
+Fuentes:
+· FlightGlobal (12/2026): https://www.flightglobal.com/ops-safety/2026/12/tsb-warns-certification-gaps-missed-a220-dual-engine-shutdown-flaw/
+· AirlineGeeks (16/12/2026): https://airlinegeeks.com/2026/12/16/software-error-shut-down-both-engines-on-airbaltic-a220/
+· Aviacionline: https://www.aviacionline.com/english/accidents-and-incidents/the-software-that-shut-down-both-engines-of-an-airbus-a220-on-landing-passed-certification-with-a-flaw_a6b235827498b8fb200c035cb
+· FlightGlobal (2023): https://www.flightglobal.com/ops-safety/2023/01/revised-software-to-curb-risk-of-a220-dual-engine-shutdown-on-landing/
+
+No hubo heridos. Las animaciones son recreaciones ilustrativas. La voz está generada con inteligencia artificial.
+
+#aviacion #A220 #airBaltic #software #seguridadaerea
+
+(Los capítulos se añaden con los tiempos del montaje.)
+
+ETIQUETAS (copiar exactas)
+airBaltic, A220, Airbus A220, motores apagados, software aviación, TSB Canadá, Copenhague, FADEC, Pratt & Whitney, seguridad aérea, automatización, Jager Aviación
+
+LISTA DE REPRODUCCIÓN
+- Ninguna.
+
+CONTENIDO ALTERADO O SINTÉTICO / USO DE IA
+- Sí (voz generada con IA y recreaciones animadas).
+
+AUDIENCIA
+- No, no es contenido creado para niños.
+
+IDIOMA
+- Español (España).
+
+PANTALLA FINAL
+- Vídeo de Erebus (Air New Zealand 901), que se busca por el título en el canal, + botón Suscribirse.
+
+COMENTARIO FIJADO (publicar a los 10 minutos y fijarlo)
+¿Quién debe tener la última palabra en un avión: el piloto o el ordenador? 👇

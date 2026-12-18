@@ -1,0 +1,23 @@
+[tense] Durante el descenso hacia Copenhague pasa algo completamente normal. El sistema de empuje automático añade algo de potencia. Y poco después, los pilotos llevan las palancas a ralentí.
+
+En ese momento, los motores empiezan a bajar de vueltas. Pero en altura lo hacen más despacio que cerca del suelo. El aire es menos denso y la desaceleración tarda más. Es física, no es un fallo.
+
+El software no lo sabía. Su algoritmo no tenía en cuenta ese efecto de la altitud. Vio que los motores tardaban en responder a la orden de ralentí y concluyó que los dos estaban fuera de control. Los dos a la vez.
+
+Y aquí llega lo peor. Unos segundos después, los motores ya funcionaban perfectamente. Pero la alarma interna del software se quedó enganchada. No se borraba sola. Según el informe, solo se borraba de una manera: apagando el motor. Y ese apagado estaba programado para ocurrir automáticamente en cuanto el avión notara peso sobre las ruedas.
+
+Es decir: en el aire, el avión ya llevaba dentro la orden de apagar sus dos motores al aterrizar.
+
+¿Y los pilotos? El motor izquierdo no les mostró ningún aviso. El derecho sí mostró uno, pero ni el mensaje ni su lista de comprobación decían que el motor se iba a apagar al tocar tierra.
+
+Ahora te pregunto: ¿quién debe tener la última palabra en un avión, el piloto o el ordenador? Déjame tu respuesta en los comentarios. Al final te digo qué piensan los investigadores.
+
+[tense] Pero lo más tenso viene ahora.
+
+El A dos veinte toca tierra en Copenhague. Las ruedas del tren principal se apoyan en la pista. El software detecta peso sobre las ruedas. Y ejecuta lo que llevaba minutos esperando.
+
+Se apagan los dos motores.
+
+El avión sigue rodando, ya sin empuje. Los pilotos pasan a la alimentación eléctrica de emergencia, consiguen sacar el avión de la pista y lo detienen en una calle de rodaje. No hay heridos. Las noventa y una personas a bordo están bien. Al final, el avión llega a la puerta remolcado.
+
+Desde fuera, parecía un incidente menor. Pero sin motores, el avión depende solo de los frenos de las ruedas. En una pista corta o mojada, el margen sería mucho menor. Por eso, mientras se buscaba la solución, Airbus cambió los procedimientos de aterrizaje para reducir el riesgo de salirse de la pista: arrancar el motor auxiliar antes de aterrizar y elegir la pista más larga.

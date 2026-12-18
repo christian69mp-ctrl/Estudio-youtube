@@ -1,18 +1,22 @@
-# GUION v1 — easyJet EZY8083: las alas que no se abrieron (18/12/2026)
+# GUION v2 (gancho de negación, orden viral de Jager del 18/12) — easyJet EZY8083: las alas que no se abrieron (18/12/2026)
 
 Duración prevista: unos 9 minutos (≈1.450 palabras a 165 palabras/min). Voz: Pepe García. Datos: `INVESTIGACION.md`.
 Reglas: PROTOCOLO_ENGANCHE (conflicto en los primeros 30 s y sin bienvenida; suscripción después del 1:30, unida a un bucle abierto; pregunta a mitad y al final) y D-MONTAJE-JA-3 (ninguna pantalla quieta más de 3–4 s).
 
 ## 1 · El aviso (0:00–1:45)
-Martes, quince de diciembre. Diez de la mañana. Un Airbus A319 de easyJet que viene de Londres está a punto de aterrizar en Palma de Mallorca.
+Los flaps NO bajaron.
 
-Y entonces, en la cabina, salta un aviso.
+Un avión de pasajeros, a punto de aterrizar en Palma de Mallorca, con las alas como si siguiera en pleno vuelo de crucero. Y aun así, tenía que aterrizar.
 
-Las alas no están cambiando de forma como deberían. Los flaps, las superficies que todo avión despliega para poder volar despacio antes de tocar tierra, no salen.
+Y los pilotos tomaron una decisión que todavía nadie ha explicado: les ofrecieron la pista más larga del aeropuerto… y eligieron la otra.
+
+Fue el martes quince de diciembre, sobre las diez de la mañana. Un Airbus A319 de easyJet que venía de Londres. Y en la cabina, justo antes de aterrizar, saltó un aviso.
+
+Las alas no estaban cambiando de forma como debían. Los flaps, las superficies que todo avión despliega para poder volar despacio antes de tocar tierra, no salían.
 
 Sin ellos, un avión no puede aterrizar a su velocidad normal. Tiene que llegar a la pista mucho más rápido. Y necesita mucha más pista para frenar.
 
-Lo que pasó en los minutos siguientes se conoce porque los controladores aéreos publicaron después una reconstrucción de la trayectoria del avión. Y en esa historia hay una decisión que nadie ha explicado todavía: a los pilotos les ofrecieron la pista más larga del aeropuerto… y eligieron la otra.
+Lo que pasó en los minutos siguientes se conoce porque los controladores aéreos publicaron después una reconstrucción de la trayectoria del avión.
 
 Al final de este vídeo vas a entender por qué un fallo así, en un aterrizaje, se queda en un susto. Y por qué ese mismo fallo, en un despegue en Madrid en 2008, terminó con ciento cincuenta y cuatro muertos.
 
@@ -51,6 +55,8 @@ Abajo, los controladores avisan a los bomberos del aeropuerto. Los camiones se c
 Y ahora te pregunto: si fueras en ese avión, ¿preferirías que el comandante explicara por megafonía lo que pasa, o no saber nada hasta estar en tierra? Déjamelo en los comentarios.
 
 ## 4 · La pista larga y la pista corta (5:30–7:15)
+Pero lo más raro de esta historia viene ahora.
+
 El aeropuerto de Palma tiene dos pistas paralelas. La 24 derecha mide tres mil doscientos setenta metros. La 24 izquierda, tres mil.
 
 Los controladores ofrecieron primero la 24 derecha, la más larga. Para un avión que va a llegar rápido, parece la elección evidente.
@@ -77,6 +83,8 @@ Es la misma pieza. La misma ala de crucero intentando hacer el trabajo de un ala
 El avión se levantó unos metros, no pudo seguir subiendo y cayó. Murieron ciento cincuenta y cuatro personas. Sobrevivieron dieciocho.
 
 En Palma, el sistema avisó. Los pilotos supieron qué pasaba con el avión todavía en el aire, con combustible, con tiempo para pensar, con controladores despejando el camino y bomberos esperando. Pudieron elegir la velocidad, la pista y el momento.
+
+Si conoces a alguien a quien le da miedo volar, mándale este vídeo: lo que pasó en Palma es justo lo que tiene que pasar cuando algo falla.
 
 En un despegue no hay nada de eso. Si el ala no está preparada, te enteras cuando ya no tienes suelo debajo.
 

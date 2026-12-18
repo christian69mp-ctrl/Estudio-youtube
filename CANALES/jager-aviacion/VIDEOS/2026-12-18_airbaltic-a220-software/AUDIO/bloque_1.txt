@@ -1,0 +1,21 @@
+[dramatically] Los pilotos NO apagaron los motores. Lo hizo el software. [serious]
+
+Un avión con noventa y una personas a bordo acaba de tocar la pista en Copenhague. Y en ese momento, sus dos motores se apagan a la vez. Sin que nadie en la cabina haya tocado nada para pararlos.
+
+Y lo más inquietante: los pilotos no podían evitarlo. El ordenador ya lo había decidido minutos antes, en el aire. Y no se lo dijo a nadie.
+
+Esto pasó el once de julio de dos mil veintiuno. Pero hasta este mes de diciembre, cinco años después, no se ha publicado el informe final que explica por qué. Lo firma la Junta de Seguridad del Transporte de Canadá. Y lo que dice va mucho más allá de un avión.
+
+Porque el problema no fue una pieza rota. Fue una idea equivocada metida dentro del código. Una idea que pasó todas las pruebas de certificación.
+
+Al final de este vídeo vas a entender por qué dos motores, que se supone que son dos seguros independientes, se comportaron como uno solo. Y por qué los investigadores dicen que esto no va solo de este avión.
+
+Si te gusta entender lo que pasa de verdad dentro de una cabina, suscríbete al canal. Ahora vamos al principio: un vuelo corto, rutinario, que nadie a bordo iba a recordar.
+
+[serious] El avión es un Airbus A dos veinte trescientos de /ɛərˈbɔːltɪk/, la aerolínea de Letonia. Un bimotor moderno, de los más nuevos de su tamaño. Sale de Riga con ochenta y seis pasajeros y cinco tripulantes. Destino: Copenhague.
+
+El A dos veinte es un avión muy automatizado. Sus motores, de /præt ənd ˈwɪtni/, no se controlan con cables y palancas mecánicas como los de antes. Cada uno tiene su propio ordenador: un sistema que recibe lo que pide el piloto y decide cuánto combustible inyectar, cómo responder, y qué hacer si algo va mal.
+
+Y una de las cosas que vigila ese ordenador es muy seria: que el motor no se quede acelerado sin control. Un motor que da toda su potencia cuando el piloto le pide ralentí puede sacar a un avión de la pista. Así que el software tiene una protección: si detecta que el motor no obedece, lo marca. Y en el momento adecuado, lo apaga.
+
+Es una buena idea. El problema fue cómo decidía el software que un motor no obedecía.

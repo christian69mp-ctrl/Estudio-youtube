@@ -1,0 +1,13 @@
+PROMPT ÚNICO PARA GEMINI (copiar y pegar entero). Salen 4 miniaturas: 2 de easyJet y 2 de airBaltic A220.
+
+Genera 4 imágenes distintas, cada una en formato horizontal 16:9 (1280x720), como miniaturas de YouTube de un canal de aviación. Estilo: render cinematográfico realista, alto contraste, un único foco dominante, legible en un móvil pequeño. Avión grande y centrado ocupando casi toda la imagen. Texto en la parte de ARRIBA, centrado, en UNA sola línea, letra gruesa sans-serif blanca con contorno negro grueso y la palabra clave en rojo o amarillo. Sin logotipos ni marcas reales, sin rostros reconocibles, sin fuego, sin humo, sin restos, sin víctimas.
+
+IMAGEN 1 (easyJet A): Un avión de pasajeros bimotor de pasillo único tipo Airbus A319, librea genérica blanca con la cola naranja (sin logotipo), en aproximación final sobre el mar con una isla mediterránea al fondo y luz de mañana. El ala se ve limpia, completamente plegada, sin flaps desplegados, y un círculo rojo grueso marca el borde trasero del ala con una flecha roja. Texto arriba: «NO BAJARON» (NO en rojo).
+
+IMAGEN 2 (easyJet B): El mismo avión visto desde la pista, llegando muy rápido y bajo, con el morro alto y líneas de velocidad; a un lado de la pista, dos camiones de bomberos amarillos esperando con las luces encendidas. Texto arriba: «SIN FLAPS» (FLAPS en amarillo).
+
+IMAGEN 3 (A220 A): Un avión de pasajeros bimotor moderno tipo Airbus A220, librea genérica blanca y verde oscuro (sin logotipo), parado sobre una calle de rodaje de un aeropuerto nórdico con cielo gris de verano. Los dos motores apagados, con las palas quietas. Sobre la imagen, líneas de código de ordenador en rojo semitransparente, como un fantasma digital. Texto arriba: «NO FUE EL PILOTO» (PILOTO en rojo).
+
+IMAGEN 4 (A220 B): Primer plano de la pantalla de motores de una cabina moderna de avión, con dos indicadores circulares de motor marcando cero y un mensaje rojo genérico «ENG SHUTDOWN» en la pantalla; manos de piloto desenfocadas en primer término. Texto arriba: «APAGADOS» (en rojo).
+
+Revisión antes de usarlas: que no haya logotipos reales, que el texto sea exacto y legible, que no haya fuego ni humo.

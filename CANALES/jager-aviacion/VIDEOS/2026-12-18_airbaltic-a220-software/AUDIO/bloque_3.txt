@@ -1,0 +1,19 @@
+[serious] Y ahora la pregunta que importa: ¿cómo pueden fallar los dos motores a la vez?
+
+Un bimotor tiene dos motores precisamente para eso: si uno falla, el otro sigue. Es la redundancia, la base de la seguridad aérea.
+
+Pero los dos motores llevaban el mismo software. El mismo algoritmo, con el mismo error. Ante las mismas condiciones, los dos llegaron a la misma conclusión equivocada al mismo tiempo. Dos motores, un solo error.
+
+Según el informe, las normas de certificación trataban cada motor y su software como si fueran independientes. Y las pruebas no reprodujeron algunas condiciones reales, como el efecto de la altitud. La Junta de Canadá dice algo más: que el software se certifica con menos rigor que las piezas físicas.
+
+Si conoces a alguien que trabaja con software, o que piensa que la tecnología siempre sabe lo que hace, mándale este vídeo.
+
+[serious] La solución llegó en forma de actualización. En enero de dos mil veintitrés, la autoridad de aviación de Estados Unidos obligó a instalar una nueva versión del software de los motores con el algoritmo corregido.
+
+Y la Junta de Canadá ha ido más allá. Ha recomendado que las autoridades y los fabricantes preparen una guía nueva: cómo evaluar lo que puede pasarle a un avión cuando falla un sistema automático, y qué información necesitan los pilotos para entenderlo a tiempo.
+
+Esa es la respuesta a la pregunta de antes. Los investigadores no dicen que el ordenador sea el problema. Dicen que el piloto tiene que saber qué va a hacer el ordenador, y por qué. Porque aquel día, en Copenhague, el software decidió por el piloto. Y el piloto no lo sabía.
+
+Los pilotos no apagaron los motores. Ahora ya sabes quién lo hizo.
+
+En el canal tienes otra historia en la que un sistema automático hizo exactamente lo que le habían programado, y eso fue el problema: el vuelo 901 de Air New Zealand. Te lo dejo en pantalla.
