@@ -39,3 +39,8 @@ Muse ha creado `Canales · Oficina Jager` (https://drive.google.com/drive/folder
 
 ## 16/12/2026 — Subida de MP4 a Drive desde Claude
 - El conector de Drive acepta ahora archivos locales por referencia (sha256 + ruta), sin pasar el contenido por el chat. Probado con 2 verticales (3,1 y 4,3 MB). [PENDIENTE] probar con un largo (200–400 MB) antes de dar por cerrado el envío por chat.
+
+## 18/12/2026 — Revisión automática del buzón (Operaciones Muse)
+- Tarea programada «Revisión del buzón de Jager (Operaciones Muse)», id trig_01DqKvJjZfwY9uKRdbJBSfS3. Se ejecuta en el chat Operaciones Muse a las 9:17, 12:17, 15:17, 18:17 y 21:17 (Europe/Madrid).
+- Qué hace: lee lo nuevo de Jager y los HECHO y métricas, reparte cada cosa al chat de su canal, deja las órdenes de las fichas que estén completas y avisa a Christian de lo urgente. No produce ni publica nada (D-ESTUDIO-030).
+- Convive con la tarea diaria de las 21:13 del chat de Código Mafia (trig_01895P2nEFLFVxNxsVooc1u5).
