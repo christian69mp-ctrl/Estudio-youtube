@@ -1,0 +1,37 @@
+No te han robado la tarjeta.
+
+Te han copiado el código de detrás.
+
+El número completo. La fecha de caducidad. Y esos tres números que nunca enseñas a nadie.
+
+Quinientas mil tarjetas, según la propia empresa. Y puede que la tuya sea una de ellas… sin que nadie te lo haya dicho.
+
+Porque el ataque se detectó el treinta de noviembre. Y no se hizo público hasta el catorce de diciembre. Dos semanas.
+
+Hoy te cuento qué pasó, qué se llevaron, por qué hay quien dice que no son quinientas mil sino hasta tres millones… y qué tienes que hacer tú esta misma noche.
+
+Esto es Código Mafia.
+
+Seguramente nunca has oído hablar de Redsys. Y sin embargo, la has usado cientos de veces.
+
+Redsys es la empresa que procesa una enorme parte de los pagos con tarjeta en España. Cuando compras en una tienda online española y te aparece la pantalla para meter los datos de la tarjeta, muchas veces, detrás, está Redsys.
+
+No es un banco. Es la tubería por la que pasa el dinero entre la tienda y tu banco.
+
+Y ahora imagina que alguien consigue mirar dentro de esa tubería. Justo el día en el que más gente compra de todo el año.
+
+Treinta de noviembre de dos mil veintiséis. Cyber Monday. El final del fin de semana del Black Friday.
+
+Ese día, según ha reconocido la propia Redsys, detectó un ciberataque contra su pasarela de comercio electrónico. En concreto, contra determinadas operaciones en las que el cliente teclea a mano los datos de su tarjeta.
+
+¿Qué datos? Según la información publicada: el número completo de la tarjeta, la fecha de caducidad y el código de seguridad. El CVV.
+
+Y aquí quiero pararme un segundo. Porque con esos tres datos se puede intentar pagar por internet como si fueras tú.
+
+Una buena noticia, eso sí: lo que no aparece en las informaciones es tu PIN. Y los pagos en tiendas físicas o con Bizum quedan al margen de este incidente.
+
+Lo que no te voy a contar es cómo se hizo el ataque. Primero, porque no se ha publicado. Y segundo, porque este canal cuenta cómo pillan a quien lo hace, no cómo se hace.
+
+Si te interesan estas historias contadas con datos, suscríbete. Es gratis y a este canal le ayuda muchísimo.
+
+Porque lo más raro de este caso no es el ataque. Es lo que pasó después.

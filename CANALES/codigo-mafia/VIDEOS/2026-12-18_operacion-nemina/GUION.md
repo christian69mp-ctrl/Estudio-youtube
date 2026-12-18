@@ -91,7 +91,7 @@ Y tres: el juicio de Nemiña. Que, si llega, tardará.
 Todos los detenidos tienen derecho a la presunción de inocencia.
 
 ## 8:30 CIERRE
-Recapitulemos. Un astillero vigilado. Más de cinco toneladas en una lancha. Un hombre de setenta y un años nadando de noche en el Miño. Una luz de móvil. Treinta detenidos en toda la operación y cinco más en prisión en la segunda fase.
+Recapitulemos. Un astillero vigilado. Más de cinco toneladas en una lancha. Un hombre de setenta y un años nadando de noche en el Miño. Una luz de móvil. Cerca de treinta detenidos en toda la operación. Y cinco en prisión provisional en la segunda fase.
 
 Y aquí hay dos bandos.
 

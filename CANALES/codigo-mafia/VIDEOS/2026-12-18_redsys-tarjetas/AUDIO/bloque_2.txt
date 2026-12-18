@@ -1,0 +1,45 @@
+Vamos con las fechas, porque son la clave.
+
+Treinta de noviembre: Redsys detecta el ataque y, según la empresa, lo neutraliza ese mismo día.
+
+Nueve de diciembre: según la información publicada, Visa y Mastercard empiezan a avisar a los bancos.
+
+Catorce de diciembre: el ataque se hace público.
+
+Entre el primer día y el último hay dos semanas. Dos semanas en las que, si tu tarjeta estaba en esa lista, tú no lo sabías.
+
+¿Por qué tanto tiempo? Mira, aquí tengo que ser honesto: no hay una explicación oficial. Puede haber motivos técnicos o de investigación para no avisar el primer día. Pero nadie lo ha explicado públicamente. Y yo no voy a inventarme una respuesta.
+
+Lo que sí sabemos es a quién avisó Redsys: al centro que protege las infraestructuras críticas, a la oficina de coordinación de ciberseguridad, a la Agencia de Protección de Datos y al Banco de España.
+
+A todos ellos. Menos, de momento, a ti.
+
+Y luego está el número. Porque quinientas mil es la cifra de Redsys. Pero no es la única que circula.
+
+La cifra oficial: unas quinientas mil tarjetas potencialmente comprometidas.
+
+De ellas, trescientas noventa y siete mil son de entidades españolas. Y ciento tres mil de emisores de fuera, sobre todo de Andorra.
+
+Pero fuentes bancarias consultadas por El Confidencial elevan la estimación a entre dos y tres millones.
+
+¿Quién tiene razón? Hoy no lo sabemos. Lo que sí te digo es cómo leerlo: la cifra de Redsys es la oficial; la de los bancos es una estimación de fuentes no identificadas. Ninguna de las dos está cerrada.
+
+Y otra cosa que hay que decir, porque es importante: Redsys asegura que, por ahora, no ha detectado operaciones fraudulentas ligadas a este ataque.
+
+Por ahora.
+
+Y aquí viene lo que de verdad te afecta. Porque, según en qué banco estés, te van a tratar de una manera… o justo de la contraria.
+
+Cada banco ha reaccionado a su manera.
+
+Según la información publicada, BBVA ha bloqueado algunas tarjetas tras detectar movimientos sospechosos.
+
+CaixaBank mantiene operativas las tarjetas potencialmente afectadas, pero con controles de seguridad reforzados, y dice no haber detectado fraude.
+
+Kutxabank ha optado por sustituir todas las tarjetas potencialmente afectadas. Por si acaso.
+
+Tres bancos, tres estrategias. Y tú, si eres cliente, no eliges.
+
+¿Y hay algún buscador donde meter tu tarjeta y saber si está en la lista? No. No existe un listado público. La única que puede decírtelo es tu entidad.
+
+Así que vamos a lo práctico. Qué hacer. Y, sobre todo, qué no hacer.
