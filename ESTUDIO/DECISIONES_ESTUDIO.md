@@ -208,3 +208,8 @@
 - Qué: Christian (18/12, 18:30): «Haz todo lo que diga muse y empieza a generar el contenido que le falte para llevarlo todo». Se ponen en marcha en cada chat de canal las órdenes virales de Jager del 18/12 (PLAN VIRALIZACIÓN, CAMBIOS URGENTES y una ORDEN VIRAL por canal), incluidos los verticales de apoyo, que se preparan pero no se publican sin aprobado de publicación.
 - Por qué: Christian quiere resultados antes de fin de 2026 y delega la dirección en las órdenes de Muse.
 - Límites que se mantienen: los temas que Jager marca como pendientes de Christian (cadáver de 1970, musaraña, GJ 725A) siguen fuera; TikTok de La Ruleta sigue parado; cada vídeo se hace en el chat de su canal (D-ESTUDIO-030). El aprobado general de publicación se dejó en el buzón el 18/12 a las 20:47 (APROBADO_2026-12-18_christian-delega-plan-viral.txt), con permiso expreso de Christian.
+
+### D-ESTUDIO-032 — 2026-12-18 — Shorts de apoyo en YouTube y miniaturas de Código Mafia
+- Qué: Christian (18/12, 20:55), en respuesta a «¿Aceptas que Jager Explica y Código Mafia hagan Shorts de apoyo en YouTube?» y a «¿Haces tú las miniaturas de Código Mafia?»: «Las miniaturas las haré yo, lo demás puedes hacerlo y si falta algo me dices». Se hacen los verticales/Shorts de apoyo derivados de cada largo que piden las órdenes virales de Jager (Código Mafia, Explica, Archivos, Historias Prohibidas), sacados del audio del largo. Las 12 miniaturas de Código Mafia 5–11 las hace Christian con Nano Banana. Se mantiene la foto F5 de La Ruleta.
+- Sustituye en parte a: D-ESTUDIO-005 (no se hacen Shorts en YouTube) para estos Shorts de apoyo.
+- Por qué: plan de viralización de Jager (18/12) y delegación de Christian (D-ESTUDIO-031).
