@@ -33,3 +33,24 @@ Anterior: Claridad, ritmo visual y ejemplos concretos. Voz y personalidad del pe
 
 ## Base común (preferencias generales de Christian)
 Miniaturas limpias y legibles en móvil; título y miniatura complementarios; shorts sin introducción.
+
+## Estilo de montaje y voz (D-ESTUDIO-020) — PROPUESTA 18/12/2026, pendiente de aprobar por Christian
+Idea: **«cuaderno de laboratorio»**. Cada vídeo es un experimento mental: el mundo real, y encima, a mano, lo que cambia en el «¿y si…?». Luminoso, cálido y con humor (D-TONO). Es lo contrario de lo oscuro y nocturno de Código Mafia y de lo frío y técnico de Aviación.
+
+| Elemento | Jager Explica | Código Mafia / Aviación (prohibido aquí) |
+|---|---|---|
+| Paleta | Fondo crema de papel `#F6F1E4`, azul tinta `#1F4BFF`, amarillo de subrayador `#FFD400` (el amarillo de las miniaturas), coral `#FF5A4E` solo para «peligro» | CM: negro, rojo y amarillo · Aviación: azul noche, cian y magenta |
+| Tipografía | Redondeada y gruesa para títulos; letra de mano para las anotaciones (fuentes libres OFL, por elegir al montar) | Inter Black · B612 / Barlow |
+| Marcador ciencia o imaginación | Dos sellos fijos en una esquina: **🔬 CIENCIA** (azul, con fuente) e **💭 IMAGINANDO** (amarillo). Cambian cada vez que cambia el tipo de bloque | — (recurso propio del canal) |
+| Bucle abierto | **Post-it** pegado en una esquina con la pregunta pendiente; cuando se responde, se despega y cae | Candado · caja negra |
+| Capítulos | **Regla graduada** arriba que se va llenando con el subrayador; cada capítulo, una marca con su nombre | Barra `progreso` · ruta de vuelo |
+| Datos y escalas | Comparaciones cotidianas animadas: la cifra se convierte en algo de casa (campos de fútbol, folios, barras de pan), dibujado sobre la imagen | Contador gigante · telemetría |
+| Mapas y diagramas | Planeta o mapa limpio con anotaciones a mano (flechas, círculos de rotulador) | Mapa plano con punto viajero · carta aeronáutica 3D |
+| Transiciones | Pasar página o zoom a través de una lupa; nunca *whip* ni nubes | *Whip* · nubes y *whiteout* |
+| Recreaciones | Rótulo «RECREACIÓN · IMAGEN GENERADA» con letra de mano, esquina inferior derecha | Otras posiciones y tipografías |
+| Sonido | Música ligera de curiosidad (pizzicato, marimba, sintes suaves), «pop» y lápiz sobre papel para las anotaciones; silencio de un segundo antes de cada giro | Tensión grave · ambiente de cabina |
+| Pantalla final | «SIGUIENTE EXPERIMENTO» con la página del cuaderno | «SIGUIENTE CASO» · «PRÓXIMO VUELO» |
+
+- **Voz:** distinta de Santiago (Código Mafia) y de la de Aviación. Joven, cercana y con sonrisa, buena para el humor ligero; castellano de España. Se elige entre las voces de ElevenLabs cuando haya créditos y se registra como D-VOZ-JE. Sustituiría a Dandy (Pixelido), porque ya no se trabaja con Pixelido.
+- Ritmo y retención: D-ESTUDIO-014, D-ESTUDIO-019 y D-ESTUDIO-029. Pregunta «¿y si…?» en los primeros 30 s, sin bienvenida, suscripción después del 1:30 unida a un bucle abierto.
+- Créditos de voz estimados [SUPUESTO, calibrar]: unos 15.000 por largo de unos 15 min, así que unos 45.000 para 3 largos nuevos.
