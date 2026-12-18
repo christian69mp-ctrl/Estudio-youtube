@@ -1,7 +1,7 @@
 # Puerto Hurraco: la noche que un pueblo dejó de hablar
 - Canal: jager-crime (HistoriasProhibidas) · serie LA ESPAÑA MALDITA
 - ID proyecto: 2026-12-18_puerto-hurraco (idea JC-I003)
-- Estado: **en guion** (tema aprobado 18/12; guion v1 pendiente de aprobación)
+- Estado: **listo** (18/12: guion v2, voz, montaje y verificación; pendiente del APROBADO de publicación)
 - Formato: largo · ~12 min (guion v1: 1.740 palabras; no se alarga con relleno ni datos sin verificar) · montaje propio con estilo «El expediente» (GUIA_ESTILO.md) · voz femenina ElevenLabs
 - Publicación propuesta: miércoles 23/12/2026 19:00 (sin programar)
 - Creado: 2026-12-18

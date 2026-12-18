@@ -1,8 +1,8 @@
 FICHA DE PUBLICACIÓN · YouTube · HistoriasProhibidas · «Puerto Hurraco»
-Preparada por Claude el 18/12/2026. ESTADO: BORRADOR. Falta el MP4: la voz está bloqueada porque ElevenLabs no tiene créditos. Jager NO programa hasta que esté el MP4 y el «APROBADO» de Christian.
+Preparada por Claude el 18/12/2026 · v2 con el vídeo terminado (12:03). ESTADO: COMPLETA, pendiente del «APROBADO» de Christian.
 
 CANAL EXACTO: HistoriasProhibidas · @HistoriasProhibidas-s5h
-VÍDEO: puerto_hurraco_montaje.mp4 (pendiente; Christian lo sube en privado a Studio).
+VÍDEO: puerto_hurraco_montaje.mp4 (12:03, 1080p; en esta carpeta o enviado por el chat si no cabe). Christian lo sube en privado a Studio.
 PROGRAMACIÓN PROPUESTA: miércoles 23/12/2026 a las 19:00 (Europe/Madrid). Programado, nunca público al momento. Si el vídeo no está a tiempo, se mueve la fecha.
 
 MINIATURAS («Probar y comparar»):
@@ -23,6 +23,15 @@ Abrimos el expediente completo: lo que consta, lo que no consta y lo que dijo de
 
 📁 Serie LA ESPAÑA MALDITA · Siguiente expediente: el crimen de Fago.
 
+Capítulos:
+0:00 Aquella tarde
+2:47 Parte I · La tierra
+4:22 Parte II · El fuego
+5:47 Parte III · La sierra
+7:36 Parte IV · La sentencia
+9:09 Parte V · Lo que queda
+10:11 Lo que consta y lo que no
+
 Fuentes consultadas:
 - El Español (23/08/2020): https://www.elespanol.com/reportajes/20200823/puerto-hurraco-matanza-inedito-cruzaron-hermanos-izquierdo/514948850_0.html
 - Servimedia, sentencia de 1994: https://www.servimedia.es/noticias/sentencia-puerto-hurraco-hermanos-izquierdo-no-estan-locos-e-iran-carcel/1410849899
@@ -30,11 +39,11 @@ Fuentes consultadas:
 - COPE: https://www.cope.es/programas/la-noche-de-adolfo-arjona/noticias/matanza-puerto-hurraco-nueve-muertos-una-venganza-que-marco-para-siempre-pueblo-20240129_3112797
 - Público, «Puerto Hurraco y el mito de la España cainita»: https://www.publico.es/sociedad/sucesos/puerto-hurraco-mito-espana-cainita.html
 
-Imágenes de archivo de Pixabay y recreaciones ilustrativas; no son del lugar ni de las personas reales. Narración con voz sintética.
+Imágenes de archivo de Pixabay y recreaciones ilustrativas; no son del lugar ni de las personas reales. Narración con voz sintética (ElevenLabs). Música y efectos compuestos por código.
 
 #puertohurraco #laespañamaldita #truecrime
 
-CAPÍTULOS: se añaden cuando esté el montaje (marcas de tiempo reales).
+CAPÍTULOS: incluidos en la descripción (marcas reales del montaje).
 ETIQUETAS (copiar tal cual):
 puerto hurraco, masacre de puerto hurraco, hermanos izquierdo, crimen de puerto hurraco, badajoz 1990, la españa maldita, crimenes de españa, true crime español, casos reales españa, historias prohibidas, españa negra, documental crimen
 LISTA DE REPRODUCCIÓN: LA ESPAÑA MALDITA (si no existe, ninguna).
