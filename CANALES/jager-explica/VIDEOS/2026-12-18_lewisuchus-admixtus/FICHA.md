@@ -1,5 +1,5 @@
 # Lewisuchus admixtus — largo (orden de Jager del 17/12, aprobado por Christian)
-- Canal: jager-explica · Estado: **aprobado → en investigación (bloqueado)**
+- Canal: jager-explica · Estado: **en guion (v1 pendiente de aprobación)**; la voz está bloqueada por los créditos de ElevenLabs
 - Bloqueo: este entorno no llega a las fuentes científicas (crossref, doi.org, revistas, notas de prensa). No se escribe ni una cifra ni una fecha del fósil hasta verificarlas.
 
 ## Qué hay que verificar [PENDIENTE]
@@ -18,7 +18,7 @@
 5. Giro final y pregunta de dos bandos para el comentario fijado.
 
 ## Verificación del 18/12, 16:30 (con el acceso a las fuentes científicas ya permitido)
-- **No he encontrado ninguna publicación nueva sobre Lewisuchus de 2025 ni de 2026.** He buscado en Crossref (artículos con DOI), en ScienceDaily y en EurekAlert. La página de Wikipedia en inglés no cambia desde el 15/08/2026. [HECHO, consulta del 18/12]
+- ~~No he encontrado ninguna publicación nueva~~ **CORREGIDO a las 20:50: sí la hay, Ezcurra et al. 2026 (ver `INVESTIGACION.md`).**
 - Los artículos científicos más recientes [HECHO, Crossref]:
   - Agnolín, Brissón Egli, Ezcurra, Langer et al. (17/08/2021). «New specimens provide insights into the anatomy of the dinosauriform *Lewisuchus admixtus* Romer, 1972…». *The Anatomical Record*. https://doi.org/10.1002/ar.24731
   - Marsà, Agnolín y Novas (07/07/2017). «Bone microstructure of *Lewisuchus admixtus*…» *Historical Biology*. https://doi.org/10.1080/08912963.2017.1347646

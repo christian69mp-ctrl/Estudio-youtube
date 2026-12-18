@@ -1,0 +1,31 @@
+# PUBLICACIÓN — Lewisuchus admixtus (borrador, 18/12/2026)
+Estado: **borrador**. Aún no hay vídeo: falta la voz (ElevenLabs a 0 créditos) y el montaje. No se sube a Drive hasta tener el MP4.
+Fecha propuesta: la primera de las 19:00 que quede libre después de montarlo; idealmente antes del 24/12, porque es una noticia del 16/12.
+
+- Canal: JagerExplica (@Jagerexplica)
+- Título: NO es un COCODRILO: es el pariente de los DINOSAURIOS 🦖 (55 caracteres)
+- Miniaturas («Probar y comparar»): `mini_A_no_es_cocodrilo.jpg` (cocodrilo real + «NO ES COCODRILO») y `mini_B_pariente_oculto.jpg` (cráneo de terópodo + «SU PARIENTE OCULTO»). Son fotos de Pixabay que sirven de ilustración: ninguna es *Lewisuchus*.
+
+Descripción (los capítulos se añaden cuando haya montaje):
+```
+Se llama «cocodrilo»… y no es un cocodrilo. Lewisuchus admixtus vivió hace 236 millones de años en lo que hoy es Argentina, y un estudio publicado el 16 de diciembre de 2026 lo sitúa como el pariente más cercano de los dinosaurios que se conoce.
+
+Con nuevos fósiles, los investigadores han reconstruido su esqueleto entero, con el primer cráneo y la primera mano casi completos de un precursor de los dinosaurios. Y han descubierto que varios rasgos que creíamos inventos de los dinosaurios ya existían antes.
+
+Fuentes:
+• Ezcurra, M. D. et al. (2026). Early evolution of dinosaur traits elucidated by a near-complete dinosauromorph. Nature Ecology & Evolution. https://doi.org/10.1038/s41559-026-03242-8
+• Ezcurra, M. D. et al. (2020). The Anatomical Record. https://doi.org/10.1002/ar.24243
+• Romer, A. S. (1972). Breviora 390.
+
+🦖 Suscríbete a JagerExplica para más ciencia explicada de forma sencilla.
+
+Las imágenes son ilustrativas o recreaciones; no son fotografías de Lewisuchus.
+
+#dinosaurios #paleontologia #ciencia
+```
+- Etiquetas: lewisuchus, lewisuchus admixtus, pariente de los dinosaurios, origen de los dinosaurios, dinosaurios, paleontologia, fosil argentina, triasico, formacion chañares, conicet, nature ecology and evolution, dinosauriformes, jager explica
+- Lista: ninguna, salvo que Christian diga otra cosa (como en Anillos).
+- IA/sintético: Sí (voz sintética e imágenes recreadas). No es para niños. Español (España).
+- Pantalla final: Anillos (https://youtu.be/yvmPei7E2Es) + Suscribirse.
+- Comentario fijado: ¿Los dinosaurios se merecen toda la fama… o se la deberían repartir con su pariente argentino? 🦖👇
+- Vertical de apoyo: **no se hace.** Jager Explica no lleva Shorts en YouTube (D-ESTUDIO-005; D-ESTUDIO-027: los verticales los hace Operaciones Muse y solo en los perfiles que los tienen). Si Christian lo quiere, tiene que aprobarlo expresamente.
