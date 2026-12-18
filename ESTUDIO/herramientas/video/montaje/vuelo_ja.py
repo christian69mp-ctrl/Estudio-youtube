@@ -101,6 +101,56 @@ def avion_sprite(largo=1100, librea=(26, 64, 132)):
 
 
 @lru_cache(None)
+def bimotor_sprite(largo=1100, librea=(26, 64, 132), cola=None, flaps=0.0):
+    """Perfil lateral de un bimotor de pasillo único (familia A320 / A220): dos motores bajo las alas, cola baja.
+    Librea genérica (sin logotipos). flaps 0–1 dibuja el flap del borde de salida desplegado."""
+    S = 2; L = largo * S; Hs = int(L * 0.42)
+    im = Image.new('RGBA', (L, Hs), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    cy = int(Hs * 0.70); r = int(L * 0.054); top = cy - r
+    X = lambda f: int(L * f)
+    bl = (242, 244, 247, 255); gr = (178, 187, 198, 255); os_ = (36, 44, 56, 255)
+    col = (cola or librea) + (255,); azul = librea + (255,)
+    d.polygon([(X(.10), cy - int(r * .1)), (X(.012), cy - int(r * .6)), (X(.05), cy - int(r * .6)), (X(.17), cy - int(r * .05))], fill=(150, 160, 172, 255))
+    d.polygon([(X(.20), top + 4), (X(.085), top - X(.15)), (X(.04), top - X(.15)), (X(.06), top + 4)], fill=col)
+    d.polygon([(X(.20), top), (X(.035), top + int(r * .35)), (X(.022), cy - int(r * .05)), (X(.20), cy + r)], fill=bl)
+    d.rounded_rectangle([X(.16), top, X(.90), cy + r], radius=r, fill=bl)
+    d.ellipse([X(.80), top, X(.985), cy + r], fill=bl)
+    d.rectangle([X(.80), top, X(.89), cy + r], fill=bl)
+    sh = Image.new('L', (L, Hs), 0); ds = ImageDraw.Draw(sh)
+    for k in range(r):
+        ds.line([(X(.03), cy + k), (X(.95), cy + k)], fill=int(70 * k / r))
+    im.paste((150, 160, 175, 255), (0, 0), ImageChops.multiply(sh, im.getchannel('A')))
+    d.rectangle([X(.20), cy - int(r * .02), X(.95), cy + int(r * .10)], fill=azul)
+    for k in range(48):
+        wx = X(.83) - k * X(.0125)
+        if wx < X(.22):
+            break
+        d.rounded_rectangle([wx, cy - int(r * .55), wx + X(.0055), cy - int(r * .33)], radius=3, fill=(28, 36, 48, 255))
+    d.polygon([(X(.915), cy - int(r * .58)), (X(.955), cy - int(r * .46)), (X(.962), cy - int(r * .32)), (X(.905), cy - int(r * .34))], fill=(20, 26, 36, 255))
+    for xd in (X(.86), X(.60), X(.26)):
+        d.rounded_rectangle([xd, cy - int(r * .78), xd + X(.011), cy + int(r * .28)], radius=3, outline=(160, 168, 180, 255), width=3)
+    # ala y flap
+    d.polygon([(X(.60), cy + int(r * .40)), (X(.40), cy + int(r * .72)), (X(.43), cy + int(r * .88)), (X(.64), cy + int(r * .58))], fill=(160, 168, 180, 255))
+    if flaps > 0:
+        fa = flaps
+        d.polygon([(X(.40), cy + int(r * .72)), (X(.43), cy + int(r * .88)), (X(.43) - X(.04 * fa), cy + int(r * (0.88 + 0.55 * fa))),
+                   (X(.40) - X(.045 * fa), cy + int(r * (0.72 + 0.50 * fa)))], fill=(140, 148, 160, 255))
+    # motor bajo el ala
+    d.polygon([(X(.54), cy + int(r * .55)), (X(.58), cy + int(r * .55)), (X(.60), cy + int(r * 1.0)), (X(.53), cy + int(r * 1.0))], fill=gr)
+    d.rounded_rectangle([X(.49), cy + int(r * .95), X(.64), cy + int(r * 1.75)], radius=int(r * .38), fill=(214, 220, 228, 255))
+    d.ellipse([X(.625), cy + int(r * .95), X(.655), cy + int(r * 1.75)], fill=os_)
+    d.rectangle([X(.49), cy + int(r * 1.15), X(.51), cy + int(r * 1.55)], fill=(120, 128, 138, 255))
+    im = im.filter(ImageFilter.GaussianBlur(0.7)).resize((largo, int(Hs / S)), Image.LANCZOS)
+    return im
+
+
+LIBREAS = {'a319': ((255, 102, 0), (255, 102, 0)), 'a220': ((40, 70, 60), (46, 120, 90))}
+SPRITES = {'dc10': lambda: avion_sprite(), 'a319': lambda: bimotor_sprite(librea=(255, 102, 0), cola=(255, 102, 0)),
+           'a319_flaps': lambda: bimotor_sprite(librea=(255, 102, 0), cola=(255, 102, 0), flaps=1.0),
+           'a220': lambda: bimotor_sprite(librea=(40, 70, 60), cola=(46, 120, 90))}
+
+
+@lru_cache(None)
 def logo_img(tam):
     lg = Image.open(LOGO).convert('RGBA')
     return lg.resize((tam, int(tam * lg.height / lg.width)), Image.LANCZOS)
@@ -237,7 +287,7 @@ def escena_vuelo(img, u, D, p):
         x0, y0, x1, y1 = p['avion']
         x = W * (x0 + (x1 - x0) * cl(k)); y = H * (y0 + (y1 - y0) * ease(cl(k))) + 6 * math.sin(u * 2.1)
         ang = p.get('inclin', 0) + 1.2 * math.sin(u * 1.3)
-        pegar_rot(im, avion_sprite(), x, y, ang, p.get('esc', 0.9))
+        pegar_rot(im, SPRITES[p.get('sprite', 'dc10')](), x, y, ang, p.get('esc', 0.9))
     if p.get('etiquetas'):
         for (t0, txt, xy, col) in p['etiquetas']:
             if u >= t0:
@@ -359,7 +409,7 @@ def cabina(img, u, D, p):
     if ta is not None and u >= ta:
         parp = int(u * 4) % 2 == 0
         d.rounded_rectangle([W // 2 - 220, 860, W // 2 + 220, 960], 10, fill=((200, 30, 30, 255) if parp else (60, 10, 10, 255)))
-        d.text((W // 2, 910), 'ALERTA DE TERRENO', font=F(J.B6B, 40), fill=WHT + (255,), anchor='mm')
+        d.text((W // 2, 910), p.get('alarma_txt', 'ALERTA DE TERRENO'), font=F(J.B6B, 40), fill=WHT + (255,), anchor='mm')
     for (tc, txt) in p.get('cantos', []):
         if tc <= u < tc + 1.6:
             kk = ease_back(cl((u - tc) / 0.3))

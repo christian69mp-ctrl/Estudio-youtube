@@ -180,7 +180,7 @@ def carta(img, u, D, p):
     while lat_a < lat + H / s:
         y = P(lon, lat_a)[1]; d.line([(0, y), (W, y)], fill=GRID + (255,), width=1)
         g = int(abs(lat_a)); mi = int(round((abs(lat_a) - g) * 60))
-        d.text((10, y + 4), f"{g}°{mi:02d}'S", font=F(B6, 20), fill=GRY + (200,))
+        d.text((10, y + 4), f"{g}°{mi:02d}'{'S' if lat_a < 0 else 'N'}", font=F(B6, 20), fill=GRY + (200,))
         lat_a += paso_lat
     lon_a = math.floor((lon - W / (s * P.k)) / paso_lon) * paso_lon
     while lon_a < lon + W / (s * P.k):
@@ -218,8 +218,9 @@ def carta(img, u, D, p):
                 else:
                     d.line([a, bb], fill=col + (255,), width=7)
                 acc += l
-            for q in seg[1:-1]:
-                tri(d, q[0], q[1], 16, col)
+            if len(seg) <= 12:
+                for q in seg[1:-1]:
+                    tri(d, q[0], q[1], 16, col)
             if etiq and k > 0.3:
                 dx, dy = c[7] if len(c) > 7 else (30, -70)
                 lx, ly = seg[1][0] + dx, seg[1][1] + dy
@@ -537,7 +538,7 @@ def ficha_avion(img, u, D, p):
     d.rectangle([0, 0, W, H], fill=(6, 16, 28, int(205 * a)))
     k = ease(cl(u / 0.6))
     import vuelo_ja as _V
-    spr = _V.avion_sprite(980)
+    spr = _V.avion_sprite(980) if p.get('sprite', 'dc10') == 'dc10' else _V.bimotor_sprite(980, *_V.LIBREAS[p['sprite']])
     if k < 1:
         spr = spr.copy(); spr.putalpha(spr.getchannel('A').point(lambda v: int(v * k)))
     L.alpha_composite(spr, (int(140 - 200 * (1 - k)), 300))
