@@ -177,3 +177,4 @@ Fichas de los 7 borradores PX-02 en Drive (carpetas 5–11 de la Cola); Charline
   - Han aparecido miniaturas G1/G2 en carpetas de Código Mafia (troika, emperador, mocro, hells, garbanzos, malaya, charlines): el chat comprueba a qué vídeo corresponde cada una. Urquijo B y Burgos B subidas.
   - Pendiente de Christian: mandar al chat de Explica el MP3 de Anillos (o un recorte de 0:00 a 0:40) para el Short; desplegar el arreglo de IP de la Ruleta antes del 25/12; subir el MP4 de Erebus a Studio.
 - 18/12 22:24: Aviación ha grabado las locuciones (voz Pepe García): easyJet 3.546, A220 3.130 y vertical de Aena 336 créditos; 7.012 en total. Ya hay créditos, confirmado de hecho. Montaje en curso.
+- 18/12 22:28: La Ruleta ha entregado la tanda de enero, R10–R18, para Instagram del 01/01 al 09/01. He dejado en el buzón la ORDEN_2026-12-18_ruleta-ig-reels-R10-R18.txt, PENDIENTE del APROBADO, porque el aprobado del 18/12 solo cubre R01–R09.
