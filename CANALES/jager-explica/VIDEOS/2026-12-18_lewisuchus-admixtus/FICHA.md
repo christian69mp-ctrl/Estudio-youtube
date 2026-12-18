@@ -1,5 +1,5 @@
 # Lewisuchus admixtus — largo (orden de Jager del 17/12, aprobado por Christian)
-- Canal: jager-explica · Estado: **en guion (v1 pendiente de aprobación)**; la voz está bloqueada por los créditos de ElevenLabs
+- Canal: jager-explica · Estado: **listo** (18/12): voz, montaje, ficha y miniaturas. Programación propuesta: dom 20/12 a las 19:00.
 - Bloqueo: este entorno no llega a las fuentes científicas (crossref, doi.org, revistas, notas de prensa). No se escribe ni una cifra ni una fecha del fósil hasta verificarlas.
 
 ## Qué hay que verificar [PENDIENTE]

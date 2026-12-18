@@ -1,5 +1,5 @@
 # PUBLICACIÓN — Lewisuchus admixtus (borrador, 18/12/2026)
-Estado: **borrador**. Aún no hay vídeo: falta la voz (ElevenLabs a 0 créditos) y el montaje. No se sube a Drive hasta tener el MP4.
+Estado: **listo (18/12)**. MP4 enviado por el chat (129 MB; el conector de Drive no lo admite). Ficha y miniaturas en Drive › «2 · Lewisuchus · dom 20-12 19h» (1oTfJWfYFi_mi2UyDbxnM_Nm9MsNe4zJc). Texto exacto: `FICHA_PUBLICACION.txt`.
 Fecha propuesta: la primera de las 19:00 que quede libre después de montarlo; idealmente antes del 24/12, porque es una noticia del 16/12.
 
 - Canal: JagerExplica (@Jagerexplica)

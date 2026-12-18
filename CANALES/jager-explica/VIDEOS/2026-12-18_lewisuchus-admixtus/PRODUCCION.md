@@ -1,0 +1,10 @@
+# PRODUCCIÓN — Lewisuchus (18/12/2026)
+- Voz: ElevenLabs **Pablo – Amigable y Explicativa** (`6X3rSPfxjGvtcD9GxQcW`), eleven_v4, una sola toma de cada bloque. Créditos: 1.824 + 1.095 = **2.919** (más unos 21 del presupuesto previo). Bloques: `AUDIO/bloque_1..2.txt` → `voz_1..2.mp3` (3:59 + 2:21).
+  - Es la primera voz propia del canal. [PENDIENTE] Registrarla como D-VOZ-JE cuando Christian la dé por buena.
+- Sincronía: faster-whisper (`AUDIO/palabras_whisper.json`). Whisper escribe el nombre de varias formas («Louis Xucus», «Lewisukus»), así que las anclas del montaje evitan esa palabra.
+- Material: 169 fotos de Pixabay en 48 temas (`MATERIAL/catalogo.json`); 20 vetadas (`veto.json`): logotipos de marcas, maquillaje, dibujos, cráneos humanos y monos. Se restauran volviendo a descargarlas por id. Las fotos no van a git.
+- Montaje: `MONTAJE/montar.py`, con el estilo «cuaderno de laboratorio» (propuesta de ESTILO.md): sello CIENCIA / IMAGINANDO, post-it con la pregunta abierta (de 0:20 a 4:16, cuando se despega), regla de capítulos, fichas de papel con subrayador, listas con casillas, encuesta, suscripción en 1:30 y pantalla final «SIGUIENTE EXPERIMENTO» de 16 s. Fuentes Fredoka y Caveat (OFL) en `CANALES/jager-explica/MARCA/fuentes/`. Música de marimba en sol mayor sintetizada por código, que baja cuando habla la voz.
+- Resultado: `MONTAJE/SALIDA/lewisuchus_montaje.mp4`, 6:37, 1080p a 25 fps. 147 planos y 103 piezas distintas, de unos 2,6 s cada plano. Máximo 5 usos por pieza (4 piezas de dinosaurio y museo; separación mínima de 25 s).
+- Comprobado: fotogramas en 0:01, 0:08, 0:25, 1:00, 1:31, 2:30, 3:20, 4:05, 5:00, 5:30 y 6:25 (pantalla final), con los textos y el post-it bien colocados. La lista ya no tapa el post-it.
+- Pendiente de mejorar: menos repetición de los esqueletos de dinosaurio (hace falta más material de dinosauriformes); más tipos de animación propia.
+- Para rehacer: `python3 MONTAJE/montar.py video && python3 MONTAJE/montar.py audio && python3 MONTAJE/montar.py final`.
