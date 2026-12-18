@@ -197,3 +197,9 @@
 - Estado: aprobada (Christian: «Tenemos que ir mejorando todo lo que no hacemos bien y que se vea una mejora en los vídeos, en todos los canales y perfiles. Debemos ir mejorando ya y enganchando a la audiencia. Es lo más importante»).
 - Qué: reglas comunes en `ESTUDIO/PROTOCOLO_ENGANCHE.md` (segundo 0 en verticales, primeros 30 s y conversión en largos, medición a las 24 y 48 h y una «mejora aplicada» por pieza). Cada chat lo aplica en su canal sin mezclar estilos (D-ESTUDIO-020).
 - No se prometen cifras (CLAUDE.md §1): se miden y se mejoran.
+
+### D-ESTUDIO-030 — 2026-12-18 — Cada vídeo (largo o vertical) se hace en el chat de su canal; Operaciones Muse solo coordina
+- Estado: aprobada (Christian: «aquí no deberías de hacer vídeos […] Completa todo lo que te pide Muse, cada cosa en su chat. Cada vídeo se genera en cada chat de su canal»).
+- Qué: el chat Operaciones Muse ya no produce vídeos. Su trabajo es leer lo que deja Jager en Drive, repartir cada encargo al chat de su canal (prompts y mensajes), dejar las órdenes para Jager en el buzón, vigilar el calendario y las métricas y mantener ESTUDIO/.
+- Verticales por chat: Jager Aviación (TikTok + IG) → chat de Jager Aviación (herramienta: `CANALES/jager-aviacion/VIDEOS/2026-12-06_air-new-zealand-901-erebus/VERTICAL/`). Jager Stickman (Shorts + IG) → chat de Stickman. Oficina 3D · Personal → chat «Oficinas Jager». La Ruleta Caliente (TikTok + IG) → chat «Página web de videochat» (código del estilo en `CANALES/la-ruleta-caliente/VIDEOS/`).
+- Sustituye a: D-ESTUDIO-027 (todos los verticales en Operaciones Muse) y a D-ESTUDIO-026 en lo de «los verticales de la web, desde Operaciones Muse». Lo ya entregado (Aviación 01–11, La Ruleta Caliente 01–07 y F1–F5) se queda como está.
