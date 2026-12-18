@@ -1,5 +1,5 @@
 # PUBLICACIÓN — Los falsos policías del AK-47 (CM-I021)
-Estado: **listo** (pendiente de revisión de Christian). **No publicado ni programado.**
+Estado: **programado** por Jager (HECHO.txt 17/12): https://youtu.be/mExIu9WNih0 · 18/12/2026 19:00 · A/B activado.
 Fecha planificada (D-CAL-DIC v2, 15/12): **vie 18/12/2026, 19:00**. Pasa a «programado» cuando Christian lo programe en Studio.
 **Fecha propuesta (sustituida):** ver «Fecha planificada» (D-CAL-DIC v2)
 

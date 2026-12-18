@@ -135,3 +135,4 @@ Repositorio: github.com/christian69mp-ctrl/estudio-youtube (privado), rama `main
 
 ## 2026-12-18 — Historias Prohibidas: créditos de voz
 - 18/12 03:45: ElevenLabs a 0 créditos (aviso de Operaciones Muse). Historias Prohibidas necesita: Puerto Hurraco ≈ 9.800 caracteres (≈ 10.000 créditos); Fago y El Arropiero, estimados ≈ 10.000–12.000 cada uno; total ≈ 32.000 + 20 % de margen para retomas ≈ **38.000–40.000 créditos**. No se lanza ninguna locución hasta que Christian recargue y apruebe el guion.
+- 17-18/12 (revisión programada, Código Mafia): Spider publicado; 24 h: 192 impr., CTR 7,8 %, 43 vis., 57 % visto, 0 subs → sin orden. AK-47, Vulchan y Maestro programados por Jager (HECHO.txt). Encargo recibido vía Operaciones Muse (ESTUDIO/PROMPTS_CHATS/1_codigo-mafia.txt): 7 fichas de borradores PX-02 + Lágrima; ElevenLabs a 0 créditos.

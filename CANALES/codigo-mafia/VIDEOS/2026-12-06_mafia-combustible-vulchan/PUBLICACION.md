@@ -1,5 +1,5 @@
 # PUBLICACIÓN — La mafia del combustible: Operación Vulchan (CM-I019)
-Estado: **listo** (pendiente de revisión de Christian). **No publicado ni programado.** Fecha: la decide Christian.
+Estado: **programado** por Jager (HECHO.txt 17/12): https://youtu.be/tX5m_NgigRA · 20/12/2026 19:00 · A/B activado.
 Fecha planificada (D-CAL-DIC v2, 15/12): **dom 20/12/2026, 19:00**. Pasa a «programado» cuando Christian lo programe en Studio.
 
 **Vídeo:** `MONTAJE/SALIDA/vulchan_montaje.mp4` (no va a git; se regenera con `montar.py`).
