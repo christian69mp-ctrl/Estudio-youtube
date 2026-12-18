@@ -19,3 +19,12 @@ Actualizado: 2026-10-26
 
 ## Bloqueos
 - Sin datos de YouTube Studio (impresiones, CTR, retención, fuentes de tráfico).
+
+## 18/12/2026 — Borradores PX-02 y serie «Operaciones» (encargo de Jager vía Operaciones Muse)
+- Fichas en Drive (Cola de publicación, carpetas 5–11) y `PUBLICACION.md` en cada proyecto. **Fechas = propuesta, pendiente del OK de Christian:** 25/12 Mansión (Troika) · 28/12 Compañeros (Garbanzos) · 30/12 Princesa (Mocro) · 02/01 Banco Secreto (Emperador) · 05/01 Santiago (Malaya) · 08/01 Líder (Hells Angels).
+- Orden obligado: Troika antes que Emperador y Hells Angels (las anuncian al final).
+- **85 Años (Charlines) bloqueado:** anuncia el Narcosubmarino, que no está publicado ni entre los borradores.
+- Solapes: Compañeros comparte tema y un caso (los ~20 M en las paredes) con «El POLICÍA ANTIDROGAS…» → se presenta como continuación. Santiago = Camino de Santiago, no repite Galicia.
+- Miniaturas: 2 por vídeo (prompts en cada ficha) → [PENDIENTE] las genera Christian con Nano Banana.
+- Serie «Operaciones» (Redsys, Lágrima, Nemiña): investigación + estructura v0 + títulos + prompts en `VIDEOS/2026-12-18_*`. **Guion completo tras la aprobación de Christian.** Voz bloqueada: ElevenLabs a 0 créditos; harían falta ~15.000 créditos para los 3 (≈11.000 caracteres × 0,44 por vídeo ≈ 4.800–5.000 cada uno).
+- Shorts/verticales del encargo: NO producidos (D-ESTUDIO-005); lo decide Christian.
