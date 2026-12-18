@@ -1,6 +1,6 @@
 # ESTADO ACTUAL — Archivos Sagrados
 
-Actualizado: 2026-10-23
+Actualizado: 2026-12-18
 
 - Situación del canal: **Activo** [DATO CHRISTIAN, 2026-10-22].
 - Proyecto activo: ninguno. Los dos guiones del PED-01 están listos.
@@ -16,3 +16,10 @@ Actualizado: 2026-10-23
 
 ## Bloqueos
 - Sin datos de YouTube Studio (impresiones, CTR, retención, fuentes de tráfico).
+
+## 18/12/2026 (chat Archivos Sagrados)
+- «02 Pastor» (borrador de Studio) = Manuscritos del Mar Muerto, montaje de Pixelido (02_Pastor.mp4, transcripción comprobada). Ficha en `VIDEOS/2026-10-23_manuscritos-mar-muerto/FICHA_YOUTUBE_02_pastor.txt` y en Drive (cola › «1 · Pastor · vie 18-12 19h»). Pendiente: el APROBADO de Christian y las 2 miniaturas.
+- Arca de la Alianza: publicado el 01/12 (6WhRKlvZr4M). No se reutiliza.
+- Burgos: noticia verificada → `VIDEOS/2026-12-18_cripta-catedral-burgos/`. Guion pendiente; ElevenLabs a 0 créditos.
+- 2 largos más propuestos a Christian: Sábana Santa de Turín y Evangelio de Judas (sin aprobar).
+- Pendiente: ESTILO.md (montaje y voz, D-ESTUDIO-020) para que lo apruebe Christian.

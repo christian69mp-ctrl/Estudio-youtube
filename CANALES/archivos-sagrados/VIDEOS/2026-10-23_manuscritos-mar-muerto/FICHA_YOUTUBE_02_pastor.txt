@@ -1,0 +1,78 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo)
+Proyecto: Archivos Sagrados — borrador «02 Pastor» (Los Manuscritos del Mar Muerto, montaje de Pixelido PE-78)
+Preparada por Claude (chat Archivos Sagrados) el 18/12/2026. BORRADOR: NO programar sin el «APROBADO» de Christian.
+Identificación: el archivo 02_Pastor.mp4 de la unidad de Pixelido («[PE-78] Archivos Sagrados») tiene la transcripción del guion de los Manuscritos del Mar Muerto (PX-01, n.º 8). Pendiente de que Christian confirme que el borrador de Studio es ese mismo archivo.
+
+CANAL
+- Archivos Sagrados · @Archivosagrados69
+
+FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
+- Viernes 18-12-2026 a las 19:00 si Christian da el «APROBADO» antes de las 18:35.
+- Si el «APROBADO» llega después: sábado 19-12-2026 a las 19:00.
+- Siempre PROGRAMADO (nunca público al momento).
+
+ARCHIVO DE VÍDEO
+- El borrador «02 Pastor» que ya está en YouTube Studio (archivo original: 02_Pastor.mp4, unidad compartida de Pixelido). No hay que subir nada nuevo.
+
+MINIATURAS — «Probar y comparar»
+- A: pastor_A_2000-anos-ocultos.jpg — jarra de barro rota con un rollo dentro, en una cueva del desierto; texto «2.000 AÑOS OCULTOS» (la aprobada el 23/10, D-ESTUDIO-003).
+- B: pastor_B_se-venden.jpg — recorte de periódico antiguo con el anuncio rodeado en rojo y un rollo encima; texto «SE VENDEN» (es el conflicto con el que arranca el vídeo: el anuncio de 1954)
+- [PENDIENTE] Faltan las imágenes: los prompts están en TITULOS_Y_MINIATURAS.md (A) y en la nota del final (B).
+
+TÍTULO (copiar exacto)
+Una PIEDRA en una cueva reveló la BIBLIA de hace 2.000 años
+(Sustituye al título aprobado el 23/10 («Un PASTOR tiró una piedra en una cueva… y cambió lo que sabíamos de la BIBLIA», 76 caracteres) por la orden del 18/12: como mucho unos 55 caracteres útiles y con cifra o negación. Este tiene 58. Si Christian prefiere el anterior, se usa el anterior.)
+
+DESCRIPCIÓN (copiar exacta)
+1 de junio de 1954. En los anuncios clasificados del Wall Street Journal alguien pone a la venta «los cuatro manuscritos del mar Muerto», como quien vende un coche de segunda mano. Eran algunos de los textos bíblicos más antiguos jamás encontrados.
+
+Todo empezó unos años antes, cuando un pastor beduino lanzó una piedra dentro de una cueva del desierto de Judea y oyó romperse una jarra de barro.
+
+En este vídeo separamos lo que revelaron de verdad los manuscritos del mar Muerto de todo lo que se ha inventado sobre ellos: el gran rollo de Isaías, el misterioso rollo de cobre, quién pudo esconderlos en Qumrán, el papiro 7Q5, los nuevos fragmentos de la Cueva del Horror y los 16 fragmentos falsos de un museo de Washington.
+
+📜 Suscríbete a Archivos Sagrados para descubrir lo que dicen realmente los textos sagrados.
+
+Fuentes:
+· Autoridad de Antigüedades de Israel, Biblioteca Digital Leon Levy de los Manuscritos del Mar Muerto: https://www.deadseascrolls.org.il/
+· Anava et al., «Illuminating Genetic Mysteries of the Dead Sea Scrolls», Cell, 2020 (ADN de los pergaminos): https://www.sciencedaily.com/releases/2020/06/200602122558.htm
+· Nuevos fragmentos de la Cueva del Horror, anuncio de la Autoridad de Antigüedades de Israel (marzo de 2021): https://embassies.gov.il/london/NewsAndEvents/Pages/New-scroll-fragments-uncovered-in-the-Judean-Desert-Nature-Reserve-.aspx
+· Los 16 fragmentos del Museo de la Biblia, falsificaciones (National Geographic, 2020): https://www.nationalgeographic.com/history/article/museum-of-the-bible-dead-sea-scrolls-forgeries
+· Popović et al., modelo Enoch, PLOS ONE, 2025 (Universidad de Groningen): https://www.rug.nl/about-ug/latest-news/news/archief2025/nieuwsberichten/dead-sea-scrolls-older-than-previously-thought
+
+Este vídeo es divulgativo. Las imágenes son recreaciones ilustrativas y la voz está generada con inteligencia artificial.
+
+#ManuscritosDelMarMuerto #Biblia #Qumran
+
+TABLA DE CAPÍTULOS
+- No se incluye: no tenemos las marcas de tiempo del montaje de Pixelido. En Studio, dejar ACTIVADOS los «Capítulos automáticos».
+
+ETIQUETAS (copiar exactas)
+manuscritos del mar muerto, rollos del mar muerto, qumran, rollo de isaias, rollo de cobre, esenios, 7Q5, cueva del horror, libro de enoc, biblia, historia de la biblia, arqueologia biblica, misterios de la biblia, archivos sagrados
+
+LISTA DE REPRODUCCIÓN
+- Ninguna (no crear listas nuevas).
+
+CONTENIDO ALTERADO O SINTÉTICO / USO DE IA
+- Sí (voz generada con IA e imágenes ilustrativas).
+
+AUDIENCIA
+- No, no es contenido creado para niños.
+
+IDIOMA
+- Español (España). Idioma de los subtítulos: español (España).
+
+PANTALLA FINAL
+- Vídeo: «El OBJETO más SAGRADO de la Biblia DESAPARECIÓ… ¿dónde está hoy?» — https://www.youtube.com/watch?v=6WhRKlvZr4M (el propio vídeo lo recomienda al final: «te dejo aquí nuestro vídeo sobre el arca de la alianza») + botón Suscribirse.
+
+COMENTARIO FIJADO (publicar y fijar cuando el vídeo sea público)
+¿Quién escondió los manuscritos: una comunidad de esenios en Qumrán… o gente que huía de Jerusalén con sus bibliotecas? 📜 Elige uno 👇
+(Publicar y fijar a los 10 minutos de que sea público.)
+
+MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE, D-ESTUDIO-029)
+- El Arca (01/12) salió con título y miniatura que repetían la misma pregunta. Aquí cada uno hace una cosa: el título cuenta el inicio («un pastor tiró una piedra») y la miniatura enseña el hallazgo o el conflicto, y se prueban dos miniaturas con «Probar y comparar».
+- El comentario fijado plantea una pregunta con dos opciones, sobre el debate que el vídeo deja abierto («¿quién los escondió?»), como pide la orden del 18/12.
+- Límite: el montaje ya está hecho (Pixelido). El vídeo dice «Bienvenido a Archivos Sagrados» hacia el segundo 40, en contra de D-ESTUDIO-019; no se puede cambiar sin volver a montar. Lo bueno: abre con el conflicto (el anuncio de 1954) y pide la suscripción después de la primera parte, ligada a lo que viene.
+
+NOTA PARA CHRISTIAN
+- Confirma que el borrador «02 Pastor» de Studio es el vídeo de los Manuscritos del Mar Muerto.
+- Prompt miniatura B (Gemini): Recorte de un periódico neoyorquino antiguo de 1954, amarillento, con columnas de anuncios clasificados; uno de los anuncios rodeado con un círculo rojo. Encima del periódico, un rollo de pergamino envejecido con escritura hebrea antigua, iluminado con luz cálida. Fondo oscuro. Arriba, texto enorme «SE VENDEN» en blanco con borde negro. Formato horizontal 16:9, 1280x720, miniatura de YouTube, un único foco, alto contraste, legible en un móvil. Sin logotipos ni marcas reales (no reproducir la cabecera del periódico), sin rostros de personas reales. Ilustración cinematográfica, no fotografía documental.
