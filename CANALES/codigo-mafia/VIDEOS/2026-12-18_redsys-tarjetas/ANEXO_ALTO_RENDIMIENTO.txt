@@ -1,0 +1,8 @@
+ANEXO «MÁQUINA ALTO RENDIMIENTO» — Redsys (Código Mafia)
+PROMESA: qué pasó con 500.000 tarjetas, por qué tardaron 14 días en avisar y qué hacer tú esta noche.
+PRIMEROS 30 s: «No te han robado la tarjeta. Te han copiado el código de detrás. El número completo. La fecha de caducidad. Y esos tres números que nunca enseñas a nadie. Quinientas mil tarjetas, según la propia empresa. Y puede que la tuya sea una de ellas… sin que nadie te lo haya dicho. Porque el ataque se detectó el treinta de noviembre. Y no se hizo público hasta el catorce de diciembre. Dos semanas.»
+BUCLE PRINCIPAL: «qué tienes que hacer tú esta noche» (candado en pantalla desde 0:32) → se resuelve en 5:02.
+REHOOKS: 1:04 «el día de más compras del año» · 2:18 «lo más raro vino después» · 3:22 «no es la única cifra que circula» · 4:11 «según tu banco, te tratan de una manera… o de la contraria» · 4:57 «qué hacer y qué no hacer».
+DATO FUERTE DE LA MITAD: 3:28–3:41 — 500.000 según Redsys frente a 2–3 millones según fuentes bancarias.
+VÍDEO PUENTE: «El mensaje “¿Eres Laura?” viene de una FÁBRICA de ESTAFAS» (pantalla final; lo anuncia la locución).
+HIPÓTESIS MEDIBLE (frente a Spider): con un vídeo más corto (6:33 frente a 9:21) y un bloque de utilidad al final, el % medio visto sube del 56 % a ≥ 60 % y el CTR a 24 h se mantiene ≥ 7 % con más impresiones (tema de interés general).
