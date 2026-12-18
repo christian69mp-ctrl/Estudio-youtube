@@ -1,5 +1,5 @@
 # GUÍA DE ESTILO DIFERENCIADA — HistoriasProhibidas (PROPUESTA)
-> Estado: **propuesta, pendiente de aprobación de Christian** (16/12/2026). Mientras no se apruebe, no se produce ningún vídeo con montaje propio para este canal.
+> Estado: **APROBADA** por Christian el 18/12/2026 (D-ESTILO-HP). Es la guía vigente del canal.
 > Motivo: regla de Christian (16/12): los vídeos de este canal nunca pueden parecerse a los de otros canales, sobre todo a Código Mafia (D-ESTUDIO-020). `ESTILO.md` no definía montaje, voz nueva, tipografía ni música, y la miniatura D-MINI-JC comparte el amarillo y la «cara + 2 palabras» de Código Mafia (AP-004).
 
 ## Concepto: «El expediente»

@@ -30,3 +30,6 @@ Anterior: Intriga documental, sobria y respetuosa.
 
 ## Base común (preferencias generales de Christian)
 Miniaturas limpias y legibles en móvil; título y miniatura complementarios; shorts sin introducción.
+
+## Estilo de montaje, voz y miniatura
+Vigente: `GUIA_ESTILO.md` (D-ESTILO-HP, aprobada 18/12/2026). Sustituye la voz Berto y el amarillo/panel de D-MINI-JC.

@@ -48,8 +48,14 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Sustituye a: miniaturas tipo Código Mafia propuestas para la baraja («54 DÍAS», «SU FIRMA»).
 
 ### D-ESTILO-HP — 2026-12-16 — Guía de estilo diferenciada de Código Mafia
-- Estado: **propuesta** (pendiente de Christian).
-- Qué: identidad «El expediente» (`GUIA_ESTILO_PROPUESTA.md`): voz femenina, paleta papel/sepia/rojo lacre sin amarillo, serif + máquina de escribir, croquis a tinta, hemeroteca recreada, pestañas de archivo, módulo `estilo_hp.py`. Ajusta D-MINI-JC: fuera el amarillo y el panel lateral.
+- Estado: **aprobada** (Christian, 18/12: «Si»).
+- Qué: identidad «El expediente» (`GUIA_ESTILO.md`): voz femenina, paleta papel/sepia/rojo lacre sin amarillo, serif + máquina de escribir, croquis a tinta, hemeroteca recreada, pestañas de archivo, módulo `estilo_hp.py`. Ajusta D-MINI-JC: fuera el amarillo y el panel lateral.
 - Por qué: regla de Christian (16/12) de que el canal no se parezca a ningún otro; D-MINI-JC compartía amarillo y fórmula con Código Mafia. Voz Berto (D-ESTUDIO-007) era de Pixelido, que ya no produce para este canal (D-ESTUDIO-011).
 - Sustituiría a: D-MINI-JC (en color y composición) y a la voz Berto de D-ESTUDIO-007 para este canal.
+- Alcance: canal.
+
+### D-TEMAS-DIC — 2026-12-18 — Tres largos de montaje propio para diciembre
+- Estado: aprobada (Christian, 18/12: «Si»).
+- Qué: Puerto Hurraco (JC-I003, 23/12), Fago (JC-I006, 27/12) y El Arropiero (JC-I007, 30/12), todos a las 19:00 (fechas propuestas, sin programar). Estilo D-ESTILO-HP, voz femenina, PROTOCOLO_ENGANCHE.
+- Sustituye a: la publicación desde enero (D-ESTUDIO-028).
 - Alcance: canal.
