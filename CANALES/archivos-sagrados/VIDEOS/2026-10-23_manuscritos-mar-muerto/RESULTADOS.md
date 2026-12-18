@@ -7,7 +7,7 @@
 
 ## Qué mirar (PROTOCOLO_ENGANCHE §4)
 - CTR y miniatura ganadora de la prueba A/B.
-- Retención al 0:30 y al 1:30. Ojo con la caída hacia el 0:40, donde dice «Bienvenido a Archivos Sagrados».
+- Retención al 0:30 y al 1:30. Ojo con la caída hacia el 1:25 (estimado), donde dice «Bienvenido a Archivos Sagrados».
 - Duración media sobre 25:38 y suscriptores por cada 1.000 visualizaciones.
 - Respuestas al comentario fijado (esenios o Jerusalén).
 
