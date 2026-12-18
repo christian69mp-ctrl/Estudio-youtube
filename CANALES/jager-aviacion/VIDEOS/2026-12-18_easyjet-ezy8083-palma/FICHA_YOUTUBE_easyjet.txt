@@ -1,4 +1,4 @@
-FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo) — BORRADOR: falta el MP4 (voz bloqueada por falta de créditos de ElevenLabs)
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo)
 Proyecto: Jager Aviación — easyJet EZY8083, aterrizaje sin flaps en Palma
 Preparado por Claude (chat Jager Aviación) el 18/12/2026. NO programar sin el ok de Christian.
 
@@ -9,11 +9,12 @@ FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
 - Sábado 26-12-2026 a las 19:00 · PROGRAMADO [propuesta; la confirma Christian]
 
 ARCHIVO DE VÍDEO
-- easyjet_ezy8083_montaje.mp4 (pendiente)
+- easyjet_ezy8083_montaje.mp4 · 1920x1080 · ≈7:30. Pesa más de 7 MB, así que no cabe en esta carpeta por el conector de Drive: se le pasa a Christian por el chat de Jager Aviación y él lo sube en privado a Studio.
 
 MINIATURAS — «Probar y comparar»
-- A: «NO BAJARON» (avión de pasajeros genérico en aproximación con el ala limpia, círculo rojo en el borde de salida)
-- B: «SIN FLAPS» (el mismo avión llegando rápido a la pista, con camiones de bomberos esperando)
+- A: easyjet_A_no-bajaron.jpg («NO BAJARON», círculo rojo en el ala)
+- B: easyjet_B_sin-flaps.jpg («SIN FLAPS», avión rápido en pista y bomberos)
+(Hechas por código y rotuladas «RECREACIÓN». Si Christian genera las de Gemini con PROMPTS_GEMINI_easyjet_y_a220.txt, se cambian por esas.)
 
 TÍTULO (copiar exacto)
 Sus flaps NO bajaron… y tuvo que aterrizar a toda velocidad | easyJet Palma ✈️
@@ -22,6 +23,13 @@ DESCRIPCIÓN (copiar exacta)
 15 de diciembre de 2026. Un Airbus A319 de easyJet que viene de Londres está a punto de aterrizar en Palma de Mallorca cuando salta un aviso: los flaps no salen. Sin ellos, el avión tiene que tocar la pista mucho más rápido de lo normal.
 
 Los pilotos abortan la aproximación, esperan sobre Capdepera, confirman la avería… y toman una decisión que nadie ha explicado: les ofrecen la pista más larga y eligen la otra.
+
+⏱️ Capítulos
+0:00 Los flaps NO bajaron
+1:30 Un ala que cambia de forma
+2:57 Esperas sobre Capdepera
+4:26 La pista larga y la corta
+5:41 El mismo fallo, otro final
 
 En este vídeo: qué son los flaps y por qué sin ellos hay que aterrizar más rápido, qué pasó minuto a minuto, la elección de la pista, y por qué el mismo fallo terminó en tragedia en Barajas en 2008.
 
@@ -35,7 +43,7 @@ La causa del fallo no se ha hecho pública. Las animaciones y la trayectoria son
 
 #easyJet #Palma #aviacion #flaps #Mallorca
 
-(Los capítulos se añaden con los tiempos del montaje.)
+
 
 ETIQUETAS (copiar exactas)
 easyJet, EZY8083, easyJet Palma, aterrizaje sin flaps, flaps, aeropuerto de Palma, Son Sant Joan, A319, aterrizaje de emergencia, aviación, Jager Aviación, Spanair JK5022
@@ -60,3 +68,10 @@ COMENTARIO FIJADO (publicar a los 10 minutos de hacerse público y fijarlo)
 
 NOTA DE GANCHO
 - Gancho de negación en los segundos 0–2, hablado y en texto: «Los flaps NO bajaron». No se usa el vídeo de los controladores: no tenemos acceso a él ni derechos. La trayectoria se recrea con un esquema rotulado como «recreación».
+
+MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE + orden viral de Jager del 18/12)
+- Gancho de negación hablado y en pantalla en el segundo 0 («Los flaps NO bajaron»), sin bienvenida ni contexto antes del conflicto.
+- Un solo conflicto (fallo de flaps) y un bucle abierto (pista larga o corta) que se resuelve en el capítulo 3; re-gancho a mitad («lo más raro viene ahora»).
+- Animación propia en el 70 % del tiempo (ala con flaps, curva de sustentación, pistas, mapa), ningún gráfico quieto más de 3–4 s.
+- Pregunta de dos bandos a mitad y en el comentario fijado; frase para compartir («mándaselo a quien le da miedo volar»).
+- Pendiente honesto: la petición de suscripción cae hacia el 1:15, un poco antes del 1:30 que marca el protocolo.

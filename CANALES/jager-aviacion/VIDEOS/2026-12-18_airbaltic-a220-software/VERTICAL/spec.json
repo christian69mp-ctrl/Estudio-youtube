@@ -1,0 +1,5 @@
+{"mp4": "airbaltic_a220_montaje.mp4", "episodios": {
+ "15": {"slug": "lo-hizo-el-software", "trozos": [[0.0, 50.6]], "gancho": ["LOS PILOTOS", "NO APAGARON", "LOS MOTORES"],
+        "titulo": ["airBaltic A220", "LO HIZO EL SOFTWARE"], "siguiente": ["LA ORDEN DE APAGARLOS", "YA ESTABA DENTRO"]},
+ "16": {"slug": "la-orden-ya-estaba-dentro", "trozos": [[140.4, 194.7]], "gancho": ["LA ORDEN", "YA ESTABA", "DENTRO"],
+        "titulo": ["EL SOFTWARE", "DECIDIÓ POR EL PILOTO"], "siguiente": ["LA HISTORIA COMPLETA", "YA EN YOUTUBE"]}}}

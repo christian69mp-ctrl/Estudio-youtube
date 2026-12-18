@@ -129,6 +129,14 @@ def construir(L):
                   conclusion=['QUE EL PILOTO SEPA', 'QUÉ VA A HACER EL ORDENADOR'])),
         V_('jt_n1', 'Porque aquel día, en Copenhague', hasta='En el canal tienes otra historia', p=dict(fase='toma', t0=1.5)),
         V_('vj_palabra', 'Porque aquel día, en Copenhague', dur=3.6, p=dict(texto='EL SOFTWARE DECIDIÓ POR EL PILOTO', color=J.RED, size=110, y=900)),
+        V_('jt_codigo', 'Porque el problema no fue', hasta='Al final de este vídeo'),
+        B('El A dos veinte es un avión', 'Y una de las cosas que vigila', modo='nubes_arriba', avion=(-0.1, 0.46, 0.7, 0.44), esc=1.0,
+          etiquetas=[(0.4, 'MOTORES CON ORDENADOR PROPIO', (0.06, 0.10), J.CYAN)]),
+        V_('vj_cabina', 'Es una buena idea', hasta='Durante el descenso hacia Copenhague', p=dict(alt=(31000, 31000), fuera_wo=0.2)),
+        V_('vj_cabina', 'Ahora te pregunto', hasta='Pero lo más tenso viene ahora', p=dict(alt=(2000, 1500), fuera_wo=0.2)),
+        B('No hay heridos', 'Desde fuera, parecía', modo='despegue', avion=(0.45, 0.62, 0.55, 0.62), esc=0.9, vel=120),
+        V_('jt_redundancia', 'Según el informe, las normas', hasta='La Junta de Canadá dice algo más', p=dict(titulo='CERTIFICACIÓN: «INDEPENDIENTES»')),
+        V_('vj_cabina', 'Esa es la respuesta', hasta='En el canal tienes otra historia', p=dict(alt=(3000, 3000), fuera_wo=0.1)),
         V_('ja_final', 'En el canal tienes otra historia', dur=40, p=dict(destino='AIR NEW ZEALAND 901 · EREBUS')),
     ]
     on = t('Al final de este vídeo'); abre = t('Y ahora la pregunta que importa')

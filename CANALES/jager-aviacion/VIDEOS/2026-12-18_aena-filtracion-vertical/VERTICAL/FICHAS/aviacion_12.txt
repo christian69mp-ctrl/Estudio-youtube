@@ -1,0 +1,40 @@
+FICHA DE PUBLICACIÓN · VERTICAL (TikTok + Instagram)
+Proyecto: Jager Aviación — vertical 12 «Aena NO dice qué se llevaron» (noticia del 16/12)
+Preparado por Claude (chat Jager Aviación) el 18/12/2026. NO publicar sin el ok de Christian.
+
+PERFILES
+- TikTok: @jageraviacion
+- Instagram: @jager_aviacion
+(Mismo archivo para los dos.)
+
+FECHA Y HORA (Europe/Madrid)
+- TikTok: domingo 27-12-2026 a las 19:00
+- Instagram (Reel): domingo 27-12-2026 a las 19:00
+
+ARCHIVO DE VÍDEO (en esta carpeta)
+- aviacion_12_aena-no-dice-que-se-llevaron.mp4 · vertical 1080x1920 · 0:42 · voz, música, efectos y subtítulos incluidos. No añadir subtítulos automáticos ni música de la app.
+
+PORTADA
+- No hay archivo aparte: usar el PRIMER FOTOGRAMA (el gancho en rojo y blanco: «AENA NO DICE QUÉ SE LLEVARON»). En Instagram, elegir ese fotograma como portada; nunca uno sin texto.
+
+CAPTION TIKTOK (copiar exacto)
+Alguien de fuera entró en los sistemas de Aena y se llevó documentos de sus archivos internos. Los aeropuertos siguieron funcionando, pero el comunicado no dice qué documentos han salido, ni a cuántas personas afectan, ni quién fue. ¿Deberían decirlo?
+#aena #ciberseguridad #aeropuertos #aviacion #noticias
+
+CAPTION INSTAGRAM (copiar exacto; igual que el de TikTok)
+Alguien de fuera entró en los sistemas de Aena y se llevó documentos de sus archivos internos. Los aeropuertos siguieron funcionando, pero el comunicado no dice qué documentos han salido, ni a cuántas personas afectan, ni quién fue. ¿Deberían decirlo?
+#aena #ciberseguridad #aeropuertos #aviacion #noticias
+
+MENCIONES / UBICACIÓN / ENLACES
+- Sin menciones, ubicación ni enlaces.
+
+AJUSTES
+- La voz está generada con IA: en TikTok activar «Contenido generado por IA»; en Instagram, la etiqueta «Hecho con IA».
+- Instagram: activar «Compartir también en el feed».
+- TikTok: comentarios activados.
+- Comentario fijado (publicar a los 10 minutos y fijarlo; en TikTok, desde la app): «¿Aena debería decir qué documentos se llevaron? ¿Sí o no?»
+
+MEJORA APLICADA RESPECTO A LOS ANTERIORES (PROTOCOLO_ENGANCHE + orden viral de Jager del 18/12)
+- Primer fotograma = gancho de negación a pantalla completa en rojo y blanco, con la voz desde el fotograma 1 (Erebus en Instagram: 7 visualizaciones con portada sin gancho).
+- El plano ocupa casi toda la pantalla (sin franja 16:9 en medio), subtítulos grandes palabra a palabra y cierre que anuncia el siguiente vídeo de la serie.
+- Duración 0:42 (la orden pide 45–60 s; el protocolo, 20–40 s: se prioriza el arranque).

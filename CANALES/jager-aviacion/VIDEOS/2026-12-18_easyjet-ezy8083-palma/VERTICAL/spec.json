@@ -1,0 +1,5 @@
+{"mp4": "easyjet_ezy8083_montaje.mp4", "episodios": {
+ "13": {"slug": "los-flaps-no-bajaron", "trozos": [[0.0, 49.4]], "gancho": ["LOS FLAPS", "NO BAJARON"],
+        "titulo": ["PALMA · 15 DIC", "LOS FLAPS NO BAJARON"], "siguiente": ["LE DIERON LA PISTA LARGA", "Y ELIGIÓ LA CORTA"]},
+ "14": {"slug": "la-pista-corta", "trozos": [[266.1, 298.4], [319.0, 330.5]], "gancho": ["LA PISTA LARGA…", "Y ELIGIERON", "LA CORTA"],
+        "titulo": ["3.270 m O 3.000 m", "¿POR QUÉ LA CORTA?"], "siguiente": ["LOS PILOTOS", "NO APAGARON LOS MOTORES"]}}}

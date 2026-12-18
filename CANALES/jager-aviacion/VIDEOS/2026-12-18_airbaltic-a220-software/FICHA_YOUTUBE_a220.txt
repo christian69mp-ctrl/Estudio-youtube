@@ -1,4 +1,4 @@
-FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo) — BORRADOR: falta el MP4 (voz bloqueada por falta de créditos de ElevenLabs)
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo)
 Proyecto: Jager Aviación — airBaltic A220, el software apagó los dos motores
 Preparado por Claude (chat Jager Aviación) el 18/12/2026. NO programar sin el ok de Christian.
 
@@ -9,11 +9,12 @@ FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
 - Martes 29-12-2026 a las 19:00 · PROGRAMADO [propuesta; la confirma Christian]
 
 ARCHIVO DE VÍDEO
-- airbaltic_a220_montaje.mp4 (pendiente)
+- airbaltic_a220_montaje.mp4 · 1920x1080 · ≈6:50. Pesa más de 7 MB: se le pasa a Christian por el chat de Jager Aviación y él lo sube en privado a Studio.
 
 MINIATURAS — «Probar y comparar»
-- A: «NO FUE EL PILOTO» (bimotor genérico en la pista con los dos motores apagados, sin humo, y código en rojo superpuesto)
-- B: «APAGADOS» (cabina con los dos indicadores de motor a cero)
+- A: a220_A_no-fue-el-piloto.jpg («NO FUE EL PILOTO», bimotor genérico y código en rojo)
+- B: a220_B_apagados.jpg («APAGADOS», los dos indicadores de motor a cero)
+(Hechas por código y rotuladas «RECREACIÓN».)
 
 TÍTULO (copiar exacto)
 Los pilotos NO apagaron los motores: lo hizo el software | airBaltic A220 ✈️
@@ -22,6 +23,14 @@ DESCRIPCIÓN (copiar exacta)
 11 de julio de 2021. Un Airbus A220 de airBaltic con 91 personas a bordo aterriza en Copenhague… y sus dos motores se apagan a la vez. Nadie en la cabina los paró.
 
 Cinco años después, el informe final de la Junta de Seguridad del Transporte de Canadá (TSB) explica por qué: un error en el software de los motores había decidido en pleno descenso que los dos estaban fuera de control. Y como los dos llevaban el mismo programa, la redundancia desapareció.
+
+⏱️ Capítulos
+0:00 Los motores se apagaron solos
+1:13 Un vuelo rutinario
+2:12 La trampa en el descenso
+3:37 El aterrizaje
+4:33 Dos motores, un solo error
+5:24 La respuesta
 
 En este vídeo: qué vio el software, por qué los pilotos no podían impedirlo, qué falló en la certificación y cómo se corrigió.
 
@@ -35,7 +44,7 @@ No hubo heridos. Las animaciones son recreaciones ilustrativas. La voz está gen
 
 #aviacion #A220 #airBaltic #software #seguridadaerea
 
-(Los capítulos se añaden con los tiempos del montaje.)
+
 
 ETIQUETAS (copiar exactas)
 airBaltic, A220, Airbus A220, motores apagados, software aviación, TSB Canadá, Copenhague, FADEC, Pratt & Whitney, seguridad aérea, automatización, Jager Aviación
@@ -57,3 +66,9 @@ PANTALLA FINAL
 
 COMENTARIO FIJADO (publicar a los 10 minutos y fijarlo)
 ¿Quién debe tener la última palabra en un avión: el piloto o el ordenador? 👇
+
+MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE + orden viral de Jager del 18/12)
+- Gancho de negación en el segundo 0 («Los pilotos NO apagaron los motores. Lo hizo el software»), con los dos indicadores cayendo a cero en pantalla.
+- Mecanismo demostrado visualmente (indicadores N1, pseudocódigo rotulado como ilustrativo, dos motores con el mismo software).
+- Pregunta de dos bandos («¿piloto u ordenador?») a mitad, respondida al final; frase para compartir; pantalla final a Erebus (otra historia de un sistema automático).
+- La petición de suscripción va hacia el 1:05, algo antes del 1:30 del protocolo.

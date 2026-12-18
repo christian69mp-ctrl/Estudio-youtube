@@ -1,0 +1,67 @@
+[
+ {
+  "id": "px4733",
+  "tipo": "clip",
+  "temas": [
+   "datos"
+  ],
+  "busqueda": "computer code screen",
+  "origen": "https://pixabay.com/videos/id-4733/",
+  "autor": "Coverr-Free-Footage",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "source code, development, code, programming, typing, screen, developing, software, developer, coding, digital, information, application, computer, data, technology, web, internet, program, source, engineering, computing, platform, www, binary, web developer, programming code, programmer, php, java, javascript"
+ },
+ {
+  "id": "px23355",
+  "tipo": "clip",
+  "temas": [
+   "datos"
+  ],
+  "busqueda": "computer code screen",
+  "origen": "https://pixabay.com/videos/id-23355/",
+  "autor": "ninosouza",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "programming, source code, JavaScript, coding, software development, web development, computer screen, monitor, text editor, code editor, syntax highlighting, developer, computer, technology, digital, interface, close-up, typing, function, HTML"
+ },
+ {
+  "id": "px136268",
+  "tipo": "clip",
+  "temas": [
+   "datos"
+  ],
+  "busqueda": "software programming",
+  "origen": "https://pixabay.com/videos/id-136268/",
+  "autor": "blackmarketmusic",
+  "fuente": "Pixabay",
+  "dur": 5,
+  "tags": "office, computer, work, desk, technology, programmer, software, developer, monitor, programming, keyboard, workspace, contemporary, internet, engineer, business, job, laptop, coding, typing"
+ },
+ {
+  "id": "px1383",
+  "tipo": "clip",
+  "temas": [
+   "aeropuerto"
+  ],
+  "busqueda": "airport terminal gate",
+  "origen": "https://pixabay.com/videos/id-1383/",
+  "autor": "Activedia",
+  "fuente": "Pixabay",
+  "dur": 7,
+  "tags": "airport, terminal, passenger, silhouette, waiting, window, glass, runway, tarmac, travel, departure, gate, lounge, backlight, reflection, seating, journey, daylight, landscape, panorama"
+ },
+ {
+  "id": "px10874",
+  "tipo": "clip",
+  "temas": [
+   "aeropuerto"
+  ],
+  "busqueda": "airport terminal gate",
+  "origen": "https://pixabay.com/videos/id-10874/",
+  "autor": "Life-Of-Vids",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "airport, terminal, passenger, waiting, traveler, departure lounge, silhouette, backlighting, walking, luggage, seat, window, reflection, travel, flight, boarding gate, crowd, indoors, journey, business travel"
+ }
+]

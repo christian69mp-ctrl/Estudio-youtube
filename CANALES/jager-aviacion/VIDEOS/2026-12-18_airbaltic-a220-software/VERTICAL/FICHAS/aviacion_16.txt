@@ -1,0 +1,40 @@
+FICHA DE PUBLICACIÓN · VERTICAL (TikTok + Instagram)
+Proyecto: Jager Aviación — vertical 16 «La orden ya estaba dentro» (serie airBaltic A220, 2/2)
+Preparado por Claude (chat Jager Aviación) el 18/12/2026. NO publicar sin el ok de Christian.
+
+PERFILES
+- TikTok: @jageraviacion
+- Instagram: @jager_aviacion
+(Mismo archivo para los dos.)
+
+FECHA Y HORA (Europe/Madrid)
+- TikTok: jueves 31-12-2026 a las 19:00
+- Instagram (Reel): jueves 31-12-2026 a las 19:00
+
+ARCHIVO DE VÍDEO (en esta carpeta)
+- aviacion_16_la-orden-ya-estaba-dentro.mp4 · vertical 1080x1920 · 0:58 · voz, música, efectos y subtítulos incluidos. No añadir subtítulos automáticos ni música de la app.
+
+PORTADA
+- No hay archivo aparte: usar el PRIMER FOTOGRAMA (el gancho en rojo y blanco: «LA ORDEN YA ESTABA DENTRO»). En Instagram, elegir ese fotograma como portada; nunca uno sin texto.
+
+CAPTION TIKTOK (copiar exacto)
+En el descenso, el software de los motores del A220 decidió que los dos estaban fuera de control. No lo estaban. Pero la orden de apagarlos al aterrizar ya estaba dentro. La historia completa, en nuestro canal de YouTube.
+#aviacion #a220 #airbaltic #software #pilotos
+
+CAPTION INSTAGRAM (copiar exacto; igual que el de TikTok)
+En el descenso, el software de los motores del A220 decidió que los dos estaban fuera de control. No lo estaban. Pero la orden de apagarlos al aterrizar ya estaba dentro. La historia completa, en nuestro canal de YouTube.
+#aviacion #a220 #airbaltic #software #pilotos
+
+MENCIONES / UBICACIÓN / ENLACES
+- Sin menciones, ubicación ni enlaces.
+
+AJUSTES
+- La voz está generada con IA: en TikTok activar «Contenido generado por IA»; en Instagram, la etiqueta «Hecho con IA».
+- Instagram: activar «Compartir también en el feed».
+- TikTok: comentarios activados.
+- Comentario fijado (publicar a los 10 minutos y fijarlo; en TikTok, desde la app): «¿Te fías más de un piloto o de un ordenador?»
+
+MEJORA APLICADA RESPECTO A LOS ANTERIORES (PROTOCOLO_ENGANCHE + orden viral de Jager del 18/12)
+- Primer fotograma = gancho de negación a pantalla completa en rojo y blanco, con la voz desde el fotograma 1 (Erebus en Instagram: 7 visualizaciones con portada sin gancho).
+- El plano ocupa casi toda la pantalla (sin franja 16:9 en medio), subtítulos grandes palabra a palabra y cierre que anuncia el siguiente vídeo de la serie.
+- Duración 0:58 (la orden pide 45–60 s; el protocolo, 20–40 s: se prioriza el arranque).
