@@ -1,0 +1,76 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo)
+Proyecto: Jager Aviación — Air New Zealand 901, monte Erebus (montaje propio v2, aprobado por Christian el 07/12)
+Preparado por Claude (chat Jager Aviación) el 18/12/2026. NO programar sin el ok de Christian.
+
+CANAL
+- Jager Aviación · @jageraviacion (nombre público «JagerAviación»)
+
+FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
+- Martes 22-12-2026 a las 19:00 · PROGRAMADO (nunca público al momento)
+
+ARCHIVO DE VÍDEO
+- erebus_air-new-zealand-901_montaje.mp4 · 1920x1080 · 14:16 · 131,9 MB.
+- NO está en esta carpeta: el conector de Drive solo sube archivos de unos 7 MB como máximo. Se lo he pasado a Christian por el chat de Jager Aviación. Christian lo sube en privado a Studio.
+
+MINIATURAS (en esta carpeta) — «Probar y comparar»
+- A: erebus_A_no-lo-vieron.jpg («NO LO VIERON»)
+- B: erebus_B_ruta-cambiada.jpg («RUTA CAMBIADA»)
+(Hechas por código, rotuladas «RECREACIÓN». Si Christian genera las de Gemini con MINIATURAS/PROMPT_GEMINI.txt, se cambian por esas.)
+
+TÍTULO (copiar exacto)
+Les CAMBIARON la ruta sin avisar… y volaron hacia un VOLCÁN | Air New Zealand 901 ✈️
+
+DESCRIPCIÓN (copiar exacta)
+El 28 de noviembre de 1979, un DC-10 de Air New Zealand con 257 personas a bordo se estrelló contra el monte Erebus, en la Antártida. Los pilotos creían volar sobre un estrecho de hielo plano. La madrugada del vuelo, la ruta del ordenador se había corregido… y nadie se lo dijo. Hubo dos investigaciones oficiales con conclusiones opuestas: una culpó a los pilotos; la otra habló de «una letanía orquestada de mentiras».
+
+En este vídeo: la ruta cambiada, la ilusión del whiteout, por qué la alarma solo avisó seis segundos antes y quién tenía razón.
+
+⏱️ Capítulos
+0:00 El vuelo que no iba a ningún sitio
+1:50 La línea en el mapa
+3:44 La madrugada
+5:22 Sobre el hielo
+6:51 Blanco sobre blanco
+9:04 El primer veredicto
+10:36 El juez
+11:33 ¿Quién tenía razón?
+
+📚 Fuentes
+- Informe de la investigación de accidentes (R. Chippindale, 1980) y Comisión Real del juez Peter Mahon (1981): resumen en https://www.erebus.co.nz/Background/The-Flight-Path-Controversy
+- Aviation Safety Network: https://aviation-safety.net/wikibase/328448
+- Disculpa del Gobierno de Nueva Zelanda (28/11/2019): https://www.rnz.co.nz/news/national/404367/erebus-disaster-pm-offers-apology-on-behalf-of-nz-government-air-new-zealand
+- Universidad de Canterbury, informe sobre el accidente: https://ir.canterbury.ac.nz/server/api/core/bitstreams/d4844cf4-0003-47fc-8d1a-0ae50ab86323/content
+
+Las recreaciones y los esquemas son ilustrativos y van rotulados; las imágenes de archivo genéricas no corresponden al suceso. Voz generada con inteligencia artificial. Música y efectos originales. Imágenes de apoyo: Pixabay.
+
+En memoria de las 257 personas que viajaban en el vuelo 901.
+
+#aviación #accidentesaéreos #Erebus #AirNewZealand #documental
+
+ETIQUETAS (copiar exactas)
+Erebus, Air New Zealand 901, TE901, monte Erebus, accidente aéreo Antártida, DC-10, whiteout, Comisión Mahon, accidentes de avión, Jager Aviación
+
+LISTA DE REPRODUCCIÓN
+- Ninguna (no crear listas nuevas).
+
+CONTENIDO ALTERADO O SINTÉTICO / USO DE IA
+- Sí (voz generada con IA y recreaciones animadas).
+
+AUDIENCIA
+- No, no es contenido creado para niños.
+
+IDIOMA
+- Español (España). Idioma de los subtítulos: español (España).
+
+PANTALLA FINAL (últimos 20 s)
+- Izquierda: el vídeo «Volaron 32 MINUTOS sin poder controlar el avión | Japan Airlines 123» (búscalo por el título en el canal).
+- Derecha: botón Suscribirse.
+- Tarjeta a las 6:51: el mismo vídeo de Japan Airlines 123.
+
+COMENTARIO FIJADO (publicar y fijar cuando el vídeo sea público)
+Aquel día ningún sistema del avión falló: falló una información que no llegó a la cabina. ¿Tú te habrías fiado del sistema de navegación o de lo que veías por la ventana? 👇
+
+MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE)
+- Respecto a JAL 123 (CTR del 2,4 %): título con conflicto concreto («les cambiaron la ruta sin avisar») y dos miniaturas con una sola idea cada una, en «Probar y comparar».
+- Retención: arranca directamente con el avión sobre el hielo, sin bienvenida. Hay un cambio visual cada pocos segundos y animaciones hechas a medida de cada frase. La petición de suscripción va después del minuto 1:30.
+- Los 6 verticales de Erebus ya anuncian «la historia completa, muy pronto en YouTube».

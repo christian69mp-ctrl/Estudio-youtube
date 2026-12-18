@@ -1,7 +1,7 @@
 # FICHA — Air New Zealand 901, monte Erebus (1979)
 
 - Canal: Jager Aviación · Idea: JA-I005
-- Estado: **listo** (v2 aprobada por Christian el 07/12/2026: «este ya está bien así»). Reserva para publicar desde enero de 2027; fecha sin decidir. Falta: miniaturas A/B (Gemini).
+- Estado: **listo** (v2 aprobada por Christian el 07/12/2026). Ficha en Drive para el mar 22/12 19:00 (D-ESTUDIO-028; pendiente del ok de Christian; no programado). Miniaturas A/B por código en MINIATURAS/erebus_*.jpg. MP4 enviado a Christian por el chat (Drive no admite >7 MB).
 - Destino: reserva para publicar desde enero de 2027 (D-ESTUDIO-018). Sin fecha. No se programa sin confirmación.
 - Promesa: les cambiaron la ruta la madrugada del vuelo sin avisarles, y una ilusión óptica escondió el volcán; dos investigaciones oficiales llegaron a conclusiones opuestas.
 - Pregunta del vídeo: ¿quién tuvo la culpa: los pilotos o la aerolínea?

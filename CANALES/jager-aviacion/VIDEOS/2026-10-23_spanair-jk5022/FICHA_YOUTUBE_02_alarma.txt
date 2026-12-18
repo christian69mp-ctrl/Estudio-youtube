@@ -1,0 +1,71 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo)
+Proyecto: Jager Aviación — «02 Alarma» (Spanair JK5022, montaje de Pixelido)
+Preparado por Claude (chat Jager Aviación) el 18/12/2026. NO programar sin el ok de Christian.
+
+CANAL
+- Jager Aviación · @jageraviacion (nombre público «JagerAviación»)
+
+FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
+- Sábado 19-12-2026 a las 19:00 · PROGRAMADO (nunca público al momento)
+
+ARCHIVO DE VÍDEO
+- El borrador «02 Alarma» que ya está en YouTube Studio (archivo original: 02_Alarma.mp4, unidad compartida de Pixelido). No hay que subir nada nuevo.
+
+MINIATURAS (en esta carpeta) — «Probar y comparar»
+- A: spanair_A_la-alarma-nunca-sono.jpg (la que preparó Christian, «LA ALARMA NUNCA SONÓ»)
+- B: spanair_B_faltaba-esto.jpg («FALTABA ESTO» con flecha al ala)
+
+TÍTULO (copiar exacto)
+154 VÍCTIMAS por un error que NADIE VIO | Spanair JK5022 ✈️
+
+DESCRIPCIÓN (copiar exacta)
+20 de agosto de 2008, aeropuerto de Madrid-Barajas. El vuelo JK5022 de Spanair a Gran Canaria despega con 172 personas a bordo… y no consigue subir. 154 personas murieron; 18 sobrevivieron.
+
+El avión tenía los motores funcionando. Lo que faltaba estaba en las alas: los flaps y los slats no estaban desplegados. Y la alarma que tenía que avisar de ese error, en el momento del despegue, nunca sonó.
+
+En este vídeo te contamos qué pasó en la cabina, por qué fallaron a la vez dos barreras de seguridad, qué dijo el informe oficial de la CIAIAC y qué pasó después en los tribunales y en el Congreso.
+
+👉 Si te gusta la aviación contada con rigor, suscríbete a Jager Aviación.
+
+Fuentes:
+· CIAIAC, Informe técnico A-032/2008 (final, julio de 2011): https://www.transportes.gob.es/recursos_mfom/2008_032_a_eng_3.pdf
+· Congreso de los Diputados, conclusiones de la comisión de investigación (abril de 2021): https://dertransporte.uexternado.edu.co/wp-content/uploads/sites/15/2021/05/Conclusiones-Spanair-Congreso-21-04-2021.pdf
+· Asociación de afectados del vuelo JK5022: https://avjk5022.com/vuelojk5022
+· Archivo de la causa penal (Reuters vía LegalToday, 2012): https://www.legaltoday.com/rincon-de-reuters/archivada-la-causa-penal-por-el-accidente-de-spanair-2012-09-20/
+
+En memoria de las 154 víctimas del vuelo JK5022.
+
+Este vídeo es divulgativo. Las imágenes del avión son ilustrativas y la voz está generada con inteligencia artificial.
+
+#Spanair #JK5022 #aviacion #accidenteaereo #Barajas
+
+TABLA DE CAPÍTULOS
+- No se incluyen: no tenemos las marcas de tiempo del montaje de Pixelido. En Studio, dejar ACTIVADOS los «Capítulos automáticos».
+
+ETIQUETAS (copiar exactas)
+Spanair JK5022, accidente Spanair, Spanair 5022, accidente Barajas 2008, MD-82, flaps, TOWS, CIAIAC, accidentes aéreos, aviación, Jager Aviación, seguridad aérea, investigación de accidentes
+
+LISTA DE REPRODUCCIÓN
+- Ninguna (no crear listas nuevas).
+
+CONTENIDO ALTERADO O SINTÉTICO / USO DE IA
+- Sí (voz generada con IA e imágenes ilustrativas).
+
+AUDIENCIA
+- No, no es contenido creado para niños.
+
+IDIOMA
+- Español (España). Idioma de los subtítulos: español (España).
+
+PANTALLA FINAL
+- Vídeo: «583 VÍCTIMAS por Una Sola Palabra | Tenerife 1977 🛩️» — https://www.youtube.com/watch?v=yY81zmnuDEk (el propio vídeo lo recomienda al final) + botón Suscribirse.
+
+COMENTARIO FIJADO (publicar y fijar cuando el vídeo sea público)
+¿Recuerdas dónde estabas el 20 de agosto de 2008 cuando te enteraste del accidente de Spanair? Te leo en los comentarios. 🕯️
+
+MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE)
+- JAL 123 tuvo un CTR del 2,4 %. Aquí título y miniatura llevan una sola promesa con cifra + conflicto («154 víctimas» / «un error que nadie vio») y se prueban dos miniaturas (la alarma que no sonó / lo que faltaba en el ala) con «Probar y comparar».
+- El montaje ya está hecho (Pixelido): no se puede cambiar el arranque ni la petición de suscripción.
+
+NOTA PARA CHRISTIAN
+- Cambio de título respecto al registrado (TITULOS_Y_MINIATURAS.md: «La ALARMA que debía salvarlos NUNCA SONÓ»): tu miniatura dice ya «LA ALARMA NUNCA SONÓ» y el título la repetía. Si prefieres el título original, usa la miniatura B sola.

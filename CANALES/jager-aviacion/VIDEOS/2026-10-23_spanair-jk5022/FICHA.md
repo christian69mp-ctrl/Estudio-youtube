@@ -2,7 +2,7 @@
 - Canal: jager-aviacion
 - ID proyecto: 2026-10-23_spanair-jk5022 (idea JA-I002)
 - Pedido: PED-01 (nuevo editor)
-- Estado: guion listo para el editor (v1, 2026-10-23)
+- Estado: listo · ficha de publicación en Drive para el 19/12 19:00 (pendiente del ok de Christian; no programado)
 - Formato: largo · voz sintética · ≤ 20 min · objetivo ~3.600–4.000 palabras (calibrar con la primera locución)
 - Tono: Formal pero entretenido: precisión técnica explicada con imágenes mentales, tensión real, sin sensacionalismo.
 - Estructura: plantilla de alta retención (`ESTUDIO/PROTOCOLOS.md` §6b)
