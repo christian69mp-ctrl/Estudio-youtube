@@ -69,3 +69,7 @@ Las imágenes son recreaciones ilustrativas. La parte especulativa del vídeo se
 - **Título cambiado** para cumplir la orden viral (negación y consecuencia personal): «Si la TIERRA tuviera ANILLOS, tus noches NO serían oscuras 🪐». Sustituye a «¿Y si la TIERRA tuviera ANILLOS como Saturno? 🪐». El gancho que proponía Jager, «NO verías las estrellas», se descarta porque el vídeo no lo dice así; lo que dice es que las noches serían más claras.
 - Fecha: viernes 18/12 a las 19:00 si el APROBADO llega antes de las 18:35; si no, domingo 20/12 a las 19:00.
 - Siguen marcados como [PENDIENTE] la duración (capítulos calculados para 22:27; Jager comprueba antes de programar) y la lista de reproducción (si no hay respuesta, ninguna).
+
+## 18/12 16:21 — APROBADO de Christian (transmitido por Operaciones Muse)
+- Anillos sale hoy, viernes 18/12, a las 19:00, **sin lista de reproducción**. El APROBADO ya está en el buzón de Jager.
+- El estado pasa a «programado» solo cuando Jager deje HECHO.txt con el enlace. La comprobación de la duración (capítulos calculados para 22:27) la hace Jager antes de programar.
