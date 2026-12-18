@@ -25,3 +25,13 @@ Actualizado: 2026-12-16 (chat propio del canal)
 - Cola de Drive (Historias Prohibidas › 01 · Cola de publicación): vacía.
 - Propuesto: guía de estilo diferenciada (`GUIA_ESTILO.md`) y siguiente vídeo JC-I003 Puerto Hurraco. **No se produce nada hasta que Christian lo apruebe.**
 - Publicación de largos de producción propia: desde enero de 2027 (D-ESTUDIO-018), salvo que Christian diga otra cosa.
+
+## 2026-12-18 (noche)
+| Proyecto | Estado | Siguiente paso |
+|---|---|---|
+| 01 Urquijo (Pixelido) | ficha v2 en Drive (sáb 19/12 19:00) | APROBADO de Christian; miniatura B opcional |
+| 2026-12-18_puerto-hurraco | guion v2 · ficha BORRADOR + miniaturas A/B en Drive · plan de montaje | créditos de voz → montaje (mié 23/12) |
+| 2026-12-18_fago | guion v1 (~6 min) | aprobación / ampliar investigación (dom 27/12) |
+| 2026-12-18_arropiero | guion v1 (~5,5 min) | aprobación / ampliar investigación (mié 30/12) |
+- Verticales: no se hacen (el canal no tiene TikTok/IG y en YouTube no hay Shorts, D-ESTUDIO-005), salvo que Christian lo cambie.
+- Créditos de voz necesarios con los guiones actuales: ≈ 19.500 caracteres (Hurraco 10.250 + Fago 4.800 + Arropiero 4.400) ≈ 23.500 con margen.
