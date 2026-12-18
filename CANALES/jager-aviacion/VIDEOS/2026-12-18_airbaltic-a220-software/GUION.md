@@ -8,7 +8,7 @@ Los pilotos NO apagaron los motores. Lo hizo el software.
 
 Un avión con noventa y una personas a bordo acaba de tocar la pista en Copenhague. Y en ese momento, sus dos motores se apagan a la vez. Sin que nadie en la cabina haya tocado nada para pararlos.
 
-Y lo más inquietante: los pilotos no podían evitarlo. El ordenador ya lo había decidido minutos antes, en el aire. Y no se lo dijo a nadie.
+Y lo más inquietante: los pilotos no podían evitarlo. El ordenador ya lo había decidido antes, en el aire. Y no lo avisó con claridad.
 
 Esto pasó el once de julio de dos mil veintiuno. Pero hasta este mes de diciembre, cinco años después, no se ha publicado el informe final que explica por qué. Lo firma la Junta de Seguridad del Transporte de Canadá. Y lo que dice va mucho más allá de un avión.
 
@@ -45,7 +45,7 @@ Ahora te pregunto: ¿quién debe tener la última palabra en un avión, el pilot
 ## 4 · El aterrizaje (4:45–5:45)
 Pero lo más tenso viene ahora.
 
-El A220 toca tierra en Copenhague. Las ruedas del tren principal se apoyan en la pista. El software detecta peso sobre las ruedas. Y ejecuta lo que llevaba minutos esperando.
+El A220 toca tierra en Copenhague. Las ruedas del tren principal se apoyan en la pista. El software detecta peso sobre las ruedas. Y ejecuta lo que llevaba tiempo esperando.
 
 Se apagan los dos motores.
 

@@ -84,11 +84,11 @@ El avión se levantó unos metros, no pudo seguir subiendo y cayó. Murieron cie
 
 En Palma, el sistema avisó. Los pilotos supieron qué pasaba con el avión todavía en el aire, con combustible, con tiempo para pensar, con controladores despejando el camino y bomberos esperando. Pudieron elegir la velocidad, la pista y el momento.
 
-Si conoces a alguien a quien le da miedo volar, mándale este vídeo: lo que pasó en Palma es justo lo que tiene que pasar cuando algo falla.
-
 En un despegue no hay nada de eso. Si el ala no está preparada, te enteras cuando ya no tienes suelo debajo.
 
 Un fallo que se detecta es un problema. Un fallo que nadie ve es una trampa.
+
+Si conoces a alguien a quien le da miedo volar, mándale este vídeo: lo que pasó en Palma es justo lo que tiene que pasar cuando algo falla.
 
 La historia completa del vuelo de Spanair, la alarma que nunca sonó y todo lo que vino después la tienes en el canal. Te la dejo en pantalla.
 
