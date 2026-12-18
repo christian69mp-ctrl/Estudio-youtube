@@ -106,7 +106,7 @@ def construir(L):
         V('etiqueta', 'Y no, no te voy a explicar', dur=4, p=dict(texto='SIN MANUAL: AQUÍ CONTAMOS CÓMO LOS PILLAN')),
         V('capitulo', 'Según la información publicada, la', dur=2.0, p=dict(num='CAPÍTULO 3', titulo='LA RUTA')),
         V('mapa3', 'Desde ahí, en camión', hasta='Uno de los detenidos, siempre',
-          p=dict(cam=[(0, 0.6, 40.4, 6.5), (2.0, 0.6, 40.4, 6.0)], titulo='LA RUTA', sub='según la investigación', titulo_der=True, titulo_y=820,
+          p=dict(cam=[(0, 0.4, 40.6, 7.5), (2.0, 0.4, 40.6, 7.0)], titulo='LA RUTA', sub='según la investigación', titulo_y=110,
                  puntos=[(*BARCELONA, 'BARCELONA', 0.2), (*TARRAGONA, 'TARRAGONA', 0.8), (*VALENCIA, 'VALENCIA', 1.4)])),
         V('sello', 'Y en Valencia, la droga', dur=2.0, p=dict(texto='GUARDADA EN UNA NAVE', y=540, color=RED, rot=-5)),
         V('numero', 'Más de trescientos kilómetros', dur=2.6, p=dict(n='+300 km', pie='CON «UN CAMIÓN DE CEBOLLAS»', size=240)),
