@@ -1,6 +1,7 @@
-# GUION v1 — Puerto Hurraco · LA ESPAÑA MALDITA
+# GUION v2 — Puerto Hurraco · LA ESPAÑA MALDITA
 - Canal: HistoriasProhibidas · Estilo «El expediente» · Voz femenina (propuesta: Carmen, ElevenLabs)
-- Versión: v1 · 18/12/2026 · pendiente de aprobación de Christian
+- Versión: v2 · 18/12/2026 · pendiente de aprobación de Christian
+- Cambios v2 (órdenes de viralización de Jager, 18/12): hook de negación en 0–2 s («NO iban de caza»), re-hook cada 60–90 s, CTA de compartido integrado, final que anuncia el siguiente expediente (Fago) sin fecha.
 - Extensión real: ~1.740 palabras ≈ 12 min a ~145 palabras/min (solo hechos contrastados)
 - Marcas: [EN PANTALLA] = rótulo o recurso visual (no se lee). Las cuatro partes son los bloques de voz.
 
@@ -8,9 +9,13 @@
 
 ## BLOQUE 1 · Aquella tarde (0:00–4:00)
 
-[EN PANTALLA: rótulo tecleado · «26 DE AGOSTO DE 1990 · PUERTO HURRACO, BADAJOZ · 21:00 H»]
+[EN PANTALLA: primer fotograma · texto grande «NO IBAN DE CAZA» en blanco hueso, «CAZA» en rojo lacre]
 
-Domingo, 26 de agosto de 1990. Está atardeciendo en Puerto Hurraco, una pequeña aldea de Badajoz. Es domingo, final de verano. Dos niñas, dos hermanas, juegan en la calle.
+«Nos vamos de caza». Eso dijeron. No iban de caza.
+
+[EN PANTALLA: rótulo tecleado · «26 DE AGOSTO DE 1990 · PUERTO HURRACO, BADAJOZ · AL ATARDECER»]
+
+Domingo, 26 de agosto de 1990. Está atardeciendo en Puerto Hurraco, una pequeña aldea de Badajoz. Dos niñas, dos hermanas, juegan en la calle.
 
 Y entonces, de un callejón a oscuras, salen dos hombres con escopetas.
 
@@ -26,7 +31,7 @@ Durante tres décadas, España se contó a sí misma una versión muy concreta d
 
 Volvamos a la plaza. Los hermanos se llaman Emilio y Antonio. Emilio tiene cincuenta y tantos años. Antonio, unos pocos menos. Esa tarde, según contarían después sus propias hermanas, salieron de su casa en el pueblo de al lado, Monterrubio de la Serena, diciendo que se iban de caza.
 
-No iban de caza.
+Ya sabes que no era verdad.
 
 Disparan contra quienes se encuentran en la calle. La mayoría de las víctimas pertenecen a una misma familia: los Cabanillas. Y aquí está la primera pieza del expediente: entre los Izquierdo y los Cabanillas había una cuenta pendiente que todo el pueblo conocía.
 
@@ -56,7 +61,7 @@ Lo que sí consta es lo que pasa en 1961. Jerónimo Izquierdo, el hermano mayor,
 
 Así que guarda este dato: la primera muerte de esta historia no la causaron los Cabanillas. La causaron los Izquierdo.
 
-Y a partir de ahí, el pueblo se parte en dos.
+Y a partir de ahí, el pueblo se parte en dos. Pero eso no es lo peor. Lo que de verdad lo cambió todo llegó más de veinte años después, y empezó con humo.
 
 Ahora quiero que imagines lo que es eso en una aldea tan pequeña. No hay otro bar. No hay otra plaza. No hay otro camino para ir al campo. Te cruzas cada día con la familia del hombre que mató a tu hermano. O con la familia de la que dices que te ha robado la tierra. Durante años. Durante décadas.
 
@@ -92,7 +97,7 @@ Fíjate en ese detalle, porque dice mucho. Los guardias no los llevan a Puerto H
 
 [EN PANTALLA: croquis a tinta · Puerto Hurraco → la sierra → Castuera]
 
-Y aquí empieza la segunda historia de Puerto Hurraco. La que no se cuenta en la plaza, sino en la televisión.
+Y aquí la historia da un giro que casi nadie recuerda. Empieza la segunda historia de Puerto Hurraco. La que no se cuenta en la plaza, sino en la televisión.
 
 En 1990, España estrena televisiones privadas. Y Puerto Hurraco se convierte en uno de los primeros grandes sucesos que se cuentan en directo, con cámaras en la puerta de las casas, vecinos llorando ante el micrófono y una pregunta repetida una y otra vez: ¿cómo puede pasar esto en la España de 1990?
 
@@ -121,6 +126,10 @@ La sentencia condena a los dos hermanos. A los que dispararon. No a las hermanas
 Es decir: la historia que España se contó durante años, la de las dos mujeres que movían los hilos, nunca quedó probada ante un tribunal. Y hoy hay periodistas que la ven como lo que pudo ser: un relato cómodo, un mito de la «España cainita», que servía para explicar lo inexplicable.
 
 ¿Influyeron en sus hermanos? Es posible. Vivían juntos, compartían el mismo rencor. Pero «es posible» no es una prueba. Y en este expediente, esa diferencia importa.
+
+Si conoces a alguien que todavía cuenta la versión de las hermanas, mándale este vídeo.
+
+Pero el expediente aún guarda una última página. Y es la más triste.
 
 ---
 
@@ -156,6 +165,6 @@ Y quizá eso es lo más inquietante de Puerto Hurraco. No que fuera una venganza
 
 Ahora dime tú en los comentarios: ¿crees que las hermanas Izquierdo tuvieron culpa, o fueron el personaje que España necesitaba?
 
-Si quieres seguir con otro pueblo marcado por un crimen, te dejo aquí el expediente de «La España maldita».
+El próximo expediente de La España maldita nos lleva a otro pueblo diminuto, en el Pirineo, donde asesinaron a su alcalde. Mientras tanto, te dejo aquí el expediente de «La España maldita».
 
 [EN PANTALLA: la carpeta se cierra · se abre la del siguiente expediente]
