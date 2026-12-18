@@ -63,3 +63,9 @@ Las imágenes son recreaciones ilustrativas. La parte especulativa del vídeo se
 - **Miniatura B corregida (17/12):** escena más oscura y anillo más brillante, para que haya un solo foco a tamaño de móvil.
 - **Primeros 30 s del borrador (no se vuelve a montar):** arranca con la escena del anillo sobre España y la pregunta en la primera frase. La bienvenida va hacia el minuto 1, en una frase. Suscripción hacia el minuto 6, unida a un bucle abierto («ahora vamos a imaginar…»). Pregunta para comentar a mitad del vídeo, que el comentario fijado repite. Cumple con el protocolo, salvo la bienvenida, que va antes del 1:30.
 - Mejora aplicada respecto a la anterior (Roma): título con las palabras que se buscan desde el principio y A/B de 2 miniaturas.
+
+## 18/12 08:22 — Ficha subida a Drive (orden viral de Jager, aprobada por Christian el 18/12)
+- Carpeta: Jager Explica › 01 · Cola de publicación › «1 · Anillos · vie 18-12 19h (o dom 20-12)» (https://drive.google.com/drive/folders/17u7Q2vQlt4xZH2SfsQwwa6k2yyRlPU40), con la ficha y las 2 miniaturas. El texto exacto está en `FICHA_PUBLICACION.txt`. Sin MP4: el borrador ya está en Studio.
+- **Título cambiado** para cumplir la orden viral (negación y consecuencia personal): «Si la TIERRA tuviera ANILLOS, tus noches NO serían oscuras 🪐». Sustituye a «¿Y si la TIERRA tuviera ANILLOS como Saturno? 🪐». El gancho que proponía Jager, «NO verías las estrellas», se descarta porque el vídeo no lo dice así; lo que dice es que las noches serían más claras.
+- Fecha: viernes 18/12 a las 19:00 si el APROBADO llega antes de las 18:35; si no, domingo 20/12 a las 19:00.
+- Siguen marcados como [PENDIENTE] la duración (capítulos calculados para 22:27; Jager comprueba antes de programar) y la lista de reproducción (si no hay respuesta, ninguna).
