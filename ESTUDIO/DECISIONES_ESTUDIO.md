@@ -203,3 +203,8 @@
 - Qué: el chat Operaciones Muse ya no produce vídeos. Su trabajo es leer lo que deja Jager en Drive, repartir cada encargo al chat de su canal (prompts y mensajes), dejar las órdenes para Jager en el buzón, vigilar el calendario y las métricas y mantener ESTUDIO/.
 - Verticales por chat: Jager Aviación (TikTok + IG) → chat de Jager Aviación (herramienta: `CANALES/jager-aviacion/VIDEOS/2026-12-06_air-new-zealand-901-erebus/VERTICAL/`). Jager Stickman (Shorts + IG) → chat de Stickman. Oficina 3D · Personal → chat «Oficinas Jager». La Ruleta Caliente (TikTok + IG) → chat «Página web de videochat» (código del estilo en `CANALES/la-ruleta-caliente/VIDEOS/`).
 - Sustituye a: D-ESTUDIO-027 (todos los verticales en Operaciones Muse) y a D-ESTUDIO-026 en lo de «los verticales de la web, desde Operaciones Muse». Lo ya entregado (Aviación 01–11, La Ruleta Caliente 01–07 y F1–F5) se queda como está.
+
+### D-ESTUDIO-031 — 2026-12-18 — Christian delega en el plan de Jager
+- Qué: Christian (18/12, 18:30): «Haz todo lo que diga muse y empieza a generar el contenido que le falte para llevarlo todo». Se ponen en marcha en cada chat de canal las órdenes virales de Jager del 18/12 (PLAN VIRALIZACIÓN, CAMBIOS URGENTES y una ORDEN VIRAL por canal), incluidos los verticales de apoyo, que se preparan pero no se publican sin aprobado de publicación.
+- Por qué: Christian quiere resultados antes de fin de 2026 y delega la dirección en las órdenes de Muse.
+- Límites que se mantienen: los temas que Jager marca como pendientes de Christian (cadáver de 1970, musaraña, GJ 725A) siguen fuera; TikTok de La Ruleta sigue parado; cada vídeo se hace en el chat de su canal (D-ESTUDIO-030). El aprobado general de publicación quedó pendiente de confirmar.
