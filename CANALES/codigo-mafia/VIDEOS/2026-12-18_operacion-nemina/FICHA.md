@@ -1,6 +1,6 @@
 # FICHA — Operación Nemiña: lo delató la luz del móvil (serie «Operaciones» · 3/3)
-Estado: **en guion** (estructura v0 pendiente de aprobación de Christian). Encargo: órdenes de Jager [DATO de Jager].
-Voz: **bloqueada**. Duración objetivo: 9–10 min.
+Estado: **en guion** — GUION v1 completo (18/12 tarde; OK de Christian transmitido por Operaciones Muse: «Haz todo lo que diga Muse»). Encargo: órdenes de Jager [DATO de Jager].
+Voz: **bloqueada**. Duración real del guion v1: ~4,5–6,5 min (no se rellena hasta 9 min sin hechos nuevos: alargarlo con relleno empeora la retención).
 **Continuación, no repetición** del vídeo de Sito (09/12): aquel contó la detención del 6/12 con la causa en secreto y la biografía. Este cuenta lo que se ha sabido después. La biografía se resume en ≤30 s con enlace al vídeo anterior.
 
 ## Investigación (prensa 10–17/12/2026)

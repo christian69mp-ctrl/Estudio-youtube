@@ -1,6 +1,6 @@
 # FICHA — Caso Redsys: 500.000 tarjetas (serie «Operaciones» · 1/3)
-Estado: **en guion** (estructura v0 pendiente de aprobación de Christian). Encargo: órdenes de Jager en Drive «aprobado por Christian 17-18/12» [DATO de Jager, no confirmado por Christian en este chat].
-Voz: **bloqueada** (ElevenLabs a 0 créditos). Duración objetivo: 9–10 min (~11.000 caracteres).
+Estado: **en guion** — GUION v1 completo (18/12 tarde; OK de Christian transmitido por Operaciones Muse: «Haz todo lo que diga Muse»). Encargo: órdenes de Jager en Drive «aprobado por Christian 17-18/12» [DATO de Jager, no confirmado por Christian en este chat].
+Voz: **bloqueada** (ElevenLabs a 0 créditos). Duración real del guion v1: ~4,5–6,5 min (no se rellena hasta 9 min sin hechos nuevos: alargarlo con relleno empeora la retención).
 
 ## Investigación (verificada en prensa 14–16/12/2026)
 - [HECHO] Redsys detectó el ataque el 30/11/2026 (Cyber Monday) y lo hizo público el 14/12. Fuentes: [Infobae 16/12](https://www.infobae.com/espana/2026/12/16/que-se-sabe-del-ciberataque-a-redsys-que-datos-han-robado-por-que-no-avisaron-antes-y-que-riesgos-hay-si-tu-tarjeta-esta-afectada/), [elDiario.es](https://www.eldiario.es/tecnologia/ciberataque-redsys-no-comunico-si-tarjeta-afectada_1_13737392.html), [Forbes España](https://forbes.es/ultima-hora/1088534/redsys-detecta-un-ciberataque-en-black-friday-que-se-salda-con-el-robo-de-datos-de-500-000-tarjeta/)

@@ -1,6 +1,6 @@
 # FICHA — Operación Lágrima: cocaína en cebollas falsas (serie «Operaciones» · 2/3)
-Estado: **en guion** (estructura v0 pendiente de aprobación de Christian). Encargo: órdenes de Jager [DATO de Jager].
-Voz: **bloqueada** (ElevenLabs a 0 créditos). Duración objetivo: 9–10 min.
+Estado: **en guion** — GUION v1 completo (18/12 tarde; OK de Christian transmitido por Operaciones Muse: «Haz todo lo que diga Muse»). Encargo: órdenes de Jager [DATO de Jager].
+Voz: **bloqueada** (ElevenLabs a 0 créditos). Duración real del guion v1: ~4,5–6,5 min (no se rellena hasta 9 min sin hechos nuevos: alargarlo con relleno empeora la retención).
 
 ## Investigación (prensa 16–17/12/2026)
 - [HECHO] Operación conjunta de Policía Nacional, Guardia Civil y Vigilancia Aduanera (AEAT), difundida el 16/12/2026; investigación iniciada a principios de 2026. [Moncloa.com](https://www.moncloa.com/2026/12/16/cocaina-cebollas-falsas-puerto-barcelona-3487986), [Diari de Tarragona](https://www.diaridetarragona.com/sucesos/278415/operacion-lagrima-desarticulada-red-introducia-cocaina-espana-escondida-cebollas-falsas.html), [Ara](https://es.ara.cat/sociedad/sucesos/narcotraficantes-metian-cocaina-puerto-barcelona-fueran-cebollas_1_5945034.html)

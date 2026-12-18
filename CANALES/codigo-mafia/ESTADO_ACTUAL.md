@@ -28,3 +28,4 @@ Actualizado: 2026-10-26
 - Miniaturas: 2 por vídeo (prompts en cada ficha) → [PENDIENTE] las genera Christian con Nano Banana.
 - Serie «Operaciones» (Redsys, Lágrima, Nemiña): investigación + estructura v0 + títulos + prompts en `VIDEOS/2026-12-18_*`. **Guion completo tras la aprobación de Christian.** Voz bloqueada: ElevenLabs a 0 créditos; harían falta ~15.000 créditos para los 3 (≈11.000 caracteres × 0,44 por vídeo ≈ 4.800–5.000 cada uno).
 - Shorts/verticales del encargo: NO producidos (D-ESTUDIO-005); lo decide Christian.
+- 18/12 tarde: guiones v1 de Redsys, Lágrima y Nemiña escritos. Miniaturas de los borradores: no generadas (las hace Christian con Nano Banana; generar aquí gastaría créditos de vidIQ/ElevenLabs sin su OK expreso). Verticales: no producidos; D-ESTUDIO-005 exige el sí directo de Christian.
