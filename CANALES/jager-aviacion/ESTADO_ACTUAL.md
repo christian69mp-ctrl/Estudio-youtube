@@ -29,4 +29,5 @@ Actualizado: 2026-10-23
 ## 2026-12-16 — Verticales TikTok/IG (chat Operaciones Muse)
 - Serie Erebus en vertical (todos en Drive con ficha; orden ORDEN_2026-12-16_verticales-tanda-2), un vídeo al día a las 19:00 (@jageraviacion + @jager_aviacion): 01 gancho (16/12) · 02 El avión no falló (17/12) · 03 La corrección de madrugada (18/12) · 04 Whiteout (19/12) · 05 Seis segundos (20/12) · 06 Letanía de mentiras (21/12).
 - Código: `VIDEOS/2026-12-06_air-new-zealand-901-erebus/VERTICAL/` (montar_vertical.py, montar_verticales.py). Fichas en `VERTICAL/FICHAS/`.
-- Siguiente tanda (22/12 →): de MH370 cuando esté producido, o de otro vídeo del canal.
+- Tanda 3 (18/12, formato nuevo con gancho a pantalla completa en el segundo 0, 32–36 s): 07 Ruta de sus hijas (22/12) · 08 Precisión impecable (23/12) · 09 Fotos de los pasajeros (24/12) · 10 La cinta (25/12) · 11 40 años después (26/12). En Drive con ficha; orden ORDEN_2026-12-18_aviacion-verticales-tanda-3. El 09 lleva fotos de sustitución de la Antártida (pf8388022, px42743).
+- Siguiente: del 27 al 31/12, de otro largo del canal (Spanair, easyJet), cuando sus chats los tengan.

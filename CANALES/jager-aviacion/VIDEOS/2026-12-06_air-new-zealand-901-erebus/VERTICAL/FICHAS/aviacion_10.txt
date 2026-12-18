@@ -1,0 +1,38 @@
+FICHA DE PUBLICACIÓN · VERTICAL (TikTok + Instagram)
+Proyecto: Jager Aviación — vertical 10 «La cinta que ya no existe» (serie Erebus; formato nuevo con gancho a pantalla completa en el segundo 0)
+Preparado por Claude (chat Operaciones Muse) el 17/12/2026. NO publicar sin el ok de Christian.
+
+PERFILES
+- TikTok: @jageraviacion
+- Instagram: @jager_aviacion
+(Mismo archivo para los dos.)
+
+FECHA Y HORA (Europe/Madrid)
+- TikTok: viernes 25-12-2026 a las 19:00
+- Instagram (Reel): viernes 25-12-2026 a las 19:00
+
+ARCHIVO DE VÍDEO (en esta carpeta)
+- aviacion_10_la-cinta-que-no-existe.mp4 · vertical 1080x1920 · voz, música, efectos y subtítulos incluidos. No añadir subtítulos automáticos ni música de la app.
+
+PORTADA
+- No hay archivo aparte: elegir el primer fotograma (el gancho en letra grande).
+
+CAPTION TIKTOK (copiar exacto)
+Hoy ni siquiera existe la cinta original de la grabadora de cabina del vuelo 901: solo quedan transcripciones, y hay tres versiones distintas. Y el primer informe lo tuvo claro: error del piloto. ¿O no?
+#aviacion #accidenteaereo #erebus #antartida #historia
+
+CAPTION INSTAGRAM (copiar exacto; igual que el de TikTok)
+Hoy ni siquiera existe la cinta original de la grabadora de cabina del vuelo 901: solo quedan transcripciones, y hay tres versiones distintas. Y el primer informe lo tuvo claro: error del piloto. ¿O no?
+#aviacion #accidenteaereo #erebus #antartida #historia
+
+MENCIONES / UBICACIÓN / ENLACES
+- Sin menciones, ubicación ni enlaces.
+
+AJUSTES
+- La voz está generada con IA: en TikTok activar «Contenido generado por IA»; en Instagram, la etiqueta «Hecho con IA».
+- Instagram: activar «Compartir también en el feed».
+- TikTok: comentarios activados.
+- Comentario fijado (en los dos; en TikTok, desde la app): «¿Error del piloto o de la aerolínea? Te leo.»
+
+MEJORA APLICADA RESPECTO A LOS ANTERIORES (PROTOCOLO_ENGANCHE)
+- Los anteriores perdían a la mayoría en el segundo 1. Este empieza con el gancho a pantalla completa y la voz desde el primer fotograma, y dura 30–35 s en lugar de 50–68 s.

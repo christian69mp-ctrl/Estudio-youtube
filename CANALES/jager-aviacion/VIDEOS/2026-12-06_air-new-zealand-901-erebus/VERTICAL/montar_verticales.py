@@ -35,7 +35,48 @@ EP = {
     '06': dict(slug='letania-de-mentiras', trozos=[(636.4, 687.5)],
                titulo=('EL JUEZ QUE ACUSÓ', 'A LA AEROLÍNEA'),
                cierre=('«UNA LETANÍA', 'ORQUESTADA DE MENTIRAS»')),
+    # --- tanda 3 (17/12): PROTOCOLO_ENGANCHE — gancho a pantalla completa en el segundo 0, 30–40 s, voz desde el fotograma 1
+    '07': dict(slug='la-ruta-de-sus-hijas', trozos=[(192.0, 223.7)],
+               titulo=('COMPROBÓ LA RUTA', 'CON SUS HIJAS'), gancho=('COMPROBÓ LA RUTA', 'CON SUS HIJAS…', 'Y NO SIRVIÓ DE NADA'),
+               cierre=('ESA LÍNEA YA', 'NO ERA VERDAD')),
+    '08': dict(slug='precision-impecable', trozos=[(314.7, 321.7), (292.5, 314.6)],
+               titulo=('LA MÁQUINA', 'NO SE EQUIVOCÓ'), gancho=('EL AVIÓN', 'NO FALLÓ', 'Y AUN ASÍ…'),
+               cierre=('¿TE FIARÍAS', 'DE LA MÁQUINA?')),
+    '09': dict(slug='las-fotos-de-los-pasajeros', trozos=[(364.5, 378.9), (459.1, 476.0)],
+               titulo=('LAS FOTOS', 'DE LOS PASAJEROS'), gancho=('SUS FOTOS', 'DEMOSTRARON', 'LA VERDAD'),
+               cierre=('EL AIRE ESTABA', 'DESPEJADO')),
+    '10': dict(slug='la-cinta-que-no-existe', trozos=[(529.2, 544.3), (562.2, 579.4)],
+               titulo=('LA GRABACIÓN', 'YA NO EXISTE'), gancho=('LA CINTA', 'DE CABINA', 'DESAPARECIÓ'),
+               cierre=('¿ERROR', 'DEL PILOTO?')),
+    '11': dict(slug='cuarenta-anos-despues', trozos=[(792.2, 823.9)],
+               titulo=('40 AÑOS DESPUÉS', 'PIDIÓ PERDÓN'), gancho=('40 AÑOS', 'DESPUÉS', 'PIDIÓ PERDÓN'),
+               cierre=('NINGUNA MÁQUINA', 'FALLÓ')),
 }
+
+GANCHO = 1.5   # segundos de gancho a pantalla completa
+
+
+def pegar_gancho(im, fr, ep, t):
+    """Segundo 0: el propio plano a pantalla completa (recorte con zoom lento) y el gancho en letra enorme."""
+    from PIL import ImageEnhance, ImageFilter
+    k = V.prog(t, 0, GANCHO)
+    esc = 1920 / 608 * (1.0 + 0.06 * k)
+    from PIL import Image as _I
+    big = fr.resize((int(1080 * esc), int(608 * esc)), _I.BILINEAR)
+    x0 = (big.width - W) // 2; y0 = (big.height - H) // 2
+    cov = ImageEnhance.Brightness(big.crop((x0, y0, x0 + W, y0 + H)).filter(ImageFilter.GaussianBlur(3))).enhance(0.5).convert('RGBA')
+    sal = V.prog(t, GANCHO - 0.25, GANCHO)
+    for i, l in enumerate(ep['gancho']):
+        rel = MV.AMBAR if i == len(ep['gancho']) - 1 else (255, 255, 255)
+        tam = 118
+        while tam > 60 and V.medir(l, V.fuente(MV.FB, tam))[0] > 960:
+            tam -= 4
+        c = V.capa_texto(l, V.fuente(MV.FB, tam), relleno=rel, borde=8, sombra=12)
+        V.pegar(cov, c, W / 2, 760 + i * 150, escala=1.0 + 0.04 * (1 - V.ease_out(V.prog(t, 0, 0.3))))
+    if sal > 0:
+        cov.putalpha(cov.getchannel('A').point(lambda v: int(v * (1 - sal))))
+    im.alpha_composite(cov)
+
 
 PAL = [(p[0], p[1], p[2]) for f in json.load(open(os.path.join(VID, 'MONTAJE', 'linea_tiempo.json'))) for p in f['palabras']]
 
@@ -113,6 +154,8 @@ def componer(num):
             im = MV.fondo_de(fr); im.alpha_composite(fr.convert('RGBA'), (0, MV.VY))
             titulo(im, t); subt(im, t)
             V.pegar(im, V.capa_texto('JAGER AVIACIÓN', V.fuente(MV.FB, 34), relleno=MV.HIELO), W / 2, 1640, alfa=0.85)
+            if ep.get('gancho') and t < GANCHO:
+                pegar_gancho(im, fr, ep, t)
             w.frame(im); ultimo = fr; i += 1
     while i < int((dur + CIERRE) * FPS):
         t = i / FPS
