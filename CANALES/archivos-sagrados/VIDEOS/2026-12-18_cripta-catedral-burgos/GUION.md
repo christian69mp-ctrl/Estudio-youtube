@@ -38,8 +38,12 @@ Y frente al retablo mayor de esa capilla, pegado al muro, hay un sepulcro de pie
 Pero Fuentepelayo no era un clérigo cualquiera. Era el hombre de confianza del obispo. Negoció con el cabildo el espacio para levantar la capilla y transmitió las órdenes a los artistas que la construyeron. Y como premio, le dieron el privilegio de enterrarse allí dentro.
 [HECHO: Wikipedia «Capilla de Santa Ana»; burgosconguia.com]
 
-El sepulcro se ha atribuido tradicionalmente a Gil de Siloé, uno de los grandes escultores del gótico final en Castilla.
+Una tumba atribuida tradicionalmente a Gil de Siloé, uno de los grandes escultores del gótico final.
 [TRADICIÓN / atribución: «tradicionalmente atribuido». No decir que es seguro.]
+
+[REENGANCHE ~1:30 · VISUAL: zoom lento a la base del sepulcro, la luz baja hacia el suelo.]
+Durante más de cinco siglos, esa tumba estuvo ahí, a la vista de todos. Lo que había debajo no lo conocía nadie.
+[HECHO: «cripta inédita / desconocida», según todas las fuentes.]
 
 ## 2:05 — El problema (unas 230 palabras)
 [VISUAL: primerísimo plano de piedra caliza con sales blancas que florecen; gráfico de la humedad subiendo desde el subsuelo.]

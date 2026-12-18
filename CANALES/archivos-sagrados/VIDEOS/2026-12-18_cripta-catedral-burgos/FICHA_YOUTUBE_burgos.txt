@@ -13,7 +13,7 @@ ARCHIVO DE VÍDEO
 
 MINIATURAS — «Probar y comparar»
 - A: burgos_A_nadie-la-buscaba.jpg — losa abierta hacia una cripta oscura bajo un sepulcro gótico, con luz de linterna; texto «NADIE LA BUSCABA».
-- B: burgos_B_quien-esta-aqui.jpg — dos siluetas de huesos en la penumbra de la cripta; texto «¿QUIÉN ESTÁ AQUÍ?». [PENDIENTE de generar]
+- B: burgos_B_quien-esta-aqui.jpg (ya está en la carpeta; la subió la cuenta de Christian el 18/12 a las 21:38, no la hizo Claude) — cripta gótica con esqueletos a la vista; texto «¿QUIÉN ESTÁ AQUÍ?». Ojo: enseña una galería grande con varios sarcófagos abiertos, y el hallazgo real es una cripta pequeña con dos conjuntos de huesos. Como recreación vale, pero exagera lo que se encontró. Christian decide si se usa así.
 - Las dos son recreaciones; ninguna se presenta como foto real del hallazgo.
 
 TÍTULO (copiar exacto)
@@ -68,3 +68,27 @@ MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE, D-ESTUDIO-029)
 - Una pregunta abierta desde el segundo 0 (¿quién está ahí abajo?) que no se responde hasta el final.
 - Se cuenta una noticia de un día antes: la actualidad es el empujón de impresiones que pedía la orden del 18/12.
 - [PENDIENTE: completar con las métricas de 24 h de 02 Pastor (19/12) antes de cerrar la ficha.]
+
+PUERTAS DE «MÁQUINA DE ALTO RENDIMIENTO» (orden de Jager del 18/12)
+- Promesa de título + miniatura en una frase: bajo una tumba de 1492 apareció una cripta que nadie conocía, y no se sabe quién hay dentro.
+- 0–30 s exactos (unas 75 palabras a 150 por minuto):
+  0–2 s, primer fotograma: losa abierta hacia la oscuridad + texto «NADIE LA BUSCABA». Primera frase: «Nadie estaba buscando esta cripta.»
+  2–15 s: «Un equipo restauraba una tumba de 1492 en la catedral de Burgos. Su trabajo era salvar la piedra, que se estaba deshaciendo por la humedad. Abrieron un hueco para que el sepulcro respirara…»
+  15–30 s: «…y debajo apareció una cámara que nadie conocía. Y dentro había huesos. Dos conjuntos de restos humanos. La pregunta es sencilla y, de momento, nadie puede responderla: ¿quién está ahí abajo?»
+- Qué se ve: 0 s, la losa abierta y el texto; 3 s, la catedral de noche (foto de archivo con licencia); 15 s, la linterna entrando en la cripta (recreación); 25 s, la pregunta escrita a mano sobre pergamino.
+- Bucle principal: ¿quién está ahí abajo? Se paga en el cierre (~9:00): todavía no se sabe; hay una pista de 1544 y el análisis de ADN lo decidirá.
+- Reenganches (minutos aproximados a 150 palabras/min):
+  ~0:35 «Para entender lo que ha pasado, primero tienes que ver dónde ha pasado.»
+  ~1:30 «Durante más de cinco siglos, esa tumba estuvo ahí, a la vista de todos. Lo que había debajo no lo conocía nadie.»
+  ~2:55 «Fue al abrir ese hueco cuando todo cambió.» + petición de suscripción ligada a lo que viene.
+  ~4:20 Pregunta para comentar + «la pista no está en la cripta. Está en un papel.»
+  ~6:20 «Todavía no se puede afirmar. Y es importante decir por qué.»
+  ~7:35 «El ADN podría confirmar ese parentesco… o descartarlo.»
+  ~8:50 «Van a volver a tocar esa capilla.»
+- Dato fuerte de mitad (~5:00): el documento de 1544 en el que el nieto, Fernando de Arceo, pide que lo entierren junto a su abuelo.
+- Frase final: «¿Crees que el arcediano está en la cripta, o que la tumba ha estado cinco siglos vacía?». Vídeo puente en la pantalla final: 02 Pastor (FAIg2_ER7Io).
+- Hipótesis medible frente a 02 Pastor, el largo anterior del canal:
+  1) Retención al 0:30 y al 1:30 MAYOR que en Pastor, porque Burgos no tiene bienvenida (Pastor la tiene hacia el 1:25) y la pregunta se plantea en los primeros 30 s.
+  2) Impresiones a 48 h MAYORES que en Pastor, porque es una noticia de hace menos de una semana con demanda local y nacional (catedral de Burgos).
+  3) Duración media en % MAYOR, porque dura ~10 min frente a 25:38.
+  Se comprueba con las capturas de Studio a 24 y 48 h que deja Jager. Variable principal: la apertura sin bienvenida, con la pregunta en los primeros 30 s.

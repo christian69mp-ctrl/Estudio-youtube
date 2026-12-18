@@ -65,3 +65,9 @@ Miniaturas limpias y legibles en móvil; título y miniatura complementarios; sh
 - Miniatura de la serie: el lugar en penumbra + 2 o 3 palabras + una pequeña insignia «LO QUE ESCONDEN LOS TEMPLOS» siempre en la misma esquina.
 - Título: el hecho concreto + la consecuencia, unos 55 caracteres como mucho.
 - Lista de reproducción propia y número de capítulo en la descripción.
+- Comprobado el 18/12: **Berto (la voz de Pixelido) no está en la cuenta de ElevenLabs**, así que con nuestro montaje la opción (b) no se puede usar.
+- Candidatas en ElevenLabs, castellano peninsular, que no usa ningún otro canal:
+  - **Recomendada: «José Bionada – Cinematic Narrator»** (8HZqgqbee8zgakPIPwm5). Grave media, íntima, melancólica y ceremonial, sin tono de anuncio; pensada para documental y misterio. Encaja con D-TONO («misterioso y envolvente»).
+  - «Salva | Spanish Documentary Narrator» (Gt1GM8o1xgB1WOksdTeT): registro grave y pausado. El inconveniente es que se anuncia para historia y aviación, y podría acercarse a Jager Aviación.
+  - «Spanish Narrator – Warm, Mature & Trustworthy» (dabBScGPxrhZRE621vIm): cálida, de documental generalista.
+- Coste orientativo (referencia de Código Mafia, eleven_v4): ~0,94 créditos por carácter → Burgos (~9.500 caracteres) ≈ 9.000 créditos.
