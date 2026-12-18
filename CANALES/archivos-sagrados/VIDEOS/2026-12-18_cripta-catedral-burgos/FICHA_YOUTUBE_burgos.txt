@@ -1,0 +1,70 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo)
+Proyecto: Archivos Sagrados — La cripta que nadie buscaba (catedral de Burgos) · Serie «Lo que esconden los templos» n.º 1
+Preparada por Claude (chat Archivos Sagrados) el 18/12/2026. BORRADOR: falta el vídeo, que no se puede montar sin locución (ElevenLabs a 0 créditos). NO programar sin el «APROBADO» de Christian.
+
+CANAL
+- Archivos Sagrados · @Archivosagrados69
+
+FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
+- Martes 22-12-2026 a las 19:00 · PROGRAMADO (nunca público al momento)
+
+ARCHIVO DE VÍDEO
+- [PENDIENTE] cripta_burgos_montaje.mp4, que se dejará en esta carpeta cuando esté montado.
+
+MINIATURAS — «Probar y comparar»
+- A: burgos_A_nadie-la-buscaba.jpg — losa abierta hacia una cripta oscura bajo un sepulcro gótico, con luz de linterna; texto «NADIE LA BUSCABA».
+- B: burgos_B_quien-esta-aqui.jpg — dos siluetas de huesos en la penumbra de la cripta; texto «¿QUIÉN ESTÁ AQUÍ?». [PENDIENTE de generar]
+- Las dos son recreaciones; ninguna se presenta como foto real del hallazgo.
+
+TÍTULO (copiar exacto)
+Restauraban una tumba de 1492… y apareció una CRIPTA
+
+DESCRIPCIÓN (copiar exacta)
+Nadie estaba buscando esta cripta. En diciembre de 2026, al restaurar el sepulcro gótico del arcediano Fernando Díaz de Fuentepelayo, que murió en 1492, en la capilla de Santa Ana de la catedral de Burgos, los restauradores abrieron un hueco contra la humedad… y debajo apareció una cámara que no conocía nadie, con dos conjuntos de restos humanos.
+
+¿Es el arcediano? ¿Es su nieto, que en 1544 pidió que lo enterraran junto a su abuelo? En este vídeo separamos lo que se sabe, lo que se sospecha y lo que todavía no puede saber nadie.
+
+Capítulo 1 de «Lo que esconden los templos».
+
+📜 Suscríbete a Archivos Sagrados para descubrir lo que guardan los lugares sagrados.
+
+Fuentes:
+· El Correo de Burgos, 17/12/2026: https://www.elcorreodeburgos.com/burgos/261217/247882/sorprendente-hallazgo-catedral-burgos-restauracion-sepulcro-fuentepelayo.html
+· Burgos Conecta, 17/12/2026: https://www.burgosconecta.es/burgos/restauracion-fuente-pelayo-descubre-cripta-oculta-capilla-20261217133428-nt.html
+· elDiario.es, 17/12/2026: https://www.eldiario.es/castilla-y-leon/cultura/restauracion-sepulcro-siglo-xv-descubre-cripta-desconocida-catedral-burgos_1_13745205.html
+· Infobae (agencias), 17/12/2026: https://www.infobae.com/espana/agencias/2026/12/17/hallan-un-cripta-inedita-al-restaurar-el-sepulcro-de-fuentepelayo-en-la-catedral-de-burgos/
+· Capilla de Santa Ana (Wikipedia): https://es.wikipedia.org/wiki/Capilla_de_Santa_Ana_(Catedral_de_Burgos)
+
+Este vídeo es divulgativo. Las imágenes de la cripta son recreaciones ilustrativas y la voz está generada con inteligencia artificial.
+
+#CatedralDeBurgos #Burgos #LoQueEscondenLosTemplos
+
+TABLA DE CAPÍTULOS
+- [PENDIENTE] Se añadirá con las marcas reales cuando el vídeo esté montado.
+
+ETIQUETAS (copiar exactas)
+catedral de burgos, cripta catedral de burgos, cripta oculta, fuentepelayo, capilla de santa ana, sepulcro gotico, gil de siloe, arqueologia, burgos, historia de españa, misterios de las catedrales, lo que esconden los templos, archivos sagrados
+
+LISTA DE REPRODUCCIÓN
+- «Lo que esconden los templos» (lista nueva). [PENDIENTE: la tiene que aprobar Christian; si no la aprueba, ninguna.]
+
+CONTENIDO ALTERADO O SINTÉTICO / USO DE IA
+- Sí (voz generada con IA y recreaciones de la cripta).
+
+AUDIENCIA
+- No, no es contenido creado para niños.
+
+IDIOMA
+- Español (España). Idioma de los subtítulos: español (España).
+
+PANTALLA FINAL
+- Vídeo: «Una PIEDRA en una cueva reveló la BIBLIA de hace 2.000 años» — https://youtu.be/FAIg2_ER7Io + botón Suscribirse.
+
+COMENTARIO FIJADO (publicar y fijar a los 10 minutos de que sea público)
+¿Está el arcediano en su tumba… o la ha tenido vacía durante 500 años? 🕯️ Elige uno 👇
+
+MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE, D-ESTUDIO-029)
+- 02 Pastor tenía una bienvenida hacia el 0:40, porque el montaje era de Pixelido. Aquí no hay bienvenida: la primera frase es una negación («Nadie estaba buscando esta cripta») y el conflicto aparece antes del segundo 30.
+- Una pregunta abierta desde el segundo 0 (¿quién está ahí abajo?) que no se responde hasta el final.
+- Se cuenta una noticia de un día antes: la actualidad es el empujón de impresiones que pedía la orden del 18/12.
+- [PENDIENTE: completar con las métricas de 24 h de 02 Pastor (19/12) antes de cerrar la ficha.]
