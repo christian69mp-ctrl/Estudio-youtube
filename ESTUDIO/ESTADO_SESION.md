@@ -176,3 +176,4 @@ Fichas de los 7 borradores PX-02 en Drive (carpetas 5–11 de la Cola); Charline
   - HECHO de Jager: verticales de Aviación 07–11 programados en IG (TikTok pendiente, desde navegador); reels de la Ruleta programados en IG hasta el 31/12.
   - Han aparecido miniaturas G1/G2 en carpetas de Código Mafia (troika, emperador, mocro, hells, garbanzos, malaya, charlines): el chat comprueba a qué vídeo corresponde cada una. Urquijo B y Burgos B subidas.
   - Pendiente de Christian: mandar al chat de Explica el MP3 de Anillos (o un recorte de 0:00 a 0:40) para el Short; desplegar el arreglo de IP de la Ruleta antes del 25/12; subir el MP4 de Erebus a Studio.
+- 18/12 22:24: Aviación ha grabado las locuciones (voz Pepe García): easyJet 3.546, A220 3.130 y vertical de Aena 336 créditos; 7.012 en total. Ya hay créditos, confirmado de hecho. Montaje en curso.
