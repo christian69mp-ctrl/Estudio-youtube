@@ -73,3 +73,8 @@ Las imágenes son recreaciones ilustrativas. La parte especulativa del vídeo se
 ## 18/12 16:21 — APROBADO de Christian (transmitido por Operaciones Muse)
 - Anillos sale hoy, viernes 18/12, a las 19:00, **sin lista de reproducción**. El APROBADO ya está en el buzón de Jager.
 - El estado pasa a «programado» solo cuando Jager deje HECHO.txt con el enlace. La comprobación de la duración (capítulos calculados para 22:27) la hace Jager antes de programar.
+
+## 18/12 18:20 — PROGRAMADO (HECHO de Jager, transmitido por Operaciones Muse)
+- Programado para el viernes 18/12/2026 a las 19:00, con A/B de 2 miniaturas. Enlace: https://youtu.be/yvmPei7E2Es
+- Duración real 22:28: los capítulos, calculados para 22:27, cuadran. Pantalla final: Falso vacío. Comentario fijado a las 19:10.
+- Siguiente: métricas a 24 h (sáb 19/12 ~19:00) y a 48 h. Apuntar CTR, retención al 0:30 y al 1:30, caídas bruscas y miniatura ganadora → `RESULTADOS.md` y `APRENDIZAJES.md`.
