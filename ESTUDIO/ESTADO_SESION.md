@@ -193,3 +193,4 @@ Fichas de los 7 borradores PX-02 en Drive (carpetas 5–11 de la Cola); Charline
 - Verticales: V12 Aena (dom 27/12), V13 y V14 easyJet (lun 28 y mar 29/12), V15 y V16 A220 (mié 30 y jue 31/12), todos a las 19:00 y cada uno con su MP4 y su ficha.
 - Herramientas nuevas: tecnica_ja.py (ala con flaps, curva, pistas, N1, pseudocódigo, redundancia, Mallorca), bimotores en vuelo_ja.py, vertical_ja.py (recorta verticales del MP4 final con el gancho a pantalla completa) y miniaturas_ja.py.
 - **Siguiente paso concreto:** ok de Christian a las fichas (02 Alarma 19/12, Erebus 22/12, easyJet 26/12, A220 29/12 y verticales V12–V16). Subir los largos a Studio. Leer las métricas de Jager a las 24 y 48 h.
+- 18/12 23:07: Aviación entrega el largo A220 (29/12; MP4 de 48 MB que debe subir Christian) y los verticales V12–V16 (27–31/12, en TikTok e IG). Dejada en el buzón la ORDEN_2026-12-18_aviacion-A220-y-verticales-V12-V16.txt, PENDIENTE del APROBADO.
