@@ -1,5 +1,5 @@
 # PUBLICACIÓN — Redsys
-Estado: **en producción** (montaje). Fecha propuesta, pendiente del OK de Christian.
+Estado: **listo** (montado y verificado). Fecha APROBADA por Christian (19/12, D-CAL-DIC v3).
 
 ```
 VÍDEO: Redsys (canal Código Mafia · serie «Operaciones»)

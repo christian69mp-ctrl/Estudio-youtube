@@ -103,3 +103,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: mié 16 Spider · vie 18 AK-47 · dom 20 Vulchan · mié 23 Maestro (19:00). Se mantienen 48 h entre vídeos, nada el 22 (sorteo) ni el 24–25.
 - Por qué (Christian): dejar respirar al canal tras la Lotería y no dar sensación de subir por subir. [INTERPRETACIÓN de Claude] No hay prueba de que YouTube penalice la frecuencia; el beneficio real es dar a la Lotería 72 h sin competencia interna antes del sorteo.
 - Sustituye a: D-CAL-DIC (15, 17, 19, 21).
+
+### D-CAL-DIC v3 — 2026-12-19 — Serie «Operaciones»: Redsys 21/12, Nemiña 22/12, Lágrima 27/12 (decisión de Christian)
+- Qué: lun 21/12 Redsys · mar 22/12 Nemiña · dom 27/12 Lágrima, a las 19:00. Christian respondió «Sí» a la propuesta de Claude (19/12).
+- Por qué: son noticias que caducan; Redsys y Nemiña antes. Delegación general en el plan viral de Jager (D-ESTUDIO-031).
+- Sustituye en parte a: D-CAL-DIC v2 («48 h entre vídeos, nada el 22 ni el 24–25»): queda superada para el 21 y el 22 (20 Vulchan, 21 Redsys, 22 Nemiña, 23 Maestro = un vídeo al día). [Claude no avisó de este choque al proponerlo; se avisa a Christian el 19/12.] Sigue sin decidirse el 25/12 propuesto para Mansión (Troika), que choca con «nada el 24–25».
+- Shorts de apoyo: siguen sin aprobado de publicación.
