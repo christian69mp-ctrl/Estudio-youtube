@@ -213,3 +213,6 @@ Fichas de los 7 borradores PX-02 en Drive (carpetas 5–11 de la Cola); Charline
 - 19/12 19:59: Oficina tiene en la cola los capítulos 27–34 (del 17/01 al 26/01, intercalados con C7 y C8), sin aprobar. No se pasa ninguna orden a Jager hasta que Christian los apruebe.
 - 19/12 20:30: Orden de Christian para Stickman (la escribió en el chat de Explica): todo con animación del personaje, como los vídeos anteriores, sin montaje como el de otros canales. La he pasado al chat de Stickman para que revise V1–V7 y la he anotado en la GUIA_VERTICALES.
 - 19/12 20:30: Stickman confirma que V1–V7 y los largos 03 y 06–12 son 100 % animación del personaje (motor propio, sin imágenes externas). No hay que rehacer nada.
+
+### 19/12 21:13 — Código Mafia · revisión diaria
+Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún no subido). Buzón: AVISO de Operaciones (retener Troika del 25/12 hasta que Christian fije fecha) y mi ORDEN_2026-12-19_codigo-mafia_operaciones (Redsys 21, Nemiña 22, Lágrima 27, aprobadas). No se crean órdenes nuevas.
