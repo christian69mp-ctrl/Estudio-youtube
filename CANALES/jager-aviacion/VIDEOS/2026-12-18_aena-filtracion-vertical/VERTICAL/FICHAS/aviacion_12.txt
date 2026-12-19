@@ -38,3 +38,12 @@ MEJORA APLICADA RESPECTO A LOS ANTERIORES (PROTOCOLO_ENGANCHE + orden viral de J
 - Primer fotograma = gancho de negación a pantalla completa en rojo y blanco, con la voz desde el fotograma 1 (Erebus en Instagram: 7 visualizaciones con portada sin gancho).
 - El plano ocupa casi toda la pantalla (sin franja 16:9 en medio), subtítulos grandes palabra a palabra y cierre que anuncia el siguiente vídeo de la serie.
 - Duración 0:42 (la orden pide 45–60 s; el protocolo, 20–40 s: se prioriza el arranque).
+
+PUERTA ANTI-SCROLL (orden «Máquina de alto rendimiento», 18/12)
+- Texto exacto del primer fotograma: AENA / NO DICE / QUÉ SE LLEVARON (blanco y rojo, a pantalla completa)
+- Primera frase exacta (0–2 s): «Aena NO dice qué se llevaron.»
+- Pregunta que mantiene abierto el vídeo: ¿Qué documentos salieron de Aena?
+- Rehook de mitad: «Pero el comunicado no dice qué documentos han salido, ni a cuántas personas afectan, ni quién fue» (≈0:16)
+- Frase de bucle final: «¿Tú crees que deberían decir qué se llevaron?» (vuelve a la frase inicial)
+- En pantalla — 0 s: gancho a pantalla completa · 3 s: pantalla de sistema «AENA · 14 DIC 2026: acceso no autorizado, filtración» · mitad: ficha «Lo que no dice»: ¿qué documentos? / ¿cuántos afectados? / ¿quién fue? → NO CONSTA
+- Hipótesis medible: Frente a Erebus (2,3 % lo vio entero; casi todos se iban en 0:01): que la mayoría pase del segundo 3 y que suba el % que lo ve entero. Es un tema de actualidad con demanda (noticia del 16/12), así que también deberían subir las impresiones.

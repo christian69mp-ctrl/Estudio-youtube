@@ -72,3 +72,12 @@ MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE + orden viral de Jager 
 - Mecanismo demostrado visualmente (indicadores N1, pseudocódigo rotulado como ilustrativo, dos motores con el mismo software).
 - Pregunta de dos bandos («¿piloto u ordenador?») a mitad, respondida al final; frase para compartir; pantalla final a Erebus (otra historia de un sistema automático).
 - La petición de suscripción va hacia el 1:05, algo antes del 1:30 del protocolo.
+
+PUERTA ANTI-CAÍDA (orden «Máquina de alto rendimiento», 18/12)
+- Promesa de título y miniatura: no fue el piloto; el software apagó los dos motores y aquí se ve cómo.
+- Guion exacto de 0 a 30 s: «Los pilotos NO apagaron los motores. Lo hizo el software. Un avión con noventa y una personas a bordo acaba de tocar la pista en Copenhague. Y en ese momento, sus dos motores se apagan a la vez. Sin que nadie en la cabina haya tocado nada para pararlos. Y lo más inquietante: los pilotos no podían evitarlo. El ordenador ya lo había decidido antes, en el aire. Y no lo avisó con claridad. Esto pasó el once de julio de dos mil veintiuno.»
+- Bucle principal: ¿cómo fallan dos motores «independientes» a la vez? Se paga en el 4:33. Pregunta de dos bandos («¿piloto u ordenador?»): se responde en el 5:50.
+- Rehooks: 0:51 (dos motores que se comportan como uno) · 2:12 (la trampa en el descenso) · 2:48 («y aquí llega lo peor») · 3:37 («lo más tenso viene ahora») · 4:33 (dos motores, un solo error).
+- Dato fuerte de mitad (≈3:10): en el aire, el avión ya llevaba dentro la orden de apagar sus dos motores al aterrizar.
+- Frase final: «Los pilotos no apagaron los motores. Ahora ya sabes quién lo hizo.» Vídeo puente: Erebus (Air New Zealand 901).
+- Hipótesis medible frente a easyJet (26/12): mismo formato; variable = mecanismo técnico más visual (indicadores y código). Se espera igual o mejor retención a mitad.

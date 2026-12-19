@@ -38,3 +38,12 @@ MEJORA APLICADA RESPECTO A LOS ANTERIORES (PROTOCOLO_ENGANCHE + orden viral de J
 - Primer fotograma = gancho de negación a pantalla completa en rojo y blanco, con la voz desde el fotograma 1 (Erebus en Instagram: 7 visualizaciones con portada sin gancho).
 - El plano ocupa casi toda la pantalla (sin franja 16:9 en medio), subtítulos grandes palabra a palabra y cierre que anuncia el siguiente vídeo de la serie.
 - Duración 0:58 (la orden pide 45–60 s; el protocolo, 20–40 s: se prioriza el arranque).
+
+PUERTA ANTI-SCROLL (orden «Máquina de alto rendimiento», 18/12)
+- Texto exacto del primer fotograma: LA ORDEN / YA ESTABA / DENTRO (blanco y rojo)
+- Primera frase exacta (0–2 s): «Y poco después, los pilotos llevan las palancas a ralentí.»
+- Pregunta que mantiene abierto el vídeo: ¿Cuándo decidió el software apagar los motores?
+- Rehook de mitad: «Y aquí llega lo peor» (≈0:28)
+- Frase de bucle final: «en el aire, el avión ya llevaba dentro la orden de apagar sus dos motores» (paga el gancho); cierre: historia completa en YouTube
+- En pantalla — 0 s: gancho a pantalla completa · 3 s: avión verde genérico en descenso con «PALANCAS A RALENTÍ» · mitad: pseudocódigo con la línea «la marca solo se borra al apagar el motor»
+- Hipótesis medible: Frente a V15: más compartidos y guardados. Variable: el dato más sorprendente (la orden ya estaba dentro) es el gancho, y el final remite al largo.

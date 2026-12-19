@@ -38,3 +38,12 @@ MEJORA APLICADA RESPECTO A LOS ANTERIORES (PROTOCOLO_ENGANCHE + orden viral de J
 - Primer fotograma = gancho de negación a pantalla completa en rojo y blanco, con la voz desde el fotograma 1 (Erebus en Instagram: 7 visualizaciones con portada sin gancho).
 - El plano ocupa casi toda la pantalla (sin franja 16:9 en medio), subtítulos grandes palabra a palabra y cierre que anuncia el siguiente vídeo de la serie.
 - Duración 0:54 (la orden pide 45–60 s; el protocolo, 20–40 s: se prioriza el arranque).
+
+PUERTA ANTI-SCROLL (orden «Máquina de alto rendimiento», 18/12)
+- Texto exacto del primer fotograma: LOS PILOTOS / NO APAGARON / LOS MOTORES (blanco y rojo)
+- Primera frase exacta (0–2 s): «Los pilotos NO apagaron los motores. Lo hizo el software.»
+- Pregunta que mantiene abierto el vídeo: ¿Cómo puede un ordenador apagar los dos motores?
+- Rehook de mitad: «El ordenador ya lo había decidido antes, en el aire» (≈0:20)
+- Frase de bucle final: Cierre: «SIGUIENTE: la orden de apagarlos ya estaba dentro» (enlaza con V16)
+- En pantalla — 0 s: gancho a pantalla completa · 3 s: los dos indicadores de motor cayendo a cero, «APAGADO» · mitad: pseudocódigo (rotulado como ilustrativo) con la línea del fallo en rojo
+- Hipótesis medible: Frente a V13/V14: que suba el % que lo ve entero. Variable: la prueba visual (indicadores a cero) aparece en el segundo 0–3, antes de explicar nada.

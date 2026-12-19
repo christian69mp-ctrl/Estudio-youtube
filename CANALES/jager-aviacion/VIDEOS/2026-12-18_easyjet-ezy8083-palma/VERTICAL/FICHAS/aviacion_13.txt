@@ -38,3 +38,12 @@ MEJORA APLICADA RESPECTO A LOS ANTERIORES (PROTOCOLO_ENGANCHE + orden viral de J
 - Primer fotograma = gancho de negación a pantalla completa en rojo y blanco, con la voz desde el fotograma 1 (Erebus en Instagram: 7 visualizaciones con portada sin gancho).
 - El plano ocupa casi toda la pantalla (sin franja 16:9 en medio), subtítulos grandes palabra a palabra y cierre que anuncia el siguiente vídeo de la serie.
 - Duración 0:53 (la orden pide 45–60 s; el protocolo, 20–40 s: se prioriza el arranque).
+
+PUERTA ANTI-SCROLL (orden «Máquina de alto rendimiento», 18/12)
+- Texto exacto del primer fotograma: LOS FLAPS / NO BAJARON (blanco y rojo, a pantalla completa)
+- Primera frase exacta (0–2 s): «Los flaps NO bajaron.»
+- Pregunta que mantiene abierto el vídeo: ¿Por qué eligieron la pista corta?
+- Rehook de mitad: «les ofrecieron la pista más larga del aeropuerto… y eligieron la otra» (≈0:12)
+- Frase de bucle final: Cierre: «SIGUIENTE: le dieron la pista larga y eligió la corta» (enlaza con V14)
+- En pantalla — 0 s: gancho a pantalla completa · 3 s: avión naranja genérico en aproximación sobre el mar · mitad: cabina con el aviso «FLAPS» y el ala con los flaps bloqueados
+- Hipótesis medible: Frente a V12 (mismo formato): mantener o mejorar el % que pasa del segundo 3. Variable que se prueba: el conflicto es visual (ala que no cambia de forma), no solo un texto.

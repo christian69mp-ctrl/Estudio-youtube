@@ -38,3 +38,12 @@ MEJORA APLICADA RESPECTO A LOS ANTERIORES (PROTOCOLO_ENGANCHE + orden viral de J
 - Primer fotograma = gancho de negación a pantalla completa en rojo y blanco, con la voz desde el fotograma 1 (Erebus en Instagram: 7 visualizaciones con portada sin gancho).
 - El plano ocupa casi toda la pantalla (sin franja 16:9 en medio), subtítulos grandes palabra a palabra y cierre que anuncia el siguiente vídeo de la serie.
 - Duración 0:47 (la orden pide 45–60 s; el protocolo, 20–40 s: se prioriza el arranque).
+
+PUERTA ANTI-SCROLL (orden «Máquina de alto rendimiento», 18/12)
+- Texto exacto del primer fotograma: LA PISTA LARGA… / Y ELIGIERON / LA CORTA (blanco y rojo)
+- Primera frase exacta (0–2 s): «Pero lo más raro de esta historia viene ahora.»
+- Pregunta que mantiene abierto el vídeo: ¿Por qué la de 3.000 m y no la de 3.270 m?
+- Rehook de mitad: «¿Por qué? No lo sabemos. Ni easyJet ni Aena lo han explicado» (≈0:27)
+- Frase de bucle final: Aterrizaje sin heridos; cierre: «SIGUIENTE: los pilotos no apagaron los motores» (enlaza con V15)
+- En pantalla — 0 s: gancho a pantalla completa · 3 s: las dos pistas de Palma con sus metros · mitad: «ELEGIDA: 24L» y «¿POR QUÉ?»
+- Hipótesis medible: Frente a V13: más comentarios por cada 1.000 vistas. Variable: pregunta de dos bandos («¿pista larga o corta?»), fácil de contestar.

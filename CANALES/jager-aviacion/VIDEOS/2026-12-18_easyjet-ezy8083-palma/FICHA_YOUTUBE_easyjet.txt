@@ -75,3 +75,12 @@ MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE + orden viral de Jager 
 - Animación propia en el 70 % del tiempo (ala con flaps, curva de sustentación, pistas, mapa), ningún gráfico quieto más de 3–4 s.
 - Pregunta de dos bandos a mitad y en el comentario fijado; frase para compartir («mándaselo a quien le da miedo volar»).
 - Pendiente honesto: la petición de suscripción cae hacia el 1:15, un poco antes del 1:30 que marca el protocolo.
+
+PUERTA ANTI-CAÍDA (orden «Máquina de alto rendimiento», 18/12)
+- Promesa de título y miniatura: los flaps no bajaron y el avión tuvo que aterrizar mucho más rápido; saber por qué no pasó nada y qué decidieron los pilotos.
+- Guion exacto de 0 a 30 s: «Los flaps NO bajaron. Un avión de pasajeros, a punto de aterrizar en Palma de Mallorca, con las alas como si siguiera en pleno vuelo de crucero. Y aun así, tenía que aterrizar. Y los pilotos tomaron una decisión que todavía nadie ha explicado: les ofrecieron la pista más larga del aeropuerto… y eligieron la otra. Fue el martes quince de diciembre, sobre las diez de la mañana. Un Airbus A319 de easyJet que venía de Londres. Y en la cabina, justo antes de aterrizar, saltó un aviso.»
+- Bucle principal: ¿por qué en aterrizaje es un susto y en despegue una tragedia? Se paga en el 5:41 (Spanair). Bucle secundario (pista corta): se paga en el 4:26.
+- Rehooks: 0:57 (cómo acaba / 154 muertos en Madrid) · 1:30 (las alas cambian de forma) · 2:57 (vuelta a la cabina, motor y al aire) · 4:26 («lo más raro viene ahora») · 5:41 (la otra mitad: Barajas 2008).
+- Dato fuerte de mitad (≈3:52): los flaps no se pueden desplegar → aterrizaje a alta velocidad con toma larga y bomberos en posición.
+- Frase final: «Un fallo que se detecta es un problema. Un fallo que nadie ve es una trampa.» Vídeo puente: «02 Alarma» (Spanair).
+- Hipótesis medible frente al largo anterior (Erebus / JAL 123, CTR 2,4 %): CTR ≥ 4 % por tema de actualidad (15/12) y título con negación; retención a 0:30 mayor porque el conflicto va en el segundo 0.
