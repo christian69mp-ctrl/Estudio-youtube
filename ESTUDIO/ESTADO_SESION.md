@@ -209,3 +209,4 @@ Fichas de los 7 borradores PX-02 en Drive (carpetas 5–11 de la Cola); Charline
 
 - 19/12 · Historias Prohibidas: Short de apoyo «No iban de caza» (47 s, 9:16, subtítulos palabra a palabra; `VERTICAL/short_1.py`) en Drive «3 · Short «No iban de caza» · jue 24-12 13h (tras el largo)» con ficha y portada. Ficha v3 del largo con la puerta anti-caída (0–30 s exactos, rehooks con minuto). Short de Urquijo: no se puede (el MP4 y los audios de Pixelido superan el límite de descarga del conector).
 - 19/12 18:03: Oficina: C7 (19/01) y C8 (23/01) aprobados por Christian en ese chat. ORDEN_2026-12-19_oficina-C7-C8.txt en el buzón, pendiente de que Christian lo confirme aquí. Los capítulos 27–34 se están renderizando y aún no están aprobados.
+- 19/12 18:20 (revisión programada): Jager no ha dejado documentos, HECHO ni métricas nuevos desde las 15:20. URGENTE: Urquijo (hoy a las 19:00, aprobado) sigue sin HECHO; avisado Christian.
