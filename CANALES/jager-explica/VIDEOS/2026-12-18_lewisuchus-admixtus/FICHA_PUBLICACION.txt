@@ -50,3 +50,32 @@ COMENTARIO FIJADO (publicarlo y fijarlo a los 10 minutos de hacerse público, ta
 ¿Los dinosaurios se merecen toda la fama… o se la deberían repartir con su pariente argentino? 🦖👇
 
 NOTA DE ENGANCHE: el gancho de negación va en el segundo 0 («Se llama cocodrilo… y no es un cocodrilo», con el rótulo «NO ES UN COCODRILO»). Hay un post-it con la pregunta abierta que se responde en el minuto 4:16. La suscripción va en el 1:30, unida a un bucle abierto. Hay una pregunta de dos bandos a mitad del vídeo (3:46) y otra al final, y el comentario fijado repite la del final.
+
+==== PUERTA ANTI-CAÍDA (orden «Máquina de alto rendimiento», 18/12) ====
+PROMESA (título + miniatura): se llama «cocodrilo», pero es el pariente más cercano de los dinosaurios, y eso cambia lo que creíamos que «inventaron» ellos.
+
+0–30 s EXACTOS (sin intro de canal):
+- 0:00 En pantalla: cocodrilo con la boca abierta y el rótulo coral «NO ES UN COCODRILO». Voz: «Se llama cocodrilo… y no es un cocodrilo.»
+- 0:04 Paisaje de Argentina y la ficha «236 MILLONES DE AÑOS · Argentina». Voz: «Es un bicho de un metro, de hace 236 millones de años, que se encontró en Argentina.»
+- 0:10 Laboratorio y revista, con la ficha «EL PARIENTE MÁS CERCANO de los dinosaurios». Voz: «Y esta misma semana unos científicos han dicho de él algo muy fuerte: que es el pariente más cercano de los dinosaurios que conocemos.»
+- 0:19 Cráneos fósiles; aparece el post-it «¿Quién inventó de verdad las cosas de los dinosaurios?». Voz: «Pero lo más raro no es eso. Lo más raro es que tenía cosas que siempre pensamos que se habían "inventado" los dinosaurios… antes de que existieran los dinosaurios.»
+- 0:29 Voz: «Hoy te cuento qué era este animal, por qué tiene un nombre que miente…»
+
+BUCLE PRINCIPAL: el post-it «¿Quién inventó de verdad las cosas de los dinosaurios?». Se abre en 0:19 y se paga en 4:16 («aparecieron antes»), cuando el post-it se despega y cae.
+REHOOKS (minuto aproximado):
+- 1:28 «Hasta ahora.» → corte del nombre a la noticia.
+- 1:30 Suscripción unida al bucle: «un animal que llegó antes que los dinosaurios… con trucos de dinosaurio».
+- 2:24 «Aquí está el problema»: los fósiles salían a trozos.
+- 2:59 El hallazgo: 16/12/2026, Nature Ecology & Evolution.
+- 3:46 Pregunta de dos bandos (¿Lewisuchus o perro?) y «ahora entenderás lo de la noche» (se cumple en 5:16).
+- 3:59 «Ahora viene lo gordo».
+- 5:16 «¿La conclusión?»: corredor, como un terópodo, probablemente nocturno.
+- 5:40 «Volvamos al principio»: cierre en bucle con la primera frase.
+DATO FUERTE DE LA MITAD (3:11–3:27): el esqueleto entero, con el primer cráneo y la primera mano casi completos de un precursor de los dinosaurios. Le sigue en 3:32 «el pariente más cercano de los dinosaurios… no es un dinosaurio».
+FRASE FINAL: «A veces, el que se lleva la fama no es el que tuvo la idea.», luego la pregunta de dos bandos y «aquí tienes otro viaje… la Tierra con anillos».
+VÍDEO PUENTE (pantalla final, 16 s): Anillos, https://youtu.be/yvmPei7E2Es.
+HIPÓTESIS MEDIBLE FRENTE A ANILLOS (el largo anterior del canal), a 24 y 48 h:
+- Variable principal que cambia: el tema es una noticia de esta semana y el vídeo es corto (6:37 frente a 22:28).
+- Esperado: más porcentaje visto (objetivo de trabajo ≥ 55 % frente a lo que dé Anillos) y más impresiones en las primeras 48 h por la actualidad. El CTR debería ser parecido o mejor (objetivo ≥ 8 %), porque la miniatura es de negación con un objeto grande.
+- Si el CTR sale bajo con muchas impresiones, se cambia el paquete (título y miniatura), no el montaje. Si cae en el 0:30, se reescribe la apertura del siguiente. Los datos de Anillos a 24 y 48 h llegan el 19 y el 20/12; se anotan aquí antes de comparar.
+MEJORA APLICADA FRENTE AL ANTERIOR (Anillos): gancho de negación en el segundo 0 (Anillos empezaba con contexto), sin bienvenida, voz y estilo de montaje propios del canal, y bucle con un post-it visible.
