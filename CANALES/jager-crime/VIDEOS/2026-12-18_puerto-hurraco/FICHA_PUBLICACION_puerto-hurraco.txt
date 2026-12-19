@@ -61,3 +61,13 @@ MEJORA APLICADA RESPECTO AL ANTERIOR (Urquijo, de Pixelido):
 - Suscripción después del 1:30, unida al bucle.
 - Estilo propio «El expediente» (D-ESTILO-HP), voz femenina.
 - Título de 55 caracteres con negación y cifra.
+
+PUERTA ANTI-CAÍDA («Máquina de alto rendimiento», Jager 18/12)
+- Promesa título/miniatura: dos hermanos dijeron que iban de caza y mataron a nueve personas; el vídeo cuenta por qué y quién tuvo la culpa de verdad.
+- Guion 0–30 s exacto: «"Nos vamos de caza". Eso dijeron. No iban de caza. Domingo, 26 de agosto de 1990. Está atardeciendo en Puerto Hurraco, una pequeña aldea de Badajoz. Dos niñas, dos hermanas, juegan en la calle. Y entonces, de un callejón a oscuras, salen dos hombres con escopetas. En pocos minutos, nueve personas mueren. Una docena más quedan heridas. Las dos niñas están entre las víctimas.»
+  En pantalla: 0 s «NO IBAN DE CAZA» (rojo lacre); 3 s rótulo tecleado «26 DE AGOSTO DE 1990 · PUERTO HURRACO»; ~20 s cifra «9 · MUERTOS · 12 HERIDOS».
+- Bucle principal: «¿Quién cargó las escopetas?» (se plantea a 0:48–0:58, nota en el margen); se paga a 10:53 («las cargaron los que dispararon») y antes, a 8:06, con la sentencia frente a la versión de las hermanas.
+- Rehooks (minuto aproximado): 1:25 «Ya sabes que no era verdad» · 2:15 «la primera página no es de 1990» · 3:55 «Pero eso no es lo peor… empezó con humo» · 4:22 el incendio de 1984 · 5:29 pregunta a la audiencia · 6:26 «Y aquí la historia da un giro» (la televisión) · 7:29 «Guarda esa frase» · 8:06 «lo que te prometí» (sentencia) · 9:04 «la última página» · 10:11 «lo que consta / lo que no».
+- Dato fuerte de mitad (≈6:30–8:10): la España que culpó a las hermanas frente a una sentencia que solo condenó a los dos que dispararon.
+- Frase final: «¿crees que las hermanas Izquierdo tuvieron culpa, o fueron el personaje que España necesitaba?» → puente: «LA ESPAÑA MALDITA: Crímenes en los Pueblos Más Aislados…» (pantalla final).
+- Hipótesis medible frente al largo anterior del canal (Urquijo, de Pixelido, con bienvenida antes del 1:00): mejor retención al 0:30 y al 1:30 (sin bienvenida; conflicto y cifra en los primeros 25 s) y CTR ≥ 4 % con título de negación + cifra. Límite conocido: el bucle principal se abre a 0:48, no antes de 0:30.
