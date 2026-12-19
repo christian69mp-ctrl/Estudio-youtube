@@ -34,3 +34,6 @@
 
 ## Pendiente para producir desde aquí
 - Adjuntar a esta sesión el repo `christian69mp-ctrl/reino-peludos` (motor y personaje). [PENDIENTE: confirmación de Christian al chat de Stickman.]
+
+## Orden de Christian · 19/12/2026
+«Los vídeos de stickman deben ser completamente animaciones usando al personaje, no debes hacer los vídeos como en los demás canales deben ser como todos los anteriores». Aplica a todo el contenido de Stickman: Shorts, Reels y largos. Nada de montaje de stock ni de estilo documental.
