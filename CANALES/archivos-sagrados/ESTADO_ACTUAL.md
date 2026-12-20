@@ -32,5 +32,6 @@ Actualizado: 2026-12-20
 - Evangelio de Judas: MONTADO (5:14), en la carpeta «7 · Evangelio de Judas · mar 29-12 19h» (ficha, miniaturas A/B y ENLACE_MP4.txt). Falta el APROBADO de publicación.
 - Los enlaces MP4 de vidIQ caducan hacia el 27/12. Judas sale el 29/12: hay que descargarlo antes o renovar el enlace (uploadId en ENLACE_MP4.txt).
 - Ajustes por las métricas de Pastor, aplicados a los dos: menos de 7 minutos, dato imposible en los primeros 30 s, miniaturas de 2 o 3 palabras, título de unos 55 caracteres y comentario fijado con las dos posturas.
-- Siguiente paso: Shorts de apoyo de la Sábana y de Judas (créditos diarios de vidIQ) y RESULTADOS de Burgos a las 24 h.
+- Shorts de apoyo (D-ESTUDIO-035: cada largo, con su Short el mismo día) en las carpetas «8 · Short Sábana · CASO CERRADO · sáb 26-12 19:15» (34 s) y «9 · Short Judas · NO FUE UN TRAIDOR · mar 29-12 19:15» (32 s). Cada carpeta tiene el MP4, la ficha y la portada. Falta el APROBADO.
+- Siguiente paso: los RESULTADOS de Burgos a las 24 h y proponer temas con demanda para la próxima tanda de Shorts frecuentes.
 - Créditos: ElevenLabs 4.453 (Burgos) + 2.971 (Sábana) + 2.450 (Judas). vidIQ: 24 (miniaturas de Pastor) + 12 (miniatura de Burgos) + 4 (Shorts de Pastor) + 12 (B-roll) + 1 (transcripción).
