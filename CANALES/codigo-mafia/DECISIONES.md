@@ -115,3 +115,7 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Nota: los Shorts B de Redsys y Nemiña caen el 24 y el 25, días que D-CAL-DIC v2 dejaba vacíos; Christian aprobó la regla «A +1, B +3» sin excepción. Avisado a Operaciones.
 - Corrección 20/12 (Operaciones Muse, manteniendo la regla «nada el 24–25»): Short B de Redsys → sáb 26/12 13:00; Short B de Nemiña → dom 27/12 13:00. El resto de D-CAL-DIC v4 se mantiene.
 - Corrección 20/12 08:20 (Operaciones, petición de Jager: vertical de apoyo el mismo día del largo): Short A de Redsys → lun 21/12 13:00. Propuesto (pendiente): Nemiña A 22/12 13:00 y B 28/12 13:00; Lágrima A 27/12 13:00 y B 30/12 19:00.
+
+### D-CAL-DIC v5 — 2026-12-20 — Reordenación tras narcopuertos (Christian vía Operaciones, APROBADO_2026-12-20b)
+- Qué: dom 20/12 Narcopuertos 19:00 (regla 18:30; Short 19:30) · lun 21/12 Vulchan 19:00 (Short 13:00) · mar 22/12 Redsys 19:00 (Short A 13:00) · mié 23/12 Maestro · sáb 26/12 Troika · dom 27/12 Lágrima · lun 28/12 Nemiña · mar 29/12 Compañeros · mié 30/12 Princesa. Todos los Shorts de apoyo aprobados. Miniaturas de Nemiña y Lágrima, por código (Claude).
+- Sustituye a: D-CAL-DIC v3/v4 en lo que choque.
