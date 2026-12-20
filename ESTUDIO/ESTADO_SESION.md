@@ -236,3 +236,4 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   - Oficina C7, C8 y 27–34
   Se publica cuando estén los MP4 y las miniaturas.
 - 20/12 02:52: Christian, de forma expresa: «Apruébalo». Avisados los 8 chats del aprobado de su tanda.
+- 20/12 02:55: CM: los Shorts B de Redsys y Nemiña pasan al 26/12 y al 27/12 a las 13:00, para respetar la regla de no publicar el 24 ni el 25 (D-CAL-DIC v2), igual que Troika. Decisión reversible tomada por Operaciones; Christian está informado. Stickman tiene marcados como aprobados los largos 06–12.
