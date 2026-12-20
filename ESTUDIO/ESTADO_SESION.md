@@ -284,3 +284,8 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   Siguen sin aprobar La Maquinista, Nacho Vidal, Abuya y Copacabana. Avisados los 7 chats.
 - 20/12 16:52: Narcopuertos (paquete completo, MP4 por vidIQ) y Lewisuchus (MP4 por vidIQ) listos para hoy a las 19:00. Aviso URGENTE a Jager en el buzón; Vulchan pasa al 21/12.
 - 20/12 16:55: MP4 por vidIQ ya listos: Lewisuchus, narcopuertos, Puerto Hurraco, Erebus, easyJet y A220 (todos con ENLACE_MP4.txt). Pendiente de Christian: extender los Shorts de YouTube (D-ESTUDIO-032) a Aviación (vertical de apoyo de Spanair) y aprobar los temas nuevos (La Maquinista, Abuya, Copacabana; Nacho Vidal desaconsejado).
+- 20/12 15:55 · Historias Prohibidas (D-ESTUDIO-034): MP4 subidos a la biblioteca de vidIQ, todos en estado «ready»; el enlace firmado (caduca hacia el 27/12) está en ENLACE_MP4.txt dentro de cada carpeta de Drive. uploadId:
+  - Puerto Hurraco 90719b78-7a35-4c5f-9d5f-116fe99a9020
+  - Fago c3f05ae0-f526-4942-9321-01f0ca8b57a8
+  - El Arropiero 207f8ac9-f437-4b27-8c0c-de931695ec5d (sale el 30/12: renovar el enlace antes)
+  - Short Urquijo HD f02f0b6d-1357-48cb-9490-7778366a0799
