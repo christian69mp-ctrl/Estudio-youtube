@@ -101,7 +101,7 @@ No nos dice qué pasó la noche en que detuvieron a Jesús. Es teología del sig
 Pero nos dice algo muy valioso: que en los primeros siglos del cristianismo había muchas maneras de contar la misma historia. Grupos que discutían, que se acusaban de herejía, que escribían evangelios con nombres de apóstoles.
 [INTERPRETACIÓN]
 
-Y nos dice algo sobre nosotros: que una sola palabra mal traducida puede convertir a un traidor en un héroe… y dar la vuelta al mundo antes de que nadie lo compruebe.
+Y nos dice algo sobre nosotros: que una sola palabra, según cómo se traduzca, puede convertir a un traidor en un héroe… y dar la vuelta al mundo antes de que nadie lo compruebe.
 
 ## 7:40 — Cierre
 [VISUAL: vuelta al papiro; texto «¿HÉROE O DEMONIO?».]

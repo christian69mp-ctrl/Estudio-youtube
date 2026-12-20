@@ -1,6 +1,6 @@
 # ESTADO ACTUAL — Archivos Sagrados
 
-Actualizado: 2026-12-18
+Actualizado: 2026-12-20
 
 - Situación del canal: **Activo** [DATO CHRISTIAN, 2026-10-22].
 - Proyecto activo: ninguno. Los dos guiones del PED-01 están listos.
@@ -28,5 +28,9 @@ Actualizado: 2026-12-18
 - Christian (a través de Operaciones Muse) aprueba: la voz José Bionada, el guion de Burgos, ESTILO «archivo iluminado», la serie «Lo que esconden los templos» y los temas Sábana Santa (26/12) y Evangelio de Judas (29/12). Aprueba también la publicación de los Shorts de Pastor (20 y 21/12 a las 13:00).
 - 02 Pastor a las 24 h: 0 visualizaciones y 5 impresiones → largos más cortos y Shorts de apoyo.
 - Burgos: MONTADO (9:12). El MP4 está en el enlace de vidIQ (válido hasta el 27/12; ver ENLACE_MP4.txt en Drive). En la carpeta «2 · Burgos · mar 22-12 19h» están la ficha FINAL y las miniaturas A/B v2. Short de apoyo en «5 · Short Burgos · NADIE LA BUSCABA» (21/12 a las 19:00). Falta el APROBADO de publicación.
-- Sábana Santa y Evangelio de Judas: investigación y guion v1 en sus carpetas. Siguiente paso: grabar la voz y montar.
-- Créditos: ElevenLabs 4.453 (voz de Burgos). vidIQ: 24 (miniaturas de Pastor) + 12 (miniatura de Burgos) + 4 (Shorts de Pastor) + 12 (B-roll) + 1 (transcripción).
+- Sábana Santa: MONTADO (6:08), en la carpeta «6 · Sábana Santa · sáb 26-12 19h» (ficha, miniaturas A/B y ENLACE_MP4.txt). Falta el APROBADO de publicación.
+- Evangelio de Judas: MONTADO (5:14), en la carpeta «7 · Evangelio de Judas · mar 29-12 19h» (ficha, miniaturas A/B y ENLACE_MP4.txt). Falta el APROBADO de publicación.
+- Los enlaces MP4 de vidIQ caducan hacia el 27/12. Judas sale el 29/12: hay que descargarlo antes o renovar el enlace (uploadId en ENLACE_MP4.txt).
+- Ajustes por las métricas de Pastor, aplicados a los dos: menos de 7 minutos, dato imposible en los primeros 30 s, miniaturas de 2 o 3 palabras, título de unos 55 caracteres y comentario fijado con las dos posturas.
+- Siguiente paso: Shorts de apoyo de la Sábana y de Judas (créditos diarios de vidIQ) y RESULTADOS de Burgos a las 24 h.
+- Créditos: ElevenLabs 4.453 (Burgos) + 2.971 (Sábana) + 2.450 (Judas). vidIQ: 24 (miniaturas de Pastor) + 12 (miniatura de Burgos) + 4 (Shorts de Pastor) + 12 (B-roll) + 1 (transcripción).
