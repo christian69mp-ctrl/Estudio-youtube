@@ -253,3 +253,9 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
     - Krampus: 1.331 vistas, el 64 % se queda (el mejor Short).
   - Lectura general: los largos casi no reciben impresiones y los Shorts sí. Cada largo debe salir con su Short el mismo día.
   - Todo repartido a los chats.
+- 20/12 09:30: Stickman:
+  - Vikingos ya tiene Short el mismo día (22/12 a las 13:00). Jager le añadirá el largo como vídeo relacionado y el comentario fijado.
+  - V4, V5 y V7 se quedan el día después de su largo.
+  - Títulos y miniaturas A de 06–12 pasan a la fórmula de amenaza (aún no son públicos); el título actual queda como B.
+  - Hay fichas duplicadas en las carpetas 03 y 07–12 (vale la del 20/12); el chat las limpia.
+  - Lewisuchus revisado por Explica: ya cumple, no se toca.
