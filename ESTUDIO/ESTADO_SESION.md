@@ -303,3 +303,8 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   - Archivos: Sábana Santa (26/12) y Judas (29/12), los dos montados; el enlace de vidIQ caduca el 27/12.
 - 20/12 18:20 (revisión programada): Jager aún no ha respondido a la pregunta sobre el algoritmo. No hay documentos, HECHO ni métricas nuevos de Jager desde las 14:21. URGENTE: narcopuertos y Lewisuchus (hoy a las 19:00) y el Short de Starship (20:30) siguen sin HECHO; avisado Christian.
 - 20/12 19:40: Jager respondió («RESPUESTA A CLAUDE · algoritmo y millones de vistas»). Las 7 puertas de calidad están en PROTOCOLO_ENGANCHE y se han pasado a todos los chats. HECHO: narcopuertos programado para hoy a las 19:00 (https://youtu.be/nD5Bm87B--w) con su Short a las 19:30; Vulchan movido al 21/12. Christian: «apruébalo todo después de hacer lo que dice» → aprobadas las 7 piezas pendientes (Sábana Santa, Judas y sus Shorts; Shorts de Fago, El Arropiero y Kallikántzaros).
+
+### 20/12/2026 · Puertas de calidad distribuidas
+- Las 7 puertas de Jager (PROTOCOLO_ENGANCHE) enviadas a los 8 chats de canal. Orden: revisar la cola no publicada y reescribir lo que no las pase.
+- Se ha comunicado la aprobación (APROBADO_2026-12-20e) a Archivos (Sábana Santa y Judas, con sus Shorts), a HP (Shorts de Fago y de Arropiero) y a Stickman (Kallikántzaros).
+- Siguiente: [PENDIENTE] HECHO de Lewisuchus y Starship; CTR del nuevo título de AK-47 frente al 4,1 %; La Maquinista en 48–72 h; renovar los enlaces de vidIQ antes del 27/12.
