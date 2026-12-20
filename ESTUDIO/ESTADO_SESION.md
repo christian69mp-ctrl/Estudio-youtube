@@ -322,3 +322,16 @@ HECHO de Jager: Narcopuertos programado 20/12 19:00 (https://youtu.be/nD5Bm87B--
 - URGENTE: la sesión de TikTok de @elputojager está cerrada (solo deja entrar con QR) y Jager no puede sacar sus métricas. Lo tiene que resolver Christian.
 - No aparecen los HECHO de Lewisuchus ni del Short de Starship. [PENDIENTE]
 - Drive: Stickman ha dejado las fichas «VALE ESTA, la última» con miniaturas 20-12b; Oficina, las portadas aparte 27–34; Aviación, el V17 de Spanair y la ficha de Erebus. Todo sigue pendiente de las 8 decisiones de Christian.
+
+### 20/12/2026 22:55 · Christian: «Apruébalo todo»
+- Buzón: APROBADO_2026-12-20f_christian-8-decisiones.txt. Cubre:
+  - Short de Lewisuchus.
+  - V17 de Spanair: 21/12, en TikTok e IG a las 21:00 por choque con el vertical 6; en YT a las 19:00.
+  - Título nuevo de Erebus, y V07, V13 y V15 como Shorts de YT.
+  - Tanda de Archivos de enero.
+  - Código Mafia (a) y (b): sin Troika tal cual, y Christian sube los MP4 de Pixelido.
+  - Oficina: ep35, capítulos 27–34 y repetición de 27, 31 y 34.
+  - Portadas y comentarios de La Ruleta.
+  - Stickman: miniaturas 20-12b, v2 de Cabra y Kallikántzaros (anula el AVISO de pendientes) y 6 secuelas.
+- Avisados los 8 chats. Se les ha pedido cubrir largos y verticales hasta el 10/01 (orden de Christian: «todos deben tener programados»).
+- Tareas de Christian: subir los MP4 de Compañeros y Princesa; volver a entrar en el TikTok de @elputojager; los MP4 de HP (Puerto Hurraco el 23/12), según lo que diga el chat de HP.
