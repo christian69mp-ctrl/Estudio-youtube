@@ -1,0 +1,34 @@
+FICHA DE PUBLICACIÓN · YouTube Short · HistoriasProhibidas · «¿Estaba solo?» (apoyo de Urquijo)
+Preparada por Claude el 20/12/2026 (orden de Jager vía Operaciones Muse). ESTADO: pendiente del «APROBADO» de Christian.
+
+CANAL EXACTO: HistoriasProhibidas · @HistoriasProhibidas-s5h (solo YouTube Shorts)
+PROGRAMACIÓN PROPUESTA: lunes 21/12/2026 a las 13:00 (Europe/Madrid). Programado, nunca público al momento.
+ARCHIVO: short_1_estaba_solo.mp4 (45,7 s, 1080x1920, 16 MB; enviado por el chat). En Drive va short_1_drive.mp4 (720x1280, 2,9 MB) por si hace falta; usar la de máxima calidad si está.
+PORTADA (archivo aparte): portada_short_1_estaba_solo.jpg («¿ESTABA SOLO?», que es también el primer fotograma).
+MONTAJE: propio (estilo «El expediente», material de Pixabay virado a sepia, voz nueva). No usa el MP4 de Pixelido.
+
+TÍTULO (copiar tal cual):
+Caso Urquijo: ¿estaba SOLO? #shorts
+
+DESCRIPCIÓN (copiar tal cual):
+Caso Urquijo, Somosaguas (Madrid), 1980. La sentencia condenó a Rafael Escobedo por matar «solo o en compañía de otros». ¿Qué otros? La historia completa, en el canal 👉 https://www.youtube.com/watch?v=70rBC21ZM8c
+#casourquijo #truecrime #historiasprohibidas
+
+VÍDEO RELACIONADO: el largo de Urquijo (https://www.youtube.com/watch?v=70rBC21ZM8c).
+CONTENIDO SINTÉTICO / IA: SÍ (voz generada).
+AUDIENCIA: No es contenido para niños.
+IDIOMA: español (España).
+COMENTARIO FIJADO: La sentencia dice «solo o en compañía de otros». Elige: ¿actuó SOLO o hubo OTROS? 👇
+
+GUION (locución exacta, 43,9 s): ver GUION_SHORT_1.md. Cada dato sale de INVESTIGACION.md del proyecto (condena de 53 años en 1983 con la fórmula «solo o en compañía de otros»; Javier Anastasio acusado, huido a Brasil y nunca juzgado; Mauricio López-Roberts condenado como encubridor; Escobedo siempre se declaró inocente y apareció ahorcado en su celda en 1988). Sin morbo: no se muestran víctimas, armas apuntando ni sangre.
+
+PUERTA ANTI-SCROLL
+- Primer fotograma y primera frase (0–1 s): «¿ESTABA SOLO?» (hueso + rojo lacre) a pantalla completa.
+- 1–10 s: fecha y lugar tecleados («1 DE AGOSTO DE 1980 · SOMOSAGUAS · MADRID»); los marqueses mueren a tiros mientras duermen.
+- Rehook (~21 s): la cita de la sentencia en papel, «SOLO O EN COMPAÑÍA DE OTROS», y golpe «¿QUÉ OTROS?».
+- 25–40 s: Anastasio (acusado, huido, nunca juzgado), el encubridor, Escobedo ahorcado en 1988.
+- Bucle final: vuelve la tarjeta «¿ESTABA SOLO?» + «La historia completa, en el canal».
+- Hipótesis medible: con el largo de Urquijo a 4 impresiones en 6 h (ALERTA 6H), el Short debería llevarle visitas por «vídeo relacionado». Indicio a revisar a las 48 h: visitas del largo con origen Shorts.
+
+VOZ: ElevenLabs eleven_v4, voz 8gK5gnQBZnJWm1ta8R8X, una toma: 288 créditos.
+VERIFICACIÓN: Whisper sobre el MP4 final coincide con el guion; sin silencios > 0,6 s; fotogramas revisados.

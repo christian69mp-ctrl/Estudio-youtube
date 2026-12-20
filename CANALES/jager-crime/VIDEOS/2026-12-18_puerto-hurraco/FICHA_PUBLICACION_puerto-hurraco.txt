@@ -1,19 +1,20 @@
 FICHA DE PUBLICACIÓN · YouTube · HistoriasProhibidas · «Puerto Hurraco»
-Preparada por Claude el 18/12/2026 · v2 con el vídeo terminado (12:03). ESTADO: COMPLETA, pendiente del «APROBADO» de Christian.
+Preparada por Claude el 18/12/2026 · v4 del 20/12 (cambios de la ALERTA 6H de Urquijo: título, miniaturas y descripción; el vídeo no cambia). ESTADO: APROBADO por Christian para el 23/12 19:00 (vía Operaciones Muse, 20/12). Si se prefiere el empaquetado aprobado de la v3, sigue en git.
 
 CANAL EXACTO: HistoriasProhibidas · @HistoriasProhibidas-s5h
 VÍDEO: puerto_hurraco_montaje.mp4 (12:03, 1080p; en esta carpeta o enviado por el chat si no cabe). Christian lo sube en privado a Studio.
 PROGRAMACIÓN PROPUESTA: miércoles 23/12/2026 a las 19:00 (Europe/Madrid). Programado, nunca público al momento. Si el vídeo no está a tiempo, se mueve la fecha.
 
 MINIATURAS («Probar y comparar»):
-- A: hurraco_A_no_iban_de_caza.jpg (calle de pueblo andaluz, foto de Pixabay virada a sepia; no es Puerto Hurraco)
-- B: hurraco_B_9_muertos.jpg (canana con cartuchos, foto de Pixabay)
+- A: hurraco_A_9_muertos.jpg («9 MUERTOS»: la magnitud; canana con cartuchos, foto de Pixabay a sepia)
+- B: hurraco_B_y_las_hermanas.jpg («¿Y LAS HERMANAS?»: el mito; calle de pueblo, foto de Pixabay a sepia; no es Puerto Hurraco)
+Criterio (ALERTA 6H): máx. 3 palabras, sin repetir el título, promesas distintas. Sin rostros reales.
 
 TÍTULO (copiar tal cual):
-NO iban de caza: 9 muertos en una tarde | Puerto Hurraco
+Puerto Hurraco: NO iban de caza
 
 DESCRIPCIÓN (copiar tal cual, desde la línea siguiente hasta «#truecrime»):
-«Nos vamos de caza». Eso dijeron. 26 de agosto de 1990: en Puerto Hurraco, una aldea de Badajoz, dos hermanos salen de un callejón con escopetas. Nueve muertos y una docena de heridos.
+La matanza de Puerto Hurraco (Badajoz, 1990). «Nos vamos de caza». Eso dijeron. 26 de agosto de 1990: en Puerto Hurraco, una aldea de Badajoz, dos hermanos salen de un callejón con escopetas. Nueve muertos y una docena de heridos.
 
 Detrás había una enemistad de treinta años: unas tierras, una muerte a cuchilladas en 1961 y un incendio en 1984 que nadie pudo explicar. Y después, la versión que España se contó durante décadas sobre quién cargó aquellas escopetas.
 
@@ -56,11 +57,12 @@ Durante 30 años se culpó a las hermanas Izquierdo. La sentencia condenó a los
 
 HOOK USADO: «NO iban de caza» (primera frase y primer fotograma; es un hecho del caso).
 MEJORA APLICADA RESPECTO AL ANTERIOR (Urquijo, de Pixelido):
+- ALERTA 6H de Urquijo (20/12): título con el caso al principio (31 caracteres), miniaturas de ≤ 3 palabras que no repiten el título y prometen cosas distintas, caso + lugar en la primera línea de la descripción.
 - Sin bienvenida; conflicto y cifra en los primeros 5 s.
 - Re-hook cada 60–90 s y bucle abierto («¿quién cargó las escopetas?») que se cierra en el último tercio.
 - Suscripción después del 1:30, unida al bucle.
 - Estilo propio «El expediente» (D-ESTILO-HP), voz femenina.
-- Título de 55 caracteres con negación y cifra.
+- Título corto con el caso delante y la negación.
 
 PUERTA ANTI-CAÍDA («Máquina de alto rendimiento», Jager 18/12)
 - Promesa título/miniatura: dos hermanos dijeron que iban de caza y mataron a nueve personas; el vídeo cuenta por qué y quién tuvo la culpa de verdad.
