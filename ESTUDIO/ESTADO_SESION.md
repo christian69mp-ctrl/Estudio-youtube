@@ -289,3 +289,4 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   - Fago c3f05ae0-f526-4942-9321-01f0ca8b57a8
   - El Arropiero 207f8ac9-f437-4b27-8c0c-de931695ec5d (sale el 30/12: renovar el enlace antes)
   - Short Urquijo HD f02f0b6d-1357-48cb-9490-7778366a0799
+- 20/12 17:00: D-ESTUDIO-035. Shorts y largos en todos los canales. Aprobados La Maquinista, Abuya y Copacabana. Exigencia de mejores resultados.

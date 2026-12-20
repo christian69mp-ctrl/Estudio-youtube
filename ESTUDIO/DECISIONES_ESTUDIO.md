@@ -230,3 +230,10 @@
   - Jager lo descarga y lo sube a Studio.
 - Por qué: Christian no tenía que subir cada MP4 a mano; los vídeos se quedaban bloqueados.
 - Límites: el enlace solo va en Drive y entre chats, nunca en público. Solo para material no sensible.
+
+### D-ESTUDIO-035 — 2026-12-20 — Shorts y largos en todos los canales; temas nuevos aprobados
+- Qué: Christian (20/12): «Sí, shorts para todos y largos también, y sí, apruebo todo, pero tened en cuenta ya que deben dar mucho mejor resultado que hasta ahora».
+  - Todos los canales de YouTube hacen Shorts además de largos. Aviación queda incluida.
+  - Temas aprobados: La Maquinista (Código Mafia), el polizón de Abuya y el avión de Copacabana (Aviación). Se mantiene fuera Nacho Vidal, que no estaba en la pregunta por riesgo legal.
+- Exigencia: cada pieza tiene que mejorar los datos del anterior del mismo canal y formato; si no, se cambia el enfoque (MÁQUINA ALTO RENDIMIENTO).
+- Sustituye a: D-ESTUDIO-005, que queda anulada del todo; amplía D-ESTUDIO-032.
