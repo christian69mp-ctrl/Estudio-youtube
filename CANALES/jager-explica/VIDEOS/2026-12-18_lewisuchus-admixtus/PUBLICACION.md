@@ -29,3 +29,6 @@ Las imágenes son ilustrativas o recreaciones; no son fotografías de Lewisuchus
 - Pantalla final: Anillos (https://youtu.be/yvmPei7E2Es) + Suscribirse.
 - Comentario fijado: ¿Los dinosaurios se merecen toda la fama… o se la deberían repartir con su pariente argentino? 🦖👇
 - Vertical de apoyo: **no se hace.** Jager Explica no lleva Shorts en YouTube (D-ESTUDIO-005; D-ESTUDIO-027: los verticales los hace Operaciones Muse y solo en los perfiles que los tienen). Si Christian lo quiere, tiene que aprobarlo expresamente.
+
+## 20/12 — APROBADO de Christian (a través de Operaciones Muse, D-ESTUDIO-033)
+- Aprobado para hoy, domingo 20/12, a las 19:00. Jager tiene el aprobado en el buzón. Falta que Christian suba el MP4 a la carpeta «2 · Lewisuchus». Pasa a «programado» cuando llegue el HECHO.txt.
