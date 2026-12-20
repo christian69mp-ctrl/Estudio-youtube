@@ -313,3 +313,12 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
 
 ### 20/12 21:13 — Código Mafia · revisión diaria
 HECHO de Jager: Narcopuertos programado 20/12 19:00 (https://youtu.be/nD5Bm87B--w, A/B activo) y su Short 19:30 (https://youtube.com/shorts/Yr1eUTyzGmg); Vulchan movido al 21/12 19:00. Sin métricas nuevas (AK-47 tras el cambio de título y Narcopuertos 24 h, pendientes). APROBADO_2026-12-20e es de otros canales: no aplica aquí. Sin órdenes nuevas.
+### 20/12/2026 21:20 · Revisión automática del buzón
+- Jager no ha respondido a la pregunta del algoritmo: su respuesta ya se trató antes.
+- Métricas nuevas, repartidas a sus chats:
+  - Stickman · Mari Lwyd a 24 h: Instagram 1.451 vistas (mejora a Krampus); YouTube 1.231 vistas con 57,2 % de «se quedaron» (empeora frente al 64,1 % de Krampus).
+  - Stickman · Krampus a 48 h: estancado (1.383 en YouTube y 1.311 en Instagram).
+  - Oficina · Nyx a 24 h: 122 en Instagram; Oficina · Órdenes a 48 h: 85, sin crecer.
+- URGENTE: la sesión de TikTok de @elputojager está cerrada (solo deja entrar con QR) y Jager no puede sacar sus métricas. Lo tiene que resolver Christian.
+- No aparecen los HECHO de Lewisuchus ni del Short de Starship. [PENDIENTE]
+- Drive: Stickman ha dejado las fichas «VALE ESTA, la última» con miniaturas 20-12b; Oficina, las portadas aparte 27–34; Aviación, el V17 de Spanair y la ficha de Erebus. Todo sigue pendiente de las 8 decisiones de Christian.
