@@ -259,3 +259,4 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   - Títulos y miniaturas A de 06–12 pasan a la fórmula de amenaza (aún no son públicos); el título actual queda como B.
   - Hay fichas duplicadas en las carpetas 03 y 07–12 (vale la del 20/12); el chat las limpia.
   - Lewisuchus revisado por Explica: ya cumple, no se toca.
+- 20/12 12:20 (revisión programada): sin documentos, HECHO ni métricas nuevos de Jager desde las 09:21. Para hoy: Lewisuchus a las 19:00 (falta el MP4 de Christian) y el Short «SE VENDEN» de Archivos a las 13:00 (sin HECHO).
