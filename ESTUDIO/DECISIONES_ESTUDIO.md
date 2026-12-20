@@ -213,3 +213,12 @@
 - Qué: Christian (18/12, 20:55), en respuesta a «¿Aceptas que Jager Explica y Código Mafia hagan Shorts de apoyo en YouTube?» y a «¿Haces tú las miniaturas de Código Mafia?»: «Las miniaturas las haré yo, lo demás puedes hacerlo y si falta algo me dices». Se hacen los verticales/Shorts de apoyo derivados de cada largo que piden las órdenes virales de Jager (Código Mafia, Explica, Archivos, Historias Prohibidas), sacados del audio del largo. Las 12 miniaturas de Código Mafia 5–11 las hace Christian con Nano Banana. Se mantiene la foto F5 de La Ruleta.
 - Sustituye en parte a: D-ESTUDIO-005 (no se hacen Shorts en YouTube) para estos Shorts de apoyo.
 - Por qué: plan de viralización de Jager (18/12) y delegación de Christian (D-ESTUDIO-031).
+
+### D-ESTUDIO-033 — 2026-12-20 — Operaciones Muse es el centro de control
+- Qué: Christian (20/12): «A partir de ahora desde este chat controlaré todos los chats en los que trabajamos para no tener que ir entrando chat por chat; tú el trabajo de cada canal lo haces en su chat pero desde aquí lo comunicamos todo».
+- Cómo funciona:
+  - Cada vídeo se sigue produciendo en el chat de su canal (D-ESTUDIO-030 se mantiene).
+  - Christian habla solo con Operaciones Muse. Aquí da sus aprobados, órdenes y decisiones, y desde aquí se reparten a cada chat con send_message.
+  - Los chats de canal envían a Operaciones Muse sus preguntas para Christian y sus entregas, en vez de esperar a que él entre en su chat.
+  - Un APROBADO dado aquí vale como aprobado de Christian para Jager.
+- Por qué: Christian no quiere ir entrando chat por chat.
