@@ -113,3 +113,5 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 ### D-CAL-DIC v4 — 2026-12-20 — Troika 26/12 y Shorts de apoyo de «Operaciones» (decisión de Christian vía Operaciones Muse, D-ESTUDIO-033)
 - Qué: Mansión (Troika) sáb 26/12 19:00 (sustituye al 25/12 propuesto). Shorts de apoyo, 19:00: Redsys A 22/12 · B 24/12 · Nemiña A 23/12 · B 25/12 · Lágrima A 28/12 · B 30/12.
 - Nota: los Shorts B de Redsys y Nemiña caen el 24 y el 25, días que D-CAL-DIC v2 dejaba vacíos; Christian aprobó la regla «A +1, B +3» sin excepción. Avisado a Operaciones.
+- Corrección 20/12 (Operaciones Muse, manteniendo la regla «nada el 24–25»): Short B de Redsys → sáb 26/12 13:00; Short B de Nemiña → dom 27/12 13:00. El resto de D-CAL-DIC v4 se mantiene.
+- Corrección 20/12 08:20 (Operaciones, petición de Jager: vertical de apoyo el mismo día del largo): Short A de Redsys → lun 21/12 13:00. Propuesto (pendiente): Nemiña A 22/12 13:00 y B 28/12 13:00; Lágrima A 27/12 13:00 y B 30/12 19:00.
