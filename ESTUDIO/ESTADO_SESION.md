@@ -219,3 +219,9 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
 - 19/12 21:20 (revisión programada): métricas nuevas. Perchta 48 h: YT 1.433, 62,6 % se quedan, +4 subs; IG 1.249. Oficina 3 24 h: TikTok 237, media 3,03 s; IG 85. Oficina 2 48 h: TikTok 258; IG 132. El archivo de métricas de 24 h de Krampus está vacío. Repartidas a Stickman y Oficina. Urquijo: no hay HECHO en la cola de HP (estaba aprobado para hoy a las 19:00); estado desconocido, avisado Christian.
 - 20/12 01:05: D-ESTUDIO-033: Christian gestiona todo desde Operaciones Muse. Avisados los 8 chats de que envíen aquí todas sus preguntas, entregas y peticiones de aprobado.
 - 20/12 02:50: Los 5 chats han enviado lo que necesitan de Christian. Juntado en ESTUDIO/PENDIENTE_CHRISTIAN.md.
+- 20/12 03:00: Christian responde «Lo que mejor funcione hay que viralizar ya». Decisiones de producción comunicadas a los chats:
+  - Archivos: voz José Bionada; seguir con Burgos, que tiene que rehacer la miniatura B.
+  - HP: Fago y El Arropiero.
+  - Explica: voz Pablo, estilo «cuaderno» y próximos largos.
+  - Stickman: sin «sígueme» dentro del vídeo.
+  El aviso de APROBADO general de publicación para Jager quedó bloqueado por el control de permisos; falta que Christian lo confirme.
