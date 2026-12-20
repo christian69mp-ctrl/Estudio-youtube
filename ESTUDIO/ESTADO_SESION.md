@@ -301,3 +301,4 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   - Stickman: Short Kallikántzaros (23/12 a las 16:00).
   - HP: Shorts de Fago (27/12 a las 21:00) y de El Arropiero (30/12 a las 21:00). El Short de Puerto Hurraco pasa al 23/12 a las 21:00.
   - Archivos: Sábana Santa (26/12) y Judas (29/12), los dos montados; el enlace de vidIQ caduca el 27/12.
+- 20/12 18:20 (revisión programada): Jager aún no ha respondido a la pregunta sobre el algoritmo. No hay documentos, HECHO ni métricas nuevos de Jager desde las 14:21. URGENTE: narcopuertos y Lewisuchus (hoy a las 19:00) y el Short de Starship (20:30) siguen sin HECHO; avisado Christian.
