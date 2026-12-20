@@ -235,3 +235,4 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   - Ruleta R10–R18 (solo IG)
   - Oficina C7, C8 y 27–34
   Se publica cuando estén los MP4 y las miniaturas.
+- 20/12 02:52: Christian, de forma expresa: «Apruébalo». Avisados los 8 chats del aprobado de su tanda.
