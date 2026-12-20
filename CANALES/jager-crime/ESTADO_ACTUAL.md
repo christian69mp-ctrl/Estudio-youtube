@@ -35,3 +35,6 @@ Actualizado: 2026-12-16 (chat propio del canal)
 | 2026-12-18_arropiero | guion v1 (~5,5 min) | aprobación / ampliar investigación (mié 30/12) |
 - Verticales: no se hacen (el canal no tiene TikTok/IG y en YouTube no hay Shorts, D-ESTUDIO-005), salvo que Christian lo cambie.
 - Créditos de voz necesarios con los guiones actuales: ≈ 19.500 caracteres (Hurraco 10.250 + Fago 4.800 + Arropiero 4.400) ≈ 23.500 con margen.
+
+## 2026-12-20
+- D-ESTUDIO-033: Christian se comunica solo por el chat Operaciones Muse. Enviadas allí las decisiones pendientes: APROBADO de Puerto Hurraco (largo 23/12 19:00 + Short 24/12 13:00), nueva fecha de Urquijo (la del 19/12 ya pasó), subida de los MP4 y ok a los guiones de Fago y El Arropiero (opción A: tal cual, ~6 min).
