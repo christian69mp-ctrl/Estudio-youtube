@@ -35,3 +35,4 @@ Las imágenes son ilustrativas o recreaciones; no son fotografías de Lewisuchus
 
 ## 20/12 16:50 — MP4 en vidIQ (D-ESTUDIO-034)
 - Subido a la biblioteca de vidIQ (uploadId `27304058-896d-4479-8529-c3663d82b5a5`, estado «ready»). El enlace firmado está solo en Drive: `ENLACE_MP4.txt`, en la carpeta «2 · Lewisuchus». Caduca hacia el 27/12; se renueva con `vidiq_video_upload` y el mismo uploadId.
+- 20/12: Short de apoyo hecho (33 s, gancho del largo) y en Drive › «4 · Lewisuchus SHORT · mismo día que el largo». Ficha: VERTICAL/FICHA_SHORT.txt.
