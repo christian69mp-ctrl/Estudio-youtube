@@ -239,3 +239,17 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
 - 20/12 02:55: CM: los Shorts B de Redsys y Nemiña pasan al 26/12 y al 27/12 a las 13:00, para respetar la regla de no publicar el 24 ni el 25 (D-CAL-DIC v2), igual que Troika. Decisión reversible tomada por Operaciones; Christian está informado. Stickman tiene marcados como aprobados los largos 06–12.
 - 20/12 03:00 · Historias Prohibidas: Fago (5:46) y El Arropiero (5:29) montados y verificados (Whisper en 3 puntos, sin silencios, fotogramas revisados). Fichas v1 y miniaturas A/B en Drive, carpetas «4 · Fago · dom 27-12 19h» y «5 · El Arropiero · mié 30-12 19h» (falta subir MP4). MP4 enviados por el chat. Créditos de voz: Fago 2.358, Arropiero 2.172. Aviso: si Urquijo pasa al 27/12, coincide con Fago ese mismo día; hay que separar uno de los dos.
 - 20/12 04:00: HP: Fago (5:46) y El Arropiero (5:29) montados; voz 4.530 créditos. Fago pasa al 28/12 para no chocar con Urquijo (27/12). Dejada en el buzón la ORDEN_2026-12-20_historias-prohibidas-fago-arropiero.txt, PENDIENTE del APROBADO y de los MP4. Stickman: refuerzo de Instagram (ORDEN_2026-12-20_stickman-refuerzo-instagram.txt), PENDIENTE del APROBADO porque toca contenido ya publicado.
+- 20/12 09:25 (revisión programada):
+  - Spanair y Urquijo se PUBLICARON el 19/12 a las 19:00 (sin HECHO; lo dicen las alertas de Jager). Corregido el aprobado del 20/12: queda anulado el paso de Spanair al 02/01 y no se toca lo publicado.
+  - Docs nuevos de Jager:
+    - CAMBIOS URGENTES CTR/RETENCIÓN (alertas a las 2, 6 y 24 h).
+    - ALERTA 6H de Spanair y Urquijo: 4 impresiones y 0 vistas cada uno.
+    - ORDEN URGENTE de vertical de apoyo para Spanair y de Short para Urquijo.
+  - Métricas a 24 h:
+    - Pastor: 0 vistas y 5 impresiones.
+    - Regalos: 0 vistas y 4 impresiones.
+    - Anillos: 30 vistas, 978 impresiones, CTR 1,6 %.
+    - AK-47: 17 vistas, CTR 4,1 % (peor que Spider).
+    - Krampus: 1.331 vistas, el 64 % se queda (el mejor Short).
+  - Lectura general: los largos casi no reciben impresiones y los Shorts sí. Cada largo debe salir con su Short el mismo día.
+  - Todo repartido a los chats.
