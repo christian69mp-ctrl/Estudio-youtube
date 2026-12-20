@@ -1,0 +1,21 @@
+Si la Tierra girara al revés, el Sol no saldría por el este… y eso sería lo de menos.
+
+Porque unos científicos del Instituto Max Planck, en Alemania, hicieron este experimento de verdad. No con la Tierra, claro: con un superordenador. Le dieron la vuelta al planeta en su modelo del clima… y el mapa del mundo cambió por completo. Lluvias que cambian de continente, un océano que pierde su corriente y tormentas donde no deberían estar.
+
+Y hay una pregunta que te interesa a ti más que a nadie: ¿qué le pasaría a España? La respuesta, al final.
+
+Empecemos por lo fácil. Si la Tierra girara al revés, el Sol saldría por el oeste y se pondría por el este. Las fotos de atardeceres en la playa de Valencia… pasarían a ser de amaneceres.
+
+Pero hay algo más interesante. Cuando algo se mueve por la superficie de un planeta que gira, se desvía. Es el efecto Coriolis, y es la razón de que los huracanes del hemisferio norte giren en sentido contrario a las agujas del reloj. Si la Tierra girara al revés, girarían al otro lado.
+
+Vale, hasta aquí, curiosidades. Lo serio empieza ahora.
+
+Si te gusta imaginar otros mundos posibles, suscríbete a Jáguer Explica. Porque lo que viene ahora no se lo inventa nadie: sale de un superordenador.
+
+En 2018, un equipo de veinte investigadores, liderado por Uwe Mikolajewicz, publicó en la revista Earth System Dynamics un estudio titulado, literalmente, «El clima de una Tierra que gira al revés».
+
+Usaron el modelo del sistema terrestre del Max Planck: un programa que simula la atmósfera, los océanos, la tierra y hasta la vida del mar. Y compararon dos Tierras: la normal… y la del revés.
+
+¿El primer resultado? Sorprendente por lo poco que cambia: la energía total que recibe y suelta el planeta, en promedio, cambia poco. Pero cuando miras el mapa, continente a continente, todo se vuelve loco. Cambia dónde llueve, dónde hace frío y cómo se mueve el océano.
+
+Es como darle la vuelta a una pizza: tiene los mismos ingredientes… pero ahora el queso está en el sitio equivocado.

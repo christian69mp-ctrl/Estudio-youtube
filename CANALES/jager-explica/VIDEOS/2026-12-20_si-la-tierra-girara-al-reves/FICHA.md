@@ -13,3 +13,7 @@
 5. Short el mismo día: con el gancho del largo, como el de Lewisuchus.
 6. Corrección: el arranque va sin contexto ni bienvenida (fallo de Anillos, AP-002).
 7. Paquete completo: MP4 en vidIQ, ficha, A/B y Short.
+
+## 20/12 — LISTO (pendiente del APROBADO de fechas)
+- Voz Pablo: 985 + 1.009 = 1.994 créditos. Montaje de 4:33 (99 planos, 74 piezas). Short de 38 s y vertical «Atlántico» de 37 s, los dos sacados de la propia voz (0 créditos más).
+- Drive: «5 · Tierra al revés · sáb 27-12 19h (+ Short 21h)» (1eHPrOgEX-R72HH09NDkOvDtb5YT3PeZw) y «7 · VERTICAL Atlántico · mié 07-01 19h» (15xoftrNSS6e0G-kMB_nU9DMZRRqaoQbO). MP4 en vidIQ (uploadId 40872f04-0ad4-4613-b8aa-55b00f86db60); el enlace caduca hacia el 27/12 y hay que renovarlo si Jager no lo ha bajado antes.

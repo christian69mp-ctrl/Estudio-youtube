@@ -1,5 +1,5 @@
 # GUION v1 — ¿Y si la Tierra girara al revés? (20/12/2026)
-Estado: v1. ⚠ El bloque 5 (Sahara y América) está pendiente de comprobar en el texto completo del artículo; no se graba hasta resolverlo. Unos 1.250 palabras (≈ 8 min con la voz Pablo).
+Estado: v1.1 (20/12): se quita lo del Sahara y América porque no se ha podido verificar (orden de Operaciones Muse). Grabado. Unos 1.250 palabras (≈ 8 min con la voz Pablo).
 Datos: `INVESTIGACION.md`. 🔬 = ciencia (con fuente) · 💭 = imaginación.
 
 ---
@@ -10,7 +10,7 @@ Datos: `INVESTIGACION.md`. 🔬 = ciencia (con fuente) · 💭 = imaginación.
 Si la Tierra girara al revés, el Sol no saldría por el este… y eso sería lo de menos.
 
 🔬
-Porque unos científicos del Instituto Max Planck, en Alemania, hicieron este experimento de verdad. No con la Tierra, claro: con un superordenador. Le dieron la vuelta al planeta en su modelo del clima… y el mapa del mundo cambió por completo. Desiertos donde hoy hay bosques, un océano que pierde su corriente y tormentas donde no deberían estar.
+Porque unos científicos del Instituto Max Planck, en Alemania, hicieron este experimento de verdad. No con la Tierra, claro: con un superordenador. Le dieron la vuelta al planeta en su modelo del clima… y el mapa del mundo cambió por completo. Lluvias que cambian de continente, un océano que pierde su corriente y tormentas donde no deberían estar.
 
 [Post-it: «¿Y qué le pasaría a España?»]
 Y hay una pregunta que te interesa a ti más que a nadie: ¿qué le pasaría a España? La respuesta, al final.
@@ -35,10 +35,9 @@ Usaron el modelo del sistema terrestre del Max Planck: un programa que simula la
 
 Es como darle la vuelta a una pizza: tiene los mismos ingredientes… pero ahora el queso está en el sitio equivocado.
 
-## 5 · Desiertos que cambian de sitio (3:00–4:00) ⚠ [PENDIENTE de verificar]
+## 5 · Los vientos al revés (3:00–3:20)
 🔬
 Los vientos se dan la vuelta. Los alisios, esos vientos que empujaban los barcos de Colón hacia América, soplarían al revés. Y con el viento cambia la lluvia.
-[PENDIENTE: frase sobre el Sahara y América, tal como diga el texto completo del artículo]
 
 ## 6 · Pregunta a mitad (≈4:00)
 Pregunta para los comentarios: si la Tierra girara al revés, ¿te mudarías o te quedarías donde vives? Contesta antes de ver lo que le pasa a Europa.
@@ -66,7 +65,7 @@ En la Tierra del revés, ese reparto se da la vuelta, y Europa perdería parte d
 Y un último detalle: en el hemisferio norte, las tormentas pasarían de los océanos a la tierra. Menos borrascas en el mar… y más encima de las ciudades.
 
 ## 9 · Cierre en bucle (7:00–7:45)
-Volvamos al principio. Si la Tierra girara al revés, que el Sol saliera por el oeste sería lo de menos. Cambiarían los vientos, los desiertos, el océano y, probablemente, el frío de tu invierno. La misma Tierra… con el queso en el sitio equivocado.
+Volvamos al principio. Si la Tierra girara al revés, que el Sol saliera por el oeste sería lo de menos. Cambiarían los vientos, la lluvia, el océano y, probablemente, el frío de tu invierno. La misma Tierra… con el queso en el sitio equivocado.
 
 Y ahora te toca a ti: ¿te mudarías o te quedarías? Te leo en los comentarios.
 

@@ -13,3 +13,8 @@
 5. Short el mismo día, con el gancho de la paloma.
 6. Corrección: sin bienvenida; cifras con fuente.
 7. Paquete completo: MP4 en vidIQ, ficha, A/B y Short.
+
+## 20/12 — LISTO (pendiente del APROBADO de fechas)
+- Voz Pablo: 1.060 + 1.153 = 2.213 créditos. Montaje de 4:58 (107 planos, 70 piezas; sin estatuas humanas en el bloque del dinosauroide). Short de 37 s.
+- Drive: «6 · Dinosaurios · mar 30-12 19h (+ Short 21h)» (1pW5RaEdUrJ8ZEmAOWCwVokyBI78hFRbW). MP4 en vidIQ (uploadId 42c94a13-52ac-492c-8a14-f29dd2730673); el enlace caduca hacia el 27/12.
+- Fecha propuesta: el 30/12 en lugar del 31/12, porque en Nochevieja hay menos audiencia [INTERPRETACIÓN].
