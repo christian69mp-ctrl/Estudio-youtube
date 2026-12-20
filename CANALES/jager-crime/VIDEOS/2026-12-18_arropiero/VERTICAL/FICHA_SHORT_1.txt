@@ -1,0 +1,29 @@
+FICHA DE PUBLICACIÓN · YouTube Short · HistoriasProhibidas · «48 confesiones» (apoyo de El Arropiero)
+Preparada por Claude el 20/12/2026 (D-ESTUDIO-035: cada largo sale con su Short el mismo día). ESTADO: pendiente del «APROBADO» de Christian.
+
+CANAL EXACTO: HistoriasProhibidas · @HistoriasProhibidas-s5h (solo YouTube Shorts)
+PROGRAMACIÓN PROPUESTA: miércoles 30/12/2026 a las 21:00 (Europe/Madrid), 2 h después del largo (19:00), para que el enlace al largo ya funcione.
+ARCHIVO: short_1_48_confesiones.mp4 (58,1 s, 1080x1920; enlace en ENLACE_MP4_SHORT.txt de esta carpeta).
+PORTADA (archivo aparte): short_1_48_confesiones_portada.jpg («48 CONFESIONES · 0 JUICIOS»).
+MONTAJE: los primeros 55 s del largo en vertical sin recortar rótulos (fotograma 16:9 entero sobre fondo desenfocado), subtítulos palabra a palabra, tarjeta de gancho y tarjeta de cierre. Sin voz nueva (0 créditos). Herramienta: ESTUDIO/herramientas/video/montaje/short_hp.py + VERTICAL/short_1.json.
+
+TÍTULO (copiar tal cual):
+El Arropiero: 48 confesiones, 0 juicios #shorts
+
+DESCRIPCIÓN (copiar tal cual):
+El Arropiero (El Puerto de Santa María, 1971). Confesó 48 asesinatos y nunca se sentó en un banquillo. Una confesión no es una prueba. ¿Por qué nunca hubo juicio? La historia completa, en el canal 👉 [ENLACE DEL LARGO DE EL ARROPIERO]
+#elarropiero #truecrime #historiasprohibidas
+(Jager: sustituir [ENLACE DEL LARGO DE EL ARROPIERO] por la URL del largo una vez publicado y ponerlo como «Vídeo relacionado».)
+
+CONTENIDO SINTÉTICO / IA: SÍ (voz generada).
+AUDIENCIA: No es contenido para niños.
+IDIOMA: español (España).
+COMENTARIO FIJADO: 48 confesiones y ningún juicio. Elige: ¿dijo la VERDAD o EXAGERÓ? 👇
+
+PUERTA ANTI-SCROLL
+- Primer fotograma (0–5 s): «48 CONFESIONES / 0 JUICIOS» a pantalla completa, con la voz diciéndolo.
+- 5–30 s: enero de 1971, la detención, «cuando empieza a hablar, ya no para».
+- Rehook (~38 s): «Pero aquí empieza el problema. Una confesión no es una prueba».
+- Final: «por qué, aun así, nunca fue juzgado» → tarjeta «¿POR QUÉ NUNCA HUBO JUICIO? La historia completa, en el canal».
+- Corrección aplicada respecto al Short de Fago: nada que medir todavía (salen con 3 días de diferencia); se revisa con la alerta de Fago antes de programar.
+VERIFICACIÓN: audio del largo ya verificado; corte en frase cerrada (comprobado con Whisper); fotogramas revisados.

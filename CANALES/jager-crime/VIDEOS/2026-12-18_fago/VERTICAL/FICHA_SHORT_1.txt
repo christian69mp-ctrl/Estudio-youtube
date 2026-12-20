@@ -1,0 +1,29 @@
+FICHA DE PUBLICACIÓN · YouTube Short · HistoriasProhibidas · «No fue un desconocido» (apoyo de Fago)
+Preparada por Claude el 20/12/2026 (D-ESTUDIO-035: cada largo sale con su Short el mismo día). ESTADO: pendiente del «APROBADO» de Christian.
+
+CANAL EXACTO: HistoriasProhibidas · @HistoriasProhibidas-s5h (solo YouTube Shorts)
+PROGRAMACIÓN PROPUESTA: domingo 27/12/2026 a las 21:00 (Europe/Madrid), 2 h después del largo (19:00), para que el enlace al largo ya funcione.
+ARCHIVO: short_1_no_fue_un_desconocido.mp4 (58,5 s, 1080x1920; enlace en ENLACE_MP4_SHORT.txt de esta carpeta).
+PORTADA (archivo aparte): short_1_no_fue_un_desconocido_portada.jpg («NO FUE UN DESCONOCIDO»).
+MONTAJE: los primeros 55 s del largo en vertical sin recortar rótulos (fotograma 16:9 entero sobre fondo desenfocado), subtítulos palabra a palabra, tarjeta de gancho y tarjeta de cierre. Sin voz nueva (0 créditos). Herramienta: ESTUDIO/herramientas/video/montaje/short_hp.py + VERTICAL/short_1.json.
+
+TÍTULO (copiar tal cual):
+Fago: NO fue un desconocido #shorts
+
+DESCRIPCIÓN (copiar tal cual):
+El crimen de Fago (Huesca, 2007). El alcalde no llegó a casa. Un vecino confesó y dos días después dijo que solo lo hizo «para que el pueblo descansara». ¿Por qué confesó? La historia completa, en el canal 👉 [ENLACE DEL LARGO DE FAGO]
+#fago #truecrime #historiasprohibidas
+(Jager: sustituir [ENLACE DEL LARGO DE FAGO] por la URL del largo una vez publicado y ponerlo como «Vídeo relacionado».)
+
+CONTENIDO SINTÉTICO / IA: SÍ (voz generada).
+AUDIENCIA: No es contenido para niños.
+IDIOMA: español (España).
+COMENTARIO FIJADO: Confesó y dos días después dijo que era inocente. Elige: ¿VERDAD o para que el pueblo DESCANSARA? 👇
+
+PUERTA ANTI-SCROLL
+- Primer fotograma (0–2 s): «NO FUE UN DESCONOCIDO» a pantalla completa, con la voz diciéndolo.
+- 2–20 s: fecha, Pirineo, el alcalde que nunca llega; «NUNCA LLEGA».
+- Rehook (~34 s): «el asesino está entre ellos».
+- Final: la confesión y «para que el pueblo descansara» → tarjeta «¿POR QUÉ CONFESÓ? La historia completa, en el canal».
+- Corrección aplicada (ALERTA 6H de Urquijo): caso al principio del título; gancho en el primer segundo; pregunta abierta que solo resuelve el largo.
+VERIFICACIÓN: audio del largo ya verificado; corte en frase cerrada (sin palabras sueltas); fotogramas revisados.

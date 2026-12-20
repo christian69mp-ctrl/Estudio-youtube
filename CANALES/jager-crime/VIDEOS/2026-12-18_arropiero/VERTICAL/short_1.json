@@ -1,0 +1,45 @@
+{
+ "etiqueta": "EL ARROPIERO · 1971",
+ "gancho": [
+  [
+   "48 CONFESIONES",
+   "h"
+  ],
+  [
+   "0 JUICIOS",
+   "r"
+  ]
+ ],
+ "t_gancho": 5.46,
+ "cierre": [
+  [
+   "¿POR QUÉ",
+   "h"
+  ],
+  [
+   "NUNCA HUBO",
+   "h"
+  ],
+  [
+   "JUICIO?",
+   "r"
+  ]
+ ],
+ "clave": [
+  "asesinatos",
+  "banquillo",
+  "arropiero",
+  "muertes",
+  "confesión",
+  "prueba",
+  "juzgado",
+  "nunca",
+  "cuarenta",
+  "ocho",
+  "48"
+ ],
+ "src": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/MONTAJE/SALIDA/arropiero_montaje.mp4",
+ "salida": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/SALIDA/short_1_48_confesiones.mp4",
+ "palabras": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/AUDIO/palabras_whisper.json",
+ "t1": 55.6
+}

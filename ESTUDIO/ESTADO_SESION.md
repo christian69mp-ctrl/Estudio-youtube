@@ -292,3 +292,8 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
 - 20/12 17:00: D-ESTUDIO-035. Shorts y largos en todos los canales. Aprobados La Maquinista, Abuya y Copacabana. Exigencia de mejores resultados.
 - 20/12 17:05: Christian aprueba cambiar el título de AK-47 (el CTR estaba en 4,1 %) y vigilar La Maquinista 48–72 h antes de producir nada. APROBADO_2026-12-20d en el buzón. Calendario CM (D-CAL-DIC v5): 20 narcopuertos · 21 Vulchan · 22 Redsys · 23 Maestro · 26 Troika · 27 Lágrima · 28 Nemiña · 29 Compañeros · 30 Princesa.
 - 20/12 17:10: Christian pide mejorar las métricas de todo y preguntar a Jager por el algoritmo para hacer contenido anti-scroll. He dejado en el buzón la PREGUNTA_2026-12-20_algoritmo-antiscroll-por-plataforma.txt (señales, prueba inicial, duración y ritmo, horarios, qué frena a nuestras cuentas y 3 cambios por canal). Con su respuesta actualizo PROTOCOLO_ENGANCHE.
+- 20/12 16:10 · Historias Prohibidas (D-ESTUDIO-035, un Short por largo el mismo día):
+  - Shorts de Fago «No fue un desconocido» (58,5 s) y de El Arropiero «48 confesiones» (58,1 s), hechos con la herramienta nueva `ESTUDIO/herramientas/video/montaje/short_hp.py`: arranque del largo en vertical sin recortar rótulos, sin créditos de voz.
+  - Propuestos el mismo día que su largo a las 21:00 (27/12 y 30/12). Ficha, portada y ENLACE_MP4_SHORT.txt en la carpeta de cada largo.
+  - El Short HD de Puerto Hurraco también está en vidIQ (ENLACE_MP4.txt en su carpeta). Propuesta: moverlo del 24/12 13:00 al 23/12 21:00 para cumplir «el mismo día»; lo decide Christian.
+  - uploadIds: Fago d41f9cc2-917e-43a5-8121-83d996d993f9 · Arropiero 8f486eb6-8cb7-4618-8fbe-04cb4379f06b · Hurraco 1fffc50a-587a-42c4-9eb4-290d7433f451.

@@ -1,0 +1,41 @@
+{
+ "etiqueta": "FAGO · HUESCA · 2007",
+ "gancho": [
+  [
+   "NO FUE UN",
+   "h"
+  ],
+  [
+   "DESCONOCIDO",
+   "r"
+  ]
+ ],
+ "t_gancho": 2.24,
+ "cierre": [
+  [
+   "¿POR QUÉ",
+   "h"
+  ],
+  [
+   "CONFESÓ?",
+   "r"
+  ]
+ ],
+ "clave": [
+  "desconocido",
+  "alcalde",
+  "escopeta",
+  "asesino",
+  "confiesa",
+  "inocente",
+  "descansara",
+  "grima",
+  "cristales",
+  "río",
+  "llega"
+ ],
+ "src": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/MONTAJE/SALIDA/fago_montaje.mp4",
+ "salida": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/SALIDA/short_1_no_fue_un_desconocido.mp4",
+ "palabras": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/AUDIO/palabras_whisper.json",
+ "t1": 56.0
+}
