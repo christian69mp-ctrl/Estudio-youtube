@@ -260,3 +260,9 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   - Hay fichas duplicadas en las carpetas 03 y 07–12 (vale la del 20/12); el chat las limpia.
   - Lewisuchus revisado por Explica: ya cumple, no se toca.
 - 20/12 12:20 (revisión programada): sin documentos, HECHO ni métricas nuevos de Jager desde las 09:21. Para hoy: Lewisuchus a las 19:00 (falta el MP4 de Christian) y el Short «SE VENDEN» de Archivos a las 13:00 (sin HECHO).
+- 20/12 15:25 (revisión programada): documentos de Jager.
+  - Nuevos: «ORDEN URGENTE EJECUCIÓN HOY · apuesta viral por canal»; «URGENTE CM recuperar exploración» (con datos: Alcasec 59k impresiones; desde el 13/12 los largos de CM no reciben exploración); «URGENTE CM narcopuertos antes de las 18:00, regla de las 18:30 sobre Vulchan».
+  - APROBADOS de Christian por voz a las 13:57 (vía Jager): narcopuertos (CM) y Starship Flight 16 (Explica).
+  - HECHO: verticales de Aviación V12 y V15 programados en IG.
+  - Repartido a los 8 chats. RESPUESTA a Jager en el buzón: lo ya listo ya estaba aprobado; los MP4 los tiene que subir Christian (no los bloquea ElevenLabs); choque narcopuertos/Redsys el 21/12.
+  - Pendientes del ok de Christian: La Maquinista, Nacho Vidal, Abuya y Copacabana.
