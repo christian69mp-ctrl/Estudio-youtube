@@ -71,7 +71,7 @@ def construir(L):
     V = lambda tipo, en, **k: dict(tipo=tipo, en=en, **k)
     H, R = J.HUESO, J.LACRE_V
     resolver = t('Te prometí al principio') - t('Pero aquí empieza el problema')
-    lugares = [(1.9, 41.25, 'GARRAF · 1964'), (1.43, 38.98, 'IBIZA · 1967'), (-6.23, 36.6, 'EL PUERTO DE STA. MARÍA · 1971')]
+    lugares = [(1.9, 41.25, 'GARRAF · 1964'), (1.43, 38.98, 'IBIZA · 1967'), (-6.23, 36.6, 'EL PUERTO · 1971')]
     ev = [
         V('hp_palabra', 'Confesó cuarenta y ocho asesinatos', hasta='Enero de 1971', p=dict(lineas=[('48 CONFESIONES', H), ('0 JUICIOS', R)], size=170, stagger=0.6)),
         V('hp_tecleado', 'Enero de 1971', dur=4.6, p=dict(lineas=['ENERO DE 1971', 'EL PUERTO DE SANTA MARÍA · CÁDIZ'])),
@@ -82,7 +82,7 @@ def construir(L):
         V('hp_pestana', 'Manuel Delgado Villegas había nacido', dur=2.0, p=dict(parte='PARTE I', titulo='EL RASTRO')),
         V('hp_croquis', 'Tras la detención', hasta='Y el resultado es este',
           p=dict(modo='espana', titulo='LUGARES QUE SEÑALÓ (SELECCIÓN)', puntos=lugares, dur=4.0,
-                 lados={'GARRAF · 1964': 'l', 'IBIZA · 1967': 'r', 'EL PUERTO DE STA. MARÍA · 1971': 'r'})),
+                 lados={'GARRAF · 1964': 'l', 'IBIZA · 1967': 'r', 'EL PUERTO · 1971': 'l'})),
         V('hp_consta', 'Y el resultado es este', hasta='Pero eso no es lo peor', p=dict(titulo='EXPEDIENTE · LA CIFRA',
           consta=['Confesadas: 48', 'Investigadas por la policía: unas 20', 'Atribuidas con seguridad: 7 u 8'])),
         V('hp_tecleado', 'Ibiza, verano de 1967', dur=4.2, p=dict(lineas=['IBIZA · VERANO DE 1967', 'MARGARET BOUDRIE · 21 AÑOS'])),

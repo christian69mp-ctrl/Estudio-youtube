@@ -104,7 +104,7 @@ def construir(L):
         V('hp_etiqueta', 'En 2010, el Tribunal Supremo', dur=4.0, p=dict(texto='2010 · EL SUPREMO CONFIRMA LA CONDENA')),
         V('hp_palabra', 'Esa es su versión', dur=2.6, p=dict(lineas=[('SU VERSIÓN: INOCENTE', H), ('LA SENTENCIA: FIRME', R)], size=110)),
         V('hp_pregunta', 'Ahora dime tú en los comentarios', hasta='El próximo expediente', p=dict(lineas=['LA CONFESIÓN:', '¿VERDAD O DESCANSO?'], pie='DÉJALO EN LOS COMENTARIOS')),
-        V('hp_final', 'Mientras tanto, te dejo aquí', dur=20, p=dict(sub='SIGUIENTE: 48 CONFESIONES, 0 JUICIOS')),
+        V('hp_final', 'Mientras tanto, te dejo aquí', dur=20, p=dict(sub='48 CONFESIONES · 0 JUICIOS')),
     ]
     golpes = [t('Le han disparado con una escopeta'), t('Mainar se autoinculpa')]
     cues = [(0, 'gancho'), (t('Pero antes hay que entender'), 'misterio'), (t('Si te gustan los casos'), 'relato'), (t('Pero esa amistad se rompe'), 'tension'),

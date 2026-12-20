@@ -31,8 +31,8 @@ Actualizado: 2026-12-16 (chat propio del canal)
 |---|---|---|
 | 01 Urquijo (Pixelido) | ficha v2 en Drive (sáb 19/12 19:00) | APROBADO de Christian; miniatura B opcional |
 | 2026-12-18_puerto-hurraco | guion v2 · ficha BORRADOR + miniaturas A/B en Drive · plan de montaje | créditos de voz → montaje (mié 23/12) |
-| 2026-12-18_fago | guion v1 (~6 min) | aprobación / ampliar investigación (dom 27/12) |
-| 2026-12-18_arropiero | guion v1 (~5,5 min) | aprobación / ampliar investigación (mié 30/12) |
+| 2026-12-18_fago | **listo** (5:46, montado 20/12; ficha y miniaturas en Drive, carpeta 4) | APROBADO de publicación y subida del MP4 (dom 27/12 19:00; choca con Urquijo si se mueve al 27) |
+| 2026-12-18_arropiero | **listo** (5:29, montado 20/12; ficha y miniaturas en Drive, carpeta 5) | APROBADO de publicación y subida del MP4 (mié 30/12 19:00) |
 - Verticales: no se hacen (el canal no tiene TikTok/IG y en YouTube no hay Shorts, D-ESTUDIO-005), salvo que Christian lo cambie.
 - Créditos de voz necesarios con los guiones actuales: ≈ 19.500 caracteres (Hurraco 10.250 + Fago 4.800 + Arropiero 4.400) ≈ 23.500 con margen.
 
