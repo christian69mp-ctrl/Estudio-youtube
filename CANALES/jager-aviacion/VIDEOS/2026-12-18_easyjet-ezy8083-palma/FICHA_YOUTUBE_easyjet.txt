@@ -13,14 +13,17 @@ ARCHIVO DE VÍDEO
 
 MINIATURAS — «Probar y comparar»
 - A: easyjet_A_no-bajaron.jpg («NO BAJARON», círculo rojo en el ala)
-- B: easyjet_B_sin-flaps.jpg («SIN FLAPS», avión rápido en pista y bomberos)
+- B: easyjet_B_pista-corta.jpg («¿PISTA CORTA?», las dos pistas de Palma: promete el misterio de la decisión, no el fallo)
 (Hechas por código y rotuladas «RECREACIÓN». Si Christian genera las de Gemini con PROMPTS_GEMINI_easyjet_y_a220.txt, se cambian por esas.)
 
 TÍTULO (copiar exacto)
-Sus flaps NO bajaron… y tuvo que aterrizar a toda velocidad | easyJet Palma ✈️
+easyJet Palma: aterrizó sin flaps a toda velocidad
 
 DESCRIPCIÓN (copiar exacta)
-15 de diciembre de 2026. Un Airbus A319 de easyJet que viene de Londres está a punto de aterrizar en Palma de Mallorca cuando salta un aviso: los flaps no salen. Sin ellos, el avión tiene que tocar la pista mucho más rápido de lo normal.
+easyJet EZY8083 Palma (15/12/2026): el Airbus A319 que tuvo que aterrizar sin flaps y a alta velocidad.
+⏱️ 0:00 Los flaps NO bajaron · 1:30 El ala · 2:57 Esperas sobre Capdepera · 4:26 La pista corta · 5:41 Spanair 2008
+
+Un Airbus A319 de easyJet que viene de Londres está a punto de aterrizar en Palma de Mallorca cuando salta un aviso: los flaps no salen. Sin ellos, el avión tiene que tocar la pista mucho más rápido de lo normal.
 
 Los pilotos abortan la aproximación, esperan sobre Capdepera, confirman la avería… y toman una decisión que nadie ha explicado: les ofrecen la pista más larga y eligen la otra.
 
@@ -84,3 +87,9 @@ PUERTA ANTI-CAÍDA (orden «Máquina de alto rendimiento», 18/12)
 - Dato fuerte de mitad (≈3:52): los flaps no se pueden desplegar → aterrizaje a alta velocidad con toma larga y bomberos en posición.
 - Frase final: «Un fallo que se detecta es un problema. Un fallo que nadie ve es una trampa.» Vídeo puente: «02 Alarma» (Spanair).
 - Hipótesis medible frente al largo anterior (Erebus / JAL 123, CTR 2,4 %): CTR ≥ 4 % por tema de actualidad (15/12) y título con negación; retención a 0:30 mayor porque el conflicto va en el segundo 0.
+
+CAMBIOS 20/12 (alerta de 6 h de Jager: falla el descubrimiento; JAL 123 CTR 1,8 %)
+- Título con el término buscable al principio y menos de 55 caracteres: «easyJet Palma: aterrizó sin flaps a toda velocidad» (50).
+- A y B prometen cosas distintas, con 3 palabras como máximo y sin repetir el título: A «NO BAJARON» (el fallo) y B «¿PISTA CORTA?» (la decisión). La B anterior («SIN FLAPS») se retira porque repetía el título.
+- Término buscable y capítulos en las 2 primeras líneas de la descripción.
+- Apertura: el vídeo ya empieza en el segundo 0 con el conflicto («Los flaps NO bajaron» y el aviso de cabina en el segundo 28). No se vuelve a montar.

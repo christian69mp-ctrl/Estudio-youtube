@@ -12,14 +12,17 @@ ARCHIVO DE VÍDEO
 - airbaltic_a220_montaje.mp4 · 1920x1080 · ≈6:50. Pesa más de 7 MB: se le pasa a Christian por el chat de Jager Aviación y él lo sube en privado a Studio.
 
 MINIATURAS — «Probar y comparar»
-- A: a220_A_no-fue-el-piloto.jpg («NO FUE EL PILOTO», bimotor genérico y código en rojo)
-- B: a220_B_apagados.jpg («APAGADOS», los dos indicadores de motor a cero)
+- A: a220_A_apagados.jpg («APAGADOS», los dos indicadores de motor a cero: la consecuencia)
+- B: a220_B_dos-a-la-vez.jpg («DOS A LA VEZ», dos motores con el mismo software: el mecanismo)
 (Hechas por código y rotuladas «RECREACIÓN».)
 
 TÍTULO (copiar exacto)
-Los pilotos NO apagaron los motores: lo hizo el software | airBaltic A220 ✈️
+airBaltic A220: el ordenador decidió por el piloto
 
 DESCRIPCIÓN (copiar exacta)
+airBaltic A220 (Copenhague, 2021): el informe de Canadá sobre el software que apagó los dos motores al aterrizar.
+⏱️ 0:00 Motores apagados · 1:13 El vuelo · 2:12 La trampa · 3:37 El aterrizaje · 4:33 Un solo error · 5:24 La respuesta
+
 11 de julio de 2021. Un Airbus A220 de airBaltic con 91 personas a bordo aterriza en Copenhague… y sus dos motores se apagan a la vez. Nadie en la cabina los paró.
 
 Cinco años después, el informe final de la Junta de Seguridad del Transporte de Canadá (TSB) explica por qué: un error en el software de los motores había decidido en pleno descenso que los dos estaban fuera de control. Y como los dos llevaban el mismo programa, la redundancia desapareció.
@@ -81,3 +84,9 @@ PUERTA ANTI-CAÍDA (orden «Máquina de alto rendimiento», 18/12)
 - Dato fuerte de mitad (≈3:10): en el aire, el avión ya llevaba dentro la orden de apagar sus dos motores al aterrizar.
 - Frase final: «Los pilotos no apagaron los motores. Ahora ya sabes quién lo hizo.» Vídeo puente: Erebus (Air New Zealand 901).
 - Hipótesis medible frente a easyJet (26/12): mismo formato; variable = mecanismo técnico más visual (indicadores y código). Se espera igual o mejor retención a mitad.
+
+CAMBIOS 20/12 (alerta de 6 h de Jager: falla el descubrimiento)
+- Título con el término buscable al principio y menos de 55 caracteres: «airBaltic A220: el ordenador decidió por el piloto» (49).
+- A/B con promesas distintas, 3 palabras como máximo y sin repetir el título: A «APAGADOS» (consecuencia) y B «DOS A LA VEZ» (mecanismo). «NO FUE EL PILOTO» se retira porque decía lo mismo que el título.
+- Término buscable y capítulos en las 2 primeras líneas de la descripción.
+- Apertura: ya empieza en el segundo 0 con los dos indicadores cayendo a cero. No se vuelve a montar.

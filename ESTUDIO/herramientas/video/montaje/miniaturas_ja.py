@@ -73,5 +73,21 @@ def a220(out):
     im.resize((1280, 720), Image.LANCZOS).save(os.path.join(out, 'a220_B_apagados.jpg'), quality=92)
 
 
+def v2(out_easy, out_a220):
+    """Variantes del 20/12 (alerta 6 h de Jager): A/B con promesas distintas y 3 palabras como máximo."""
+    base = Image.new('RGB', (W, H))
+    im = T.pistas(base, 1.4, 10, dict(fase='eleccion')).convert('RGB')
+    d = ImageDraw.Draw(im); d.rectangle([0, 0, W, 230], fill=(8, 20, 34)); d.rectangle([0, 860, W, H], fill=(8, 20, 34))
+    texto(im, '¿PISTA', 'CORTA?', (255, 190, 60), size=170); rec(im)
+    im.resize((1280, 720), Image.LANCZOS).save(os.path.join(out_easy, 'easyjet_B_pista-corta.jpg'), quality=92)
+    im = T.redundancia(base, 3.0, 10, dict(titulo=' ')).convert('RGB')
+    d = ImageDraw.Draw(im); d.rectangle([0, 0, W, 240], fill=(8, 20, 34))
+    texto(im, 'DOS', 'A LA VEZ', (255, 64, 64), size=170); rec(im)
+    im.resize((1280, 720), Image.LANCZOS).save(os.path.join(out_a220, 'a220_B_dos-a-la-vez.jpg'), quality=92)
+
+
 if __name__ == '__main__':
-    {'easyjet': easyjet, 'a220': a220}[sys.argv[1]](sys.argv[2])
+    if sys.argv[1] == 'v2':
+        v2(sys.argv[2], sys.argv[3])
+    else:
+        {'easyjet': easyjet, 'a220': a220}[sys.argv[1]](sys.argv[2])

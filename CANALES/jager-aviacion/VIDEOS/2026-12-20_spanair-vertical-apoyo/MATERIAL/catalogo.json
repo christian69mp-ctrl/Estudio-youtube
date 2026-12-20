@@ -1,0 +1,54 @@
+[
+ {
+  "id": "px283",
+  "tipo": "clip",
+  "temas": [
+   "aeropuerto"
+  ],
+  "busqueda": "airplane landing runway",
+  "origen": "https://pixabay.com/videos/id-283/",
+  "autor": "Life-Of-Vids",
+  "fuente": "Pixabay",
+  "dur": 14,
+  "tags": "airport, runway, airplanes, passenger plane, airlines, landing, rain, tarmac, airliner, flying, flight, united express"
+ },
+ {
+  "id": "px379762",
+  "tipo": "clip",
+  "temas": [
+   "pista"
+  ],
+  "busqueda": "airplane engine",
+  "origen": "https://pixabay.com/videos/id-379762/",
+  "autor": "klaatubaradanikto",
+  "fuente": "Pixabay",
+  "dur": 5,
+  "tags": "jet, airplane, plane, aircraft, aviation, airport, flight, flying, turbine, engine, airline, takeoff, transport, runway, travel, adventure, trip, commercial, business, sky"
+ },
+ {
+  "id": "px51016",
+  "tipo": "clip",
+  "temas": [
+   "cabina"
+  ],
+  "busqueda": "airplane cockpit pilot",
+  "origen": "https://pixabay.com/videos/id-51016/",
+  "autor": "Josh_Malic",
+  "fuente": "Pixabay",
+  "dur": 11,
+  "tags": "pilot, cockpit, aviation, aircraft, airplane, headset, aviation-headset, communication, instrument-panel, control-panel, flight, preflight, interior, man, white-shirt, seat, professional, preparation, safety, aviator, putting-on-headset"
+ },
+ {
+  "id": "px83156",
+  "tipo": "clip",
+  "temas": [
+   "cabina"
+  ],
+  "busqueda": "airplane cockpit pilot",
+  "origen": "https://pixabay.com/videos/id-83156/",
+  "autor": "TPMotion",
+  "fuente": "Pixabay",
+  "dur": 13,
+  "tags": "cockpit, flight deck, aircraft, aviation, autopilot, flight control, navigation, instrument, control panel, radio, frequency, switch, button, dial, display, illuminated, technology, transport, pilot, close-up, dashboard, control, airplane cockpit"
+ }
+]
