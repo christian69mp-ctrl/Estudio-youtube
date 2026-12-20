@@ -283,3 +283,4 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   - La Ruleta: E1, el 21/12.
   Siguen sin aprobar La Maquinista, Nacho Vidal, Abuya y Copacabana. Avisados los 7 chats.
 - 20/12 16:52: Narcopuertos (paquete completo, MP4 por vidIQ) y Lewisuchus (MP4 por vidIQ) listos para hoy a las 19:00. Aviso URGENTE a Jager en el buzón; Vulchan pasa al 21/12.
+- 20/12 16:55: MP4 por vidIQ ya listos: Lewisuchus, narcopuertos, Puerto Hurraco, Erebus, easyJet y A220 (todos con ENLACE_MP4.txt). Pendiente de Christian: extender los Shorts de YouTube (D-ESTUDIO-032) a Aviación (vertical de apoyo de Spanair) y aprobar los temas nuevos (La Maquinista, Abuya, Copacabana; Nacho Vidal desaconsejado).
