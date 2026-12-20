@@ -297,3 +297,7 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   - Propuestos el mismo día que su largo a las 21:00 (27/12 y 30/12). Ficha, portada y ENLACE_MP4_SHORT.txt en la carpeta de cada largo.
   - El Short HD de Puerto Hurraco también está en vidIQ (ENLACE_MP4.txt en su carpeta). Propuesta: moverlo del 24/12 13:00 al 23/12 21:00 para cumplir «el mismo día»; lo decide Christian.
   - uploadIds: Fago d41f9cc2-917e-43a5-8121-83d996d993f9 · Arropiero 8f486eb6-8cb7-4618-8fbe-04cb4379f06b · Hurraco 1fffc50a-587a-42c4-9eb4-290d7433f451.
+- 20/12 17:13: nuevas ORDEN en el buzón, todas PENDIENTES del APROBADO:
+  - Stickman: Short Kallikántzaros (23/12 a las 16:00).
+  - HP: Shorts de Fago (27/12 a las 21:00) y de El Arropiero (30/12 a las 21:00). El Short de Puerto Hurraco pasa al 23/12 a las 21:00.
+  - Archivos: Sábana Santa (26/12) y Judas (29/12), los dos montados; el enlace de vidIQ caduca el 27/12.
