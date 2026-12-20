@@ -109,3 +109,7 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Por qué: son noticias que caducan; Redsys y Nemiña antes. Delegación general en el plan viral de Jager (D-ESTUDIO-031).
 - Sustituye en parte a: D-CAL-DIC v2 («48 h entre vídeos, nada el 22 ni el 24–25»): queda superada para el 21 y el 22 (20 Vulchan, 21 Redsys, 22 Nemiña, 23 Maestro = un vídeo al día). [Claude no avisó de este choque al proponerlo; se avisa a Christian el 19/12.] Sigue sin decidirse el 25/12 propuesto para Mansión (Troika), que choca con «nada el 24–25».
 - Shorts de apoyo: siguen sin aprobado de publicación.
+
+### D-CAL-DIC v4 — 2026-12-20 — Troika 26/12 y Shorts de apoyo de «Operaciones» (decisión de Christian vía Operaciones Muse, D-ESTUDIO-033)
+- Qué: Mansión (Troika) sáb 26/12 19:00 (sustituye al 25/12 propuesto). Shorts de apoyo, 19:00: Redsys A 22/12 · B 24/12 · Nemiña A 23/12 · B 25/12 · Lágrima A 28/12 · B 30/12.
+- Nota: los Shorts B de Redsys y Nemiña caen el 24 y el 25, días que D-CAL-DIC v2 dejaba vacíos; Christian aprobó la regla «A +1, B +3» sin excepción. Avisado a Operaciones.

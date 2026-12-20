@@ -5,3 +5,4 @@ Formato: 9:16, 1080x1920, ≤60 s, AUDIO RECORTADO DEL LARGO (sin voz nueva), su
 Estado: BLOQUEADO hasta que haya voz del largo (ElevenLabs a 0).
 - **Short A — «No te robaron la tarjeta»**: Bloque «0:00 GANCHO» completo (~35 s). Título: «NO TE ROBARON LA TARJETA #shorts». Descripción: «Vídeo completo en el canal 👉 (enlace al largo). #Redsys #Ciberseguridad #CodigoMafia»
 - **Short B — «Qué hacer esta noche»**: Bloque «7:00 QUÉ HACER TÚ» (~45 s). Título: «QUÉ HACER ESTA NOCHE #shorts». Misma descripción.
+- Shorts APROBADOS (20/12, D-CAL-DIC v4): A +1 día y B +3 días tras el largo, 19:00.

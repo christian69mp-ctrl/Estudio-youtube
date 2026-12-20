@@ -1,5 +1,5 @@
 # PUBLICACIÓN — Mansión (Troika)
-Estado: **listo** (borrador en Studio; ficha en Drive para Jager, 18/12). Fecha propuesta, pendiente del OK de Christian.
+Estado: **listo**. Fecha APROBADA: sáb 26/12 19:00 (D-CAL-DIC v4).
 
 ```
 VÍDEO: Mansión (Troika) (canal Código Mafia) — borrador «6 Mansion» en YouTube Studio
