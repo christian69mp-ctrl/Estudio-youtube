@@ -1,6 +1,6 @@
-SHORTS DE APOYO — Redsys (Código Mafia) · D-ESTUDIO-032 · APROBADO DE PUBLICACIÓN (Christian, 20/12) · v3 con fechas
+SHORTS DE APOYO — Redsys (Código Mafia) · D-ESTUDIO-032 · APROBADO DE PUBLICACIÓN (Christian, 20/12) · v4 con fechas
 Formato: 9:16, 1080x1920, audio recortado del largo (sin voz nueva). Vinculados al largo con «Vídeo relacionado».
-Cuándo (APROBADO, D-CAL-DIC v4 · v3 de fechas 20/12): A lunes 21/12 13:00 (el mismo día del largo, antes) · B sábado 26/12 13:00.
+Cuándo (APROBADO, D-CAL-DIC v5 · v4 de fechas 20/12): A martes 22/12 13:00 (mismo día que el largo, 19:00) · B sábado 26/12 13:00.
 
 SHORT A — short_A_no_te_robaron.mp4 (36 s)
 Título: NO te robaron la TARJETA: te copiaron el CVV #shorts
@@ -9,3 +9,5 @@ Descripción: 500.000 tarjetas, según Redsys. Vídeo completo en el canal 👉 
 SHORT B — short_B_que_hacer.mp4 (48 s)
 Título: ¿Tu TARJETA en el ataque a REDSYS? Qué hacer HOY #shorts
 Descripción: Lo que tienes que hacer y lo que nunca te van a pedir. Vídeo completo en el canal 👉 (vídeo relacionado: el largo de Redsys). #Redsys #Ciberseguridad #CodigoMafia
+Comentario fijado (ambos Shorts): ¿Te ha llamado tu banco por esto? Sí o no 👇
+Llamada a seguir (texto en pantalla final del Short ya incluido: «Vídeo completo en el canal»).
