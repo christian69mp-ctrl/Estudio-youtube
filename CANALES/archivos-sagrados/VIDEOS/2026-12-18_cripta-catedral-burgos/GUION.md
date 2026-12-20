@@ -48,7 +48,7 @@ Durante más de cinco siglos, esa tumba estuvo ahí, a la vista de todos. Lo que
 ## 2:05 — El problema (unas 230 palabras)
 [VISUAL: primerísimo plano de piedra caliza con sales blancas que florecen; gráfico de la humedad subiendo desde el subsuelo.]
 
-Durante más de cinco siglos, esa tumba ha tenido un enemigo silencioso: el agua.
+Y en todo ese tiempo, la tumba ha tenido un enemigo silencioso: el agua.
 
 La piedra del sepulcro es caliza de Briviesca, una piedra bonita y fácil de tallar, pero muy sensible a la humedad. El agua sube desde el subsuelo, arrastra sales y, cuando se seca, las sales cristalizan dentro de la piedra. Y la rompen desde dentro, poco a poco. Como si la tumba se estuviera deshaciendo en polvo.
 [HECHO: Burgos Conecta / Radio Evolución, 17/12/2026]

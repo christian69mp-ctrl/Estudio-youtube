@@ -1,6 +1,6 @@
 FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo)
 Proyecto: Archivos Sagrados — La cripta que nadie buscaba (catedral de Burgos) · Serie «Lo que esconden los templos» n.º 1
-Preparada por Claude (chat Archivos Sagrados) el 18/12/2026. BORRADOR: falta el vídeo, que no se puede montar sin locución (ElevenLabs a 0 créditos). NO programar sin el «APROBADO» de Christian.
+Preparada por Claude (chat Archivos Sagrados), versión final del 20/12/2026. Guion, voz, estilo y serie aprobados por Christian (20/12, a través de Operaciones Muse). Falta el APROBADO de publicación.
 
 CANAL
 - Archivos Sagrados · @Archivosagrados69
@@ -9,11 +9,12 @@ FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
 - Martes 22-12-2026 a las 19:00 · PROGRAMADO (nunca público al momento)
 
 ARCHIVO DE VÍDEO
-- [PENDIENTE] cripta_burgos_montaje.mp4, que se dejará en esta carpeta cuando esté montado.
+- cripta_burgos_montaje.mp4 · 16:9, 1920x1080, 9:12. Voz de José Bionada (ElevenLabs).
+- [AVISO] Pesa más de 7 MB, así que el conector de Drive no puede subirlo. Hay que subirlo a mano: ver la nota para Christian al final.
 
-MINIATURAS — «Probar y comparar»
-- A: burgos_A_nadie-la-buscaba.jpg — losa abierta hacia una cripta oscura bajo un sepulcro gótico, con luz de linterna; texto «NADIE LA BUSCABA».
-- B: burgos_B_quien-esta-aqui.jpg (ya está en la carpeta; la subió la cuenta de Christian el 18/12 a las 21:38, no la hizo Claude) — cripta gótica con esqueletos a la vista; texto «¿QUIÉN ESTÁ AQUÍ?». Ojo: enseña una galería grande con varios sarcófagos abiertos, y el hallazgo real es una cripta pequeña con dos conjuntos de huesos. Como recreación vale, pero exagera lo que se encontró. Christian decide si se usa así.
+MINIATURAS — «Probar y comparar» (mismo fondo, distinto texto: se prueba solo el texto)
+- A: burgos_A_nadie-la-buscaba.jpg — losa abierta hacia una cripta oscura bajo un sepulcro gótico; texto «NADIE LA BUSCABA».
+- B: burgos_B_quien-esta-aqui.jpg (rehecha el 20/12 a petición de Christian) — encuadre cerrado sobre la abertura de la cripta, sin esqueletos ni nada exagerado; texto «¿QUIÉN ESTÁ AQUÍ?». Sustituye a la que había subido la cuenta de Christian.
 - Las dos son recreaciones; ninguna se presenta como foto real del hallazgo.
 
 TÍTULO (copiar exacto)
@@ -26,6 +27,16 @@ Nadie estaba buscando esta cripta. En diciembre de 2026, al restaurar el sepulcr
 
 Capítulo 1 de «Lo que esconden los templos».
 
+00:00 Nadie la buscaba
+00:39 La catedral y la capilla de Santa Ana
+02:11 El enemigo: el agua
+03:14 Lo que apareció bajo el sepulcro
+04:34 La pista de 1544
+05:15 ¿Abuelo y nieto?
+05:59 Cómo se va a resolver
+07:10 Lo que esconden los templos
+08:11 ¿Quién está ahí abajo?
+
 📜 Suscríbete a Archivos Sagrados para descubrir lo que guardan los lugares sagrados.
 
 Fuentes:
@@ -35,18 +46,17 @@ Fuentes:
 · Infobae (agencias), 17/12/2026: https://www.infobae.com/espana/agencias/2026/12/17/hallan-un-cripta-inedita-al-restaurar-el-sepulcro-de-fuentepelayo-en-la-catedral-de-burgos/
 · Capilla de Santa Ana (Wikipedia): https://es.wikipedia.org/wiki/Capilla_de_Santa_Ana_(Catedral_de_Burgos)
 
-Este vídeo es divulgativo. Las imágenes de la cripta son recreaciones ilustrativas y la voz está generada con inteligencia artificial.
+Imágenes de vídeo (Pexels): Julio Feliz, Klaus Ertel y Marta Fresneda Escultora (Burgos); Mihaela Claudia Puscas, Dominik Gryzbon, Egor Kunovsky, Zulfugar Karimov, Darina Evstafeva, Florian Delée, MART PRODUCTION, KoolShooters, TSGLY HA, arturo martinez, Evgenij Mikhailov y Kelly (imágenes de recurso). https://www.pexels.com
+
+Este vídeo es divulgativo. Las imágenes de la cripta son recreaciones ilustrativas, las marcadas como «imagen de recurso» no son de la catedral de Burgos y la voz está generada con inteligencia artificial.
 
 #CatedralDeBurgos #Burgos #LoQueEscondenLosTemplos
-
-TABLA DE CAPÍTULOS
-- [PENDIENTE] Se añadirá con las marcas reales cuando el vídeo esté montado.
 
 ETIQUETAS (copiar exactas)
 catedral de burgos, cripta catedral de burgos, cripta oculta, fuentepelayo, capilla de santa ana, sepulcro gotico, gil de siloe, arqueologia, burgos, historia de españa, misterios de las catedrales, lo que esconden los templos, archivos sagrados
 
 LISTA DE REPRODUCCIÓN
-- «Lo que esconden los templos» (lista nueva). [PENDIENTE: la tiene que aprobar Christian; si no la aprueba, ninguna.]
+- «Lo que esconden los templos» (lista nueva; la serie la aprobó Christian el 20/12).
 
 CONTENIDO ALTERADO O SINTÉTICO / USO DE IA
 - Sí (voz generada con IA y recreaciones de la cripta).
@@ -63,32 +73,26 @@ PANTALLA FINAL
 COMENTARIO FIJADO (publicar y fijar a los 10 minutos de que sea público)
 ¿Está el arcediano en su tumba… o la ha tenido vacía durante 500 años? 🕯️ Elige uno 👇
 
-MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE, D-ESTUDIO-029)
-- 02 Pastor tenía una bienvenida hacia el 1:25, porque el montaje era de Pixelido. Aquí no hay bienvenida: la primera frase es una negación («Nadie estaba buscando esta cripta») y el conflicto aparece antes del segundo 30.
-- Una pregunta abierta desde el segundo 0 (¿quién está ahí abajo?) que no se responde hasta el final.
-- Se cuenta una noticia de un día antes: la actualidad es el empujón de impresiones que pedía la orden del 18/12.
-- [PENDIENTE: completar con las métricas de 24 h de 02 Pastor (19/12) antes de cerrar la ficha.]
+SHORT DE APOYO
+- En su propia carpeta: «6 · Short Burgos · NADIE LA BUSCABA». Se publica el 21/12 a las 13:00, con este largo como vídeo relacionado cuando ya esté programado.
 
-PUERTAS DE «MÁQUINA DE ALTO RENDIMIENTO» (orden de Jager del 18/12)
-- Promesa de título + miniatura en una frase: bajo una tumba de 1492 apareció una cripta que nadie conocía, y no se sabe quién hay dentro.
-- 0–30 s exactos (unas 75 palabras a 150 por minuto):
-  0–2 s, primer fotograma: losa abierta hacia la oscuridad + texto «NADIE LA BUSCABA». Primera frase: «Nadie estaba buscando esta cripta.»
-  2–15 s: «Un equipo restauraba una tumba de 1492 en la catedral de Burgos. Su trabajo era salvar la piedra, que se estaba deshaciendo por la humedad. Abrieron un hueco para que el sepulcro respirara…»
-  15–30 s: «…y debajo apareció una cámara que nadie conocía. Y dentro había huesos. Dos conjuntos de restos humanos. La pregunta es sencilla y, de momento, nadie puede responderla: ¿quién está ahí abajo?»
-- Qué se ve: 0 s, la losa abierta y el texto; 3 s, la catedral de noche (foto de archivo con licencia); 15 s, la linterna entrando en la cripta (recreación); 25 s, la pregunta escrita a mano sobre pergamino.
-- Bucle principal: ¿quién está ahí abajo? Se paga en el cierre (~9:00): todavía no se sabe; hay una pista de 1544 y el análisis de ADN lo decidirá.
-- Reenganches (minutos aproximados a 150 palabras/min):
-  ~0:35 «Para entender lo que ha pasado, primero tienes que ver dónde ha pasado.»
-  ~1:30 «Durante más de cinco siglos, esa tumba estuvo ahí, a la vista de todos. Lo que había debajo no lo conocía nadie.»
-  ~2:55 «Fue al abrir ese hueco cuando todo cambió.» + petición de suscripción ligada a lo que viene.
-  ~4:20 Pregunta para comentar + «la pista no está en la cripta. Está en un papel.»
-  ~6:20 «Todavía no se puede afirmar. Y es importante decir por qué.»
-  ~7:35 «El ADN podría confirmar ese parentesco… o descartarlo.»
-  ~8:50 «Van a volver a tocar esa capilla.»
-- Dato fuerte de mitad (~5:00): el documento de 1544 en el que el nieto, Fernando de Arceo, pide que lo entierren junto a su abuelo.
-- Frase final: «¿Crees que el arcediano está en la cripta, o que la tumba ha estado cinco siglos vacía?». Vídeo puente en la pantalla final: 02 Pastor (FAIg2_ER7Io).
-- Hipótesis medible frente a 02 Pastor, el largo anterior del canal:
-  1) Retención al 0:30 y al 1:30 MAYOR que en Pastor, porque Burgos no tiene bienvenida (Pastor la tiene hacia el 1:25) y la pregunta se plantea en los primeros 30 s.
-  2) Impresiones a 48 h MAYORES que en Pastor, porque es una noticia de hace menos de una semana con demanda local y nacional (catedral de Burgos).
-  3) Duración media en % MAYOR, porque dura ~10 min frente a 25:38.
-  Se comprueba con las capturas de Studio a 24 y 48 h que deja Jager. Variable principal: la apertura sin bienvenida, con la pregunta en los primeros 30 s.
+MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE, D-ESTUDIO-029)
+- 02 Pastor, a las 24 h: 0 visualizaciones y 5 impresiones. Era un largo de 25:38 en un canal de unos 5 suscriptores. Por eso este dura 9:12, sale con un Short de apoyo el día anterior y miniaturas de 3 palabras.
+- 02 Pastor tenía una bienvenida hacia el 1:25, porque el montaje era de Pixelido. Aquí no hay bienvenida: la primera frase es una negación («Nadie estaba buscando esta cripta») y el hecho imposible («una cámara que nadie conocía», «dos conjuntos de restos humanos») sale en pantalla antes del segundo 30.
+- Una pregunta abierta desde el segundo 0 (¿quién está ahí abajo?) que no se responde hasta el final.
+- Es una noticia de hace 5 días: la actualidad es el empujón de impresiones que pedía la orden del 18/12.
+
+PUERTAS DE «MÁQUINA DE ALTO RENDIMIENTO» (tiempos reales del montaje)
+- Promesa de título + miniatura: bajo una tumba de 1492 apareció una cripta que nadie conocía, y no se sabe quién hay dentro.
+- 0–30 s: 0:00 «Nadie estaba buscando esta cripta» + «NADIE LA BUSCABA» en pantalla · 0:02 la catedral de Burgos (vídeo real) · 0:12 «debajo apareció una cámara que nadie conocía» · 0:18 «DOS CONJUNTOS DE RESTOS HUMANOS» · 0:24 «¿QUIÉN ESTÁ AHÍ ABAJO?».
+- Bucle principal: ¿quién está ahí abajo? Se paga en el cierre (8:11–9:12).
+- Reenganches: 0:35 · 2:04 «Lo que había debajo no lo conocía nadie» · 3:00 «Fue al abrir ese hueco cuando todo cambió» + suscripción · 4:19 pregunta para comentar + «está en un papel» · 5:15 «Todavía no se puede afirmar» · 6:38 «El ADN podría confirmarlo… o descartarlo» · 8:01 «van a volver a tocar esa capilla».
+- Dato fuerte de mitad: 4:34, el documento de 1544 en el que el nieto pide que lo entierren junto a su abuelo.
+- Frase final: «¿Crees que el arcediano está en la cripta, o que la tumba ha estado cinco siglos vacía?». Vídeo puente: 02 Pastor.
+- Hipótesis medibles frente a 02 Pastor:
+  1) Más impresiones a 48 h (noticia reciente + Short de apoyo).
+  2) Más retención al 0:30 y al 1:30 (sin bienvenida).
+  3) Más % de duración media (9:12 frente a 25:38).
+
+NOTA PARA CHRISTIAN
+- El MP4 pesa unos 130 MB y el conector de Drive solo sube archivos de hasta ~7 MB. Opciones: (a) lo descargas del enlace que te paso por Operaciones Muse y lo subes tú a esta carpeta o directamente a Studio; (b) lo comprimo a menos de 7 MB, pero perdería mucha calidad en un largo de 9 minutos. Recomiendo la (a).
