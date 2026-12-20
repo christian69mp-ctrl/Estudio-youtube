@@ -1,0 +1,36 @@
+FICHA · YouTube SHORT de apoyo · Jager Explica (D-ESTUDIO-032)
+Preparada por Claude (chat Jager Explica), 20/12/2026. Nada se programa sin el APROBADO de Christian.
+
+CANAL: JagerExplica (@Jagerexplica) · formato Short 9:16
+FECHA Y HORA (Europe/Madrid): domingo 20/12/2026 a las 20:30, antes del despegue previsto a las 22:00. Si la ventana se retrasa al 21 o al 22, el Short sigue valiendo: no dice el día.
+ARCHIVO: starship16_short.mp4 (36 s, 1080×1920, voz Pablo y subtítulos ya grabados en el vídeo: NO activar los subtítulos automáticos)
+PORTADA: portada_short_atrapa_los_dos.jpg («¿ATRAPA LOS DOS?»). Es un archivo aparte; si la app no deja subir portada, se elige el fotograma 0:01.
+
+TÍTULO (copiar tal cual):
+¿Puede SpaceX atrapar el COHETE y la NAVE en la misma misión? 🚀
+
+DESCRIPCIÓN (copiar tal cual):
+En noviembre, la torre de SpaceX atrapó por primera vez la nave Starship… pero el cohete no volvió. En el vuelo 16 lo intentan otra vez con las dos piezas. ¿Lo conseguirán?
+El resultado real, en el vídeo largo de JagerExplica cuando haya despegado.
+Las imágenes son esquemas e ilustraciones, no son del vuelo.
+#Starship #SpaceX #Shorts
+
+ETIQUETAS: starship, spacex, starship flight 16, vuelo 16 starship, cohete, torre mechazilla, jager explica
+CONTENIDO ALTERADO O SINTÉTICO / IA: Sí (voz sintética).
+AUDIENCIA: No es para niños. IDIOMA: español (España).
+VÍDEO RELACIONADO (enlace del Short): Lewisuchus si ya está publicado; si no, Anillos (https://youtu.be/yvmPei7E2Es). Cuando salga el largo de Starship, cambiarlo por ese.
+COMENTARIO FIJADO (a los 10 minutos de publicarse):
+¿Lo conseguirán esta vez: cohete Y nave atrapados en la misma misión? Sí o no 👇
+
+PUERTA ANTI-SCROLL:
+- Primer fotograma: humo de despegue con «NUNCA LO HA CONSEGUIDO» en grande y coral.
+- Primera frase (0–2 s): «SpaceX nunca lo ha conseguido: atrapar en el aire el cohete… y la nave, en la misma misión.»
+- Pregunta abierta: ¿lo conseguirá esta vez? Se responde en el largo.
+- Lo que se ve en 0 s, 3 s y a mitad: 0 s el despegue y el rótulo; 3 s «cohete + nave»; a mitad (15–23 s) el esquema de la torre cerrando los «palillos» sobre el cohete, con «COHETE: ~6,5 MIN».
+- Reenganche a mitad: «Ahora vuelve a intentarlo».
+- Frase de bucle: «¿Lo conseguirá esta vez?»
+- Hipótesis medible: más del 50 % se queda pasados los 3 s (los verticales de Aviación y Oficina se iban en el segundo 1), porque la noticia es del día y el primer fotograma tiene un conflicto claro.
+
+FUENTES (comprobadas el 20/12 en Wikipedia, «Starship flight 16», que cita a SpaceX y a NASASpaceflight; las webs de SpaceX y NSF no se pueden abrir desde el entorno de Claude):
+- Ventana: 20/12, 15:00 hora de Texas (22:00 en Madrid). Propulsor B23 y nave Ship 43, los dos con captura prevista en la torre de Starbase. Captura del propulsor en T+6:29 y de la nave en T+22:32 (horas:minutos).
+- Vuelo 15 (13–14/11/2026): primera captura de una nave Starship, tras unas 22,5 h de vuelo; el propulsor B22 no volvió y se destruyó sobre el Golfo de México.
