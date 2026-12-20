@@ -43,3 +43,16 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Ganadora: Falso vacío «TODO TERMINA» (271, la más vista). Las del personaje animado quedan fuera por D-FORMATO (vídeo normal, sin personaje).
 - Patrón: imagen épica a toda la pantalla (espacio, mundo alterado), texto corto abajo o arriba en blanco/amarillo.
 - Roma («¿Y SI ROMA NO CAYÓ?»): encaja (Roma actual épica + texto abajo).
+
+### D-VOZ-JE — 2026-12-20 — Voz fija del canal: Pablo (ElevenLabs)
+- Estado: aprobada (Christian, a través de Operaciones Muse, D-ESTUDIO-033).
+- Qué: los vídeos de montaje propio usan la voz **Pablo – Amigable y Explicativa** (`6X3rSPfxjGvtcD9GxQcW`), eleven_v4. Se estrenó en Lewisuchus.
+- Sustituye a: Dandy (Pixelido, D-ESTUDIO-007) en el montaje propio. Lo que ya montó Pixelido no cambia.
+
+### D-ESTILO-JE — 2026-12-20 — Estilo de montaje «cuaderno de laboratorio»
+- Estado: aprobada (Christian, a través de Operaciones Muse).
+- Qué: se adopta la propuesta de `ESTILO.md` (D-ESTUDIO-020): sello CIENCIA / IMAGINANDO, post-it con la pregunta abierta, regla de capítulos, fichas de papel, pantalla final «SIGUIENTE EXPERIMENTO», tipografías Fredoka y Caveat y música de marimba. Motor: `VIDEOS/2026-12-18_lewisuchus-admixtus/MONTAJE/montar.py`.
+
+### D-TEMAS-DIC — 2026-12-20 — Dos largos «¿Y si…?» para cerrar 2026
+- Estado: aprobada (Christian, a través de Operaciones Muse: «Lo que mejor funcione hay que viralizar ya»).
+- Qué: «¿Y si la Tierra girara al revés?» (sábado 27/12, 19:00) y «¿Y si los dinosaurios no se hubieran extinguido?» (miércoles 31/12, 19:00).

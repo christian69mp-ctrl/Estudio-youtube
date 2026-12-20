@@ -34,7 +34,7 @@ Anterior: Claridad, ritmo visual y ejemplos concretos. Voz y personalidad del pe
 ## Base común (preferencias generales de Christian)
 Miniaturas limpias y legibles en móvil; título y miniatura complementarios; shorts sin introducción.
 
-## Estilo de montaje y voz (D-ESTUDIO-020) — PROPUESTA 18/12/2026, pendiente de aprobar por Christian
+## Estilo de montaje y voz (D-ESTUDIO-020) — APROBADO 20/12/2026 (D-ESTILO-JE, D-VOZ-JE: voz Pablo 6X3rSPfxjGvtcD9GxQcW)
 Idea: **«cuaderno de laboratorio»**. Cada vídeo es un experimento mental: el mundo real, y encima, a mano, lo que cambia en el «¿y si…?». Luminoso, cálido y con humor (D-TONO). Es lo contrario de lo oscuro y nocturno de Código Mafia y de lo frío y técnico de Aviación.
 
 | Elemento | Jager Explica | Código Mafia / Aviación (prohibido aquí) |
