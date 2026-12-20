@@ -282,3 +282,4 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   - Archivos: Burgos y su Short.
   - La Ruleta: E1, el 21/12.
   Siguen sin aprobar La Maquinista, Nacho Vidal, Abuya y Copacabana. Avisados los 7 chats.
+- 20/12 16:52: Narcopuertos (paquete completo, MP4 por vidIQ) y Lewisuchus (MP4 por vidIQ) listos para hoy a las 19:00. Aviso URGENTE a Jager en el buzón; Vulchan pasa al 21/12.
