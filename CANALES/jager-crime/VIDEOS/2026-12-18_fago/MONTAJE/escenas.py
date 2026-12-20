@@ -82,6 +82,7 @@ def construir(L):
         V('hp_croquis', 'vuelve a casa el alcalde de Fago', hasta='Se llama Miguel Grima',
           p=dict(modo='espana', titulo='FAGO · HUESCA', puntos=[(-0.87, 42.73, 'FAGO')], dur=1.6)),
         V('hp_etiqueta', 'Se llama Miguel Grima', dur=3.4, p=dict(texto='MIGUEL GRIMA · ALCALDE DE FAGO')),
+        V('hp_etiqueta', 'Le han disparado con una escopeta', dur=4.5, p=dict(texto='CONDENADO: UN VECINO DEL PUEBLO')),   # puerta 4: parte de la respuesta antes del 0:30
         V('hp_palabra', 'Nunca llega', dur=1.8, p=dict(lineas=[('NUNCA LLEGA', R)], size=170)),
         V('hp_palabra', 'el asesino está entre ellos', dur=2.4, p=dict(lineas=[('ESTÁ', H), ('ENTRE ELLOS', R)], size=160)),
         V('hp_margen', 'Tres semanas después', hasta='Ahora dime tú', p=dict(texto='¿Por qué confesó?', respuesta='Las pruebas pesaron más que la retractación.', resolver=resolver)),

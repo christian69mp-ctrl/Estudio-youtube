@@ -335,3 +335,8 @@ HECHO de Jager: Narcopuertos programado 20/12 19:00 (https://youtu.be/nD5Bm87B--
   - Stickman: miniaturas 20-12b, v2 de Cabra y Kallikántzaros (anula el AVISO de pendientes) y 6 secuelas.
 - Avisados los 8 chats. Se les ha pedido cubrir largos y verticales hasta el 10/01 (orden de Christian: «todos deben tener programados»).
 - Tareas de Christian: subir los MP4 de Compañeros y Princesa; volver a entrar en el TikTok de @elputojager; los MP4 de HP (Puerto Hurraco el 23/12), según lo que diga el chat de HP.
+- 20/12 22:00 · Historias Prohibidas: revisión con las 7 puertas de calidad (PROTOCOLO_ENGANCHE).
+  - Fago v2: etiqueta «CONDENADO: UN VECINO DEL PUEBLO» a los 0:28 para dar parte de la respuesta antes del 0:30; miniaturas rehechas sobre objeto claro (escopeta, cristales junto al coche).
+  - Shorts de Fago, El Arropiero y Puerto Hurraco: «Sigue el canal» en la tarjeta final. Short de Puerto Hurraco propuesto el 23/12 a las 21:00.
+  - Nuevos uploadIds: Fago largo 16096084-9c99-4bd2-9c73-9083d9b6cdfd · Short Fago ead05db9-191a-481c-9acc-12d4fdf68de6 · Short Arropiero 6a47fbf4-bb44-49f3-9f09-30ae5d73ae54 · Short Hurraco 20b14156-2c5c-4d84-b7fa-c85e3da1047a.
+  - Enero propuesto: JC-I008 Guardia Urbana (sáb 03/01) y JC-I009 Los Galindos (mié 07/01), cada uno con su Short a las 21:00.

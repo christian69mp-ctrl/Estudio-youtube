@@ -62,6 +62,7 @@ def frame(arr, t):
         d.text((W / 2, 720), '¿QUIÉN CARGÓ', font=GAR3, fill=HUESO + (int(255 * k),), anchor='ma')
         d.text((W / 2, 850), 'LAS ESCOPETAS?', font=GAR3, fill=LACRE + (int(255 * k),), anchor='ma')
         d.text((W / 2, 1120), 'La historia completa, en el canal', font=ELI, fill=HUESO + (int(255 * k),), anchor='ma')
+        d.text((W / 2, 1200), 'Sigue el canal: hay más expedientes', font=ELI, fill=LACRE + (int(255 * k),), anchor='ma')
     im.alpha_composite(L)
     return np.asarray(im.convert('RGB'))
 

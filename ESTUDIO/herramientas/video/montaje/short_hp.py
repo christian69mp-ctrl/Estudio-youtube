@@ -38,6 +38,7 @@ def tarjeta(d, lineas, k, y0=640, sub=None):
         d.text((W / 2, y), txt, font=ft, fill=COL[c] + (int(255 * k),), anchor='ma'); y += ft.size + 30
     if sub:
         d.text((W / 2, y + 60), sub, font=ELI_S, fill=HUESO + (int(255 * k),), anchor='ma')
+        d.text((W / 2, y + 130), 'Sigue el canal: hay más expedientes', font=ELI_S, fill=LACRE + (int(255 * k),), anchor='ma')
 
 
 def subt(d, grupos, clave, t):
