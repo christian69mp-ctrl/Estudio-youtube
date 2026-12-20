@@ -225,3 +225,13 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   - Explica: voz Pablo, estilo «cuaderno» y próximos largos.
   - Stickman: sin «sígueme» dentro del vídeo.
   El aviso de APROBADO general de publicación para Jager quedó bloqueado por el control de permisos; falta que Christian lo confirme.
+- 20/12 02:49: Con permiso expreso de Christian, he dejado en el buzón el APROBADO_2026-12-20_christian-todo-pendiente.txt. Cubre:
+  - Lewisuchus (hoy)
+  - Shorts de Pastor
+  - Aviación completa (Spanair pasa al 02/01 con título nuevo)
+  - Puerto Hurraco y su Short; Urquijo el 27/12 si no salió
+  - Stickman V1–V7 y video02 el 23/12
+  - Troika el 26/12 y los Shorts de «Operaciones»
+  - Ruleta R10–R18 (solo IG)
+  - Oficina C7, C8 y 27–34
+  Se publica cuando estén los MP4 y las miniaturas.
