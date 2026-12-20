@@ -290,3 +290,4 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   - El Arropiero 207f8ac9-f437-4b27-8c0c-de931695ec5d (sale el 30/12: renovar el enlace antes)
   - Short Urquijo HD f02f0b6d-1357-48cb-9490-7778366a0799
 - 20/12 17:00: D-ESTUDIO-035. Shorts y largos en todos los canales. Aprobados La Maquinista, Abuya y Copacabana. Exigencia de mejores resultados.
+- 20/12 17:05: Christian aprueba cambiar el título de AK-47 (el CTR estaba en 4,1 %) y vigilar La Maquinista 48–72 h antes de producir nada. APROBADO_2026-12-20d en el buzón. Calendario CM (D-CAL-DIC v5): 20 narcopuertos · 21 Vulchan · 22 Redsys · 23 Maestro · 26 Troika · 27 Lágrima · 28 Nemiña · 29 Compañeros · 30 Princesa.
