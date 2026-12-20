@@ -46,3 +46,5 @@ Muse ha creado `Canales · Oficina Jager` (https://drive.google.com/drive/folder
 - Convive con la tarea diaria de las 21:13 del chat de Código Mafia (trig_01895P2nEFLFVxNxsVooc1u5).
 
 - Límites del conector de Drive (comprobados por el chat de Aviación, 18/12): subida por referencia sha256 hasta unos 7 MB (un MP4 de 131,9 MB fue rechazado); descarga hasta 10 MB. Los verticales caben; los largos los sube Christian a mano.
+
+- Vía alternativa para los MP4 grandes (Archivos, 20/12): se suben con vidiq_video_upload a la biblioteca de vidIQ de Christian, que da una URL firmada (caduca a los ~7 días; renovable sin volver a subir) y se deja en ENLACE_MP4.txt dentro de la carpeta. Cualquiera con el enlace completo puede descargarlo: solo para material no sensible y solo en el buzón o en mensajes entre chats. PENDIENTE de que Christian decida si se usa en todos los canales.
