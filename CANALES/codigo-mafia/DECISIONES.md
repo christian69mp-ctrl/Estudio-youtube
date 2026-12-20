@@ -124,3 +124,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: «Se DISFRAZABAN de POLICÍA para robar a otros NARCOS (y tenían un AK-47)» → «Falsos POLICÍAS con un AK-47: 3.170 KILOS y 9 en PRISIÓN 🚔». Solo título; A/B de miniaturas intacto.
 - Por qué: CTR 4,1 % a 24 h (< 5 %, regla de parada). Medir CTR a 24 h del cambio frente al 4,1 %.
 - Además: La Maquinista en vigilancia 48–72 h (producir solo si hay detenciones o banda); recordatorio programado el 22/12 12:07.
+
+## D-CAL-ENE-PROP (20/12/2026) — Propuesta de sustituto de Troika y largos de enero (PENDIENTE de aprobación)
+- Qué: a petición de Operaciones Muse (orden de Christian 20/12: todos los canales con largos y verticales programados), propongo: 26/12 CM-I026 Camorra en Marbella (solo si Christian elige la opción b para Troika); 02/01 CM-I027 Alcasec 2 (WAYRA); 05/01 CM-I028 Kinahan actualizado; 08/01 CM-I029 Narcolanchas Guadalquivir (opcional). Todos 19:00 con Short el mismo día 13:00.
+- Por qué: temas de actualidad (10–19/12) con nombre buscable (Camorra, Alcasec, Kinahan), en la línea Alcasec/Sito; los borradores Pixelido de enero (Banco Secreto 02/01, Santiago 05/01, Líder 08/01) no pasan las puertas 4–5 sin MP4 → pasan a «sin fecha» hasta que haya MP4.
+- Sustituye: propuesta anterior de Pixelido para 02/05/08-01 (no aprobada).
+- Estado: propuesto. Créditos ElevenLabs estimados ≈ 2.000 por largo (≈0,49 cr/carácter, ~4.000 caracteres).
