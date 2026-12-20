@@ -18,3 +18,11 @@ Niveles: hipótesis · indicio · patrón repetido.
 
 ## Hipótesis por probar
 (ninguna)
+
+### AP-002 — 20/12/2026 — Largo de 22 min con miniatura de paisaje: CTR muy bajo y caída en el primer minuto
+- Canal / vídeo: Anillos (yvmPei7E2Es), datos a 24 h.
+- Nivel: indicio (un solo vídeo, 24 h).
+- Evidencia: 978 impresiones, CTR 1,6 %, 27 % visto de media y la mitad se va antes del 1:00; 73 % de sugeridos.
+- Interpretación: el problema principal es el paquete (título y miniatura). Las miniaturas eran composiciones con el anillo dibujado por código, con dos focos y texto de pregunta. El segundo problema es el arranque y la duración: el montaje de Pixelido mete contexto y una bienvenida antes del dato, y dura 22 minutos.
+- Qué se aplica desde ahora: un solo objeto enorme y 2–3 palabras en la miniatura; título con la consecuencia concreta; el dato más raro y la promesa del final dentro de los primeros 30–60 s; vídeos de 6 a 9 minutos; pregunta para comentar a mitad.
+- Qué lo confirmaría: Lewisuchus (20/12) con un CTR claramente más alto y menos caída en el 0:30 y el 1:00.
