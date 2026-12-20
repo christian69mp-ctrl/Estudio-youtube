@@ -273,3 +273,4 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   - Código Mafia: narcopuertos TERMINADO (3:56, 106 MB) → ORDEN_2026-12-20_codigo-mafia-narcopuertos.txt (regla de las 18:30 y reordenación), PENDIENTE del APROBADO y de que Christian suba el MP4.
   - HP: Short «¿Estaba solo?» listo para el 21/12 a las 13:00; nuevas fichas de Puerto Hurraco (v4), Fago (v2, vuelve al 27/12) y El Arropiero (v2) → ORDEN en el buzón, pendiente del APROBADO.
 - 20/12 16:47: Archivos: Burgos montado (9:12, 131 MB; el MP4 se descarga desde el enlace de ENLACE_MP4.txt, válido hasta el 27/12) con miniatura B rehecha, y Short del 21/12 a las 19:00. ORDEN_2026-12-20_archivos-burgos-largo-y-short.txt en el buzón, PENDIENTE del APROBADO. Siguientes: Sábana Santa (26/12) y Judas (29/12) con guion v1; falta la voz.
+- 20/12 17:00: D-ESTUDIO-034: los MP4 grandes se pasan por enlace de vidIQ. Comunicado a los chats y a Jager.

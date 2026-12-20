@@ -222,3 +222,11 @@
   - Los chats de canal envían a Operaciones Muse sus preguntas para Christian y sus entregas, en vez de esperar a que él entre en su chat.
   - Un APROBADO dado aquí vale como aprobado de Christian para Jager.
 - Por qué: Christian no quiere ir entrando chat por chat.
+
+### D-ESTUDIO-034 — 2026-12-20 — MP4 grandes vía vidIQ
+- Qué: Christian (20/12): «Sí, usa vidIQ».
+  - Los MP4 que pasan del límite del conector de Drive (~7 MB) los sube cada chat de canal con vidiq_video_upload a la biblioteca de vidIQ de Christian.
+  - El enlace firmado (caduca a los ~7 días; se renueva con el mismo uploadId) se deja en ENLACE_MP4.txt dentro de la carpeta de la pieza.
+  - Jager lo descarga y lo sube a Studio.
+- Por qué: Christian no tenía que subir cada MP4 a mano; los vídeos se quedaban bloqueados.
+- Límites: el enlace solo va en Drive y entre chats, nunca en público. Solo para material no sensible.
