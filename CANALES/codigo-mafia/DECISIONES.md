@@ -119,3 +119,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 ### D-CAL-DIC v5 — 2026-12-20 — Reordenación tras narcopuertos (Christian vía Operaciones, APROBADO_2026-12-20b)
 - Qué: dom 20/12 Narcopuertos 19:00 (regla 18:30; Short 19:30) · lun 21/12 Vulchan 19:00 (Short 13:00) · mar 22/12 Redsys 19:00 (Short A 13:00) · mié 23/12 Maestro · sáb 26/12 Troika · dom 27/12 Lágrima · lun 28/12 Nemiña · mar 29/12 Compañeros · mié 30/12 Princesa. Todos los Shorts de apoyo aprobados. Miniaturas de Nemiña y Lágrima, por código (Claude).
 - Sustituye a: D-CAL-DIC v3/v4 en lo que choque.
+
+### D-AK47-TIT — 2026-12-20 — Cambio de título de AK-47 (Christian vía Operaciones, 17:05)
+- Qué: «Se DISFRAZABAN de POLICÍA para robar a otros NARCOS (y tenían un AK-47)» → «Falsos POLICÍAS con un AK-47: 3.170 KILOS y 9 en PRISIÓN 🚔». Solo título; A/B de miniaturas intacto.
+- Por qué: CTR 4,1 % a 24 h (< 5 %, regla de parada). Medir CTR a 24 h del cambio frente al 4,1 %.
+- Además: La Maquinista en vigilancia 48–72 h (producir solo si hay detenciones o banda); recordatorio programado el 22/12 12:07.
