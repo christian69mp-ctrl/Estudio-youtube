@@ -224,8 +224,11 @@ def pregunta(img, u, D, p):
     for i, s in enumerate(p['lineas']):
         ft = ajustar(s, GAR, p.get('size', 120), W - 260)
         sombra_txt(d, (W / 2, 330 + i * p.get('size', 120) * 1.1 + 20 * (1 - k)), s, ft, HUESO, 255 * k, anchor='ma')
-    if p.get('pie'):
-        d.text((W / 2, 800), p['pie'], font=F(ELI, 52), fill=LACRE_V + (int(255 * cl((u - 0.8) / 0.4)),), anchor='ma')
+    if p.get('pie'):          # v2 (Fago): pie en hueso, más grande y subrayado en rojo, legible sobre fondo oscuro
+        kp = cl((u - 0.8) / 0.4); ftp = F(ELI, 62)
+        d.text((W / 2, 790), p['pie'], font=ftp, fill=HUESO + (int(255 * kp),), anchor='ma')
+        wp = tw(p['pie'], ftp) * kp
+        d.line([(W / 2 - wp / 2, 875), (W / 2 + wp / 2, 875)], fill=LACRE_V + (255,), width=6)
     return pegar(img, L, a)
 
 
@@ -335,7 +338,31 @@ def croquis(img, u, D, p):
             if i + 1 < n and ki > 0:
                 x1, y1 = pts[i + 1][:2]
                 _trazo(d, [(x, y), ((x + x1) / 2, (y + y1) / 2 - 60), (x1, y1)], cl(ki * 1.2), LACRE_V, 6, punteado=True)
+    elif p['modo'] == 'espana':
+        # croquis de la península (contorno simplificado) con los lugares del caso, que se van marcando
+        X0, X1, Y0, Y1 = -9.8, 4.6, 35.6, 44.2
+        sx = 1300 / (X1 - X0); ox, oy = (W - 1300) / 2, 170
+        pr = lambda lon, lat: (ox + (lon - X0) * sx * 0.82 + 120, oy + (Y1 - lat) * sx)
+        _trazo(d, [pr(*q) for q in ESPANA], cl(k / 0.55), TINTA, 5)
+        for isla in BALEARES:
+            if k > 0.45:
+                d.polygon([pr(*q) for q in isla], outline=TINTA + (255,))
+        pts = p['puntos']
+        for i, (lon, lat, nom) in enumerate(pts):
+            ki = cl((k - 0.55 - i * 0.12) / 0.15)
+            if ki <= 0:
+                continue
+            x, y = pr(lon, lat); r = 14 + 10 * (1 - ki)
+            d.ellipse([x - r, y - r, x + r, y + r], fill=LACRE_V + (int(255 * ki),), outline=TINTA + (255,), width=3)
+            lado = p.get('lados', {}).get(nom, 'r')
+            d.text((x + 30 if lado == 'r' else x - 30, y), nom, font=F(ELI, 44), fill=TINTA + (int(255 * ki),), anchor='lm' if lado == 'r' else 'rm')
     return pegar(img, L, a)
+
+
+ESPANA = [(-9.3, 43.0), (-8.0, 43.7), (-5.0, 43.6), (-1.8, 43.4), (0.7, 42.8), (3.2, 42.4), (3.3, 42.2), (2.2, 41.4), (0.9, 41.0),
+          (0.2, 40.0), (-0.3, 39.4), (0.2, 38.8), (-0.5, 38.2), (-0.8, 37.6), (-1.6, 37.0), (-2.1, 36.7), (-4.4, 36.7), (-5.6, 36.0),
+          (-6.3, 36.6), (-7.4, 37.2), (-7.0, 38.0), (-7.3, 39.5), (-6.9, 41.0), (-8.2, 42.0), (-8.9, 42.1), (-9.3, 43.0)]
+BALEARES = [[(1.2, 38.9), (1.6, 38.9), (1.6, 39.1), (1.3, 39.1)], [(2.4, 39.4), (3.4, 39.3), (3.3, 39.9), (2.6, 39.8)]]
 
 
 def _trazo(d, pts, k, col, w, punteado=False):
