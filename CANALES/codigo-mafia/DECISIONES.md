@@ -130,3 +130,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Por qué: temas de actualidad (10–19/12) con nombre buscable (Camorra, Alcasec, Kinahan), en la línea Alcasec/Sito; los borradores Pixelido de enero (Banco Secreto 02/01, Santiago 05/01, Líder 08/01) no pasan las puertas 4–5 sin MP4 → pasan a «sin fecha» hasta que haya MP4.
 - Sustituye: propuesta anterior de Pixelido para 02/05/08-01 (no aprobada).
 - Estado: propuesto. Créditos ElevenLabs estimados ≈ 2.000 por largo (≈0,49 cr/carácter, ~4.000 caracteres).
+
+## D-CAL-DIC v6 (20/12/2026 22:55) — Troika fuera del 26/12; Pixelido con MP4
+- Qué: Christian aprueba (vía Operaciones Muse, APROBADO_2026-12-20f; vale como aprobado suyo según D-ESTUDIO-033): (a) subirá los MP4 de Pixelido de Compañeros y Princesa → cortar un Short de cada uno cuando lleguen; (b) Troika NO sale tal cual el 26/12 → sustituto con demanda y ficha en la cola. Jager no programa Troika, Compañeros ni Princesa hasta que haya ficha nueva.
+- Sustituto propuesto: CM-I026 Camorra en Marbella. Guion el 21/12 sin gastar créditos; solo hechos confirmados. Voz y producción, cuando Christian confirme tema y créditos.
+- Enero (2 o 3 largos): pendiente de respuesta de Christian.
+- Sustituye: D-CAL-DIC v5 en lo relativo al 26/12 (Troika).
