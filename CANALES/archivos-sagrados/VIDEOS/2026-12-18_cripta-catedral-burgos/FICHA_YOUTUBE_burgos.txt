@@ -9,12 +9,13 @@ FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
 - Martes 22-12-2026 a las 19:00 · PROGRAMADO (nunca público al momento)
 
 ARCHIVO DE VÍDEO
-- cripta_burgos_montaje.mp4 · 16:9, 1920x1080, 9:12. Voz de José Bionada (ElevenLabs).
-- [AVISO] Pesa más de 7 MB, así que el conector de Drive no puede subirlo. Hay que subirlo a mano: ver la nota para Christian al final.
+- cripta_burgos_montaje.mp4 · 16:9, 1920x1080, 9:12, 131 MB. Voz de José Bionada (ElevenLabs).
+- Pesa demasiado para el conector de Drive. Enlace de descarga directa, válido hasta el 27/12/2026 (ver ENLACE_MP4.txt en esta carpeta). Christian o Jager lo descargan y lo suben a Studio o a esta carpeta.
+- Las miniaturas que valen son las «_v2». Las de antes (sin «_v2») y la ficha marcada como OBSOLETA ya no se usan.
 
 MINIATURAS — «Probar y comparar» (mismo fondo, distinto texto: se prueba solo el texto)
-- A: burgos_A_nadie-la-buscaba.jpg — losa abierta hacia una cripta oscura bajo un sepulcro gótico; texto «NADIE LA BUSCABA».
-- B: burgos_B_quien-esta-aqui.jpg (rehecha el 20/12 a petición de Christian) — encuadre cerrado sobre la abertura de la cripta, sin esqueletos ni nada exagerado; texto «¿QUIÉN ESTÁ AQUÍ?». Sustituye a la que había subido la cuenta de Christian.
+- A: burgos_A_nadie-la-buscaba_v2.jpg — losa abierta hacia una cripta oscura bajo un sepulcro gótico; texto «NADIE LA BUSCABA».
+- B: burgos_B_quien-esta-aqui_v2.jpg (rehecha el 20/12 a petición de Christian) — encuadre cerrado sobre la abertura de la cripta, sin esqueletos ni nada exagerado; texto «¿QUIÉN ESTÁ AQUÍ?». Sustituye a la que había subido la cuenta de Christian.
 - Las dos son recreaciones; ninguna se presenta como foto real del hallazgo.
 
 TÍTULO (copiar exacto)
@@ -74,7 +75,7 @@ COMENTARIO FIJADO (publicar y fijar a los 10 minutos de que sea público)
 ¿Está el arcediano en su tumba… o la ha tenido vacía durante 500 años? 🕯️ Elige uno 👇
 
 SHORT DE APOYO
-- En su propia carpeta: «6 · Short Burgos · NADIE LA BUSCABA». Se publica el 21/12 a las 13:00, con este largo como vídeo relacionado cuando ya esté programado.
+- En su propia carpeta: «5 · Short Burgos · NADIE LA BUSCABA». Se publica el 21/12 a las 19:00, con este largo como vídeo relacionado cuando ya esté programado.
 
 MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE, D-ESTUDIO-029)
 - 02 Pastor, a las 24 h: 0 visualizaciones y 5 impresiones. Era un largo de 25:38 en un canal de unos 5 suscriptores. Por eso este dura 9:12, sale con un Short de apoyo el día anterior y miniaturas de 3 palabras.
@@ -95,4 +96,4 @@ PUERTAS DE «MÁQUINA DE ALTO RENDIMIENTO» (tiempos reales del montaje)
   3) Más % de duración media (9:12 frente a 25:38).
 
 NOTA PARA CHRISTIAN
-- El MP4 pesa unos 130 MB y el conector de Drive solo sube archivos de hasta ~7 MB. Opciones: (a) lo descargas del enlace que te paso por Operaciones Muse y lo subes tú a esta carpeta o directamente a Studio; (b) lo comprimo a menos de 7 MB, pero perdería mucha calidad en un largo de 9 minutos. Recomiendo la (a).
+- El MP4 (131 MB) no cabe por el conector de Drive (~7 MB). Se descarga del enlace de ENLACE_MP4.txt (válido hasta el 27/12) y se sube a mano.

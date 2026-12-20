@@ -23,3 +23,10 @@ Actualizado: 2026-12-18
 - Burgos: noticia verificada → `VIDEOS/2026-12-18_cripta-catedral-burgos/`. Guion pendiente; ElevenLabs a 0 créditos.
 - 2 largos más propuestos a Christian: Sábana Santa de Turín y Evangelio de Judas (sin aprobar).
 - Pendiente: ESTILO.md (montaje y voz, D-ESTUDIO-020) para que lo apruebe Christian.
+
+## 20/12/2026
+- Christian (a través de Operaciones Muse) aprueba: la voz José Bionada, el guion de Burgos, ESTILO «archivo iluminado», la serie «Lo que esconden los templos» y los temas Sábana Santa (26/12) y Evangelio de Judas (29/12). Aprueba también la publicación de los Shorts de Pastor (20 y 21/12 a las 13:00).
+- 02 Pastor a las 24 h: 0 visualizaciones y 5 impresiones → largos más cortos y Shorts de apoyo.
+- Burgos: MONTADO (9:12). El MP4 está en el enlace de vidIQ (válido hasta el 27/12; ver ENLACE_MP4.txt en Drive). En la carpeta «2 · Burgos · mar 22-12 19h» están la ficha FINAL y las miniaturas A/B v2. Short de apoyo en «5 · Short Burgos · NADIE LA BUSCABA» (21/12 a las 19:00). Falta el APROBADO de publicación.
+- Sábana Santa y Evangelio de Judas: investigación y guion v1 en sus carpetas. Siguiente paso: grabar la voz y montar.
+- Créditos: ElevenLabs 4.453 (voz de Burgos). vidIQ: 24 (miniaturas de Pastor) + 12 (miniatura de Burgos) + 4 (Shorts de Pastor) + 12 (B-roll) + 1 (transcripción).
