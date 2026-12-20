@@ -1,5 +1,5 @@
 # FICHA — Narcopuertos: 107 detenidos y el «gancho ciego»
-Estado: **en producción** (urgente, APROBADO por Christian 20/12 13:57 vía Jager/Operaciones; D-ESTUDIO-033).
+Estado: **programado** (HECHO de Jager 20/12): largo https://youtu.be/nD5Bm87B--w 20/12 19:00 · Short https://youtube.com/shorts/Yr1eUTyzGmg 19:30.
 Ángulo: balance de 3 operaciones (Barcelona, Valencia fase 2, Algeciras Ouroboros) + el método del gancho ciego. Spider (16/12) ya contó Valencia y Barcelona: aquí solo se resumen y se usa Spider como puente.
 
 ## Hechos verificados (prensa 13–19/12/2026)

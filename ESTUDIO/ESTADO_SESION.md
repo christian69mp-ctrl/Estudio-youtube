@@ -310,3 +310,6 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
 - Siguiente: [PENDIENTE] HECHO de Lewisuchus y Starship; CTR del nuevo título de AK-47 frente al 4,1 %; La Maquinista en 48–72 h; renovar los enlaces de vidIQ antes del 27/12.
 - 20/12 19:56 · La Ruleta: arreglo de IP 704b2ce desplegado por Christian y verificado por el chat (/ice usa relay). R03 queda cubierto para el 25/12. Tarea cerrada.
 - Pendientes de Christian (8): Short de Lewisuchus hoy a las 21:15; V17 Spanair (21/12); título de Erebus y V07/V13/V15 como Shorts; tanda de Archivos (~10k créditos); Código Mafia (a) y (b); Oficina (créditos, portadas 27–34, primer plano); Ruleta (portadas R10–R18 y comentarios); Stickman (miniaturas 06–12, portadas en YouTube, 6 Shorts secuela).
+
+### 20/12 21:13 — Código Mafia · revisión diaria
+HECHO de Jager: Narcopuertos programado 20/12 19:00 (https://youtu.be/nD5Bm87B--w, A/B activo) y su Short 19:30 (https://youtube.com/shorts/Yr1eUTyzGmg); Vulchan movido al 21/12 19:00. Sin métricas nuevas (AK-47 tras el cambio de título y Narcopuertos 24 h, pendientes). APROBADO_2026-12-20e es de otros canales: no aplica aquí. Sin órdenes nuevas.
