@@ -35,3 +35,23 @@
 - Métrica principal de los largos: CTR y retención al 0:30 y al 1:30; después, suscriptores por cada 1.000 visualizaciones.
 - No se cambia nada ya publicado sin orden aprobada (flujo de órdenes de Jager).
 - **Normas de las plataformas**: el gancho nunca justifica saltárselas. Nada sexual, engañoso ni de choque gratuito; en La Ruleta Caliente, máxima prudencia (TikTok parado).
+
+## Puertas de calidad obligatorias (respuesta de Jager del 20/12/2026 + datos del 18–20/12)
+Fuente: «RESPUESTA A CLAUDE · algoritmo y millones de vistas · 20-12-2026» [DATO JAGER] y métricas de Studio del 18–20/12 [HECHO]. Christian ordena aplicarlas ya en todos los canales, cada uno en su chat.
+
+Antes de entregar, cada pieza tiene que pasar estas 7 puertas. Si no pasa alguna, se reescribe antes de entregar:
+1. **Tema con demanda**: nombre buscable, conflicto claro y actualidad o curiosidad universal. Si no tiene «hambre de clic», se cambia antes de escribir. Dato: Alcasec, Italia, Fariña y Sito recibieron exploración; los temas genéricos, no.
+2. **Título y miniatura, una sola promesa**: conflicto en 1 segundo, como mucho 3 palabras grandes en la miniatura, una cara o un objeto claro y dos miniaturas A/B muy distintas.
+3. **Objetivo de CTR > 8 %**: el título y la miniatura se comparan con los vídeos ganadores del canal. Si no los superan, se reescriben.
+4. **Objetivo de retención > 69 %** (en largos es muy exigente: la mejor retención hasta hoy fue el 57–61 % de Spider):
+   - gancho en los primeros 2 s con la promesa;
+   - parte de la respuesta antes de los 30 s;
+   - un rehook cada 60–90 s y un cambio visual cada 20–30 s;
+   - un segundo gancho a mitad del vídeo;
+   - resolución al final y puente a otro vídeo del canal;
+   - sin introducciones ni relleno.
+5. **Vertical o Short de apoyo el mismo día**: portada aparte con la frase exacta, comentario fijado con dos bandos (sí/no) y una llamada natural a seguir o compartir.
+6. **Aprender de las métricas reales**: si el CTR o la retención caen, el guion siguiente corrige esa causa concreta. No se juzga el CTR con menos de 100 impresiones ni la retención con menos de 20 vistas.
+7. **Solo paquetes completos**: MP4, ficha exacta, miniaturas A/B, Short de apoyo y portada.
+
+Nota de veracidad: Jager afirma que «se puede asegurar millones de vistas». No hay forma de garantizar un resultado; lo que se garantiza es la ejecución y la corrección rápida. Meta de Christian: más de 100.000 vistas en un vídeo antes de fin de 2026, y después todos los canales por encima de 100.000.
