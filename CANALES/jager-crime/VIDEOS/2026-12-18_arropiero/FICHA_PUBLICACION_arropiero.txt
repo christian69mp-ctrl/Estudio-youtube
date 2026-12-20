@@ -1,20 +1,20 @@
 FICHA DE PUBLICACIÓN · YouTube · HistoriasProhibidas · «El Arropiero»
-Preparada por Claude el 20/12/2026 · v1 con el vídeo terminado (5:29). ESTADO: COMPLETA, pendiente del «APROBADO» de Christian.
+Preparada por Claude el 20/12/2026 · v2 (cambios de la ALERTA 6H) con el vídeo terminado (5:29). ESTADO: COMPLETA, pendiente del «APROBADO» de Christian.
 
 CANAL EXACTO: HistoriasProhibidas · @HistoriasProhibidas-s5h
 VÍDEO: arropiero_montaje.mp4 (5:29, 1080p; enviado por el chat porque no cabe en Drive). Christian lo sube en privado a Studio.
 PROGRAMACIÓN PROPUESTA: miércoles 30/12/2026 a las 19:00 (Europe/Madrid). Programado, nunca público al momento.
 
 MINIATURAS («Probar y comparar»):
-- A: arropiero_A_48_confesiones.jpg («48 CONFESIONES / 0 JUICIOS» sobre una máquina de escribir; foto de Pixabay virada a sepia)
-- B: arropiero_B_y_si_mentia.jpg («¿Y SI MENTÍA?» sobre un pasillo de celdas; foto de Pixabay, no es una prisión española)
-Nota: la A repite la cifra del título a propósito (dato fuerte); la B complementa. Si solo se sube una, la B.
+- A: arropiero_A_7_u_8_probados.jpg («7 U 8 PROBADOS»: la cifra se hunde; máquina de escribir, foto de Pixabay a sepia)
+- B: arropiero_B_y_si_mentia.jpg («¿Y SI MENTÍA?»: la duda sobre sus confesiones; pasillo de celdas, foto de Pixabay, no es una prisión española)
+Criterio (ALERTA 6H de Urquijo, 20/12): máx. 3 palabras, sin repetir el título, A y B con promesas distintas. Sin rostros (no se usan caras reales ni de terceros).
 
 TÍTULO (copiar tal cual):
-Confesó 48 asesinatos. NUNCA lo juzgaron | El Arropiero
+El Arropiero: 48 confesiones y ningún juicio
 
 DESCRIPCIÓN (copiar tal cual, desde la línea siguiente hasta «#truecrime»):
-Confesó cuarenta y ocho asesinatos. Nunca se sentó en un banquillo. Enero de 1971, El Puerto de Santa María: detienen a Manuel Delgado Villegas, «el Arropiero», y empieza a hablar.
+El Arropiero, Manuel Delgado Villegas (El Puerto de Santa María, 1971). Confesó cuarenta y ocho asesinatos. Nunca se sentó en un banquillo. Enero de 1971, El Puerto de Santa María: detienen a Manuel Delgado Villegas, «el Arropiero», y empieza a hablar.
 
 La policía investigó unas veinte de esas muertes y pudo atribuirle con seguridad siete u ocho. En Ibiza, por una de ellas, otro hombre había pasado por la cárcel. Y aun así, nunca hubo juicio. ¿Por qué?
 
@@ -58,11 +58,11 @@ MEJORA APLICADA RESPECTO AL ANTERIOR (Fago):
 - Bloque final «lo que consta / lo que no consta» leído en voz y en pantalla (en Fago solo había hoja de pruebas).
 - Bucle principal abierto a los 0:38 («pero aquí empieza el problema»), antes del 0:56 de Fago.
 - Mapa de España con tres puntos (Garraf, Ibiza, El Puerto) para un caso que recorre el país.
-- Título con cifra y negación separadas en dos frases cortas.
+- ALERTA 6H de Urquijo (20/12): título con el caso al principio y ≤ 55 caracteres; miniaturas de ≤ 3 palabras que no repiten el título y prometen cosas distintas; caso + lugar en la primera línea de la descripción.
 
 PUERTA ANTI-CAÍDA («Máquina de alto rendimiento», Jager 18/12)
 - Promesa título/miniatura: un hombre confesó 48 asesinatos y nunca fue juzgado; el vídeo explica cuántos se probaron y por qué no hubo juicio.
-- Guion 0–30 s exacto: «Confesó cuarenta y ocho asesinatos. Nunca se sentó en un banquillo. Enero de 1971. El Puerto de Santa María. La policía investiga la muerte de una mujer joven, Antonia Rodríguez. El hombre que la acompañaba, y que la presentaba como su novia, es detenido. Se llama Manuel Delgado Villegas. Le llaman "el Arropiero". Y cuando empieza a hablar, ya no para. Dice que no es la primera.»
+- Guion 0–30 s exacto: «El Arropiero, Manuel Delgado Villegas (El Puerto de Santa María, 1971). Confesó cuarenta y ocho asesinatos. Nunca se sentó en un banquillo. Enero de 1971. El Puerto de Santa María. La policía investiga la muerte de una mujer joven, Antonia Rodríguez. El hombre que la acompañaba, y que la presentaba como su novia, es detenido. Se llama Manuel Delgado Villegas. Le llaman "el Arropiero". Y cuando empieza a hablar, ya no para. Dice que no es la primera.»
   En pantalla: 0 s «48 CONFESIONES / 0 JUICIOS»; 5 s rótulo tecleado con fecha y lugar; 18 s etiqueta con el nombre.
 - Bucle principal: «¿Por qué nunca hubo juicio?» (nota en el margen desde 0:38); se repite a 2:45 y se paga a 4:34–4:41 («para la ley, no se le podía juzgar»).
 - Rehooks (minuto aproximado): 0:38 «aquí empieza el problema» · 1:37 «ocurre algo poco habitual» · 1:48 «el resultado es este» (48 → 20 → 7–8) · 1:58 «Pero eso no es lo peor» (Ibiza) · 2:37 pregunta a la audiencia · 2:42 «la pregunta del principio» · 3:34 «un giro que incomoda» · 4:03 lo que consta / lo que no · 4:34 «Te prometí al principio».

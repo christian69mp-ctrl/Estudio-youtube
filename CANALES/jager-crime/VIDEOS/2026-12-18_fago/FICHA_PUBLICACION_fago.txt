@@ -1,19 +1,20 @@
 FICHA DE PUBLICACIÓN · YouTube · HistoriasProhibidas · «Fago»
-Preparada por Claude el 20/12/2026 · v1 con el vídeo terminado (5:46). ESTADO: COMPLETA, pendiente del «APROBADO» de Christian.
+Preparada por Claude el 20/12/2026 · v2 (cambios de la ALERTA 6H) con el vídeo terminado (5:46). ESTADO: COMPLETA, pendiente del «APROBADO» de Christian.
 
 CANAL EXACTO: HistoriasProhibidas · @HistoriasProhibidas-s5h
 VÍDEO: fago_montaje.mp4 (5:46, 1080p; enviado por el chat porque no cabe en Drive). Christian lo sube en privado a Studio.
 PROGRAMACIÓN PROPUESTA: domingo 27/12/2026 a las 19:00 (Europe/Madrid). Programado, nunca público al momento.
 
 MINIATURAS («Probar y comparar»):
-- A: fago_A_no_fue_un_desconocido.jpg (valle de montaña de noche con una carretera iluminada; foto de Pixabay virada a sepia; no es Fago)
-- B: fago_B_por_que_confeso.jpg (aldea de montaña con nieve; foto de Pixabay; no es Fago)
+- A: fago_A_era_un_vecino.jpg («ERA UN VECINO»: el asesino estaba en el pueblo; valle de montaña de noche, foto de Pixabay a sepia; no es Fago)
+- B: fago_B_dos_pruebas.jpg («DOS PRUEBAS»: qué le condenó; aldea de montaña con nieve, foto de Pixabay; no es Fago)
+Criterio (ALERTA 6H de Urquijo, 20/12): máx. 3 palabras, sin repetir el título, A y B con promesas distintas. No se usan rostros: no hay fotos libres de los implicados y no se ponen caras de terceros.
 
 TÍTULO (copiar tal cual):
-Confesó «para que el pueblo descansara» | El crimen de Fago
+Fago: confesó «para que el pueblo descansara»
 
 DESCRIPCIÓN (copiar tal cual, desde la línea siguiente hasta «#truecrime»):
-No fue un desconocido. 12 de enero de 2007: el alcalde de Fago, un pueblo del Pirineo de Huesca con apenas unas decenas de vecinos, vuelve a casa por una carretera de montaña. Nunca llega.
+El crimen de Fago (Huesca, 2007). No fue un desconocido. 12 de enero de 2007: el alcalde de Fago, un pueblo del Pirineo de Huesca con apenas unas decenas de vecinos, vuelve a casa por una carretera de montaña. Nunca llega.
 
 Tres semanas después, un vecino confiesa. Dos días más tarde dice que es inocente: que solo confesó «para que el pueblo descansara». ¿Qué pesó más ante el tribunal, esa confesión o lo que la Guardia Civil encontró dentro del coche del alcalde?
 
@@ -54,6 +55,7 @@ Mainar confesó y dos días después dijo que era inocente. La condena se apoyó
 
 HOOK USADO: «No fue un desconocido» (primera frase y primer fotograma; lo sostiene la condena firme).
 MEJORA APLICADA RESPECTO AL ANTERIOR (Puerto Hurraco):
+- ALERTA 6H de Urquijo (20/12): título con el caso al principio y ≤ 55 caracteres; miniaturas de ≤ 3 palabras que no repiten el título y prometen cosas distintas; caso + lugar en la primera línea de la descripción.
 - El pie de las preguntas a la audiencia pasa de rojo a hueso con subrayado rojo (en Puerto Hurraco se leía poco).
 - Croquis nuevo: mapa de España a tinta con el punto del pueblo (en Puerto Hurraco solo había croquis de fincas y ruta).
 - Bucle principal abierto a los 0:56, casi un minuto antes que en Puerto Hurraco.

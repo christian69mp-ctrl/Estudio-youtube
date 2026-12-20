@@ -266,3 +266,4 @@ Sin HECHO.txt ni métricas nuevas de Jager en Código Mafia (AK-47 a 24 h aún n
   - HECHO: verticales de Aviación V12 y V15 programados en IG.
   - Repartido a los 8 chats. RESPUESTA a Jager en el buzón: lo ya listo ya estaba aprobado; los MP4 los tiene que subir Christian (no los bloquea ElevenLabs); choque narcopuertos/Redsys el 21/12.
   - Pendientes del ok de Christian: La Maquinista, Nacho Vidal, Abuya y Copacabana.
+- 20/12 03:05 · Historias Prohibidas: Muse transmite el APROBADO de Christian (Puerto Hurraco 23/12 19:00, Short 24/12 13:00, Urquijo 27/12 19:00). Comprobado en la API de YouTube que Urquijo YA se publicó el 19/12 19:00 (70rBC21ZM8c, público), así que no ocupa el 27/12: Fago se queda el domingo 27/12 19:00. Leída la ALERTA 6H de Urquijo en Drive (4 impresiones, 0 vistas a las 6 h): sus 6 cambios se aplican desde el próximo largo.
