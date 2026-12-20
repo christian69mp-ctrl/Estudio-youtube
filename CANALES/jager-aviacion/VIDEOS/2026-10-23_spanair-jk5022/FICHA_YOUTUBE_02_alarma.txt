@@ -1,12 +1,12 @@
 FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo)
 Proyecto: Jager Aviación — «02 Alarma» (Spanair JK5022, montaje de Pixelido)
-Preparado por Claude (chat Jager Aviación) el 18/12/2026. APROBADO por Christian el 20/12/2026 (vía Operaciones Muse): fecha 02/01 y título nuevo.
+Preparado por Claude (chat Jager Aviación) el 18/12/2026. Publicado el 19/12/2026 (dato de Operaciones Muse, 20/12).
 
 CANAL
 - Jager Aviación · @jageraviacion (nombre público «JagerAviación»)
 
 FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
-- Sábado 02-01-2027 a las 19:00 · PROGRAMADO (nunca público al momento)
+- PUBLICADO el sábado 19-12-2026 a las 19:00: https://www.youtube.com/watch?v=yT3kSUmDXvA (prueba A/B de miniaturas en curso). No se toca nada de lo publicado.
 
 ARCHIVO DE VÍDEO
 - El borrador «02 Alarma» que ya está en YouTube Studio (archivo original: 02_Alarma.mp4, unidad compartida de Pixelido). No hay que subir nada nuevo.
@@ -68,4 +68,4 @@ MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE)
 - El montaje ya está hecho (Pixelido): no se puede cambiar el arranque ni la petición de suscripción.
 
 NOTA
-- Título aprobado por Christian el 20/12 (sustituye a «La ALARMA que debía salvarlos NUNCA SONÓ», que repetía el texto de la miniatura A).
+- El cambio al 02/01 y el título del 20/12 quedan anulados (Operaciones Muse, 20/12): el vídeo ya estaba publicado el 19/12 con el título que tiene puesto.

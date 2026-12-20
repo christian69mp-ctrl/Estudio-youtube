@@ -69,8 +69,10 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Amplía: D-MONTAJE-JA-2.
 - Alcance: canal.
 
-### D-PUB-JA-01 — 2026-12-20 — Calendario de publicación aprobado (19/12 → 02/01)
+### D-PUB-JA-01 — 2026-12-20 — Calendario de publicación aprobado (22/12 → 31/12)
 - Estado: aprobada (Christian vía Operaciones Muse, 20/12; D-ESTUDIO-033).
 - Qué: Erebus el mar 22/12; easyJet EZY8083 el sáb 26/12; airBaltic A220 el mar 29/12; verticales V12 (Aena) 27/12, V13–V14 (easyJet) 28–29/12 y V15–V16 (A220) 30–31/12, todo a las 19:00. «02 Alarma» (Spanair) pasa al sáb 02/01/2027 a las 19:00 con el título «154 VÍCTIMAS por un error que NADIE VIO | Spanair JK5022 ✈️».
 - Sustituye a: la fecha del 19/12 para 02 Alarma y su título «La ALARMA que debía salvarlos NUNCA SONÓ» (TITULOS_Y_MINIATURAS.md, 23/10), que repetía el texto de la miniatura.
 - Pendiente: que Christian suba en privado a Studio los MP4 de Erebus, easyJet y A220 (adjuntos en el chat de Jager Aviación).
+
+- Corrección (20/12, Operaciones Muse): «02 Alarma» ya se publicó el 19/12 a las 19:00 (https://www.youtube.com/watch?v=yT3kSUmDXvA, A/B en curso). Se anula el paso al 02/01 y el cambio de título; no se toca lo publicado.
