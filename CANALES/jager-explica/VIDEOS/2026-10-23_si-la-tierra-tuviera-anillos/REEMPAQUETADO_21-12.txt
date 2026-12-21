@@ -1,0 +1,26 @@
+REEMPAQUETADO · Anillos (https://youtu.be/yvmPei7E2Es) · Jager Explica · 21/12/2026
+Autorizado por Christian vía Operaciones Muse (APROBADO_2026-12-21b_christian-reempaquetar-6-largos-publicados.txt).
+Qué se cambia en Studio: SOLO el título y las miniaturas (Probar y comparar). Descripción, capítulos y vídeo no cambian.
+
+DATO DE PARTIDA [DATO Jager]: 65 vistas · ~1.100 impresiones · CTR 1,8 %.
+
+TÍTULO NUEVO (copiar tal cual):
+Si la TIERRA tuviera ANILLOS como Saturno, esto verías desde tu casa 🪐
+
+Por qué:
+- «como Saturno» es lo que entiende cualquiera en 1 segundo y es como titula todo lo que funciona sobre el tema [HECHO, YouTube Data API, 21/12]:
+  · «¿Qué pasaría si la Tierra tuviera anillos como Saturno?» (Qué pasaría si) · 2,9 M vistas
+  · «La tierra tuvo anillos como Saturno» (Johanvii) · 3,0 M
+  · «¿Y si la Tierra tuviera anillos como Saturno?» (GENIAL) · 972 k
+- «esto verías desde tu casa» es la consecuencia para quien lo ve. El vídeo lo cumple: el arco en el cielo de España sale en el primer minuto.
+- El título anterior («tus noches NO serían oscuras») no llevaba «como Saturno» y la consecuencia era menos visual.
+
+MINIATURAS NUEVAS («Probar y comparar», las dos; quitar las antiguas):
+- A · mini_A_v2_ya_los_tuvo.jpg — la Tierra gigante con un anillo, texto «¿YA LOS TUVO?». Lo respalda el estudio de Monash (Tomkins et al. 2024) que cuenta el vídeo; va en pregunta porque es una hipótesis.
+- B · mini_B_v2_tu_cielo.jpg — un pueblo de tejados rojos de noche con un arco de anillo gigante detrás del campanario, texto «¿Y TU CIELO?».
+Las dos son muy distintas (espacio contra calle), tienen un solo objeto gigante y 3 palabras como mucho.
+
+PUNTUACIÓN vidIQ: NO DISPONIBLE. La cuenta de vidIQ no tiene créditos («Not enough credits»: cada puntuación cuesta 5).
+En su lugar he comparado con los vídeos que funcionan del mismo tema (arriba). Cuando haya créditos, puntúo título y miniaturas y lo añado aquí.
+
+DESPUÉS DEL CAMBIO: Jager anota el CTR a las 48 h para compararlo con el 1,8 %.
