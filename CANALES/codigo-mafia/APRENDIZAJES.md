@@ -75,3 +75,11 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Aplicación (hipótesis por probar desde el próximo vídeo): bienvenida en una sola frase; aviso legal integrado en la narración donde toque (no en bloque al principio); **primera petición de suscripción después del primer pago de historia (~3–4 min)**; entrar en la historia antes de 1:00; mantener una promesa abierta desde el gancho que se cumpla en el último tercio.
 - **Segundo vídeo (Sito, curva 12/12):** 71 % a 0:30 → ~66 % a 1:00 → ~57 % a 1:25 → ~52 % a 2:10; el bloque sin historia (0:52–1:23: «te lo explico», bienvenida, suscríbete) coincide otra vez con la pendiente más fuerte tras el 0:30. Después, meseta ~48–50 % (mejor que Alcasec). Ver `VIDEOS/2026-12-06_sito-minanco-detenido/RESULTADOS.md`.
 - Nivel: **indicio fuerte (2 vídeos con curva, mismo patrón)**. Prueba de verdad: CM-I021/022, primeros guiones sin ese bloque (historia desde ~0:45, suscripción ~3 min). Si su % al 1:30 supera claramente el ~55 % de Sito y Alcasec → patrón.
+
+## A-SHORT-01 (21/12/2026) — Short cortado del largo con gancho: mejora clara de alcance, sin paso al largo
+- Canal/vídeo: Código Mafia · Short de Narcopuertos (20/12, 19:30).
+- Evidencia [DATO Jager vía Operaciones, alerta 6 h]: 83 visualizaciones en 6 h frente a 6 del Short anterior del canal; 80,3 % de vídeo visto de media; 62,5 % de «se quedaron»; 7 me gusta; 98,8 % desde el feed de Shorts. Paso al largo: 0 suscriptores, 0 comentarios. Largo a las 6 h: 11 impresiones (no se juzga).
+- Interpretación: el formato funciona para alcance; no deriva al largo.
+- Limitaciones: un solo Short, 6 h, comparación con un único Short anterior.
+- Nivel: indicio.
+- Acción: (1) cierre abierto en pantalla («LO QUE PASÓ DESPUÉS… / VÍDEO COMPLETO EN EL CANAL») → aplicado a los 6 Shorts pendientes (Redsys, Lágrima, Nemiña: versiones _v2_VIGENTE en Drive, 21/12); (2) comentario fijado = enlace al largo + pregunta sí/no (Jager añade el enlace en cuanto el largo es público).
