@@ -76,3 +76,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Pendiente: que Christian suba en privado a Studio los MP4 de Erebus, easyJet y A220 (adjuntos en el chat de Jager Aviación).
 
 - Corrección (20/12, Operaciones Muse): «02 Alarma» ya se publicó el 19/12 a las 19:00 (https://www.youtube.com/watch?v=yT3kSUmDXvA, A/B en curso). Se anula el paso al 02/01 y el cambio de título; no se toca lo publicado.
+
+### D-PUB-JA-02 — 21/12/2026 — Calendario de enero (Muse, con la delegación de Christian, APROBADO_2026-12-21)
+- MH370 el sáb 02/01; Learjet 60 Florida el mar 05/01; polizones el sáb 09/01. Todos a las 19:00, con su Short de apoyo a las 19:30.
+- Sustituye a la propuesta del 21/12 (polizones el 02/01 y MH370 el 05/01). El cambio se hace por la demanda medida en YouTube.
+- Condición del Learjet: la voz no se graba hasta contrastar el preliminar de la NTSB (ERA27MA026). Si no se puede verificar, cada dato va atribuido a su fuente, y lo que solo da una fuente se deja fuera.

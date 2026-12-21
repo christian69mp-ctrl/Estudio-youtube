@@ -3,7 +3,7 @@
 - Canal: Jager Aviación.
 - Estado: **propuesto → paquete listo (21/12)**. Encargo de Muse con la delegación de Christian.
 - Orden de producción cuando haya créditos: MH370 → Learjet → polizones.
-- Fecha: [PENDIENTE de Muse]. Duración prevista: unos 9 min (≈1.800 palabras, ≈4.500 créditos).
+- Fecha: martes 05/01/2027 a las 19:00, con su Short a las 19:30 (Muse, 21/12). Paquete aprobado. La voz no se graba hasta contrastar el preliminar de la NTSB. Duración prevista: unos 9 min (≈1.800 palabras, ≈4.500 créditos).
 
 ## Paquete
 - **Título (48 caracteres):** «Learjet de Florida: la cola se rompió en el aire»
