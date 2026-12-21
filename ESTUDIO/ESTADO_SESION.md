@@ -348,3 +348,17 @@ HECHO de Jager: Narcopuertos programado 20/12 19:00 (https://youtu.be/nD5Bm87B--
   - Short: 83 visualizaciones, 80,3 % visto y 62,5 % «se quedaron». MEJORA frente al Short anterior del canal (6). Pasado a Código Mafia.
 - URGENTE: según esa misma alerta, @Jagerexplica no publicó nada el 20/12 (Lewisuchus y el Short de Starship no salieron). Pedido a Explica que diagnostique y proponga publicarlos hoy, 21/12. Starship despega hoy hacia las 22:00.
 - Siguen pendientes de Christian: Explica (2 largos y vertical), HP (Shorts y 2 largos de enero), Ruleta (E2 y R19), Archivos (3 Shorts sueltos) y Código Mafia (2 o 3 largos en enero).
+
+### 21/12/2026 12:20 · Revisión automática del buzón
+- Novedad: CORRECCION_2026-12-21_analisis-videos-listos-puerta-ctr-retencion.md (Jager). Cada sección se ha pasado a su chat.
+- Datos clave:
+  - AK-47: CTR 3,2 %.
+  - Spanair: CTR 2,6 % y 34 % visto con unas 1.800 impresiones.
+  - Urquijo: CTR 0,9 % y 21 % visto con unas 1.200 impresiones.
+  - Anillos: CTR 1,8 % y 23–26 % visto.
+  - Lectura: los largos fallan el clic y el arranque. Los cortos de Stickman y el Short de Narcopuertos funcionan.
+- Contradicciones que hay que aclarar con Christian:
+  - Jager dice que ElevenLabs no tiene recarga confirmada, pero Christian dijo el 20/12 que había recargado.
+  - Jager da por parados Burgos y Puerto Hurraco; HP dice que Puerto Hurraco está en vidIQ. Se ha pedido confirmación a HP y a Archivos.
+  - Jager pide el Short de apoyo a las 19:30; Código Mafia los tiene a las 13:00. Se ha pedido su criterio.
+- Bloqueos de Christian: sesiones exactas de TikTok @elputojager, IG @elputochriis e IG @jager_aviacion.
