@@ -1,0 +1,91 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo)
+Proyecto: Jager Aviación — Qantas 32, Airbus A380 VH-OQA, Singapur, 4/11/2010
+Preparado por Claude (chat Jager Aviación) el 21/12/2026. Es el 4.º largo de enero que pidió Muse (delegación de Christian), con la condición de pasar las puertas.
+ESTADO: LISTO (voz, montaje, miniaturas y 3 Shorts hechos el 21/12). Falta la aprobación de Muse para programarlo.
+
+CANAL
+- Jager Aviación · @jageraviacion
+
+FECHA Y HORA (Europe/Madrid)
+- Martes 12-01-2027 a las 19:00
+
+ARCHIVO
+- qantas32_montaje.mp4 · 1920x1080 · 5:34. El enlace de vidIQ va en ENLACE_MP4.txt.
+
+MINIATURAS — «Probar y comparar» (3 palabras o menos; un objeto grande; ideas distintas)
+- A · qantas_A_80-alarmas.jpg: «+80 ALARMAS». El A380 visto desde arriba, con el motor 2 reventando.
+- B · qantas_B_no-se-apagaba.jpg: «NO SE APAGABA». El motor 1 de frente, todavía girando.
+- Las dos son recreaciones. No hay fotos del suceso.
+
+TÍTULO (copiar exacto; 51 caracteres)
+Qantas 32: le explotó un motor al A380 con 469 a bordo
+
+DESCRIPCIÓN (las 2 primeras líneas llevan el término de búsqueda y los capítulos)
+Qantas 32 (4/11/2010): un motor del A380 revienta sobre Indonesia y los pilotos tienen que aterrizar con más de 80 avisos y 50 toneladas de más.
+⏱️ 0:00 El motor · 0:58 El estallido · 1:43 Más de 80 avisos · 2:31 Cien metros · 3:21 El motor que no se apagaba · 4:04 Una tubería
+
+Cuatro minutos después de despegar de Singapur hacia Sídney, el motor número 2 del Airbus A380 de Qantas falló de forma no contenida sobre la isla de Batam:
+- la metralla perforó el ala y el sistema de combustible;
+- se perdieron un sistema hidráulico y el antibloqueo de los frenos;
+- en cabina saltaron más de 80 avisos, y atenderlos llevó más de una hora;
+- aterrizaron en Changi con 50 toneladas por encima del peso máximo de aterrizaje y unos 100 m de margen;
+- el motor número 1 no se pudo apagar hasta que los bomberos lo inundaron con espuma.
+Las 469 personas a bordo salieron ilesas. La causa fue una tubería de aceite fabricada con la pared demasiado fina.
+
+⏱️ Capítulos
+0:00 El motor que reventó
+0:58 El estallido
+1:43 Más de 80 avisos
+2:31 Cien metros
+3:21 El motor que no se apagaba
+4:04 Una tubería
+
+Fuentes:
+· ATSB, investigación AO-2010-089: https://www.atsb.gov.au/investigations/ao-2010-089
+· Resumen con referencias: https://en.wikipedia.org/wiki/Qantas_Flight_32
+
+Las animaciones son esquemas y recreaciones, no imágenes reales. Los avisos de la pantalla son genéricos, no los del vuelo. La voz está generada con inteligencia artificial.
+
+#Qantas #A380 #aviacion #accidenteaereo
+
+ETIQUETAS
+Qantas 32, Qantas A380, A380 motor, A380 explosión motor, Qantas Singapur, Rolls-Royce Trent 900, fallo de motor no contenido, aterrizaje de emergencia, Airbus A380, aviación, Jager Aviación
+
+CONTENIDO ALTERADO O SINTÉTICO
+- Sí
+
+AUDIENCIA
+- No es contenido para niños.
+
+PANTALLA FINAL
+- easyJet en Palma sin flaps (largo ya publicado) + Suscribirse.
+
+COMENTARIO FIJADO
+¿Tú habrías aterrizado ya o habrías esperado como ellos, casi dos horas? 👇
+
+VERTICALES DE APOYO (cortados del largo, 0 créditos)
+- Ver VERTICAL/FICHAS/ (el primero, el 12/01 a las 19:30; los demás, a las 13:00 de los días siguientes).
+
+PUERTAS DE LA CORRECCIÓN DEL 21/12
+- Nombre buscable y conflicto en el título: «Qantas 32» va primero, y el conflicto es «le explotó un motor al A380 con 469 a bordo». 51 caracteres. ✓
+- Miniaturas A/B de 3 palabras o menos, con ideas distintas: la avalancha de avisos («+80 ALARMAS») frente al motor que no se apagaba («NO SE APAGABA»). Ninguna repite el título. ✓
+- Gancho en los 2 primeros segundos con el segundo crítico: el motor que revienta en pantalla en el segundo 1, más la frase «Cuatro minutos después de despegar, este motor… reventó por dentro». ✓
+- Pago parcial antes del 0:30: todos bajaron sin un rasguño (0:15), y aun así quedan dos preguntas abiertas: los 100 m y el motor que no se apaga. ✓
+- Reenganche cada 60–90 s: cada capítulo cierra con una frase que abre el siguiente («Contra una pantalla», «por los pelos», «una última sorpresa», «¿qué lo hizo estallar?»). Cambio de imagen cada 20–30 s, con una animación por frase. ✓
+- Segundo gancho a mitad: los 100 m de pista (2:31) y el motor que no se apagaba (3:21). ✓
+- Final que lleva a otro largo: easyJet en Palma (aterrizaje rápido con algo roto en las alas). ✓
+
+COMPARACIÓN CON LOS VÍDEOS DEL MISMO SUCESO (YouTube Data API)
+- En inglés: «the wounded giant», 12 M · History Explained, 7,8 M · 3 Greens, 4,7 M · Green Dot, 3,5 M · Mentour Pilot, 2,2 M.
+- En español, el único con tirón es «Mayday! Catástrofes aéreas: El Titanic del Aire», de 2014 (3,5 M). No hay ningún vídeo actual en español con este formato.
+- Lo que nos diferencia: 5–6 minutos y no 20–50; una animación por frase; la causa (la tubería) explicada con un esquema y no solo contada.
+
+POR QUÉ ALGUIEN HARÍA CLIC, SE QUEDARÍA Y SE SUSCRIBIRÍA
+- CLIC: el A380 es el avión de pasajeros más famoso, y «le explotó un motor con 469 a bordo» es un conflicto que se entiende en un segundo. Las miniaturas añaden dos misterios que el título no cuenta.
+- QUEDARSE: el gancho deja dos cosas sin explicar (cómo aterrizar con 50 t de más y por qué un motor no se apagaba). Cada una se paga en su capítulo, y la causa se guarda para el final.
+- SUSCRIBIRSE: el CTA promete justo esto: entender cómo se salva un avión que debería haberse perdido. Además, enlaza con el easyJet de Palma.
+
+LÍMITES
+- No se nombra a la tripulación.
+- No se usa audio real.
+- Los mensajes de la pantalla de avisos son genéricos y van rotulados como tales.

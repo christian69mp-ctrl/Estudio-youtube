@@ -67,4 +67,22 @@ Actualizado: 2026-10-23
   - renovar los enlaces si Jager no descarga antes del 28/12;
   - comprobar el estado de la búsqueda del MH370 antes del 02/01;
   - Air India 171, vigilar el informe final;
-  - Qantas 32, según los créditos.
+  - Qantas 32, según los créditos. → HECHO (ver entrada de las 23:30).
+
+## 21/12/2026 (23:30) · Shorts extra + Qantas 32 LISTOS en Drive
+- Shorts de apoyo extra (orden de Muse: 2–3 por largo, a las 13:00 de los días siguientes), cortados del largo, 0 créditos:
+  - V21 dom 03/01 y V22 lun 04/01 (MH370);
+  - V23 mié 06/01 y V24 jue 07/01 (Learjet);
+  - V25 dom 10/01 y V26 lun 11/01 (polizones).
+  - IDs en DRIVE_IDS_ENERO.md.
+- Qantas 32 (mar 12/01, 19:00):
+  - carpeta 19 con ficha, miniaturas A «+80 ALARMAS» y B «NO SE APAGABA» y enlace de vidIQ (uploadId fda8c676-43bc-4d49-b004-39dffd012274);
+  - vídeo de 5:34; voz 2.449 créditos;
+  - Shorts V27 (12/01 19:30), V28 (13/01 13:00) y V29 (14/01 13:00);
+  - nuevo módulo tecnica_ja5.py (A380, avisos, Singapur, pista, motor, tubería).
+- Créditos de ElevenLabs para aviación: ≈14.470 gastados de ≈16.000.
+- Pendiente:
+  - aprobación de Muse para Qantas;
+  - renovar los enlaces de vidIQ si Jager no descarga antes del 28/12;
+  - comprobar el MH370 antes del 02/01;
+  - Air India 171.

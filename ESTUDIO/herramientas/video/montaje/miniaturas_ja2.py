@@ -126,3 +126,28 @@ def learjet(out):
 
 if __name__ == '__main__' and sys.argv[1] == 'learjet':
     learjet(sys.argv[2])
+
+
+def qantas(out):
+    """Qantas 32 (21/12): A «+80 ALARMAS» (A380 con el motor 2 reventando) · B «NO SE APAGABA» (motor 1 girando)."""
+    import tecnica_ja5 as Q5
+    negro = Image.new('RGB', (W, H))
+    fr = Q5.a380(negro, 1.65, 9.0, dict(estalla=1.4, titulo=''))
+    im, _ = Q5._base()
+    im.paste(fr.crop((0, 40, W, 1040)).resize((int(W * 0.92), int(1000 * 0.92))), (int(W * 0.04), 230))
+    d = ImageDraw.Draw(im, 'RGBA')
+    MJ.texto(im, '+80', 'ALARMAS', (255, 64, 64), size=210)
+    MJ.rec(im); _guardar(im, out, 'qantas_A_80-alarmas.jpg')
+    # B: el motor 1 visto de frente, girando (varias exposiciones para el desenfoque)
+    acc = None
+    for j in range(6):
+        f = Q5.motor(negro, 3.0 + j * 0.012, 9.0, dict(titulo='', sub=''))
+        acc = f if acc is None else Image.blend(acc, f, 1 / (j + 1))
+    im, _ = Q5._base()
+    im.paste(acc.crop((520, 140, 1400, 1000)).resize((826, 807)), (547, 250))
+    MJ.texto(im, 'NO SE', 'APAGABA', (255, 196, 40), size=210)
+    MJ.rec(im); _guardar(im, out, 'qantas_B_no-se-apagaba.jpg')
+
+
+if __name__ == '__main__' and sys.argv[1] == 'qantas':
+    qantas(sys.argv[2])

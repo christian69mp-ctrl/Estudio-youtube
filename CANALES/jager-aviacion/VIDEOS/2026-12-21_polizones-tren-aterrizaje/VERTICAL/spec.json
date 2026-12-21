@@ -1,3 +1,69 @@
-{"mp4": "polizones_montaje.mp4", "episodios": {
- "20": {"slug": "3-de-cada-4-mueren-aqui", "trozos": [[0.0, 42.3]], "gancho": ["3 DE CADA 4", "MUEREN AQUÍ"],
-        "titulo": ["POLIZONES EN EL TREN", "3 DE CADA 4 MUEREN AQUÍ"], "siguiente": ["EL VÍDEO COMPLETO", "YA EN EL CANAL"]}}}
+{
+ "mp4": "polizones_montaje.mp4",
+ "episodios": {
+  "20": {
+   "slug": "3-de-cada-4-mueren-aqui",
+   "trozos": [
+    [
+     0.0,
+     42.3
+    ]
+   ],
+   "gancho": [
+    "3 DE CADA 4",
+    "MUEREN AQUÍ"
+   ],
+   "titulo": [
+    "POLIZONES EN EL TREN",
+    "3 DE CADA 4 MUEREN AQUÍ"
+   ],
+   "siguiente": [
+    "EL VÍDEO COMPLETO",
+    "YA EN EL CANAL"
+   ]
+  },
+  "25": {
+   "slug": "11-horas-vivo",
+   "trozos": [
+    [
+     284.1,
+     328.4
+    ]
+   ],
+   "gancho": [
+    "11 HORAS",
+    "EN LA RUEDA",
+    "Y VIVO"
+   ],
+   "titulo": [
+    "ÁMSTERDAM · 2022",
+    "11 HORAS VIVO"
+   ],
+   "siguiente": [
+    "LA HISTORIA COMPLETA",
+    "EN EL CANAL"
+   ]
+  },
+  "26": {
+   "slug": "el-frio-puede-salvarte",
+   "trozos": [
+    [
+     193.0,
+     235.2
+    ]
+   ],
+   "gancho": [
+    "EL FRÍO",
+    "PUEDE SALVARTE"
+   ],
+   "titulo": [
+    "POLIZONES EN EL TREN",
+    "EL FRÍO PUEDE SALVARTE"
+   ],
+   "siguiente": [
+    "LA HISTORIA COMPLETA",
+    "EN EL CANAL"
+   ]
+  }
+ }
+}

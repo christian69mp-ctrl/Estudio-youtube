@@ -1,0 +1,4 @@
+{"mp4": "qantas32_montaje.mp4", "episodios": {
+ "27": {"slug": "le-exploto-un-motor", "trozos": [[0.0, 43.2]], "gancho": ["LE EXPLOTÓ", "UN MOTOR"], "titulo": ["QANTAS 32 · A380", "469 A BORDO"], "siguiente": ["EL VÍDEO COMPLETO", "YA EN EL CANAL"]},
+ "28": {"slug": "no-se-apagaba", "trozos": [[201.2, 240.0]], "gancho": ["TRES SE APAGARON", "UNO,", "NO"], "titulo": ["QANTAS 32 · CHANGI", "EL MOTOR NO SE APAGABA"], "siguiente": ["LA HISTORIA COMPLETA", "EN EL CANAL"]},
+ "29": {"slug": "una-tuberia", "trozos": [[240.0, 273.8]], "gancho": ["TODO POR", "UNA TUBERÍA"], "titulo": ["QANTAS 32 · LA CAUSA", "UNA TUBERÍA"], "siguiente": ["LA HISTORIA COMPLETA", "EN EL CANAL"]}}}

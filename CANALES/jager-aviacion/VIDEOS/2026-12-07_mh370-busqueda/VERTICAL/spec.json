@@ -1,3 +1,70 @@
-{"mp4": "mh370_montaje.mp4", "episodios": {
- "18": {"slug": "volo-7-horas-mas", "trozos": [[0.0, 39.4]], "gancho": ["VOLÓ", "7 HORAS MÁS"],
-        "titulo": ["MH370 · 8 MAR 2014", "VOLÓ 7 HORAS MÁS"], "siguiente": ["EL VÍDEO COMPLETO", "YA EN EL CANAL"]}}}
+{
+ "mp4": "mh370_montaje.mp4",
+ "episodios": {
+  "18": {
+   "slug": "volo-7-horas-mas",
+   "trozos": [
+    [
+     0.0,
+     39.4
+    ]
+   ],
+   "gancho": [
+    "VOLÓ",
+    "7 HORAS MÁS"
+   ],
+   "titulo": [
+    "MH370 · 8 MAR 2014",
+    "VOLÓ 7 HORAS MÁS"
+   ],
+   "siguiente": [
+    "EL VÍDEO COMPLETO",
+    "YA EN EL CANAL"
+   ]
+  },
+  "21": {
+   "slug": "nadie-envio-un-caza",
+   "trozos": [
+    [
+     128.3,
+     184.5
+    ]
+   ],
+   "gancho": [
+    "LO VIERON",
+    "Y NADIE ENVIÓ",
+    "UN CAZA"
+   ],
+   "titulo": [
+    "MH370 · 02:22",
+    "NADIE ENVIÓ UN CAZA"
+   ],
+   "siguiente": [
+    "LA HISTORIA COMPLETA",
+    "EN EL CANAL"
+   ]
+  },
+  "22": {
+   "slug": "sin-decir-donde-estaba",
+   "trozos": [
+    [
+     212.1,
+     264.9
+    ]
+   ],
+   "gancho": [
+    "SALUDÓ CADA HORA",
+    "SIN DECIR",
+    "DÓNDE ESTABA"
+   ],
+   "titulo": [
+    "MH370 · EL SATÉLITE",
+    "7 SALUDOS, 7 ARCOS"
+   ],
+   "siguiente": [
+    "LA HISTORIA COMPLETA",
+    "EN EL CANAL"
+   ]
+  }
+ }
+}
