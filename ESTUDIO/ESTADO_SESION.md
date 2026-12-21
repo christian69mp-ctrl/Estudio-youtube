@@ -483,3 +483,14 @@ Reparto asignado:
   - Arropiero S2 «¿Un inocente preso?» (41 s), jue 31/12 13:00; Arropiero S3 «Nunca lo juzgaron» (40 s), vie 01/01 13:00.
   - Todos en vidIQ, con ficha, enlace y portada en la carpeta de su largo.
   - ⚠ Guardia Urbana ya tenía un largo publicado (17/06/2026, 555 vistas) y un Short (1.169 vistas): el largo de enero repite el tema; decide Christian.
+
+### 21/12/2026 ~22:25 · Cierre del día: producción entregada y órdenes enviadas
+- Largos de enero listos en Drive, con su ORDEN enviada:
+  - Aviación: MH370 (02/01), Learjet (05/01) y polizones (09/01).
+  - CM: Camorra (26/12) y WAYRA (02/01).
+  - Archivos: papa (02/01), Arca (05/01) y Grial (08/01).
+  - Sudario: bloqueado; falta el resumen del estudio, que tiene que pegar Christian.
+- Shorts extra (2–3 por largo) con su ORDEN: CM (Nemiña y WAYRA B/C), Archivos (9), Explica (6) y HP (Puerto Hurraco, Fago y Arropiero).
+- HP: la Guardia Urbana pasa a ser una segunda parte, porque el caso ya se publicó en junio. Siguen bloqueados 3 bloques de voz que Christian tiene que aprobar en el chat de HP.
+- Oficina: el vídeo del jardín de Peter (7:03, con 3 Shorts y miniaturas A/B) está entregado a Christian y pendiente de que lo revise. No se publica nada sin su visto bueno.
+- RIESGO: decenas de MP4 dependen de enlaces de vidIQ que caducan hacia el 27–28/12. Jager tiene que descargarlos antes, o renovarlos.
