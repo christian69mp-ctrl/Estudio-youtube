@@ -1,0 +1,85 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo)
+Proyecto: Archivos Sagrados — ¿Han encontrado el Arca de Noé?
+Preparada por Claude (chat Archivos Sagrados) el 21/12/2026. APROBADO por delegación de Christian (APROBADO_2026-12-20f, tanda de enero; orden nuevo de Muse del 21/12).
+
+CANAL
+- Archivos Sagrados · @Archivosagrados69
+
+FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
+- Martes 05-01-2027 a las 19:00 · PROGRAMADO. Su Short sale el mismo día a las 19:15 (carpeta 16).
+
+ARCHIVO DE VÍDEO
+- arca_noe_montaje.mp4 · 16:9, 1920x1080, 5:51, 93 MB. Voz: José Bionada (ElevenLabs).
+- Hay que descargarlo de ENLACE_MP4.txt ANTES DEL 28/12/2026, o pedir que se renueve el enlace.
+
+MINIATURAS — «Probar y comparar»
+- A: arca_A_encontrada.jpg — brasas de madera quemada, con el texto «¿ENCONTRADA?».
+- B: arca_B_solo-roca.jpg — colinas vistas desde el aire, con el texto «¿SOLO ROCA?».
+- Son imágenes de recurso: ninguna es la formación de Durupınar real.
+
+TÍTULO (copiar exacto)
+ARCA DE NOÉ: la madera de 4.300 años, ¿prueba o error?
+
+DESCRIPCIÓN (copiar exacta)
+En noviembre de 2026, un equipo de búsqueda anunció que dos trozos de madera quemada, sacados a unos 9 metros bajo la formación de Durupınar (Turquía), tienen unos 4.300 años. ¿Es el Arca de Noé? Separamos lo que dice el Génesis, lo que cuentan los relatos más antiguos del diluvio y lo que muestran —y no muestran— las pruebas.
+
+00:00 ¿Encontrada?
+00:34 El texto: «los montes de Ararat»
+01:10 No es el único diluvio
+02:02 La formación de Durupınar
+02:46 2026: perforar
+03:29 Las grietas
+04:22 Ya pasó antes
+04:59 Lo que sabemos y lo que no
+
+📜 Suscríbete a Archivos Sagrados.
+
+Fuentes:
+· Fox News, resultados del equipo (11/2026): https://www.foxnews.com/media/noahs-ark-search-team-lab-results-wood-found-mount-ararat-match-flood-timeline
+· Newsweek: https://www.newsweek.com/noahs-ark-hunters-say-lab-results-line-up-with-biblical-dates-12758131
+· Wood Central (el abeto): https://woodcentral.com.au/noahs-ark-wood-fir/
+· Collins y Fasold (1996), resumen: https://www.csun.edu/~vcgeo005/bogus.html
+· Searches for Noah's Ark (Wikipedia): https://en.wikipedia.org/wiki/Searches_for_Noah%27s_Ark
+· Mountains of Ararat (Wikipedia): https://en.wikipedia.org/wiki/Mountains_of_Ararat
+· National Geographic, la epopeya de Gilgamesh: https://www.nationalgeographic.com/history/history-magazine/article/history-gilgamesh-epic-discovery
+
+Imágenes de vídeo (Pixabay): ChristianBodhi, Frabull, JoshuaWoroniecki, KlausHausmann, MAURICIO_BR, McPix22, NickyPe, RYajlan, Roque_dg, RuslanSikunov, jeffjacobs1990, mariancroitoru, samsabt, silasclough. Son imágenes de recurso.
+
+Vídeo divulgativo. La datación de 4.300 años es una afirmación del equipo de búsqueda y no se ha publicado en ninguna revista científica. La voz está generada con inteligencia artificial.
+
+#ArcaDeNoé #Biblia #ArchivosSagrados
+
+ETIQUETAS (copiar exactas)
+arca de noe, arca de noe encontrada, arca de noe 2026, durupinar, monte ararat, diluvio universal, gilgamesh, carbono 14, arqueologia biblica, archivos sagrados
+
+CONTENIDO ALTERADO O SINTÉTICO / USO DE IA
+- Sí (voz generada con IA).
+
+AUDIENCIA
+- No, no es contenido creado para niños.
+
+IDIOMA
+- Español (España).
+
+PANTALLA FINAL
+- Vídeo: el largo de la Sábana Santa («Lo que el ADN de 2026 reveló sobre la SÁBANA SANTA») + botón Suscribirse.
+
+COMENTARIO FIJADO (publicar y fijar a los 10 minutos de que sea público)
+¿Madera del arca… o madera de otra historia? Elige una 👇
+
+PUERTAS DE CALIDAD
+1. Demanda (YouTube Data API, noviembre–diciembre de 2026):
+   - «Arca de Noé: Sacaron Madera de 4,300 Años de un Cerro en Turquía» (El DoQmentalista), 383 K;
+   - «EL ARCA ya es REAL», 6,2 M;
+   - «Noah's Ark researcher reveals NEW lab results» (Fox News), 1 M.
+2. Una sola promesa: el título lleva el dato concreto (4.300 años) y la duda; las miniaturas añaden el conflicto («¿ENCONTRADA?» / «¿SOLO ROCA?») sin repetir el título.
+3. CTR: frente a los de referencia, lleva el nombre buscable delante, el mismo dato concreto y una pregunta que promete respuesta.
+4. Retención:
+   - negación en el segundo 2 («No.»);
+   - dato fuerte antes del 0:20;
+   - rehooks en 1:10, 2:02 y 3:29;
+   - segundo gancho a mitad (2:46, «perforar»);
+   - resolución honesta y puente a la Sábana Santa.
+5. Short el mismo día: carpeta 16, a las 19:15.
+6. Verificación: los datos de 2026 se atribuyen al equipo y a la prensa (Fox News, Newsweek, Wood Central). Durupınar, Navarra y la historia de las búsquedas se han comprobado en Wikipedia; el resto está en INVESTIGACION.md.
+7. Paquete completo.

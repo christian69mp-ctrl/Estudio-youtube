@@ -42,3 +42,4 @@ Actualizado: 2026-12-20
 - Títulos cambiados tras compararlos gratis con YouTube: Burgos, «La cripta OCULTA que apareció en la CATEDRAL DE BURGOS»; Sábana, «Lo que el ADN de 2026 reveló sobre la SÁBANA SANTA»; Judas, «El EVANGELIO DE JUDAS: el papiro que dividió a los expertos». Fichas v2_VIGENTE en Drive.
 - Shorts sueltos 10, 11 y 12 (23, 27 y 30/12, a las 13:00) aprobados.
 - Herramientas: transcripción local con faster-whisper (scratchpad/shorts/wt.py) y vídeo de recurso de Pixabay (clave en el entorno). vidIQ está a 0 hasta el 07/01.
+- Arca de Noé: MONTADO (5:51) y en la cola: «15 · Arca de Noé · mar 05-01 19h» y «16 · Short Arca · ¿ENCONTRADA? · mar 05-01 19:15». Título: «ARCA DE NOÉ: la madera de 4.300 años, ¿prueba o error?». El enlace MP4 caduca el 28/12. ElevenLabs: 2.820. Siguiente: Santo Grial (08/01).
