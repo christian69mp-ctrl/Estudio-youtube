@@ -17,7 +17,7 @@ MINIATURAS — «Probar y comparar»
 - B: judas_B_heroe-o-demonio.jpg — monedas de plata en penumbra; texto «¿HÉROE O DEMONIO?».
 
 TÍTULO (copiar exacto)
-Un papiro decía que JUDAS no fue un traidor… o eso creímos
+El EVANGELIO DE JUDAS: el papiro que dividió a los expertos
 
 DESCRIPCIÓN (copiar exacta)
 En abril de 2006 se presentó un papiro de unos 1.700 años con un título imposible: el Evangelio de Judas. Según la primera traducción, Judas no era el traidor, sino el discípulo que mejor entendía a Jesús. Un año después, otra especialista leyó el mismo texto… y una sola palabra lo cambió todo.
@@ -78,3 +78,8 @@ PUERTAS DE «MÁQUINA DE ALTO RENDIMIENTO»
 - Dato fuerte de mitad (~3:24): la palabra «daimon», ¿espíritu o demonio?
 - Frase final: «¿Héroe o demonio?». Vídeo puente: la Sábana Santa.
 - Hipótesis medible: con el vídeo más corto (5:14) debería salir el mayor % de duración media del canal.
+
+CAMBIO DE TÍTULO (21/12, comparación gratuita con YouTube)
+- Referencias más vistas: «El Evangelio de Judas: el manuscrito prohibido hallado en Egipto» (2,4 M) y «Gospel of Judas: What Does It Really Say?» (3,7 M). Las dos llevan el nombre buscable al principio.
+- Antes: «Un papiro decía que JUDAS no fue un traidor… o eso creímos». No incluía «Evangelio de Judas», que es lo que se busca.
+- Ahora: «El EVANGELIO DE JUDAS: el papiro que dividió a los expertos» (59 caracteres). Recoge el conflicto real del vídeo: la lectura de 2006 frente a la de 2007. No se usa «prohibido» ni «condenado» porque no está probado que el evangelio que Ireneo llamó «historia inventada» sea este mismo texto. Las miniaturas, «NO FUE TRAIDOR» y «¿HÉROE O DEMONIO?», plantean el conflicto sin repetir el título.

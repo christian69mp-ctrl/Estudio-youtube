@@ -18,7 +18,7 @@ MINIATURAS — «Probar y comparar»
 - No se usa ninguna foto real de la Sábana: Wikimedia Commons bloquea este servidor y no hay vídeo de recurso de la Sábana. Si Christian quiere una foto de dominio público (la de Secondo Pia, 1898), puede añadirla él en Studio.
 
 TÍTULO (copiar exacto)
-Dataron la SÁBANA SANTA en 1260–1390… ¿caso cerrado?
+Lo que el ADN de 2026 reveló sobre la SÁBANA SANTA
 
 DESCRIPCIÓN (copiar exacta)
 En 1988, tres laboratorios dataron la Sábana Santa de Turín en la Edad Media: entre 1260 y 1390. Parecía el final de la historia. Pero en 2026 un equipo de genetistas ha analizado el ADN de las muestras tomadas en 1978… y ha encontrado rastros de plantas, animales y personas de medio mundo.
@@ -65,7 +65,7 @@ IDIOMA
 - Español (España). Idioma de los subtítulos: español (España).
 
 PANTALLA FINAL
-- Vídeo: el de Burgos («Restauraban una tumba de 1492… y apareció una CRIPTA») cuando ya sea público + botón Suscribirse.
+- Vídeo: el de Burgos («La cripta OCULTA que apareció en la CATEDRAL DE BURGOS») cuando ya sea público + botón Suscribirse.
 
 COMENTARIO FIJADO (publicar y fijar a los 10 minutos de que sea público)
 ¿Edad Media… o siglo I? Elige uno 👇
@@ -82,3 +82,11 @@ PUERTAS DE «MÁQUINA DE ALTO RENDIMIENTO»
 - Dato fuerte de mitad (~3:42): el ADN de las muestras de 1978, analizado en 2026.
 - Frase final: «¿Edad Media o siglo primero?» Vídeo puente: el de Burgos.
 - Hipótesis medible: más % de duración media que Burgos (vídeo más corto) y más impresiones (tema con mucha búsqueda: «sábana santa»).
+
+CAMBIO DE TÍTULO (21/12, comparación gratuita con YouTube)
+- Referencias más vistas, todas con una promesa concreta:
+  · «Descifrando la Sábana Santa: Resultados del Carbono 14», 2,5 M de vistas;
+  · «Un judío estudió la Sábana Santa… y una molécula lo rompió», 740 mil;
+  · «LO QUE SE HA DESCUBIERTO EN LA SÁBANA SANTA LO CAMBIA TODO», 342 mil.
+- Antes: «Dataron la SÁBANA SANTA en 1260–1390… ¿caso cerrado?». Prometía menos que las referencias, porque ese dato es de 1988.
+- Ahora: «Lo que el ADN de 2026 reveló sobre la SÁBANA SANTA» (50 caracteres). Promete lo nuevo y concreto, y es verdad (Scientific Reports, 2026). La miniatura A, «¿CASO CERRADO?», añade el conflicto; la B, «ADN», refuerza el dato. Si se quiere que no repita el título, la B puede ir sin texto.

@@ -35,3 +35,10 @@ Actualizado: 2026-12-20
 - Shorts de apoyo (D-ESTUDIO-035: cada largo, con su Short el mismo día) en las carpetas «8 · Short Sábana · CASO CERRADO · sáb 26-12 19:15» (34 s) y «9 · Short Judas · NO FUE UN TRAIDOR · mar 29-12 19:15» (32 s). Cada carpeta tiene el MP4, la ficha y la portada. Falta el APROBADO.
 - Siguiente paso: los RESULTADOS de Burgos a las 24 h y proponer temas con demanda para la próxima tanda de Shorts frecuentes.
 - Créditos: ElevenLabs 4.453 (Burgos) + 2.971 (Sábana) + 2.450 (Judas). vidIQ: 24 (miniaturas de Pastor) + 12 (miniatura de Burgos) + 4 (Shorts de Pastor) + 12 (B-roll) + 1 (transcripción).
+
+## 21/12/2026
+- NUEVO PRIMER LARGO DE ENERO: el diario del papa Francisco (orden de Muse con la delegación de Christian, por demanda real). MONTADO (4:57) y en la cola: «13 · Papa Francisco · DIARIO · sáb 02-01 19h» y «14 · Short Papa · 3 VECES · sáb 02-01 19:15». El MP4 está en el enlace de vidIQ (caduca el 28/12; hay que bajarlo antes). Créditos de ElevenLabs: 2.389.
+- Nuevo orden de enero: 02/01 Papa Francisco · 05/01 Arca de Noé · 08/01 Santo Grial · 12/01 Sudario de Oviedo · después, Apocalipsis P98. Guiones v1 en el repositorio; antes de grabar hay que verificar las fuentes de prensa (la red las bloquea).
+- Títulos cambiados tras compararlos gratis con YouTube: Burgos, «La cripta OCULTA que apareció en la CATEDRAL DE BURGOS»; Sábana, «Lo que el ADN de 2026 reveló sobre la SÁBANA SANTA»; Judas, «El EVANGELIO DE JUDAS: el papiro que dividió a los expertos». Fichas v2_VIGENTE en Drive.
+- Shorts sueltos 10, 11 y 12 (23, 27 y 30/12, a las 13:00) aprobados.
+- Herramientas: transcripción local con faster-whisper (scratchpad/shorts/wt.py) y vídeo de recurso de Pixabay (clave en el entorno). vidIQ está a 0 hasta el 07/01.

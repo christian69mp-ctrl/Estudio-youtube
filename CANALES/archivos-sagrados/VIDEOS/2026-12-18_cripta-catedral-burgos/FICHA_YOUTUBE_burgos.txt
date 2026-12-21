@@ -19,7 +19,7 @@ MINIATURAS — «Probar y comparar» (mismo fondo, distinto texto: se prueba sol
 - Las dos son recreaciones; ninguna se presenta como foto real del hallazgo.
 
 TÍTULO (copiar exacto)
-Restauraban una tumba de 1492… y apareció una CRIPTA
+La cripta OCULTA que apareció en la CATEDRAL DE BURGOS
 
 DESCRIPCIÓN (copiar exacta)
 Nadie estaba buscando esta cripta. En diciembre de 2026, al restaurar el sepulcro gótico del arcediano Fernando Díaz de Fuentepelayo, que murió en 1492, en la capilla de Santa Ana de la catedral de Burgos, los restauradores abrieron un hueco contra la humedad… y debajo apareció una cámara que no conocía nadie, con dos conjuntos de restos humanos.
@@ -97,3 +97,8 @@ PUERTAS DE «MÁQUINA DE ALTO RENDIMIENTO» (tiempos reales del montaje)
 
 NOTA PARA CHRISTIAN
 - El MP4 (131 MB) no cabe por el conector de Drive (~7 MB). Se descarga del enlace de ENLACE_MP4.txt (válido hasta el 27/12) y se sube a mano.
+
+CAMBIO DE TÍTULO (21/12, comparación gratuita con YouTube)
+- Antes: «Restauraban una tumba de 1492… y apareció una CRIPTA». vidIQ le dio 80/100, pero otro canal («Archivo oculto») publicó el 20/12 un Short con un título casi igual, y le faltaba el nombre que se busca (catedral de Burgos).
+- Referencias más vistas: «La cripta SECRETA debajo de la ciudad de Burgos» (8,7 mil vistas) y «La cripta oculta bajo la catedral de Burgos».
+- Ahora: «La cripta OCULTA que apareció en la CATEDRAL DE BURGOS» (54 caracteres). Lleva el nombre buscable y la palabra que usan los más vistos. Las miniaturas no cambian: «NADIE LA BUSCABA» y «¿QUIÉN ESTÁ AQUÍ?» plantean el conflicto sin repetir el título.
