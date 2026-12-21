@@ -29,5 +29,6 @@ Fuentes:
 - https://www.diaridetarragona.com/costa/47111/el-crimen-del-pantano-junta-las-piezas-20170515-0002-bldt201705150002.html
 - https://www.vilaweb.cat/noticies/suprem-rebutja-revisio-condemna-rosa-peral-crim-guardia-urbana/
 - https://www.periodicodeibiza.es/noticias/nacional/2025/04/03/2359949/rosa-peral-pide-tribunal-supremo-revise-condena-tras-confesion-albert-lopez.html
+- https://theobjective.com/sociedad/2023-09-20/quien-es-rosa-peral/ (la serie, lo más visto en Netflix tras su estreno)
 - https://www.formulatv.com/videos/netflix-el-cuerpo-en-llamas-las-cintas-rosa-peral-27107/
 - https://www.eldiario.es/vertele/series/netflix-dara-voz-rosa-peral-condenada-crimen-guardia-urbana-documental-serie-caso_1_10442168.html

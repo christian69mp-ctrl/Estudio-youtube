@@ -103,7 +103,7 @@ Pero eso no es lo peor para quien buscaba cerrar el caso. Lo peor estaba por lle
 
 Septiembre de 2023. Netflix estrena a la vez una serie de ficción sobre el caso y un documental en el que Rosa Peral habla desde la cárcel.
 
-Millones de personas escuchan, por primera vez, su versión.
+Según la prensa, la serie se convierte en lo más visto de la plataforma. Y muchísima gente escucha, por primera vez, la versión de Rosa.
 
 Y el propio director del documental reconoció después que era, en sus palabras, «un documental de parte».
 
