@@ -1,0 +1,43 @@
+REEMPAQUETADO · Spanair JK5022 (publicado el 19/12, https://www.youtube.com/watch?v=yT3kSUmDXvA)
+Preparado por Claude (chat Jager Aviación) el 21/12/2026. Lo autoriza APROBADO_2026-12-21b (Christian).
+Cambia solo el TÍTULO y la MINIATURA. El vídeo, la descripción, la fecha y todo lo demás se quedan igual.
+Deja HECHO.txt con la hora del cambio. Métricas a las 48 h, comparadas con las de antes.
+
+POR QUÉ SE CAMBIA [DATO vía Muse]
+90 visitas con unas 1.800 impresiones (CTR 2,6 %).
+
+TÍTULO NUEVO (copiar exacto, 46 caracteres)
+Spanair 5022: la alarma que no sonó en Barajas
+
+MINIATURAS NUEVAS · «Probar y comparar» (A/B)
+- A · spanair_A_sin-flaps.jpg
+  - Texto: «SIN FLAPS».
+  - Imagen: ala en corte con el flap tachado en rojo.
+  - Promesa: el fallo de configuración. El título ya cuenta el de la alarma, así que título y miniatura no se repiten.
+- B · spanair_B_solo-18-vivos.jpg
+  - Texto: «SOLO 18 VIVOS».
+  - Imagen: 172 siluetas, 154 en rojo y 18 en blanco.
+  - Promesa: la dimensión humana. Es una idea distinta de la A.
+- Las miniaturas anteriores salen de la prueba.
+
+COMPARACIÓN CON LOS VÍDEOS DEL MISMO ACCIDENTE QUE FUNCIONARON
+Datos sacados el 21/12 con YouTube Data API.
+
+| Visitas | Título | Canal |
+|---|---|---|
+| 2.919.461 | «The flight that CRASHED after 10 seconds \| Spanair 5022» | Green Dot Aviation |
+| 1.232.418 | «La desesperación del piloto causó este accidente \| Spanair 5022» | Codigo7700 |
+| 608.479 | «Vuelo 5022 de Spanair - Reconstrucción» | — |
+| 579.819 | «Historias Innecesarias: El Vuelo JK5022» | — |
+| 455.844 | «Un Error Fatal - Tragedia en Barajas - Reconstrucción vuelo JK5022 de Spanair» | — |
+
+Qué hacen los que funcionaron:
+- Prometen UNA causa concreta (10 segundos, la desesperación del piloto, un error fatal) y llevan el nombre que se busca: «Spanair 5022», «JK5022», «Barajas».
+- El título publicado, «154 VÍCTIMAS por un error que NADIE VIO», ocultaba la causa y ponía el nombre al final. El nuevo pone el nombre primero y una causa concreta y verificable, el TOWS que no avisó (CIAIAC).
+- No uso «10 segundos» ni «la culpa del piloto»: no lo hemos verificado o no es lo que dice nuestro vídeo.
+
+PUERTA
+- Nombre buscable primero: «Spanair 5022». ✓
+- Conflicto en 1 segundo: «la alarma que no sonó». ✓
+- Miniaturas de 3 palabras o menos, distintas entre sí y distintas del título. ✓
+- Puntuación con vidIQ: no se ha hecho. Muse indica que vidIQ no tiene créditos hasta el 07/01.

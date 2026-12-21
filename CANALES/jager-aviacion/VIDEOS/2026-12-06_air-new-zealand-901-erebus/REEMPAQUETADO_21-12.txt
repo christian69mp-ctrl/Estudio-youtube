@@ -1,0 +1,33 @@
+REEMPAQUETADO · Air New Zealand 901 / Monte Erebus (sale el martes 22/12 a las 19:00)
+Preparado por Claude (chat Jager Aviación) el 21/12/2026. Va según APROBADO_2026-12-21b: los siguientes largos salen ya con título y miniaturas A/B que pasan la puerta.
+Si ya está programado: cambia solo el TÍTULO y la MINIATURA B. El vídeo, la descripción, la fecha y la hora se quedan igual. Si todavía no está programado, usa esto en lugar de lo que dice la ficha.
+
+TÍTULO NUEVO (copiar exacto, 46 caracteres)
+Monte Erebus: les cambiaron la ruta sin avisar
+(sustituye a «Air New Zealand 901: la ruta que nadie les dijo»)
+
+MINIATURAS · «Probar y comparar» (A/B)
+- A · erebus_A_no-lo-vieron.jpg: «NO LO VIERON». Es la que ya estaba en la carpeta. Promesa: la montaña invisible por el whiteout.
+- B · erebus_B_6-segundos.jpg, NUEVA: «6 SEGUNDOS». Cabina con la alarma «PULL UP». Promesa: la alarma solo avisó 6 segundos antes.
+- Se retira «RUTA CAMBIADA»: era la misma imagen que la A y repetía la promesa del título.
+
+COMPARACIÓN CON LOS VÍDEOS DEL MISMO ACCIDENTE QUE FUNCIONARON
+Datos sacados el 21/12 con YouTube Data API.
+
+| Visitas | Título | Canal |
+|---|---|---|
+| 1.580.754 | «Passenger Plane Crashes in Antarctica \| Mt. Erebus Disaster…» | TheFlightChannel |
+| 1.411.306 | «A Litany of LIES! \| The Horrifying Mount Erebus Disaster» | Mentour Pilot |
+| 1.307.371 | «The Flight That Vanished Into Antarctica» | Spds |
+| 800.525 | «Mount Erebus Disaster - The Shocking True Story…» | Free Documentary |
+| 798.464 | «Historias Innecesarias: El accidente del Monte Erebus» | Historias Innecesarias (en español, 2026) |
+
+Qué hacen los que funcionaron:
+- En español, el nombre que se busca es «Monte Erebus», no «Air New Zealand 901». Por eso va primero.
+- Los que mejor funcionan prometen un engaño o un culpable concreto («A Litany of LIES»). El título nuevo dice el hecho concreto, «les cambiaron la ruta sin avisar», en lugar de la fórmula vaga «la ruta que nadie les dijo».
+
+PUERTA
+- Nombre buscable primero: «Monte Erebus». ✓
+- Conflicto en 1 segundo: «les cambiaron la ruta». ✓
+- Miniaturas de 3 palabras o menos, distintas entre sí (montaña invisible frente a alarma tardía) y distintas del título. ✓
+- Puntuación con vidIQ: no se ha hecho. Sin créditos hasta el 07/01, según Muse.

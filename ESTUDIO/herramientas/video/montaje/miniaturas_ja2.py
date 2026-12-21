@@ -53,4 +53,32 @@ def mh370(out):
 
 
 if __name__ == '__main__':
-    {'polizones': polizones, 'mh370': mh370}[sys.argv[1]](sys.argv[2])
+    if sys.argv[1] in ('polizones', 'mh370'):
+        {'polizones': polizones, 'mh370': mh370}[sys.argv[1]](sys.argv[2])
+
+
+def reempaquetado(out_spanair, out_erebus):
+    """21/12: reempaquetado de Spanair (publicado) y Erebus (sale el 22/12)."""
+    import tecnica_ja as T, vuelo_ja as V
+    from PIL import ImageFont
+    base = Image.new('RGB', (W, H))
+    im = T.ala(base, 3.0, 10, dict(etapas=[(0, 0)], bloqueado=0.5, aviso=' ')).convert('RGB').crop((60, 180, 1500, 990)).resize((W, H), Image.LANCZOS)
+    d = ImageDraw.Draw(im); d.rectangle([0, 0, W, 240], fill=(8, 20, 34))
+    MJ.texto(im, 'SIN', 'FLAPS', (255, 64, 64), size=200)
+    MJ.rec(im); _guardar(im, out_spanair, 'spanair_A_sin-flaps.jpg')
+    im = Image.new('RGB', (W, H), (8, 20, 34)); d = ImageDraw.Draw(im)
+    for i in range(172):
+        r, c = divmod(i, 29); x = 70 + c * 62; y = 330 + r * 118
+        T2.silueta(d, x, y + 60, 50, (240, 240, 240) if i >= 154 else (200, 50, 50), 255)
+    MJ.texto(im, 'SOLO 18', 'VIVOS', (240, 240, 240), size=190)
+    _guardar(im, out_spanair, 'spanair_B_solo-18-vivos.jpg')
+    im = V.cabina(base, 1.0, 10, dict(alarma=0.0, alarma_txt='PULL UP', fuera_wo=1.0)).convert('RGB')
+    im = im.crop((280, 330, 1640, 1095)).resize((W, H), Image.LANCZOS)
+    d = ImageDraw.Draw(im); d.rectangle([0, 0, W, 240], fill=(8, 20, 34))
+    d.rectangle([0, H - 120, 1000, H], fill=(22, 26, 32))
+    MJ.texto(im, '6', 'SEGUNDOS', (255, 64, 64), size=200)
+    MJ.rec(im); _guardar(im, out_erebus, 'erebus_B_6-segundos.jpg')
+
+
+if __name__ == '__main__' and sys.argv[1] == 'reempaquetado':
+    reempaquetado(sys.argv[2], sys.argv[3])
