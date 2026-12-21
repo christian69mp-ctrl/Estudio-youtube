@@ -1,4 +1,4 @@
-FICHA v3 (21/12/2026). Usar SOLO esta; la v2 y la v1 están obsoletas.
+FICHA v4 (21/12/2026, noche). Usar SOLO esta; v1, v2 y v3 están obsoletas. Cambian título y miniaturas (comparativa con los 5 más vistos del tema).
 FICHA DE PUBLICACIÓN · YouTube (vídeo largo) · Jager Explica
 Preparada por Claude (chat Jager Explica), 18/12/2026. Nada se programa sin el «APROBADO» de Christian.
 
@@ -6,11 +6,11 @@ CANAL: JagerExplica (@Jagerexplica)
 FECHA Y HORA (Europe/Madrid): LUNES 21/12/2026 a las 19:00 (v3: sustituye a la fecha del 20/12, que no se cumplió). Programado, nunca público al momento.
 ARCHIVO DE VÍDEO: lewisuchus_montaje.mp4 (6:37, 1080p). Se descarga con el enlace de ENLACE_MP4.txt (vidIQ, válido hasta el 27/12), se sube en privado a Studio y se configura así.
 MINIATURAS («Probar y comparar», las dos):
-- mini_A_no_es_cocodrilo.jpg («NO ES COCODRILO»)
-- mini_B_pariente_oculto.jpg («SU PARIENTE OCULTO»)
+- mini_A_v3_236_millones.jpg (cocodrilo, «236 MILLONES»)
+- mini_B_v3_antes_del_trex.jpg (cráneo de terópodo, «ANTES DEL T-REX»)
 
 TÍTULO (copiar tal cual):
-NO es un COCODRILO: es el pariente de los DINOSAURIOS 🦖
+NO es un COCODRILO: es el pariente más cercano de los DINOSAURIOS 🦖
 
 DESCRIPCIÓN (copiar tal cual, desde la línea siguiente):
 Se llama «cocodrilo»… y no es un cocodrilo. Lewisuchus admixtus vivió hace 236 millones de años en lo que hoy es Argentina, y un estudio publicado el 16 de diciembre de 2026 lo sitúa como el pariente más cercano de los dinosaurios que se conoce.

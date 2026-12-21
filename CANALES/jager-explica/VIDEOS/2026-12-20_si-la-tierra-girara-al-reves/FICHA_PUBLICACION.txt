@@ -1,10 +1,10 @@
 FICHA DE PUBLICACIÓN · YouTube (vídeo largo) · Jager Explica
-Preparada por Claude (chat Jager Explica), 20/12/2026. APROBADO por Christian vía Operaciones Muse el 21/12/2026 (APROBADO_2026-12-21_christian-delega-aprobacion-todos-los-canales.txt). Ficha v3: usar SOLO esta.
+Preparada por Claude (chat Jager Explica), 20/12/2026. APROBADO por Christian vía Operaciones Muse el 21/12/2026 (APROBADO_2026-12-21_christian-delega-aprobacion-todos-los-canales.txt). Ficha v4: usar SOLO esta (cambia la miniatura A para no repetir el título).
 
 CANAL: JagerExplica (@Jagerexplica)
 FECHA Y HORA (Europe/Madrid): sábado 27/12/2026 a las 19:00. Su Short sale el mismo día a las 21:00.
 ARCHIVO: tierra_al_reves_montaje.mp4 (4:33, 1080p). Se descarga desde ENLACE_MP4.txt (vidIQ, D-ESTUDIO-034), se sube en privado a Studio y se configura así.
-MINIATURAS v2 («Probar y comparar»): mini_A_v2_tu_invierno.jpg (tejados nevados, «¿Y TU INVIERNO?») y mini_B_v2_europa_mas_fria.jpg (la Tierra con flecha al revés, «¿EUROPA MÁS FRÍA?»). Las miniaturas v1 (SOL AL OESTE / HURACANES AL REVÉS) ya no se usan.
+MINIATURAS («Probar y comparar»): mini_A_sol_oeste.jpg (Sol en el horizonte con flecha, «SOL AL OESTE») y mini_B_v2_europa_mas_fria.jpg (la Tierra con flecha al revés, «¿EUROPA MÁS FRÍA?»). No usar mini_A_v2_tu_invierno ni mini_B_huracanes_reves.
 
 TÍTULO (copiar tal cual):
 Si la TIERRA girara al REVÉS, tu invierno NO sería igual 🌍

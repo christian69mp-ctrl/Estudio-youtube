@@ -1,0 +1,29 @@
+COMPARATIVA DE PAQUETES · Jager Explica · 21/12/2026
+Método gratuito (vidIQ a 0 créditos hasta el 07/01): los 5 vídeos más vistos del mismo tema, sacados de la YouTube Data API (search, ES, 21/12), y la puerta de calidad aplicada a nuestro título y a las miniaturas A/B.
+Puerta: (1) nombre que se busca · (2) consecuencia que se entiende en 1 s · (3) máximo 3 palabras en la miniatura · (4) la miniatura no repite el título · (5) A y B distintas.
+
+1) ANILLOS (publicado, reempaquetado)
+Top 5: «La tierra tuvo anillos como Saturno» 3,0 M · «¿Qué pasaría si la Tierra tuviera anillos como Saturno?» 2,9 M · «¿Puede la Tierra tener Anillos de BASURA!?» 1,7 M · «¿La Tierra podría tener anillos?» 1,1 M · «¿Y si la Tierra tuviera anillos como Saturno?» 972 k
+Lo que prometen: «como Saturno» (imagen inmediata) y «la Tierra tuvo anillos» (hecho sorprendente).
+Nuestro título: «Si la TIERRA tuviera ANILLOS como Saturno, esto verías desde tu casa 🪐» → (1) sí · (2) sí.
+Miniaturas: A «¿YA LOS TUVO?» (Tierra con anillo) · B «¿Y TU CIELO?» (pueblo con arco) → (3) sí · (4) sí · (5) sí.
+
+2) LEWISUCHUS (largo pendiente)
+Top 5 (tema de poca demanda; todo son Shorts de noticias): «Presentan al ABUELO de los DINOSAURIOS 🦖 | Lewisuchus, 236 millones de años» 2.260 · «¿Lewisuchus es pariente de los DINOSAURIOS? 😱» 1.284 · «El abuelo de los dinosaurios medía 1 metro 🦖» 1.275 · «236 millones de años: hallaron al abuelo de los dinosaurios» 1.239 · «Fósiles de dinosaurios en Argentina: Lewisuchus, el 'abuelo'» 1.177
+Lo que prometen: «abuelo» + «236 millones de años». «Abuelo» es incorrecto (el estudio dice pariente más cercano, no antepasado): no lo copiamos. Sí copiamos la cifra concreta.
+CAMBIO: título «NO es un COCODRILO: es el pariente más cercano de los DINOSAURIOS 🦖» (añade «más cercano», que es lo que dice el estudio).
+CAMBIO de miniaturas, porque las anteriores repetían el título («NO ES COCODRILO», «SU PARIENTE OCULTO»): A «236 MILLONES» (cocodrilo) · B «ANTES DEL T-REX» (cráneo de terópodo). 236 M de años frente a ~66–68 M del T. rex [HECHO].
+
+3) TIERRA AL REVÉS (27/12)
+Top 5: «¿Qué pasaría si la tierra gira al revés?» 10,8 M · «¿Qué pasaría si la Tierra girara al revés?» 1,6 M · «¿Qué Pasaría si la Tierra Girara RECOSTADA?» 237 k · «Si la Tierra girara al revés: ¿qué le pasaría a Europa?» 5,9 k · «Qué pasaría si la Tierra girara al revés» 4,2 k
+Lo que prometen: la pregunta tal cual; uno concreta en Europa.
+Nuestro título: «Si la TIERRA girara al REVÉS, tu invierno NO sería igual 🌍» → (1) sí · (2) sí, más concreto que el top 5.
+CAMBIO de miniatura A: «¿Y TU INVIERNO?» repetía «invierno» del título. Se vuelve a la «SOL AL OESTE» (Sol en el horizonte con flecha). B «¿EUROPA MÁS FRÍA?» se mantiene → (3)(4)(5) sí.
+
+4) DINOSAURIOS (30/12)
+Top 5: «Dragones Emplumados: Cuando los Dinosaurios se Convirtieron en Aves» 547 k · «AVES DINOSAURIOS VIVIENTES!!» 275 k · «El Último GRAN Reinado de los Dinosaurios» 115 k · «La Evolución de las Aves: Los Dinosaurios que Sobrevivieron» 34 k · «¡Los Dinosaurios Nunca Se Extinguieron!» 20 k
+Lo que prometen: las aves son dinosaurios vivos.
+Nuestro título: «Los DINOSAURIOS NO se extinguieron: tienes uno en tu VENTANA 🦖» → (1) sí · (2) sí, más cercano al espectador que el top 5.
+CAMBIO de miniaturas: las v2 repetían «dinosaurio». A «SE SALVÓ» (paloma en la ventana) · B «¿Y SIN ASTEROIDE?» (asteroide) → (3)(4)(5) sí.
+
+Limitación [INTERPRETACIÓN]: las vistas de la competencia dependen también del tamaño de cada canal; es una referencia de qué promesa funciona, no una predicción de CTR.
