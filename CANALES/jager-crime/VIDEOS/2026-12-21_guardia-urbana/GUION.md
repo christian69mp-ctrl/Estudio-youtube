@@ -1,4 +1,5 @@
-# GUION v1 — El crimen de la Guardia Urbana · HistoriasProhibidas
+# GUION v1.1 — El crimen de la Guardia Urbana, PARTE 2 · HistoriasProhibidas
+- v1.1 (21/12): es la continuación del largo del 17/06/2026 («Lo que el FUEGO no pudo OCULTAR: El crimen de Rosa Peral»). El bloque 2 (sin grabar) abre citando la primera parte; en pantalla, rótulo «SEGUNDA PARTE» y tarjeta al largo de junio.
 - Versión v1 · 21/12/2026 · estilo «El expediente» · voz femenina · 810 palabras (~5,5 min)
 - Cada dato sale de `INVESTIGACION.md`. [EN PANTALLA] = rótulo o recurso visual (no se lee).
 - Puertas de calidad (PROTOCOLO_ENGANCHE): gancho 0–2 s · sospechosos antes del 0:30 · bucle abierto antes del 0:45 · rehook cada 60–90 s · segundo gancho a mitad · respuesta en el último tercio · puente final.
@@ -12,6 +13,8 @@
 Él lo confesó.
 
 Años después, ya en prisión, uno de los dos condenados reconoció que había cometido el asesinato. Y aun así, la otra condenada sigue en la cárcel. Porque el Tribunal Supremo dijo que esa confesión no cambiaba nada.
+
+[EN PANTALLA: rótulo «EXPEDIENTE · SEGUNDA PARTE» + tarjeta de YouTube al largo de junio]
 
 [EN PANTALLA: rótulo tecleado · «4 DE MAYO DE 2017 · PANTANO DE FOIX · BARCELONA»]
 
@@ -36,6 +39,8 @@ Si te gustan los casos contados con datos y sin morbo, suscríbete a Historias P
 ## BLOQUE 2 · El triángulo (1:30–3:15)
 
 [EN PANTALLA: pestaña de archivo · «EXPEDIENTE · PARTE I · EL TRIÁNGULO»]
+
+Si viste el primer expediente de este caso en el canal, ya conoces el pantano y el juicio. Este es la segunda parte: lo que pasó después. Pero antes, lo esencial en un minuto.
 
 Rosa Peral y Albert López son agentes de la Guardia Urbana de Barcelona. Han trabajado juntos. Y han tenido una relación.
 
