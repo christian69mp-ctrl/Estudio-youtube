@@ -56,3 +56,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 ### D-TEMAS-DIC — 2026-12-20 — Dos largos «¿Y si…?» para cerrar 2026
 - Estado: aprobada (Christian, a través de Operaciones Muse: «Lo que mejor funcione hay que viralizar ya»).
 - Qué: «¿Y si la Tierra girara al revés?» (sábado 27/12, 19:00) y «¿Y si los dinosaurios no se hubieran extinguido?» (miércoles 31/12, 19:00).
+
+## D-APROB-2112 · 21/12/2026 · Calendario aprobado (vía Operaciones Muse)
+- Qué: Christian delega la aprobación en Operaciones Muse (APROBADO_2026-12-21_christian-delega-aprobacion-todos-los-canales.txt). Aprobado: Lewisuchus 21/12 19:00 (si no sale, primer hueco a las 19:00 con su Short el mismo día); «Tierra al revés» 27/12 19:00 + Short 21:00; «Dinosaurios» 30/12 19:00 + Short 21:00; vertical «Atlántico sin motor» 07/01.
+- Por qué: corrección de Jager del 21/12 (CTR de Anillos 1,8 %): títulos con la consecuencia para el espectador y miniaturas v2 con un solo objeto grande.
+- Títulos nuevos: «Si la TIERRA girara al REVÉS, tu invierno NO sería igual 🌍» y «Los DINOSAURIOS NO se extinguieron: tienes uno en tu VENTANA 🦖». Sustituyen a los títulos del 20/12.
