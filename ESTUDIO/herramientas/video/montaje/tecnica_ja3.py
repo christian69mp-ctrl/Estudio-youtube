@@ -15,6 +15,8 @@ import tecnica_ja2 as T2
 from estilo_ja import (W, H, F, B6, B6B, BCX, CYAN, MAG, AMB, WHT, GRY, RED, ICE, cl, ease, ease_back, avion_icono)
 
 _base, _pie, _fin = T._base, T._pie, T._fin
+_eb0 = ease_back
+ease_back = lambda x: max(0.0, _eb0(x))   # sin valores negativos (-0.0) que rompan rectángulos
 
 # ------------------------------------------------------------------ contornos esquemáticos (lon, lat)
 ASIA_SE = [(92, 23), (92.5, 20.5), (94.3, 18.5), (94.3, 16.0), (95.5, 15.8), (97.5, 16.5), (97.7, 14.5), (98.5, 12.0), (98.6, 10.0),
@@ -274,7 +276,7 @@ def superficies(img, u, D, p):
     x = 160
     for i, (lab, km, col) in enumerate(items):
         k = ease_back(cl((u - 0.3 - i * 0.8) / 0.5))
-        lado = math.sqrt(km) * base * k
+        lado = max(math.sqrt(km) * base * k, 1)
         y1 = 860
         d.rectangle([x, y1 - lado, x + lado, y1], fill=col + (70,), outline=col + (255,), width=5)
         if k > 0.5:

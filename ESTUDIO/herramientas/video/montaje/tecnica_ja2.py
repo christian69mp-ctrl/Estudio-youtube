@@ -10,6 +10,8 @@ import tecnica_ja as T
 from estilo_ja import (W, H, F, B6, B6B, BCX, CYAN, MAG, AMB, WHT, GRY, RED, ICE, cl, ease, ease_back)
 
 _base, _pie, _fin = T._base, T._pie, T._fin
+_eb0 = ease_back
+ease_back = lambda x: max(0.0, _eb0(x))   # sin valores negativos (-0.0) que rompan rectángulos
 NEUTRO = (150, 165, 185)
 
 

@@ -1,0 +1,96 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo)
+Proyecto: Jager Aviación — Learjet 60 N722BD, Greenacres (Florida), 1/11/2026
+Preparado por Claude (chat Jager Aviación) el 21/12/2026. Paquete aprobado por Muse (delegación de Christian, APROBADO_2026-12-21). Datos contrastados con el informe preliminar oficial de la NTSB.
+ESTADO: LISTO (voz, montaje y Short hechos el 21/12).
+
+CANAL
+- Jager Aviación · @jageraviacion
+
+FECHA Y HORA (Europe/Madrid)
+- Martes 05-01-2027 a las 19:00
+
+ARCHIVO
+- learjet60_montaje.mp4 · 1920x1080 · ≈7:50. El enlace de vidIQ está en ENLACE_MP4.txt.
+
+MINIATURAS — «Probar y comparar» (máximo 3 palabras; un objeto grande; ideas distintas)
+- A · learjet_A_no-estaba.jpg: «NO ESTABA». El hueco vacío de la grabadora de datos: según el preliminar, el FDR ya no estaba instalado.
+- B · learjet_B_le-avisaron.jpg: «LE AVISARON». Radar meteorológico con el jet entrando en la celda roja: el control avisó de la tormenta.
+- Las dos son recreaciones. No hay fotos del accidente ni de las víctimas.
+
+TÍTULO (copiar exacto; 48 caracteres)
+Learjet de Florida: la cola se rompió en el aire
+
+DESCRIPCIÓN (las 2 primeras líneas llevan el término de búsqueda y los capítulos)
+Accidente del Learjet 60 en Florida (1/11/2026): lo que dice el informe preliminar de la NTSB, minuto a minuto.
+⏱️ 0:00 La cola · 1:12 La tormenta · 2:16 Hielo · 3:09 Mayday · 4:25 Piezas a kilómetros · 5:41 La grabadora que no estaba
+
+Un Learjet 60 que volaba de Austin (Texas) a las Bahamas cayó en Greenacres, cerca de West Palm Beach, con 9 personas a bordo. El 16 de diciembre, la NTSB publicó su informe preliminar:
+- el control les avisó de una tormenta de unas 100 millas;
+- informaron de hielo ligero a −46 °C y de turbulencia;
+- declararon mayday a las 12:48:29;
+- el último dato ADS-B marca 325 pies y más de 50.000 pies por minuto;
+- aparecieron piezas de la cola a varios kilómetros del impacto;
+- la grabadora de datos ya no estaba instalada.
+La NTSB todavía no ha determinado la causa, y en este vídeo no la inventamos.
+
+⏱️ Capítulos
+0:00 La cola que apareció a 6 km
+1:12 Una tormenta de 100 millas
+2:16 Hielo a 35.000 pies
+3:09 Mayday
+4:25 Piezas a kilómetros
+5:41 La grabadora que no estaba
+
+Fuentes:
+· NTSB, informe preliminar ERA27MA026 (16/12/2026): https://www.ntsb.gov/investigations/Documents/ERA27MA026-preliminary-report.pdf
+· Declaraciones de Tom Chapman (NTSB, 3/11/2026), recogidas en: https://en.wikipedia.org/wiki/2026_Florida_Learjet_60_crash
+
+Las animaciones son esquemas y recreaciones, no imágenes reales. No se usa el audio de radio: las frases se citan del informe. La voz está generada con inteligencia artificial.
+
+#Learjet #accidenteaereo #NTSB #aviacion
+
+ETIQUETAS
+Learjet 60, accidente Learjet, Learjet Florida, Learjet Palm Beach, Greenacres, N722BD, informe preliminar NTSB, accidente avión Florida, jet privado accidente, aviación, Jager Aviación
+
+CONTENIDO ALTERADO O SINTÉTICO
+- Sí
+
+AUDIENCIA
+- No es contenido para niños.
+
+PANTALLA FINAL
+- MH370 (largo del 02/01) + Suscribirse.
+
+COMENTARIO FIJADO
+¿Qué crees que pasó primero: la rotura de la cola o la caída? Cuando salga el informe final de la NTSB, volveremos a este caso 👇
+
+VERTICAL DE APOYO (solo 1; se corta del largo, 0 créditos)
+- aviacion_19_aparecio-a-6-km.mp4: 0:00–0:45 del largo.
+- Frase exacta de la portada: «APARECIÓ A 6 KM».
+- Mismo día (05/01): Short a las 19:30 y TikTok/IG a las 21:00 [propuesta].
+
+PUERTAS DE LA CORRECCIÓN DEL 21/12
+- Nombre buscable y conflicto en el título: «Learjet de Florida» + «la cola se rompió en el aire». ✓
+- Miniaturas A/B de 3 palabras o menos y con ideas distintas: la grabadora («NO ESTABA») frente a la tormenta («LE AVISARON»). Ninguna repite el título. ✓
+- Gancho en los 2 primeros segundos con el segundo crítico: la pieza de la cola que se separa, más la frase «Este trozo de la cola apareció a seis kilómetros». ✓
+- Pago antes del 0:30: más de 50.000 pies por minuto, el aviso de tormenta y la grabadora ausente. ✓
+- Reenganche cada 60–90 s: cada capítulo cierra con una frase que abre el siguiente. Cambio de imagen cada 20–30 s. ✓
+- Segundo gancho a mitad: el mayday (3:09). ✓
+- Final que lleva a otro largo: MH370. ✓
+
+COMPARACIÓN CON LOS VÍDEOS DEL MISMO ACCIDENTE (YouTube Data API, desde el 1/11)
+- Captain Steeeve, «New Learjet Crash Evidence Raises Important Questions»: 8,9 M.
+- jeffostroff, «Learjet 60 Palm Beach Crash: Shocking Cause»: 7,4 M.
+- Pilot Debrief: 6,6 M.
+- Todos son anteriores al preliminar y en inglés. En español apenas hay vídeos largos.
+- Nuestro título promete un dato que ellos no tenían. Las miniaturas prometen dos misterios concretos.
+
+POR QUÉ ALGUIEN HARÍA CLIC, SE QUEDARÍA Y SE SUSCRIBIRÍA
+- CLIC: es un caso con demanda masiva (varios vídeos de millones en inglés) y casi sin oferta en español. «La cola se rompió en el aire» es concreto y da miedo. Las miniaturas abren otra puerta: ¿cómo que no estaba la grabadora? ¿Les avisaron y aun así entraron?
+- QUEDARSE: el vídeo es un reloj, minuto a minuto, de 12:32 a 12:49:42, con las frases reales de la radio en texto. La pregunta «¿se rompió y cayó, o cayó y se rompió?» se plantea en la mitad y queda abierta con honestidad.
+- SUSCRIBIRSE: promete volver con el informe final («aquí lo vamos a seguir»). Además, enlaza con el MH370, otro caso sin grabadoras.
+
+LÍMITES
+- No se nombra a pilotos ni a víctimas.
+- No se usa el audio de radio.
+- No se da causa ni culpable.

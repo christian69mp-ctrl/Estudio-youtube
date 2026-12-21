@@ -19,6 +19,8 @@ import tecnica_ja2 as T2
 from estilo_ja import (W, H, F, B6, B6B, BCX, CYAN, MAG, AMB, WHT, GRY, RED, ICE, cl, ease, ease_back, avion_icono)
 
 _base, _pie, _fin = T._base, T._pie, T._fin
+_eb0 = ease_back
+ease_back = lambda x: max(0.0, _eb0(x))   # sin valores negativos (-0.0) que rompan rectángulos
 
 GOLFO = [(-100, 32.5), (-100, 26.0), (-97.4, 26.0), (-97.2, 27.8), (-96.4, 28.4), (-95.0, 29.2), (-93.8, 29.7), (-91.5, 29.5), (-89.6, 29.2),
          (-89.0, 30.3), (-87.6, 30.3), (-85.4, 29.7), (-84.0, 30.1), (-83.0, 29.1), (-82.7, 27.9), (-82.6, 27.4), (-82.0, 26.5), (-81.8, 26.0),
