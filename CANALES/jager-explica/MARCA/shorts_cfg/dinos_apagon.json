@@ -1,0 +1,108 @@
+{
+ "video_dir": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-20_si-los-dinosaurios-no-se-hubieran-extinguido",
+ "bloque": "1",
+ "desde": 83.0,
+ "hasta": 111.9,
+ "salida": "dinosaurios_short2_apagon.mp4",
+ "arreglos": {
+  "Hager": "Jager",
+  "habíanos": "avianos"
+ },
+ "claves": [
+  "impacto",
+  "tsunamis",
+  "sol",
+  "fitoplancton",
+  "luz",
+  "supermercado"
+ ],
+ "portada": {
+  "foto": "fotos/px1017666.jpg",
+  "lineas": [
+   [
+    "SE APAGÓ",
+    "coral",
+    150
+   ],
+   [
+    "LA LUZ",
+    "coral",
+    150
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "t": 0,
+   "foto": "fotos/px1017666.jpg",
+   "rotulos": [
+    [
+     "SE APAGÓ LA LUZ",
+     "coral",
+     105
+    ]
+   ]
+  },
+  {
+   "t": 7.3,
+   "foto": "fotos/px201360.jpg",
+   "rotulos": [
+    [
+     "LO PEOR, DESPUÉS",
+     "amarillo",
+     95
+    ]
+   ]
+  },
+  {
+   "t": 9.3,
+   "foto": "fotos/px194840.jpg",
+   "rotulos": [
+    [
+     "SIN SOL",
+     "tinta",
+     120
+    ]
+   ]
+  },
+  {
+   "t": 16.3,
+   "foto": "fotos/px194840.jpg",
+   "rotulos": [
+    [
+     "CAE EL FITOPLANCTON",
+     "papel",
+     80
+    ]
+   ]
+  },
+  {
+   "t": 22.9,
+   "foto": "fotos/px949913.jpg",
+   "rotulos": [
+    [
+     "EL SÚPER DEL PLANETA",
+     "amarillo",
+     85
+    ]
+   ]
+  }
+ ],
+ "final": [
+  [
+   "LA HISTORIA COMPLETA",
+   "amarillo",
+   70
+  ],
+  [
+   "en el vídeo largo",
+   "papel",
+   80
+  ],
+  [
+   "JAGER EXPLICA",
+   "tinta",
+   70
+  ]
+ ]
+}

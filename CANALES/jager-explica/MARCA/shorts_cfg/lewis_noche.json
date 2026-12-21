@@ -1,0 +1,106 @@
+{
+ "video_dir": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-18_lewisuchus-admixtus",
+ "bloque": "2",
+ "desde": 78.0,
+ "hasta": 100.9,
+ "salida": "lewisuchus_short2_noche.mp4",
+ "arreglos": {
+  "Lewisukus": "Lewisuchus"
+ },
+ "claves": [
+  "corredor",
+  "nocturno",
+  "noche",
+  "oscuridad",
+  "metro"
+ ],
+ "portada": {
+  "foto": "fotos/px10404718.jpg",
+  "lineas": [
+   [
+    "¿VEÍA",
+    "coral",
+    150
+   ],
+   [
+    "DE NOCHE?",
+    "coral",
+    150
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "t": 0,
+   "foto": "fotos/px10404718.jpg",
+   "rotulos": [
+    [
+     "¿VEÍA DE NOCHE?",
+     "coral",
+     105
+    ]
+   ]
+  },
+  {
+   "t": 0.5,
+   "foto": "fotos/px10493808.jpg",
+   "rotulos": [
+    [
+     "MUY CORREDOR",
+     "amarillo",
+     100
+    ]
+   ]
+  },
+  {
+   "t": 10.2,
+   "foto": "fotos/px2616537.jpg",
+   "rotulos": [
+    [
+     "TRIÁSICO · ARGENTINA",
+     "tinta",
+     80
+    ]
+   ]
+  },
+  {
+   "t": 15.0,
+   "foto": "fotos/px10404718.jpg",
+   "rotulos": [
+    [
+     "1 METRO",
+     "amarillo",
+     110
+    ]
+   ]
+  },
+  {
+   "t": 20.5,
+   "foto": "fotos/px1859616.jpg",
+   "rotulos": [
+    [
+     "UN VECINO ASÍ…",
+     "papel",
+     100
+    ]
+   ]
+  }
+ ],
+ "final": [
+  [
+   "LA HISTORIA COMPLETA",
+   "amarillo",
+   70
+  ],
+  [
+   "en el vídeo largo",
+   "papel",
+   80
+  ],
+  [
+   "JAGER EXPLICA",
+   "tinta",
+   70
+  ]
+ ]
+}

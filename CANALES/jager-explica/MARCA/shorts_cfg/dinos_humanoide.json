@@ -1,0 +1,107 @@
+{
+ "video_dir": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-20_si-los-dinosaurios-no-se-hubieran-extinguido",
+ "bloque": "2",
+ "desde": 38.9,
+ "hasta": 88.3,
+ "salida": "dinosaurios_short3_dinosaurioide.mp4",
+ "arreglos": {
+  "stenónicosauro": "Stenonychosaurus",
+  "Seguin": "Séguin"
+ },
+ "claves": [
+  "dinosaurioide",
+  "cerebro",
+  "persona",
+  "especulación",
+  "russell"
+ ],
+ "portada": {
+  "foto": "fotos/px7047962.jpg",
+  "lineas": [
+   [
+    "EL DINO",
+    "amarillo",
+    150
+   ],
+   [
+    "HUMANO",
+    "amarillo",
+    150
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "t": 0,
+   "foto": "fotos/px7047962.jpg",
+   "rotulos": [
+    [
+     "EL DINO HUMANO",
+     "amarillo",
+     105
+    ]
+   ]
+  },
+  {
+   "t": 8.9,
+   "foto": "fotos/px4419505.jpg",
+   "rotulos": [
+    [
+     "CEREBRO GRANDE",
+     "tinta",
+     100
+    ]
+   ]
+  },
+  {
+   "t": 21.5,
+   "foto": "fotos/px7047962.jpg",
+   "rotulos": [
+    [
+     "CAMINABA ERGUIDO",
+     "coral",
+     95
+    ]
+   ]
+  },
+  {
+   "t": 34.2,
+   "foto": "fotos/px447801.jpg",
+   "rotulos": [
+    [
+     "¿CIENCIA O FICCIÓN?",
+     "amarillo",
+     90
+    ]
+   ]
+  },
+  {
+   "t": 46.7,
+   "foto": "fotos/px7462781.jpg",
+   "rotulos": [
+    [
+     "ESPECULACIÓN, NO PREDICCIÓN",
+     "papel",
+     70
+    ]
+   ]
+  }
+ ],
+ "final": [
+  [
+   "LA HISTORIA COMPLETA",
+   "amarillo",
+   70
+  ],
+  [
+   "en el vídeo largo",
+   "papel",
+   80
+  ],
+  [
+   "JAGER EXPLICA",
+   "tinta",
+   70
+  ]
+ ]
+}

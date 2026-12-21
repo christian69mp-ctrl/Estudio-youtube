@@ -100,7 +100,7 @@ def portada():
 
 
 def render():
-    a = os.path.join(SAL, 'tramo.wav')
+    a = os.path.join(SAL, 'tramo_' + cfg['salida'].replace('.mp4', '') + '.wav')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(D0), '-to', str(D1 + 0.25), '-i', os.path.join(VID, 'AUDIO', f"voz_{cfg['bloque']}.mp3"),
                     '-af', f'afade=t=out:st={D1 - D0 - 0.1}:d=0.35', a], check=True)
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', a,

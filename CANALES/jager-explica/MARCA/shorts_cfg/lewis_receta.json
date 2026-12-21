@@ -1,0 +1,106 @@
+{
+ "video_dir": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-18_lewisuchus-admixtus",
+ "bloque": "2",
+ "desde": 4.0,
+ "hasta": 32.0,
+ "salida": "lewisuchus_short3_receta.mp4",
+ "arreglos": {
+  "Lewisukus": "Lewisuchus"
+ },
+ "claves": [
+  "dinosaurios",
+  "receta",
+  "antes",
+  "abuela",
+  "parientes"
+ ],
+ "portada": {
+  "foto": "fotos/px447801.jpg",
+  "lineas": [
+   [
+    "NO LO",
+    "amarillo",
+    150
+   ],
+   [
+    "INVENTARON",
+    "amarillo",
+    150
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "t": 0,
+   "foto": "fotos/px447801.jpg",
+   "rotulos": [
+    [
+     "NO LO INVENTARON",
+     "amarillo",
+     100
+    ]
+   ]
+  },
+  {
+   "t": 7.7,
+   "foto": "fotos/px447801.jpg",
+   "rotulos": [
+    [
+     "APARECIERON ANTES",
+     "coral",
+     90
+    ]
+   ]
+  },
+  {
+   "t": 14.8,
+   "foto": "fotos/px9645835.jpg",
+   "rotulos": [
+    [
+     "SUS PARIENTES",
+     "tinta",
+     100
+    ]
+   ]
+  },
+  {
+   "t": 18.2,
+   "foto": "fotos/px10186546.jpg",
+   "rotulos": [
+    [
+     "LA RECETA DE LA ABUELA",
+     "papel",
+     80
+    ]
+   ]
+  },
+  {
+   "t": 24.6,
+   "foto": "fotos/px447801.jpg",
+   "rotulos": [
+    [
+     "¿DE QUIÉN ERA EL TRUCO?",
+     "coral",
+     75
+    ]
+   ]
+  }
+ ],
+ "final": [
+  [
+   "LA HISTORIA COMPLETA",
+   "amarillo",
+   70
+  ],
+  [
+   "en el vídeo largo",
+   "papel",
+   80
+  ],
+  [
+   "JAGER EXPLICA",
+   "tinta",
+   70
+  ]
+ ]
+}

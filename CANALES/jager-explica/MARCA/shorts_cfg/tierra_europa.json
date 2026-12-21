@@ -1,0 +1,107 @@
+{
+ "video_dir": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-20_si-la-tierra-girara-al-reves",
+ "bloque": "2",
+ "desde": 67.8,
+ "hasta": 92.1,
+ "salida": "tierra_short3_europa.mp4",
+ "arreglos": {
+  "Hager": "Jager"
+ },
+ "claves": [
+  "europa",
+  "siberia",
+  "inviernos",
+  "templada",
+  "motor",
+  "nuestros"
+ ],
+ "portada": {
+  "foto": "fotos/px8449752.jpg",
+  "lineas": [
+   [
+    "EUROPA",
+    "tinta",
+    150
+   ],
+   [
+    "AL REVÉS",
+    "tinta",
+    150
+   ]
+  ]
+ },
+ "escenas": [
+  {
+   "t": 0,
+   "foto": "fotos/px8449752.jpg",
+   "rotulos": [
+    [
+     "EUROPA AL REVÉS",
+     "tinta",
+     105
+    ]
+   ]
+  },
+  {
+   "t": 5.5,
+   "foto": "fotos/px2062433.jpg",
+   "rotulos": [
+    [
+     "SIBERIA",
+     "papel",
+     110
+    ]
+   ]
+  },
+  {
+   "t": 9.7,
+   "foto": "fotos/px6874893.jpg",
+   "rotulos": [
+    [
+     "LA VENTAJA DE EUROPA",
+     "amarillo",
+     80
+    ]
+   ]
+  },
+  {
+   "t": 16.0,
+   "foto": "fotos/px4427437.jpg",
+   "rotulos": [
+    [
+     "EL ATLÁNTICO SIN MOTOR",
+     "coral",
+     75
+    ]
+   ]
+  },
+  {
+   "t": 20.0,
+   "foto": "fotos/px8449752.jpg",
+   "rotulos": [
+    [
+     "¿Y TUS INVIERNOS?",
+     "amarillo",
+     95
+    ]
+   ]
+  }
+ ],
+ "final": [
+  [
+   "LA HISTORIA COMPLETA",
+   "amarillo",
+   70
+  ],
+  [
+   "en el vídeo largo",
+   "papel",
+   80
+  ],
+  [
+   "JAGER EXPLICA",
+   "tinta",
+   70
+  ]
+ ]
+}
