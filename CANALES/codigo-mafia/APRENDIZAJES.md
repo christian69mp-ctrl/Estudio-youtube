@@ -83,3 +83,11 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Limitaciones: un solo Short, 6 h, comparación con un único Short anterior.
 - Nivel: indicio.
 - Acción: (1) cierre abierto en pantalla («LO QUE PASÓ DESPUÉS… / VÍDEO COMPLETO EN EL CANAL») → aplicado a los 6 Shorts pendientes (Redsys, Lágrima, Nemiña: versiones _v2_VIGENTE en Drive, 21/12); (2) comentario fijado = enlace al largo + pregunta sí/no (Jager añade el enlace en cuanto el largo es público).
+
+## A-SHORT-02 (21/12/2026) — Abrir un Short con una negación abstracta retiene la mitad
+- Canal/vídeo: Código Mafia · Short de Vulchan («153 MILLONES sin PISTOLAS ni DROGA…», 21/12 19:10) frente al de Narcopuertos.
+- Evidencia [DATO Jager, alerta 2 h vía Operaciones]: el Short de Vulchan tuvo 44 visualizaciones y retuvo al 29,3 % (se quedaron), frente al 64,3 % del de Narcopuertos. El largo de Vulchan, aún con el empaquetado viejo, tuvo 143 impresiones y un CTR del 1,4 % (Narcopuertos: 4,7 %).
+- Interpretación: una apertura negativa y abstracta («sin pistolas ni droga») no engancha. Funciona mejor abrir con el sujeto, la acción y la consecuencia para el espectador, o con la cifra en contexto.
+- Límite de veracidad: la consecuencia personal tiene que ser cierta. En Vulchan sería «el IVA que pagas en cada repostaje»; «te robaban en cada repostaje» no vale, porque el fraude de IVA perjudica a Hacienda y no cobra de más al cliente.
+- Limitaciones: solo 2 h y un único par de Shorts. Nivel: indicio.
+- Acción: aplicarlo a Maestro, Lágrima, Redsys y Kinahan (títulos y primeras frases de los Shorts).
