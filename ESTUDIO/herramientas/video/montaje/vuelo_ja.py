@@ -144,10 +144,13 @@ def bimotor_sprite(largo=1100, librea=(26, 64, 132), cola=None, flaps=0.0):
     return im
 
 
-LIBREAS = {'a319': ((255, 102, 0), (255, 102, 0)), 'a220': ((40, 70, 60), (46, 120, 90))}
+LIBREAS = {'a319': ((255, 102, 0), (255, 102, 0)), 'a220': ((40, 70, 60), (46, 120, 90)), 'b777': ((30, 50, 110), (30, 50, 110)),
+           'lj60': ((60, 60, 70), (60, 60, 70))}
 SPRITES = {'dc10': lambda: avion_sprite(), 'a319': lambda: bimotor_sprite(librea=(255, 102, 0), cola=(255, 102, 0)),
            'a319_flaps': lambda: bimotor_sprite(librea=(255, 102, 0), cola=(255, 102, 0), flaps=1.0),
-           'a220': lambda: bimotor_sprite(librea=(40, 70, 60), cola=(46, 120, 90))}
+           'a220': lambda: bimotor_sprite(librea=(40, 70, 60), cola=(46, 120, 90)),
+           'b777': lambda: bimotor_sprite(librea=(30, 50, 110), cola=(30, 50, 110)),   # genérico, sin librea real
+           'lj60': lambda: bimotor_sprite(librea=(60, 60, 70), cola=(60, 60, 70))}
 
 
 @lru_cache(None)

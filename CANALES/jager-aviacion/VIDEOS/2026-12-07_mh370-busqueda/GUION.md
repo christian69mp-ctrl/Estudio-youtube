@@ -112,7 +112,7 @@ En julio de 2018, el equipo de investigación de Malasia presentó cuatrocientas
 No encontraron ninguna avería que explicara por sí sola lo ocurrido. No encontraron nada anormal en los pilotos ni en los pasajeros. Y sin las cajas negras, no podían descartar la intervención de un tercero.
 
 [V] Palabra clave «NO ES UN INFORME FINAL».
-Incluso dejaron claro que no era un informe final. Porque la mayor parte del avión, con sus dos grabadoras, sigue en el fondo del mar. Por eso, en este canal, no vamos a señalar a nadie.
+Incluso dejaron claro que no era un informe final. Porque la mayor parte del avión, con sus dos grabadoras, sigue en el fondo del mar. Y en este canal no vamos a señalar a nadie.
 
 [V] Barco Armada 86-05 (material de mar abierto). Ficha «60 DÍAS · 15.000 KM² · 70 MILLONES $ SOLO SI LO ENCUENTRA».
 Por eso se sigue buscando. Ocean Infinity ya volvió entre diciembre de 2025 y enero de 2026, sin encontrarlo. Y el seis de diciembre de 2026, Ocean Infinity volvió al sur del Índico con un barco llamado Armada 86-05. Según el Ministerio de Transporte de Malasia, rastreará unos quince mil kilómetros cuadrados, la zona que considera más probable, durante unos sesenta días en varias fases. El trato sigue siendo el mismo: setenta millones de dólares, solo si lo encuentra.

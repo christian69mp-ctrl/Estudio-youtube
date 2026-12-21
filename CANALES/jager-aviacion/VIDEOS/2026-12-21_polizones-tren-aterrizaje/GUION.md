@@ -120,6 +120,6 @@ Y tú, ¿crees que los aeropuertos podrían evitarlo, o siempre habrá alguien q
 
 ## 7 · Cierre hacia otro largo (7:45–8:10)
 [V] Hueco del tren → cabina de pasajeros con mascarillas de oxígeno cayendo.
-Esa misma falta de oxígeno que deja inconsciente a cualquiera dentro del tren puede ocurrir también en la cabina, con todos los pasajeros a bordo. Pasó en 2005, en un avión que siguió volando solo durante horas, con todos inconscientes. Es la historia del Helios 522, y la tienes aquí.
+Esa misma falta de oxígeno que deja inconsciente a cualquiera dentro del tren puede ocurrir también en la cabina, con todos los pasajeros a bordo. Pasó en 2005, en un avión que siguió volando solo durante horas, con casi todos a bordo inconscientes. Es la historia del Helios 522, y la tienes aquí.
 
 [V] Pantalla final: Helios 522.
