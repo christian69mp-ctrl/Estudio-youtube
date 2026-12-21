@@ -155,3 +155,10 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Camorra: tema y ~1.450 créditos aprobados → producción; paquete en Drive el 23/12.
 - Enero: 2 largos — Alcasec WAYRA 02/01 y Kinahan 05/01; narcolanchas solo si sobran créditos.
 - Prioridad de créditos: Camorra → Aviación (otro canal) → enero. Si se acaban, parar y avisar.
+
+## D-REEMP-2112 (21/12/2026 ~20:00) — Reempaquetado de largos publicados (orden APROBADO_2026-12-21b, Christian vía Operaciones)
+- AK-47: «Se DISFRAZABAN de POLICÍAS para ROBAR a otros NARCOS 🔫» · A/B: «CON UN AK-47» (nueva) vs «3.170 KILOS» (G2).
+- Narcopuertos: «Los NARCOS tenían GENTE DENTRO del PUERTO: 107 detenidos ⚓» · A/B: «GANCHO CIEGO» (G1) vs «5.000 KILOS» (nueva).
+- Vulchan: «Se QUEDABAN el IVA de TU GASOLINA: cae la MAFIA del COMBUSTIBLE ⛽» · A/B: «153 MILLONES» vs «MIRA TU TIQUE» (nuevas).
+- Entregado en Drive (REEMPAQUETADO_21-12.txt + miniaturas R21_* en carpetas 2, 15 y 3). Puntuación vidIQ no hecha: cuenta sin créditos.
+- Sustituye a los títulos/miniaturas anteriores (D-AK47-TIT y paquetes originales). Pendiente: Redsys, Maestro, Camorra, Lágrima, Nemiña antes de su salida.
