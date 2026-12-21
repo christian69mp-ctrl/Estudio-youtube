@@ -237,3 +237,9 @@
   - Temas aprobados: La Maquinista (Código Mafia), el polizón de Abuya y el avión de Copacabana (Aviación). Se mantiene fuera Nacho Vidal, que no estaba en la pregunta por riesgo legal.
 - Exigencia: cada pieza tiene que mejorar los datos del anterior del mismo canal y formato; si no, se cambia el enfoque (MÁQUINA ALTO RENDIMIENTO).
 - Sustituye a: D-ESTUDIO-005, que queda anulada del todo; amplía D-ESTUDIO-032.
+
+## D-ESTUDIO-036 · 21/12/2026 · Christian delega en Operaciones Muse la aprobación de todos los canales
+- Qué: Christian, en el chat Operaciones Muse: «Sí, y asegúrate de que todo tenga contenido viral preparado para lograr el objetivo antes de finalizar el año. Tienes mi orden para aprobar y trabajar con todos los canales».
+- Efecto: Operaciones Muse aprueba directamente las piezas de todos los canales que pasen las puertas de calidad (PROTOCOLO_ENGANCHE). Se mantienen los límites del CLAUDE.md: no se toca lo publicado salvo orden concreta, no se inventan datos y se respeta la veracidad. Los gastos de créditos siguen el orden de prioridad: Camorra → Aviación → Código Mafia → HP → resto.
+- Primer uso: APROBADO_2026-12-21_christian-delega-aprobacion-todos-los-canales.txt. Cubre 34 reels de Oficina (sin el ep34), títulos de Stickman, Maestro, Shorts a las 19:30, Camorra, enero de CM, Aviación y HP, Explica, Archivos y La Ruleta.
+- Amplía: D-ESTUDIO-033.

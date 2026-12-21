@@ -388,3 +388,13 @@ HECHO de Jager: Narcopuertos programado 20/12 19:00 (https://youtu.be/nD5Bm87B--
 - Fichas pixel P02, P11 y P22 en Drive, sin fecha.
 - Pendiente de que Christian confirme aquí: Muse programa los pixel v2 y los capítulos 27–35 de Oficina (para eso hay que reabrir las sesiones de TikTok e IG).
 - Hoy a las 19:00: Vulchan (CM), V06/V06b (Aviación) y Lewisuchus (Explica, con orden ya enviada). Sin HECHO nuevos todavía.
+
+### 21/12/2026 ~19:45 · Christian delega la aprobación de todos los canales (D-ESTUDIO-036)
+- En el buzón: APROBADO_2026-12-21_christian-delega-aprobacion-todos-los-canales.txt. Avisados los 8 chats.
+- Hoy: Vulchan publicado a las 19:00 (verificado con la API). Lewisuchus NO salió: Jager no descargó el MP4 de vidIQ.
+- Siguiente:
+  - Camorra: paquete el 23/12.
+  - Aviación y Código Mafia: producir los largos de enero.
+  - Oficina: medir las 6 primeras piezas.
+  - Vigilar los HECHO y renovar los enlaces de vidIQ antes del 27/12.
+- Bloqueos de Christian: sesiones de TikTok e IG de Oficina, saldo de ElevenLabs y la frase del ep34.
