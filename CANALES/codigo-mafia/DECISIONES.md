@@ -174,3 +174,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Voz (ElevenLabs Santiago, 1.395 créditos) tras la recarga (APROBADO_2026-12-21c). Montaje 3:28, verificado (Whisper 3 puntos, rejilla; vetadas 13 fotos con caras reales, policía extranjera o lugares falsos).
 - Título final (sustituye al de la propuesta): «Un JEFE de la CAMORRA vivía en MARBELLA: así cayó en MADRID 🇮🇹» — referentes Marbella+mafia (210 K, 31 K). Miniaturas A «SU RESTAURANTE», B «23 DETENIDOS» (B anterior «LA MAFIA DE NÁPOLES» tenía 4 palabras).
 - Short 23 s a las 19:30 del 26/12. Todo en Drive «16 · Camorra · sáb 26-12 19h».
+
+## D-WAYRA-LISTO (21/12/2026 ~20:50) — Alcasec WAYRA producido (02/01)
+- Reparto ElevenLabs de Operaciones: ~8.000 créditos (Camorra 1.395 + WAYRA 1.393 = 2.788 usados; quedan ~5.200 para Kinahan y narcolanchas).
+- Continuación del vídeo de Alcasec (no repetición): puerto de Barcelona (fuentes EFE), servidor extranjero, plan frustrado (El Independiente), cripto 3 %, nueva pieza de Tardón. Fuera: «fortuna», madre testaferro, Andaloussi.
+- Título «ALCASEC, desde la CÁRCEL, dentro del PUERTO de BARCELONA: lo que se SABE 💻» · A/B «UN SOLO MÓVIL» vs «EL PLAN FALLÓ». Short 36 s 19:30. Drive «17 · Alcasec WAYRA · sáb 02-01 19h». Enlace MP4 caduca ~28/12 → renovar si Jager no lo descarga antes.
