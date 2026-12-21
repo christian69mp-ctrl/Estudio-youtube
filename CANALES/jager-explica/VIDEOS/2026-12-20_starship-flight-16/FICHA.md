@@ -5,3 +5,12 @@
 - Short: voz Pablo, 270 créditos de ElevenLabs. Esquemas dibujados con el estilo del canal y 3 fotos ilustrativas de Pixabay (ningún transbordador). Script: `VERTICAL/short.py`.
 - 20/12: APROBADO de Christian (a través de Operaciones Muse) para el Short, que sale hoy a las 20:30. El largo se hará después del lanzamiento, con el resultado real.
 - 20/12 23:15 (revisión): según Wikipedia (actualizada), el despegue pasa al NET lunes 21/12 a las 21:00 UTC (22:00 en Madrid). Hoy no ha despegado. El Short sigue valiendo porque no dice el día. Próxima revisión: 21/12 a las 23:15.
+
+## Resultado del despegue · 21/12/2026 (comprobado a las 23:15 Madrid)
+Fuente: Wikipedia en inglés, «Starship flight 16», consultada el 21/12 a las 23:15. Es un artículo de vuelo en curso, que cita a SpaceX, NASASpaceFlight y FlightGlobal; las cifras se comprobarán de nuevo antes de grabar.
+- [HECHO] Despegó el 21/12/2026 a las 21:14:56 UTC (22:14:56 Madrid) desde Starbase, Texas, con el propulsor B23 y la nave Ship 43 (los dos Block 3). El intento del 20/12 se canceló por una fuga de metano en tierra.
+- [HECHO] El propulsor B23 fue atrapado por la torre a T+6:29. En el encendido de aterrizaje, un motor Raptor central no se reencendió (12 de 13) y el propulsor usó uno del anillo intermedio para la captura.
+- [HECHO] La nave entró en órbita y desplegó la carga. Hará unas 15 órbitas; la captura de la nave está PLANEADA para el 22/12 a T+22:32:09, hacia las 19:47 UTC (20:47 Madrid).
+- Si la nave se atrapa, sería la primera vez que las DOS etapas de un lanzador vuelven a la torre para reutilizarse. Hoy es [PENDIENTE].
+- Contexto [HECHO]: en el vuelo 15 (13–14/11/2026) se atrapó por primera vez una nave (Ship 42), pero el propulsor B22 no volvió (le faltaba combustible y se destruyó sobre el golfo de México).
+- Decisión: el guion final se cierra con el resultado de la nave (comprobación el 22/12 a las 21:30 Madrid). Gancho si sale bien: «Por primera vez, un cohete entero vuelve a casa». Si falla, el gancho es el fallo y su porqué.
