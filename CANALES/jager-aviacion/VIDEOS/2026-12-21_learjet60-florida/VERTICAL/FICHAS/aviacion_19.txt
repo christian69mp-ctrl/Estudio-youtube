@@ -1,0 +1,39 @@
+FICHA DE PUBLICACIÓN · VERTICAL DE APOYO (TikTok + Instagram + YouTube Short)
+Proyecto: Jager Aviación — vertical 19 «APARECIÓ A 6 KM» (único vertical de apoyo del largo «Learjet de Florida: la cola se rompió en el aire», martes 05-01-2027)
+Preparado por Claude (chat Jager Aviación) el 21/12/2026. Aprobado por Muse con la delegación de Christian (APROBADO_2026-12-21 y 21c): un solo vertical por largo, sacado del propio largo.
+
+PERFILES
+- TikTok: @jageraviacion
+- Instagram: @jager_aviacion
+- YouTube Short: canal Jager Aviación (@jageraviacion)
+(Mismo archivo para las tres.)
+
+FECHA Y HORA (Europe/Madrid)
+- YouTube Short: martes 05-01-2027 a las 19:30, media hora después del largo (19:00).
+- TikTok e Instagram: martes 05-01-2027 a las 21:00 [propuesta].
+
+ARCHIVOS (en esta carpeta)
+- Vídeo: aviacion_19_aparecio-a-6-km.mp4 · vertical 1080x1920 · ≈0:48 · lleva voz, música, efectos y subtítulos. No añadir subtítulos automáticos ni música de la app.
+- Portada: portada_aviacion_19.jpg. Es el primer fotograma, con la frase exacta «APARECIÓ A 6 KM».
+
+CAPTION TIKTOK E INSTAGRAM (copiar exacto)
+Un trozo de la cola de este avión apareció a seis kilómetros del lugar del accidente. Learjet 60, Florida, 1 de noviembre: lo que dice el informe preliminar de la NTSB, en nuestro canal de YouTube.
+#learjet #aviacion #NTSB #florida
+
+YOUTUBE SHORT
+- Título (copiar exacto): Learjet de Florida: la cola apareció a 6 km #shorts
+- Descripción: Informe preliminar de la NTSB (ERA27MA026): piezas de la cola lejos del impacto, mayday y la grabadora de datos que no estaba. El vídeo completo: [ENLACE DEL LARGO cuando sea público].
+- Vídeo relacionado (enlace del Short): el largo «Learjet de Florida: la cola se rompió en el aire» del martes 05-01-2027.
+- Contenido alterado o sintético: Sí. Audiencia: no es contenido para niños.
+
+AJUSTES
+- La voz está generada con IA: en TikTok, «Contenido generado por IA»; en Instagram, «Hecho con IA».
+- Instagram: «Compartir también en el feed».
+- Comentario fijado (a los 10 minutos): «¿Qué pasó primero: la rotura o la caída? 👇»
+
+PUERTA ANTI-SCROLL
+- Texto del primer fotograma: APARECIÓ A 6 KM (blanco y rojo, a pantalla completa).
+- Primera frase (0–2 s): «Este trozo de la cola de un avión apareció a seis kilómetros del lugar donde se estrelló.»
+- Pregunta abierta: ¿Se rompió en el aire? ¿Y por qué no había grabadora de datos?
+- Cierre: «SIGUIENTE: EL VÍDEO COMPLETO YA EN EL CANAL», que lleva al largo.
+- Hipótesis medible: más visitas al largo desde el Short (fuentes de tráfico) y más del 50 % de los espectadores pasa del segundo 3.

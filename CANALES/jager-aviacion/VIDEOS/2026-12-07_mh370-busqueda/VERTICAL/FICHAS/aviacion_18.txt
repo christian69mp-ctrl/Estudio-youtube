@@ -1,0 +1,39 @@
+FICHA DE PUBLICACIÓN · VERTICAL DE APOYO (TikTok + Instagram + YouTube Short)
+Proyecto: Jager Aviación — vertical 18 «VOLÓ 7 HORAS MÁS» (único vertical de apoyo del largo «MH370: el avión que siguió volando 7 horas», sábado 02-01-2027)
+Preparado por Claude (chat Jager Aviación) el 21/12/2026. Aprobado por Muse con la delegación de Christian (APROBADO_2026-12-21 y 21c): un solo vertical por largo, sacado del propio largo.
+
+PERFILES
+- TikTok: @jageraviacion
+- Instagram: @jager_aviacion
+- YouTube Short: canal Jager Aviación (@jageraviacion)
+(Mismo archivo para las tres.)
+
+FECHA Y HORA (Europe/Madrid)
+- YouTube Short: sábado 02-01-2027 a las 19:30, media hora después del largo (19:00).
+- TikTok e Instagram: sábado 02-01-2027 a las 21:00 [propuesta].
+
+ARCHIVOS (en esta carpeta)
+- Vídeo: aviacion_18_volo-7-horas-mas.mp4 · vertical 1080x1920 · ≈0:45 · lleva voz, música, efectos y subtítulos. No añadir subtítulos automáticos ni música de la app.
+- Portada: portada_aviacion_18.jpg. Es el primer fotograma, con la frase exacta «VOLÓ 7 HORAS MÁS».
+
+CAPTION TIKTOK E INSTAGRAM (copiar exacto)
+Desapareció de los radares con 239 personas a bordo… y siguió volando casi siete horas más. Lo sabemos por un satélite. MH370, la búsqueda vuelve a empezar: la historia completa, en nuestro canal de YouTube.
+#MH370 #aviacion #misterio #malaysiaairlines
+
+YOUTUBE SHORT
+- Título (copiar exacto): MH370: siguió volando 7 horas #shorts
+- Descripción: El MH370 desapareció del radar en 2014, pero un satélite lo «escuchó» casi siete horas más. Sin teorías: lo que se sabe. El vídeo completo: [ENLACE DEL LARGO cuando sea público].
+- Vídeo relacionado (enlace del Short): el largo «MH370: el avión que siguió volando 7 horas» del sábado 02-01-2027.
+- Contenido alterado o sintético: Sí. Audiencia: no es contenido para niños.
+
+AJUSTES
+- La voz está generada con IA: en TikTok, «Contenido generado por IA»; en Instagram, «Hecho con IA».
+- Instagram: «Compartir también en el feed».
+- Comentario fijado (a los 10 minutos): «¿Crees que el MH370 aparecerá algún día? Sí o no 👇»
+
+PUERTA ANTI-SCROLL
+- Texto del primer fotograma: VOLÓ 7 HORAS MÁS (blanco y rojo, a pantalla completa).
+- Primera frase (0–2 s): «Este punto es un Boeing 777 con 239 personas. Y en este segundo deja de decir quién es.»
+- Pregunta abierta: ¿Dónde está, si siguió volando siete horas?
+- Cierre: «SIGUIENTE: EL VÍDEO COMPLETO YA EN EL CANAL», que lleva al largo.
+- Hipótesis medible: más visitas al largo desde el Short (fuentes de tráfico) y más del 50 % de los espectadores pasa del segundo 3.

@@ -1,0 +1,39 @@
+FICHA DE PUBLICACIÓN · VERTICAL DE APOYO (TikTok + Instagram + YouTube Short)
+Proyecto: Jager Aviación — vertical 20 «3 DE CADA 4 MUEREN AQUÍ» (único vertical de apoyo del largo «Polizón en el tren de aterrizaje: 3 de cada 4 mueren», sábado 09-01-2027)
+Preparado por Claude (chat Jager Aviación) el 21/12/2026. Aprobado por Muse con la delegación de Christian (APROBADO_2026-12-21 y 21c): un solo vertical por largo, sacado del propio largo.
+
+PERFILES
+- TikTok: @jageraviacion
+- Instagram: @jager_aviacion
+- YouTube Short: canal Jager Aviación (@jageraviacion)
+(Mismo archivo para las tres.)
+
+FECHA Y HORA (Europe/Madrid)
+- YouTube Short: sábado 09-01-2027 a las 19:30, media hora después del largo (19:00).
+- TikTok e Instagram: sábado 09-01-2027 a las 21:00 [propuesta].
+
+ARCHIVOS (en esta carpeta)
+- Vídeo: aviacion_20_3-de-cada-4-mueren-aqui.mp4 · vertical 1080x1920 · ≈0:47 · lleva voz, música, efectos y subtítulos. No añadir subtítulos automáticos ni música de la app.
+- Portada: portada_aviacion_20.jpg. Es el primer fotograma, con la frase exacta «3 DE CADA 4 MUEREN AQUÍ».
+
+CAPTION TIKTOK E INSTAGRAM (copiar exacto)
+Segundos después de despegar, la rueda se mete en este hueco. Y a veces, ahí dentro, hay alguien. Tres de cada cuatro no sobreviven. Las tres pruebas y los que sí lo lograron, en nuestro canal de YouTube.
+#aviacion #polizon #trendeaterrizaje #avion
+
+YOUTUBE SHORT
+- Título (copiar exacto): Polizón en el tren de aterrizaje: 3 de cada 4 mueren #shorts
+- Descripción: Escondidos en el tren de aterrizaje: aplastados, congelados o caídos. Y algunos sobreviven. Datos de la FAA y casos documentados. El vídeo completo: [ENLACE DEL LARGO cuando sea público].
+- Vídeo relacionado (enlace del Short): el largo «Polizón en el tren de aterrizaje: 3 de cada 4 mueren» del sábado 09-01-2027.
+- Contenido alterado o sintético: Sí. Audiencia: no es contenido para niños.
+
+AJUSTES
+- La voz está generada con IA: en TikTok, «Contenido generado por IA»; en Instagram, «Hecho con IA».
+- Instagram: «Compartir también en el feed».
+- Comentario fijado (a los 10 minutos): «¿Se puede evitar del todo? Sí o no 👇»
+
+PUERTA ANTI-SCROLL
+- Texto del primer fotograma: 3 DE CADA 4 MUEREN AQUÍ (blanco y rojo, a pantalla completa).
+- Primera frase (0–2 s): «Segundos después de despegar, esta rueda se mete aquí dentro. Y a veces, ahí dentro, hay alguien.»
+- Pregunta abierta: ¿Quién sobrevive ahí dentro, y cómo?
+- Cierre: «SIGUIENTE: EL VÍDEO COMPLETO YA EN EL CANAL», que lleva al largo.
+- Hipótesis medible: más visitas al largo desde el Short (fuentes de tráfico) y más del 50 % de los espectadores pasa del segundo 3.
