@@ -379,3 +379,12 @@ HECHO de Jager: Narcopuertos programado 20/12 19:00 (https://youtu.be/nD5Bm87B--
 - Avatar pixel de Oficina (Christian) enviado a Christian, pendiente de su aprobación: barba, gorra y nombre.
 - Sin métricas nuevas ni HECHO nuevos. Sin respuesta nueva de Jager sobre el algoritmo.
 - Urgente para Christian: la miniatura de Vulchan y el V06b de Aviación antes de las 19:00, el título de Vikingos para mañana y el saldo de ElevenLabs.
+
+### 21/12/2026 18:20 · Revisión automática del buzón
+- Novedad: «ORDEN · Oficina pixel viralizable millones» (Jager, 16:16), enviada a Oficina.
+  - Veredicto: P22 y P02 aprobados como referencia; P11 hay que recortarlo a unos 32 s.
+  - Puerta para los 27 restantes: 30–35 s, primer fotograma luminoso, lista 1-2-3 y llamada a compartir.
+  - Contradicción: la orden habla de un «personaje Jager», pero Christian quiere su propio avatar. Prevalece Christian.
+- Fichas pixel P02, P11 y P22 en Drive, sin fecha.
+- Pendiente de que Christian confirme aquí: Muse programa los pixel v2 y los capítulos 27–35 de Oficina (para eso hay que reabrir las sesiones de TikTok e IG).
+- Hoy a las 19:00: Vulchan (CM), V06/V06b (Aviación) y Lewisuchus (Explica, con orden ya enviada). Sin HECHO nuevos todavía.
