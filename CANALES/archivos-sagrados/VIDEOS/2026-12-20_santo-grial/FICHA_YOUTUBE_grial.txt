@@ -1,0 +1,89 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo)
+Proyecto: Archivos Sagrados — Dos Santos Griales en España (Valencia y León)
+Preparada por Claude (chat Archivos Sagrados) el 21/12/2026. APROBADO por delegación de Christian (APROBADO_2026-12-20f, tanda de enero; orden nuevo de Muse del 21/12).
+
+CANAL
+- Archivos Sagrados · @Archivosagrados69
+
+FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
+- Viernes 08-01-2027 a las 19:00 · PROGRAMADO. Su Short sale el mismo día a las 19:15 (carpeta 18).
+
+ARCHIVO DE VÍDEO
+- santo_grial_montaje.mp4 · 16:9, 1920x1080, 5:36, 90 MB. Voz: José Bionada (ElevenLabs).
+- Hay que descargarlo de ENLACE_MP4.txt ANTES DEL 28/12/2026, o pedir que se renueve el enlace.
+
+MINIATURAS — «Probar y comparar»
+- A: grial_A_cual-es.jpg — un cáliz sobre un pergamino, con el texto «¿CUÁL ES?».
+- B: grial_B_valencia-vs-leon.jpg — una copa con una Biblia y pan, con el texto «VALENCIA vs. LEÓN».
+- Son imágenes de recurso: no son los cálices reales.
+
+TÍTULO (copiar exacto)
+SANTO GRIAL: dos ciudades de España dicen tenerlo. ¿Cuál?
+
+DESCRIPCIÓN (copiar exacta)
+No hay un Santo Grial en España: hay dos. El Santo Cáliz de la catedral de Valencia y el cáliz de doña Urraca de San Isidoro de León. Separamos lo que dice el texto, lo que cuenta la tradición y lo que está documentado, y vemos por qué las dos historias acaban mirando hacia Egipto.
+
+00:00 Hay dos
+00:31 Lo que dice el texto
+00:57 La tradición de Valencia
+01:28 1399: lo que está escrito
+01:54 La copa en sí
+02:15 El respaldo de los papas
+02:33 El cáliz de León
+03:15 La muesca
+03:33 Se complica
+04:09 1322: Egipto
+04:46 Historia y tradición
+05:16 ¿Valencia o León?
+
+📜 Suscríbete a Archivos Sagrados.
+
+Fuentes:
+· Santo Cáliz de la Catedral de Valencia (Wikipedia): https://es.wikipedia.org/wiki/Santo_C%C3%A1liz_de_la_Catedral_de_Valencia
+· Holy Chalice (Wikipedia): https://en.wikipedia.org/wiki/Holy_Chalice
+· Chalice of Doña Urraca (Wikipedia): https://en.wikipedia.org/wiki/Chalice_of_Do%C3%B1a_Urraca
+· Martín Lloris y Gómez-Ferrer, Anales Valentinos (2022): https://dialnet.unirioja.es/descarga/articulo/8817608.pdf
+· Zarzo, revista Heritage (2023): https://www.mdpi.com/2571-9408/6/11/377
+· García Sanjuán, Revista de Libros: https://www.revistadelibros.com/resenas/el-grial-de-leon-entre-la-historia-y-la-fantasia
+· Infovaticana, cierre del III Año Jubilar (31/10/2026): https://infovaticana.com/2026/10/31/benavent-clausura-iii-ano-jubilar-santo-caliz-valencia/
+
+Imágenes de vídeo (Pixabay): Garbancitopedricero, Joe_hackney, Leolo212, MixailMixail, OleksandrPidvalnyi, Phoenix_Connection_Brazil, caelan, flutie8211, hermanokn, tarlamu, tommyvideo, ucuzucuyorum. Son imágenes de recurso.
+
+Vídeo divulgativo, con respeto a las dos devociones. Las imágenes son de recurso y no muestran los cálices reales. La voz está generada con inteligencia artificial.
+
+#SantoGrial #Valencia #León
+
+ETIQUETAS (copiar exactas)
+santo grial, santo caliz valencia, caliz de doña urraca, grial de leon, san isidoro leon, catedral de valencia, ultima cena, reliquias, historia de españa, archivos sagrados
+
+CONTENIDO ALTERADO O SINTÉTICO / USO DE IA
+- Sí (voz generada con IA).
+
+AUDIENCIA
+- No, no es contenido creado para niños.
+
+IDIOMA
+- Español (España).
+
+PANTALLA FINAL
+- Vídeo: el largo de la Sábana Santa + botón Suscribirse.
+
+COMENTARIO FIJADO (publicar y fijar a los 10 minutos de que sea público)
+¿Valencia o León? Elige uno 👇
+
+PUERTAS DE CALIDAD
+1. Demanda (YouTube Data API):
+   - «¿Y si el Santo Grial siempre estuvo en León?», 404 K;
+   - «Historiadora Revela la posible Ubicación del Santo Grial», 88 K;
+   - laSexta, «Valencia o León, ¿dónde está el auténtico Santo Grial?», 46 K.
+2. Una sola promesa: el título plantea el conflicto (dos ciudades); las miniaturas lo hacen visible («¿CUÁL ES?» / «VALENCIA vs. LEÓN»).
+3. CTR: frente a los de referencia, lleva el nombre buscable delante, un conflicto entre dos bandos y una pregunta.
+4. Retención:
+   - negación en el segundo 0 («No hay un Santo Grial… Hay dos»);
+   - dato fuerte antes de los 30 s (2014, 550.000 visitantes);
+   - rehooks en 0:57, 2:33 y 3:33;
+   - segundo gancho a mitad (2:33, «la copa equivocada»);
+   - resolución honesta y puente a la Sábana Santa.
+5. Short el mismo día: carpeta 18, a las 19:15.
+6. Verificación: Wikipedia ES/EN, artículos académicos (Anales Valentinos, Heritage, Revista de Libros) y la cifra del arzobispado según Infovaticana. Lo no verificado está fuera del guion (ver INVESTIGACION.md).
+7. Paquete completo.
