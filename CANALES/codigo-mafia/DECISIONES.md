@@ -148,3 +148,10 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Verticales: máximo uno por largo. Lo ya programado no se toca; los Short B que aún NO estén programados (Redsys B, Lágrima B, Nemiña B) se retiran.
 - Alcasec WAYRA (02/01): miniatura cambiada de «DESDE LA CELDA» (repetía la de Alcasec 1, «DESDE SU CELDA») a «ALCASEC, OTRA VEZ». Título: «Hackeó un PUERTO desde la CELDA: Alcasec y la Operación WAYRA 💻». Clic: el nombre propio que mejor ha funcionado en el canal (15.069 vistas) + un puerto. Retención: la nota oficial de Interior va al segundo 0 y la respuesta (cómo, con un móvil) antes del 30. Suscripción: continuación de una historia que el público ya sigue.
 - Kinahan (05/01): miniatura «DETENIDO EN DUBÁI». Clic: «Kinahan» es un nombre buscable en España e Irlanda, y la caída del jefe es el conflicto. Retención: Marbella–Dubái como ruta, rehooks con cada detención. Suscripción: serie de mafias extranjeras en la Costa del Sol (enlaza con Camorra).
+
+## D-APROB-2112 (21/12/2026 ~19:40) — Aprobado por Christian (vía Operaciones, APROBADO_2026-12-21_christian-delega-aprobacion-todos-los-canales)
+- Maestro: título nuevo + G2 principal, A/B G2 vs G1 (aprueba D-PAQ-2112 en esa parte).
+- Short A a las 19:30 del día del largo (Redsys, Camorra, Lágrima, Nemiña) con los v2_VIGENTE y el enlace al largo en el comentario fijado. Short B: no se programa si no lo estaba. Narcopuertos: enlace en el comentario fijado. Sustituye a la hora 13:00 de D-CAL-DIC v4/v5.
+- Camorra: tema y ~1.450 créditos aprobados → producción; paquete en Drive el 23/12.
+- Enero: 2 largos — Alcasec WAYRA 02/01 y Kinahan 05/01; narcolanchas solo si sobran créditos.
+- Prioridad de créditos: Camorra → Aviación (otro canal) → enero. Si se acaban, parar y avisar.

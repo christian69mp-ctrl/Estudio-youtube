@@ -1,5 +1,5 @@
 # GUION v1 — La Camorra en Marbella (CM-I026) · 21/12/2026
-Estado: en guion → pendiente de confirmar tema y créditos (Christian vía Operaciones). Sin voz generada.
+Estado: aprobado 21/12 (D-APROB-2112) → en producción.
 Texto de locución: AUDIO/bloque_1.txt + AUDIO/bloque_2.txt (2.950 caracteres aprox. → ~3:15 · ≈1.450 créditos ElevenLabs).
 
 ## Estructura de retención (puertas 4)
