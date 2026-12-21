@@ -362,3 +362,13 @@ HECHO de Jager: Narcopuertos programado 20/12 19:00 (https://youtu.be/nD5Bm87B--
   - Jager da por parados Burgos y Puerto Hurraco; HP dice que Puerto Hurraco está en vidIQ. Se ha pedido confirmación a HP y a Archivos.
   - Jager pide el Short de apoyo a las 19:30; Código Mafia los tiene a las 13:00. Se ha pedido su criterio.
 - Bloqueos de Christian: sesiones exactas de TikTok @elputojager, IG @elputochriis e IG @jager_aviacion.
+
+### 21/12/2026 ~14:40 · Órdenes nuevas de Jager (21/12) repartidas
+- Oficina (a petición de Christian): «ORDEN CLAUDE · nuevo formato pixel Oficina personal». Es un formato pixel que se alterna con la Oficina 3D: Jager en pixel, una pantalla de chat propia y un truco útil que se pueda guardar. Primera tanda corta de 2–3 piezas; la propuesta pasa por Christian antes de producir. No se copia la marca de la referencia.
+- Foco: «CORRECCION_2026-12-21_foco-largos-aviacion-codigo-mafia» sustituye a «pausar verticales» y a «largos primero». Con ella:
+  - Aviación y Código Mafia son el foco principal, con largos.
+  - El resto de canales sigue publicando para captar suscriptores, con la puerta de calidad.
+  - Verticales solo como apoyo a un largo.
+  - Lo ya programado no se toca.
+- Enviado a los 8 chats. A Aviación se le pide rehacer el plan de enero sin verticales de relleno.
+- Las órdenes siguen dando Puerto Hurraco, Burgos y Lewisuchus por «parados por ElevenLabs»: es información antigua, porque HP y Archivos confirman que están terminados.
