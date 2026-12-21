@@ -163,3 +163,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Entregado en Drive (REEMPAQUETADO_21-12.txt + miniaturas R21_* en carpetas 2, 15 y 3). Puntuación vidIQ no hecha: cuenta sin créditos.
 - Sustituye a los títulos/miniaturas anteriores (D-AK47-TIT y paquetes originales). Pendiente: Redsys, Maestro, Camorra, Lágrima, Nemiña antes de su salida.
 - 21/12 ~20:00 — D-REEMP-2112 v2 (tras comparar con los 5 más vistos de cada tema vía YouTube Data API; vidIQ sin créditos hasta 07/01): Narcopuertos → «5.000 KILOS de COCAÍNA en el PUERTO de BARCELONA: los NARCOS tenían ESTIBADORES ⚓», A/B «GANCHO CIEGO» vs «107 DETENIDOS» (G2); Vulchan → «Se QUEDABAN el IVA de TU GASOLINA: 19 DETENIDOS en la MAFIA del COMBUSTIBLE ⛽»; AK-47 sin cambios. En Drive: REEMPAQUETADO_21-12_v2_VIGENTE.txt. Regla: los referentes prometen cifra + lugar concretos.
+
+## D-CAL-DIC v7 (21/12/2026 ~20:00) — Nemiña al 22/12; Redsys al 28/12 (orden de Operaciones con delegación de Christian)
+- Motivo: demanda real 30 días (YouTube Data API, Operaciones): «Pablo Escobar español»/Sito Miñanco = lo más visto del nicho (102 K, 86 K, 55 K).
+- Nemiña: mar 22/12 19:00, título «El «PABLO ESCOBAR ESPAÑOL» intentó HUIR A NADO: así cayó SITO MIÑANCO 🚤», A/B «LA LUZ DEL MÓVIL» vs «5.581 KILOS»; Short A 19:30; pantalla final al vídeo de Sito (09/12). Ficha FICHA_22-12_VIGENTE.txt (Drive carpeta 13).
+- Ajuste propio sobre la propuesta de Operaciones: su título repetía «luz del móvil» y «5.581», que están en las dos miniaturas → cambiado a «intentó huir a nado» (hecho de la ficha).
+- Redsys: lun 28/12 19:00 (hueco de Nemiña), Short A 19:30. Sustituye a D-CAL-DIC v5/v6 en esas dos fechas.

@@ -1,0 +1,24 @@
+FICHA 22-12 VIGENTE — Nemiña (Código Mafia) · sustituye a cualquier ficha anterior de Nemiña
+Orden: Operaciones Muse 21/12 (delegación de Christian, APROBADO_2026-12-21): «lo que más vistas va a dar y no está quemado».
+
+LARGO
+- Programar: MARTES 22/12/2026 a las 19:00 (Madrid). Redsys pasa al lun 28/12 19:00 (el hueco de Nemiña).
+- Archivo: operacion_nemina_montaje.mp4 (enlace en ENLACE_MP4.txt de esta carpeta; si ha caducado, pedírmelo y lo renuevo).
+- TÍTULO (exacto, 71 caracteres):
+  El «PABLO ESCOBAR ESPAÑOL» intentó HUIR A NADO: así cayó SITO MIÑANCO 🚤
+- MINIATURAS (prueba A/B «Probar y comparar»):
+  A: nemina_G1_luz_del_movil.jpg — «LA LUZ DEL MÓVIL»
+  B: nemina_G2_5581_kilos.jpg — «5.581 KILOS»
+  (ninguna repite el título; por eso el título no lleva ni «luz» ni «5.581»)
+- Por qué este título: el término más buscado del nicho en 30 días es «Pablo Escobar español» (NTN24 «CAE EL ‘PABLO ESCOBAR ESPAÑOL’»: 86 K y 55 K; Noticias Caracol 102 K) [DATO Operaciones/YouTube Data API]. Va entre comillas: es el apodo que usa la prensa, no una afirmación del canal. Conflicto en 1 s: un narco de 71 años huyendo a nado. Hecho de la ficha: se echó al río Miño e intentó huir a nado (Europa Press vía El Progreso, Telecinco, La Región, El Español, 17/12).
+- Descripción, etiquetas, capítulos, lista y ajustes: los de PUBLICACION.md (sin cambios). Añadir a las etiquetas: pablo escobar español.
+- Pantalla final: vídeo «SITO MIÑANCO, detenido OTRA VEZ a los 71…» (09/12) + Suscribirse.
+- Comentario fijado (en cuanto sea público): 71 años, de noche y a nado en el Miño 🚤 Bando A: «a su edad esto ya es historia» · Bando B: «si sigue, es porque el sistema nunca le paró». ¿Con cuál vas? 👇
+
+SHORT (uno solo; el B no se programa)
+- Programar: 22/12 a las 19:30.
+- Archivo: short_A_la_luz_del_movil_v2_VIGENTE.mp4 (portada aparte: portada_short_A_la_luz_del_movil.jpg).
+- Título: Así cayó el «PABLO ESCOBAR ESPAÑOL»: lo DELATÓ la LUZ del MÓVIL #shorts
+- Descripción: De noche, a nado en el Miño, según Europa Press. Vídeo completo 👉 [enlace al largo]. #SitoMiñanco #Galicia #CodigoMafia
+- Vídeo relacionado: el largo de Nemiña.
+- Comentario fijado: Lo que pasó después 👉 [enlace al largo] · ¿Debería estar ya jubilado? Sí o no 👇
