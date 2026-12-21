@@ -142,3 +142,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Maestro: título nuevo «Una TIENDA de COSMÉTICOS escondía LABORATORIOS de ANABOLIZANTES: un MUERTO 💊»; miniatura principal G2 «332.000 PASTILLAS», A/B con G1.
 - Short A: de 13:00 a 19:30 del día del largo (el enlace al largo existe desde el inicio; único dato: Narcopuertos 19:30 = 83 visualizaciones en 6 h). Short B: 13:00 de su día. Sustituiría la hora 13:00 de D-CAL-DIC v4/v5.
 - Camorra: gancho reforzado («Veintitrés detenidos. Y uno de ellos vivía en Marbella…»).
+
+## D-FOCO-2112 (21/12/2026) — Código Mafia, foco principal (orden de Jager vía Operaciones)
+- Aplicado: cada ficha nueva defiende por escrito clic / retención / suscripción. Camorra: hecho (FICHA.md).
+- Verticales: máximo uno por largo. Lo ya programado no se toca; los Short B que aún NO estén programados (Redsys B, Lágrima B, Nemiña B) se retiran.
+- Alcasec WAYRA (02/01): miniatura cambiada de «DESDE LA CELDA» (repetía la de Alcasec 1, «DESDE SU CELDA») a «ALCASEC, OTRA VEZ». Título: «Hackeó un PUERTO desde la CELDA: Alcasec y la Operación WAYRA 💻». Clic: el nombre propio que mejor ha funcionado en el canal (15.069 vistas) + un puerto. Retención: la nota oficial de Interior va al segundo 0 y la respuesta (cómo, con un móvil) antes del 30. Suscripción: continuación de una historia que el público ya sigue.
+- Kinahan (05/01): miniatura «DETENIDO EN DUBÁI». Clic: «Kinahan» es un nombre buscable en España e Irlanda, y la caída del jefe es el conflicto. Retención: Marbella–Dubái como ruta, rehooks con cada detención. Suscripción: serie de mafias extranjeras en la Costa del Sol (enlaza con Camorra).
