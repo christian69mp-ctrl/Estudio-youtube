@@ -7,12 +7,13 @@ PROGRAMACIÓN PROPUESTA: miércoles 23/12/2026 a las 19:00 (Europe/Madrid). Prog
 
 MINIATURAS («Probar y comparar»):
 - A: hurraco_A_no_era_caza.jpg («NO ERA CAZA»: la mentira; canana con cartuchos, foto de Pixabay a sepia)
-- B: hurraco_B_y_las_hermanas.jpg («¿Y LAS HERMANAS?»: el mito; calle de pueblo, foto de Pixabay a sepia; no es Puerto Hurraco)
+- B: hurraco_B_culpables.jpg («¿CULPABLES?»: el mito; calle de pueblo, foto de Pixabay a sepia; no es Puerto Hurraco)
 Criterio (ALERTA 6H): máx. 3 palabras, sin repetir el título, promesas distintas. Sin rostros reales.
+v6 (21/12, tarde): título con el caso delante tras comparar con los más vistos (YouTube Data API): «Historias Innecesarias: Crimen de Puerto Hurraco - La masacre que conmocionó a España» (1,2 M), «PUERTO HURRACO. La Historia Olvidada» (367 K), «PUERTO HURRACO 202 | EL ÚLTIMO GRAN CRIMEN de la ESPAÑA NEGRA» (RTVE, 329 K), «Venganza en puerto hurraco» (246 K). Patrón: el nombre delante y una promesa concreta → «el mito de las hermanas», que es el centro del vídeo.
 Corrección de Jager del 21/12 (Urquijo: CTR 0,9 % con unas 1.200 impresiones, 21 % visto): título = crimen + secreto + pregunta; miniatura con un lugar u objeto, ≤ 3 palabras, sin repetir el título.
 
 TÍTULO (copiar tal cual):
-9 muertos en Puerto Hurraco: ¿quién cargó las escopetas?
+Puerto Hurraco: 9 muertos y el mito de las hermanas
 
 DESCRIPCIÓN (copiar tal cual, desde la línea siguiente hasta «#truecrime»):
 La matanza de Puerto Hurraco (Badajoz, 1990). «Nos vamos de caza». Eso dijeron. 26 de agosto de 1990: en Puerto Hurraco, una aldea de Badajoz, dos hermanos salen de un callejón con escopetas. Nueve muertos y una docena de heridos.

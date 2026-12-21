@@ -3,16 +3,25 @@ Orden: APROBADO_2026-12-21b (Christian vía Operaciones Muse). Lo aplica Jager e
 
 POR QUÉ: unas 1.200 impresiones, CTR 0,9 %, 25 vistas, 21 % visto; el 94 % llega desde sugeridos. YouTube lo enseña, pero no se hace clic.
 
-TÍTULO NUEVO (crimen + secreto + pregunta; el caso delante; 59 caracteres):
-Mataron a los marqueses de Urquijo: ¿quién más estuvo allí?
-Alternativa: Crimen de los Urquijo: la sentencia que habla de «otros»
+TÍTULO NUEVO (v2 tras comparar con los más vistos; caso delante + secreto concreto + pregunta; 58 caracteres):
+Caso Urquijo: ¿por qué el amigo tiró la pistola al pantano?
+(El vídeo lo responde: Anastasio reconoce que se deshizo de la pistola en el pantano de San Juan a petición de Rafi.)
+Alternativa: Caso Urquijo: el amigo que huyó a Brasil y nunca fue juzgado
 (El título actual, «Lo CONDENARON por matar a los MARQUESES... ¿pero estaba SOLO? | Caso Urquijo», se corta en móvil y pone el caso al final.)
 
 MINIATURAS («Probar y comparar», sustituyen a las actuales):
-- A: urquijo_A2_quien_mas.jpg — «¿QUIÉN MÁS?» sobre una mansión de noche (lugar). Promesa: hubo más gente.
+- A: urquijo_A2_estaba_solo.jpg — «¿ESTABA SOLO?» sobre una mansión de noche (lugar). Promesa: hubo más gente (la frase de la sentencia).
 - B: urquijo_B2_el_yerno.jpg — «EL YERNO» sobre un mazo de juez (objeto). Promesa: quién fue condenado y por qué.
 Las dos tienen 3 palabras como mucho y no repiten el título. Son imágenes de Pixabay viradas a sepia: no son la casa real ni las personas reales.
 
-PUNTUACIÓN vidIQ: NO HECHA. La cuenta de vidIQ está sin créditos (cada puntuación cuesta 5). No se ha cobrado nada. En cuanto Christian recargue, se puntúan los títulos (actual, nuevo y alternativo) y las dos miniaturas, y se elige el que más saque.
+COMPARACIÓN GRATUITA (YouTube Data API, 21/12, los más vistos al buscar «crimen marqueses de Urquijo»):
+- 847 K · «Caso Urquijo: El lugar del crimen» (51 min)
+- 517 K · «EXCLUSIVA ENTREVISTA CON JAVIER ANASTASIO, ACUSADO DE SER COAUTOR DEL CRIMEN DE LOS URQUIJO.»
+- 412 K · «El crimen de los marqueses de Urquijo, en "Ratones Coloraos"» (Canal Sur)
+- 176 K · «EL CASO DE LOS MARQUESES DE URQUIJO · MADRID, 1980 · TINTA ROJA CANAL»
+- 98 K · «El Crimen de los Marqueses de Urquijo 🚨 La Noche que Sacudió a la Alta Sociedad Española 🚨»
+Patrón: el nombre del caso va delante y lo que más se ve promete algo concreto (una persona con nombre, el lugar). Por eso la v1 («¿quién más estuvo allí?») pasa a la v2 (el amigo y la pistola).
+
+PUNTUACIÓN vidIQ: NO HECHA (vidIQ a 0 créditos hasta el 07/01; orden de Muse: no usar herramientas de pago). Sustituida por la comparación de arriba.
 
 CONTENIDO: el vídeo (de Pixelido) ya trata la pregunta «¿estaba solo?» (la sentencia: «solo o en compañía de otros»), así que el título nuevo no promete nada que el vídeo no cumpla.
