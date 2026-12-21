@@ -50,3 +50,6 @@ Actualizado: 2026-10-23
   - Animaciones nuevas en tecnica_ja2.py (polizones) y tecnica_ja3.py (MH370).
 - BLOQUEO: ElevenLabs sin créditos (21/12, 19:50). Avisado a Muse.
 - Siguiente paso, cuando haya créditos: voz de polizones, Whisper, escenas.py, montaje, vertical, Drive y vidIQ. Después, lo mismo con MH370.
+- 21/12 (20:10): reempaquetado de Spanair y Erebus entregado en Drive (REEMPAQUETADO_21-12.txt). Learjet 60 Florida: paquete enviado a Muse.
+- Nuevo orden de producción, de Muse con la delegación: MH370 → Learjet → polizones. Air India 171 queda vigilado hasta su informe final.
+- Learjet: hay que contrastar el preliminar de la NTSB antes de la voz (ntsb.gov está bloqueado desde aquí).
