@@ -179,3 +179,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Reparto ElevenLabs de Operaciones: ~8.000 créditos (Camorra 1.395 + WAYRA 1.393 = 2.788 usados; quedan ~5.200 para Kinahan y narcolanchas).
 - Continuación del vídeo de Alcasec (no repetición): puerto de Barcelona (fuentes EFE), servidor extranjero, plan frustrado (El Independiente), cripto 3 %, nueva pieza de Tardón. Fuera: «fortuna», madre testaferro, Andaloussi.
 - Título «ALCASEC, desde la CÁRCEL, dentro del PUERTO de BARCELONA: lo que se SABE 💻» · A/B «UN SOLO MÓVIL» vs «EL PLAN FALLÓ». Short 36 s 19:30. Drive «17 · Alcasec WAYRA · sáb 02-01 19h». Enlace MP4 caduca ~28/12 → renovar si Jager no lo descarga antes.
+
+## D-SHORTS-BC (21/12/2026 ~21:50) — Vuelven 2–3 Shorts por largo (orden de Operaciones con delegación de Christian; sustituye a «máximo 1 por largo» de D-FOCO-2112)
+- Motivo [DATO Operaciones/API]: Alcasec 15.100, Nécora 1.142, Sito 829; resto <100; Short de Narcopuertos 1.206.
+- Pauta: Short A el día del largo a las 19:30; B y C los días siguientes a las 13:00; vídeo relacionado y comentario fijado al largo.
+- Hecho hoy: Nemiña C «Cayó SITO MIÑANCO… y otros 5 fueron a PRISIÓN» (37 s; B 23/12, C 24/12 o 26/12) y WAYRA B (38 s, 03/01) y C (23 s, 04/01). Fichas SHORTS_B_C_VIGENTE_*.txt en Drive (carpetas 13 y 17). Títulos según A-SHORT-02.
+- Pendiente: B/C de Camorra, Lágrima y Redsys (Redsys B y Lágrima B ya existen como v2_VIGENTE).
