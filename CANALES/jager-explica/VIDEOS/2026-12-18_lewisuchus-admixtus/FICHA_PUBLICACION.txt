@@ -1,9 +1,10 @@
+FICHA v3 (21/12/2026). Usar SOLO esta; la v2 y la v1 están obsoletas.
 FICHA DE PUBLICACIÓN · YouTube (vídeo largo) · Jager Explica
 Preparada por Claude (chat Jager Explica), 18/12/2026. Nada se programa sin el «APROBADO» de Christian.
 
 CANAL: JagerExplica (@Jagerexplica)
-FECHA Y HORA (Europe/Madrid): domingo 20/12/2026 a las 19:00. Programado, nunca público al momento.
-ARCHIVO DE VÍDEO: lewisuchus_montaje.mp4 (6:37, 1080p). Christian lo sube en privado a Studio y Jager lo configura.
+FECHA Y HORA (Europe/Madrid): LUNES 21/12/2026 a las 19:00 (v3: sustituye a la fecha del 20/12, que no se cumplió). Programado, nunca público al momento.
+ARCHIVO DE VÍDEO: lewisuchus_montaje.mp4 (6:37, 1080p). Se descarga con el enlace de ENLACE_MP4.txt (vidIQ, válido hasta el 27/12), se sube en privado a Studio y se configura así.
 MINIATURAS («Probar y comparar», las dos):
 - mini_A_no_es_cocodrilo.jpg («NO ES COCODRILO»)
 - mini_B_pariente_oculto.jpg («SU PARIENTE OCULTO»)
