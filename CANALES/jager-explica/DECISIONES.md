@@ -67,3 +67,7 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Título de la Luna: «…, las mareas casi DESAPARECERÍAN 🌙». Lo de las 24 horas solo si una fuente lo respalda.
 - Starship: largo solo si el resultado da un gancho claro (éxito histórico, fallo o primera vez); si no, se queda en el Short.
 - Corrección 21/12: los días de la semana de las fichas estaban mal (27/12 es domingo, 30/12 miércoles, 07/01 jueves). Las fechas no cambian.
+
+## D-SHORTS-2112 · 21/12/2026 · 2–3 Shorts por largo (aprobado vía Operaciones Muse)
+- Cada largo lleva 2–3 Shorts cortados de su propio audio (sin voz nueva), en días distintos, con gancho visual distinto y el largo enlazado.
+- Calendario aprobado: 23/12 y 26/12 (Lewisuchus), 29/12 (Tierra), 02/01 y 04/01 (Dinosaurios), además de los Shorts que ya estaban. Se evitan el 24, el 25 y el 31/12.
