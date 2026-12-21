@@ -120,7 +120,7 @@ def construir(L):
         V_('ja_rotulo', 'Los aeropuertos responden', dur=4.6, p=dict(lineas=[('+ VALLAS', J.CYAN), ('+ CÁMARAS', J.CYAN), ('+ REVISIONES', J.CYAN)], y=280, size=110, stagger=0.8)),
         V_('ja_rotulo', 'Y tú, ¿crees que los aeropuertos', dur=6.0, p=dict(lineas=['¿SE PUEDE EVITAR?', ('EN LOS COMENTARIOS', J.AMB)], y=320, size=110, stagger=1.0)),
         V_('jp_altura', 'Esa misma falta de oxígeno', hasta='Es la historia del Helios', p=dict(crono=True)),
-        V_('ja_final', 'Es la historia del Helios', dur=40, p=dict(destino='HELIOS 522 · EL AVIÓN FANTASMA')),
+        V_('ja_final', 'Es la historia del Helios', dur=40, p=dict(destino='HELIOS 522')),
     ]
     on = t('Y aun así, algunos sobreviven'); abre = t('Enero de dos mil veintidós')
     for e in ev:
