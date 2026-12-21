@@ -421,3 +421,16 @@ HECHO de Jager: Narcopuertos programado 20/12 19:00 (https://youtu.be/nD5Bm87B--
   - Aviación: producción en este orden: MH370, Learjet 60 (nuevo) y polizones.
   - Archivos: el diario del papa Francisco pasa a ser el primer largo de enero (02/01).
 - Reempaquetados con orden a Jager: Urquijo v2, Anillos, AK-47, Narcopuertos y Vulchan. Falta Spanair.
+
+### 21/12/2026 ~20:15 · ElevenLabs recargado y Oficina también en YouTube Jaggerbomb
+- Christian: «empieza con todo, ya he recargado los créditos… sube los reels de oficina también al canal de Jaggerbomb, que es el mío personal. Los shorts también ahí».
+- En el buzón: APROBADO_2026-12-21c_christian-produccion-y-oficina-en-youtube-jaggerbomb.txt.
+- Orden de producción, ya enviada a los chats:
+  1. Camorra (CM)
+  2. MH370, Learjet y polizones (Aviación)
+  3. Alcasec y Kinahan (CM)
+  4. Diario del papa y la tanda de Archivos
+  5. Guardia Urbana y Los Galindos (HP)
+- Oficina: todos los reels salen también como Shorts en YouTube Jaggerbomb. Jager tiene que verificar el @ exacto del canal.
+- Red: www.ntsb.gov y data.ntsb.gov permitidos en el entorno «Predeterminado». Learjet verificado con el preliminar ERA27MA026 (3 correcciones).
+- Calendario CM: Nemiña el 22/12 y Redsys el 28/12. Aviación en enero: MH370 el 02/01, Learjet el 05/01 y polizones el 09/01.
