@@ -6,12 +6,13 @@ VÍDEO: fago_montaje.mp4 (5:46, 1080p; enviado por el chat porque no cabe en Dri
 PROGRAMACIÓN PROPUESTA: domingo 27/12/2026 a las 19:00 (Europe/Madrid). Programado, nunca público al momento.
 
 MINIATURAS («Probar y comparar»):
-- A: fago_A_era_un_vecino.jpg («ERA UN VECINO»: el asesino estaba en el pueblo; valle de montaña de noche, foto de Pixabay a sepia; no es Fago)
-- B: fago_B_dos_pruebas.jpg («DOS PRUEBAS»: qué le condenó; aldea de montaña con nieve, foto de Pixabay; no es Fago)
+- A: fago_A_nunca_llego.jpg («NUNCA LLEGÓ»: el alcalde que no volvió; carretera de montaña de noche, foto de Pixabay a sepia; no es Fago)
+- B: fago_B_dos_pruebas.jpg («DOS PRUEBAS»: qué le condenó; cristales rotos junto a un coche, fotograma de Pixabay a sepia)
+Corrección de Jager del 21/12 (Urquijo: CTR 0,9 % con unas 1.200 impresiones, 21 % visto): título = crimen + secreto + pregunta; miniatura con un lugar u objeto, ≤ 3 palabras, sin repetir el título.
 Criterio (ALERTA 6H de Urquijo, 20/12): máx. 3 palabras, sin repetir el título, A y B con promesas distintas. No se usan rostros: no hay fotos libres de los implicados y no se ponen caras de terceros.
 
 TÍTULO (copiar tal cual):
-Fago: confesó «para que el pueblo descansara»
+Mataron al alcalde de Fago: ¿por qué confesó el vecino?
 
 DESCRIPCIÓN (copiar tal cual, desde la línea siguiente hasta «#truecrime»):
 El crimen de Fago (Huesca, 2007). No fue un desconocido. 12 de enero de 2007: el alcalde de Fago, un pueblo del Pirineo de Huesca con apenas unas decenas de vecinos, vuelve a casa por una carretera de montaña. Nunca llega.

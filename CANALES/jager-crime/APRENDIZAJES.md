@@ -18,3 +18,9 @@ Niveles: hipótesis · indicio · patrón repetido.
 
 ## Hipótesis por probar
 (ninguna)
+
+## AP-HP-01 · 21/12/2026 · Urquijo (largo de Pixelido) a las 24 h
+- Evidencia [DATO JAGER, Studio]: 19 vistas, unas 1.200 impresiones, CTR 0,9 %, 21 % visto; el 94 % llega desde vídeos sugeridos.
+- Interpretación: YouTube sí lo enseña (sugeridos), pero no se hace clic y quien entra se va pronto. Fallan el empaquetado y el arranque, no la distribución.
+- Aplicado: títulos de Puerto Hurraco, Fago y El Arropiero reescritos como crimen + secreto + pregunta; miniaturas con lugar u objeto, ≤ 3 palabras, sin repetir el título; sospechoso antes del 0:30 (en Fago, etiqueta a los 0:28).
+- Limitaciones: un solo vídeo, de otro editor y otro estilo; 1.200 impresiones bastan para leer el CTR, pero 19 vistas no bastan para la retención (umbral de 20). Nivel: indicio.
