@@ -47,3 +47,4 @@ Actualizado: 2026-12-20
 - Sudario de Oviedo: MONTADO (5:31) y en la cola: «19 · Sudario de Oviedo · mar 12-01 19h» y «20 · Short Sudario · ¿MISMA SANGRE? · mar 12-01 19:15». ElevenLabs: 2.639. Total de hoy: 10.535 de los ~12.000 asignados. El Apocalipsis (P98) queda pendiente: necesita ~2.650 y quedan ~1.465.
 - 21/12, 21:20: Sudario APARCADO por orden de Muse. Del estudio de 2026 solo hay metadatos de Crossref, sin resumen. Hay BLOQUEO_NO_PROGRAMAR.txt en las carpetas 19 y 20. Apocalipsis: para después del 12/01.
 - Shorts extra (decisión de Muse del 21/12): 21 papa «OJOS DE FUEGO» 03/01 13h · 22 papa «EL INFIERNO» 04/01 13h · 23 Arca «LO DESMINTIÓ ÉL» 06/01 13h · 24 Grial «LA MUESCA» 09/01 13h. 0 créditos.
+- Shorts 3.º: 25 Arca «3 GRIETAS» 07/01 13h · 26 Grial «¿DE EGIPTO?» 10/01 13h.
