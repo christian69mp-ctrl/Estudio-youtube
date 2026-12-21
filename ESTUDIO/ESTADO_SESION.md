@@ -372,3 +372,10 @@ HECHO de Jager: Narcopuertos programado 20/12 19:00 (https://youtu.be/nD5Bm87B--
   - Lo ya programado no se toca.
 - Enviado a los 8 chats. A Aviación se le pide rehacer el plan de enero sin verticales de relleno.
 - Las órdenes siguen dando Puerto Hurraco, Burgos y Lewisuchus por «parados por ElevenLabs»: es información antigua, porque HP y Archivos confirman que están terminados.
+
+### 21/12/2026 15:20 · Revisión automática del buzón
+- Novedades: las fichas de los 3 Shorts sueltos de Archivos (23, 27 y 30/12). Se deja en el buzón ORDEN_2026-12-21_archivos-3-shorts-sueltos-PENDIENTE-APROBADO.txt, a la espera del aprobado de Christian.
+- Ya hecho en esta sesión: ORDEN_2026-12-21_explica-lewisuchus-y-starship-HOY.txt. Son piezas ya aprobadas que se recolocan hoy: largo a las 19:00, Short de Starship a las 20:30 y Short de Lewisuchus a las 21:15.
+- Avatar pixel de Oficina (Christian) enviado a Christian, pendiente de su aprobación: barba, gorra y nombre.
+- Sin métricas nuevas ni HECHO nuevos. Sin respuesta nueva de Jager sobre el algoritmo.
+- Urgente para Christian: la miniatura de Vulchan y el V06b de Aviación antes de las 19:00, el título de Vikingos para mañana y el saldo de ElevenLabs.
