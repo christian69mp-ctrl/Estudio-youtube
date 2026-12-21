@@ -49,3 +49,4 @@ LIMITACIÓN: atsb.gov.au, skybrary.aero y faa.gov están bloqueados desde este e
 - [HECHO] No hubo heridos en tierra. Restos cayeron sobre una escuela, casas y un coche en Batam.
 - [HECHO] Hubo paradas en tierra, inspecciones y cambios de motor en A380 con Rolls-Royce de Lufthansa y Singapore Airlines.
 - [HECHO] A bordo: 469 personas (440 pasajeros y 29 tripulantes).
+- [HECHO] Cifra de avisos (comprobada el 21/12 a petición de Muse). Wikipedia, sección «Investigation»: «The failure generated more than 80 ECAM alerts, whose treatment took over an hour to complete.» En la sección «Flight crew» se habla de «the 100 … (ECAM) checklists». En el texto no aparecen las cifras 54 ni 58. La página de la ATSB no se puede abrir desde esta sesión. Se mantiene «+80 ALARMAS».
