@@ -1,0 +1,103 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo)
+Proyecto: Jager Aviación — Polizones en el tren de aterrizaje
+Preparado por Claude (chat Jager Aviación) el 21/12/2026. Aprobado por APROBADO_2026-12-21 (Christian delega en Muse).
+ESTADO: BORRADOR. Falta la voz porque ElevenLabs no tiene créditos. Los capítulos y la duración se ajustan después del montaje.
+
+CANAL
+- Jager Aviación · @jageraviacion
+
+FECHA Y HORA (Europe/Madrid)
+- Sábado 02-01-2027 a las 19:00
+
+ARCHIVO DE VÍDEO
+- polizones_montaje.mp4 · 1920x1080 · unos 7 min [PENDIENTE]. Enlace por vidIQ en ENLACE_MP4.txt.
+
+MINIATURAS — «Probar y comparar» (≤ 3 palabras; un objeto grande; dos ideas distintas)
+- A: polizones_A_aqui-dentro.jpg
+  - Imagen: el hueco del tren abierto, enorme, con una silueta neutra encogida en el único rincón libre y la rueda entrando.
+  - Texto: «AQUÍ DENTRO».
+  - Promesa: el lugar imposible.
+- B: polizones_B_11-horas.jpg
+  - Imagen: un termómetro helado gigante a −60 °C y la rueda escarchada.
+  - Texto: «11 HORAS VIVO».
+  - Promesa: el superviviente imposible.
+- Las dos llevan el rótulo «RECREACIÓN» y no usan fotos de víctimas.
+
+TÍTULO (copiar exacto; 51 caracteres; el término de búsqueda va primero)
+Polizón en el tren de aterrizaje: 3 de cada 4 mueren
+
+DESCRIPCIÓN (las 2 primeras líneas llevan el término de búsqueda y los capítulos)
+Polizones en el tren de aterrizaje: por qué casi nadie sobrevive escondido en la rueda de un avión, y los pocos que sí.
+⏱️ 0:00 Abuya, 19/12 · 1:30 El hueco · 3:00 Arriba: −60 °C · 4:30 Londres 2019 · 5:30 11 horas vivo · 7:15 La lista sigue [tiempos PENDIENTES del montaje]
+
+El 19 de diciembre de 2026, en el aeropuerto de Abuya (Nigeria), encontraron a un hombre escondido bajo un avión de Air France. Es el último caso de una lista que empieza en 1947. Según los registros de un investigador de la FAA, unos tres de cada cuatro mueren.
+
+En este vídeo, las tres pruebas que hay que superar ahí dentro: el tren que se recoge al despegar, el frío y la falta de oxígeno a 11.000 metros, y la caída al bajar el tren para aterrizar. También los que sobrevivieron: San José → Maui (2014), Johannesburgo → Ámsterdam (2022, más de 11 horas) y Kabul → Delhi (2025).
+
+⏱️ Capítulos [PENDIENTES]
+0:00 Segundos después de despegar
+1:30 La primera prueba: el hueco
+3:00 La segunda prueba: arriba
+4:30 La tercera prueba: bajar
+5:30 Los que sobrevivieron
+7:15 La lista sigue
+
+Fuentes:
+· FAAN / QNC News (19/12/2026): https://qncnews.com/2026/12/19/faan-confirms-stowaway-found-beneath-air-france-aircraft-at-abuja-airport/
+· FAA CAMI, «Survival at High Altitudes: Wheel-Well Passengers» (1996): https://rosap.ntl.bts.gov/view/dot/57536
+· NPR (2014, Maui): https://www.npr.org/sections/thetwo-way/2014/04/22/305824651/wheel-well-stowaway-was-runaway-kid-with-a-bad-idea
+· NPR (2019, Londres): https://www.npr.org/2019/07/02/737983539/apparent-airplane-stowaway-falls-from-sky-into-london-garden
+· NBC (2022, Ámsterdam): https://www.nbcnews.com/news/world/stowaway-survives-11-hour-flight-south-africa-amsterdam-plane-wheel-rcna13246
+· Business Standard (2025, Delhi): https://www.business-standard.com/india-news/afghan-teen-stowaway-plane-wheel-well-kabul-delhi-flight-125092301105_1.html
+
+Las animaciones son esquemas ilustrativos. La voz está generada con inteligencia artificial.
+
+#aviacion #polizon #trendeaterrizaje #avion
+
+ETIQUETAS
+polizón avión, polizón tren de aterrizaje, polizones avión, tren de aterrizaje, escondido en la rueda de un avión, Air France Abuja, wheel well stowaway, sobrevivir en el tren de aterrizaje, hipoxia, aviación, Jager Aviación
+
+CONTENIDO ALTERADO O SINTÉTICO
+- Sí (voz con IA y recreaciones animadas).
+
+AUDIENCIA
+- No es contenido para niños.
+
+PANTALLA FINAL
+- Helios 522 «el avión fantasma» (largo publicado, también de hipoxia) + Suscribirse.
+
+COMENTARIO FIJADO (a los 10 minutos de hacerse público)
+¿Los aeropuertos podrían evitarlo del todo, o siempre habrá alguien que lo intente? 👇
+
+VERTICAL DE APOYO (solo 1; se corta del propio largo, 0 créditos)
+- aviacion_18_polizon.mp4 · 0:00–0:45 del largo (gancho y tres pruebas) + cierre «SIGUIENTE: el vídeo completo en el canal».
+- Frase exacta de la portada: «3 DE CADA 4 MUEREN AQUÍ».
+- Mismo día, 02/01: Short a las 19:30 y TikTok e Instagram a las 21:00 [propuesta].
+
+PUERTAS DE LA CORRECCIÓN DEL 21/12
+- Nombre buscable y conflicto en el título: «Polizón en el tren de aterrizaje» + «3 de cada 4 mueren». ✓
+- Miniaturas A/B de ≤ 3 palabras, con un objeto grande y dos ideas distintas: el lugar («AQUÍ DENTRO») frente al superviviente («11 HORAS VIVO»). ✓
+- Gancho en los 2 primeros segundos con el segundo crítico: el tren que se recoge tras el despegue, con la frase «Segundos después de despegar, esta rueda se mete aquí dentro». ✓
+- Pago parcial antes del 0:30: las tres pruebas (aplastado, congelado, caída) quedan dichas hacia el 0:25. ✓
+- Reenganches cada 60–90 s: en cada fin de capítulo hay una frase (R) que abre el siguiente. Imagen nueva cada 20–30 s: está marcada en los [V] del guion. ✓
+- Segundo gancho a mitad del vídeo: «11 horas» (Ámsterdam 2022), hacia el 4:30–5:30. ✓
+- Final que lleva a otro largo: Helios 522, unido por la hipoxia. ✓
+
+POR QUÉ ALGUIEN HARÍA CLIC, SE QUEDARÍA Y SE SUSCRIBIRÍA
+- CLIC:
+  - Es una curiosidad universal con miedo físico: casi todo el mundo se ha preguntado si se puede viajar escondido en la rueda.
+  - La cifra del título contesta a medias: casi nadie sobrevive, pero algunos sí. Esa grieta es la que obliga a hacer clic.
+  - Además hay noticia fresca (Abuya, 19/12) y es un término muy buscado («polizón avión»).
+- QUEDARSE:
+  - El vídeo es una carrera de tres pruebas, y el espectador quiere saber si alguien pasa las tres.
+  - El caso de las 11 horas se promete en el 0:20 y no se paga hasta la mitad.
+  - Cada capítulo cierra con el riesgo de la prueba siguiente.
+  - La paradoja de que el frío te salve sostiene el tramo central.
+- SUSCRIBIRSE:
+  - El canal explica con datos lo que la gente solo ve como titular, y lo cuenta con respeto, sin morbo.
+  - La pantalla final engancha con Helios 522, el largo más visto del canal, por el hilo de la hipoxia: el que se queda con este quiere el siguiente.
+
+LÍMITES
+- Sin cuerpos ni fotos de víctimas.
+- Sin instrucciones de acceso.
+- No se nombra a nadie que no hayan nombrado las autoridades.

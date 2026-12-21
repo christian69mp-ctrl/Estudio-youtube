@@ -42,3 +42,8 @@ Fecha: 2026-12-07. Fuentes por buscador (Wikipedia y webs oficiales no accesible
 - [HECHO] El informe de 2018 no halló nada anormal en los antecedentes de los pilotos ni de los pasajeros. Fuente: World of Aviation / Malay Mail (vía buscador).
 - [HECHO] No está claro si Ocean Infinity tiene datos nuevos que justifiquen la zona de 2025–26. Fuente: AP/American Press.
 - [HECHO] Grabadora de voces del MH370: bucle de 2 horas (las voces del momento del giro se habrían borrado); grabadora de datos: al menos 25 horas. Desde el 1/01/2021 (EASA), grabadoras de voces de 25 h en aviones nuevos. Fuentes: [The Star 2014](https://thestar.com.my/news/nation/2014/03/28/cockpit-voice-recorder-wont-help-unravel-mystery), [The Conversation](https://theconversation.com/what-a-black-box-can-tell-us-about-missing-flight-mh370-25330), [SKYbrary](https://skybrary.aero/index.php/Cockpit_Voice_Recorder_(CVR)).
+
+## Actualización (21/12/2026)
+- [HECHO] El 6/12/2026 se reanudó la búsqueda con el Armada 86-05. Zona de 15.000 km², «identificada mediante evaluaciones técnicas como la de mayor probabilidad» (Ministerio de Transporte de Malasia). Unos 60 días intermitentes; alguna fuente dice 55. Sin hallazgo anunciado a 21/12. — https://www.latintimes.com/mh370-search-resumes-ocean-infinity-southern-indian-ocean-602427 · https://www.aerotime.aero/articles/mh370-victims-family-new-search-missing-maylaysia-airlines-aircraft
+- [HECHO] Ocean Infinity lleva 151 días en el mar y más de 140.000 km² cartografiados desde 2018. — Latin Times
+- Críticas a la zona: Richard Godfrey y Vincent Lyne la ponen en duda. No se usan en la locución, porque no aportan hechos nuevos.

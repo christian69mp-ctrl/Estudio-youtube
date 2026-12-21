@@ -1,0 +1,87 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo)
+Proyecto: Jager Aviación — MH370, la búsqueda vuelve a empezar
+Preparado por Claude (chat Jager Aviación) el 21/12/2026. Aprobado (versión de 9 minutos) por APROBADO_2026-12-21 (Christian delega en Muse).
+ESTADO: BORRADOR. Falta la voz porque ElevenLabs no tiene créditos. Antes de generarla hay que actualizar el estado de la búsqueda. Los capítulos se ajustan después del montaje.
+
+CANAL
+- Jager Aviación · @jageraviacion
+
+FECHA Y HORA (Europe/Madrid)
+- Martes 05-01-2027 a las 19:00
+
+ARCHIVO
+- mh370_montaje.mp4 · 1920x1080 · unos 9 min [PENDIENTE] · enlace por vidIQ en ENLACE_MP4.txt
+
+MINIATURAS — «Probar y comparar» (≤ 3 palabras, un objeto grande, ideas distintas)
+- A · mh370_A_desaparece.jpg
+  - Imagen: la pantalla de radar enorme, con la etiqueta «MH370» partida por la mitad, apagándose.
+  - Texto: «SE APAGÓ».
+  - Promesa: el instante en que desaparece.
+- B · mh370_B_aqui.jpg
+  - Imagen: el océano oscuro con una sola línea roja (el 7.º arco) que lo cruza, y un 777 diminuto.
+  - Texto: «¿AQUÍ?».
+  - Promesa: dónde está.
+- Las dos son esquemas rotulados como «RECREACIÓN».
+
+TÍTULO (copiar exacto; 42 caracteres)
+MH370: el avión que siguió volando 7 horas
+
+DESCRIPCIÓN (las 2 primeras líneas llevan el término de búsqueda y los capítulos)
+MH370: qué sabemos de verdad del Boeing 777 de Malaysia Airlines que desapareció en 2014 y por qué se vuelve a buscar (diciembre de 2026).
+⏱️ 0:00 Se apaga · 1:20 Buenas noches · 2:30 El giro · 3:40 El satélite · 5:50 El fondo · 7:20 Otra vez al mar [tiempos PENDIENTES del montaje]
+
+El 8 de marzo de 2014, el vuelo MH370 de Malaysia Airlines desapareció de los radares con 239 personas a bordo. Pero siguió volando casi siete horas más, y lo sabemos porque un satélite lo «escuchó». En este vídeo, sin teorías: lo que vio el radar militar, cómo los saludos al satélite dibujaron el 7.º arco, lo que trajo el mar a las costas de África, lo que concluyó el informe de 2018 y la nueva búsqueda de Ocean Infinity, iniciada el 6 de diciembre de 2026.
+
+⏱️ Capítulos [PENDIENTES]
+0:00 El punto que desaparece
+1:20 Buenas noches
+2:30 El giro
+3:40 El satélite que lo escuchó
+5:10 Buscar en el sitio equivocado
+5:50 El fondo y lo que trajo el mar
+7:20 Sin respuesta y otra vez al mar
+
+Fuentes: Informe de seguridad de Malasia (30/07/2018), ATSB (2015 y 2017), Ministerio de Transporte de Malasia (diciembre de 2026), AP y Al Jazeera. Enlaces en INVESTIGACION.md: se copian aquí al cerrar.
+
+Las animaciones son esquemas ilustrativos. La voz está generada con inteligencia artificial.
+
+#MH370 #MalaysiaAirlines #aviacion
+
+ETIQUETAS
+MH370, vuelo MH370, Malaysia Airlines 370, MH370 búsqueda, Ocean Infinity, avión desaparecido, 7.º arco, Inmarsat, Boeing 777, misterio aviación, Jager Aviación
+
+CONTENIDO ALTERADO O SINTÉTICO
+- Sí
+
+AUDIENCIA
+- No es contenido para niños.
+
+PANTALLA FINAL
+- Helios 522 + Suscribirse.
+
+COMENTARIO FIJADO
+¿Crees que el MH370 aparecerá algún día? Si este barco lo encuentra, lo contaremos aquí 👇
+
+VERTICAL DE APOYO (solo 1; se corta del largo, 0 créditos)
+- aviacion_19_mh370.mp4: el gancho del 0:00 al 0:45 (radar, saludo, siete horas) + «SIGUIENTE: el vídeo completo en el canal».
+- Frase exacta de la portada: «VOLÓ 7 HORAS MÁS».
+- Mismo día, 05/01: Short a las 19:30 y TikTok/IG a las 21:00 [propuesta].
+
+PUERTAS DE LA CORRECCIÓN DEL 21/12
+- Nombre buscable y conflicto en el título: «MH370» va primero, y la paradoja es «siguió volando 7 horas». ✓
+- Miniaturas A/B de ≤ 3 palabras con un objeto grande e ideas distintas: el instante («SE APAGÓ») frente al lugar («¿AQUÍ?»). ✓
+- Gancho en los primeros 2 s con el segundo crítico: la etiqueta del radar que se apaga, con «Este punto es un Boeing 777 con 239 personas. Y en este segundo deja de decir quién es». ✓
+- Pago parcial antes del 0:30: siguió volando siete horas y lo sabemos por un satélite (hacia el 0:20). ✓
+- Reenganche cada 60–90 s: frase (R) al final de cada capítulo. Imagen nueva cada 20–30 s, indicada en [V]. ✓
+- Segundo gancho a mitad del vídeo: «la parte que convierte el MH370 en el misterio más extraño», el satélite (3:40–4:40). ✓
+- Final que lleva a otro largo: Helios 522. ✓
+
+POR QUÉ ALGUIEN HARÍA CLIC, SE QUEDARÍA Y SE SUSCRIBIRÍA
+- CLIC: el MH370 es el misterio de aviación más buscado del mundo, y vuelve a ser noticia por la búsqueda del 6/12. El título da un hecho poco conocido y contraintuitivo: desapareció, pero voló 7 horas más. La miniatura B («¿AQUÍ?») promete la respuesta a dónde está.
+- QUEDARSE: el vídeo avanza como una investigación con datos. La pregunta de cómo se sabe dónde fue, si no decía dónde estaba, se plantea en el 0:20 y se paga en el 4:00 con la analogía del faro. Ninguna pantalla dura más de 3–4 s, y hay un dato verificable en cada capítulo, sin teorías que el espectador ya conoce.
+- SUSCRIBIRSE: es el único sitio que lo cuenta sin especular y que promete volver cuando haya hallazgo («si este barco lo encuentra, lo contaremos aquí»). Es un motivo concreto para suscribirse.
+
+LÍMITES
+- No se nombra a los pilotos.
+- Sin teorías.
+- La despedida por radio se cita en texto y no se dramatiza.
