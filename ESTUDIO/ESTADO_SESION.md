@@ -449,3 +449,19 @@ Reparto asignado:
 
 - El bloque 2 de la voz de Guardia Urbana lo bloquea el control de permisos de la sesión de HP. Christian tiene que aprobarlo en ese chat.
 - El conector de ElevenLabs no deja ver el saldo: hay que reconectarlo con más permisos.
+
+### 21/12/2026 21:20 · Revisión automática del buzón y avance de producción
+- Jager está activo. HECHO de Vulchan: comentario fijado en el largo y Short publicado a las 19:10 (https://youtube.com/shorts/GI72zewI6aQ). Aún no consta: Lewisuchus (pasa al 22/12) ni el reempaquetado de Anillos.
+- Producción terminada hoy (en Drive, con su orden u aviso en el buzón):
+  - CM: Camorra (26/12) y Alcasec WAYRA (02/01).
+  - Archivos: papa (02/01), Arca (05/01) y Grial (08/01).
+  - Sudario (12/01): BLOQUEADO. Del estudio solo se ha verificado el título (Crossref); hace falta leer el resumen en ScienceDirect.
+  - Aviación: MH370, Learjet y polizones, en render.
+- Reempaquetados con orden enviada: 6 de 6 (Urquijo v2, Anillos, AK-47, Narcopuertos, Vulchan y Spanair). Erebus, Burgos, Vikingos y Nemiña, con el empaquetado revisado antes de salir mañana.
+- CADUCIDAD: los enlaces de vidIQ de Camorra, WAYRA, papa, Arca y Grial caducan hacia el 28/12. Jager tiene que descargarlos antes.
+- Créditos ElevenLabs (de 60.000):
+  - Aviación: ~12.000.
+  - Archivos: 10.535.
+  - CM: 2.788.
+  - HP: 2.577 (3 bloques frenados por permisos en su chat).
+  - Oficina (jardín de Peter): ~2.460.
