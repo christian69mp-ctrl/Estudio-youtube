@@ -4,7 +4,7 @@ def get(p,**k): return json.load(urllib.request.urlopen(B+p+"?"+urllib.parse.url
 seed="Yr1eUTyzGmg,0b94IN5ooK8,yT3kSUmDXvA,70rBC21ZM8c,yvmPei7E2Es"
 chs={i["snippet"]["channelId"] for i in get("videos",part="snippet",id=seed)["items"]}
 # archivos: search channel
-for q in ["Archivos Sagrados"]:
+for q in []:  # Archivos Sagrados: añadir su channelId cuando se conozca
     r=get("search",part="snippet",type="channel",q=q,maxResults=3)
     for i in r["items"]: 
         if "rchivo" in i["snippet"]["title"]: chs.add(i["snippet"]["channelId"])

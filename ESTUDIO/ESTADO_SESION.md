@@ -465,3 +465,15 @@ Reparto asignado:
   - CM: 2.788.
   - HP: 2.577 (3 bloques frenados por permisos en su chat).
   - Oficina (jardín de Peter): ~2.460.
+
+### 21/12/2026 ~21:40 · Foto de vistas reales (YouTube Data API, ESTUDIO/scripts/vistas_canales.py)
+- Shorts:
+  - Stickman: entre 1.189 y 1.436 cada uno (7 seguidos).
+  - CM: Narcopuertos, 1.206.
+  - Aviación (otoño): entre 1.787 y 2.296.
+  - HP: 1.169.
+- Largos:
+  - Solo despegan con un nombre muy buscado: Alcasec 15.100, Nécora 1.142, Sito 829.
+  - El resto, entre 0 y 90 (Spanair 90, Anillos 68, Urquijo 25, Vulchan 8).
+- [INTERPRETACIÓN] Los Shorts dan alcance constante; los largos dependen del nombre y del empaquetado.
+- Decisión (delegación D-036/037): cada largo lleva 2 o 3 Shorts de apoyo, cortados del propio largo, en días distintos, en lugar de uno solo. Es el patrón de Stickman.
