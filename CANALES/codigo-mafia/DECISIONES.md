@@ -169,3 +169,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Nemiña: mar 22/12 19:00, título «El «PABLO ESCOBAR ESPAÑOL» intentó HUIR A NADO: así cayó SITO MIÑANCO 🚤», A/B «LA LUZ DEL MÓVIL» vs «5.581 KILOS»; Short A 19:30; pantalla final al vídeo de Sito (09/12). Ficha FICHA_22-12_VIGENTE.txt (Drive carpeta 13).
 - Ajuste propio sobre la propuesta de Operaciones: su título repetía «luz del móvil» y «5.581», que están en las dos miniaturas → cambiado a «intentó huir a nado» (hecho de la ficha).
 - Redsys: lun 28/12 19:00 (hueco de Nemiña), Short A 19:30. Sustituye a D-CAL-DIC v5/v6 en esas dos fechas.
+
+## D-CAMORRA-LISTO (21/12/2026 ~20:35) — Camorra producida y entregada
+- Voz (ElevenLabs Santiago, 1.395 créditos) tras la recarga (APROBADO_2026-12-21c). Montaje 3:28, verificado (Whisper 3 puntos, rejilla; vetadas 13 fotos con caras reales, policía extranjera o lugares falsos).
+- Título final (sustituye al de la propuesta): «Un JEFE de la CAMORRA vivía en MARBELLA: así cayó en MADRID 🇮🇹» — referentes Marbella+mafia (210 K, 31 K). Miniaturas A «SU RESTAURANTE», B «23 DETENIDOS» (B anterior «LA MAFIA DE NÁPOLES» tenía 4 palabras).
+- Short 23 s a las 19:30 del 26/12. Todo en Drive «16 · Camorra · sáb 26-12 19h».
