@@ -408,3 +408,16 @@ HECHO de Jager: Narcopuertos programado 20/12 19:00 (https://youtu.be/nD5Bm87B--
   - Lewisuchus sin publicar.
   - ep34 pendiente de que Christian lo confirme aquí.
 - URGENTE en el buzón: Vikingos cambia de título antes de programarse.
+
+### 21/12/2026 ~20:30 · Christian: «lo que más vistas va a dar y lo que no está quemado»
+- Demanda de los últimos 30 días (YouTube Data API, búsquedas en español; script en el scratchpad, trend.py):
+  - CM: Sito Miñanco, «Pablo Escobar español», entre 55 K y 102 K. Alcasec, 6 K.
+  - Aviación: Learjet 60 (NTSB), entre 1,3 M y 3,6 M en inglés y 812 K en español. MH370 reabierto, 1,03 M. Air India 171, 589 K.
+  - Archivos: diario del papa Francisco, entre 179 K y 2,29 M. Vaticano, hasta 788 K.
+  - Explica: el formato «¿Qué pasaría si…?» da entre 1 y 3 M (valida los «¿Y si…?»).
+  - HP: el true crime español reciente da menos de 4 K. Los casos de siempre funcionan mejor.
+- Decisiones (D-ESTUDIO-036):
+  - CM: Nemiña sube al 22/12 con reempaquetado «Pablo Escobar español» y Redsys pasa al 28/12. Pendiente: ficha del chat antes de las 12:00 del 22/12.
+  - Aviación: producción en este orden: MH370, Learjet 60 (nuevo) y polizones.
+  - Archivos: el diario del papa Francisco pasa a ser el primer largo de enero (02/01).
+- Reempaquetados con orden a Jager: Urquijo v2, Anillos, AK-47, Narcopuertos y Vulchan. Falta Spanair.
