@@ -44,3 +44,39 @@ En español, según Muse, solo «Nueva Información sobre el Accidente del Learj
 1. La cola se rompió en el aire.
 2. Les avisaron de la tormenta.
 3. No había grabadora de datos, porque la habían quitado.
+
+## CONTRASTE CON EL PDF OFICIAL (21/12, 20:10) — esta sección MANDA sobre todo lo anterior
+Fuente: NTSB, informe preliminar ERA27MA026 (copia en esta carpeta: NTSB_ERA27MA026_preliminar.pdf). https://www.ntsb.gov/investigations/Documents/ERA27MA026-preliminary-report.pdf
+
+- [HECHO] Accidente el 1/11/2026 hacia las 12:50 (hora del este). Learjet 60 N722BD, de Aurora Aviation (Upper Jets). Vuelo Part 135 a demanda, con plan IFR, de Austin (AUS) a North Eleuthera (MYEH). 9 muertos (2 tripulantes y 7 pasajeros) y 2 heridos leves en tierra.
+- [HECHO] Hacia las 12:15, a unas 70 millas al OSO de Clearwater, el comandante pide un desvío.
+- [HECHO] Hacia las 12:32, cerca de Fort Myers Beach, el copiloto pide ir directo a Freeport. El controlador lo aprueba y avisa: «that turn to Freeport looks pretty nasty». Les habla de zonas de precipitación de moderada a extrema, 25 millas por delante, con unas 100 millas de diámetro. Respuesta del copiloto: «we're going to look at it».
+- [HECHO] A las 12:36, de FL410 a FL350. A las 12:39:38, el comandante pide desviarse 20° a la izquierda por el tiempo.
+- [HECHO] Hacia las 12:40, a unas 63 NM al OSO de West Palm Beach: precipitación de moderada a fuerte en las 70 millas siguientes.
+- [HECHO] A las 12:44:09, a unos FL350: «we are picking up some ice over here». Temperatura de −46 °C, hielo «light clear». Sobre el hielo dicen que lo están «managing it with our systems».
+- [HECHO] A las 12:46:09, el comandante informa de turbulencia moderada, «gaining plus minus three hundred [feet]». Pregunta si es mejor bajar. El controlador pregunta a otro vuelo, que no contesta.
+- [HECHO] A las 12:46:43, directo a Freeport.
+- [HECHO] A las 12:47:09: «light clear ice that is manageable and moderate turbulence», desviaciones de altitud de 600 a 700 pies y −47 °C.
+- [HECHO] A las 12:48:00: «now we're picking up precipitation». Piden subir a FL370 y se lo autorizan.
+- [HECHO] A las 12:48:29: «…we're descending eight thousand mayday mayday we're descending ten thousand feet per minute».
+- [HECHO] A las 12:48:39: velocidad excesiva (overspeed) y 20.000 pies por minuto.
+- [HECHO] A las 12:49:03: alabeo de 60°. Último comentario del copiloto, 19 s después.
+- [HECHO] Último dato ADS-B a las 12:49:42: 325 pies de altitud geométrica y un descenso calculado de más de 50.000 pies por minuto.
+- [HECHO] Los vídeos del descenso coinciden con el ADS-B: picado pronunciado, morro abajo y a gran velocidad.
+- [HECHO] Impacto en una acera y un carril de una carretera, en zona urbana. Cráter de unos 19 × 15 pies. Rumbo magnético de 011° en el impacto.
+- [HECHO] Piezas lejos del impacto:
+  - dos trozos del timón de profundidad izquierdo a unas 1,3 millas terrestres al NNE;
+  - un tercer trozo a 3,8 millas al NNO;
+  - piel de la aleta delta (ventral) derecha a 4,2 millas al NO;
+  - piel de alerón y otras piezas de piel.
+  - El preliminar NO dice cuándo se separaron. Que fuera antes del impacto lo dijo Tom Chapman (NTSB) el 3/11, según la prensa recogida en Wikipedia: **en la locución se le atribuye**.
+- [HECHO] El avión salió de fábrica con FDR y CVR. Según los registros de mantenimiento, el FDR, que no era obligatorio para este vuelo, **ya no estaba instalado**. El preliminar NO dice quién lo quitó, ni cuándo, ni por qué.
+- [HECHO] La CVR se recuperó del cráter con los circuitos internos dañados; se está reparando.
+- [HECHO] Meteo en KDJT (a 3,2 NM) a las 12:53: condiciones instrumentales, viento de 16 nudos con rachas de 28, techo cubierto a 6.000 pies.
+
+CORRECCIONES a lo de arriba:
+1. «Alguien lo había quitado porque la FAA no lo exigía» → **«ya no estaba instalado; no era obligatorio para este vuelo»**, sin culpables ni motivos.
+2. El dato de 35.250 a 8.750 pies en un minuto (FAA, vía Wikipedia) no está en el preliminar. **Se elimina.**
+3. Turbulencia de unos 700 pies: el preliminar dice de 600 a 700 pies, y antes ±300.
+4. Mayday a las 12:48:29: confirmado. La «última transmisión unos 35 s después» queda como 12:49:03 más 19 s, es decir, unos 53 s después del mayday.
+5. Miniatura A: «SIN CAJA NEGRA» es inexacto, porque sí había grabadora de voces (CVR). Se cambia a **«NO ESTABA»** (el hueco del FDR vacío).

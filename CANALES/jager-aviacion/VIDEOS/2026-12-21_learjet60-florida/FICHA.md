@@ -10,7 +10,7 @@
   - Término de búsqueda primero.
   - Conflicto en 1 s: una rotura en vuelo.
   - Es un dato del informe preliminar que los vídeos en inglés publicados en noviembre no tenían.
-- **Miniatura A · «SIN CAJA NEGRA»** (learjet_A_sin-caja-negra.jpg): el hueco vacío de la grabadora de datos y la grabadora naranja aparte. Promesa: la habían quitado y no habrá datos de vuelo.
+- **Miniatura A · «NO ESTABA»** (learjet_A_no-estaba.jpg): el hueco vacío de la grabadora de datos. Según el preliminar, el FDR ya no estaba instalado; no era obligatorio. Sustituye a «SIN CAJA NEGRA», que era inexacta porque sí había grabadora de voces.
 - **Miniatura B · «LE AVISARON»** (learjet_B_le-avisaron.jpg): un radar meteorológico con el jet entrando en la celda roja. Promesa: los controladores avisaron de la tormenta.
 - Título, A y B prometen cosas distintas y no se repiten.
 - Las dos miniaturas son recreaciones, sin fotos de víctimas ni del accidente.
@@ -25,10 +25,10 @@
 
 - Todos prometen «evidencia nueva», «detalles nuevos» o una causa. Casi todos son de noviembre, de antes del preliminar del 16/12.
 - En español apenas hay vídeos largos (según Muse, Sergio Hidal tiene 812 k).
-- Nuestro ángulo: lo que el preliminar ya confirma (la cola se rompió en vuelo, el aviso de tormenta, la grabadora de datos retirada), sin inventar la causa.
+- Nuestro ángulo: lo que el preliminar ya confirma (las piezas de la cola lejos del impacto, el aviso de tormenta y que la grabadora de datos ya no estaba instalada), sin inventar la causa.
 
 ## Estructura prevista (puertas del 21/12)
-- **0:00, gancho:** la animación de la cola que se separa a 35.000 pies, con la frase «La cola de este avión se rompió en el aire. Y nadie sabrá nunca cómo voló sus últimos segundos: le habían quitado la caja negra».
+- **0:00, gancho:** la animación de la cola que se separa a 35.000 pies, con la frase «Partes de la cola de este avión aparecieron a kilómetros del impacto. Y su grabadora de datos ni siquiera estaba a bordo».
 - **Antes del 0:30, pago parcial:** 9 muertos, un descenso de más de 50.000 pies por minuto según el cálculo de la NTSB, y la tormenta de la que les avisaron.
 - **Capítulos:**
   1. Austin–Bahamas.
@@ -40,11 +40,7 @@
   7. Qué puede romper un avión en el aire (mecanismos generales, sin dar la causa).
 - **Final:** lleva al largo de MH370, porque allí tampoco hay grabadoras.
 
-## Pendientes antes de la voz
-- Contrastar con el PDF de la NTSB (no accesible desde aquí):
-  - redacción exacta de los avisos de los controladores;
-  - de dónde sale la cifra de 50.000 pies por minuto;
-  - las piezas que se separaron;
-  - la grabadora de datos retirada.
-- Los nombres de pilotos y víctimas no se dicen.
-- El audio de radio que circula no se usa.
+## Verificación (21/12)
+- HECHO: contrastado con el PDF oficial de la NTSB (copia en esta carpeta). Correcciones en INVESTIGACION.md, sección «CONTRASTE».
+- Que la cola se separase ANTES del impacto se atribuye a Tom Chapman (NTSB, 3/11). El preliminar solo da dónde aparecieron las piezas.
+- Los nombres de pilotos y víctimas no se dicen. El audio de radio no se usa: las frases se citan en texto, desde el preliminar.

@@ -85,7 +85,7 @@ if __name__ == '__main__' and sys.argv[1] == 'reempaquetado':
 
 
 def learjet(out):
-    """Learjet 60 Florida (21/12): A «SIN CAJA NEGRA» (FDR retirado) · B «LE AVISARON» (tormenta en el radar)."""
+    """Learjet 60 Florida (21/12): A «NO ESTABA» (FDR no instalado) · B «LE AVISARON» (tormenta en el radar)."""
     import random
     from estilo_ja import avion_icono
     im = Image.new('RGB', (W, H), (8, 20, 34)); d = ImageDraw.Draw(im, 'RGBA')
@@ -105,8 +105,8 @@ def learjet(out):
     for j in range(4):
         d.rectangle([bx + 60 + j * 120, by + 320, bx + 120 + j * 120, by + 350], fill=(250, 230, 60))
     MJ.flecha(d, (1180, 980), (1000, 820))
-    MJ.texto(im, 'SIN CAJA', 'NEGRA', (255, 64, 64), size=180)
-    MJ.rec(im); _guardar(im, out, 'learjet_A_sin-caja-negra.jpg')
+    MJ.texto(im, 'NO', 'ESTABA', (255, 64, 64), size=200)
+    MJ.rec(im); _guardar(im, out, 'learjet_A_no-estaba.jpg')
     # B: radar meteorológico
     im = Image.new('RGB', (W, H), (6, 14, 12)); d = ImageDraw.Draw(im, 'RGBA')
     cx, cy = W / 2, 1100
