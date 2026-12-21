@@ -1,9 +1,7 @@
-REEMPAQUETADO 21/12 — AK-47 (https://youtu.be/mExIu9WNih0) · orden APROBADO_2026-12-21b (Christian)
+REEMPAQUETADO 21/12 (VIGENTE, revisado con referentes) — AK-47 (https://youtu.be/mExIu9WNih0)
 TÍTULO NUEVO (exacto):
 Se DISFRAZABAN de POLICÍAS para ROBAR a otros NARCOS 🔫
-MINIATURAS (prueba A/B, «Probar y comparar»):
-A: R21_A_con_un_ak47.jpg — «CON UN AK-47» (objeto grande: el fusil)
-B: R21_B_ak47_G2_3170_kilos.jpg — «3.170 KILOS» (bodegón con fusil, chaleco y fardos)
-Por qué: el título cuenta el conflicto en 1 s (narcos robando a narcos disfrazados de policía, «según la investigación»); las miniaturas no repiten ninguna palabra del título.
-Puntuación vidIQ: NO HECHA (cuenta de vidIQ sin créditos el 21/12). Comparación con Alcasec/Spider pendiente.
-Sustituye a: «Falsos POLICÍAS con un AK-47: 3.170 KILOS y 9 en PRISIÓN 🚔».
+MINIATURAS (prueba A/B):
+A: R21_A_con_un_ak47.jpg — «CON UN AK-47» (el fusil)
+B: R21_B_ak47_G2_3170_kilos.jpg — «3.170 KILOS» (bodegón)
+Referentes: Operación Alfa «Detenido en GRANADA el último fugitivo de la banda que robaba droga a otros narcos» (14.588 vistas); Narco España «La lucha contra la corrupción en la policía: El caso del jefe antidroga de Valladolid» (80.810). El ángulo «robaban a otros narcos» es el mismo que el referente; el nuestro añade el disfraz de policía (más conflicto). Se mantiene.
