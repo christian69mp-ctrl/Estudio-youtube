@@ -243,3 +243,12 @@
 - Efecto: Operaciones Muse aprueba directamente las piezas de todos los canales que pasen las puertas de calidad (PROTOCOLO_ENGANCHE). Se mantienen los límites del CLAUDE.md: no se toca lo publicado salvo orden concreta, no se inventan datos y se respeta la veracidad. Los gastos de créditos siguen el orden de prioridad: Camorra → Aviación → Código Mafia → HP → resto.
 - Primer uso: APROBADO_2026-12-21_christian-delega-aprobacion-todos-los-canales.txt. Cubre 34 reels de Oficina (sin el ep34), títulos de Stickman, Maestro, Shorts a las 19:30, Camorra, enero de CM, Aviación y HP, Explica, Archivos y La Ruleta.
 - Amplía: D-ESTUDIO-033.
+
+## D-ESTUDIO-037 · 21/12/2026 · Los largos son la prioridad: rehacer el empaquetado de los publicados y puntuar antes de publicar
+- Qué: Christian: «Los largos hay que viralizarlos, son lo más importante» y «sí, cámbialo y ajústalo para los siguientes».
+- Datos (API de YouTube, 21/12 ~19:45): los Shorts tienen entre 1.206 y 1.396 vistas; los largos, entre 4 y 90. Spanair: unas 1.800 impresiones con un 2,6 % de CTR. Urquijo: unas 1.200 con un 0,9 %. Anillos: unas 1.100 con un 1,8 %. [INTERPRETACIÓN] El fallo principal es el clic, no la exposición.
+- Decisión:
+  - Se rehacen el título y las miniaturas A/B de 6 largos ya publicados: Spanair, Urquijo, Anillos, AK-47, Narcopuertos y Vulchan (APROBADO_2026-12-21b).
+  - Desde ahora, ningún largo sale sin título y miniaturas puntuados con vidIQ frente a referentes del mismo tema.
+  - Los Shorts se cortan del largo y empujan hacia él: vídeo relacionado, comentario fijado y final abierto.
+- No sustituye ninguna decisión anterior; amplía PROTOCOLO_ENGANCHE.

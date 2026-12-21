@@ -398,3 +398,13 @@ HECHO de Jager: Narcopuertos programado 20/12 19:00 (https://youtu.be/nD5Bm87B--
   - Oficina: medir las 6 primeras piezas.
   - Vigilar los HECHO y renovar los enlaces de vidIQ antes del 27/12.
 - Bloqueos de Christian: sesiones de TikTok e IG de Oficina, saldo de ElevenLabs y la frase del ep34.
+
+### 21/12/2026 ~20:00 · Christian: «los largos son lo más importante» (D-ESTUDIO-037)
+- Buzón: APROBADO_2026-12-21b_christian-reempaquetar-6-largos-publicados.txt. CM, Aviación, HP y Explica preparan REEMPAQUETADO_21-12.txt con título y miniaturas nuevos, puntuados con vidIQ.
+- Norma nueva para los largos que vienen: puntuar con vidIQ antes de que salgan. Avisados Stickman (Vikingos mañana) y Archivos (Burgos mañana).
+- Bloqueos:
+  - ElevenLabs sin créditos: Camorra y los largos de enero de Aviación, CM y HP, parados.
+  - Sesiones de TikTok e IG de Oficina.
+  - Lewisuchus sin publicar.
+  - ep34 pendiente de que Christian lo confirme aquí.
+- URGENTE en el buzón: Vikingos cambia de título antes de programarse.
