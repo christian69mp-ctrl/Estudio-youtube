@@ -82,3 +82,47 @@ def reempaquetado(out_spanair, out_erebus):
 
 if __name__ == '__main__' and sys.argv[1] == 'reempaquetado':
     reempaquetado(sys.argv[2], sys.argv[3])
+
+
+def learjet(out):
+    """Learjet 60 Florida (21/12): A «SIN CAJA NEGRA» (FDR retirado) · B «LE AVISARON» (tormenta en el radar)."""
+    import random
+    from estilo_ja import avion_icono
+    im = Image.new('RGB', (W, H), (8, 20, 34)); d = ImageDraw.Draw(im, 'RGBA')
+    # hueco vacío del FDR (contorno discontinuo) + grabadora naranja apartada y tachada
+    x0, y0, x1, y1 = 300, 380, 980, 900
+    for i in range(0, 2 * (x1 - x0) + 2 * (y1 - y0), 60):
+        pass
+    for x in range(x0, x1, 50):
+        d.line([(x, y0), (x + 28, y0)], fill=(200, 210, 220), width=8); d.line([(x, y1), (x + 28, y1)], fill=(200, 210, 220), width=8)
+    for y in range(y0, y1, 50):
+        d.line([(x0, y), (x0, y + 28)], fill=(200, 210, 220), width=8); d.line([(x1, y), (x1, y + 28)], fill=(200, 210, 220), width=8)
+    d.text(((x0 + x1) / 2, (y0 + y1) / 2), 'VACÍO', font=ImageFont.truetype(MJ.FB, 110), fill=(200, 210, 220), anchor='mm')
+    bx, by = 1180, 420
+    d.rounded_rectangle([bx, by, bx + 560, by + 420], 30, fill=(240, 110, 20), outline=(0, 0, 0), width=10)
+    d.text((bx + 280, by + 150), 'FLIGHT DATA', font=ImageFont.truetype(MJ.FB, 64), fill=(20, 20, 20), anchor='mm')
+    d.text((bx + 280, by + 240), 'RECORDER', font=ImageFont.truetype(MJ.FB, 64), fill=(20, 20, 20), anchor='mm')
+    for j in range(4):
+        d.rectangle([bx + 60 + j * 120, by + 320, bx + 120 + j * 120, by + 350], fill=(250, 230, 60))
+    MJ.flecha(d, (1180, 980), (1000, 820))
+    MJ.texto(im, 'SIN CAJA', 'NEGRA', (255, 64, 64), size=180)
+    MJ.rec(im); _guardar(im, out, 'learjet_A_sin-caja-negra.jpg')
+    # B: radar meteorológico
+    im = Image.new('RGB', (W, H), (6, 14, 12)); d = ImageDraw.Draw(im, 'RGBA')
+    cx, cy = W / 2, 1100
+    for r in range(200, 1200, 200):
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(60, 160, 90, 120), width=3)
+    random.seed(4)
+    for col, n, rr in (((40, 170, 70), 60, 120), ((230, 210, 40), 40, 80), ((230, 50, 40), 28, 55), ((200, 40, 180), 10, 30)):
+        for _ in range(n):
+            x = 1150 + random.gauss(0, 230 * rr / 120); y = 560 + random.gauss(0, 150 * rr / 120)
+            d.ellipse([x - rr, y - rr * 0.7, x + rr, y + rr * 0.7], fill=col + (150,))
+    for t in range(0, 600, 40):
+        d.ellipse([300 + t - 6, 700 - t * 0.25 - 6, 300 + t + 6, 700 - t * 0.25 + 6], fill=(255, 255, 255, 230))
+    avion_icono(d, 930, 545, 70, math.atan2(-0.25, 1) + math.pi / 2, (255, 255, 255))
+    MJ.texto(im, 'LE', 'AVISARON', (255, 210, 60), size=200)
+    MJ.rec(im); _guardar(im, out, 'learjet_B_le-avisaron.jpg')
+
+
+if __name__ == '__main__' and sys.argv[1] == 'learjet':
+    learjet(sys.argv[2])
