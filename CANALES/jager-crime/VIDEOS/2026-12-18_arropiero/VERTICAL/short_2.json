@@ -1,0 +1,40 @@
+{
+ "src": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/MONTAJE/SALIDA/arropiero_montaje.mp4",
+ "linea": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/MONTAJE/linea_tiempo.json",
+ "t0": 118.3,
+ "t1": 157.0,
+ "etiqueta": "EL ARROPIERO · IBIZA 1967",
+ "gancho": [
+  [
+   "¿UN INOCENTE",
+   "h"
+  ],
+  [
+   "PRESO?",
+   "r"
+  ]
+ ],
+ "t_gancho": 2.0,
+ "cierre": [
+  [
+   "¿TÚ LE",
+   "h"
+  ],
+  [
+   "HABRÍAS CREÍDO?",
+   "r"
+  ]
+ ],
+ "clave": [
+  "inocente",
+  "ibiza",
+  "cárcel",
+  "trampa",
+  "mentía",
+  "verdad",
+  "confesiones",
+  "peor"
+ ],
+ "salida": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/SALIDA/short_2_un_inocente.mp4",
+ "palabras": ""
+}

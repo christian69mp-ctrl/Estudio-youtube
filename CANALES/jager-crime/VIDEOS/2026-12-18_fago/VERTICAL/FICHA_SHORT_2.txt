@@ -1,0 +1,11 @@
+FICHA · YouTube Short 2 · Fago · «Confesó y se retractó» · 21/12/2026 · pendiente del APROBADO
+PROGRAMACIÓN PROPUESTA: lunes 28/12/2026 a las 13:00 (el Short 1 va el 27/12 a las 21:00).
+ARCHIVO: short_2_se_retracto.mp4 · PORTADA: short_2_se_retracto_portada.jpg («CONFESÓ Y SE RETRACTÓ»)
+TRAMO DEL LARGO: 2:50–3:34 (detención, confesión, retractación, «una confesión que se retira no es una prueba sólida»). Cierre: «¿QUÉ MÁS TENÍA LA GUARDIA CIVIL?».
+TÍTULO: Fago: confesó el crimen… y dos días después lo negó #shorts
+DESCRIPCIÓN: El crimen de Fago (Huesca, 2007). Un vecino confiesa haber matado al alcalde y dos días después dice que es inocente. ¿Qué más tenía la Guardia Civil? 👉 [ENLACE DEL LARGO]
+#fago #truecrime #historiasprohibidas
+COMENTARIO FIJADO: ¿Su confesión fue VERDAD o fue para que el pueblo DESCANSARA? 👇
+CONTENIDO SINTÉTICO / IA: SÍ (voz generada). AUDIENCIA: no es para niños. IDIOMA: español (España).
+VÍDEO RELACIONADO: el largo (cuando esté publicado). Jager: sustituir [ENLACE DEL LARGO] por su URL.
+MONTAJE: tramo del propio largo en vertical (short_hp.py, configuración en VERTICAL/short_2.json); 0 créditos. Orden de Muse 21/12: 2–3 Shorts por largo, el primero el día del largo y los demás a las 13:00 de los días siguientes, cada uno con un gancho distinto.

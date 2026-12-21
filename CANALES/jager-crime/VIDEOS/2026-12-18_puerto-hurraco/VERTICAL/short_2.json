@@ -1,0 +1,42 @@
+{
+ "src": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/MONTAJE/SALIDA/puerto_hurraco_montaje.mp4",
+ "linea": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/MONTAJE/linea_tiempo.json",
+ "t0": 386.6,
+ "t1": 449.3,
+ "etiqueta": "PUERTO HURRACO · 1990",
+ "gancho": [
+  [
+   "LAS HERMANAS",
+   "h"
+  ],
+  [
+   "¿CULPABLES?",
+   "r"
+  ]
+ ],
+ "t_gancho": 2.0,
+ "cierre": [
+  [
+   "¿QUÉ DIJO",
+   "h"
+  ],
+  [
+   "EL TRIBUNAL?",
+   "r"
+  ]
+ ],
+ "clave": [
+  "hermanas",
+  "televisión",
+  "escopetas",
+  "culpables",
+  "luciana",
+  "ángela",
+  "españa",
+  "negra",
+  "venganzas",
+  "odio"
+ ],
+ "salida": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/SALIDA/short_2_las_hermanas.mp4",
+ "palabras": ""
+}

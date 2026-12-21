@@ -1,0 +1,11 @@
+FICHA · YouTube Short 3 · El Arropiero · «Nunca lo juzgaron» · 21/12/2026 · pendiente del APROBADO
+PROGRAMACIÓN PROPUESTA: viernes 01/01/2027 a las 13:00.
+ARCHIVO: short_3_nunca_juzgado.mp4 · PORTADA: short_3_nunca_juzgado_portada.jpg («NUNCA LO JUZGARON»)
+TRAMO DEL LARGO: 2:42–3:19 (no apto para ser juzgado; no hubo sentencia). Cierre: «¿Y LAS FAMILIAS?».
+TÍTULO: El Arropiero: 48 confesiones y NUNCA lo juzgaron #shorts
+DESCRIPCIÓN: El Arropiero (1971). Con siete u ocho muertes probadas, ¿por qué no hubo juicio? La historia completa 👉 [ENLACE DEL LARGO]
+#elarropiero #truecrime #historiasprohibidas
+COMENTARIO FIJADO: ¿Debió haber JUICIO aunque no estuviera en condiciones? SÍ / NO 👇
+CONTENIDO SINTÉTICO / IA: SÍ (voz generada). AUDIENCIA: no es para niños. IDIOMA: español (España).
+VÍDEO RELACIONADO: el largo (cuando esté publicado). Jager: sustituir [ENLACE DEL LARGO] por su URL.
+MONTAJE: tramo del propio largo en vertical (short_hp.py, configuración en VERTICAL/short_3.json); 0 créditos. Orden de Muse 21/12: 2–3 Shorts por largo, el primero el día del largo y los demás a las 13:00 de los días siguientes, cada uno con un gancho distinto.

@@ -1,0 +1,11 @@
+FICHA · YouTube Short 2 · El Arropiero · «¿Un inocente preso?» · 21/12/2026 · pendiente del APROBADO
+PROGRAMACIÓN PROPUESTA: jueves 31/12/2026 a las 13:00 (el Short 1 va el 30/12 a las 21:00).
+ARCHIVO: short_2_un_inocente.mp4 · PORTADA: short_2_un_inocente_portada.jpg («¿UN INOCENTE PRESO?»)
+TRAMO DEL LARGO: 1:59–2:37 (Ibiza 1967: según elDiario.es, otro hombre pasó por la cárcel por esa muerte). Cierre: «¿TÚ LE HABRÍAS CREÍDO?».
+TÍTULO: El Arropiero confesó… y otro hombre ya había ido a la cárcel #shorts
+DESCRIPCIÓN: El Arropiero (1971). Confesó 48 muertes. Por una de ellas, en Ibiza, otro hombre había pasado por la cárcel (según elDiario.es). ¿Decía la verdad? 👉 [ENLACE DEL LARGO]
+#elarropiero #truecrime #historiasprohibidas
+COMENTARIO FIJADO: ¿Le habrías CREÍDO o pensarías que MENTÍA? 👇
+CONTENIDO SINTÉTICO / IA: SÍ (voz generada). AUDIENCIA: no es para niños. IDIOMA: español (España).
+VÍDEO RELACIONADO: el largo (cuando esté publicado). Jager: sustituir [ENLACE DEL LARGO] por su URL.
+MONTAJE: tramo del propio largo en vertical (short_hp.py, configuración en VERTICAL/short_2.json); 0 créditos. Orden de Muse 21/12: 2–3 Shorts por largo, el primero el día del largo y los demás a las 13:00 de los días siguientes, cada uno con un gancho distinto.

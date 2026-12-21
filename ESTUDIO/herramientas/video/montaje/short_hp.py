@@ -6,7 +6,7 @@ copia ampliada, desenfocada y oscurecida; arriba la etiqueta del caso; abajo sub
 tarjeta de bucle al final, 2,5 s tras la última palabra (pregunta abierta + «La historia completa, en el canal»).
 
 Uso: python3 short_hp.py config.json
-config: {"src": mp4 del largo, "palabras": palabras_whisper.json, "t1": fin en s, "salida": mp4,
+config: {"src": mp4 del largo, ["t0": inicio en s, "linea": linea_tiempo.json (para cortar a mitad del largo)], "palabras": palabras_whisper.json, "t1": fin en s, "salida": mp4,
          "etiqueta": "FAGO · HUESCA · 2007", "gancho": [["NO FUE UN", "h"], ["DESCONOCIDO", "r"]], "t_gancho": s,
          "cierre": [["¿POR QUÉ", "h"], ["CONFESÓ?", "r"]], "clave": [palabras]}
 """
@@ -23,8 +23,13 @@ COL = {'h': HUESO, 'r': LACRE}
 
 
 def cargar(cfg):
-    pw = json.load(open(cfg['palabras']))
-    pal = [(w.strip(), s + 0.35, e + 0.35) for w, s, e in pw['1'] if e + 0.35 <= cfg['t1']]
+    t0 = cfg.get('t0', 0.0)
+    if cfg.get('linea'):      # corte desde cualquier punto del largo: palabras absolutas de linea_tiempo.json
+        pal = [(w.strip(), s - t0, e - t0) for f in json.load(open(cfg['linea'])) for w, s, e in f['palabras']
+               if s >= t0 - 0.01 and e <= cfg['t1']]
+    else:
+        pw = json.load(open(cfg['palabras']))
+        pal = [(w.strip(), s + 0.35, e + 0.35) for w, s, e in pw['1'] if e + 0.35 <= cfg['t1']]
     return [pal[i:i + 3] for i in range(0, len(pal), 3)], pal
 
 
@@ -82,15 +87,15 @@ def frame(arr, t, cfg, grupos, clave, fin):
 
 if __name__ == '__main__':
     cfg = json.load(open(sys.argv[1]))
-    grupos, pal = cargar(cfg); clave = set(cfg['clave']); fin = cfg['t1']
+    grupos, pal = cargar(cfg); clave = set(cfg['clave']); T0 = cfg.get('t0', 0.0); fin = cfg['t1'] - T0
     out = cfg['salida']; mudo = out + '.mudo.mp4'
     if len(sys.argv) > 2:   # pruebas: tiempos sueltos
         lee = None
         for s in sys.argv[2:]:
-            raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', s, '-i', cfg['src'], '-frames:v', '1', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+            raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(T0 + float(s)), '-i', cfg['src'], '-frames:v', '1', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
             Image.fromarray(frame(np.frombuffer(raw, np.uint8).reshape(1080, 1920, 3), float(s), cfg, grupos, clave, fin)).save(out + f'.prueba_{float(s):04.1f}.jpg', quality=85)
         sys.exit()
-    lee = subprocess.Popen(['ffmpeg', '-v', 'error', '-t', str(fin), '-i', cfg['src'], '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-r', str(FPS), '-'], stdout=subprocess.PIPE)
+    lee = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', str(T0), '-t', str(fin), '-i', cfg['src'], '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-r', str(FPS), '-'], stdout=subprocess.PIPE)
     esc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                             '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-pix_fmt', 'yuv420p', mudo], stdin=subprocess.PIPE)
     n = 0; tam = 1920 * 1080 * 3; ult = None; total = fin + 2.5
@@ -103,9 +108,9 @@ if __name__ == '__main__':
     while n / FPS < total:      # cierre: la tarjeta se queda 2,5 s sobre el último fotograma
         esc.stdin.write(frame(ult, n / FPS, cfg, grupos, clave, fin).tobytes()); n += 1
     esc.stdin.close(); esc.wait()
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mudo, '-t', str(fin), '-i', cfg['src'], '-map', '0:v', '-map', '1:a',
-                    '-af', f'afade=t=out:st={fin - 0.5}:d=0.5,apad', '-t', str(total), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', out], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mudo, '-ss', str(T0), '-t', str(fin), '-i', cfg['src'], '-map', '0:v', '-map', '1:a',
+                    '-af', (f'afade=t=in:st=0:d=0.25,' if T0 else '') + f'afade=t=out:st={fin - 0.5}:d=0.5,apad', '-t', str(total), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', out], check=True)
     os.remove(mudo)
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', '0.2', '-i', cfg['src'], '-frames:v', '1', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(T0 + 0.2), '-i', cfg['src'], '-frames:v', '1', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
     Image.fromarray(frame(np.frombuffer(raw, np.uint8).reshape(1080, 1920, 3), 0.2, cfg, grupos, clave, fin)).save(out.replace('.mp4', '_portada.jpg'), quality=92)
     print('ok', out, n, 'fotogramas')

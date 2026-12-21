@@ -1,0 +1,40 @@
+{
+ "src": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/MONTAJE/SALIDA/fago_montaje.mp4",
+ "linea": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/MONTAJE/linea_tiempo.json",
+ "t0": 118.8,
+ "t1": 160.5,
+ "etiqueta": "FAGO · HUESCA · 2007",
+ "gancho": [
+  [
+   "AMIGOS",
+   "h"
+  ],
+  [
+   "Y RIVALES",
+   "r"
+  ]
+ ],
+ "t_gancho": 2.0,
+ "cierre": [
+  [
+   "¿ALGUIEN",
+   "h"
+  ],
+  [
+   "SABÍA ALGO?",
+   "r"
+  ]
+ ],
+ "clave": [
+  "amistad",
+  "poder",
+  "alcaldía",
+  "enfrentados",
+  "despótico",
+  "arbitrario",
+  "carretera",
+  "peor"
+ ],
+ "salida": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/SALIDA/short_3_amigos_rivales.mp4",
+ "palabras": ""
+}

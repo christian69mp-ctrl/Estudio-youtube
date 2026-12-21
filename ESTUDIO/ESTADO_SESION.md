@@ -477,3 +477,9 @@ Reparto asignado:
   - El resto, entre 0 y 90 (Spanair 90, Anillos 68, Urquijo 25, Vulchan 8).
 - [INTERPRETACIÓN] Los Shorts dan alcance constante; los largos dependen del nombre y del empaquetado.
 - Decisión (delegación D-036/037): cada largo lleva 2 o 3 Shorts de apoyo, cortados del propio largo, en días distintos, en lugar de uno solo. Es el patrón de Stickman.
+- 21/12 22:10 · Historias Prohibidas: 2–3 Shorts por largo (orden de Muse 21/12), cortados del propio largo con short_hp.py (ahora acepta t0 y linea_tiempo):
+  - Puerto Hurraco S2 «Las hermanas» (65 s), jue 24/12 13:00.
+  - Fago S2 «Se retractó» (47 s), lun 28/12 13:00; Fago S3 «Amigos y rivales» (44 s), mar 29/12 13:00.
+  - Arropiero S2 «¿Un inocente preso?» (41 s), jue 31/12 13:00; Arropiero S3 «Nunca lo juzgaron» (40 s), vie 01/01 13:00.
+  - Todos en vidIQ, con ficha, enlace y portada en la carpeta de su largo.
+  - ⚠ Guardia Urbana ya tenía un largo publicado (17/06/2026, 555 vistas) y un Short (1.169 vistas): el largo de enero repite el tema; decide Christian.

@@ -1,0 +1,11 @@
+FICHA · YouTube Short 2 · Puerto Hurraco · «Las hermanas, ¿culpables?» · 21/12/2026 · pendiente del APROBADO
+PROGRAMACIÓN PROPUESTA: jueves 24/12/2026 a las 13:00 (el día después del largo; el Short 1 va el 23/12 a las 21:00).
+ARCHIVO: short_2_las_hermanas.mp4 · PORTADA: short_2_las_hermanas_portada.jpg («LAS HERMANAS ¿CULPABLES?»)
+TRAMO DEL LARGO: 6:27–7:29 (la televisión de 1990 y el mito de las hermanas). Cierre: «¿QUÉ DIJO EL TRIBUNAL?».
+TÍTULO: Puerto Hurraco: ¿las hermanas eran culpables? #shorts
+DESCRIPCIÓN: La matanza de Puerto Hurraco (Badajoz, 1990). La televisión eligió culpables: las hermanas Izquierdo. ¿Qué dijo el tribunal? La historia completa 👉 [ENLACE DEL LARGO]
+#puertohurraco #truecrime #historiasprohibidas
+COMENTARIO FIJADO: ¿Las hermanas Izquierdo tuvieron CULPA o fueron un MITO? 👇
+CONTENIDO SINTÉTICO / IA: SÍ (voz generada). AUDIENCIA: no es para niños. IDIOMA: español (España).
+VÍDEO RELACIONADO: el largo (cuando esté publicado). Jager: sustituir [ENLACE DEL LARGO] por su URL.
+MONTAJE: tramo del propio largo en vertical (short_hp.py, configuración en VERTICAL/short_2.json); 0 créditos. Orden de Muse 21/12: 2–3 Shorts por largo, el primero el día del largo y los demás a las 13:00 de los días siguientes, cada uno con un gancho distinto.

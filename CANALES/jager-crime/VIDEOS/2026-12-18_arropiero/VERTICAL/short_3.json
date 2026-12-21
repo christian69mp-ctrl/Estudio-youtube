@@ -1,0 +1,40 @@
+{
+ "src": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/MONTAJE/SALIDA/arropiero_montaje.mp4",
+ "linea": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/MONTAJE/linea_tiempo.json",
+ "t0": 161.9,
+ "t1": 199.5,
+ "etiqueta": "EL ARROPIERO · 1971",
+ "gancho": [
+  [
+   "NUNCA",
+   "h"
+  ],
+  [
+   "LO JUZGARON",
+   "r"
+  ]
+ ],
+ "t_gancho": 2.0,
+ "cierre": [
+  [
+   "¿Y LAS",
+   "h"
+  ],
+  [
+   "FAMILIAS?",
+   "r"
+  ]
+ ],
+ "clave": [
+  "juicio",
+  "juzgado",
+  "trastorno",
+  "sentencia",
+  "tribunal",
+  "nunca",
+  "pruebas",
+  "muertes"
+ ],
+ "salida": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/SALIDA/short_3_nunca_juzgado.mp4",
+ "palabras": ""
+}

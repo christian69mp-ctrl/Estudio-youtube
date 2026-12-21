@@ -1,0 +1,11 @@
+FICHA · YouTube Short 3 · Fago · «Amigos y rivales» · 21/12/2026 · pendiente del APROBADO
+PROGRAMACIÓN PROPUESTA: martes 29/12/2026 a las 13:00.
+ARCHIVO: short_3_amigos_rivales.mp4 · PORTADA: short_3_amigos_rivales_portada.jpg («AMIGOS Y RIVALES»)
+TRAMO DEL LARGO: 1:59–2:40 (la amistad rota por la alcaldía; «arbitrario y despótico», según la sentencia; la misma carretera). Cierre: «¿ALGUIEN SABÍA ALGO?».
+TÍTULO: Fago: eran amigos… hasta que llegó la alcaldía #shorts
+DESCRIPCIÓN: El crimen de Fago (Huesca, 2007). Dos vecinos amigos acaban enfrentados por el poder en un pueblo de unas decenas de habitantes. La historia completa 👉 [ENLACE DEL LARGO]
+#fago #truecrime #historiasprohibidas
+COMENTARIO FIJADO: En un pueblo tan pequeño, ¿alguien podía NO saber lo que pasaba? SÍ / NO 👇
+CONTENIDO SINTÉTICO / IA: SÍ (voz generada). AUDIENCIA: no es para niños. IDIOMA: español (España).
+VÍDEO RELACIONADO: el largo (cuando esté publicado). Jager: sustituir [ENLACE DEL LARGO] por su URL.
+MONTAJE: tramo del propio largo en vertical (short_hp.py, configuración en VERTICAL/short_3.json); 0 créditos. Orden de Muse 21/12: 2–3 Shorts por largo, el primero el día del largo y los demás a las 13:00 de los días siguientes, cada uno con un gancho distinto.
