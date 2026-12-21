@@ -18,9 +18,12 @@ MINIATURAS (en esta carpeta) — «Probar y comparar»
 (Hechas por código, rotuladas «RECREACIÓN». Si Christian genera las de Gemini con MINIATURAS/PROMPT_GEMINI.txt, se cambian por esas.)
 
 TÍTULO (copiar exacto)
-Les CAMBIARON la ruta sin avisar… y volaron hacia un VOLCÁN | Air New Zealand 901 ✈️
+Air New Zealand 901: la ruta que nadie les dijo
 
 DESCRIPCIÓN (copiar exacta)
+Air New Zealand 901, monte Erebus (1979): les cambiaron la ruta sin avisar y volaron hacia un volcán.
+⏱️ 0:00 El vuelo · 1:50 La línea en el mapa · 3:44 La madrugada · 5:22 Sobre el hielo · 6:51 Blanco sobre blanco · 9:04 El veredicto · 10:36 El juez · 11:33 ¿Quién tenía razón?
+
 El 28 de noviembre de 1979, un DC-10 de Air New Zealand con 257 personas a bordo se estrelló contra el monte Erebus, en la Antártida. Los pilotos creían volar sobre un estrecho de hielo plano. La madrugada del vuelo, la ruta del ordenador se había corregido… y nadie se lo dijo. Hubo dos investigaciones oficiales con conclusiones opuestas: una culpó a los pilotos; la otra habló de «una letanía orquestada de mentiras».
 
 En este vídeo: la ruta cambiada, la ilusión del whiteout, por qué la alarma solo avisó seis segundos antes y quién tenía razón.
@@ -74,3 +77,19 @@ MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE)
 - Respecto a JAL 123 (CTR del 2,4 %): título con conflicto concreto («les cambiaron la ruta sin avisar») y dos miniaturas con una sola idea cada una, en «Probar y comparar».
 - Retención: arranca directamente con el avión sobre el hielo, sin bienvenida. Hay un cambio visual cada pocos segundos y animaciones hechas a medida de cada frase. La petición de suscripción va después del minuto 1:30.
 - Los 6 verticales de Erebus ya anuncian «la historia completa, muy pronto en YouTube».
+
+CAMBIOS 20/12 (alerta de 6 h de Jager + 7 puertas de calidad, PROTOCOLO_ENGANCHE)
+- Título con el término buscable al principio y menos de 55 caracteres: «Air New Zealand 901: la ruta que nadie les dijo» (46). El anterior era largo y empezaba sin el nombre del vuelo.
+- Miniaturas: A «NO LO VIERON» (la ilusión) y B «RUTA CAMBIADA» (la causa). Son dos promesas distintas, de 3 palabras como máximo, y no repiten el título.
+- Término buscable y capítulos en las 2 primeras líneas de la descripción.
+- Retención: gancho en el segundo 0 (avión sobre el hielo, «NO LO VEN»); parte de la respuesta antes del 0:30 («esa misma madrugada alguien había cambiado la ruta»); capítulos cada 1:30–2:00; dato fuerte a mitad (≈7:00, la alarma solo avisó 6 segundos antes); puente a JAL 123 en la pantalla final.
+
+SHORT DE YOUTUBE EL MISMO DÍA (puerta 5, D-ESTUDIO-035)
+- Archivo: aviacion_07_la-ruta-de-sus-hijas.mp4, el mismo de la carpeta «7 · Comprobó la ruta con sus hijas · mar 22-12 19h», 0:35.
+- Portada aparte: portada_short_erebus.jpg (en esta carpeta).
+- Fecha: martes 22-12-2026 a las 19:00, a la vez que el largo.
+- Título del Short: Air New Zealand 901: comprobó la ruta con sus hijas #shorts
+- Descripción: Comprobó la ruta en casa con sus hijas… y esa misma madrugada se la cambiaron. Historia completa: (enlace del largo cuando esté publicado).
+- Vídeo relacionado: el largo de Erebus.
+- Comentario fijado de sí o no: «¿Te habrías fiado del ordenador? Sí o no 👇»
+- Contenido sintético: Sí. Audiencia: no es para niños.

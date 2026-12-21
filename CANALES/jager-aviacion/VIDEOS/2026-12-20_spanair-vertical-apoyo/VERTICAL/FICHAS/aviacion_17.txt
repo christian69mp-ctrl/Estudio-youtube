@@ -1,0 +1,51 @@
+FICHA DE PUBLICACIÓN · VERTICAL DE APOYO (TikTok + Instagram + YouTube Short)
+Proyecto: Jager Aviación — vertical 17 «Spanair: los motores funcionaban… y no subió» (apoyo del largo «02 Alarma», publicado el 19/12)
+Preparado por Claude (chat Jager Aviación) el 20/12/2026, por orden urgente de Jager. Shorts aprobados en D-ESTUDIO-035. Aprobado por Christian (20/12).
+
+PERFILES
+- TikTok: @jageraviacion
+- Instagram: @jager_aviacion
+- YouTube Short: canal Jager Aviación (@jageraviacion)
+(Mismo archivo para las tres.)
+
+FECHA Y HORA (Europe/Madrid) — APROBADO por Christian el 20/12 (APROBADO_2026-12-20f)
+- YouTube Short: lunes 21-12-2026 a las 19:00.
+- TikTok e Instagram: lunes 21-12-2026 a las 21:00 (a las 19:00 sale el vertical 6).
+
+ARCHIVOS (en esta carpeta)
+- Vídeo: aviacion_17_spanair-los-motores-funcionaban.mp4 · vertical 1080x1920 · 0:46 · voz, música, efectos y subtítulos incluidos. No añadir subtítulos automáticos ni música de la app.
+- Portada (archivo aparte): portada_aviacion_17.jpg. Es el primer fotograma: «LOS MOTORES FUNCIONABAN… Y NO SUBIÓ».
+
+CAPTION TIKTOK (copiar exacto)
+Los motores funcionaban y el avión no subió. Spanair JK5022, Barajas, 2008: despegó sin flaps ni slats y la alarma que debía avisar nunca sonó. ¿Sabías que existía esa alarma? La historia completa, en nuestro canal de YouTube.
+#spanair #jk5022 #aviacion #barajas #seguridadaerea
+
+CAPTION INSTAGRAM (copiar exacto; igual que el de TikTok)
+Los motores funcionaban y el avión no subió. Spanair JK5022, Barajas, 2008: despegó sin flaps ni slats y la alarma que debía avisar nunca sonó. ¿Sabías que existía esa alarma? La historia completa, en nuestro canal de YouTube.
+#spanair #jk5022 #aviacion #barajas #seguridadaerea
+
+YOUTUBE SHORT
+- Título (copiar exacto): Spanair JK5022: la alarma nunca sonó #shorts
+- Descripción: Despegó sin flaps ni slats y la alarma de configuración no avisó (informe CIAIAC A-032/2008). La historia completa: https://www.youtube.com/watch?v=yT3kSUmDXvA
+- Vídeo relacionado (enlace del Short): «02 Alarma» → https://www.youtube.com/watch?v=yT3kSUmDXvA
+- Contenido alterado o sintético: Sí (voz IA y recreaciones). Audiencia: no es para niños.
+
+AJUSTES
+- Voz generada con IA: «Contenido generado por IA» en TikTok y la etiqueta «Hecho con IA» en Instagram.
+- Instagram: activar «Compartir también en el feed».
+- Comentario fijado en los tres, de sí o no (a los 10 minutos): «¿Sabías que existe una alarma para esto? Sí o no 👇»
+
+DATOS (solo del informe CIAIAC A-032/2008 y de fuentes del largo)
+- 20/08/2008, MD-82 de Spanair, vuelo JK5022 Madrid-Barajas → Gran Canaria, 172 a bordo.
+- Despegue sin flaps ni slats extendidos. La alarma de configuración (TOWS) no avisó.
+- Pérdida tras el despegue. 18 supervivientes.
+- Sin imágenes del accidente ni de las víctimas. El avión de pista que se ve es de archivo genérico, no el del suceso.
+
+PUERTA ANTI-SCROLL / PUERTAS DE CALIDAD
+- Texto del primer fotograma: LOS MOTORES / FUNCIONABAN… / Y NO SUBIÓ (blanco y rojo, a pantalla completa).
+- Primera frase (0–2 s): «Los motores funcionaban. Y el avión NO subió.»
+- Pregunta abierta: ¿por qué no subió si los motores iban bien?
+- Rehook de mitad (≈0:22): «Para eso existe una alarma… Ese día, nunca sonó.»
+- Bucle final: «¿Cómo pudieron fallar a la vez el error y la alarma?» + historia completa en el canal.
+- En pantalla — 0 s: gancho a pantalla completa · 3 s: ala con los flaps recogidos y una X roja · mitad: cabina sin aviso y «LA ALARMA NUNCA SONÓ».
+- Hipótesis medible: más visitas al largo «02 Alarma» desde el Short (YouTube, fuentes de tráfico) y más del 50 % que pasa del segundo 3, frente a Erebus (2,3 % lo vio entero).
