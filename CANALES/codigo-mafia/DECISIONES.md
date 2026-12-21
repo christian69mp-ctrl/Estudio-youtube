@@ -136,3 +136,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Sustituto propuesto: CM-I026 Camorra en Marbella. Guion el 21/12 sin gastar créditos; solo hechos confirmados. Voz y producción, cuando Christian confirme tema y créditos.
 - Enero (2 o 3 largos): pendiente de respuesta de Christian.
 - Sustituye: D-CAL-DIC v5 en lo relativo al 26/12 (Troika).
+
+## D-PAQ-2112 (21/12/2026) — Propuestas tras la corrección de Jager (PENDIENTE OK de Christian)
+- Vulchan: miniatura principal C «MIRA TU TIQUE» (A tiene 4 palabras; B repite el título). Título sin cambios.
+- Maestro: título nuevo «Una TIENDA de COSMÉTICOS escondía LABORATORIOS de ANABOLIZANTES: un MUERTO 💊»; miniatura principal G2 «332.000 PASTILLAS», A/B con G1.
+- Short A: de 13:00 a 19:30 del día del largo (el enlace al largo existe desde el inicio; único dato: Narcopuertos 19:30 = 83 visualizaciones en 6 h). Short B: 13:00 de su día. Sustituiría la hora 13:00 de D-CAL-DIC v4/v5.
+- Camorra: gancho reforzado («Veintitrés detenidos. Y uno de ellos vivía en Marbella…»).
