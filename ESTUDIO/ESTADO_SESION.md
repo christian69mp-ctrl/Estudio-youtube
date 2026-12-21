@@ -340,3 +340,11 @@ HECHO de Jager: Narcopuertos programado 20/12 19:00 (https://youtu.be/nD5Bm87B--
   - Shorts de Fago, El Arropiero y Puerto Hurraco: «Sigue el canal» en la tarjeta final. Short de Puerto Hurraco propuesto el 23/12 a las 21:00.
   - Nuevos uploadIds: Fago largo 16096084-9c99-4bd2-9c73-9083d9b6cdfd · Short Fago ead05db9-191a-481c-9acc-12d4fdf68de6 · Short Arropiero 6a47fbf4-bb44-49f3-9f09-30ae5d73ae54 · Short Hurraco 20b14156-2c5c-4d84-b7fa-c85e3da1047a.
   - Enero propuesto: JC-I008 Guardia Urbana (sáb 03/01) y JC-I009 Los Galindos (mié 07/01), cada uno con su Short a las 21:00.
+
+### 21/12/2026 09:20 · Revisión automática del buzón
+- No hay respuesta nueva de Jager sobre el algoritmo.
+- Única novedad: ALERTA-6H de Narcopuertos.
+  - Largo: 7 visualizaciones y 11 impresiones; muestra insuficiente, no se juzga.
+  - Short: 83 visualizaciones, 80,3 % visto y 62,5 % «se quedaron». MEJORA frente al Short anterior del canal (6). Pasado a Código Mafia.
+- URGENTE: según esa misma alerta, @Jagerexplica no publicó nada el 20/12 (Lewisuchus y el Short de Starship no salieron). Pedido a Explica que diagnostique y proponga publicarlos hoy, 21/12. Starship despega hoy hacia las 22:00.
+- Siguen pendientes de Christian: Explica (2 largos y vertical), HP (Shorts y 2 largos de enero), Ruleta (E2 y R19), Archivos (3 Shorts sueltos) y Código Mafia (2 o 3 largos en enero).
