@@ -13,7 +13,7 @@ FECHA Y HORA (Europe/Madrid)
 - TikTok e Instagram: sábado 02-01-2027 a las 21:00 [propuesta].
 
 ARCHIVOS (en esta carpeta)
-- Vídeo: aviacion_18_volo-7-horas-mas.mp4 · vertical 1080x1920 · ≈0:45 · lleva voz, música, efectos y subtítulos. No añadir subtítulos automáticos ni música de la app.
+- Vídeo: aviacion_18_volo-7-horas-mas.mp4 · vertical 1080x1920 · 0:43 · lleva voz, música, efectos y subtítulos. No añadir subtítulos automáticos ni música de la app.
 - Portada: portada_aviacion_18.jpg. Es el primer fotograma, con la frase exacta «VOLÓ 7 HORAS MÁS».
 
 CAPTION TIKTOK E INSTAGRAM (copiar exacto)

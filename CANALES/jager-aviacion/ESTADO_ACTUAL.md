@@ -53,3 +53,18 @@ Actualizado: 2026-10-23
 - 21/12 (20:10): reempaquetado de Spanair y Erebus entregado en Drive (REEMPAQUETADO_21-12.txt). Learjet 60 Florida: paquete enviado a Muse.
 - Nuevo orden de producción, de Muse con la delegación: MH370 → Learjet → polizones. Air India 171 queda vigilado hasta su informe final.
 - Learjet: hay que contrastar el preliminar de la NTSB antes de la voz (ntsb.gov está bloqueado desde aquí).
+
+## 21/12/2026 (22:20) · Enero LISTO en Drive
+- MH370 (sáb 02/01, 19:00): carpeta 16 y Short V18 a las 19:30. 10:33.
+- Learjet 60 (mar 05/01, 19:00): carpeta 17 y Short V19. 7:50. Contrastado con el preliminar de la NTSB.
+- Polizones (sáb 09/01, 19:00): carpeta 18 y Short V20. 8:21.
+- Créditos de ElevenLabs gastados: ≈12.020.
+- Enlaces de vidIQ (privados, solo en Drive). Caducan hacia el 28/12 y se renuevan con el uploadId:
+  - MH370: 38c31664-c8d8-4b09-8fcc-784486051a4d
+  - Learjet: 965870ce-2e30-46fb-8f3e-e73305f56cec
+  - Polizones: fbebe5c3-e987-4108-bde2-aa4ca2ee7532
+- Pendiente:
+  - renovar los enlaces si Jager no descarga antes del 28/12;
+  - comprobar el estado de la búsqueda del MH370 antes del 02/01;
+  - Air India 171, vigilar el informe final;
+  - Qantas 32, según los créditos.
