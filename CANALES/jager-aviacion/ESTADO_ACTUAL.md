@@ -31,3 +31,13 @@ Actualizado: 2026-10-23
 - Código: `VIDEOS/2026-12-06_air-new-zealand-901-erebus/VERTICAL/` (montar_vertical.py, montar_verticales.py). Fichas en `VERTICAL/FICHAS/`.
 - Tanda 3 (18/12, formato nuevo con gancho a pantalla completa en el segundo 0, 32–36 s): 07 Ruta de sus hijas (22/12) · 08 Precisión impecable (23/12) · 09 Fotos de los pasajeros (24/12) · 10 La cinta (25/12) · 11 40 años después (26/12). En Drive con ficha; orden ORDEN_2026-12-18_aviacion-verticales-tanda-3. El 09 lleva fotos de sustitución de la Antártida (pf8388022, px42743).
 - Siguiente: del 27 al 31/12, de otro largo del canal (Spanair, easyJet), cuando sus chats los tengan.
+
+## 21/12/2026 · Plan de enero rehecho (CORRECCIÓN de Jager del 21/12, vía Muse)
+- Aviación es el foco principal y los largos van primero. Cada largo lleva como máximo 1 vertical de apoyo, sacado del propio largo (0 créditos). Se eliminan los verticales de relleno del 6 al 10/01 y los nativos de Copacabana y Abuya.
+- Propuesta enviada a Muse (pendiente del ok de Christian):
+  - sáb 2/1: largo polizones (gancho Abuya) + 1 vertical.
+  - mar 5/1: largo MH370 + 1 vertical.
+  - Opcional, sáb 9/1: tercer largo, Qantas 32 o Air India 171.
+- Créditos [estimación]: ~10.000 (8.000 con MH370 de 8–9 min); con el tercer largo, ~13.500.
+- Cada ficha nueva debe defender por escrito el clic, la permanencia y la suscripción, y pasar todas las puertas de la corrección.
+- Siguiente paso: esperar el ok de Christian vía Muse y, después, investigar los polizones (datos FAA y casos documentados).
