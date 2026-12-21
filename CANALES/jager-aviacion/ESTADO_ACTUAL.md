@@ -41,3 +41,12 @@ Actualizado: 2026-10-23
 - Créditos [estimación]: ~10.000 (8.000 con MH370 de 8–9 min); con el tercer largo, ~13.500.
 - Cada ficha nueva debe defender por escrito el clic, la permanencia y la suscripción, y pasar todas las puertas de la corrección.
 - Siguiente paso: esperar el ok de Christian vía Muse y, después, investigar los polizones (datos FAA y casos documentados).
+
+## 21/12/2026 (noche) · Producción de enero aprobada (APROBADO_2026-12-21)
+- Aprobado: polizones el 02/01, MH370 de 9 min el 05/01, un vertical por largo sacado del propio largo. Qantas 32 queda según los créditos.
+- Hecho:
+  - Polizones: investigación, guion v1, bloques de voz, ficha y miniaturas A/B.
+  - MH370: guion v2 de 9 min, ficha y miniaturas A/B.
+  - Animaciones nuevas en tecnica_ja2.py (polizones) y tecnica_ja3.py (MH370).
+- BLOQUEO: ElevenLabs sin créditos (21/12, 19:50). Avisado a Muse.
+- Siguiente paso, cuando haya créditos: voz de polizones, Whisper, escenas.py, montaje, vertical, Drive y vidIQ. Después, lo mismo con MH370.
