@@ -434,3 +434,18 @@ HECHO de Jager: Narcopuertos programado 20/12 19:00 (https://youtu.be/nD5Bm87B--
 - Oficina: todos los reels salen también como Shorts en YouTube Jaggerbomb. Jager tiene que verificar el @ exacto del canal.
 - Red: www.ntsb.gov y data.ntsb.gov permitidos en el entorno «Predeterminado». Learjet verificado con el preliminar ERA27MA026 (3 correcciones).
 - Calendario CM: Nemiña el 22/12 y Redsys el 28/12. Aviación en enero: MH370 el 02/01, Learjet el 05/01 y polizones el 09/01.
+
+### 21/12/2026 ~20:35 · Recarga de ElevenLabs: 60.000 créditos [DATO CHRISTIAN]
+Reparto asignado:
+
+| Destino | Créditos | Qué cubre |
+|---|---|---|
+| Aviación | ~16.000 | MH370, Learjet, polizones y Qantas 32 (12/01) |
+| Archivos | ~12.000 | Papa y la tanda de enero |
+| Código Mafia | ~8.000 | Camorra, Alcasec, Kinahan y narcolanchas (08/01) |
+| Historias Prohibidas | ~5.000 | Guardia Urbana y Los Galindos |
+| Explica | ~3.000 | Starship y un «¿Y si…?» |
+| Reserva | ~16.000 | Oficina, Stickman y correcciones |
+
+- El bloque 2 de la voz de Guardia Urbana lo bloquea el control de permisos de la sesión de HP. Christian tiene que aprobarlo en ese chat.
+- El conector de ElevenLabs no deja ver el saldo: hay que reconectarlo con más permisos.
