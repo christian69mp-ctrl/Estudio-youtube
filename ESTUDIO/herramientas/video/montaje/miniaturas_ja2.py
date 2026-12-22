@@ -203,7 +203,7 @@ if __name__ == '__main__' and sys.argv[1] == 'aloha':
 
 
 def recopilatorio(out, grid):
-    """Recopilatorio (22/12): A «4 DECISIONES» (rejilla de los 4 vuelos) · B «¿QUIÉN DECIDIÓ?»."""
+    """Recopilatorio (22/12): A «¿CUÁL FUE PEOR?» (rejilla de los 4 vuelos) · B «¿QUIÉN DECIDIÓ?»."""
     from PIL import ImageEnhance as IE
     base = IE.Brightness(Image.open(grid).convert('RGB').resize((W, H))).enhance(0.6)
     d = ImageDraw.Draw(base)
@@ -211,8 +211,8 @@ def recopilatorio(out, grid):
         d.rectangle([x - 6 if x else 0, y - 6 if y else 0, x + 6 if x else W, y + 6 if y else H], fill=(0, 0, 0))
     for i, (x, y) in enumerate(((60, 300), (W // 2 + 60, 300), (60, H // 2 + 250), (W // 2 + 60, H // 2 + 250))):
         d.text((x, y), str(i + 1), font=ImageFont.truetype(MJ.FB, 150), fill=(255, 196, 40), stroke_width=10, stroke_fill=(0, 0, 0))
-    im = base.copy(); MJ.texto(im, '4', 'DECISIONES', (255, 196, 40), size=200)
-    MJ.rec(im); _guardar(im, out, 'recopilatorio_A_4-decisiones.jpg')
+    im = base.copy(); MJ.texto(im, '¿CUÁL FUE', 'PEOR?', (255, 196, 40), size=200)
+    MJ.rec(im); _guardar(im, out, 'recopilatorio_A_cual-fue-peor.jpg')  # D-ESTUDIO-041: no repetir «4 decisiones» del título
     im = base.copy(); MJ.texto(im, '¿QUIÉN', 'DECIDIÓ?', (255, 64, 64), size=200)
     MJ.rec(im); _guardar(im, out, 'recopilatorio_B_quien-decidio.jpg')
 

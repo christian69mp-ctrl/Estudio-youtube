@@ -10,11 +10,11 @@ ARCHIVO
 - Hecho a 0 créditos: no lleva voz nueva. Remonta 4 largos del canal sin sus remisiones finales, con tarjetas de capítulo y un título sobreimpreso al empezar.
 
 MINIATURAS
-- A · recopilatorio_A_4-decisiones.jpg: «4 DECISIONES». Rejilla con los 4 vuelos numerados.
+- A · recopilatorio_A_cual-fue-peor.jpg: «¿CUÁL FUE PEOR?». Rejilla con los 4 vuelos numerados. Sustituye a «4 DECISIONES», que repetía el título.
 - B · recopilatorio_B_quien-decidio.jpg: «¿QUIÉN DECIDIÓ?». La misma rejilla.
 
-TÍTULO (copiar exacto; 54 caracteres)
-4 vuelos en los que una sola decisión lo cambió todo
+TÍTULO (copiar exacto; 54 caracteres) · CAMBIADO el 22/12 por D-ESTUDIO-041: el término que se busca va delante
+Emergencias aéreas: 4 decisiones que lo cambiaron todo
 
 DESCRIPCIÓN
 4 vuelos, 4 decisiones: una aerolínea que no instaló un arreglo, unos pilotos sin flaps, un software que apagó los motores y una ruta cambiada de madrugada.
@@ -62,3 +62,41 @@ RETENCIÓN
 LÍMITES
 - Sin datos nuevos: todo lo que se dice ya se verificó en cada vídeo original.
 - Los vídeos originales siguen publicados; esto no los sustituye.
+
+ESTRATEGIA DEL GUION (D-ESTUDIO-041 · PROTOCOLO_ENGANCHE §5)
+- Objetivo: horas de visualización antes del 01/02/2027 (YPP) y llevar a quien no está suscrito a ver varios casos seguidos.
+- Promesa: cuatro casos reales en los que una sola decisión marcó el final. Cada bloque paga la suya.
+- Espectador: le gustan los documentales de aviación (búsquedas «emergencias aéreas», «accidentes aéreos recopilatorio») y no conoce el canal.
+- Mapa de retención:
+  · 0-2 s: voz y conflicto («una azafata oyó un chirrido…») con el rótulo «4 VUELOS · 4 DECISIONES».
+  · Cada vuelo trae su gancho, su pago temprano y su revelación, ya probados en el largo original.
+  · Bucle abierto: el contador «VUELO N DE 4» empuja hasta el 4 (Erebus, el más fuerte, guardado para el final).
+  · Segundo gancho: el corte entre los vuelos 2 y 3 (12:22, 38 %) arranca con «decidió el software».
+  · Pago final: Erebus, con la conclusión de la Comisión Real.
+  · Puente: JAL 123.
+- Llamada a la acción: la que trae cada largo original en su pico. No se añade otra.
+- Fuentes: las de cada vídeo original. No hay datos nuevos.
+
+TÍTULO · 5 CANDIDATOS (comparados con el top 5 en la API de YouTube, 22/12)
+Top 5 de los recopilatorios del nicho:
+- «75 Increíbles Momentos de la Aviación…»: 1,6 M.
+- «Despegues Catastróficos: Accidentes Aéreos…»: 0,66 M.
+- «Las 10 COLISIONES AÉREAS…»: 0,65 M.
+- «5 Accidentes Aéreos que pudieron evitarse»: 0,64 M.
+- «5 ACCIDENTES aéreos que cambiaron la aviación para SIEMPRE»: 0,53 M.
+- Para «emergencias aéreas», los Mayday de 3,5 M.
+Candidatos:
+1. Emergencias aéreas: 4 decisiones que lo cambiaron todo (54) ← ELEGIDO
+2. 4 vuelos en los que una sola decisión lo cambió todo (52; el título anterior, sin término de búsqueda)
+3. 4 accidentes aéreos que dependieron de una sola decisión (no es exacto: solo Erebus fue un accidente con víctimas; los otros son incidentes)
+4. 4 incidentes aéreos que dependieron de una sola decisión (56; «incidentes» se busca menos y pasa del límite)
+5. Casos reales de aviación: 4 decisiones al límite (49; «al límite» promete menos)
+Por qué gana el 1:
+- Empieza por un término con demanda probada («emergencias aéreas»).
+- Es veraz para los cuatro casos.
+- Mantiene el número y el conflicto (una decisión).
+- Coincide con el rótulo del vídeo («4 VUELOS · 4 DECISIONES / QUE LO CAMBIARON TODO»).
+Miniaturas:
+- A «¿CUÁL FUE PEOR?» invita a comparar y a comentar.
+- B «¿QUIÉN DECIDIÓ?» busca al culpable.
+- Son dos ideas distintas, y ninguna repite el título.

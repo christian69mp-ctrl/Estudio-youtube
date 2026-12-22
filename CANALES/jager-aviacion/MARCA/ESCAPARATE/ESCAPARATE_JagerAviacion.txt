@@ -1,0 +1,78 @@
+ESCAPARATE · JAGER AVIACIÓN (@jageraviacion) · auditoría y cambios listos para aplicar
+Preparado por Claude (chat Jager Aviación) el 22/12/2026, por D-ESTUDIO-041 (PROTOCOLO_ENGANCHE §7).
+Datos: API de YouTube del 22/12/2026, 21:15. 1.140 suscriptores, 597.543 vistas, 90 vídeos (16 largos de más de 3 minutos), 1 lista de reproducción.
+Quién lo aplica: Jager, en YouTube Studio → Personalización.
+- Los puntos 1, 2 y 4 a 6 se pueden aplicar sin esperar.
+- El 3 (el nombre del canal) necesita el sí de Christian.
+
+────────────────────────────────────────
+1) DESCRIPCIÓN DEL CANAL · URGENTE (error de marca)
+[HECHO] La descripción actual dice «Bienvenidos a MisterTops». MisterTops no es el nombre del canal, así que cualquiera que llegue piensa que se ha equivocado de sitio.
+[HECHO] Las palabras clave del canal también incluyen «mistertops».
+Sustituir la descripción entera por esta (la promesa va en la primera línea):
+
+Casos reales de aviación contados con el informe oficial en la mano: qué pasó, qué decisión lo cambió todo y por qué.
+Accidentes, emergencias y misterios aéreos reconstruidos paso a paso, sin tecnicismos y sin inventar nada: cada vídeo cita su fuente (NTSB, CIAIAC, BEA y otras comisiones de investigación).
+Nuevo caso cada martes y sábado a las 19:00 (hora de España).
+Suscríbete si te gusta entender lo que pasa a 10.000 metros de altura.
+Las animaciones son recreaciones y esquemas, no imágenes reales del suceso.
+
+Palabras clave del canal: quitar «mistertops» y añadir «Jager Aviación», «casos reales de aviación», «informe NTSB», «Aloha 243», «Erebus», «MH370».
+
+────────────────────────────────────────
+2) BANNER · banner_propuesto_2560x1440.jpg (en esta carpeta)
+- Es el mismo banner actual con dos cambios:
+  · el subtítulo pasa de «RECONSTRUCCIÓN DE ACCIDENTES AÉREOS» a «CASOS REALES CON EL INFORME OFICIAL»;
+  · se añade la frecuencia: «NUEVO CASO · MARTES Y SÁBADOS · 19:00».
+- Por qué: §7 pide la promesa y la frecuencia en el banner. Además, el canal ya no es solo de accidentes: también hay emergencias que acabaron bien y los «porqués».
+- Tamaño 2560x1440. El texto está dentro de la zona segura para móvil (1546x423).
+- [PENDIENTE] La frecuencia sale del calendario de enero (sábado 02, martes 05, sábado 09, martes 12). Si cambia, se cambia el banner. Diciembre es irregular (23, 26, 29 y 30): poner el banner a partir del 31/12.
+
+────────────────────────────────────────
+3) NOMBRE Y FOTO
+- [HECHO] El nombre es «JagerAviación » (con un espacio al final), y el banner dice «JAGER AVIACIÓN».
+- Propuesta: «Jager Aviación», con espacio en medio y sin espacio al final, igual que el banner. Necesita el sí de Christian.
+- Foto de perfil: se queda como está. El piloto con cascos se lee bien a 88 px.
+
+────────────────────────────────────────
+4) VÍDEO DESTACADO PARA QUIEN NO ESTÁ SUSCRITO
+- Hasta el 29/12: «¿Qué Pasó Realmente en el VUELO 522 DE HELIOS?» (v3ff8dfP-bs).
+  [HECHO] Es el largo con más vistas del canal (1.971) y dura 46 minutos, que suman horas.
+- Desde el 30/12, cuando se publique: el recopilatorio «Emergencias aéreas: 4 decisiones que lo cambiaron todo». Se queda hasta el 01/02, por las horas del YPP.
+- A quien ya está suscrito, mostrarle el último vídeo (opción por defecto).
+
+────────────────────────────────────────
+5) LISTAS DE REPRODUCCIÓN POR SERIE
+[HECHO] Solo hay una lista, «DOCUSERIE: Las Historias más terroríficas de la aviación», con 21 vídeos. Tiene «El ROBO PERFECTO a 3.000 Metros de Altura» repetido: quitar una de las dos copias.
+Se proponen 3 listas. Las ya publicadas se pueden crear hoy; las nuevas se añaden el día que salga cada vídeo.
+
+A. «Casos reales: la investigación completa» (todos los largos de casos, del más visto al menos):
+   v3ff8dfP-bs Helios 522 · myaBlOAZTQc Germanwings 9525 · CL6I-2kgV30 Los Andes · yT3kSUmDXvA Spanair JK5022 · ayiZR21qGi0 JAL 123 · yY81zmnuDEk Tenerife 1977 · 8igXONsou5c el avión que cayó al mar · GGsl-EaIdjI Guam · d0j2ZZdRdUw «Bajaron del avión antes de que explotara» · skXC0ai_XSs IC605 · oVxC4phN8Vg aviación militar española · yUeC1VczmIc 11-S
+   + según se publiquen: Erebus (26/12), Aloha 243 (29/12), MH370 (02/01), Learjet 60 (05/01), polizones (09/01), Qantas 32 (12/01) y easyJet Palma y airBaltic A220 (si no están ya).
+B. «Una sola decisión» (la serie del recopilatorio; casos en los que una decisión concreta lo cambió todo):
+   yY81zmnuDEk Tenerife (una palabra) · yT3kSUmDXvA Spanair · ayiZR21qGi0 JAL 123 (una reparación)
+   + Aloha 243 · Erebus · easyJet Palma · airBaltic A220 · ruidos/JetBlue 194 · el recopilatorio, de primero.
+C. «Por qué el avión hace eso» (curiosidades explicadas):
+   mzVFNqm8_VA ¿Cómo vuelan los aviones? · «Por qué el avión hace ese ruido» (23/12)
+   + los «porqués» que vengan.
+- Cada lista lleva una descripción de una línea con su promesa, por ejemplo B: «Casos reales en los que una sola decisión cambió el final».
+- No meter en las listas «ESTE AVION ATERRIZÓ 37 AÑOS DESPUÉS [Vuelo 914 de Pan Am]» (w83G1TtXOr8).
+  [INTERPRETACIÓN] El vuelo 914 es una leyenda sin respaldo documental. No la he visto, así que no sé si la presenta como hecho; no conviene que la vea un recién llegado. No se toca lo publicado.
+
+────────────────────────────────────────
+6) SECCIONES DE LA PORTADA (en este orden)
+1. Vídeo destacado (punto 4).
+2. Lista B «Una sola decisión»: es la promesa del canal y engancha a ver varios seguidos.
+3. Lista A «Casos reales: la investigación completa».
+4. Shorts populares. [HECHO] Los 25 vídeos más vistos del canal son Shorts; el mejor tiene 65.540 vistas.
+5. Lista C «Por qué el avión hace eso».
+
+────────────────────────────────────────
+7) SHORTS → LARGO (vídeo relacionado)
+Cada Short lleva como vídeo relacionado el largo de su caso. Si no lo hay, el largo más fuerte del canal:
+- Aloha → Aloha 243.
+- Erebus → Erebus.
+- Ruidos → «Por qué el avión hace ese ruido».
+- MH370, Learjet, polizones y Qantas → su largo.
+- Los Shorts antiguos sin largo propio → el recopilatorio desde el 30/12 (antes, Helios 522).
+[HECHO] El canal ya tiene un Short de Aloha publicado: «SE LE ARRANCÓ EL TECHO AL AVIÓN» (2qy-oR14vGM, 13.314 vistas). Desde el 29/12, ponerle Aloha 243 como vídeo relacionado.

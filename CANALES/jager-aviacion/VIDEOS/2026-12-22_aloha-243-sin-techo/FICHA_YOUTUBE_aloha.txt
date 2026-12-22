@@ -81,3 +81,38 @@ SHORTS DE APOYO
 LÍMITES
 - No se nombra a la azafata fallecida.
 - Solo datos de las páginas 1–40 del informe, pasadas por OCR y leídas.
+
+ESTRATEGIA DEL GUION (D-ESTUDIO-041 · PROTOCOLO_ENGANCHE §5)
+- Objetivo: clic de quien busca «Aloha 243» o «avión sin techo», verlo entero (4:27) y suscribirse. Después, ir a JAL 123, otro caso de una reparación que falla.
+- Promesa: cómo un avión pierde el techo en pleno vuelo y aun así aterriza, y por qué pasó. Se paga con el aterrizaje (1:58) y con la causa de la NTSB (2:54).
+- Espectador: no sabe nada del caso; quizá vio el Short viral del techo arrancado. Quiere ver el momento y entender la causa sin tecnicismos.
+- Mapa de retención:
+  · 0-2 s, gancho: «A veinticuatro mil pies, este avión se quedó sin techo». El techo se arranca en pantalla.
+  · 8 s, pago parcial: todos los pasajeros sobrevivieron.
+  · 15 s, bucle abierto: lo más inquietante pasó antes de despegar. Se paga a 2:37.
+  · Rehooks: 1:16 «lo difícil empezaba ahora», 1:48 «7700», 2:10 «y los problemas no paran».
+  · 2:37 (64 %), segundo gancho y revelación: la pasajera vio la grieta y «no se lo dijo a nadie». Luego silencio.
+  · 2:54, pago final: la causa de la NTSB (fatiga, 89.680 ciclos, mantenimiento que no lo detectó).
+  · Puente: JAL 123.
+- Llamada a la acción: una sola, a 1:16, en el pico de interés. La razón: más casos reales contados con el informe oficial en la mano.
+- Fuentes: NTSB AAR-89/03, páginas 1-40, pasadas por OCR y leídas.
+
+TÍTULO · 5 CANDIDATOS (comparados con el top 5 en la API de YouTube, 22/12)
+Top 5 del tema:
+- «The Miracle Landing Of Aloha Airlines Flight 243» (Mayday): 12,8 M.
+- «Un Avión Perdió Su Techo A 7000 Metros De Altura…»: 9,7 M.
+- Short «The Plane That Lost Its Roof Mid-Flight»: 10,2 M.
+- «Un avión perdió su techo a 7 000 km de altura…»: 3,8 M.
+- «SIN TECHO A 24.000 PIES (Reconstrucción) ALOHA AIR 243»: 1,5 M.
+Candidatos:
+1. Aloha 243: el avión que perdió el techo en pleno vuelo (54) ← ELEGIDO
+2. Aloha 243: perdió el techo a 7.000 metros y aterrizó (52)
+3. El avión que se quedó sin techo en pleno vuelo (Aloha 243) (57, demasiado largo)
+4. Aloha 243: nadie avisó de la grieta (34; esconde el techo, que es lo que se busca)
+5. Aloha 243: sin techo a 24.000 pies (34; copia casi literal de un vídeo de 1,5 M)
+Por qué gana el 1:
+- Empieza por el nombre que se busca.
+- Usa «perdió el techo», la misma fórmula del vídeo en castellano de 9,7 M.
+- Se entiende sin saber qué son pies o metros.
+- Deja la grieta para la miniatura B y para el vídeo.
+Miniaturas: A «SIN TECHO» (el objeto: el hueco del techo) y B «NO DIJO NADA» (la grieta). Son dos ideas distintas, y ninguna repite el título.

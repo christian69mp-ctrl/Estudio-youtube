@@ -106,3 +106,7 @@ Actualizado: 2026-10-23
 - **Erebus**: V09 y V11 recortados y subidos a la carpeta del largo; fichas 07/09/11 con la línea de YouTube Short.
 - **Ruidos**: ficha v2 con puerta viral y V30–V32 v2 subidos como «_v2» (los antiguos no se pudieron enviar a la papelera: el conector pide una aprobación que nadie responde en este chat).
 - Siguiente: renovar enlaces vidIQ antes de caducar (MH370/Learjet/polizones/Qantas ~28/12; Ruidos, Aloha y recopilatorio ~29/12). Pendiente de Jager: listas de reproducción y vídeo relacionado de cada Short al largo más fuerte.
+- 22/12 (21:20) · D-ESTUDIO-041 aplicada:
+  · Aloha y el recopilatorio llevan en la ficha la estrategia del guion y los 5 títulos candidatos.
+  · El recopilatorio tiene título nuevo y miniatura A nueva.
+  · Escaparate auditado: descripción con «MisterTops», una sola lista con un vídeo repetido, banner sin frecuencia. Los cambios están listos en Drive para que los aplique Jager.

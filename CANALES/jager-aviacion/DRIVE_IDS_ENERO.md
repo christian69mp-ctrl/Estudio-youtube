@@ -32,3 +32,5 @@
 
 ## Erebus · Shorts de YouTube (D-ESTUDIO-040)
 - Carpeta del largo (sáb 26-12 19h): 18ecmQmZZ0x1Riz1yuND7qdrTlZ8sFz9w · V07 sáb 26-12 19:30 · V09 (recortado) lun 28-12 13:00 · V11 (recortado) mar 29-12 13:00.
+- 22/12 (D-ESTUDIO-041): FICHA_VIGENTE_aloha_v2 (carpeta 21) · FICHA_VIGENTE_recopilatorio_v2 con el TÍTULO NUEVO y la miniatura recopilatorio_A_cual-fue-peor.jpg (carpeta 22). La miniatura A «4 DECISIONES» queda descartada.
+- ESCAPARATE · Jager Aviación (YouTube): 1P8gWom1Yw5W8-ULsojryYCxQGlV-TcO7 (ESCAPARATE_JagerAviacion.txt y banner_propuesto_2560x1440.jpg).

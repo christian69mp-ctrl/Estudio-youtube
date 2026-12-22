@@ -87,3 +87,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Quién: Muse, con la delegación de Christian (D-ESTUDIO-036).
 - Por qué: hay demanda en castellano (Shorts de 1,17 M y 606 mil) y no hay ningún largo que lo cubra. Es hipótesis por probar del formato «porqués» de @resultaaquee.
 - Sustituye: la primera aprobación de Muse, para el largo de ventanillas, que corrigió minutos después por cruce de mensajes.
+
+## D-JA-041-01 · 22/12/2026 · Título y miniatura A del recopilatorio, y escaparate del canal
+- Qué: el recopilatorio pasa a llamarse «Emergencias aéreas: 4 decisiones que lo cambiaron todo». Sustituye a «4 vuelos en los que una sola decisión lo cambió todo». La miniatura A pasa a ser «¿CUÁL FUE PEOR?» y sustituye a «4 DECISIONES».
+- Por qué: es la norma D-ESTUDIO-041 (el término que se busca va delante y la miniatura no repite el título). Los recopilatorios del nicho con más vistas empiezan por el término buscado; en «emergencias aéreas», los Mayday tienen 3,5 M (API de YouTube, 22/12). «Accidentes aéreos» se descarta por no ser veraz: solo Erebus fue un accidente con víctimas.
+- Escaparate: auditoría y cambios en MARCA/ESCAPARATE/ y en la carpeta de Drive 1P8gWom1Yw5W8-ULsojryYCxQGlV-TcO7. Lo urgente es que la descripción dice «MisterTops». Cambiar el nombre del canal necesita el sí de Christian.
