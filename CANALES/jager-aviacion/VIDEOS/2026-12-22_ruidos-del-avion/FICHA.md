@@ -1,7 +1,7 @@
 # Los ruidos del avión · «Por qué el avión hace ese ruido (8 sonidos explicados)»
 
 - Canal: Jager Aviación
-- Estado: **listo** (22/12/2026, 13:00). En Drive, carpeta 20 (FICHA_VIGENTE) y Shorts V30–V32. Aprobado por Muse (D-ESTUDIO-036/038). Programar solo cuando Jager reciba la orden.
+- Estado: **orden emitida** por Muse para el 23/12 a las 19:00 (ORDEN_2026-12-22_AVI-ruidos-del-avion-23-12); programado solo cuando Jager lo confirme. En Drive, carpeta 20 (FICHA_VIGENTE) y Shorts V30–V32. Aprobado por Muse (D-ESTUDIO-036/038). Programar solo cuando Jager reciba la orden.
 - Formato: largo de 6–8 min con 8 bloques. Cada bloque se puede cortar como Short de unos 30 s, con subtítulos palabra a palabra.
 - Origen: hipótesis por probar a partir de la referencia @resultaaquee (ESTUDIO/REFERENCIAS/resultaaquee_2026-12-22.md), con un enfoque propio: cuándo ese ruido sí indica un problema.
 - Miniaturas: A «¿ES UN PERRO?» · B «¿SE HA APAGADO?»

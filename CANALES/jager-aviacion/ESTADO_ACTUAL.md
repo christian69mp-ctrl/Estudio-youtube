@@ -94,3 +94,8 @@ Actualizado: 2026-10-23
 - Voz: 2.489 créditos (de los 3.000 extra).
 - Nuevos módulos: tecnica_ja6.py; vertical_ja.py con las opciones una_palabra y cortes.
 - Pendiente: confirmación de fecha por Muse (propuesta 23/12; alternativa 26/12).
+- 22/12 13:00: Muse emite ORDEN_2026-12-22_AVI-ruidos-del-avion-23-12.
+  - Largo: miércoles 23/12 a las 19:00.
+  - Shorts: V30 el 23/12 a las 19:30, V31 el 26/12 a las 13:00 y V32 el 27/12 a las 13:00.
+  - Si Jager no lo programa antes del 23/12 a las 17:00, pasa al 26/12.
+  - Cabina y modo avión siguen en espera hasta tener los datos de este vídeo.
