@@ -185,3 +185,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Pauta: Short A el día del largo a las 19:30; B y C los días siguientes a las 13:00; vídeo relacionado y comentario fijado al largo.
 - Hecho hoy: Nemiña C «Cayó SITO MIÑANCO… y otros 5 fueron a PRISIÓN» (37 s; B 23/12, C 24/12 o 26/12) y WAYRA B (38 s, 03/01) y C (23 s, 04/01). Fichas SHORTS_B_C_VIGENTE_*.txt en Drive (carpetas 13 y 17). Títulos según A-SHORT-02.
 - Pendiente: B/C de Camorra, Lágrima y Redsys (Redsys B y Lágrima B ya existen como v2_VIGENTE).
+
+## D-REEMP-2212 (22/12/2026 08:40) — Reempaquetado de Maestro, Redsys y Lágrima (APROBADO_2026-12-21b; método gratuito)
+- Maestro (23/12): sin cambios (lo aprobado el 21/12).
+- Redsys (28/12): «CIBERATAQUE a REDSYS: 500.000 TARJETAS y 14 DÍAS sin AVISAR 💳» · A/B «¿LA TUYA?» vs «CVV INCLUIDO» (nuevas). Referente 310 K con «Redsys» delante.
+- Lágrima (27/12): «Así ESCONDÍAN 100 KILOS de COCAÍNA: 6 DETENIDOS en la OPERACIÓN LÁGRIMA 🧅» · A/B G1/G2 (el título viejo repetía ambas).
+- Narcopuertos: propuesto NO aplicar el v2 del largo hasta las 48 h (CTR 11,6 % a 24 h con el título viejo, 95 impresiones).
