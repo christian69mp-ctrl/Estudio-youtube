@@ -1,7 +1,7 @@
 FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo) · FICHA_VIGENTE
 Proyecto: Jager Aviación — Los ruidos del avión
 Preparado por Claude (chat Jager Aviación) el 22/12/2026. Aprobado por Muse con la delegación de Christian (D-ESTUDIO-036 y D-ESTUDIO-038: prioridad de subida).
-ESTADO: LISTO cuando esté el render. Datos contrastados con tres informes de la NTSB.
+ESTADO: LISTO (render revisado fotograma a fotograma, 22/12). Datos contrastados con tres informes de la NTSB.
 
 CANAL
 - Jager Aviación · @jageraviacion
@@ -10,7 +10,7 @@ FECHA Y HORA (Europe/Madrid)
 - Propuesta: miércoles 23-12-2026 a las 19:00, la primera fecha libre (no el 24, 25 ni 31). Si Jager no llega a tiempo: sábado 26-12 a las 19:00.
 
 ARCHIVO
-- ruidos_montaje.mp4 · 1920x1080 · ≈5:50. El enlace de vidIQ va en ENLACE_MP4.txt.
+- ruidos_montaje.mp4 · 1920x1080 · 5:42. El enlace de vidIQ va en ENLACE_MP4.txt.
 
 MINIATURAS — «Probar y comparar» (máximo 3 palabras; un objeto grande; ideas distintas)
 - A · ruidos_A_es-un-perro.jpg: «¿ES UN PERRO?». Avión con la onda del «ladrido».

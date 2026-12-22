@@ -16,3 +16,9 @@
 - V27 · Short «le explotó un motor» · mar 12-01 19:30: 11N9mB8MAl7Q1F0A6HirABF2if0ZivJMk
 - V28 · Short «no se apagaba» · mié 13-01 13:00: 1MyWoxHw39Y4cMN1FvL7osIOdl9fb31pT
 - V29 · Short «todo por una tubería» · jue 14-01 13:00: 1Kalsps5YZ8uu5FByRc5cDCKsdaqAFI7x
+
+## Ruidos del avión (22/12)
+- Carpeta 20 · largo «Por qué el avión hace ese ruido (5 sonidos explicados)» · propuesta mié 23-12 19h (FICHA_VIGENTE): 1LwJNl6myQF345J0O7KOppkIzjvJ8meNG. vidIQ uploadId 08098b95-4757-470e-927b-02a5a9782a6d.
+- V30 «¿es un perro?» · mié 23-12 19:30: 16jYB3nBZFJZRgZ4N4sGelcFh3Q9brPT8
+- V31 «ese golpe al despegar» · sáb 26-12 13:00: 1cbpR93kM8WCGZ5mzEH_K4wVdAjy1zwXu
+- V32 «ese rugido al aterrizar» · dom 27-12 13:00: 11wnY1zPu_HM4ZQLGKAgHvGLcyvSGkz14

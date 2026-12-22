@@ -86,3 +86,11 @@ Actualizado: 2026-10-23
   - renovar los enlaces de vidIQ si Jager no descarga antes del 28/12;
   - comprobar el MH370 antes del 02/01;
   - Air India 171.
+
+## 22/12/2026 (13:00) · «Por qué el avión hace ese ruido» LISTO en Drive
+- Formato «porqués» (hipótesis, referencia @resultaaquee) con el ángulo del canal: cada sonido, con un informe de la NTSB.
+- 5 sonidos y no 8: la reducción de empuje, los «ding» y la APU se quitaron por falta de fuente primaria (ICAO y FAA bloqueados en esta red).
+- 5:42. Carpeta 20 con FICHA_VIGENTE. Shorts V30 (23/12 19:30), V31 (26/12 13:00) y V32 (27/12 13:00), con subtítulo de una palabra y corte cada 2,4 s como máximo (D-ESTUDIO-038).
+- Voz: 2.489 créditos (de los 3.000 extra).
+- Nuevos módulos: tecnica_ja6.py; vertical_ja.py con las opciones una_palabra y cortes.
+- Pendiente: confirmación de fecha por Muse (propuesta 23/12; alternativa 26/12).
