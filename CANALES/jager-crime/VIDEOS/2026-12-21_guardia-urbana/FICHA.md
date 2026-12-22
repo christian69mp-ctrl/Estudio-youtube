@@ -48,3 +48,9 @@
 - A: «DOS POLICÍAS», sobre un coche quemado en un camino. Añade lo que el título no dice.
 - B: «25 AÑOS», sobre una celda o pasillo vacío. Es el dato de la condena: otra idea, la consecuencia.
 - B sustituye a «¿INOCENTE?», que insinuaba una inocencia que la sentencia firme no sostiene.
+
+**Fuente literal de «él confesó el crimen»** (exigida por Muse el 22/12):
+- [HECHO] En abril de 2024, Albert López reconoce en prisión (Quatre Camins, ante el equipo de tratamiento, para optar a permisos) que participó en el asesinato de Pedro Rodríguez, cosa que hasta entonces negaba.
+- Lo recogen VilaWeb (16/04/2024, «Albert López confessa que va participar en el crim»), 3cat/ACN («admet ara l'assassinat per obtenir permisos»), Ara («reconoce en prisión el crimen») y The Objective (16/04/2024).
+- Ese reconocimiento es el que la defensa de Peral llevó al Supremo, que el 17/07/2025 rechazó revisar su condena (nota del CGPJ).
+- Matiz: lo que admite es haber *participado* en el asesinato. «Confesó el crimen» es fiel a los titulares de 3cat y Ara. Si se prefiere la máxima literalidad: «Rosa Peral: él admitió el crimen. ¿Por qué ella sigue presa?».

@@ -12,7 +12,7 @@ Búsquedas web 21/12/2026 (extractos de prensa; las páginas no se abren desde e
 | Condena (Audiencia de Barcelona, abril 2020): Peral 25 años (agravante de parentesco), López 20; 885.000 € de indemnización | okdiario; 3cat; moncloa.com | [HECHO] |
 | TSJC rechaza los recursos y confirma; el Supremo confirma en septiembre de 2021 → firme | 3cat; eldiario.es; ara.cat; poderjudicial.es | [HECHO] |
 | Netflix, 8/09/2023: serie «El cuerpo en llamas» (8 episodios, libertades creativas) y documental «Las cintas de Rosa Peral» (entrevista en prisión); su director reconoció después que era «un documental de parte» | formulatv; vozpopuli; diezminutos; eldiario.es | [HECHO]; cita del director atribuida |
-| López reconoce en prisión, dentro de su tratamiento de reinserción, que cometió el asesinato | ara.cat; okdiario; vilaweb | [HECHO]; año exacto no cerrado → «ya en prisión, años después» |
+| Abril de 2024: López reconoce en prisión (Quatre Camins, ante el equipo de tratamiento, en el marco de su reinserción y para optar a permisos) que participó en el asesinato, que hasta entonces negaba | VilaWeb 16/04/2024 («Albert López confessa que va participar en el crim»); 3cat/ACN («Albert López admet ara l'assassinat per obtenir permisos»); Ara («Albert López reconoce en prisión el crimen…»); The Objective 16/04/2024 | [HECHO] (búsqueda 22/12/2026); en voz se mantiene «ya en prisión, años después» |
 | 2025: la defensa de Peral pide al Supremo revisar su condena por esa confesión | Periódico de Ibiza (3/04/2025); vozpopuli | [HECHO] |
 | Auto del Supremo (17 de julio, 2025; ponente Marchena; Fiscalía a favor de rechazar): la declaración de López no aporta un hecho nuevo y no cambia la responsabilidad de Peral; sigue cumpliendo 25 años | poderjudicial.es; vilaweb; okdiario; Diari de Tarragona | [HECHO] |
 | El padre de Peral fue juzgado por mentir en el juicio y absuelto | ara.cat | no se usa (no aporta y afecta a un tercero) |
@@ -32,3 +32,7 @@ Fuentes:
 - https://theobjective.com/sociedad/2023-09-20/quien-es-rosa-peral/ (la serie, lo más visto en Netflix tras su estreno)
 - https://www.formulatv.com/videos/netflix-el-cuerpo-en-llamas-las-cintas-rosa-peral-27107/
 - https://www.eldiario.es/vertele/series/netflix-dara-voz-rosa-peral-condenada-crimen-guardia-urbana-documental-serie-caso_1_10442168.html
+- https://www.vilaweb.cat/noticies/albert-lopez-confessa-crim-guardia-urbana/ (16/04/2024)
+- https://www.3cat.cat/3catinfo/crim-de-la-guardia-urbana-albert-lopez-admet-ara-lassassinat-per-obtenir-permisos/noticia/3287543/
+- https://es.ara.cat/misc/albert-lopez-reconoce-prision-crimen-guardia-urbana_1_4999909.html
+- https://theobjective.com/sociedad/2024-04-16/albert-lopez-admite-crimen-de-la-guardia-urbana/
