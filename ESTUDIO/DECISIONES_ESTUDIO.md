@@ -252,3 +252,12 @@
   - Desde ahora, ningún largo sale sin título y miniaturas puntuados con vidIQ frente a referentes del mismo tema.
   - Los Shorts se cortan del largo y empujan hacia él: vídeo relacionado, comentario fijado y final abierto.
 - No sustituye ninguna decisión anterior; amplía PROTOCOLO_ENGANCHE.
+
+## D-ESTUDIO-038 · 22/12/2026 · Formato «porqués», Shorts palabra a palabra y prioridad a seguidores
+- Qué: Christian (22/12, tras la referencia @resultaaquee y la prueba antes/después de Stickman): «Apruébalo todo y créalos y dales prioridad de subida; necesitamos que me sigan y suscriban en los perfiles de Oficina y en YouTube».
+- Decisión:
+  - Se producen YA los 4 largos de «porqués»: Stickman «8 cosas RARAS que hace tu cuerpo», Explica «COCINA», Archivos «La BIBLIA DEL DIABLO y otros 5 objetos», Aviación «Por qué el avión hace ese ruido». Van a la **primera fecha libre** (nunca 24, 25 ni 31/12); si chocan con una pieza ya programada de menor demanda, el nuevo va antes y el otro se retrasa.
+  - Formato DESPUÉS en todos los Shorts nuevos de todos los canales: subtítulos de una palabra cada vez y cambio de imagen en cada frase (máx. 2,5 s), cada canal con su propio estilo visual. Lo ya entregado no se toca.
+  - Objetivo de crecimiento: seguidores en Oficina (TikTok @elputojager, IG @elputochriis, YouTube Jaggerbomb) y suscriptores en YouTube. Llamada a seguir/suscribirse en el momento de máximo interés (no al principio), pantalla final con suscripción, comentario fijado y series con «parte 2».
+- Límites: sin promesas de resultado; datos verificados; nada se publica sin orden en el buzón.
+- Amplía: D-ESTUDIO-036 y 037.

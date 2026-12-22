@@ -514,3 +514,4 @@ Reparto asignado:
   - **Stickman**: L1 cuerpo (exclusivo); L3 cocina descartado (es de Explica).
   - Fechas: cada chat propone en su FICHA_VIGENTE y entonces se emite la orden a Jager.
 - 13:25: Aviación revisó su propuesta (mensajes cruzados): **sustituye** la aprobación de «ventanillas» por «Por qué el avión hace ese ruido (8 sonidos explicados)». Demanda en Shorts de 1,17 M y 606 K, sin largos en castellano. Mismos +3.000 créditos. Cabina y modo avión, en espera.
+- 13:40: Christian aprueba todo (D-ESTUDIO-038): producir ya los 4 largos de porqués en primera fecha libre, formato DESPUÉS en todos los Shorts nuevos y prioridad a seguidores/suscriptores (Oficina y YouTube). Órdenes a los 8 chats y a Jager.
