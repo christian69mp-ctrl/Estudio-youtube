@@ -8,7 +8,7 @@ tarjeta de bucle al final, 2,5 s tras la última palabra (pregunta abierta + «L
 Uso: python3 short_hp.py config.json
 config: {"src": mp4 del largo, ["t0": inicio en s, "linea": linea_tiempo.json (para cortar a mitad del largo)], "palabras": palabras_whisper.json, "t1": fin en s, "salida": mp4,
          "etiqueta": "FAGO · HUESCA · 2007", "gancho": [["NO FUE UN", "h"], ["DESCONOCIDO", "r"]], "t_gancho": s,
-         "cierre": [["¿POR QUÉ", "h"], ["CONFESÓ?", "r"]], "clave": [palabras]}
+         "cierre": [["¿POR QUÉ", "h"], ["CONFESÓ?", "r"]], "clave": [palabras], "una_palabra": true (D-ESTUDIO-038: subtítulo de una palabra, grande y centrado)}
 """
 import os, sys, json, subprocess
 import numpy as np
@@ -46,6 +46,20 @@ def tarjeta(d, lineas, k, y0=640, sub=None):
         d.text((W / 2, y + 130), 'Sigue el canal: hay más expedientes', font=ELI_S, fill=LACRE + (int(255 * k),), anchor='ma')
 
 
+def subt_palabra(d, pal, clave, t):
+    """D-ESTUDIO-038: una palabra cada vez, grande y centrada."""
+    for w, s, e in pal:
+        if s - 0.03 <= t < max(e, s + 0.18):
+            limpio = w.lower().strip('.,;:«»"¿?¡!')
+            ft = f('EBGaramond-ExtraBold.ttf', 150)
+            while d.textlength(w, font=ft) > W - 120:
+                ft = f('EBGaramond-ExtraBold.ttf', ft.size - 10)
+            col = LACRE if limpio in clave else HUESO
+            d.text((W / 2 + 4, 1420 + 5), w, font=ft, fill=(0, 0, 0), anchor='ma')
+            d.text((W / 2, 1420), w, font=ft, fill=col, anchor='ma')
+            return
+
+
 def subt(d, grupos, clave, t):
     for g in grupos:
         if g[0][1] - 0.05 <= t < g[-1][2] + 0.25:
@@ -75,7 +89,10 @@ def frame(arr, t, cfg, grupos, clave, fin):
     L = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
     d.text((W / 2, 300), cfg['etiqueta'], font=ELI, fill=HUESO + (230,), anchor='ma')
     d.rectangle([W / 2 - 120, 380, W / 2 + 120, 386], fill=LACRE + (230,))
-    subt(d, grupos, clave, t)
+    if cfg.get('una_palabra'):
+        subt_palabra(d, [w for g in grupos for w in g], clave, t)
+    else:
+        subt(d, grupos, clave, t)
     if t < cfg['t_gancho']:
         tarjeta(d, cfg['gancho'], 1.0)
     if t > fin - 0.5:

@@ -29,7 +29,7 @@ Hay fuego en la finca. Cuando llega la Guardia Civil, según contó años despu�
 
 Al final de este expediente vas a saber por qué un crimen con cinco muertos, en un pueblo donde todos se conocían, terminó sin un solo culpable. Y por qué durante años la versión oficial señaló a alguien que no pudo hacerlo.
 
-Si te gustan los casos contados con datos y sin morbo, suscríbete a Historias Prohibidas. Esto es La España maldita.
+Esto es La España maldita.
 
 ---
 
@@ -62,6 +62,8 @@ Antes de que se cumpla un mes, da la investigación por cerrada. Su conclusión:
 [EN PANTALLA: hoja «LO QUE DICE LA VERSIÓN OFICIAL (1975)» · «Autor: José González · Después, suicidio» · sello tachado]
 
 Una víctima convertida en asesino. Caso resuelto.
+
+Si quieres saber cómo se descubrió, suscríbete: en este canal los expedientes se abren hasta el final.
 
 Pero eso no es lo peor.
 

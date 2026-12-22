@@ -32,7 +32,7 @@ Dos policías. Un compañero muerto. Y dos versiones que se acusan la una a la o
 
 Al final de este expediente vas a entender por qué, cuando él por fin admitió el crimen, para ella no cambió absolutamente nada.
 
-Si te gustan los casos contados con datos y sin morbo, suscríbete a Historias Prohibidas. Porque esta historia tiene una serie, un documental y una sentencia, y no cuentan lo mismo.
+[MONTAJE: esta frase está grabada en voz_1, pero se CORTA del audio (D-ESTUDIO-038: nada de suscripción al principio). La llamada pasa al bloque 2.] ~~Si te gustan los casos contados con datos y sin morbo, suscríbete a Historias Prohibidas. Porque esta historia tiene una serie, un documental y una sentencia, y no cuentan lo mismo.~~
 
 ---
 
@@ -69,6 +69,8 @@ Te lo pregunto a ti antes de seguir: si dos personas se acusan la una a la otra,
 Los dos son detenidos. Y desde el primer momento hacen lo mismo: negar haber matado a Pedro y señalar al otro.
 
 Ella dice que fue él. Él dice que fue ella.
+
+Si quieres ver cómo se desempató, suscríbete: en este canal los expedientes se abren hasta el final.
 
 Pero la investigación no se apoyó solo en lo que decían. Se apoyó en lo que registraron los teléfonos.
 
