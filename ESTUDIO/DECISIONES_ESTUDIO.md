@@ -268,3 +268,13 @@
 - Situación: Aviación 1.140 subs (API) y ~3.500 h [DATO JAGER] → faltan ~500 h. Código Mafia 457 subs (API) y ~5.177 h [DATO JAGER] → faltan ~543 subs. El resto de canales está lejos.
 - Decisión: Aviación y Código Mafia son la prioridad para llegar antes del 01/02. Recopilatorios largos (20-40 min) con material ya hecho para sumar horas a 0 créditos; Shorts enlazados al largo; razón concreta para suscribirse.
 - Limitación: sin garantía; las cifras de horas hay que confirmarlas en Studio › Ganar dinero.
+
+## D-ESTUDIO-040 · 22/12/2026 · Un solo plan diario para Jager y calendario congelado
+- Qué: Christian (22/12): «Está todo empeorando; esto debe cambiar ya desde mañana».
+- Diagnóstico [INTERPRETACIÓN]: el 22/12 no salieron 3 de 4 estrenos con las carpetas completas. En 48 h el buzón recibió decenas de ORDEN/AVISO que se sustituían entre sí. Es probable que el volumen y los cambios de fecha estén haciendo fallar la ejecución.
+- Decisión:
+  - Jager recibe UN archivo al día, PLAN_DIA_AAAA-MM-DD, con la lista completa de lo que se publica. Manda sobre cualquier orden anterior. Los detalles siguen en la FICHA_VIGENTE de cada carpeta.
+  - Jager responde con HECHO_DIA (publicado o no, y motivo).
+  - Calendario congelado: no se mueven fechas salvo para recolocar lo atrasado o por un error.
+  - Cada día, a las 19:20, comprobación con la API y aviso a Christian si algo no ha salido.
+- Sustituye: la práctica de una orden por pieza.
