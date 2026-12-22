@@ -99,3 +99,10 @@ Actualizado: 2026-10-23
   - Shorts: V30 el 23/12 a las 19:30, V31 el 26/12 a las 13:00 y V32 el 27/12 a las 13:00.
   - Si Jager no lo programa antes del 23/12 a las 17:00, pasa al 26/12.
   - Cabina y modo avión siguen en espera hasta tener los datos de este vídeo.
+
+## 22/12/2026 (21:15) · Aloha 243 + recopilatorio + Shorts de Erebus LISTOS en Drive
+- **Aloha 243** (mar 29/12 19:00): montaje con mundo continuo (tecnica_ja7), 4:27, ficha con puerta viral, miniaturas A «SIN TECHO» / B «NO DIJO NADA». Shorts V33 (29/12 19:30), V34 (30/12 13:00), V35 (01/01 13:00). Carpeta 21. Voz ≈1.930 créditos de los 3.000 extra.
+- **Recopilatorio 4 decisiones** (mié 30/12 19:00): ruidos + easyJet + A220 + Erebus con rótulos «VUELO N DE 4», 32:54, 0 créditos (ElevenLabs rechazó la locución de enlace, código 411; se usaron rótulos). Carpeta 22.
+- **Erebus**: V09 y V11 recortados y subidos a la carpeta del largo; fichas 07/09/11 con la línea de YouTube Short.
+- **Ruidos**: ficha v2 con puerta viral y V30–V32 v2 subidos como «_v2» (los antiguos no se pudieron enviar a la papelera: el conector pide una aprobación que nadie responde en este chat).
+- Siguiente: renovar enlaces vidIQ antes de caducar (MH370/Learjet/polizones/Qantas ~28/12; Ruidos, Aloha y recopilatorio ~29/12). Pendiente de Jager: listas de reproducción y vídeo relacionado de cada Short al largo más fuerte.

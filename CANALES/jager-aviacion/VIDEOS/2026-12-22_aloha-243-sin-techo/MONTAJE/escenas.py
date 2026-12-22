@@ -38,7 +38,7 @@ def construir(L):
     M = lambda en, hasta, escena, cam, **p: V_('ja7_mundo', en, hasta=hasta, p=dict(escena=escena, cam=cam, **p))
     ev = [
         # ================= GANCHO: el techo se arranca en el segundo 1
-        M('A veinticuatro mil pies', 'Noventa y cinco personas', 'estallido', ((1.5, 300, 40), (2.1, -250, 120)), t_estallido=1.2, off=-0.6),
+        M('A veinticuatro mil pies', 'Noventa y cinco personas', 'estallido', ((1.5, 300, 40), (2.1, -250, 120)), t_estallido=1.2, off=-0.35),
         M('Noventa y cinco personas', 'El avión aterrizó trece', 'sin_techo', ((2.1, -250, 120), (1.5, 0, 40))),
         V_('ja_cifra', 'Noventa y cinco personas', dur=2.8, p=dict(n=95, prefijo='', sufijo=' A BORDO', pie='89 PASAJEROS · TRIPULACIÓN · 1 CONTROLADOR', size=150)),
         M('El avión aterrizó trece', 'Veintiocho de abril', 'sin_techo', ((1.5, 0, 40), (1.1, 0, 0)), rotulo='13 MINUTOS DESPUÉS'),
@@ -76,9 +76,9 @@ def construir(L):
         V_('ja7_junta', 'Porque este avión era de', hasta='En este avión, ese pegado', p=dict(fase='respira')),
         V_('ja7_junta', 'En este avión, ese pegado', hasta='La ene te ese be concluyó', p=dict(fase='falla')),
         V_('ja_rotulo', 'La ene te ese be concluyó', hasta='Una grieta que alguien vio',
-           p=dict(lineas=['CAUSA PROBABLE', ('EL MANTENIMIENTO NO LO DETECTÓ', J.AMB), ('LA FAA, SIN SUPERVISAR', J.WHT)], y=300, size=90, stagger=1.2)),
+           p=dict(lineas=['CAUSA PROBABLE', ('EL MANTENIMIENTO NO LO DETECTÓ', J.AMB), ('LA FAA NO LO EVALUÓ BIEN', J.WHT)], y=300, size=90, stagger=1.2)),
         V_('ja_rotulo', 'Una grieta que alguien vio', dur=6.0,
-           p=dict(lineas=['UNA GRIETA QUE ALGUIEN VIO', ('89.680 CICLOS', J.AMB), ('UN MANTENIMIENTO QUE NO LA VIO', J.RED)], y=300, size=80, stagger=1.2)),
+           p=dict(lineas=['UNA GRIETA QUE ALGUIEN VIO', ('89.680 CICLOS', J.AMB), ('UN MANTENIMIENTO QUE NO LO DETECTÓ', J.AMB)], y=300, size=80, stagger=1.2)),
         V_('ja_final', 'Tres años antes, en Japón', dur=40, p=dict(destino='JAL 123')),
     ]
     for i, c in enumerate([e for e in ev if e['tipo'] == 'ja_capitulo']):

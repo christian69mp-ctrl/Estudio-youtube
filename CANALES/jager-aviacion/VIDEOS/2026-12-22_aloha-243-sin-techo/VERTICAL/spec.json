@@ -1,0 +1,80 @@
+{
+ "mp4": "aloha243_montaje.mp4",
+ "episodios": {
+  "33": {
+   "slug": "sin-techo",
+   "trozos": [
+    [
+     0.45,
+     20.0
+    ],
+    [
+     41.5,
+     50.5
+    ]
+   ],
+   "gancho": [
+    "SIN TECHO",
+    "A 7.300 M"
+   ],
+   "titulo": [
+    "ALOHA 243 · 1988",
+    "SE QUEDÓ SIN TECHO"
+   ],
+   "siguiente": [
+    "LA HISTORIA COMPLETA",
+    "EN EL CANAL"
+   ],
+   "una_palabra": true,
+   "cortes": true
+  },
+  "34": {
+   "slug": "nadie-dijo-nada",
+   "trozos": [
+    [
+     161.4,
+     191.5
+    ]
+   ],
+   "gancho": [
+    "VIO LA GRIETA",
+    "Y NO DIJO",
+    "NADA"
+   ],
+   "titulo": [
+    "ALOHA 243 · HILO",
+    "LA GRIETA ANTES DE DESPEGAR"
+   ],
+   "siguiente": [
+    "LA HISTORIA COMPLETA",
+    "EN EL CANAL"
+   ],
+   "una_palabra": true,
+   "cortes": true
+  },
+  "35": {
+   "slug": "sin-poder-oirse",
+   "trozos": [
+    [
+     83.5,
+     118.8
+    ]
+   ],
+   "gancho": [
+    "SIN TECHO",
+    "Y SIN PODER",
+    "OÍRSE"
+   ],
+   "titulo": [
+    "ALOHA 243 · EL DESCENSO",
+    "SE HABLABAN POR SEÑAS"
+   ],
+   "siguiente": [
+    "LA HISTORIA COMPLETA",
+    "EN EL CANAL"
+   ],
+   "una_palabra": true,
+   "cortes": true
+  }
+ }
+}

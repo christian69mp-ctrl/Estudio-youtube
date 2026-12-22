@@ -78,10 +78,11 @@ def _avion(d, cx, cy, e, u, techo=1.0, temblor=0.0, motor_izq=True, flaps=0.0, t
         base = sy(-2 + 52 * (1 - a))
         borr = ImageDraw.Draw(capa)
         borr.polygon([(sx(x0), sy(-80)), (sx(x1), sy(-80)), (sx(x1), base), (sx(x0), base)], fill=(0, 0, 0, 0))
-        d.rectangle([sx(x0), base, sx(x1), sy(10)], fill=(40, 44, 54, 255))       # suelo e interior
+        y_a, y_b = sorted((base, sy(10)))
+        d.rectangle([sx(x0), y_a, sx(x1), y_b], fill=(40, 44, 54, 255))       # suelo e interior
         for i in range(6):        # respaldos de asientos asomando
             x = x0 + 12 + i * 32
-            d.rectangle([sx(x), base - 24 * e * a, sx(x + 12), base + 6 * e], fill=(80, 92, 120, 255))
+            d.rectangle([sx(x), base - 24 * e * a, sx(x + 12), base + 6 * e + 0.01], fill=(80, 92, 120, 255))
         d.line([(sx(x0), base), (sx(x1), base)], fill=(230, 234, 240, 255), width=max(2, int(3 * e)))
         for xx in (x0, x1):       # bordes rasgados
             for j in range(6):

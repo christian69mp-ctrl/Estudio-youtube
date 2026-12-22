@@ -22,3 +22,13 @@
 - V30 «¿es un perro?» · mié 23-12 19:30: 16jYB3nBZFJZRgZ4N4sGelcFh3Q9brPT8
 - V31 «ese golpe al despegar» · sáb 26-12 13:00: 1cbpR93kM8WCGZ5mzEH_K4wVdAjy1zwXu
 - V32 «ese rugido al aterrizar» · dom 27-12 13:00: 11wnY1zPu_HM4ZQLGKAgHvGLcyvSGkz14
+
+## Aloha 243 (22/12)
+- Carpeta 21 · largo «Aloha 243: el avión que perdió el techo en pleno vuelo» · mar 29-12 19h (FICHA_VIGENTE): 1Tk7W9s0h6L1MiUc0MnxN_96vwXVYPBE5 (ficha, miniaturas A/B, ENLACE_MP4.txt y los Shorts V33–V35 con portada y ficha). vidIQ uploadId 15a78f76-9132-426b-86c0-09bb7a4a1a63 (enlace caduca hacia el 29/12).
+- V33 «sin techo» · mar 29-12 19:30 · V34 «nadie dijo nada» · mié 30-12 13:00 · V35 «sin poder oírse» · vie 01-01 13:00 (en la carpeta 21).
+
+## Recopilatorio «4 vuelos en los que una sola decisión lo cambió todo» (22/12)
+- Carpeta 22 · mié 30-12 19h (FICHA_VIGENTE): 1hXqaVNlzzWUh3NEgnuOI-KXI-YyR15D5 (ficha, miniaturas A/B, ENLACE_MP4.txt). vidIQ uploadId dba05b5d-e952-4d07-b52e-429f0ca6c155 (enlace caduca ~29/12 20:10 UTC: renovar antes del 30/12).
+
+## Erebus · Shorts de YouTube (D-ESTUDIO-040)
+- Carpeta del largo (sáb 26-12 19h): 18ecmQmZZ0x1Riz1yuND7qdrTlZ8sFz9w · V07 sáb 26-12 19:30 · V09 (recortado) lun 28-12 13:00 · V11 (recortado) mar 29-12 13:00.

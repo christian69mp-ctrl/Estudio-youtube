@@ -1,0 +1,83 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo) · FICHA_VIGENTE
+Proyecto: Jager Aviación — Aloha 243 (Boeing 737-200, N73711), Hawái, 28/04/1988
+Preparado por Claude (chat Jager Aviación) el 22/12/2026. Aprobado por Muse (D-ESTUDIO-036/038/040). Datos: informe de la NTSB AAR-89/03.
+
+CANAL
+- Jager Aviación · @jageraviacion
+
+FECHA Y HORA (Europe/Madrid)
+- Martes 29-12-2026 a las 19:00 (aprobado por Muse el 22/12).
+
+ARCHIVO
+- aloha243_final.mp4 · 1920x1080 · 4:28. El enlace de vidIQ va en ENLACE_MP4.txt.
+
+MINIATURAS — «Probar y comparar»
+- A · aloha_A_sin-techo.jpg: «SIN TECHO». El 737 con el hueco del techo a la vista.
+- B · aloha_B_no-dijo-nada.jpg: «NO DIJO NADA». La grieta en la fila de remaches, señalada con una flecha.
+- Las dos son recreaciones; el avión no es el real.
+
+TÍTULO (copiar exacto; 54 caracteres)
+Aloha 243: el avión que perdió el techo en pleno vuelo
+
+DESCRIPCIÓN
+Aloha 243 (1988): a 24.000 pies, un Boeing 737 pierde el techo de la cabina. Lo que dice el informe oficial de la NTSB.
+⏱️ 0:00 Sin techo · 0:31 El estallido · 1:23 El descenso · 1:58 Maui · 2:37 La grieta · 2:54 La causa
+
+El 28 de abril de 1988, el vuelo 243 de Aloha Airlines, de Hilo a Honolulu, sufrió una descompresión explosiva a 24.000 pies. Se desprendieron unos 5,5 metros del techo de la cabina. Todos los pasajeros iban sentados con el cinturón puesto y sobrevivieron; una azafata salió despedida y nunca la encontraron. Los pilotos aterrizaron en Maui 13 minutos después.
+Antes de despegar, una pasajera había visto una grieta en el fuselaje. No se lo dijo a nadie.
+La NTSB concluyó que el programa de mantenimiento de la aerolínea no detectó el despegado y las grietas por fatiga de una junta del fuselaje en un avión con 89.680 ciclos.
+
+⏱️ Capítulos
+0:00 Sin techo a 24.000 pies
+0:31 El estallido
+1:23 El descenso
+1:58 Maui
+2:37 La grieta que nadie avisó
+2:54 La causa
+
+Fuente: NTSB, Aircraft Accident Report AAR-89/03 — https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR8903.pdf
+
+Las animaciones son recreaciones y esquemas, no imágenes reales. La voz está generada con inteligencia artificial.
+
+#Aloha243 #aviacion #accidenteaereo #NTSB
+
+ETIQUETAS
+Aloha 243, avión sin techo, Aloha Airlines 243, Boeing 737 sin techo, descompresión explosiva, accidente aéreo Hawái, avión perdió el techo, NTSB, aviación, Jager Aviación
+
+CONTENIDO ALTERADO O SINTÉTICO
+- Sí
+
+AUDIENCIA
+- No es contenido para niños.
+
+PANTALLA FINAL
+- JAL 123 (largo ya publicado) + «Suscribirse».
+
+LLAMADA A SUSCRIBIRSE
+- En el pico de interés, a 1:16, justo tras contar las tres azafatas y «lo difícil empezaba ahora». Una línea; nunca al principio.
+
+COMENTARIO FIJADO
+Si hubieras visto esa grieta al embarcar, ¿habrías avisado? 👇
+
+PUERTA VIRAL (regla de Muse del 22/12) · objetivos, no promesas: CTR >8 % y retención >69 %
+CTR >8 %
+- Demanda probada y masiva en castellano: un Short de 10,3 M («se quedó sin techo») y largos de 9,7 M y 3,8 M.
+- El título empieza por el nombre buscable y el conflicto se entiende en un segundo: «perdió el techo en pleno vuelo».
+- La miniatura A es la imagen más clara posible: un avión sin techo, con dos palabras.
+- La miniatura B abre un misterio que el título no cuenta: «NO DIJO NADA».
+- Riesgo [HIPÓTESIS]: la competencia es fuerte. Nos diferencia ir con el informe de la NTSB en la mano y en la mitad de tiempo.
+RETENCIÓN >69 %
+- Gancho de 10 palabras con la voz desde el primer fotograma: «A veinticuatro mil pies, este avión se quedó sin techo».
+- El techo se arranca en pantalla en el segundo 1.
+- Pago parcial a los 8 s («todos sobrevivieron») y pregunta abierta a los 15 s («lo más inquietante pasó antes de despegar»).
+- Un solo mundo animado continuo, con la cámara viajando del crucero al estallido, el descenso, Maui y la pista. Sin cortes bruscos de archivo.
+- Rehooks: «lo difícil empezaba ahora» (1:16), «7700» (1:48), «y los problemas no paran» (2:10) y la grieta (2:37).
+- Segundo gancho al 64 %, la grieta, con el golpe de «No se lo dijo a nadie». Queda un poco por encima del 40–60 % pedido.
+- Duración corta: 4:06 de voz.
+
+SHORTS DE APOYO
+- Ver VERTICAL/FICHAS/: el principal el mismo día a las 19:30 y los extra a las 13:00 de los días siguientes.
+
+LÍMITES
+- No se nombra a la azafata fallecida.
+- Solo datos de las páginas 1–40 del informe, pasadas por OCR y leídas.
