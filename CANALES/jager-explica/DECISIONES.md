@@ -76,3 +76,7 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Largo «7 cosas que pasan en tu COCINA (y la 4ª la haces MAL) 🍿» (4:23) para el sábado 26/12 a las 19:00, con 7 Shorts entre el 26/12 y el 03/01 (sin 24, 25 ni 31).
 - Shorts nuevos con subtítulos palabra a palabra, una imagen por frase y garabato de cuaderno (vshort.py: karaoke, frases, garabato).
 - Puerta viral: defensa de CTR >8 % y retención >69 % por escrito en la ficha.
+
+## D-ESTUDIO-040 · 22/12/2026 (vía Operaciones Muse)
+- Desde el 23/12, Jager recibe un único PLAN_DIA. Calendario CONGELADO salvo error.
+- Lewisuchus: largo el miércoles 23/12 a las 13:00 y Short 2 «noche» (v2) a las 21:15 del mismo día. Sustituye al 22/12 19:00.
