@@ -212,3 +212,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Maestro: paquete del largo comprobado (cumple). Short A nuevo (27 s) con fórmula Narcopuertos («NO ERAN CREMAS · ERAN ANABOLIZANTES») y subtítulos de una palabra; 23/12 19:30. Herramienta nueva: ESTUDIO/herramientas/video/montaje/short_palabras.py.
 - Siguiente largo (3.000 créditos más asignados): propuesto a Operaciones antes de gastar (ver mensaje del 22/12).
 - 22/12 15:25 — OK CONDICIONADO de Operaciones a Portabales (producción 23/12, dentro de los 3.000 créditos extra): solo hechos con fuente enlazada; toda acusación atribuida; incluir respuesta del juez/tribunal si existe y la versión de la familia; sin datos personales actuales; miniatura sin cara real, «¿MONTAJE?» como pregunta; si la retractación no se sostiene con fuente primaria, el vídeo queda en «el testigo que tumbó Nécora»; línea de «riesgo legal revisado» en la ficha.
+
+## D-MONETIZA-2212 (22/12/2026 19:35) — Prioridad: 1.000 subs antes del 01/02/2027
+- [HECHO] Desde el 01/02/2027 el YPP pide 8.000 h (o 20 M de vistas de Shorts en 90 días) a los nuevos solicitantes; 1.000 subs sin cambios; las horas de Shorts no cuentan para la vía de horas (blog oficial de YouTube y prensa, verificado 22/12).
+- Hecho hoy: Short D de apoyo al Alcasec publicado (53 s, 0 créditos, subtítulos de una palabra) → Drive carpeta 17, propuesto el 24/12 13:00.
+- Propuesto a Operaciones: frase fija de suscripción en el pico; adelantar WAYRA al 29/12; recopilatorio «puertos» de ~29 min a 0 créditos el 30/12; tarjeta visual de suscripción (sin voz) en los largos ya producidos no programados.

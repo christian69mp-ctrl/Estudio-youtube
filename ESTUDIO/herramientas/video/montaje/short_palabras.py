@@ -12,9 +12,10 @@ d=t1-t0
 fl=[f"[0:v]split[a][b];[a]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:2,eq=brightness=-0.25[bg];[b]scale=1080:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2-60"]
 fl.append(f"drawtext=fontfile={F}:text='{esc(l1)}':fontsize=76:fontcolor=white:borderw=6:bordercolor=black:x=(w-tw)/2:y=330")
 fl.append(f"drawtext=fontfile={F}:text='{esc(l2)}':fontsize=80:fontcolor=0xFFD400:borderw=6:bordercolor=black:x=(w-tw)/2:y=430")
-for w,s,e,_ in L.words:
-    if e<=t0 or s>=t1: continue
-    a=max(0,s-t0); b=min(d,e-t0)+0.05
+W=[w for w in L.words if not (w[2]<=t0 or w[1]>=t1)]
+for i,(w,s,e,_) in enumerate(W):
+    nxt=W[i+1][1] if i+1<len(W) else t1
+    a=max(0,s-t0); b=min(d,max(e,min(nxt,e+0.3))-t0)
     txt=esc(w.strip('.,;:¿?¡!«»"').upper())
     if not txt: continue
     fl.append(f"drawtext=fontfile={F}:text='{txt}':fontsize=130:fontcolor=white:borderw=10:bordercolor=black:x=(w-tw)/2:y=1270:enable='between(t,{a:.2f},{b:.2f})'")
