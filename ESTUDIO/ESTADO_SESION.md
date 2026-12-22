@@ -500,3 +500,7 @@ Reparto asignado:
 - **URGENTE:** ALERTA-6H de Jager (22/12 01:11): la sesión de YouTube Studio está **cerrada** (Google pide contraseña). Sin métricas de Studio hasta que Christian vuelva a iniciar sesión en el equipo de Jager.
 - Reempaquetados AK-47, Spanair, Urquijo v2 y Anillos siguen sin aplicar (API 08:40). Narcopuertos en espera hasta 48 h.
 - Hoy 19:00: Nemiña, Erebus, Burgos, Vikingos, Lewisuchus.
+
+### 22/12/2026 12:20 — Revisión automática del buzón
+- 12:10: corrección del título del Short B de Kinahan (CM) → AVISO_2026-12-22b; pedido a Jager el CTR de AK-47 de las últimas 24 h (no acumulado).
+- Nada más nuevo de Jager. Sigue la sesión de YouTube Studio cerrada (sin confirmar que Christian haya vuelto a entrar).
