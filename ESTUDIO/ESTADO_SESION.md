@@ -494,3 +494,9 @@ Reparto asignado:
 - HP: la Guardia Urbana pasa a ser una segunda parte, porque el caso ya se publicó en junio. Siguen bloqueados 3 bloques de voz que Christian tiene que aprobar en el chat de HP.
 - Oficina: el vídeo del jardín de Peter (7:03, con 3 Shorts y miniaturas A/B) está entregado a Christian y pendiente de que lo revise. No se publica nada sin su visto bueno.
 - RIESGO: decenas de MP4 dependen de enlaces de vidIQ que caducan hacia el 27–28/12. Jager tiene que descargarlos antes, o renovarlos.
+
+### 22/12/2026 09:25 — Revisión automática del buzón
+- Nuevo en Drive: CM entregó **Kinahan** (carpeta 18; ficha vigente, MP4 vidIQ caduca ~29/12, 3 Shorts). Empaquetado revisado → ORDEN_2026-12-22_CM-kinahan-05-01 (largo mar 05/01 19:00; Shorts 05/01 19:30, 06/01 13:00, 07/01 13:00).
+- **URGENTE:** ALERTA-6H de Jager (22/12 01:11): la sesión de YouTube Studio está **cerrada** (Google pide contraseña). Sin métricas de Studio hasta que Christian vuelva a iniciar sesión en el equipo de Jager.
+- Reempaquetados AK-47, Spanair, Urquijo v2 y Anillos siguen sin aplicar (API 08:40). Narcopuertos en espera hasta 48 h.
+- Hoy 19:00: Nemiña, Erebus, Burgos, Vikingos, Lewisuchus.
