@@ -1,14 +1,15 @@
 FICHA DE PUBLICACIÓN · YOUTUBE SHORT · FICHA_VIGENTE (de apoyo a «La BIBLIA DEL DIABLO y otros 5 objetos sagrados imposibles»)
-Preparada por Claude (chat Archivos Sagrados) el 22/12/2026. APROBADO por delegación de Christian (D-ESTUDIO-036; decisión de Muse del 22/12: largo A con 6 Shorts).
+Preparada por Claude (chat Archivos Sagrados) el 22/12/2026. APROBADO por delegación de Christian (D-ESTUDIO-036 y D-ESTUDIO-038, 22/12).
+v3 (22/12, D-ESTUDIO-038 + PUERTA VIRAL): MP4 rehecho con la FÓRMULA de Shorts y SIN la tarjeta numerada del principio; el objeto y la frase gancho van en el segundo 0. Sin voz nueva. Sustituye a los MP4 anteriores.
 
 CANAL
 - Archivos Sagrados · @Archivosagrados69 (solo YouTube Shorts)
 
 FECHA Y HORA (Europe/Madrid)
-- Viernes 15-01-2027 a las 13:00 · PROGRAMADO.
+- Martes 29-12-2026 a las 13:00 · PROGRAMADO.
 
 ARCHIVO
-- obj_short_04_la-espada.mp4 · 9:16, 1080x1920, 41,6 s, con subtítulos quemados. Es el tramo 2:26–3:08 del largo, con la misma voz.
+- obj_short_04_la-espada_v3.mp4 · 9:16, 1080x1920, 41,6 s, con subtítulos quemados (una palabra cada vez; encuadre nuevo cada ≤2,4 s). Es el tramo 2:26–3:08 del largo, con la misma voz.
 - Portada: portada_obj_short_04_la-espada.jpg.
 - No activar los subtítulos automáticos de la app ni añadir música.
 
@@ -18,11 +19,11 @@ La ESPADA que lleva 800 años clavada en una roca #shorts
 DESCRIPCIÓN (copiar exacta)
 No está en Inglaterra, sino en la Toscana: en Montesiepi asoma de una roca la espada de san Galgano. En 2001, un análisis vio el metal compatible con la época de la leyenda. El vídeo completo, en el canal.
 Fuente: https://en.wikipedia.org/wiki/Galgano_Guidotti
-La voz está generada con IA; las imágenes son de recurso.
+La voz está generada con IA. Foto de la espada: Alexmar983 (Alessandro Marchetti), CC BY-SA 3.0, Wikimedia Commons; recortada y con color. Las demás imágenes son de recurso.
 #ArchivosSagrados #curiosidades
 
 VÍDEO RELACIONADO (enlace del Short)
-- El largo «La BIBLIA DEL DIABLO y otros 5 objetos sagrados imposibles» (12/01).
+- El largo «La BIBLIA DEL DIABLO y otros 5 objetos sagrados imposibles» (23/12, 19:00).
 
 CONTENIDO ALTERADO O SINTÉTICO: Sí (voz IA)
 AUDIENCIA: No es para niños
@@ -33,3 +34,14 @@ COMENTARIO FIJADO
 
 GANCHO
 - Primer fotograma: «800 AÑOS» con, en ámbar, «Una espada clavada en una roca». Patrón «El/La X que…» (hipótesis por probar, referencia @resultaaquee).
+
+FÓRMULA (D-ESTUDIO-038)
+- Fotograma 0: la espada real de San Galgano en su roca (foto: Alexmar983 / Alessandro Marchetti, CC BY-SA 3.0, Wikimedia Commons; recortada y con color), con destello de luz que se apaga en 0,9 s, y el gancho en pantalla.
+- Gancho hablado desde el primer instante: «La espada que lleva más de 800 años clavada en una roca (11 palabras: una por encima del límite; no se puede recortar sin voz nueva)».
+- Un solo mundo, con 2 cortes como máximo (al plano de paisaje de la Toscana (recurso) y de vuelta). Dentro de ese mundo, el encuadre cambia cada ≤2,4 s.
+- Cifras en pantalla, con etiqueta HECHO / TRADICIÓN / IMAGEN DE RECURSO.
+- Subtítulo de una palabra cada vez. Sin música: solo voz y un fondo grave muy bajo.
+
+PUERTA VIRAL (objetivos, no promesas)
+- CTR >8 %: el título sigue el patrón «El/La X que…» y la portada lleva ≤3 palabras. En el feed de Shorts manda el fotograma 0: el objeto, el destello y el gancho a la vez.
+- Retención >69 %: dura menos de 42 s, la voz entra en el segundo 0 y hay algo nuevo en pantalla cada ≤2,4 s (encuadre, palabra o cifra). El final invita a ver el vídeo de los 6 objetos. Lo que no puedo defender: no hay datos propios de retención de Shorts del canal para comparar. Se mide a las 48 h y, si baja del 69 %, el siguiente Short se recorta a ≤30 s.

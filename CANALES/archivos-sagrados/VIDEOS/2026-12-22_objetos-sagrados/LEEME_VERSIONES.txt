@@ -1,0 +1,6 @@
+ARCHIVOS SAGRADOS · Biblia del Diablo · QUÉ ARCHIVOS VALEN (22/12/2026)
+VALEN SOLO estos:
+- Carpeta 27: FICHA_VIGENTE_YOUTUBE_objetos_v2.txt + ENLACE_MP4_v2.txt (largo v2, 5:03, con la llamada a suscribirse) + las miniaturas objetos_A / objetos_B.
+- Carpeta 28: los 6 FICHA_VIGENTE_SHORT_0X_..._v3.txt + los 6 obj_short_0X_..._v3.mp4 + las 6 portadas.
+QUEDAN ANULADOS los archivos con el mismo nombre SIN «_v2» / «_v3» (FICHA_VIGENTE_YOUTUBE_objetos.txt, ENLACE_MP4.txt, FICHA_VIGENTE_SHORT_0X_*.txt y obj_short_0X_*.mp4 sin sufijo). No se han borrado porque la papelera de Drive no confirmó el permiso; se pueden tirar a mano.
+Fechas: largo el miércoles 23/12 a las 19:00; Short 01 el 23/12 a las 19:15; Shorts 02–06 a las 13:00 del 26/12, 28/12, 29/12, 01/01 y 02/01.

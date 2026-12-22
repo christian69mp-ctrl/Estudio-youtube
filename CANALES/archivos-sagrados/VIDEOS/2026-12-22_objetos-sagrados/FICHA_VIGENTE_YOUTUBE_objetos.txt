@@ -1,16 +1,17 @@
 FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo) · FICHA_VIGENTE
 Proyecto: Archivos Sagrados — La Biblia del Diablo y otros 5 objetos sagrados imposibles
-Preparada por Claude (chat Archivos Sagrados) el 22/12/2026. APROBADO por delegación de Christian (D-ESTUDIO-036; decisión de Muse del 22/12: largo A con 6 Shorts).
+Preparada por Claude (chat Archivos Sagrados) el 22/12/2026. APROBADO por delegación de Christian (D-ESTUDIO-036 y D-ESTUDIO-038, 22/12: «apruébalo todo… prioridad de subida»).
+v2 (22/12, D-ESTUDIO-038): llamada a suscribirse hablada en el pico (1:48), fecha adelantada a la primera libre y Shorts rehechos (una palabra cada vez, imagen nueva cada ≤2,5 s).
 
 CANAL
 - Archivos Sagrados · @Archivosagrados69
 
 FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
-- Martes 12-01-2027 a las 19:00 · PROGRAMADO. Ocupa el hueco del Sudario, que está aparcado; no pisa al papa (02/01), al Arca (05/01) ni al Grial (08/01). Sus 6 Shorts salen del 12 al 17/01 (carpetas 28–33).
+- Miércoles 23-12-2026 a las 19:00 · PROGRAMADO (nunca público al momento). Es la primera fecha libre (D-ESTUDIO-038: nunca el 24, el 25 ni el 31/12). No pisa ningún largo: ese día solo sale a las 13:00 el Short 02 de Burgos. Su Short 01 sale a las 19:15 y los otros 5, a las 13:00 del 26/12, 28/12, 29/12, 01/01 y 02/01 (todos en la carpeta 28).
 
 ARCHIVO DE VÍDEO
-- objetos_sagrados_montaje.mp4 · 16:9, 1920x1080, 4:54, 84 MB. Voz: José Bionada (ElevenLabs).
-- Hay que descargarlo de ENLACE_MP4.txt ANTES DEL 29/12/2026, o pedir que se renueve el enlace.
+- objetos_sagrados_montaje_v2.mp4 (se descarga de ENLACE_MP4_v2.txt) · 16:9, 1920x1080, 5:03, 93 MB. Voz: José Bionada (ElevenLabs). Sustituye a la v1 de 4:54, que no llevaba la llamada a suscribirse.
+- Hay que descargarlo de ENLACE_MP4_v2.txt ANTES DEL 29/12/2026, o pedir que se renueve el enlace.
 
 MINIATURAS — «Probar y comparar»
 - A: objetos_A_biblia-del-diablo.jpg — libro antiguo abierto, con el texto «BIBLIA DEL DIABLO».
@@ -25,11 +26,11 @@ Un libro que, según la leyenda, se escribió en una noche con ayuda del diablo.
 
 00:00 La Biblia del Diablo (Codex Gigas)
 01:08 La lanza de Viena
-01:48 El Botafumeiro
-02:26 La espada de San Galgano
-03:08 El reloj de Praga
-03:46 El Papamoscas de Burgos
-04:23 Lo que se cuenta y lo que se sabe
+01:57 El Botafumeiro
+02:35 La espada de San Galgano
+03:17 El reloj de Praga
+03:55 El Papamoscas de Burgos
+04:32 Lo que se cuenta y lo que se sabe
 
 📜 Suscríbete a Archivos Sagrados.
 
@@ -70,9 +71,23 @@ PUERTAS DE CALIDAD
 2. Una sola promesa: el título (la Biblia del Diablo + 5 objetos) y las miniaturas («BIBLIA DEL DIABLO» / «¿EN UNA NOCHE?»).
 3. CTR: el objeto con más hueco va el primero, y el formato «El/La X que…» viene de la referencia @resultaaquee (hipótesis por probar).
 4. Retención: el gancho del Codex en el segundo 0, la respuesta parcial antes del 0:35 (Bohemia, 1204–1230) y un objeto nuevo cada ~40 s; cada uno es un rehook.
-5. Shorts: 6, uno por objeto (carpetas 28–33).
+5. Shorts: 6, uno por objeto (carpeta 28); el primero, el mismo día a las 19:15.
+5b. Suscriptores (D-ESTUDIO-038): llamada a suscribirse de una sola línea, hablada y con tarjeta «SUSCRÍBETE», en 1:48–1:57: justo después de la lanza de Hitler y antes del objeto que «no debería poder volar» (rehook). Nunca al principio. Pantalla final con Suscribirse y comentario fijado con pregunta (abajo).
 6. Verificación:
    - Codex: Biblioteca Nacional de Suecia (por el buscador). Lanza: traslado del 13/10/1938 a Núremberg, en tren especial custodiado por las SS (varias fuentes); datación de los siglos VII–VIII «según los análisis que se citan».
    - Botafumeiro: «más de 50 kg» (las fuentes dan 53–62 kg) y «más de 60 km/h» (cifra que se suele citar). Que se haya soltado va como «se cuenta».
    - San Galgano: Garlaschelli, 2001 (Wikipedia). Praga: Mikuláš de Kadaň, 1410; lo de Hanuš, como leyenda. Papamoscas: Wikipedia.
 7. Paquete completo.
+
+PUERTA VIRAL (D-ESTUDIO-038 · objetivos, no promesas)
+CTR >8 %
+- Demanda probada: en inglés, el Codex Gigas llega a ~5 M vistas por vídeo y en castellano casi no hay oferta. En castellano, el reloj de Praga (5,09 M) y la lanza (3,57 M) ya han demostrado que atraen clics.
+- Una sola promesa, en el título y en la miniatura: «BIBLIA DEL DIABLO» (3 palabras) y la cifra «5 objetos imposibles», que abre la curiosidad de la lista. La miniatura B («¿EN UNA NOCHE?») se prueba en «Probar y comparar».
+- Riesgo, por escrito: las miniaturas usan imágenes de recurso, no el Codex real. Si a las 48 h el CTR baja del 8 %, propongo una miniatura nueva con la página real del diablo (foto de la Kungl. biblioteket, licencia con atribución).
+Retención >69 %
+- Segundo 0: el Codex y «¿ESCRITO EN UNA NOCHE?».
+- Respuesta parcial antes del 0:35 (Bohemia, 1204–1230).
+- Un objeto nuevo cada ~40 s, cada uno con su propia pregunta (rehook).
+- La llamada a suscribirse va en el pico (1:48) y termina con otro rehook: «el siguiente objeto… no debería poder volar».
+- Final en bucle: «¿cuál es más increíble?», con pregunta en el comentario fijado.
+- Riesgo, por escrito: un 69 % de duración media en 5 minutos es muy ambicioso. Los listados suelen perder audiencia en la mitad (Espada/Reloj, 2:35–3:55). Se mira la curva a las 48 h y, si la caída está ahí, el próximo listado se acorta a 4 objetos.

@@ -49,3 +49,9 @@ Actualizado: 2026-12-20
 - Shorts extra (decisión de Muse del 21/12): 21 papa «OJOS DE FUEGO» 03/01 13h · 22 papa «EL INFIERNO» 04/01 13h · 23 Arca «LO DESMINTIÓ ÉL» 06/01 13h · 24 Grial «LA MUESCA» 09/01 13h. 0 créditos.
 - Shorts 3.º: 25 Arca «3 GRIETAS» 07/01 13h · 26 Grial «¿DE EGIPTO?» 10/01 13h.
 - 22/12: LARGO «La BIBLIA DEL DIABLO y otros 5 objetos sagrados imposibles» MONTADO (4:54) y en la cola: carpeta 27 (largo, 12/01 a las 19:00) y 28 (6 Shorts: 12/01 a las 19:15 y del 13 al 17/01 a las 13:00). ElevenLabs: 2.312 de los 3.000 asignados. El enlace MP4 caduca el 29/12.
+- 22/12 (tarde): Biblia del Diablo según la D-ESTUDIO-038 y la PUERTA VIRAL.
+  - Largo v2 (5:03) con la llamada a suscribirse hablada en 1:48 (66 créditos ElevenLabs); uploadId 1fd1bcd4-9ada-4b60-98bf-0722ba071c24, el enlace caduca el 29/12.
+  - Shorts v3 con la FÓRMULA: objeto real con destello en el fotograma 0, un solo mundo con ≤2 cortes, encuadre nuevo cada ≤2,4 s, una palabra cada vez, cifras etiquetadas y sin tarjeta numerada.
+  - Fechas: largo el 23/12 a las 19:00; Short 01 el 23/12 a las 19:15; Shorts 02–06 el 26/12, 28/12, 29/12, 01/01 y 02/01 a las 13:00.
+  - En Drive: carpeta 27 (ficha _v2 + ENLACE_MP4_v2 + LEEME_VERSIONES) y carpeta 28 (6 fichas _v3 + 6 MP4 _v3 + LEEME). Los archivos sin sufijo quedan anulados; no se han tirado a la papelera porque el permiso no se confirmó.
+  - Pendiente: no hay foto de la Lanza (Wikimedia nos limita) ni del Papamoscas. channelId: UCzi_bThGpezNDd7tJ5yebww.
