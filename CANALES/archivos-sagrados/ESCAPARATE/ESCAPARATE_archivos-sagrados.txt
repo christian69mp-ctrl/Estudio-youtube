@@ -1,0 +1,57 @@
+ESCAPARATE · ARCHIVOS SAGRADOS (@Archivosagrados69) · auditoría y propuesta (D-ESTUDIO-041)
+Preparado por Claude (chat Archivos Sagrados) el 22/12/2026. Lo aplica Jager.
+channelId: UCzi_bThGpezNDd7tJ5yebww
+
+1. AUDITORÍA (datos públicos de la YouTube Data API, 22/12/2026 a las 19:45)
+- 5 suscriptores · 604 vistas · 5 vídeos públicos. Burgos (22/12) todavía no sale en la API.
+- Nombre y @: claros («Archivos Sagrados» / @archivosagrados69). OK.
+- Foto de perfil: libro dorado con «ARCHIVOS SAGRADOS». A 88 px se lee bien. A 40 px (comentarios) el texto no se lee, pero el libro se reconoce. OK, sin cambios.
+- Banner: la API no devuelve ninguno. Hay que poner uno: lleva la promesa y la frecuencia (archivo adjunto).
+- Descripción: la primera línea es vaga («Hay historias que llevan siglos despertando preguntas»), sin la promesa ni la frecuencia. Se cambia (abajo).
+- Palabras clave del canal: ninguna. Se añaden.
+- Tráiler o vídeo destacado para quien no está suscrito: ninguno. Se pone.
+- Listas: ninguna (0). Se crean 3 por serie.
+- Enlaces a otros perfiles: no se proponen (solo si Christian los aprueba).
+
+2. BANNER (subir tal cual)
+- BANNER_archivos-sagrados_2560x1440.jpg. Todo el texto cabe en la zona segura de 1546x423, así que se lee en el móvil.
+- Texto: «MISTERIOS SAGRADOS · con fuentes: lo que se cuenta y lo que se sabe · Reliquias · Textos perdidos · Lugares ocultos · 2 DOCUMENTALES CADA SEMANA».
+- La frecuencia es real según el calendario: largos el 23/12, 26/12, 29/12, 02/01, 05/01 y 08/01, más o menos 2 por semana. Si baja, hay que cambiar el banner.
+- Fondo: biblioteca con velas (Pixabay, sin atribución obligatoria).
+
+3. DESCRIPCIÓN DEL CANAL (copiar exacta)
+Misterios de la Biblia, reliquias y textos perdidos, contados con fuentes: lo que se cuenta y lo que se sabe.
+
+Dos documentales cada semana y Shorts casi a diario.
+
+La Biblia del Diablo, la Sábana Santa, el Evangelio de Judas, el Arca de la Alianza, el Santo Grial, los gigantes de la Biblia… En cada vídeo separamos tres capas: lo que dice el texto, lo que cuenta la tradición y lo que muestran la historia y la ciencia. Las leyendas se presentan como leyendas.
+
+Suscríbete si te gustan los misterios contados sin trampas.
+
+4. PALABRAS CLAVE DEL CANAL (copiar exactas)
+misterios de la biblia, reliquias, textos perdidos, evangelios apocrifos, sabana santa, biblia del diablo, codex gigas, arca de la alianza, santo grial, historia de las religiones, documentales en español, archivos sagrados
+
+5. VÍDEO DESTACADO PARA QUIEN NO ESTÁ SUSCRITO
+- Ahora: «El OBJETO más SAGRADO de la Biblia DESAPARECIÓ… ¿dónde está hoy?» (6WhRKlvZr4M). Es el largo con más vistas del canal (214).
+- Regla: a los 7 días se cambia al largo con mejor retención media. Lo previsible es que sea la Biblia del Diablo (23/12), por demanda y formato. Lo decide Jager con los datos de Studio.
+
+6. LISTAS POR SERIE (crear, públicas, en este orden)
+A) «Reliquias y objetos sagrados»
+   - El OBJETO más SAGRADO de la Biblia DESAPARECIÓ… (6WhRKlvZr4M)
+   - La BIBLIA DEL DIABLO y otros 5 objetos sagrados imposibles (23/12)
+   - Sábana Santa (26/12) · Arca de Noé (05/01) · Santo Grial (08/01), según se publiquen
+   - Shorts de objetos: Biblia del Diablo, Lanza, Botafumeiro, Espada, Reloj y Papamoscas
+B) «Textos perdidos y manuscritos»
+   - Una PIEDRA en una cueva reveló la BIBLIA de hace 2.000 años (FAIg2_ER7Io)
+   - El EVANGELIO DE JUDAS (29/12) · El DIARIO del PAPA FRANCISCO y el diablo (02/01)
+C) «Misterios de la Biblia»
+   - Los GIGANTES de la BIBLIA: ¿quiénes eran realmente? (fd9JRC_2AXk) + su Short (3wV4mnMg4fk)
+   - ¿El RAPTO en 2026? Lo que la BIBLIA realmente dice (vfMEv2tHywg)
+   - La cripta OCULTA que apareció en la CATEDRAL DE BURGOS (22/12)
+Descripción de cada lista: una línea con la promesa, por ejemplo: «Reliquias y objetos sagrados: lo que se cuenta de ellos y lo que se sabe, con fuentes».
+
+7. PÁGINA PRINCIPAL (secciones, en este orden)
+1) Vídeo destacado (punto 5) · 2) Vídeos populares · 3) Lista A · 4) Lista B · 5) Shorts · 6) Lista C.
+
+8. LO QUE NO HE PODIDO VER
+- Desde la API no puedo comprobar si hay secciones en la página principal ni un tráiler configurado en Studio. Jager debe confirmarlo al aplicar esto.

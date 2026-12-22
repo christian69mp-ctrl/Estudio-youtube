@@ -55,3 +55,4 @@ Actualizado: 2026-12-20
   - Fechas: largo el 23/12 a las 19:00; Short 01 el 23/12 a las 19:15; Shorts 02–06 el 26/12, 28/12, 29/12, 01/01 y 02/01 a las 13:00.
   - En Drive: carpeta 27 (ficha _v2 + ENLACE_MP4_v2 + LEEME_VERSIONES) y carpeta 28 (6 fichas _v3 + 6 MP4 _v3 + LEEME). Los archivos sin sufijo quedan anulados; no se han tirado a la papelera porque el permiso no se confirmó.
   - Pendiente: no hay foto de la Lanza (Wikimedia nos limita) ni del Papamoscas. channelId: UCzi_bThGpezNDd7tJ5yebww.
+- 22/12 (noche): ESCAPARATE (D-ESTUDIO-041) hecho. Auditoría + banner 2560x1440 + descripción + palabras clave + vídeo destacado + 3 listas por serie, en CANALES/archivos-sagrados/ESCAPARATE/ y en la carpeta de Drive Archivos Sagrados/ESCAPARATE (1hXDUAr4jmBTUXJs2U54IQaChR5Iu7DSh). Desde ahora todo lo nuevo lleva guion-estrategia (§5) y 5 títulos comparados con el top 5 (§6).
