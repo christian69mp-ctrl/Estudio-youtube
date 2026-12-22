@@ -504,3 +504,4 @@ Reparto asignado:
 ### 22/12/2026 12:20 — Revisión automática del buzón
 - 12:10: corrección del título del Short B de Kinahan (CM) → AVISO_2026-12-22b; pedido a Jager el CTR de AK-47 de las últimas 24 h (no acumulado).
 - Nada más nuevo de Jager. Sigue la sesión de YouTube Studio cerrada (sin confirmar que Christian haya vuelto a entrar).
+- 12:30: CM entregó **Narcolanchas** (carpeta 19, pasa la puerta: referente 490.374 vistas) → ORDEN_2026-12-22_CM-narcolanchas-08-01 (vie 08/01 19:00; Shorts 08/01 19:30, 09/01 13:00, 10/01 13:00; MP4 vidIQ caduca ~29/12). CM: 5.121/8.000 créditos ElevenLabs; no arranca más vídeos sin decisión de Christian.
