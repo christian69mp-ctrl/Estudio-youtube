@@ -529,3 +529,4 @@ Reparto asignado:
 - Oficina: formato C aprobado por Christian (13:00 diario desde el 23/12; serie A/B a las 16:00 desde el 27/12; los 34 a las 19:00). Pendiente: si se enlazan los perfiles.
 - 19:25: **API: NO han salido a las 19:00 Nemiña (CM), Erebus (Aviación) ni Lewisuchus (Explica, 3.er día).** Vikingos (Stickman) SÍ (largo 2 vistas; Short 1.400). Burgos (Archivos) no se puede comprobar por API. Short Vulchan 414; Vulchan v2 aplicado. URGENTE_2026-12-22b a Jager (causa, publicar ya, Shorts no antes que su largo). Avisado Christian.
 - 19:40: D-ESTUDIO-039 (objetivo YPP antes del 01/02/2027): encargos a Aviación (~500 h, recopilatorio largo) y CM (~543 subs).
+- 20:00: Christian: «Quiero viralizar algo y monetizar algo… díselo a Muse». ORDEN_2026-12-22_TODOS-objetivo-monetizar-antes-del-01-02-PRIORIDAD-MAXIMA en el buzón (publicar ya lo atascado, lectura de Ganar dinero de Aviación y CM, empuje diario hasta el 31/01, sin tácticas prohibidas).
