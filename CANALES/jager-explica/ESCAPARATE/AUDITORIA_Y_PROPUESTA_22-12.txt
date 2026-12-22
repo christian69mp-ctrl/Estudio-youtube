@@ -8,14 +8,14 @@ Datos: YouTube Data API, 22/12 a las 20:45 (Madrid). NO se borra ni se oculta na
 - Listas de reproducción: NINGUNA.
 - Banner: el que hay no lleva promesa ni frecuencia.
 - Contenido, por bloques:
-  · Ene–abr 2026: 26 Shorts «¿Y si…? / fin del mundo», casi todos entre 1.000 y 2.300 vistas, y 5 largos de 5–7 min (15–108 vistas).
+  · Feb–may 2026: unos 25 Shorts «¿Y si…? / fin del mundo», casi todos entre 1.000 y 2.300 vistas, y 5 largos de 5–7 min (15–108 vistas).
   · 13/05: largo «Falso vacío» (275 vistas).
-  · 25/05–11/06: 10 Shorts y 1 largo de FINANZAS («El SISTEMA te hace POBRE», «comprar casa es una trampa»…). Son de otra temática: entre 4 y 472 vistas, la mayoría por debajo de 110.
+  · 25/05–11/06: 9 Shorts y 1 largo de FINANZAS («El SISTEMA te hace POBRE», «comprar casa es una trampa»…). Son de otra temática: entre 4 y 472 vistas, la mayoría por debajo de 110.
   · Dic 2026: Latín (243) y Anillos (74).
 - Lectura [INTERPRETACIÓN]: lo que mejor ha funcionado en el canal son los Shorts «¿Y si…?» de ciencia y escenarios (1–2 mil vistas cada uno). Las finanzas rompen la promesa: quien llega por un «¿Y si…?» y ve «te roban dinero» no entiende de qué va el canal.
 
 2. PROPUESTA
-a) SHORTS DE FINANZAS (11 piezas, del 25/05 al 11/06): pasarlos a OCULTOS («no listados»).
+a) FINANZAS (10 piezas: 9 Shorts y 1 largo, del 25/05 al 11/06): pasarlos a OCULTOS («no listados»).
    - No es borrar: se puede deshacer, los enlaces siguen funcionando y se conservan las vistas.
    - Necesita el OK de Christian.
    - Si prefiere no tocarlos, la alternativa es dejarlos y tapar el problema con secciones y listas que pongan la ciencia arriba.
@@ -30,7 +30,7 @@ e) LISTAS DE REPRODUCCIÓN, por serie:
    1. «¿Y si…? La Tierra y el universo»: Anillos, Tierra al revés, Dinosaurios, Luna, Falso vacío, Latín.
    2. «Ciencia en tu casa»: COCINA y sus 7 Shorts.
    3. «Ciencia de esta semana»: Lewisuchus y Starship.
-   4. «Shorts ¿Y si…?»: los 26 Shorts de ene–abr.
+   4. «Shorts ¿Y si…?»: los Shorts «¿Y si…?» de feb–may.
 f) SECCIONES DE LA PÁGINA DEL CANAL, por orden: vídeo destacado · «¿Y si…?» · «Ciencia en tu casa» · «Ciencia de esta semana» · Shorts.
 
 3. QUIÉN LO HACE: Jager en YouTube Studio, con el PLAN_DIA. El punto a) solo con el OK explícito de Christian.
