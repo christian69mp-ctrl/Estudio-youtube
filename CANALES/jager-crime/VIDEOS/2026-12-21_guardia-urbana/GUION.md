@@ -4,6 +4,32 @@
 - Cada dato sale de `INVESTIGACION.md`. [EN PANTALLA] = rótulo o recurso visual (no se lee).
 - Puertas de calidad (PROTOCOLO_ENGANCHE): gancho 0–2 s · sospechosos antes del 0:30 · bucle abierto antes del 0:45 · rehook cada 60–90 s · segundo gancho a mitad · respuesta en el último tercio · puente final.
 
+
+## ESTRATEGIA (D-ESTUDIO-041, 22/12/2026) — el guion como plan para retener
+- **Objetivo:** que quien llega por búsqueda («Rosa Peral», «caso Guardia Urbana») o por sugerido desde la serie de Netflix se quede hasta la respuesta del Supremo y se suscriba en el pico (2:10). Objetivo de retención por encima del 31,6 % (máximo real del canal); la meta de la puerta viral es >69 %.
+- **Promesa** (título + miniatura): él confesó el crimen; ¿por qué ella sigue presa? Se paga a las 4:20-4:45 (auto del Supremo de julio de 2025).
+- **Espectador:** ha visto o le suena la serie de Netflix y cree que ya sabe el caso; no conoce el auto de 2025. Quien vio nuestra parte 1 recibe una sola frase de enlace (0:56).
+- **Mapa de retención** (segundos estimados tras los cortes; voz_2 sin grabar):
+  - 0:00-0:02 gancho, «Él lo confesó.» (3 palabras, «ÉL LO CONFESÓ» en el primer fotograma).
+  - 0:02-0:15 pago parcial temprano: el Supremo dijo que no cambiaba nada. Abre el bucle «¿por qué?».
+  - 0:15-0:47 los hechos mínimos (pantano, Pedro, dos policías) → «dos versiones que se acusan».
+  - 0:47-0:56 bucle explícito («Al final de este expediente…»). En montaje se CORTA la frase de suscripción grabada (0:56-1:07).
+  - 0:56 enlace a la parte 1 (una frase) y resumen en un minuto.
+  - 1:45 rehook: «¿Quién?» (tres días entre la muerte y el hallazgo).
+  - 2:00-2:10 «Ella dice que fue él. Él dice que fue ella.» → **CTA único**: suscripción con razón concreta (ver cómo se desempató).
+  - 2:20 segundo gancho (~46 %): «Aquí la historia da un giro»: el jurado tiene que creer las pruebas.
+  - 2:30-3:05 veredicto y firmeza.
+  - 3:10 rehook: «Pero eso no es lo peor… no vino de un tribunal» (Netflix).
+  - 3:45 «Guarda esa frase» («un documental de parte») → puente a la revelación.
+  - 3:50-4:45 revelación: la confesión de López y el auto del Supremo. Silencio de 1 s en montaje antes de «Su argumento».
+  - 4:45-5:00 pago final: lo que consta y lo que no.
+  - 5:00 cierre con la pregunta del comentario fijado y puente a Fago («una confesión lo cambió todo… o casi nada»). En montaje se corta «Si conoces a alguien… mándale este vídeo» (segunda llamada a la acción).
+- **Enlaces «pero / por eso»:** se negaron → PERO los teléfonos; condena firme → PERO Netflix; él confiesa → POR ESO la defensa pide revisión → PERO el Supremo dice que no aporta nada nuevo.
+- **Cambios del 22/12:**
+  - Fuera la pregunta de comentarios de mitad: había dos llamadas a la acción y la norma pide una.
+  - La frase de enlace con la parte 1 queda en una sola frase, en vez de tres.
+- **Veracidad:** todas las cifras y fechas vienen de INVESTIGACION.md. Lo de Rosa se cuenta como su versión.
+
 ---
 
 ## BLOQUE 1 · El pantano (0:00–1:30)
@@ -40,7 +66,7 @@ Al final de este expediente vas a entender por qué, cuando él por fin admitió
 
 [EN PANTALLA: pestaña de archivo · «EXPEDIENTE · PARTE I · EL TRIÁNGULO»]
 
-Si viste el primer expediente de este caso en el canal, ya conoces el pantano y el juicio. Este es la segunda parte: lo que pasó después. Pero antes, lo esencial en un minuto.
+Si viste el primer expediente de este caso, esto es lo que vino después. Lo esencial, en un minuto.
 
 Rosa Peral y Albert López son agentes de la Guardia Urbana de Barcelona. Han trabajado juntos. Y han tenido una relación.
 
@@ -58,7 +84,6 @@ Pedro murió, según la Fiscalía, el 1 de mayo. Su cuerpo no aparece hasta el d
 
 [EN PANTALLA: pregunta · «¿QUIÉN LLEVÓ EL COCHE AL PANTANO?» · pie «DÉJALO EN LOS COMENTARIOS»]
 
-Te lo pregunto a ti antes de seguir: si dos personas se acusan la una a la otra, ¿a quién crees primero? Déjamelo en los comentarios.
 
 ---
 

@@ -3,6 +3,32 @@
 - Puertas: gancho 0–2 s · víctimas y primer sospechoso antes del 0:30 · bucle antes del 0:45 · rehook cada 60–90 s · segundo gancho a mitad (la exhumación) · respuesta en el último tercio · puente final.
 - Sin detalle de cómo murió cada víctima ni de las lesiones de la segunda autopsia.
 
+
+## ESTRATEGIA (D-ESTUDIO-041, 22/12/2026) — el guion como plan para retener
+- **Objetivo:** que quien busca «Los Galindos» o «crímenes sin resolver de España» se quede hasta la prescripción y se suscriba en el pico (1:50). Objetivo de retención por encima del 31,6 % (máximo real del canal); la meta de la puerta viral es >69 %.
+- **Promesa** (título + miniatura): culparon a una de las víctimas, y hay 0 culpables. ¿Quién fue y por qué la versión oficial señaló a quien no pudo hacerlo? Se paga a las 2:40 (exhumación) y a las 3:30 (prescripción).
+- **Espectador:** español, adulto, le suena «el crimen de Los Galindos» de oídas, pero no sabe que la versión oficial culpó a una víctima ni que el caso prescribió.
+- **Mapa de retención** (segundos estimados; voz_1 y voz_2 sin grabar):
+  - 0:00-0:02 gancho: «Culparon a una de las víctimas.» (6 palabras; «CULPARON A UNA VÍCTIMA» en el primer fotograma).
+  - 0:02-0:26 los cinco muertos y el primer sospechoso antes del 0:30 (pago parcial: el capataz, porque aparece el último).
+  - 0:26-0:38 la escena destruida (fuego, cubos, pisadas): es la causa de todo lo que viene.
+  - 0:38-0:54 bucle explícito: por qué no hubo culpable y por qué la versión oficial señaló a quien no pudo hacerlo.
+  - 1:20 rehook: «Pero llega el primer giro»: el capataz fue el primero en morir.
+  - 1:35-1:50 «Una víctima convertida en asesino. Caso resuelto.» → **CTA único**: suscripción con razón concreta (saber cómo se descubrió).
+  - 2:00 «Pero eso no es lo peor»: nadie siguió buscando, y llegan los rumores (contados como rumores, sin nombres).
+  - 2:15 segundo gancho (~50 %): la exhumación de 1983. Silencio de 1 s en montaje antes de «José González no pudo ser el autor».
+  - 2:50 rehook: «Aquí la historia da un giro que incomoda» (ocho años sin buscar al asesino).
+  - 3:00-3:20 la hipótesis económica, marcada como sospecha y no como prueba.
+  - 3:25 pago final: «Te prometí…» → prescripción en 1995.
+  - 3:45-4:10 leyenda desmentida (el cura) y «último crimen impune del franquismo».
+  - 4:10 lo que consta y lo que no.
+  - 4:25 pregunta del comentario fijado («¿quién crees que fue?») y puente a Fago. En montaje se corta «Si conoces a alguien… mándale este vídeo».
+- **Enlaces «pero / por eso»:** el capataz, sospechoso → PERO murió el primero → POR ESO buscan otro → culpan a González → PERO la exhumación lo descarta → POR ESO el asesino estuvo ocho años sin que nadie lo buscara → PERO el tiempo juega en contra → prescribe.
+- **Cambios del 22/12:**
+  - «Y entonces llega el primer giro» pasa a «Pero llega el primer giro».
+  - Fuera la pregunta de comentarios de mitad: había dos llamadas a la acción y la norma pide una.
+- **Veracidad:** fuentes en INVESTIGACION.md. Ningún vecino aparece como sospechoso. La hipótesis económica se atribuye al juez Moreno y se marca como no probada.
+
 ---
 
 ## BLOQUE 1 · El cortijo (0:00–1:30)
@@ -45,7 +71,7 @@ Y en Los Galindos, esas primeras horas se perdieron. El fuego, los cubos de agua
 
 El periodista Francisco Gil Chaparro, que escribió un libro sobre el caso, lo resumió así: el primer juez no llegó al cortijo hasta veinticuatro horas después de las muertes.
 
-Y entonces llega el primer giro.
+Pero llega el primer giro.
 
 La autopsia del capataz demuestra que no puede ser el asesino. Fue el primero en morir.
 
@@ -69,7 +95,6 @@ Pero eso no es lo peor.
 
 Lo peor es que, con el caso cerrado, nadie siguió buscando. Y en Paradas empezaron a correr los rumores: malas relaciones entre el capataz y un tractorista, historias de lo que unos sabían y otros callaban.
 
-Y ahora te pregunto a ti: si una investigación se cierra en menos de un mes, ¿te fiarías de su conclusión? Déjamelo en los comentarios.
 
 ---
 

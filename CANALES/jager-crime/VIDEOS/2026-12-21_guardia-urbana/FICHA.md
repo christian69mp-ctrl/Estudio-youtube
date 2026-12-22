@@ -1,10 +1,10 @@
-# El crimen de la Guardia Urbana, PARTE 2: él confesó, ¿y ella?
+# Rosa Peral: él confesó el crimen. ¿Por qué ella sigue presa? (Guardia Urbana, 2.ª parte)
 - Canal: jager-crime (HistoriasProhibidas) · idea JC-I008
 - Estado: **en guion** (tema aprobado 21/12 por Christian vía Operaciones Muse, D-ESTUDIO-033). Voz: después de Camorra, Aviación y Código Mafia, si quedan créditos (orden de Muse 21/12); si no llegan, se para y se avisa.
 - Publicación propuesta: domingo 03/01/2027 19:00 + Short el mismo día a las 21:00.
 - Formato: largo ~5,5 min (guion v1: 810 palabras, solo hechos contrastados; sin relleno — puerta 4) · ~2.300 créditos de voz · estilo «El expediente» · voz femenina 8gK5gnQBZnJWm1ta8R8X.
 - Es la SEGUNDA PARTE del largo del 17/06/2026 «Lo que el FUEGO no pudo OCULTAR: El crimen de Rosa Peral» (555 vistas; su Short, 1.169). Decisión de Muse 21/12 (opción a). Descripción y pantalla final enlazan al de junio, y el de junio debe enlazar a este (tarjeta) cuando se publique.
-- Título: «Crimen de la Guardia Urbana, parte 2: él confesó. ¿Y ella?» (58 caracteres; no se usa «2 años después» porque no está claro desde qué fecha se contaría) · Miniaturas: A «DOS POLICÍAS» (calle/lugar) / B «¿INOCENTE?».
+- Título: **«Rosa Peral: él confesó el crimen. ¿Por qué ella sigue presa?»** (22/12, D-ESTUDIO-041; sustituye a «Crimen de la Guardia Urbana, parte 2: él confesó. ¿Y ella?») · Miniaturas: A «DOS POLICÍAS» / B «25 AÑOS» (ver «Títulos» al final).
 - Gancho (0–2 s): «Él lo confesó.» · Sospechosos antes del 0:30 · Bucle: ¿por qué la confesión de él no cambió nada para ella?
 - Riesgos: personas vivas y condenadas en firme; la sentencia se cuenta como hecho y las versiones de cada uno como versiones; sin detalles del cuerpo más allá de lo imprescindible; víctima nombrada como en la prensa («Pedro»), sin entrar en su familia.
 
@@ -23,3 +23,28 @@
   - Sin música debajo de la voz.
 - **Riesgo, dicho claro:** [INTERPRETACIÓN] el máximo real del canal es un 31,6 %, y un 69 % en unos 6 minutos no tiene precedente.
   - El guion (unos 870 palabras) es el más largo de los dos. Si al montar baja el ritmo, el bloque 3 (las dos versiones) se recorta antes de entregar.
+
+## Títulos (D-ESTUDIO-041 §6) · comparación con el top 5 del tema (YouTube Data API, 22/12/2026)
+**Top del tema** («crimen guardia urbana Rosa Peral», por vistas):
+1. Netflix España, tráiler de «El cuerpo en llamas»: 3,9 M.
+2. The Wild Project, «EL CASO DE LA GUARDIA URBANA: EL TRIÁNGULO AMOROSO…»: 2,4 M.
+3. Criminalista Nocturno, «El caso de Rosa Peral»: 1,0 M.
+4. Fusgo, «El Caso Guardia Urbana de Barcelona»: 0,86 M.
+5. Paul Landó, «…El caso de Rosa Peral»: 0,83 M.
+
+[INTERPRETACIÓN] El término que más vistas reúne es «Rosa Peral». Todos los grandes cuentan el crimen de 2017; ninguno es sobre la confesión de López ni sobre el auto del Supremo de 2025.
+
+| # | Candidato | Lectura |
+|---|---|---|
+| 1 | Crimen de la Guardia Urbana, parte 2: él confesó. ¿Y ella? | «Parte 2» echa a quien no vio la primera. «Guardia Urbana» busca menos que «Rosa Peral». |
+| **2** | **Rosa Peral: él confesó el crimen. ¿Por qué ella sigue presa?** | **ELEGIDO.** Empieza por el término más buscado y plantea un conflicto que ninguno del top 5 cubre. Se paga con el auto de 2025. «Sigue presa» es [HECHO] (sigue cumpliendo 25 años, poderjudicial.es y vilaweb). 59 caracteres. |
+| 3 | Caso Guardia Urbana: la confesión que no cambió nada | Abstracto: no dice quién confiesa ni a quién afecta. |
+| 4 | Rosa Peral y Albert López: ¿quién mató a Pedro? | Repite lo que ya cuentan los cinco grandes y promete una respuesta que la sentencia da a medias. |
+| 5 | El caso de Rosa Peral, 2.ª parte: la confesión de Albert | «Parte» otra vez; promesa débil. |
+
+**Sustituye al título de la ficha** («…parte 2: él confesó. ¿Y ella?»). La continuidad con junio pasa a la descripción, la tarjeta, la pantalla final y el rótulo «SEGUNDA PARTE».
+
+**Miniaturas** (completan el título, sin repetirlo):
+- A: «DOS POLICÍAS», sobre un coche quemado en un camino. Añade lo que el título no dice.
+- B: «25 AÑOS», sobre una celda o pasillo vacío. Es el dato de la condena: otra idea, la consecuencia.
+- B sustituye a «¿INOCENTE?», que insinuaba una inocencia que la sentencia firme no sostiene.
