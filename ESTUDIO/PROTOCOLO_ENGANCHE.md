@@ -55,3 +55,26 @@ Antes de entregar, cada pieza tiene que pasar estas 7 puertas. Si no pasa alguna
 7. **Solo paquetes completos**: MP4, ficha exacta, miniaturas A/B, Short de apoyo y portada.
 
 Nota de veracidad: Jager afirma que «se puede asegurar millones de vistas». No hay forma de garantizar un resultado; lo que se garantiza es la ejecución y la corrección rápida. Meta de Christian: más de 100.000 vistas en un vídeo antes de fin de 2026, y después todos los canales por encima de 100.000.
+
+## 5. Guion = estrategia escrita (D-ESTUDIO-041, 22/12/2026)
+Christian: «El guion es una estrategia, en palabras, pensada para retener y conseguir lo que se quiere». Ningún guion se escribe «a ver qué sale». Antes de escribir una sola frase, la ficha responde por escrito:
+1. **Objetivo de la pieza**: qué tiene que conseguir (clic, retención, suscripción, seguidor, ir al largo, comentario).
+2. **Promesa**: la pregunta que el título y la miniatura plantean y que el vídeo paga.
+3. **Espectador**: quién es y qué sabe ya (nada, en general).
+4. **Mapa de retención**, frase a frase o por bloques, con el segundo exacto:
+   - 0-2 s gancho (≤10 palabras, conflicto visible) · pago parcial temprano · bucle abierto («la 4.ª…») · segundo gancho al 40-60 % · rehook cada 60-90 s en largos · revelación con silencio · pago final · puente al siguiente vídeo.
+   - Cada frase justifica su sitio: informa, abre una pregunta o paga una. Si no, se quita.
+   - Enlace «pero / por eso», nunca «y entonces».
+5. **Llamada a la acción**: una sola, en el pico de interés, con una razón concreta para hacerla.
+6. **Veracidad**: cada dato con fuente; lo discutido, como discutido.
+
+## 6. Títulos y miniaturas: el nivel mínimo (D-ESTUDIO-041)
+- Cada pieza tiene 5 títulos candidatos en la ficha y se elige uno, comparándolo con los 5 vídeos con más vistas del tema (YouTube Data API). Se explica por qué gana.
+- Título: el tema que se busca al principio + un conflicto o una promesa concreta. Sin repetir la miniatura.
+- Miniatura: un objeto o una cara grande, ≤3 palabras, que se lea en el móvil y complete el título (no lo repita). En los largos, A/B con ideas distintas.
+- Vertical: portada aparte con la frase exacta del gancho.
+
+## 7. Perfiles y canales: el escaparate (D-ESTUDIO-041)
+Cada canal o perfil tiene, revisado por su chat y aplicado por Jager:
+- Nombre y @ claros · foto de perfil legible en pequeño · banner con la promesa del canal y la frecuencia («Cada semana, un caso real…») · descripción con la promesa en la primera línea · tráiler o vídeo destacado para quien no está suscrito (el mejor del canal) · secciones o listas por serie · enlaces entre perfiles solo si Christian lo aprueba.
+- En TikTok/IG: bio de una frase con la promesa y la llamada a seguir · vídeo fijado = el mejor.

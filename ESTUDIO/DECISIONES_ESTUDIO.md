@@ -278,3 +278,8 @@
   - Calendario congelado: no se mueven fechas salvo para recolocar lo atrasado o por un error.
   - Cada día, a las 19:20, comprobación con la API y aviso a Christian si algo no ha salido.
 - Sustituye: la práctica de una orden por pieza.
+
+## D-ESTUDIO-041 · 22/12/2026 · Títulos, miniaturas, escaparate y guion como estrategia
+- Qué: Christian (22/12): «Debemos potenciar títulos y miniaturas, de todo, y en perfiles y canales. Es súper importante. Y un buen guion, siempre, no hacerlos aleatoriamente. El guion es una estrategia, en palabras, pensada para retener y conseguir lo que se quiere».
+- Decisión: secciones 5, 6 y 7 de PROTOCOLO_ENGANCHE como norma de obligado cumplimiento. Cada ficha nueva incluye la estrategia del guion, los 5 títulos candidatos con su comparación y la miniatura que completa el título. Cada chat audita su canal o perfil (escaparate) y propone mejoras para que Jager las aplique.
+- Amplía: D-ESTUDIO-038 y la puerta viral del 22/12.

@@ -531,3 +531,4 @@ Reparto asignado:
 - 19:40: D-ESTUDIO-039 (objetivo YPP antes del 01/02/2027): encargos a Aviación (~500 h, recopilatorio largo) y CM (~543 subs).
 - 20:00: Christian: «Quiero viralizar algo y monetizar algo… díselo a Muse». ORDEN_2026-12-22_TODOS-objetivo-monetizar-antes-del-01-02-PRIORIDAD-MAXIMA en el buzón (publicar ya lo atascado, lectura de Ganar dinero de Aviación y CM, empuje diario hasta el 31/01, sin tácticas prohibidas).
 - 20:00: 19:50 API: siguen sin salir Nemiña, Erebus y Lewisuchus. D-ESTUDIO-040: PLAN_DIA_2026-12-23 en el buzón (atrasados Nemiña y Lewisuchus a las 13:00 del 23/12; Erebus al 26/12 a las 19:00; estrenos de las 19:00 y Shorts después de su largo; descarga de todos los MP4 que caducan).
+- 20:20: D-ESTUDIO-041 (títulos y miniaturas, escaparate de canales y perfiles, guion como estrategia) en PROTOCOLO_ENGANCHE §5-7; repartida a los 8 chats. GUIA_CHRISTIAN_subida-manual_23-12 en el buzón (plan B si Muse no publica).
