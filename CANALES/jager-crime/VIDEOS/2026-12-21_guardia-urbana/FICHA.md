@@ -1,10 +1,10 @@
-# Rosa Peral: él confesó el crimen. ¿Por qué ella sigue presa? (Guardia Urbana, 2.ª parte)
+# Rosa Peral: él admitió que participó. ¿Por qué ella sigue presa? (Guardia Urbana, 2.ª parte)
 - Canal: jager-crime (HistoriasProhibidas) · idea JC-I008
 - Estado: **en guion** (tema aprobado 21/12 por Christian vía Operaciones Muse, D-ESTUDIO-033). Voz: después de Camorra, Aviación y Código Mafia, si quedan créditos (orden de Muse 21/12); si no llegan, se para y se avisa.
 - Publicación propuesta: domingo 03/01/2027 19:00 + Short el mismo día a las 21:00.
 - Formato: largo ~5,5 min (guion v1: 810 palabras, solo hechos contrastados; sin relleno — puerta 4) · ~2.300 créditos de voz · estilo «El expediente» · voz femenina 8gK5gnQBZnJWm1ta8R8X.
 - Es la SEGUNDA PARTE del largo del 17/06/2026 «Lo que el FUEGO no pudo OCULTAR: El crimen de Rosa Peral» (555 vistas; su Short, 1.169). Decisión de Muse 21/12 (opción a). Descripción y pantalla final enlazan al de junio, y el de junio debe enlazar a este (tarjeta) cuando se publique.
-- Título: **«Rosa Peral: él confesó el crimen. ¿Por qué ella sigue presa?»** (22/12, D-ESTUDIO-041; sustituye a «Crimen de la Guardia Urbana, parte 2: él confesó. ¿Y ella?») · Miniaturas: A «DOS POLICÍAS» / B «25 AÑOS» (ver «Títulos» al final).
+- Título: **«Rosa Peral: él admitió que participó. ¿Por qué ella sigue presa?»** (22/12, corrección de Muse: la versión literal, porque «confesó el crimen» insinuaba autoría única e inocencia de ella; sustituye a «Rosa Peral: él confesó el crimen…» y a sustituye a «Crimen de la Guardia Urbana, parte 2: él confesó. ¿Y ella?») · Miniaturas: A «DOS POLICÍAS» / B «25 AÑOS» (ver «Títulos» al final).
 - Gancho (0–2 s): «Él lo confesó.» · Sospechosos antes del 0:30 · Bucle: ¿por qué la confesión de él no cambió nada para ella?
 - Riesgos: personas vivas y condenadas en firme; la sentencia se cuenta como hecho y las versiones de cada uno como versiones; sin detalles del cuerpo más allá de lo imprescindible; víctima nombrada como en la prensa («Pedro»), sin entrar en su familia.
 
@@ -37,7 +37,7 @@
 | # | Candidato | Lectura |
 |---|---|---|
 | 1 | Crimen de la Guardia Urbana, parte 2: él confesó. ¿Y ella? | «Parte 2» echa a quien no vio la primera. «Guardia Urbana» busca menos que «Rosa Peral». |
-| **2** | **Rosa Peral: él confesó el crimen. ¿Por qué ella sigue presa?** | **ELEGIDO.** Empieza por el término más buscado y plantea un conflicto que ninguno del top 5 cubre. Se paga con el auto de 2025. «Sigue presa» es [HECHO] (sigue cumpliendo 25 años, poderjudicial.es y vilaweb). 59 caracteres. |
+| 2 | Rosa Peral: él confesó el crimen. ¿Por qué ella sigue presa? | Elegido el 22/12 y SUSTITUIDO el mismo día: sugiere que lo hizo él solo y que ella es inocente, lo contrario de la sentencia firme y del Supremo. Empieza por el término más buscado y plantea un conflicto que ninguno del top 5 cubre. Se paga con el auto de 2025. «Sigue presa» es [HECHO] (sigue cumpliendo 25 años, poderjudicial.es y vilaweb). 59 caracteres. |
 | 3 | Caso Guardia Urbana: la confesión que no cambió nada | Abstracto: no dice quién confiesa ni a quién afecta. |
 | 4 | Rosa Peral y Albert López: ¿quién mató a Pedro? | Repite lo que ya cuentan los cinco grandes y promete una respuesta que la sentencia da a medias. |
 | 5 | El caso de Rosa Peral, 2.ª parte: la confesión de Albert | «Parte» otra vez; promesa débil. |
@@ -54,3 +54,5 @@
 - Lo recogen VilaWeb (16/04/2024, «Albert López confessa que va participar en el crim»), 3cat/ACN («admet ara l'assassinat per obtenir permisos»), Ara («reconoce en prisión el crimen») y The Objective (16/04/2024).
 - Ese reconocimiento es el que la defensa de Peral llevó al Supremo, que el 17/07/2025 rechazó revisar su condena (nota del CGPJ).
 - Matiz: lo que admite es haber *participado* en el asesinato. «Confesó el crimen» es fiel a los titulares de 3cat y Ara. Si se prefiere la máxima literalidad: «Rosa Peral: él admitió el crimen. ¿Por qué ella sigue presa?».
+
+**TÍTULO VIGENTE (22/12, Operaciones Muse): «Rosa Peral: él admitió que participó. ¿Por qué ella sigue presa?»** (63 caracteres). Literal con las fuentes (López admite haber *participado*). Conserva la curiosidad, y el vídeo responde con la condena de los dos y el rechazo del Supremo.
