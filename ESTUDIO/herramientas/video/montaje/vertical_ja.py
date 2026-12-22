@@ -70,8 +70,30 @@ def componer(vid, ep, num, src, palabras, sal):
     ws = []
     for acc0, a, b in offs:
         ws += [(LIMPIO.get(w, w), s - a + acc0, e - a + acc0) for w, s, e in palabras if s >= a - 0.05 and e <= b + 0.05]
-    blq = bloques(ws)
-    F_SUB = V.fuente(FB, 76); F_TIT = V.fuente(FB, 66)
+    una = ep.get('una_palabra', False)          # D-ESTUDIO-038: subtítulo de una palabra cada vez
+    blq = [[w] for w in ws] if una else bloques(ws)
+    F_SUB = V.fuente(FB, 112 if una else 76); F_TIT = V.fuente(FB, 66)
+    # cortes de encuadre: cambio de imagen en cada frase y como mucho cada 2,4 s (D-ESTUDIO-038)
+    cortes = [0.0]
+    if ep.get('cortes', False):
+        fin_frase = [w[2] for w in ws if w[0][-1:] in '.:?!,;']
+        for tf in fin_frase + [dur]:
+            while tf - cortes[-1] > 2.4:
+                cortes.append(cortes[-1] + 2.4)
+            if tf - cortes[-1] > 0.8:
+                cortes.append(tf)
+    ENC = [(1.0, 0.5), (1.22, 0.35), (1.12, 0.62), (1.3, 0.5)]
+
+    def encuadre(fr, t):
+        if len(cortes) < 2:
+            return fr
+        n = sum(1 for c in cortes if c <= t) - 1
+        z, cx = ENC[n % len(ENC)]
+        if z == 1.0:
+            return fr
+        w_, h_ = int(1920 / z), int(1080 / z)
+        x0 = int((1920 - w_) * cx); y0 = (1080 - h_) // 2
+        return fr.crop((x0, y0, x0 + w_, y0 + h_)).resize((1920, 1080), Image.BILINEAR)
 
     def subt(base, t):
         for bq in blq:
@@ -114,6 +136,7 @@ def componer(vid, ep, num, src, palabras, sal):
     for (acc0, a, b) in offs:
         for fr in leer(src, a, b):
             t = i / FPS
+            fr = encuadre(fr, t)
             im = fondo_de(fr); im.alpha_composite(centro(fr).convert('RGBA'), (0, VY))
             titulo(im, t); subt(im, t)
             V.pegar(im, V.capa_texto('JAGER AVIACIÓN', V.fuente(FB, 34), relleno=HIELO), W / 2, 1780, alfa=0.85)

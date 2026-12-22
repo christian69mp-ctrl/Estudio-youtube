@@ -1,0 +1,4 @@
+{"mp4": "ruidos_montaje.mp4", "episodios": {
+ "30": {"slug": "es-un-perro", "trozos": [[41.8, 79.8]], "gancho": ["¿ES UN", "PERRO?"], "titulo": ["EL RUIDO DEL A320", "¿ES UN PERRO?"], "siguiente": ["LOS 5 SONIDOS", "EN EL CANAL"], "una_palabra": true, "cortes": true},
+ "31": {"slug": "el-golpe-del-tren", "trozos": [[90.0, 119.9]], "gancho": ["ESE GOLPE", "AL DESPEGAR"], "titulo": ["EL GOLPE AL DESPEGAR", "¿SE HA ROTO?"], "siguiente": ["LOS 5 SONIDOS", "EN EL CANAL"], "una_palabra": true, "cortes": true},
+ "32": {"slug": "el-rugido-al-aterrizar", "trozos": [[268.2, 302.9]], "gancho": ["ESE RUGIDO", "AL ATERRIZAR"], "titulo": ["LAS REVERSAS", "EL RUGIDO AL ATERRIZAR"], "siguiente": ["LOS 5 SONIDOS", "EN EL CANAL"], "una_palabra": true, "cortes": true}}}

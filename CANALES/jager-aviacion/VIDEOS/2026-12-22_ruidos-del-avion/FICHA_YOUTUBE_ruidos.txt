@@ -1,0 +1,93 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo) · FICHA_VIGENTE
+Proyecto: Jager Aviación — Los ruidos del avión
+Preparado por Claude (chat Jager Aviación) el 22/12/2026. Aprobado por Muse con la delegación de Christian (D-ESTUDIO-036 y D-ESTUDIO-038: prioridad de subida).
+ESTADO: LISTO cuando esté el render. Datos contrastados con tres informes de la NTSB.
+
+CANAL
+- Jager Aviación · @jageraviacion
+
+FECHA Y HORA (Europe/Madrid)
+- Propuesta: miércoles 23-12-2026 a las 19:00, la primera fecha libre (no el 24, 25 ni 31). Si Jager no llega a tiempo: sábado 26-12 a las 19:00.
+
+ARCHIVO
+- ruidos_montaje.mp4 · 1920x1080 · ≈5:50. El enlace de vidIQ va en ENLACE_MP4.txt.
+
+MINIATURAS — «Probar y comparar» (máximo 3 palabras; un objeto grande; ideas distintas)
+- A · ruidos_A_es-un-perro.jpg: «¿ES UN PERRO?». Avión con la onda del «ladrido».
+- B · ruidos_B_se-ha-roto.jpg: «¿SE HA ROTO?». El tren recogiéndose en su hueco.
+- Las dos son recreaciones.
+
+TÍTULO (copiar exacto; 53 caracteres)
+Por qué el avión hace ese ruido (5 sonidos explicados)
+
+DESCRIPCIÓN (las 2 primeras líneas llevan el término de búsqueda y los capítulos)
+Por qué el avión hace ruidos raros: el «ladrido», el golpe al despegar, el zumbido de las alas, el aterrizaje con lluvia y el rugido al tocar tierra.
+⏱️ 0:00 El chirrido · 0:39 El ladrido · 1:25 El golpe · 2:20 El zumbido · 3:33 La lluvia · 4:24 El rugido
+
+Cada sonido, explicado con un informe oficial de accidentes de la NTSB:
+- El «ladrido» del Airbus A320 es la PTU, una bomba que une dos sistemas hidráulicos y se enciende sola.
+- El golpe tras despegar es el tren recogiéndose.
+- El zumbido de las alas son los flaps y los slats.
+- Con lluvia lo importante es tocar en su sitio: la NTSB analizó 11 salidas de pista en mojado.
+- El rugido al aterrizar son las reversas.
+Hilo conductor: el vuelo 194 de JetBlue (Las Vegas, 2012), que perdió dos de sus tres sistemas hidráulicos y aterrizó sin heridos.
+
+⏱️ Capítulos
+0:00 El chirrido que oyó la azafata
+0:39 Sonido 1 · El ladrido
+1:25 Sonido 2 · El golpe
+2:20 Sonido 3 · El zumbido
+3:33 Sonido 4 · La lluvia
+4:24 Sonido 5 · El rugido
+
+Fuentes:
+· NTSB DCA12IA096 (JetBlue 194, informe final): https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/84047/pdf
+· NTSB AIR-26-04 (salidas de pista en pistas mojadas): https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR2604.pdf
+· NTSB AAR-07/06 (Southwest 1248, Midway): https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR0706.pdf
+
+Las animaciones son esquemas y recreaciones; la onda del «ladrido» es un esquema, no una grabación. La voz está generada con inteligencia artificial.
+
+#aviacion #aviones #curiosidades #A320
+
+ETIQUETAS
+ruidos del avión, por qué el avión hace ruido, ruido de perro avión, ladrido A320, PTU A320, ruido tren de aterrizaje, flaps ruido, aterrizaje con lluvia, reversas avión, curiosidades de aviones, Jager Aviación
+
+CONTENIDO ALTERADO O SINTÉTICO
+- Sí
+
+AUDIENCIA
+- No es contenido para niños.
+
+PANTALLA FINAL
+- easyJet en Palma sin flaps (largo publicado) + «Suscribirse».
+
+LLAMADA A SUSCRIBIRSE (D-ESTUDIO-038)
+- En el pico de interés (1:20), justo después de «la bomba no se paraba… y había un motivo». Una línea; nunca al principio.
+
+COMENTARIO FIJADO
+¿Cuál de estos 5 ruidos te ha asustado alguna vez en un vuelo? 👇 Y si hay otro que quieras que expliquemos, dilo aquí.
+
+SHORTS (cortados del largo, una palabra de subtítulo cada vez, cambio de imagen cada 2,4 s como máximo)
+- Ver VERTICAL/FICHAS/. El largo va como vídeo relacionado en cada Short.
+
+PUERTAS
+- Nombre buscable primero: «Por qué el avión hace ese ruido». ✓
+- Miniaturas A/B de 3 palabras o menos, ideas distintas y ninguna repite el título. ✓
+- Gancho en 2 s, comprobable tal cual en el informe: «Nada más despegar, una azafata oyó un chirrido muy fuerte y llamó a la cabina». ✓
+- Pago antes del 0:30: qué es el «ladrido» y la promesa de 5 sonidos. ✓
+- Reenganche en cada sonido; segundo gancho a mitad: el arreglo que ya existía y no estaba instalado (3:20). ✓
+- Final a otro largo: easyJet Palma. ✓
+
+COMPARACIÓN (YouTube Data API, castellano)
+- «Qué significan estos sonidos en un avión», Short: 1,17 M.
+- «El sonido que asusta a todos los pasajeros», Short: 606 mil.
+- No hay ningún largo en castellano que los explique con informes oficiales.
+
+POR QUÉ CLIC, RETENCIÓN Y SUSCRIPCIÓN
+- CLIC: todo el que ha volado ha oído estos ruidos; título buscable y miniaturas con dos preguntas que cualquiera se hace.
+- QUEDARSE: un caso real (JetBlue 194) enlaza los tres primeros sonidos; cada sonido abre el siguiente; la pregunta «¿por qué la bomba no se paraba?» se paga en el sonido 2.
+- SUSCRIBIRSE: la llamada llega justo en ese suspense, con la promesa del canal: entender qué pasa de verdad en un avión.
+
+LÍMITES
+- No se usa audio real.
+- Fuera por falta de fuente primaria: la reducción de empuje tras despegar, los «ding» y la APU.

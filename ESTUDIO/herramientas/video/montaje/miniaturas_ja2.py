@@ -151,3 +151,33 @@ def qantas(out):
 
 if __name__ == '__main__' and sys.argv[1] == 'qantas':
     qantas(sys.argv[2])
+
+
+def ruidos(out):
+    """Ruidos del avión (22/12): A «¿ES UN PERRO?» (avión con la onda del ladrido) · B «¿SE HA ROTO?» (el tren recogiéndose)."""
+    import math as _m
+    import tecnica_ja6 as R6, tecnica_ja2 as _T2, vuelo_ja as _V
+    negro = Image.new('RGB', (W, H))
+    im, d = R6._base()
+    spr = _V.bimotor_sprite(librea=(30, 50, 110), cola=(30, 50, 110))
+    spr = spr.resize((int(spr.width * 1.3), int(spr.height * 1.3)))
+    im.paste(spr, (W // 2 - spr.width // 2, 300), spr)
+    d = ImageDraw.Draw(im, 'RGBA')
+    cy = 900
+    pts = []
+    for x in range(160, W - 160, 4):
+        t = (x - 160) / 260
+        env = max(0.0, _m.sin(t * _m.pi)) ** 6 if (t % 2) < 1 else 0.0
+        pts.append((x, cy - 150 * env * _m.sin(x * 0.35)))
+    d.line(pts, fill=(80, 220, 255), width=9)
+    MJ.texto(im, '¿ES UN', 'PERRO?', (255, 196, 40), size=210)
+    MJ.rec(im); _guardar(im, out, 'ruidos_A_es-un-perro.jpg')
+    fr = _T2.tren(negro, 2.2, 9.0, dict(fase='sube', silueta=False, espacio=False, titulo=''))
+    im, _ = R6._base()
+    im.paste(fr.crop((0, 140, W, 1040)).resize((int(W * 0.9), int(900 * 0.9))), (int(W * 0.05), 300))
+    MJ.texto(im, '¿SE HA', 'ROTO?', (255, 64, 64), size=210)
+    MJ.rec(im); _guardar(im, out, 'ruidos_B_se-ha-roto.jpg')
+
+
+if __name__ == '__main__' and sys.argv[1] == 'ruidos':
+    ruidos(sys.argv[2])

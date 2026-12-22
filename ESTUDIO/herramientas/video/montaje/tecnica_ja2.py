@@ -66,7 +66,7 @@ def tren(img, u, D, p):
     # espacio libre: de casi todo el hueco al rincón inferior derecho
     lx0 = hx0 + 200 + (1150 - hx0 - 200) * k
     ly0 = hy0 + 20 + (250 - 20) * k
-    if fase == 'sube':
+    if fase == 'sube' and p.get('espacio', True):
         d.rectangle([lx0, ly0, hx1 - 20, hy1 - 20], outline=CYAN + (255,), width=4)
         d.text((hx1 - 30, hy1 - 34), 'ESPACIO LIBRE', font=F(B6B, 30), fill=CYAN + (255,), anchor='rm')
         if p.get('silueta', True):
