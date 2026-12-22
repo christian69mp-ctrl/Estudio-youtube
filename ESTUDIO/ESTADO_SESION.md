@@ -527,3 +527,4 @@ Reparto asignado:
 - Órdenes emitidas esta tarde: Explica COCINA (26/12) con 7 Shorts; HP Short 3 de Puerto Hurraco (29/12 21:00); Maestro Short A (23/12 19:30); Ruidos del avión (23/12).
 - Pendientes de ficha en Drive: Stickman L1 cuerpo (23/12, el 02 «Tradiciones» pasa al 27/12) y Archivos «Biblia del Diablo» (23/12 si está antes de las 12:00 de mañana; si no, 28/12).
 - Oficina: formato C aprobado por Christian (13:00 diario desde el 23/12; serie A/B a las 16:00 desde el 27/12; los 34 a las 19:00). Pendiente: si se enlazan los perfiles.
+- 19:25: **API: NO han salido a las 19:00 Nemiña (CM), Erebus (Aviación) ni Lewisuchus (Explica, 3.er día).** Vikingos (Stickman) SÍ (largo 2 vistas; Short 1.400). Burgos (Archivos) no se puede comprobar por API. Short Vulchan 414; Vulchan v2 aplicado. URGENTE_2026-12-22b a Jager (causa, publicar ya, Shorts no antes que su largo). Avisado Christian.
