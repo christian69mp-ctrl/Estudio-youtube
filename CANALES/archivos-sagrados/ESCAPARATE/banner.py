@@ -17,7 +17,7 @@ c("MISTERIOS SAGRADOS",y0+20,120,F.FT,F.PERG)
 c("con fuentes: lo que se cuenta y lo que se sabe",y0+170,62,F.FS,F.AMBAR)
 d.line((W/2-300,y0+268,W/2+300,y0+268),fill=F.ORO,width=3)
 c("Reliquias · Textos perdidos · Lugares ocultos",y0+290,50,F.FS,F.PERG)
-c("2 DOCUMENTALES CADA SEMANA",y0+355,44,F.FT,F.ORO)
+c("UN DOCUMENTAL NUEVO CADA SEMANA",y0+355,44,F.FT,F.ORO)
 bg.save('BANNER_archivos-sagrados_2560x1440.jpg',quality=92)
 # vista de móvil (zona segura) para comprobar
 bg.crop((x0,y0,x0+1546,y0+423)).save('banner_zona_segura.png')

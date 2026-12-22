@@ -1,5 +1,5 @@
 ESCAPARATE · ARCHIVOS SAGRADOS (@Archivosagrados69) · auditoría y propuesta (D-ESTUDIO-041)
-Preparado por Claude (chat Archivos Sagrados) el 22/12/2026. Lo aplica Jager.
+Preparado por Claude (chat Archivos Sagrados) el 22/12/2026. APROBADO (D-ESTUDIO-041). Lo aplica Jager el 24/12. v2: frecuencia cambiada a «cada semana».
 channelId: UCzi_bThGpezNDd7tJ5yebww
 
 1. AUDITORÍA (datos públicos de la YouTube Data API, 22/12/2026 a las 19:45)
@@ -15,14 +15,14 @@ channelId: UCzi_bThGpezNDd7tJ5yebww
 
 2. BANNER (subir tal cual)
 - BANNER_archivos-sagrados_2560x1440.jpg. Todo el texto cabe en la zona segura de 1546x423, así que se lee en el móvil.
-- Texto: «MISTERIOS SAGRADOS · con fuentes: lo que se cuenta y lo que se sabe · Reliquias · Textos perdidos · Lugares ocultos · 2 DOCUMENTALES CADA SEMANA».
-- La frecuencia es real según el calendario: largos el 23/12, 26/12, 29/12, 02/01, 05/01 y 08/01, más o menos 2 por semana. Si baja, hay que cambiar el banner.
+- Texto: «MISTERIOS SAGRADOS · con fuentes: lo que se cuenta y lo que se sabe · Reliquias · Textos perdidos · Lugares ocultos · UN DOCUMENTAL NUEVO CADA SEMANA».
+- Frecuencia (v2, 22/12): «un documental nuevo cada semana». Hasta el 10/01 salen 2 por semana (23/12, 26/12, 29/12, 02/01, 05/01, 08/01), pero desde el 11/01 aún no hay largos programados. Por eso se promete lo que se puede cumplir siempre; si se mantienen 2 por semana, se puede volver a «2 cada semana».
 - Fondo: biblioteca con velas (Pixabay, sin atribución obligatoria).
 
 3. DESCRIPCIÓN DEL CANAL (copiar exacta)
 Misterios de la Biblia, reliquias y textos perdidos, contados con fuentes: lo que se cuenta y lo que se sabe.
 
-Dos documentales cada semana y Shorts casi a diario.
+Un documental nuevo cada semana y Shorts casi a diario.
 
 La Biblia del Diablo, la Sábana Santa, el Evangelio de Judas, el Arca de la Alianza, el Santo Grial, los gigantes de la Biblia… En cada vídeo separamos tres capas: lo que dice el texto, lo que cuenta la tradición y lo que muestran la historia y la ciencia. Las leyendas se presentan como leyendas.
 
