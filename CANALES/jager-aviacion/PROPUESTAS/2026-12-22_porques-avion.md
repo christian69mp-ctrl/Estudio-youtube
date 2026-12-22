@@ -83,3 +83,39 @@ Título: **Por qué hay que poner el modo avión (y 7 cosas más)** · 51 caract
 
 ## Recomendación
 Empezar por el **Largo A**: tiene la mejor demanda de Shorts (ventanillas 6,8 M, chaleco 8,2 M, luces 1,9 M) y es el que más se apoya en accidentes reales.
+
+---
+## Revisión del 22/12 (Muse: las ventanillas están muy trilladas; buscar un enfoque menos visto)
+
+### Largo A' (nuevo, recomendado) · Los ruidos del avión
+Título: **Por qué el avión hace ese ruido (8 sonidos explicados)** · 53 caracteres
+
+Demanda en castellano (YouTube Data API, 22/12):
+- «Qué significan estos sonidos en un avión», Short: 1,17 M.
+- «El sonido que asusta a todos los pasajeros», Short: 606 mil.
+- «Barking dog» del A320: casi todo en inglés.
+- No hay ningún largo en castellano que los reúna. [INTERPRETACIÓN] Hay demanda y casi no hay competencia.
+
+| # | Sonido | Explicación y fuente que hay que verificar |
+|---|---|---|
+| 1 | El «ladrido» de perro del A320 | Es la PTU, que pasa presión entre dos sistemas hidráulicos. Fuente: Airbus / documentación técnica [PENDIENTE] |
+| 2 | El «golpe» al poco de despegar | Se recoge el tren y se cierran las compuertas [PENDIENTE] |
+| 3 | Parece que los motores se paran tras despegar | Reducción de empuje por ruido. Fuente: procedimientos de la OACI (NADP) [PENDIENTE] |
+| 4 | Los «ding» de cabina | Avisos entre tripulantes, como el paso por 10.000 ft [PENDIENTE; varía según la aerolínea] |
+| 5 | El zumbido de las alas al aproximarse | Flaps y slats que se extienden [PENDIENTE] |
+| 6 | Aterrizaje «duro» con lluvia | A propósito, para no hacer aquaplaning. Fuente: Boeing / Airbus [PENDIENTE] |
+| 7 | El rugido justo después de tocar tierra | Reversas [PENDIENTE] |
+| 8 | El silencio y el clic antes de rodar | Paso de la APU a los motores y apagado de luces [PENDIENTE] |
+
+- Ángulo del canal: dónde ese sonido sí indica un problema, con un incidente real por bloque si la fuente lo permite. Si no, se dice que es normal y por qué.
+- Visual: onda del sonido animada y esquema del sistema que lo produce. Estilo propio, una animación por frase.
+- Miniatura A: «¿ES UN PERRO?» (avión con la onda del ladrido).
+- Miniatura B: «¿SE HA APAGADO?» (motor con la aguja de empuje bajando).
+- Gancho: «Este ruido lo has oído en un avión… y parece un perro ladrando bajo tu asiento.»
+
+### Largo A de la propuesta anterior (porqués de cabina)
+- Se quitan las ventanillas.
+- Entra el triángulo negro de la cabina: 585 mil vistas en el Short en inglés y solo unos 22 mil en castellano, poco trillado.
+- Nuevo título: **Por qué apagan las luces del avión al aterrizar (y 7 más)** · 56 caracteres. Alternativa más corta: «Por qué apagan las luces al aterrizar (y 7 más)», de 47 caracteres.
+
+Recomendación: el orden pasa a ser A' (ruidos) → A (cabina, sin ventanillas) → B (modo avión).
