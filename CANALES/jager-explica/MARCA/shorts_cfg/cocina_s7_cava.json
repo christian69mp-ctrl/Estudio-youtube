@@ -1,0 +1,154 @@
+{
+ "video_dir": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-22_lo-que-pasa-en-tu-cocina",
+ "bloque": "2",
+ "desde": 73.4,
+ "hasta": 95.4,
+ "salida": "cocina_s7_cava.mp4",
+ "karaoke": true,
+ "arreglos": {
+  "Jagger": "Jager",
+  "cascaradura": "cáscara dura",
+  "congelalo": "congélalo"
+ },
+ "claves": [
+  "copa",
+  "puntos",
+  "fábricas",
+  "imperfecciones",
+  "fibras",
+  "burbujas"
+ ],
+ "portada": {
+  "foto": "fotos/px498495.jpg",
+  "lineas": [
+   [
+    "MIRA",
+    "coral",
+    150
+   ],
+   [
+    "LA COPA",
+    "coral",
+    150
+   ]
+  ]
+ },
+ "frases": [
+  {
+   "foto": "fotos/px498495.jpg",
+   "rotulo": [
+    "MIRA LA COPA",
+    "coral",
+    105
+   ],
+   "garabato": {
+    "tipo": "circulo",
+    "x": 540,
+    "y": 900,
+    "rx": 320,
+    "ry": 220
+   }
+  },
+  {
+   "foto": "fotos/px6688901.jpg",
+   "rotulo": [
+    "SIEMPRE EL MISMO PUNTO",
+    "amarillo",
+    80
+   ],
+   "garabato": {
+    "tipo": "flecha",
+    "desde": [
+     170,
+     1180
+    ],
+    "hasta": [
+     560,
+     860
+    ]
+   }
+  },
+  {
+   "foto": "fotos/px1283608.jpg",
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 700
+   }
+  },
+  {
+   "foto": "fotos/px2178775.jpg",
+   "rotulo": [
+    "PEQUEÑAS FÁBRICAS",
+    "tinta",
+    90
+   ]
+  },
+  {
+   "foto": "fotos/px7747590.jpg",
+   "rotulo": [
+    "MIRA LA COPA",
+    "coral",
+    105
+   ],
+   "garabato": {
+    "tipo": "circulo",
+    "x": 540,
+    "y": 900,
+    "rx": 320,
+    "ry": 220
+   }
+  },
+  {
+   "foto": "fotos/px2980956.jpg",
+   "rotulo": [
+    "SIN ELLOS, NO HAY BURBUJAS",
+    "coral",
+    70
+   ],
+   "garabato": {
+    "tipo": "flecha",
+    "desde": [
+     170,
+     1180
+    ],
+    "hasta": [
+     560,
+     860
+    ]
+   }
+  },
+  {
+   "foto": "fotos/px6688901.jpg",
+   "rotulo": [
+    "FILMADO A ALTA VELOCIDAD",
+    "coral",
+    75
+   ],
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 700
+   }
+  }
+ ],
+ "final": [
+  [
+   "¿POR QUÉ?",
+   "amarillo",
+   90
+  ],
+  [
+   "las 7, en el vídeo largo",
+   "papel",
+   75
+  ],
+  [
+   "JAGER EXPLICA",
+   "tinta",
+   70
+  ]
+ ]
+}

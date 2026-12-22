@@ -71,3 +71,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 ## D-SHORTS-2112 · 21/12/2026 · 2–3 Shorts por largo (aprobado vía Operaciones Muse)
 - Cada largo lleva 2–3 Shorts cortados de su propio audio (sin voz nueva), en días distintos, con gancho visual distinto y el largo enlazado.
 - Calendario aprobado: 23/12 y 26/12 (Lewisuchus), 29/12 (Tierra), 02/01 y 04/01 (Dinosaurios), además de los Shorts que ya estaban. Se evitan el 24, el 25 y el 31/12.
+
+## D-COCINA-2212 · 22/12/2026 · COCINA producido y formato nuevo de Shorts (D-ESTUDIO-036/038, vía Operaciones Muse)
+- Largo «7 cosas que pasan en tu COCINA (y la 4ª la haces MAL) 🍿» (4:23) para el sábado 26/12 a las 19:00, con 7 Shorts entre el 26/12 y el 03/01 (sin 24, 25 ni 31).
+- Shorts nuevos con subtítulos palabra a palabra, una imagen por frase y garabato de cuaderno (vshort.py: karaoke, frases, garabato).
+- Puerta viral: defensa de CTR >8 % y retención >69 % por escrito en la ficha.

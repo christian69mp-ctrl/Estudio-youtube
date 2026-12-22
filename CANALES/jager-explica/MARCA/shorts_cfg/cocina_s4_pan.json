@@ -1,0 +1,190 @@
+{
+ "video_dir": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-22_lo-que-pasa-en-tu-cocina",
+ "bloque": "2",
+ "desde": 1.3,
+ "hasta": 28.4,
+ "salida": "cocina_s4_pan.mp4",
+ "karaoke": true,
+ "arreglos": {
+  "Jagger": "Jager",
+  "cascaradura": "cáscara dura",
+  "congelalo": "congélalo"
+ },
+ "claves": [
+  "seca",
+  "almidón",
+  "cristalizar",
+  "nevera",
+  "duro",
+  "congélalo"
+ ],
+ "portada": {
+  "foto": "fotos/px5671124.jpg",
+  "lineas": [
+   [
+    "¿SE SECA?",
+    "coral",
+    150
+   ]
+  ]
+ },
+ "frases": [
+  {
+   "foto": "fotos/px5671124.jpg",
+   "rotulo": [
+    "¿SE SECA?",
+    "coral",
+    110
+   ],
+   "garabato": {
+    "tipo": "circulo",
+    "x": 540,
+    "y": 900,
+    "rx": 320,
+    "ry": 220
+   }
+  },
+  {
+   "foto": "fotos/px3467243.jpg",
+   "garabato": {
+    "tipo": "flecha",
+    "desde": [
+     170,
+     1180
+    ],
+    "hasta": [
+     560,
+     860
+    ]
+   }
+  },
+  {
+   "foto": "fotos/px2436370.jpg",
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 700
+   }
+  },
+  {
+   "foto": "fotos/px1997289.jpg",
+   "rotulo": [
+    "EL ALMIDÓN CRISTALIZA",
+    "amarillo",
+    85
+   ]
+  },
+  {
+   "foto": "fotos/px6897046.jpg",
+   "garabato": {
+    "tipo": "circulo",
+    "x": 540,
+    "y": 900,
+    "rx": 320,
+    "ry": 220
+   }
+  },
+  {
+   "foto": "fotos/px6538605.jpg",
+   "garabato": {
+    "tipo": "flecha",
+    "desde": [
+     170,
+     1180
+    ],
+    "hasta": [
+     560,
+     860
+    ]
+   }
+  },
+  {
+   "foto": "fotos/px2565105.jpg",
+   "rotulo": [
+    "ORDENADO = DURO",
+    "tinta",
+    95
+   ],
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 700
+   }
+  },
+  {
+   "foto": "fotos/px5835289.jpg",
+   "rotulo": [
+    "LO HACES MAL",
+    "coral",
+    110
+   ]
+  },
+  {
+   "foto": "fotos/px3689918.jpg",
+   "rotulo": [
+    "NEVERA = MÁS DURO",
+    "tinta",
+    95
+   ],
+   "garabato": {
+    "tipo": "circulo",
+    "x": 540,
+    "y": 900,
+    "rx": 320,
+    "ry": 220
+   }
+  },
+  {
+   "foto": "fotos/px5671124.jpg",
+   "rotulo": [
+    "NEVERA = MÁS DURO",
+    "tinta",
+    95
+   ],
+   "garabato": {
+    "tipo": "flecha",
+    "desde": [
+     170,
+     1180
+    ],
+    "hasta": [
+     560,
+     860
+    ]
+   }
+  },
+  {
+   "foto": "fotos/px3467243.jpg",
+   "rotulo": [
+    "MEJOR CONGELADO",
+    "amarillo",
+    100
+   ],
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 700
+   }
+  }
+ ],
+ "final": [
+  [
+   "¿POR QUÉ?",
+   "amarillo",
+   90
+  ],
+  [
+   "las 7, en el vídeo largo",
+   "papel",
+   75
+  ],
+  [
+   "JAGER EXPLICA",
+   "tinta",
+   70
+  ]
+ ]
+}

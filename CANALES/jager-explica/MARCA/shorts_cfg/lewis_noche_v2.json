@@ -1,0 +1,167 @@
+{
+ "video_dir": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-18_lewisuchus-admixtus",
+ "bloque": "2",
+ "desde": 78.0,
+ "hasta": 100.9,
+ "salida": "lewisuchus_short2_noche.mp4",
+ "arreglos": {
+  "Lewisukus": "Lewisuchus"
+ },
+ "claves": [
+  "corredor",
+  "nocturno",
+  "noche",
+  "oscuridad",
+  "metro"
+ ],
+ "portada": {
+  "foto": "fotos/px10404718.jpg",
+  "lineas": [
+   [
+    "¿VEÍA",
+    "coral",
+    150
+   ],
+   [
+    "DE NOCHE?",
+    "coral",
+    150
+   ]
+  ]
+ },
+ "final": [
+  [
+   "LA HISTORIA COMPLETA",
+   "amarillo",
+   70
+  ],
+  [
+   "en el vídeo largo",
+   "papel",
+   80
+  ],
+  [
+   "JAGER EXPLICA",
+   "tinta",
+   70
+  ]
+ ],
+ "karaoke": true,
+ "frases": [
+  {
+   "foto": "fotos/px10404718.jpg",
+   "rotulo": [
+    "¿VEÍA DE NOCHE?",
+    "coral",
+    105
+   ],
+   "garabato": {
+    "tipo": "circulo",
+    "x": 330,
+    "y": 860,
+    "rx": 230,
+    "ry": 170
+   }
+  },
+  {
+   "foto": "fotos/px10493808.jpg",
+   "rotulo": [
+    "MUY CORREDOR",
+    "amarillo",
+    100
+   ],
+   "garabato": {
+    "tipo": "flecha",
+    "desde": [
+     150,
+     1150
+    ],
+    "hasta": [
+     560,
+     860
+    ]
+   }
+  },
+  {
+   "foto": "fotos/px60588.jpg",
+   "rotulo": [
+    "COMO LOS TERÓPODOS",
+    "tinta",
+    80
+   ],
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 760
+   }
+  },
+  {
+   "foto": "fotos/px1859616.jpg",
+   "rotulo": [
+    "¿NOCTURNO?",
+    "papel",
+    110
+   ],
+   "garabato": {
+    "tipo": "texto",
+    "texto": "probablemente",
+    "x": 540,
+    "y": 820,
+    "tam": 130
+   }
+  },
+  {
+   "foto": "fotos/px2616537.jpg",
+   "rotulo": [
+    "TRIÁSICO · ARGENTINA",
+    "tinta",
+    80
+   ],
+   "garabato": {
+    "tipo": "texto",
+    "texto": "236 M de años",
+    "x": 540,
+    "y": 800,
+    "tam": 140
+   }
+  },
+  {
+   "foto": "fotos/px8306233.jpg",
+   "rotulo": [
+    "SILENCIO…",
+    "papel",
+    110
+   ]
+  },
+  {
+   "foto": "fotos/px10493423.jpg",
+   "rotulo": [
+    "1 METRO",
+    "amarillo",
+    110
+   ],
+   "garabato": {
+    "tipo": "circulo",
+    "x": 540,
+    "y": 900,
+    "rx": 330,
+    "ry": 220
+   }
+  },
+  {
+   "foto": "fotos/px6365467.jpg",
+   "rotulo": [
+    "UN VECINO ASÍ…",
+    "papel",
+    100
+   ],
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 700
+   }
+  }
+ ]
+}

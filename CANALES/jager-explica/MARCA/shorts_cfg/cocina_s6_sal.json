@@ -1,0 +1,110 @@
+{
+ "video_dir": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-22_lo-que-pasa-en-tu-cocina",
+ "bloque": "2",
+ "desde": 52.6,
+ "hasta": 68.3,
+ "salida": "cocina_s6_sal.mp4",
+ "karaoke": true,
+ "arreglos": {
+  "Jagger": "Jager",
+  "cascaradura": "cáscara dura",
+  "congelalo": "congélalo"
+ },
+ "claves": [
+  "sal",
+  "congelarse",
+  "líquida",
+  "carreteras",
+  "helado"
+ ],
+ "portada": {
+  "foto": "fotos/px8955103.jpg",
+  "lineas": [
+   [
+    "LA",
+    "coral",
+    150
+   ],
+   [
+    "SAL Y EL HIELO",
+    "coral",
+    150
+   ]
+  ]
+ },
+ "frases": [
+  {
+   "foto": "fotos/px8955103.jpg",
+   "rotulo": [
+    "LA SAL Y EL HIELO",
+    "coral",
+    95
+   ],
+   "garabato": {
+    "tipo": "circulo",
+    "x": 540,
+    "y": 900,
+    "rx": 320,
+    "ry": 220
+   }
+  },
+  {
+   "foto": "fotos/px4674488.jpg",
+   "rotulo": [
+    "HASTA −21 °C",
+    "amarillo",
+    110
+   ],
+   "garabato": {
+    "tipo": "flecha",
+    "desde": [
+     170,
+     1180
+    ],
+    "hasta": [
+     560,
+     860
+    ]
+   }
+  },
+  {
+   "foto": "fotos/px5895336.jpg",
+   "rotulo": [
+    "SAL EN LA CARRETERA",
+    "tinta",
+    85
+   ],
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 700
+   }
+  },
+  {
+   "foto": "fotos/px3920570.jpg",
+   "rotulo": [
+    "HELADO BLANDO",
+    "coral",
+    105
+   ]
+  }
+ ],
+ "final": [
+  [
+   "¿POR QUÉ?",
+   "amarillo",
+   90
+  ],
+  [
+   "las 7, en el vídeo largo",
+   "papel",
+   75
+  ],
+  [
+   "JAGER EXPLICA",
+   "tinta",
+   70
+  ]
+ ]
+}

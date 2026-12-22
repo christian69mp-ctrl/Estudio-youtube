@@ -1,0 +1,121 @@
+{
+ "video_dir": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-22_lo-que-pasa-en-tu-cocina",
+ "bloque": "1",
+ "desde": 93.7,
+ "hasta": 112.0,
+ "salida": "cocina_s3_cebolla.mp4",
+ "karaoke": true,
+ "arreglos": {
+  "Jagger": "Jager",
+  "cascaradura": "cáscara dura",
+  "congelalo": "congélalo"
+ },
+ "claves": [
+  "células",
+  "enzima",
+  "gas",
+  "ojos",
+  "química",
+  "llorar"
+ ],
+ "portada": {
+  "foto": "fotos/px1979272.jpg",
+  "lineas": [
+   [
+    "¿POR",
+    "coral",
+    150
+   ],
+   [
+    "QUÉ LLORAS?",
+    "coral",
+    150
+   ]
+  ]
+ },
+ "frases": [
+  {
+   "foto": "fotos/px1979272.jpg",
+   "rotulo": [
+    "¿POR QUÉ LLORAS?",
+    "coral",
+    100
+   ],
+   "garabato": {
+    "tipo": "circulo",
+    "x": 540,
+    "y": 900,
+    "rx": 320,
+    "ry": 220
+   }
+  },
+  {
+   "foto": "fotos/px573958.jpg",
+   "rotulo": [
+    "UNA ENZIMA, UN GAS",
+    "amarillo",
+    90
+   ],
+   "garabato": {
+    "tipo": "flecha",
+    "desde": [
+     170,
+     1180
+    ],
+    "hasta": [
+     560,
+     860
+    ]
+   }
+  },
+  {
+   "foto": "fotos/px417101.jpg",
+   "rotulo": [
+    "TUS OJOS LO LIMPIAN",
+    "tinta",
+    90
+   ],
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 700
+   }
+  },
+  {
+   "foto": "fotos/px1582259.jpg"
+  },
+  {
+   "foto": "fotos/px5197172.jpg",
+   "rotulo": [
+    "POR QUÍMICA",
+    "coral",
+    110
+   ],
+   "garabato": {
+    "tipo": "circulo",
+    "x": 540,
+    "y": 900,
+    "rx": 320,
+    "ry": 220
+   }
+  }
+ ],
+ "final": [
+  [
+   "¿POR QUÉ?",
+   "amarillo",
+   90
+  ],
+  [
+   "las 7, en el vídeo largo",
+   "papel",
+   75
+  ],
+  [
+   "JAGER EXPLICA",
+   "tinta",
+   70
+  ]
+ ]
+}

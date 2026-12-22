@@ -1,0 +1,60 @@
+FICHA_VIGENTE · FICHA DE PUBLICACIÓN · YouTube (vídeo largo) · Jager Explica · «COCINA»
+Preparada por Claude (chat Jager Explica), 22/12/2026. APROBADO por Christian vía Operaciones Muse (D-ESTUDIO-036 y D-ESTUDIO-038, 22/12: «apruébalo todo… prioridad de subida»).
+
+CANAL: JagerExplica (@Jagerexplica)
+FECHA Y HORA (Europe/Madrid): sábado 26/12/2026 a las 19:00 (primera fecha libre; no se usa el 24 ni el 25).
+ARCHIVO: cocina_montaje.mp4 (4:23, 1080p). Se descarga desde ENLACE_MP4.txt (vidIQ), se sube en privado a Studio y se configura así.
+MINIATURAS («Probar y comparar»): mini_A_9_atmosferas.jpg (palomitas gigantes, «9 ATMÓSFERAS») y mini_B_no_quema.jpg (guindillas, «NO QUEMA»).
+
+TÍTULO (copiar tal cual):
+7 cosas que pasan en tu COCINA (y la 4ª la haces MAL) 🍿
+
+DESCRIPCIÓN (copiar tal cual, desde la línea siguiente):
+Una palomita revienta a unas 9 atmósferas. El picante no quema: engaña a un sensor. Y el pan… lo estás guardando mal. Siete cosas que pasan en tu cocina todos los días, explicadas con ciencia.
+
+Capítulos:
+0:00 Palomitas: 9 atmósferas
+0:48 Picante: no quema, engaña
+1:31 Cebolla: lloras por química
+2:03 Pan: lo haces mal
+2:31 Hielo: por qué flota
+2:53 Sal: hasta −21 °C
+3:11 Cava: burbujas
+3:39 Resumen
+
+Fuentes:
+• Palomitas, cebolla, pan, hielo, sal y cava: Wikipedia en inglés, artículos «Popcorn», «Syn-Propanethial-S-oxide», «Staling», «Ice», «Freezing-point depression» y «Champagne», con sus referencias (CRC Handbook; McGee, On Food and Cooking, 2004; Liger-Belair 2002).
+• Caterina, M. J. et al. (1997). The capsaicin receptor: a heat-activated ion channel in the pain pathway. Nature, 389, 816–824.
+• Premio Nobel de Fisiología o Medicina 2021 (David Julius): nobelprize.org/prizes/medicine/2021/summary/
+
+Imágenes: Pixabay (ilustrativas).
+
+🍿 Suscríbete a JagerExplica: ciencia de lo que ves cada día.
+
+#ciencia #cocina #curiosidades
+(fin de la descripción)
+
+ETIQUETAS: por qué explotan las palomitas, por qué pica el picante, por qué la cebolla hace llorar, pan en la nevera, por qué flota el hielo, sal y hielo, burbujas del cava, ciencia en la cocina, curiosidades, jager explica
+LISTA DE REPRODUCCIÓN: ninguna.
+CONTENIDO ALTERADO O SINTÉTICO / IA: Sí (voz sintética). AUDIENCIA: no es para niños. IDIOMA: español (España).
+PANTALLA FINAL (últimos 16 s): Lewisuchus y el elemento Suscribirse.
+COMENTARIO FIJADO (a los 10 minutos):
+¿Cuál de las 7 no sabías? Dime el número 👇
+
+SHORTS (7, cortados del largo, con su ficha cada uno; vídeo relacionado = este largo):
+26/12 22:00 palomitas · 27/12 13:00 picante · 28/12 13:00 cebolla · 29/12 13:00 pan · 30/12 13:00 cava · 01/01 21:00 hielo · 03/01 21:00 sal
+
+PUERTA VIRAL (objetivos, no promesas):
+• CTR > 8 %, cómo lo defiendo:
+  - Demanda probada en castellano (YouTube Data API, 22/12): «por qué explotan las palomitas» 6,2 M y «picante» 6,1 M en el vídeo más visto; los recopilatorios de datos curiosos llegan a 33 M.
+  - Título con número, consecuencia para el espectador y bucle abierto («la 4ª la haces MAL»): se entiende en 1 segundo.
+  - Miniaturas: un solo objeto gigante y una cifra o negación concreta, distintas entre sí (comida frente a negación), que no repiten el título.
+  - Momento: palomitas y cava en plenas fiestas.
+• Retención > 69 %, cómo la defiendo:
+  - Voz desde el fotograma 0 con el objeto en pantalla: «Este grano va a reventar a nueve atmósferas» (8 palabras); la cifra está rotulada desde el segundo 0.
+  - Primera respuesta antes de 0:30 (0:18, 14–20 % de agua) y la explosión explicada en 0:40.
+  - Bucle abierto a los 13 s («la cuarta la haces mal»), que se paga en 2:03: segundo gancho al 49 %.
+  - Un «porqué» cada 20–45 s, cada uno con «pero / por eso»; todas las cifras en pantalla.
+  - Llamada a suscribirse de una línea en el pico (1:52), nunca al principio; música por debajo de la voz.
+  - Duración corta (~4 min) y sin bienvenida (corrige lo de Anillos: 27 % visto).
+• Riesgo reconocido: es un recopilatorio de fotos; el mundo continuo de la fórmula se aplica a los Shorts.

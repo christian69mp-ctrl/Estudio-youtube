@@ -24,6 +24,29 @@ for w in PAL:
     for a, b in cfg.get('arreglos', {}).items():
         w[0] = w[0].replace(a, b)
 CLAVES = [c.lower() for c in cfg.get('claves', [])]
+KARAOKE = cfg.get('karaoke', False)
+
+
+def frases_de(pal, corte_largo=4.0):
+    """Inicios de frase (y de tramo tras coma si la frase dura más de corte_largo s)."""
+    ini, out, start = [], [], None
+    for k, (w, a, e) in enumerate(pal):
+        if start is None:
+            start = a; ini = [a]
+        if w.rstrip().endswith((',', ';', ':')) and e - start > corte_largo * 0.5 and k + 1 < len(pal):
+            ini.append(pal[k + 1][1])
+        if w.rstrip().endswith(('.', '?', '!', '…')) or k == len(pal) - 1:
+            dur = e - start
+            out += ini if dur > corte_largo else ini[:1]; start = None
+    return sorted(set(round(max(0, x), 2) for x in out))
+
+
+if cfg.get('frases'):
+    T0 = frases_de(PAL, cfg.get('corte_largo', 4.0)); F = cfg['frases']
+    cfg['escenas'] = [dict(t=(0 if i == 0 else t0), **F[min(i, len(F) - 1)]) for i, t0 in enumerate(T0)]
+    for k, e in enumerate(cfg['escenas']):
+        e['fin'] = cfg['escenas'][k + 1]['t'] if k + 1 < len(cfg['escenas']) else D1 - D0
+
 _c = {}
 
 
@@ -58,7 +81,33 @@ def postit(img, lineas):
     L = L.rotate(4, expand=True, resample=Image.BICUBIC); img.alpha_composite(L, (W - L.width - 50, 260))
 
 
+def garabato(img, g, p):
+    """Trazo de cuaderno que se dibuja con el progreso p (0-1) de la frase."""
+    import math
+    p = max(0.0, min(1.0, p)); d = ImageDraw.Draw(img); col = g.get('color', 'amarillo'); c = FONDOS.get(col, (AMARILLO, NEGRO))[0] + (255,)
+    tipo = g['tipo']; x, y = g.get('x', W // 2), g.get('y', 900)
+    if tipo == 'circulo':
+        rx, ry = g.get('rx', 300), g.get('ry', 200); n = int(60 * p)
+        pts = [(x + rx * math.cos(-math.pi / 2 + 2.1 * math.pi * i / 60) * (1 + 0.04 * math.sin(i)), y + ry * math.sin(-math.pi / 2 + 2.1 * math.pi * i / 60)) for i in range(n + 1)]
+        if len(pts) > 1: d.line(pts, fill=c, width=16, joint='curve')
+    elif tipo == 'flecha':
+        x0, y0, x1, y1 = g.get('desde', (180, 1180)) + g.get('hasta', (620, 820)); q = min(1, p * 1.3)
+        xe, ye = x0 + (x1 - x0) * q, y0 + (y1 - y0) * q; d.line([(x0, y0), (xe, ye)], fill=c, width=18)
+        if q >= 1:
+            a = math.atan2(y1 - y0, x1 - x0)
+            for s_ in (2.6, -2.6): d.line([(x1, y1), (x1 + 70 * math.cos(a + s_), y1 + 70 * math.sin(a + s_))], fill=c, width=18)
+    elif tipo == 'subrayado':
+        L = g.get('largo', 700); x0 = x - L // 2; d.line([(x0, y), (x0 + L * p, y + 6 * math.sin(p * 9))], fill=c, width=18)
+    elif tipo == 'texto':
+        f = FC(g.get('tam', 170)); txt = g['texto']; tw = f.getlength(txt)
+        L = Image.new('RGBA', (int(tw) + 40, g.get('tam', 170) + 80), (0, 0, 0, 0)); ImageDraw.Draw(L).text((20, 10), txt, font=f, fill=c, stroke_width=6, stroke_fill=NEGRO + (255,))
+        L = L.crop((0, 0, max(1, int(L.width * min(1, p * 1.5))), L.height)).rotate(g.get('rot', -4), expand=True, resample=Image.BICUBIC)
+        img.alpha_composite(L, (int(x - tw / 2), int(y)))
+
+
 def subtitulo(img, t):
+    if KARAOKE:
+        return karaoke(img, t)
     if not PAL or t > PAL[-1][2] + 0.4:
         return
     i = max([k for k, w in enumerate(PAL) if w[1] <= t + 0.05] or [0]); ini = i - (i % 3); grupo = PAL[ini:ini + 3]
@@ -72,6 +121,18 @@ def subtitulo(img, t):
         d.text((x, 1330), w, font=f, fill=col, stroke_width=8, stroke_fill=NEGRO); x += a
 
 
+def karaoke(img, t):
+    if not PAL or t > PAL[-1][2] + 0.4:
+        return
+    i = max([k for k, w in enumerate(PAL) if w[1] <= t + 0.03] or [0]); ini = i - (i % 3); grupo = PAL[ini:ini + 3]
+    d = ImageDraw.Draw(img); fs = [FB(118) if ini + j == i else FB(84) for j in range(len(grupo))]
+    anchos = [f.getlength(w + ' ') for f, (w, s, e) in zip(fs, grupo)]; x = (W - sum(anchos)) / 2
+    for j, ((w, s, e), a, f) in enumerate(zip(grupo, anchos, fs)):
+        actual = ini + j == i; rebote = int(14 * max(0, 1 - (t - s) / 0.15)) if actual else 0
+        col = AMARILLO + (255,) if actual else ((255, 255, 255, 255) if s <= t else (255, 255, 255, 110))
+        d.text((x, 1320 - rebote - (17 if actual else 0)), w, font=f, fill=col, stroke_width=9, stroke_fill=NEGRO); x += a
+
+
 def frame(t):
     esc = [e for e in cfg['escenas'] if e['t'] <= t]
     if t > D1 - D0 + 0.3:
@@ -82,10 +143,12 @@ def frame(t):
         e = esc[-1]; nxt = [x['t'] for x in cfg['escenas'] if x['t'] > e['t']]
         u = (t - e['t']) / max(0.5, ((nxt[0] if nxt else D1 - D0) - e['t']))
         img = foto(e['foto'], u); y = 300
-        for txt, fondo, tam in e.get('rotulos', []):
+        for txt, fondo, tam in (e.get('rotulos') or ([e['rotulo']] if e.get('rotulo') else [])):
             mano = fondo in ('papel', 'blanco'); caja(img, txt, y, fondo, tam, rot=(-2 if y % 2 == 0 else 2), mano=mano); y += tam + 85
         if e.get('postit'):
             postit(img, e['postit'])
+        if e.get('garabato'):
+            fin = e.get('fin', e['t'] + 2); garabato(img, e['garabato'], (t - e['t']) / max(0.6, min(1.6, (fin - e['t']) * 0.7)))
     d = ImageDraw.Draw(img)
     d.text((W - 360, H - 120), 'imagen ilustrativa', font=FC(50), fill=BLANCO, stroke_width=3, stroke_fill=NEGRO)
     subtitulo(img, t)

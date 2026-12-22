@@ -1,0 +1,167 @@
+{
+ "video_dir": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-22_lo-que-pasa-en-tu-cocina",
+ "bloque": "1",
+ "desde": 18.4,
+ "hasta": 48.3,
+ "salida": "cocina_s1_palomitas.mp4",
+ "karaoke": true,
+ "arreglos": {
+  "Jagger": "Jager",
+  "cascaradura": "cáscara dura",
+  "congelalo": "congélalo"
+ },
+ "claves": [
+  "palomitas",
+  "atmósferas",
+  "vapor",
+  "presión",
+  "revienta",
+  "veces"
+ ],
+ "portada": {
+  "foto": "fotos/px4885565.jpg",
+  "lineas": [
+   [
+    "9",
+    "coral",
+    150
+   ],
+   [
+    "ATMÓSFERAS",
+    "coral",
+    150
+   ]
+  ]
+ },
+ "frases": [
+  {
+   "foto": "fotos/px4885565.jpg",
+   "rotulo": [
+    "9 ATMÓSFERAS",
+    "coral",
+    110
+   ],
+   "garabato": {
+    "tipo": "texto",
+    "texto": "14–20 %",
+    "x": 540,
+    "y": 820,
+    "tam": 140
+   }
+  },
+  {
+   "foto": "fotos/px731053.jpg",
+   "garabato": {
+    "tipo": "flecha",
+    "desde": [
+     170,
+     1180
+    ],
+    "hasta": [
+     560,
+     860
+    ]
+   }
+  },
+  {
+   "foto": "fotos/px5213400.jpg",
+   "rotulo": [
+    "VAPOR ATRAPADO",
+    "amarillo",
+    100
+   ],
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 700
+   }
+  },
+  {
+   "foto": "fotos/px1085072.jpg"
+  },
+  {
+   "foto": "fotos/px4885565.jpg",
+   "rotulo": [
+    "UNAS 9 ATMÓSFERAS",
+    "coral",
+    105
+   ],
+   "garabato": {
+    "tipo": "texto",
+    "texto": "180 °C",
+    "x": 540,
+    "y": 820,
+    "tam": 140
+   }
+  },
+  {
+   "foto": "fotos/px731053.jpg",
+   "garabato": {
+    "tipo": "flecha",
+    "desde": [
+     170,
+     1180
+    ],
+    "hasta": [
+     560,
+     860
+    ]
+   }
+  },
+  {
+   "foto": "fotos/px7116220.jpg",
+   "rotulo": [
+    "¡PUM!",
+    "coral",
+    130
+   ],
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 700
+   }
+  },
+  {
+   "foto": "fotos/px3083130.jpg",
+   "rotulo": [
+    "×20 A ×50",
+    "amarillo",
+    110
+   ]
+  },
+  {
+   "foto": "fotos/px3083122.jpg",
+   "rotulo": [
+    "OLLA A PRESIÓN",
+    "tinta",
+    90
+   ],
+   "garabato": {
+    "tipo": "circulo",
+    "x": 540,
+    "y": 900,
+    "rx": 320,
+    "ry": 220
+   }
+  }
+ ],
+ "final": [
+  [
+   "¿POR QUÉ?",
+   "amarillo",
+   90
+  ],
+  [
+   "las 7, en el vídeo largo",
+   "papel",
+   75
+  ],
+  [
+   "JAGER EXPLICA",
+   "tinta",
+   70
+  ]
+ ]
+}

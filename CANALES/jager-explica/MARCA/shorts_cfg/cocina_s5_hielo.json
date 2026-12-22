@@ -1,0 +1,127 @@
+{
+ "video_dir": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-22_lo-que-pasa-en-tu-cocina",
+ "bloque": "2",
+ "desde": 33.1,
+ "hasta": 49.7,
+ "salida": "cocina_s5_hielo.mp4",
+ "karaoke": true,
+ "arreglos": {
+  "Jagger": "Jager",
+  "cascaradura": "cáscara dura",
+  "congelalo": "congélalo"
+ },
+ "claves": [
+  "densas",
+  "hunden",
+  "agua",
+  "huecos",
+  "flotan"
+ ],
+ "portada": {
+  "foto": "fotos/px5559244.jpg",
+  "lineas": [
+   [
+    "CASI",
+    "coral",
+    150
+   ],
+   [
+    "TODO SE HUNDE",
+    "coral",
+    150
+   ]
+  ]
+ },
+ "frases": [
+  {
+   "foto": "fotos/px5559244.jpg",
+   "rotulo": [
+    "CASI TODO SE HUNDE",
+    "coral",
+    95
+   ],
+   "garabato": {
+    "tipo": "circulo",
+    "x": 540,
+    "y": 900,
+    "rx": 320,
+    "ry": 220
+   }
+  },
+  {
+   "foto": "fotos/px9729315.jpg",
+   "garabato": {
+    "tipo": "flecha",
+    "desde": [
+     170,
+     1180
+    ],
+    "hasta": [
+     560,
+     860
+    ]
+   }
+  },
+  {
+   "foto": "fotos/px6632429.jpg",
+   "rotulo": [
+    "EL AGUA, NO",
+    "amarillo",
+    110
+   ],
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 700
+   }
+  },
+  {
+   "foto": "fotos/px404966.jpg",
+   "rotulo": [
+    "8 % MENOS DENSO",
+    "tinta",
+    100
+   ],
+   "garabato": {
+    "tipo": "texto",
+    "texto": "0,917",
+    "x": 540,
+    "y": 820,
+    "tam": 140
+   }
+  },
+  {
+   "foto": "fotos/px5163649.jpg",
+   "rotulo": [
+    "POR ESO FLOTA",
+    "coral",
+    105
+   ],
+   "garabato": {
+    "tipo": "circulo",
+    "x": 540,
+    "y": 900,
+    "rx": 320,
+    "ry": 220
+   }
+  }
+ ],
+ "final": [
+  [
+   "¿POR QUÉ?",
+   "amarillo",
+   90
+  ],
+  [
+   "las 7, en el vídeo largo",
+   "papel",
+   75
+  ],
+  [
+   "JAGER EXPLICA",
+   "tinta",
+   70
+  ]
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "video_dir": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-22_lo-que-pasa-en-tu-cocina",
+ "bloque": "1",
+ "desde": 50.9,
+ "hasta": 91.3,
+ "salida": "cocina_s2_picante.mp4",
+ "karaoke": true,
+ "arreglos": {
+  "Jagger": "Jager",
+  "cascaradura": "cáscara dura",
+  "congelalo": "congélalo"
+ },
+ "claves": [
+  "fuego",
+  "capsaicina",
+  "sensor",
+  "engaña",
+  "nobel",
+  "pájaros",
+  "quemo"
+ ],
+ "portada": {
+  "foto": "fotos/px1473540.jpg",
+  "lineas": [
+   [
+    "NO",
+    "coral",
+    150
+   ],
+   [
+    "HAY FUEGO",
+    "coral",
+    150
+   ]
+  ]
+ },
+ "frases": [
+  {
+   "foto": "fotos/px1473540.jpg",
+   "rotulo": [
+    "NO HAY FUEGO",
+    "coral",
+    110
+   ],
+   "garabato": {
+    "tipo": "circulo",
+    "x": 540,
+    "y": 900,
+    "rx": 320,
+    "ry": 220
+   }
+  },
+  {
+   "foto": "fotos/px569070.jpg",
+   "rotulo": [
+    "CAPSAICINA",
+    "amarillo",
+    100
+   ],
+   "garabato": {
+    "tipo": "flecha",
+    "desde": [
+     170,
+     1180
+    ],
+    "hasta": [
+     560,
+     860
+    ]
+   }
+  },
+  {
+   "foto": "fotos/px1783761.jpg",
+   "rotulo": [
+    "SENSOR DE CALOR",
+    "tinta",
+    95
+   ],
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 700
+   }
+  },
+  {
+   "foto": "fotos/px9877220.jpg",
+   "rotulo": [
+    "TRPV1",
+    "tinta",
+    110
+   ],
+   "garabato": {
+    "tipo": "texto",
+    "texto": "llave falsa",
+    "x": 540,
+    "y": 820,
+    "tam": 140
+   }
+  },
+  {
+   "foto": "fotos/px3895501.jpg",
+   "rotulo": [
+    "«¡ME QUEMO!»",
+    "coral",
+    105
+   ],
+   "garabato": {
+    "tipo": "circulo",
+    "x": 540,
+    "y": 900,
+    "rx": 320,
+    "ry": 220
+   }
+  },
+  {
+   "foto": "fotos/px2779828.jpg",
+   "garabato": {
+    "tipo": "flecha",
+    "desde": [
+     170,
+     1180
+    ],
+    "hasta": [
+     560,
+     860
+    ]
+   }
+  },
+  {
+   "foto": "fotos/px8667981.jpg",
+   "rotulo": [
+    "NO QUEMA: ENGAÑA",
+    "coral",
+    95
+   ],
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 700
+   }
+  },
+  {
+   "foto": "fotos/px10103420.jpg"
+  },
+  {
+   "foto": "fotos/px4685536.jpg",
+   "rotulo": [
+    "NOBEL 2021",
+    "amarillo",
+    110
+   ],
+   "garabato": {
+    "tipo": "texto",
+    "texto": "David Julius",
+    "x": 540,
+    "y": 820,
+    "tam": 140
+   }
+  },
+  {
+   "foto": "fotos/px4650460.jpg",
+   "garabato": {
+    "tipo": "flecha",
+    "desde": [
+     170,
+     1180
+    ],
+    "hasta": [
+     560,
+     860
+    ]
+   }
+  },
+  {
+   "foto": "fotos/px2030265.jpg",
+   "rotulo": [
+    "LOS PÁJAROS, NO",
+    "tinta",
+    95
+   ],
+   "garabato": {
+    "tipo": "subrayado",
+    "x": 540,
+    "y": 470,
+    "largo": 700
+   }
+  },
+  {
+   "foto": "fotos/px2815641.jpg",
+   "rotulo": [
+    "NO HAY FUEGO",
+    "coral",
+    110
+   ]
+  }
+ ],
+ "final": [
+  [
+   "¿POR QUÉ?",
+   "amarillo",
+   90
+  ],
+  [
+   "las 7, en el vídeo largo",
+   "papel",
+   75
+  ],
+  [
+   "JAGER EXPLICA",
+   "tinta",
+   70
+  ]
+ ]
+}
