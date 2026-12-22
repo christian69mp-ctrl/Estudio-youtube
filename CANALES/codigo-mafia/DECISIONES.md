@@ -191,3 +191,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Redsys (28/12): «CIBERATAQUE a REDSYS: 500.000 TARJETAS y 14 DÍAS sin AVISAR 💳» · A/B «¿LA TUYA?» vs «CVV INCLUIDO» (nuevas). Referente 310 K con «Redsys» delante.
 - Lágrima (27/12): «Así ESCONDÍAN 100 KILOS de COCAÍNA: 6 DETENIDOS en la OPERACIÓN LÁGRIMA 🧅» · A/B G1/G2 (el título viejo repetía ambas).
 - Narcopuertos: propuesto NO aplicar el v2 del largo hasta las 48 h (CTR 11,6 % a 24 h con el título viejo, 95 impresiones).
+
+## D-KINAHAN-LISTO (22/12/2026 ~09:00) — Kinahan producido (05/01)
+- Guion nuevo y corto (2:59) sobre el v1 + hechos verificados: detención en Dubái (abril de 2026) y extradición a Irlanda (09/08/2026) (EFE/Infobae, Irish Times); 5 detenidos en la Costa del Sol en noviembre (prensa local). Fuera: la persona desaparecida (caso abierto) y la tesis de la defensa.
+- Título «KINAHAN: el CÁRTEL IRLANDÉS que eligió la COSTA del SOL ☘️» · A/B «RECOMPENSA · 5 MILLONES $» vs «DETENIDO EN DUBÁI». Shorts A 05/01 19:30, B 06/01 13:00 (título corregido: «…y en MARBELLA siguen las DETENCIONES»), C 07/01 13:00.
+- Créditos ElevenLabs: 1.204 (acumulado del reparto: 3.992 de ~8.000).
+- La Maquinista (22/12): sin detenidos según Mossos/prensa; se vuelve a mirar el 23/12 y se cierra la vigilancia si sigue igual.
