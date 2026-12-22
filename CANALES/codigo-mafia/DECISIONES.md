@@ -206,3 +206,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Shorts NUEVOS: subtítulos de una palabra cada vez, grandes y centrados (desde palabras_whisper.json), y cambio de imagen en cada frase (≤2,5 s). Lo ya entregado no se toca.
 - Largos NUEVOS: llamada a suscribirse de una línea en el pico de interés, justo antes del desenlace; nunca al principio (los guiones hasta ahora la ponían hacia 0:40–0:55 → se corrige en los siguientes). Pantalla final con «Suscribirse» y comentario fijado con pregunta (ya se hacía).
 - No se arrancan vídeos nuevos con los ~2.900 créditos sin propuesta aprobada.
+
+## D-PUERTA-VIRAL (22/12/2026 15:30) — Orden de Muse/Christian (prioridad 2: monetización)
+- Nueva «puerta viral»: cada paquete NUEVO defiende por escrito CTR >8 % y retención >69 % (objetivos); fórmula: hook ≤10 palabras con voz desde el segundo 0 y conflicto visible, todo lo que se dice se ve, «pero/por eso», segundo gancho al 40–60 %, tema buscable al principio del título. Lo programado no se retitula.
+- Maestro: paquete del largo comprobado (cumple). Short A nuevo (27 s) con fórmula Narcopuertos («NO ERAN CREMAS · ERAN ANABOLIZANTES») y subtítulos de una palabra; 23/12 19:30. Herramienta nueva: ESTUDIO/herramientas/video/montaje/short_palabras.py.
+- Siguiente largo (3.000 créditos más asignados): propuesto a Operaciones antes de gastar (ver mensaje del 22/12).
