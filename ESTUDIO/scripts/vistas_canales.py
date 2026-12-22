@@ -3,6 +3,7 @@ B="https://www.googleapis.com/youtube/v3/"
 def get(p,**k): return json.load(urllib.request.urlopen(B+p+"?"+urllib.parse.urlencode(k)))
 seed="Yr1eUTyzGmg,0b94IN5ooK8,yT3kSUmDXvA,70rBC21ZM8c,yvmPei7E2Es"
 chs={i["snippet"]["channelId"] for i in get("videos",part="snippet",id=seed)["items"]}
+chs.add("UCzi_bThGpezNDd7tJ5yebww")  # Archivos Sagrados (@Archivosagrados69)
 # archivos: search channel
 for q in []:  # Archivos Sagrados: añadir su channelId cuando se conozca
     r=get("search",part="snippet",type="channel",q=q,maxResults=3)
