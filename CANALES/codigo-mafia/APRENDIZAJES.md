@@ -91,3 +91,4 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Límite de veracidad: la consecuencia personal tiene que ser cierta. En Vulchan sería «el IVA que pagas en cada repostaje»; «te robaban en cada repostaje» no vale, porque el fraude de IVA perjudica a Hacienda y no cobra de más al cliente.
 - Limitaciones: solo 2 h y un único par de Shorts. Nivel: indicio.
 - Acción: aplicarlo a Maestro, Lágrima, Redsys y Kinahan (títulos y primeras frases de los Shorts).
+- Matiz a A-SHORT-02 (22/12, METRICAS-24h de Narcopuertos): el Short de Narcopuertos, que es el mejor del canal (1.219 visualizaciones a las 24 h y 64,3 % de «se quedaron»), también abre con una negación: «NO era un NARCO: era el GANCHO CIEGO». Lo que funciona es una negación concreta seguida al instante del truco con nombre propio. Lo que falla es la negación abstracta sin nada detrás («sin pistolas ni droga»). Regla: si se niega algo, el payoff tiene que llegar en menos de 5 s y con un nombre.
