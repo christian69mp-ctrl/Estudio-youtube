@@ -1,0 +1,24 @@
+FICHA · YouTube Short 3 · Puerto Hurraco · «La casa arde» · 22/12/2026 · primer vertical con la fórmula «puerta viral» (orden de Muse 22/12)
+PROGRAMACIÓN: [PENDIENTE de Muse/Christian]. Propuesta: jueves 24/12/2026 a las 13:00 (día siguiente al largo y hueco libre entre el S1 del 23/12 y el S2 del 26/12). Si el 24 se descarta por audiencia, lunes 04/01/2027 13:00.
+ARCHIVO: SALIDA/short_3_la_casa_arde.mp4 (34,2 s, 1080x1920) · PORTADA: short_3_la_casa_arde_portada.jpg (frase exacta del hook: «LA CASA ARDE»)
+TRAMO DEL LARGO: 4:30–4:59 (el incendio de 1984) + 0:21–0:24 («En pocos minutos, nueve personas mueren», con el rótulo «6 AÑOS DESPUÉS» para que no se confunda la fecha). Voz de la locución ya verificada; 0 créditos.
+TÍTULO: Su casa ardió con su madre dentro. 6 años después, 9 muertos #shorts
+DESCRIPCIÓN: Puerto Hurraco (Badajoz). 1984: arde la casa de los Izquierdo y muere la madre. La investigación se cierra sin culpables. Ellos culparon a los Cabanillas; nunca se demostró. En 1990, nueve personas mueren. La historia completa 👉 [ENLACE DEL LARGO]
+#puertohurraco #truecrime #historiasprohibidas
+COMENTARIO FIJADO: ¿Crees que aquel incendio fue un ACCIDENTE o no? 👇
+CONTENIDO SINTÉTICO / IA: SÍ (voz generada). AUDIENCIA: no es para niños. IDIOMA: español (España).
+VÍDEO RELACIONADO: el largo. Jager: sustituir [ENLACE DEL LARGO] por su URL.
+
+FÓRMULA APLICADA
+- Hook: «La casa de la familia Izquierdo arde.» (7 palabras), con la voz desde 0,05 s y fuego a pantalla completa + «LA CASA ARDE» en el primer fotograma.
+- Un solo mundo (la casa de 1984: fuego → ruina por dentro → ruina por fuera), 2 cortes.
+- Todo lo que se dice se ve: un sello por dato (DENTRO, LA MADRE · SIN CULPABLES · CULPAN A LOS CABANILLAS · NUNCA SE DEMOSTRÓ · UN CRIMEN · 6 AÑOS DESPUÉS · 9 MUERTOS) + subtítulo de una palabra (D-ESTUDIO-038).
+- «Pero / por eso»: se cierra sin culpables → PERO no lo aceptan → POR ESO culpan a los Cabanillas → PERO nunca se demostró → PERO para ellos fue un crimen → por eso, 1990. Revelación a mitad (15 s): culpan a los Cabanillas.
+- Sin música: voz, tono de sala y golpes sordos bajo los sellos.
+
+PUERTA VIRAL (objetivos, no promesas)
+- CTR >8 %. Defensa: la portada es la frase exacta del hook y el título añade lo que la portada no dice (la madre dentro, los 9 muertos): una sola promesa en dos piezas que no se repiten. Imagen de fuego legible en miniatura del feed. [INTERPRETACIÓN] En Shorts casi todo el tráfico llega por el feed, donde decide el primer fotograma, no la portada; por eso el primer fotograma es el que más se ha trabajado.
+- Retención >69 %. Defensa: 34 s; sin presentación; la voz arranca en el primer fotograma; un giro «pero/por eso» cada 3-6 s; el sello cambia cada ~3 s; el dato más fuerte (9 muertos) se guarda hasta el segundo 30, y el cierre pregunta «¿FUE UN ACCIDENTE?», que remite al principio (bucle).
+- Límites: [HIPÓTESIS] no hay datos de un Short con esta fórmula en el canal. Referencia real: el Short de Urquijo tenía a las 48 h CTR 2,9 % y 31,6 % de visionado (dato de Muse 22/12). Medir a las 48 h y comparar con él.
+- Veracidad: todo lo que dice procede del largo ya verificado (INVESTIGACION.md). Las imágenes son de archivo genérico (Pixabay), no la casa real; no se presentan como tal.
+MONTAJE: viral_hp.py (ESTUDIO/herramientas/video/montaje/), configuración en VERTICAL/short_3_viral.json. Verificado con Whisper: la voz coincide con el largo de principio a fin.
