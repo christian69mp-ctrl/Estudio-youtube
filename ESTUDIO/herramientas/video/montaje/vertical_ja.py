@@ -85,12 +85,16 @@ def componer(vid, ep, num, src, palabras, sal):
     ENC = [(1.0, 0.5), (1.22, 0.35), (1.12, 0.62), (1.3, 0.5)]
 
     def encuadre(fr, t):
+        """Cámara que viaja sin cortes (fórmula del 22/12): entre puntos clave (cada frase o 2,4 s) el zoom y el encuadre
+        se interpolan con suavidad, así siempre hay movimiento y nunca un salto brusco."""
         if len(cortes) < 2:
             return fr
-        n = sum(1 for c in cortes if c <= t) - 1
-        z, cx = ENC[n % len(ENC)]
-        if z == 1.0:
-            return fr
+        n = max(0, sum(1 for c in cortes if c <= t) - 1)
+        t0 = cortes[n]; t1 = cortes[n + 1] if n + 1 < len(cortes) else t0 + 2.4
+        k = min(1.0, max(0.0, (t - t0) / max(t1 - t0, 0.1)))
+        k = k * k * (3 - 2 * k)
+        za, ca = ENC[n % len(ENC)]; zb, cb = ENC[(n + 1) % len(ENC)]
+        z = za + (zb - za) * k; cx = ca + (cb - ca) * k
         w_, h_ = int(1920 / z), int(1080 / z)
         x0 = int((1920 - w_) * cx); y0 = (1080 - h_) // 2
         return fr.crop((x0, y0, x0 + w_, y0 + h_)).resize((1920, 1080), Image.BILINEAR)

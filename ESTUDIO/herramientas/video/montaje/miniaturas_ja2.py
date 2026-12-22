@@ -181,3 +181,22 @@ def ruidos(out):
 
 if __name__ == '__main__' and sys.argv[1] == 'ruidos':
     ruidos(sys.argv[2])
+
+
+def aloha(out):
+    """Aloha 243 (22/12): A «SIN TECHO» (el 737 con el hueco) · B «NO DIJO NADA» (la grieta en la fila de remaches)."""
+    import tecnica_ja7 as A7
+    negro = Image.new('RGB', (W, H))
+    fr = A7.mundo(negro, 2.0, 9.0, dict(escena='sin_techo', cam=((3.4, -760, 230), (3.4, -760, 230))))
+    im = fr.copy()
+    MJ.texto(im, 'SIN', 'TECHO', (255, 64, 64), size=230)
+    MJ.rec(im); _guardar(im, out, 'aloha_A_sin-techo.jpg')
+    fr = A7.grieta(negro, 6.0, 7.0, dict(titulo=''))
+    im = fr.copy()
+    MJ.flecha(ImageDraw.Draw(im), (1400, 860), (1150, 470))
+    MJ.texto(im, 'NO DIJO', 'NADA', (255, 64, 64), size=210)
+    MJ.rec(im); _guardar(im, out, 'aloha_B_no-dijo-nada.jpg')
+
+
+if __name__ == '__main__' and sys.argv[1] == 'aloha':
+    aloha(sys.argv[2])

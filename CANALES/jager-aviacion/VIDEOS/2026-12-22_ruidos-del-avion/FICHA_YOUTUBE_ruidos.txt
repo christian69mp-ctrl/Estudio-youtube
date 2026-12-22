@@ -91,3 +91,26 @@ POR QUÉ CLIC, RETENCIÓN Y SUSCRIPCIÓN
 LÍMITES
 - No se usa audio real.
 - Fuera por falta de fuente primaria: la reducción de empuje tras despegar, los «ding» y la APU.
+
+PUERTA VIRAL (regla de Muse del 22/12, 15:00) · objetivos, no promesas: CTR >8 % y retención >69 %
+Referencia: Spanair/Alarma, a las 48 h, tenía un CTR del 2,6 % y un 34 % visto. Su problema fue el clic y el arranque. Este vídeo ataca los dos.
+
+CTR >8 %: cómo lo defiendo
+- Tema universal, no de nicho: cualquiera que haya volado ha oído estos ruidos. Demanda probada en castellano: Shorts de 1,17 M y 606 mil, y casi ningún largo.
+- El título empieza por lo que la gente escribe: «Por qué el avión hace ese ruido».
+- La miniatura A plantea una pregunta absurda que hay que resolver: «¿ES UN PERRO?», un avión con un ladrido dibujado en forma de onda.
+- La miniatura B toca el miedo de cualquier pasajero: «¿SE HA ROTO?».
+- Título y miniatura no se repiten: el título promete la explicación y la miniatura, el misterio.
+- Riesgo [HIPÓTESIS]: el canal aún tiene pocas impresiones en este tipo de público; lo dirá la prueba A/B.
+
+RETENCIÓN >69 %: cómo la defiendo
+- 0–2 s: voz desde el primer fotograma y un conflicto («una azafata oyó un chirrido muy fuerte y llamó a la cabina»), con la onda latiendo en pantalla.
+- 0–30 s: pago parcial (qué es la pieza y que hay 5 sonidos) y una pregunta abierta («ese día no era un ruido normal»).
+- Rehook cada 45–60 s: cada sonido es un capítulo con su propio gancho. El hilo del JetBlue 194 se paga en el sonido 2, el 3 y el «arreglo que ya existía».
+- Segundo gancho al 58 % (3:20): «el arreglo ya existía y no estaba instalado».
+- Duración corta (5:42) y cada frase con su animación.
+- Límite honesto: la llamada a suscribirse a 1:20 puede provocar algo de abandono; va en el pico de interés para minimizarlo.
+
+SHORTS (fórmula del 22/12)
+- Subtítulo de una palabra cada vez y cámara que viaja sin cortes bruscos.
+- V30 rehecho: empieza en el segundo 0 del largo, con la onda y el chirrido.
