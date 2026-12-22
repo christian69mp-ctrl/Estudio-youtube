@@ -35,3 +35,4 @@ Cada semana, un caso real de mafia en España. Si quieres el siguiente, suscríb
 #CodigoMafia #Narcotráfico #España
 
 Comentario fijado: ¿Cuál de los 4 casos te pareció más difícil de detectar? 1, 2, 3 o 4 👇
+- Drive: carpeta «21 · Recopilatorio droga España (30-12)» (1nXCMblJ4rkXzSx2tIQ9Xo1jMDkKfb-jb): FICHA_VIGENTE_recopilatorio.txt, ENLACE_MP4.txt (vidIQ uploadId 1a28df17-8bf1-49d2-8c0f-b500c4147ffb, caduca ~29/12), 2 miniaturas.
