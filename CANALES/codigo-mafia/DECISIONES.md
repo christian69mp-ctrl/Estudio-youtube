@@ -217,3 +217,10 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - [HECHO] Desde el 01/02/2027 el YPP pide 8.000 h (o 20 M de vistas de Shorts en 90 días) a los nuevos solicitantes; 1.000 subs sin cambios; las horas de Shorts no cuentan para la vía de horas (blog oficial de YouTube y prensa, verificado 22/12).
 - Hecho hoy: Short D de apoyo al Alcasec publicado (53 s, 0 créditos, subtítulos de una palabra) → Drive carpeta 17, propuesto el 24/12 13:00.
 - Propuesto a Operaciones: frase fija de suscripción en el pico; adelantar WAYRA al 29/12; recopilatorio «puertos» de ~29 min a 0 créditos el 30/12; tarjeta visual de suscripción (sin voz) en los largos ya producidos no programados.
+
+## D-APROB-2212c — Respuesta de Operaciones a D-MONETIZA-2212 (22/12/2026, ORDEN_2026-12-22c)
+- Tarjeta de suscripción de 4 s: **SÍ**, solo en los largos de Camorra, WAYRA, Kinahan y Narcolanchas que Jager confirme como NO subidos; MP4 nuevo como _v2_VIGENTE. [PENDIENTE] respuesta de Jager.
+- Short D Alcasec: **MIÉ 23/12 13:00** (sustituye la propuesta del 24/12: CM no publica el 24 ni el 25).
+- WAYRA: **MAR 29/12 19:00** (sustituye sáb 02/01). Shorts: A 29/12 19:30 · B 30/12 13:00 · C VIE 01/01 13:00 (sustituye 02, 03 y 04/01).
+- Recopilatorio «Así ENTRA la DROGA en ESPAÑA: 4 casos REALES»: **MIÉ 30/12 19:00**. Montado el 22/12 (27:32, 0 créditos): Narcopuertos → Lágrima → Spider → AK-47, rótulos de caso, tarjeta de suscripción en los casos 2 y 4, capítulos. Proyecto `VIDEOS/2026-12-30_recopilatorio-droga-espana/`.
+- Drive: `FECHAS_22-12_VIGENTE_alcasec.txt` en la carpeta 17.

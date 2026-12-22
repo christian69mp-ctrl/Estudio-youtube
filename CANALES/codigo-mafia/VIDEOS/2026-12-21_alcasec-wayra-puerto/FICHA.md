@@ -1,5 +1,5 @@
 # FICHA — CM-I027 Alcasec y el puerto (Operación WAYRA)
-- Canal: Código Mafia · Creado 21/12/2026 · Fecha: sáb 02/01/2027 19:00 · Short 19:30.
+- Canal: Código Mafia · Creado 21/12/2026 · Fecha: ~~sáb 02/01/2027~~ → **MAR 29/12/2026 19:00** (Operaciones 22/12, ORDEN_2026-12-22c) · Short A 29/12 19:30 · B 30/12 13:00 · C VIE 01/01 13:00.
 - Estado: listo (21/12): vídeo 3:21, Short 36 s, miniaturas y ficha en Drive «17 · Alcasec WAYRA». Voz: 1.393 créditos.
 - Continuación (no repetición) del vídeo de Alcasec del 06/12: novedades del puerto (Barcelona según fuentes EFE), servidor extranjero, plan frustrado, criptomonedas, nueva pieza de la jueza Tardón.
 - Título: «ALCASEC, desde la CÁRCEL, dentro del PUERTO de BARCELONA: lo que se SABE 💻» (Barcelona: fuentes de la investigación vía EFE; la nota oficial dice «un puerto español» — se explica en el vídeo a los 15 s)
