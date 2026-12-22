@@ -513,3 +513,4 @@ Reparto asignado:
   - **Aviación**: «Por qué las ventanillas del avión son redondas (y 7 más)», cada porqué explicado con un accidente o una norma; +3.000 créditos. Modo avión en espera.
   - **Stickman**: L1 cuerpo (exclusivo); L3 cocina descartado (es de Explica).
   - Fechas: cada chat propone en su FICHA_VIGENTE y entonces se emite la orden a Jager.
+- 13:25: Aviación revisó su propuesta (mensajes cruzados): **sustituye** la aprobación de «ventanillas» por «Por qué el avión hace ese ruido (8 sonidos explicados)». Demanda en Shorts de 1,17 M y 606 K, sin largos en castellano. Mismos +3.000 créditos. Cabina y modo avión, en espera.
