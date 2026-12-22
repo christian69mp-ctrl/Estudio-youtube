@@ -48,3 +48,4 @@ Actualizado: 2026-12-20
 - 21/12, 21:20: Sudario APARCADO por orden de Muse. Del estudio de 2026 solo hay metadatos de Crossref, sin resumen. Hay BLOQUEO_NO_PROGRAMAR.txt en las carpetas 19 y 20. Apocalipsis: para después del 12/01.
 - Shorts extra (decisión de Muse del 21/12): 21 papa «OJOS DE FUEGO» 03/01 13h · 22 papa «EL INFIERNO» 04/01 13h · 23 Arca «LO DESMINTIÓ ÉL» 06/01 13h · 24 Grial «LA MUESCA» 09/01 13h. 0 créditos.
 - Shorts 3.º: 25 Arca «3 GRIETAS» 07/01 13h · 26 Grial «¿DE EGIPTO?» 10/01 13h.
+- 22/12: LARGO «La BIBLIA DEL DIABLO y otros 5 objetos sagrados imposibles» MONTADO (4:54) y en la cola: carpeta 27 (largo, 12/01 a las 19:00) y 28 (6 Shorts: 12/01 a las 19:15 y del 13 al 17/01 a las 13:00). ElevenLabs: 2.312 de los 3.000 asignados. El enlace MP4 caduca el 29/12.

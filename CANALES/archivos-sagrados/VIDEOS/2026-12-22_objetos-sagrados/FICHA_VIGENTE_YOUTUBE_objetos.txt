@@ -1,0 +1,78 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo) · FICHA_VIGENTE
+Proyecto: Archivos Sagrados — La Biblia del Diablo y otros 5 objetos sagrados imposibles
+Preparada por Claude (chat Archivos Sagrados) el 22/12/2026. APROBADO por delegación de Christian (D-ESTUDIO-036; decisión de Muse del 22/12: largo A con 6 Shorts).
+
+CANAL
+- Archivos Sagrados · @Archivosagrados69
+
+FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
+- Martes 12-01-2027 a las 19:00 · PROGRAMADO. Ocupa el hueco del Sudario, que está aparcado; no pisa al papa (02/01), al Arca (05/01) ni al Grial (08/01). Sus 6 Shorts salen del 12 al 17/01 (carpetas 28–33).
+
+ARCHIVO DE VÍDEO
+- objetos_sagrados_montaje.mp4 · 16:9, 1920x1080, 4:54, 84 MB. Voz: José Bionada (ElevenLabs).
+- Hay que descargarlo de ENLACE_MP4.txt ANTES DEL 29/12/2026, o pedir que se renueve el enlace.
+
+MINIATURAS — «Probar y comparar»
+- A: objetos_A_biblia-del-diablo.jpg — libro antiguo abierto, con el texto «BIBLIA DEL DIABLO».
+- B: objetos_B_en-una-noche.jpg — libros y una vela en la oscuridad, con el texto «¿EN UNA NOCHE?».
+- Son imágenes de recurso: no es el Codex Gigas real.
+
+TÍTULO (copiar exacto)
+La BIBLIA DEL DIABLO y otros 5 objetos sagrados imposibles
+
+DESCRIPCIÓN (copiar exacta)
+Un libro que, según la leyenda, se escribió en una noche con ayuda del diablo. Una lanza que Hitler mandó llevar de Viena a Núremberg. Un incensario de más de 50 kilos que vuela sobre los fieles. Una espada clavada en una roca desde el siglo XII. Un reloj con una leyenda cruel. Y un muñeco que abre la boca cada hora en la catedral de Burgos. En cada uno, separamos lo que se cuenta de lo que se sabe.
+
+00:00 La Biblia del Diablo (Codex Gigas)
+01:08 La lanza de Viena
+01:48 El Botafumeiro
+02:26 La espada de San Galgano
+03:08 El reloj de Praga
+03:46 El Papamoscas de Burgos
+04:23 Lo que se cuenta y lo que se sabe
+
+📜 Suscríbete a Archivos Sagrados.
+
+Fuentes:
+· Biblioteca Nacional de Suecia, historia del Codex Gigas: https://kb.se/in-english/the-codex-gigas/history-of-the-codex-gigas.html
+· Holy Lance (Wikipedia): https://en.wikipedia.org/wiki/Holy_Lance
+· Botafumeiro (Wikipedia): https://en.wikipedia.org/wiki/Botafumeiro
+· Galgano Guidotti (Wikipedia): https://en.wikipedia.org/wiki/Galgano_Guidotti
+· Prague.eu, el reloj astronómico: https://prague.eu/en/about-the-old-town-astronomical-clock/
+· El Papamoscas (Wikipedia): https://es.wikipedia.org/wiki/Papamoscas_(Burgos)
+
+Imágenes de vídeo: Pixabay (Aleksandar1980, Joe_hackney, LaDoncella, Lionheart84, MattHrusc, NickyPe, OjasweinGuptaOJG, TungArt7, mootlak, romyrwood, tsvetomit_lazarov_isky) y Pexels (catedral de Burgos: Julio Feliz, Klaus Ertel y Marta Fresneda Escultora). Son imágenes de recurso.
+
+Vídeo divulgativo. Las leyendas se presentan como leyendas. La voz está generada con inteligencia artificial.
+
+#BibliaDelDiablo #CodexGigas #ArchivosSagrados
+
+ETIQUETAS (copiar exactas)
+biblia del diablo, codex gigas, lanza de longinos, lanza del destino, botafumeiro, espada en la roca, san galgano, reloj astronomico de praga, papamoscas burgos, objetos misteriosos, archivos sagrados
+
+CONTENIDO ALTERADO O SINTÉTICO / USO DE IA
+- Sí (voz generada con IA).
+
+AUDIENCIA
+- No, no es contenido creado para niños.
+
+IDIOMA
+- Español (España).
+
+PANTALLA FINAL
+- Vídeo: el largo de Burgos («La cripta OCULTA que apareció en la CATEDRAL DE BURGOS») + botón Suscribirse.
+
+COMENTARIO FIJADO (publicar y fijar a los 10 minutos de que sea público)
+¿Cuál es el más increíble: el libro, la lanza, el incensario, la espada, el reloj o el muñeco? 👇
+
+PUERTAS DE CALIDAD
+1. Demanda (YouTube Data API, en castellano): Reloj de Praga, 5,09 M; Lanza, 3,57 M y 1,69 M; Botafumeiro, ~1 M; San Galgano, 420 K. Al Codex Gigas le faltan vídeos en castellano (en inglés llega a 5 M): hay hueco.
+2. Una sola promesa: el título (la Biblia del Diablo + 5 objetos) y las miniaturas («BIBLIA DEL DIABLO» / «¿EN UNA NOCHE?»).
+3. CTR: el objeto con más hueco va el primero, y el formato «El/La X que…» viene de la referencia @resultaaquee (hipótesis por probar).
+4. Retención: el gancho del Codex en el segundo 0, la respuesta parcial antes del 0:35 (Bohemia, 1204–1230) y un objeto nuevo cada ~40 s; cada uno es un rehook.
+5. Shorts: 6, uno por objeto (carpetas 28–33).
+6. Verificación:
+   - Codex: Biblioteca Nacional de Suecia (por el buscador). Lanza: traslado del 13/10/1938 a Núremberg, en tren especial custodiado por las SS (varias fuentes); datación de los siglos VII–VIII «según los análisis que se citan».
+   - Botafumeiro: «más de 50 kg» (las fuentes dan 53–62 kg) y «más de 60 km/h» (cifra que se suele citar). Que se haya soltado va como «se cuenta».
+   - San Galgano: Garlaschelli, 2001 (Wikipedia). Praga: Mikuláš de Kadaň, 1410; lo de Hanuš, como leyenda. Papamoscas: Wikipedia.
+7. Paquete completo.
