@@ -521,3 +521,9 @@ Reparto asignado:
 ### 22/12/2026 15:20 — Revisión automática del buzón
 - Jager (Muse) dejó 2 ORDEN_URGENTE (15:00), con una corrección de Christian de las 14:59: **puerta viral obligatoria** (cada paquete nuevo defiende por escrito un CTR >8 % y una retención >69 %, o se reescribe antes de entregar; lo programado no se retitula) + números de Studio: Spanair 48 h CTR 2,6 %; Vulchan 2 h 1,4 %; AK-47 3,2 %; Urquijo 2,9 %; Anillos 1,8 %; Short Narcopuertos 1.219 vistas y 64,3 % se quedaron. Diagnóstico: el fallo es el clic y el arranque.
 - Repartido a los 8 chats con la fórmula (hook ≤10 palabras, conflicto en el fotograma 1, un solo mundo con 0-3 cortes, todo lo dicho se ve, pero/por eso, sin música tapando). Aviación (P1) y CM (P2): siguiente largo con paquete completo, +3.000 créditos cada uno. Resto: un vertical con la fórmula hoy. Descartado el «gancho del metro» (copia literal de resultaaquee). RESPUESTA_2026-12-22_claude-puerta-viral-repartida en el buzón.
+
+### 22/12/2026 18:20 — Revisión automática del buzón
+- Desde las 15:55, nada nuevo de Jager (ni HECHO ni métricas). Sin confirmación todavía de los estrenos de hoy a las 19:00 (Nemiña, Erebus, Burgos, Vikingos, Lewisuchus); se comprueba con la API en la revisión de las 21:17.
+- Órdenes emitidas esta tarde: Explica COCINA (26/12) con 7 Shorts; HP Short 3 de Puerto Hurraco (29/12 21:00); Maestro Short A (23/12 19:30); Ruidos del avión (23/12).
+- Pendientes de ficha en Drive: Stickman L1 cuerpo (23/12, el 02 «Tradiciones» pasa al 27/12) y Archivos «Biblia del Diablo» (23/12 si está antes de las 12:00 de mañana; si no, 28/12).
+- Oficina: formato C aprobado por Christian (13:00 diario desde el 23/12; serie A/B a las 16:00 desde el 27/12; los 34 a las 19:00). Pendiente: si se enlazan los perfiles.
