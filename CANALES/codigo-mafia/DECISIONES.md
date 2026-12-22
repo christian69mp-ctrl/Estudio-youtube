@@ -201,3 +201,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 ## D-NARCOLANCHAS-LISTO (22/12/2026 ~12:30) — Narcolanchas producido (08/01)
 - Pasa la puerta 1 (referente de 490 K). Tres hechos verificados de 2026 (enero, octubre y noviembre) + Barbate 2024. Fuera: Utrera (no verificado).
 - Créditos ElevenLabs: 1.129 (reparto: 5.121 de ~8.000 usados; quedan ~2.900).
+
+## D-SUBS-2212 (22/12/2026 13:40) — Captar seguidores (D-ESTUDIO-038, Christian vía Operaciones)
+- Shorts NUEVOS: subtítulos de una palabra cada vez, grandes y centrados (desde palabras_whisper.json), y cambio de imagen en cada frase (≤2,5 s). Lo ya entregado no se toca.
+- Largos NUEVOS: llamada a suscribirse de una línea en el pico de interés, justo antes del desenlace; nunca al principio (los guiones hasta ahora la ponían hacia 0:40–0:55 → se corrige en los siguientes). Pantalla final con «Suscribirse» y comentario fijado con pregunta (ya se hacía).
+- No se arrancan vídeos nuevos con los ~2.900 créditos sin propuesta aprobada.
