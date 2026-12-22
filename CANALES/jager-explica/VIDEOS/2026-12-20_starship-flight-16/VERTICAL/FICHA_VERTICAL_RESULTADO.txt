@@ -1,0 +1,32 @@
+FICHA · YouTube SHORT / vertical · Jager Explica · STARSHIP 16, RESULTADO (fórmula viral, D-ESTUDIO-041)
+Preparada por Claude, 22/12/2026, a las 21:40. Verificado a las 21:30 en Wikipedia en inglés «Starship flight 16» (vuelo ya terminado; cita a Teslarati, Starlust, NASASpaceFlight y McDowell).
+CANAL: JagerExplica (@Jagerexplica) · Short 9:16 · 39 s
+FECHA Y HORA (Europe/Madrid): la que fije Operaciones Muse en el PLAN_DIA (calendario congelado). PROPUESTA: miércoles 23/12/2026 a las 18:00. Es actualidad: cuanto antes, mejor, y no choca con Lewisuchus (13:00) ni con su Short (21:15).
+ARCHIVO: starship16_vertical_resultado.mp4 (voz y subtítulos palabra a palabra ya grabados: NO activar los subtítulos automáticos)
+PORTADA: portada_vertical_atraparon_la_nave.jpg («ATRAPARON LA NAVE», la frase exacta del gancho)
+TÍTULO (copiar tal cual): Han atrapado la NAVE con los brazos de la torre 🚀
+DESCRIPCIÓN (copiar tal cual):
+Starship, vuelo 16: el 21/12 la torre de Starbase atrapó el propulsor a los 6,5 minutos; la nave dio vueltas a la Tierra unas 22,5 horas, soltó 24 satélites Starlink y el 22/12 la torre la atrapó también. En el vuelo anterior se perdió el propulsor: esta vez han vuelto las dos partes. Esquemas ilustrativos.
+#Starship #SpaceX #Shorts
+CONTENIDO SINTÉTICO / IA: Sí (voz sintética). No es para niños. Español (España).
+VÍDEO RELACIONADO: el largo de Starship cuando salga (28/12). Hasta entonces, Lewisuchus.
+COMENTARIO FIJADO (a los 10 minutos): ¿Te subirías a un cohete que ya ha volado? Sí o no 👇
+
+TÍTULO · 5 candidatos:
+1. Han atrapado la NAVE con los brazos de la torre 🚀 ← ELEGIDO: es el hecho concreto, coincide con la voz y la portada y no dice «primera vez».
+2. Starship: la torre atrapa el cohete… y 22 horas después, la NAVE 🚀 (demasiado largo para 1 s).
+3. Esta vez han vuelto las DOS partes de Starship 🚀 (bueno, pero «partes» se entiende menos que «nave»).
+4. La torre de SpaceX atrapa el cohete Y la nave 🚀 (repite la portada).
+5. Starship vuelve ENTERA a casa 🚀 (descartado: roza el «primera vez» sin confirmar).
+Comparación con el top 5 de la API: NO HECHA. La YouTube Data API devolvió 429 (cuota diaria agotada) a las 21:40. La repito mañana y, si hay un título claramente mejor, mando la versión 2.
+
+REGLA «PRIMERA VEZ»: NO se usa. Wikipedia lo dice («first full recovery of an orbital launch system»), pero no tengo confirmación explícita de SpaceX y un medio, y el transbordador espacial ya recuperaba el orbitador y los propulsores sólidos.
+
+PUERTA VIRAL (objetivos, no promesas)
+• CTR > 8 %: noticia de esas horas y con nombre que se busca (Starship / SpaceX); portada con la frase exacta del gancho y un solo objeto (la torre con la nave); el titular se entiende en 1 segundo.
+• Retención > 69 %:
+  - Voz desde el fotograma 0 con el resultado («Han atrapado la nave con los brazos de la torre», 9 palabras), mientras la torre cierra los brazos en pantalla.
+  - Un solo mundo: el cuaderno con la torre de Starbase y sin cortes de escenario. Cambia una cosa por frase (despegue, propulsor, órbita, satélites, vuelta, captura, comparativa).
+  - Cifras en pantalla: 6,5 MIN · 22,5 HORAS · 24 SATÉLITES · VUELO 15 frente a VUELO 16.
+  - «Pero / por eso»: «Pero eso ya lo habían hecho antes» (11 s, segundo gancho al 29 %) y «Y por eso importa» (30 s).
+  - Pago final: «lo que vuelve, se puede volver a usar». 39 s en total.
