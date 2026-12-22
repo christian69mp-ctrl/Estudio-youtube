@@ -224,3 +224,7 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - WAYRA: **MAR 29/12 19:00** (sustituye sáb 02/01). Shorts: A 29/12 19:30 · B 30/12 13:00 · C VIE 01/01 13:00 (sustituye 02, 03 y 04/01).
 - Recopilatorio «Así ENTRA la DROGA en ESPAÑA: 4 casos REALES»: **MIÉ 30/12 19:00**. Montado el 22/12 (27:32, 0 créditos): Narcopuertos → Lágrima → Spider → AK-47, rótulos de caso, tarjeta de suscripción en los casos 2 y 4, capítulos. Proyecto `VIDEOS/2026-12-30_recopilatorio-droga-espana/`.
 - Drive: `FECHAS_22-12_VIGENTE_alcasec.txt` en la carpeta 17.
+
+## D-PLAN-2312 — Plan del 23/12 y calendario congelado (Operaciones, D-ESTUDIO-040, 22/12/2026)
+- Jager recibe un único PLAN_DIA. 23/12: Nemiña 13:00 (no salió el 22) + Short A 13:30 · Short D Alcasec **16:00** (sustituye 13:00 de D-APROB-2212c) · Maestro 19:00 + Short 19:30.
+- **Calendario congelado:** no proponer cambios de fecha salvo error. Portabales y tarjeta de subs siguen igual.
