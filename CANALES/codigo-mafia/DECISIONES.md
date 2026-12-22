@@ -228,3 +228,7 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 ## D-PLAN-2312 — Plan del 23/12 y calendario congelado (Operaciones, D-ESTUDIO-040, 22/12/2026)
 - Jager recibe un único PLAN_DIA. 23/12: Nemiña 13:00 (no salió el 22) + Short A 13:30 · Short D Alcasec **16:00** (sustituye 13:00 de D-APROB-2212c) · Maestro 19:00 + Short 19:30.
 - **Calendario congelado:** no proponer cambios de fecha salvo error. Portabales y tarjeta de subs siguen igual.
+
+## D-041-CM — Norma D-ESTUDIO-041 aplicada a Código Mafia (22/12/2026)
+- Desde Portabales, toda pieza nueva: ficha con objetivo, promesa, espectador, mapa de retención con segundos, un solo CTA con razón y fuentes, ANTES del guion (PROTOCOLO_ENGANCHE §5); 5 títulos candidatos comparados con el top 5 del tema en la API; miniatura ≤3 palabras que completa el título, A/B con ideas distintas (§6).
+- Escaparate auditado (§7): `ESCAPARATE/ESCAPARATE_codigo_mafia.txt` + avatar «CM» + banner; en Drive, carpeta «ESCAPARATE» (1EyCHp3Z5xmqojWl_i5thMYZZXJfgT_7z). Cambios propuestos: nombre con tilde, avatar nuevo (el del hacker no comunica el canal), banner con la promesa y la frecuencia, descripción nueva, vídeo para no suscritos = Alcasec y 4 listas por serie. No se borra nada. [PENDIENTE] Jager: banner y vídeo para no suscritos actuales; cambiar el @ solo con OK de Christian.

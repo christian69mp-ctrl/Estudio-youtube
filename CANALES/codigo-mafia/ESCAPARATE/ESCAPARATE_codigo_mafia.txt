@@ -1,0 +1,47 @@
+ESCAPARATE — Código Mafia (YouTube) · auditoría 22/12/2026 · D-ESTUDIO-041 · lo aplica Jager con el OK de Operaciones
+Datos de la auditoría: YouTube Data API pública, 22/12/2026 19:40 → 457 suscriptores, 39 vídeos, 87.747 vistas.
+
+== LO QUE HAY HOY Y POR QUÉ CAMBIARLO ==
+1. Nombre: «Codigo Mafia», sin tilde. → Cambiar a «Código Mafia» (marca y búsquedas en español).
+2. @: @codigomafia69. El «69» resta seriedad a un canal de casos reales. NO lo cambio: cambiar el @ rompe enlaces viejos. [PENDIENTE] Solo si Christian quiere, Jager mira si @codigomafia está libre.
+3. Foto de perfil: un dibujo de un hacker con auriculares. Dice «gaming o informática», no «mafia en España», y a 88 px no se reconoce nada. → Sustituir por avatar_CM_800.jpg (CM amarillo sobre negro, el color de las miniaturas; se lee a 88 px).
+4. Banner: la API pública no lo muestra. [PENDIENTE] Jager confirma qué hay. → Subir banner_2560x1440.jpg: «CÓDIGO MAFIA / CASOS REALES DE MAFIA EN ESPAÑA / UN CASO NUEVO CADA SEMANA». Todo el texto está en la zona segura de 1546×423, así que se ve en el móvil.
+5. Descripción: empieza con «Bienvenido…» y promete «códigos secretos, rituales, top10, #shorts #viral», que es la promesa vieja (Yakuza, omertà). No dice España ni casos reales. → Sustituir por el texto de abajo.
+6. Vídeo para no suscritos: [PENDIENTE] Jager confirma qué hay. → El largo de Alcasec (nXvjYByj_M8, 15.112 vistas), como pide Operaciones.
+   [DATO] El más visto del canal es «El POLICÍA ANTIDROGA que PROTEGÍA a los NARCOS en España» (dUcXsIlF1E8, 27.202 vistas): va en la primera sección.
+7. Listas: solo hay una, «Mafias en España» (10 vídeos, uno de ellos privado). → Crear 4 listas por serie (abajo) y quitar el vídeo privado.
+8. No se borra ni se oculta nada. Los Shorts antiguos (Yakuza, omertà, rituales) se quedan, pero no salen en las secciones de la página principal.
+
+== DESCRIPCIÓN NUEVA DEL CANAL (copiar tal cual) ==
+Casos reales de mafia en España, contados con las fuentes en la mano.
+Narcos en los puertos, mafias extranjeras en la Costa del Sol, hackers, estafas y las operaciones policiales que los hicieron caer: cómo funcionaba cada red y cómo la descubrieron.
+
+Cada semana, un caso real de mafia en España. Si quieres el siguiente, suscríbete.
+
+Todo lo que se cuenta sale de notas oficiales (Policía, Guardia Civil, Interior, juzgados) y de prensa contrastada. Presunción de inocencia: si alguien no ha sido juzgado, lo decimos.
+
+== LISTAS POR SERIE (crear; título · descripción · vídeos en este orden) ==
+A) «Narcotráfico en los puertos» · Cómo intenta entrar la droga por los puertos españoles y quién la deja pasar.
+   nD5Bm87B--w (Gancho ciego) · 6goC_-DVr_8 (Spider) · dUcXsIlF1E8 (Policía antidroga) · mExIu9WNih0 (AK-47). Añadir Lágrima y el recopilatorio cuando se publiquen.
+B) «Galicia y el narco: de Fariña a hoy» · Los clanes gallegos, la Operación Nécora y lo que vino después.
+   7UN4El3PJDY (Nécora) · HDajzrEIZj8 (Sito Miñanco) · RPlijsFNalg (3.000 kg por el Atlántico).
+C) «Mafias extranjeras en España» · Las organizaciones de fuera que eligieron España para esconderse o hacer negocio.
+   moS3Z3cdSUU (’Ndrangheta) · CYtc7DQdM6E (5 millones). Añadir Kinahan, Camorra y Mocro Maffia cuando salgan.
+D) «Hackers, estafas y cibermafia» · Del hacker Alcasec a las fábricas de estafas: el crimen que entra por el móvil.
+   nXvjYByj_M8 (Alcasec) · qeIT0CJAm_o («¿Eres Laura?») · T1Za6RgGpjE (ANOM) · y89yLEJWAsE (mensajes secretos) · YQLaDHtgTrM (búnker) · DwCwcRgjlXM (mayor estafador) · Sy6zH00Lr6I (Telegram) · Z7P123bf0E8 (cripto Marbella) · phs45afA23I (4.000 millones). Añadir WAYRA el 29/12.
+   Vulchan (tX5m_NgigRA) y Lotería (imTWRpaynvA) se quedan en «Mafias en España». Esa lista se mantiene, sin el vídeo privado.
+
+== PÁGINA PRINCIPAL (orden de las secciones) ==
+1. Vídeo para no suscritos: Alcasec (nXvjYByj_M8). Vídeo destacado para suscritos: el último publicado (lo pone YouTube automáticamente).
+2. «Vídeos populares» (los más vistos: el del policía antidroga va primero).
+3. Lista A · Narcotráfico en los puertos.
+4. Lista D · Hackers, estafas y cibermafia.
+5. Lista B · Galicia y el narco.
+6. Lista C · Mafias extranjeras en España.
+7. «Shorts» al final.
+
+== ARCHIVOS DE ESTA CARPETA ==
+- avatar_CM_800.jpg: foto de perfil, 800×800.
+- banner_2560x1440.jpg: banner con el texto dentro de la zona segura.
+- Este texto.
+Enlaces a otros perfiles: no se añaden sin el OK de Christian.
