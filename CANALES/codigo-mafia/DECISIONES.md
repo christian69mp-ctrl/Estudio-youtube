@@ -197,3 +197,7 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Título «KINAHAN: el CÁRTEL IRLANDÉS que eligió la COSTA del SOL ☘️» · A/B «RECOMPENSA · 5 MILLONES $» vs «DETENIDO EN DUBÁI». Shorts A 05/01 19:30, B 06/01 13:00 (título corregido: «…y en MARBELLA siguen las DETENCIONES»), C 07/01 13:00.
 - Créditos ElevenLabs: 1.204 (acumulado del reparto: 3.992 de ~8.000).
 - La Maquinista (22/12): sin detenidos según Mossos/prensa; se vuelve a mirar el 23/12 y se cierra la vigilancia si sigue igual.
+
+## D-NARCOLANCHAS-LISTO (22/12/2026 ~12:30) — Narcolanchas producido (08/01)
+- Pasa la puerta 1 (referente de 490 K). Tres hechos verificados de 2026 (enero, octubre y noviembre) + Barbate 2024. Fuera: Utrera (no verificado).
+- Créditos ElevenLabs: 1.129 (reparto: 5.121 de ~8.000 usados; quedan ~2.900).
