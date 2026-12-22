@@ -544,3 +544,4 @@ Reparto asignado:
 - Oficina: Christian no quiere que se le reconozca; guía de grabación sin cara; mañana graba. C1 Eiffel aprobado. Formato C: C2-C7 del 26/12 al 01/01.
 - La Ruleta: 5 historias para las destacadas listas en Drive.
 - La cuota de la YouTube Data API la agotaron hoy los chats (Explica recibió un 429).
+- 23:00: Christian aprueba el cambio de nombre «JagerAviación » → «Jager Aviación». PLAN_DIA_2026-12-24 VERSIÓN FINAL (id 1Ti8chn5XnJGA0s1x3_tCrQGjUWwNeYiT) con el escaparate completo de Aviación (nombre, descripción sin MisterTops, listas, destacado; banner el 31/12).
