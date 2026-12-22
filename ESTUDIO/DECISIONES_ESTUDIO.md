@@ -261,3 +261,10 @@
   - Objetivo de crecimiento: seguidores en Oficina (TikTok @elputojager, IG @elputochriis, YouTube Jaggerbomb) y suscriptores en YouTube. Llamada a seguir/suscribirse en el momento de máximo interés (no al principio), pantalla final con suscripción, comentario fijado y series con «parte 2».
 - Límites: sin promesas de resultado; datos verificados; nada se publica sin orden en el buzón.
 - Amplía: D-ESTUDIO-036 y 037.
+
+## D-ESTUDIO-039 · 22/12/2026 · Objetivo de dinero: entrar en el Programa de Socios antes del 01/02/2027
+- Qué: Christian (22/12): «Empieza ya a ganar dinero».
+- Hecho: [HECHO, blog.youtube «YouTube Partner Program updates 2027»; varios medios] desde el 01/02/2027 la entrada al YPP pasa a 1.000 subs + 8.000 h (o 20 M de vistas de Shorts en 90 días). Hoy son 1.000 subs + 4.000 h (o 10 M). Las horas de Shorts del feed no cuentan.
+- Situación: Aviación 1.140 subs (API) y ~3.500 h [DATO JAGER] → faltan ~500 h. Código Mafia 457 subs (API) y ~5.177 h [DATO JAGER] → faltan ~543 subs. El resto de canales está lejos.
+- Decisión: Aviación y Código Mafia son la prioridad para llegar antes del 01/02. Recopilatorios largos (20-40 min) con material ya hecho para sumar horas a 0 créditos; Shorts enlazados al largo; razón concreta para suscribirse.
+- Limitación: sin garantía; las cifras de horas hay que confirmarlas en Studio › Ganar dinero.
