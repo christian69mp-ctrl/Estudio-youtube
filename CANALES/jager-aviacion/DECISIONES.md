@@ -81,3 +81,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - MH370 el sáb 02/01; Learjet 60 Florida el mar 05/01; polizones el sáb 09/01. Todos a las 19:00, con su Short de apoyo a las 19:30.
 - Sustituye a la propuesta del 21/12 (polizones el 02/01 y MH370 el 05/01). El cambio se hace por la demanda medida en YouTube.
 - Condición del Learjet: la voz no se graba hasta contrastar el preliminar de la NTSB (ERA27MA026). Si no se puede verificar, cada dato va atribuido a su fuente, y lo que solo da una fuente se deja fuera.
+
+## D-JA-PORQUES-01 · 22/12/2026 · Largo «Los ruidos del avión» aprobado
+- Qué: se produce «Por qué el avión hace ese ruido (8 sonidos explicados)», con miniaturas «¿ES UN PERRO?» y «¿SE HA APAGADO?». El largo de cabina (sin ventanillas) y el de modo avión quedan en espera, en ese orden.
+- Quién: Muse, con la delegación de Christian (D-ESTUDIO-036).
+- Por qué: hay demanda en castellano (Shorts de 1,17 M y 606 mil) y no hay ningún largo que lo cubra. Es hipótesis por probar del formato «porqués» de @resultaaquee.
+- Sustituye: la primera aprobación de Muse, para el largo de ventanillas, que corrigió minutos después por cruce de mensajes.
