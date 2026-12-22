@@ -56,3 +56,12 @@
 - Matiz: lo que admite es haber *participado* en el asesinato. «Confesó el crimen» es fiel a los titulares de 3cat y Ara. Si se prefiere la máxima literalidad: «Rosa Peral: él admitió el crimen. ¿Por qué ella sigue presa?».
 
 **TÍTULO VIGENTE (22/12, Operaciones Muse): «Rosa Peral: él admitió que participó. ¿Por qué ella sigue presa?»** (63 caracteres). Literal con las fuentes (López admite haber *participado*). Conserva la curiosidad, y el vídeo responde con la condena de los dos y el rechazo del Supremo.
+
+## Bloque de fuentes para la descripción (obligatorio, Muse 22/12): los dos matices, literales
+La ficha de publicación copia esto tal cual cuando se haga.
+> Fuentes:
+> · VilaWeb (16/04/2024): «Albert López confessa que va participar en el crim de la Guàrdia Urbana» https://www.vilaweb.cat/noticies/albert-lopez-confessa-crim-guardia-urbana/
+> · 3cat / ACN: «Albert López admet ara l'assassinat per obtenir permisos» https://www.3cat.cat/3catinfo/crim-de-la-guardia-urbana-albert-lopez-admet-ara-lassassinat-per-obtenir-permisos/noticia/3287543/
+> · Tribunal Supremo (CGPJ), 2021: confirma 25 y 20 años de prisión · y 2025: deniega la revisión de la condena de Rosa Peral (poderjudicial.es)
+> · 3cat, eldiario.es, Ara (cobertura del juicio y de los recursos)
+> Las versiones de cada condenado se cuentan como versiones; los hechos, según la sentencia firme.
