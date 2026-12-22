@@ -1,0 +1,33 @@
+# Cola para los próximos PLAN_DIA (D-ESTUDIO-040)
+Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha. Al emitir cada PLAN_DIA, se pasan de aquí al plan.
+
+## 26/12 (sábado)
+- 13:00 · Oficina C2 «Robaron la Mona Lisa… y nadie lo vio» · TikTok @elputojager · carpeta https://drive.google.com/drive/folders/1vKkIuUMsReJiJwMuYkZxv8mIIMDwpFcs
+- 13:00 · Jaggerbomb: C1 Eiffel
+- 13:00 · Aviación V31 · Explica Short picante NO (27/12) — revisar fichas
+- 19:00 · Aviación EREBUS (atrasado) · Shorts V07 19:30
+- 19:00 · Explica COCINA (+ Short palomitas 22:00)
+- 19:00 · CM Camorra
+- 19:00 · Archivos Sábana
+- 19:00 · IG @elputochriis acercate_B
+
+## 27/12 (domingo)
+- 13:00 · Oficina C3 «Sobrevivió a dos bombas atómicas» · TikTok · carpeta https://drive.google.com/drive/folders/1bSA9G4NJPsIqSpsroq3lH9Kn7mCzzw4i
+- 13:00 · Jaggerbomb: C2 Mona Lisa
+- 19:00 · CM Lágrima · Explica Tierra · HP Fago · Stickman «Tradiciones terroríficas» (si L1 salió el 23/12)
+- 19:00 · IG acercate→ c8
+
+## 28/12 (lunes)
+- 13:00 · Jaggerbomb: C3
+- 19:00 · CM Redsys · Explica Starship (largo, si llega) · IG setup_v2 (solo _SINCARA)
+
+## 29/12 (martes)
+- 19:00 · Aviación ALOHA 243 (carpeta 21, FICHA_VIGENTE_aloha_v2; V33 19:30) · CM WAYRA (Shorts 19:30) · Archivos Judas · IG acercate_C
+- 21:00 · HP Short 3 Puerto Hurraco
+
+## 30/12 (miércoles)
+- 19:00 · Aviación recopilatorio «Emergencias aéreas…» (carpeta 22, FICHA_VIGENTE_recopilatorio_v2) · CM recopilatorio «Así ENTRA la DROGA…» (carpeta 21 CM) · Explica Dinosaurios · HP Arropiero
+
+## Notas
+- Fechas de Shorts concretas: en la FICHA_VIGENTE de cada carpeta. Revisar colisiones al redactar cada PLAN_DIA.
+- Enlaces de vidIQ: Aviación los renueva el 27/12 a las 10:00 (_v2).
