@@ -317,3 +317,12 @@
 - Límites (no cambian): no se afirma lo que no consta (veracidad, CLAUDE.md §6); nada de metadatos engañosos (la política de spam de YouTube los penaliza y pone en riesgo la monetización); sin caras reales de víctimas ni de investigados.
 - Para la retención, la promesa se paga pronto y bien (pago parcial antes de 0:30) y se abren bucles nuevos.
 - Sustituye: la frase «sin clickbait» de D-ESTUDIO-043 (ahora es «sin clickbait FALSO»).
+
+## D-ESTUDIO-046 · 23/12/2026 · 3D como base del vídeo; banco de imágenes (Pixabay) solo como apoyo
+- Qué: Christian (23/12): «¿No me has dicho que utilizarían motor 3D? ¿Por qué cogen imágenes de Pixabay?».
+- Hecho: las v2 «MOTOR2» de varios canales ponen capas 3D (mapas, tableros, esquemas) sobre el montaje anterior, que sigue lleno de vídeo de banco (Pixabay). Código Mafia encontró planos de banco que no correspondían al caso (juzgado y policía de EE. UU.).
+- Decisión:
+  1. En todo largo y vertical NUEVO, la base visual es animación propia (3D, mapas, esquemas, maquetas, tableros, tipografía cinética). El vídeo de banco es apoyo: como mucho el 25 % del tiempo y solo si muestra el tipo de lugar correcto (país, época, objeto). Nunca juzgados, policías, uniformes ni matrículas de otro país.
+  2. En las v2 de piezas ya programadas, se sustituyen por 3D o grafismo los planos de banco que no correspondan, y se baja el banco todo lo que permita el tiempo de render antes de su fecha. Si no da tiempo, se quitan al menos los planos erróneos.
+  3. Cada ficha indica el % de banco y que se ha revisado el país y la época de cada plano.
+- Amplía: D-ESTUDIO-042 y 043.
