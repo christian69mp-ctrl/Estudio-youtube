@@ -35,3 +35,13 @@ Miniaturas limpias y legibles en móvil; título y miniatura complementarios; sh
 
 ## ~~Avatares en miniaturas (preferencia de Christian, 2026-10-24)~~ — sustituido por D-MINI (CTR 0,5 % en Trojan Shield)
 - Opción visual: avatares 3D sin rostro en lugar de personas. **Azul = los buenos (policía, agentes, víctimas protegidas); rojo = los malos (criminales).** Evita rostros reales y refuerza la lectura «buenos vs malos» a primera vista. Probado por primera vez en Trojan Shield (ANOM).
+
+## Patrón de miniatura que convierte (D-ESTUDIO-044, 23/12/2026)
+Fuente: YouTube Data API, las 10 miniaturas con más vistas del nicho «narco/mafia» en castellano publicadas en los últimos 12 meses (sin informativos, música ni ficción), 23/12/2026: Dieck Docs «¿Cómo lograron ATRAPAR a PABLO ESCOBAR?» 16,1 M · Penitencia (Tamaulipas) 7,7 M · Testimonios del Silencio (El Mencho) 7,6 M · NatGeo «El fin de El Chapo» 7,0 M · What if Boy (mafia italiana) 6,9 M · Free Documentary (Sinaloa) 6,7 M · WORLDCA$T (Escobar) 6,1 M · Alex H. Cremades (fosas) 5,6 M.
+- **Qué se ve:** UNA figura o escena fotorrealista enorme (60-70 % del cuadro): el protagonista (nombre famoso), un encapuchado o un grupo armado, o una escena «de película». En el n.º 1, un tablero con hilos rojos y una flecha roja que señala la acción.
+- **Encuadre:** el sujeto a un lado, de medio cuerpo para arriba o más cerca; el fondo, contextual y desenfocado.
+- **Color:** contraste alto, saturación cálida (ámbar, rojo) contra sombras oscuras, con luz lateral dramática.
+- **Texto:** 1-3 palabras en la franja inferior o a un lado: blanco en condensada gruesa y la palabra clave en amarillo o rojo. Muchas veces es el NOMBRE conocido (PABLO ESCOBAR, EL MENCHO).
+- **Emoción:** tensión y amenaza («ese hombre es peligroso») o intriga («¿cómo lo atraparon?»).
+- **Nuestros límites:** sin caras reales de investigados, sin logos ni insignias reales, sin imagen sintética presentada como foto del caso (lleva una pequeña «RECREACIÓN» si es una escena generada). Por eso usamos: la figura de espaldas o encapuchada, el objeto o lugar clave, el mapa 3D con luz dramática y el tablero 3D con hilos rojos y flecha.
+- **Regla de pareja:** la miniatura completa el título y no lo repite. Se hacen 3 y van 2 al A/B (una foto y una 3D).
