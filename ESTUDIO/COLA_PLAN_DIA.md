@@ -53,3 +53,7 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
     - Arca: «ARCA DE NOÉ en Turquía: ¿madera del arca o de otra historia?».
     - Grial: «SANTO GRIAL: la copa de Valencia, la de León… ¿o ninguna?».
   - Enlaces: Archivos los renueva el 29/12 a las 9:30.
+- Stickman:
+  - 28/12 · Prehistoria MOTOR3D TERMINADO (MP4 de 134 MB enviado a Christian por el chat).
+  - 05/01 19:00 · v11 Titanic MOTOR3D TERMINADO: «¿Sobrevivirías al TITANIC? NO había bote para ti 🚢», A «1 DE 6» / B «¿LO VES?» (MP4 de 114 MB enviado a Christian por el chat).
+  - L2 «porqués»: tema pendiente de propuesta.
