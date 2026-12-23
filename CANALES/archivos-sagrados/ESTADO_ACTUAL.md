@@ -66,3 +66,5 @@ Actualizado: 2026-12-20
 - 23/12 (noche): Sábana v3_MOTOR2 entregada (D-046): 3D 75 %, mapa 4 %, banco 17,6 %. Miniaturas con círculo rojo M1 «¿FALSA?» y M2 «ADN: MEDIO MUNDO». Título aprobado. Judas v3 en codificación. PARA_CHRISTIAN_SUBIR_HOY de Burgos y Biblia en las carpetas 2 y 27.
 
 - 23/12 21:25 · JUDAS v3_MOTOR2 entregado (3D 70,7 % / mapa 8,5 % / banco 20,8 %; -14,3 LUFS, pico -2,0). Ficha y miniaturas M1/M2 en la carpeta 7 de Drive. Lo siguiente: Papa v3 (biblioteca 3D en render).
+
+- 23/12 21:50 · D-047: Sábana M2 cambiada a «¿ADN DE QUIÉN?» (la fuente no dice «medio mundo»); PARA_CHRISTIAN de la Sábana en la carpeta 6. PAPA v3_MOTOR2 entregado: 3D 81,8 % (templo 78,2 % + mapa dentro del templo 3,6 %), banco 18,2 %, -14,2 LUFS, pico -2,8. Novedad 3D: mapa como textura animada dentro del templo, más desenfoque de movimiento. Auditoría de planos quietos a 5 fps (audit_quietos.py): Sábana 3,2 s, Judas 2,8 s, Papa 3,6 s. Siguiente: Arca v3, Grial v3 y Shorts verticales 3D.

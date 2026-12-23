@@ -64,11 +64,12 @@ if(OBJ.type==='book'){
   const ch=new THREE.Mesh(new THREE.LatheGeometry(pts,64),new THREE.MeshStandardMaterial({color:OBJ.color||0x8a5a3a,roughness:OBJ.rough||0.35,metalness:OBJ.metal??0.6}));ch.scale.set(1.6,1.6,1.6);ch.position.set(0,1.02,0.2);ch.castShadow=true;scene.add(ch);FOCUS=[0,1.35,0.2];
  } else { // panel: imagen enmarcada en un atril
   const t=tex(OBJ.tex);const w=OBJ.w||1.0,h=OBJ.h||0.7;
-  const fr=new THREE.Mesh(new THREE.BoxGeometry(w+0.08,h+0.08,0.04),objMat(0x3a2410,0.5,0.2));const pic=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshStandardMaterial({map:t,roughness:0.85}));pic.position.z=0.021;
-  const grp=new THREE.Group();grp.add(fr,pic);grp.position.set(0,1.02+h/2*0.9,0.25);grp.rotation.x=-0.35;grp.castShadow=true;fr.castShadow=true;scene.add(grp);FOCUS=[0,1.02+h*0.45,0.25];
+  const fr=new THREE.Mesh(new THREE.BoxGeometry(w+0.08,h+0.08,0.04),objMat(0x3a2410,0.5,0.2));const pic=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshStandardMaterial({map:t,roughness:0.85}));pic.position.z=0.021;window.PIC=pic;
+  const grp=new THREE.Group();grp.add(fr,pic);grp.position.set(0,1.02+h/2*0.9,0.25);grp.rotation.order="YXZ";grp.rotation.y=OBJ.ry||0;grp.rotation.x=(OBJ.rx??-0.35);grp.castShadow=true;fr.castShadow=true;scene.add(grp);FOCUS=[0,1.02+h*0.45,0.25];
  }
 }
 window.FOCUS=FOCUS;
+window.setPanel=(u)=>new Promise(r=>{L.load(u,t=>{t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;const o=window.PIC.material.map;window.PIC.material.map=t;window.PIC.material.needsUpdate=true;if(o)o.dispose();r(1)},undefined,()=>r(0))});
 // velas
 const candles=[];for(const x of (OBJ.type==='cloth'?[-1.65,1.65]:[-0.95,0.95])){const c=new THREE.Mesh(new THREE.CylinderGeometry(0.05,0.05,0.35,16),new THREE.MeshStandardMaterial({color:0xe8dcc0}));c.position.set(x,1.25,0.35);scene.add(c);
  const fl=new THREE.Sprite(new THREE.SpriteMaterial({map:canvasTex(64,128,(g,w,h)=>{const gr=g.createRadialGradient(32,80,2,32,70,40);gr.addColorStop(0,'rgba(255,250,220,1)');gr.addColorStop(0.3,'rgba(255,180,80,0.8)');gr.addColorStop(1,'rgba(255,120,30,0)');g.fillStyle=gr;g.fillRect(0,0,w,h)}),blending:THREE.AdditiveBlending,depthWrite:false}));

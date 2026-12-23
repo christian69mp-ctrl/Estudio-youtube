@@ -1,0 +1,58 @@
+FICHA v3_MOTOR2 · Diario del papa Francisco (sábado 02-01-2027, 19:00) · AUDIO OK · USAR ESTE (sustituye a la v2)
+Preparada por Claude (chat Archivos Sagrados) el 23/12/2026 (D-ESTUDIO-043 a 047). La v1 queda de respaldo. Capítulos, etiquetas y comentario fijado: los de la ficha vigente. Cambian el vídeo, el título, las miniaturas y las fuentes.
+
+ARCHIVO
+- papa_v3_MOTOR2_AUDIO-OK.mp4 · 1920x1080 · 4:56 · 118 MB · misma voz (0 créditos).
+- Audio: -14,2 LUFS, pico -2,8 dBFS.
+- Descarga directa, válida hasta el 30/12/2026 (uploadId fc7d4737-9e19-4d13-b288-72a6606990b4). Renovación programada el 29/12 a las 9:30:
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/fc7d4737-9e19-4d13-b288-72a6606990b4.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798663679&Signature=mmUATLBLNjeEHipfq8t4SuU8pX6V8Kvt3Gj2c6kVVvORe%2BNwhFQs2xfsiWFkz0jHWu638Jlv6Aygxe37XWizyNuZuyAV0EuyXrRStnlkCut0%2BOXpuU5SJcANO2kPHvG3eD7R7UFMy5FC7Uef1hFoz9x6bEk92tg7tQVbigJsLGYqGW%2Fw%2FzTbdIMxIGStW5DN8PHmOw27rvOX69lSdRFf5cCn6bgueVSgrEoUSBuSIkK%2F%2FmvMllSVc6xxg1mJMO8HR6R%2B0E23aTgixD9H%2Bz8kuL7yIKx1ErJUBqdqgQxFmK%2F9hlVTghps%2FA0dIDjjBYsGMeR2Kl%2FFe3xTV0DYOLc3cg%3D%3D
+
+COMPOSICIÓN (D-ESTUDIO-046/047, medida sobre la línea de tiempo)
+- Templo 3D propio (RECREACIÓN, agenda ilustrativa en un atril) con cámara 3D real: 78,2 %. Es la base de tarjetas, cifras y textos y de los 8 rehooks, con 8 movimientos de cámara.
+- Mapa animado DENTRO del templo 3D: 3,6 % (Buenos Aires → Roma → Chile).
+- Total en escena 3D: 81,8 %.
+- BANCO DE IMÁGENES: 18,2 % (≤25 %). Solo 5 planos de contexto: Buenos Aires, el Vaticano, la plaza de San Pedro, la oración y el cierre.
+- Novedad 3D (D-047): el mapa antiguo se proyecta como textura animada, fotograma a fotograma, en un panel enmarcado dentro del templo. La cámara 3D entra desde la nave hasta el mapa.
+- Acabado: LUT dorada, grano y, por primera vez, desenfoque de movimiento (mezcla temporal 1-2-1).
+- Auditoría de planos quietos a 5 fps: el más largo dura 3,6 s (ninguno pasa de 4 s).
+
+TÍTULO (APROBADO por Muse, 23/12)
+PAPA FRANCISCO y el diablo: las 3 veces que lo vio, según el libro de su diario
+- La promesa se paga antes del 0:30: 0:00 «VIO AL DIABLO · TRES VECES» · 0:05 la agenda escrita a mano · 0:16 el libro del 24/11/2026 · 0:25 «¿QUÉ DICE DE VERDAD?».
+- La locución atribuye siempre («según cuenta el cardenal», «según el libro», «según la prensa») y no pone ninguna cita textual entre comillas.
+
+MINIATURAS (D-044/045 · el diario 3D con CÍRCULO ROJO; todas rotuladas «RECREACIÓN 3D»)
+- M1 (A/B): papa_M1_3-veces.jpg · «3 VECES». Es la promesa del título.
+- M2 (A/B): papa_M2_lo-vio.jpg · «¿LO VIO?». La pregunta del vídeo; no afirma nada.
+- M3 (reserva): papa_B3D_ojos-de-fuego.jpg.
+- El círculo marca un renglón de la agenda ilustrativa, no del diario real.
+- «Probar y comparar»: M1 contra M2. Anotar el resultado a 7 días en APRENDIZAJES.md.
+
+DESCRIPCIÓN (copiar exacta)
+El papa Francisco dejó escrito que había visto al diablo tres veces, según el libro que publica su diario. Lo anotó en una agenda negra que llevó entre 1992 y 2024. Salió a la luz el 24 de noviembre de 2026 en «El diario íntimo del papa Francisco», un libro del cardenal Víctor Manuel Fernández que reúne entradas seleccionadas por él, no el diario completo. ¿Qué dice de verdad y qué se ha exagerado? Separamos lo que sabemos de lo que no.
+
+00:00 Vio al diablo tres veces
+00:31 La agenda negra
+01:09 Cómo se publicó
+01:37 No es el diario completo
+02:00 El otro Francisco
+02:30 Las páginas del diablo
+02:56 La tercera: 2018
+03:40 Lo que sabemos y lo que no
+04:43 ¿Qué vio Francisco?
+
+📜 Suscríbete a Archivos Sagrados.
+
+Fuentes:
+· Fuente primaria, Vatican News (11/2026), sobre el libro del cardenal Fernández: https://www.vaticannews.va/en/vatican-city/news/2026-11/personal-diary-pope-francis-cardinal-fernandez-book.html
+· EFE en swissinfo.ch: https://www.swissinfo.ch/spa/el-papa-francisco-asegur%C3%B3-en-su-diario-personal-que-vio-al-diablo/92434601
+· ACI África (obispos de Etiopía): https://aciafrica.org/news/26009/pope-francis-diary-bishops-in-ethiopia-caution-against-misinterpreting-late-pontiffs-spiritual-experiences
+· The Dialog (crítica): https://thedialog.org/books/the-unprivate-diary-of-pope-francis-confusing-uncontextualized-snippets-and-summaries-by-cardinal-victor-manuel-fernandez
+
+Imágenes de vídeo (Pixabay): AttilaPergel, Caravel-Productions, Coverr-Free-Footage, GIUSEPPE-DE-BERGOLIS, Iconikmg, Joe_hackney, JoshuaWoroniecki, NickyPe, PressingForTheHighCalling, SecretPoems, jadeallencook, mootlak, rocky789. Son imágenes de recurso.
+
+Vídeo divulgativo. El templo, la agenda y el mapa son una recreación 3D ilustrativa: no es el diario real ni muestra al papa. La voz está generada con inteligencia artificial.
+
+#PapaFrancisco #Vaticano #ArchivosSagrados
+
+CONTENIDO ALTERADO O SINTÉTICO: SÍ (voz con IA y recreación 3D).
