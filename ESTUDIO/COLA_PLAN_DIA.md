@@ -22,7 +22,7 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 19:00 · CM Redsys · Explica Starship (largo, si llega) · IG setup_v2 (solo _SINCARA)
 
 ## 29/12 (martes)
-- 19:00 · Aviación ALOHA 243 (carpeta 21, FICHA_VIGENTE_aloha_v2; V33 19:30) · CM WAYRA (Shorts 19:30) · Archivos Judas · IG acercate_C
+- 19:00 · Aviación ALOHA 243 (carpeta 21, FICHA_VIGENTE_aloha_v2 + ENLACE_MP4_v2_MOTOR2; V33 19:30) · CM WAYRA (Shorts 19:30) · Archivos Judas · IG acercate_C
 - 21:00 · HP Short 3 Puerto Hurraco
 
 ## 30/12 (miércoles)
@@ -33,3 +33,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - Enlaces de vidIQ: Aviación los renueva el 27/12 a las 10:00 (_v2).
 - Formato C: usar SIEMPRE los archivos _BUCLE (Christian, 23/12). C4-C7 están en Drive pero NO aprobados todavía.
 - 24/12 (añadir al PLAN_DIA): Jager lee las métricas de Instagram de La Ruleta E1 (21/12) y R01 (23/12) para pasárselas a su chat.
+- Aviación: Learjet, polizones y Qantas se rehacen con el motor 2 (ENLACE_MP4_v2_MOTOR2); usar la versión más alta.
