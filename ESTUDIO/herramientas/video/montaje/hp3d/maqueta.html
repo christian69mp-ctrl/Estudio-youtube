@@ -255,7 +255,10 @@ if (E.mesa) {
   tablero.position.y = -0.2; tablero.receiveShadow = true; escena.add(tablero);
   for (const [x, z] of [[-6.5, -4], [6.5, -4], [-6.5, 4], [6.5, 4]]) { const pata = new THREE.Mesh(new THREE.BoxGeometry(0.4, 6, 0.4), new THREE.MeshStandardMaterial({ color: 0x3a2618 })); pata.position.set(x, -3.4, z); escena.add(pata); }
   // carpetas apiladas, pluma y taza
-  for (let i = 0; i < 4; i++) { const c = new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.12, 2.4), new THREE.MeshStandardMaterial({ map: texPapel(i % 2 ? '#c7a876' : '#b8955f', 1) })); c.position.set(4.6, 0.06 + i * 0.13, -2.4); c.rotation.y = (rnd() - 0.5) * 0.3; c.castShadow = c.receiveShadow = true; escena.add(c); }
+  const nLeg = M.legajos ?? 4;                                   // legajos: pila más alta atada con cinta roja (miniaturas)
+  for (let i = 0; i < nLeg; i++) { const c = new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.12, 2.4), new THREE.MeshStandardMaterial({ map: texPapel(i % 2 ? '#c7a876' : '#b8955f', 1) })); c.position.set(4.6, 0.06 + i * 0.13, -2.4); c.rotation.y = (rnd() - 0.5) * (M.legajos ? 0.05 : 0.3); c.castShadow = c.receiveShadow = true; escena.add(c); }
+  if (M.legajos) { const alto = nLeg * 0.13 + 0.04;
+    for (const dx of [-0.7, 0.7]) { const cin = new THREE.Mesh(new THREE.BoxGeometry(0.16, alto, 2.46), new THREE.MeshStandardMaterial({ color: 0xa8201c, roughness: 0.7 })); cin.position.set(4.6 + dx, alto / 2, -2.4); escena.add(cin); } }
   const pluma = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 2.2, 10), new THREE.MeshStandardMaterial({ color: 0x1a1410, roughness: 0.3, metalness: 0.4 })); pluma.rotation.z = Math.PI / 2; pluma.rotation.y = 0.5; pluma.position.set(2.9, 0.08, 1.9); pluma.castShadow = true; escena.add(pluma);
   const taza = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.38, 0.9, 24), new THREE.MeshStandardMaterial({ color: 0xe8e0d0, roughness: 0.4 })); taza.position.set(-4.8, 0.45, -2.6); taza.castShadow = true; escena.add(taza);
   const lampBase = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.6, 0.2, 20), new THREE.MeshStandardMaterial({ color: 0x2a3a2a, metalness: 0.5 })); lampBase.position.set(-4.5, 0.1, 1.5); escena.add(lampBase);
