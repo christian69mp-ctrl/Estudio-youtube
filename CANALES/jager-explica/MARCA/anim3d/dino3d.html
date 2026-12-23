@@ -128,10 +128,11 @@ window.renderAt=function(t){reset();const E=window.ESCENA||'paloma',tt=Math.max(
    cam.position.set(16,4,-514);cam.lookAt(0,4,-540);}
   else{const z0=-600;if(corte===0){cam.position.set(lp(80,60,lt),20,z0+110);cam.lookAt(0,24,z0-60);}else if(corte===1){cam.position.set(60,14,z0+40);cam.lookAt(30,16,z0+10);}else{cam.position.set(-20,60,z0+150);cam.lookAt(-60,30,z0-80);}}}
  else if(E==='dados'){solo('dados');S.background=new THREE.Color(0x0e1410);hemi.intensity=0.3;sol.intensity=0.4;
-  for(let i=0;i<2;i++){const d=gd.userData['d'+i];const k=sm((tt)/1.6);d.position.set(lp(-40+i*10,-6+i*14,k),4+Math.abs(Math.sin(k*Math.PI*2.5))*20*(1-k),lp(30,0-i*4,k));d.rotation.set((1-k)*14+i,(1-k)*10,(1-k)*8+i*2);}
+  for(let i=0;i<2;i++){const d=gd.userData['d'+i];const k=sm((tt)/1.6);const sp=tt>0?0:t;d.position.set(lp(-14+i*10,-6+i*14,k),lp(16,4,k)+Math.abs(Math.sin(k*Math.PI*2.5))*12*(1-k)+(tt>0?0:Math.sin(t*2+i)*1.5),lp(18,0-i*4,k));d.rotation.set((1-k)*14+i+sp*0.8,(1-k)*10+sp*0.6,(1-k)*8+i*2);}
   cam.position.set(lp(30,24,u),-3000+50,lp(60,48,u));cam.lookAt(0,-3000+4,0);}
  else if(E==='dinosauroide'){solo('dinosauroide');S.background=new THREE.Color(0x0d0f14);hemi.intensity=0.25;sol.intensity=0.3;
   const f=gr.userData.fig,st=gr.userData.st;const k=sm((tt)/2);f.scale.setScalar(Math.max(0.001,k));st.position.x=lp(0,12,k);f.rotation.y=Math.sin(t*0.3)*0.3;
-  if(corte===0){cam.position.set(lp(50,40,lt),24,600+60);cam.lookAt(0,16,600);}else if(corte===1){cam.position.set(12,27,600+20);cam.lookAt(-8,26,600);}else{cam.position.set(-50,14,600+40);cam.lookAt(0,14,600);}}
+  if(k<0.05){st.position.x=0;st.rotation.y=Math.sin(t*0.3)*0.4;if(corte===0){cam.position.set(lp(34,26,lt),14,600+34);cam.lookAt(0,8,600);}else if(corte===1){cam.position.set(14,11,600+12);cam.lookAt(5,9,600);}else{cam.position.set(-28,18,600+26);cam.lookAt(0,7,600);}}
+  else if(corte===0){cam.position.set(lp(50,40,lt),24,600+60);cam.lookAt(0,16,600);}else if(corte===1){cam.position.set(12,27,600+20);cam.lookAt(-8,26,600);}else{cam.position.set(-50,14,600+40);cam.lookAt(0,14,600);}}
  R.render(S,cam);return true;};
 </script></body></html>

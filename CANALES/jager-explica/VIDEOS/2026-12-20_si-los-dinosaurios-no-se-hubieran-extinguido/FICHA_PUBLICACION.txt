@@ -1,9 +1,9 @@
-FICHA DE PUBLICACIÓN · YouTube (vídeo largo) · Jager Explica
+FICHA_VIGENTE v6 (23/12/2026 · v2_MOTOR2, D-ESTUDIO-043 y 046: misma voz, animación 3D propia) · FICHA DE PUBLICACIÓN · YouTube (vídeo largo) · Jager Explica
 Preparada por Claude (chat Jager Explica), 20/12/2026. APROBADO por Christian vía Operaciones Muse el 21/12/2026 (APROBADO_2026-12-21_christian-delega-aprobacion-todos-los-canales.txt). Ficha v5 (corrige el día de la semana): usar SOLO esta (cambian las miniaturas para no repetir el título).
 
 CANAL: JagerExplica (@Jagerexplica)
 FECHA Y HORA (Europe/Madrid): miércoles 30/12/2026 a las 19:00. Su Short sale el mismo día a las 21:00. Se propone el 30 en lugar del 31 porque en Nochevieja hay menos audiencia [INTERPRETACIÓN].
-ARCHIVO: dinosaurios_montaje.mp4 (4:58, 1080p). Se descarga desde ENLACE_MP4.txt (vidIQ), se sube en privado a Studio y se configura así.
+ARCHIVO: dinos_v2_MOTOR2_AUDIOOK.mp4 (4:58, 1080p, −14,0 LUFS, pico −2,5 dBFS). Se descarga desde «ENLACE_MP4 · v2_MOTOR2 · AUDIO OK · USAR ESTE (23-12)», se sube en privado a Studio y se configura así. Base: animación 3D propia (paloma en la ventana, rama de las aves, asteroide en Chicxulub, capa de iridio, invierno de polvo, Cretácico, ratón nocturno, dados y dinosauroide). BANCO DE IMÁGENES: 0 %.
 MINIATURAS («Probar y comparar»): mini_A_v3_se_salvo.jpg (paloma en la ventana, «SE SALVÓ») y mini_B_sin_asteroide.jpg (asteroide, «¿Y SIN ASTEROIDE?»). No usar las v2 (ES UN DINOSAURIO / DINO CON PLUMAS) ni mini_A_no_se_extinguieron.
 
 TÍTULO (copiar tal cual):
@@ -24,7 +24,7 @@ Fuentes:
 • Schulte, P. et al. (2010). The Chicxulub Asteroid Impact and Mass Extinction at the Cretaceous-Paleogene Boundary. Science, 327, 1214–1218. https://doi.org/10.1126/science.1177265
 • Naish, D. y Tattersdill, W. (2021). Art, anatomy, and the stars: Russell and Séguin's dinosauroid. Canadian Journal of Earth Sciences, 58, 968–979. https://doi.org/10.1139/cjes-2020-0172
 
-Imágenes: Pixabay. Son ilustrativas y recreaciones. El dinosauroide es una especulación, no una predicción.
+Animaciones 3D propias (recreación). El dinosauroide es una especulación, no una predicción.
 
 🦖 Suscríbete a JagerExplica para más «¿y si…?».
 
