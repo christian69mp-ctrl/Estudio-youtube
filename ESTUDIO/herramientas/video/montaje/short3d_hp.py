@@ -7,7 +7,7 @@ de tubo y líneas de barrido. Encima: sello de texto con el dato (todo lo que se
 final con loudnorm (−14 LUFS, −1,5 dBTP o menos). Recreación rotulada, sin personas.
 
 Uso: python3 short3d_hp.py config.json [t …]   (con tiempos: fotogramas de prueba)
-config: {"voz", "linea", "desfase": 0.35, "t0", "t1", "tramos": [{"hasta": s, "plato": carpeta, "tele": {"banda", "titular", "sub"}}],
+config: {"voz", "linea", "desfase": 0.35, "t0", "t1" (o "trozos": [[a, b], …] + "pausas": [s, …]), "tramos": [{"hasta": s, "plato": carpeta, "tele": {"banda", "titular", "sub"}}],
          "sellos": [{"desde", "hasta", "lineas": [["TXT", "h|r"]], "golpe"}], "clave": [...], "etiqueta", "cierre": [[...]], "salida"}
 """
 import os, sys, json, math, subprocess
@@ -82,11 +82,11 @@ def plato_frame(tramo, u):
     return im
 
 
-def grado(im, t):
+def grado(im, t, sep=0.7):
     a = np.asarray(im).astype(np.float32)
     g = a.mean(-1, keepdims=True) / 255
-    sep = np.array([24, 19, 16]) + (np.array([238, 222, 192]) - np.array([24, 19, 16])) * g ** 0.95
-    a = sep * 0.7 + a * 0.3                                                     # sepia del canal, con algo de color
+    sep_c = np.array([24, 19, 16]) + (np.array([238, 222, 192]) - np.array([24, 19, 16])) * g ** 0.95
+    a = sep_c * sep + a * (1 - sep)                                             # sepia del canal, con algo de color (tramo: "sep")
     return a
 
 
@@ -102,7 +102,7 @@ def frame(cfg, pal, t, dur_voz):
         t0 = tr['hasta']
     else:
         u = t - (cfg['tramos'][-2]['hasta'] if len(cfg['tramos']) > 1 else 0)
-    a = grado(plato_frame(tramo, u), t)
+    a = grado(plato_frame(tramo, u), t, tramo.get('sep', 0.7))
     if VIG is None:
         yy, xx = np.mgrid[0:H, 0:W]; r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
         VIG = np.clip(1.1 - 0.45 * r ** 2, 0.4, 1)[..., None]
@@ -143,13 +143,28 @@ def frame(cfg, pal, t, dur_voz):
     return im
 
 
+def trozos(cfg):
+    """[(a, b, inicio_local)]: un tramo (t0, t1) o varios ("trozos": [[a, b], …] con "pausas" antes de cada uno)."""
+    if 'trozos' not in cfg:
+        return [(cfg['t0'], cfg['t1'], 0.0)]
+    out = []; L = 0.0
+    for (a, b), pz in zip(cfg['trozos'], cfg.get('pausas', [0] * len(cfg['trozos']))):
+        L += pz; out.append((a, b, L)); L += b - a
+    return out
+
+
 def audio(cfg, dur, sal):
     import audio_hp as A
     voz = A.leer(cfg['voz'])
     voz = np.stack([voz, voz], 1) if voz.ndim == 1 else voz
-    d = cfg.get('desfase', 0.35); i0, i1 = int((cfg['t0'] - d) * A.SR), int((cfg['t1'] - d) * A.SR)
-    seg = voz[i0:i1]; n = int((dur + 0.1) * A.SR)
-    y = np.zeros((n, 2)); y[:len(seg)] += seg[:n]
+    d = cfg.get('desfase', 0.35); n = int((dur + 0.1) * A.SR)
+    partes = []
+    for a, b, L in trozos(cfg):
+        sg = voz[int((a - d) * A.SR):int((b - d) * A.SR)]; partes.append((int(L * A.SR), sg))
+    seg = np.concatenate([sg for _, sg in partes])
+    y = np.zeros((n, 2))
+    for j, sg in partes:
+        m = min(len(sg), n - j); y[j:j + m] += sg[:m]
     mus = A.componer_musica(dur + 0.1, cfg.get('cues', [(0, 'tension')]))[:n]
     rv = np.sqrt((seg ** 2).mean()) + 1e-9; rm = np.sqrt((mus ** 2).mean()) + 1e-9
     y[:len(mus)] += mus * (rv / rm) * 10 ** (-20 / 20)                           # música −20 dB bajo la voz
@@ -163,8 +178,8 @@ def audio(cfg, dur, sal):
 def main():
     cfg = json.load(open(sys.argv[1]))
     lin = [p for fr in json.load(open(cfg['linea'])) for p in fr['palabras']]
-    pal = [(w.strip(), s - cfg['t0'], e - cfg['t0']) for w, s, e in lin if s >= cfg['t0'] - 0.01 and e <= cfg['t1'] + 0.01]
-    dur_voz = cfg['t1'] - cfg['t0']; total = dur_voz + 2.6
+    pal = [(w.strip(), s - a + L, e - a + L) for a, b, L in trozos(cfg) for w, s, e in lin if s >= a - 0.01 and e <= b + 0.01]
+    a, b, L = trozos(cfg)[-1]; dur_voz = L + b - a; total = dur_voz + 2.6
     if len(sys.argv) > 2:
         for t in sys.argv[2:]:
             frame(cfg, pal, float(t), dur_voz).save(cfg['salida'].replace('.mp4', f'_t{t}.jpg'), quality=88)

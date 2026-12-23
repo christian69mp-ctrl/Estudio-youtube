@@ -1,0 +1,222 @@
+{
+ "voz": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/AUDIO/locucion.wav",
+ "linea": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/MONTAJE/linea_tiempo.json",
+ "desfase": 0.35,
+ "trozos": [
+  [
+   270.86,
+   298.75
+  ],
+  [
+   21.62,
+   24.4
+  ]
+ ],
+ "pausas": [
+  0,
+  0.9
+ ],
+ "etiqueta": "PUERTO HURRACO · 1984",
+ "sellos": [
+  {
+   "desde": 0.0,
+   "hasta": 2.7,
+   "lineas": [
+    [
+     "LA CASA",
+     "h"
+    ],
+    [
+     "ARDE",
+     "r"
+    ]
+   ],
+   "y": 330,
+   "tam": 190
+  },
+  {
+   "desde": 2.75,
+   "hasta": 5.9,
+   "lineas": [
+    [
+     "DENTRO,",
+     "h"
+    ],
+    [
+     "LA MADRE",
+     "r"
+    ]
+   ],
+   "y": 330
+  },
+  {
+   "desde": 7.55,
+   "hasta": 11.9,
+   "lineas": [
+    [
+     "SIN",
+     "h"
+    ],
+    [
+     "CULPABLES",
+     "r"
+    ]
+   ],
+   "y": 330,
+   "golpe": true
+  },
+  {
+   "desde": 11.95,
+   "hasta": 15.5,
+   "lineas": [
+    [
+     "LOS IZQUIERDO",
+     "h"
+    ],
+    [
+     "NO LO ACEPTAN",
+     "r"
+    ]
+   ],
+   "y": 330,
+   "tam": 120
+  },
+  {
+   "desde": 15.6,
+   "hasta": 18.35,
+   "lineas": [
+    [
+     "CULPAN A LOS",
+     "h"
+    ],
+    [
+     "CABANILLAS",
+     "r"
+    ]
+   ],
+   "y": 330,
+   "golpe": true
+  },
+  {
+   "desde": 18.4,
+   "hasta": 21.3,
+   "lineas": [
+    [
+     "NUNCA SE",
+     "h"
+    ],
+    [
+     "DEMOSTRÓ",
+     "r"
+    ]
+   ],
+   "y": 330
+  },
+  {
+   "desde": 21.35,
+   "hasta": 27.2,
+   "lineas": [
+    [
+     "4 HERMANOS",
+     "h"
+    ]
+   ],
+   "y": 330,
+   "tam": 130
+  },
+  {
+   "desde": 27.2,
+   "hasta": 28.6,
+   "lineas": [
+    [
+     "UN CRIMEN",
+     "r"
+    ]
+   ],
+   "y": 330,
+   "golpe": true
+  },
+  {
+   "desde": 28.6,
+   "hasta": 31.7,
+   "lineas": [
+    [
+     "6 AÑOS DESPUÉS",
+     "h"
+    ]
+   ],
+   "y": 330,
+   "tam": 110
+  },
+  {
+   "desde": 30.05,
+   "hasta": 31.7,
+   "lineas": [
+    [
+     "9 MUERTOS",
+     "r"
+    ]
+   ],
+   "y": 480,
+   "golpe": true
+  }
+ ],
+ "clave": [
+  "arde",
+  "madre",
+  "incendio",
+  "culpables",
+  "cabanillas",
+  "demostró",
+  "juzgado",
+  "crimen",
+  "nueve",
+  "mueren",
+  "fuego"
+ ],
+ "cierre": [
+  [
+   "¿FUE UN",
+   "h"
+  ],
+  [
+   "ACCIDENTE?",
+   "r"
+  ]
+ ],
+ "cues": [
+  [
+   0,
+   "tension"
+  ]
+ ],
+ "tramos": [
+  {
+   "hasta": 5.9,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/3d/p3_casa_arde",
+   "sep": 0.45
+  },
+  {
+   "hasta": 11.9,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/3d/p3_archivo"
+  },
+  {
+   "hasta": 18.4,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/3d/p3_aldea_dia"
+  },
+  {
+   "hasta": 21.3,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/3d/sillas"
+  },
+  {
+   "hasta": 28.6,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/3d/p3_ruinas_vertigo",
+   "sep": 0.45
+  },
+  {
+   "hasta": 99,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/3d/aldea_a"
+  }
+ ],
+ "salida": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/SALIDA/short_3_la_casa_arde_3D.mp4"
+}

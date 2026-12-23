@@ -7,7 +7,7 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 13:00 · Aviación V31 · Explica Short picante NO (27/12) — revisar fichas
 - 19:00 · Aviación UNITED UA652 Las Vegas (prioridad; vertical 19:30) — EREBUS pasa al 27/12 19:00
 - 19:00 · Explica COCINA v2.1_MOTOR2 (carpeta 8, «ENLACE_MP4 · v2.1_MOTOR2 · USAR ESTE (23-12 noche).txt» + «FICHA_VIGENTE v2 · COCINA · sáb 26-12 19h»; banco 5 %) «Por qué EXPLOTAN las palomitas (y otras 6 cosas que pasan en tu COCINA) 🍿» · miniaturas A «9 ATMÓSFERAS» + B3D «¡VA A REVENTAR!» (+ Short palomitas 22:00)
-- 19:00 · CM Camorra v3 (carpeta 16, «PARA_CHRISTIAN · CAMORRA · v3 · AUDIO OK · USAR ESTE.txt»; banco 23 %; A «SU RESTAURANTE» / B3D «A LA VISTA», D3D de reserva)
+- 19:00 · CM Camorra v4 (llega antes del 24/12 a las 12:00; NO usar la v3: su gancho usa stock policial de otro país; red de seguridad: v3 parcheada) (carpeta 16, antes «PARA_CHRISTIAN · CAMORRA · v3 · AUDIO OK · USAR ESTE.txt»; banco 23 %; A «SU RESTAURANTE» / B3D «A LA VISTA», D3D de reserva)
 - 19:00 · Archivos Sábana v3 (carpeta 6, «AUDIO OK · USAR ESTE · FICHA_v3_MOTOR2_sabana.txt», banco 17,6 %, A «¿FALSA?» / B «ADN: MEDIO MUNDO» [pendiente de cita del abstract]; sustituye a la v2) «SÁBANA SANTA: el carbono 14 dijo Edad Media. ¿Qué cambia el ADN de 2026?» (carpeta 6, AUDIO OK · USAR ESTE; B3D «¿MEDIEVAL?»)
 - 19:00 · IG @elputochriis acercate_B
 
@@ -67,3 +67,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
   - Recopilatorio del 30/12: se mantiene como excepción (piezas ya publicadas, horas para el YPP), con separadores 3D. [PENDIENTE: informar a Christian]
   - MH370, Learjet, Polizones y Qantas: por fecha desde el 29/12.
   - Las líneas anteriores de Erebus v3b el 27/12 y de Aloha v5 el 29/12 quedan SUSTITUIDAS por esta.
+- 27/12 19:00 · Aviación ALOHA 3D ENTREGADA (carpeta 21, ENLACE_MP4_3D_USAR_ESTE_aloha + PARA_CHRISTIAN_SUBIR_HOY_3D): 100 % 3D, 0 % banco; A/B «¿Y EL TECHO?» / «A 24.000 PIES». Shorts V33/V34/V35 recortados de la versión 3D.
