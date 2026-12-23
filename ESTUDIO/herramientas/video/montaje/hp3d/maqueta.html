@@ -201,6 +201,13 @@ if (E.archivo) {
     balda.position.set(A.origen[0] + (porFila - 1) * 0.36, 0.06 + f * 3.2, A.origen[1]); balda.receiveShadow = balda.castShadow = true; escena.add(balda);
   }
 }
+// mar: plano oscuro con brillo de luna (se mueve con la cámara)
+if (E.mar) {
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(E.mar.tam?.[0] || 400, E.mar.tam?.[1] || 200, 60, 30),
+    new THREE.MeshStandardMaterial({ color: 0x3a5064, roughness: 0.12, metalness: 0.55, flatShading: true }));
+  const pos = m.geometry.attributes.position; for (let i = 0; i < pos.count; i++) pos.setZ(i, (rnd() - 0.5) * 0.2);
+  m.geometry.computeVertexNormals(); m.rotation.x = -Math.PI / 2; m.position.set(E.mar.pos?.[0] || 0, 0.3, E.mar.pos?.[1] || -100); escena.add(m);
+}
 // luces puntuales (destellos de patrulla, ventana encendida): {pos:[x,y,z], color, int, dist}
 for (const lu of E.luces || []) {
   const l = new THREE.PointLight(lu.color ?? 0x3a6cff, lu.int ?? 60, lu.dist ?? 30, 1.6); l.position.set(...lu.pos); escena.add(l);
