@@ -26,7 +26,7 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 21:00 · HP Short 3 Puerto Hurraco
 
 ## 30/12 (miércoles)
-- 19:00 · Aviación recopilatorio «Emergencias aéreas…» (carpeta 22, FICHA_VIGENTE_recopilatorio_v2) · CM recopilatorio «Así ENTRA la DROGA…» (carpeta 21 CM) · Explica Dinosaurios · HP Arropiero v3 (carpeta 5, «v3 · AUDIO OK · USAR ESTE · arropiero_v3_MOTOR2», banco 5 %; ficha v4 VIGENTE; el enlace se renueva el 29/12 a las 9:30)
+- 19:00 · Aviación recopilatorio «Emergencias aéreas…» (carpeta 22, FICHA_VIGENTE_recopilatorio_v2) · CM recopilatorio «Así ENTRA la DROGA…» (carpeta 21 CM) · Explica Dinosaurios v2_MOTOR2 (carpeta 6, «ENLACE_MP4 · v2_MOTOR2 · AUDIO OK · USAR ESTE (23-12).txt» + FICHA_VIGENTE v6; banco 0 %; el enlace se renueva el 29/12) · HP Arropiero v3 (carpeta 5, «v3 · AUDIO OK · USAR ESTE · arropiero_v3_MOTOR2», banco 5 %; ficha v4 VIGENTE; el enlace se renueva el 29/12 a las 9:30)
 
 ## Notas
 - Fechas de Shorts concretas: en la FICHA_VIGENTE de cada carpeta. Revisar colisiones al redactar cada PLAN_DIA.
