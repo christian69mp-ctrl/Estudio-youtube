@@ -45,3 +45,11 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 
 - UA652 (26/12 19:00): carpeta 23 (11pFNq6hS_uWsJz66RImhcuTgLy7pjYSa), FICHA_VIGENTE_ua652.txt, título «Este avión ya había aterrizado… y volvió a despegar», A «¿CASI TOCA?» / C «RÁFAGAS 80 KM/H», banco 0 %. BLOQUEADO: MP4 sin voz (hay que reconectar ElevenLabs y recargar, unos 3.600 caracteres).
 - Aviación, % de banco medido 23/12: Aloha 26 %, Erebus 31 %, Learjet 42 %, Qantas 52 %, Polizones 54 %, Ruidos 70 % (publicado). Plan: Erebus ≤25 % antes del 25/12 a las 19:00; retoque de Aloha antes del 27/12; los de enero, después.
+
+- Archivos, % de banco de las v2 (medido el 23/12): Sábana 84 %, Judas 77 %, Papa 85 %, Arca 86 %, Grial 89 %. No cumplen D-046.
+  - Se rehacen como v3 con el 3D como base: Sábana antes del 24/12 a las 19:00 (si no llega, sale la v2), Judas antes del 27/12, y después Papa, Arca y Grial.
+  - Títulos aprobados:
+    - Papa: «PAPA FRANCISCO y el diablo: las 3 veces que lo vio, según el libro de su diario» (fuente: El diario íntimo del papa Francisco, card. Fernández, 24/11/2026; en la descripción va Vatican News).
+    - Arca: «ARCA DE NOÉ en Turquía: ¿madera del arca o de otra historia?».
+    - Grial: «SANTO GRIAL: la copa de Valencia, la de León… ¿o ninguna?».
+  - Enlaces: Archivos los renueva el 29/12 a las 9:30.
