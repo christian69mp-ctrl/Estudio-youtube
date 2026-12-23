@@ -581,3 +581,11 @@ Reparto asignado:
 - Stickman: Piratas vuelve al 26/12 (fecha de su carpeta; calendario congelado).
 - CM: pedida Camorra v3 (la v2 tiene un 85 % de banco).
 - A las 18:15, según la API, lo único público de hoy es el Short de Stickman «árbol de Navidad» (1.342 visitas). Hay recordatorio para comprobar las subidas a las 19:20.
+
+### 23/12 · 19:21 — Comprobación de subidas (API)
+- Públicos hoy:
+  - Aviación «Por qué el avión hace ese ruido (5 sonidos explicados)» (0 visitas, recién salido).
+  - CM Maestro «Una TIENDA de CREMAS escondía LABORATORIOS…» (3 visitas).
+  - Short de Stickman «árbol de Navidad» (1.358 visitas).
+- No aparecen públicos: HP Hurraco, Stickman L1, CM Nemiña, Explica Lewisuchus y Archivos Biblia.
+- Jager no ha dejado ni HECHO_DIA ni respuesta a la orden URGENTE de las 18:20. Se avisa a Christian.
