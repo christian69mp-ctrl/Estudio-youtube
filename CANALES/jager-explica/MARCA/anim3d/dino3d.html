@@ -1,0 +1,137 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<script src="node_modules/three/build/three.min.js"></script>
+<script src="tierra_textura.js"></script>
+<script>
+// «¿Y si los dinosaurios no se hubieran extinguido?» (Jager Explica) · mundo 3D propio (recreación). window.ESCENA, window.TACC, renderAt(t).
+const W=window.W||1920,H=window.H||1080;
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setPixelRatio(1);R.shadowMap.enabled=true;R.toneMapping=THREE.ACESFilmicToneMapping;R.outputColorSpace=THREE.SRGBColorSpace;document.body.appendChild(R.domElement);
+const S=new THREE.Scene();const cam=new THREE.PerspectiveCamera(38,W/H,0.3,30000);
+const sm=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);},lp=(a,b,u)=>a+(b-a)*u;let sd=9;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647;};
+const M=(c,r=0.7,m=0,o)=>{const k=new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m});if(o!==undefined){k.transparent=true;k.opacity=o;k.depthWrite=false;}return k;};
+const B=(c,o=1)=>new THREE.MeshBasicMaterial({color:c,transparent:o<1,opacity:o,depthWrite:o>=1});
+const sh=m=>{m.castShadow=true;m.receiveShadow=true;return m;};
+const hemi=new THREE.HemisphereLight(0xfff4e0,0x5a4a3a,0.9);S.add(hemi);const sol=new THREE.DirectionalLight(0xfff0d8,2.4);sol.castShadow=true;sol.shadow.mapSize.set(2048,2048);Object.assign(sol.shadow.camera,{left:-120,right:120,top:120,bottom:-120,far:600});S.add(sol,sol.target);
+// ---------- grupos (cada escena vive en su sitio del mundo) ----------
+const G={};const grupo=(n,x,y,z)=>{const g=new THREE.Group();g.position.set(x,y,z);S.add(g);G[n]=g;return g;};
+// PALOMA en la ventana (0,0,0)
+const gv=grupo('ventana',0,0,0);
+{const alf=sh(new THREE.Mesh(new THREE.BoxGeometry(60,2,14),M(0xd8d2c6,0.8)));alf.position.y=-1;gv.add(alf);
+ const pared=new THREE.Mesh(new THREE.PlaneGeometry(200,120),M(0xe9e2d4,0.9));pared.position.set(0,40,-8);pared.receiveShadow=true;gv.add(pared);
+ const cristal=new THREE.Mesh(new THREE.PlaneGeometry(44,40),M(0x9cc8ee,0.1,0.2,0.35));cristal.position.set(0,22,-7.5);gv.add(cristal);
+ for(const[x,y,w,h]of[[0,42,48,3],[0,2,48,3],[-23,22,3,42],[23,22,3,42],[0,22,2,40]]){const m=sh(new THREE.Mesh(new THREE.BoxGeometry(w,h,3),M(0xffffff,0.5)));m.position.set(x,y,-6.5);gv.add(m);}}
+function paloma(){const g=new THREE.Group();const gris=M(0x8a8f99,0.8),cuello=M(0x5d7f78,0.4,0.3);
+ const cu=sh(new THREE.Mesh(new THREE.SphereGeometry(3,24,16),gris));cu.scale.set(1.45,1,1);cu.position.y=4;g.add(cu);
+ const ala=sh(new THREE.Mesh(new THREE.SphereGeometry(2.6,20,12),M(0x9aa0aa,0.8)));ala.scale.set(1.5,0.6,0.9);ala.position.set(-0.6,4.8,0);g.add(ala);
+ const co=sh(new THREE.Mesh(new THREE.SphereGeometry(1.7,20,12),cuello));co.position.set(3.2,6.2,0);g.add(co);
+ const ca=sh(new THREE.Mesh(new THREE.SphereGeometry(1.5,20,12),gris));ca.position.set(4.3,7.8,0);g.add(ca);g.userData.cabeza=ca;
+ const pi=new THREE.Mesh(new THREE.ConeGeometry(0.35,1.6,10),M(0x2a2a2a,0.5));pi.rotation.z=-Math.PI/2;pi.position.set(1.6,-0.1,0);ca.add(pi);
+ for(const z of[-0.9,0.9]){const o=new THREE.Mesh(new THREE.SphereGeometry(0.38,10,8),B(0xff7a1a));o.position.set(0.7,0.4,z);ca.add(o);const p=new THREE.Mesh(new THREE.SphereGeometry(0.18,8,6),B(0x000000));p.position.set(0.95,0.45,z*1.05);ca.add(p);}
+ const cola=sh(new THREE.Mesh(new THREE.BoxGeometry(4,0.5,2.4),M(0x6f747e,0.8)));cola.position.set(-4.6,3.6,0);cola.rotation.z=0.2;g.add(cola);
+ for(const z of[-0.9,0.9]){const pa=new THREE.Mesh(new THREE.CylinderGeometry(0.22,0.22,2,8),M(0xc0606a,0.6));pa.position.set(0.4,1,z);g.add(pa);}return g;}
+const pal=paloma();pal.position.set(-4,0,0);gv.add(pal);
+const migas=[];for(let i=0;i<14;i++){const m=sh(new THREE.Mesh(new THREE.DodecahedronGeometry(0.4+rnd()*0.3),M(0xd9b277,0.9)));m.position.set(4+rnd()*10,0.3,-3+rnd()*6);gv.add(m);migas.push(m);}
+// sombra de terópodo detrás (la idea: la paloma ES un dinosaurio)
+const sombraDino=new THREE.Group();gv.add(sombraDino);sombraDino.position.set(0,18,-7.8);
+{const mk=(geo,x,y,sx,sy,r)=>{const m=new THREE.Mesh(geo,B(0x3a3530,0.0));m.position.set(x,y,0);m.scale.set(sx,sy,1);m.rotation.z=r||0;sombraDino.add(m);};
+ const c=new THREE.CircleGeometry(1,32);mk(c,0,0,12,6);mk(c,11,6,4.5,2.6,0.3);mk(c,-15,2,10,1.6,-0.15);mk(c,2,-8,1.4,6);mk(c,-3,-8,1.4,6);mk(c,8,1,1,3,0.8);}
+// ÁRBOL de la vida: tubos que se ramifican; solo una rama (aves) sigue
+const ga=grupo('arbol',400,0,0);
+const ramas=[];function rama(p,d,n,col,vivo){const pts=[new THREE.Vector3(...p)];let c=new THREE.Vector3(...p);for(let i=0;i<n;i++){c=c.clone().add(new THREE.Vector3(d[0]*4+(rnd()-0.5)*2,4,d[2]*4+(rnd()-0.5)*2));pts.push(c);}
+ const cu=new THREE.CatmullRomCurve3(pts);const m=new THREE.Mesh(new THREE.TubeGeometry(cu,80,0.9,8,false),M(col,0.5));m.userData={n:m.geometry.index.count,vivo};m.geometry.setDrawRange(0,0);ga.add(m);ramas.push(m);return c;}
+{const t=rama([0,0,0],[0,0,0],6,0x8a6b4a,1);rama(t.toArray(),[-1,0,0.3],6,0x7a8a4a,0);rama(t.toArray(),[1.2,0,-0.2],5,0x8a7a4a,0);rama(t.toArray(),[-0.4,0,-1],5,0x6a7a5a,0);const a=rama(t.toArray(),[0.5,0,0.8],9,0x2fa8ff,1);
+ const p=paloma();p.scale.setScalar(0.9);p.position.copy(a).add(new THREE.Vector3(0,1,0));ga.add(p);ga.userData.pal=p;}
+// TIERRA y ASTEROIDE (Chicxulub)
+const gt=grupo('tierra',0,3000,0);const RT=100;
+const tex=(()=>{const l=new THREE.TextureLoader();l.crossOrigin=undefined;return l.load(window.TEX_TIERRA,()=>{window.ready=true;});})();tex.colorSpace=THREE.SRGBColorSpace;
+const globo=new THREE.Mesh(new THREE.SphereGeometry(RT,128,96),new THREE.MeshStandardMaterial({map:tex,roughness:0.85}));gt.add(globo);
+const ll=(lat,lon,r=RT)=>{const la=lat*Math.PI/180,ph=(lon+180)*Math.PI/180;return new THREE.Vector3(-r*Math.cos(la)*Math.cos(ph),r*Math.sin(la),r*Math.cos(la)*Math.sin(ph));};
+const CX=ll(21.4,-89.5);const ast=new THREE.Mesh(new THREE.DodecahedronGeometry(11,1),M(0x5a5048,0.95));gt.add(ast);
+const estela=new THREE.Mesh(new THREE.ConeGeometry(9,90,16,1,true),B(0xffa040,0.7));estela.material.blending=THREE.AdditiveBlending;gt.add(estela);
+const flash=new THREE.Mesh(new THREE.SphereGeometry(1,24,16),B(0xfff2c0,0.9));flash.material.blending=THREE.AdditiveBlending;flash.position.copy(ll(21.4,-89.5,RT*1.01));gt.add(flash);
+const onda=new THREE.Mesh(new THREE.RingGeometry(0.9,1,96),B(0xffd27a,0.8));onda.material.side=THREE.DoubleSide;onda.position.copy(ll(21.4,-89.5,RT*1.012));onda.lookAt(ll(21.4,-89.5,RT*3));gt.add(onda);
+const polvo=new THREE.Mesh(new THREE.SphereGeometry(RT*1.03,64,48),M(0x3a3028,1,0,0));gt.add(polvo);
+const plancton=[];for(let i=0;i<220;i++){const la=-60+rnd()*120,lo=-180+rnd()*360;const d=new THREE.Mesh(new THREE.SphereGeometry(0.8,8,6),B(0x5cff7a));d.position.copy(ll(la,lo,RT*1.012));gt.add(d);plancton.push(d);}
+const est=new THREE.Points((()=>{const g=new THREE.BufferGeometry();const p=[];for(let i=0;i<2000;i++){const v=new THREE.Vector3(rnd()-0.5,rnd()-0.5,rnd()-0.5).normalize().multiplyScalar(6000);p.push(v.x,v.y+3000,v.z);}g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));return g;})(),new THREE.PointsMaterial({color:0xffffff,size:2,sizeAttenuation:false}));S.add(est);
+// ESTRATOS con la capa de iridio
+const gs=grupo('estratos',-400,0,0);
+{const cols=[0x9b7b55,0xb58f63,0x8a6d4c,0xc4a074,0x7f6447];let y=0;for(let i=0;i<9;i++){const h=3+rnd()*4;const m=sh(new THREE.Mesh(new THREE.BoxGeometry(60,h,24),M(cols[i%5],0.95)));m.position.y=y+h/2;gs.add(m);y+=h;if(i===4){const ir=new THREE.Mesh(new THREE.BoxGeometry(60.4,0.8,24.4),M(0x9aa6b5,0.2,0.9));ir.position.y=y+0.4;gs.add(ir);gs.userData.ir=ir;y+=0.8;}}
+ const lup=new THREE.Mesh(new THREE.TorusGeometry(7,0.6,12,48),M(0x222222,0.4,0.6));lup.position.set(8,gs.userData.ir.position.y,13);gs.add(lup);gs.userData.lupa=lup;}
+// CRETÁCICO: suelo, helechos, saurópodo, terópodo, pterosaurio, ratón y pie
+const gc=grupo('cretacico',0,0,-600);
+{const s=new THREE.Mesh(new THREE.CircleGeometry(600,64),M(0x6f8a4a,1));s.rotation.x=-Math.PI/2;s.receiveShadow=true;gc.add(s);
+ for(let i=0;i<120;i++){const h=new THREE.Mesh(new THREE.ConeGeometry(2+rnd()*3,6+rnd()*8,6),M(0x3f6b2e,0.9));h.position.set((rnd()-0.5)*400,4,(rnd()-0.5)*400);h.castShadow=true;gc.add(h);}
+ for(let i=0;i<14;i++){const tr=new THREE.Group();const t=sh(new THREE.Mesh(new THREE.CylinderGeometry(1.5,2,30,8),M(0x6b4a2e,0.9)));t.position.y=15;tr.add(t);const c=sh(new THREE.Mesh(new THREE.ConeGeometry(12,26,8),M(0x2f5a2a,0.9)));c.position.y=38;tr.add(c);tr.position.set((rnd()-0.5)*500,0,-60-rnd()*200);gc.add(tr);}}
+function sauropodo(){const g=new THREE.Group();const piel=M(0x7a8a6a,0.85);const c=sh(new THREE.Mesh(new THREE.SphereGeometry(10,24,16),piel));c.scale.set(1.8,1,1);c.position.y=22;g.add(c);
+ const cu=new THREE.CatmullRomCurve3([new THREE.Vector3(14,26,0),new THREE.Vector3(24,40,0),new THREE.Vector3(30,56,0),new THREE.Vector3(36,62,0)]);g.add(sh(new THREE.Mesh(new THREE.TubeGeometry(cu,40,2.6,10,false),piel)));
+ const ca=sh(new THREE.Mesh(new THREE.SphereGeometry(3.2,16,12),piel));ca.scale.set(1.5,0.9,1);ca.position.set(38,62,0);g.add(ca);
+ const co=new THREE.CatmullRomCurve3([new THREE.Vector3(-16,22,0),new THREE.Vector3(-34,16,0),new THREE.Vector3(-54,8,0)]);g.add(sh(new THREE.Mesh(new THREE.TubeGeometry(co,30,2.4,10,false),piel)));
+ for(const[x,z]of[[10,5],[10,-5],[-10,5],[-10,-5]]){const p=sh(new THREE.Mesh(new THREE.CylinderGeometry(2.6,3,18,10),piel));p.position.set(x,9,z);g.add(p);}return g;}
+function teropodo(col=0x8a5a3a){const g=new THREE.Group();const piel=M(col,0.8);const c=sh(new THREE.Mesh(new THREE.SphereGeometry(6,20,14),piel));c.scale.set(1.8,1,0.9);c.position.y=16;c.rotation.z=0.15;g.add(c);
+ const ca=sh(new THREE.Mesh(new THREE.BoxGeometry(9,5,4.5),piel));ca.position.set(13,22,0);g.add(ca);const ma=sh(new THREE.Mesh(new THREE.BoxGeometry(7,1.5,4),piel));ma.position.set(13.5,18.8,0);ma.rotation.z=-0.15;g.add(ma);
+ for(const z of[-2.3,2.3]){const o=new THREE.Mesh(new THREE.SphereGeometry(0.7,10,8),B(0xffd400));o.position.set(15,23,z);g.add(o);}
+ const co=new THREE.CatmullRomCurve3([new THREE.Vector3(-8,16,0),new THREE.Vector3(-18,14,0),new THREE.Vector3(-28,10,0)]);g.add(sh(new THREE.Mesh(new THREE.TubeGeometry(co,20,2,8,false),piel)));
+ for(const z of[-3,3]){const p=sh(new THREE.Mesh(new THREE.CylinderGeometry(1.6,1.2,14,8),piel));p.position.set(0,7,z);g.add(p);}return g;}
+const sau=sauropodo();sau.position.set(-40,0,-80);gc.add(sau);const sau2=sauropodo();sau2.scale.setScalar(0.8);sau2.position.set(-120,0,-140);gc.add(sau2);
+const ter=teropodo();ter.position.set(40,0,10);gc.add(ter);
+const ptero=new THREE.Group();{const c=new THREE.Mesh(new THREE.ConeGeometry(1.5,10,8),M(0x6a5a4a));c.rotation.z=-Math.PI/2;ptero.add(c);for(const s of[-1,1]){const a=new THREE.Mesh(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(0,0,0),new THREE.Vector3(-3,0,s*14),new THREE.Vector3(4,0,s*2)]),new THREE.MeshStandardMaterial({color:0x7a6a5a,side:THREE.DoubleSide}));a.geometry.computeVertexNormals();ptero.add(a);}}gc.add(ptero);
+// noche con ratón y pie gigante
+const raton=new THREE.Group();{const c=sh(new THREE.Mesh(new THREE.SphereGeometry(1.2,16,12),M(0x7a6a5a)));c.scale.set(1.5,1,1);c.position.y=1.1;raton.add(c);const ca=sh(new THREE.Mesh(new THREE.SphereGeometry(0.8,12,10),M(0x7a6a5a)));ca.position.set(1.8,1.4,0);raton.add(ca);
+ for(const z of[-0.5,0.5]){const o=new THREE.Mesh(new THREE.SphereGeometry(0.45,10,8),M(0xd09090));o.position.set(1.5,2.2,z);raton.add(o);const e=new THREE.Mesh(new THREE.SphereGeometry(0.14,8,6),B(0xffffff));e.position.set(2.4,1.6,z*0.6);raton.add(e);}
+ const co=new THREE.Mesh(new THREE.CylinderGeometry(0.12,0.05,3,6),M(0xc09080));co.rotation.z=Math.PI/2.4;co.position.set(-2.6,0.8,0);raton.add(co);}
+gc.add(raton);raton.position.set(0,0,60);
+const pie=new THREE.Group();{const p=sh(new THREE.Mesh(new THREE.CylinderGeometry(7,8,10,12),M(0x7a8a6a,0.85)));p.position.y=5;pie.add(p);for(const a of[-0.5,0,0.5]){const d=sh(new THREE.Mesh(new THREE.ConeGeometry(1.6,5,8),M(0x3a3a30)));d.rotation.z=-Math.PI/2;d.position.set(8,2,Math.sin(a)*6);pie.add(d);}}gc.add(pie);
+const luna=new THREE.PointLight(0x9fb8ff,0,400);gc.add(luna);
+// DADOS
+const gd=grupo('dados',0,-3000,0);
+{const s=new THREE.Mesh(new THREE.PlaneGeometry(400,400),M(0x1d4a2e,0.9));s.rotation.x=-Math.PI/2;s.receiveShadow=true;gd.add(s);
+ const cv=document.createElement('canvas');cv.width=cv.height=128;const k=cv.getContext('2d');
+ const caras=[1,2,3,4,5,6].map(n=>{k.fillStyle='#fff';k.fillRect(0,0,128,128);k.fillStyle='#111';const P={1:[[64,64]],2:[[34,34],[94,94]],3:[[30,30],[64,64],[98,98]],4:[[34,34],[94,34],[34,94],[94,94]],5:[[30,30],[98,30],[64,64],[30,98],[98,98]],6:[[34,28],[94,28],[34,64],[94,64],[34,100],[94,100]]}[n];P.forEach(p=>{k.beginPath();k.arc(p[0],p[1],11,0,7);k.fill();});const t=new THREE.CanvasTexture(cv);t.needsUpdate=true;const c2=document.createElement('canvas');c2.width=c2.height=128;c2.getContext('2d').drawImage(cv,0,0);const t2=new THREE.CanvasTexture(c2);t2.colorSpace=THREE.SRGBColorSpace;return new THREE.MeshStandardMaterial({map:t2,roughness:0.4});});
+ for(let i=0;i<2;i++){const d=sh(new THREE.Mesh(new THREE.BoxGeometry(8,8,8),caras));gd.add(d);gd.userData['d'+i]=d;}
+ const L=new THREE.SpotLight(0xffffff,9000,300,0.6,0.5);L.position.set(0,120,40);L.castShadow=true;gd.add(L);L.target.position.set(0,0,0);gd.add(L.target);}
+// DINOSAUROIDE (figura erguida especulativa) junto a un Stenonychosaurus
+const gr=grupo('dinosauroide',0,0,600);
+{const s=new THREE.Mesh(new THREE.CylinderGeometry(30,32,3,48),M(0x2a2e36,0.4,0.5));s.position.y=1.5;s.receiveShadow=true;gr.add(s);
+ const piel=M(0x6e8a5e,0.6);const f=new THREE.Group();gr.add(f);gr.userData.fig=f;f.position.set(-10,3,0);
+ const tor=sh(new THREE.Mesh(new THREE.CapsuleGeometry(3.2,8,8,16),piel));tor.position.y=17;f.add(tor);const ca=sh(new THREE.Mesh(new THREE.SphereGeometry(3.3,24,16),piel));ca.scale.set(1,1.1,1.05);ca.position.y=26.5;f.add(ca);
+ for(const z of[-1.3,1.3]){const o=new THREE.Mesh(new THREE.SphereGeometry(1.05,14,10),B(0xffd400));o.position.set(2.6,27,z);f.add(o);const p=new THREE.Mesh(new THREE.BoxGeometry(0.2,0.9,0.3),B(0x000000));p.position.set(3.55,27,z);f.add(p);}
+ const ho=sh(new THREE.Mesh(new THREE.SphereGeometry(1.6,12,10),piel));ho.scale.set(1.3,0.7,1);ho.position.set(3,24.5,0);f.add(ho);
+ for(const z of[-4,4]){const b=sh(new THREE.Mesh(new THREE.CapsuleGeometry(0.9,8,6,10),piel));b.position.set(0.5,15.5,z);b.rotation.x=z>0?-0.12:0.12;f.add(b);
+  const p=sh(new THREE.Mesh(new THREE.CapsuleGeometry(1.2,9,6,10),piel));p.position.set(0,5.5,z*0.45);f.add(p);}
+ const st=teropodo(0x8a6a4a);st.scale.setScalar(0.45);st.position.set(12,3,0);gr.add(st);gr.userData.st=st;
+ const L=new THREE.SpotLight(0xfff0d0,12000,200,0.5,0.6);L.position.set(30,70,50);L.castShadow=true;gr.add(L);L.target.position.set(0,15,0);gr.add(L.target);}
+function solo(n){for(const k in G)G[k].visible=(k===n||(Array.isArray(n)&&n.includes(k)));est.visible=false;}
+function reset(){S.background=new THREE.Color(0xe9dcc6);S.fog=null;hemi.intensity=0.9;sol.intensity=2.4;sol.position.set(80,160,120);sol.target.position.set(0,0,0);luna.intensity=0;cam.up.set(0,1,0);}
+window.renderAt=function(t){reset();const E=window.ESCENA||'paloma',tt=Math.max(0,t-(window.TACC||0)),D=window.DUR||10,u=t/D;
+ const corte=Math.floor(t/6)%3,lt=(t%6)/6;   // cambio de encuadre cada 6 s
+ if(E==='paloma'){solo('ventana');sol.position.set(60,80,90);
+  const pk=Math.max(0,Math.sin(t*3));pal.userData.cabeza.position.y=7.8-pk*1.6;pal.userData.cabeza.position.x=4.3+pk*0.6;pal.rotation.y=Math.sin(t*0.4)*0.25;
+  sombraDino.children.forEach(m=>m.material.opacity=0.55*sm((tt-0.5)/1.5));
+  if(corte===0){cam.position.set(lp(-6,-2,lt),12,lp(40,34,lt));cam.lookAt(0,10,0);}else if(corte===1){cam.position.set(14,9,16);cam.lookAt(-1,7,0);}else{cam.position.set(lp(-30,-24,lt),20,28);cam.lookAt(0,14,-4);}}
+ else if(E==='arbol'){solo('arbol');S.background=new THREE.Color(0x1a1e26);hemi.intensity=0.6;sol.position.set(500,200,150);sol.target.position.set(400,20,0);
+  const k=sm(tt/3);ramas.forEach((m,i)=>{const f=i===0?sm(tt/1.2):sm((tt-1)/2);m.geometry.setDrawRange(0,Math.floor(m.userData.n*f/6)*6);if(!m.userData.vivo&&tt>4.5)m.material.color.setHex(0x55504a);});
+  ga.userData.pal.visible=tt>3.2;ga.userData.pal.rotation.y=t*0.5;const a=t*0.12;cam.position.set(400+Math.sin(a)*115,36+corte*6,Math.cos(a)*115);cam.lookAt(404,32,0);}
+ else if(E==='asteroide'||E==='invierno'||E==='tierra_hoy'){solo('tierra');est.visible=true;S.background=new THREE.Color(0x02030a);hemi.intensity=0.25;sol.position.set(-600,3200,500);sol.target.position.set(0,3000,0);
+  const k=E==='asteroide'?tt:99;const fall=sm(k/2.2);const dir=CX.clone().normalize();ast.visible=k<2.2;estela.visible=k<2.2;const p0=CX.clone().add(new THREE.Vector3(-260,180,120)),p=p0.clone().lerp(CX,fall*fall);ast.position.copy(p);
+  estela.position.copy(p.clone().add(p0.clone().sub(CX).normalize().multiplyScalar(30)));estela.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),p0.clone().sub(CX).normalize());
+  const f=k-2.2;flash.visible=f>0&&f<1.5;flash.scale.setScalar(2+f*30);flash.material.opacity=0.9*(1-f/1.5);onda.visible=f>0&&E==='asteroide';onda.scale.setScalar(1+Math.max(0,f)*40);onda.material.opacity=0.8*Math.max(0,1-f/5);
+  const dk=E==='invierno'?sm(tt/4):(E==='asteroide'?sm((f-3)/6):0);polvo.material.opacity=0.75*dk;plancton.forEach((d,i)=>{d.visible=E==='invierno';d.material.color.setHex(i/plancton.length<sm((tt-3)/5)?0x6a6a6a:0x5cff7a);});
+  hemi.intensity=0.25*(1-dk*0.6);
+  const foc=E==='tierra_hoy'?ll(20,-40,RT*3.4):ll(25,-80,RT*lp(3.6,2.6,sm(u)));cam.position.copy(foc).add(gt.position);cam.lookAt(gt.position);}
+ else if(E==='estratos'){solo('estratos');S.background=new THREE.Color(0x231c16);hemi.intensity=0.6;sol.position.set(-300,120,140);sol.target.position.set(-400,10,0);
+  const ir=gs.userData.ir;ir.material.emissive=new THREE.Color(0x6fa8ff);ir.material.emissiveIntensity=0.6*sm((tt-1)/1)*(0.7+0.3*Math.sin(t*4));gs.userData.lupa.position.x=lp(-25,8,sm(tt/3));
+  if(corte===0){cam.position.set(-400+lp(-30,-20,lt),25,70);cam.lookAt(-400,ir.position.y,0);}else if(corte===1){cam.position.set(-392,ir.position.y+3,32);cam.lookAt(-400,ir.position.y,10);}else{cam.position.set(-360,40,60);cam.lookAt(-400,ir.position.y-2,0);}}
+ else if(E==='cretacico'||E==='raton'||E==='mundo_sin'){solo('cretacico');S.background=new THREE.Color(0xd9e6ef);S.fog=new THREE.Fog(0xd9e6ef,120,700);sol.position.set(120,200,-450);sol.target.position.set(0,0,-600);
+  sau.position.x=-40+t*1.2;sau.children[2].rotation.y=0;ter.position.x=40-t*2;ter.rotation.y=Math.PI+Math.sin(t)*0.05;ptero.position.set(-80+t*12,60+Math.sin(t*2)*4,-660);ptero.children.forEach((c,i)=>{if(i)c.rotation.x=Math.sin(t*6)*0.4*(i===1?1:-1);});
+  raton.visible=E==='raton';pie.visible=E==='raton';
+  if(E==='raton'){S.background=new THREE.Color(0x0b1020);S.fog=new THREE.Fog(0x0b1020,40,300);hemi.intensity=0.12;sol.intensity=0.15;luna.intensity=2500;luna.position.set(20,40,90);hemi.intensity=0.25;
+   const k=sm((tt-1)/1.2);pie.position.set(lp(-30,-6,k),lp(40,0,k),60);raton.rotation.y=tt>2?Math.PI*0.9:0;raton.position.set(tt>2.2?lp(0,14,sm((tt-2.2)/1)):0,0,60);
+   cam.position.set(16,4,-514);cam.lookAt(0,4,-540);}
+  else{const z0=-600;if(corte===0){cam.position.set(lp(80,60,lt),20,z0+110);cam.lookAt(0,24,z0-60);}else if(corte===1){cam.position.set(60,14,z0+40);cam.lookAt(30,16,z0+10);}else{cam.position.set(-20,60,z0+150);cam.lookAt(-60,30,z0-80);}}}
+ else if(E==='dados'){solo('dados');S.background=new THREE.Color(0x0e1410);hemi.intensity=0.3;sol.intensity=0.4;
+  for(let i=0;i<2;i++){const d=gd.userData['d'+i];const k=sm((tt)/1.6);d.position.set(lp(-40+i*10,-6+i*14,k),4+Math.abs(Math.sin(k*Math.PI*2.5))*20*(1-k),lp(30,0-i*4,k));d.rotation.set((1-k)*14+i,(1-k)*10,(1-k)*8+i*2);}
+  cam.position.set(lp(30,24,u),-3000+50,lp(60,48,u));cam.lookAt(0,-3000+4,0);}
+ else if(E==='dinosauroide'){solo('dinosauroide');S.background=new THREE.Color(0x0d0f14);hemi.intensity=0.25;sol.intensity=0.3;
+  const f=gr.userData.fig,st=gr.userData.st;const k=sm((tt)/2);f.scale.setScalar(Math.max(0.001,k));st.position.x=lp(0,12,k);f.rotation.y=Math.sin(t*0.3)*0.3;
+  if(corte===0){cam.position.set(lp(50,40,lt),24,600+60);cam.lookAt(0,16,600);}else if(corte===1){cam.position.set(12,27,600+20);cam.lookAt(-8,26,600);}else{cam.position.set(-50,14,600+40);cam.lookAt(0,14,600);}}
+ R.render(S,cam);return true;};
+</script></body></html>
