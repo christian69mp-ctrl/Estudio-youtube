@@ -64,3 +64,4 @@ Fuente: [HECHO] YouTube Data API, búsqueda por vistas de true crime en español
 - Sello de serie «LA ESPAÑA MALDITA».
 - Herramienta: `ESTUDIO/herramientas/video/montaje/miniatura_hp3.py`.
 - **Límite:** [HIPÓTESIS] el patrón se apoya sobre todo en caras, y nosotros no podemos usarlas. Se mide con «Probar y comparar» y se anota en APRENDIZAJES.md a los 7 días.
+- Complemento (Muse, 23/12): `ESTUDIO/REFERENCIAS/miniaturas_que_convierten_2026-12-23.md` (de 0,5 a 22 M de vistas). El formato que más vistas acumula es el de «captado por cámara»: escena oscura y realista, CÍRCULO ROJO alrededor de algo pequeño y una pregunta corta («¿QUIÉN…?»). Encaja con HP porque sustituye a la cara. Las miniaturas de Fago y El Arropiero del 23/12 ya llevan círculo y escena oscura. En las siguientes, una de las tres será siempre en formato pregunta.
