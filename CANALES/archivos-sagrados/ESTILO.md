@@ -71,3 +71,10 @@ Miniaturas limpias y legibles en móvil; título y miniatura complementarios; sh
   - «Salva | Spanish Documentary Narrator» (Gt1GM8o1xgB1WOksdTeT): registro grave y pausado. El inconveniente es que se anuncia para historia y aviación, y podría acercarse a Jager Aviación.
   - «Spanish Narrator – Warm, Mature & Trustworthy» (dabBScGPxrhZRE621vIm): cálida, de documental generalista.
 - Coste orientativo (referencia de Código Mafia, eleven_v4): ~0,94 créditos por carácter → Burgos (~9.500 caracteres) ≈ 9.000 créditos.
+
+## Miniaturas que convierten (D-ESTUDIO-044/045, 23/12/2026)
+Patrón de las miniaturas de misterio bíblico y reliquias más vistas en castellano en 12 meses (0,5-22 M; detalle en ESTUDIO/REFERENCIAS/miniaturas_que_convierten_2026-12-23.md):
+- Estilo «captado por cámara»: escena oscura y contrastada, el objeto ENORME con luz divina o dramática y un CÍRCULO ROJO grueso alrededor del detalle clave.
+- Como mucho 2-3 palabras o una pregunta provocadora en MAYÚSCULAS («¿FALSA?», «¿ES EL ARCA?»). Que complete el título, no que lo repita.
+- Se permite el cebo (hueco de curiosidad, cifra de choque, exageración emocional) solo si el vídeo lo paga, y antes del 0:30. Las leyendas, como leyendas.
+- En el canal: el objeto en el templo 3D (rotulado «RECREACIÓN 3D») o la foto real del objeto, con crédito. 3 miniaturas por largo, y 2 van al A/B con el título.
