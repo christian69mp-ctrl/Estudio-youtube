@@ -26,8 +26,14 @@
   "grupos": [
    {
     "t": 1.0,
+    "quedan": 22,
+    "dura": 4.0
+   },
+   {
+    "t": 7.0,
+    "desde": 22,
     "quedan": 8,
-    "dura": 10.0
+    "dura": 3.0
    }
   ]
  },

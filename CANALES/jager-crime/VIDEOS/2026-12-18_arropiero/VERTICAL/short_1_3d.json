@@ -230,7 +230,7 @@
    "hasta": 37.6,
    "lineas": [
     [
-     "48 MUERTES",
+     "DICE: 48",
      "h"
     ],
     [
@@ -275,14 +275,30 @@
   },
   {
    "desde": 43.0,
-   "hasta": 48.8,
+   "hasta": 46.0,
    "lineas": [
     [
-     "LA CIFRA",
+     "48",
      "h"
     ],
     [
-     "SE ENCOGE",
+     "CONFESADAS",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 46.1,
+   "hasta": 48.8,
+   "lineas": [
+    [
+     "22",
+     "h"
+    ],
+    [
+     "INVESTIGADAS",
      "r"
     ]
    ],
