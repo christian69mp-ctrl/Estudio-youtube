@@ -350,3 +350,4 @@
   - Prioridad para rehacer: por fecha de publicación. Lo ya publicado no se toca; lo ya programado en Studio lo decide Christian.
 - Límites: veracidad, sin caras ni logos reales y separación de contenidos entre canales. Sin créditos de pago salvo que Christian lo apruebe.
 - Amplía: D-ESTUDIO-042, 043 y 046.
+- Ampliación de D-ESTUDIO-047 (23/12, 22:55), a partir del hallazgo de Código Mafia: el banco que quede (≤25 %) se revisa fotograma a fotograma antes de entregar. Lugar, país, época, uniformes y cuerpos policiales tienen que ser los del caso. Si no se puede identificar, se veta y pasa a 3D propio. Ejemplos detectados: un coche patrulla extranjero, la bahía de Tokio presentada como Valencia y la Policía Municipal en una detención de la Nacional.
