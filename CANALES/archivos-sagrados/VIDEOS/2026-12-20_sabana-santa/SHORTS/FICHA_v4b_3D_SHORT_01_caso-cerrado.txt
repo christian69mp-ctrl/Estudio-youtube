@@ -1,0 +1,30 @@
+FICHA v4b_3D · SHORT SÁBANA 01 · ¿CASO CERRADO? (sábado 26-12-2026, 19:15) · USAR ESTE (sustituye a la v4_3D y a los MP4 anteriores)
+Preparada por Claude (chat Archivos Sagrados) el 23/12/2026 (D-ESTUDIO-047). Hora, etiquetas y vídeo relacionado: los de FICHA_SHORT_01_caso-cerrado.
+
+ARCHIVO
+- sabana_short_01_caso-cerrado_3D_v2.mp4 · 9:16, 1080x1920 · 33,3 s · 17 MB · voz y música del largo v3, con la frase «de medio mundo» QUITADA (corte con fundido; la voz dice «…y de personas.»). Verificado transcribiendo el audio.
+- Audio: -14,1 LUFS, pico -3,8 dBFS.
+- Descarga directa, válida hasta el 30/12/2026 (uploadId 1c4b8fd0-8047-4d59-80f0-ae86b3324dea):
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/1c4b8fd0-8047-4d59-80f0-ae86b3324dea.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798666948&Signature=RIkYsTBuXAbpGGSv3lBo7eB376c%2B8wRKMUZiOU2eyHWPuRj2lNLSSrSiNYpws%2FM3Le9ATwl8gC%2BvX54q68iRxzfKMSKly%2BrALZerjPTcAVXX8s%2B9nFvC3Bxwpu2LMX%2BXXI9zOK%2BbS1H0VMTHgALlgubA1XKAB0%2B1tWoKyEdgIOLv7c%2BJqZ9Xj6JSu0Sd9cHLGCAyqjNVnK5rc8TWUzMhHgyXh%2F4i57WoYOHgzIOWuecM71b1TuzVm7AzEzpXUa7xclctG%2F3S6Gt4%2FcSqIOXS6j%2BvpYE9jg92iXd5fWwsDrgpHb1Wq4iNTdowv5h2cGm8WvXtWQyarIaZ2O4a9bamKA%3D%3D
+- Portada: portada_sabana_short_01_caso-cerrado_3D.jpg (fotograma del segundo 2, con el gancho).
+
+D-047
+- Escena 3D propia: 100 %. Banco: 0 %. Lienzo recreado y colgado en vertical en el templo, con cámara 3D real y profundidad de campo.
+- 9 planos, uno cada 3,8 s, cortados en la frase, sin repetir movimiento.
+- Auditoría a 5 fps: ningún plano quieto.
+- Acabado: LUT, grano y desenfoque de movimiento.
+- Novedad 3D: el lienzo colgado en vertical, compuesto para 9:16.
+- Rótulo fijo: «RECREACIÓN 3D · no es la Sábana real».
+
+TÍTULO (el mismo; el largo usa ahora «SÁBANA SANTA: el carbono 14 dijo Edad Media…»)
+La SÁBANA SANTA es medieval… ¿caso cerrado? #shorts
+
+DESCRIPCIÓN (copiar exacta · cambia «de medio mundo», porque la fuente publicada no lo dice tal cual)
+En 1988, tres laboratorios dataron la Sábana Santa de Turín con carbono 14: entre 1260 y 1390. En 2026, un estudio leyó el ADN atrapado en sus fibras y encontró rastros de plantas, animales y personas de linajes distintos. ¿Qué es realmente este lienzo? El vídeo completo, en el canal.
+Fuentes: Nature 337 (1989), resumen: https://phys.org/news/2019-07-shroud-turin.html · Scientific Reports (2026): https://www.nature.com/articles/s41598-026-60684-7 · PubMed: https://pubmed.ncbi.nlm.nih.gov/42426126/
+La voz está generada con IA. El lienzo y el templo son una recreación 3D ilustrativa, no el lienzo real.
+#SábanaSanta #Turín #misterio
+
+- Voz corregida (orden de Muse, 23/12): ya no dice «medio mundo».
+- Si la versión 3D no llegara a tiempo, sale la anterior a su hora; no se deja hueco (D-047).
+CONTENIDO ALTERADO O SINTÉTICO: SÍ (voz IA y recreación 3D) · AUDIENCIA: no es para niños · IDIOMA: español (España)

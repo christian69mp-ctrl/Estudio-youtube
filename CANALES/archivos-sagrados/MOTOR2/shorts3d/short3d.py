@@ -32,17 +32,19 @@ while DUR - t > 5.2:
     cuts.append(round(t * 30) / 30)
 cuts.append(DUR)
 
+LIFT = C.get('lift', 0.0)
 def orb(ang, r, h):
-    a = math.radians(ang); return [fx + r * math.sin(a), h, fz + r * math.cos(a)]
-def P(dx, dy, dz): return [fx + dx * s, fy + dy * s, fz + dz * s]
+    a = math.radians(ang); return [fx + r * math.sin(a), h + LIFT, fz + r * math.cos(a)]
+def P(dx, dy, dz): return [fx + dx * s, fy + dy * s + LIFT, fz + dz * s]
+def T(dx, dy, dz): return [fx + dx * s, fy + dy * s, fz + dz * s]
 MOV = {
  'push':   lambda: ([P(0.25, 0.5, -2.4), P(0.05, 0.15, -0.95)], [F, F]),
  'orbitL': lambda: ([orb(200, 1.3 * s, fy + 0.35 * s), orb(245, 1.25 * s, fy + 0.3 * s)], [F, F]),
  'macro':  lambda: ([P(-0.38, 0.12, -0.6), P(0.38, 0.1, -0.55)], [F, F]),
  'crane':  lambda: ([P(0.05, 2.0, -0.45), P(0.35, 0.28, -1.35)], [F, F]),
- 'low':    lambda: ([P(-1.0, -0.22, -1.15), P(1.0, -0.18, -1.1)], [P(0, 0.12, 0), P(0, 0.12, 0)]),
+ 'low':    lambda: ([P(-1.0, -0.22, -1.15), P(1.0, -0.18, -1.1)], [T(0, 0.12, 0), T(0, 0.12, 0)]),
  'orbitR': lambda: ([orb(160, 1.3 * s, fy + 0.4 * s), orb(115, 1.3 * s, fy + 0.3 * s)], [F, F]),
- 'reveal': lambda: ([[0.4, 2.4, -7.5], P(0.1, 0.45, -2.0)], [P(0, 0.2, 0), F]),
+ 'reveal': lambda: ([[0.4, 2.4, -7.5], P(0.1, 0.45, -2.0)], [T(0, 0.2, 0), F]),
  'back':   lambda: ([orb(20, 1.5 * s, fy + 0.5 * s), orb(60, 1.4 * s, fy + 0.35 * s)], [F, F]),
 }
 ORDER = C.get('order', ['orbitL', 'macro', 'crane', 'low', 'orbitR', 'reveal', 'back', 'macro', 'orbitL', 'crane'])

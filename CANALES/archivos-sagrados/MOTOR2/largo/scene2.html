@@ -112,6 +112,35 @@ if(OBJ.type==='book'){
   const A=mk(0.2-0.255,Math.PI),B=mk(0.2+0.255,0);
   window.ANIM=(t)=>{for(const [h,r,s] of [A,B]){h.rotation.z=-t*0.35;r.rotation.z=t*0.12;const a=-t*0.35+1.571;s.position.x=0.36*Math.cos(a);s.position.y=0.36*Math.sin(a)}};
   FOCUS=[0,1.95,0.2];
+ } else if(OBJ.type==='automaton'){
+  // autómata de madera (recreación estilizada, sin rasgos reales) en un nicho con esfera
+  alt.visible=false;runner.visible=false;
+  const wood=new THREE.MeshStandardMaterial({color:0x7a4a28,roughness:0.6});const paint=new THREE.MeshStandardMaterial({color:0x9a2a1c,roughness:0.55});const gold=new THREE.MeshStandardMaterial({color:0xd0a040,roughness:0.3,metalness:1});
+  const niche=new THREE.Mesh(new THREE.BoxGeometry(1.6,3.2,0.5),new THREE.MeshStandardMaterial({map:stone,color:0x9a8c78,roughness:0.9}));niche.position.set(0,1.6,0.45);niche.receiveShadow=true;scene.add(niche);
+  const g=new THREE.Group();
+  const torso=new THREE.Mesh(new THREE.CylinderGeometry(0.2,0.3,0.55,24),paint);torso.position.y=0;
+  const arm=new THREE.Mesh(new THREE.CylinderGeometry(0.045,0.05,0.42,12),paint);arm.position.set(0.27,0.02,-0.05);arm.rotation.z=0.5;
+  const head=new THREE.Mesh(new THREE.SphereGeometry(0.16,32,24,0,Math.PI*2,0,Math.PI*0.62),wood);head.position.y=0.44;
+  const jawP=new THREE.Group();jawP.position.set(0,0.4,0.02);const jaw=new THREE.Mesh(new THREE.SphereGeometry(0.15,32,16,0,Math.PI*2,Math.PI*0.62,Math.PI*0.3),wood);jaw.position.set(0,0.04,-0.02);jawP.add(jaw);
+  const mouth=new THREE.Mesh(new THREE.CircleGeometry(0.07,24),new THREE.MeshStandardMaterial({color:0x120806,roughness:1}));mouth.position.set(0,0.4,-0.13);mouth.rotation.y=Math.PI;
+  const eyeM=new THREE.MeshStandardMaterial({color:0xf0e6d0,roughness:0.4});const e1=new THREE.Mesh(new THREE.SphereGeometry(0.022,12,10),eyeM),e2=e1.clone();e1.position.set(-0.055,0.5,-0.14);e2.position.set(0.055,0.5,-0.14);
+  const hat=new THREE.Mesh(new THREE.CylinderGeometry(0.1,0.17,0.2,24),new THREE.MeshStandardMaterial({color:0x1a1410,roughness:0.7}));hat.position.y=0.66;
+  const brim=new THREE.Mesh(new THREE.CylinderGeometry(0.24,0.24,0.02,32),hat.material);brim.position.y=0.57;
+  g.add(torso,arm,head,jawP,mouth,e1,e2,hat,brim);g.position.set(0,1.25,0.12);scene.add(g);
+  for(const m of [torso,arm,head,jaw,hat,brim])m.castShadow=true;
+  const dial=new THREE.Mesh(new THREE.TorusGeometry(0.42,0.03,10,64),gold);dial.position.set(0,2.55,0.18);scene.add(dial);
+  const hand=new THREE.Mesh(new THREE.BoxGeometry(0.025,0.36,0.01),gold);hand.geometry.translate(0,0.16,0);hand.position.set(0,2.55,0.17);scene.add(hand);
+  window.ANIM=(t)=>{const c=(t%2.2)/2.2;const o=c<0.35?Math.sin(c/0.35*Math.PI):0;jawP.rotation.x=-0.55*o;mouth.scale.set(1,0.3+1.6*o,1);hand.rotation.z=-t*0.4;g.rotation.y=0.08*Math.sin(t*0.7)};
+  FOCUS=[0,1.65,0.12];
+ } else if(OBJ.type==='beam'){
+  // fragmento de viga de madera carbonizada, de pie sobre una peana (recreación)
+  const wt=canvasTex(512,1024,(g,w,h)=>{g.fillStyle='#3a2414';g.fillRect(0,0,w,h);for(let i=0;i<140;i++){const x=rnd()*w;g.strokeStyle=`rgba(${20+rnd()*60},${12+rnd()*30},${6+rnd()*14},0.55)`;g.lineWidth=1+rnd()*4;g.beginPath();g.moveTo(x,0);for(let y=0;y<=h;y+=32)g.lineTo(x+8*Math.sin(y*0.02+i),y);g.stroke()}
+   const cg=g.createLinearGradient(0,0,0,h);cg.addColorStop(0,'rgba(5,3,2,0.85)');cg.addColorStop(0.25,'rgba(5,3,2,0)');cg.addColorStop(0.8,'rgba(5,3,2,0)');cg.addColorStop(1,'rgba(5,3,2,0.8)');g.fillStyle=cg;g.fillRect(0,0,w,h);
+   g.strokeStyle='#050302';g.lineCap='round';for(const [x0,y0,len] of [[150,180,420],[300,420,380],[230,650,300]]){g.lineWidth=12;g.beginPath();let x=x0,y=y0;g.moveTo(x,y);for(let k=0;k<12;k++){x+=(rnd()-0.5)*26;y+=len/12;g.lineTo(x,y)}g.stroke()}});
+  const bg=new THREE.BoxGeometry(0.3,0.95,0.24,10,40,10);const p=bg.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),z=p.getZ(i);const n=0.012*Math.sin(y*23+x*9)+0.008*Math.sin(z*31+y*7);p.setXYZ(i,x*(1+n*1.4),y+(Math.abs(y)>0.46?0.03*Math.sin(x*40+z*30):0),z*(1+n*1.4))}bg.computeVertexNormals();
+  const beam=new THREE.Mesh(bg,new THREE.MeshStandardMaterial({map:wt,roughness:0.95,color:0xe0b890}));beam.position.set(0,1.56,0.2);beam.rotation.y=0.35;beam.castShadow=true;scene.add(beam);
+  const base=new THREE.Mesh(new THREE.BoxGeometry(0.46,0.06,0.4),objMat(0x141010,0.4,0.3));base.position.set(0,1.06,0.2);base.castShadow=base.receiveShadow=true;scene.add(base);
+  FOCUS=[0,1.56,0.2];
  } else { // panel: imagen enmarcada en un atril
   const t=tex(OBJ.tex);const w=OBJ.w||1.0,h=OBJ.h||0.7;
   const fr=new THREE.Mesh(new THREE.BoxGeometry(w+0.08,h+0.08,0.04),objMat(0x3a2410,0.5,0.2));const pic=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshStandardMaterial({map:t,roughness:0.85}));pic.position.z=0.021;window.PIC=pic;const pic2=new THREE.Mesh(new THREE.PlaneGeometry(w,h),pic.material);pic2.position.z=-0.021;pic2.rotation.y=Math.PI;

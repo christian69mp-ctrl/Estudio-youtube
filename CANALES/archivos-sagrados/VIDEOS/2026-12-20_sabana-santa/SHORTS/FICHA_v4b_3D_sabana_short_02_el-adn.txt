@@ -1,0 +1,32 @@
+FICHA v4b_3D · sabana_short_02_el-adn (domingo 27-12-2026, 13:00) · USAR ESTE (sustituye a la v4_3D y a los MP4 anteriores)
+Preparada por Claude (chat Archivos Sagrados) el 23/12/2026 (D-ESTUDIO-047). Título, descripción, hora, etiquetas y vídeo relacionado: los de FICHA_SHORT_02_el-adn, salvo lo que se indica abajo.
+
+ARCHIVO
+- sabana_short_02_el-adn_3D_v2.mp4 · 9:16, 1080x1920 · 30,9 s · 16 MB · voz y música del largo v3. QUITADA la frase «…y del subcontinente indio» (corte con fundido; la voz dice «…de Oriente Próximo, de Europa.»). Verificado transcribiendo el audio.
+- Audio: -14,1 LUFS, pico -4,0 dBFS.
+- Descarga directa, válida hasta el 30/12/2026 (uploadId 13863a7a-8355-4c1b-9a70-0865b358e68e):
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/13863a7a-8355-4c1b-9a70-0865b358e68e.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798666948&Signature=MlBiAiYn15dYvohfC1gaoHZcM2yAgCiepaXn54Gbuz3UCAJ0%2BQzecAgChqGMoVb1taPsV4audFh2MlzJPPm0dZJ2i5lERwhN4xAwCNXGijeq7c%2BMPunugs8qcFhYND0kZjss0m2j%2BDN0iaRx2XgruUVBAWIHi40CjuAC%2FJAlPSffdiZguAz7gY1uvLFdqoxSTM94Z7hISk%2FVKTtg52kdxtL5hPTVhpgDQ8U9wiLNhFriXVzeyWJ0t%2FziAHWjnxdY4Z5GU4LLtlhs%2FFG%2FvWJhpwKeGOFzgJwcbZPjTwi0lN9bbYHWXOpL6Nqw8%2BSQZsdeVdxnqJ7f9tyHL9fa%2BFQ%2FQQ%3D%3D
+- Portada: portada_sabana_short_02_el-adn_3D.jpg (fotograma del segundo 2, con el gancho).
+
+D-047
+- Escena 3D propia: 100 %. Banco: 0 %. Lienzo recreado colgado en vertical en el templo, con cámara 3D real y profundidad de campo.
+- 9 planos, uno cada 3.6 s de media, cortados en la frase. Nunca el mismo movimiento dos veces seguidas (push, macro, orbitR, low, crane, back, orbitL, reveal).
+- Auditoría a 5 fps: plano quieto más largo 0.0 s.
+- Acabado: LUT dorada, grano y desenfoque de movimiento. Subtítulo de una palabra cada vez.
+- Novedad 3D: mismo lienzo vertical que el Short 01, pero con un orden de cámara distinto que arranca en macro sobre las fibras.
+- Rótulo fijo: «RECREACIÓN 3D · no es la Sábana real».
+
+CAMBIOS EN LA DESCRIPCIÓN
+- Donde diga «imágenes de recurso», poner: «Escenas: recreación 3D ilustrativa, no el objeto real.»
+- Contenido alterado o sintético: SÍ (voz IA y recreación 3D).
+
+TÍTULO NUEVO (copiar exacto · el anterior decía «salió medio mundo», y eso no es literal de la fuente)
+Leyeron el ADN de la SÁBANA SANTA… ¿y qué salió? #shorts
+
+DESCRIPCIÓN NUEVA (copiar exacta)
+En 2026, un equipo de genetistas italianos analizó el ADN de las muestras de la Sábana Santa tomadas en 1978: plantas, animales y personas de linajes distintos. El resumen publicado en Scientific Reports nombra linajes comunes en Eurasia occidental y presentes en Oriente Próximo. ¿Dice eso de dónde viene la tela? No necesariamente, y los propios autores lo explican. El vídeo completo, en el canal.
+Fuentes: artículo publicado, Scientific Reports (2026): https://www.nature.com/articles/s41598-026-60684-7 · PubMed: https://pubmed.ncbi.nlm.nih.gov/42426126/ · estudio preliminar, bioRxiv (2026): https://www.biorxiv.org/content/10.64898/2026.03.19.712852v1
+La voz está generada con IA. El lienzo y el templo son una recreación 3D ilustrativa, no el lienzo real.
+#SábanaSanta #ADN #misterio
+
+NOTA (orden de Muse, 23/12): lo de la India solo se puede decir atribuido al estudio preliminar. Como la voz no se puede regenerar, se ha quitado del Short. Si la versión 3D no llegara a tiempo, sale la anterior a su hora, pero con el título y la descripción nuevos.
