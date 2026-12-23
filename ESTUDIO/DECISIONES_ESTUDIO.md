@@ -326,3 +326,27 @@
   2. En las v2 de piezas ya programadas, se sustituyen por 3D o grafismo los planos de banco que no correspondan, y se baja el banco todo lo que permita el tiempo de render antes de su fecha. Si no da tiempo, se quitan al menos los planos erróneos.
   3. Cada ficha indica el % de banco y que se ha revisado el país y la época de cada plano.
 - Amplía: D-ESTUDIO-042 y 043.
+
+## D-ESTUDIO-047 · 23/12/2026 · MOTOR 3D obligatorio en todo; el montaje antiguo queda prohibido
+- Qué: Christian (23/12, 21:00): «Se está haciendo todo en el motor 3D, asegúrate de eso, de innovar con lo máximo que puedas hacer; nuevo motor 3D obligatorio, nada del antiguo con efectos, se hace bien hecho».
+- Decisión:
+  - Toda pieza nueva o rehecha, en todos los canales y perfiles (largos, verticales, Shorts y reels), se monta con escenas 3D reales: cámara 3D con perspectiva, paralaje, profundidad de campo y luz.
+  - Queda PROHIBIDO lo antiguo: fotos o clips de banco con efectos encima (Ken Burns, zooms 2D, rótulos sobre stock) como base del vídeo.
+  - Estándar mínimo, medido en cada ficha:
+    1. ≥75 % del tiempo en escena 3D propia; banco ≤25 % y solo si es del lugar o la época exactos.
+    2. Cámara siempre viva; cambio de encuadre cada 3-6 s; ningún plano quieto de más de 4 s.
+    3. Acción sincronizada con la frase: lo que dice la voz pasa en pantalla en ese momento.
+    4. Variedad: no se repite el mismo tipo de escena dos veces seguidas.
+    5. Sonido diseñado (ambiente, golpes, transiciones) y música por bloques a −18/−22 dB bajo la voz.
+    6. Acabado: LUT, grano y desenfoque de movimiento; volumen a −14 LUFS y pico ≤ −1,5 dBTP.
+    7. Recreación rotulada y sin caras reales.
+  - Innovación obligatoria: cada chat incorpora en cada pieza al menos una técnica nueva respecto a su pieza anterior y la anota en la ficha («Novedad 3D: …»).
+  - Se comparte lo que funciona entre chats; es técnica, no contenido, así que no rompe la separación de canales:
+    - cámara 3D por capas con paralaje real (Stickman MOTOR3D);
+    - mundos 3D reutilizables con caché (CM);
+    - dioramas 3D (HP);
+    - escenas sincronizadas con la palabra (Explica);
+    - auditoría de planos quietos a 5 fps (Aviación).
+  - Prioridad para rehacer: por fecha de publicación. Lo ya publicado no se toca; lo ya programado en Studio lo decide Christian.
+- Límites: veracidad, sin caras ni logos reales y separación de contenidos entre canales. Sin créditos de pago salvo que Christian lo apruebe.
+- Amplía: D-ESTUDIO-042, 043 y 046.
