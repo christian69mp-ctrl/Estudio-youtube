@@ -1,0 +1,31 @@
+{
+ "montaje": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-20_si-los-dinosaurios-no-se-hubieran-extinguido/MONTAJE",
+ "mp4_largo": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-20_si-los-dinosaurios-no-se-hubieran-extinguido/MONTAJE/SALIDA/dinos_v2_1_MOTOR2_AUDIOOK.mp4",
+ "desde": 0.0,
+ "hasta": 37.0,
+ "salida": "dinos_s1_paloma_3D.mp4",
+ "gancho": [
+  [
+   "NO SE",
+   "coral"
+  ],
+  [
+   "EXTINGUIERON",
+   "coral"
+  ]
+ ],
+ "final": [
+  [
+   "LA HISTORIA COMPLETA",
+   "amarillo"
+  ],
+  [
+   "en el vídeo largo",
+   "blanco"
+  ],
+  [
+   "JAGER EXPLICA",
+   "blanco"
+  ]
+ ]
+}

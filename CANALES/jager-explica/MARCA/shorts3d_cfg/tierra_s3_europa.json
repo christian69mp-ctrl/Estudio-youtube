@@ -1,0 +1,31 @@
+{
+ "montaje": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-20_si-la-tierra-girara-al-reves/MONTAJE",
+ "mp4_largo": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-20_si-la-tierra-girara-al-reves/MONTAJE/SALIDA/tierra_v2_1_MOTOR2_AUDIOOK.mp4",
+ "desde": 195.31,
+ "hasta": 219.61,
+ "salida": "tierra_s3_europa_3D.mp4",
+ "gancho": [
+  [
+   "EUROPA",
+   "coral"
+  ],
+  [
+   "AL REVÉS",
+   "coral"
+  ]
+ ],
+ "final": [
+  [
+   "LA HISTORIA COMPLETA",
+   "amarillo"
+  ],
+  [
+   "en el vídeo largo",
+   "blanco"
+  ],
+  [
+   "JAGER EXPLICA",
+   "blanco"
+  ]
+ ]
+}
