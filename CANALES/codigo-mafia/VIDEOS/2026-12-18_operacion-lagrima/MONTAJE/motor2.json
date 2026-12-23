@@ -36,5 +36,26 @@
     3
    ]
   ]
+ },
+ "base": {
+  "zona": [
+   -1.2,
+   3.4,
+   38.6,
+   42.4
+  ],
+  "centro": [
+   0.9,
+   40.6
+  ],
+  "banco_max": 0.25,
+  "conservar": [
+   "No eran cebollas",
+   "Pero entre ellas, mezcladas",
+   "Un contenedor de cebollas",
+   "Imagínate el puerto de Barcelona",
+   "Desde ahí, en camión",
+   "Recapitulemos. Veinte toneladas"
+  ]
  }
 }

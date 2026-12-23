@@ -163,3 +163,55 @@ def render(spec, d, out, dur, fps=30):
     sp = os.path.join(d, 'spec.json'); json.dump(spec, open(sp, 'w'))
     subprocess.run(['node', os.path.join(AQUI, 'render3d.js'), sp, out, str(dur), str(fps)], check=True, cwd=AQUI)
     return out
+
+
+# ----------------------------------------------------------------- mesa de expedientes 3D (genérica: ningún texto real)
+def madera_png(ruta, w=2048, h=1280):
+    rng = np.random.default_rng(5)
+    y = np.linspace(0, 40, h)[:, None]; x = np.linspace(0, 6, w)[None, :]
+    n = rng.normal(0, 1, (h // 8, w // 8)).astype(np.float32)
+    n = np.asarray(Image.fromarray(np.uint8(np.clip(n * 30 + 128, 0, 255))).resize((w, h), Image.BICUBIC)).astype(np.float32) / 255
+    vetas = np.sin(y * 3 + x * 0.6 + n * 6) * 0.5 + 0.5
+    a = np.stack([26 + 22 * vetas, 17 + 13 * vetas, 11 + 7 * vetas], -1) + rng.normal(0, 3, (h, w, 1))
+    Image.fromarray(np.uint8(np.clip(a, 0, 255))).save(ruta)
+
+
+def papel_png(ruta, titulo, sello=None, seed=0):
+    w, h = 850, 1100; rng = random.Random(seed)
+    im = Image.new('RGBA', (w, h), (240, 236, 224, 255)); d = ImageDraw.Draw(im)
+    d.text((70, 80), titulo, font=_font(FK, 64), fill=(25, 25, 28))
+    d.line([(70, 170), (w - 70, 170)], fill=(30, 30, 34), width=4)
+    y = 220
+    while y < h - 120:
+        d.rounded_rectangle([70, y, 70 + rng.randint(380, w - 140), y + 16], radius=8, fill=(196, 190, 176)); y += 46
+    if sello:
+        S = Image.new('RGBA', (560, 150), (0, 0, 0, 0)); sd = ImageDraw.Draw(S)
+        sd.rounded_rectangle([6, 6, 554, 144], radius=16, outline=(200, 24, 30, 230), width=10)
+        sd.text((280, 75), sello, font=_font(FK, 62), fill=(200, 24, 30, 230), anchor='mm')
+        S = S.rotate(-12, expand=True); im.alpha_composite(S, (w - S.width - 40, h - S.height - 120))
+    im.save(ruta)
+
+
+def mesa3d(d, cam=(), hojas=(('EXPEDIENTE', 'RESERVADO'), ('SUMARIO', None), ('INFORME', 'CONFIDENCIAL'), ('ATESTADO', None), ('DILIGENCIAS', None))):
+    """Mesa con expedientes genéricos (sin texto real del caso), luz de flexo cálida y polvo en suspensión."""
+    os.makedirs(d, exist_ok=True)
+    madera_png(os.path.join(d, 'madera.png'))
+    objs = [dict(tipo='plano', img='madera.png', size=[260, 160], pos=[0, 0, 0], rot=[-math.pi / 2, 0, 0])]
+    rng = random.Random(3)
+    for k, (t, s) in enumerate(hojas):
+        papel_png(os.path.join(d, f'hoja_{k}.png'), t, s, seed=k)
+        x = -70 + k * 34 + rng.uniform(-6, 6); z = rng.uniform(-30, 30)
+        objs.append(dict(tipo='plano', img=f'hoja_{k}.png', size=[34, 44], pos=[x, 0.3 + k * 0.08, z], rot=[-math.pi / 2, 0, rng.uniform(-0.5, 0.5)], sombra=True))
+    objs.append(dict(tipo='polvo', caja=[200, 60, 120], n=700, tam=0.5, centro=[0, 5, 0]))
+    camk = [dict(t=t, pos=list(p), look=list(l), fov=34) for (t, p, l) in cam]
+    return dict(w=1920, h=1080, fondo='#070504', niebla=[100, 330], amb=0.12, luz=0.6, luz_pos=[-120, 160, 60],
+                luz2=dict(col=0xffc070, i=2600, pos=[20, 60, 10]), cam=camk, objetos=objs)
+
+
+def mapa_vuelo(d, zona, cam, escala=12.0):
+    """Mapa 3D SIN etiquetas (fondo neutro) con vuelo de cámara."""
+    spec, P = mapa3d(d, zona, puertos=(), rutas=(), cam=cam, escala=escala, polvo=True)
+    alto = max(k['pos'][1] for k in spec['cam'])
+    spec['niebla'] = [alto * 1.6, alto * 5]          # la niebla depende de la altura de la cámara (si no, todo negro)
+    spec['amb'] = 0.55
+    return spec

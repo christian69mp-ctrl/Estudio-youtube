@@ -134,6 +134,8 @@ def aplicar(L, esc, ev, vid):
         for e in list(ev):                                            # lo central de ese tramo se retira (lo tapa el tablero)
             if e['tipo'] in ('evidencias', 'flujo', 'lista', 'ficha', 'esquema') and 'en' in e and a - 0.1 <= t(e['en']) < b:
                 ev.remove(e)
+    if cfg.get('base'):
+        esc = _base3d(L, esc, vid, cfg)
     # las escenas originales que empiezan dentro de un tramo 3D se eliminan
     tramos = [(n['t'], nx['t']) for n, nx in zip(nuevos[::2], nuevos[1::2])]
     out = []
@@ -159,8 +161,78 @@ def unir_3d(mo):
     for p in mo.planos:
         if pl and str(p['img']).startswith('3d_') and p['img'] == pl[-1]['img']:
             pl[-1]['t1'] = p['t1']; continue
-        if str(p['img']).startswith('3d_'):
+        if str(p['img']).startswith('3d_m2_'):
             p['seed'] = 0; p['mov'] = 'in'
+        elif str(p['img']).startswith('3d_b_'):
+            p['mov'] = 'in'
         pl.append(p)
     mo.planos = pl
     return mo
+
+
+def _render_base(vid, cfg):
+    """Mundos 3D neutros (sin texto del caso) para sustituir planos de banco: mapa amplio, mapa de la zona, mesa de expedientes x2, tablero."""
+    import escenas3d as E3
+    out3 = os.path.join(vid, 'MONTAJE', '3d'); os.makedirs(out3, exist_ok=True)
+    zona = cfg['base'].get('zona', 'ESPAÑA'); cx, cy = cfg['base'].get('centro', (-3.7, 40.2))
+    D = 15.0; specs = {}
+    specs['3d_b_mapa_esp'] = lambda d: E3.mapa_vuelo(d, 'ESPAÑA', cam=[(0, (-6.5, 33.5, 330), (-3.5, 40.0)), (D, (-1.0, 34.5, 260), (-3.0, 40.0))], escala=10)
+    specs['3d_b_mapa_zona'] = lambda d: E3.mapa_vuelo(d, zona if isinstance(zona, str) else tuple(zona), cam=[(0, (cx - 0.6, cy - 1.3, 95), (cx, cy)), (D, (cx + 0.5, cy - 1.0, 70), (cx, cy))], escala=14)
+    specs['3d_b_mesa_a'] = lambda d: E3.mesa3d(d, cam=[(0, (-80, 55, 70), (-30, 0, 0)), (D, (40, 40, 60), (10, 0, -5))])
+    specs['3d_b_mesa_b'] = lambda d: E3.mesa3d(d, cam=[(0, (60, 30, -50), (0, 0, 0)), (D, (-50, 70, 30), (-10, 0, 0))])
+    tb = cfg.get('tablero')
+    if tb:
+        n = len(tb['items']); pos = [(-58, 8), (6, 24), (58, 2), (2, -34), (-40, -36)][:n]
+        items = []
+        for k, it in enumerate(tb['items']):
+            foto = os.path.join(vid, it['foto']) if it.get('foto') else None
+            if foto and os.path.isdir(foto):
+                fs = sorted(f for f in os.listdir(foto) if f.endswith('.jpg')); foto = os.path.join(foto, fs[len(fs) // 2]) if fs else None
+            items.append(dict(nombre=it['nombre'], sub=it.get('sub'), foto=foto, x=pos[k][0], y=pos[k][1], t=0.0))
+        hilos = [(a, b, 0.0) for a, b in tb.get('hilos', [[i, i + 1] for i in range(n - 1)])]
+        specs['3d_b_tablero'] = lambda d: E3.tablero3d(d, items, hilos=hilos, cam=[(0, (60, -30, 60), (40, -10, 0)), (D, (-40, 20, 95), (-20, 5, 0))])
+    noms = []
+    comun = os.path.abspath(os.path.join(vid, '..', '..', '3D_COMUN')); os.makedirs(comun, exist_ok=True)
+    for nom, f in specs.items():
+        mp4 = os.path.join(out3, nom + '.mp4')
+        cache = os.path.join(comun, nom + '.mp4') if nom in ('3d_b_mapa_esp', '3d_b_mesa_a', '3d_b_mesa_b') else None
+        if not os.path.exists(mp4) and cache and os.path.exists(cache):
+            import shutil; shutil.copy(cache, mp4)
+        if not os.path.exists(mp4):
+            d = os.path.join(out3, nom); E3.render(f(d), d, mp4, D)
+        if cache and not os.path.exists(cache):
+            import shutil; shutil.copy(mp4, cache)
+        noms.append(_clip(vid, nom, mp4))
+    return noms
+
+
+def _base3d(L, esc, vid, cfg):
+    """Sustituye planos de banco por mundos 3D hasta dejar el banco en ≤ banco_max del tiempo."""
+    noms = _render_base(vid, cfg)
+    t = L.t; fin = L.fin + 21
+    items = []
+    for e in esc:
+        te = e['t'] if 't' in e else t(e['en'], e.get('desde', 0))
+        items.append([te, e])
+    items.sort(key=lambda x: x[0])
+    for i, it in enumerate(items):
+        it.append(items[i + 1][0] if i + 1 < len(items) else fin)
+    tot = fin - items[0][0]
+    banco = [it for it in items if not it[1].get('img')]
+    conservar = [a for a in cfg['base'].get('conservar', [])]
+    maxb = cfg['base'].get('banco_max', 0.25) * tot
+    def es_cons(it):
+        return 'en' in it[1] and any(it[1]['en'].startswith(c) or c in it[1]['en'] for c in conservar)
+    orden = [it for it in banco if es_cons(it)] + [it for k, it in enumerate(banco) if not es_cons(it) and k % 4 == 0]
+    usado = 0; quedan = set()
+    for it in orden:
+        dur = it[2] - it[0]
+        if usado + dur <= maxb:
+            usado += dur; quedan.add(id(it[1]))
+    k = 0
+    for it in banco:
+        if id(it[1]) in quedan:
+            continue
+        e = it[1]; e.pop('tema', None); e['img'] = [noms[k % len(noms)]]; e['plano'] = 99; e.setdefault('tr', 'zoom'); k += 1
+    print(f'base3d: banco {usado / tot * 100:.0f} % del tiempo · {k} escenas pasadas a 3D', file=sys.stderr)
+    return esc

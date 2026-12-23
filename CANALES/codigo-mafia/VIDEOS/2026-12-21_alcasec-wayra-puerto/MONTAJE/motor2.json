@@ -38,5 +38,25 @@
     2
    ]
   ]
+ },
+ "base": {
+  "zona": [
+   0.6,
+   3.4,
+   40.6,
+   42.6
+  ],
+  "centro": [
+   2.17,
+   41.37
+  ],
+  "banco_max": 0.25,
+  "conservar": [
+   "Un móvil. Una celda",
+   "Y, según la policía, la puerta",
+   "Estaba en prisión provisional",
+   "Ahora, el puerto",
+   "Luego está el dinero"
+  ]
  }
 }

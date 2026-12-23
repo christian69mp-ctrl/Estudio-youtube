@@ -36,5 +36,20 @@
     3
    ]
   ]
+ },
+ "base": {
+  "zona": "SUR",
+  "centro": [
+   -4.9,
+   36.5
+  ],
+  "banco_max": 0.25,
+  "conservar": [
+   "Tenía un restaurante",
+   "Un restaurante. A la vista",
+   "Primero, quién es la Camorra",
+   "Cada clan controla",
+   "Lo detuvieron en Madrid"
+  ]
  }
 }
