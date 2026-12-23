@@ -60,3 +60,10 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - Aviación:
   - 27/12 19:00 · EREBUS v3b (carpeta 18ecmQmZZ0x1Riz1yuND7qdrTlZ8sFz9w, ENLACE_MP4_v3_MOTOR3D_USAR_ESTE_erebus + FICHA_VIGENTE_erebus_v3): banco 17 %; A/B C1 «¿LO VES?» / C2 «TODO BLANCO»; verticales V07 27/12 19:30, V09 28/12 13:00, V11 29/12 13:00.
   - 29/12 · ALOHA v5 (carpeta 21, ENLACE_MP4_v5_STOCK20_USAR_ESTE): banco 20 %; A/B C1 «¿Y EL TECHO?» / C3 «A 24.000 PIES».
+- AVIACIÓN · cambio por D-047 (23/12, 21:25). Medido: Erebus v3b 7 % 3D real, Aloha v5 5 %; el resto es 2,5D.
+  - 27/12 19:00 · ALOHA en 3D real ≥75 % (adelantada; entrega antes del 26/12 a las 19:00).
+  - 29/12 19:00 · EREBUS en 3D real ≥75 % (entrega antes del 28/12 a las 13:00; si no llega, a enero, nunca la v3b).
+  - UA652 en cuanto haya voz.
+  - Recopilatorio del 30/12: se mantiene como excepción (piezas ya publicadas, horas para el YPP), con separadores 3D. [PENDIENTE: informar a Christian]
+  - MH370, Learjet, Polizones y Qantas: por fecha desde el 29/12.
+  - Las líneas anteriores de Erebus v3b el 27/12 y de Aloha v5 el 29/12 quedan SUSTITUIDAS por esta.
