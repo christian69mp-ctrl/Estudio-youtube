@@ -240,13 +240,14 @@ class OldMap:
         gl=Image.new("RGBA",im.size,(0,0,0,0)); ImageDraw.Draw(gl).ellipse((hx-30,hy-30,hx+30,hy+30),fill=(255,200,110,200))
         im.alpha_composite(gl.filter(ImageFilter.GaussianBlur(14)))
         fp=font(FT,52)
-        for (lon,lat,name,when,ta) in self.places:
+        for pl in self.places:
+            lon,lat,name,when,ta=pl[:5]; ox,oy=(pl[5],pl[6]) if len(pl)>6 else (0,0)
             a=eout(clamp((u-ta)/0.15))
             if a<=0: continue
             x,y=self.P(lon,lat); r=14
             d.ellipse((x-r,y-r,x+r,y+r),fill=(120,24,18,int(255*a)),outline=(60,30,10,int(255*a)),width=3)
-            d.text((x+26,y-62),name,font=fp,fill=(50,28,10,int(255*a)))
-            if when: d.text((x+28,y-4),when,font=font(FS,44),fill=(90,40,20,int(255*a)))
+            d.text((x+26+ox,y-62+oy),name,font=fp,fill=(50,28,10,int(255*a)))
+            if when: d.text((x+28+ox,y-4+oy),when,font=font(FS,44),fill=(90,40,20,int(255*a)))
         im=im.convert("RGB")
         cx=lerp(cam0[0],cam1[0],smooth(u)); cy=lerp(cam0[1],cam1[1],smooth(u)); zz=lerp(z[0],z[1],smooth(u))
         cw,ch=self.MW/zz,self.MH/zz; x0=clamp(cx*self.MW-cw/2,0,self.MW-cw); y0=clamp(cy*self.MH-ch/2,0,self.MH-ch)
