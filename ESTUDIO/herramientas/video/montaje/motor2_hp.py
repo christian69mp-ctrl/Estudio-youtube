@@ -59,3 +59,45 @@ class MotorHP2(S.MotorHP):
         x0 = (W - cw) / 2 + dx * W; y0 = (H - ch) / 2
         im = Image.fromarray(a).crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.BICUBIC)
         return np.asarray(im)
+
+
+# ------------------------------------------------------------------ MESA DEL EXPEDIENTE 3D (D-ESTUDIO-047, novedad 3D)
+# Cualquier rótulo 2D (expediente, cronología, plano, hoja «lo que consta», pregunta…) se dibuja como antes y se incrusta
+# con perspectiva real en la hoja de una mesa 3D renderizada (hp3d/mesas/*), con la luz de la lámpara de la escena
+# (multiplicando por la luminancia de la hoja), desenfoque de profundidad fuera de la hoja y cámara siempre en movimiento.
+import json as _json
+from PIL import ImageFilter as _IF
+MESAS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hp3d', 'mesas')
+_ESQ = {}
+
+
+def _coef(dst, src):
+    """Coeficientes de Image.transform(PERSPECTIVE) que llevan el cuadrilátero dst (salida) al rectángulo src (entrada)."""
+    A = []; B = []
+    for (x, y), (X, Y) in zip(dst, src):
+        A += [[x, y, 1, 0, 0, 0, -X * x, -X * y], [0, 0, 0, x, y, 1, -Y * x, -Y * y]]; B += [X, Y]
+    return np.linalg.solve(np.array(A, float), np.array(B, float)).tolist()
+
+
+def mesa(img, u, D, p):
+    """p: tipo (rótulo 2D a incrustar), p (sus parámetros), plato ('mesa_a'…), fps=30."""
+    pl = os.path.join(MESAS, p.get('plato', 'mesa_a'))
+    if pl not in _ESQ:
+        _ESQ[pl] = _json.load(open(os.path.join(pl, 'esquinas.json')))
+    fs = _lista(pl); n = len(fs); k = int(u * p.get('fps', 30)) % (2 * n - 2)
+    k = k if k < n else 2 * n - 2 - k
+    plato = Image.open(fs[k]).convert('RGB')
+    g = M.ANIM[p['tipo']](Image.new('RGB', (W, H), S.PAPEL), u, D, p.get('p', {})).convert('RGB')
+    q = _ESQ[pl][k]
+    warp = g.transform((W, H), Image.PERSPECTIVE, _coef(q, [(0, 0), (W, 0), (W, H), (0, H)]), Image.BICUBIC)
+    mask = Image.new('L', (W, H), 0); ImageDraw.Draw(mask).polygon([tuple(c) for c in q], fill=255)
+    luz = np.asarray(plato.convert('L')).astype(np.float32) / 235.0                       # sombra y caída de la lámpara
+    w = np.asarray(warp).astype(np.float32) * np.clip(luz, 0.35, 1.08)[..., None]
+    fondo = S.BancoHP._grado(plato.filter(_IF.GaussianBlur(3.2)))                         # profundidad de campo
+    out = Image.composite(Image.fromarray(np.clip(w, 0, 255).astype(np.uint8)), fondo, mask.filter(_IF.GaussianBlur(1.2)))
+    a = S.fade(u, D, 0.01, 0.25)
+    return out if a >= 1 else Image.blend(img.convert('RGB'), out, a)
+
+
+M.ANIM['hp_mesa'] = mesa
+M.CENTRALES |= {'hp_mesa'}

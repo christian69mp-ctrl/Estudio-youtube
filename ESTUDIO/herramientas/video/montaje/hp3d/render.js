@@ -25,11 +25,14 @@ const fs = require('fs'), path = require('path'), http = require('http');
   await pag.waitForFunction(() => window.LISTO === true, null, { timeout: 60000 });
   const fps = E.fps || 30;
   const tiempos = ts.length ? ts.map(Number) : Array.from({ length: Math.round(E.dur * fps) }, (_, i) => i / fps);
+  const esq = [];
   for (let i = 0; i < tiempos.length; i++) {
     const url = await pag.evaluate(t => window.frameEn(t), tiempos[i]);
+    if (E.mesa) esq.push(await pag.evaluate(() => window.esquinas()));
     const nombre = ts.length ? `t_${tiempos[i]}.jpg` : `f_${String(i).padStart(5, '0')}.jpg`;
     fs.writeFileSync(path.join(salida, nombre), Buffer.from(url.split(',')[1], 'base64'));
     if (!ts.length && i % 60 === 0) console.log(`${i}/${tiempos.length}`);
   }
+  if (E.mesa) fs.writeFileSync(path.join(salida, ts.length ? 'esquinas_prueba.json' : 'esquinas.json'), JSON.stringify(esq));
   await nav.close(); srv.close();
 })();
