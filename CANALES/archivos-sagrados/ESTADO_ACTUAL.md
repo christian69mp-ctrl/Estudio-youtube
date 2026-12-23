@@ -64,3 +64,5 @@ Actualizado: 2026-12-20
 - 23/12: Papa _v2_MOTOR2 ENTREGADO (carpeta 13, -14,2 LUFS, B en 3D «OJOS DE FUEGO»). El enlace caduca el 30/12, antes de publicar el 02/01: hay que bajarlo antes o renovarlo.
 - 23/12: Arca y Grial _v2_MOTOR2 ENTREGADOS (carpetas 15 y 17, -14,2 LUFS, B en 3D). Los 5 largos programados ya tienen v2_MOTOR2. Todos los enlaces caducan el 30/12: Jager tiene que bajarlos antes o pedir que se renueven.
 - 23/12 (noche): Sábana v3_MOTOR2 entregada (D-046): 3D 75 %, mapa 4 %, banco 17,6 %. Miniaturas con círculo rojo M1 «¿FALSA?» y M2 «ADN: MEDIO MUNDO». Título aprobado. Judas v3 en codificación. PARA_CHRISTIAN_SUBIR_HOY de Burgos y Biblia en las carpetas 2 y 27.
+
+- 23/12 21:25 · JUDAS v3_MOTOR2 entregado (3D 70,7 % / mapa 8,5 % / banco 20,8 %; -14,3 LUFS, pico -2,0). Ficha y miniaturas M1/M2 en la carpeta 7 de Drive. Lo siguiente: Papa v3 (biblioteca 3D en render).

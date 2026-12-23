@@ -266,7 +266,7 @@ def render_seg(i):
         else:
             if ov and ov.get('big'): im = title(im, ov['big'], tl, 0.1, size=110)
             im = lower(im, ov, tl - 0.3)
-            lab = ('RECREACIÓN 3D' if use3d else ('MAPA' if usemap else 'IMAGEN DE RECURSO')) if kind == 'clip' else label
+            lab = ('RECREACIÓN 3D' if use3d else (('MAPA · ' + label) if (usemap and label) else ('MAPA' if usemap else 'IMAGEN DE RECURSO'))) if kind == 'clip' else label
             im = tag_label(im, lab, tl)
         if use3d and not frames3d:
             fr_ = font(FS, 30, False); dd = ImageDraw.Draw(im); s_ = CFG.get('recreacion', 'RECREACIÓN 3D')
