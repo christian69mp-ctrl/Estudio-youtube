@@ -310,3 +310,10 @@
   4. Límites que no cambian: sin caras reales de víctimas ni de investigados, sin logos y sin imagen falsa presentada como real (la recreación va rotulada en el vídeo).
   5. Se miden a los 7 días y lo que no supere el CTR medio del canal se cambia.
 - Sustituye: la práctica de miniaturas ilustradas en todos los canales menos Stickman.
+
+## D-ESTUDIO-045 · 23/12/2026 · Clickbait agresivo permitido, siempre que sea verdad
+- Qué: Christian (23/12): «Hay que hacer clickbait si hace falta, pero debemos conseguir muchísimos clics y vistas y retención altísima».
+- Decisión: se permite el clickbait AGRESIVO en títulos y miniaturas: hueco de curiosidad, exageración emocional, MAYÚSCULAS, preguntas provocadoras, cifras de choque, «nadie te cuenta», «lo que pasó después»…, SIEMPRE que lo que promete esté en el vídeo y sea verdad.
+- Límites (no cambian): no se afirma lo que no consta (veracidad, CLAUDE.md §6); nada de metadatos engañosos (la política de spam de YouTube los penaliza y pone en riesgo la monetización); sin caras reales de víctimas ni de investigados.
+- Para la retención, la promesa se paga pronto y bien (pago parcial antes de 0:30) y se abren bucles nuevos.
+- Sustituye: la frase «sin clickbait» de D-ESTUDIO-043 (ahora es «sin clickbait FALSO»).
