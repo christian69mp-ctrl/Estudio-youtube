@@ -32,3 +32,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - Fechas de Shorts concretas: en la FICHA_VIGENTE de cada carpeta. Revisar colisiones al redactar cada PLAN_DIA.
 - Enlaces de vidIQ: Aviación los renueva el 27/12 a las 10:00 (_v2).
 - Formato C: usar SIEMPRE los archivos _BUCLE (Christian, 23/12). C4-C7 están en Drive pero NO aprobados todavía.
+- 24/12 (añadir al PLAN_DIA): Jager lee las métricas de Instagram de La Ruleta E1 (21/12) y R01 (23/12) para pasárselas a su chat.
