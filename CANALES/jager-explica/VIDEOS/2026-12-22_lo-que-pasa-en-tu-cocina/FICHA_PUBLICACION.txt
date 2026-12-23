@@ -1,13 +1,13 @@
-FICHA_VIGENTE · FICHA DE PUBLICACIÓN · YouTube (vídeo largo) · Jager Explica · «COCINA»
+FICHA_VIGENTE v2 (23/12/2026 · v2.1_MOTOR2 + título nuevo aprobado por Operaciones Muse el 23/12) · FICHA DE PUBLICACIÓN · YouTube (vídeo largo) · Jager Explica · «COCINA»
 Preparada por Claude (chat Jager Explica), 22/12/2026. APROBADO por Christian vía Operaciones Muse (D-ESTUDIO-036 y D-ESTUDIO-038, 22/12: «apruébalo todo… prioridad de subida»).
 
 CANAL: JagerExplica (@Jagerexplica)
 FECHA Y HORA (Europe/Madrid): sábado 26/12/2026 a las 19:00 (primera fecha libre; no se usa el 24 ni el 25).
-ARCHIVO: cocina_montaje.mp4 (4:23, 1080p). Se descarga desde ENLACE_MP4.txt (vidIQ), se sube en privado a Studio y se configura así.
-MINIATURAS («Probar y comparar»): mini_A_9_atmosferas.jpg (palomitas gigantes, «9 ATMÓSFERAS») y mini_B_no_quema.jpg (guindillas, «NO QUEMA»).
+ARCHIVO: cocina_v2_1_MOTOR2_audioOK.mp4 (4:23, 1080p, −14 LUFS). Se descarga desde «ENLACE_MP4 · v2.1_MOTOR2 · USAR ESTE», se sube en privado a Studio y se configura así. Base: animación 3D propia (encimera con 7 estaciones). BANCO DE IMÁGENES: 13,4 s de 263,4 s = 5,1 % (pájaro, carretera con sal y helado, cada una justo cuando se nombra).
+MINIATURAS («Probar y comparar»): mini_A_9_atmosferas.jpg («9 ATMÓSFERAS») y mini_B3D_va_a_reventar.jpg (render 3D, «¡VA A REVENTAR!»). mini_B_no_quema.jpg queda de reserva.
 
 TÍTULO (copiar tal cual):
-7 cosas que pasan en tu COCINA (y la 4ª la haces MAL) 🍿
+Por qué EXPLOTAN las palomitas (y otras 6 cosas que pasan en tu COCINA) 🍿
 
 DESCRIPCIÓN (copiar tal cual, desde la línea siguiente):
 Una palomita revienta a unas 9 atmósferas. El picante no quema: engaña a un sensor. Y el pan… lo estás guardando mal. Siete cosas que pasan en tu cocina todos los días, explicadas con ciencia.
@@ -27,7 +27,7 @@ Fuentes:
 • Caterina, M. J. et al. (1997). The capsaicin receptor: a heat-activated ion channel in the pain pathway. Nature, 389, 816–824.
 • Premio Nobel de Fisiología o Medicina 2021 (David Julius): nobelprize.org/prizes/medicine/2021/summary/
 
-Imágenes: Pixabay (ilustrativas).
+Animaciones 3D propias (recreación). Tres imágenes ilustrativas de Pixabay.
 
 🍿 Suscríbete a JagerExplica: ciencia de lo que ves cada día.
 

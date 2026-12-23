@@ -47,7 +47,7 @@ const cuchillo=sh(new THREE.Mesh(new THREE.BoxGeometry(22,4,0.4),M(0xd9dde2,0.25
 const gas=[];for(let i=0;i<60;i++){const v=new THREE.Mesh(new THREE.SphereGeometry(0.45,8,6),M(0xc6f26a,0.6,0,0));g2.add(v);gas.push({v,a:rnd()*6.28,r:rnd()*4,e:rnd()*2});}
 // 3 · PAN: barra, cristales de almidón que crecen y una nevera
 const g3=new THREE.Group();g3.position.x=X(3);S.add(g3);
-const pan=sh(new THREE.Mesh(new THREE.CapsuleGeometry(4,16,8,20),M(0xc98a45,0.85)));pan.rotation.z=Math.PI/2;pan.position.set(0,4,4);pan.scale.set(1,1,0.8);g3.add(pan);
+const pan=sh(new THREE.Mesh(new THREE.CapsuleGeometry(4,16,8,20),M(0xc98a45,0.85)));pan.rotation.z=Math.PI/2;pan.position.set(0,4,8);pan.scale.set(1,1,0.8);g3.add(pan);
 const crist=[];for(let i=0;i<30;i++){const c=sh(new THREE.Mesh(new THREE.OctahedronGeometry(1.4),M(0x9fd6ff,0.15,0.1)));c.position.set((rnd()-0.5)*20,4+(rnd()-0.3)*5,4+(rnd()-0.5)*5);c.rotation.set(rnd()*3,rnd()*3,0);g3.add(c);crist.push(c);}
 const nevera=new THREE.Group();nevera.position.set(-2,0,-16);g3.add(nevera);
 {const cu=sh(new THREE.Mesh(new THREE.BoxGeometry(16,36,10),M(0xf4f4f2,0.3)));cu.position.y=18;nevera.add(cu);const pu=sh(new THREE.Mesh(new THREE.BoxGeometry(16,22,1),M(0xe9eaec,0.3)));pu.geometry.translate(8,0,0);pu.position.set(-8,12,5.5);nevera.add(pu);nevera.userData.puerta=pu;
@@ -72,7 +72,7 @@ function camEst(k,t){const x=X(k),hy=k===6?15:8,d=k===6?52:42;const a=0.5+t*0.06
 window.renderAt=function(t){const E=(window.ESTACION!==undefined?window.ESTACION:+(window.ESCENA||0))|0,u=t/DUR;
  // animaciones por estación (todas corren con su propio reloj; solo se ve la cercana)
  // palomitas: el grano sube de presión (vibra y crece) y revienta en u≈0.45
- const tr=DUR*0.45,tt=t;const vib=tt<tr?Math.sin(tt*60)*0.15*(tt/tr):0;heroe.visible=tt<tr;heroe.position.set(vib,12,6);heroe.scale.set(1+0.15*tt/tr,1.3+0.2*tt/tr,0.9+0.1*tt/tr);
+ const tr=3.15,tt=Math.max(0,t-(window.TACC||0));const vib=tt<tr?Math.sin(tt*60)*0.15*(tt/tr):0;heroe.visible=tt<tr;heroe.position.set(vib,12,6);heroe.scale.set(1+0.15*tt/tr,1.3+0.2*tt/tr,0.9+0.1*tt/tr);
  palomita.visible=tt>=tr;const ps=sm((tt-tr)/0.35);palomita.scale.setScalar(Math.max(0.001,ps*1.6));palomita.rotation.y=tt*0.3;
  vapor.forEach(o=>{const k=((tt+o.e)%1.6)/1.6;o.v.position.set(Math.cos(o.a)*1.2*k,12+k*o.s,6+Math.sin(o.a)*1.2*k);o.v.material.opacity=tt<tr?0.5*(1-k):0;o.v.scale.setScalar(0.6+k*2);});
  // picante: la llave entra en la cerradura y el sensor «se enciende»
@@ -81,7 +81,7 @@ window.renderAt=function(t){const E=(window.ESTACION!==undefined?window.ESTACION
  const kc=sm((tt-0.6)/1.0);cuchillo.position.y=lp(18,7,kc);g2.children.forEach(c=>{if(c.userData.s)c.position.x=c.userData.s*lp(1.2,4.5,sm((tt-1.6)/0.8));});
  gas.forEach(o=>{const k=((tt-1.8+o.e)%2)/2;const vis=tt>1.8;o.v.position.set(Math.cos(o.a)*o.r,9+k*22,Math.sin(o.a)*o.r+k*14);o.v.material.opacity=vis?0.55*(1-k):0;o.v.scale.setScalar(0.7+k*1.6);});
  // pan: crecen los cristales y se abre la nevera
- crist.forEach((c,i)=>c.scale.setScalar(Math.max(0.001,sm((tt-1+i*0.05)/1.2))));nevera.userData.puerta.rotation.y=-1.6*sm((tt-4)/1.0);nevera.userData.luz.intensity=sm((tt-4.2)/0.6)*800;
+ crist.forEach((c,i)=>c.scale.setScalar(Math.max(0.001,sm((tt-1+i*0.05)/1.2))));nevera.userData.puerta.rotation.y=-1.0*sm((tt-4)/1.0);nevera.userData.luz.intensity=sm((tt-4.2)/0.6)*800;
  // hielo: el cubito cae y flota con la décima parte fuera
  const ch=tt<1.2?lp(26,12,(tt/1.2)**2):12+Math.sin((tt-1.2)*3)*0.6*Math.exp(-(tt-1.2)*0.8);cubito.position.set(0,ch,0);cubito.rotation.set(0.2,tt*0.3,0.1);
  // sal: caen granos y crece el charco
@@ -89,9 +89,15 @@ window.renderAt=function(t){const E=(window.ESTACION!==undefined?window.ESTACION
  // cava: burbujas que nacen en el fondo (punto de nucleación) y suben
  burb.forEach(o=>{const k=((tt*0.55+o.o)%1);o.b.position.set(o.x+Math.sin(k*20+o.o*6)*0.15*k,12.4+k*12,0);o.b.scale.setScalar(0.6+k*0.9);});
  // cámara
- if(E<7){const A=camEst(Math.max(0,E-1),DUR),B=camEst(E,t);const k=E>0?sm(t/1.2):1;cam.position.lerpVectors(A.p,B.p,k);const L=A.l.clone().lerp(B.l,k);
-  if(E===0){cam.position.set(lp(40,18,sm(u)),lp(26,18,sm(u)),lp(40,30,sm(u)));L.set(0,10,4);}
-  cam.lookAt(L);}
+ if(E<7){const x=X(E),hy=E===6?15:(E===0?11:8),zf=E===0?4:(E===1?3:0);
+  // encuadres que se alternan cada 5,5 s (corte), cada uno con su propio movimiento lento
+  const j=t<1.2?0:Math.floor((t-1.2)/5.5)%4,lt=t<1.2?t:((t-1.2)%5.5);let P,L=new THREE.Vector3(x,hy,zf);
+  if(j===0){const B=camEst(E,t);P=B.p;L=B.l.clone();L.z=zf;}
+  else if(j===1){P=new THREE.Vector3(x+lp(20,14,lt/5.5),hy+2,zf+lp(22,16,lt/5.5));L.y=hy+1;}
+  else if(j===2){P=new THREE.Vector3(x+lp(-30,-18,lt/5.5),hy+40,zf+30);}
+  else{P=new THREE.Vector3(x+lp(-24,-30,lt/5.5),hy+6,zf+lp(26,30,lt/5.5));}
+  if(E>0&&t<1.2){const A=camEst(E-1,9);const k=sm(t/1.2);P=A.p.clone().lerp(camEst(E,t).p,k);L=A.l.clone().lerp(new THREE.Vector3(x,hy,zf),k);}
+  cam.position.copy(P);cam.lookAt(L);}
  else{const k=sm(u);S.fog.far=1200;cam.position.set(lp(-60,180,k),lp(30,75,k),lp(70,230,k));cam.lookAt(lp(0,180,k),5,0);}
  R.render(S,cam);return true;};
 window.ready=true;

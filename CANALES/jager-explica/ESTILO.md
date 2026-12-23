@@ -54,3 +54,37 @@ Idea: **«cuaderno de laboratorio»**. Cada vídeo es un experimento mental: el 
 - **Voz:** distinta de Santiago (Código Mafia) y de la de Aviación. Joven, cercana y con sonrisa, buena para el humor ligero; castellano de España. Se elige entre las voces de ElevenLabs cuando haya créditos y se registra como D-VOZ-JE. Sustituiría a Dandy (Pixelido), porque ya no se trabaja con Pixelido.
 - Ritmo y retención: D-ESTUDIO-014, D-ESTUDIO-019 y D-ESTUDIO-029. Pregunta «¿y si…?» en los primeros 30 s, sin bienvenida, suscripción después del 1:30 unida a un bucle abierto.
 - Créditos de voz estimados [SUPUESTO, calibrar]: unos 15.000 por largo de unos 15 min, así que unos 45.000 para 3 largos nuevos.
+
+## Miniaturas que convierten (D-ESTUDIO-044 y 045, 23/12/2026). SUSTITUYE el estilo cuaderno en la MINIATURA; en el vídeo se puede quedar
+Fuente: YouTube Data API, 23/12/2026. Búsqueda «qué pasaría si», vídeos de 4 a 20 minutos publicados desde el 23/12/2025, ordenados por visitas y en castellano; me quedo con los 10 primeros de ciencia o hipótesis.
+| Visitas | Canal | Título |
+|---|---|---|
+| 4,35 M | ABISMO | TON 618 desde la Tierra |
+| 2,39 M | NADIR | Petróleo |
+| 2,22 M | El Mecanismo | Petróleo |
+| 2,18 M | Cosmic Observer | TON 618 |
+| 1,93 M | CienciaDeSofa | Todos los elementos |
+| 1,88 M | SolarBalls | Planetas en una órbita |
+| 1,97 M | Otra Realidad | Mundo nazi |
+| 1,60 M | Fan de Ciencia | Estar solo |
+| 1,38 M | Giro Imposible | Sin dolor |
+| 1,13 M | ¿Y Si? | Reflejos sobrehumanos |
+
+He revisado las 10 miniaturas una a una.
+
+**Patrón [INTERPRETACIÓN; muestra de 10, nivel: indicio]:**
+1. **Hay una sola escena fotorrealista o 3D del hipotético,** a sangre y sin marcos. Los 4 más vistos son renders: la Tierra cortada como una tarta con la cavidad de petróleo, y un agujero negro gigante sobre una sabana o una ciudad.
+2. **La escala está exagerada contra algo familiar.** Un objeto cósmico enorme sobre una ciudad o un paisaje real; el planeta abierto en sección. Lo imposible se ve, no se cuenta.
+3. **Hay un antes/después en dos paneles** con etiquetas mínimas («10 AÑOS LUZ | 1 AÑO LUZ»). Es progresión o comparación de un vistazo.
+4. **El contraste es máximo:** fondo oscuro o cielo dramático, y el sujeto con luz cálida o brillo (fuego, acreción, plasma). Pocos colores y saturados.
+5. **El texto va de 0 a 3 palabras:** muchas veces ninguno; si lo hay, una cifra de choque («0.0001s»), una pregunta corta («¿MATERIAL IMPOSIBLE?») o una etiqueta de panel. Nunca repite el título.
+6. **Hay una emoción leída en 0,2 s:** una cara, un personaje con miedo o asombro, o algo que está a punto de pasar (el instante antes).
+7. **Nada de papel, cuaderno ni fotos de stock** con marco: eso se queda solo para el vídeo.
+
+**Regla del canal desde el 23/12:**
+- Cada largo lleva **3 miniaturas nuevas** renderizadas con el motor 3D: escena del hipotético, escala exagerada, contraste alto y como mucho 3 palabras.
+- **Dos van al A/B** («Probar y comparar») junto con el título, y la tercera queda de reserva.
+- Siempre se cumplen dos cosas:
+  - lo que enseña la miniatura pasa en el vídeo y es verdad (D-ESTUDIO-045: clickbait agresivo permitido, nunca falso);
+  - rótulo pequeño «Recreación».
+- El resultado a 7 días se anota en APRENDIZAJES.md.

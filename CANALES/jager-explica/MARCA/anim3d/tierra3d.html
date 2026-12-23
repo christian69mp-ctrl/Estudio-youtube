@@ -1,0 +1,114 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<script src="node_modules/three/build/three.min.js"></script>
+<script src="tierra_textura.js"></script>
+<script>
+// «Si la Tierra girara al revés» (Jager Explica) · mundo 3D propio. window.ESCENA = nombre; renderAt(t); window.TACC = segundo en que arranca la acción.
+// Textura: tierra_textura.jpg, generada desde la máscara de tierra/mar de global-land-mask (GLOBE, NOAA); colores estilizados.
+const W=window.W||1920,H=window.H||1080;
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setPixelRatio(1);R.toneMapping=THREE.ACESFilmicToneMapping;R.outputColorSpace=THREE.SRGBColorSpace;document.body.appendChild(R.domElement);
+const S=new THREE.Scene();const cam=new THREE.PerspectiveCamera(36,W/H,0.5,20000);
+const sm=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);},lp=(a,b,u)=>a+(b-a)*u;let sd=5;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647;};
+const M=(c,r=0.6,m=0,o)=>{const k=new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m});if(o!==undefined){k.transparent=true;k.opacity=o;k.depthWrite=false;}return k;};
+const B=(c,o=1)=>new THREE.MeshBasicMaterial({color:c,transparent:o<1,opacity:o,depthWrite:o>=1});
+const amb=new THREE.AmbientLight(0x6070a0,0.35);S.add(amb);const sol=new THREE.DirectionalLight(0xfff3e0,3.0);sol.position.set(-600,150,400);S.add(sol);
+// estrellas
+const est=new THREE.Points((()=>{const g=new THREE.BufferGeometry();const p=[];for(let i=0;i<2500;i++){const v=new THREE.Vector3(rnd()-0.5,rnd()-0.5,rnd()-0.5).normalize().multiplyScalar(6000);p.push(v.x,v.y,v.z);}g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));return g;})(),new THREE.PointsMaterial({color:0xffffff,size:2,sizeAttenuation:false}));S.add(est);
+// Tierra
+const RT=100;const tierra=new THREE.Group();S.add(tierra);
+const _tl=new THREE.TextureLoader();_tl.crossOrigin=undefined;const tex=_tl.load(window.TEX_TIERRA,()=>{window.ready=true;});tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;
+const globo=new THREE.Mesh(new THREE.SphereGeometry(RT,128,96),new THREE.MeshStandardMaterial({map:tex,roughness:0.85}));tierra.add(globo);
+const atm=new THREE.Mesh(new THREE.SphereGeometry(RT*1.04,64,48),new THREE.MeshBasicMaterial({color:0x6fb6ff,transparent:true,opacity:0.12,side:THREE.BackSide,depthWrite:false,blending:THREE.AdditiveBlending}));S.add(atm);
+const ll=(lat,lon,r=RT)=>{const la=lat*Math.PI/180,ph=(lon+180)*Math.PI/180;return new THREE.Vector3(-r*Math.cos(la)*Math.cos(ph),r*Math.sin(la),r*Math.cos(la)*Math.sin(ph));};
+// Sol (esfera brillante lejana)
+const solM=new THREE.Mesh(new THREE.SphereGeometry(40,32,24),B(0xffe9a8));solM.position.set(-1800,450,1200);S.add(solM);
+// flecha anular del sentido de giro
+const flecha=new THREE.Group();{const t=new THREE.Mesh(new THREE.TorusGeometry(RT*1.25,1.6,8,120,Math.PI*1.6),B(0xffd400));t.rotation.x=Math.PI/2;flecha.add(t);const c=new THREE.Mesh(new THREE.ConeGeometry(5,12,16),B(0xffd400));c.position.set(RT*1.25,0,0);c.rotation.x=Math.PI/2;c.userData.cab=1;flecha.add(c);}S.add(flecha);
+// marcadores (España, Europa, Siberia)
+function pin(lat,lon,col){const g=new THREE.Group();const p=new THREE.Mesh(new THREE.ConeGeometry(2.2,8,16),B(col));p.rotation.x=Math.PI;p.position.y=4;g.add(p);const b=new THREE.Mesh(new THREE.SphereGeometry(3,16,12),B(col));b.position.y=9;g.add(b);
+ g.position.copy(ll(lat,lon,RT*1.005));g.lookAt(ll(lat,lon,RT*2));g.rotateX(Math.PI/2);tierra.add(g);return g;}
+const pES=pin(40.4,-3.7,0xff5a4e);
+// manchas de calor/frío (Europa y Siberia)
+function mancha(lat,lon,r,col,o){const m=new THREE.Mesh(new THREE.CircleGeometry(r,48),B(col,o));m.position.copy(ll(lat,lon,RT*1.01));m.lookAt(ll(lat,lon,RT*3));tierra.add(m);return m;}
+const mEU=mancha(50,10,18,0xff8a2a,0.55),mSI=mancha(62,125,20,0x3f8cff,0.55);
+const mIND=mancha(12,72,1,0x8a3cff,0.55);
+// cianobacterias (puntos verdes en el mar)
+const ciano=[];for(let i=0;i<160;i++){const la=-35+rnd()*55,lo=50+rnd()*140;const d=new THREE.Mesh(new THREE.SphereGeometry(0.9,8,6),B(0x5cff7a));d.position.copy(ll(la,lo,RT*1.012));tierra.add(d);ciano.push(d);}
+// vientos alisios: flechas que viajan a lo largo de los paralelos 15N y 15S
+const vientos=[];for(const lat of[15,-15,12,-12])for(let i=0;i<22;i++){const g=new THREE.Mesh(new THREE.ConeGeometry(1.6,7,10),B(0xffffff,0.9));tierra.add(g);vientos.push({g,lat,l0:i/22*360});}
+// cinta transportadora del Atlántico y del Pacífico (tubos con flujo)
+function cinta(ptsN,ptsS,colN,colS){const g=new THREE.Group();const mk=(pts,col,r)=>{const c=new THREE.CatmullRomCurve3(pts.map(p=>ll(p[0],p[1],RT*r)));const m=new THREE.Mesh(new THREE.TubeGeometry(c,200,1.6,8,false),B(col,0.95));m.userData.c=c;g.add(m);return m;};
+ g.userData.n=mk(ptsN,colN,1.03);g.userData.s=mk(ptsS,colS,1.015);g.userData.par=[];for(let i=0;i<30;i++){const p=new THREE.Mesh(new THREE.SphereGeometry(1.5,8,6),B(0xffffff));g.add(p);g.userData.par.push(p);}tierra.add(g);return g;}
+const atl=cinta([[-30,-20],[-5,-30],[15,-50],[30,-60],[45,-35],[60,-25],[66,-15]],[[66,-15],[55,-38],[35,-50],[10,-35],[-15,-25],[-30,-15]],0xff4a3a,0x2f7bff);
+const pac=cinta([[-30,-150],[-5,-160],[15,170],[35,160],[50,-175],[58,-160]],[[58,-160],[45,-150],[20,-140],[0,-130],[-20,-130],[-30,-140]],0xff4a3a,0x2f7bff);
+function flujo(g,u,on){g.userData.par.forEach((p,i)=>{const k=((u*0.12+i/30)%1);const c=k<0.5?g.userData.n.userData.c:g.userData.s.userData.c;p.position.copy(c.getPoint(k<0.5?k*2:(k-0.5)*2));p.visible=on;});}
+// huracán (disco de nubes en espiral) y tormentas
+function espiral(n,rad){const g=new THREE.Group();for(let i=0;i<n;i++){const a=i*0.35,r=rad*Math.sqrt(i/n);const s=new THREE.Mesh(new THREE.SphereGeometry(1.2+r*0.04,8,6),M(0xffffff,1,0,0.85));s.position.set(Math.cos(a)*r,0,Math.sin(a)*r);g.add(s);}return g;}
+const huracan=espiral(420,26);S.add(huracan);
+const tormentas=[];for(let i=0;i<5;i++){const e=espiral(120,9);tierra.add(e);tormentas.push(e);}
+// superordenador: sala con racks y un holograma de la Tierra que gira al revés
+const sala=new THREE.Group();S.add(sala);sala.position.set(0,-3000,0);
+{const suelo=new THREE.Mesh(new THREE.PlaneGeometry(400,400),M(0x1c2230,0.4,0.6));suelo.rotation.x=-Math.PI/2;sala.add(suelo);
+ for(const z of[-40,40])for(let i=-5;i<=5;i++){const r=new THREE.Mesh(new THREE.BoxGeometry(14,40,12),M(0x2a3142,0.4,0.7));r.position.set(i*16,20,z);sala.add(r);
+  for(let k=0;k<10;k++){const l=new THREE.Mesh(new THREE.BoxGeometry(1.2,1.2,0.4),B(k%3?0x39ff8a:0x2fa8ff));l.position.set(i*16-4+(k%4)*2.5,6+k*3.2,z+(z<0?6.3:-6.3));l.userData.f=rnd();sala.add(l);}}
+ const holo=new THREE.Mesh(new THREE.SphereGeometry(16,48,32),new THREE.MeshBasicMaterial({map:tex,transparent:true,opacity:0.85}));holo.position.set(0,26,0);sala.add(holo);sala.userData.holo=holo;
+ const aro=new THREE.Mesh(new THREE.TorusGeometry(20,0.4,8,80),B(0x2fa8ff));aro.rotation.x=Math.PI/2;aro.position.set(0,26,0);sala.add(aro);
+ const lz=new THREE.PointLight(0x2fa8ff,3000,200);lz.position.set(0,40,0);sala.add(lz);}
+// amanecer: horizonte con el Sol saliendo por el OESTE (letras E y O en 3D planas)
+const playa=new THREE.Group();S.add(playa);playa.position.set(0,3000,0);
+{const mar=new THREE.Mesh(new THREE.PlaneGeometry(4000,4000),B(0x3a6fb8));mar.rotation.x=-Math.PI/2;playa.add(mar);
+ const arena=new THREE.Mesh(new THREE.PlaneGeometry(4000,300),B(0xd8c08a));arena.rotation.x=-Math.PI/2;arena.position.set(0,0.2,250);playa.add(arena);
+ const sp=new THREE.Mesh(new THREE.SphereGeometry(110,32,24),B(0xffc24a));const halo=new THREE.Mesh(new THREE.SphereGeometry(190,32,24),new THREE.MeshBasicMaterial({color:0xffa040,transparent:true,opacity:0.25,depthWrite:false}));sp.add(halo);playa.add(sp);playa.userData.sol=sp;
+ const cielo=new THREE.Mesh(new THREE.SphereGeometry(3000,32,16),new THREE.MeshBasicMaterial({color:0xffb98a,side:THREE.BackSide}));playa.add(cielo);playa.userData.cielo=cielo;
+ function letra(txt,x){const c=document.createElement('canvas');c.width=256;c.height=256;const k=c.getContext('2d');k.fillStyle='#fff';k.font='bold 200px sans-serif';k.textAlign='center';k.fillText(txt,128,200);
+  const t=new THREE.CanvasTexture(c);const m=new THREE.Mesh(new THREE.PlaneGeometry(80,80),new THREE.MeshBasicMaterial({map:t,transparent:true}));m.scale.setScalar(2.2);m.position.set(x,260,-1300);playa.add(m);}
+ letra('O',-600);letra('E',600);}
+// pizza (la metáfora del guion): base, tomate, queso y pepperoni; se da la vuelta
+const pizza=new THREE.Group();S.add(pizza);pizza.position.set(3000,0,0);
+{const base=new THREE.Mesh(new THREE.CylinderGeometry(30,30,3,64),M(0xd9a35a,0.9));pizza.add(base);const tom=new THREE.Mesh(new THREE.CylinderGeometry(27,27,0.8,64),M(0xc0392b,0.6));tom.position.y=1.8;pizza.add(tom);
+ const que=new THREE.Mesh(new THREE.CylinderGeometry(25,25,0.9,64),M(0xffe08a,0.5));que.position.y=2.4;pizza.add(que);
+ for(let i=0;i<9;i++){const a=i*0.7,r=8+(i%3)*6;const p=new THREE.Mesh(new THREE.CylinderGeometry(3.2,3.2,1,24),M(0x9e2a1c,0.6));p.position.set(Math.cos(a)*r,3.1,Math.sin(a)*r);pizza.add(p);}
+ const L=new THREE.PointLight(0xffe0b0,4000,300);L.position.set(30,80,60);pizza.add(L);}
+function enfoca(lat,lon,dist,dLat=0,dLon=0){const p=ll(lat+dLat,lon+dLon,RT*dist);p.applyQuaternion(tierra.quaternion);cam.position.copy(p);cam.up.set(0,1,0);cam.lookAt(ll(lat,lon,RT*0.6).applyQuaternion(tierra.quaternion));}
+function reset(){[flecha,huracan,sala,playa,pizza,atl,pac].forEach(o=>o.visible=false);[pES,mEU,mSI,mIND].forEach(o=>o.visible=false);ciano.forEach(c=>c.visible=false);vientos.forEach(v=>v.g.visible=false);tormentas.forEach(e=>e.visible=false);
+ tierra.visible=true;atm.visible=true;est.visible=true;solM.visible=true;tierra.rotation.set(0,0,0);S.background=new THREE.Color(0x02030a);sol.intensity=3.0;amb.intensity=0.35;}
+window.renderAt=function(t){reset();const E=window.ESCENA||'globo_sol',tt=Math.max(0,t-(window.TACC||0)),D=window.DUR||10,u=t/D;
+ if(E==='globo_sol'||E==='final'){ // la Tierra gira, frena y gira al revés (flecha amarilla)
+  const v=Math.cos(Math.min(1,tt/4)*Math.PI);tierra.rotation.y=0.25*(tt<4?Math.sin(tt*Math.PI/4)*4/Math.PI:(4/Math.PI*0)-(tt-4)*0.25)+t*0.02;flecha.visible=true;flecha.scale.set(1,1,v>=0?1:-1);flecha.rotation.y=t*0.4*(v>=0?1:-1);
+  const k=E==='final'?sm(u):0;cam.position.set(lp(90,40,sm(u))+k*-60,lp(120,90,sm(u)),lp(330,300,sm(u))+k*200);cam.lookAt(0,0,0);}
+ else if(E==='superordenador'){tierra.visible=false;atm.visible=false;est.visible=false;solM.visible=false;sala.visible=true;S.background=new THREE.Color(0x05070d);amb.intensity=0.8;
+  sala.userData.holo.rotation.y=-t*0.6;sala.children.forEach(c=>{if(c.userData.f!==undefined)c.visible=Math.sin(t*6+c.userData.f*40)>-0.3;});
+  const j=Math.floor(t/6)%3;const lt=t%6;const y=-3000;
+  if(j===0){cam.position.set(lp(-120,-60,lt/6),y+30,lp(0,10,lt/6));cam.lookAt(0,y+24,0);}
+  else if(j===1){cam.position.set(lp(30,20,lt/6),y+30,lp(34,26,lt/6));cam.lookAt(0,y+26,0);}
+  else{cam.position.set(lp(60,90,lt/6),y+70,lp(-90,-60,lt/6));cam.lookAt(0,y+20,0);}}
+ else if(E==='mapa_caos'){ // manchas que laten: lluvia y calor cambian de sitio
+  tierra.rotation.y=-t*0.05;mEU.visible=mSI.visible=true;const s=0.7+0.3*Math.sin(t*2);mEU.scale.setScalar(s);mSI.scale.setScalar(1.3-s*0.4);tormentas.forEach((e,i)=>{e.visible=true;const la=-30+i*15,lo=(i*70+t*8)%360-180;e.position.copy(ll(la,lo,RT*1.02));e.lookAt(ll(la,lo,RT*3));e.rotateX(Math.PI/2);e.rotation.y+=t;});
+  cam.position.set(Math.sin(t*0.05)*320,80,Math.cos(t*0.05)*320);cam.lookAt(0,0,0);}
+ else if(E==='espana'){pES.visible=true;tierra.rotation.y=0;const k=sm(tt/3);enfoca(40.4,-3.7,lp(3.4,1.7,k),lp(10,4,k),lp(-25,0,k));pES.scale.setScalar(0.45*(1+0.15*Math.sin(t*5)));}
+ else if(E==='amanecer'){tierra.visible=false;atm.visible=false;est.visible=false;solM.visible=false;playa.visible=true;
+  const k=sm(tt/8);const sp=playa.userData.sol;sp.position.set(-600,lp(-80,200,k),-1500);playa.userData.cielo.material.color.setRGB(lp(0.12,1,k),lp(0.1,0.7,k),lp(0.25,0.5,k));playa.children[0].material.color.setRGB(lp(0.08,0.25,k),lp(0.12,0.45,k),lp(0.25,0.72,k));sol.position.set(-700,lp(10,300,k),-1500);sol.intensity=lp(0.5,2.5,k);amb.intensity=lp(0.2,0.6,k);
+  cam.position.set(lp(80,0,sm(u)),3030,lp(400,330,sm(u)));cam.lookAt(-80,3130,-1200);}
+ else if(E==='huracan'){ // espiral que gira antihorario y, al «darle la vuelta», horario
+  huracan.visible=true;huracan.position.set(0,0,0);tierra.visible=false;atm.visible=false;solM.visible=false;S.background=new THREE.Color(0x0a1630);
+  const k=sm((tt-0.5)/1.5);const w=lp(1,-1,k);huracan.rotation.y=(huracan.userData.a=(huracan.userData.a||0))+0;huracan.rotation.y=t*0.9*w;huracan.scale.set(1,1,w>=0?1:-1);
+  cam.position.set(0,lp(70,58,u),lp(28,20,u));cam.lookAt(0,0,0);}
+ else if(E==='pizza'){tierra.visible=false;atm.visible=false;est.visible=false;solM.visible=false;pizza.visible=true;S.background=new THREE.Color(0x2b1d14);
+  const k=sm((tt-1)/1.2);pizza.rotation.x=k*Math.PI;pizza.position.y=Math.sin(k*Math.PI)*25;cam.position.set(3000+lp(60,50,u),55,lp(70,60,u));cam.lookAt(3000,0,0);}
+ else if(E==='vientos'){ // alisios: soplan hacia el oeste y, en la Tierra del revés, hacia el este
+  const dir=tt<4?1:-1,k=sm((tt-3.5)/1.0);tierra.rotation.y=0;vientos.forEach(v=>{v.g.visible=true;const vel=lp(1,-1,k)*14;const lo=((v.l0-t*vel)%360+540)%360-180;v.g.position.copy(ll(v.lat,lo,RT*1.03));
+   const ad=ll(v.lat,lo-(vel>=0?2:-2),RT*1.03).sub(v.g.position).normalize();v.g.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),ad);});
+  enfoca(10,-40,3.2,8,Math.sin(t*0.05)*20);}
+ else if(E==='cinta'){ // circulación de vuelco: fluye en el Atlántico… colapsa… y aparece en el Pacífico
+  const k=sm(tt/2);atl.visible=true;atl.children.forEach(c=>{if(c.material)c.material.opacity=lp(0.95,0.08,k);});flujo(atl,t,k<0.6);pac.visible=tt>1;pac.children.forEach(c=>{if(c.material&&c.userData.c)c.material.opacity=sm((tt-1)/2)*0.95;});flujo(pac,t,tt>2);
+  const fo=sm((tt-0.8)/2.2);const p=new THREE.Vector3().lerpVectors(ll(25,-35,RT*3.3),ll(25,-160,RT*3.3),fo);cam.position.copy(p);cam.lookAt(0,0,0);}
+ else if(E==='indico'){mIND.visible=true;mIND.scale.setScalar(1+sm(tt/5)*18);const n=Math.floor(sm((tt-3)/5)*ciano.length);ciano.forEach((c,i)=>c.visible=i<n);enfoca(5,80,2.9,10,Math.sin(t*0.06)*12);}
+ else if(E==='europa_siberia'){ // Europa templada / Siberia fría … y el reparto se da la vuelta
+  mEU.visible=mSI.visible=true;const k=sm((tt)/2);mEU.material.color.set(new THREE.Color(0xff8a2a).lerp(new THREE.Color(0x3f8cff),k));mSI.material.color.set(new THREE.Color(0x3f8cff).lerp(new THREE.Color(0xff8a2a),k));
+  enfoca(55,60,2.8,8,lp(-30,20,sm(u)));}
+ else if(E==='tormentas'){ // del mar a la tierra
+  tormentas.forEach((e,i)=>{e.visible=true;const k=sm((tt-i*0.3)/3);const la=40+i*4,lo=lp(-40+i*6,-95+i*25,k);e.position.copy(ll(la,lo,RT*1.02));e.lookAt(ll(la,lo,RT*3));e.rotateX(Math.PI/2);e.rotateY(t*2);e.scale.setScalar(1.2);});
+  enfoca(45,-50,3.0,5,Math.sin(t*0.05)*15);}
+ atm.visible=tierra.visible;
+ if(tierra.visible&&E!=='globo_sol'&&E!=='final'){sol.position.copy(cam.position).applyAxisAngle(new THREE.Vector3(0,1,0),0.6).multiplyScalar(3);sol.position.y+=200;}else if(tierra.visible){sol.position.set(-600,150,400);}
+ R.render(S,cam);return true;};
+</script></body></html>

@@ -22,30 +22,37 @@ SAL = M.SAL; W, H, FPS = M.W, M.H, M.FPS
 GANCHO = os.path.join(SAL, 'cocina_gancho_DESPUES_v2.mp4'); T_GANCHO = 15.9
 SALIDA = os.path.join(SAL, 'cocina_v2_MOTOR2.mp4')
 
-# Ventanas 3D: (estación, inicio en el vídeo, duración). La de palomitas se centra en «revienta».
+# v2.1 (D-ESTUDIO-046): la encimera 3D es la BASE de todo el vídeo. Cada estación cubre su capítulo entero
+# (estación, inicio, duración, TACC = segundo de la ventana en que arranca la acción, para que caiga en su frase).
 t_rev = M.t_de('revienta', 25)
-VENT = [(0, t_rev - 3.0, 7.0), (1, M.t_de('segunda el picante'), 7.0), (2, M.t_de('tercera la cebolla'), 7.0),
-        (3, M.t_de('ahora viene lo que haces mal') - 4.0, 7.0), (4, M.t_de('quinta el hielo flota'), 7.0),
-        (5, M.t_de('sexta la sal y el hielo'), 7.0), (6, M.t_de('y la septima'), 8.0), (7, M.t_de('recapitulemos'), 7.0)]
+_c = [T_GANCHO] + [M.t_de(a) for a in ('segunda el picante', 'tercera la cebolla', 'el pan duro', 'quinta el hielo flota',
+                                        'sexta la sal y el hielo', 'y la septima', 'recapitulemos')] + [M.VOZ + 0.6]
+_acc = [t_rev - 3.15, M.t_de('encaja en ese sensor') - 3.6, M.t_de('cuando la cortas') - 0.6, M.t_de('ahora viene lo que haces mal') - 4.0,
+        _c[4] + 0.3, M.t_de('con sal de cocina') - 0.5, _c[6], _c[7]]
+VENT = [(e, _c[e], round(_c[e + 1] - _c[e], 2), round(max(0.0, _acc[e] - _c[e]), 2)) for e in range(8)]
+# Banco de imágenes solo donde enseña exactamente lo que se dice (≤25 %): el pájaro, la carretera con sal y el helado.
+FOTOS = [(M.t_de('y un detalle precioso'), 6.0), (M.t_de('por eso echan sal'), 2.8), (M.t_de('y por lo mismo el helado'), 4.6)]
 CAPS_T = [M.t_de(a) if k else 0.0 for k, (a, _) in enumerate(M.CAPS)]
 
 
 def render3d():
     js = os.path.join(ANIM, 'render3d.js')
-    for e, t0, d in VENT:
+    for e, t0, d, tacc in VENT:
         out = os.path.join(F3D, str(e)); os.makedirs(out, exist_ok=True)
         if len(glob.glob(os.path.join(out, '*.jpg'))) >= int(d * FPS):
             continue
         html = os.path.join(F3D, f'est{e}.html')
         src = open(os.path.join(ANIM, 'cocina3d.html')).read().replace('node_modules/', os.path.join(ANIM, 'node_modules') + '/')
-        src = src.replace('<script>\n//', f'<script>window.ESTACION={e};window.DUR={d};</script>\n<script>\n//', 1)
+        src = src.replace('<script>\n//', f'<script>window.ESTACION={e};window.DUR={d};window.TACC={tacc};</script>\n<script>\n//', 1)
         open(html, 'w').write(src)
         subprocess.run(['node', js, html, str(d), str(FPS), out, str(W), str(H)], check=True, cwd=ANIM)
         print('3D estación', e, 'lista')
 
 
 def en_3d(t):
-    for e, t0, d in VENT:
+    if any(a <= t < a + d for a, d in FOTOS):
+        return None
+    for e, t0, d, tacc in VENT:
         if t0 <= t < t0 + d:
             return e, t - t0, d
     return None
@@ -153,7 +160,7 @@ def eventos_sfx():
     ts = M.tiempos(); ev = []
     for tc in CAPS_T[1:]:
         ev.append((max(0, tc - 0.3), 'whoosh'))
-    for e, t0, d in VENT:
+    for e, t0, d, _ in VENT:
         if e: ev.append((t0, 'rumor', min(d, 6.0)))
     ev.append((t_rev, 'golpe'))
     for k, (a, temas, s, extras) in enumerate(M.SEG):
@@ -180,7 +187,7 @@ def audio():
         return np.pad(y, (k // 2, len(x) - len(y) - k // 2), mode='edge')
     env = media(np.abs(v), int(0.3 * SR))
     duck = media(np.where(env > 0.01, 0.09, 0.2), int(0.5 * SR))   # música ≈ −20 dB bajo la voz
-    for e, t0, d in VENT:                                            # sube un poco en las revelaciones 3D
+    for e, t0, d, _ in VENT:                                         # sube un poco en las revelaciones 3D
         a, b = int(t0 * SR), int((t0 + d) * SR); duck[a:b] *= 1.25
     duck[int((M.VOZ + 0.6) * SR):] = 0.3
     s48 = A.sfx(M.TOTAL, eventos_sfx()); s = np.interp(np.arange(n) / SR, np.arange(len(s48)) / A.SR, s48)
@@ -207,6 +214,6 @@ if __name__ == '__main__':
         P, ts, caps_t, post = preparar()
         for x in sys.argv[2:]:
             frame(int(float(x) * FPS), P, ts, caps_t, post).save(os.path.join(SAL, f'v2_prueba_{x}.jpg'), quality=85)
-        print('ventanas 3D', [(e, round(t0, 1)) for e, t0, d in VENT])
+        print('ventanas 3D', VENT)
     else:
         {'render3d': render3d, 'video': video, 'audio': audio, 'final': final}[modo]()
