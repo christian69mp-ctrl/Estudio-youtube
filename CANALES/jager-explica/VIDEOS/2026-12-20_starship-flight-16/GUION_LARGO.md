@@ -1,10 +1,10 @@
-# Starship 16 · guion del LARGO (v1, 23/12/2026) · PARA REVISIÓN DE MUSE
+# Starship 16 · guion del LARGO (v2, 23/12/2026) · APROBADO por Muse (23/12, 09:36) con 2 ajustes, ya aplicados
 Publicación prevista: lunes 28/12/2026 19:00 (Muse puede adelantarla). Voz: Pablo (pendiente de recarga de ElevenLabs; NO se ha generado nada).
 Motor: MOTOR DE MONTAJE 2.0 (mundo 3D continuo de `MARCA/anim3d/starship.html`). Rótulo fijo «Recreación» en todo plano 3D.
 
 ## Estrategia (D-ESTUDIO-041)
 - **Objetivo:** convertir la noticia más vista de la semana en suscriptores. El canal tiene 77; el vídeo tiene que traer gente que no nos conoce.
-- **Promesa:** «En seis minutos vas a entender cómo se atrapa un cohete de 124 metros en el aire. Las dos veces, y por qué la segunda casi sale mal».
+- **Promesa:** «En seis minutos vas a entender cómo se atrapa un cohete de 124 metros en el aire. Las dos veces, y qué hizo el cohete cuando se le apagó un motor».
 - **Espectador:** hispanohablante de 16 a 40 años que vio el clip viral de la captura y no sabe qué pasó de verdad ni por qué importa. No es experto, así que nada de jerga sin explicar.
 - **CTA único:** suscribirse, en una sola línea en el pico (3:35, justo después de que atrapen el propulsor y antes de la nave). Ni al principio ni al final.
 - **Comentario fijado:** «¿Te subirías a la primera Starship con gente? Sí / No y por qué».
@@ -36,7 +36,7 @@ Motor: MOTOR DE MONTAJE 2.0 (mundo 3D continuo de `MARCA/anim3d/starship.html`).
 ### Bloque 1 (0:00–2:30)
 Han atrapado la nave con los brazos de la torre.
 
-Y no solo la nave. Primero atraparon al propulsor, un cilindro de más de setenta metros que caía del cielo. Y casi un día después, a la nave, que volvía de dar vueltas a la Tierra. Las dos piezas del cohete más grande jamás construido, de vuelta en casa. Pero el mes pasado esto solo salió a medias. Y esta vez, también estuvo a punto de torcerse. Hoy te cuento cómo se atrapa un cohete en el aire, y qué estuvo a punto de fallar.
+Y no solo la nave. Primero atraparon al propulsor, un cilindro de más de setenta metros que caía del cielo. Y casi un día después, a la nave, que volvía de dar vueltas a la Tierra. Las dos piezas del cohete más grande jamás construido, de vuelta en casa. Pero el mes pasado esto solo salió a medias. Y esta vez, a la vuelta, un motor se apagó. Hoy te cuento cómo se atrapa un cohete en el aire, y qué hizo cuando le falló un motor.
 
 Primero, el tamaño. Starship mide ciento veinticuatro metros con cuatro. Es como un edificio de cuarenta plantas. La parte de abajo, el propulsor Super Heavy, lleva treinta y tres motores Raptor. La de arriba, la nave, lleva seis. Y las dos están pensadas para volver y volar otra vez. Por eso no basta con que caigan al mar: hay que recuperarlas enteras.
 
@@ -49,7 +49,7 @@ En el vuelo quince, un motor del propulsor no volvió a encenderse para regresar
 
 Veintiuno de diciembre, diez y cuarto de la noche en España. Despega el vuelo dieciséis, desde Starbase, en Texas. El propulsor empuja a la nave hacia arriba, se separa, da la vuelta y enciende los motores para volver a casa.
 
-Pero en este vuelo, otra vez, un motor se apagó. Justo en el encendido final, el del aterrizaje, uno de los motores centrales falló. A segundos de la torre. Y aquí está lo increíble: el ordenador de guiado no se rindió. Encendió otro motor para sustituirlo, corrigió la trayectoria… y los brazos se cerraron. Seis minutos y veintinueve segundos después del despegue, el propulsor estaba colgado de la torre. Era la cuarta vez que se atrapaba uno, y la primera de esta nueva versión.
+Pero en este vuelo, otra vez, un motor se apagó. Justo en el encendido final, el del aterrizaje, uno de los motores centrales falló. Y aquí está lo interesante: el sistema de guiado lo compensó. Usó otro motor en su lugar… y los brazos se cerraron. Seis minutos y veintinueve segundos después del despegue, el propulsor estaba colgado de la torre. Era la cuarta vez que se atrapaba uno, y la primera de esta nueva versión.
 
 Si te gusta entender cómo funcionan estas cosas de verdad, suscríbete a Jager Explica.
 
@@ -70,8 +70,9 @@ Así que, la próxima vez que veas esa torre cerrando los brazos, acuérdate: no
 
 Y ahora te pregunto: ¿te subirías a la primera Starship con gente a bordo? Te leo en los comentarios.
 
-## Títulos (5 candidatos) · comparación con el top 5 de la API: PENDIENTE (cuota de YouTube agotada, 429; se hace en cuanto vuelva y antes de cerrar la ficha)
-1. **Han atrapado un cohete de 124 metros con BRAZOS (y casi sale mal) 🚀** ← favorito: imagen imposible + curiosidad + cifra
+## Títulos (5 candidatos) · comparación con el top 5 de la API (hecha por Muse el 23/12 a las 09:35): The Launch Pad «WOW! Watch SpaceX Catch A Starship Booster In Air» (21,2 M, Short EN); Waa Sop «ASÍ SE VIO EL ATERRIZAJE DEL SUPER HEAVY…» (2,1 M); RTVE «SPACEX HA CONSEGUIDO ALGO INÉDITO…» (202 K); euronews 11/2026 «SpaceX atrapa por primera vez una Starship…» (169 K). Conclusión: funciona VER la captura + una cifra o escala. Comprobado: la nave ya se atrapó en el vuelo 15 (14/11/2026); el guion lo dice y no presenta la captura de la nave como nueva.
+1. **Han atrapado un cohete de 124 metros con BRAZOS: así lo hicieron 🚀** ← favorito (en línea con el top 5: ver la captura + escala)
+   - variante: «Han atrapado un cohete de 124 metros con BRAZOS (y un motor se apagó) 🚀»
 2. Así atraparon las DOS partes de Starship en el aire 🚀
 3. Un motor se apagó a segundos de la torre… y aun así lo atraparon
 4. Starship vuelve ENTERA a casa: lo que no viste del vuelo 16
@@ -79,7 +80,7 @@ Y ahora te pregunto: ¿te subirías a la primera Starship con gente a bordo? Te 
 (Ninguno dice «primera vez», por la regla de Muse.)
 
 ## Miniaturas (A/B con ideas distintas, máx. 3 palabras, complementan el título)
-- **A · «CASI FALLA»**: render 3D de noche, los brazos a medio cerrar, el propulsor con un motor marcado en rojo (círculo a mano del canal). Habla del riesgo y no repite el título.
+- **A · «MOTOR APAGADO»**: render 3D de noche, los brazos a medio cerrar, el propulsor con un motor marcado en rojo (círculo a mano del canal). Muse propuso «UN MOTOR SE APAGÓ», pero son 4 palabras y el límite es 3. No se dice que pusiera la captura en riesgo, porque ninguna fuente lo dice.
 - **B · «124 METROS»**: render 3D de día, el cohete entero al lado de un edificio para dar la escala, con flecha y contador. Habla del tamaño.
 Rótulo «Recreación» pequeño en las dos. Sin caras reales y sin logos.
 
