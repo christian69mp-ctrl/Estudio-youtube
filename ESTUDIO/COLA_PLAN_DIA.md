@@ -22,7 +22,7 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 19:00 · CM Redsys · Explica Starship (largo, si llega) · IG setup_v2 (solo _SINCARA)
 
 ## 29/12 (martes)
-- 19:00 · Aviación ALOHA 243 (carpeta 21, FICHA_VIGENTE_aloha_v2 + ENLACE_MP4_v2_MOTOR2; V33 19:30) · CM WAYRA (Shorts 19:30) · Archivos Judas · IG acercate_C
+- 19:00 · Aviación ALOHA 243 (carpeta 21, FICHA_VIGENTE_aloha_v2 + ENLACE_MP4_v3_AUDIO_OK_USAR_ESTE — NO el v2, que tenía el audio bajo; V33 19:30) · CM WAYRA (Shorts 19:30) · Archivos Judas · IG acercate_C
 - 21:00 · HP Short 3 Puerto Hurraco
 
 ## 30/12 (miércoles)
