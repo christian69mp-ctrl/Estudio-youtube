@@ -57,3 +57,6 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
   - 28/12 · Prehistoria MOTOR3D TERMINADO (MP4 de 134 MB enviado a Christian por el chat).
   - 05/01 19:00 · v11 Titanic MOTOR3D TERMINADO: «¿Sobrevivirías al TITANIC? NO había bote para ti 🚢», A «1 DE 6» / B «¿LO VES?» (MP4 de 114 MB enviado a Christian por el chat).
   - L2 «porqués» APROBADO 23/12: OBJETOS DE CADA DÍA. Título «El bolsillito de tu VAQUERO no es para monedas (y otros 7 SECRETOS de cosas que usas cada día) 👖», A «¿PARA QUÉ?» / B «NO ES DISEÑO». Demanda: bolsillo de vaquero 3,5 M / 893 K (largo de 12:52) / 580 K (largo de 8:36). Fecha: martes 12/01 a las 19:00. Voz pendiente de ElevenLabs.
+- Aviación:
+  - 27/12 19:00 · EREBUS v3b (carpeta 18ecmQmZZ0x1Riz1yuND7qdrTlZ8sFz9w, ENLACE_MP4_v3_MOTOR3D_USAR_ESTE_erebus + FICHA_VIGENTE_erebus_v3): banco 17 %; A/B C1 «¿LO VES?» / C2 «TODO BLANCO»; verticales V07 27/12 19:30, V09 28/12 13:00, V11 29/12 13:00.
+  - 29/12 · ALOHA v5 (carpeta 21, ENLACE_MP4_v5_STOCK20_USAR_ESTE): banco 20 %; A/B C1 «¿Y EL TECHO?» / C3 «A 24.000 PIES».
