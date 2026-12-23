@@ -14,7 +14,7 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 ## 27/12 (domingo)
 - 13:00 · Oficina C3 «Sobrevivió a dos bombas atómicas» (c3_dos_bombas_BUCLE.mp4) · TikTok · carpeta https://drive.google.com/drive/folders/1bSA9G4NJPsIqSpsroq3lH9Kn7mCzzw4i
 - 13:00 · Jaggerbomb: C2 Mona Lisa
-- 19:00 · CM Lágrima · Explica Tierra · HP Fago v3 (dioramas 3D, banco ≤25 %; pedido 23/12; si no llega antes del 25/12 a las 19:00, sale la v2_MOTOR2) «CRIMEN DE FAGO: confesó, se retractó… y le cayeron 20 años» (carpeta 4, AUDIO OK · USAR ESTE; miniaturas A «NUNCA LLEGÓ» / B «EN SU COCHE…») · Stickman v02 v2_MOTOR2 «10 TRADICIONES de NAVIDAD más TERRORÍFICAS del mundo 💀🎄» (ficha FICHA_VIGENTE_v02_tradiciones_MOTOR2_v2_MINIATURAS_A_C.txt; A Perchta «TE ABRE LA TRIPA» / B cámara «¿QUÉ ES ESO?» — aprobado 23/12; el MP4 de 176 MB lo sube Christian; si no está, v1)
+- 19:00 · CM Lágrima · Explica Tierra · HP Fago v3 ENTREGADO (carpeta 4, «v3 · AUDIO OK · USAR ESTE · fago_v3_MOTOR2», banco 0 %, ficha v4) «CRIMEN DE FAGO: confesó, se retractó… y le cayeron 20 años» (carpeta 4, AUDIO OK · USAR ESTE; miniaturas A «NUNCA LLEGÓ» / B «EN SU COCHE…») · Stickman v02 v2_MOTOR2 «10 TRADICIONES de NAVIDAD más TERRORÍFICAS del mundo 💀🎄» (ficha FICHA_VIGENTE_v02_tradiciones_MOTOR2_v2_MINIATURAS_A_C.txt; A Perchta «TE ABRE LA TRIPA» / B cámara «¿QUÉ ES ESO?» — aprobado 23/12; el MP4 de 176 MB lo sube Christian; si no está, v1)
 - 19:00 · IG acercate→ c8
 
 ## 28/12 (lunes)
