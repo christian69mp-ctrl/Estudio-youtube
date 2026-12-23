@@ -1,8 +1,9 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}</style>
-<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script></head><body>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head><body>
 <script type="module">
 import * as THREE from 'three';
-const W=1920,H=1080;
+import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';import {BokehPass} from 'three/addons/postprocessing/BokehPass.js';import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
+const W=window.VW||1920,H=window.VH||1080;
 const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
 R.setSize(W,H); R.setPixelRatio(1); R.shadowMap.enabled=true; R.shadowMap.type=THREE.PCFSoftShadowMap;
 R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=1.15; R.outputColorSpace=THREE.SRGBColorSpace;
@@ -58,14 +59,63 @@ if(OBJ.type==='book'){
  const runner=new THREE.Mesh(new THREE.BoxGeometry(OBJ.type==='cloth'?3.05:1.35,0.02,OBJ.type==='cloth'?1.15:1.05),objMat(0x3a1410,0.7));runner.position.set(0,1.01,0.2);runner.receiveShadow=true;scene.add(runner);
  if(OBJ.type==='cloth'){
   const g=new THREE.PlaneGeometry(2.6,0.66,96,24);const p=g.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i);p.setZ(i,0.006*Math.sin(x*7)+0.003*Math.sin(y*17+x*3));}g.computeVertexNormals();
-  const c=new THREE.Mesh(g,new THREE.MeshStandardMaterial({map:tex(OBJ.tex),roughness:0.95,side:THREE.DoubleSide}));c.rotation.x=-Math.PI/2;c.position.set(0,1.035,0.2);c.receiveShadow=true;c.castShadow=false;scene.add(c);FOCUS=[0,1.04,0.2];
+  const c=new THREE.Mesh(g,new THREE.MeshStandardMaterial({map:tex(OBJ.tex),roughness:0.95,side:THREE.DoubleSide}));if(OBJ.hang){alt.visible=false;runner.visible=false;c.rotation.z=Math.PI/2;c.position.set(0,1.95,0.2);c.scale.set(1.25,1.25,1);const rod=new THREE.Mesh(new THREE.CylinderGeometry(0.03,0.03,1.1,16),objMat(0x3a2410,0.5,0.3));rod.rotation.z=Math.PI/2;rod.position.set(0,3.6,0.2);scene.add(rod);c.receiveShadow=true;c.castShadow=false;scene.add(c);FOCUS=[0,1.95,0.2];}else{c.rotation.x=-Math.PI/2;c.position.set(0,1.035,0.2);c.receiveShadow=true;c.castShadow=false;scene.add(c);FOCUS=[0,1.04,0.2];}
  } else if(OBJ.type==='chalice'){
   const pts=[[0,0],[0.16,0],[0.17,0.02],[0.05,0.05],[0.035,0.12],[0.06,0.15],[0.035,0.18],[0.03,0.26],[0.06,0.29],[0.11,0.34],[0.13,0.42],[0.125,0.43],[0.105,0.34],[0.0,0.31]].map(a=>new THREE.Vector2(a[0],a[1]));
   const ch=new THREE.Mesh(new THREE.LatheGeometry(pts,64),new THREE.MeshStandardMaterial({color:OBJ.color||0x8a5a3a,roughness:OBJ.rough||0.35,metalness:OBJ.metal??0.6}));ch.scale.set(1.6,1.6,1.6);ch.position.set(0,1.02,0.2);ch.castShadow=true;scene.add(ch);FOCUS=[0,1.35,0.2];
+ } else if(OBJ.type==='lance'){
+  // Lanza Sagrada (recreación): hoja de hierro con funda dorada sobre cojín de terciopelo
+  const cush=new THREE.Mesh(new THREE.CylinderGeometry(0.16,0.2,0.12,32),new THREE.MeshStandardMaterial({color:0x6a0f12,roughness:0.95}));cush.position.set(0,1.08,0.2);cush.castShadow=cush.receiveShadow=true;scene.add(cush);
+  const sh=new THREE.Shape();sh.moveTo(0,0);sh.bezierCurveTo(0.05,0.12,0.06,0.3,0.0,0.52);sh.bezierCurveTo(-0.06,0.3,-0.05,0.12,0,0);
+  const hole=new THREE.Path();hole.moveTo(0,0.2);hole.bezierCurveTo(0.012,0.25,0.012,0.3,0,0.34);hole.bezierCurveTo(-0.012,0.3,-0.012,0.25,0,0.2);sh.holes.push(hole);
+  const steel=new THREE.MeshStandardMaterial({color:0x5c5650,roughness:0.38,metalness:0.85});const gold=new THREE.MeshStandardMaterial({color:0xc8942e,roughness:0.28,metalness:1});
+  const blade=new THREE.Mesh(new THREE.ExtrudeGeometry(sh,{depth:0.012,bevelEnabled:true,bevelThickness:0.004,bevelSize:0.006,bevelSegments:2,curveSegments:24}),steel);blade.castShadow=true;
+  const sock=new THREE.Mesh(new THREE.CylinderGeometry(0.022,0.03,0.22,24),steel);sock.position.y=-0.1;sock.castShadow=true;
+  const sleeve=new THREE.Mesh(new THREE.CylinderGeometry(0.03,0.03,0.16,32),gold);sleeve.position.y=0.17;sleeve.scale.z=0.55;sleeve.castShadow=true;
+  const wire=new THREE.Mesh(new THREE.TorusGeometry(0.032,0.004,8,32),gold);wire.position.y=0.06;wire.rotation.x=Math.PI/2;
+  const lg=new THREE.Group();lg.add(blade,sock,sleeve,wire);lg.position.set(0,1.36,0.2);lg.rotation.y=0.25;scene.add(lg);FOCUS=[0,1.5,0.2];
+ } else if(OBJ.type==='sword'){
+  // espada en la roca (recreación)
+  alt.visible=false;runner.visible=false;
+  const rg=new THREE.IcosahedronGeometry(0.62,4);const p=rg.attributes.position;for(let i=0;i<p.count;i++){const v=new THREE.Vector3().fromBufferAttribute(p,i);const n=1+0.12*Math.sin(v.x*7+v.y*3)+0.08*Math.sin(v.z*11+v.x*5)+0.05*Math.sin(v.y*19);v.multiplyScalar(n);v.y*=0.62;p.setXYZ(i,v.x,v.y,v.z)}rg.computeVertexNormals();
+  const rock=new THREE.Mesh(rg,new THREE.MeshStandardMaterial({map:stone,color:0xc8bca8,roughness:0.9,flatShading:true}));rock.position.set(0,0.3,0.2);rock.castShadow=rock.receiveShadow=true;scene.add(rock);const rl=new THREE.PointLight(0xffb070,5,4,1.5);rl.position.set(0.6,1.6,-0.9);scene.add(rl);
+  const steel=new THREE.MeshStandardMaterial({color:0x6e6a64,roughness:0.42,metalness:0.8});
+  const bl=new THREE.Mesh(new THREE.BoxGeometry(0.055,0.5,0.012),steel);bl.position.set(0,0.88,0.2);
+  const cg=new THREE.Mesh(new THREE.BoxGeometry(0.34,0.035,0.04),steel);cg.position.set(0,1.13,0.2);
+  const gr=new THREE.Mesh(new THREE.CylinderGeometry(0.018,0.02,0.17,16),new THREE.MeshStandardMaterial({color:0x2a1a10,roughness:0.8}));gr.position.set(0,1.235,0.2);
+  const pm=new THREE.Mesh(new THREE.SphereGeometry(0.035,20,16),steel);pm.position.set(0,1.335,0.2);
+  for(const m of [bl,cg,gr,pm]){m.castShadow=true;scene.add(m)}FOCUS=[0,1.0,0.2];
+ } else if(OBJ.type==='censer'){
+  // incensario gigante colgado de una cuerda que oscila (recreación)
+  alt.visible=false;runner.visible=false;
+  const pts=[[0,-0.4],[0.12,-0.38],[0.3,-0.25],[0.36,-0.05],[0.34,0.08],[0.24,0.2],[0.16,0.36],[0.1,0.48],[0.04,0.56],[0,0.58]].map(a=>new THREE.Vector2(a[0],a[1]));
+  const silver=new THREE.MeshStandardMaterial({color:0xcfc6b4,roughness:0.3,metalness:0.9,side:THREE.DoubleSide});
+  const body=new THREE.Mesh(new THREE.LatheGeometry(pts,48),silver);body.castShadow=true;
+  const band=new THREE.Mesh(new THREE.TorusGeometry(0.355,0.02,10,48),silver);band.rotation.x=Math.PI/2;band.position.y=0.02;
+  const glow=new THREE.PointLight(0xff8030,3,3,1.6);glow.position.y=0.05;const key=new THREE.PointLight(0xffd0a0,4,6,1.4);key.position.set(0.8,0.6,-1.2);
+  const rope=new THREE.Mesh(new THREE.CylinderGeometry(0.018,0.018,5.4,8),new THREE.MeshStandardMaterial({color:0x8a6a40,roughness:0.9}));rope.position.y=0.58+2.7;
+  const sw=new THREE.Group();const cen=new THREE.Group();cen.add(body,band,glow,key);cen.position.y=-5.98;rope.position.y=-5.98+0.58+2.7;sw.add(cen,rope);sw.position.set(0,7.4,0.2);scene.add(sw);
+  window.ANIM=(t)=>{const a=0.55*Math.sin(t*1.15);sw.rotation.x=a;window.FOCUS=[0,7.4-5.98*Math.cos(a),0.2+5.98*Math.sin(a)];glow.intensity=2.6+0.6*Math.sin(t*9)};
+  FOCUS=[0,1.42,0.2];
+ } else if(OBJ.type==='clock'){
+  // esfera astronómica (recreación) sobre un pilar
+  alt.visible=false;runner.visible=false;
+  const pil=new THREE.Mesh(new THREE.BoxGeometry(1.7,3.2,0.5),new THREE.MeshStandardMaterial({map:stone,color:0x9a8c78,roughness:0.9}));pil.position.set(0,1.6,0.2);pil.castShadow=pil.receiveShadow=true;scene.add(pil);
+  const dialT=canvasTex(1024,1024,(g,w,h)=>{const c=w/2;g.fillStyle='#1d2c4a';g.beginPath();g.arc(c,c,500,0,7);g.fill();g.fillStyle='#6b3d1e';g.beginPath();g.arc(c,c+120,300,0,7);g.fill();g.fillStyle='#0c1220';g.beginPath();g.arc(c,c+300,170,0,7);g.fill();
+   g.strokeStyle='#d8a84a';g.lineWidth=10;for(const r of [500,470,300,170]){g.beginPath();g.arc(c,c,r,0,7);g.stroke()}
+   g.fillStyle='#e8c870';g.font='bold 44px serif';g.textAlign='center';g.textBaseline='middle';const R=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];for(let i=0;i<24;i++){const a=i/24*6.283-1.571;g.save();g.translate(c+438*Math.cos(a),c+438*Math.sin(a));g.rotate(a+1.571);g.fillText(R[i%12],0,0);g.restore()}});
+  const gold=new THREE.MeshStandardMaterial({color:0xd0a040,roughness:0.3,metalness:1});
+  const mk=(z,ry)=>{const gp=new THREE.Group();const d=new THREE.Mesh(new THREE.CircleGeometry(0.62,64),new THREE.MeshStandardMaterial({map:dialT,roughness:0.5,metalness:0.2}));
+   const ring=new THREE.Mesh(new THREE.TorusGeometry(0.4,0.012,8,64),gold);ring.position.set(0,0.07,0.01);
+   const hand=new THREE.Mesh(new THREE.BoxGeometry(0.03,0.55,0.01),gold);hand.geometry.translate(0,0.25,0);hand.position.z=0.02;
+   const sun=new THREE.Mesh(new THREE.SphereGeometry(0.045,16,12),gold);sun.position.z=0.03;gp.add(d,ring,hand,sun);gp.position.set(0,1.95,z);gp.rotation.y=ry;scene.add(gp);return [hand,ring,sun]};
+  const A=mk(0.2-0.255,Math.PI),B=mk(0.2+0.255,0);
+  window.ANIM=(t)=>{for(const [h,r,s] of [A,B]){h.rotation.z=-t*0.35;r.rotation.z=t*0.12;const a=-t*0.35+1.571;s.position.x=0.36*Math.cos(a);s.position.y=0.36*Math.sin(a)}};
+  FOCUS=[0,1.95,0.2];
  } else { // panel: imagen enmarcada en un atril
   const t=tex(OBJ.tex);const w=OBJ.w||1.0,h=OBJ.h||0.7;
-  const fr=new THREE.Mesh(new THREE.BoxGeometry(w+0.08,h+0.08,0.04),objMat(0x3a2410,0.5,0.2));const pic=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshStandardMaterial({map:t,roughness:0.85}));pic.position.z=0.021;window.PIC=pic;
-  const grp=new THREE.Group();grp.add(fr,pic);grp.position.set(0,1.02+h/2*0.9,0.25);grp.rotation.order="YXZ";grp.rotation.y=OBJ.ry||0;grp.rotation.x=(OBJ.rx??-0.35);grp.castShadow=true;fr.castShadow=true;scene.add(grp);FOCUS=[0,1.02+h*0.45,0.25];
+  const fr=new THREE.Mesh(new THREE.BoxGeometry(w+0.08,h+0.08,0.04),objMat(0x3a2410,0.5,0.2));const pic=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshStandardMaterial({map:t,roughness:0.85}));pic.position.z=0.021;window.PIC=pic;const pic2=new THREE.Mesh(new THREE.PlaneGeometry(w,h),pic.material);pic2.position.z=-0.021;pic2.rotation.y=Math.PI;
+  const grp=new THREE.Group();grp.add(fr,pic,pic2);grp.position.set(0,1.02+h/2*0.9,0.25);grp.rotation.order="YXZ";grp.rotation.y=OBJ.ry||0;grp.rotation.x=(OBJ.rx??-0.35);grp.castShadow=true;fr.castShadow=true;scene.add(grp);FOCUS=[0,1.02+h*0.45,0.25];
  }
 }
 window.FOCUS=FOCUS;
@@ -94,6 +144,6 @@ window.renderAt=(t,o={})=>{
  for(let i=0;i<sconces.length;i++){const f=1+0.15*Math.sin(t*9+i*1.7);sconces[i][0].intensity=6*f;}
  redL.intensity=(o.red||0)*(0.7+0.3*Math.sin(t*17))*4;
  for(let i=0;i<N;i++){const b=base[i];pos[i*3]=b[0]+0.25*Math.sin(t*0.3+b[3]);pos[i*3+1]=b[1]+((t*b[4]+b[3])%1.2)-0.6;pos[i*3+2]=b[2]+0.2*Math.cos(t*0.25+b[3])}
- dg.attributes.position.needsUpdate=true;R.render(scene,cam);return R.domElement.toDataURL('image/jpeg',0.93)};
+ dg.attributes.position.needsUpdate=true;if(window.ANIM)window.ANIM(t);if(OBJ.dof){if(!window._C){const C=new EffectComposer(R);C.addPass(new RenderPass(scene,cam));const bp=new BokehPass(scene,cam,{focus:2,aperture:OBJ.dof,maxblur:0.009});C.addPass(bp);C.addPass(new OutputPass());window._C=C;window._BP=bp}const fv=new THREE.Vector3(...(window.FOCUS||[0,1.2,0.2]));window._BP.uniforms.focus.value=cam.position.distanceTo(fv);window._C.render()}else R.render(scene,cam);return R.domElement.toDataURL('image/jpeg',0.93)};
 window.READY=new Promise(r=>{const chk=()=>{if(texs.every(t=>t.image))r(1);else setTimeout(chk,50)};chk()});
 </script></body></html>
