@@ -221,11 +221,11 @@ J.M.CONVIVEN |= {(a, b) for a in _MUNDOS for b in ('ja_etiqueta', 'ja_telemetria
 
 
 # ------------------------------------------------------------------ cámara viva (D-ESTUDIO-043): nada quieto más de 4 s
-_PROPIA = {'ja9_globo', 'ja8_mapa', 'ja8_parallax', 'ja7_mundo', 'vj_vuelo', 'vj_pov', 'jm_mapa'}   # ya tienen cámara propia
+_PROPIA = {'ja9_globo', 'ja8_mapa', 'ja8_parallax', 'ja7_mundo', 'vj_vuelo', 'vj_pov'}   # ya tienen cámara propia
 _ENC = [(1.000, 0.50, 0.50), (1.045, 0.60, 0.46), (1.025, 0.50, 0.56), (1.050, 0.56, 0.50), (1.020, 0.62, 0.44)]   # sin recortar el rótulo de la esquina inferior derecha
 
 
-def camara_viva(im, u, D, p, periodo=5.0):
+def camara_viva(im, u, D, p, periodo=3.6):
     """Sobre una escena a pantalla completa: travelling y zoom suaves que nunca paran, con un nuevo encuadre cada
     'periodo' s (cambio de plano sin corte) y un pequeño empujón de zoom al cambiar. Márgenes pequeños (≤ 3,5 %) para no
     cortar los rótulos de veracidad de las esquinas."""
@@ -236,8 +236,9 @@ def camara_viva(im, u, D, p, periodo=5.0):
     z = za + (zb - za) * k; cx = xa + (xb - xa) * k; cy = ya + (yb - ya) * k
     z += 0.025 * max(0.0, 1 - (u % periodo) / 0.3) if n > 0 else 0.0      # empujón al cambiar de encuadre
     z += 0.004 * math.sin(u * 0.9)                                         # respiración mínima: nunca quieta
+    z = max(1.0005, z)
     w, h = W / z, H / z
-    x0 = (W - w) * cx; y0 = (H - h) * cy
+    x0 = min(max((W - w) * cx, 0.0), W - w); y0 = min(max((H - h) * cy, 0.0), H - h)
     return im.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + w, y0 + h))
 
 

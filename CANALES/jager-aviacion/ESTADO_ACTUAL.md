@@ -131,3 +131,8 @@ Actualizado: 2026-10-23
   · Aloha v3 entregada en la carpeta 21 como ENLACE_MP4_v4_MOTOR3D_USAR_ESTE: 0 planos quietos, −14,0 LUFS, pico −1,9; vidIQ 17993385-d42e-4527-a6ef-d4c02ad5b146; el enlace dura hasta el 30/12.
   · Miniatura B en 3D de Aloha: aloha_B3D_como-aterrizo.jpg.
   · Siguen en render las v3 de Learjet, polizones y Qantas.
+- 23/12 (19:30) · Las 4 v3 de D-ESTUDIO-043 están entregadas: Aloha, Learjet, polizones y Qantas.
+  · Auditoría a 5 fps: 0 planos quietos de más de 4 s en las cuatro. En Learjet, un mapa final de 9 s se arregló con zoompan.
+  · Audio: −14,0 LUFS en las cuatro; pico entre −1,7 y −1,9 dBTP.
+  · Miniatura B en 3D (three.js) en cada carpeta, para la prueba A/B contra la A.
+  · Renovación del 27/12 actualizada con los IDs de las v3.

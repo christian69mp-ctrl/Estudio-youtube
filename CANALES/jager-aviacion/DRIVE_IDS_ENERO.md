@@ -42,3 +42,9 @@
 - Qantas v2: carpeta 19 · ENLACE 1g91OY7-QyXoHJfHNL2SxXfIQrSSPCQtY · ficha 1IvolnNH25ZmI3m7MK8N4EVb2JnY1Btdn · 3 ganchos 1BRJQnRtC0fxKvQWykfN2tCf_F87C7Lsc · vidIQ 6255559d-28d9-48fd-af79-6bc0020d3369.
 - Aloha v2 con audio corregido: carpeta 21 · ENLACE_MP4_v3_AUDIO_OK 1DyU-n5wS99rCENReqNIYaMgM-rVCXyqT · vidIQ e93a8ad7-4f40-4191-ac26-150d0792355c.
 - V25 con audio corregido: carpeta V25 · 1wxNmoao6KSn_40WD6GG3H9uzZ8CawxoO.
+
+## D-ESTUDIO-043 · v3 «largo entero con cámara viva» (23/12) · USAR ESTAS
+- Aloha v3: carpeta 21 · ENLACE_MP4_v4_MOTOR3D 1iSBtvTcmOUp8IJrOfdSIwb1JEEQYuf5Z · vidIQ 17993385-d42e-4527-a6ef-d4c02ad5b146 · B3D 1Q9afaU_tIwQ_fp9ZSlz2_p91T2B9nCq2.
+- Learjet v3: carpeta 17 · ENLACE 1cRqf4bQSSizueif2TozP05HKWccgVmtP · vidIQ 5fe76a07-658c-4f6a-91ef-435e13fa2584 · B3D 1QDQazeuydbzcwyO91mco2IFJ-dfo8hta.
+- Polizones v3: carpeta 18 · ENLACE 1Cw0IWDQkzYyhbjNOBE_TyUVagB5Gknuc · vidIQ 585002da-1c49-463f-93ed-10d236219854 · B3D 1KMe8Dss_9UDv2-GPUDXn8MtjDBtDosM6.
+- Qantas v3: carpeta 19 · ENLACE 1RX4cGqGOnfJUlxDfwi0wV42cVNtB-XgH · vidIQ 850a2b7e-425f-4c0c-bb2a-703e38cd7357 · B3D 1SH4SxPJglh7WupK3wPl_l9rKIaab9sF1.
