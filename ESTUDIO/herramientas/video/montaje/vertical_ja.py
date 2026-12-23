@@ -203,7 +203,7 @@ if __name__ == '__main__':
     vid, spec, num = sys.argv[1], sys.argv[2], sys.argv[3]
     S = json.load(open(spec))
     ep = S['episodios'][num]
-    src = os.path.join(vid, 'MONTAJE', 'SALIDA', S['mp4'])
+    src = os.environ.get('SRC') or os.path.join(vid, 'MONTAJE', 'SALIDA', S['mp4'])
     pal = [(p[0], p[1], p[2]) for f in json.load(open(os.path.join(vid, 'MONTAJE', 'linea_tiempo.json'))) for p in f['palabras']]
-    sal = os.path.join(vid, 'VERTICAL', 'SALIDA'); os.makedirs(sal, exist_ok=True)
+    sal = os.environ.get('SAL') or os.path.join(vid, 'VERTICAL', 'SALIDA'); os.makedirs(sal, exist_ok=True)
     componer(vid, ep, num, src, pal, sal)
