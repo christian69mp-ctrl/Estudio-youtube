@@ -110,3 +110,7 @@ Actualizado: 2026-10-23
   · Aloha y el recopilatorio llevan en la ficha la estrategia del guion y los 5 títulos candidatos.
   · El recopilatorio tiene título nuevo y miniatura A nueva.
   · Escaparate auditado: descripción con «MisterTops», una sola lista con un vídeo repetido, banner sin frecuencia. Los cambios están listos en Drive para que los aplique Jager.
+- 23/12 (09:40) · MOTOR 2 hecho (tecnica_ja8).
+  · Gancho de Ruidos en antes/después, en Drive (1-TYg8EnLQeWDfawNIsnXaWHGB5zwaSTA).
+  · Aloha 243 v2 renderizada y subida a vidIQ (uploadId e0267614-49e9-438f-8490-c38a610b185c; el enlace caduca hacia el 30/12 a las 08:30 UTC). Está en la carpeta 21 como ENLACE_MP4_v2_MOTOR2.
+  · Pendiente: que Muse confirme si se publica la v2 o la v1.

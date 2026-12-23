@@ -93,3 +93,13 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Por qué: es la norma D-ESTUDIO-041 (el término que se busca va delante y la miniatura no repite el título). Los recopilatorios del nicho con más vistas empiezan por el término buscado; en «emergencias aéreas», los Mayday tienen 3,5 M (API de YouTube, 22/12). «Accidentes aéreos» se descarta por no ser veraz: solo Erebus fue un accidente con víctimas.
 - Escaparate: auditoría y cambios en MARCA/ESCAPARATE/ y en la carpeta de Drive 1P8gWom1Yw5W8-ULsojryYCxQGlV-TcO7. Lo urgente es que la descripción dice «MisterTops». Cambiar el nombre del canal necesita el sí de Christian.
 - 22/12 (22:47), vía Muse: Christian APRUEBA el nombre «Jager Aviación». El escaparate entra entero en el PLAN_DIA del 24/12 y el banner, el 31/12.
+
+## D-JA-MOTOR2 · 23/12/2026 · Motor 2 de montaje (encargo de Muse: «montajes MEJORES hechos con código, a 0 créditos»)
+- Qué: nuevo módulo ESTUDIO/herramientas/video/montaje/tecnica_ja8.py, con Skia y OpenCV. Tiene cuatro piezas:
+  · ja8_mapa: mapa real Natural Earth 10m (datos/natural_earth_10m.npz, dominio público), con cámara, ruta, avión con rumbo y HUD de altitud y hora.
+  · ja8_esquema: esquema del avión con la pieza o zona que falla iluminada.
+  · ja8_cronologia: hitos del informe al ritmo de la voz, con cifras que suben.
+  · ja8_parallax: 2.5D sobre una foto libre, con mapa de profundidad.
+- Prueba: el gancho de Ruidos, en antes/después dentro de la carpeta de Drive 1-TYg8EnLQeWDfawNIsnXaWHGB5zwaSTA. El vídeo entregado no se toca.
+- Estreno: Aloha 243 v2 (MONTAJE/escenas_v2.py y montar_v2.py), con la misma voz y el mismo audio y cinco tramos nuevos. La v1 queda como respaldo hasta que Muse confirme.
+- Reglas del motor: corte limpio entre escenas, sin fundidos contra el archivo; grano suave (0,018) para no inflar el bitrate; todo dato en pantalla sale del informe. Cuando un dato no consta (por ejemplo, la hora del incidente de Ruidos), no se muestra.
