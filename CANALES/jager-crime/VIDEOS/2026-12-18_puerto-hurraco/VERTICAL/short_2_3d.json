@@ -1,0 +1,160 @@
+{
+ "voz": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/AUDIO/locucion.wav",
+ "linea": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/MONTAJE/linea_tiempo.json",
+ "desfase": 0.35,
+ "t0": 386.9,
+ "t1": 450.45,
+ "etiqueta": "PUERTO HURRACO · 1990",
+ "tramos": [
+  {
+   "hasta": 3.95,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/3d/aldea_a"
+  },
+  {
+   "hasta": 14.1,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/3d/tele",
+   "tele": {
+    "titular": "NACEN LAS TELEVISIONES PRIVADAS",
+    "sub": "España · 1990"
+   }
+  },
+  {
+   "hasta": 23.1,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/3d/aldea_camaras"
+  },
+  {
+   "hasta": 31.5,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/3d/tele_b",
+   "tele": {
+    "banda": "EN DIRECTO",
+    "titular": "¿CÓMO PUEDE PASAR ESTO EN 1990?"
+   }
+  },
+  {
+   "hasta": 40.3,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/3d/aldea_a"
+  },
+  {
+   "hasta": 50.5,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/3d/sillas"
+  },
+  {
+   "hasta": 99,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/3d/tele",
+   "tele": {
+    "banda": "LA VERSIÓN DE LA TELE",
+    "titular": "«ELLAS CARGARON LAS ESCOPETAS»"
+   }
+  }
+ ],
+ "sellos": [
+  {
+   "desde": 0.0,
+   "hasta": 3.95,
+   "lineas": [
+    [
+     "LA OTRA",
+     "h"
+    ],
+    [
+     "HISTORIA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "tam": 150
+  },
+  {
+   "desde": 14.1,
+   "hasta": 23.1,
+   "lineas": [
+    [
+     "CÁMARAS EN",
+     "h"
+    ],
+    [
+     "LA PUERTA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 31.6,
+   "hasta": 40.3,
+   "lineas": [
+    [
+     "LA «ESPAÑA",
+     "h"
+    ],
+    [
+     "NEGRA»",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 43.5,
+   "hasta": 50.5,
+   "lineas": [
+    [
+     "LUCIANA",
+     "h"
+    ],
+    [
+     "Y ÁNGELA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 62.5,
+   "hasta": 63.65,
+   "lineas": [
+    [
+     "GUARDA ESA",
+     "h"
+    ],
+    [
+     "FRASE",
+     "r"
+    ]
+   ],
+   "y": 300
+  }
+ ],
+ "clave": [
+  "televisión",
+  "1990",
+  "negra",
+  "mujeres",
+  "luciana",
+  "ángela",
+  "escopetas",
+  "rencor",
+  "empujado",
+  "hermanas"
+ ],
+ "cues": [
+  [
+   0,
+   "tension"
+  ]
+ ],
+ "cierre": [
+  [
+   "¿QUÉ DIJO",
+   "h"
+  ],
+  [
+   "EL TRIBUNAL?",
+   "r"
+  ]
+ ],
+ "salida": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_puerto-hurraco/VERTICAL/SALIDA/short_2_las_hermanas_3D.mp4"
+}

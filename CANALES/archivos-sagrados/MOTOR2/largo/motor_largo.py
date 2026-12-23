@@ -211,7 +211,10 @@ def render_seg(i):
         ss = subshots(d); si = max(j for j, (a, b) in enumerate(ss) if a <= tl + 1e-6); sa, sb = ss[si]; u = (tl - sa) / max(0.01, sb - sa)
         mv = MOVES[(i * 3 + si) % len(MOVES)]
         if usemap:
-            mc = MAPS[i]; a = to_im(map_obj(mc).frame(t, t0, t0 + d, cam0=tuple(mc['cam0']), cam1=tuple(mc['cam1']), z=tuple(mc.get('z', [1.6, 1.4]))))
+            mc = MAPS[i]
+            if mc.get('frames3d'):
+                _fl = sorted(os.listdir(mc['frames3d'])); a = Image.open(f"{mc['frames3d']}/{_fl[min(k, len(_fl) - 1)]}").convert('RGB')
+            else: a = to_im(map_obj(mc).frame(t, t0, t0 + d, cam0=tuple(mc['cam0']), cam1=tuple(mc['cam1']), z=tuple(mc.get('z', [1.6, 1.4]))))
         elif use3d:
             a = lib_frame(i, si, k)
             if kind in ('card', 'timeline', 'two'): a = ImageEnhance.Brightness(a).enhance(0.62)

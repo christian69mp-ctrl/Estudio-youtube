@@ -230,10 +230,48 @@ if (E.mesa) {
   hoja.rotation.x = -Math.PI / 2; hoja.rotation.z = M.giro ?? 0.04; hoja.position.set(0, 0.02, 0.2); hoja.receiveShadow = true; escena.add(hoja);
   escena.background = new THREE.Color(0x120e0b); escena.fog = new THREE.Fog(0x120e0b, 18, 40);
 }
+// objetos sueltos: silla de enea y trípode de cámara de televisión (sin personas)
+for (const o of E.objetos || []) {
+  const g = new THREE.Group(); const madera = new THREE.MeshStandardMaterial({ color: 0x5a3a22, roughness: 0.7 });
+  if (o.tipo === 'silla') {
+    const asiento = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.12, 1.1), new THREE.MeshStandardMaterial({ map: texPapel('#b89a62', 2) })); asiento.position.y = 1.1; g.add(asiento);
+    for (const [x, z] of [[-0.48, -0.48], [0.48, -0.48], [-0.48, 0.48], [0.48, 0.48]]) { const pata = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 1.1, 8), madera); pata.position.set(x, 0.55, z); g.add(pata); }
+    for (const x of [-0.48, 0.48]) { const p2 = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 1.4, 8), madera); p2.position.set(x, 1.8, -0.48); g.add(p2); }
+    for (const y of [1.6, 2.0, 2.4]) { const tr = new THREE.Mesh(new THREE.BoxGeometry(1.0, 0.08, 0.05), madera); tr.position.set(0, y, -0.48); g.add(tr); }
+  } else if (o.tipo === 'tripode') {
+    for (let i = 0; i < 3; i++) { const a = i * 2.1; const l = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 2.6, 6), new THREE.MeshStandardMaterial({ color: 0x222222, metalness: 0.5 })); l.position.set(Math.cos(a) * 0.45, 1.2, Math.sin(a) * 0.45); l.rotation.set(Math.sin(a) * 0.35, 0, -Math.cos(a) * 0.35); g.add(l); }
+    const cam_ = new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.6, 1.4), new THREE.MeshStandardMaterial({ color: 0x2a2a2a, metalness: 0.4, roughness: 0.4 })); cam_.position.y = 2.7; g.add(cam_);
+    const obj = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.25, 0.5, 16), new THREE.MeshStandardMaterial({ color: 0x111111 })); obj.rotation.x = Math.PI / 2; obj.position.set(0, 2.7, 0.9); g.add(obj);
+    const piloto = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 6), new THREE.MeshBasicMaterial({ color: 0xff2020 })); piloto.position.set(0.2, 3.05, 0.5); g.add(piloto);
+  }
+  g.traverse(m => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } });
+  g.position.set(o.pos[0], 0, o.pos[1]); g.rotation.y = (o.rot || 0) * Math.PI / 180; escena.add(g);
+}
+// TELEVISOR DE 1990 (novedad 3D de los Shorts de PH): salón con mesita, televisor de tubo con carcasa de madera y una
+// PANTALLA cuyo contorno se exporta como el de la hoja, para incrustar en ella el «telediario» con la perspectiva real.
+if (E.tele) {
+  const T = E.tele;
+  const suelo2 = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.MeshStandardMaterial({ map: texPapel('#6b5038', 6), roughness: 0.8 }));
+  suelo2.rotation.x = -Math.PI / 2; suelo2.receiveShadow = true; escena.add(suelo2);
+  const pared = new THREE.Mesh(new THREE.PlaneGeometry(30, 12), new THREE.MeshStandardMaterial({ map: texPapel('#b9a37e', 3), roughness: 1 }));
+  pared.position.set(0, 6, -3); pared.receiveShadow = true; escena.add(pared);
+  const mesita = new THREE.Mesh(new THREE.BoxGeometry(4, 1.6, 2.2), new THREE.MeshStandardMaterial({ map: texPapel('#4a3020', 2), roughness: 0.6 }));
+  mesita.position.set(0, 0.8, -1.2); mesita.castShadow = mesita.receiveShadow = true; escena.add(mesita);
+  const caja = new THREE.Mesh(new THREE.BoxGeometry(3.2, 2.5, 2.0), new THREE.MeshStandardMaterial({ map: texPapel('#5a3a22', 1), roughness: 0.5 }));
+  caja.position.set(0, 2.85, -1.2); caja.castShadow = true; escena.add(caja);
+  const marco = new THREE.Mesh(new THREE.BoxGeometry(2.5, 1.9, 0.05), new THREE.MeshStandardMaterial({ color: 0x1a1612, roughness: 0.4 }));
+  marco.position.set(-0.25, 2.9, -0.19); escena.add(marco);
+  for (let i = 0; i < 2; i++) { const b = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.08, 16), new THREE.MeshStandardMaterial({ color: 0x8a8070, metalness: 0.6 })); b.rotation.x = Math.PI / 2; b.position.set(1.25, 3.3 - i * 0.6, -0.17); escena.add(b); }
+  hoja = new THREE.Mesh(new THREE.PlaneGeometry(2.24, 1.68), new THREE.MeshBasicMaterial({ color: 0xffffff }));
+  hoja.position.set(-0.25, 2.9, -0.15); escena.add(hoja);
+  const brillo = new THREE.PointLight(0xbcd0ff, T.brillo ?? 25, 8, 1.5); brillo.position.set(-0.25, 2.9, 1.2); escena.add(brillo);
+  escena.background = new THREE.Color(0x0e0b09); escena.fog = new THREE.Fog(0x0e0b09, 10, 30);
+}
 window.esquinas = () => {
   if (!hoja) return null;
   hoja.updateMatrixWorld();
-  return [[-3.2, 1.8], [3.2, 1.8], [3.2, -1.8], [-3.2, -1.8]].map(([x, y]) => {
+  const pw = hoja.geometry.parameters.width / 2, ph = hoja.geometry.parameters.height / 2;
+  return [[-pw, ph], [pw, ph], [pw, -ph], [-pw, -ph]].map(([x, y]) => {
     const v = new THREE.Vector3(x, y, 0).applyMatrix4(hoja.matrixWorld).project(cam);
     return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H];
   });
@@ -250,14 +288,16 @@ const claves = E.camara;
 function interp(t) {
   let i = 0; while (i < claves.length - 2 && t > claves[i + 1].t) i++;
   const a = claves[i], b = claves[i + 1]; let k = Math.min(1, Math.max(0, (t - a.t) / (b.t - a.t)));
-  k = k * k * (3 - 2 * k);
+  if (!E.camLineal) k = k * k * (3 - 2 * k);              // camLineal: claves densas ya suavizadas (vértigo)
   const L = (p, q) => p.map((v, j) => v + (q[j] - v) * k);
-  return { pos: L(a.pos, b.pos), mira: L(a.mira, b.mira) };
+  const fa = a.fov ?? E.fov ?? 38, fb = b.fov ?? E.fov ?? 38;                 // fov por clave: efecto vértigo (dolly zoom)
+  return { pos: L(a.pos, b.pos), mira: L(a.mira, b.mira), fov: fa + (fb - fa) * k };
 }
 const easeBack = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
 
 window.frameEn = (t) => {
   const c = interp(t); cam.position.set(...c.pos); cam.lookAt(...c.mira);
+  if (cam.fov !== c.fov) { cam.fov = c.fov; cam.updateProjectionMatrix(); }
   for (const { m, g, pin, onda, r } of marcas) {
     const u = t - m.t; const vis = u > 0;
     g.visible = vis; if (!vis) continue;

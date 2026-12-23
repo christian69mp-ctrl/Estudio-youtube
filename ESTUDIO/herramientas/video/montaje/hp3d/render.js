@@ -28,11 +28,11 @@ const fs = require('fs'), path = require('path'), http = require('http');
   const esq = [];
   for (let i = 0; i < tiempos.length; i++) {
     const url = await pag.evaluate(t => window.frameEn(t), tiempos[i]);
-    if (E.mesa) esq.push(await pag.evaluate(() => window.esquinas()));
+    if (E.mesa || E.tele) esq.push(await pag.evaluate(() => window.esquinas()));
     const nombre = ts.length ? `t_${tiempos[i]}.jpg` : `f_${String(i).padStart(5, '0')}.jpg`;
     fs.writeFileSync(path.join(salida, nombre), Buffer.from(url.split(',')[1], 'base64'));
     if (!ts.length && i % 60 === 0) console.log(`${i}/${tiempos.length}`);
   }
-  if (E.mesa) fs.writeFileSync(path.join(salida, ts.length ? 'esquinas_prueba.json' : 'esquinas.json'), JSON.stringify(esq));
+  if (E.mesa || E.tele) fs.writeFileSync(path.join(salida, ts.length ? 'esquinas_prueba.json' : 'esquinas.json'), JSON.stringify(esq));
   await nav.close(); srv.close();
 })();

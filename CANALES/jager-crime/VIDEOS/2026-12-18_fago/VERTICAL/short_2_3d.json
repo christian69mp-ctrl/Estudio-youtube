@@ -1,0 +1,237 @@
+{
+ "voz": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/AUDIO/locucion.wav",
+ "linea": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/MONTAJE/linea_tiempo.json",
+ "desfase": 0.35,
+ "etiqueta": "FAGO · HUESCA · 2007",
+ "t0": 170.01,
+ "t1": 214.39,
+ "tramos": [
+  {
+   "hasta": 5.5,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_pasillo"
+  },
+  {
+   "hasta": 12.3,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_sala_vertigo"
+  },
+  {
+   "hasta": 17.4,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_archivo"
+  },
+  {
+   "hasta": 22.5,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_bosque"
+  },
+  {
+   "hasta": 26.5,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_pueblo_aereo"
+  },
+  {
+   "hasta": 30.5,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_rio"
+  },
+  {
+   "hasta": 37.5,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_carretera_vertigo"
+  },
+  {
+   "hasta": 41.7,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_valle"
+  },
+  {
+   "hasta": 99,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_cristales"
+  }
+ ],
+ "sellos": [
+  {
+   "desde": 0,
+   "hasta": 2.3,
+   "lineas": [
+    [
+     "2 FEBRERO",
+     "h"
+    ],
+    [
+     "2007",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": false,
+   "tam": 150
+  },
+  {
+   "desde": 2.4,
+   "hasta": 5.5,
+   "lineas": [
+    [
+     "DETENIDO:",
+     "h"
+    ],
+    [
+     "SANTIAGO MAINAR",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 6,
+   "hasta": 11.8,
+   "lineas": [
+    [
+     "SE",
+     "h"
+    ],
+    [
+     "AUTOINCULPA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 14.4,
+   "hasta": 17.3,
+   "lineas": [
+    [
+     "¿CASO",
+     "h"
+    ],
+    [
+     "CERRADO?",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 17.5,
+   "hasta": 20.8,
+   "lineas": [
+    [
+     "2 DÍAS",
+     "h"
+    ],
+    [
+     "DESPUÉS",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 21.2,
+   "hasta": 22.5,
+   "lineas": [
+    [
+     "SE DECLARA",
+     "h"
+    ],
+    [
+     "INOCENTE",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 24,
+   "hasta": 30.3,
+   "lineas": [
+    [
+     "«PARA QUE EL",
+     "h"
+    ],
+    [
+     "PUEBLO DESCANSARA»",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": false
+  },
+  {
+   "desde": 30.9,
+   "hasta": 32.8,
+   "lineas": [
+    [
+     "AQUÍ",
+     "h"
+    ],
+    [
+     "UN GIRO",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 37.7,
+   "hasta": 41.5,
+   "lineas": [
+    [
+     "NO ES PRUEBA",
+     "h"
+    ],
+    [
+     "SÓLIDA POR SÍ SOLA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 41.9,
+   "hasta": 44.3,
+   "lineas": [
+    [
+     "TENÍA",
+     "h"
+    ],
+    [
+     "ALGO MÁS",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  }
+ ],
+ "clave": [
+  "mainar",
+  "autoinculpa",
+  "inocente",
+  "descansar",
+  "giro",
+  "confesión",
+  "sólida",
+  "algo",
+  "cerrado"
+ ],
+ "cues": [
+  [
+   0,
+   "tension"
+  ]
+ ],
+ "cierre": [
+  [
+   "¿QUÉ MÁS TENÍA",
+   "h"
+  ],
+  [
+   "LA GUARDIA CIVIL?",
+   "r"
+  ]
+ ],
+ "salida": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/SALIDA/short_2_se_retracto_3D.mp4"
+}

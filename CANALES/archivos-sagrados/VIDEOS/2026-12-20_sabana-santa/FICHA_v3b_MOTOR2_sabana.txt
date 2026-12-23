@@ -1,0 +1,40 @@
+FICHA v3_MOTOR2 · Sábana Santa (sábado 26-12-2026, 19:00) · AUDIO OK · USAR ESTE (sustituye a la v2)
+Preparada por Claude (chat Archivos Sagrados) el 23/12/2026 (D-ESTUDIO-043/044/045/046). La v1 queda de respaldo. Fecha, capítulos, etiquetas y comentario fijado: los de la ficha vigente. Cambian el título, las miniaturas y el vídeo.
+
+ARCHIVO
+- sabana_v3_MOTOR2_AUDIO-OK.mp4 · 1920x1080 · 6:08 · 145 MB · misma voz (0 créditos).
+- Audio: -14,2 LUFS, pico -2,8 dBFS.
+- Descarga directa, válida hasta el 30/12/2026 (uploadId e347833d-48b3-49d8-9ee1-bdc8d8ad706d):
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/e347833d-48b3-49d8-9ee1-bdc8d8ad706d.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798661229&Signature=b5BZIXBJ8uKaVWoJg48ylp3iZl8YG2%2ByT3%2B8b9SQSLrD3834ZcRQJVzcfrx6aVhG78ycY53JEnn1adOSKMxFtD1aQEWnqYtRh7DMm1RQNt0oy9bhHJ2so1PK4vIzM4qM9rwZV2Ia199jlzIQIK8tzmCh%2BnGt4Ldl01VcwveXxECC8TOQxYYKbhNj76tKsQ1z0c9gEYayFl0wnJCFyQlSrhGRa8HKxEhcoyNX54YL%2FU3BnLjWYqCs2ZZvvtt38Ba6J75Ug7bCY1btzFOEXmdUBA%2F%2BYxelYArWImu9MpcmRJhPMg9sFcrmF%2FldVoV18PGn0x96Rj68AFzPNToMlzNlMQ%3D%3D
+
+COMPOSICIÓN (D-ESTUDIO-046, medida sobre la línea de tiempo)
+- Templo 3D (RECREACIÓN): 75 %. Es la base de todas las tarjetas, cifras, líneas de tiempo y columnas, y de los 9 rehooks, con 8 movimientos de cámara distintos.
+- Mapa antiguo animado: 4 % (Lirey 1354 → Chambéry 1532 → Turín).
+- Esquema propio (lino): 3 %.
+- BANCO DE IMÁGENES: 17,6 % (≤25 %). Solo 7 planos que corresponden: Turín (real), la tira de 1988, las muestras en el laboratorio, las muestras de 1978, el ADN, los peregrinos con velas y el interior de una iglesia.
+
+TÍTULO (APROBADO por Muse, 23/12)
+SÁBANA SANTA: el carbono 14 dijo Edad Media. ¿Qué cambia el ADN de 2026?
+- Fuente del ADN de 2026: «DNA signatures preserved in the official 1978 sample collection of the Shroud of Turin», Scientific Reports (2026), https://www.nature.com/articles/s41598-026-60684-7 · preprint en bioRxiv, 10.64898/2026.03.19.712852 (Barcaccia, Achilli y otros).
+- La promesa se paga antes del 0:30: «en 2026, genetistas leyeron el ADN atrapado en sus fibras… plantas, animales y personas de medio mundo» (0:19-0:29).
+
+MINIATURAS (D-044/045 · estilo «captado por cámara», el lienzo en el templo 3D con CÍRCULO ROJO; todas rotuladas «RECREACIÓN 3D»)
+- M1 (A/B): sabana_M1_falsa.jpg · «¿FALSA?». El círculo está en la esquina de la que salió la muestra de 1988, y el vídeo explica la datación y sus críticas.
+- M2 (A/B): sabana_M2_adn-medio-mundo.jpg · «ADN: MEDIO MUNDO». El círculo está sobre el lienzo; es el ADN de 2026 del vídeo.
+- M3 (reserva): sabana_B3D_medieval.jpg · «¿MEDIEVAL?».
+- «Probar y comparar»: M1 contra M2. Anotar el resultado a 7 días en APRENDIZAJES.md.
+
+DESCRIPCIÓN: la de la ficha vigente, con esta línea al principio de las fuentes:
+· DNA signatures preserved in the official 1978 sample collection of the Shroud of Turin, Scientific Reports (2026): https://www.nature.com/articles/s41598-026-60684-7
+(ya figura; se mantiene). Añadir al final: «Escenas del templo: recreación 3D; el lienzo es un esquema, no la imagen real».
+
+CAMBIO 23/12 (pedido por Muse: «medio mundo» tiene que salir literal de la fuente) · ESTA FICHA SUSTITUYE A LA FICHA_v3
+- No he podido abrir el artículo desde aquí (nature.com y biorxiv.org bloqueados). Según el resumen que recogen PubMed y el buscador, hay varios linajes de ADN mitocondrial humano: K1a1b1a (el del recolector de 1978), H2a2, H1b («común en Eurasia occidental») y H33 («presente también en Oriente Próximo»). También coral rojo mediterráneo, plantas cultivadas (zanahoria, trigo, maíz, plátano, cacahuete) y animales domésticos.
+- El resumen NO dice literalmente «medio mundo» ni «de muchas regiones del mundo». Así que:
+  · M2 nueva (A/B): sabana_M2b_adn-de-quien.jpg · «¿ADN DE QUIÉN?». Sustituye a sabana_M2_adn-medio-mundo.jpg (NO usar esa).
+  · A/B: M1 «¿FALSA?» frente a M2b «¿ADN DE QUIÉN?».
+- OJO, LOCUCIÓN: entre el 0:19 y el 0:29 la voz dice «plantas, animales y personas de medio mundo». Lo dejo marcado para que lo decida Muse.
+- Fuentes para la descripción (las dos):
+  · Scientific Reports: https://www.nature.com/articles/s41598-026-60684-7
+  · Preprint bioRxiv: https://doi.org/10.64898/2026.03.19.712852
+  · PubMed: https://pubmed.ncbi.nlm.nih.gov/42426126/

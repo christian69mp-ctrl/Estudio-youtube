@@ -13,7 +13,7 @@ import escenas as ES
 
 NOMBRE = os.path.basename(os.path.dirname(AQUI)).split('_', 1)[1].replace('-', '_')
 MO.SAL = os.path.join(AQUI, 'SALIDA_V4'); os.makedirs(MO.SAL, exist_ok=True)
-P2D = ('hp_plano', 'hp_cronologia', 'hp_expediente', 'hp_croquis', 'hp_consta', 'hp_final', 'hp_recorte', 'hp_pregunta', 'hp_pestana', 'hp_cifra')
+P2D = ('hp_plano', 'hp_cronologia', 'hp_expediente', 'hp_croquis', 'hp_consta', 'hp_recorte', 'hp_pregunta', 'hp_pestana', 'hp_cifra')   # hp_final NO: la pantalla final de YouTube necesita sus huecos fijos en pantalla
 PLATOS = ['mesa_b', 'mesa_a', 'mesa_d', 'mesa_c']
 _c3 = ES.construir
 

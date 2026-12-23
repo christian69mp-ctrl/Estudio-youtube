@@ -1,0 +1,234 @@
+{
+ "voz": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/AUDIO/locucion.wav",
+ "linea": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/MONTAJE/linea_tiempo.json",
+ "desfase": 0.35,
+ "etiqueta": "FAGO · HUESCA · 2007",
+ "t0": 119.05,
+ "t1": 160.27,
+ "tramos": [
+  {
+   "hasta": 5.6,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_pueblo_dia"
+  },
+  {
+   "hasta": 9.5,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_valle"
+  },
+  {
+   "hasta": 17,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_archivo"
+  },
+  {
+   "hasta": 24.4,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_pasillo"
+  },
+  {
+   "hasta": 28.4,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_pueblo_aereo"
+  },
+  {
+   "hasta": 34.1,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_calle_dia"
+  },
+  {
+   "hasta": 35.2,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_bosque"
+  },
+  {
+   "hasta": 99,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/3d/v_carretera_ruta"
+  }
+ ],
+ "sellos": [
+  {
+   "desde": 0,
+   "hasta": 1.6,
+   "lineas": [
+    [
+     "AMISTAD",
+     "h"
+    ],
+    [
+     "ROTA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": false,
+   "tam": 150
+  },
+  {
+   "desde": 1.7,
+   "hasta": 5.5,
+   "lineas": [
+    [
+     "POR EL",
+     "h"
+    ],
+    [
+     "PODER",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 5.7,
+   "hasta": 9.2,
+   "lineas": [
+    [
+     "ENFRENTADOS POR",
+     "h"
+    ],
+    [
+     "LA ALCALDÍA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 12.3,
+   "hasta": 16.9,
+   "lineas": [
+    [
+     "LO DICE LA",
+     "h"
+    ],
+    [
+     "SENTENCIA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 17,
+   "hasta": 21.4,
+   "lineas": [
+    [
+     "«ARBITRARIO",
+     "h"
+    ],
+    [
+     "Y DESPÓTICO»",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 21.5,
+   "hasta": 24.3,
+   "lineas": [
+    [
+     "PROFUNDA",
+     "h"
+    ],
+    [
+     "ANIMADVERSIÓN",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 26.6,
+   "hasta": 32.2,
+   "lineas": [
+    [
+     "NO SE QUEDA",
+     "h"
+    ],
+    [
+     "EN EL PLENO",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 32.6,
+   "hasta": 34.1,
+   "lineas": [
+    [
+     "EN LA",
+     "h"
+    ],
+    [
+     "CALLE",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 34.2,
+   "hasta": 35.2,
+   "lineas": [
+    [
+     "EN EL",
+     "h"
+    ],
+    [
+     "MONTE",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 36,
+   "hasta": 41.1,
+   "lineas": [
+    [
+     "LA MISMA",
+     "h"
+    ],
+    [
+     "CARRETERA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  }
+ ],
+ "clave": [
+  "amistad",
+  "poder",
+  "alcaldía",
+  "sentencia",
+  "arbitrario",
+  "despótico",
+  "animadversión",
+  "calle",
+  "monte",
+  "carretera"
+ ],
+ "cues": [
+  [
+   0,
+   "tension"
+  ]
+ ],
+ "cierre": [
+  [
+   "¿ALGUIEN",
+   "h"
+  ],
+  [
+   "SABÍA ALGO?",
+   "r"
+  ]
+ ],
+ "salida": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_fago/VERTICAL/SALIDA/short_3_amigos_rivales_3D.mp4"
+}
