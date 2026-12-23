@@ -18,7 +18,7 @@ Motor: MOTOR DE MONTAJE 2.0 (mundo 3D continuo de `MARCA/anim3d/starship.html`).
 - **Segundo gancho al 52 %:** a las 3:20, «Pero en este vuelo, otra vez, un motor se apagó».
 - **CTR >8 %:** el título promete una imagen imposible (atrapar con brazos) y la miniatura enseña solo eso, sin repetir texto del título. **Retención >69 %:** hay un giro cada 35 a 50 s y la pregunta abierta «¿por qué casi sale mal?» se resuelve a las 3:20; la promesa de la nave aguanta hasta las 5:10.
 
-## Mapa de retención (≈ 6:30 · ~980 palabras a ~2,5 palabras/s)
+## Mapa de retención (≈ 6:00–6:30 · 901 palabras a ~2,4–2,5 palabras/s; los segundos se ajustan con los tiempos reales de la voz)
 | Tramo | Segundos | Qué pasa en pantalla (3D salvo indicación) | Giro |
 |---|---|---|---|
 | 0 · GANCHO | 0:00–0:03 | Variante A: la nave baja de noche y los brazos se cierran | — |
@@ -94,4 +94,4 @@ Rótulo «Recreación» pequeño en las dos. Sin caras reales y sin logos.
 - Escenas 3D nuevas para `starship.html`: escala junto a un edificio de 40 plantas; 33 motores que se encienden; patas tachadas; trayectoria del propulsor que se dibuja sola; motor central rojo que se apaga y otro que se enciende; órbita con 24 satélites; plasma en la reentrada; captura de la nave de día.
 - Los cortes 2D, como mucho 3: la línea de tiempo de las capturas y el mapa de Texas a Florida.
 - Shorts de apoyo, con portada que lleve la frase exacta: (1) «Un motor se apagó a segundos de la torre» · (2) «Por qué no tiene patas» · (3) «Las cámaras que fotografían su escudo».
-- Coste estimado de la voz: unos 6.000 caracteres, es decir, unos 6.000 créditos de ElevenLabs.
+- Coste estimado de la voz: 5.079 caracteres, unos 5.100 créditos de ElevenLabs (una sola toma).
