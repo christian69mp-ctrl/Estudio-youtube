@@ -1,0 +1,29 @@
+AUDIO · 23/12/2026 · medición ebur128 (LUFS integrados / pico real dBTP), antes → después
+burgos_final | -16.2 / -0.3 -> -14.5 / -2.2
+burgos_short_02_su-nieto | -15.1 / -0.8 -> -14.2 / -2.2
+objetos_final_v2 (Biblia del Diablo) | -16.4 / -1.6 -> -14.1 / -1.8
+obj_short_01_biblia-del-diablo | -15.7 / -0.7 -> -14.2 / -2.2
+sabana_short_01_caso-cerrado | -15.8 / -0.5 -> -14.5 / -2.1 | 6744763
+sabana_short_02_el-adn | -15.4 / -1.3 -> -14.4 / -2.8 | 6073450
+judas_short_01_no-fue-traidor | -15.8 / 0.6 -> -14.4 / -2.9 | 6347922
+judas_short_02_una-palabra | -15.8 / -1.2 -> -14.5 / -2.8 | 2860809
+papa_short_01_tres-veces | -15.2 / -0.9 -> -14.3 / -2.7 | 5005810
+papa_short_02_ojos-de-fuego | -15.6 / -1.2 -> -14.5 / -2.8 | 6142931
+papa_short_03_el-infierno | -15.0 / -0.8 -> -14.2 / -3.0 | 4556860
+arca_short_01_encontrada | -15.6 / -1.1 -> -14.4 / -2.8 | 6004494
+arca_short_02_lo-desmintio-el | -15.1 / -0.9 -> -14.3 / -2.8 | 6596623
+arca_short_03_tres-grietas | -15.2 / -0.5 -> -14.3 / -2.4 | 6893108
+grial_short_01_hay-dos | -15.6 / -0.9 -> -14.6 / -2.9 | 6072759
+grial_short_02_la-muesca | -15.5 / -0.8 -> -14.4 / -2.9 | 7110333
+grial_short_03_de-egipto | -15.6 / -1.3 -> -14.5 / -2.9 | 4869577
+obj_short_02_la-lanza | -15.6 / -1.1 -> -14.5 / -2.9 | 7070545
+obj_short_03_botafumeiro | -15.4 / -0.8 -> -14.3 / -2.9 | 7065616
+obj_short_04_la-espada | -15.7 / -0.0 -> -14.4 / -2.9 | 7086714
+obj_short_05_el-reloj | -16.0 / -0.4 -> -14.7 / -2.9 | 7043885
+obj_short_06_papamoscas | -15.7 / 0.2 -> -14.5 / -2.9 | 6925215
+sabana LARGO | -16.0 / -0.5 -> -14.5 / -1.7 | 64898009
+judas LARGO | -16.4 / 0.2 -> -14.5 / -2.5 | 65974653
+papa LARGO | -16.0 / -0.2 -> -14.4 / -2.6 | 57256203
+arca LARGO | -16.0 / -0.4 -> -14.4 / -1.8 | 93258079
+grial LARGO | -16.3 / -0.4 -> -14.5 / -2.7 | 90838948
+sudario_final (APARCADO, no se corrige) | -16.1 / +0.1
