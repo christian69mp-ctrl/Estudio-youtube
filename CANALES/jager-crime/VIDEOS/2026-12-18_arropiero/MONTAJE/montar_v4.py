@@ -37,6 +37,19 @@ ES.construir = a_mesa
 # pf1150324 y pf557748; Ibiza Dalt Vila pf437876, pf7362963, pf7444451 y pf63365) son el lugar correcto pero fotos
 # ACTUALES (cafés con sombrillas, grúa, urbanizaciones): la época no es la del caso (1967-1971). Vetadas: solo dioramas.
 _pool3 = V3.pool
+_motor3 = MO.motor
+
+
+def _motor_final():
+    """La pantalla final 3D dura hasta el último fotograma (sus huecos deben estar en los últimos 5-20 s)."""
+    mo, cues = _motor3()
+    for e in mo.ev:
+        if e['tipo'] == 'hp_final3d':
+            e['t1'] = max(e['t1'], mo.dur + 1.0)
+    return mo, cues
+
+
+MO.motor = _motor_final
 V3.pool = lambda vid: [p for p in _pool3(vid) if p['id'].startswith('d3_')]
 
 
