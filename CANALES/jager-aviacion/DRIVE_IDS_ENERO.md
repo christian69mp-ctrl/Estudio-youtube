@@ -51,3 +51,7 @@
 
 ## UA652 Las Vegas (23/12) · PRIORIDAD 1
 - Carpeta 23 · largo sáb 26-12 19h: 11pFNq6hS_uWsJz66RImhcuTgLy7pjYSa · FICHA_VIGENTE_ua652 1YXyPAXeDgaT_VjijvwRR59HWBoWsJmuY · GUION 1H5YVUuu2YkCGAFtQXNncpk_hl8iFoH8h · miniaturas A 1jw9kBKKIztFUpaUReh6wIKNn846OIRxU, B 1KYD5JYi0q19qAYHjz9f7GoqS3x6_s1Ml, C 17OwueaWXBSJaXTkSRsvOT22xjPDdHf_0. MP4 pendiente de voz.
+
+## 23/12 noche · D-046 (stock) y D-044 (miniaturas) · USAR ESTAS
+- Erebus v3b (dom 27-12 19h): carpeta 18ecmQmZZ0x1Riz1yuND7qdrTlZ8sFz9w · ENLACE_MP4_v3_MOTOR3D_USAR_ESTE 1yMwKq-3H8zyxJHNGzsuXmtbQgIW_JasK · FICHA_VIGENTE_erebus_v3 1JzMbUMAQT40vyPQc7UXxLguOfLEcIUJ5 · miniaturas C1 1dlKcPi-ppNxTWTbWdxwcaGg2fJGF6yZf, C2 1JEc_n_T65jONbHUvXMogJUFqmd2EjPPn, C3 1sb-ARV2vQrSS_SDsy9cKBCCpTVP_atgo · vidIQ 1f0072bb-d08a-418b-ba5f-06fb18753a7c (hasta 30/12 20:15 UTC).
+- Aloha v3 retocada (mar 29-12 19h): carpeta 21 · ENLACE_MP4_v5_STOCK20_USAR_ESTE 1i72IYDbIkE2k8CeoqH-N6dBmS-QwwZQR · miniaturas C1 1PjDLNzwNq-P4xC15ESNFyPTvFTR58y5C, C2 1awuS11LlcRTNHjmCIM8IvqFYrM2hPili, C3 1Z-v-c4qXoe8iKBP0BoL-HtgK3WaTLcr1 · vidIQ 1cda49c1-d3e6-4f2e-97e0-a9c3210dbc6c (hasta 30/12 20:15 UTC).

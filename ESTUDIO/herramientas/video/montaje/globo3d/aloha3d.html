@@ -1,0 +1,260 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}</style></head>
+<body><script src="node_modules/three/build/three.min.js"></script><script>
+// Jager Aviación · ALOHA 243 en 3D real (D-ESTUDIO-047). Un solo mundo three.js, en metros:
+//   océano, islas esquemáticas (Maui con pista 02), 737-200 GENÉRICO sin librea (techo que se arranca, interior, cabina de vuelo),
+//   plataforma con pasarela (Hilo, ilustrativa), junta de remaches en macro y tramo de fuselaje que «respira».
+// P: fps, dur, desde, hasta, w, h,
+//   avion=[[t, x, alt, z, rumbo°, alabeo°, cabeceo°]]  (morro +X local; alabeo + = ala derecha abajo)
+//   techo=[[t, 0-1]] (0 entero, 1 arrancado), flaps=[[t,0-1]], tren=[[t,0-1]], temblor=[[t,0-1]], restos=[[t,0-1]]
+//   cam=[[t, cx,cy,cz, mx,my,mz]] en el mundo · o local:true → la misma lista en coordenadas del avión (cabina, pasillo)
+//   seguir={off_keys:[[t,dx,dy,dz]], mira:[dx,dy,dz]} → cámara de persecución en ejes del avión
+//   fov=[[t,grados]], estudio:true (fondo oscuro, sin mar: macro de la junta), grieta=[[t,0-1]], respira=[[t,0-1]] (presión)
+//   pasajero=[[t, 0-1]] (silueta sin cara que avanza por la pasarela), luz:'dia'|'tarde'
+const P = window.P || {}; const W = P.w || 1920, H = P.h || 1080;
+const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true, logarithmicDepthBuffer: true}); R.setSize(W, H); R.setPixelRatio(1);
+R.outputColorSpace = THREE.SRGBColorSpace; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = P.expo || 1.05;
+document.body.appendChild(R.domElement);
+const S = new THREE.Scene(); const D2R = Math.PI / 180;
+let sd = 7; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+const sm = u => u * u * (3 - 2 * u);
+function kf(keys, t, def) { if (!keys || !keys.length) return def; if (t <= keys[0][0]) return keys[0].slice(1); const n = keys.length;
+  if (t >= keys[n - 1][0]) return keys[n - 1].slice(1);
+  for (let i = 0; i < n - 1; i++) { const a = keys[i], b = keys[i + 1]; if (t >= a[0] && t <= b[0]) { const u = sm((t - a[0]) / Math.max(1e-6, b[0] - a[0]));
+    return a.slice(1).map((v, j) => v + (b[j + 1] - v) * u); } } }
+const k1 = (keys, t, d) => (keys ? kf(keys, t)[0] : d);
+const C = new THREE.PerspectiveCamera(40, W / H, 0.05, 400000);
+
+// ------------------------------------------------------------------ cielo, luz, niebla
+const cieloTarde = P.luz === 'tarde';
+const domo = new THREE.Mesh(new THREE.SphereGeometry(300000, 32, 16), new THREE.ShaderMaterial({side: THREE.BackSide, depthWrite: false, fog: false,
+  uniforms: {a: {value: new THREE.Color(cieloTarde ? 0x1b3556 : 0x1d5fae)}, b: {value: new THREE.Color(cieloTarde ? 0xe9a46a : 0xbfe0f6)}, c: {value: new THREE.Color(0x2d5a7a)}},
+  vertexShader: 'varying vec3 v; void main(){ v = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }',
+  fragmentShader: 'uniform vec3 a; uniform vec3 b; uniform vec3 c; varying vec3 v; void main(){ float h = v.y; vec3 col = h > 0.0 ? mix(b, a, pow(clamp(h*2.2,0.0,1.0),0.6)) : mix(b, c, clamp(-h*6.0,0.0,1.0)); gl_FragColor = vec4(col,1.0); }'}));
+S.add(domo);
+S.fog = new THREE.FogExp2(cieloTarde ? 0xc9a98a : 0xa9cbe4, P.niebla || 0.000045);
+const sol = new THREE.DirectionalLight(cieloTarde ? 0xffc48a : 0xfff3e0, 3.0); sol.position.set(-0.5, 0.8, 0.35).multiplyScalar(1000); S.add(sol); S.add(sol.target);
+S.add(new THREE.HemisphereLight(0xb9d8ff, 0x2a4a5a, 0.9));
+const rell = new THREE.DirectionalLight(0x9fc4ff, 0.6); rell.position.set(0.6, 0.3, -0.7).multiplyScalar(1000); S.add(rell);
+
+// ------------------------------------------------------------------ océano
+const marTex = (() => { const cv = document.createElement('canvas'); cv.width = cv.height = 512; const x = cv.getContext('2d');
+  x.fillStyle = '#1c5a86'; x.fillRect(0, 0, 512, 512);
+  for (let i = 0; i < 9000; i++) { const v = 120 + rnd() * 110; x.fillStyle = `rgba(${v * 0.6 | 0},${v | 0},${(v * 1.2) | 0},${0.05 + rnd() * 0.12})`; x.fillRect(rnd() * 512, rnd() * 512, 3 + rnd() * 14, 1 + rnd() * 2); }
+  const t = new THREE.CanvasTexture(cv); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(900, 900); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+const mar = new THREE.Mesh(new THREE.PlaneGeometry(400000, 400000), new THREE.MeshStandardMaterial({map: marTex, roughness: 0.35, metalness: 0.1, color: 0xffffff}));
+mar.rotation.x = -Math.PI / 2; S.add(mar);
+
+// ------------------------------------------------------------------ islas esquemáticas (relieve por ruido) · Maui con la pista 02
+function ruido(x, z) { return Math.sin(x * 0.00031 + 1.3) * Math.cos(z * 0.00027 - 0.4) + 0.5 * Math.sin(x * 0.0011 + z * 0.0009) + 0.25 * Math.sin(x * 0.0031 - z * 0.0027 + 2.0); }
+const LLANOS = {1: [[600, -10500, 900, 1300, 2.6]], 2: [[0, -37500, 900, 800, 1.6]]};   // llanos: pista 02 (Maui) y plataforma de Hilo (coordenadas de la isla)
+function isla(cx, cz, rx, rz, alto, seed) {
+  const g = new THREE.PlaneGeometry(rx * 2.4, rz * 2.4, 180, 180); g.rotateX(-Math.PI / 2); const p = g.attributes.position; const col = [];
+  for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i); const d = Math.sqrt((x / rx) ** 2 + (z / rz) ** 2);
+    let h = Math.max(0, 1 - d) ** 1.4 * alto * (0.75 + 0.25 * ruido(x + seed, z - seed)) - 60 * Math.max(0, d - 0.9);
+    // llano costero donde va la pista (Maui, al norte)
+    for (const [zx, zz, hx, hz, objetivo] of (LLANOS[seed] || [])) { const e = Math.max(Math.abs(x - zx) - hx, Math.abs(z - zz) - hz);
+      const w = e <= 0 ? 1 : Math.max(0, 1 - e / 900); const ws = w * w * (3 - 2 * w); h = h * (1 - ws) + objetivo * ws; }
+    p.setY(i, h); const v = h / alto;
+    const c = h < 4 ? [0.50, 0.56, 0.34] : (v < 0.35 ? [0.30 + 0.2 * rnd(), 0.48, 0.22] : (v < 0.7 ? [0.36, 0.38, 0.24] : [0.45, 0.38, 0.32])); col.push(...c); }
+  g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals();
+  const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.95, flatShading: false})); m.position.set(cx, 0, cz); S.add(m); return m; }
+isla(0, 0, 22000, 14000, 2400, 1);            // «Maui» (esquemática)
+isla(-60000, 50000, 45000, 40000, 3800, 2);   // «isla de Hawái» (Hilo), al fondo
+isla(70000, -30000, 15000, 7000, 900, 3);     // otras islas, al fondo
+// pista 02 de Kahului (esquemática): 2.100 m × 46 m en el llano costero
+const PISTA = new THREE.Vector3(600, 3.2, -10500); const PRUMBO = 20 * D2R;
+function textoTex(t, w, h, color, fondo) { const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const x = cv.getContext('2d');
+  if (fondo) { x.fillStyle = fondo; x.fillRect(0, 0, w, h); } x.fillStyle = color; x.font = `bold ${h * 0.7 | 0}px sans-serif`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(t, w / 2, h / 2);
+  const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; return tx; }
+{ const cv = document.createElement('canvas'); cv.width = 128; cv.height = 4096; const x = cv.getContext('2d');
+  x.fillStyle = '#3b3c3f'; x.fillRect(0, 0, 128, 4096); x.fillStyle = '#e8e8e8'; x.fillRect(3, 0, 3, 4096); x.fillRect(122, 0, 3, 4096);
+  for (let y = 300; y < 3800; y += 110) x.fillRect(62, y, 4, 55); for (let i = 0; i < 6; i++) { x.fillRect(10 + i * 8, 4000, 5, 80); x.fillRect(113 - i * 8, 4000, 5, 80); }
+  x.save(); x.translate(64, 3880); x.font = 'bold 60px sans-serif'; x.textAlign = 'center'; x.fillText('02', 0, 0); x.restore();
+  const t = new THREE.CanvasTexture(cv); t.anisotropy = 16; t.colorSpace = THREE.SRGBColorSpace;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(46, 2100), new THREE.MeshStandardMaterial({map: t, roughness: 0.9}));
+  m.rotation.x = -Math.PI / 2; m.rotation.z = -PRUMBO; m.position.copy(PISTA); S.add(m); }
+// llanos de hierba bajo la pista y la plataforma (tapan el relieve esquemático)
+function llano(x, y, z, w, d) { const cv = document.createElement('canvas'); cv.width = cv.height = 256; const c = cv.getContext('2d'); c.fillStyle = '#5f7a3c'; c.fillRect(0, 0, 256, 256);
+  for (let i = 0; i < 4000; i++) { c.fillStyle = `rgba(${40 + rnd() * 60 | 0},${70 + rnd() * 60 | 0},${30 + rnd() * 30 | 0},0.5)`; c.fillRect(rnd() * 256, rnd() * 256, 2, 2); }
+  const t = new THREE.CanvasTexture(cv); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(w / 40, d / 40); t.colorSpace = THREE.SRGBColorSpace;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d), new THREE.MeshStandardMaterial({map: t, roughness: 1})); m.rotation.x = -Math.PI / 2; m.position.set(x, y, z); S.add(m); }
+llano(600, 2.95, -10500, 3200, 3600);
+// coches de bomberos esperando junto a la pista (cajas rojas con luz)
+for (let i = 0; i < 3; i++) { const b = new THREE.Mesh(new THREE.BoxGeometry(9, 3.2, 3), new THREE.MeshStandardMaterial({color: 0xc21d1d, roughness: 0.6}));
+  b.position.set(PISTA.x + 70 + i * 14, 4.8, PISTA.z + 300 + i * 6); b.rotation.y = -PRUMBO; S.add(b); }
+
+// ------------------------------------------------------------------ nubes (planos con textura blanda, en capas)
+const nubeTex = (() => { const cv = document.createElement('canvas'); cv.width = 512; cv.height = 256; const x = cv.getContext('2d');
+  for (let i = 0; i < 140; i++) { const cx = 256 + (rnd() - .5) * 330, cy = 140 + (rnd() - .5) * 70, rr = 25 + rnd() * 55; const g = x.createRadialGradient(cx, cy, 0, cx, cy, rr);
+    g.addColorStop(0, 'rgba(255,255,255,0.22)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(cx - rr, cy - rr, rr * 2, rr * 2); }
+  // borde fundido a cero (sin cortes rectos)
+  const im = x.getImageData(0, 0, 512, 256); for (let j = 0; j < 256; j++) for (let i = 0; i < 512; i++) { const u = i / 511 - 0.5, v = j / 255 - 0.5; const f = Math.max(0, 1 - (u * u * 4 + v * v * 4) ** 1.5);
+    im.data[(j * 512 + i) * 4 + 3] *= f; } x.putImageData(im, 0, 0);
+  return new THREE.CanvasTexture(cv); })();
+const NUBES = [];
+for (let i = 0; i < 260; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({map: nubeTex, transparent: true, depthWrite: false, color: cieloTarde ? 0xffe2c4 : 0xffffff, opacity: 0.9}));
+  const alt = rnd() < 0.7 ? 1200 + rnd() * 1500 : 5000 + rnd() * 2500; const sc = 900 + rnd() * 2600;
+  m.scale.set(sc * 2.2, sc * 0.6, 1); m.position.set((rnd() - 0.5) * 160000, alt, (rnd() - 0.5) * 160000); S.add(m); NUBES.push(m); }
+
+// ------------------------------------------------------------------ 737-200 genérico (metros, morro en +X, ala derecha en +Z)
+const AV = new THREE.Group(); S.add(AV); AV.rotation.order = 'YZX';
+const r = 1.88;
+const blanco = new THREE.MeshStandardMaterial({color: 0xe8ecf0, metalness: 0.45, roughness: 0.35, side: THREE.DoubleSide});
+const interior = new THREE.MeshStandardMaterial({color: 0xcfc8bb, roughness: 0.85, side: THREE.BackSide});
+const metal = new THREE.MeshStandardMaterial({color: 0xa6aeb7, metalness: 0.75, roughness: 0.3, side: THREE.DoubleSide});
+const oscuro = new THREE.MeshStandardMaterial({color: 0x1a2028, metalness: 0.2, roughness: 0.7, side: THREE.DoubleSide});
+const tela = new THREE.MeshStandardMaterial({color: 0x2a4f7c, roughness: 0.95});
+const X0 = 3.0, X1 = 8.5;      // tramo del techo que se pierde (≈ 5,5 m, de detrás de la puerta delantera hacia las alas) — esquema
+const ABRE = 1.05;             // medio ángulo del hueco (rad) a cada lado de la vertical
+function tramo(x0, x1, t0, tl, mat) { const m = new THREE.Mesh(new THREE.CylinderGeometry(r, r, x1 - x0, 72, 1, true, t0, tl), mat); m.rotation.z = Math.PI / 2; m.position.x = (x0 + x1) / 2; return m; }
+// CylinderGeometry con rotation.z = π/2: θ = 0 → +Z, θ = π/2 → +Y? (en three, θ=0 apunta a +Z y crece hacia +X; tras girar, +X local pasa a -Y). Se comprueba con «arriba».
+const ARRIBA = Math.PI / 2;   // θ que queda en +Y tras el giro (x = r·senθ pasa a +Y)
+const casco = new THREE.Group(); AV.add(casco);
+casco.add(tramo(-12.5, X0, 0, Math.PI * 2, blanco)); casco.add(tramo(X1, 12.8, 0, Math.PI * 2, blanco));
+casco.add(tramo(X0, X1, ARRIBA + ABRE, Math.PI * 2 - 2 * ABRE, blanco));
+const forro = new THREE.Group(); AV.add(forro);     // paredes interiores
+forro.add(tramo(-12.4, X0, 0, Math.PI * 2, interior)); forro.add(tramo(X1, 12.7, 0, Math.PI * 2, interior));
+forro.add(tramo(X0, X1, ARRIBA + ABRE, Math.PI * 2 - 2 * ABRE, interior));
+// techo que se arranca (pieza aparte) y sus restos
+const techo = tramo(X0, X1, ARRIBA - ABRE, 2 * ABRE, blanco); const techoG = new THREE.Group(); techoG.add(techo); AV.add(techoG);
+const RESTOS = []; const restoMat = new THREE.MeshStandardMaterial({color: 0xd7dce2, metalness: 0.5, roughness: 0.5, side: THREE.DoubleSide});
+const aisl = new THREE.MeshStandardMaterial({color: 0xe8d6a8, roughness: 0.9, side: THREE.DoubleSide});
+for (let i = 0; i < 90; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.1 + rnd() * 0.5, 0.06 + rnd() * 0.3), rnd() < 0.6 ? restoMat : aisl);
+  m.userData = {x: X0 + rnd() * (X1 - X0), z: (rnd() - 0.5) * 2.4, vx: -(8 + rnd() * 40), vy: 2 + rnd() * 9, vz: (rnd() - 0.5) * 10, w: rnd() * 8}; m.visible = false; AV.add(m); RESTOS.push(m); }
+// bordes desgarrados
+for (let i = 0; i < 46; i++) { const x = X0 + (i / 46) * (X1 - X0); for (const s of [1, -1]) {
+  const d = new THREE.Mesh(new THREE.BoxGeometry(0.11, 0.1 + rnd() * 0.3, 0.035), metal); const a = s * ABRE;
+  d.position.set(x, Math.cos(a) * r, Math.sin(a) * r); d.rotation.x = s * (0.4 + rnd() * 0.5); d.userData.borde = true; d.visible = false; AV.add(d); } }
+// morro, cono de cola, ventanillas
+const morro = new THREE.Mesh(new THREE.SphereGeometry(r, 48, 32, 0, Math.PI * 2, 0, Math.PI / 2), blanco); morro.scale.set(1, 1.55, 1); morro.rotation.z = -Math.PI / 2; morro.position.x = 12.8; AV.add(morro);
+const cola = new THREE.Mesh(new THREE.ConeGeometry(r, 5.2, 48, 1, true), blanco); cola.rotation.z = Math.PI / 2; cola.position.set(-15.1, 0.35, 0); cola.scale.set(1, 1, 0.8); AV.add(cola);
+for (let i = 0; i < 4; i++) { const v = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.36, 0.05), oscuro); v.position.set(14.6 - i * 0.12, 0.75, (0.9 - i * 0.6)); v.lookAt(v.position.clone().add(new THREE.Vector3(1, 0.9, (0.9 - i * 0.6)))); AV.add(v); }
+for (let i = 0; i < 22; i++) for (const s of [1, -1]) { if (i * 1.0 - 10 > X0 - 1 && i * 1.0 - 10 < X1 + 0.2) continue;
+  const v = new THREE.Mesh(new THREE.BoxGeometry(0.24, 0.32, 0.03), oscuro); v.position.set(11 - i * 1.0, 0.35, s * (r - 0.005)); AV.add(v); }
+// puerta delantera izquierda (marco) — la pasajera entra por aquí en Hilo
+const puerta = new THREE.Mesh(new THREE.BoxGeometry(0.86, 1.83, 0.04), new THREE.MeshStandardMaterial({color: 0x2b333d})); puerta.position.set(10.3, -0.25, -r + 0.02); AV.add(puerta);
+// suelo, asientos, pasillo, compartimentos
+const suelo = new THREE.Mesh(new THREE.PlaneGeometry(25, 3.2), new THREE.MeshStandardMaterial({color: 0x3b3f46, roughness: 0.95})); suelo.rotation.x = -Math.PI / 2; suelo.position.set(-0.5, -0.65, 0); AV.add(suelo);
+for (let i = 0; i < 20; i++) for (const z of [-1.25, -0.8, -0.35, 0.35, 0.8, 1.25]) { const x = 9.2 - i * 0.82;
+  const asi = new THREE.Group(); const b = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.12, 0.42), tela); b.position.y = -0.2; asi.add(b);
+  const re = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.72, 0.42), tela); re.position.set(-0.24, 0.16, 0); asi.add(re); asi.position.set(x, 0, z); AV.add(asi); }
+// pasajeros sentados: siluetas sin cara (torso y cabeza), con el cinturón puesto
+const PAX = new THREE.Group(); AV.add(PAX); { const pm = new THREE.MeshStandardMaterial({color: 0x39404a, roughness: 0.95}); const cin = new THREE.MeshStandardMaterial({color: 0x8a8f96, metalness: 0.6, roughness: 0.4});
+  for (let i = 0; i < 20; i++) for (const z of [-1.25, -0.8, -0.35, 0.35, 0.8, 1.25]) { if (rnd() < 0.18) continue; const x = 9.2 - i * 0.82;
+    const to = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.5, 0.34), pm); to.position.set(x - 0.12, 0.08, z); PAX.add(to);
+    const ca = new THREE.Mesh(new THREE.SphereGeometry(0.11, 12, 10), pm); ca.position.set(x - 0.12, 0.45, z); PAX.add(ca);
+    const ci = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.04, 0.36), cin); ci.position.set(x + 0.02, -0.12, z); PAX.add(ci); } }
+// cabina de vuelo: mampara (sin puerta), panel, mandos, asientos, parabrisas por dentro
+const panelTex = (() => { const cv = document.createElement('canvas'); cv.width = 1024; cv.height = 256; const x = cv.getContext('2d'); x.fillStyle = '#1b1f24'; x.fillRect(0, 0, 1024, 256);
+  for (let i = 0; i < 14; i++) { const cx = 50 + i * 70, cy = 90 + (i % 2) * 70; x.fillStyle = '#05070a'; x.beginPath(); x.arc(cx, cy, 28, 0, 7); x.fill(); x.strokeStyle = '#c8d2dc'; x.lineWidth = 2; x.stroke();
+    x.strokeStyle = '#f2f2f2'; x.beginPath(); x.moveTo(cx, cy); x.lineTo(cx + 20 * Math.cos(i * 1.7), cy + 20 * Math.sin(i * 1.7)); x.stroke(); }
+  for (let i = 0; i < 40; i++) { x.fillStyle = ['#e0b000', '#2bbd5a', '#d23030', '#d7d7d7'][i % 4]; x.fillRect(30 + rnd() * 960, 200 + rnd() * 40, 10, 6); }
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+const panel = new THREE.Mesh(new THREE.BoxGeometry(0.25, 0.55, 2.4), [oscuro, new THREE.MeshStandardMaterial({map: panelTex, emissive: 0x222222, emissiveMap: panelTex}), oscuro, oscuro, oscuro, oscuro]);
+panel.position.set(13.6, 0.05, 0); AV.add(panel);
+const vidMat = new THREE.MeshBasicMaterial({color: cieloTarde ? 0xf2b880 : 0x9fd2ff, side: THREE.DoubleSide, fog: false});
+for (const z of [-1.05, -0.38, 0.38, 1.05]) { const v = new THREE.Mesh(new THREE.PlaneGeometry(0.62, 0.42), vidMat); v.position.set(14.25 - Math.abs(z) * 0.45, 0.78, z * 0.92);
+  v.lookAt(new THREE.Vector3(12.0, 0.5, z * 0.3)); AV.add(v);
+  const marco = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.5, 0.05), oscuro); marco.position.set(14.25 - Math.abs(z) * 0.45, 0.78, z * 0.92 + (z > 0 ? 0.33 : -0.33)); AV.add(marco); }
+const techoCab = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.05, 2.6), interior); techoCab.position.set(13.0, 1.12, 0); AV.add(techoCab);
+for (const z of [-0.6, 0.6]) { const s = new THREE.Mesh(new THREE.BoxGeometry(0.6, 1.0, 0.55), new THREE.MeshStandardMaterial({color: 0x3c3226, roughness: 0.9})); s.position.set(12.4, -0.2, z); AV.add(s);
+  const y = new THREE.Mesh(new THREE.TorusGeometry(0.15, 0.025, 8, 24, Math.PI), oscuro); y.position.set(13.15, 0.05, z); y.rotation.y = Math.PI / 2; AV.add(y); }
+const mampara = new THREE.Mesh(new THREE.BoxGeometry(0.06, 2.2, 3.4), interior); mampara.position.set(11.6, 0.2, 0); AV.add(mampara);
+const hueco = new THREE.Mesh(new THREE.BoxGeometry(0.1, 1.85, 0.75), new THREE.MeshBasicMaterial({color: 0x000000, transparent: true, opacity: 0})); // puerta desaparecida: hueco
+{ const m = mampara; m.geometry = new THREE.BoxGeometry(0.06, 2.2, 1.3); m.position.z = 1.05; const m2 = m.clone(); m2.position.z = -1.05; AV.add(m2); }
+// alas con flaps, motores bajo el ala, estabilizadores
+function alaShape(span, root, tip, sweep) { const sh = new THREE.Shape(); sh.moveTo(0, 0); sh.lineTo(-sweep, span); sh.lineTo(-sweep - tip, span); sh.lineTo(-root, 0); sh.lineTo(0, 0); return sh; }
+const FLAPS = [];
+for (const s of [1, -1]) { const g = new THREE.ExtrudeGeometry(alaShape(13.2, 4.6, 1.4, 5.2), {depth: 0.22, bevelEnabled: true, bevelSize: 0.04, bevelThickness: 0.04, bevelSegments: 2});
+  const m = new THREE.Mesh(g, metal); m.rotation.x = s > 0 ? Math.PI / 2 : -Math.PI / 2; m.position.set(1.8, -1.05, s * 0.6); AV.add(m);
+  const fl = new THREE.Mesh(new THREE.BoxGeometry(1.0, 0.08, 6.5), metal); fl.position.set(-3.4, -1.15, s * 4.6); AV.add(fl); FLAPS.push(fl);
+  const mo = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.5, 3.6, 40), metal); mo.rotation.z = Math.PI / 2; mo.position.set(1.6, -1.7, s * 4.9); AV.add(mo);
+  const boca = new THREE.Mesh(new THREE.CircleGeometry(0.56, 32), oscuro); boca.position.set(3.41, -1.7, s * 4.9); boca.rotation.y = Math.PI / 2; AV.add(boca);
+  const pil = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.5, 0.18), metal); pil.position.set(1.2, -1.35, s * 4.9); AV.add(pil);
+  const h = new THREE.Mesh(new THREE.ExtrudeGeometry(alaShape(5.2, 2.8, 1.0, 2.6), {depth: 0.14, bevelEnabled: false}), metal); h.rotation.x = s > 0 ? Math.PI / 2 : -Math.PI / 2; h.position.set(-12.2, 0.5, s * 0.3); AV.add(h); }
+const der = new THREE.Mesh(new THREE.ExtrudeGeometry(alaShape(5.6, 5.2, 1.6, 4.4), {depth: 0.16, bevelEnabled: false}), blanco); der.position.set(-10.2, 1.4, -0.08); AV.add(der);
+// tren (morro y principal)
+const TREN = new THREE.Group(); AV.add(TREN); const goma = new THREE.MeshStandardMaterial({color: 0x111111, roughness: 0.9});
+for (const [x, z] of [[10.5, 0], [-0.6, 2.9], [-0.6, -2.9]]) { const pa = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 1.6, 12), metal); pa.position.set(x, -r - 0.6, z); TREN.add(pa);
+  for (const dz of [0.25, -0.25]) { const ru = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.5, 0.32, 24), goma); ru.rotation.x = Math.PI / 2; ru.position.set(x, -r - 1.35, z + dz); TREN.add(ru); } }
+// grieta en la fila de remaches junto a la puerta (se ve en la pasarela)
+const remaches = new THREE.Group(); AV.add(remaches); const remMat = new THREE.MeshStandardMaterial({color: 0xb9c0c8, metalness: 0.8, roughness: 0.25});
+for (let i = 0; i < 26; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.018, 8, 6), remMat); m.position.set(9.4 + i * 0.09, 0.85, -(Math.sqrt(r * r - 0.85 * 0.85)) - 0.002); remaches.add(m); }
+const grietaVis = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.012), new THREE.MeshBasicMaterial({color: 0x0b0b0b})); grietaVis.position.set(10.55, 0.82, -Math.sqrt(r * r - 0.82 * 0.82) - 0.004);
+grietaVis.rotation.y = Math.PI; AV.add(grietaVis);
+
+// ------------------------------------------------------------------ plataforma de Hilo (ilustrativa): asfalto, terminal, pasarela, silueta
+const HILO = new THREE.Vector3(-60000, 2, 12500); llano(HILO.x, 1.85, HILO.z, 2400, 2400);
+{ const asf = new THREE.Mesh(new THREE.PlaneGeometry(900, 700), new THREE.MeshStandardMaterial({color: 0x56585c, roughness: 0.95})); asf.rotation.x = -Math.PI / 2; asf.position.set(HILO.x, HILO.y - 0.05, HILO.z); S.add(asf);
+  const ter = new THREE.Mesh(new THREE.BoxGeometry(160, 14, 40), new THREE.MeshStandardMaterial({color: 0xcbbfa8, roughness: 0.9})); ter.position.set(HILO.x + 10, HILO.y + 7, HILO.z - 48); S.add(ter);
+  const vid = new THREE.Mesh(new THREE.PlaneGeometry(150, 5), new THREE.MeshStandardMaterial({color: 0x24384f, metalness: 0.4, roughness: 0.2})); vid.position.set(HILO.x + 10, HILO.y + 9, HILO.z - 27.9); S.add(vid); }
+const PASARELA = new THREE.Group(); S.add(PASARELA);
+{ const pm = new THREE.MeshStandardMaterial({color: 0xb8b2a6, roughness: 0.7, side: THREE.DoubleSide});
+  for (const [w, h, px, py, ry, rx] of [[20, 2.6, 1.3, 0, Math.PI / 2, 0], [20, 2.6, -1.3, 0, Math.PI / 2, 0], [2.6, 20, 0, 1.3, 0, Math.PI / 2], [2.6, 20, 0, -1.3, 0, Math.PI / 2]]) {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), pm); m.position.set(px, py, -10); m.rotation.set(rx, ry, 0); PASARELA.add(m); }
+  const ven = new THREE.Mesh(new THREE.PlaneGeometry(18, 0.7), new THREE.MeshStandardMaterial({color: 0x2c3b4c, metalness: 0.5, roughness: 0.2})); ven.position.set(1.32, 0.5, -10); ven.rotation.y = Math.PI / 2; PASARELA.add(ven);
+  const pie = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.25, 3.5, 12), metal); pie.position.set(0, -2.9, -14); PASARELA.add(pie);
+  for (const zz of [-3, -10, -17]) { const l = new THREE.PointLight(0xfff1d6, 6, 9); l.position.set(0, 1.1, zz); PASARELA.add(l); } }
+PASARELA.position.set(HILO.x + 10.3, HILO.y + 3.4, HILO.z - 2.0 - 0.3);
+const SIL = new THREE.Group(); S.add(SIL); { const mat = new THREE.MeshStandardMaterial({color: 0x2d3440, roughness: 0.9});
+  const cu = new THREE.Mesh(new THREE.CapsuleGeometry(0.22, 0.85, 6, 12), mat); cu.position.y = 0.7; SIL.add(cu); const ca = new THREE.Mesh(new THREE.SphereGeometry(0.13, 16, 12), mat); ca.position.y = 1.5; SIL.add(ca); }
+
+// ------------------------------------------------------------------ estudio macro: junta solapada con 3 filas de remaches, adhesivo, corrosión y grietas
+const EST = new THREE.Group(); S.add(EST); EST.position.set(0, -50000, 0);
+const chapa = new THREE.MeshStandardMaterial({color: 0xc3cad2, metalness: 0.85, roughness: 0.28});
+const ch1 = new THREE.Mesh(new THREE.BoxGeometry(3.0, 0.02, 1.4), chapa); ch1.position.set(0, 0, -0.45); EST.add(ch1);
+const ch2 = new THREE.Mesh(new THREE.BoxGeometry(3.0, 0.02, 1.4), chapa); ch2.position.set(0, 0.022, 0.45); EST.add(ch2);
+const adh = new THREE.Mesh(new THREE.BoxGeometry(3.0, 0.004, 0.5), new THREE.MeshStandardMaterial({color: 0x8a6a2a, roughness: 0.8})); adh.position.set(0, 0.011, 0); EST.add(adh);
+const REM = []; for (let f = 0; f < 3; f++) for (let i = 0; i < 24; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.03, 12, 8), remMat); m.scale.y = 0.5; m.position.set(-1.38 + i * 0.12, 0.035, -0.2 + f * 0.2); EST.add(m); REM.push(m); }
+const CORR = []; const corrMat = new THREE.MeshStandardMaterial({color: 0x7a4a1c, roughness: 1});
+for (let i = 0; i < 60; i++) { const m = new THREE.Mesh(new THREE.CircleGeometry(0.01 + rnd() * 0.04, 10), corrMat); m.rotation.x = -Math.PI / 2; m.position.set(-1.4 + rnd() * 2.8, 0.0345, -0.24 + rnd() * 0.48); m.visible = false; EST.add(m); CORR.push(m); }
+const GRI = []; const griMat = new THREE.MeshBasicMaterial({color: 0x050505});
+for (let i = 0; i < 24; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.06 + rnd() * 0.05, 0.004), griMat); m.rotation.x = -Math.PI / 2; m.position.set(-1.38 + i * 0.12 + 0.06, 0.0346, 0.2); m.visible = false; EST.add(m); GRI.push(m); }
+// tramo de fuselaje que «respira» (ciclo de presión), con el estudio detrás
+const RESP = tramo(-3, 3, 0, Math.PI * 2, blanco); const respG = new THREE.Group(); respG.add(RESP); respG.position.set(0, 3, -8); EST.add(respG);
+for (let k = 0; k < 3; k++) { const anillo = new THREE.Mesh(new THREE.TorusGeometry(r + 0.01, 0.012, 6, 96), remMat); anillo.rotation.y = Math.PI / 2; anillo.position.x = -2 + k * 2; respG.add(anillo); }
+const luzEst = new THREE.PointLight(0xffffff, 40, 30); luzEst.position.set(-2, 6, 4); EST.add(luzEst);
+
+// ------------------------------------------------------------------ fotograma
+const vAV = new THREE.Vector3(); const q = new THREE.Quaternion();
+window.frame = function (t) {
+  const [x, alt, z, rumbo, alabeo, cabeceo] = kf(P.avion, t, [0, 3000, 0, 0, 0, 0]);
+  const tem = k1(P.temblor, t, 0); const tb = tem * (Math.sin(t * 9.1) * 1.4 + Math.sin(t * 17.3) * 0.7);
+  AV.position.set(x, alt + tem * 0.15 * Math.sin(t * 6.3), z);
+  AV.rotation.set((alabeo + tb) * D2R, rumbo * D2R, (cabeceo + tem * 0.4 * Math.sin(t * 7.7)) * D2R);
+  // techo: se levanta, gira y se va hacia atrás; los bordes desgarrados aparecen
+  const te = k1(P.techo, t, 0);
+  techoG.visible = te < 0.999; techoG.position.set(-te * 60, te * 14, 0); techoG.rotation.set(te * 1.8, 0, te * 1.2);
+  for (const c of AV.children) if (c.userData && c.userData.borde) c.visible = te > 0.05;
+  const re = k1(P.restos, t, te > 0 ? te : 0);
+  for (const m of RESTOS) { const u = m.userData; const k = Math.max(0, re); m.visible = k > 0.01 && k < 0.999;
+    m.position.set(u.x + u.vx * k * 2.5, r + 0.1 + u.vy * k * 2.0, u.z + u.vz * k); m.rotation.set(u.w * k * 6, u.w * k * 4, u.w * k * 5); }
+  const fl = k1(P.flaps, t, 0); for (const f of FLAPS) { f.rotation.z = -fl * 0.6; f.position.y = -1.15 - fl * 0.25; }
+  const tr = k1(P.tren, t, 0); TREN.visible = tr > 0.02; TREN.scale.set(1, Math.max(0.02, tr), 1); TREN.position.y = (1 - tr) * 1.2;
+  const gr = k1(P.grieta, t, 0); grietaVis.visible = gr > 0.02; grietaVis.scale.x = Math.max(0.01, gr);
+  for (let i = 0; i < GRI.length; i++) GRI[i].visible = gr > (i / GRI.length) * 0.9 + 0.05;
+  const co = k1(P.corrosion, t, 0); for (let i = 0; i < CORR.length; i++) CORR[i].visible = co > i / CORR.length;
+  adh.material.color.setHex(co > 0.3 ? 0x5a3c12 : 0x8a6a2a);
+  const rp = k1(P.respira, t, 0); const ss = 1 + 0.06 * rp * (0.5 - 0.5 * Math.cos(t * 2.6)); RESP.scale.set(ss, 1, ss);
+  PAX.visible = !P.sin_pasajeros;
+  const pa = k1(P.pasajero, t, -1); SIL.visible = pa >= 0; if (pa >= 0) SIL.position.set(PASARELA.position.x - 0.0, HILO.y + 2.2, PASARELA.position.z - 19 + pa * 17);
+  // nubes mirando a la cámara
+  // cámara
+  if (P.seguir) { const s = P.seguir; const off = new THREE.Vector3(...(s.off_keys ? kf(s.off_keys, t) : (s.off || [-40, 8, 20])));
+    q.setFromEuler(new THREE.Euler(0, rumbo * D2R, 0, 'YZX')); off.applyQuaternion(q); C.position.copy(AV.position).add(off);
+    const mi = new THREE.Vector3(...(s.mira_keys ? kf(s.mira_keys, t) : (s.mira || [0, 0, 0]))).applyQuaternion(q); C.up.set(0, 1, 0); C.lookAt(AV.position.clone().add(mi)); }
+  else { const [cx, cy, cz, mx, my, mz] = kf(P.cam, t, [0, 3000, 60, 0, 3000, 0]);
+    if (P.local) { AV.updateMatrixWorld(true); const a = new THREE.Vector3(cx, cy, cz).applyMatrix4(AV.matrixWorld), b = new THREE.Vector3(mx, my, mz).applyMatrix4(AV.matrixWorld);
+      C.position.copy(a); C.up.set(0, 1, 0).applyQuaternion(AV.quaternion); C.lookAt(b); }
+    else if (P.relativo) { C.position.set(AV.position.x + cx, AV.position.y + cy, AV.position.z + cz); C.up.set(0, 1, 0); C.lookAt(AV.position.x + mx, AV.position.y + my, AV.position.z + mz); }
+    else if (P.estudio) { C.position.set(cx, cy - 50000, cz); C.up.set(0, 1, 0); C.lookAt(mx, my - 50000, mz); }
+    else { C.position.set(cx, cy, cz); C.up.set(0, 1, 0); C.lookAt(mx, my, mz); } }
+  for (const n of NUBES) n.quaternion.copy(C.quaternion);
+  const sh = k1(P.sacudida, t, 0); if (sh > 0) { C.rotation.z += sh * 0.01 * Math.sin(t * 31); C.rotation.x += sh * 0.006 * Math.sin(t * 23); }
+  C.fov = k1(P.fov, t, 40); C.updateProjectionMatrix();
+  const est = !!P.estudio; domo.visible = !est; mar.visible = !est && !P.sin_mar; S.fog = est ? null : S.fog; S.background = est ? new THREE.Color(0x0b1016) : null;
+  sol.target.position.copy(C.position); sol.position.copy(C.position).add(new THREE.Vector3(-500, 800, 350));
+  R.render(S, C); return true; };
+if (P.estudio) S.fog = null;
+window.listo = () => true;
+</script></body></html>

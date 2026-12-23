@@ -211,6 +211,33 @@ if (E.mar) {
   const pos = m.geometry.attributes.position; for (let i = 0; i < pos.count; i++) pos.setZ(i, (rnd() - 0.5) * 0.2);
   m.geometry.computeVertexNormals(); m.rotation.x = -Math.PI / 2; m.position.set(E.mar.pos?.[0] || 0, 0.3, E.mar.pos?.[1] || -100); escena.add(m);
 }
+// MESA DEL EXPEDIENTE (D-ESTUDIO-047, novedad 3D): mesa de madera con lámpara, carpetas, pluma y taza, y una HOJA
+// (plano 16:9) cuyo contorno proyectado se exporta por fotograma para incrustar en ella el grafismo con perspectiva real.
+let hoja = null;
+if (E.mesa) {
+  const M = E.mesa;
+  const tablero = new THREE.Mesh(new THREE.BoxGeometry(14, 0.4, 9), new THREE.MeshStandardMaterial({ map: texPapel('#5a3d26', 3), roughness: 0.6 }));
+  tablero.position.y = -0.2; tablero.receiveShadow = true; escena.add(tablero);
+  for (const [x, z] of [[-6.5, -4], [6.5, -4], [-6.5, 4], [6.5, 4]]) { const pata = new THREE.Mesh(new THREE.BoxGeometry(0.4, 6, 0.4), new THREE.MeshStandardMaterial({ color: 0x3a2618 })); pata.position.set(x, -3.4, z); escena.add(pata); }
+  // carpetas apiladas, pluma y taza
+  for (let i = 0; i < 4; i++) { const c = new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.12, 2.4), new THREE.MeshStandardMaterial({ map: texPapel(i % 2 ? '#c7a876' : '#b8955f', 1) })); c.position.set(4.6, 0.06 + i * 0.13, -2.4); c.rotation.y = (rnd() - 0.5) * 0.3; c.castShadow = c.receiveShadow = true; escena.add(c); }
+  const pluma = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 2.2, 10), new THREE.MeshStandardMaterial({ color: 0x1a1410, roughness: 0.3, metalness: 0.4 })); pluma.rotation.z = Math.PI / 2; pluma.rotation.y = 0.5; pluma.position.set(2.9, 0.08, 1.9); pluma.castShadow = true; escena.add(pluma);
+  const taza = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.38, 0.9, 24), new THREE.MeshStandardMaterial({ color: 0xe8e0d0, roughness: 0.4 })); taza.position.set(-4.8, 0.45, -2.6); taza.castShadow = true; escena.add(taza);
+  const lampBase = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.6, 0.2, 20), new THREE.MeshStandardMaterial({ color: 0x2a3a2a, metalness: 0.5 })); lampBase.position.set(-4.5, 0.1, 1.5); escena.add(lampBase);
+  const lamp = new THREE.SpotLight(0xffd8a0, M.luz ?? 220, 30, 0.75, 0.55, 1.4); lamp.position.set(-3.5, 5.5, 1.2); lamp.target.position.set(0, 0, 0); lamp.castShadow = true; lamp.shadow.mapSize.set(2048, 2048); lamp.shadow.bias = -0.002; lamp.shadow.normalBias = 0.05; escena.add(lamp); escena.add(lamp.target);
+  // la hoja
+  hoja = new THREE.Mesh(new THREE.PlaneGeometry(6.4, 3.6), new THREE.MeshStandardMaterial({ color: 0xf2ead8, roughness: 0.95 }));
+  hoja.rotation.x = -Math.PI / 2; hoja.rotation.z = M.giro ?? 0.04; hoja.position.set(0, 0.02, 0.2); hoja.receiveShadow = true; escena.add(hoja);
+  escena.background = new THREE.Color(0x120e0b); escena.fog = new THREE.Fog(0x120e0b, 18, 40);
+}
+window.esquinas = () => {
+  if (!hoja) return null;
+  hoja.updateMatrixWorld();
+  return [[-3.2, 1.8], [3.2, 1.8], [3.2, -1.8], [-3.2, -1.8]].map(([x, y]) => {
+    const v = new THREE.Vector3(x, y, 0).applyMatrix4(hoja.matrixWorld).project(cam);
+    return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H];
+  });
+};
 // luces puntuales (destellos de patrulla, ventana encendida): {pos:[x,y,z], color, int, dist}
 for (const lu of E.luces || []) {
   const l = new THREE.PointLight(lu.color ?? 0x3a6cff, lu.int ?? 60, lu.dist ?? 30, 1.6); l.position.set(...lu.pos); escena.add(l);

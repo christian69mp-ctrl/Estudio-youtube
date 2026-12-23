@@ -1,0 +1,110 @@
+{
+ "_nota": "UA652 · planos 3D (three.js, aterrizaje.html) probados el 23/12. Tiempos en segundos de la escena; se reescalan a la frase cuando haya voz. Recreación: avión genérico, sin librea. El alabeo es ilustrativo («un ala baja»), no medido.",
+ "toma_y_motor_al_aire_7s": {
+  "pagina": "aterrizaje.html",
+  "norm": false,
+  "viento": {
+   "fuerza": 0.9
+  },
+  "turbulencia": 0.6,
+  "avion": [
+   [
+    0,
+    -130,
+    22,
+    -4,
+    7,
+    -3,
+    2
+   ],
+   [
+    2,
+    -270,
+    5,
+    -1,
+    4,
+    -5,
+    3
+   ],
+   [
+    3,
+    -340,
+    0.6,
+    0,
+    0,
+    7,
+    4
+   ],
+   [
+    3.6,
+    -380,
+    1.4,
+    1,
+    1,
+    -15,
+    4
+   ],
+   [
+    4.2,
+    -420,
+    0.8,
+    1.5,
+    0,
+    11,
+    6
+   ],
+   [
+    5,
+    -475,
+    5,
+    2,
+    0,
+    -5,
+    11
+   ],
+   [
+    7,
+    -610,
+    26,
+    3,
+    0,
+    0,
+    14
+   ]
+  ],
+  "seguir": {
+   "off_keys": [
+    [
+     0,
+     70,
+     6,
+     -30
+    ],
+    [
+     3,
+     45,
+     2,
+     -26
+    ],
+    [
+     4.2,
+     38,
+     1.5,
+     -22
+    ],
+    [
+     7,
+     80,
+     10,
+     -40
+    ]
+   ],
+   "mira": [
+    -20,
+    2,
+    0
+   ]
+  },
+  "fov": 40
+ }
+}

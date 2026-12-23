@@ -1,0 +1,25 @@
+FICHA v3_MOTOR2 · Evangelio de Judas (martes 29-12-2026, 19:00) · AUDIO OK · USAR ESTE (sustituye a la v2)
+Preparada por Claude (chat Archivos Sagrados) el 23/12/2026 (D-ESTUDIO-043/044/045/046). La v1 queda de respaldo. Fecha, capítulos, etiquetas y comentario fijado: los de la ficha vigente. Cambian el título, las miniaturas y el vídeo.
+
+ARCHIVO
+- judas_v3_MOTOR2_AUDIO-OK.mp4 · 1920x1080 · 5:14 · 103 MB · misma voz (0 créditos).
+- Audio: -14,3 LUFS, pico -2,0 dBFS.
+- Descarga directa, válida hasta el 30/12/2026 (uploadId c03849dd-e80f-401b-8e7a-50ceb01cde3c). Hay que bajarlo ANTES del 29/12:
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/c03849dd-e80f-401b-8e7a-50ceb01cde3c.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798662142&Signature=I%2BaPdj9gUm4vfoMoQEtcKws3stNkQh5sEFXAavGsdYLw6E%2BuDat05RsFzkj6Zws2KLbnf%2FTXQcUu0F6jBZ4PcJd4ced5RZ77yz0haoRjUJ3WBXJ58GuJpfSJ7BSGyBhNHp0TvttDX%2B5Dxbj9IZ0qCXISTKkzKrEWYq5ziYBS1qDkOAGpWyZL1kN6I0RPiosJox7%2F7crhaIvw1pbZt8mOHZwIZ4nOIUQ3FmzTzR00%2FOCCLjrb%2FzxHVFigWksMwcuvbLbaTPTZ4DoCy1j4sWGJ0EiSpzz6gdl7EB2BPapNBejKcMjHOLBXmlzusjHM1mp0Y5pmbtI6ofiKbHWNWvyh0A%3D%3D
+
+COMPOSICIÓN (D-ESTUDIO-046, medida sobre la línea de tiempo)
+- Templo 3D (RECREACIÓN, papiro ilustrativo en un atril): 70,7 %. Es la base de tarjetas, cifras y textos y de los 9 rehooks, con 8 movimientos de cámara.
+- Mapa antiguo animado: 8,5 % (Beni Mazar, Egipto, años 70 → caja de seguridad de Nueva York).
+- BANCO DE IMÁGENES: 20,8 % (≤25 %). Solo 6 planos de época o de contexto: escritura antigua, Ireneo, gnósticos, etc.
+
+TÍTULO (APROBADO por Muse, 23/12)
+EVANGELIO DE JUDAS: el papiro de 1.700 años que lo hace héroe… ¿o demonio?
+- La promesa se paga antes del 0:30: 0:02 «un papiro de 1.700 años» (220-340 d. C., radiocarbono, Universidad de Arizona) · 0:13 la traducción de 2006 lo hace héroe · 0:21 «una sola palabra lo cambia todo» · 0:29 «¿HÉROE O DEMONIO?».
+
+MINIATURAS (D-044/045 · estilo «captado por cámara», el papiro en el templo 3D con CÍRCULO ROJO; todas rotuladas «RECREACIÓN 3D»)
+- M1 (A/B): judas_M1_una-palabra.jpg · «UNA PALABRA». El vídeo explica que una sola palabra (daimon) cambia la lectura. El círculo marca un trazo del papiro ilustrativo, no la palabra real.
+- M2 (A/B): judas_M2_no-traiciono.jpg · «¿NO TRAICIONÓ?». Es la lectura de 2006 que el vídeo expone y contrasta.
+- M3 (reserva): judas_B3D_heroe-o-demonio.jpg · «¿HÉROE O DEMONIO?».
+- «Probar y comparar»: M1 contra M2. Anotar el resultado a 7 días en APRENDIZAJES.md.
+
+DESCRIPCIÓN: la de la ficha vigente; añadir al final «Escenas del templo y del papiro: recreación 3D ilustrativa, no el códice real».

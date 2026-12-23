@@ -20,6 +20,22 @@ for n in ast.parse(src).body:
 T, DUR = VAL['T'], VAL['DUR']
 CFG = json.load(open(f'{OUT}/cfg.json'))      # rehooks (idx -> carpeta 3D), etc.
 REH = {int(k): v for k, v in CFG.get('rehook', {}).items()}
+V3 = CFG.get('v3', False)
+KEEP = set(CFG.get('keep_clips', []))
+LIBS = [f'{OUT}/lib_{k}' for k in range(8) if os.path.isdir(f'{OUT}/lib_{k}')]
+MAPS = {int(k): v for k, v in CFG.get('maps', {}).items()}
+_MAPOBJ = {}
+def map_obj(cfgm):
+    key = json.dumps(cfgm, sort_keys=True)
+    if key not in _MAPOBJ:
+        _MAPOBJ[key] = OldMap('/tmp/claude-0/s/239389360154/scratchpad/motor2/data/land50.geojson', bbox=tuple(cfgm['bbox']),
+                              places=[tuple(x) for x in cfgm['places']], route=[tuple(x) for x in cfgm['route']])
+    return _MAPOBJ[key]
+def lib_frame(i, si, k_abs):
+    L = LIBS[(i * 3 + si) % len(LIBS)]; n = 450
+    fi = (i * 97 + si * 41 + k_abs) % n
+    if (i + si) % 2: fi = n - 1 - fi       # recorrido inverso para variar
+    return Image.open(f'{L}/f{fi:04d}.jpg').convert('RGB')
 # palabras (subtítulo cinético)
 WORDS = []
 wt = open(f'{S}/m2l/words_{P}.txt').read().split()
@@ -183,7 +199,9 @@ def render_seg(i):
     t0, kind, content, label, ov = T[i]; t1 = T[i + 1][0] if i + 1 < len(T) else DUR; d = t1 - t0; N = int(round(d * FPS))
     out = f'{OUT}/segs/s{i:03d}.mp4'
     w = Writer(out); trans = i % 2   # 0 = zoom a través, 1 = barrido
-    bd = backdrop_for(i) if kind in ('card', 'timeline', 'two') and i not in REH else None
+    bd = backdrop_for(i) if kind in ('card', 'timeline', 'two') and i not in REH and not V3 else None
+    use3d = V3 and i not in REH and i not in MAPS and not (kind == 'clip' and i in KEEP) and kind != 'clipimg'
+    usemap = V3 and i in MAPS
     cache = {}; frames3d = REH.get(i)
     par = None
     if kind == 'clipimg': par = Parallax(f'{B}/{content}', thr=40)
@@ -192,7 +210,13 @@ def render_seg(i):
         # subplano actual
         ss = subshots(d); si = max(j for j, (a, b) in enumerate(ss) if a <= tl + 1e-6); sa, sb = ss[si]; u = (tl - sa) / max(0.01, sb - sa)
         mv = MOVES[(i * 3 + si) % len(MOVES)]
-        if frames3d:
+        if usemap:
+            mc = MAPS[i]; a = to_im(map_obj(mc).frame(t, t0, t0 + d, cam0=tuple(mc['cam0']), cam1=tuple(mc['cam1']), z=tuple(mc.get('z', [1.6, 1.4]))))
+        elif use3d:
+            a = lib_frame(i, si, k)
+            if kind in ('card', 'timeline', 'two'): a = ImageEnhance.Brightness(a).enhance(0.62)
+            a = ld_fast(a, t, 0.12, 0.5)
+        elif frames3d:
             fr = f'{frames3d}/f{k:04d}.jpg'
             a = Image.open(fr).convert('RGB') if os.path.exists(fr) else Image.new('RGB', (W, H))
         elif kind == 'clip':
@@ -242,8 +266,11 @@ def render_seg(i):
         else:
             if ov and ov.get('big'): im = title(im, ov['big'], tl, 0.1, size=110)
             im = lower(im, ov, tl - 0.3)
-            lab = 'IMAGEN DE RECURSO' if kind == 'clip' else label
+            lab = ('RECREACIÓN 3D' if use3d else (('MAPA · ' + label) if (usemap and label) else ('MAPA' if usemap else 'IMAGEN DE RECURSO'))) if kind == 'clip' else label
             im = tag_label(im, lab, tl)
+        if use3d and not frames3d:
+            fr_ = font(FS, 30, False); dd = ImageDraw.Draw(im); s_ = CFG.get('recreacion', 'RECREACIÓN 3D')
+            tw = dd.textlength(s_, font=fr_); dd.rectangle((W - tw - 56, 24, W - 24, 66), fill=(14, 11, 8, 170)); dd.text((W - tw - 40, 28), s_, font=fr_, fill=PERG + (230,))
         im = subs(im, t)
         w.p.stdin.write(im.convert('RGB').tobytes())
     w.close(); return out

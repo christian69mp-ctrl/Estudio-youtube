@@ -1,19 +1,20 @@
-<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}</style></head>
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent;overflow:hidden}</style></head>
 <body><script src="node_modules/three/build/three.min.js"></script><script>
 // Jager Aviación · miniaturas B en 3D (D-ESTUDIO-043). Reactor GENÉRICO, sin librea ni logos. Variantes por parámetros:
 //   tipo: 'bizjet' (motores traseros, cola en T) | 'cuatrimotor' | 'bimotor'
 //   cola_rota: piezas del timón de profundidad separándose (Learjet) · motor_roto: índice del motor que revienta (Qantas)
 //   tren: tren principal fuera con el hueco abierto (polizones) · cielo: 'tormenta' | 'atardecer' | 'noche'
 const P = window.P || {}; const W = P.w || 2560, H = P.h || 1440;
-const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true}); R.setSize(W, H); R.setPixelRatio(1);
+const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true, alpha: !!P.transparente}); R.setSize(W, H); R.setPixelRatio(1);
 R.outputColorSpace = THREE.SRGBColorSpace; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = P.expo || 1.15;
 document.body.appendChild(R.domElement);
 const S = new THREE.Scene();
 const CIELOS = {tormenta: ['#05080d', '#1a2230', '#3b4656', '#59606a', '#1b1f26'], atardecer: ['#081426', '#1d3a5c', '#c86a2a', '#ffb35a', '#3a2a28'],
-                noche: ['#02040a', '#08142a', '#14304e', '#2b4a6a', '#05080f']};
+                noche: ['#02040a', '#08142a', '#14304e', '#2b4a6a', '#05080f'],
+                blanco: ['#8f969e', '#aeb3b9', '#cfd2d5', '#e4e5e6', '#eeeeee']};
 { const c = CIELOS[P.cielo || 'atardecer']; const cv = document.createElement('canvas'); cv.width = 16; cv.height = 512; const x = cv.getContext('2d');
   const g = x.createLinearGradient(0, 0, 0, 512); [0, 0.45, 0.72, 0.82, 1].forEach((s, i) => g.addColorStop(s, c[i])); x.fillStyle = g; x.fillRect(0, 0, 16, 512);
-  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; S.background = t; }
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; if (!P.transparente) S.background = t; }
 const C = new THREE.PerspectiveCamera(P.fov || 36, W / H, 0.1, 500);
 const blanco = new THREE.MeshStandardMaterial({color: 0xe9edf2, metalness: 0.35, roughness: 0.38, side: THREE.DoubleSide});
 const metal = new THREE.MeshStandardMaterial({color: 0x9aa3ad, metalness: 0.7, roughness: 0.35, side: THREE.DoubleSide});
@@ -76,22 +77,24 @@ if (P.tren) { const hueco = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.05, 1.6)
     for (const dz of [0.15, -0.15]) { const rueda = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.26, 32), goma); rueda.rotation.x = Math.PI / 2; rueda.position.set(-0.6, -r - 1.4, z + dz * 1.6); av.add(rueda);
       const llanta = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 0.27, 24), metal); llanta.rotation.x = Math.PI / 2; llanta.position.copy(rueda.position); av.add(llanta); } }
   const comp = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.04, 0.7), blanco); comp.position.set(-0.6, -r - 0.45, 1.1); comp.rotation.x = 1.3; av.add(comp); }
+if (P.trimotor) { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.55 * r, 0.6 * r, L * 0.32, 40), blanco); m.rotation.z = Math.PI / 2; m.position.set(-L * 0.95, r + 0.75 * r, 0); av.add(m);
+  const b = new THREE.Mesh(new THREE.CircleGeometry(0.5 * r, 32), oscuro); b.rotation.y = Math.PI / 2; b.position.set(-L * 0.95 + L * 0.16 + 0.01, r + 0.75 * r, 0); av.add(b); }
 av.rotation.set(P.rx || 0, P.ry || 0, P.rz || 0);
 // nubes
-{ const cv = document.createElement('canvas'); cv.width = cv.height = 256; const x = cv.getContext('2d');
+if (!P.transparente) { const cv = document.createElement('canvas'); cv.width = cv.height = 256; const x = cv.getContext('2d');
   for (let i = 0; i < 60; i++) { const g = x.createRadialGradient(128 + (rnd() - .5) * 140, 128 + (rnd() - .5) * 60, 0, 128, 128, 60 + rnd() * 50); g.addColorStop(0, 'rgba(230,236,245,0.22)'); g.addColorStop(1, 'rgba(230,236,245,0)'); x.fillStyle = g; x.fillRect(0, 0, 256, 256); }
-  const t = new THREE.CanvasTexture(cv); const col = P.cielo === 'tormenta' ? 0x6a7280 : (P.cielo === 'noche' ? 0x2a3a50 : 0xffd9b0);
+  const t = new THREE.CanvasTexture(cv); const col = P.cielo === 'blanco' ? 0xf2f2f2 : P.cielo === 'tormenta' ? 0x6a7280 : (P.cielo === 'noche' ? 0x2a3a50 : 0xffd9b0);
   for (let i = 0; i < 30; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(30 + rnd() * 40, 10 + rnd() * 10), new THREE.MeshBasicMaterial({map: t, transparent: true, depthWrite: false, color: col}));
     m.position.set((rnd() - 0.5) * 120, -10 - rnd() * 16, -25 - rnd() * 80); m.rotation.x = -0.25; S.add(m); } }
 // lluvia (tormenta)
 if (P.cielo === 'tormenta') { const g = new THREE.BufferGeometry(), n = 3000, a = new Float32Array(n * 6);
   for (let i = 0; i < n; i++) { const x = (rnd() - 0.5) * 60, y = (rnd() - 0.5) * 30, z = (rnd() - 0.5) * 40 - 5; a.set([x, y, z, x - 0.3, y - 1.2, z], i * 6); }
   g.setAttribute('position', new THREE.BufferAttribute(a, 3)); S.add(new THREE.LineSegments(g, new THREE.LineBasicMaterial({color: 0x9fb0c8, transparent: true, opacity: 0.35}))); }
-const sol = new THREE.DirectionalLight(P.cielo === 'tormenta' ? 0xbfd0ff : 0xffb070, P.cielo === 'tormenta' ? 2.2 : 3.0); sol.position.set(-20, 8, -18); S.add(sol);
-const rell = new THREE.DirectionalLight(0x6f9cff, 0.9); rell.position.set(15, 10, 20); S.add(rell);
+const sol = new THREE.DirectionalLight(P.cielo === 'blanco' ? 0xffffff : P.cielo === 'tormenta' ? 0xbfd0ff : 0xffb070, P.cielo === 'tormenta' ? 2.2 : 3.0); sol.position.set(-20, 8, -18); S.add(sol);
+const rell = new THREE.DirectionalLight(P.cielo === 'blanco' ? 0xe0e6ee : 0x6f9cff, 0.9); rell.position.set(15, 10, 20); S.add(rell);
 const borde = new THREE.DirectionalLight(0xffffff, 1.3); borde.position.set(0, 20, -5); S.add(borde);
 if (P.rayo) { const ry = new THREE.DirectionalLight(0xdfe8ff, 2.5); ry.position.set(10, 30, -30); S.add(ry); }
-S.add(new THREE.HemisphereLight(0x5a7cb0, 0x2a1a10, 0.55));
+S.add(P.cielo === 'blanco' ? new THREE.HemisphereLight(0xd8dde3, 0xf0f0f0, 1.1) : new THREE.HemisphereLight(0x5a7cb0, 0x2a1a10, 0.55));
 C.position.set(...(P.cam || [10, 5, 14])); C.lookAt(...(P.mira || [0, 0, 0]));
 R.render(S, C); window.listo = true;
 </script></body></html>

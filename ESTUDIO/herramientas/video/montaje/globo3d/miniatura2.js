@@ -7,5 +7,5 @@ const {chromium} = require('playwright'); const path = require('path'); const fs
   await pg.addInitScript(p => { window.P = p; }, P);
   await pg.goto('file://' + path.join(__dirname, 'miniatura2.html'));
   await pg.waitForFunction(() => window.listo, null, {timeout: 60000});
-  await pg.screenshot({path: out, type: 'png'}); await b.close();
+  await pg.screenshot({path: out, type: 'png', omitBackground: !!P.transparente}); await b.close();
 })().catch(e => { console.error(e); process.exit(1); });

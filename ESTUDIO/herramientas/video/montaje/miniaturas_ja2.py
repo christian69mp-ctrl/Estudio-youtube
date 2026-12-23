@@ -279,3 +279,94 @@ def ua652(dirr, out):
 
 if __name__ == '__main__' and sys.argv[1] == 'ua652':
     ua652(sys.argv[2], sys.argv[3])
+
+
+def _camara(im, grano=0.06, blur=1.1, sat=0.8, osc=0.92, seed=3):
+    """Acabado «captado por cámara» (D-ESTUDIO-044): desenfoque leve, menos saturación, grano fuerte y viñeta.
+    Es una RECREACIÓN: siempre lleva el rótulo; no imita marcas de agua ni horas de cámaras reales."""
+    import numpy as np
+    from PIL import ImageFilter
+    im = ImageEnhance.Color(im.filter(ImageFilter.GaussianBlur(blur))).enhance(sat)
+    a = np.asarray(im).astype(np.float32) / 255. * osc
+    rng = np.random.default_rng(seed)
+    a += rng.normal(0, grano, a.shape[:2])[..., None]
+    yy, xx = np.mgrid[0:H, 0:W]
+    r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
+    a *= (1 - 0.45 * np.clip(r - 0.6, 0, 1))[..., None]
+    return Image.fromarray((np.clip(a, 0, 1) * 255).astype('uint8'))
+
+
+def _circulo(im, cx, cy, rx, ry, flecha=None):
+    d = ImageDraw.Draw(im)
+    d.ellipse((cx - rx, cy - ry, cx + rx, cy + ry), outline=(0, 0, 0), width=24)
+    d.ellipse((cx - rx, cy - ry, cx + rx, cy + ry), outline=(235, 20, 20), width=13)
+    if flecha:
+        MJ.flecha(d, flecha, (cx - rx * 0.7, cy + ry * 0.7))
+
+
+def _texto_abajo(im, a, b=None, col=(255, 60, 60), size=200):
+    d = ImageDraw.Draw(im); F = ImageFont.truetype(MJ.FB, size)
+    x = 60; y = H - 70 - size
+    if b:
+        wa = d.textlength(a + ' ', font=F)
+        while wa + d.textlength(b, font=F) > W - 120:
+            size -= 8; F = ImageFont.truetype(MJ.FB, size); wa = d.textlength(a + ' ', font=F); y = H - 70 - size
+        d.text((x, y), a + ' ', font=F, fill=(255, 255, 255), stroke_width=14, stroke_fill=(0, 0, 0))
+        d.text((x + wa, y), b, font=F, fill=col, stroke_width=14, stroke_fill=(0, 0, 0))
+    else:
+        d.text((x, y), a, font=F, fill=col, stroke_width=14, stroke_fill=(0, 0, 0))
+
+
+def _recorte_avion(png):
+    im = Image.open(png).convert('RGBA'); return im.crop(im.getbbox())
+
+
+def erebus_camara(av_png, out):
+    """Erebus · 3 miniaturas D-ESTUDIO-044 («captado por cámara»): whiteout, el DC-10 genérico (trirreactor, sin librea)
+    volando bajo hacia una ladera que casi no se distingue. La ladera es una RECREACIÓN esquemática, no la foto del Erebus."""
+    import numpy as np
+    from PIL import ImageFilter
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    cielo = np.array([112, 118, 127]) + (np.array([236, 237, 239]) - np.array([112, 118, 127])) * np.clip(yy / (H * 0.62), 0, 1)[..., None]
+    # ladera: blanco casi igual que el cielo, borde suavísimo (el whiteout)
+    lad = Image.new('L', (W, H), 0); ImageDraw.Draw(lad).polygon([(1020, H), (1500, 360), (1720, 300), (W, 420), (W, H)], fill=255)
+    m = np.asarray(lad.filter(ImageFilter.GaussianBlur(28))).astype(np.float32)[..., None] / 255
+    nieve = np.array([214, 218, 224]) + 26 * np.clip((xx - 1100) / 700, 0, 1)[..., None] + 8 * np.clip((yy - 300) / 700, 0, 1)[..., None]
+    base = cielo * (1 - m * 0.85) + nieve * (m * 0.85)
+    fondo = Image.fromarray(np.clip(base, 0, 255).astype('uint8'))
+    av = _recorte_avion(av_png)
+    def comp(esc, pos):
+        f = fondo.copy(); a = av.resize((int(av.width * esc), int(av.height * esc)), Image.LANCZOS)
+        f.paste(a, pos, a); return f
+    # 1 · «¿LO VES?»: círculo sobre la ladera que no se ve, delante del avión
+    im = _camara(comp(0.9, (120, 400)), grano=0.045)
+    _circulo(im, 1480, 470, 260, 190); _texto_abajo(im, '¿LO VES?', col=(255, 60, 60), size=210); MJ.rec(im)
+    _guardar(im, out, 'erebus_C1_lo-ves.jpg')
+    # 2 · «TODO BLANCO»: el avión señalado, la montaña invisible
+    im = _camara(comp(1.1, (160, 330)), grano=0.05)
+    bx = 160 + int(av.width * 1.1 / 2); by = 330 + int(av.height * 1.1 / 2)
+    _circulo(im, bx, by, int(av.width * 1.1 * 0.6), int(av.height * 1.1 * 0.75))
+    _texto_abajo(im, 'TODO', 'BLANCO', col=(255, 60, 60), size=200); MJ.rec(im)
+    _guardar(im, out, 'erebus_C2_todo-blanco.jpg')
+    # 3 · «6 SEGUNDOS»: el avión ya muy cerca de la ladera
+    im = _camara(comp(0.85, (620, 400)), grano=0.05)
+    _circulo(im, 1420, 470, 300, 210); _texto_abajo(im, '6', 'SEGUNDOS', col=(255, 196, 40), size=210); MJ.rec(im)
+    _guardar(im, out, 'erebus_C3_6-segundos.jpg')
+
+
+def aloha_camara(png_a, png_b, out, hueco_a, hueco_b):
+    """Aloha 243 · 3 miniaturas D-ESTUDIO-044 («captado por cámara»): reactor genérico con el techo arrancado visto desde
+    fuera, como si lo grabara alguien; círculo rojo sobre el hueco. Recreación rotulada."""
+    a = Image.open(png_a).convert('RGB'); b = Image.open(png_b).convert('RGB')
+    im = _camara(a); _circulo(im, *hueco_a, 170, 130); _texto_abajo(im, '¿Y EL', 'TECHO?', size=200); MJ.rec(im)
+    _guardar(im, out, 'aloha_C1_y-el-techo.jpg')
+    im = _camara(b); _circulo(im, *hueco_b, 210, 120); _texto_abajo(im, 'SIN', 'TECHO', size=210); MJ.rec(im)
+    _guardar(im, out, 'aloha_C2_sin-techo.jpg')
+    im = _camara(a); _circulo(im, *hueco_a, 170, 130); _texto_abajo(im, 'A 24.000', 'PIES', col=(255, 196, 40), size=190); MJ.rec(im)
+    _guardar(im, out, 'aloha_C3_24000-pies.jpg')
+
+
+if __name__ == '__main__' and sys.argv[1] == 'erebus_camara':
+    erebus_camara(sys.argv[2], sys.argv[3])
+if __name__ == '__main__' and sys.argv[1] == 'aloha_camara':
+    aloha_camara(sys.argv[2], sys.argv[3], sys.argv[4], tuple(map(int, sys.argv[5].split(','))), tuple(map(int, sys.argv[6].split(','))))

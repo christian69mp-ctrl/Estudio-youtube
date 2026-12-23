@@ -589,3 +589,18 @@ Reparto asignado:
   - Short de Stickman «árbol de Navidad» (1.358 visitas).
 - No aparecen públicos: HP Hurraco, Stickman L1, CM Nemiña, Explica Lewisuchus y Archivos Biblia.
 - Jager no ha dejado ni HECHO_DIA ni respuesta a la orden URGENTE de las 18:20. Se avisa a Christian.
+
+### 23/12 · 21:20 — Revisión del buzón y datos reales
+- Jager: nada nuevo (ni HECHO_DIA, ni respuesta a la orden URGENTE de las 18:20).
+- API a las 21:20:
+  - Aviación: Ruidos (largo) 0 visitas tras unas 2 h, posible retraso del contador; Short V30 216.
+  - CM: Maestro 4 visitas.
+  - Stickman: Short «árbol» 1.358 y Short «vikingos» (22/12) 1.441; el largo de Vikingos (22/12) solo 12.
+- Siguen sin salir: HP Hurraco, Stickman L1, CM Nemiña, Explica Lewisuchus (pendiente de decidir si se rehace en 3D) y Archivos Biblia/Burgos.
+- Hoy: D-ESTUDIO-047 (motor 3D obligatorio) comunicada a los 8 chats. Entregas aprobadas:
+  - CM: Camorra v3 y Lágrima v3; plan de v4.
+  - HP: Fago v3 y Arropiero v3; plan de v4.
+  - Explica: COCINA v2.1, Tierra v2 y Dinosaurios v2.
+  - Archivos: Sábana v3; las v3 del resto, por fechas.
+  - Aviación: Erebus v3b y Aloha v5; UA652 sin voz.
+  - Stickman: Piratas, Prehistoria y Titanic en 3D; rehaciendo con el acabado nuevo; L2 para el 12/01.

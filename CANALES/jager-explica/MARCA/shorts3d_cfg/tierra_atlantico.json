@@ -1,0 +1,31 @@
+{
+ "montaje": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-20_si-la-tierra-girara-al-reves/MONTAJE",
+ "mp4_largo": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-20_si-la-tierra-girara-al-reves/MONTAJE/SALIDA/tierra_v2_1_MOTOR2_AUDIOOK.mp4",
+ "desde": 146.97,
+ "hasta": 184.0,
+ "salida": "tierra_atlantico_3D.mp4",
+ "gancho": [
+  [
+   "EL ATLÁNTICO",
+   "coral"
+  ],
+  [
+   "SIN MOTOR",
+   "coral"
+  ]
+ ],
+ "final": [
+  [
+   "LA HISTORIA COMPLETA",
+   "amarillo"
+  ],
+  [
+   "en el vídeo largo",
+   "blanco"
+  ],
+  [
+   "JAGER EXPLICA",
+   "blanco"
+  ]
+ ]
+}

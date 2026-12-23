@@ -8,7 +8,7 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 19:00 · Aviación UNITED UA652 Las Vegas (prioridad; vertical 19:30) — EREBUS pasa al 27/12 19:00
 - 19:00 · Explica COCINA v2.1_MOTOR2 (carpeta 8, «ENLACE_MP4 · v2.1_MOTOR2 · USAR ESTE (23-12 noche).txt» + «FICHA_VIGENTE v2 · COCINA · sáb 26-12 19h»; banco 5 %) «Por qué EXPLOTAN las palomitas (y otras 6 cosas que pasan en tu COCINA) 🍿» · miniaturas A «9 ATMÓSFERAS» + B3D «¡VA A REVENTAR!» (+ Short palomitas 22:00)
 - 19:00 · CM Camorra v3 (carpeta 16, «PARA_CHRISTIAN · CAMORRA · v3 · AUDIO OK · USAR ESTE.txt»; banco 23 %; A «SU RESTAURANTE» / B3D «A LA VISTA», D3D de reserva)
-- 19:00 · Archivos Sábana v2_MOTOR2 «SÁBANA SANTA: el carbono 14 dijo Edad Media. ¿Qué cambia el ADN de 2026?» (carpeta 6, AUDIO OK · USAR ESTE; B3D «¿MEDIEVAL?»)
+- 19:00 · Archivos Sábana v3 (carpeta 6, «AUDIO OK · USAR ESTE · FICHA_v3_MOTOR2_sabana.txt», banco 17,6 %, A «¿FALSA?» / B «ADN: MEDIO MUNDO» [pendiente de cita del abstract]; sustituye a la v2) «SÁBANA SANTA: el carbono 14 dijo Edad Media. ¿Qué cambia el ADN de 2026?» (carpeta 6, AUDIO OK · USAR ESTE; B3D «¿MEDIEVAL?»)
 - 19:00 · IG @elputochriis acercate_B
 
 ## 27/12 (domingo)
@@ -57,3 +57,13 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
   - 28/12 · Prehistoria MOTOR3D TERMINADO (MP4 de 134 MB enviado a Christian por el chat).
   - 05/01 19:00 · v11 Titanic MOTOR3D TERMINADO: «¿Sobrevivirías al TITANIC? NO había bote para ti 🚢», A «1 DE 6» / B «¿LO VES?» (MP4 de 114 MB enviado a Christian por el chat).
   - L2 «porqués» APROBADO 23/12: OBJETOS DE CADA DÍA. Título «El bolsillito de tu VAQUERO no es para monedas (y otros 7 SECRETOS de cosas que usas cada día) 👖», A «¿PARA QUÉ?» / B «NO ES DISEÑO». Demanda: bolsillo de vaquero 3,5 M / 893 K (largo de 12:52) / 580 K (largo de 8:36). Fecha: martes 12/01 a las 19:00. Voz pendiente de ElevenLabs.
+- Aviación:
+  - 27/12 19:00 · EREBUS v3b (carpeta 18ecmQmZZ0x1Riz1yuND7qdrTlZ8sFz9w, ENLACE_MP4_v3_MOTOR3D_USAR_ESTE_erebus + FICHA_VIGENTE_erebus_v3): banco 17 %; A/B C1 «¿LO VES?» / C2 «TODO BLANCO»; verticales V07 27/12 19:30, V09 28/12 13:00, V11 29/12 13:00.
+  - 29/12 · ALOHA v5 (carpeta 21, ENLACE_MP4_v5_STOCK20_USAR_ESTE): banco 20 %; A/B C1 «¿Y EL TECHO?» / C3 «A 24.000 PIES».
+- AVIACIÓN · cambio por D-047 (23/12, 21:25). Medido: Erebus v3b 7 % 3D real, Aloha v5 5 %; el resto es 2,5D.
+  - 27/12 19:00 · ALOHA en 3D real ≥75 % (adelantada; entrega antes del 26/12 a las 19:00).
+  - 29/12 19:00 · EREBUS en 3D real ≥75 % (entrega antes del 28/12 a las 13:00; si no llega, a enero, nunca la v3b).
+  - UA652 en cuanto haya voz.
+  - Recopilatorio del 30/12: se mantiene como excepción (piezas ya publicadas, horas para el YPP), con separadores 3D. [PENDIENTE: informar a Christian]
+  - MH370, Learjet, Polizones y Qantas: por fecha desde el 29/12.
+  - Las líneas anteriores de Erebus v3b el 27/12 y de Aloha v5 el 29/12 quedan SUSTITUIDAS por esta.

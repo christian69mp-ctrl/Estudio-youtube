@@ -14,6 +14,8 @@ import montar as M
 sys.path.insert(0, '/home/user/Estudio-youtube/CANALES/jager-explica/MARCA/anim3d')
 sys.path.insert(0, '/home/user/Estudio-youtube/CANALES/jager-explica/MARCA/anim')
 import acabado as A
+sys.path.insert(0, '/home/user/Estudio-youtube/CANALES/jager-explica/MARCA')
+import motor2_comun as C2
 from cuaderno import subt_karaoke, pill, FB
 
 ANIM = '/home/user/Estudio-youtube/CANALES/jager-explica/MARCA/anim3d'
@@ -70,7 +72,7 @@ def foto3d(e, i):
     return Image.open(f).convert('RGB') if os.path.exists(f) else None
 
 
-PAL_ALL = [[w.replace('Jagger', 'Jager'), s, e] for w, s, e in M.WORDS]
+PAL_ALL = C2.arreglar(M.WORDS, M.VID)
 
 
 def zoom(img, z, blur=0):
@@ -84,6 +86,8 @@ frame_v1 = M.frame
 
 def frame(i, P, ts, caps_t, post):
     t = i / FPS
+    if t >= M.VOZ + 0.6:
+        return A.grano_vineta(C2.pantalla_final_3d(t, M.VOZ + 0.6, os.path.join(F3D, '7'), puente='el cocodrilo que no lo es'), i).convert('RGB')
     if t < T_GANCHO:
         return A.grano_vineta(gancho(i), i).convert('RGB')
     v = en_3d(t)

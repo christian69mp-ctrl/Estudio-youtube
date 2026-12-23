@@ -5,6 +5,7 @@ const {chromium} = require('playwright'); const fs = require('fs'); const path =
   const b = await chromium.launch({args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--allow-file-access-from-files']});
   const pg = await b.newPage({viewport: {width: 1920, height: 1080}, deviceScaleFactor: 1});
   pg.on('console', m => { if (m.type() === 'error') console.error('PAGE', m.text()); });
+  pg.on('pageerror', e => console.error('PAGEERROR', e.message));
   await pg.addInitScript(p => { window.P = p; }, P);
   await pg.goto('file://' + path.join(__dirname, P.pagina || 'globo.html'));
   await pg.waitForFunction(() => window.listo && window.listo(), null, {timeout: 60000});
