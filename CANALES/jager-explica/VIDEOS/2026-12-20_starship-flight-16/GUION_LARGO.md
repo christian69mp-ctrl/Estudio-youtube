@@ -16,7 +16,7 @@ Motor: MOTOR DE MONTAJE 2.0 (mundo 3D continuo de `MARCA/anim3d/starship.html`).
 - **Lo que se dice, se ve:** cada cifra cuenta en pantalla (124,4 m · 33 motores · 6 min 29 s · 24 satélites · 264 × 275 km · 22,5 h).
 - **«pero / por eso»:** cada bloque termina en un giro (ver el mapa).
 - **Segundo gancho al 52 %:** a las 3:20, «Pero en este vuelo, otra vez, un motor se apagó».
-- **CTR >8 %:** el título promete una imagen imposible (atrapar con brazos) y la miniatura enseña solo eso, sin repetir texto del título. **Retención >69 %:** hay un giro cada 35 a 50 s y la pregunta abierta «¿por qué casi sale mal?» se resuelve a las 3:20; la promesa de la nave aguanta hasta las 5:10.
+- **CTR >8 %:** el título promete una imagen imposible (atrapar con brazos) y la miniatura enseña solo eso, sin repetir texto del título. **Retención >69 %:** hay un giro cada 35 a 50 s y la pregunta abierta «¿qué pasó con el motor?» se resuelve a las 3:20; la promesa de la nave aguanta hasta las 5:10.
 
 ## Mapa de retención (≈ 6:00–6:30 · 901 palabras a ~2,4–2,5 palabras/s; los segundos se ajustan con los tiempos reales de la voz)
 | Tramo | Segundos | Qué pasa en pantalla (3D salvo indicación) | Giro |
@@ -36,7 +36,7 @@ Motor: MOTOR DE MONTAJE 2.0 (mundo 3D continuo de `MARCA/anim3d/starship.html`).
 ### Bloque 1 (0:00–2:30)
 Han atrapado la nave con los brazos de la torre.
 
-Y no solo la nave. Primero atraparon al propulsor, un cilindro de más de setenta metros que caía del cielo. Y casi un día después, a la nave, que volvía de dar vueltas a la Tierra. Las dos piezas del cohete más grande jamás construido, de vuelta en casa. Pero el mes pasado esto solo salió a medias. Y esta vez, a la vuelta, un motor se apagó. Hoy te cuento cómo se atrapa un cohete en el aire, y qué hizo cuando le falló un motor.
+Y no solo la nave. Primero atraparon al propulsor, un cilindro de más de setenta metros que caía del cielo. Y casi un día después, a la nave, que volvía de dar vueltas a la Tierra. Las dos piezas del cohete, de vuelta en casa. Pero el mes pasado esto solo salió a medias. Y esta vez, a la vuelta, un motor se apagó. Hoy te cuento cómo se atrapa un cohete en el aire, y qué hizo cuando le falló un motor.
 
 Primero, el tamaño. Starship mide ciento veinticuatro metros con cuatro. Es como un edificio de cuarenta plantas. La parte de abajo, el propulsor Super Heavy, lleva treinta y tres motores Raptor. La de arriba, la nave, lleva seis. Y las dos están pensadas para volver y volar otra vez. Por eso no basta con que caigan al mar: hay que recuperarlas enteras.
 
