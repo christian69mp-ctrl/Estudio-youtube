@@ -6,7 +6,17 @@ CANAL
 - Jager Aviación · @jageraviacion (nombre público «JagerAviación»)
 
 FECHA Y HORA DE PROGRAMACIÓN (Europe/Madrid)
-- Martes 22-12-2026 a las 19:00 · PROGRAMADO (nunca público al momento)
+- DOMINGO 27-12-2026 a las 19:00 (orden de Muse del 23/12: el UA652 ocupa el sábado 26). Shorts: V07 27-12 19:30 · V09 28-12 13:00 · V11 29-12 13:00.
+- (Sustituida: martes 22-12-2026 a las 19:00.)
+
+ACTUALIZACIÓN 23/12 · v3 (D-ESTUDIO-043 + D-046) · USAR ESTA
+- Archivo: erebus_v3_final.mp4 (enlace de vidIQ en ENLACE_MP4_v3 de la carpeta). Misma locución y estructura que la v2 aprobada, con cámara viva en todo el largo, −14 LUFS y 0 planos quietos de más de 4 s.
+- Banco de imágenes: 17 % (antes 31 %). Los 7 huecos de banco más largos pasan a animación propia, alternando tipos: globo 3D Auckland→Antártida, cabina 3D, globo de la isla de Ross, cronología 1979-1980, mapa NZ→Londres, cronología 1979→2019 y globo Antártida→Japón.
+- Miniaturas nuevas D-ESTUDIO-044 («captado por cámara», 3D propio, DC-10 genérico sin librea):
+  · C1 erebus_C1_lo-ves.jpg «¿LO VES?»: whiteout, círculo rojo sobre la ladera que casi no se distingue. → A/B
+  · C2 erebus_C2_todo-blanco.jpg «TODO BLANCO»: el avión señalado en un mundo blanco. → A/B
+  · C3 erebus_C3_6-segundos.jpg «6 SEGUNDOS»: el avión ya junto a la ladera. Reserva.
+  · Con el título «la ruta que nadie les dijo» (promesa: la ruta), C1 y C2 completan con el otro misterio (por qué no vieron el volcán) sin repetirlo.
 
 ARCHIVO DE VÍDEO
 - erebus_air-new-zealand-901_montaje.mp4 · 1920x1080 · 14:16 · 131,9 MB.

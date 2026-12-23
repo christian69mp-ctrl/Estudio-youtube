@@ -15,6 +15,10 @@ pool = ES0.pool; AFINES = ES0.AFINES; COMODIN = ES0.COMODIN
 ITO = (-155.048, 19.721); HNL = (-157.922, 21.318); OGG = (-156.430, 20.899)
 
 
+J.M.CONVIVEN |= {('ja9_globo', 'ja_final'), ('ja_final', 'ja9_globo')}
+HND = (139.78, 35.55)
+
+
 def construir(L):
     esc, ev, cues, golpes = ES0.construir(L)
     t = L.t
@@ -55,4 +59,10 @@ def construir(L):
                            dict(t=t('ochenta y nueve mil') - T0, arriba='CADA VUELO, UN CICLO', titulo='CICLOS', cifra=(89680, '', 0), cuenta=2.2, color=J.RED),
                            dict(t=t('Era el segundo') - T0, arriba='EN 1988', titulo='EL 2.º 737 CON MÁS CICLOS DEL MUNDO', color=J.AMB)])),
     ]
+    # Retoque D-ESTUDIO-046 (23/12): el puente final a JAL 123 pasa de banco de imágenes a globo 3D propio (Hawái → Japón)
+    ev.append(dict(tipo='ja9_globo', en='Tres años antes, en Japón', dur=14.0,
+                   p=dict(ruta=(HNL, HND), sin_ruta=True, sin_avion=True, avion=[[0, 0], [1, 0]], esc_pin=4.0,
+                          cam=[[0, 202.5, 20.8, 1.2, 10, 0], [1, 139, 33, 0.8, 15, 0]],
+                          puntos=[dict(lonlat=HNL, codigo='HNL', nombre='HAWÁI · 1988'), dict(lonlat=HND, codigo='JAL 123', nombre='JAPÓN · 1985', color=(255, 196, 40))],
+                          hud=dict(datos='TRES AÑOS ANTES · JAPAN AIRLINES 123'))))
     return esc, ev, cues, golpes

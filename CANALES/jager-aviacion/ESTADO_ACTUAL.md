@@ -141,3 +141,8 @@ Actualizado: 2026-10-23
 - LISTO: investigación, guion (3 bloques, ~4:45), 3 miniaturas 3D propias (A «¿CASI TOCA?», B «¿Y REMONTA?», C «RÁFAGAS 80 KM/H»), ficha con 5 títulos frente al top 5 (recomendado «Este avión ya había aterrizado… y volvió a despegar»). Drive carpeta 23.
 - BLOQUEADO: voz. El conector de ElevenLabs pide reconectarse con más permisos (error al consultar el saldo) y además faltaban créditos (~3.600 caracteres). En cuanto vuelva: voz Pepe García → Whisper → escenas 3D (aterrizaje.html) → render v3 → LUFS → vidIQ → Drive.
 - Erebus pasa a dom 27-12 19:00 (verticales 27-12 19:30, 28-12 13:00, 29-12 13:00).
+- 23/12 (21:20) · Plan de Muse aplicado (orden: UA652 → Erebus → Aloha → enero el resto).
+  · Erebus v3b entregada (carpeta del largo): banco 31 % → 17 % con 7 escenas propias alternadas (globo, cabina, globo Ross, cronología, mapa NZ→Londres, cronología 1979→2019, globo a Japón), cámara viva (también en los POV de whiteout), 0 quietos > 4 s, −14,8 LUFS / −2,3 dBTP. Ficha con fecha dom 27-12 19:00 y verticales movidos.
+  · Aloha v3 retocada: banco 25,6 % → 20 % (puente final a JAL 123 en globo 3D), −14,0 / −1,8, 0 quietos.
+  · D-044: patrón del nicho (top de la API) en ESTILO.md; 3 miniaturas «captado por cámara» para Erebus (C1 ¿LO VES?, C2 TODO BLANCO, C3 6 SEGUNDOS) y Aloha (C1 ¿Y EL TECHO?, C2 SIN TECHO, C3 A 24.000 PIES).
+  · Pendiente: voz del UA652 (ElevenLabs: reconectar conector + créditos). Learjet, polizones y Qantas (stock) en enero.
