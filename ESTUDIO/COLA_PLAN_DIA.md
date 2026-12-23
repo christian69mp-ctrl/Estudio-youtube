@@ -7,14 +7,14 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 13:00 · Aviación V31 · Explica Short picante NO (27/12) — revisar fichas
 - 19:00 · Aviación UNITED UA652 Las Vegas (prioridad; vertical 19:30) — EREBUS pasa al 27/12 19:00
 - 19:00 · Explica COCINA v2_MOTOR2 «Por qué EXPLOTAN las palomitas (y otras 6 cosas que pasan en tu COCINA) 🍿» · miniaturas A «9 ATMÓSFERAS» + B3D «¡VA A REVENTAR!» (+ Short palomitas 22:00)
-- 19:00 · CM Camorra
+- 19:00 · CM Camorra v2_MOTOR2 (carpeta 16, «camorra · v2_MOTOR2 · AUDIO OK · USAR ESTE · ENLACE_MP4.txt»; miniatura B3D «camorra_B3D_a_la_vista.jpg»; título y fecha sin cambios)
 - 19:00 · Archivos Sábana v2_MOTOR2 «SÁBANA SANTA: el carbono 14 dijo Edad Media. ¿Qué cambia el ADN de 2026?» (carpeta 6, AUDIO OK · USAR ESTE; B3D «¿MEDIEVAL?»)
 - 19:00 · IG @elputochriis acercate_B
 
 ## 27/12 (domingo)
 - 13:00 · Oficina C3 «Sobrevivió a dos bombas atómicas» (c3_dos_bombas_BUCLE.mp4) · TikTok · carpeta https://drive.google.com/drive/folders/1bSA9G4NJPsIqSpsroq3lH9Kn7mCzzw4i
 - 13:00 · Jaggerbomb: C2 Mona Lisa
-- 19:00 · CM Lágrima · Explica Tierra · HP Fago v2_MOTOR2 «CRIMEN DE FAGO: confesó, se retractó… y le cayeron 20 años» (carpeta 4, AUDIO OK · USAR ESTE; miniaturas A «NUNCA LLEGÓ» / B «EN SU COCHE…») · Stickman v02 v2_MOTOR2 «10 TRADICIONES de NAVIDAD más TERRORÍFICAS del mundo 💀🎄» (miniaturas sin Jager: A Perchta «TE ABRE LA TRIPA», B Mari Lwyd «NO ABRAS»; el MP4 de 176 MB lo sube Christian; si no está, v1)
+- 19:00 · CM Lágrima · Explica Tierra · HP Fago v3 (dioramas 3D, banco ≤25 %; pedido 23/12; si no llega antes del 25/12 a las 19:00, sale la v2_MOTOR2) «CRIMEN DE FAGO: confesó, se retractó… y le cayeron 20 años» (carpeta 4, AUDIO OK · USAR ESTE; miniaturas A «NUNCA LLEGÓ» / B «EN SU COCHE…») · Stickman v02 v2_MOTOR2 «10 TRADICIONES de NAVIDAD más TERRORÍFICAS del mundo 💀🎄» (miniaturas sin Jager: A Perchta «TE ABRE LA TRIPA», B Mari Lwyd «NO ABRAS»; el MP4 de 176 MB lo sube Christian; si no está, v1)
 - 19:00 · IG acercate→ c8
 
 ## 28/12 (lunes)

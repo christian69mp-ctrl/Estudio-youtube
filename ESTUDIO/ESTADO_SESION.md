@@ -568,3 +568,9 @@ Reparto asignado:
 - 23/12 17:30: D-ESTUDIO-045, clickbait agresivo pero verdadero, enviado a los chats.
 - 23/12 18:00: D-ESTUDIO-046 (3D como base y banco de imágenes ≤25 %, solo si corresponde) enviada a los chats.
 - 23/12 18:10: i.ytimg.com permitido en el entorno. Patrón de miniaturas que convierten en ESTUDIO/REFERENCIAS/miniaturas_que_convierten_2026-12-23.md; enviado a Stickman.
+
+### 23/12 · 18:30 — Operaciones Muse
+- HP: aprobado rehacer Fago como v3 con dioramas 3D (D-046), con fecha límite el 25/12 a las 19:00; si no llega, sale la v2.
+- CM: entregados Camorra v2_MOTOR2 (carpeta 16) y los PARA_CHRISTIAN de Nemiña (carpeta 13) y del Short D Alcasec (carpeta 17). Camorra añadido a la cola del 26/12.
+- Se ha vuelto a pedir con urgencia a Aviación (Ruidos, V30) y a Archivos (Burgos, Biblia) que dejen sus PARA_CHRISTIAN.
+- Seguimos esperando a que Christian confirme la recarga de ElevenLabs para mandarle la lista consolidada de subida.
