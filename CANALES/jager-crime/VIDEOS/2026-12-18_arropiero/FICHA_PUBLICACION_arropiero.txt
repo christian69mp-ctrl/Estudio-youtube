@@ -70,3 +70,20 @@ PUERTA ANTI-CAÍDA («Máquina de alto rendimiento», Jager 18/12)
 - Dato fuerte de mitad (≈1:48–2:31): de 48 confesiones a 7 u 8 atribuidas, y un inocente que pasó por la cárcel en Ibiza.
 - Frase final: «¿crees que dijo la verdad sobre sus cuarenta y ocho muertes, o que exageró?» → «Te dejo aquí otro expediente que tampoco se cerró del todo» (pantalla final).
 - Hipótesis medible frente a Fago: con el bucle abierto antes del 0:40 y un dato numérico fuerte en el título, CTR y retención al 0:30 iguales o mejores. Límite: tema y semana distintos (Nochevieja); será un indicio, no un patrón.
+
+═══ v4 · 23/12/2026 · D-ESTUDIO-043/044/045 (título y miniaturas nuevas; vídeo _v2_MOTOR2) ═══
+TÍTULO · 5 candidatos frente al top 5 de la API («El Arropiero Manuel Delgado Villegas»):
+  top: «Jeden z nejaktivnějších sériových vrahů Evropy – Manuel DELGADO VILLEGAS» (682 k) · «Manuel delgado "El arropiero" | Criminalista Nocturno» (655 k) · «El Arropiero» (330 k) · «MANUEL DELGADO VILLEGAS - "EL ARROPIERO"» (265 k) · «Arropiero, el shapero pendenciero» (105 k). Todos son solo el nombre, sin promesa.
+  1) El Arropiero confesó 48 muertes: ¿por qué no hubo juicio?   (vigente v3)
+  2) EL ARROPIERO: confesó 48 asesinatos… y NUNCA fue juzgado   ← ELEGIDO
+  3) El asesino que confesó 48 crímenes y solo le probaron 7 u 8
+  4) El Arropiero: ¿mentía sobre sus 48 muertes?
+  5) 48 confesiones, 0 juicios: el caso del Arropiero
+  Por qué gana el 2: el nombre buscable va delante (es lo único que usa el top 5), con cifra de choque y una contradicción concreta. Se paga en el segundo 3 («Nunca se sentó en un banquillo») y es [HECHO]: no fue juzgado por ninguno.
+MINIATURAS (MINIATURAS_3/):
+  A/B (Probar y comparar):
+    A: arropiero_2_7u8_de_48.jpg — MAQUETA 3D (D-043 §3): estante con las carpetas, 7 u 8 en lacre, «7 U 8 DE 48».
+    B: arropiero_3_y_si_mentia.jpg — legajos antiguos, «¿Y SI MENTÍA?».
+  Reserva: arropiero_1_48_confesiones.jpg — repite la cifra del título, por eso no entra en la prueba.
+  Ninguna lleva caras. Fotos de Pixabay; la maqueta es una recreación.
+VÍDEO: SALIDA_V2/arropiero_v2_MOTOR2.mp4 cuando esté entregado con «AUDIO OK»; si no, la v1.
