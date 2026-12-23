@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style></head>
+<body>
+<script src="node_modules/three/build/three.min.js"></script>
+<script>
+// Escena 3D genérica dirigida por una especificación JSON (window.SPEC). render(t) pinta el instante t.
+let R, S, C, OBJ = [], SPEC;
+const ease = t => { t = Math.max(0, Math.min(1, t)); return 1 - Math.pow(1 - t, 3); };
+const ss = t => { t = Math.max(0, Math.min(1, t)); return t * t * (3 - 2 * t); };
+function lerp(a, b, k) { return a.map((v, i) => v + (b[i] - v) * k); }
+function camAt(t) {
+  const K = SPEC.cam;
+  if (t <= K[0].t) return K[0];
+  for (let i = 0; i < K.length - 1; i++) {
+    const a = K[i], b = K[i + 1];
+    if (t <= b.t) { const k = ss((t - a.t) / (b.t - a.t)); return { pos: lerp(a.pos, b.pos, k), look: lerp(a.look, b.look, k), fov: a.fov + ((b.fov || a.fov) - a.fov) * k }; }
+  }
+  return K[K.length - 1];
+}
+async function tex(src) { return new Promise(r => new THREE.TextureLoader().load(src, t => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; r(t); })); }
+async function init(spec) {
+  SPEC = spec;
+  R = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+  R.setSize(spec.w || 1920, spec.h || 1080); R.setPixelRatio(1);
+  R.toneMapping = THREE.ACESFilmicToneMapping; R.outputColorSpace = THREE.SRGBColorSpace;
+  R.shadowMap.enabled = true;
+  document.body.appendChild(R.domElement);
+  S = new THREE.Scene(); S.background = new THREE.Color(spec.fondo || '#05080d');
+  if (spec.niebla) S.fog = new THREE.Fog(spec.fondo || '#05080d', spec.niebla[0], spec.niebla[1]);
+  C = new THREE.PerspectiveCamera(spec.cam[0].fov || 40, (spec.w || 1920) / (spec.h || 1080), 0.1, 5000);
+  S.add(new THREE.AmbientLight(0xffffff, spec.amb ?? 0.35));
+  const dl = new THREE.DirectionalLight(spec.luz_col || 0xfff1dc, spec.luz ?? 2.2);
+  dl.position.set(...(spec.luz_pos || [-300, 400, 200])); dl.castShadow = true;
+  dl.shadow.mapSize.set(2048, 2048); Object.assign(dl.shadow.camera, { left: -600, right: 600, top: 600, bottom: -600, far: 3000 });
+  S.add(dl);
+  if (spec.luz2) { const l2 = new THREE.PointLight(spec.luz2.col, spec.luz2.i, 0, 1.2); l2.position.set(...spec.luz2.pos); S.add(l2); }
+  for (const o of spec.objetos) {
+    let m;
+    if (o.tipo === 'terreno') {
+      const g = new THREE.PlaneGeometry(o.ancho, o.alto, o.seg[0], o.seg[1]); g.rotateX(-Math.PI / 2);
+      const mat = new THREE.MeshStandardMaterial({ map: await tex(o.color), displacementMap: await tex(o.relieve), displacementScale: o.escala, roughness: 0.92, metalness: 0.0 });
+      m = new THREE.Mesh(g, mat); m.receiveShadow = true; m.castShadow = true;
+    } else if (o.tipo === 'plano') {
+      const g = new THREE.PlaneGeometry(o.size[0], o.size[1]);
+      const mat = new THREE.MeshStandardMaterial({ map: await tex(o.img), transparent: true, roughness: 0.8, side: THREE.DoubleSide, emissive: o.emis ? 0xffffff : 0x000000, emissiveIntensity: o.emis || 0, emissiveMap: o.emis ? await tex(o.img) : null });
+      m = new THREE.Mesh(g, mat); m.castShadow = !!o.sombra; m.receiveShadow = true;
+      m.position.set(...o.pos); m.rotation.set(...(o.rot || [0, 0, 0]));
+    } else if (o.tipo === 'tubo') {
+      const curva = new THREE.CatmullRomCurve3(o.puntos.map(p => new THREE.Vector3(...p)));
+      const g = new THREE.TubeGeometry(curva, 240, o.radio || 1.2, 10, false);
+      const mat = new THREE.MeshStandardMaterial({ color: o.col || 0xe4202a, emissive: o.col || 0xe4202a, emissiveIntensity: o.brillo ?? 1.6, roughness: 0.4 });
+      m = new THREE.Mesh(g, mat); m.castShadow = true; m.userData.total = g.index.count;
+      g.setDrawRange(0, 0);
+      if (o.halo) { const g2 = new THREE.TubeGeometry(curva, 240, (o.radio || 1.2) * 3.2, 10, false);
+        const h = new THREE.Mesh(g2, new THREE.MeshBasicMaterial({ color: o.col || 0xe4202a, transparent: true, opacity: 0.22, depthWrite: false, blending: THREE.AdditiveBlending }));
+        g2.setDrawRange(0, 0); h.userData.total = g2.index.count; h.userData.o = o; S.add(h); OBJ.push(h); }
+    } else if (o.tipo === 'etiqueta') {
+      const mat = new THREE.SpriteMaterial({ map: await tex(o.img), depthTest: false, transparent: true });
+      m = new THREE.Sprite(mat); m.position.set(...o.pos); m.scale.set(o.size[0], o.size[1], 1); m.renderOrder = 10;
+    } else if (o.tipo === 'pulso') {
+      const g = new THREE.RingGeometry(0.8, 1, 64); g.rotateX(-Math.PI / 2);
+      m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: o.col || 0xe4202a, transparent: true, depthWrite: false, side: THREE.DoubleSide }));
+      m.position.set(...o.pos);
+    } else if (o.tipo === 'polvo') {
+      const n = o.n || 600, pos = new Float32Array(n * 3);
+      for (let i = 0; i < n; i++) { pos[i * 3] = (Math.random() - .5) * o.caja[0]; pos[i * 3 + 1] = Math.random() * o.caja[1]; pos[i * 3 + 2] = (Math.random() - .5) * o.caja[2]; }
+      const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+      m = new THREE.Points(g, new THREE.PointsMaterial({ color: 0xffe9c0, size: o.tam || 1.2, transparent: true, opacity: 0.5, depthWrite: false }));
+      m.position.set(...(o.centro || [0, 0, 0]));
+    }
+    m.userData.o = o; S.add(m); OBJ.push(m);
+  }
+  return true;
+}
+function render(t) {
+  for (const m of OBJ) {
+    const o = m.userData.o, t0 = o.t ?? 0;
+    if (o.tipo === 'tubo') {
+      const k = ease((t - t0) / (o.dur || 2)); m.geometry.setDrawRange(0, Math.floor(m.userData.total * k / 3) * 3);
+    } else if (o.tipo === 'etiqueta') {
+      const k = ease((t - t0) / 0.4); m.material.opacity = k; const s = 0.7 + 0.3 * k; m.scale.set(o.size[0] * s, o.size[1] * s, 1);
+    } else if (o.tipo === 'pulso') {
+      if (t < t0) { m.visible = false; continue; } m.visible = true;
+      const v = ((t - t0) * 0.9) % 1; const r = 2 + v * (o.radio || 14); m.scale.set(r, 1, r); m.material.opacity = (1 - v) * 0.9;
+    } else if (o.tipo === 'plano' && o.t !== undefined) {
+      const k = ease((t - t0) / 0.5); m.visible = t >= t0; m.material.opacity = k;
+      m.position.set(o.pos[0], o.pos[1] + (1 - k) * (o.cae || 0), o.pos[2] + (1 - k) * (o.acerca || 0));
+    } else if (o.tipo === 'polvo') {
+      m.rotation.y = t * 0.03; m.position.y = (o.centro || [0, 0, 0])[1] + Math.sin(t * 0.4) * 2;
+    }
+  }
+  const c = camAt(t); C.position.set(...c.pos); C.lookAt(...c.look); if (c.fov) { C.fov = c.fov; C.updateProjectionMatrix(); }
+  R.render(S, C);
+  return true;
+}
+</script></body></html>

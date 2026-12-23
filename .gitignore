@@ -9,3 +9,6 @@ CANALES/*/VIDEOS/*/VERTICAL/MATERIAL/clips/
 CANALES/*/VIDEOS/*/VERTICAL/MATERIAL/fotos/
 CANALES/*/VIDEOS/*/MONTAJE/*.wav
 node_modules/
+ESTUDIO/herramientas/video/montaje/3d/node_modules/
+CANALES/*/VIDEOS/*/MONTAJE/3d/
+CANALES/*/VIDEOS/*/MONTAJE/ganchos/*.mp4

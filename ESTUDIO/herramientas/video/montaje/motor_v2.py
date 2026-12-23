@@ -294,7 +294,10 @@ def cifra(img, u, D, p):
     n = p['n']; dur = p.get('dur', 1.6); k = ease(min(1, u / dur)); v = int(round(n * k))
     pun = 1 + 0.12 * math.exp(-max(0, u - dur) / 0.12) if u >= dur else 1.0
     size = p.get('size', 300) * pun; fz = F(FK, size); col = p.get('color', YEL)
-    s = p.get('prefijo', '') + f"{v:,}".replace(',', '.'); full = p.get('prefijo', '') + f"{n:,}".replace(',', '.')
+    fmt = (lambda x: f"{x:,}".replace(',', '.')) if p.get('sep', True) else str
+    if p.get('desde') is not None:
+        v = int(round(p['desde'] + (n - p['desde']) * k))
+    s = p.get('prefijo', '') + fmt(v); full = p.get('prefijo', '') + fmt(n)
     cw = max(tw(c, fz) for c in '0123456789')
     anch = lambda t: sum(cw if c.isdigit() else tw(c, fz) for c in t)
     suf = p.get('sufijo', ''); fs2 = F(FK, size * 0.5)

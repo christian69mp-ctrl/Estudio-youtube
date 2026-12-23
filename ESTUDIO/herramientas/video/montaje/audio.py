@@ -369,6 +369,17 @@ def componer_efectos(mo, dur):
             poner(fx, t0, whoosh(0.35), 0.18)
         elif tp == 'etiqueta':
             poner(fx, t0, pop(), 0.25)
+        elif tp == 'cifra':                       # Motor 2.0: la cifra «cuenta» con ticks que se aceleran y golpe al llegar
+            dd = pr.get('dur', 1.6)
+            for k in range(int(dd * 16)):
+                poner(fx, t0 + dd * (k / (dd * 16)) ** 0.7, clic(), 0.22)
+            poner(fx, t0 + dd, golpe(), 0.55); poner(fx, t0 + dd, bombo(0.5, 95, 40, 0.2), 0.45)
+        elif tp == 'documento':                   # papel que entra + rotulador mientras se lee
+            poner(fx, t0, whoosh(0.45), 0.22); poner(fx, t0 + 0.45, ruido(0.12, 200, 3000, 0.03), 0.35)
+            tl, dl = pr.get('t_lec', 0.9), pr.get('dur_lec', 3.0)
+            poner(fx, t0 + tl, ruido(dl, 2500, 7000, dl / 2) * 0.6, 0.12)
+        elif tp in ('mapa_es', 'tablero'):
+            poner(fx, t0, whoosh(0.7, True), 0.25)
         elif tp == 'candado':
             poner(fx, t0, pop(), 0.4)
             if pr.get('abre'):
