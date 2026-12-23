@@ -7,7 +7,7 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 13:00 · Aviación V31 · Explica Short picante NO (27/12) — revisar fichas
 - 19:00 · Aviación UNITED UA652 Las Vegas (prioridad; vertical 19:30) — EREBUS pasa al 27/12 19:00
 - 19:00 · Explica COCINA v2.1_MOTOR2 (carpeta 8, «ENLACE_MP4 · v2.1_MOTOR2 · USAR ESTE (23-12 noche).txt» + «FICHA_VIGENTE v2 · COCINA · sáb 26-12 19h»; banco 5 %) «Por qué EXPLOTAN las palomitas (y otras 6 cosas que pasan en tu COCINA) 🍿» · miniaturas A «9 ATMÓSFERAS» + B3D «¡VA A REVENTAR!» (+ Short palomitas 22:00)
-- 19:00 · CM Camorra v2_MOTOR2 (carpeta 16, «camorra · v2_MOTOR2 · AUDIO OK · USAR ESTE · ENLACE_MP4.txt»; miniatura B3D «camorra_B3D_a_la_vista.jpg»; título y fecha sin cambios)
+- 19:00 · CM Camorra v3 (carpeta 16, «PARA_CHRISTIAN · CAMORRA · v3 · AUDIO OK · USAR ESTE.txt»; banco 23 %; A «SU RESTAURANTE» / B3D «A LA VISTA», D3D de reserva)
 - 19:00 · Archivos Sábana v2_MOTOR2 «SÁBANA SANTA: el carbono 14 dijo Edad Media. ¿Qué cambia el ADN de 2026?» (carpeta 6, AUDIO OK · USAR ESTE; B3D «¿MEDIEVAL?»)
 - 19:00 · IG @elputochriis acercate_B
 
