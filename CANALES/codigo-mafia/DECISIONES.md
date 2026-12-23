@@ -242,3 +242,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Herramientas: `3d/` (three.js + Chromium headless: `escenas3d.py` mapa 3D con relieve ESTILIZADO a partir de la costa real, rutas que se iluminan, tablero de investigación 3D; `render3d.js`), `acabado.py` (LUT fijo `datos/lut_codigo_mafia.cube`, reencuadre vertical que sigue el foco), sonido para cifra/documento/3D en `audio.py`, tomas 3D continuas (sin cortes) en `montar.py`. Logo nuevo «CM» (`MARCA/marca_cm_v2.png`) acorde al escaparate.
 - Primera pieza: Portabales. Gancho elegido: G2 híbrido (mapa 3D + tipografía de G1); G1 y G3 para A/B de Shorts. Antes/después en Drive «MOTOR_V2 · antes y después».
 - [BLOQUEO 23/12 08:15] ElevenLabs sin créditos (77): bloque 1 de la voz hecho (506 cr.); falta el bloque 2 (~536 cr.). Avisado a Operaciones.
+
+## D-MAQUINISTA-CIERRE — 23/12/2026
+- Qué: se cierra la vigilancia del asalto a la joyería de La Maquinista (19/12). Estado: en pausa.
+- Por qué: a 23/12 no hay detenidos ni vínculo con una banda; sin eso no hay caso de mafia ni pago final.
+- Se reabre si hay detenciones o vínculo con una red organizada (aviso a Operaciones en ese caso).
