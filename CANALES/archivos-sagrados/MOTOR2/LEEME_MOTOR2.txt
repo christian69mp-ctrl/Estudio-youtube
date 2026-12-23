@@ -1,0 +1,11 @@
+MOTOR 2 · Archivos Sagrados (23/12/2026) · montajes por código, 0 créditos
+Qué añade (fx.py):
+1. Parallax 2.5D (Parallax): el objeto se separa del fondo con una máscara por luminancia. El fondo, desenfocado y más oscuro, se acerca despacio y el primer plano más deprisa, con un ligero desplazamiento lateral: da sensación de profundidad.
+2. Luz volumétrica y polvo (LightDust): haces de luz cálidos que respiran y se desplazan, y unas 220 motas de polvo que solo brillan cuando cruzan la luz. Se puede teñir (rojo para el diablo).
+3. Destello del fotograma 0 (burst).
+4. Mapa antiguo (OldMap): costas reales de Natural Earth (dominio público) con aspecto de pergamino, retícula y nombres de los mares en latín. La ruta se dibuja sola en tinta roja con un punto de luz, las ciudades aparecen cuando la ruta llega y la cámara la sigue.
+5. Pergamino que se escribe solo (Parchment): papel con fibras y bordes quemados irregulares; la cita aparece letra a letra, con tinta fresca y el brillo de la punta de la pluma.
+6. Etiquetas HECHO / TRADICIÓN / IMAGEN DE RECURSO animadas (tag): crece una barra dorada y el texto se descubre con un barrido.
+7. Título que se cierra (title): el espaciado entre letras pasa de abierto a normal sobre una banda oscura, y el subtítulo entra después.
+Uso: python3 hook_codex.py [salida.mp4]. Necesita las fuentes Cinzel y Cormorant y data/land50.geojson (Natural Earth, ne_50m_land).
+Velocidad: unos 7 s de cálculo por cada segundo de vídeo, sin GPU.
