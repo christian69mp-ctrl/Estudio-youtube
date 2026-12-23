@@ -1,0 +1,36 @@
+MOTOR 2.0 · Archivos Sagrados (D-ESTUDIO-042, 23/12/2026) · 0 créditos
+Antes y después del gancho del Codex Gigas (0-16 s, misma voz). Lo entregado no se ha tocado.
+
+QUÉ LLEVA (MOTOR2/3d)
+1. Mundo 3D continuo (three.js en Chromium sin pantalla, scene.html + render3d.js):
+   - Una biblioteca-templo: suelo de piedra, columnas, estanterías con lomos, apliques con llamas y una ventana alta con un haz de luz volumétrico.
+   - Niebla, polvo dentro del haz, velas que parpadean y sombras.
+   - El Codex abierto sobre su pedestal, con las páginas de la FOTO REAL (Kungl. biblioteket) puestas sobre las hojas en 3D.
+   - La cámara viaja por fotogramas clave, sin cortes secos: arranca sobre la página del diablo, retrocede y gira alrededor, entra de nuevo en el diablo con luz roja y sacudida, y sube para enseñar la nave.
+   - Rótulo fijo: «RECREACIÓN 3D · páginas: foto real».
+2. Tipografía cinética: «UN MONJE. / UNA SOLA NOCHE.» entra con un golpe de escala justo cuando la voz dice cada palabra. Subtítulo palabra a palabra, con las palabras clave en ámbar. Título que se cierra. Etiquetas HECHO / TRADICIÓN animadas. Mapa antiguo con la ruta (Motor 2).
+3. Sonido sincronizado (sfx.py, sintetizado):
+   - Ambiente de nave continuo.
+   - Golpe en el fotograma 0, en «diablo» (5,36 s) y en el título (6,75 s).
+   - Whoosh en cada movimiento o corte (1,3 · 6,2 · 8,6 · 12,0 s).
+   - SILENCIO del ambiente después de «diablo.» (5,8-6,35 s).
+   - La voz no se toca.
+4. Acabado:
+   - Desenfoque de movimiento en los movimientos rápidos (mezcla de fotogramas).
+   - LUT fijo del canal «archivos_dorado.cube» (sombras cálidas, medios dorados, verdes apagados, curva en S), con grano y viñeteado suaves.
+   - Sacudida de cámara en el impacto.
+5. Tres versiones del gancho (0-3 s), en la carpeta de Drive:
+   - V1 «vuelo 3D»: entra desde el fondo oscuro de la nave hacia el pedestal.
+   - V2 «parallax 2D»: la foto del Codex en 2.5D con destello (Motor 2).
+   - V3 «diablo 3D»: abre con la página del diablo a pantalla completa y retrocede hasta enseñar el templo.
+   - GANA V3, por escrito (puerta viral): es la única con el objeto grande y reconocible en el fotograma 0. En V1, el libro es un punto en la oscuridad durante 1,5 s: mal para el feed y la retención. V2 enseña el objeto, pero en una foto plana sin mundo. V3 cumple «objeto en el fotograma 0» y «mundo 3D continuo» a la vez.
+   - V1 y V2 quedan para la prueba A/B de Shorts.
+6. Reencuadre inteligente a vertical (compose.py): un recorte 9:16 que sigue el centro de luz de cada fotograma, suavizado (no un recorte fijo al centro), con rótulos, subtítulos y título hechos para el vertical. Resultado: despues_MOTOR20_codex_0-16s_VERTICAL.mp4.
+
+LÍMITES
+- La foto del Codex es de 600 px: en los planos más cerrados se ve algo blanda.
+- El mundo 3D es una recreación: va rotulado como tal y no inventa ningún dato.
+- Tiempos: unos 0,5 s por fotograma en 3D y unos 0,25 s por fotograma al componer, sin GPU. Un gancho de 16 s sale en unos 6 minutos.
+
+USO
+cd 3d && npm install && node render3d.js keys_main.json fr_main 0 9 opts_main.json → python3 compose.py main → ffmpeg con lut3d=archivos_dorado.cube y la mezcla con sfx.py.

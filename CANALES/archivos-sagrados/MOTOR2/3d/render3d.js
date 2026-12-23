@@ -1,0 +1,13 @@
+// uso: node render3d.js keys.json out_dir t0 t1 [opts.json]
+const {chromium}=require('playwright');const fs=require('fs');const http=require('http');const path=require('path');
+const [,,keysF,outD,T0,T1,optsF]=process.argv;const keys=JSON.parse(fs.readFileSync(keysF));const opts=optsF?JSON.parse(fs.readFileSync(optsF)):[];
+const root=__dirname;fs.mkdirSync(outD,{recursive:true});
+const srv=http.createServer((q,s)=>{const f=path.join(root,decodeURIComponent(q.url.split('?')[0]));const ext=path.extname(f);s.setHeader('Content-Type',{'.html':'text/html','.js':'text/javascript','.jpg':'image/jpeg','.png':'image/png'}[ext]||'application/octet-stream');fs.createReadStream(f).on('error',()=>{s.statusCode=404;s.end()}).pipe(s)}).listen(8765,async()=>{
+ const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});const p=await b.newPage({viewport:{width:1920,height:1080}});
+ p.on('pageerror',e=>console.log('ERR',e.message));
+ await p.addInitScript(k=>{window.KEYS=k},keys);await p.goto('http://127.0.0.1:8765/scene.html');await p.waitForFunction(()=>window.renderAt&&window.READY);await p.evaluate(()=>window.READY);
+ const t0=+T0,t1=+T1;const st=Date.now();
+ for(let f=Math.round(t0*30);f<Math.round(t1*30);f++){const t=f/30;let o={};for(const x of opts){if(t>=x[0]&&t<x[1])o=Object.assign({},o,x[2])}
+  const u=await p.evaluate(([t,o])=>window.renderAt(t,o),[t,o]);fs.writeFileSync(path.join(outD,`f${String(f).padStart(4,'0')}.jpg`),Buffer.from(u.split(',')[1],'base64'));
+  if(f%30==0)console.log(t.toFixed(1),((Date.now()-st)/1000).toFixed(1)+'s')}
+ await b.close();srv.close()});

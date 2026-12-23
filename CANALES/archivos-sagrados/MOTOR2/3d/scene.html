@@ -1,0 +1,78 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script></head><body>
+<script type="module">
+import * as THREE from 'three';
+const W=1920,H=1080;
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+R.setSize(W,H); R.setPixelRatio(1); R.shadowMap.enabled=true; R.shadowMap.type=THREE.PCFSoftShadowMap;
+R.toneMapping=THREE.ACESFilmicToneMapping; R.toneMappingExposure=1.15; R.outputColorSpace=THREE.SRGBColorSpace;
+document.body.appendChild(R.domElement);
+const scene=new THREE.Scene(); scene.background=new THREE.Color(0x0b0805); scene.fog=new THREE.FogExp2(0x1a120a,0.026);
+const cam=new THREE.PerspectiveCamera(42,W/H,0.05,120);
+// rnd determinista
+let seed=7; const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+function canvasTex(w,h,draw){const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return t}
+// suelo de piedra
+const stone=canvasTex(1024,1024,(g,w,h)=>{g.fillStyle='#3a3128';g.fillRect(0,0,w,h);for(let i=0;i<4000;i++){const v=40+rnd()*40|0;g.fillStyle=`rgba(${v+20},${v+10},${v},0.25)`;g.fillRect(rnd()*w,rnd()*h,2+rnd()*6,2+rnd()*6)}
+ g.strokeStyle='rgba(15,10,6,0.9)';g.lineWidth=4;for(let y=0;y<=h;y+=128){g.beginPath();g.moveTo(0,y);g.lineTo(w,y);g.stroke();for(let x=((y/128)%2)*96;x<=w;x+=192){g.beginPath();g.moveTo(x,y);g.lineTo(x,y+128);g.stroke()}}});
+stone.wrapS=stone.wrapT=THREE.RepeatWrapping; stone.repeat.set(6,10);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(14,30),new THREE.MeshStandardMaterial({map:stone,roughness:0.9}));
+floor.rotation.x=-Math.PI/2; floor.position.z=-8; floor.receiveShadow=true; scene.add(floor);
+// estanterías con lomos de libros
+const spines=canvasTex(1024,512,(g,w,h)=>{g.fillStyle='#1a1009';g.fillRect(0,0,w,h);for(let r=0;r<4;r++){let x=0;const y0=r*128;while(x<w){const bw=12+rnd()*26;const bh=90+rnd()*30;const c=[[92,30,22],[58,40,24],[40,52,34],[90,64,30],[30,26,40]][rnd()*5|0];const k=0.6+rnd()*0.5;
+ g.fillStyle=`rgb(${c[0]*k|0},${c[1]*k|0},${c[2]*k|0})`;g.fillRect(x,y0+128-bh,bw-2,bh);g.fillStyle='rgba(200,160,80,0.55)';g.fillRect(x+2,y0+128-bh+12,bw-6,3);g.fillRect(x+2,y0+128-20,bw-6,3);x+=bw}
+ g.fillStyle='#2b1a0e';g.fillRect(0,y0+122,w,8)}});
+for(const side of [-1,1]) for(let i=0;i<6;i++){const sh=new THREE.Mesh(new THREE.BoxGeometry(0.5,4.2,3.2),[new THREE.MeshStandardMaterial({color:0x22150b}),new THREE.MeshStandardMaterial({color:0x22150b}),new THREE.MeshStandardMaterial({color:0x22150b}),new THREE.MeshStandardMaterial({color:0x22150b}),new THREE.MeshStandardMaterial({map:spines,roughness:0.8}),new THREE.MeshStandardMaterial({color:0x22150b})]);
+ sh.rotation.y=side*Math.PI/2*-1; sh.position.set(side*5.2,2.1,-2-i*3.6); sh.castShadow=sh.receiveShadow=true; scene.add(sh);}
+// columnas
+for(const side of [-1,1]) for(let i=0;i<5;i++){const c=new THREE.Mesh(new THREE.CylinderGeometry(0.32,0.38,7,24),new THREE.MeshStandardMaterial({map:stone,color:0x9a8a74,roughness:0.85}));c.position.set(side*3.2,3.5,-1-i*4);c.castShadow=c.receiveShadow=true;scene.add(c)}
+// ventana alta y haz volumétrico
+const win=new THREE.Mesh(new THREE.PlaneGeometry(2.2,4),new THREE.MeshBasicMaterial({color:0xfff0d0}));win.position.set(0,6.2,-21);scene.add(win);
+const coneMat=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,uniforms:{uI:{value:0.5},uT:{value:0}},
+ vertexShader:'varying float vY;varying vec3 vN;varying vec3 vV;void main(){vY=uv.y;vec4 mv=modelViewMatrix*vec4(position,1.);vN=normalize(normalMatrix*normal);vV=normalize(-mv.xyz);gl_Position=projectionMatrix*mv;}',
+ fragmentShader:'uniform float uI;uniform float uT;varying float vY;varying vec3 vN;varying vec3 vV;void main(){float edge=pow(abs(dot(vN,vV)),1.6);float a=uI*edge*smoothstep(0.,0.25,vY)*(0.85+0.15*sin(uT*1.3));gl_FragColor=vec4(vec3(1.,.82,.55)*a,a);}' ,side:THREE.DoubleSide});
+const cone=new THREE.Mesh(new THREE.CylinderGeometry(0.55,2.4,22,48,1,true),coneMat);
+cone.position.set(0,3.0,-10.5); cone.lookAt(0,0,0); cone.rotateX(Math.PI/2); cone.rotation.x+=0.0; scene.add(cone);
+// orientar el cono desde la ventana hacia el pedestal
+{const a=new THREE.Vector3(0,6.2,-21),b=new THREE.Vector3(0,0.9,0.2);const mid=a.clone().add(b).multiplyScalar(0.5);cone.position.copy(mid);const dir=b.clone().sub(a);cone.scale.set(1,dir.length()/22,1);cone.quaternion.setFromUnitVectors(new THREE.Vector3(0,-1,0),dir.normalize());}
+const spot=new THREE.SpotLight(0xffe6c8,260,40,0.20,0.6,1.6);spot.position.set(0,6.2,-20.5);spot.target.position.set(0,1,0.2);spot.castShadow=true;spot.shadow.mapSize.set(1024,1024);scene.add(spot,spot.target);
+scene.add(new THREE.HemisphereLight(0x6a5238,0x120c07,0.9));{const d=new THREE.DirectionalLight(0xffc890,0.5);d.position.set(-4,6,6);scene.add(d)}
+// pedestal
+const ped=new THREE.Mesh(new THREE.CylinderGeometry(0.55,0.7,1.0,32),new THREE.MeshStandardMaterial({map:stone,color:0xb09c80,roughness:0.8}));ped.position.set(0,0.5,0.2);ped.castShadow=ped.receiveShadow=true;scene.add(ped);
+const top=new THREE.Mesh(new THREE.BoxGeometry(1.5,0.08,1.0),new THREE.MeshStandardMaterial({color:0x5a3a1c,roughness:0.6}));top.position.set(0,1.05,0.2);top.rotation.x=-0.18;top.castShadow=top.receiveShadow=true;scene.add(top);
+// libro abierto con las páginas de la foto real
+const L=new THREE.TextureLoader();const pl=L.load('page_left.jpg'),pr=L.load('page_right.jpg');pl.colorSpace=pr.colorSpace=THREE.SRGBColorSpace;
+function page(tex,sgn){const g=new THREE.PlaneGeometry(0.62,0.92,24,4);const p=g.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i);const u=(x+0.31)/0.62;const s=sgn<0?1-u:u;p.setZ(i,0.06*Math.sin(Math.PI*Math.min(1,s*1.1))*(1-s*0.4));}g.computeVertexNormals();
+ const m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({map:tex,roughness:0.75,side:THREE.DoubleSide}));m.position.x=sgn*0.315;m.castShadow=m.receiveShadow=true;return m}
+const book=new THREE.Group();book.add(page(pl,-1),page(pr,1));
+const block=new THREE.Mesh(new THREE.BoxGeometry(1.28,0.94,0.05),new THREE.MeshStandardMaterial({color:0xcdb88f,roughness:0.9}));block.position.z=-0.03;book.add(block);
+const cover=new THREE.Mesh(new THREE.BoxGeometry(1.34,0.98,0.02),new THREE.MeshStandardMaterial({color:0x4a1c10,roughness:0.55}));cover.position.z=-0.065;book.add(cover);
+book.position.set(0,1.14,0.2);book.rotation.x=-Math.PI/2+0.18+Math.PI/2*0; book.rotation.set(-Math.PI/2+0.18*0+ -0.18,0,0);
+book.rotation.x=-1.39; scene.add(book);
+// velas
+const candles=[];for(const x of [-0.95,0.95]){const c=new THREE.Mesh(new THREE.CylinderGeometry(0.05,0.05,0.35,16),new THREE.MeshStandardMaterial({color:0xe8dcc0}));c.position.set(x,1.25,0.35);scene.add(c);
+ const fl=new THREE.Sprite(new THREE.SpriteMaterial({map:canvasTex(64,128,(g,w,h)=>{const gr=g.createRadialGradient(32,80,2,32,70,40);gr.addColorStop(0,'rgba(255,250,220,1)');gr.addColorStop(0.3,'rgba(255,180,80,0.8)');gr.addColorStop(1,'rgba(255,120,30,0)');g.fillStyle=gr;g.fillRect(0,0,w,h)}),blending:THREE.AdditiveBlending,depthWrite:false}));
+ fl.scale.set(0.12,0.24,1);fl.position.set(x,1.5,0.35);scene.add(fl);const pl2=new THREE.PointLight(0xff9a40,2.2,5,1.8);pl2.position.set(x,1.55,0.35);scene.add(pl2);candles.push([fl,pl2])}
+const sconces=[];for(const side of [-1,1]) for(let i=0;i<4;i++){const z=-3-i*4.2,x=side*2.75;const l=new THREE.PointLight(0xff9a50,6,9,1.6);l.position.set(x,3.2,z);scene.add(l);
+ const fl=new THREE.Sprite(new THREE.SpriteMaterial({color:0xffb060,map:canvasTex(64,64,(g)=>{const gr=g.createRadialGradient(32,32,0,32,32,32);gr.addColorStop(0,'rgba(255,240,200,1)');gr.addColorStop(0.4,'rgba(255,150,60,0.6)');gr.addColorStop(1,'rgba(255,100,20,0)');g.fillStyle=gr;g.fillRect(0,0,64,64)}),blending:THREE.AdditiveBlending,depthWrite:false}));fl.scale.set(0.5,0.7,1);fl.position.set(x,3.2,z);scene.add(fl);sconces.push([l,fl])}
+const redL=new THREE.PointLight(0xff3010,0,3,1.5);redL.position.set(0.3,1.9,0.9);scene.add(redL);
+// polvo en el haz
+const N=2200,pos=new Float32Array(N*3),base=[];for(let i=0;i<N;i++){const s=rnd();const a=new THREE.Vector3(0,6.2,-21).lerp(new THREE.Vector3(0,0.9,0.2),s);const r=(0.4+1.9*s)*Math.sqrt(rnd());const th=rnd()*6.283;base.push([a.x+r*Math.cos(th),a.y+r*Math.sin(th)*0.6,a.z+(rnd()-0.5)*1.5,rnd()*6.28,0.05+rnd()*0.12])}
+const dg=new THREE.BufferGeometry();dg.setAttribute('position',new THREE.BufferAttribute(pos,3));
+const dust=new THREE.Points(dg,new THREE.PointsMaterial({size:0.022,color:0xffe6c0,transparent:true,opacity:0.85,blending:THREE.AdditiveBlending,depthWrite:false,map:canvasTex(32,32,(g)=>{const gr=g.createRadialGradient(16,16,0,16,16,16);gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=gr;g.fillRect(0,0,32,32)})}));scene.add(dust);
+// cámara: trayectoria por claves (t, pos, objetivo, fov)
+const K=window.KEYS||[];
+function crs(p0,p1,p2,p3,u){const u2=u*u,u3=u2*u;return 0.5*((2*p1)+(-p0+p2)*u+(2*p0-5*p1+4*p2-p3)*u2+(-p0+3*p1-3*p2+p3)*u3)}
+function at(t,idx){let i=0;while(i<K.length-2&&t>K[i+1][0])i++;const a=K[Math.max(0,i-1)],b=K[i],c=K[i+1],d=K[Math.min(K.length-1,i+2)];let u=(t-b[0])/(c[0]-b[0]);u=Math.max(0,Math.min(1,u));u=u*u*(3-2*u);
+ return [0,1,2].map(k=>idx==1?crs(a[idx][k],b[idx][k],c[idx][k],d[idx][k],u):b[idx][k]+(c[idx][k]-b[idx][k])*u)}
+window.renderAt=(t,o={})=>{
+ const p=at(t,1),q=at(t,2);let sx=0,sy=0;const sk=o.shake||0;if(sk>0){sx=sk*Math.sin(t*91.7)*0.6;sy=sk*Math.cos(t*77.3)*0.6}
+ cam.position.set(p[0]+sx,p[1]+sy,p[2]);cam.lookAt(q[0],q[1],q[2]);cam.fov=o.fov||42;cam.updateProjectionMatrix();
+ coneMat.uniforms.uT.value=t;coneMat.uniforms.uI.value=(o.beam??0.9);spot.intensity=260*(o.spot??1);
+ for(let i=0;i<candles.length;i++){const f=1+0.18*Math.sin(t*13+i*2)+0.1*Math.sin(t*23.7+i);candles[i][1].intensity=2.2*f;candles[i][0].scale.set(0.12,0.24*f,1)}
+ for(let i=0;i<sconces.length;i++){const f=1+0.15*Math.sin(t*9+i*1.7);sconces[i][0].intensity=6*f;}
+ redL.intensity=(o.red||0)*(0.7+0.3*Math.sin(t*17))*4;
+ for(let i=0;i<N;i++){const b=base[i];pos[i*3]=b[0]+0.25*Math.sin(t*0.3+b[3]);pos[i*3+1]=b[1]+((t*b[4]+b[3])%1.2)-0.6;pos[i*3+2]=b[2]+0.2*Math.cos(t*0.25+b[3])}
+ dg.attributes.position.needsUpdate=true;R.render(scene,cam);return R.domElement.toDataURL('image/jpeg',0.93)};
+window.READY=new Promise(r=>{const chk=()=>{if(pl.image&&pr.image)r(1);else setTimeout(chk,50)};chk()});
+</script></body></html>
