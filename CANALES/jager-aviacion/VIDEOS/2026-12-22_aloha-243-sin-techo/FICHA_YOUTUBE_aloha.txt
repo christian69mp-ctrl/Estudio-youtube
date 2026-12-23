@@ -122,3 +122,11 @@ MINIATURA B EN 3D (D-ESTUDIO-043, 23/12) · prueba A/B contra la A
 - Por qué: es la misma pregunta que paga el vídeo (1:58, Maui). Abre la duda que el título no responde y no repite «sin techo».
 - Prueba: «Probar y comparar» con A «SIN TECHO» y B3D. La B «NO DIJO NADA» queda de reserva. El resultado a 7 días se anota en APRENDIZAJES.md.
 TÍTULO: se mantiene «Aloha 243: el avión que perdió el techo en pleno vuelo». Cumple D-ESTUDIO-043: término buscable delante, conflicto concreto, y la pregunta abierta (¿cómo sobrevivió/aterrizó?) la responde el vídeo. Sin clickbait.
+
+VERSIÓN 3D REAL (D-ESTUDIO-047, 23/12 noche) · FICHA_VIGENTE
+- Fecha nueva: DOMINGO 27-12-2026 a las 19:00 (adelantado por Muse). Sustituye al martes 29/12.
+- Archivo: aloha243_3d_final.mp4 (vidIQ 27ef6f7a-f144-4f95-8f38-36f415d8e46c; Drive carpeta 21: ENLACE_MP4_3D_USAR_ESTE_aloha.txt y PARA_CHRISTIAN_SUBIR_HOY_3D.txt).
+- % 3D real: 100 · % banco: 0.
+- Novedad 3D: un único mundo three.js continuo con el estado del avión animado (techo que se arranca, restos, flaps, tren, temblor). La cámara pasa del plano general a la cabina de vuelo, al pasillo y a la macro de la junta sin cambiar de motor.
+- Miniaturas A/B aprobadas por Muse: aloha_C1_y-el-techo.jpg frente a aloha_C3_24000-pies.jpg.
+- Descripción: se quita «Imágenes de apoyo: Pixabay» (ya no hay banco de imágenes).
