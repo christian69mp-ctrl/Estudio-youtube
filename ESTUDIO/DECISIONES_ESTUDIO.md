@@ -283,3 +283,10 @@
 - Qué: Christian (22/12): «Debemos potenciar títulos y miniaturas, de todo, y en perfiles y canales. Es súper importante. Y un buen guion, siempre, no hacerlos aleatoriamente. El guion es una estrategia, en palabras, pensada para retener y conseguir lo que se quiere».
 - Decisión: secciones 5, 6 y 7 de PROTOCOLO_ENGANCHE como norma de obligado cumplimiento. Cada ficha nueva incluye la estrategia del guion, los 5 títulos candidatos con su comparación y la miniatura que completa el título. Cada chat audita su canal o perfil (escaparate) y propone mejoras para que Jager las aplique.
 - Amplía: D-ESTUDIO-038 y la puerta viral del 22/12.
+
+## D-ESTUDIO-042 · 23/12/2026 · Motor de montaje 2.0 en todo lo nuevo
+- Qué: Christian (23/12): «Debes añadir cosas que antes no podías hacer con código. Más edición, más todo… aplícalo en todo lo que hacemos».
+- Comprobado: Chromium headless con WebGL 2.0 (3D) y ffmpeg con minterpolate, lut3d, zoompan y tmix funcionan en el entorno.
+- Decisión: la norma ESTUDIO/MOTOR_MONTAJE_2.md es obligatoria en toda pieza nueva de todos los canales: mundo 3D/2.5D en el gancho y la revelación, tipografía cinética, diseño de sonido sincronizado, acabado (desenfoque de movimiento, LUT, grano), 3 versiones del gancho y reencuadre inteligente a vertical. Coste: 0 créditos.
+- Límites: veracidad («Recreación» rotulada), sin caras reales, separación de canales, y lo ya programado no se rehace.
+- Amplía: D-ESTUDIO-041.

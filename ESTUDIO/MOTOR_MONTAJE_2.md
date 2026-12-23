@@ -1,0 +1,34 @@
+# MOTOR DE MONTAJE 2.0 — norma para todos los canales (D-ESTUDIO-042, 23/12/2026)
+
+Christian (23/12): «Debes añadir cosas que antes no podías hacer con código. Más edición, más todo… aplícalo en todo lo que hacemos».
+
+## Lo que hay disponible (comprobado el 23/12 en el entorno)
+- **Chromium con WebGL 2.0 en modo headless** → escenas **3D de verdad** renderizadas fotograma a fotograma: three.js (npm), cámara que vuela, luces, sombras, niebla y partículas.
+- **ffmpeg** con `minterpolate` (cámara lenta suave), `lut3d` (etalonaje por LUT), `zoompan`, `tmix` (desenfoque de movimiento) y el resto de filtros.
+- **Python** (numpy, PIL) para generar fotogramas, máscaras y efectos.
+- Créditos: **0** para todo lo anterior. La voz es lo único que gasta (ElevenLabs).
+
+## Qué tiene que llevar cada pieza NUEVA (mínimo)
+1. **Un mundo 3D o 2.5D continuo** en el gancho y en la revelación, con la cámara viajando (sin cortes secos):
+   - Aviación: avión 3D low-poly sobre un globo o mapa 3D con la ruta real y altitud/hora contadas.
+   - Código Mafia: mapa 3D de España con relieve; rutas que se iluminan; tablero de investigación en 3D.
+   - Explica: el escenario hipotético en 3D (planetas, órbitas a escala, Starship y la torre).
+   - Archivos: templo o biblioteca en 3D con luz volumétrica y polvo; el objeto sobre su pedestal.
+   - HP: maqueta 3D del lugar (cortijo, calle o pueblo) con las posiciones marcadas; nunca caras.
+   - Stickman / Oficina: su mundo con cámara 3D y profundidad por capas.
+2. **Tipografía cinética**: subtítulo palabra a palabra con la palabra clave en color, más cifras que «cuentan» y rótulos que se dibujan.
+3. **Diseño de sonido sincronizado al corte**: whoosh en cada transición, golpe en cada revelación, ambiente continuo y silencio de 0,4-0,8 s tras la frase clave. Fuentes con licencia libre (Pixabay o generados) y la música por debajo de la voz.
+4. **Acabado de cine**: desenfoque de movimiento en los movimientos rápidos, etalonaje propio de cada canal (un LUT fijo), grano y viñeteado suaves, y sacudida de cámara en los impactos.
+5. **3 versiones del gancho (0-3 s)** renderizadas: se elige la mejor por escrito en la ficha (puerta viral) y las otras dos quedan para la prueba A/B de Shorts.
+6. **Reencuadre automático** del largo (16:9) al vertical (9:16) para los Shorts, siguiendo el foco de la acción, no un recorte fijo al centro.
+
+## Límites que no cambian
+- Veracidad: lo animado ilustra el dato; no lo inventa. Las reconstrucciones van rotuladas «Recreación».
+- Sin caras reales de víctimas ni de investigados, y sin logos de marcas o aerolíneas.
+- Separación de canales: cada uno con su estética; no se comparten escenas entre canales.
+- Lo ya entregado y programado NO se rehace (calendario congelado, D-ESTUDIO-040). El motor 2.0 se aplica a lo nuevo.
+
+## Entrega
+- El antes/después del gancho (0-15 s) en Drive para que Christian compare.
+- La primera pieza completa con el motor 2.0, en la fecha ya prevista de cada canal.
+- El motor se guarda como herramienta reutilizable en el repositorio de cada canal.
