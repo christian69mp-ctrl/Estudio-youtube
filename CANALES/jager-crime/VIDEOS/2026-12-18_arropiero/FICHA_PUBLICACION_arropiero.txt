@@ -88,4 +88,4 @@ MINIATURAS (MINIATURAS_3/):
   Ninguna lleva caras. Fotos de Pixabay; la maqueta es una recreación.
 VÍDEO: SALIDA_V2/arropiero_v2_MOTOR2.mp4 cuando esté entregado con «AUDIO OK»; si no, la v1.
 
-BANCO DE IMÁGENES (D-ESTUDIO-046), medido sobre la _v2_MOTOR2 cada 0,25 s: animación propia 30 %, banco 70 % → en curso una v3 con más 3D para bajarlo. Banco = tiempo en que la imagen de fondo es de Pixabay; animación propia = maqueta 3D, plano, cronología, expediente, croquis u hoja. Objetivo para lo nuevo: banco ≤ 25 %.
+BANCO DE IMÁGENES (D-ESTUDIO-046), medido sobre la _v2_MOTOR2 cada 0,25 s: v2: animación propia 30 %, banco 70 %. v3 (23/12, USAR ESTA, uploadId c4fa04e1…): banco 5 % (solo lugares españoles del caso), resto dioramas 3D propios y grafismo. Banco = tiempo en que la imagen de fondo es de Pixabay; animación propia = maqueta 3D, plano, cronología, expediente, croquis u hoja. Objetivo para lo nuevo: banco ≤ 25 %.
