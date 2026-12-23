@@ -26,3 +26,10 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Interpretación: el problema principal es el paquete (título y miniatura). Las miniaturas eran composiciones con el anillo dibujado por código, con dos focos y texto de pregunta. El segundo problema es el arranque y la duración: el montaje de Pixelido mete contexto y una bienvenida antes del dato, y dura 22 minutos.
 - Qué se aplica desde ahora: un solo objeto enorme y 2–3 palabras en la miniatura; título con la consecuencia concreta; el dato más raro y la promesa del final dentro de los primeros 30–60 s; vídeos de 6 a 9 minutos; pregunta para comentar a mitad.
 - Qué lo confirmaría: Lewisuchus (20/12) con un CTR claramente más alto y menos caída en el 0:30 y el 1:00.
+
+## AP-003 · 23/12/2026 · Volumen de los vídeos (fallo técnico propio)
+- Evidencia: medido con ebur128, todos los vídeos del canal hechos con el motor propio estaban entre −30 y −33 LUFS (Lewisuchus, Tierra, Dinosaurios, COCINA, Shorts y vertical de Starship). La voz de ElevenLabs eleven_v4 llega a unos −32 LUFS y la mezcla no la normalizaba.
+- Interpretación: unos 17 dB por debajo de la referencia habitual de YouTube (unos −14 LUFS). YouTube baja lo que está alto pero no sube lo que está bajo, y un vídeo que apenas se oye pierde retención.
+- Corrección: MARCA/normalizar_audio.sh (loudnorm en dos pasadas, −14 LUFS y −1,5 dBTP, sin recodificar la imagen). Todo lo pendiente se ha resubido con «AUDIO OK». vshort.py y montar.py ya normalizan al exportar.
+- Regla: medir el volumen (ebur128) de TODO MP4 antes de entregarlo.
+- Nivel: patrón comprobado.

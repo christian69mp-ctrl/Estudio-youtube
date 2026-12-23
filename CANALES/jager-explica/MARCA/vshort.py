@@ -167,7 +167,7 @@ def render():
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', str(D0), '-to', str(D1 + 0.25), '-i', os.path.join(VID, 'AUDIO', f"voz_{cfg['bloque']}.mp3"),
                     '-af', f'afade=t=out:st={D1 - D0 - 0.1}:d=0.35', a], check=True)
     p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-i', a,
-                          '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '24', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-af', 'apad',
+                          '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '24', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-af', 'apad,loudnorm=I=-14:TP=-1.5:LRA=11',
                           '-t', str(DUR), '-movflags', '+faststart', os.path.join(SAL, cfg['salida'])], stdin=subprocess.PIPE)
     for i in range(int(DUR * FPS)):
         p.stdin.write(frame(i / FPS).tobytes())

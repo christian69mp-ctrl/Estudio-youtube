@@ -439,7 +439,7 @@ def audio():
 
 def final():
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(SAL, 'video_mudo.mp4'), '-i', os.path.join(SAL, 'mezcla.wav'),
-                    '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart',
+                    '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart',
                     os.path.join(SAL, 'cocina_montaje.mp4')], check=True)
     print('final:', os.path.join(SAL, 'cocina_montaje.mp4'))
 
