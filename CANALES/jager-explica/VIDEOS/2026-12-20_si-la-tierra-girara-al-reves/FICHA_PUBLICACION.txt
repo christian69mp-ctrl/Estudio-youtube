@@ -1,9 +1,9 @@
-FICHA DE PUBLICACIÓN · YouTube (vídeo largo) · Jager Explica
+FICHA_VIGENTE v6 (23/12/2026 · v2_MOTOR2, D-ESTUDIO-043 y 046: misma voz, animación 3D propia) · FICHA DE PUBLICACIÓN · YouTube (vídeo largo) · Jager Explica
 Preparada por Claude (chat Jager Explica), 20/12/2026. APROBADO por Christian vía Operaciones Muse el 21/12/2026 (APROBADO_2026-12-21_christian-delega-aprobacion-todos-los-canales.txt). Ficha v5 (corrige el día de la semana): usar SOLO esta (cambia la miniatura A para no repetir el título).
 
 CANAL: JagerExplica (@Jagerexplica)
 FECHA Y HORA (Europe/Madrid): domingo 27/12/2026 a las 19:00. Su Short sale el mismo día a las 21:00.
-ARCHIVO: tierra_al_reves_montaje.mp4 (4:33, 1080p). Se descarga desde ENLACE_MP4.txt (vidIQ, D-ESTUDIO-034), se sube en privado a Studio y se configura así.
+ARCHIVO: tierra_v2_MOTOR2_AUDIOOK.mp4 (4:33, 1080p, −14,0 LUFS, pico −2,5 dBFS). Se descarga desde «ENLACE_MP4 · v2_MOTOR2 · AUDIO OK · USAR ESTE (23-12)», se sube en privado a Studio y se configura así. Base: animación 3D propia (la Tierra con la máscara de tierra/mar real, superordenador, amanecer por el oeste, huracán, pizza, alisios, cinta del Atlántico, Índico, Europa y Siberia, y tormentas). BANCO DE IMÁGENES: 0 %.
 MINIATURAS («Probar y comparar»): mini_A_sol_oeste.jpg (Sol en el horizonte con flecha, «SOL AL OESTE») y mini_B_v2_europa_mas_fria.jpg (la Tierra con flecha al revés, «¿EUROPA MÁS FRÍA?»). No usar mini_A_v2_tu_invierno ni mini_B_huracanes_reves.
 
 TÍTULO (copiar tal cual):
@@ -23,7 +23,7 @@ Capítulos:
 Fuente:
 • Mikolajewicz, U. et al. (2018). The climate of a retrograde rotating Earth. Earth System Dynamics, 9, 1191–1215. https://doi.org/10.5194/esd-9-1191-2018
 
-Imágenes: Pixabay. Son ilustrativas.
+Animaciones 3D propias (recreación). Mapa base: máscara de tierra y mar de GLOBE (NOAA), coloreada para el vídeo.
 
 🌍 Suscríbete a JagerExplica para más «¿y si…?» explicados de forma sencilla.
 
