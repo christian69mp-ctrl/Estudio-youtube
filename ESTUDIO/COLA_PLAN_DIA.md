@@ -69,3 +69,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
   - Las líneas anteriores de Erebus v3b el 27/12 y de Aloha v5 el 29/12 quedan SUSTITUIDAS por esta.
 - 27/12 19:00 · Aviación ALOHA 3D ENTREGADA (carpeta 21, ENLACE_MP4_3D_USAR_ESTE_aloha + PARA_CHRISTIAN_SUBIR_HOY_3D): 100 % 3D, 0 % banco; A/B «¿Y EL TECHO?» / «A 24.000 PIES». Shorts V33/V34/V35 recortados de la versión 3D.
 - EXPLICA · v2.2 (23/12, 22:55): COCINA, Tierra y Dinosaurios → «ENLACE_MP4 · v2.2 · USAR ESTE (24-12)» en cada carpeta, que sustituye a la v2 y la v2.1. Shorts 3D: «ENLACE_SHORTS_3D · USAR ESTOS» en las carpetas 8, 5 y 6. COCINA S6-S7, Dinosaurios S2-S3 y Atlántico se suben a vidIQ el 30/12.
+- 26/12 · Explica COCINA v2.3 (carpeta 8, «ENLACE_MP4 · v2.3 · USAR ESTE (24-12) · banco revisado 2,8 %»), que sustituye a la v2.2.
