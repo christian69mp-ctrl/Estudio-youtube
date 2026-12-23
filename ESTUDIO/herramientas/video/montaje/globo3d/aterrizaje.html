@@ -89,7 +89,7 @@ window.frame = function (t0) {
   AV.rotation.set(0, 0, 0); AV.rotateY(Math.PI + yaw * D2R); AV.rotateX(-rr * D2R); AV.rotateZ(pitch * D2R);   // morro hacia -x
   for (const m of FL) { const u = m.userData; const zz = ((u.z0 + t0 * u.v * (0.6 + vf)) % 900) - 450; m.position.set(u.x + AV.position.x * 0.0, u.y, -zz);
     m.material.opacity = 0.55 * vf * Math.min(1, (450 - Math.abs(zz)) / 120); }
-  if (P.seguir) { const s = P.seguir; const k = kf(s.keys || [[0, 0]], t); const off = new THREE.Vector3(...(s.off || [60, 12, 30]));
+  if (P.seguir) { const s = P.seguir; const k = kf(s.keys || [[0, 0]], t); const off = new THREE.Vector3(...(s.off_keys ? kf(s.off_keys, t) : (s.off || [60, 12, 30])));
     C.position.copy(AV.position).add(off); C.lookAt(AV.position.clone().add(new THREE.Vector3(...(s.mira || [0, 3, 0])))); }
   else { const [cx, cy, cz, mx, my, mz] = kf(P.cam, t); C.position.set(cx, cy, cz); C.lookAt(mx, my, mz); }
   if (P.fov_keys) { C.fov = kf(P.fov_keys, t)[0]; C.updateProjectionMatrix(); }
