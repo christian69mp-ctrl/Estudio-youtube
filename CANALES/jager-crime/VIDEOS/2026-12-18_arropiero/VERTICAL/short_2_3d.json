@@ -1,0 +1,219 @@
+{
+ "voz": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/AUDIO/locucion.wav",
+ "linea": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/MONTAJE/linea_tiempo.json",
+ "desfase": 0.35,
+ "cues": [
+  [
+   0,
+   "tension"
+  ]
+ ],
+ "etiqueta": "EL ARROPIERO · 1967",
+ "t0": 118.57,
+ "t1": 156.93,
+ "tramos": [
+  {
+   "hasta": 6.0,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_archivo_c"
+  },
+  {
+   "hasta": 9.5,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_costa_b"
+  },
+  {
+   "hasta": 15.9,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_pueblo_tarde_b"
+  },
+  {
+   "hasta": 20.5,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_pasillo_a"
+  },
+  {
+   "hasta": 24.5,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_archivo_a"
+  },
+  {
+   "hasta": 28.3,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_pueblo_noche_b"
+  },
+  {
+   "hasta": 32.3,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_carretera_b"
+  },
+  {
+   "hasta": 99,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/velas_b",
+   "desde": 6.0,
+   "sep": 0.45
+  }
+ ],
+ "sellos": [
+  {
+   "desde": 0,
+   "hasta": 1.5,
+   "lineas": [
+    [
+     "NO ES",
+     "h"
+    ],
+    [
+     "LO PEOR",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": false,
+   "tam": 150
+  },
+  {
+   "desde": 1.6,
+   "hasta": 5.4,
+   "lineas": [
+    [
+     "AL REVISAR",
+     "h"
+    ],
+    [
+     "UN CASO…",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 6.1,
+   "hasta": 9.4,
+   "lineas": [
+    [
+     "IBIZA",
+     "h"
+    ],
+    [
+     "VERANO DE 1967",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 9.6,
+   "hasta": 15.5,
+   "lineas": [
+    [
+     "UNA ESTUDIANTE",
+     "h"
+    ],
+    [
+     "FRANCESA, 21 AÑOS",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 16.0,
+   "hasta": 20.4,
+   "lineas": [
+    [
+     "OTRO HOMBRE",
+     "h"
+    ],
+    [
+     "PASÓ POR LA CÁRCEL",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 20.5,
+   "hasta": 24.4,
+   "lineas": [
+    [
+     "SEGÚN",
+     "h"
+    ],
+    [
+     "ELDIARIO.ES",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": false
+  },
+  {
+   "desde": 26.6,
+   "hasta": 32.1,
+   "lineas": [
+    [
+     "¿UN INOCENTE",
+     "h"
+    ],
+    [
+     "PAGANDO?",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 32.6,
+   "hasta": 36.1,
+   "lineas": [
+    [
+     "¿Y SI",
+     "h"
+    ],
+    [
+     "MENTÍA?",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 36.4,
+   "hasta": 38.3,
+   "lineas": [
+    [
+     "LA",
+     "h"
+    ],
+    [
+     "TRAMPA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  }
+ ],
+ "clave": [
+  "peor",
+  "ibiza",
+  "francesa",
+  "cárcel",
+  "inocente",
+  "mentía",
+  "reales",
+  "trampa",
+  "verdad"
+ ],
+ "cierre": [
+  [
+   "¿TÚ LE",
+   "h"
+  ],
+  [
+   "HABRÍAS CREÍDO?",
+   "r"
+  ]
+ ],
+ "salida": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/SALIDA/short_2_un_inocente_3D.mp4"
+}

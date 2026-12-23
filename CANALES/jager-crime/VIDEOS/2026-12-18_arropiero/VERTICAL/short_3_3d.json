@@ -1,0 +1,211 @@
+{
+ "voz": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/AUDIO/locucion.wav",
+ "linea": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/MONTAJE/linea_tiempo.json",
+ "desfase": 0.35,
+ "cues": [
+  [
+   0,
+   "tension"
+  ]
+ ],
+ "etiqueta": "EL ARROPIERO · 1971",
+ "t0": 162.17,
+ "t1": 199.25,
+ "tramos": [
+  {
+   "hasta": 7.0,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/velas_b",
+   "desde": 9.0,
+   "sep": 0.45
+  },
+  {
+   "hasta": 12.7,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_archivo_b"
+  },
+  {
+   "hasta": 17.8,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_pasillo_b"
+  },
+  {
+   "hasta": 22.6,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_archivo_c"
+  },
+  {
+   "hasta": 30.4,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_pueblo_noche_a"
+  },
+  {
+   "hasta": 99,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/sala_vacia"
+  }
+ ],
+ "sellos": [
+  {
+   "desde": 0,
+   "hasta": 2.6,
+   "lineas": [
+    [
+     "¿POR QUÉ",
+     "h"
+    ],
+    [
+     "NO HUBO JUICIO?",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": false,
+   "tam": 140
+  },
+  {
+   "desde": 2.9,
+   "hasta": 6.9,
+   "lineas": [
+    [
+     "7 U 8",
+     "h"
+    ],
+    [
+     "PROBADAS",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 7.3,
+   "hasta": 9.6,
+   "lineas": [
+    [
+     "NO ESTÁ EN",
+     "h"
+    ],
+    [
+     "LAS PRUEBAS",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 10.0,
+   "hasta": 12.7,
+   "lineas": [
+    [
+     "ESTÁ EN",
+     "h"
+    ],
+    [
+     "ÉL",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 13.1,
+   "hasta": 17.6,
+   "lineas": [
+    [
+     "TRASTORNO",
+     "h"
+    ],
+    [
+     "MENTAL GRAVE",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 17.9,
+   "hasta": 22.5,
+   "lineas": [
+    [
+     "NO APTO PARA",
+     "h"
+    ],
+    [
+     "SER JUZGADO",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 25.0,
+   "hasta": 30.3,
+   "lineas": [
+    [
+     "48 CONFESADAS",
+     "h"
+    ],
+    [
+     "0 CONDENAS",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 30.7,
+   "hasta": 32.1,
+   "lineas": [
+    [
+     "NO HUBO",
+     "h"
+    ],
+    [
+     "SENTENCIA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 32.3,
+   "hasta": 37.0,
+   "lineas": [
+    [
+     "NI",
+     "h"
+    ],
+    [
+     "TRIBUNAL",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  }
+ ],
+ "clave": [
+  "juicio",
+  "probadas",
+  "pruebas",
+  "trastorno",
+  "mental",
+  "juzgado",
+  "ninguna",
+  "sentencia",
+  "tribunal"
+ ],
+ "cierre": [
+  [
+   "¿Y LAS",
+   "h"
+  ],
+  [
+   "FAMILIAS?",
+   "r"
+  ]
+ ],
+ "salida": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/SALIDA/short_3_nunca_juzgado_3D.mp4"
+}
