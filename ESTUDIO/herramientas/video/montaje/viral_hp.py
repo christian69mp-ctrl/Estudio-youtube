@@ -158,12 +158,13 @@ def main():
         for t in sys.argv[2:]:
             frame(cfg, planos, pal, float(t), dur_voz).save(cfg['salida'].replace('.mp4', f'_t{t}.jpg'), quality=88)
         return
+    import audio_hp as A
     os.makedirs(os.path.dirname(cfg['salida']), exist_ok=True)
     wav = cfg['salida'].replace('.mp4', '.wav')
     audio(cfg, cortes, total, wav)
     p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
                           '-r', str(FPS), '-i', '-', '-i', wav, '-c:v', 'libx264', '-preset', 'medium', '-crf', '19',
-                          '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart',
+                          '-pix_fmt', 'yuv420p', '-af', A.AF_LIMITE, '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart',
                           cfg['salida']], stdin=subprocess.PIPE)
     for i in range(int(total * FPS)):
         p.stdin.write(frame(cfg, planos, pal, i / FPS, dur_voz).tobytes())

@@ -97,7 +97,7 @@ def main():
     wav = os.path.join(AQUI, 'SALIDA', 'estreno_mezcla.wav'); audio(wav)
     sal = os.path.join(AQUI, 'SALIDA', 'galindos_estreno_grafismo.mp4')
     p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', '30', '-i', '-',
-                          '-i', wav, '-c:v', 'libx264', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', sal],
+                          '-i', wav, '-c:v', 'libx264', '-crf', '20', '-pix_fmt', 'yuv420p', '-af', __import__('audio_hp').AF_LIMITE, '-c:a', 'aac', '-b:a', '192k', '-shortest', sal],
                          stdin=subprocess.PIPE)
     for i in range(int(DUR * 30)):
         p.stdin.write(frame(i / 30).tobytes())

@@ -126,7 +126,7 @@ if __name__ == '__main__':
         esc.stdin.write(frame(ult, n / FPS, cfg, grupos, clave, fin).tobytes()); n += 1
     esc.stdin.close(); esc.wait()
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mudo, '-ss', str(T0), '-t', str(fin), '-i', cfg['src'], '-map', '0:v', '-map', '1:a',
-                    '-af', (f'afade=t=in:st=0:d=0.25,' if T0 else '') + f'afade=t=out:st={fin - 0.5}:d=0.5,apad', '-t', str(total), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', out], check=True)
+                    '-af', (f'afade=t=in:st=0:d=0.25,' if T0 else '') + f'afade=t=out:st={fin - 0.5}:d=0.5,apad,' + __import__('audio_hp').AF_LIMITE, '-t', str(total), '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', out], check=True)
     os.remove(mudo)
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(T0 + 0.2), '-i', cfg['src'], '-frames:v', '1', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
     Image.fromarray(frame(np.frombuffer(raw, np.uint8).reshape(1080, 1920, 3), 0.2, cfg, grupos, clave, fin)).save(out.replace('.mp4', '_portada.jpg'), quality=92)

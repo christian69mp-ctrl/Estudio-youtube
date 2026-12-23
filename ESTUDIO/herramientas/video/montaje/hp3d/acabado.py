@@ -47,7 +47,8 @@ def acabar(carpeta, salida, nota=None, audio=None, fps=60):
         cmd += ['-i', audio]
     cmd += ['-vf', ','.join(vf), '-c:v', 'libx264', '-crf', '19', '-pix_fmt', 'yuv420p']
     if audio:
-        cmd += ['-c:a', 'aac', '-b:a', '192k', '-shortest']
+        sys.path.insert(0, os.path.join(AQUI, '..')); import audio_hp as A
+        cmd += ['-af', A.AF_LIMITE, '-c:a', 'aac', '-b:a', '192k', '-shortest']
     cmd.append(salida)
     subprocess.run(cmd, check=True)
     return salida
