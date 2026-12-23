@@ -114,3 +114,9 @@ Actualizado: 2026-10-23
   · Gancho de Ruidos en antes/después, en Drive (1-TYg8EnLQeWDfawNIsnXaWHGB5zwaSTA).
   · Aloha 243 v2 renderizada y subida a vidIQ (uploadId e0267614-49e9-438f-8490-c38a610b185c; el enlace caduca hacia el 30/12 a las 08:30 UTC). Está en la carpeta 21 como ENLACE_MP4_v2_MOTOR2.
   · Pendiente: que Muse confirme si se publica la v2 o la v1.
+- 23/12 (09:50) · AUDIO medido con ebur128 (orden de Muse).
+  · Todo lo entregado está entre −13,8 y −14,6 LUFS.
+  · Aloha v2 MOTOR2 estaba a −21,3 LUFS: se usó mezcla.wav, que está sin normalizar. Corregida a −14,0 LUFS con pico −1,9 dBTP y subida como ENLACE_MP4_v3_AUDIO_OK_USAR_ESTE (carpeta 21; uploadId e93a8ad7-4f40-4191-ac26-150d0792355c).
+  · V25 tenía un pico real de +1,4 dBTP: corregido y subido como «V25_11-horas-vivo_AUDIO_OK_USAR_ESTE».
+  · Los montar_v2 toman ahora el audio del montaje final ya normalizado.
+  · Muse decide publicar Aloha v2 el 29/12 y pide rehacer Learjet, polizones y Qantas con el motor 2 antes del 30/12.

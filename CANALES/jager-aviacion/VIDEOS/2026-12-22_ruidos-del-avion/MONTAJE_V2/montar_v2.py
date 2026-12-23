@@ -68,9 +68,9 @@ if __name__ == '__main__':
         sys.exit()
     mudo = os.path.join(SAL, 'gancho_v2_mudo.mp4')
     mo.render(mudo, 0.35, FIN, crf=18)
-    mez = os.path.join(VID, 'MONTAJE', 'SALIDA', 'mezcla.wav')
+    mez = os.path.join(VID, 'MONTAJE', 'SALIDA', 'ruidos_montaje.mp4')   # audio YA normalizado (-14 LUFS); mezcla.wav no lo está
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mudo, '-ss', '0.35', '-t', f'{FIN - 0.35:.2f}', '-i', mez,
-                    '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '22', '-preset', 'slow', '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '192k', '-af', f'afade=t=out:st={FIN - 0.85:.2f}:d=0.5',
+                    '-map', '0:v', '-map', '1:a:0', '-c:v', 'libx264', '-crf', '22', '-preset', 'slow', '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '192k', '-af', f'afade=t=out:st={FIN - 0.85:.2f}:d=0.5',
                     '-shortest', os.path.join(SAL, 'gancho_v2.mp4')], check=True)
     ent = os.path.join(VID, 'MONTAJE', 'SALIDA', 'ruidos_montaje.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', ent, '-t', f'{FIN:.2f}', '-c:v', 'libx264', '-crf', '22', '-c:a', 'aac',

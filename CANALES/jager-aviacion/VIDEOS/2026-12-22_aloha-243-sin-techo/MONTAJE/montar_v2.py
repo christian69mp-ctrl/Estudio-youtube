@@ -28,8 +28,8 @@ if __name__ == '__main__':
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', mudo], check=True)
     for f in fs:
         os.remove(f)
-    mez = os.path.join(AQUI, 'SALIDA', 'mezcla.wav')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '0.35', '-i', mudo, '-ss', '0.35', '-i', mez, '-map', '0:v', '-map', '1:a',
+    mez = os.path.join(AQUI, 'SALIDA', 'aloha243_montaje.mp4')   # audio YA normalizado (-14 LUFS); mezcla.wav no lo está
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '0.35', '-i', mudo, '-ss', '0.35', '-i', mez, '-map', '0:v', '-map', '1:a:0',
                     '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', '-shortest',
                     os.path.join(MO.SAL, 'aloha243_v2_final.mp4')], check=True)
     print('HECHO')
