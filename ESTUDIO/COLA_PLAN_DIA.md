@@ -42,3 +42,6 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - v07 Piratas TERMINADO 23/12: MP4 de 139 MB enviado a Christian por el chat de Stickman; ficha y PARA_CHRISTIAN en la carpeta «3 · Piratas · sáb 26-12 19h»
 - Primera semana de enero · v11 Titanic, después L2
 - CM Camorra: pedida v3 con banco ≤25 % antes del 24/12 a las 19:00 (la v2 tiene un 85 % de banco); si no llega, sale la v2.
+
+- UA652 (26/12 19:00): carpeta 23 (11pFNq6hS_uWsJz66RImhcuTgLy7pjYSa), FICHA_VIGENTE_ua652.txt, título «Este avión ya había aterrizado… y volvió a despegar», A «¿CASI TOCA?» / C «RÁFAGAS 80 KM/H», banco 0 %. BLOQUEADO: MP4 sin voz (hay que reconectar ElevenLabs y recargar, unos 3.600 caracteres).
+- Aviación, % de banco medido 23/12: Aloha 26 %, Erebus 31 %, Learjet 42 %, Qantas 52 %, Polizones 54 %, Ruidos 70 % (publicado). Plan: Erebus ≤25 % antes del 25/12 a las 19:00; retoque de Aloha antes del 27/12; los de enero, después.
