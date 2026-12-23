@@ -10,3 +10,8 @@ COMENTARIO FIJADO: ¿Debió haber JUICIO aunque no estuviera en condiciones? SÍ
 CONTENIDO SINTÉTICO / IA: SÍ (voz generada). AUDIENCIA: no es para niños. IDIOMA: español (España).
 VÍDEO RELACIONADO: el largo (cuando esté publicado). Jager: sustituir [ENLACE DEL LARGO] por su URL.
 MONTAJE: tramo del propio largo en vertical (short_hp.py, configuración en VERTICAL/short_3.json); 0 créditos. Orden de Muse 21/12: 2–3 Shorts por largo, el primero el día del largo y los demás a las 13:00 de los días siguientes, cada uno con un gancho distinto.
+
+VERSIÓN 3D VIGENTE (23/12, D-ESTUDIO-047) · USAR ESTA: SALIDA/short_3_nunca_juzgado_3D.mp4 (1080x1920 · 39,7 s · −14,8 LUFS · pico −2,3 dBTP). La versión anterior queda de reserva.
+Montaje: short3d_hp.py + VERTICAL/short_3_3d.json; platos en VERTICAL/3d/verticales.py (dioramas genéricos del largo, no los lugares reales).
+% 3D: 100 % · % banco: 0 % · Novedad 3D: 48 velas = muertes CONFESADAS (no probadas); se apagan 48 → 22 investigadas → 7 u 8 atribuidas (corrección de Muse 23/12; cifras de INVESTIGACION.md).
+Verificación: 0 planos quietos >4 s (5 fps) · voz completa con Whisper. vidIQ uploadId: 1d9f8299-2a1a-484b-a23e-a8f7ddff609f (enlace solo en Drive, carpeta 5; se renueva el 29/12).
