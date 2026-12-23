@@ -3,7 +3,7 @@ Preparada por Claude (chat Jager Explica), 22/12/2026. APROBADO por Christian v�
 
 CANAL: JagerExplica (@Jagerexplica)
 FECHA Y HORA (Europe/Madrid): sábado 26/12/2026 a las 19:00 (primera fecha libre; no se usa el 24 ni el 25).
-ARCHIVO: cocina_v2_1_MOTOR2_audioOK.mp4 (4:23, 1080p, −14 LUFS). Se descarga desde «ENLACE_MP4 · v2.1_MOTOR2 · USAR ESTE», se sube en privado a Studio y se configura así. Base: animación 3D propia (encimera con 7 estaciones). BANCO DE IMÁGENES: 13,4 s de 263,4 s = 5,1 % (pájaro, carretera con sal y helado, cada una justo cuando se nombra).
+ARCHIVO: cocina_v2_1_MOTOR2_audioOK.mp4 (4:23, 1080p, −14,0 LUFS, pico −2,1 dBFS). Se descarga desde «ENLACE_MP4 · v2.1_MOTOR2 · USAR ESTE (23-12 noche)», se sube en privado a Studio y se configura así. Base: animación 3D propia (encimera con 7 estaciones). BANCO DE IMÁGENES: 13,4 s de 263,4 s = 5,1 % (pájaro, carretera con sal y helado, cada una justo cuando se nombra).
 MINIATURAS («Probar y comparar»): mini_A_9_atmosferas.jpg («9 ATMÓSFERAS») y mini_B3D_va_a_reventar.jpg (render 3D, «¡VA A REVENTAR!»). mini_B_no_quema.jpg queda de reserva.
 
 TÍTULO (copiar tal cual):
