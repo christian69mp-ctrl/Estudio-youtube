@@ -61,3 +61,4 @@ Actualizado: 2026-12-20
 - 23/12: AUDIO. Todo lo de hoy y lo programado se ha normalizado a -14 LUFS con pico ≤ -1,5 dBTP y está en Drive como «AUDIO OK · USAR ESTE». Las mediciones están en AUDIO/MEDICIONES_2026-12-23.txt. A partir de ahora, normalizar_-14LUFS.sh va al final de cada montaje.
 - 23/12: Sábana _v2_MOTOR2 ENTREGADA (D-ESTUDIO-043): largo entero con el motor 2.0, 9 rehooks 3D, música y sonido generados, -14,2 LUFS. Miniatura B en 3D «¿MEDIEVAL?» y 5 títulos. Drive carpeta 6. Motor del largo en MOTOR2/largo. Siguiente: Judas, antes del 27/12.
 - 23/12: Judas _v2_MOTOR2 ENTREGADO (carpeta 7, -14,3 LUFS, miniatura B en 3D «¿HÉROE O DEMONIO?», 5 títulos). Papa, Arca y Grial en render.
+- 23/12: Papa _v2_MOTOR2 ENTREGADO (carpeta 13, -14,2 LUFS, B en 3D «OJOS DE FUEGO»). El enlace caduca el 30/12, antes de publicar el 02/01: hay que bajarlo antes o renovarlo.
