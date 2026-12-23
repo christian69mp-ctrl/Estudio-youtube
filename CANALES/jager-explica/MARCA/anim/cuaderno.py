@@ -39,8 +39,8 @@ def pill(img, txt, cx, y, f, bg, fg=NEGRO, rot=0.0, escala=1.0):
     if escala != 1.0: L = L.resize((max(1, int(L.width * escala)), max(1, int(L.height * escala))))
     if rot: L = L.rotate(rot, expand=True, resample=Image.BICUBIC)
     img.alpha_composite(L, (int(cx - L.width / 2), int(y)))
-def contador(img, valor, fmt, cx, y, f, col=TINTA, sombra=True):
-    d = ImageDraw.Draw(img); txt = fmt.format(valor); w = d.textlength(txt, font=f)
+def contador(img, valor, fmt, cx, y, f, col=TINTA, sombra=True, coma=False, sufijo=''):
+    d = ImageDraw.Draw(img); txt = fmt.format(valor); txt = (txt.replace('.', ',') if coma else txt) + sufijo; w = d.textlength(txt, font=f)
     if sombra: d.text((cx - w / 2 + 5, y + 5), txt, font=f, fill=NEGRO)
     d.text((cx - w / 2, y), txt, font=f, fill=col)
 def manometro(d, cx, cy, r, v, vmax, etiqueta, f_et, f_num):

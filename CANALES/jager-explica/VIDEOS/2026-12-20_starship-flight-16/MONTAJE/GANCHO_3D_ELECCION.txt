@@ -1,0 +1,13 @@
+STARSHIP 16 · GANCHO CON EL MOTOR 2.0 (D-ESTUDIO-042) · 23/12/2026
+Todo con código y sin créditos: escena 3D real (three.js en Chromium headless; la torre con palillos, el propulsor, la nave y la Tierra son recreaciones genéricas, sin logos), desenfoque de movimiento, LUT fijo del canal (jager_explica.cube), grano y viñeteado, tipografía cinética con cifras que cuentan (T+ 6:29, 22,5 h), subtítulos karaoke y sonido sincronizado sintetizado (golpe en cada captura, whoosh en cada transición, rumor en el despegue), mezclado por debajo de la voz y normalizado a −14 LUFS. Rótulo «RECREACIÓN» en todo momento.
+
+ANTES / DESPUÉS (0–15,9 s, con la misma voz):
+- ANTES: starship_gancho_ANTES_2d_9x16.mp4. Es el vertical entregado ayer: esquema 2D de cuaderno.
+- DESPUÉS: starship_gancho_DESPUES_3d_16x9 (vídeo largo) y starship_gancho_DESPUES_3d_9x16_reencuadre (vertical sacado del mismo 3D, con el reencuadre siguiendo la acción y los rótulos recolocados para el formato vertical).
+
+3 VARIANTES DEL GANCHO (0–3 s) y la que gana:
+- A · primer plano bajo: la nave baja y los brazos la cierran delante de la cámara. ← GANA. Muestra exactamente lo que dice la voz («Han atrapado la nave con los brazos de la torre»), con un solo objeto grande y la acción en el segundo 2. En el móvil se entiende sin leer.
+- B · cenital: la cámara cae desde arriba sobre la torre. Es la más espectacular, pero en el primer segundo la nave es pequeña y en el móvil cuesta leerla. Queda para la prueba A/B del Short.
+- C · plano general con el contador «22,5 h EN EL ESPACIO»: da la cifra antes que la acción, y el rótulo y el «¡ATRAPADA!» compiten por la atención. Queda para la prueba A/B.
+
+Siguiente paso: el largo de Starship (28/12), entero con este motor. El guion sigue D-ESTUDIO-041.
