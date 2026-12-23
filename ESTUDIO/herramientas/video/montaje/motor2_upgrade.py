@@ -163,7 +163,7 @@ def unir_3d(mo):
             pl[-1]['t1'] = p['t1']; continue
         if str(p['img']).startswith('3d_m2_'):
             p['seed'] = 0; p['mov'] = 'in'
-        elif str(p['img']).startswith('3d_b_'):
+        elif str(p['img']).startswith('3d_b_') or str(p['img']).startswith('3d_d'):
             p['mov'] = 'in'
         pl.append(p)
     mo.planos = pl
@@ -229,10 +229,56 @@ def _base3d(L, esc, vid, cfg):
         dur = it[2] - it[0]
         if usado + dur <= maxb:
             usado += dur; quedan.add(id(it[1]))
-    k = 0
+    # v4 (D-047): dioramas por tema y alternancia de tipo de escena (nunca dos del mismo tipo seguidas)
+    dio = _render_dioramas(vid, cfg)                       # {tema: [clips]}
+    tipo = lambda n: n.split('_')[1] if n.startswith('3d_d') else (n.split('_')[2] if n.count('_') >= 2 else n)
+    k = 0; prev = None; usos_d = {}
     for it in banco:
         if id(it[1]) in quedan:
-            continue
-        e = it[1]; e.pop('tema', None); e['img'] = [noms[k % len(noms)]]; e['plano'] = 99; e.setdefault('tr', 'zoom'); k += 1
+            prev = 'banco'; continue
+        e = it[1]; temas = e.get('tema') or []
+        cand = [c for t_ in temas for c in dio.get(t_, [])]
+        if not cand:
+            cand = noms[k % len(noms):] + noms[:k % len(noms)]
+        uso = usos_d if cand and cand[0].startswith('3d_d') else {}
+        cand = sorted(cand, key=lambda c: uso.get(c, 0))
+        elige = next((c for c in cand if tipo(c) != prev), cand[0]); usos_d[elige] = usos_d.get(elige, 0) + 1
+        e.pop('tema', None); e['img'] = [elige]; e['plano'] = 99; e.setdefault('tr', 'zoom'); k += 1; prev = tipo(elige)
+        if elige.startswith('3d_d'):
+            e['rec'] = 'RECREACIÓN 3D'
     print(f'base3d: banco {usado / tot * 100:.0f} % del tiempo · {k} escenas pasadas a 3D', file=sys.stderr)
     return esc
+
+
+def _render_dioramas(vid, cfg):
+    """cfg['base']['dioramas'] = {"tema": "puerto"|"terraza", ...} → dos tomas por diorama (cámaras distintas). Caché común."""
+    import escenas3d as E3
+    out = {}
+    m = cfg['base'].get('dioramas', {})
+    if not m:
+        return out
+    out3 = os.path.join(vid, 'MONTAJE', '3d'); comun = os.path.abspath(os.path.join(vid, '..', '..', '3D_COMUN'))
+    D = 15.0
+    camaras = {
+        'puerto': [[(0, (-150, 45, 140), (0, 5, -60)), (D, (40, 30, 110), (0, 5, -70))], [(0, (120, 18, 40), (0, 6, -60)), (D, (-60, 22, 30), (-20, 6, -70))],
+                   [(0, (0, 140, 60), (0, 0, -40)), (D, (20, 70, -10), (0, 0, -60))], [(0, (-40, 8, 20), (30, 10, -80)), (D, (50, 10, 0), (-30, 10, -80))]],
+        'terraza': [[(0, (-80, 36, 100), (0, 8, -10)), (D, (30, 20, 60), (0, 8, -20))], [(0, (60, 14, 40), (0, 9, -10)), (D, (-40, 16, 30), (-10, 9, -20))],
+                    [(0, (0, 80, 40), (0, 5, -10)), (D, (0, 40, 10), (0, 9, -30))], [(0, (-20, 11, 30), (-40, 10, -15)), (D, (20, 11, 30), (40, 10, -15))]],
+        'nave': [[(0, (-130, 50, 120), (0, 15, 0)), (D, (60, 30, 110), (0, 12, 10))], [(0, (90, 14, 80), (0, 10, 40)), (D, (-30, 18, 90), (-10, 12, 40))]],
+        'servidores': [[(0, (0, 30, 140), (0, 26, 0)), (D, (0, 26, 20), (0, 26, -120))], [(0, (8, 50, -40), (0, 20, -100)), (D, (-6, 14, 60), (0, 30, -40))]],
+    }
+    fabrica = {'puerto': E3.diorama_puerto, 'terraza': E3.diorama_terraza, 'nave': E3.diorama_nave, 'servidores': E3.diorama_servidores}
+    for tema, dtipo in m.items():
+        lista = []
+        for j, cam in enumerate(camaras[dtipo]):
+            nom = f'3d_d{dtipo}_{j}'
+            mp4 = os.path.join(out3, nom + '.mp4'); cache = os.path.join(comun, nom + '.mp4')
+            if not os.path.exists(mp4) and os.path.exists(cache):
+                import shutil; shutil.copy(cache, mp4)
+            if not os.path.exists(mp4):
+                dd = os.path.join(out3, nom); E3.render(fabrica[dtipo](dd, cam=cam), dd, mp4, D)
+            if not os.path.exists(cache):
+                import shutil; shutil.copy(mp4, cache)
+            lista.append(_clip(vid, nom, mp4))
+        out[tema] = lista
+    return out

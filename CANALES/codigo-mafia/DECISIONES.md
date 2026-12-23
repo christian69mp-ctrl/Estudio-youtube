@@ -260,3 +260,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Medición 23/12: Camorra v3 75/25, Lágrima v3 76/24 → cumplen a medias (banco genérico con zoom; mesas seguidas).
 - Plan aprobado por Operaciones: Redsys v3 termina (respaldo); WAYRA salta a v4. Plazos v4: Camorra < 25/12 19:00 · Lágrima < 26/12 13:00 · Redsys < 27/12 13:00 · WAYRA < 28/12 13:00 · Kinahan y Narcolanchas v4 directas en enero. Si una v4 no llega, sale la v3. Recopilatorio 30/12 se mantiene (horas YPP): tarjetas 3D + Lágrima en su mejor versión. Shorts: recortados de v3/v4 con reencuadre inteligente.
 - Novedad 3D prevista: dioramas (restaurante/puerto de Marbella en Camorra; contenedor y cebollas en Lágrima; maqueta de la ría en Portabales).
+
+### 23/12/2026 · Redsys v3 entregado como reserva + dioramas v4 (D-047)
+- Redsys v3 MOTOR 2.0: −14,4 LUFS / −2,3 dBFS; 76 % 3D/gráficos y 24 % stock genérico. Está en la carpeta 12 como «PARA_CHRISTIAN · REDSYS · v3 · AUDIO OK · RESERVA». Sale esta si la v4 no llega antes del 27/12 a las 13:00.
+- Nueva miniatura 3D: redsys_C3D_y_tu_banco («¿Y TU BANCO?»). Se descartó «14 DÍAS SIN SABERLO» porque repetía «14 días» del título (D-044).
+- Motor: nuevos dioramas `nave` (camión, contenedor y sacos; para Lágrima) y `servidores` (para Redsys y WAYRA). Cada diorama tiene 4 cámaras y se elige siempre la toma menos usada; la primera prueba de Camorra v4 repetía la misma toma 42 veces.
+- Camorra v4: dioramas terraza y puerto, banco_max 0,12 (stock ≈ 11 %).

@@ -43,13 +43,16 @@
    -4.9,
    36.5
   ],
-  "banco_max": 0.25,
+  "banco_max": 0.12,
   "conservar": [
-   "Tenía un restaurante",
-   "Un restaurante. A la vista",
    "Primero, quién es la Camorra",
-   "Cada clan controla",
-   "Lo detuvieron en Madrid"
-  ]
+   "Cada clan controla"
+  ],
+  "dioramas": {
+   "restaurante": "terraza",
+   "marbella": "puerto",
+   "costa": "puerto",
+   "puerto": "puerto"
+  }
  }
 }

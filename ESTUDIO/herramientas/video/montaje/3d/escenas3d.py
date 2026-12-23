@@ -215,3 +215,123 @@ def mapa_vuelo(d, zona, cam, escala=12.0):
     spec['niebla'] = [alto * 1.6, alto * 5]          # la niebla depende de la altura de la cámara (si no, todo negro)
     spec['amb'] = 0.55
     return spec
+
+
+# ----------------------------------------------------------------- dioramas (maquetas 3D genéricas, rotuladas como recreación en el montaje)
+def ventanas_png(ruta, cols=6, filas=4, seed=0, encendidas=0.55):
+    rng = random.Random(seed); w, h = 512, 512
+    im = Image.new('RGB', (w, h), (232, 226, 214)); d = ImageDraw.Draw(im)
+    cw, ch = w / cols, h / filas
+    for i in range(cols):
+        for j in range(filas):
+            on = rng.random() < encendidas
+            col = (255, 196, 110) if on else (40, 46, 58)
+            d.rectangle([i * cw + cw * 0.22, j * ch + ch * 0.25, i * cw + cw * 0.78, j * ch + ch * 0.8], fill=col)
+    im.save(ruta)
+
+
+def diorama_puerto(d, cam=(), luna=True):
+    """Puerto deportivo de noche: agua con oleaje, pantalanes, yates que flotan, edificios blancos con ventanas, farolas."""
+    os.makedirs(d, exist_ok=True); objs = []
+    objs.append(dict(tipo='agua', size=[400, 260], pos=[0, 0, 0], col=0x07131f))
+    objs.append(dict(tipo='caja', size=[400, 6, 60], pos=[0, 2, -110], col=0x9a8f7e))                       # paseo
+    rng = random.Random(7)
+    for k in range(9):                                                                                    # edificios
+        ventanas_png(os.path.join(d, f'v{k}.png'), seed=k)
+        h = rng.uniform(18, 40); w = rng.uniform(26, 40)
+        objs.append(dict(tipo='caja', size=[w, h, 24], pos=[-160 + k * 40, 5 + h / 2, -128], img=f'v{k}.png', emis=0.45, emis_col=0xffffff, col=0xd9d2c4))
+    for k in range(6):                                                                                    # pantalanes
+        objs.append(dict(tipo='caja', size=[4, 1.2, 80], pos=[-140 + k * 56, 1.2, -50], col=0x6b5a45))
+    for k in range(14):                                                                                   # yates
+        x = -150 + (k % 7) * 50 + rng.uniform(-6, 6); z = -60 + (k // 7) * 40 + rng.uniform(-4, 4)
+        L = rng.uniform(16, 26)
+        objs.append(dict(tipo='caja', size=[7, 3.2, L], pos=[x + 10, 1.6, z], col=0xf2f2f0, rug=0.3, met=0.2, flota=0.35))
+        objs.append(dict(tipo='caja', size=[5, 2.6, L * 0.4], pos=[x + 10, 4.2, z + 1], col=0x1b2330, rug=0.2, met=0.4, emis=0.6, emis_col=0x335577, flota=0.35))
+        if k % 2 == 0:
+            objs.append(dict(tipo='cilindro', r=[0.25, 0.35], h=22, pos=[x + 10, 14, z - 2], col=0xdedede))
+    for k in range(8):                                                                                    # farolas
+        x = -175 + k * 50
+        objs.append(dict(tipo='cilindro', r=[0.4, 0.5], h=14, pos=[x, 12, -95], col=0x222222))
+        objs.append(dict(tipo='luz', pos=[x, 19.5, -95], col=0xffb060, i=900, dist=90, bombilla=1.1))
+    objs.append(dict(tipo='polvo', caja=[360, 40, 200], n=500, tam=0.6, centro=[0, 8, -40]))
+    camk = [dict(t=t, pos=list(p), look=list(l), fov=36) for (t, p, l) in cam]
+    return dict(w=1920, h=1080, fondo='#050a14', niebla=[160, 520], amb=0.18, luz=0.55, luz_col=0x9fb4ff, luz_pos=[200, 300, 200], cam=camk, objetos=objs)
+
+
+def diorama_terraza(d, cam=()):
+    """Terraza de restaurante vacía de noche: mesas con mantel, sillas, guirnalda de bombillas, fachada con toldo."""
+    os.makedirs(d, exist_ok=True); objs = []
+    objs.append(dict(tipo='caja', size=[260, 1, 160], pos=[0, -0.5, 0], col=0x6e655a, rug=0.95))       # suelo
+    ventanas_png(os.path.join(d, 'fachada.png'), cols=8, filas=3, seed=3, encendidas=0.8)
+    objs.append(dict(tipo='caja', size=[200, 60, 4], pos=[0, 30, -60], img='fachada.png', emis=0.3, emis_col=0xffffff, col=0xcfc6b6))
+    objs.append(dict(tipo='caja', size=[200, 1.5, 22], pos=[0, 24, -48], rot=[0.25, 0, 0], col=0x7a1414, rug=0.7))   # toldo
+    rng = random.Random(4)
+    for i in range(4):
+        for j in range(3):
+            x = -60 + i * 40 + rng.uniform(-3, 3); z = -20 + j * 26 + rng.uniform(-3, 3)
+            objs.append(dict(tipo='cilindro', r=[6, 6], h=0.8, pos=[x, 9, z], col=0xf4f1ea, rug=0.9))
+            objs.append(dict(tipo='cilindro', r=[0.6, 0.6], h=9, pos=[x, 4.5, z], col=0x222222))
+            objs.append(dict(tipo='cilindro', r=[0.5, 0.5], h=1.6, pos=[x + 1.5, 10.2, z], col=0xffd28a, emis=1.4, emis_col=0xffb050))   # vela
+            for s in (-1, 1):
+                objs.append(dict(tipo='caja', size=[5, 6, 5], pos=[x + s * 9, 3, z], col=0x3a2a1c))
+    for k in range(14):                                                                                    # guirnalda
+        objs.append(dict(tipo='luz', pos=[-90 + k * 14, 28 - abs(k - 6.5) * 0.6, 10], col=0xffc070, i=220, dist=60, bombilla=0.7, parpadeo=True))
+    objs.append(dict(tipo='polvo', caja=[220, 40, 120], n=400, tam=0.5, centro=[0, 10, 0]))
+    camk = [dict(t=t, pos=list(p), look=list(l), fov=34) for (t, p, l) in cam]
+    return dict(w=1920, h=1080, fondo='#050608', niebla=[90, 300], amb=0.12, luz=0.35, luz_col=0x8899cc, luz_pos=[100, 200, 150], cam=camk, objetos=objs)
+
+
+def diorama_nave(d, cam=()):
+    """Nave logística de noche: camión con contenedor, palés de sacos (cebollas), focos cenitales con parpadeo."""
+    os.makedirs(d, exist_ok=True); objs = []
+    objs.append(dict(tipo='caja', size=[300, 1, 200], pos=[0, -0.5, 0], col=0x4a4a48, rug=0.95))        # solera
+    objs.append(dict(tipo='caja', size=[300, 70, 3], pos=[0, 35, -90], col=0x5c6066, rug=0.8))           # pared fondo
+    objs.append(dict(tipo='caja', size=[3, 70, 200], pos=[-150, 35, 0], col=0x55595e, rug=0.8))
+    # camión: cabina + contenedor
+    objs.append(dict(tipo='caja', size=[22, 24, 26], pos=[-58, 13, -10], col=0x8a1c1c, rug=0.5, met=0.3))
+    objs.append(dict(tipo='caja', size=[90, 30, 26], pos=[0, 17, -10], col=0x2f5d7c, rug=0.6, met=0.4))
+    objs.append(dict(tipo='caja', size=[16, 6, 1], pos=[-69.5, 8, -10], rot=[0, 1.5708, 0], col=0xfff2c0, emis=1.2, emis_col=0xfff2c0))  # faros
+    for x in (-58, -20, 20, 38):
+        for z in (-23.5, 3.5):
+            objs.append(dict(tipo='cilindro', r=[5, 5], h=3, pos=[x, 5, z], rot=[1.5708, 0, 0], col=0x111111))
+    # palés con sacos
+    rng = random.Random(7)
+    for i in range(5):
+        for j in range(2):
+            x = -40 + i * 26; z = 40 + j * 24
+            objs.append(dict(tipo='caja', size=[18, 2, 14], pos=[x, 1, z], col=0x8b6a3e))
+            for k in range(3):
+                for l in range(2):
+                    objs.append(dict(tipo='caja', size=[7.5, 5, 6], pos=[x - 4.5 + l * 9 + rng.uniform(-.6, .6), 4.5 + k * 5, z + rng.uniform(-3, 3)],
+                                     col=rng.choice([0xb08a4a, 0xa07a3c, 0xc09a5a]), rug=1.0))
+    objs.append(dict(tipo='caja', size=[1, 10, 22], pos=[-69.2, 18, -10], col=0x1a2530, rug=0.1, met=0.8))   # parabrisas
+    objs.append(dict(tipo='caja', size=[300, 2, 4], pos=[0, 66, 10], col=0x2a2c30))                                  # viga
+    for k in range(4):                                                                                    # focos
+        objs.append(dict(tipo='luz', pos=[-90 + k * 60, 62, 10], col=0xdfe8ff, i=900, dist=160, bombilla=1.4, parpadeo=(k == 2)))
+    objs.append(dict(tipo='polvo', caja=[260, 60, 160], n=600, tam=0.45, centro=[0, 25, 0]))
+    camk = [dict(t=t, pos=list(p), look=list(l), fov=36) for (t, p, l) in cam]
+    return dict(w=1920, h=1080, fondo='#06070a', niebla=[120, 380], amb=0.16, luz=0.25, luz_col=0x8899cc, luz_pos=[100, 200, 150], cam=camk, objetos=objs)
+
+
+def diorama_servidores(d, cam=()):
+    """Sala de servidores: pasillo de racks con LEDs (textura) y luz fría, suelo técnico."""
+    os.makedirs(d, exist_ok=True); objs = []
+    from PIL import Image, ImageDraw
+    for s in range(3):
+        rng = random.Random(20 + s); im = Image.new('RGB', (256, 1024), (14, 16, 20)); dr = ImageDraw.Draw(im)
+        for y in range(16, 1008, 22):
+            dr.rectangle([10, y, 246, y + 16], fill=(28, 31, 38))
+            for x in range(20, 236, 14):
+                if rng.random() < 0.35:
+                    dr.rectangle([x, y + 6, x + 5, y + 10], fill=rng.choice([(60, 255, 120), (80, 170, 255), (255, 190, 60)]))
+        im.save(os.path.join(d, f'rack{s}.png'))
+    objs.append(dict(tipo='caja', size=[200, 1, 300], pos=[0, -0.5, 0], col=0x30343a, rug=0.6, met=0.3))
+    for lado in (-1, 1):
+        for i in range(9):
+            z = -120 + i * 28
+            objs.append(dict(tipo='caja', size=[16, 52, 24], pos=[lado * 22, 26, z], img=f'rack{(i + lado) % 3}.png', emis=0.9, emis_col=0xffffff, col=0x9aa0aa, rot=[0, -lado * 1.5708, 0]))
+    for i in range(6):
+        objs.append(dict(tipo='luz', pos=[0, 58, -110 + i * 45], col=0x9fc4ff, i=500, dist=90, bombilla=0.9, parpadeo=(i == 3)))
+    objs.append(dict(tipo='polvo', caja=[60, 50, 260], n=400, tam=0.35, centro=[0, 25, 0]))
+    camk = [dict(t=t, pos=list(p), look=list(l), fov=40) for (t, p, l) in cam]
+    return dict(w=1920, h=1080, fondo='#040508', niebla=[80, 260], amb=0.10, luz=0.2, luz_col=0x6688cc, luz_pos=[0, 200, 100], cam=camk, objetos=objs)
