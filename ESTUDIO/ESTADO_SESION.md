@@ -567,3 +567,4 @@ Reparto asignado:
 - 23/12 17:20: Muse (ORDEN_URGENTE_aviacion-UA652): United UA652 en Las Vegas (22/12) en 3D. Decidido: prioridad 1 de Aviación, sale el 26/12 a las 19:00 y Erebus pasa al 27/12 a las 19:00. Sin clip real (riesgo de derechos): reconstrucción 3D y enlace con crédito, salvo permiso escrito. Verificar la fecha del clip (Al Jazeera lo fecha el 02/12/2025), el ala y la matrícula. Bloqueo: voz sin créditos de ElevenLabs.
 - 23/12 17:30: D-ESTUDIO-045, clickbait agresivo pero verdadero, enviado a los chats.
 - 23/12 18:00: D-ESTUDIO-046 (3D como base y banco de imágenes ≤25 %, solo si corresponde) enviada a los chats.
+- 23/12 18:10: i.ytimg.com permitido en el entorno. Patrón de miniaturas que convierten en ESTUDIO/REFERENCIAS/miniaturas_que_convierten_2026-12-23.md; enviado a Stickman.
