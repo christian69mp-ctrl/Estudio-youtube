@@ -103,3 +103,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Prueba: el gancho de Ruidos, en antes/después dentro de la carpeta de Drive 1-TYg8EnLQeWDfawNIsnXaWHGB5zwaSTA. El vídeo entregado no se toca.
 - Estreno: Aloha 243 v2 (MONTAJE/escenas_v2.py y montar_v2.py), con la misma voz y el mismo audio y cinco tramos nuevos. La v1 queda como respaldo hasta que Muse confirme.
 - Reglas del motor: corte limpio entre escenas, sin fundidos contra el archivo; grano suave (0,018) para no inflar el bitrate; todo dato en pantalla sale del informe. Cuando un dato no consta (por ejemplo, la hora del incidente de Ruidos), no se muestra.
+
+## D-JA-047a · 23/12/2026 (21:25) · Calendario tras D-ESTUDIO-047 (decisión de Muse, con delegación D-ESTUDIO-036)
+- Qué: Aloha 243 se rehace con ≥75 % de 3D real (three.js) y se adelanta al domingo 27-12 a las 19:00 (entrega antes del 26/12 a las 19:00; aviso el 26/12 a las 13:00 si no llega). Erebus pasa al martes 29-12 a las 19:00, rehecho con ≥75 % de 3D real (DC-10, ladera, whiteout, cabina), con entrega antes del 28/12 a las 13:00; si no llega, a la primera fecha libre de enero. La v3b no se publica nunca. El UA652 va primero en cuanto haya voz. El recopilatorio del 30/12 se mantiene como excepción (piezas ya publicadas, objetivo: horas para el YPP), con separadores, apertura y cierre en 3D. MH370, Learjet, polizones y Qantas se rehacen por fecha desde el 29/12.
+- Por qué: D-ESTUDIO-047 (orden de Christian del 23/12: «nuevo motor 3D obligatorio»). El inventario dio 2-7 % de 3D real en las piezas pendientes.
+- Sustituye: las fechas de Erebus (27/12, v3b) y Aloha (29/12, v5) aprobadas a las 20:19 del 23/12. Los PARA_CHRISTIAN de esas dos carpetas quedan anulados con un AVISO_NO_SUBIR.
+- Verticales (propuesta): Aloha V33 27-12 19:30 · V34 28-12 13:00 · V35 29-12 13:00 · Erebus V07 29-12 19:30 · V09 30-12 13:00 · V11 31-12 13:00.
