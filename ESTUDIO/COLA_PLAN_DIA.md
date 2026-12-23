@@ -5,7 +5,7 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 13:00 · Oficina C2 «Robaron la Mona Lisa… y nadie lo vio» (c2_mona_lisa_BUCLE.mp4) · TikTok @elputojager · carpeta https://drive.google.com/drive/folders/1vKkIuUMsReJiJwMuYkZxv8mIIMDwpFcs
 - 13:00 · Jaggerbomb: C1 Eiffel
 - 13:00 · Aviación V31 · Explica Short picante NO (27/12) — revisar fichas
-- 19:00 · Aviación EREBUS (atrasado) · Shorts V07 19:30
+- 19:00 · Aviación UNITED UA652 Las Vegas (prioridad; vertical 19:30) — EREBUS pasa al 27/12 19:00
 - 19:00 · Explica COCINA (+ Short palomitas 22:00)
 - 19:00 · CM Camorra
 - 19:00 · Archivos Sábana

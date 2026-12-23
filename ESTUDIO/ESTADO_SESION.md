@@ -564,3 +564,4 @@ Reparto asignado:
 - 23/12 15:20: revisión del buzón: nada nuevo de Jager ni de los canales desde las 13:25. El MP4 del L1 de Stickman todavía no está en Drive (corte a las 17:00).
 - 23/12 15:40: D-ESTUDIO-043 (motor 3D en el largo entero, miniatura B en 3D, título antiscroll) enviado a los 6 canales de YouTube y a Oficina (Jaggerbomb).
 - 23/12 17:05: Christian subirá él mismo lo de hoy. Cada canal deja «PARA_CHRISTIAN_SUBIR_HOY.txt» en su carpeta. D-ESTUDIO-044: reinicio de miniaturas.
+- 23/12 17:20: Muse (ORDEN_URGENTE_aviacion-UA652): United UA652 en Las Vegas (22/12) en 3D. Decidido: prioridad 1 de Aviación, sale el 26/12 a las 19:00 y Erebus pasa al 27/12 a las 19:00. Sin clip real (riesgo de derechos): reconstrucción 3D y enlace con crédito, salvo permiso escrito. Verificar la fecha del clip (Al Jazeera lo fecha el 02/12/2025), el ala y la matrícula. Bloqueo: voz sin créditos de ElevenLabs.
