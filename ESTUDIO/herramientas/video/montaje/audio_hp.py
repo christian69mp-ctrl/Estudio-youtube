@@ -11,8 +11,8 @@ from audio import SR, hz, guardar, leer, filtro, reverb, poner, tono, ruido, bom
 
 R = np.random.default_rng(41)
 # Limitador de pico real a −1,5 dBTP para todo lo NUEVO del canal (Muse 23/12/2026). Se añade como -af en el ffmpeg final.
-# alimiter trabaja con picos de muestra: con sobremuestreo ×4 y techo de −1,7 dBFS queda por debajo de −1,5 dBTP.
-AF_LIMITE = 'aresample=192000,alimiter=limit=0.822:attack=1:release=60:level=false,aresample=48000'
+# Con alimiter, el AAC volvía a subir el pico (−1,2 dBTP en Fago v2). loudnorm a −14 LUFS y techo −2,5 dBTP deja −14,4 LUFS / −1,7 dBTP medido.
+AF_LIMITE = 'loudnorm=I=-14:TP=-2.5:LRA=11,aresample=48000'
 ACORDES = [[41, 48, 53, 56], [37, 44, 49, 53], [46, 53, 58, 61], [36, 43, 52, 55]]   # Fm Db Bbm C
 COMPAS = 12.0
 
