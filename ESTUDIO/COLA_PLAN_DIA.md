@@ -56,4 +56,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - Stickman:
   - 28/12 · Prehistoria MOTOR3D TERMINADO (MP4 de 134 MB enviado a Christian por el chat).
   - 05/01 19:00 · v11 Titanic MOTOR3D TERMINADO: «¿Sobrevivirías al TITANIC? NO había bote para ti 🚢», A «1 DE 6» / B «¿LO VES?» (MP4 de 114 MB enviado a Christian por el chat).
-  - L2 «porqués» APROBADO 23/12: OBJETOS DE CADA DÍA. Título «El bolsillito de tu VAQUERO no es para monedas (y otros 7 SECRETOS de cosas que usas cada día) 👖», A «¿PARA QUÉ?» / B «NO ES DISEÑO». Demanda: bolsillo de vaquero 3,5 M / 893 K (largo de 12:52) / 580 K (largo de 8:36). Fecha: la primera libre después del 05/01. Voz pendiente de ElevenLabs.
+  - L2 «porqués» APROBADO 23/12: OBJETOS DE CADA DÍA. Título «El bolsillito de tu VAQUERO no es para monedas (y otros 7 SECRETOS de cosas que usas cada día) 👖», A «¿PARA QUÉ?» / B «NO ES DISEÑO». Demanda: bolsillo de vaquero 3,5 M / 893 K (largo de 12:52) / 580 K (largo de 8:36). Fecha: martes 12/01 a las 19:00. Voz pendiente de ElevenLabs.
