@@ -120,3 +120,8 @@ Actualizado: 2026-10-23
   · V25 tenía un pico real de +1,4 dBTP: corregido y subido como «V25_11-horas-vivo_AUDIO_OK_USAR_ESTE».
   · Los montar_v2 toman ahora el audio del montaje final ya normalizado.
   · Muse decide publicar Aloha v2 el 29/12 y pide rehacer Learjet, polizones y Qantas con el motor 2 antes del 30/12.
+- 23/12 (11:10) · MOTOR 2.0 (D-ESTUDIO-042) aplicado.
+  · Nuevos módulos y herramientas: tecnica_ja9 (globo 3D three.js, tipografía cinética), audio_ja (SFX ja8/ja9), LUT del canal, montar_v2_comun (cadena común con medición y normalización) y vertical_ja (foco «auto»).
+  · Learjet, polizones y Qantas v2 en Drive (enlaces de vidIQ hasta el ~30/12, con 3 ganchos y ficha cada uno).
+  · Audio: Learjet −14,4 LUFS / −1,3 dBTP; Qantas −14,4 / −1,2; polizones −14,0 / −1,8.
+  · Renovación de enlaces: 27/12 (cubre las v2) y 02/01. Polizones y Qantas necesitarán una 3.ª ronda hacia el 08/01.

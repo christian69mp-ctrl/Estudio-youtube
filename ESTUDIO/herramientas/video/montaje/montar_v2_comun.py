@@ -32,6 +32,19 @@ def medir(f):
     return I, P
 
 
+def normalizar(f):
+    """loudnorm en dos pasadas (-14 LUFS, pico real -2 dBTP para que tras el AAC quede ≤ -1,5); la imagen se copia."""
+    import json as _j
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', f, '-map', '0:a', '-af', 'loudnorm=I=-14:TP=-2:LRA=11:print_format=json',
+                        '-f', 'null', '-'], capture_output=True, text=True).stderr
+    d = _j.loads(r[r.rfind('{'):r.rfind('}') + 1])
+    m = f"measured_I={d['input_i']}:measured_TP={d['input_tp']}:measured_LRA={d['input_lra']}:measured_thresh={d['input_thresh']}:offset={d['target_offset']}"
+    tmp = f + '.norm.mp4'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f, '-map', '0:v', '-map', '0:a', '-c:v', 'copy', '-af',
+                    f'loudnorm=I=-14:TP=-2:LRA=11:{m}:linear=true,aresample=48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', tmp], check=True)
+    os.replace(tmp, f)
+
+
 def prerender_globos(mo):
     """Renderiza antes los globos 3D (4 Chromium a la vez) para que los procesos del vídeo no esperen."""
     import tecnica_ja9 as G
@@ -78,6 +91,8 @@ def ejecutar(aqui, escenas_v2, nombre, procesos=4, solo=None):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '0.35', '-i', os.path.join(MO.SAL, montaje), '-vf', f'lut3d={LUT}',
                     '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-c:a', 'copy', '-movflags', '+faststart', final], check=True)
     I, P = medir(final)
+    if P > -1.5 or I < -15 or I > -13:      # norma de Muse (23/12): -14 LUFS y pico real ≤ -1,5 dBTP
+        normalizar(final); I, P = medir(final)
     print(f'LUFS {I} · pico {P} dBTP · {final}')
     if I < -16 or P > -1.0:
         raise SystemExit(f'AUDIO FUERA DE NORMA: {I} LUFS / {P} dBTP')

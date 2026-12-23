@@ -35,3 +35,10 @@
 - 22/12 (D-ESTUDIO-041): FICHA_VIGENTE_aloha_v2 (carpeta 21) · FICHA_VIGENTE_recopilatorio_v2 con el TÍTULO NUEVO y la miniatura recopilatorio_A_cual-fue-peor.jpg (carpeta 22). La miniatura A «4 DECISIONES» queda descartada.
 - ESCAPARATE · Jager Aviación (YouTube): 1P8gWom1Yw5W8-ULsojryYCxQGlV-TcO7 (ESCAPARATE_JagerAviacion.txt y banner_propuesto_2560x1440.jpg).
 - 23/12 · MOTOR 2: carpeta de antes/después del gancho de Ruidos: 1-TYg8EnLQeWDfawNIsnXaWHGB5zwaSTA · Aloha v2: ENLACE_MP4_v2_MOTOR2 en la carpeta 21 (1TWGiW8YruJZyB1szrEgw4EhApT4JfgRW).
+
+## MOTOR 2.0 · versiones v2 (23/12) · USAR ESTAS
+- Learjet v2: carpeta 17 · ENLACE_MP4_v2_MOTOR2 1v6CQqHxNFyyaN_ZSX1Y0-q71kA0Rq_T4 · ficha 1cgRoQIMosNpVQVgKVQIloVgcoDjenkDf · 3 ganchos 1i2VV4kEaBfcNBE1wpIx1icqLkGxN7T5b · vidIQ e03d7a19-b020-49fd-a3fc-9b7fb5e3edf6.
+- Polizones v2: carpeta 18 · ENLACE 1OyZLzk4f6Fp3PD8cYg9dxRYBlrgXYtMe · ficha 13upfI5m63vZyxDqPpUdsLIFTFXFggehI · 3 ganchos 1G2L6Z4zetWEBwljeXqSCdaGGNTYSR902 · vidIQ 7a084426-3095-4c35-9d32-2439bb237595.
+- Qantas v2: carpeta 19 · ENLACE 1g91OY7-QyXoHJfHNL2SxXfIQrSSPCQtY · ficha 1IvolnNH25ZmI3m7MK8N4EVb2JnY1Btdn · 3 ganchos 1BRJQnRtC0fxKvQWykfN2tCf_F87C7Lsc · vidIQ 6255559d-28d9-48fd-af79-6bc0020d3369.
+- Aloha v2 con audio corregido: carpeta 21 · ENLACE_MP4_v3_AUDIO_OK 1DyU-n5wS99rCENReqNIYaMgM-rVCXyqT · vidIQ e93a8ad7-4f40-4191-ac26-150d0792355c.
+- V25 con audio corregido: carpeta V25 · 1wxNmoao6KSn_40WD6GG3H9uzZ8CawxoO.
