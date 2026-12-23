@@ -304,8 +304,16 @@ def mapa(img, u, D, p):
         (x, y), (tx, ty) = punto_en(rp, ka)
         c.drawPath(recortar(rp, max(0, ka - 0.08), ka), pintura(WHT, 200, stroke=4, blur=2))
         _icono_avion(c, x, y, math.atan2(ty, tx), p.get('esc_avion', 1.5))
-    # HUD de contadores
-    hud = p.get('hud')
+    dibujar_hud(c, u, k, p.get('hud'))
+    if p.get('titulo'):
+        q = ease_back(cl((u - 0.15) / 0.45))
+        texto(c, p['titulo'], W / 2, 120, BCX, 92 * (0.8 + 0.2 * q), WHT, int(255 * cl(q)), brillo=10)
+    pie(c, p.get('pie', 'MAPA: NATURAL EARTH · RECREACIÓN · RUTA ORIENTATIVA'))
+    return fundido(img, acabado(s, u), u, D)
+
+
+def dibujar_hud(c, u, k, hud):
+    """Paneles de contadores (altitud, hora local) y la línea de datos; k = progreso 0-1 de la escena."""
     if hud:
         a = ease(cl((u - 0.1) / 0.4)) * 255
         filas = []
@@ -327,11 +335,6 @@ def mapa(img, u, D, p):
             y0 = H - 130
             panel(c, 60, y0, 60 + ancho(hud['datos'], B6B, 26) + 52, y0 + 66, a=int(a * 0.7), borde=AMB)
             texto(c, hud['datos'], 86, y0 + 43, B6B, 26, WHT, int(a), alinear='l', sombra=False)
-    if p.get('titulo'):
-        q = ease_back(cl((u - 0.15) / 0.45))
-        texto(c, p['titulo'], W / 2, 120, BCX, 92 * (0.8 + 0.2 * q), WHT, int(255 * cl(q)), brillo=10)
-    pie(c, p.get('pie', 'MAPA: NATURAL EARTH · RECREACIÓN · RUTA ORIENTATIVA'))
-    return fundido(img, acabado(s, u), u, D)
 
 
 # ====================================================================== 2 · ESQUEMA DEL AVIÓN (A320, vista superior, metros)

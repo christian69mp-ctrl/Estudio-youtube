@@ -89,3 +89,21 @@ LÍMITES
 - No se nombra a la tripulación.
 - No se usa audio real.
 - Los mensajes de la pantalla de avisos son genéricos y van rotulados como tales.
+
+MOTOR 2.0 · VERSIÓN v2 (23/12/2026, D-ESTUDIO-042) · mismos título, miniaturas, capítulos, voz y fecha
+Archivo: qantas32_v2_final.mp4 (ENLACE_MP4_v2_MOTOR2 en la carpeta 19). La v1 sigue valiendo.
+Qué cambia:
+- Gancho: globo 3D que baja hasta Singapur y, justo en «este motor», el esquema del A380.
+- Tipografía cinética en los primeros 33 s.
+- Contexto: globo 3D con la ruta Londres → Singapur → Sídney y el avión saliendo de Changi.
+- Whoosh y golpes sincronizados, LUT del canal y la voz desde el primer fotograma.
+Recreación rotulada: avión genérico, sin librea; ruta orientativa.
+3 VERSIONES DEL GANCHO (0-12 s):
+- A: v1, el esquema del A380 desde el segundo 0.
+- B: A con tipografía cinética.
+- C: globo 3D → A380 en «este motor». ← ELEGIDA
+Por qué gana C:
+- Abre con un mundo que se mueve («dónde y cuándo»).
+- Lo que se dice se ve: el motor aparece justo cuando la voz dice «este motor».
+- Usa las dos herramientas más fuertes del canal en 2,5 s.
+- B queda como alternativa sin 3D.

@@ -94,3 +94,23 @@ LÍMITES
 - No se nombra a pilotos ni a víctimas.
 - No se usa el audio de radio.
 - No se da causa ni culpable.
+
+MOTOR 2.0 · VERSIÓN v2 (23/12/2026, D-ESTUDIO-042) · mismos título, miniaturas, capítulos, voz y fecha
+Archivo: learjet60_v2_final.mp4 (ENLACE_MP4_v2_MOTOR2 en la carpeta 17). La v1 sigue valiendo.
+Qué cambia:
+- Gancho: globo 3D que baja de la órbita a Florida, con la ruta y el pin de Greenacres.
+- Tipografía cinética palabra a palabra en los primeros 23 s.
+- Contexto: globo 3D con Austin → Bahamas, la ruta real y el avión en vuelo.
+- Whoosh y golpes sincronizados, LUT del canal y la voz desde el primer fotograma.
+Recreación rotulada: avión genérico, ruta orientativa y Greenacres como municipio (el punto exacto del impacto no se dibuja).
+3 VERSIONES DEL GANCHO (0-11 s):
+- A: v1, el trozo de la cola en 2D.
+- B: globo 3D hasta Greenacres. ← ELEGIDA
+- C: la cifra «+50.000 PIES/MIN» primero y luego la cola.
+Por qué gana B:
+- En el segundo 1 se ve un mundo en movimiento.
+- La cámara viaja de la órbita al lugar del accidente sin cortes y responde al «dónde» antes de que se pregunte.
+- La cifra (C) gasta el golpe más fuerte en el segundo 1 y deja sin pago la frase del radar (5-11 s), que es donde B la coloca.
+- La A es la de referencia.
+- C y A quedan para la prueba A/B de Shorts.
+Audio: medido con ebur128 tras el render (ver ESTADO_ACTUAL).

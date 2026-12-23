@@ -232,6 +232,19 @@ def componer_efectos(mo, dur):
                 poner(fx, t0 + tc, bips(2, 1.2))
         elif tp == 'ja_final':
             poner(fx, t0, campanilla(0.8))
+        # motor 2 / 2.0 (D-ESTUDIO-042): whoosh al entrar cada mundo y golpes/clics sincronizados con lo que aparece
+        elif tp in ('ja8_mapa', 'ja8_esquema', 'ja8_parallax', 'ja9_globo'):
+            poner(fx, max(0, t0 - 0.35), aire(0.8, 0.9))
+            if tp == 'ja9_globo':
+                poner(fx, t0 + 0.2, pasada_avion(min(3.0, e['t1'] - t0), 0.7))
+            if tp == 'ja8_esquema':
+                poner(fx, t0 + 0.9, golpe_grave(0.5))       # la pieza se ilumina
+        elif tp == 'ja8_cronologia':
+            poner(fx, max(0, t0 - 0.3), aire(0.6, 0.7))
+            for h in e['p'].get('hitos', []):
+                poner(fx, t0 + h['t'], clic_mecanico())
+                if h.get('cifra'):
+                    poner(fx, t0 + h['t'] + 0.15, bips(3, 0.5))
     for g in mo.golpes:
         poner(fx, g, golpe_grave(1.0))
     return fx

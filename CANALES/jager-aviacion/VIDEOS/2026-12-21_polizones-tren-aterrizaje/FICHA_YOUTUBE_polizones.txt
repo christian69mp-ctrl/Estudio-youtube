@@ -101,3 +101,18 @@ LÍMITES
 - Sin cuerpos ni fotos de víctimas.
 - Sin instrucciones de acceso.
 - No se nombra a nadie que no hayan nombrado las autoridades.
+
+MOTOR 2.0 · VERSIÓN v2 (23/12/2026, D-ESTUDIO-042) · mismos título, miniaturas, capítulos, voz y fecha
+Archivo: polizones_v2_final.mp4 (ENLACE_MP4_v2_MOTOR2 en la carpeta 18). La v1 sigue valiendo.
+Qué cambia:
+- Tipografía cinética en el gancho.
+- Globo 3D hasta Abuya en la noticia del 19/12. Sin ruta, porque no consta de dónde venía el avión.
+- Whoosh y golpes sincronizados, LUT del canal y la voz desde el primer fotograma.
+3 VERSIONES DEL GANCHO (0-13 s):
+- A: v1, el tren que se recoge.
+- B: A con tipografía cinética. ← ELEGIDA
+- C: globo 3D hasta Abuya primero.
+Por qué gana B:
+- La frase del segundo 0 es «esta rueda se mete aquí dentro»: lo que se dice tiene que verse en 0,3 s.
+- El globo (C) no enseña la rueda y rompe esa regla.
+- El 3D se usa en la revelación de la noticia (13-25 s), donde sí paga una pregunta: «¿dónde?».

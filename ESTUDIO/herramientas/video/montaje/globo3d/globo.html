@@ -1,0 +1,141 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#03070e;overflow:hidden}canvas{display:block}</style></head>
+<body><script src="node_modules/three/build/three.min.js"></script><script>
+// Jager Aviación · globo 3D (motor 2.0). Recibe window.P (parámetros) y expone window.frame(t).
+const P = window.P;
+const W = 1920, H = 1080;
+const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
+R.setSize(W, H); R.setPixelRatio(1); document.body.appendChild(R.domElement);
+R.outputColorSpace = THREE.SRGBColorSpace;
+const S = new THREE.Scene(); S.background = new THREE.Color(0x03070e);
+S.fog = null;
+const C = new THREE.PerspectiveCamera(P.fov || 38, W / H, 0.001, 100);
+function v3(lon, lat, r) {           // misma convención que SphereGeometry (u = 0 en lon -180)
+  const ph = (lon + 180) * Math.PI / 180, th = (90 - lat) * Math.PI / 180;
+  return new THREE.Vector3(-Math.cos(ph) * Math.sin(th) * r, Math.cos(th) * r, Math.sin(ph) * Math.sin(th) * r);
+}
+// estrellas
+{ const g = new THREE.BufferGeometry(), n = 4000, a = new Float32Array(n * 3);
+  let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < n; i++) { const v = new THREE.Vector3(rnd() - .5, rnd() - .5, rnd() - .5).normalize().multiplyScalar(40); a.set([v.x, v.y, v.z], i * 3); }
+  g.setAttribute('position', new THREE.BufferAttribute(a, 3));
+  S.add(new THREE.Points(g, new THREE.PointsMaterial({color: 0x9fc7ff, size: 0.06, transparent: true, opacity: 0.7}))); }
+// tierra
+const tex = new THREE.TextureLoader().load(P.textura); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+const tierra = new THREE.Mesh(new THREE.SphereGeometry(1, 192, 128), new THREE.MeshPhongMaterial({map: tex, shininess: 6, specular: 0x112233}));
+S.add(tierra);
+// detalle regional: un parche de esfera con textura de alta resolución sobre la región (lon0, lat0, lon1, lat1)
+if (P.detalle) {
+  const [lo0, la0, lo1, la1] = P.detalle.bbox; const tx = new THREE.TextureLoader().load(P.detalle.textura); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8;
+  const g = new THREE.SphereGeometry(1.0004, 256, 256, (lo0 + 180) * Math.PI / 180, (lo1 - lo0) * Math.PI / 180, (90 - la1) * Math.PI / 180, (la1 - la0) * Math.PI / 180);
+  const m = new THREE.Mesh(g, new THREE.MeshPhongMaterial({map: tx, shininess: 6, specular: 0x112233, transparent: true}));
+  S.add(m); window._tx2 = tx;
+}
+// atmósfera (fresnel)
+const atm = new THREE.Mesh(new THREE.SphereGeometry(1.035, 96, 64), new THREE.ShaderMaterial({
+  transparent: true, blending: THREE.AdditiveBlending, side: THREE.BackSide, depthWrite: false,
+  vertexShader: 'varying vec3 n; void main(){ n = normalize(normalMatrix*normal); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
+  fragmentShader: 'varying vec3 n; void main(){ float i = pow(0.72 - dot(n, vec3(0,0,1.0)), 3.0); gl_FragColor = vec4(0.25,0.75,1.0,1.0)*i*1.4; }'}));
+S.add(atm);
+S.add(new THREE.AmbientLight(0x8fb0d0, 0.75));
+const sol = new THREE.DirectionalLight(0xffffff, 1.6); S.add(sol);
+// ruta
+const RT = P.ruta.map(q => v3(q[0], q[1], 1.0025));
+const curva = new THREE.CatmullRomCurve3(RT);
+const nseg = 600;
+const tubo = new THREE.Mesh(new THREE.TubeGeometry(curva, nseg, P.grosor || 0.0013, 8, false), new THREE.MeshBasicMaterial({color: 0xffb000}));
+const halo = new THREE.Mesh(new THREE.TubeGeometry(curva, nseg, (P.grosor || 0.0013) * 3.2, 8, false),
+  new THREE.MeshBasicMaterial({color: 0xffb000, transparent: true, opacity: 0.22, blending: THREE.AdditiveBlending, depthWrite: false}));
+S.add(tubo); S.add(halo); if (P.sin_ruta) { tubo.visible = false; halo.visible = false; }
+const curvaPrev = P.prevista ? new THREE.CatmullRomCurve3(P.prevista.map(q => v3(q[0], q[1], 1.002))) : curva;
+const prevista = new THREE.Mesh(new THREE.TubeGeometry(curvaPrev, nseg, (P.grosor || 0.0013) * 0.6, 6, false),
+  new THREE.MeshBasicMaterial({color: 0xffffff, transparent: true, opacity: 0.25}));
+S.add(prevista); if (P.sin_ruta && !P.prevista) prevista.visible = false;
+// aeropuertos y rótulos
+function rotulo(txt, sub) {
+  const cv = document.createElement('canvas'); cv.width = 1024; cv.height = 256; const x = cv.getContext('2d');
+  x.font = '900 120px "Barlow Condensed", "DejaVu Sans Condensed", sans-serif'; x.fillStyle = '#ecf3f9'; x.shadowColor = '#000'; x.shadowBlur = 18;
+  x.fillText(txt, 20, 130); if (sub) { x.font = '700 52px "DejaVu Sans", sans-serif'; x.fillStyle = '#8094a8'; x.fillText(sub, 24, 205); }
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace;
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({map: t, depthTest: false, depthWrite: false, transparent: true})); sp.center.set(0, 0.5); sp.renderOrder = 20; return sp;
+}
+const PIN = [];
+for (const q of (P.puntos || [])) {
+  const p = v3(q.lonlat[0], q.lonlat[1], 1.003);
+  const bola = new THREE.Mesh(new THREE.SphereGeometry(0.004 * (P.esc_pin || 1), 16, 12), new THREE.MeshBasicMaterial({color: q.color ? new THREE.Color(q.color) : 0x3fd0ff}));
+  bola.position.copy(p); S.add(bola);
+  const anillo = new THREE.Mesh(new THREE.RingGeometry(0.9, 1.0, 48), new THREE.MeshBasicMaterial({color: 0x3fd0ff, transparent: true, side: THREE.DoubleSide, depthWrite: false}));
+  anillo.position.copy(p); anillo.lookAt(p.clone().multiplyScalar(2)); S.add(anillo);
+  const sp = rotulo(q.codigo, q.nombre); sp.position.copy(v3(q.lonlat[0], q.lonlat[1], 1.012)); S.add(sp);
+  PIN.push({anillo, sp});
+}
+// avión low-poly (genérico, sin librea)
+function avion() {
+  const g = new THREE.Group(), blanco = new THREE.MeshPhongMaterial({color: 0xf1f4f8, flatShading: true, shininess: 40}),
+        gris = new THREE.MeshPhongMaterial({color: 0x9aa7b5, flatShading: true}), azul = new THREE.MeshPhongMaterial({color: 0x2a3e5c, flatShading: true});
+  const fus = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.09, 2.0, 10), blanco); fus.rotation.z = Math.PI / 2; g.add(fus);
+  const morro = new THREE.Mesh(new THREE.ConeGeometry(0.11, 0.35, 10), blanco); morro.rotation.z = -Math.PI / 2; morro.position.x = 1.17; g.add(morro);
+  const cola = new THREE.Mesh(new THREE.ConeGeometry(0.09, 0.4, 10), blanco); cola.rotation.z = Math.PI / 2; cola.position.x = -1.2; g.add(cola);
+  const ala = new THREE.Shape(); ala.moveTo(0.25, 0); ala.lineTo(-0.35, 1.25); ala.lineTo(-0.55, 1.25); ala.lineTo(-0.35, 0); ala.lineTo(0.25, 0);
+  for (const s of [1, -1]) {
+    const m = new THREE.Mesh(new THREE.ExtrudeGeometry(ala, {depth: 0.03, bevelEnabled: false}), gris);
+    m.rotation.x = s > 0 ? -Math.PI / 2 : Math.PI / 2; m.position.set(0, -0.02, 0); g.add(m);
+    const mot = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.06, 0.32, 10), azul); mot.rotation.z = Math.PI / 2; mot.position.set(0.05, -0.1, 0.45 * s); g.add(mot);
+    const est = new THREE.Shape(); est.moveTo(-0.9, 0); est.lineTo(-1.15, 0.45); est.lineTo(-1.28, 0.45); est.lineTo(-1.2, 0); est.lineTo(-0.9, 0);
+    const e = new THREE.Mesh(new THREE.ExtrudeGeometry(est, {depth: 0.02, bevelEnabled: false}), gris); e.rotation.x = s > 0 ? -Math.PI / 2 : Math.PI / 2; g.add(e);
+  }
+  const der = new THREE.Shape(); der.moveTo(-0.85, 0); der.lineTo(-1.2, 0.5); der.lineTo(-1.35, 0.5); der.lineTo(-1.25, 0); der.lineTo(-0.85, 0);
+  const d = new THREE.Mesh(new THREE.ExtrudeGeometry(der, {depth: 0.02, bevelEnabled: false}), azul); d.position.z = -0.01; g.add(d);
+  return g;
+}
+const AV = avion(); AV.scale.setScalar(P.escala_avion || 0.012); S.add(AV); if (P.sin_avion) AV.visible = false;
+const luz = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 6), new THREE.MeshBasicMaterial({color: 0xff3040})); luz.position.set(-1.3, 0.5, 0); AV.add(luz);
+// estela
+const ESTELA = new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial({color: 0xffffff, transparent: true, opacity: 0.55, blending: THREE.AdditiveBlending, depthWrite: false}));
+S.add(ESTELA);
+function kf(keys, k) {   // [[t, ...valores]] con suavizado
+  if (k <= keys[0][0]) return keys[0].slice(1);
+  for (let i = 0; i < keys.length - 1; i++) { const a = keys[i], b = keys[i + 1];
+    if (k <= b[0]) { let q = (k - a[0]) / Math.max(b[0] - a[0], 1e-6); q = q * q * (3 - 2 * q); return a.slice(1).map((x, j) => x + (b[j + 1] - x) * q); } }
+  return keys[keys.length - 1].slice(1);
+}
+window.frame = function (t) {
+  const k = Math.min(1, Math.max(0, t / P.dur));
+  // ruta dibujándose
+  const kr = Math.min(1, Math.max(0, (t - (P.t_ruta0 || 0.2)) / (P.t_ruta || 1.6))); const ke = kr * kr * (3 - 2 * kr);
+  const idx = tubo.geometry.index.count; tubo.geometry.setDrawRange(0, Math.floor(idx * ke / 6) * 6); halo.geometry.setDrawRange(0, Math.floor(idx * ke / 6) * 6);
+  // avión
+  const ka = kf(P.avion, k)[0];
+  const alt = 1 + (P.alt_vis || 0.012);
+  const pa = curva.getPointAt(Math.min(0.9999, ka)).normalize().multiplyScalar(alt);
+  const pb = curva.getPointAt(Math.min(1, ka + 0.002)).normalize().multiplyScalar(alt);
+  const n = pa.clone().normalize(); let f = pb.clone().sub(pa); if (f.length() < 1e-9) f = new THREE.Vector3(1, 0, 0); f.normalize();
+  const lado = new THREE.Vector3().crossVectors(n, f).normalize(); f = new THREE.Vector3().crossVectors(lado, n).normalize();
+  const m = new THREE.Matrix4().makeBasis(f, n, lado.clone().negate()); AV.position.copy(pa); AV.quaternion.setFromRotationMatrix(m);
+  const bal = (P.balanceo || 0) * Math.sin(t * 1.3); AV.rotateX(bal);
+  luz.visible = (Math.floor(t * 1.5) % 2) === 0;
+  // estela: el tramo recorrido justo detrás del avión
+  const k0 = Math.max(0, ka - (P.estela || 0.05)), pts = [];
+  for (let i = 0; i <= 40; i++) pts.push(curva.getPointAt(Math.min(0.9999, k0 + (ka - k0) * i / 40)).normalize().multiplyScalar(alt - 0.0005));
+  if (ka - k0 > 1e-4 && !P.sin_avion) { ESTELA.geometry.dispose(); ESTELA.geometry = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, 0.0012, 6, false); }
+  // pines
+  for (const q of PIN) { const ph = (t * 0.8) % 1; q.anillo.scale.setScalar((0.004 + 0.02 * ph) * (P.esc_pin || 1)); q.anillo.material.opacity = 0.9 * (1 - ph); q.sp.scale.set(0.06 * (P.esc_rot || 1), 0.015 * (P.esc_rot || 1), 1); }
+  // cámara
+  let [lon, lat, dist, incl, rumbo] = kf(P.cam, k);
+  if (P.seguir) { // centra entre el punto de cámara y el avión
+    const ll = pa.clone().normalize(); const lat2 = Math.asin(ll.y) * 180 / Math.PI; const lon2 = Math.atan2(ll.z, -ll.x) * 180 / Math.PI - 180;
+    const w = kf(P.seguir, k)[0]; lon = lon + (((lon2 - lon + 540) % 360) - 180) * w; lat = lat + (lat2 - lat) * w;
+  }
+  const tgt = v3(lon, lat, 1.0), up0 = tgt.clone().normalize();
+  const norte = new THREE.Vector3(0, 1, 0).sub(up0.clone().multiplyScalar(up0.y)).normalize();
+  const este = new THREE.Vector3().crossVectors(norte, up0).normalize();
+  const rb = (rumbo || 0) * Math.PI / 180; const adelante = norte.clone().multiplyScalar(Math.cos(rb)).add(este.clone().multiplyScalar(Math.sin(rb)));
+  const ic = incl * Math.PI / 180;
+  C.position.copy(tgt).add(up0.clone().multiplyScalar(dist * Math.cos(ic))).add(adelante.clone().multiplyScalar(-dist * Math.sin(ic)));
+  C.up.copy(ic > 0.01 ? up0 : adelante); C.lookAt(tgt);
+  sol.position.copy(C.position.clone().add(new THREE.Vector3(2, 3, 1)));
+  tierra.rotation.y = 0;
+  R.render(S, C);
+  return true;
+};
+window.listo = () => tex.image && tex.image.complete && (!window._tx2 || (window._tx2.image && window._tx2.image.complete));
+</script></body></html>
