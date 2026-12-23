@@ -247,3 +247,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: se cierra la vigilancia del asalto a la joyería de La Maquinista (19/12). Estado: en pausa.
 - Por qué: a 23/12 no hay detenidos ni vínculo con una banda; sin eso no hay caso de mafia ni pago final.
 - Se reabre si hay detenciones o vínculo con una red organizada (aviso a Operaciones en ese caso).
+
+## D-043-CM — Largos pendientes rehechos con Motor 2.0 (D-ESTUDIO-043, 23/12/2026)
+- Herramientas: `motor2_upgrade.py` (mapas 3D en lugar de mapa3, mapas/tablero 3D por `MONTAJE/motor2.json`, cifras contadas, logo «CM», tomas 3D continuas), `parchear_motor2.py` (MOTOR2=1 → SALIDA_M2, la v1 intacta), `entregar_m2.py` (LUT + −14 LUFS / ≤ −1,5 dBTP), `hacer_m2.sh`.
+- Camorra v2_MOTOR2 ENTREGADO 23/12 (−14,5 LUFS / −1,9 dBFS; enlace vidIQ 7e8aa344…, caduca ~30/12) + miniatura B 3D «A LA VISTA». Vetados en todos los pendientes: pf898931 (sala de juicios EE. UU.), px6095 (policía extranjera), px72883 (juzgado EE. UU.).
+- En cola: Lágrima → Redsys → WAYRA → Kinahan → Narcolanchas. Recopilatorio: propuesta a Operaciones (Lágrima v2 + tarjetas 3D), pendiente.

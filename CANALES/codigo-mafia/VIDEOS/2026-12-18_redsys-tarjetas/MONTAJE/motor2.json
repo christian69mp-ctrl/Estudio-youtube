@@ -1,0 +1,42 @@
+{
+ "tablero": {
+  "en": "Porque lo más raro de este caso",
+  "hasta": "Entre el primer día",
+  "items": [
+   {
+    "nombre": "REDSYS",
+    "sub": "procesa los pagos",
+    "foto": "MATERIAL/fotos/pf2160321.jpg"
+   },
+   {
+    "nombre": "EL ATAQUE",
+    "sub": "30 de noviembre",
+    "foto": "MATERIAL/fotos/pf5210097.jpg"
+   },
+   {
+    "nombre": "LOS BANCOS",
+    "sub": "avisados",
+    "foto": "MATERIAL/fotos/pf7014547.jpg"
+   },
+   {
+    "nombre": "TU TARJETA",
+    "sub": "¿está en la lista?",
+    "foto": "MATERIAL/fotos/pf1013789.jpg"
+   }
+  ],
+  "hilos": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    2,
+    3
+   ]
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "tablero": {
+  "en": "Según publica El Independiente",
+  "hasta": "Luego está el dinero",
+  "items": [
+   {
+    "nombre": "ALCASEC",
+    "sub": "desde la cárcel",
+    "foto": "MATERIAL/fotos/pf553836.jpg"
+   },
+   {
+    "nombre": "EL MÓVIL",
+    "sub": "según la policía",
+    "foto": "MATERIAL/fotos/pf6571362.jpg"
+   },
+   {
+    "nombre": "EL PUERTO",
+    "sub": "su red interna",
+    "foto": "MATERIAL/fotos/pf6631117.jpg"
+   },
+   {
+    "nombre": "EL SERVIDOR",
+    "sub": "según varios medios",
+    "foto": "MATERIAL/fotos/pf2160321.jpg"
+   }
+  ],
+  "hilos": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    3,
+    2
+   ]
+  ]
+ }
+}

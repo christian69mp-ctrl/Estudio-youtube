@@ -1,0 +1,40 @@
+{
+ "tablero": {
+  "en": "La operación fue conjunta",
+  "hasta": "Un juez de la Audiencia",
+  "items": [
+   {
+    "nombre": "EL DETENIDO",
+    "sub": "jefe de clan, según la policía"
+   },
+   {
+    "nombre": "NÁPOLES",
+    "sub": "la Camorra",
+    "foto": "MATERIAL/fotos/pf7585006.jpg"
+   },
+   {
+    "nombre": "EL RESTAURANTE",
+    "sub": "Marbella",
+    "foto": "MATERIAL/fotos/pf4694708.jpg"
+   },
+   {
+    "nombre": "AUDIENCIA NAC.",
+    "sub": "prisión hasta la entrega"
+   }
+  ],
+  "hilos": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    3
+   ]
+  ]
+ }
+}

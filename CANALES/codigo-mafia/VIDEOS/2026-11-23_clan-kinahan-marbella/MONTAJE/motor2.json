@@ -1,0 +1,61 @@
+{
+ "tablero": {
+  "en": "Daniel escapa",
+  "hasta": "En dos mil veintidós, Estados Unidos",
+  "items": [
+   {
+    "nombre": "CHRISTY K.",
+    "sub": "el padre"
+   },
+   {
+    "nombre": "DANIEL K.",
+    "sub": "el hijo"
+   },
+   {
+    "nombre": "MARBELLA",
+    "sub": "la base",
+    "foto": "MATERIAL/fotos/pf1711195.jpg"
+   },
+   {
+    "nombre": "DUBÁI",
+    "sub": "el refugio",
+    "foto": "MATERIAL/clips/px296958"
+   }
+  ],
+  "hilos": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ]
+  ]
+ },
+ "mapas": [
+  {
+   "en": "En mayo de dos mil diez",
+   "hasta": "Más de treinta detenidos",
+   "titulo": "MARBELLA · MAYO DE 2010",
+   "puntos": [
+    [
+     -4.42,
+     36.72,
+     "MÁLAGA",
+     0.5
+    ],
+    [
+     -4.88,
+     36.51,
+     "MARBELLA",
+     1.2
+    ]
+   ]
+  }
+ ]
+}

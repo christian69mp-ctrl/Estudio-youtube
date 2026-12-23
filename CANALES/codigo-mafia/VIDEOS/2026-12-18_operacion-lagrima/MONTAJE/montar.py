@@ -19,7 +19,7 @@ import linea_tiempo as LT
 import motor as M
 import escenas as ES
 
-SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
+SAL = os.path.join(AQUI, 'SALIDA_M2' if os.environ.get('MOTOR2') else 'SALIDA'); os.makedirs(SAL, exist_ok=True)
 NB = 3   # bloques de voz
 # frases medidas en la muestra de voz «Santiago» (silencedetect)
 MEDIDAS = [(0.0, 3.49), (3.89, 6.86), (7.54, 9.73), (10.15, 11.81), (12.40, 14.52), (15.08, 16.76), (17.11, 19.64), (20.08, 21.76), (22.19, 25.20)]
@@ -45,11 +45,18 @@ def linea():
 def motor():
     L = linea()
     esc, ev, cues, golpes = ES.construir(L)
+    if os.environ.get('MOTOR2'):
+        import motor_v2, motor2_upgrade as M2U
+        esc, ev = M2U.aplicar(L, esc, ev, VID)
     mat = os.path.join(VID, 'MATERIAL')
     banco = M.Banco(os.path.join(mat, 'fotos'), clips=os.path.join(mat, 'clips'))
     # Reglas del encargo: ningún plano > 2 s, máx. 3 usos por pieza, ≥ 90 s entre usos, nunca en planos seguidos
-    return M.Motor(L, banco, esc, ev, claves=ES.CLAVES, golpes=golpes, llamadas=ES.LLAMADAS, pool=ES.pool(VID),
-                   max_plano=2.0, hueco=90.0, max_usos=3, afines=ES.AFINES, comodin=ES.COMODIN), cues
+    mo = M.Motor(L, banco, esc, ev, claves=ES.CLAVES, golpes=golpes, llamadas=ES.LLAMADAS, pool=ES.pool(VID),
+                   max_plano=2.0, hueco=90.0, max_usos=3, afines=ES.AFINES, comodin=ES.COMODIN)
+    if os.environ.get('MOTOR2'):
+        import motor2_upgrade as M2U
+        mo = M2U.unir_3d(mo)
+    return mo, cues
 
 
 def _trozo(args):

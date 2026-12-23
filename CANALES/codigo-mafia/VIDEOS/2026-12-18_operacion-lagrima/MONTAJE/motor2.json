@@ -1,0 +1,40 @@
+{
+ "tablero": {
+  "en": "Tres cuerpos, casi un año",
+  "hasta": "Dos registros en la provincia",
+  "items": [
+   {
+    "nombre": "LAS CEBOLLAS",
+    "sub": "20 toneladas de verdad",
+    "foto": "MATERIAL/fotos/pf4054652.jpg"
+   },
+   {
+    "nombre": "EL PUERTO",
+    "sub": "Barcelona",
+    "foto": "MATERIAL/fotos/pf6631117.jpg"
+   },
+   {
+    "nombre": "EL CAMIÓN",
+    "sub": "+300 km"
+   },
+   {
+    "nombre": "LA ORGANIZACIÓN",
+    "sub": "lo que buscaban"
+   }
+  ],
+  "hilos": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ]
+  ]
+ }
+}

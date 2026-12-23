@@ -1,0 +1,42 @@
+{
+ "tablero": {
+  "en": "Porque todos recuerdan Barbate",
+  "hasta": "Disparos, dos embestidas",
+  "items": [
+   {
+    "nombre": "GUARDIA CIVIL",
+    "sub": "patrulleras",
+    "foto": "MATERIAL/fotos/pf4694846.jpg"
+   },
+   {
+    "nombre": "NARCOLANCHAS",
+    "sub": "Guadalquivir",
+    "foto": "MATERIAL/clips/px2946"
+   },
+   {
+    "nombre": "EL RÍO",
+    "sub": "3 choques en 2026",
+    "foto": "MATERIAL/clips/px12127"
+   },
+   {
+    "nombre": "BARBATE",
+    "sub": "febrero de 2024",
+    "foto": "MATERIAL/fotos/pf1351709.jpg"
+   }
+  ],
+  "hilos": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    0,
+    3
+   ]
+  ]
+ }
+}
