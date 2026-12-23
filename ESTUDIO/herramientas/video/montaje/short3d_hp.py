@@ -67,6 +67,7 @@ def telediario(spec, u):
 
 def plato_frame(tramo, u):
     fs, esq = lista(tramo['plato'])
+    u = u + tramo.get('desde', 0.0)                                            # retomar el plato a mitad
     n = len(fs); k = int(u * 15) % (2 * n - 2); k = k if k < n else 2 * n - 2 - k
     im = Image.open(fs[k]).convert('RGB')
     if im.size != (W, H):

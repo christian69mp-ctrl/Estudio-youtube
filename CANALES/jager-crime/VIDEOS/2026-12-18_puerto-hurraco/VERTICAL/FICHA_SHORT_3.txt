@@ -23,3 +23,8 @@ PUERTA VIRAL (objetivos, no promesas)
 - Límites: [HIPÓTESIS] no hay datos de un Short con esta fórmula en el canal. Referencia real: el Short de Urquijo tenía a las 48 h CTR 2,9 % y 31,6 % de visionado (dato de Muse 22/12). Medir a las 48 h y comparar con él.
 - Veracidad: todo lo que dice procede del largo ya verificado (INVESTIGACION.md). Las imágenes son de archivo genérico (Pixabay), no la casa real; no se presentan como tal.
 MONTAJE: viral_hp.py (ESTUDIO/herramientas/video/montaje/), configuración en VERTICAL/short_3_viral.json. Verificado con Whisper: la voz coincide con el largo de principio a fin.
+
+VERSIÓN 3D VIGENTE (23/12, D-ESTUDIO-047) · USAR ESTA: SALIDA/short_3_la_casa_arde_3D.mp4 (1080x1920 · 34,2 s · −14,7 LUFS · pico −2,4 dBTP). La versión anterior queda de reserva.
+Montaje: short3d_hp.py + VERTICAL/short_3_3d.json (mismos tramos de voz y sellos aprobados); platos en VERTICAL/3d/casa_arde.py.
+% 3D: 100 % · % banco: 0 % · Novedad 3D: fuego de partículas (llamas, chispas y luz que parpadea). Casa genérica, de día (la hora del incendio no consta).
+Verificación: 0 planos quietos >4 s · voz completa con Whisper. vidIQ uploadId: 5b2017ac-b23b-4f69-9223-ef8122e71eaf (enlace solo en Drive, carpeta 2).

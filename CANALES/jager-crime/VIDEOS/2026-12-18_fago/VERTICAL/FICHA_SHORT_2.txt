@@ -10,3 +10,9 @@ COMENTARIO FIJADO: ¿Su confesión fue VERDAD o fue para que el pueblo DESCANSAR
 CONTENIDO SINTÉTICO / IA: SÍ (voz generada). AUDIENCIA: no es para niños. IDIOMA: español (España).
 VÍDEO RELACIONADO: el largo (cuando esté publicado). Jager: sustituir [ENLACE DEL LARGO] por su URL.
 MONTAJE: tramo del propio largo en vertical (short_hp.py, configuración en VERTICAL/short_2.json); 0 créditos. Orden de Muse 21/12: 2–3 Shorts por largo, el primero el día del largo y los demás a las 13:00 de los días siguientes, cada uno con un gancho distinto.
+
+VERSIÓN 3D VIGENTE (23/12, D-ESTUDIO-047) · USAR ESTA: SALIDA/short_2_se_retracto_3D.mp4 (1080x1920 · 47,0 s · −14,4 LUFS · pico −1,8 dBTP). La versión anterior queda de reserva.
+Montaje: short3d_hp.py + VERTICAL/short_2_3d.json; platos verticales propios en VERTICAL/3d/verticales.py (Pirineo genérico, no es Fago).
+% 3D: 100 % · % banco: 0 % · Novedad 3D: efecto vértigo (dolly zoom) — la cámara avanza mientras el objetivo se abre.
+Verificación: 0 planos quietos >4 s (5 fps) · voz completa con Whisper · subtítulo de una palabra · música −20 dB.
+vidIQ uploadId: 6156a00e-2796-41c7-a549-1be73ac73c8a (enlace firmado solo en Drive, carpeta 4).

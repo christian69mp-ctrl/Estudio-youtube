@@ -40,6 +40,7 @@ for k, (a, esc, acc) in enumerate(PLAN):
     tacc = 0.0 if acc is None else (acc if isinstance(acc, (int, float)) else t(acc[0], t0) + acc[1] - t0)
     VENT.append((k, esc, t0, dur, round(max(0.0, tacc), 2)))
 FOTOS = []
+FONDO_FINAL = '9'   # tramo 3D con mucho movimiento para la pantalla final
 CAPS_T = [t(a) if k else 0.0 for k, (a, _) in enumerate(M.CAPS)]
 
 
@@ -83,7 +84,7 @@ frame_v1 = M.frame
 def frame(i, P, ts, caps_t, post):
     tt = i / FPS
     if tt >= M.VOZ + 0.6:
-        return A.grano_vineta(C2.pantalla_final_3d(tt, M.VOZ + 0.6, os.path.join(F3D, str(VENT[-1][0])), puente='el cocodrilo que no lo es'), i).convert('RGB')
+        return A.grano_vineta(C2.pantalla_final_3d(tt, M.VOZ + 0.6, os.path.join(F3D, FONDO_FINAL), puente='el cocodrilo que no lo es'), i).convert('RGB')
     v = en_3d(tt)
     if v:
         k, tl, dur = v; n = int(dur * FPS); j = min(int(tl * FPS), n - 1)

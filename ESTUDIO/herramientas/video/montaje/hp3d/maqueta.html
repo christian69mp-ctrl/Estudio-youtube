@@ -227,6 +227,25 @@ if (E.mar) {
   const pos = m.geometry.attributes.position; for (let i = 0; i < pos.count; i++) pos.setZ(i, (rnd() - 0.5) * 0.2);
   m.geometry.computeVertexNormals(); m.rotation.x = -Math.PI / 2; m.position.set(E.mar.pos?.[0] || 0, 0.3, E.mar.pos?.[1] || -100); escena.add(m);
 }
+// VELAS (novedad 3D, Shorts de Arropiero): N velas en filas; grupos {t, quedan} las apagan hasta dejar «quedan»
+// encendidas (de la última a la primera, una a una en 'dura' s). Llama aditiva que parpadea + luz global según las encendidas.
+const velas = [];
+let luzVelas = null;
+if (E.velas) {
+  const V = E.velas, n = V.n, porFila = V.porFila || 8, sep = V.sep || 1.1;
+  const cera = new THREE.MeshStandardMaterial({ color: 0xeee2c8, roughness: 0.7 });
+  for (let i = 0; i < n; i++) {
+    const fila = Math.floor(i / porFila), col = i % porFila, h = 0.9 + rnd() * 0.7;
+    const x = V.origen[0] + (col - (porFila - 1) / 2) * sep + (fila % 2) * sep * 0.5, z = V.origen[1] - fila * sep * 1.1;
+    const m = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.18, h, 14), cera); m.position.set(x, h / 2, z); m.castShadow = true; escena.add(m);
+    const ll = new THREE.Sprite(new THREE.SpriteMaterial({ map: texHumo, color: 0xffb050, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
+    ll.position.set(x, h + 0.22, z); ll.scale.set(0.32, 0.6, 1); escena.add(ll);
+    const humo = new THREE.Sprite(new THREE.SpriteMaterial({ map: texHumo, color: 0x9a9088, transparent: true, opacity: 0, depthWrite: false }));
+    humo.position.set(x, h + 0.5, z); escena.add(humo);
+    velas.push({ i, ll, humo, h, fase: rnd() * 10 });
+  }
+  luzVelas = new THREE.PointLight(0xffa860, 60, 40, 1.4); luzVelas.position.set(V.origen[0], 3, V.origen[1] - 2); escena.add(luzVelas);
+}
 // MESA DEL EXPEDIENTE (D-ESTUDIO-047, novedad 3D): mesa de madera con lámpara, carpetas, pluma y taza, y una HOJA
 // (plano 16:9) cuyo contorno proyectado se exporta por fotograma para incrustar en ella el grafismo con perspectiva real.
 let hoja = null;
@@ -342,6 +361,21 @@ window.frameEn = (t) => {
       sp.position.set(h.pos[0] + sp.userData.dx * (0.5 + f * 3), 1 + f * 14, h.pos[1] + sp.userData.dz * (0.5 + f * 3));
       sp.scale.setScalar(1.5 + f * 6); sp.material.opacity = on * 0.45 * Math.sin(Math.PI * f);
     }
+  }
+  if (E.velas) {
+    let vivas = 0; const n = velas.length;
+    for (const v of velas) {
+      let tOff = Infinity;                                       // instante en que se apaga esta vela
+      for (const g of E.velas.grupos || []) {
+        const prev = g.desde ?? n; if (v.i >= g.quedan && v.i < prev) tOff = Math.min(tOff, g.t + (prev - 1 - v.i) / Math.max(1, prev - g.quedan) * (g.dura ?? 4));
+      }
+      const on = t < tOff; if (on) vivas++;
+      const fl = 1 + 0.18 * Math.sin(t * 13 + v.fase) + 0.1 * Math.sin(t * 29 + v.fase * 2);
+      v.ll.material.opacity = on ? 0.95 : 0; v.ll.scale.set(0.32 * fl, 0.6 * fl, 1);
+      const uh = t - tOff; v.humo.material.opacity = uh > 0 && uh < 2.5 ? 0.35 * (1 - uh / 2.5) : 0;
+      v.humo.position.y = v.h + 0.5 + Math.max(0, uh) * 0.6; v.humo.scale.setScalar(0.3 + Math.max(0, uh) * 0.4);
+    }
+    luzVelas.intensity = 6 + 110 * vivas / n * (0.95 + 0.05 * Math.sin(t * 11));
   }
   if (E.archivo) {                                          // grupos: {t, hasta (índice), color}
     for (const c of carpetas) {

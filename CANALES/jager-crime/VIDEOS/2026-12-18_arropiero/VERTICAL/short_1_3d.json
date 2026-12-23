@@ -1,0 +1,352 @@
+{
+ "voz": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/AUDIO/locucion.wav",
+ "linea": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/MONTAJE/linea_tiempo.json",
+ "desfase": 0.35,
+ "cues": [
+  [
+   0,
+   "tension"
+  ]
+ ],
+ "etiqueta": "EL ARROPIERO · 1971",
+ "t0": 0.35,
+ "t1": 55.27,
+ "tramos": [
+  {
+   "hasta": 5.2,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/velas_a",
+   "sep": 0.45
+  },
+  {
+   "hasta": 9.6,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_costa_c"
+  },
+  {
+   "hasta": 14.0,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_pueblo_noche_a"
+  },
+  {
+   "hasta": 18.6,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_pasillo_a"
+  },
+  {
+   "hasta": 23.0,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_archivo_a"
+  },
+  {
+   "hasta": 28.0,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_pasillo_b"
+  },
+  {
+   "hasta": 34.5,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_costa_b"
+  },
+  {
+   "hasta": 40.0,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/velas_a",
+   "desde": 5.0,
+   "sep": 0.45
+  },
+  {
+   "hasta": 43.0,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_archivo_b"
+  },
+  {
+   "hasta": 49.2,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/velas_b",
+   "desde": 0.5,
+   "sep": 0.45
+  },
+  {
+   "hasta": 99,
+   "plato": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/3d/v_carretera_a"
+  }
+ ],
+ "sellos": [
+  {
+   "desde": 0,
+   "hasta": 2.6,
+   "lineas": [
+    [
+     "48",
+     "h"
+    ],
+    [
+     "CONFESIONES",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": false,
+   "tam": 170
+  },
+  {
+   "desde": 2.65,
+   "hasta": 5.1,
+   "lineas": [
+    [
+     "0",
+     "h"
+    ],
+    [
+     "JUICIOS",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": false,
+   "tam": 170
+  },
+  {
+   "desde": 5.2,
+   "hasta": 9.5,
+   "lineas": [
+    [
+     "ENERO 1971",
+     "h"
+    ],
+    [
+     "EL PUERTO DE SANTA MARÍA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 9.6,
+   "hasta": 13.9,
+   "lineas": [
+    [
+     "INVESTIGAN",
+     "h"
+    ],
+    [
+     "UNA MUERTE",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 14.0,
+   "hasta": 18.5,
+   "lineas": [
+    [
+     "EL ACOMPAÑANTE,",
+     "h"
+    ],
+    [
+     "DETENIDO",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 18.6,
+   "hasta": 20.9,
+   "lineas": [
+    [
+     "MANUEL",
+     "h"
+    ],
+    [
+     "DELGADO VILLEGAS",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 21.1,
+   "hasta": 22.8,
+   "lineas": [
+    [
+     "«EL",
+     "h"
+    ],
+    [
+     "ARROPIERO»",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 23.2,
+   "hasta": 25.6,
+   "lineas": [
+    [
+     "Y NO",
+     "h"
+    ],
+    [
+     "PARA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 26.0,
+   "hasta": 29.4,
+   "lineas": [
+    [
+     "«NO ES LA",
+     "h"
+    ],
+    [
+     "PRIMERA»",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 31.2,
+   "hasta": 34.2,
+   "lineas": [
+    [
+     "BARCELONA · IBIZA",
+     "h"
+    ],
+    [
+     "ANDALUCÍA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 34.5,
+   "hasta": 37.6,
+   "lineas": [
+    [
+     "DICE: 48",
+     "h"
+    ],
+    [
+     "EN 7 AÑOS",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 37.9,
+   "hasta": 39.6,
+   "lineas": [
+    [
+     "EL",
+     "h"
+    ],
+    [
+     "PROBLEMA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 40.1,
+   "hasta": 42.5,
+   "lineas": [
+    [
+     "CONFESIÓN",
+     "h"
+    ],
+    [
+     "≠ PRUEBA",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 43.0,
+   "hasta": 46.0,
+   "lineas": [
+    [
+     "48",
+     "h"
+    ],
+    [
+     "CONFESADAS",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 46.1,
+   "hasta": 48.8,
+   "lineas": [
+    [
+     "22",
+     "h"
+    ],
+    [
+     "INVESTIGADAS",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  },
+  {
+   "desde": 49.3,
+   "hasta": 54.9,
+   "lineas": [
+    [
+     "NUNCA FUE",
+     "h"
+    ],
+    [
+     "JUZGADO",
+     "r"
+    ]
+   ],
+   "y": 300,
+   "golpe": true
+  }
+ ],
+ "clave": [
+  "cuarenta",
+  "ocho",
+  "banquillo",
+  "arropiero",
+  "confesión",
+  "prueba",
+  "juzgado",
+  "muchos",
+  "problema",
+  "cifra"
+ ],
+ "cierre": [
+  [
+   "¿POR QUÉ",
+   "h"
+  ],
+  [
+   "NUNCA HUBO",
+   "h"
+  ],
+  [
+   "JUICIO?",
+   "r"
+  ]
+ ],
+ "salida": "/home/user/Estudio-youtube/CANALES/jager-crime/VIDEOS/2026-12-18_arropiero/VERTICAL/SALIDA/short_1_48_confesiones_3D.mp4"
+}

@@ -29,8 +29,8 @@ def pantalla_final_3d(t, t_ini, carpeta, W=1920, H=1080, puente='', fps=25):
     i = int((t - t_ini) * fps)                          # en ida y vuelta
     i = i % (2 * n - 2) if n > 1 else 0; i = i if i < n else 2 * n - 2 - i
     img = Image.open(fs[i]).convert('RGB')
-    z = 1.0 + 0.18 * min(1.0, (t - t_ini) / 16)          # acercamiento continuo y barrido lateral: la cámara nunca se para
-    cw, ch = W / z, H / z; dx = (W - cw) * (0.5 + 0.45 * __import__('math').sin((t - t_ini) * 0.5)); img = img.resize((W, H), Image.BICUBIC, box=(dx, (H - ch) / 2, dx + cw, (H + ch) / 2))
+    z = 1.12 + 0.18 * min(1.0, (t - t_ini) / 16)          # acercamiento continuo y barrido lateral: la cámara nunca se para
+    cw, ch = W / z, H / z; u = ((t - t_ini) * 0.3) % 2; dx = (W - cw) * (u if u < 1 else 2 - u)   # barrido lineal de ida y vuelta (sin parones); img = img.resize((W, H), Image.BICUBIC, box=(dx, (H - ch) / 2, dx + cw, (H + ch) / 2))
     img = ImageEnhance.Brightness(img).enhance(0.62).convert('RGBA')
     d = ImageDraw.Draw(img)
     f = FB(90); d.text((220, 90), 'SIGUIENTE EXPERIMENTO', font=f, fill=(255, 255, 255))
