@@ -69,7 +69,7 @@ def construir(L):
             k = i % 3
             offs = [[[0, -120, 30, 70], [D, -80, 18, 95]], [[0, 60, 12, -110], [D, 20, 25, -130]], [[0, -40, 60, -40], [D, -70, 40, 10]]][k]
             return dict(avion_ll=[[0, 170.5 - i * 0.3, -70.0 - i * 0.6, 9400, -100, 0, 1], [D, 170.45 - i * 0.3, -70.0 - i * 0.6 - D * 0.0021, 9400, -100, 0, 1]],
-                        nubes_techo=6500, seguir=dict(off_keys=offs, mira=[0, 0, 0]), fov=[[0, 40]])
+                        nubes_techo=6500, mar=True, cielo_azul=True, seguir=dict(off_keys=offs, mira=[0, 0, 0]), fov=[[0, 40]])
         k = i % 3
         offs = [[[0, -110, 20, 60], [D, -70, 12, 80]], [[0, 90, -15, 70], [D, 40, -10, 90]], [[0, -200, 80, -40], [D, -150, 60, -90]]][k]
         k0 = 0.05 + (i % 5) * 0.08
@@ -95,7 +95,7 @@ def construir(L):
             cams = [lambda D: [[0, 21.7, 1.5, 1.4, 24.3, 0.7, -0.6], [D, 21.8, 1.45, 1.0, 24.3, 0.65, -0.2]],
                     lambda D: [[0, 22.3, 1.1, 0.0, 24.3, 0.5, -0.4], [D, 22.6, 1.05, 0.2, 24.3, 0.55, -0.9]],
                     lambda D: [[0, 21.5, 1.7, -1.5, 25, 1.0, 0.6], [D, 21.6, 1.65, -1.2, 25, 1.0, 0.2]]]
-            G(e, avion_ll=av, nubes_techo=6500 if alto else 2000, whiteout=[[0, wo]], cabina=True, local=True, cam=cams[len(out) % 3], fov=[[0, 58]],
+            G(e, avion_ll=av, nubes_techo=6500 if alto else 2000, mar=alto, cielo_azul=alto, whiteout=[[0, wo]], cabina=True, local=True, cam=cams[len(out) % 3], fov=[[0, 58]],
               **({'alarma': al} if al else {}))
         elif ty == 'vj_ventanilla':
             wo = p.get('whiteout', 0.2); fl = p.get('flashes', [])
@@ -140,7 +140,7 @@ def construir(L):
                 ev.append(dict(tipo='ja_rotulo', en=e['en'], off=1.0, dur=min(4.5, t1 - t0 - 1.0),
                                p=dict(lineas=[(x, J.AMB) for x in p['conclusion']], y=180, size=90, stagger=0.5, fondo=False)))
         elif ty == 'ja_ficha_avion':
-            G(e, avion_ll=lambda D: [[0, 170.5, -71.5, 9400, -100, 0, 1], [D, 170.45, -71.5 - D * 0.002, 9400, -100, 0, 1]], nubes_techo=6500,
+            G(e, avion_ll=lambda D: [[0, 170.5, -71.5, 9400, -100, 0, 1], [D, 170.45, -71.5 - D * 0.002, 9400, -100, 0, 1]], nubes_techo=6500, mar=True, cielo_azul=True,
               seguir=lambda D: dict(off_keys=[[0, 70, 10, 40], [D, 25, 6, 75]], mira=[0, 0, 0]), fov=[[0, 38]])
             filas = p.get('filas', [])
             ev.append(dict(tipo='ja_rotulo', en=e['en'], off=0.6, dur=min(5.0, t1 - t0 - 0.6),
