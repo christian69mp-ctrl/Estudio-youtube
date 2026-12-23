@@ -34,3 +34,10 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - Formato C: usar SIEMPRE los archivos _BUCLE (Christian, 23/12). C4-C7 están en Drive pero NO aprobados todavía.
 - 24/12 (añadir al PLAN_DIA): Jager lee las métricas de Instagram de La Ruleta E1 (21/12) y R01 (23/12) para pasárselas a su chat.
 - Aviación: Learjet, polizones y Qantas se rehacen con el motor 2 (ENLACE_MP4_v2_MOTOR2); usar la versión más alta.
+
+
+## Stickman · cola motor 3D (pedido 23/12 18:15)
+- 28/12 19:00 · v07 Piratas MOTOR3D (listo antes del 26/12 a las 19:00) [PENDIENTE: confirmar que no está ya programado en Studio]
+- 30/12 19:00 · v08 Prehistoria MOTOR3D (listo antes del 28/12 a las 19:00) [PENDIENTE: ídem]
+- Primera semana de enero · v11 Titanic, después L2
+- CM Camorra: pedida v3 con banco ≤25 % antes del 24/12 a las 19:00 (la v2 tiene un 85 % de banco); si no llega, sale la v2.
