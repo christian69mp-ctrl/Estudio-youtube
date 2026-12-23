@@ -243,3 +243,39 @@ def b3d(png, out, nombre, a, b, col=(255, 196, 40), size=170):
 
 if __name__ == '__main__' and sys.argv[1] == 'b3d':
     b3d(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5], sys.argv[6], (255, 64, 64) if len(sys.argv) > 7 and sys.argv[7] == 'rojo' else (255, 196, 40))
+
+
+def _grade_desierto(im):
+    """Luz dura de Las Vegas a mediodía con polvo: cielo oscurecido arriba, cálido, viñeta fuerte."""
+    import numpy as np
+    a = np.asarray(im).astype(np.float32) / 255.
+    yy, xx = np.mgrid[0:H, 0:W]
+    cielo = np.clip(1 - yy / (H * 0.45), 0, 1)[..., None]
+    a = a * (1 - 0.45 * cielo) + cielo * 0.45 * a * np.array([0.55, 0.62, 0.85])
+    a = a * np.array([1.08, 1.0, 0.86])
+    r = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
+    a *= (1 - 0.55 * np.clip(r - 0.55, 0, 1))[..., None]
+    a = np.clip((a - 0.5) * 1.18 + 0.5, 0, 1)
+    return Image.fromarray((a * 255).astype('uint8'))
+
+
+def ua652(dirr, out):
+    """UA652 Las Vegas (22/12/2026) · 3 miniaturas 3D propias (D-ESTUDIO-044). Nunca afirman que el ala tocó:
+    A y B son preguntas; C es el dato verificado de ráfagas (45-50 mph ≈ 72-80 km/h)."""
+    # A: ala baja sobre la 26L, círculo rojo en la punta del ala
+    im = _grade_desierto(Image.open(os.path.join(dirr, 'ua_A/f_00000.jpg')).convert('RGB'))
+    d = ImageDraw.Draw(im); cx, cy, rx, ry = 700, 690, 170, 120
+    d.ellipse((cx - rx, cy - ry, cx + rx, cy + ry), outline=(0, 0, 0), width=24)
+    d.ellipse((cx - rx, cy - ry, cx + rx, cy + ry), outline=(235, 20, 20), width=13)
+    MJ.flecha(d, (180, 1060), (cx - rx + 20, cy + ry - 20))
+    MJ.texto(im, '¿CASI', 'TOCA?', (255, 64, 64), size=190); MJ.rec(im); _guardar(im, out, 'ua652_A_casi-toca.jpg')
+    # B: motor y go-around sobre la pista
+    im = _grade_desierto(Image.open(os.path.join(dirr, 'ua_B/f_00000.jpg')).convert('RGB'))
+    MJ.texto(im, '¿Y', 'REMONTA?', (255, 196, 40), size=190); MJ.rec(im); _guardar(im, out, 'ua652_B_y-remonta.jpg')
+    # C: el viento
+    im = _grade_desierto(Image.open(os.path.join(dirr, 'ua_A/f_00000.jpg')).convert('RGB'))
+    MJ.texto(im, 'RÁFAGAS', '80 KM/H', (255, 196, 40), size=170); MJ.rec(im); _guardar(im, out, 'ua652_C_rafagas-80.jpg')
+
+
+if __name__ == '__main__' and sys.argv[1] == 'ua652':
+    ua652(sys.argv[2], sys.argv[3])

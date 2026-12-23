@@ -1,0 +1,83 @@
+FICHA DE PUBLICACIÓN · YOUTUBE (vídeo largo) · BORRADOR PARA MUSE
+Proyecto: Jager Aviación — United UA652 (Boeing 737-800), Las Vegas, 22/12/2026. Go-around con viento cruzado.
+Preparado por Claude (chat Jager Aviación) el 23/12/2026. Orden: ORDEN_URGENTE_2026-12-23_aviacion-UA652-las-vegas-3D.
+Estado: guion, miniaturas y ficha LISTOS · MP4 PENDIENTE DE VOZ (ElevenLabs sin créditos: hacen falta ~3.600 caracteres).
+
+CANAL
+- Jager Aviación · @jageraviacion
+
+FECHA Y HORA (Europe/Madrid)
+- Sábado 26-12-2026 a las 19:00 (orden de Muse del 23/12). Vertical: 26-12 a las 19:30.
+- Erebus pasa al domingo 27-12 a las 19:00 (sus verticales: 27-12 19:30, 28-12 13:00, 29-12 13:00).
+
+ARCHIVO
+- ua652_final.mp4 · 1920x1080 · ~4:45 previsto (664 palabras). Enlace de vidIQ en ENLACE_MP4.txt cuando exista.
+- Banco de imágenes: 0 % (todo es animación 3D propia, D-ESTUDIO-046). Sin logos de aerolínea, sin caras.
+
+PUERTA VIRAL (D-ESTUDIO-041/045)
+- CTR > 8 %: noticia de hace 4 días con vídeo viral; lo que hay en YouTube son clips de 22-42 s de agencias (Straits Times 13,8 mil vistas, 7NEWS 7,1 mil, FOX5 6,2 mil, El Diario NY 112) y un análisis en inglés de 7 min (Flight Follower, 2,9 mil). En español no hay ninguna explicación larga: el hueco es «por qué se fue al aire y por qué aterrizó en otra pista». La miniatura A es la imagen que todos han visto (ala baja sobre la pista) con una pregunta y un círculo rojo.
+- Retención > 69 %: el gancho paga la promesa en los primeros 10 s («El ala casi toca la pista. Y el avión ya había tocado el suelo. Pero no se quedó.»), con el 3D del ala baja desde el fotograma 1. Bucle abierto a 0:35 («lo de la otra pista es la clave») que se paga al final del bloque 3. Rehooks cada ~60 s: 1:00 «¿por qué no se quedó?», 2:00 «el peligro», 3:00 «el truco».
+- Promesa del clickbait (D-ESTUDIO-045): «CASI TOCA» se ve y se explica antes de 0:30; nunca se dice que el ala tocara.
+
+TÍTULO — 5 candidatos frente al top 5 de la API (búsqueda «United Las Vegas viento aterrizaje», 21-23/12, por vistas)
+Top 5 actual: 1) «Strong winds force United Airlines flight to abort landing at airport in Las Vegas, Nevada» · 2) «Boeing 737-800 pilot aborts landing due to strong winds in Las Vegas, Nevada» · 3) «United flight lands safely after experiencing high winds in Las Vegas» · 4) «BREAKING: United 737 Wing Drops Twice on Landing in Las Vegas, Crew Goes Around [Real ATC]» · 5) «Dramático momento en Las Vegas: avión se balanceó por el viento y tuvo que abortar el aterrizaje».
+Todos cuentan QUÉ pasó. Ninguno promete el POR QUÉ ni la otra pista.
+  1. ★ Este avión ya había aterrizado… y volvió a despegar  (52 caracteres) — RECOMENDADO. Contradicción en una línea; no repite la miniatura (que pregunta por el ala). Verdadero: las ruedas tocaron (7NEWS, El Diario NY).
+  2. Viento de 80 km/h en Las Vegas: por qué este avión NO aterrizó  (61) — más búsqueda («Las Vegas», «viento»), menos curiosidad.
+  3. Tocó la pista y se fue al aire: el truco de los pilotos en Las Vegas  (66) — paga la segunda mitad (la otra pista).
+  4. El ala CASI TOCA la pista: por qué este 737 volvió a despegar  (60) — choca con la miniatura A (repite la promesa); solo si se usa la miniatura C.
+  5. Las Vegas: el aterrizaje que los pilotos decidieron NO hacer  (58) — el ángulo de «decisión correcta».
+TÍTULO (copiar exacto)
+Este avión ya había aterrizado… y volvió a despegar
+
+MINIATURAS — «Probar y comparar» (D-ESTUDIO-044: 3 propias en 3D; dos van al A/B)
+- A · ua652_A_casi-toca.jpg: «¿CASI TOCA?» + círculo rojo en la punta del ala sobre la 26L + flecha. → A/B
+- C · ua652_C_rafagas-80.jpg: «RÁFAGAS 80 KM/H», mismo plano sin círculo. → A/B
+- B · ua652_B_y-remonta.jpg: «¿Y REMONTA?», el 737 con el morro arriba saliendo de la pista. Reserva (su pregunta la responde el título recomendado).
+- Las tres son recreaciones 3D propias (rótulo «RECREACIÓN»); el avión es genérico, sin librea ni logo.
+
+DESCRIPCIÓN
+Las Vegas, 22 de diciembre de 2026. Un Boeing 737-800 toca la pista con rachas de hasta 80 km/h, un ala baja hacia el asfalto… y los pilotos vuelven a despegar. Por qué no se quedaron y por qué 12 minutos después aterrizaron en OTRA pista.
+
+El vuelo UA652, de Denver a Las Vegas, con 75 pasajeros y 6 tripulantes, se aproximaba a la pista 26L del aeropuerto Harry Reid con viento cruzado racheado. Tras tocar la pista, el avión se balanceó y la tripulación hizo un «motor y al aire» (go-around). Aterrizó sin heridos en la pista 01L. United dijo que sus pilotos respondieron «como están entrenados ante condiciones inesperadas». A 23 de diciembre, la FAA no ha comentado el caso.
+
+⏱️ Capítulos
+[PENDIENTE: se ponen con los tiempos reales cuando esté la voz]
+0:00 El ala casi toca la pista
+· ¿Por qué no se quedó?
+· El viento cruzado
+· El peligro: el ala y los motores
+· El truco de la otra pista
+
+Vídeo original del suceso: Las Vegas Airport LIVE (emisión en directo), difundido por FOX5 Las Vegas:
+https://www.fox5vegas.com/2026/12/22/united-flight-lands-safely-after-experiencing-high-winds-las-vegas/
+
+Fuentes:
+- Simple Flying: https://simpleflying.com/united-airlines-boeing-737-pilots-abort-las-vegas-landing-crosswind/
+- New York Post: https://nypost.com/2026/12/22/us-news/united-airlines-jet-aborts-las-vegas-landing-amid-high-winds/
+- Datos de pistas (AirNav KLAS): https://airnav.com/airport/klas
+
+Todas las imágenes son recreaciones 3D propias, no imágenes reales del suceso. La voz está generada con inteligencia artificial.
+
+#aviacion #LasVegas #viento #pilotos #737
+
+ETIQUETAS
+United Las Vegas, avión Las Vegas viento, aterrizaje abortado Las Vegas, motor y al aire, go around, viento cruzado, aterrizaje con viento cruzado, Boeing 737 viento, United 652, aeropuerto Harry Reid, aviación, Jager Aviación
+
+CONTENIDO ALTERADO O SINTÉTICO
+- Sí (recreaciones 3D y voz sintética).
+
+AUDIENCIA
+- No es contenido para niños.
+
+PANTALLA FINAL
+- Qantas 32 (el guion termina con el puente a ese vídeo) + «Suscribirse».
+
+LLAMADA A SUSCRIBIRSE
+- Una sola, al final del bloque 2 (~2:50), justo antes de «lo más interesante viene ahora».
+
+COMENTARIO FIJADO
+¿Tú habrías aterrizado o te habrías ido al aire? 👇
+
+LO QUE NO SE DICE (veracidad)
+- Que el ala tocara la pista; qué ala fue; la matrícula; el METAR; un «límite de viento» del 737; los metros del hueco. Detalle en INVESTIGACION.md.

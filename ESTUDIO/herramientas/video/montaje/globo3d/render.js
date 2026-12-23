@@ -6,7 +6,7 @@ const {chromium} = require('playwright'); const fs = require('fs'); const path =
   const pg = await b.newPage({viewport: {width: 1920, height: 1080}, deviceScaleFactor: 1});
   pg.on('console', m => { if (m.type() === 'error') console.error('PAGE', m.text()); });
   await pg.addInitScript(p => { window.P = p; }, P);
-  await pg.goto('file://' + path.join(__dirname, 'globo.html'));
+  await pg.goto('file://' + path.join(__dirname, P.pagina || 'globo.html'));
   await pg.waitForFunction(() => window.listo && window.listo(), null, {timeout: 60000});
   const n = Math.round(P.dur * P.fps), i0 = P.desde || 0, i1 = Math.min(n, P.hasta || n);
   for (let i = i0; i < i1; i++) {

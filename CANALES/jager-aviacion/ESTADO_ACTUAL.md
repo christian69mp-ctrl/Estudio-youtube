@@ -136,3 +136,8 @@ Actualizado: 2026-10-23
   · Audio: −14,0 LUFS en las cuatro; pico entre −1,7 y −1,9 dBTP.
   · Miniatura B en 3D (three.js) en cada carpeta, para la prueba A/B contra la A.
   · Renovación del 27/12 actualizada con los IDs de las v3.
+
+## 23/12 noche · UA652 Las Vegas (PRIORIDAD 1, largo sáb 26-12 19:00)
+- LISTO: investigación, guion (3 bloques, ~4:45), 3 miniaturas 3D propias (A «¿CASI TOCA?», B «¿Y REMONTA?», C «RÁFAGAS 80 KM/H»), ficha con 5 títulos frente al top 5 (recomendado «Este avión ya había aterrizado… y volvió a despegar»). Drive carpeta 23.
+- BLOQUEADO: voz. El conector de ElevenLabs pide reconectarse con más permisos (error al consultar el saldo) y además faltaban créditos (~3.600 caracteres). En cuanto vuelva: voz Pepe García → Whisper → escenas 3D (aterrizaje.html) → render v3 → LUFS → vidIQ → Drive.
+- Erebus pasa a dom 27-12 19:00 (verticales 27-12 19:30, 28-12 13:00, 29-12 13:00).

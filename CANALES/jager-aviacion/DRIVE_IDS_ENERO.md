@@ -48,3 +48,6 @@
 - Learjet v3: carpeta 17 · ENLACE 1cRqf4bQSSizueif2TozP05HKWccgVmtP · vidIQ 5fe76a07-658c-4f6a-91ef-435e13fa2584 · B3D 1QDQazeuydbzcwyO91mco2IFJ-dfo8hta.
 - Polizones v3: carpeta 18 · ENLACE 1Cw0IWDQkzYyhbjNOBE_TyUVagB5Gknuc · vidIQ 585002da-1c49-463f-93ed-10d236219854 · B3D 1KMe8Dss_9UDv2-GPUDXn8MtjDBtDosM6.
 - Qantas v3: carpeta 19 · ENLACE 1RX4cGqGOnfJUlxDfwi0wV42cVNtB-XgH · vidIQ 850a2b7e-425f-4c0c-bb2a-703e38cd7357 · B3D 1SH4SxPJglh7WupK3wPl_l9rKIaab9sF1.
+
+## UA652 Las Vegas (23/12) · PRIORIDAD 1
+- Carpeta 23 · largo sáb 26-12 19h: 11pFNq6hS_uWsJz66RImhcuTgLy7pjYSa · FICHA_VIGENTE_ua652 1YXyPAXeDgaT_VjijvwRR59HWBoWsJmuY · GUION 1H5YVUuu2YkCGAFtQXNncpk_hl8iFoH8h · miniaturas A 1jw9kBKKIztFUpaUReh6wIKNn846OIRxU, B 1KYD5JYi0q19qAYHjz9f7GoqS3x6_s1Ml, C 17OwueaWXBSJaXTkSRsvOT22xjPDdHf_0. MP4 pendiente de voz.
