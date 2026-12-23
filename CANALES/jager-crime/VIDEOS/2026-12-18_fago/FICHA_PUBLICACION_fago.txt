@@ -71,3 +71,20 @@ PUERTA ANTI-CAÍDA («Máquina de alto rendimiento», Jager 18/12)
 - Dato fuerte de mitad (≈3:20–3:48): la confesión retirada frente a los restos biológicos en el coche del alcalde.
 - Frase final: «¿crees que la confesión de Mainar fue verdad, o solo quería que el pueblo descansara?» → puente al siguiente expediente (48 confesiones, ningún juicio) y pantalla final.
 - Hipótesis medible frente a Puerto Hurraco: con el bucle abierto antes del 1:00 y 5:46 de duración, mayor porcentaje medio visto (no necesariamente más tiempo de visualización). Límite: los dos vídeos se publican con 4 días de diferencia y el canal es pequeño; la comparación será un indicio, no un patrón.
+
+═══ v4 · 23/12/2026 · D-ESTUDIO-043/044/045 (título y miniaturas nuevas; vídeo _v2_MOTOR2) ═══
+TÍTULO · 5 candidatos frente al top 5 de la API («crimen de Fago alcalde»):
+  top: «Historias Innecesarias: 30 habitantes y 1 asesino - El Crimen de Fago» (492 k) · «Víctimas del Misterio: Alcalde de Fago asesinado» (276 k) · «Un ENFRENTAMIENTO VECINAL que ACABÓ en TRAGEDIA: El CRIMEN de FAGO» (87 k) · «El crimen de Fago. ¿Quién mató al alcalde?» (64 k) · «UNA EMBOSCADA EN LA MONTAÑA | El caso real del alcalde de Fago» (42 k).
+  1) Mataron al alcalde de Fago: ¿por qué confesó el vecino?   (vigente v3)
+  2) CRIMEN DE FAGO: confesó, se retractó… y le cayeron 20 años   ← ELEGIDO
+  3) Fago: el vecino que CONFESÓ matar al alcalde… y luego lo negó
+  4) El alcalde que NUNCA LLEGÓ a casa: el crimen de Fago
+  5) CRIMEN DE FAGO: lo que había en el coche del alcalde
+  Por qué gana el 2: el término buscable va delante; trae una cifra de choque (20 años, [HECHO]: 20 años y 9 meses); el giro confesó → se retractó → condena es justo la promesa que el vídeo paga, con la confesión antes de 0:50 y la condena al final; y ningún título del top 5 lo usa. Clickbait permitido (D-045) sin insinuar inocencia: la condena va en el propio título.
+MINIATURAS (MINIATURAS_3/, patrón ESTILO.md «Patrón de miniaturas que convierten»; fotos de Pixabay, no son el lugar real):
+  A/B (Probar y comparar):
+    A: fago_1_nunca_llego.jpg — carretera de montaña de noche, círculo en la curva, «NUNCA LLEGÓ».
+    B: fago_2_en_su_coche.jpg — coche en el bosque de noche, círculo en el coche, «EN SU COCHE…» (se paga a 3:35: restos del acusado en el coche del alcalde).
+  Reserva: fago_3_la_ultima_noche.jpg — interior de coche, «LA ÚLTIMA NOCHE».
+  Ninguna repite el título; cada una lleva otra promesa: el trayecto, la prueba, la noche.
+VÍDEO: SALIDA_V2/fago_v2_MOTOR2.mp4 (mismo guion y voz) cuando esté entregado con «AUDIO OK»; si no llega a tiempo, sale la v1.

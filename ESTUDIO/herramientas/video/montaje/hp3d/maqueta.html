@@ -201,6 +201,11 @@ if (E.archivo) {
     balda.position.set(A.origen[0] + (porFila - 1) * 0.36, 0.06 + f * 3.2, A.origen[1]); balda.receiveShadow = balda.castShadow = true; escena.add(balda);
   }
 }
+// luces puntuales (destellos de patrulla, ventana encendida): {pos:[x,y,z], color, int, dist}
+for (const lu of E.luces || []) {
+  const l = new THREE.PointLight(lu.color ?? 0x3a6cff, lu.int ?? 60, lu.dist ?? 30, 1.6); l.position.set(...lu.pos); escena.add(l);
+  if (lu.bombilla) { const b = new THREE.Mesh(new THREE.SphereGeometry(0.25, 12, 8), new THREE.MeshBasicMaterial({ color: lu.color ?? 0x3a6cff })); b.position.set(...lu.pos); escena.add(b); }
+}
 // letrero fijo de recreación (en pantalla, no en 3D: va en la composición final)
 
 // cámara: spline por puntos clave {t, pos, mira}
