@@ -284,7 +284,7 @@ def diorama_terraza(d, cam=()):
 def diorama_nave(d, cam=()):
     """Nave logística de noche: camión con contenedor, palés de sacos (cebollas), focos cenitales con parpadeo."""
     os.makedirs(d, exist_ok=True); objs = []
-    objs.append(dict(tipo='caja', size=[300, 1, 200], pos=[0, -0.5, 0], col=0x4a4a48, rug=0.95))        # solera
+    objs.append(dict(tipo='caja', size=[300, 1, 200], pos=[0, -0.5, 0], col=0x6a6a66, rug=0.95))        # solera
     objs.append(dict(tipo='caja', size=[300, 70, 3], pos=[0, 35, -90], col=0x5c6066, rug=0.8))           # pared fondo
     objs.append(dict(tipo='caja', size=[3, 70, 200], pos=[-150, 35, 0], col=0x55595e, rug=0.8))
     # camión: cabina + contenedor
@@ -307,10 +307,10 @@ def diorama_nave(d, cam=()):
     objs.append(dict(tipo='caja', size=[1, 10, 22], pos=[-69.2, 18, -10], col=0x1a2530, rug=0.1, met=0.8))   # parabrisas
     objs.append(dict(tipo='caja', size=[300, 2, 4], pos=[0, 66, 10], col=0x2a2c30))                                  # viga
     for k in range(4):                                                                                    # focos
-        objs.append(dict(tipo='luz', pos=[-90 + k * 60, 62, 10], col=0xdfe8ff, i=900, dist=160, bombilla=1.4, parpadeo=(k == 2)))
+        objs.append(dict(tipo='luz', pos=[-90 + k * 60, 62, 10], col=0xdfe8ff, i=2600, dist=220, bombilla=1.4, parpadeo=(k == 2)))
     objs.append(dict(tipo='polvo', caja=[260, 60, 160], n=600, tam=0.45, centro=[0, 25, 0]))
     camk = [dict(t=t, pos=list(p), look=list(l), fov=36) for (t, p, l) in cam]
-    return dict(w=1920, h=1080, fondo='#06070a', niebla=[120, 380], amb=0.16, luz=0.25, luz_col=0x8899cc, luz_pos=[100, 200, 150], cam=camk, objetos=objs)
+    return dict(w=1920, h=1080, fondo='#06070a', niebla=[180, 520], amb=0.42, luz=0.55, luz_col=0x8899cc, luz_pos=[100, 200, 150], cam=camk, objetos=objs)
 
 
 def diorama_servidores(d, cam=()):

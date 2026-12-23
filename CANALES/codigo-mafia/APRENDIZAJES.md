@@ -98,3 +98,7 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Interpretación: los largos de 3-5 min retienen claramente mejor en este canal; el CTR, en cambio, se queda en 3-4,4 % en todos (problema de empaquetado/descubrimiento, no de duración).
 - Limitaciones: muestras de 15-26 vistas; temas distintos; % medio no es comparable entre duraciones tan distintas (las horas totales sí favorecen al largo).
 - Aplicación: mantener piezas nuevas de 3-5 min (Portabales 2:45) y concentrar el esfuerzo en título y miniatura.
+
+### A-PROD-STOCK-01 · 23/12/2026 · Las etiquetas de lugar del stock no son fiables (patrón repetido)
+Evidencia: en Camorra y Lágrima salían Tokio, puertos asiáticos y Barcelona etiquetados como Madrid, Barcelona o Valencia, además de policías de otros cuerpos o países. El porcentaje de stock cumplía D-047 y aun así el contenido era falso.
+Regla de trabajo: antes de entregar, revisar una hoja de contactos de todo el vídeo (1 fotograma cada 2–3 s). Todo stock que represente un lugar concreto se veta salvo que se reconozca el lugar real. Ante la duda, 3D propio.
