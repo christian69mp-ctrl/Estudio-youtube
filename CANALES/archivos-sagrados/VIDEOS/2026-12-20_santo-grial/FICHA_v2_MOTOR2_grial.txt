@@ -1,0 +1,34 @@
+FICHA v2_MOTOR2 · Santo Grial (viernes 08-01-2027, 19:00) · AUDIO OK · USAR ESTE
+Preparada por Claude (chat Archivos Sagrados) el 23/12/2026 (D-ESTUDIO-043). La v1 queda de respaldo. Fecha, descripción, capítulos, etiquetas y comentario fijado: los de la ficha vigente de esta carpeta. Solo cambia lo de abajo.
+
+ARCHIVO
+- grial_v2_MOTOR2_AUDIO-OK.mp4 · 1920x1080 · 5:35 · 132 MB · misma voz (0 créditos).
+- Audio: -14,2 LUFS, pico real -3,4 dBTP.
+- Descarga directa. El enlace CADUCA EL 30/12/2026, antes de la fecha de publicación: hay que bajarlo antes del 30/12 o pedir que se renueve (uploadId b3c89928-b513-4679-bd4c-2b833311fd8e):
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/b3c89928-b513-4679-bd4c-2b833311fd8e.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798657245&Signature=NbtpZD%2BRacBG1CvAYxRh8wltYdw%2Fqe%2BiPYZoBr69CNa31PwQiEbn5RWF3zMp6Ea%2FKaNxgybZR0Sj3%2BASBexxeC6byEOFIQdONJXldR6HC78U70VUqMxNajSK4VyeiNA5%2F4Nhs9roRM4dlcIWYxqESGLkuzf5nVkMaNiyvBnRFfPPOmGdi8%2BzU1%2BMqSDhEgQadZsBgsVaj14MP9Dc9RVkWY6ItCPyEuTtcIVyO00NZwaidEpxX77u4Y22QjHM2bCElOeyZTgLDIrS0JKLsVoNaVM1PQny%2B0Gh7dZTWUuJ307cKVaubMSY85D4qYe9fZUI4%2F%2BV4rMnE7POdpyfLFKCdw%3D%3D
+
+QUÉ CAMBIA FRENTE A LA v1 (MOTOR 2.0)
+- El mismo motor que en los demás largos.
+- REHOOK 3D: un cáliz ilustrativo sobre un altar del templo, con luz volumétrica, en 0:00, 0:27, 0:57, 1:22, 2:33, 3:31, 4:06, 4:47 y 5:16. Va rotulado «RECREACIÓN 3D · cáliz ilustrativo, no la pieza real».
+
+MINIATURAS · «Probar y comparar»
+- A: la de la ficha vigente.
+- B (NUEVA, en 3D): grial_B3D_valencia-o-leon.jpg. El cáliz en el templo con luz dramática y «¿VALENCIA O LEÓN?» (3 palabras). Rotulada «RECREACIÓN 3D».
+
+TÍTULO · 5 candidatos frente al top 5 de la API (23/12, «santo grial valencia» y «santo grial valencia león»)
+Top:
+1. «¿Conoces la historia de la reliquia más buscada? | El Santo…» (945 K)
+2. «El Santo Grial El final de la búsqueda» (583 K)
+3. «¿Y si el Santo Grial siempre estuvo en León?…» (404 K, 2026)
+4. «Vídeo NUNCA visto: P. Jorge Loring: El Santo Grial (Cáliz de Valencia)» (303 K)
+5. «Conferencia "El Santo Grial. Sentido y significado del Cáliz…"» (226 K)
+Candidatos:
+1. SANTO GRIAL: dos ciudades de España dicen tenerlo. ¿Cuál? (el actual)
+2. SANTO GRIAL: Valencia o León, ¿cuál tiene la copa de la Última Cena?
+3. SANTO GRIAL en España: Valencia contra León, lo que dicen las pruebas
+4. SANTO GRIAL: la copa de Valencia, la de León… ¿o ninguna?  ← PROPUESTO
+5. ¿Está el SANTO GRIAL en España? Valencia, León y la muesca
+Por qué gana el 4:
+- Empieza por el término que se busca y nombra las dos ciudades. León tiene un competidor de 404 K en 2026 y Valencia, la mayor parte del top.
+- La pregunta abierta «¿o ninguna?» es justo la respuesta honesta del vídeo: ninguna está probada.
+- No es cebo. Descartado el 2, porque insinúa que una de las dos la tiene.

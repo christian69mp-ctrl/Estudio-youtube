@@ -62,3 +62,4 @@ Actualizado: 2026-12-20
 - 23/12: Sábana _v2_MOTOR2 ENTREGADA (D-ESTUDIO-043): largo entero con el motor 2.0, 9 rehooks 3D, música y sonido generados, -14,2 LUFS. Miniatura B en 3D «¿MEDIEVAL?» y 5 títulos. Drive carpeta 6. Motor del largo en MOTOR2/largo. Siguiente: Judas, antes del 27/12.
 - 23/12: Judas _v2_MOTOR2 ENTREGADO (carpeta 7, -14,3 LUFS, miniatura B en 3D «¿HÉROE O DEMONIO?», 5 títulos). Papa, Arca y Grial en render.
 - 23/12: Papa _v2_MOTOR2 ENTREGADO (carpeta 13, -14,2 LUFS, B en 3D «OJOS DE FUEGO»). El enlace caduca el 30/12, antes de publicar el 02/01: hay que bajarlo antes o renovarlo.
+- 23/12: Arca y Grial _v2_MOTOR2 ENTREGADOS (carpetas 15 y 17, -14,2 LUFS, B en 3D). Los 5 largos programados ya tienen v2_MOTOR2. Todos los enlaces caducan el 30/12: Jager tiene que bajarlos antes o pedir que se renueven.

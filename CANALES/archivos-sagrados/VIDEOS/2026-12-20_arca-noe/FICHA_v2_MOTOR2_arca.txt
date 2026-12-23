@@ -1,0 +1,35 @@
+FICHA v2_MOTOR2 · Arca de Noé (martes 05-01-2027, 19:00) · AUDIO OK · USAR ESTE
+Preparada por Claude (chat Archivos Sagrados) el 23/12/2026 (D-ESTUDIO-043). La v1 queda de respaldo. Fecha, descripción, capítulos, etiquetas y comentario fijado: los de la ficha vigente de esta carpeta. Solo cambia lo de abajo.
+
+ARCHIVO
+- arca_v2_MOTOR2_AUDIO-OK.mp4 · 1920x1080 · 5:49 · 130 MB · misma voz (0 créditos).
+- Audio: -14,2 LUFS, pico real -2,5 dBTP.
+- Descarga directa. El enlace CADUCA EL 30/12/2026, antes de la fecha de publicación: hay que bajarlo antes del 30/12 o pedir que se renueve (uploadId 4efe5416-0a45-4e88-92bc-0dc9a33d0196):
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/4efe5416-0a45-4e88-92bc-0dc9a33d0196.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798656408&Signature=da9LMHMb2gxAEu3iJGqA1msKQ6n9m75iRWB1WpYsaSDB9eHFGpduc%2F9mnVx0hhTBP4gFtNqo4jKh7pK4TJPzD970bQewkVJ9VT3Lb5IoGJcs%2FOE35vhzrY8ivCqSbJTn4Z5AV9xCidaU4M%2F9G%2BQtyBOo%2FZiH6cR7ewRL6t49tkIh%2B23tHmOMaIbt6O6WcwTCz55R1BMDE2oNgpSXWgjUzWg522tGKZR8nHIbWgDffIPE6jhDKifOMVj338q2UFZme49r%2FwldkOboUId1GhvwZohI1BoEiOnMur74obaqIMWHC8j5IYe%2FUN7Y9%2FcQqf9B%2BXOCuJmd1nZHUJbSuKKFfA%3D%3D
+
+QUÉ CAMBIA FRENTE A LA v1 (MOTOR 2.0)
+- El mismo motor que en los demás largos.
+- REHOOK 3D: una pieza de madera ilustrativa en un atril del templo, con luz volumétrica, en 0:00, 0:24, 1:10, 2:12, 2:46, 3:29, 4:13, 4:59 y 5:33. Va rotulada «RECREACIÓN 3D · madera ilustrativa, no la muestra real».
+
+MINIATURAS · «Probar y comparar»
+- A: arca_A_encontrada.jpg (la de la ficha vigente).
+- B (NUEVA, en 3D): arca_B3D_es-el-arca.jpg. La madera en el templo con luz dramática y «¿ES EL ARCA?» (3 palabras). Rotulada «RECREACIÓN 3D».
+
+TÍTULO · 5 candidatos frente al top 5 de la API (23/12, «arca de noé ararat madera»)
+Top 5:
+1. «EL ARCA ya es REAL» (6,4 M, cebo)
+2. «Investigué el Descubrimiento del ARCA de Noé en Turquía» (4,4 M)
+3. «Cómo se construyó el Arca de Noé | Película bíblica» (1,4 M)
+4. «El secreto del ARCA DE NOÉ: Las pruebas que podrían cambiar…» (957 K)
+5. «Confirman edad de la madera del Arca de Noé» (664 K, 2026)
+Candidatos:
+1. ARCA DE NOÉ: la madera de 4.300 años, ¿prueba o error? (el actual)
+2. ARCA DE NOÉ en Turquía: ¿madera del arca o de otra historia?  ← PROPUESTO
+3. ARCA DE NOÉ: lo que dice de verdad la madera de 4.300 años
+4. ¿Encontraron el ARCA DE NOÉ? La madera de 4.300 años, analizada
+5. ARCA DE NOÉ: la madera que «confirmaron»… y lo que no dijeron
+Por qué gana el 2:
+- Empieza por el término que se busca y añade «Turquía», que es lo que da 4,4 M en el top.
+- El conflicto (arca o no) es el mismo que plantea el guion: «¿madera del arca… o de otra historia?».
+- El vídeo responde: «madera antigua: sí; el arca: no». No es cebo, a diferencia del n.º 1 del top.
+- El actual (con la cifra de 4.300 años) también vale. Si se prefiere conservar la cifra, el 4.
