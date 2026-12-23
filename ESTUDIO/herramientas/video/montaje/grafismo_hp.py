@@ -249,7 +249,7 @@ def expediente(img, u, D, p):
     if tn is not None and u >= tn and p.get('nota'):
         txt = p['nota'][:max(1, int((u - tn) * 22))]
         capa_n = Image.new('RGBA', (W, 260), (0, 0, 0, 0)); dn = ImageDraw.Draw(capa_n)
-        dn.text((cx + cw / 2, 130), txt, font=F(GAR, 118), fill=LACRE_V + (245,), anchor='mm')
+        dn.text((cx + cw / 2, 130), txt, font=S.ajustar(p['nota'], GAR, 118, cw - 160), fill=LACRE_V + (245,), anchor='mm')
         capa_n = capa_n.rotate(-4, resample=Image.BICUBIC)
         L.alpha_composite(capa_n, (0, int(cy + ch - 360)))
     # sello de cera

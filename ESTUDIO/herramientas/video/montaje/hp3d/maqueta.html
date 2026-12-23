@@ -30,8 +30,10 @@ escena.fog = new THREE.Fog(0x3a2e24, E.niebla?.[0] ?? 40, E.niebla?.[1] ?? 140);
 const cam = new THREE.PerspectiveCamera(E.fov || 38, W / H, 0.1, 600);
 
 // luz de atardecer baja + cielo cálido
-escena.add(new THREE.HemisphereLight(0xf3dcb4, 0x3b2c20, 0.55));
-const sol = new THREE.DirectionalLight(0xffd29a, 2.1);
+const NOCHE = !!E.noche;
+if (NOCHE) { escena.background = new THREE.Color(0x0e0d10); escena.fog = new THREE.Fog(0x111015, E.niebla?.[0] ?? 30, E.niebla?.[1] ?? 160); }
+escena.add(new THREE.HemisphereLight(NOCHE ? 0x8a90a8 : 0xf3dcb4, NOCHE ? 0x2a2620 : 0x3b2c20, NOCHE ? 0.75 : 0.55));
+const sol = new THREE.DirectionalLight(NOCHE ? 0xb8c4e0 : 0xffd29a, NOCHE ? 1.5 : 2.1);
 sol.position.set(...(E.sol || [-60, 38, 40])); sol.castShadow = true;
 sol.shadow.mapSize.set(2048, 2048);
 const sc = sol.shadow.camera; sc.left = -90; sc.right = 90; sc.top = 90; sc.bottom = -90; sc.far = 300;
@@ -129,10 +131,10 @@ const marcas = (E.marcas || []).map(m => {
   const g = new THREE.Group();
   const pin = new THREE.Mesh(new THREE.SphereGeometry(0.55, 20, 14), new THREE.MeshStandardMaterial({ color: 0x9a1c1c, roughness: 0.35 }));
   const palo = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 2.2, 8), new THREE.MeshStandardMaterial({ color: 0x2a2018 }));
-  palo.position.y = 1.1; pin.position.y = 2.3; pin.castShadow = true; g.add(palo); g.add(pin);
+  palo.position.y = 1.1; pin.position.y = 2.3; pin.castShadow = true; if (!m.sinpin) { g.add(palo); g.add(pin); }
   const onda = new THREE.Mesh(new THREE.RingGeometry(0.8, 1.0, 48), new THREE.MeshBasicMaterial({ color: 0xbe2622, transparent: true, side: THREE.DoubleSide }));
-  onda.rotation.x = -Math.PI / 2; onda.position.y = 0.08; g.add(onda);
-  const r = rotulo(m.texto, m.tam || 1, !!m.lacre); r.position.y = 4.4; g.add(r);
+  onda.rotation.x = -Math.PI / 2; onda.position.y = 0.08; if (!m.sinpin) g.add(onda);
+  const r = rotulo(m.texto, m.tam || 1, !!m.lacre); r.position.y = m.y ?? 4.4; g.add(r);
   g.position.set(m.pos[0], 0, m.pos[1]); escena.add(g);
   return { m, g, pin, onda, r };
 });
@@ -148,6 +150,57 @@ const humos = (E.humo || []).map(h => {
   }
   return { h, ps };
 });
+// montes facetados (Pirineo): conos de papel con nieve en la cumbre
+for (const mo of E.montes || []) {
+  const [x, z, r, h] = mo; const g = new THREE.Group();
+  const cono = new THREE.Mesh(new THREE.ConeGeometry(r, h, 7, 3), new THREE.MeshStandardMaterial({ color: 0x8a7b62, flatShading: true, roughness: 1 }));
+  cono.position.y = h / 2; cono.castShadow = cono.receiveShadow = true; g.add(cono);
+  const nieve = new THREE.Mesh(new THREE.ConeGeometry(r * 0.32, h * 0.32, 7, 1), new THREE.MeshStandardMaterial({ color: 0xe8e2d6, flatShading: true }));
+  nieve.position.y = h * 0.84; g.add(nieve); g.position.set(x, 0, z); g.rotation.y = rnd() * 3; escena.add(g);
+}
+// río (cinta oscura brillante)
+for (const ri of E.rios || []) {
+  const curva = new THREE.CatmullRomCurve3(ri.pts.map(([x, z]) => new THREE.Vector3(x, 0.04, z))); const pts = curva.getPoints(160);
+  for (let i = 0; i < pts.length - 1; i++) {
+    const a = pts[i], b = pts[i + 1], L = a.distanceTo(b);
+    const m = new THREE.Mesh(new THREE.BoxGeometry(ri.ancho || 3, 0.03, L + 0.05), new THREE.MeshStandardMaterial({ color: 0x3a4650, roughness: 0.25, metalness: 0.2 }));
+    m.position.copy(a).lerp(b, 0.5); m.lookAt(b.x, 0.04, b.z); escena.add(m);
+  }
+}
+// coches (bloque de cartón con cabina) y faros encendidos
+for (const co of E.coches || []) {
+  const g = new THREE.Group();
+  const cuerpo = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.7, 4.0), new THREE.MeshStandardMaterial({ color: co.color || 0x6d6a62, roughness: 0.6 }));
+  cuerpo.position.y = 0.55; cuerpo.castShadow = true; g.add(cuerpo);
+  const cab = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.6, 2.0), new THREE.MeshStandardMaterial({ color: 0x2b2a28, roughness: 0.3 }));
+  cab.position.set(0, 1.15, -0.2); cab.castShadow = true; g.add(cab);
+  if (co.faros) { const l = new THREE.SpotLight(0xfff0c8, 40, 40, 0.45, 0.6); l.position.set(0, 0.7, 2.1); l.target.position.set(0, 0, 12); g.add(l); g.add(l.target); }
+  g.position.set(co.pos[0], 0, co.pos[1]); g.rotation.y = (co.rot || 0) * Math.PI / 180; escena.add(g);
+}
+// cristales rotos (esquirlas que brillan)
+for (const cr of E.cristales || []) {
+  for (let i = 0; i < 40; i++) {
+    const m = new THREE.Mesh(new THREE.TetrahedronGeometry(0.06 + rnd() * 0.08), new THREE.MeshStandardMaterial({ color: 0xdfe8ee, roughness: 0.05, metalness: 0.6 }));
+    m.position.set(cr[0] + (rnd() - 0.5) * 2.5, 0.06, cr[1] + (rnd() - 0.5) * 2.5); m.rotation.set(rnd() * 3, rnd() * 3, rnd() * 3); escena.add(m);
+  }
+}
+// archivo: estantería con N carpetas; grupos que se encienden en lacre a su hora
+const carpetas = [];
+if (E.archivo) {
+  const A = E.archivo, n = A.n, porFila = A.porFila || 12;
+  for (let i = 0; i < n; i++) {
+    const fila = Math.floor(i / porFila), col = i % porFila;
+    const m = new THREE.Mesh(new THREE.BoxGeometry(0.55, 2.6, 2.0), new THREE.MeshStandardMaterial({ map: texPapel('#c7a876', 1), roughness: 0.9 }));
+    m.position.set(A.origen[0] + col * 0.72, 1.4 + fila * 3.2, A.origen[1]); m.castShadow = m.receiveShadow = true; escena.add(m);
+    const et = new THREE.Mesh(new THREE.PlaneGeometry(0.4, 0.5), new THREE.MeshBasicMaterial({ color: 0xece2cc }));
+    et.position.set(m.position.x, m.position.y + 0.5, A.origen[1] + 1.01); escena.add(et);
+    carpetas.push({ m, et, i });
+  }
+  for (let f = 0; f <= Math.floor((n - 1) / porFila); f++) {
+    const balda = new THREE.Mesh(new THREE.BoxGeometry(porFila * 0.72 + 0.6, 0.12, 2.4), mat('#8a6a48', 2));
+    balda.position.set(A.origen[0] + (porFila - 1) * 0.36, 0.06 + f * 3.2, A.origen[1]); balda.receiveShadow = balda.castShadow = true; escena.add(balda);
+  }
+}
 // letrero fijo de recreación (en pantalla, no en 3D: va en la composición final)
 
 // cámara: spline por puntos clave {t, pos, mira}
@@ -175,6 +228,14 @@ window.frameEn = (t) => {
       const f = ((t * 0.12 + sp.userData.fase) % 1); const on = t > (h.t || 0) ? 1 : 0;
       sp.position.set(h.pos[0] + sp.userData.dx * (0.5 + f * 3), 1 + f * 14, h.pos[1] + sp.userData.dz * (0.5 + f * 3));
       sp.scale.setScalar(1.5 + f * 6); sp.material.opacity = on * 0.45 * Math.sin(Math.PI * f);
+    }
+  }
+  if (E.archivo) {                                          // grupos: {t, hasta (índice), color}
+    for (const c of carpetas) {
+      let col = null, apaga = false;
+      for (const gr of E.archivo.grupos || []) { if (t >= gr.t && c.i < gr.hasta) col = gr.color; if (gr.apaga && t >= gr.t && c.i >= gr.hasta) apaga = true; }
+      c.et.material.color.set(col || 0xece2cc);
+      c.m.material.color.set(apaga ? 0x6a5a48 : 0xffffff);
     }
   }
   renderer.render(escena, cam);
