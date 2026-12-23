@@ -550,3 +550,10 @@ Reparto asignado:
 - 23/12 ~08:10: Christian: «ahora puedes montar con código cosas mejores». Encargo a Aviación, CM, Explica, Archivos, HP y Stickman: mejorar su motor de montaje por código (0 créditos) con mapas y esquemas animados, tableros, parallax 2.5D, cifras contadas y diagramas que se dibujan solos, más un antes/después del gancho (0-15 s) en Drive para que Christian lo compare. Nada entregado se toca. Clips realistas con IA (ElevenLabs/vidIQ): propuestos solo para ganchos y con la etiqueta «Recreación»; Christian denegó el cálculo de coste; pendiente.
 - 23/12 ~08:30: D-ESTUDIO-042, motor de montaje 2.0 (ESTUDIO/MOTOR_MONTAJE_2.md), enviado a los 7 chats de producción. WebGL 2.0 headless comprobado.
 - 23/12 09:05: Stickman L1 LISTO (archivos FINAL_, música al 18 %). PLAN_DIA_2026-12-23 versión de las 09:05 (la de las 06:20, renombrada OBSOLETO). El MP4 del largo (85 MB) aún no está en Drive: Stickman lo intenta por vidIQ; si no, lo sube Christian antes de las 17:00.
+
+### 23/12/2026 09:20 — Revisión automática del buzón
+- AUDIO: Explica detectó la voz de ElevenLabs a −32 LUFS (17 dB por debajo de lo normal); lo suyo corregido a −14,6/−15,3 («AUDIO OK»). Pedido a todos medir con ebur128. Stickman (−14,6 a −15,1) y La Ruleta (−14,3 a −14,8) bien; limitador en Stickman c2/c5. Faltan CM, Aviación, HP, Archivos y Oficina.
+- PLAN_DIA_2026-12-23, versión de las 09:25 (id 1mP4k-5jUw_CRnJ38krcX-s8VwcDUJby0): regla «AUDIO OK» > FINAL_ > _v3 > _v2; L1 de Stickman LISTO (el MP4 lo sube Christian antes de las 17:00).
+- ElevenLabs: SIN CRÉDITOS (77). Portabales, parado a mitad de la voz. Avisar a Christian.
+- Métricas de Jager: Oficina, TikTok 234-260 vistas, la gente se va en 0:01-0:02, 0 seguidores; Stickman Uranio 1.291 vistas, se quedaron el 67,7 %, +3 subs. Narcopuertos: Studio muestra la variante de título «…facturas falsas» (es de Vulchan) → URGENTE_2026-12-23 a Jager para quitarla.
+- Motor 2: antes/después en Drive de Stickman, Archivos, CM y Explica. Aviación está renderizando.
