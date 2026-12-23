@@ -77,7 +77,7 @@ def _ancla(d, x, y, s, col):
 
 def mapa_es(img, u, D, p):
     """mapa3 de base (costa real, cámara suave) + estela luminosa en rutas, flujo de puntos y puertos con ancla."""
-    base = dict(p); base['rutas'] = []; base['puntos'] = []
+    base = dict(p); base['rutas'] = []; base['puntos'] = p.get('puntos', [])
     img = M.mapa3(img, u, D, base)
     G = M._geo(); al = fade(u, D, 0.35, 0.35)
     lonc, latc, ancho = M._cam(u, p['cam'])
