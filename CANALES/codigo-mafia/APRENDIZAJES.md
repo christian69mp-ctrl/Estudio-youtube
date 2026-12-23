@@ -92,3 +92,9 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Limitaciones: solo 2 h y un único par de Shorts. Nivel: indicio.
 - Acción: aplicarlo a Maestro, Lágrima, Redsys y Kinahan (títulos y primeras frases de los Shorts).
 - Matiz a A-SHORT-02 (22/12, METRICAS-24h de Narcopuertos): el Short de Narcopuertos, que es el mejor del canal (1.219 visualizaciones a las 24 h y 64,3 % de «se quedaron»), también abre con una negación: «NO era un NARCO: era el GANCHO CIEGO». Lo que funciona es una negación concreta seguida al instante del truco con nombre propio. Lo que falla es la negación abstracta sin nada detrás («sin pistolas ni droga»). Regla: si se niega algo, el payoff tiene que llegar en menos de 5 s y con un nombre.
+
+## A-LARGO-03 — Duración y retención en largos (23/12/2026) · nivel: indicio
+- Evidencia: Narcopuertos (3:56) 63 % medio visto a 48 h; Vulchan (13:39) 45 % a 24 h; AK-47 (10:50) 46 % a 48 h [DATO JAGER].
+- Interpretación: los largos de 3-5 min retienen claramente mejor en este canal; el CTR, en cambio, se queda en 3-4,4 % en todos (problema de empaquetado/descubrimiento, no de duración).
+- Limitaciones: muestras de 15-26 vistas; temas distintos; % medio no es comparable entre duraciones tan distintas (las horas totales sí favorecen al largo).
+- Aplicación: mantener piezas nuevas de 3-5 min (Portabales 2:45) y concentrar el esfuerzo en título y miniatura.

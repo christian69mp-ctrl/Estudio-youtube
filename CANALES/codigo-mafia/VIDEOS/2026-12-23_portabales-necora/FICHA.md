@@ -22,7 +22,8 @@
 
 ## Títulos (5 candidatos) vs top del tema (API, 23/12)
 Top: «¿Fue la Operación Nécora un montaje? | Yo fui un narco» (DMAX, 232.163) · «Laureano Oubiña, Esther Lago y Manuel Charlín se enfrentan al juicio de la Operación Nécora - Fariña» (Antena 3, 303.383) · «Operación Nécora, 20 años después» (SVA, 161.239) · «El Testigo que Tumbó a la Mafia Gallega…» (20/12/2026, 121.208 en 3 días). Ojo: «Portabales» a secas devuelve al músico cubano Guillermo Portabales → el nombre NO puede abrir el título.
-1. **OPERACIÓN NÉCORA: el TESTIGO que la EMPEZÓ acabó DENUNCIANDO al JUEZ ⚖️** ← elegido
+1. OPERACIÓN NÉCORA: el TESTIGO que la EMPEZÓ acabó DENUNCIANDO al JUEZ ⚖️ — descartado 23/12 por Operaciones: «denunciando» y «empezó» sin fuente primaria suficiente
+0. **OPERACIÓN NÉCORA: el TESTIGO ESTRELLA acabó ACUSANDO al JUEZ ⚖️** ← elegido (v2, 23/12): acusación en TV con fuente primaria (Telecinco 2017); «testigo estrella» bien documentado
 2. ¿Fue la OPERACIÓN NÉCORA un MONTAJE? Lo que dijo su TESTIGO ESTRELLA
 3. El DELATOR de FARIÑA: de llevar a los NARCOS a juicio a acusar a GARZÓN
 4. Una CARTA desde la CÁRCEL empezó la NÉCORA: la historia del DELATOR
