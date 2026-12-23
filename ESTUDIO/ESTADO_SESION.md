@@ -557,3 +557,5 @@ Reparto asignado:
 - ElevenLabs: SIN CRÉDITOS (77). Portabales, parado a mitad de la voz. Avisar a Christian.
 - Métricas de Jager: Oficina, TikTok 234-260 vistas, la gente se va en 0:01-0:02, 0 seguidores; Stickman Uranio 1.291 vistas, se quedaron el 67,7 %, +3 subs. Narcopuertos: Studio muestra la variante de título «…facturas falsas» (es de Vulchan) → URGENTE_2026-12-23 a Jager para quitarla.
 - Motor 2: antes/después en Drive de Stickman, Archivos, CM y Explica. Aviación está renderizando.
+- 23/12 11:00: AUDIO revisado en todos los canales. CM, Aviación, HP, Stickman y Ruleta bien (salvo correcciones puntuales con «AUDIO OK»). Explica corregido (−32 → −14,6). Archivos: largos a ~−16 → −14,5 (todo «AUDIO OK»). Oficina: formato C demasiado alto (−12,4) → −14,6. **acercate_A/B/C estaban en Drive SIN AUDIO (mudos)**: acercate_A se publicó el 22/12 a las 21:00 en IG para promocionar → Christian tiene que comprobar si el reel publicado tiene sonido.
+- Aviación: Learjet v2 con motor 2.0 (globo 3D) listo para el 05/01. Explica: escenas 3D del largo de Starship sin voz. ElevenLabs sigue sin créditos.
