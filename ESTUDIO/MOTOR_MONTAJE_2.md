@@ -32,3 +32,26 @@ Christian (23/12): «Debes añadir cosas que antes no podías hacer con código.
 - El antes/después del gancho (0-15 s) en Drive para que Christian compare.
 - La primera pieza completa con el motor 2.0, en la fecha ya prevista de cada canal.
 - El motor se guarda como herramienta reutilizable en el repositorio de cada canal.
+
+## Ampliación D-ESTUDIO-043 (23/12/2026): el largo ENTERO y prueba de miniaturas 3D
+Christian (23/12): «Ahora los vídeos largos de todos los canales también deben utilizar el motor 3D dinámico profesional, con zooms, cambios de escena, transiciones, música, sonidos y textos, para que quede más entretenido; y probaremos algún formato de miniatura así también, y título impactante para crear clics y antiscroll».
+
+### Largo completo (no solo el gancho y la revelación)
+- **Todo bloque** del largo lleva movimiento: escena 3D/2.5D, mapa, esquema, tablero o documento animado. Ningún plano quieto de más de 4 s.
+- **Cambio de escena o de encuadre cada 4-8 s** (zoom, travelling, cambio de escena), y **transición motivada** entre bloques (barrido, zoom a través, raccord de forma). Nada de fundidos genéricos repetidos.
+- **Música** de fondo con licencia libre, con cambio de tema en cada bloque y subida en las revelaciones, siempre por debajo de la voz (−18 a −22 dB respecto a la voz).
+- **Sonido**: whoosh en las transiciones, golpes en las cifras y revelaciones, ambiente por escena.
+- **Textos**: titular de bloque, cifras contadas, palabra clave en pantalla y subtítulo cinético en los momentos clave.
+- **Rehook visual** cada 60-90 s: un cambio de mundo o un golpe gráfico.
+- Audio final: −14 LUFS y pico ≤ −1,5 dBTP, medido antes de entregar.
+
+### Largos ya producidos y sin publicar
+Se pueden rehacer con el motor 2.0 **sin voz nueva (0 créditos)**, como hizo Aviación. Se entregan como `_v2_MOTOR2` con «AUDIO OK», al menos 48 h antes de su fecha. La v1 se queda como respaldo. El calendario no cambia.
+
+### Prueba de miniaturas 3D (A/B)
+- En cada largo nuevo, la **miniatura B se renderiza con el motor 3D**: el objeto o la escena clave en 3D, con iluminación dramática, como mucho 3 palabras y legible en el móvil. La A se queda en el estilo actual.
+- Se sube como «Probar y comparar» y se anota el resultado a 7 días en `APRENDIZAJES.md` del canal.
+
+### Título impactante (antiscroll)
+- 5 candidatos comparados con el top 5 de la API (D-ESTUDIO-041). El elegido tiene que llevar el término buscable delante, un conflicto o una cifra concreta y una pregunta abierta que el vídeo responde.
+- Prohibido el clickbait falso: el vídeo cumple lo que promete el título.

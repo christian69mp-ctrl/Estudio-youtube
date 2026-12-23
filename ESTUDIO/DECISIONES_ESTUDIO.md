@@ -290,3 +290,12 @@
 - Decisión: la norma ESTUDIO/MOTOR_MONTAJE_2.md es obligatoria en toda pieza nueva de todos los canales: mundo 3D/2.5D en el gancho y la revelación, tipografía cinética, diseño de sonido sincronizado, acabado (desenfoque de movimiento, LUT, grano), 3 versiones del gancho y reencuadre inteligente a vertical. Coste: 0 créditos.
 - Límites: veracidad («Recreación» rotulada), sin caras reales, separación de canales, y lo ya programado no se rehace.
 - Amplía: D-ESTUDIO-041.
+
+## D-ESTUDIO-043 · 23/12/2026 · Motor 3D en el largo entero, miniatura B en 3D y título antiscroll
+- Qué: Christian (23/12): «Los vídeos largos de todos los canales también deben utilizar el motor 3D dinámico profesional con zooms, cambios de escena, transiciones, música, sonidos y textos… y probaremos algún formato de miniatura así también y título impactante para crear clics y antiscroll».
+- Decisión: ampliación de MOTOR_MONTAJE_2.md:
+  - el motor se aplica a TODO el largo (movimiento constante, cambio cada 4-8 s, transiciones motivadas, música por debajo de la voz, sonido y textos);
+  - los largos producidos y sin publicar se pueden rehacer como v2 a 0 créditos;
+  - la miniatura B de cada largo nuevo se renderiza en 3D y se prueba en A/B;
+  - el título se elige entre 5 frente al top 5, sin clickbait falso.
+- Amplía: D-ESTUDIO-041 y 042.
