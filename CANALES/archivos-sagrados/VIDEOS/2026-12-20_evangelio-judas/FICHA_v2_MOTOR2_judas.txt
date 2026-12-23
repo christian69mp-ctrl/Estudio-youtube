@@ -1,0 +1,37 @@
+FICHA v2_MOTOR2 · Evangelio de Judas (martes 29-12-2026, 19:00) · AUDIO OK · USAR ESTE
+Preparada por Claude (chat Archivos Sagrados) el 23/12/2026 (D-ESTUDIO-043). La v1 queda de respaldo. Fecha, descripción, capítulos, etiquetas y comentario fijado: los de la ficha vigente de esta carpeta. Solo cambia lo de abajo.
+
+ARCHIVO
+- judas_v2_MOTOR2_AUDIO-OK.mp4 · 1920x1080 · 5:14 · 127 MB · misma voz (0 créditos).
+- Audio: -14,3 LUFS, pico real -2,4 dBTP.
+- Descarga directa, válida hasta el 30/12/2026 (uploadId ba83bb59-d3cc-4a56-944f-dec2b055a05c). Hay que bajarlo ANTES del 29/12:
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/ba83bb59-d3cc-4a56-944f-dec2b055a05c.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798653127&Signature=vBxk%2FDQHuVmnkGE9vIl5BvRAxGyobdQ5iK%2FZ6IWynEaxlANGvAbR%2FWWw7CAyW9usdBq4pj4WucDX8l5aer1gXvFoLzLlagueurSr3YLOEL4ljgJpnESa3Rkfoc%2FHnYqS9ElZPJeXcKvPzG25uuxlPYhz2wLRCGu1%2FmxnC1FEmMdEsJWyx69N8LnsIs7N2BUhg1pVQ%2BkO3nkJdDmFKHHiUGWDUZ%2BMWxbPgPDghWIjWiLGp9ziMjNjTnM9BKwQGxqVFjkXhUwTrpgoXpByTo7biEPyAMrkPjoLf24Rla7XSoTBN6JKhjBDYofre9bUTHfDpLQv6koWouOC1yLZt4m9BA%3D%3D
+
+QUÉ CAMBIA FRENTE A LA v1 (MOTOR 2.0)
+- Lo mismo que en la Sábana: todo el largo en movimiento, en subplanos de 4-6 s; tipografía cinética con cifras que cuentan y columnas que entran; zoom a través o barrido con whoosh; música generada por código, unos 20 dB bajo la voz; golpes y ambiente; subtítulo palabra a palabra; LUT del canal.
+- REHOOK 3D: un papiro ilustrativo en un atril del templo, con luz volumétrica, en 0:00, 0:29, 0:48, 1:20, 2:13, 2:55, 3:24, 3:58 y 4:41. Va rotulado «RECREACIÓN 3D · papiro ilustrativo, no el códice real».
+
+MINIATURAS · «Probar y comparar»
+- A: judas_A_no-fue-traidor.jpg (la de la ficha vigente).
+- B (NUEVA, en 3D): judas_B3D_heroe-o-demonio.jpg. El papiro en el templo con luz dramática y «¿HÉROE O DEMONIO?» (3 palabras). Rotulada «RECREACIÓN 3D».
+
+TÍTULO · 5 candidatos frente al top 5 de la API (23/12, «evangelio de judas»)
+Top 5:
+1. «Top 7: Los Evangelios Apócrifos Más Perturbadores» (3,4 M)
+2. «El Evangelio de Judas: el manuscrito prohibido hallado en Egipto» (2,4 M)
+3. «The Gnostic Gospels…» (2,0 M)
+4. «Revelado: Catacumbas del Vaticano…» (1,8 M)
+5. «JUDAS traicionó a un HECHICERO» (1,6 M)
+Candidatos:
+1. El EVANGELIO DE JUDAS: el papiro que dividió a los expertos (el actual)
+2. EVANGELIO DE JUDAS: el papiro de 1.700 años que lo hace héroe… ¿o demonio?  ← PROPUESTO
+3. ¿Judas fue un héroe? Lo que dice de verdad el EVANGELIO DE JUDAS
+4. EVANGELIO DE JUDAS: hallado en Egipto, traducido en 2006… y leído al revés
+5. EVANGELIO DE JUDAS: una sola palabra separa al héroe del demonio
+Por qué gana el 2:
+- Empieza por el término que se busca, como el n.º 2 del top (2,4 M).
+- Lleva una cifra verificada: papiro de 220-340 d. C., unos 1.700 años.
+- El conflicto héroe/demonio es exactamente el debate de 2006 contra 2007 que el vídeo explica, y la pregunta queda abierta como en el vídeo.
+- No es cebo.
+- Descartados: el 4 afirma «al revés», más de lo que el vídeo concluye; el 3 entierra el término buscado.
+- Si Christian prefiere no cambiarlo, el actual es correcto.
