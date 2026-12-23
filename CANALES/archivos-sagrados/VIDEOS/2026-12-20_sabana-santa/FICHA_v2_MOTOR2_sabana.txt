@@ -1,0 +1,44 @@
+FICHA v2_MOTOR2 · Sábana Santa (sábado 26-12-2026, 19:00) · AUDIO OK · USAR ESTE
+Preparada por Claude (chat Archivos Sagrados) el 23/12/2026 (D-ESTUDIO-043). La v1 queda de respaldo. Fecha, descripción, capítulos, etiquetas y comentario fijado: los de la ficha vigente de esta carpeta. Solo cambia lo de abajo.
+
+ARCHIVO
+- sabana_v2_MOTOR2_AUDIO-OK.mp4 · 1920x1080 · 6:08 · 141 MB · misma voz (0 créditos).
+- Audio: -14,2 LUFS, pico real -1,9 dBTP.
+- Descarga directa, válida hasta el 30/12/2026 (uploadId 20373210-5764-475b-b19a-668bb7d4c548):
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/20373210-5764-475b-b19a-668bb7d4c548.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798649606&Signature=dWaxH8kWRcxckG1iACbtVHf%2FoxDqEL%2FBuugOyWnhTDfOKs%2FxffVXExPFq5hw%2F7kvi%2BCNUlDxsmKgKdm90Sw37CHDY7apOXX%2BRxHZAS7VU7GpXf6G6p0pSC7QWQkKyIhhRcLScaR3%2FCCtbsMUW5C%2Bqh9yg5Lg1sYl3KK3R96V2yG586XwYmoF1QWC8QnGW%2BozDjXLCt9keO9ltJVwHUeCBRIzB8U%2FEEWJ1jyAlLTui3EpT0OizNi%2BnAq9hS8A0H1HsvcYcL4KeCxIi9z8DqzLT6%2FEwwQoi1vAbS%2B47EafM6bo7STud38xEwFsLg564xqGrQXJyO9G%2FeFzBc1AqYVU0A%3D%3D
+
+QUÉ CAMBIA FRENTE A LA v1 (MOTOR 2.0, D-ESTUDIO-043)
+- Todo el largo en movimiento, en subplanos de 4-6 s con encuadres distintos (zoom y travelling) sobre el b-roll; parallax en el esquema.
+- Las tarjetas pasan a ser tipografía cinética sobre un fondo que se mueve: cifras que cuentan, líneas de tiempo que se dibujan y columnas que entran.
+- Cada bloque entra con zoom a través o con barrido (alternos), acompañado de whoosh.
+- REHOOK VISUAL en el templo 3D: el lienzo, en ESQUEMA, sobre un altar con luz volumétrica, en 0:00, 0:30, 1:02, 1:49, 2:40, 3:31, 4:11, 5:11 y 5:51. Va rotulado «RECREACIÓN 3D · el lienzo es un ESQUEMA, no la imagen real».
+- Música ambiental generada por código, sin derechos: cambia de tema en cada rehook, va unos 20 dB por debajo de la voz y sube en las cifras HECHO.
+- Sonido: golpe en cada rehook y en cada cifra, whoosh en cada corte y ambiente continuo.
+- Subtítulo cinético palabra a palabra, con las palabras clave en ámbar.
+- LUT «archivos_dorado» y grano suave.
+
+MINIATURAS · «Probar y comparar»
+- A: sabana_A_caso-cerrado.jpg (la de la ficha vigente).
+- B (NUEVA, en 3D): sabana_B3D_medieval.jpg. El lienzo sobre el altar con luz dramática y «¿MEDIEVAL?» (1 palabra). Rotulada «RECREACIÓN 3D».
+- Anotar el resultado a 7 días en APRENDIZAJES.md.
+
+TÍTULO · 5 candidatos frente al top 5 de la API (23/12)
+Top 5 «sábana santa carbono 14»:
+1. «Descifrando la Sábana Santa: Resultados del Carbono 14» (2,5 M)
+2. «¿Jesús Realmente Resucitó? La Sábana Santa y las Pruebas…» (883 K)
+3. «Un judío estudió la Sábana Santa de Jesús durante 46 años…» (741 K)
+4. «EL SUDARIO DE TURÍN | El Misterio de la Sábana Santa…» (640 K)
+5. «LO QUE SE HA DESCUBIERTO EN LA SÁBANA SANTA LO CAMBIA TODO» (342 K, cebo)
+Candidatos:
+1. Lo que el ADN de 2026 reveló sobre la SÁBANA SANTA (el actual)
+2. SÁBANA SANTA: el carbono 14 dijo Edad Media. ¿Qué cambia el ADN de 2026?  ← PROPUESTO
+3. ¿Es medieval la SÁBANA SANTA? Carbono 14 contra ADN
+4. SÁBANA SANTA: 1988 dijo «falsa»… y el ADN de 2026 reabrió el caso
+5. La SÁBANA SANTA y el ADN de medio mundo: ¿qué es este lienzo?
+Por qué gana el 2:
+- Empieza por el término que se busca, como el n.º 1 del top.
+- Usa «carbono 14», que es lo que da 2,5 M en el top.
+- Plantea un conflicto concreto (Edad Media contra ADN de 2026) y una pregunta que el vídeo responde: el ADN no data el origen, cuenta su viaje.
+- No es cebo: no promete «lo cambia todo».
+- Descartados: el 4 dice «falsa», que es más de lo que dijo 1988; el 5 es vago.
+- Si Christian prefiere no cambiar el título a 3 días de publicar, se queda el 1: es correcto.
