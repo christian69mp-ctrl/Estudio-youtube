@@ -52,7 +52,9 @@
    "restaurante": "terraza",
    "marbella": "puerto",
    "costa": "puerto",
-   "puerto": "puerto"
+   "puerto": "puerto",
+   "policia": "puerto",
+   "carcel": "nave"
   }
  }
 }

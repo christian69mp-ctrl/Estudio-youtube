@@ -266,3 +266,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Nueva miniatura 3D: redsys_C3D_y_tu_banco («¿Y TU BANCO?»). Se descartó «14 DÍAS SIN SABERLO» porque repetía «14 días» del título (D-044).
 - Motor: nuevos dioramas `nave` (camión, contenedor y sacos; para Lágrima) y `servidores` (para Redsys y WAYRA). Cada diorama tiene 4 cámaras y se elige siempre la toma menos usada; la primera prueba de Camorra v4 repetía la misma toma 42 veces.
 - Camorra v4: dioramas terraza y puerto, banco_max 0,12 (stock ≈ 11 %).
+
+### 23/12/2026 · Veto de todo el stock genérico de policía (D-046)
+- Al revisar Camorra v4 vi que el gancho (0:00–0:03) usaba un coche patrulla con sirenas en una ciudad de rascacielos que no es España. Ese clip también está en la v3 entregada.
+- Se vetan todos los clips con tema `policia` en los proyectos pendientes: Camorra (7), Lágrima (10), WAYRA (10) y Narcolanchas (8). En Camorra, las escenas de policía pasan a diorama (`policia` → puerto, `carcel` → nave).
+- Camorra v4 se vuelve a renderizar y Lágrima v4 se reinicia sin esos clips.

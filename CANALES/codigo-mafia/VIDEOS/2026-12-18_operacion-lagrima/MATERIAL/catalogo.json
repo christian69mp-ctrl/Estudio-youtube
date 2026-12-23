@@ -741,7 +741,8 @@
   "fuente": "Pixabay",
   "dur": 10,
   "tags": "police car, emergency light, light bar, flashing light, night, cityscape, street, traffic, driving, dashboard view, New York City, Manhattan, urban, police patrol, law enforcement, motion blur, neon sign, skyscraper, roadway, car",
-  "reutilizado_de": "2026-12-13_operacion-spider-estibadores"
+  "reutilizado_de": "2026-12-13_operacion-spider-estibadores",
+  "vetado": true
  },
  {
   "id": "px7315",
@@ -755,7 +756,8 @@
   "fuente": "Pixabay",
   "dur": 6,
   "tags": "night, darkness, blue light, emergency light, emergency vehicle, police, street, city, traffic, car, siren, flashing light, emergency response, patrol, silhouette, storefront, window, urban, public safety, night scene",
-  "reutilizado_de": "2026-12-13_operacion-spider-estibadores"
+  "reutilizado_de": "2026-12-13_operacion-spider-estibadores",
+  "vetado": true
  },
  {
   "id": "px342152",
@@ -769,7 +771,8 @@
   "fuente": "Pixabay",
   "dur": 7,
   "tags": "police, police-car, patrol, emergency-light, siren, night, city, urban, street, traffic, driving, law-enforcement, skyscraper, downtown, motion-blur, moving-vehicle, red-light, blue-light, reflection, emergency-response, roadway, cinematic",
-  "reutilizado_de": "2026-12-13_operacion-spider-estibadores"
+  "reutilizado_de": "2026-12-13_operacion-spider-estibadores",
+  "vetado": true
  },
  {
   "id": "px7012",
@@ -783,7 +786,8 @@
   "fuente": "Pixabay",
   "dur": 6,
   "tags": "blue light, fire fighters, mission, rescue operation, accident, rescue, ambulance, fire truck",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "pf4694846",
@@ -796,7 +800,8 @@
   "autor": "GlauchauCity",
   "fuente": "Pixabay",
   "tags": "blue light, police, police car, crime, automobile, detection, criminal case, patrol car, police, police, police, police, police, police car, police car, police car, police car",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px11018",
@@ -812,7 +817,8 @@
   "dur": 14,
   "tags": "road, autobahn, motorway, highway, transportation, car, traffic, travel, asphalt, speed, motion, transport, line, drive, direction, vehicle, light, police car",
   "sintetico": false,
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px6095",
@@ -841,7 +847,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "traffic, intersection, night, city, bus, public transport, pedestrian, crosswalk, traffic-police, directing, car, motorcycle, traffic-light, time-lapse, motion-blur, urban, crowd, street, neon, illuminated-sign, vehicle",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px31961",
@@ -855,7 +862,8 @@
   "fuente": "Pixabay",
   "dur": 13,
   "tags": "taxi, Bangkok, Thailand, traffic, car, road, night, traffic-police, traffic-cone, pedestrian, crosswalk, wet-road, tuk-tuk, urban, commute, headlight, sidewalk, streetlight, traffic-jam, travel",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px114432",
@@ -869,7 +877,8 @@
   "fuente": "Pixabay",
   "dur": 7,
   "tags": "police car, interior, dashboard, steering wheel, computer, monitor, keyboard, radio, patrol, surveillance, night, city, skyscraper, law enforcement, security, technology, windshield, control panel, camera, urban setting, blue light, communication, screen, seat",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px189941",
@@ -883,7 +892,8 @@
   "fuente": "Pixabay",
   "dur": 10,
   "tags": "boat, sea, ocean, police, sunset, twilight, sky, nature",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px6782",

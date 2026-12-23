@@ -1049,7 +1049,8 @@
   "dur": 8,
   "tags": "car, wreck, accident, night, highway, police, lights, road, emergency, vehicle, transportation, safety, broken, wet, scene, ai generated",
   "sintetico": true,
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "px338612",
@@ -1064,7 +1065,8 @@
   "dur": 10,
   "tags": "police, car, chase, crime, emergency, patrol, siren, lights, urban, night, america, pursuit, action, loop, seamless loop, animated wallpaper, ai generated",
   "sintetico": true,
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "px360387",
@@ -1079,7 +1081,8 @@
   "dur": 14,
   "tags": "ai generated, police, officer, security, patrol, rain, night, street, emergency, urban, crime, investigation, response, lights, wet, city, safety, authority, protection, noir, law, enforcement, policeman",
   "sintetico": true,
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "px340967",
@@ -1094,7 +1097,8 @@
   "dur": 10,
   "tags": "police, emergency, city, night, urban, loop, wallpaper, queens, brooklyn, nyc, lights, siren, chase, patrol, response, crime, street, traffic, speed, motion, cinematic, road, vehicle, law, security, ai generated",
   "sintetico": true,
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "px7012",
@@ -1109,7 +1113,8 @@
   "fuente": "Pixabay",
   "dur": 6,
   "tags": "blue light, fire fighters, mission, rescue operation, accident, rescue, ambulance, fire truck",
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "pf4694846",
@@ -1122,7 +1127,8 @@
   "autor": "GlauchauCity",
   "fuente": "Pixabay",
   "tags": "blue light, police, police car, crime, automobile, detection, criminal case, patrol car, police, police, police, police, police, police car, police car, police car, police car",
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "px224155",
@@ -1136,7 +1142,8 @@
   "fuente": "Pixabay",
   "dur": 10,
   "tags": "police car, emergency light, light bar, flashing light, night, cityscape, street, traffic, driving, dashboard view, New York City, Manhattan, urban, police patrol, law enforcement, motion blur, neon sign, skyscraper, roadway, car",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px7315",
@@ -1150,7 +1157,8 @@
   "fuente": "Pixabay",
   "dur": 6,
   "tags": "night, darkness, blue light, emergency light, emergency vehicle, police, street, city, traffic, car, siren, flashing light, emergency response, patrol, silhouette, storefront, window, urban, public safety, night scene",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px342152",
@@ -1164,7 +1172,8 @@
   "fuente": "Pixabay",
   "dur": 7,
   "tags": "police, police-car, patrol, emergency-light, siren, night, city, urban, street, traffic, driving, law-enforcement, skyscraper, downtown, motion-blur, moving-vehicle, red-light, blue-light, reflection, emergency-response, roadway, cinematic",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px11018",
@@ -1179,7 +1188,8 @@
   "dur": 14,
   "tags": "road, autobahn, motorway, highway, transportation, car, traffic, travel, asphalt, speed, motion, transport, line, drive, direction, vehicle, light, police car",
   "sintetico": false,
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px141056",
