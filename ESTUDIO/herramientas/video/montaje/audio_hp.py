@@ -174,7 +174,7 @@ def componer_efectos(mo, dur):
             poner(fx, t0, pagina(1.1))
         elif tp == 'hp_croquis':
             poner(fx, t0 + 0.2, pluma(min(2.4, D - 0.3), 0.9))
-        elif tp == 'hp_final':
+        elif tp in ('hp_final', 'hp_final3d'):
             poner(fx, t0, pagina(1.2))
     for g in mo.golpes:
         poner(fx, g, golpe_sordo(0.9))

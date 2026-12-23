@@ -101,3 +101,30 @@ def mesa(img, u, D, p):
 
 M.ANIM['hp_mesa'] = mesa
 M.CENTRALES |= {'hp_mesa'}
+
+
+def final3d(img, u, D, p):
+    """Pantalla final con FONDO 3D VIVO (diorama en movimiento, ida y vuelta) detrás de los huecos FIJOS de la pantalla
+    final de YouTube: vídeo a la izquierda (140,340 · 960x540) y suscripción a la derecha. Los huecos no se mueven
+    (no está en QUIETOS: sin empuje de cámara). p: carpeta (fotogramas), fps=15, sub."""
+    fs = _lista(p['carpeta']); n = len(fs); k = int(u * p.get('fps', 15)) % (2 * n - 2); k = k if k < n else 2 * n - 2 - k
+    a = Image.open(fs[k]).convert('RGB')
+    if a.size != (W, H):
+        a = a.resize((W, H), Image.BICUBIC)
+    a = S.BancoHP._grado(ImageEnhance.Brightness(a).enhance(p.get('luz', 1.2)))
+    a = Image.blend(a, Image.new('RGB', (W, H), S.CARBON), 0.45)
+    L, d = S.capa(); al = int(255 * S.ease(S.cl(u / 0.8)))
+    d.text((140, 160), 'SIGUIENTE EXPEDIENTE', font=S.F(S.GAR, 86), fill=S.HUESO + (al,))
+    d.text((140, 270), p.get('sub', 'LA ESPAÑA MALDITA'), font=S.F(S.CPB, 40), fill=S.LACRE + (al,))
+    d.rectangle([140, 340, 140 + 960, 340 + 540], fill=(0, 0, 0, int(al * 0.55)), outline=S.HUESO + (al,), width=5)
+    d.ellipse([1330, 400, 1730, 800], fill=(0, 0, 0, int(al * 0.45)), outline=S.LACRE + (al,), width=6)
+    d.text((1530, 860), 'SUSCRÍBETE', font=S.F(S.GAR, 62), fill=S.HUESO + (al,), anchor='mm')
+    if p.get('nota'):
+        d.text((W - 60, H - 40), p['nota'], font=S.F(S.CPB, 24), fill=S.HUESO + (al,), anchor='rs')
+    out = S.pegar(a, L)
+    kf = S.fade(u, D, 0.01, 0.4)
+    return out if kf >= 1 else Image.blend(img.convert('RGB'), out, kf)
+
+
+M.ANIM['hp_final3d'] = final3d
+M.CENTRALES |= {'hp_final3d'}
