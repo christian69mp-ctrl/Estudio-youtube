@@ -1,0 +1,97 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}</style></head>
+<body><script src="node_modules/three/build/three.min.js"></script><script>
+// Jager Aviación · miniaturas B en 3D (D-ESTUDIO-043). Reactor GENÉRICO, sin librea ni logos. Variantes por parámetros:
+//   tipo: 'bizjet' (motores traseros, cola en T) | 'cuatrimotor' | 'bimotor'
+//   cola_rota: piezas del timón de profundidad separándose (Learjet) · motor_roto: índice del motor que revienta (Qantas)
+//   tren: tren principal fuera con el hueco abierto (polizones) · cielo: 'tormenta' | 'atardecer' | 'noche'
+const P = window.P || {}; const W = P.w || 2560, H = P.h || 1440;
+const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true}); R.setSize(W, H); R.setPixelRatio(1);
+R.outputColorSpace = THREE.SRGBColorSpace; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = P.expo || 1.15;
+document.body.appendChild(R.domElement);
+const S = new THREE.Scene();
+const CIELOS = {tormenta: ['#05080d', '#1a2230', '#3b4656', '#59606a', '#1b1f26'], atardecer: ['#081426', '#1d3a5c', '#c86a2a', '#ffb35a', '#3a2a28'],
+                noche: ['#02040a', '#08142a', '#14304e', '#2b4a6a', '#05080f']};
+{ const c = CIELOS[P.cielo || 'atardecer']; const cv = document.createElement('canvas'); cv.width = 16; cv.height = 512; const x = cv.getContext('2d');
+  const g = x.createLinearGradient(0, 0, 0, 512); [0, 0.45, 0.72, 0.82, 1].forEach((s, i) => g.addColorStop(s, c[i])); x.fillStyle = g; x.fillRect(0, 0, 16, 512);
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; S.background = t; }
+const C = new THREE.PerspectiveCamera(P.fov || 36, W / H, 0.1, 500);
+const blanco = new THREE.MeshStandardMaterial({color: 0xe9edf2, metalness: 0.35, roughness: 0.38, side: THREE.DoubleSide});
+const metal = new THREE.MeshStandardMaterial({color: 0x9aa3ad, metalness: 0.7, roughness: 0.35, side: THREE.DoubleSide});
+const oscuro = new THREE.MeshStandardMaterial({color: 0x161c24, metalness: 0.2, roughness: 0.85, side: THREE.DoubleSide});
+const goma = new THREE.MeshStandardMaterial({color: 0x101010, roughness: 0.9});
+let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+const av = new THREE.Group(); S.add(av);
+const tipo = P.tipo || 'bimotor'; const L = tipo === 'cuatrimotor' ? 13 : (tipo === 'bizjet' ? 7 : 10); const r = tipo === 'cuatrimotor' ? 1.3 : (tipo === 'bizjet' ? 0.6 : 1.0);
+function tubo(x0, x1, rr, mat) { const m = new THREE.Mesh(new THREE.CylinderGeometry(rr, rr, x1 - x0, 64, 1, true), mat); m.rotation.z = Math.PI / 2; m.position.x = (x0 + x1) / 2; av.add(m); return m; }
+tubo(-L, L * 0.8, r, blanco);
+const morro = new THREE.Mesh(new THREE.SphereGeometry(r, 48, 32, 0, Math.PI * 2, 0, Math.PI / 2), blanco); morro.scale.set(1, 2.0, 1); morro.rotation.z = -Math.PI / 2; morro.position.x = L * 0.8; av.add(morro);
+const cola = new THREE.Mesh(new THREE.ConeGeometry(r, L * 0.35, 48, 1, true), blanco); cola.rotation.z = Math.PI / 2; cola.position.x = -L - L * 0.175; av.add(cola);
+for (let i = 0; i < 4; i++) { const v = new THREE.Mesh(new THREE.BoxGeometry(0.3 * r, 0.2 * r, 0.05), oscuro); v.position.set(L * 0.8 + r * 0.9 - i * 0.03, 0.45 * r, (0.62 - i * 0.42) * r); v.lookAt(v.position.clone().multiplyScalar(2)); av.add(v); }
+for (let i = 0; i < 26; i++) for (const z of [1, -1]) { const v = new THREE.Mesh(new THREE.BoxGeometry(0.16 * r, 0.22 * r, 0.03), oscuro); v.position.set(L * 0.65 - i * (L * 1.5 / 26), 0.25 * r, z * r * 0.97); av.add(v); }
+function ala(span, root, tip, sweep, y, x, mat, partir) { const sh = new THREE.Shape(); sh.moveTo(0, 0); sh.lineTo(-sweep, span); sh.lineTo(-sweep - tip, span); sh.lineTo(-root, 0); sh.lineTo(0, 0);
+  const g = new THREE.ExtrudeGeometry(sh, {depth: 0.1 * r, bevelEnabled: true, bevelSize: 0.02, bevelThickness: 0.02, bevelSegments: 2}); const out = [];
+  for (const sg of [1, -1]) { const m = new THREE.Mesh(g, mat); m.rotation.x = sg > 0 ? -Math.PI / 2 : Math.PI / 2; m.position.set(x, y, 0); out.push(m); } return out; }
+const span = tipo === 'cuatrimotor' ? 13 : (tipo === 'bizjet' ? 6.5 : 8.5);
+ala(span, 0.36 * L, 0.11 * L, 0.38 * L, tipo === 'bizjet' ? -0.35 * r : -0.5 * r, 0.05 * L, metal).forEach(m => av.add(m));
+// cola: en T (bizjet) o convencional
+const tPlano = []; const xc = -L * 1.05;
+if (tipo === 'bizjet') {
+  const der = new THREE.Shape(); der.moveTo(0, 0); der.lineTo(-1.6, 2.6); der.lineTo(-2.5, 2.6); der.lineTo(-2.4, 0); der.lineTo(0, 0);
+  const d = new THREE.Mesh(new THREE.ExtrudeGeometry(der, {depth: 0.1, bevelEnabled: false}), blanco); d.position.set(xc + 1.2, 0.4 * r, -0.05); av.add(d);
+  ala(2.3, 1.1, 0.5, 1.0, 0.4 * r + 2.55, xc - 0.4, blanco).forEach(m => { av.add(m); tPlano.push(m); });
+} else {
+  const der = new THREE.Shape(); der.moveTo(0, 0); der.lineTo(-2.2 * r, 3.2 * r); der.lineTo(-3.4 * r, 3.2 * r); der.lineTo(-3.6 * r, 0); der.lineTo(0, 0);
+  const d = new THREE.Mesh(new THREE.ExtrudeGeometry(der, {depth: 0.12, bevelEnabled: false}), blanco); d.position.set(xc + 1.6, 0.6 * r, -0.06); av.add(d);
+  ala(3.2 * r, 1.8 * r, 0.8 * r, 1.6 * r, 0.2 * r, xc, metal).forEach(m => { av.add(m); tPlano.push(m); });
+}
+// motores
+const MOT = [];
+function motor(x, y, z, rr, ln) { const g = new THREE.Group(); const c = new THREE.Mesh(new THREE.CylinderGeometry(rr, rr * 0.85, ln, 32), metal); c.rotation.z = Math.PI / 2; g.add(c);
+  const b = new THREE.Mesh(new THREE.CircleGeometry(rr * 0.92, 32), oscuro); b.rotation.y = Math.PI / 2; b.position.x = ln / 2 + 0.01; g.add(b); g.position.set(x, y, z); av.add(g); MOT.push(g); return g; }
+if (tipo === 'bizjet') { motor(-L * 0.75, 0.55 * r, 1.0, 0.38, 1.9); motor(-L * 0.75, 0.55 * r, -1.0, 0.38, 1.9); }
+else if (tipo === 'cuatrimotor') { for (const z of [4.2, 7.6, -4.2, -7.6]) motor(-0.04 * L * Math.abs(z), -1.4, z, 0.55, 2.9); }
+else { motor(-0.3, -0.95, 3.0, 0.42, 2.4); motor(-0.3, -0.95, -3.0, 0.42, 2.4); }
+// humo y restos de un motor que revienta (Qantas)
+if (P.motor_roto !== undefined) { const m = MOT[P.motor_roto];
+  const cv = document.createElement('canvas'); cv.width = cv.height = 128; const x = cv.getContext('2d'); const g = x.createRadialGradient(64, 64, 0, 64, 64, 64);
+  g.addColorStop(0, 'rgba(35,35,38,0.95)'); g.addColorStop(0.6, 'rgba(45,45,48,0.5)'); g.addColorStop(1, 'rgba(60,60,60,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); const t = new THREE.CanvasTexture(cv);
+  for (let i = 0; i < 70; i++) { const sp = new THREE.Sprite(new THREE.SpriteMaterial({map: t, transparent: true, depthWrite: false, opacity: 0.5 + rnd() * 0.4}));
+    const k = rnd(); sp.position.set(m.position.x - 1 - k * 16, m.position.y - 0.2 + k * 1.5 + (rnd() - 0.5) * k * 2, m.position.z + (rnd() - 0.5) * (0.5 + k * 3)); sp.scale.setScalar(1.5 + k * 8); av.add(sp); }
+  const fuego = new THREE.PointLight(0xff6a20, 30, 14); fuego.position.copy(m.position); av.add(fuego);
+  for (let i = 0; i < 18; i++) { const f = new THREE.Mesh(new THREE.SphereGeometry(0.2 + rnd() * 0.35, 8, 6), new THREE.MeshBasicMaterial({color: rnd() > 0.5 ? 0xffa030 : 0xff5a10}));
+    f.position.set(m.position.x - rnd() * 1.6, m.position.y + (rnd() - 0.4) * 0.8, m.position.z + (rnd() - 0.5) * 0.9); av.add(f); }
+  for (let i = 0; i < 30; i++) { const d = new THREE.Mesh(new THREE.BoxGeometry(0.15 + rnd() * 0.3, 0.04, 0.12 + rnd() * 0.25), metal);
+    d.position.set(m.position.x - rnd() * 7, m.position.y - rnd() * 4, m.position.z + (rnd() - 0.5) * 6); d.rotation.set(rnd() * 6, rnd() * 6, rnd() * 6); av.add(d); } }
+// timón de profundidad que se separa (Learjet)
+if (P.cola_rota) { const tp = tPlano[1]; tp.visible = false;
+  for (let i = 0; i < 3; i++) { const sh = new THREE.Shape(); sh.moveTo(0, 0); sh.lineTo(-0.5, 0.7); sh.lineTo(-0.9, 0.7); sh.lineTo(-0.7, 0); sh.lineTo(0, 0);
+    const pz = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, {depth: 0.08, bevelEnabled: false}), blanco); pz.scale.setScalar(1.6);
+    pz.position.set(xc - 1.2 - i * 1.6, 0.4 * r + 2.4 - i * 0.9, 1.0 + i * 1.3); pz.rotation.set(1.2 + i * 0.7, 0.4 * i, 0.9 - i * 0.5); av.add(pz); }
+  for (let i = 0; i < 16; i++) { const d = new THREE.Mesh(new THREE.BoxGeometry(0.06 + rnd() * 0.12, 0.02, 0.05 + rnd() * 0.1), metal);
+    d.position.set(xc - rnd() * 5, 2.2 - rnd() * 3, 0.5 + rnd() * 4); d.rotation.set(rnd() * 6, rnd() * 6, rnd() * 6); av.add(d); } }
+// tren principal fuera y hueco abierto (polizones)
+if (P.tren) { const hueco = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.05, 1.6), new THREE.MeshStandardMaterial({color: 0x2a1a08, emissive: 0xffa040, emissiveIntensity: 0.9})); hueco.position.set(-0.6, -r * 0.98, 0); av.add(hueco);
+  const luzH = new THREE.PointLight(0xffc070, 14, 7); luzH.position.set(-0.6, -r * 1.3, 0); av.add(luzH);
+  for (const z of [0.55, -0.55]) { const pata = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 1.4, 12), metal); pata.position.set(-0.6, -r - 0.7, z); av.add(pata);
+    for (const dz of [0.15, -0.15]) { const rueda = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.26, 32), goma); rueda.rotation.x = Math.PI / 2; rueda.position.set(-0.6, -r - 1.4, z + dz * 1.6); av.add(rueda);
+      const llanta = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 0.27, 24), metal); llanta.rotation.x = Math.PI / 2; llanta.position.copy(rueda.position); av.add(llanta); } }
+  const comp = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.04, 0.7), blanco); comp.position.set(-0.6, -r - 0.45, 1.1); comp.rotation.x = 1.3; av.add(comp); }
+av.rotation.set(P.rx || 0, P.ry || 0, P.rz || 0);
+// nubes
+{ const cv = document.createElement('canvas'); cv.width = cv.height = 256; const x = cv.getContext('2d');
+  for (let i = 0; i < 60; i++) { const g = x.createRadialGradient(128 + (rnd() - .5) * 140, 128 + (rnd() - .5) * 60, 0, 128, 128, 60 + rnd() * 50); g.addColorStop(0, 'rgba(230,236,245,0.22)'); g.addColorStop(1, 'rgba(230,236,245,0)'); x.fillStyle = g; x.fillRect(0, 0, 256, 256); }
+  const t = new THREE.CanvasTexture(cv); const col = P.cielo === 'tormenta' ? 0x6a7280 : (P.cielo === 'noche' ? 0x2a3a50 : 0xffd9b0);
+  for (let i = 0; i < 30; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(30 + rnd() * 40, 10 + rnd() * 10), new THREE.MeshBasicMaterial({map: t, transparent: true, depthWrite: false, color: col}));
+    m.position.set((rnd() - 0.5) * 120, -10 - rnd() * 16, -25 - rnd() * 80); m.rotation.x = -0.25; S.add(m); } }
+// lluvia (tormenta)
+if (P.cielo === 'tormenta') { const g = new THREE.BufferGeometry(), n = 3000, a = new Float32Array(n * 6);
+  for (let i = 0; i < n; i++) { const x = (rnd() - 0.5) * 60, y = (rnd() - 0.5) * 30, z = (rnd() - 0.5) * 40 - 5; a.set([x, y, z, x - 0.3, y - 1.2, z], i * 6); }
+  g.setAttribute('position', new THREE.BufferAttribute(a, 3)); S.add(new THREE.LineSegments(g, new THREE.LineBasicMaterial({color: 0x9fb0c8, transparent: true, opacity: 0.35}))); }
+const sol = new THREE.DirectionalLight(P.cielo === 'tormenta' ? 0xbfd0ff : 0xffb070, P.cielo === 'tormenta' ? 2.2 : 3.0); sol.position.set(-20, 8, -18); S.add(sol);
+const rell = new THREE.DirectionalLight(0x6f9cff, 0.9); rell.position.set(15, 10, 20); S.add(rell);
+const borde = new THREE.DirectionalLight(0xffffff, 1.3); borde.position.set(0, 20, -5); S.add(borde);
+if (P.rayo) { const ry = new THREE.DirectionalLight(0xdfe8ff, 2.5); ry.position.set(10, 30, -30); S.add(ry); }
+S.add(new THREE.HemisphereLight(0x5a7cb0, 0x2a1a10, 0.55));
+C.position.set(...(P.cam || [10, 5, 14])); C.lookAt(...(P.mira || [0, 0, 0]));
+R.render(S, C); window.listo = true;
+</script></body></html>

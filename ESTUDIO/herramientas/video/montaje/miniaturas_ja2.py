@@ -233,3 +233,13 @@ def aloha_3d(out, png):
 
 if __name__ == '__main__' and sys.argv[1] == 'aloha_3d':
     aloha_3d(sys.argv[2], sys.argv[3])
+
+
+def b3d(png, out, nombre, a, b, col=(255, 196, 40), size=170):
+    """Miniatura B en 3D (D-ESTUDIO-043): render three.js (globo3d/miniatura2.html) + ≤3 palabras + RECREACIÓN."""
+    im = ImageEnhance.Contrast(Image.open(png).convert('RGB').resize((W, H), Image.LANCZOS)).enhance(1.08)
+    MJ.texto(im, a, b, col, size=size); MJ.rec(im); _guardar(im, out, nombre)
+
+
+if __name__ == '__main__' and sys.argv[1] == 'b3d':
+    b3d(sys.argv[2], sys.argv[3], sys.argv[4], sys.argv[5], sys.argv[6], (255, 64, 64) if len(sys.argv) > 7 and sys.argv[7] == 'rojo' else (255, 196, 40))
