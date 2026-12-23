@@ -1,0 +1,27 @@
+{
+ "montaje": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-22_lo-que-pasa-en-tu-cocina/MONTAJE",
+ "mp4_largo": "/home/user/Estudio-youtube/CANALES/jager-explica/VIDEOS/2026-12-22_lo-que-pasa-en-tu-cocina/MONTAJE/SALIDA/cocina_v2_1_MOTOR2_audioOK.mp4",
+ "desde": 124.32,
+ "hasta": 151.42,
+ "salida": "cocina_s4_pan_3D.mp4",
+ "gancho": [
+  [
+   "¿SE SECA?",
+   "coral"
+  ]
+ ],
+ "final": [
+  [
+   "¿POR QUÉ?",
+   "amarillo"
+  ],
+  [
+   "las 7, en el vídeo largo",
+   "blanco"
+  ],
+  [
+   "JAGER EXPLICA",
+   "blanco"
+  ]
+ ]
+}
