@@ -2,7 +2,7 @@
 Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha. Al emitir cada PLAN_DIA, se pasan de aquí al plan.
 
 ## 26/12 (sábado)
-- 13:00 · Oficina C2 «Robaron la Mona Lisa… y nadie lo vio» · TikTok @elputojager · carpeta https://drive.google.com/drive/folders/1vKkIuUMsReJiJwMuYkZxv8mIIMDwpFcs
+- 13:00 · Oficina C2 «Robaron la Mona Lisa… y nadie lo vio» (c2_mona_lisa_BUCLE.mp4) · TikTok @elputojager · carpeta https://drive.google.com/drive/folders/1vKkIuUMsReJiJwMuYkZxv8mIIMDwpFcs
 - 13:00 · Jaggerbomb: C1 Eiffel
 - 13:00 · Aviación V31 · Explica Short picante NO (27/12) — revisar fichas
 - 19:00 · Aviación EREBUS (atrasado) · Shorts V07 19:30
@@ -12,7 +12,7 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 19:00 · IG @elputochriis acercate_B
 
 ## 27/12 (domingo)
-- 13:00 · Oficina C3 «Sobrevivió a dos bombas atómicas» · TikTok · carpeta https://drive.google.com/drive/folders/1bSA9G4NJPsIqSpsroq3lH9Kn7mCzzw4i
+- 13:00 · Oficina C3 «Sobrevivió a dos bombas atómicas» (c3_dos_bombas_BUCLE.mp4) · TikTok · carpeta https://drive.google.com/drive/folders/1bSA9G4NJPsIqSpsroq3lH9Kn7mCzzw4i
 - 13:00 · Jaggerbomb: C2 Mona Lisa
 - 19:00 · CM Lágrima · Explica Tierra · HP Fago · Stickman «Tradiciones terroríficas» (si L1 salió el 23/12)
 - 19:00 · IG acercate→ c8
@@ -31,3 +31,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 ## Notas
 - Fechas de Shorts concretas: en la FICHA_VIGENTE de cada carpeta. Revisar colisiones al redactar cada PLAN_DIA.
 - Enlaces de vidIQ: Aviación los renueva el 27/12 a las 10:00 (_v2).
+- Formato C: usar SIEMPRE los archivos _BUCLE (Christian, 23/12). C4-C7 están en Drive pero NO aprobados todavía.

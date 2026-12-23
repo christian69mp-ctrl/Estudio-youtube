@@ -546,3 +546,4 @@ Reparto asignado:
 - La cuota de la YouTube Data API la agotaron hoy los chats (Explica recibió un 429).
 - 23:00: Christian aprueba el cambio de nombre «JagerAviación » → «Jager Aviación». PLAN_DIA_2026-12-24 VERSIÓN FINAL (id 1Ti8chn5XnJGA0s1x3_tCrQGjUWwNeYiT) con el escaparate completo de Aviación (nombre, descripción sin MisterTops, listas, destacado; banner el 31/12).
 - 23:25: Oficina: Christian aprobó C2 Mona Lisa (TikTok 26/12 13:00; Jaggerbomb 27/12) y C3 Dos bombas (TikTok 27/12 13:00; Jaggerbomb 28/12). Anotados en ESTUDIO/COLA_PLAN_DIA.md, la cola para los próximos PLAN_DIA.
+- 23/12 06:20: Oficina pasa el formato C a bucle perfecto (c1/c2/c3 _BUCLE). PLAN_DIA_2026-12-23 VERSIÓN FINAL de las 06:20 (id 1rd4VnkhjPv3nTPF9hJLTzKaZi-rgLQdu) con c1_eiffel_BUCLE.mp4; la de las 21:55, renombrada OBSOLETO.
