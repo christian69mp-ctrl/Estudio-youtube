@@ -116,3 +116,9 @@ Por qué gana el 1:
 - Se entiende sin saber qué son pies o metros.
 - Deja la grieta para la miniatura B y para el vídeo.
 Miniaturas: A «SIN TECHO» (el objeto: el hueco del techo) y B «NO DIJO NADA» (la grieta). Son dos ideas distintas, y ninguna repite el título.
+
+MINIATURA B EN 3D (D-ESTUDIO-043, 23/12) · prueba A/B contra la A
+- B3D · aloha_B3D_como-aterrizo.jpg: render 3D (three.js) de un reactor genérico, sin librea, con el techo arrancado. Se ve desde arriba, con los asientos a la vista y luz de atardecer a contraluz. Texto «¿CÓMO ATERRIZÓ?» y rótulo RECREACIÓN.
+- Por qué: es la misma pregunta que paga el vídeo (1:58, Maui). Abre la duda que el título no responde y no repite «sin techo».
+- Prueba: «Probar y comparar» con A «SIN TECHO» y B3D. La B «NO DIJO NADA» queda de reserva. El resultado a 7 días se anota en APRENDIZAJES.md.
+TÍTULO: se mantiene «Aloha 243: el avión que perdió el techo en pleno vuelo». Cumple D-ESTUDIO-043: término buscable delante, conflicto concreto, y la pregunta abierta (¿cómo sobrevivió/aterrizó?) la responde el vídeo. Sin clickbait.

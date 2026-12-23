@@ -11,6 +11,7 @@ No toca SALIDA/ (v1). Si la medición sale por debajo de -16 LUFS o con pico rea
 import os, sys, subprocess, re
 from multiprocessing import Pool
 
+VER = os.environ.get('VERSION', 'v2')          # v3 = largo entero con cámara viva (D-ESTUDIO-043)
 LUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'datos', 'jager_aviacion.cube')
 
 
@@ -20,7 +21,9 @@ def preparar_modulos(aqui, escenas_v2):
     import montar as MO
     import tecnica_ja8, tecnica_ja9   # noqa: F401 (registran ja8_* y ja9_*)
     MO.ES = escenas_v2
-    MO.SAL = os.path.join(aqui, 'SALIDA_V2'); os.makedirs(MO.SAL, exist_ok=True)
+    MO.SAL = os.path.join(aqui, 'SALIDA_V2' if VER == 'v2' else 'SALIDA_' + VER.upper()); os.makedirs(MO.SAL, exist_ok=True)
+    if VER != 'v2':
+        tecnica_ja9.activar_camara_viva()      # D-ESTUDIO-043: nada quieto más de 4 s en todo el largo
     return MO
 
 
@@ -68,7 +71,7 @@ def ejecutar(aqui, escenas_v2, nombre, procesos=4, solo=None):
         fin = float(os.environ.get('T_FIN', '11.3')); var = os.environ.get('GANCHO', 'B')
         prerender_globos(mo)
         mudo = os.path.join(MO.SAL, f'gancho_{var}_mudo.mp4'); mo.render(mudo, 0.35, fin, crf=18)
-        ref = os.path.join(MO.SAL, f'{nombre}_v2_final.mp4')
+        ref = os.path.join(MO.SAL, f'{nombre}_{VER}_final.mp4')
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mudo, '-i', ref, '-map', '0:v', '-map', '1:a:0', '-vf', f'lut3d={LUT}',
                         '-c:v', 'libx264', '-crf', '21', '-c:a', 'aac', '-b:a', '160k', '-af', f'afade=t=out:st={fin - 0.35 - 0.5:.2f}:d=0.5',
                         '-shortest', '-movflags', '+faststart', os.path.join(MO.SAL, f'gancho_{var}.mp4')], check=True)
@@ -83,11 +86,11 @@ def ejecutar(aqui, escenas_v2, nombre, procesos=4, solo=None):
     for f in fs:
         os.remove(f)
     AU.componer(mo, cues, MO.SAL)
-    montaje = f'{nombre}_v2_montaje.mp4'
+    montaje = f'{nombre}_{VER}_montaje.mp4'
     AU.mezclar(mo, MO.SAL, os.path.join(MO.VID, 'AUDIO'), montaje)
     if not os.path.exists(LUT):
         G.lut_canal(LUT)
-    final = os.path.join(MO.SAL, f'{nombre}_v2_final.mp4')
+    final = os.path.join(MO.SAL, f'{nombre}_{VER}_final.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '0.35', '-i', os.path.join(MO.SAL, montaje), '-vf', f'lut3d={LUT}',
                     '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-c:a', 'copy', '-movflags', '+faststart', final], check=True)
     I, P = medir(final)

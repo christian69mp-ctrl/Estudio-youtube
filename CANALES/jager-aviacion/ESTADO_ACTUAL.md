@@ -125,3 +125,9 @@ Actualizado: 2026-10-23
   · Learjet, polizones y Qantas v2 en Drive (enlaces de vidIQ hasta el ~30/12, con 3 ganchos y ficha cada uno).
   · Audio: Learjet −14,4 LUFS / −1,3 dBTP; Qantas −14,4 / −1,2; polizones −14,0 / −1,8.
   · Renovación de enlaces: 27/12 (cubre las v2) y 02/01. Polizones y Qantas necesitarán una 3.ª ronda hacia el 08/01.
+- 23/12 (17:20) · D-ESTUDIO-043.
+  · Auditadas las v2: tenían planos quietos de más de 4 s (Learjet 11, polizones 13, Qantas 8, Aloha 1).
+  · v3 con «cámara viva» (tecnica_ja9.activar_camara_viva, VERSION=v3).
+  · Aloha v3 entregada en la carpeta 21 como ENLACE_MP4_v4_MOTOR3D_USAR_ESTE: 0 planos quietos, −14,0 LUFS, pico −1,9; vidIQ 17993385-d42e-4527-a6ef-d4c02ad5b146; el enlace dura hasta el 30/12.
+  · Miniatura B en 3D de Aloha: aloha_B3D_como-aterrizo.jpg.
+  · Siguen en render las v3 de Learjet, polizones y Qantas.

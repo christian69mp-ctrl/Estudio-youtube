@@ -218,3 +218,35 @@ def desplaza(lonlat, km, rumbo_deg):
 # las escenas de mundo (ja8/ja9) admiten encima rótulos y etiquetas del motor sin cortarse
 _MUNDOS = {'ja8_mapa', 'ja8_esquema', 'ja8_cronologia', 'ja8_parallax', 'ja9_globo'}
 J.M.CONVIVEN |= {(a, b) for a in _MUNDOS for b in ('ja_etiqueta', 'ja_telemetria', 'ja_cifra', 'ja_rotulo', 'vj_palabra', 'ja_cita', 'ja_pregunta', 'ja_capitulo')}
+
+
+# ------------------------------------------------------------------ cámara viva (D-ESTUDIO-043): nada quieto más de 4 s
+_PROPIA = {'ja9_globo', 'ja8_mapa', 'ja8_parallax', 'ja7_mundo', 'vj_vuelo', 'vj_pov', 'jm_mapa'}   # ya tienen cámara propia
+_ENC = [(1.000, 0.50, 0.50), (1.045, 0.60, 0.46), (1.025, 0.50, 0.56), (1.050, 0.56, 0.50), (1.020, 0.62, 0.44)]   # sin recortar el rótulo de la esquina inferior derecha
+
+
+def camara_viva(im, u, D, p, periodo=5.0):
+    """Sobre una escena a pantalla completa: travelling y zoom suaves que nunca paran, con un nuevo encuadre cada
+    'periodo' s (cambio de plano sin corte) y un pequeño empujón de zoom al cambiar. Márgenes pequeños (≤ 3,5 %) para no
+    cortar los rótulos de veracidad de las esquinas."""
+    if p.get('camara') is False or D < 2.0:
+        return im
+    n = int(u // periodo); k = (u % periodo) / periodo; k = k * k * (3 - 2 * k)
+    za, xa, ya = _ENC[n % len(_ENC)]; zb, xb, yb = _ENC[(n + 1) % len(_ENC)]
+    z = za + (zb - za) * k; cx = xa + (xb - xa) * k; cy = ya + (yb - ya) * k
+    z += 0.025 * max(0.0, 1 - (u % periodo) / 0.3) if n > 0 else 0.0      # empujón al cambiar de encuadre
+    z += 0.004 * math.sin(u * 0.9)                                         # respiración mínima: nunca quieta
+    w, h = W / z, H / z
+    x0 = (W - w) * cx; y0 = (H - h) * cy
+    return im.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + w, y0 + h))
+
+
+def activar_camara_viva():
+    for nombre in list(V.LLENAS):
+        if nombre in _PROPIA or nombre not in J.M.ANIM or getattr(J.M.ANIM[nombre], '_viva', False):
+            continue
+        f = J.M.ANIM[nombre]
+        def g(img, u, D, p, _f=f):
+            return camara_viva(_f(img, u, D, p), u, D, p)
+        g._viva = True
+        J.M.ANIM[nombre] = g

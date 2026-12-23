@@ -219,3 +219,17 @@ def recopilatorio(out, grid):
 
 if __name__ == '__main__' and sys.argv[1] == 'recopilatorio':
     recopilatorio(sys.argv[2], sys.argv[3])
+
+
+def aloha_3d(out, png):
+    """Aloha 243 · miniatura B en 3D (D-ESTUDIO-043): render three.js del reactor genérico con el techo arrancado,
+    luz de atardecer a contraluz. Texto: «¿CÓMO ATERRIZÓ?» (no repite el título; abre la pregunta que el vídeo paga)."""
+    im = Image.open(png).convert('RGB').resize((W, H), Image.LANCZOS)
+    im = ImageEnhance.Contrast(im).enhance(1.08)
+    MJ.texto(im, '¿CÓMO', 'ATERRIZÓ?', (255, 196, 40), size=170)
+    MJ.rec(im)
+    _guardar(im, out, 'aloha_B3D_como-aterrizo.jpg')
+
+
+if __name__ == '__main__' and sys.argv[1] == 'aloha_3d':
+    aloha_3d(sys.argv[2], sys.argv[3])
