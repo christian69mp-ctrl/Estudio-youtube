@@ -6,7 +6,7 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 13:00 · Jaggerbomb: C1 Eiffel
 - 13:00 · Aviación V31 · Explica Short picante NO (27/12) — revisar fichas
 - 19:00 · Aviación UNITED UA652 Las Vegas (prioridad; vertical 19:30) — EREBUS pasa al 27/12 19:00
-- 19:00 · Explica COCINA (+ Short palomitas 22:00)
+- 19:00 · Explica COCINA v2_MOTOR2 «Por qué EXPLOTAN las palomitas (y otras 6 cosas que pasan en tu COCINA) 🍿» · miniaturas A «9 ATMÓSFERAS» + B3D «¡VA A REVENTAR!» (+ Short palomitas 22:00)
 - 19:00 · CM Camorra
 - 19:00 · Archivos Sábana
 - 19:00 · IG @elputochriis acercate_B
