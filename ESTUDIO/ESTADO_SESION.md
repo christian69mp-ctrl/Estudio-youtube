@@ -574,3 +574,10 @@ Reparto asignado:
 - CM: entregados Camorra v2_MOTOR2 (carpeta 16) y los PARA_CHRISTIAN de Nemiña (carpeta 13) y del Short D Alcasec (carpeta 17). Camorra añadido a la cola del 26/12.
 - Se ha vuelto a pedir con urgencia a Aviación (Ruidos, V30) y a Archivos (Burgos, Biblia) que dejen sus PARA_CHRISTIAN.
 - Seguimos esperando a que Christian confirme la recarga de ElevenLabs para mandarle la lista consolidada de subida.
+
+### 23/12 · 18:20 — Revisión automática del buzón
+- Jager no ha dejado nada nuevo: ni orden, ni HECHO, ni BLOQUEO, ni métricas. Solo hay entregas de los chats, ya conocidas y en la cola.
+- Enviada la orden URGENTE_AHORA_2026-12-23_1820, que pide programar todo lo de hoy (petición de Christian).
+- Stickman: Piratas vuelve al 26/12 (fecha de su carpeta; calendario congelado).
+- CM: pedida Camorra v3 (la v2 tiene un 85 % de banco).
+- A las 18:15, según la API, lo único público de hoy es el Short de Stickman «árbol de Navidad» (1.342 visitas). Hay recordatorio para comprobar las subidas a las 19:20.
