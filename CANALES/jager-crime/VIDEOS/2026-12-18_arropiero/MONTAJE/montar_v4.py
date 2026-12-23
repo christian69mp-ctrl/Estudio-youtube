@@ -1,5 +1,5 @@
 """El Arropiero · _v4_MOTOR3D (D-ESTUDIO-047): la v3 (14 dioramas 3D propios) + MESA DEL EXPEDIENTE 3D (como Fago v4)
-+ PANTALLA FINAL CON FONDO 3D VIVO (orden de Muse: detrás de los huecos de la pantalla final, la costa de noche en
++ BANCO 0 % (fotos actuales vetadas) + PANTALLA FINAL CON FONDO 3D VIVO (orden de Muse: detrás de los huecos de la pantalla final, la costa de noche en
 movimiento; los huecos siguen fijos). Novedad 3D de esta pieza: pantalla final con fondo 3D vivo.
 Uso: python3 montar_v4.py auditoria|fotos t…|video|audio|final   (salida en SALIDA_V4/arropiero_v4_MOTOR3D.mp4)
 """
@@ -22,6 +22,8 @@ def a_mesa(L):
     esc, ev, cues, golpes = _c3(L)
     i = 0; nuevos = []
     for e in ev:
+        if e['tipo'] == 'hp_parallax':                  # foto actual de Ibiza (época ≠ 1967): vetada, pasa a 3D
+            continue
         if e['tipo'] in P2D:
             e = dict(e, tipo='hp_mesa', p=dict(tipo=e['tipo'], p=e.get('p', {}), plato=PLATOS[i % len(PLATOS)])); i += 1
         elif e['tipo'] == 'hp_final':
@@ -31,6 +33,11 @@ def a_mesa(L):
 
 
 ES.construir = a_mesa
+# Revisión fotograma a fotograma del banco (ampliación de D-047, 23/12): las 6 fotos de banco que quedaban (Sevilla
+# pf1150324 y pf557748; Ibiza Dalt Vila pf437876, pf7362963, pf7444451 y pf63365) son el lugar correcto pero fotos
+# ACTUALES (cafés con sombrillas, grúa, urbanizaciones): la época no es la del caso (1967-1971). Vetadas: solo dioramas.
+_pool3 = V3.pool
+V3.pool = lambda vid: [p for p in _pool3(vid) if p['id'].startswith('d3_')]
 
 
 def auditoria(mo):
