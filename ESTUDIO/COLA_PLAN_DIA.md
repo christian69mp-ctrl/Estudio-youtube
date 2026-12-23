@@ -37,7 +37,7 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 
 
 ## Stickman · cola motor 3D (pedido 23/12 18:15)
-- 28/12 19:00 · v07 Piratas MOTOR3D (listo antes del 26/12 a las 19:00) [PENDIENTE: confirmar que no está ya programado en Studio]
-- 30/12 19:00 · v08 Prehistoria MOTOR3D (listo antes del 28/12 a las 19:00) [PENDIENTE: ídem]
+- 26/12 19:00 · v07 Piratas MOTOR3D «Todo lo que crees de los PIRATAS es MENTIRA 🏴‍☠️» (fecha de su carpeta, calendario congelado; Short Kraken ese mismo día; A «PURO TEATRO» / B «¿Y EL ORO?»; banco 0 %) [PENDIENTE: ¿está la v1 ya programada en Studio?]
+- v08 Prehistoria MOTOR3D · en la fecha de su carpeta
 - Primera semana de enero · v11 Titanic, después L2
 - CM Camorra: pedida v3 con banco ≤25 % antes del 24/12 a las 19:00 (la v2 tiene un 85 % de banco); si no llega, sale la v2.
