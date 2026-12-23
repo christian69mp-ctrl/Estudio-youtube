@@ -28,3 +28,9 @@ PUERTA ANTI-SCROLL
 - Final: la confesión y «para que el pueblo descansara» → tarjeta «¿POR QUÉ CONFESÓ? La historia completa, en el canal».
 - Corrección aplicada (ALERTA 6H de Urquijo): caso al principio del título; gancho en el primer segundo; pregunta abierta que solo resuelve el largo.
 VERIFICACIÓN: audio del largo ya verificado; corte en frase cerrada (sin palabras sueltas); fotogramas revisados.
+
+VERSIÓN 3D VIGENTE (23/12, D-ESTUDIO-047) · USAR ESTA: SALIDA/short_1_no_fue_un_desconocido_3D.mp4 (1080x1920 · 57,7 s · −14,5 LUFS · pico −1,7 dBTP). La versión anterior queda de reserva.
+Montaje: short3d_hp.py + VERTICAL/short_1_3d.json; platos verticales propios en VERTICAL/3d/verticales.py (Pirineo genérico, no es Fago).
+% 3D: 100 % · % banco: 0 % · Novedad 3D: efecto vértigo (dolly zoom) — la cámara avanza mientras el objetivo se abre.
+Verificación: 0 planos quietos >4 s (5 fps) · voz completa con Whisper · subtítulo de una palabra · música −20 dB.
+vidIQ uploadId: 94e66e5d-0810-4787-ae1b-8ff0a8a20814 (enlace firmado solo en Drive, carpeta 4).
