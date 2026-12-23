@@ -299,3 +299,14 @@
   - la miniatura B de cada largo nuevo se renderiza en 3D y se prueba en A/B;
   - el título se elige entre 5 frente al top 5, sin clickbait falso.
 - Amplía: D-ESTUDIO-041 y 042.
+
+## D-ESTUDIO-044 · 23/12/2026 · Miniaturas: reinicio con método «lo que convierte»
+- Qué: Christian (23/12): «¿Por qué sigues haciendo miniaturas como las de Stickman si ves que no ha funcionado ninguna? No convierten; hay que hacer miniaturas que conviertan junto al título».
+- Datos: CTR de los largos con muestra entre el 1,4 % y el 4,4 % (Studio, 22/12). [INTERPRETACIÓN] Las miniaturas actuales no compiten con las del nicho.
+- Decisión:
+  1. Fuera el estilo dibujado o plano en las miniaturas de los canales que no son Stickman.
+  2. Cada canal estudia las 10 miniaturas con más vistas de su nicho en castellano de los últimos 12 meses (YouTube Data API: título, vistas, enlace de la miniatura) y escribe el patrón en su ESTILO.md: qué se ve, encuadre, color, texto, emoción.
+  3. Cada largo lleva 3 miniaturas nuevas según ese patrón: imagen fotorrealista o 3D de cine, un solo foco enorme, contraste fuerte, como mucho 3 palabras, y una flecha o círculo solo si señala algo. Se eligen 2 para el A/B, por escrito y junto con el título: la miniatura completa la promesa del título, no la repite.
+  4. Límites que no cambian: sin caras reales de víctimas ni de investigados, sin logos y sin imagen falsa presentada como real (la recreación va rotulada en el vídeo).
+  5. Se miden a los 7 días y lo que no supere el CTR medio del canal se cambia.
+- Sustituye: la práctica de miniaturas ilustradas en todos los canales menos Stickman.

@@ -563,3 +563,4 @@ Reparto asignado:
 - 23/12 13:25: API: a las 13:00 NO han salido Nemiña, Lewisuchus ni Burgos (3.er/4.º intento). Sí salió el Short de Stickman «Tu árbol de Navidad te podía ENVENENAR» (239 vistas), que ya estaba programado en YouTube. [INTERPRETACIÓN] Jager publica lo que ya estaba programado en Studio, pero no ejecuta las órdenes nuevas del buzón. Escalado a Christian: subida manual con la GUIA_CHRISTIAN.
 - 23/12 15:20: revisión del buzón: nada nuevo de Jager ni de los canales desde las 13:25. El MP4 del L1 de Stickman todavía no está en Drive (corte a las 17:00).
 - 23/12 15:40: D-ESTUDIO-043 (motor 3D en el largo entero, miniatura B en 3D, título antiscroll) enviado a los 6 canales de YouTube y a Oficina (Jaggerbomb).
+- 23/12 17:05: Christian subirá él mismo lo de hoy. Cada canal deja «PARA_CHRISTIAN_SUBIR_HOY.txt» en su carpeta. D-ESTUDIO-044: reinicio de miniaturas.
