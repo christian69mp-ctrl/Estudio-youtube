@@ -90,3 +90,5 @@ MINIATURAS (MINIATURAS_3/, patrón ESTILO.md «Patrón de miniaturas que convier
 VÍDEO: SALIDA_V2/fago_v2_MOTOR2.mp4 (mismo guion y voz) cuando esté entregado con «AUDIO OK»; si no llega a tiempo, sale la v1.
 
 BANCO DE IMÁGENES (D-ESTUDIO-046), medido sobre la _v2_MOTOR2 cada 0,25 s: v2: animación propia 27 %, banco 73 %. v3 (23/12, USAR ESTA, uploadId 65364b08…): banco 0 %, todo dioramas 3D del Pirineo y grafismo. Banco = tiempo en que la imagen de fondo es de Pixabay; animación propia = maqueta 3D, plano, cronología, expediente, croquis u hoja. Objetivo para lo nuevo: banco ≤ 25 %.
+
+v4 (23/12, USAR ESTA, uploadId 5e05916f…) · Novedad 3D: mesa del expediente 3D (rótulos 2D incrustados con perspectiva real en una hoja sobre mesa 3D). % 3D: 94 % (pantalla final 2D fija) · % banco: 0 % · planos quietos > 4 s: 0 (auditoría a 5 fps).
