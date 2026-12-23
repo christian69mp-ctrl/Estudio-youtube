@@ -8,7 +8,7 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 19:00 · Aviación UNITED UA652 Las Vegas (prioridad; vertical 19:30) — EREBUS pasa al 27/12 19:00
 - 19:00 · Explica COCINA v2_MOTOR2 «Por qué EXPLOTAN las palomitas (y otras 6 cosas que pasan en tu COCINA) 🍿» · miniaturas A «9 ATMÓSFERAS» + B3D «¡VA A REVENTAR!» (+ Short palomitas 22:00)
 - 19:00 · CM Camorra
-- 19:00 · Archivos Sábana
+- 19:00 · Archivos Sábana v2_MOTOR2 «SÁBANA SANTA: el carbono 14 dijo Edad Media. ¿Qué cambia el ADN de 2026?» (carpeta 6, AUDIO OK · USAR ESTE; B3D «¿MEDIEVAL?»)
 - 19:00 · IG @elputochriis acercate_B
 
 ## 27/12 (domingo)
