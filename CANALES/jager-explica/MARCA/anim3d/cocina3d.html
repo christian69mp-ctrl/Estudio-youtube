@@ -1,0 +1,98 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<script src="node_modules/three/build/three.min.js"></script>
+<script>
+// COCINA (Jager Explica) · un solo mundo 3D: una encimera larga con 7 «estaciones». La cámara viaja de una a otra (transición motivada).
+// window.ESTACION = 0..6 (palomitas, picante, cebolla, pan, hielo, sal, cava) o 7 (recapitulación); renderAt(t) con t en segundos (0..DUR).
+const W=window.W||1920,H=window.H||1080,DUR=window.DUR||7;
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setPixelRatio(1);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
+R.toneMapping=THREE.ACESFilmicToneMapping;R.outputColorSpace=THREE.SRGBColorSpace;document.body.appendChild(R.domElement);
+const S=new THREE.Scene();S.background=new THREE.Color(0xf3ead8);S.fog=new THREE.Fog(0xf3ead8,140,420);
+const cam=new THREE.PerspectiveCamera(38,W/H,0.1,2000);
+S.add(new THREE.HemisphereLight(0xfff6e6,0x9a8468,1.0));const sol=new THREE.DirectionalLight(0xfff1dc,2.4);sol.position.set(-60,120,80);sol.castShadow=true;sol.shadow.mapSize.set(2048,2048);
+Object.assign(sol.shadow.camera,{left:-260,right:260,top:120,bottom:-120,far:500});sol.target.position.set(180,0,0);S.add(sol,sol.target);
+const M=(c,r=0.6,m=0,o)=>{const k=new THREE.MeshStandardMaterial({color:c,roughness:r,metalness:m});if(o!==undefined){k.transparent=true;k.opacity=o;k.depthWrite=false;}return k;};
+const sh=m=>{m.castShadow=true;m.receiveShadow=true;return m;};
+// encimera de madera y pared de azulejos
+const cvM=document.createElement('canvas');cvM.width=1024;cvM.height=128;const cm=cvM.getContext('2d');cm.fillStyle='#b98a5a';cm.fillRect(0,0,1024,128);
+for(let i=0;i<70;i++){cm.strokeStyle=`rgba(${110+Math.random()*40|0},${70+Math.random()*30|0},40,0.35)`;cm.lineWidth=1+Math.random()*2;cm.beginPath();const y=Math.random()*128;cm.moveTo(0,y);for(let x=0;x<=1024;x+=64)cm.lineTo(x,y+Math.sin(x*0.01+i)*4);cm.stroke();}
+const txM=new THREE.CanvasTexture(cvM);txM.colorSpace=THREE.SRGBColorSpace;txM.wrapS=THREE.RepeatWrapping;txM.repeat.set(4,1);
+const encimera=sh(new THREE.Mesh(new THREE.BoxGeometry(560,4,60),new THREE.MeshStandardMaterial({map:txM,roughness:0.7})));encimera.position.set(180,-2,0);S.add(encimera);
+const cvA=document.createElement('canvas');cvA.width=512;cvA.height=512;const ca=cvA.getContext('2d');ca.fillStyle='#e9e4da';ca.fillRect(0,0,512,512);ca.strokeStyle='#cfc6b6';ca.lineWidth=6;
+for(let i=0;i<=512;i+=64){ca.beginPath();ca.moveTo(i,0);ca.lineTo(i,512);ca.stroke();ca.beginPath();ca.moveTo(0,i);ca.lineTo(512,i);ca.stroke();}
+const txA=new THREE.CanvasTexture(cvA);txA.colorSpace=THREE.SRGBColorSpace;txA.wrapS=txA.wrapT=THREE.RepeatWrapping;txA.repeat.set(18,3);
+const pared=new THREE.Mesh(new THREE.PlaneGeometry(600,100),new THREE.MeshStandardMaterial({map:txA,roughness:0.5}));pared.position.set(180,46,-30);pared.receiveShadow=true;S.add(pared);
+const sm=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);},lp=(a,b,u)=>a+(b-a)*u;let sd=11;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647;};
+const X=k=>k*60; // posición de cada estación
+// 0 · PALOMITAS: olla, granos y uno que revienta
+const g0=new THREE.Group();g0.position.x=X(0);S.add(g0);
+const olla=sh(new THREE.Mesh(new THREE.CylinderGeometry(11,10,9,40,1,true),M(0xc4c9d0,0.35,0.1)));olla.position.y=4.5;olla.material.side=THREE.DoubleSide;g0.add(olla);
+const fondo=sh(new THREE.Mesh(new THREE.CylinderGeometry(10,10,0.6,40),M(0xa9aeb5,0.4,0.1)));fondo.position.y=0.3;g0.add(fondo);
+const granos=[];for(let i=0;i<26;i++){const k=sh(new THREE.Mesh(new THREE.SphereGeometry(0.9,14,10),M(0xd9a03a,0.45,0.05)));k.scale.set(1,1.3,0.9);const a=rnd()*6.28,r=rnd()*8;k.position.set(Math.cos(a)*r,1.2+rnd()*0.6,Math.sin(a)*r);k.rotation.set(rnd()*3,rnd()*3,0);g0.add(k);granos.push(k);}
+const heroe=sh(new THREE.Mesh(new THREE.SphereGeometry(2.2,24,18),M(0xe0a43c,0.35,0.05)));heroe.scale.set(1,1.3,0.9);heroe.position.set(0,12,6);g0.add(heroe);
+const palomita=new THREE.Group();for(let i=0;i<14;i++){const b=sh(new THREE.Mesh(new THREE.SphereGeometry(1.4+rnd()*1.2,14,10),M(0xfff6df,0.9,0)));b.position.set((rnd()-0.5)*4,(rnd()-0.5)*3.5,(rnd()-0.5)*4);palomita.add(b);}palomita.position.copy(heroe.position);g0.add(palomita);
+const vapor=[];for(let i=0;i<40;i++){const v=new THREE.Mesh(new THREE.SphereGeometry(0.5,8,6),M(0xffffff,1,0,0));g0.add(v);vapor.push({v,a:rnd()*6.28,s:2+rnd()*6,e:rnd()*1.6});}
+// 1 · PICANTE: guindilla + sensor (cerradura) y la molécula (llave falsa)
+const g1=new THREE.Group();g1.position.x=X(1);S.add(g1);
+{const c=new THREE.CatmullRomCurve3([new THREE.Vector3(-9,2.5,0),new THREE.Vector3(-3,3,1),new THREE.Vector3(3,2.4,0),new THREE.Vector3(8,4,-1),new THREE.Vector3(10,7,-1)]);
+ const tub=new THREE.TubeGeometry(c,80,1,16,false);const p=tub.attributes.position;for(let i=0;i<p.count;i++){}const gu=sh(new THREE.Mesh(tub,M(0xd2241c,0.3,0.05)));g1.add(gu);
+ const pe=sh(new THREE.Mesh(new THREE.CylinderGeometry(0.5,0.9,3,10),M(0x3d8b2f,0.6)));pe.position.set(-10.5,2.5,0);pe.rotation.z=Math.PI/2;g1.add(pe);}
+const sensor=new THREE.Group();sensor.position.set(0,14,4);g1.add(sensor);
+{const anillo=sh(new THREE.Mesh(new THREE.TorusGeometry(4,1.1,16,40,Math.PI*1.7),M(0x1f4bff,0.4)));anillo.rotation.z=Math.PI*0.65;sensor.add(anillo);}
+const llave=new THREE.Group();for(let i=0;i<5;i++){const b=sh(new THREE.Mesh(new THREE.SphereGeometry(0.9,14,10),M(i%2?0xffd400:0xff5a4e,0.4)));b.position.set(i*1.4,Math.sin(i)*0.6,0);llave.add(b);}g1.add(llave);
+// 2 · CEBOLLA: dos mitades con capas, cuchillo y gas que sube
+const g2=new THREE.Group();g2.position.x=X(2);S.add(g2);
+for(const s of[-1,1]){const h=new THREE.Group();for(let k=0;k<4;k++){const r=7-k*1.5;const m=sh(new THREE.Mesh(new THREE.SphereGeometry(r,32,16,0,Math.PI*2,0,Math.PI/2),M(k%2?0xf1e6f2:(k==0?0x8e3b7a:0xe7cfe4),0.5)));m.material.side=THREE.DoubleSide;h.add(m);}
+ h.rotation.z=s*Math.PI/2;h.position.set(s*1.2,7,0);h.userData.s=s;g2.add(h);}
+const cuchillo=sh(new THREE.Mesh(new THREE.BoxGeometry(22,4,0.4),M(0xd9dde2,0.25,0.4)));cuchillo.position.set(0,7,9);g2.add(cuchillo);
+const gas=[];for(let i=0;i<60;i++){const v=new THREE.Mesh(new THREE.SphereGeometry(0.45,8,6),M(0xc6f26a,0.6,0,0));g2.add(v);gas.push({v,a:rnd()*6.28,r:rnd()*4,e:rnd()*2});}
+// 3 · PAN: barra, cristales de almidón que crecen y una nevera
+const g3=new THREE.Group();g3.position.x=X(3);S.add(g3);
+const pan=sh(new THREE.Mesh(new THREE.CapsuleGeometry(4,16,8,20),M(0xc98a45,0.85)));pan.rotation.z=Math.PI/2;pan.position.set(0,4,4);pan.scale.set(1,1,0.8);g3.add(pan);
+const crist=[];for(let i=0;i<30;i++){const c=sh(new THREE.Mesh(new THREE.OctahedronGeometry(1.4),M(0x9fd6ff,0.15,0.1)));c.position.set((rnd()-0.5)*20,4+(rnd()-0.3)*5,4+(rnd()-0.5)*5);c.rotation.set(rnd()*3,rnd()*3,0);g3.add(c);crist.push(c);}
+const nevera=new THREE.Group();nevera.position.set(-2,0,-16);g3.add(nevera);
+{const cu=sh(new THREE.Mesh(new THREE.BoxGeometry(16,36,10),M(0xf4f4f2,0.3)));cu.position.y=18;nevera.add(cu);const pu=sh(new THREE.Mesh(new THREE.BoxGeometry(16,22,1),M(0xe9eaec,0.3)));pu.geometry.translate(8,0,0);pu.position.set(-8,12,5.5);nevera.add(pu);nevera.userData.puerta=pu;
+ const fr=new THREE.PointLight(0x9fd6ff,0,40);fr.position.set(0,14,8);nevera.add(fr);nevera.userData.luz=fr;}
+// 4 · HIELO: vaso con agua y un cubito que flota
+const g4=new THREE.Group();g4.position.x=X(4);S.add(g4);
+const vaso=new THREE.Mesh(new THREE.CylinderGeometry(7,6,20,40,1,true),M(0xffffff,0.05,0,0.25));vaso.position.y=10;vaso.material.side=THREE.DoubleSide;g4.add(vaso);
+const agua=new THREE.Mesh(new THREE.CylinderGeometry(6.7,5.9,14,40),M(0x5aa9ff,0.1,0,0.45));agua.position.y=7;g4.add(agua);
+const cubito=sh(new THREE.Mesh(new THREE.BoxGeometry(5,5,5),M(0xe8f6ff,0.05,0,0.8)));g4.add(cubito);
+// 5 · SAL: bloque de hielo, granos de sal que caen y un charco que crece
+const g5=new THREE.Group();g5.position.x=X(5);S.add(g5);
+const bloque=sh(new THREE.Mesh(new THREE.BoxGeometry(22,5,16),M(0xdff2ff,0.08,0,0.85)));bloque.position.y=2.5;g5.add(bloque);
+const charco=new THREE.Mesh(new THREE.CircleGeometry(1,40),M(0x7fc2ff,0.05,0,0.7));charco.rotation.x=-Math.PI/2;charco.position.y=5.06;g5.add(charco);
+const sal=[];for(let i=0;i<70;i++){const c=sh(new THREE.Mesh(new THREE.BoxGeometry(0.5,0.5,0.5),M(0xffffff,0.4)));g5.add(c);sal.push({c,x:(rnd()-0.5)*7,z:(rnd()-0.5)*7,t0:rnd()*2});}
+// 6 · CAVA: copa, líquido dorado y burbujas que nacen en un punto
+const g6=new THREE.Group();g6.position.x=X(6);S.add(g6);
+{const pts=[[0,0],[5,0],[5,0.4],[0.6,1],[0.5,10],[1.5,12],[3.4,18],[3.8,28],[3.6,28]].map(p=>new THREE.Vector2(p[0],p[1]));const copa=new THREE.Mesh(new THREE.LatheGeometry(pts,48),M(0xffffff,0.05,0,0.28));copa.material.side=THREE.DoubleSide;g6.add(copa);
+ const liq=new THREE.Mesh(new THREE.LatheGeometry([[0,12.2],[1.4,12.2],[3.2,18],[3.55,24.5],[0,24.5]].map(p=>new THREE.Vector2(p[0],p[1])),48),M(0xf2c94c,0.2,0,0.6));g6.add(liq);}
+const burb=[];for(let i=0;i<90;i++){const b=new THREE.Mesh(new THREE.SphereGeometry(0.22+rnd()*0.15,8,6),M(0xffffff,0.1,0,0.85));g6.add(b);burb.push({b,o:rnd(),x:(i%3-1)*0.25});}
+// cámara: llega desde la estación anterior (travelling 1,2 s) y orbita cerca
+function camEst(k,t){const x=X(k),hy=k===6?15:8,d=k===6?52:42;const a=0.5+t*0.06;return{p:new THREE.Vector3(x+Math.sin(a)*d,hy+12+t*0.6,Math.cos(a)*d),l:new THREE.Vector3(x,hy,0)};}
+window.renderAt=function(t){const E=(window.ESTACION!==undefined?window.ESTACION:+(window.ESCENA||0))|0,u=t/DUR;
+ // animaciones por estación (todas corren con su propio reloj; solo se ve la cercana)
+ // palomitas: el grano sube de presión (vibra y crece) y revienta en u≈0.45
+ const tr=DUR*0.45,tt=t;const vib=tt<tr?Math.sin(tt*60)*0.15*(tt/tr):0;heroe.visible=tt<tr;heroe.position.set(vib,12,6);heroe.scale.set(1+0.15*tt/tr,1.3+0.2*tt/tr,0.9+0.1*tt/tr);
+ palomita.visible=tt>=tr;const ps=sm((tt-tr)/0.35);palomita.scale.setScalar(Math.max(0.001,ps*1.6));palomita.rotation.y=tt*0.3;
+ vapor.forEach(o=>{const k=((tt+o.e)%1.6)/1.6;o.v.position.set(Math.cos(o.a)*1.2*k,12+k*o.s,6+Math.sin(o.a)*1.2*k);o.v.material.opacity=tt<tr?0.5*(1-k):0;o.v.scale.setScalar(0.6+k*2);});
+ // picante: la llave entra en la cerradura y el sensor «se enciende»
+ const kk=sm((tt-1.2)/2.4);llave.position.set(lp(-14,-2.8,kk),lp(16,14,kk),4);llave.rotation.z=lp(0.8,0,kk);sensor.children[0].material.emissive=new THREE.Color(0xff4a00);sensor.children[0].material.emissiveIntensity=sm((tt-3.6)/0.5)*(0.7+0.3*Math.sin(tt*20));
+ // cebolla: el cuchillo baja, las mitades se separan y sube el gas hacia la cámara
+ const kc=sm((tt-0.6)/1.0);cuchillo.position.y=lp(18,7,kc);g2.children.forEach(c=>{if(c.userData.s)c.position.x=c.userData.s*lp(1.2,4.5,sm((tt-1.6)/0.8));});
+ gas.forEach(o=>{const k=((tt-1.8+o.e)%2)/2;const vis=tt>1.8;o.v.position.set(Math.cos(o.a)*o.r,9+k*22,Math.sin(o.a)*o.r+k*14);o.v.material.opacity=vis?0.55*(1-k):0;o.v.scale.setScalar(0.7+k*1.6);});
+ // pan: crecen los cristales y se abre la nevera
+ crist.forEach((c,i)=>c.scale.setScalar(Math.max(0.001,sm((tt-1+i*0.05)/1.2))));nevera.userData.puerta.rotation.y=-1.6*sm((tt-4)/1.0);nevera.userData.luz.intensity=sm((tt-4.2)/0.6)*800;
+ // hielo: el cubito cae y flota con la décima parte fuera
+ const ch=tt<1.2?lp(26,12,(tt/1.2)**2):12+Math.sin((tt-1.2)*3)*0.6*Math.exp(-(tt-1.2)*0.8);cubito.position.set(0,ch,0);cubito.rotation.set(0.2,tt*0.3,0.1);
+ // sal: caen granos y crece el charco
+ sal.forEach(o=>{const k=tt-0.5-o.t0;o.c.visible=k>0;const y=Math.max(5.3,24-0.5*40*k*k);o.c.position.set(o.x,y,o.z);});charco.scale.setScalar(Math.max(0.001,sm((tt-1.5)/4)*8));
+ // cava: burbujas que nacen en el fondo (punto de nucleación) y suben
+ burb.forEach(o=>{const k=((tt*0.55+o.o)%1);o.b.position.set(o.x+Math.sin(k*20+o.o*6)*0.15*k,12.4+k*12,0);o.b.scale.setScalar(0.6+k*0.9);});
+ // cámara
+ if(E<7){const A=camEst(Math.max(0,E-1),DUR),B=camEst(E,t);const k=E>0?sm(t/1.2):1;cam.position.lerpVectors(A.p,B.p,k);const L=A.l.clone().lerp(B.l,k);
+  if(E===0){cam.position.set(lp(40,18,sm(u)),lp(26,18,sm(u)),lp(40,30,sm(u)));L.set(0,10,4);}
+  cam.lookAt(L);}
+ else{const k=sm(u);S.fog.far=1200;cam.position.set(lp(-60,180,k),lp(30,75,k),lp(70,230,k));cam.lookAt(lp(0,180,k),5,0);}
+ R.render(S,cam);return true;};
+window.ready=true;
+</script></body></html>
