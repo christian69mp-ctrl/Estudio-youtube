@@ -48,7 +48,7 @@
    0.9,
    40.6
   ],
-  "banco_max": 0.25,
+  "banco_max": 0.12,
   "conservar": [
    "No eran cebollas",
    "Pero entre ellas, mezcladas",
@@ -56,6 +56,20 @@
    "Imagínate el puerto de Barcelona",
    "Desde ahí, en camión",
    "Recapitulemos. Veinte toneladas"
-  ]
+  ],
+  "dioramas": {
+   "cebollas": "nave",
+   "contenedores": "nave",
+   "almacen": "nave",
+   "camion": "nave",
+   "camiones": "nave",
+   "carretera": "nave",
+   "policia": "nave",
+   "droga": "nave",
+   "noche": "nave",
+   "puerto": "puerto",
+   "grua": "puerto",
+   "barco": "puerto"
+  }
  }
 }

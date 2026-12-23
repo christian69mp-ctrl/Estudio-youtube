@@ -45,7 +45,7 @@
    -3.7,
    40.4
   ],
-  "banco_max": 0.25,
+  "banco_max": 0.12,
   "conservar": [
    "No te han robado",
    "Te han copiado el código",
@@ -53,6 +53,13 @@
    "Una buena noticia",
    "Uno. Revisa los movimientos",
    "Tres. Y este es el"
-  ]
+  ],
+  "dioramas": {
+   "ordenador": "servidores",
+   "hacker": "servidores",
+   "datos": "servidores",
+   "servidores": "servidores",
+   "internet": "servidores"
+  }
  }
 }
