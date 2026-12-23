@@ -271,3 +271,4 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Al revisar Camorra v4 vi que el gancho (0:00–0:03) usaba un coche patrulla con sirenas en una ciudad de rascacielos que no es España. Ese clip también está en la v3 entregada.
 - Se vetan todos los clips con tema `policia` en los proyectos pendientes: Camorra (7), Lágrima (10), WAYRA (10) y Narcolanchas (8). En Camorra, las escenas de policía pasan a diorama (`policia` → puerto, `carcel` → nave).
 - Camorra v4 se vuelve a renderizar y Lágrima v4 se reinicia sin esos clips.
+- 23/12 22:35 · Segundo veto en Camorra: px29431 (Cibeles con coche de la Policía Municipal, mientras que la detención la hizo la Policía Nacional), px107453 (es Barcelona, etiquetado como Madrid) y px213953 (ciudad aérea sin identificar). Camorra v4 se vuelve a renderizar después de Lágrima. La v3b parcheada aún tiene px213953 hacia el 2:08; solo se usa si no llega la v4.

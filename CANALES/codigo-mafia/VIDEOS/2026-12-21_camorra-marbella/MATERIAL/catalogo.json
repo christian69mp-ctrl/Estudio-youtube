@@ -247,7 +247,8 @@
   "autor": "Carlos_Bonilla_Miranda",
   "fuente": "Pixabay",
   "dur": 14,
-  "tags": "Madrid, Spain, Plaza de Cibeles, night, city, traffic, taxi, car, bus, motorcycle, fountain, Christmas lights, illumination, landmark, architecture, square, street, Spanish flag, motion blur, travel, evening"
+  "tags": "Madrid, Spain, Plaza de Cibeles, night, city, traffic, taxi, car, bus, motorcycle, fountain, Christmas lights, illumination, landmark, architecture, square, street, Spanish flag, motion blur, travel, evening",
+  "vetado": true
  },
  {
   "id": "px7093",
@@ -2031,7 +2032,8 @@
   "dur": 14,
   "tags": "city, night, stars, dark, moonlight, maspalomas, summer, vacations, holiday, canary, grancanaria, light, lighting, flight, drone, party, concert, festival, spain, architecture, tourism, landscape",
   "sintetico": false,
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px107453",
@@ -2046,7 +2048,8 @@
   "dur": 12,
   "tags": "barcelona, spain, city, urban, night, plaza españa, montjuic, architecture",
   "sintetico": false,
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px11722",
