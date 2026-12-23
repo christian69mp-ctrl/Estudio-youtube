@@ -1,0 +1,87 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<script src="node_modules/three/build/three.min.js"></script>
+<script src="base_starbase.js"></script>
+<script>
+// Escenas 3D del LARGO de Starship 16 (recreación). Mismo mundo que el gancho: base_starbase.js.
+// window.ESCENA elige la escena; renderAt(t) con t en segundos dentro de la escena; duración nominal en DUR (se ajusta a la voz con window.DURS).
+const DUR={escala:9,motores33:7,patas:8,trayectoria:10,motor_apagado:9,orbita:12,reentrada:9,captura_dia:6,repostaje:9};
+Object.assign(DUR,window.DURS||{});window.DUR=DUR;
+const rojo=new THREE.MeshBasicMaterial({color:0xff2a2a}),brillo=c=>new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:1,depthWrite:false,blending:THREE.AdditiveBlending});
+// --- edificio de 40 plantas (≈124 m, 3,1 m por planta) para la escala
+const edificio=new THREE.Group();{const b=new THREE.Mesh(new THREE.BoxGeometry(30,124,30),M(0xb9b2a6,0.85,0.05));b.position.y=62;b.castShadow=true;edificio.add(b);
+ const vm=M(0x5d7390,0.25,0.4);for(let p=0;p<40;p++){const v=new THREE.Mesh(new THREE.BoxGeometry(30.4,1.3,30.4),vm);v.position.y=1.6+p*3.1;edificio.add(v);}}
+edificio.position.set(70,0,10);edificio.visible=false;S.add(edificio);
+// --- base del propulsor con 33 motores (3 centrales, 10 intermedios, 20 exteriores) y sus llamas
+const base33=new THREE.Group();const mot=[];
+{const anillos=[[3,1.2],[10,2.6],[20,3.9]];for(const[n,r]of anillos)for(let i=0;i<n;i++){const a=i/n*Math.PI*2+(n==10?0.3:0);
+ const c=new THREE.Mesh(new THREE.CylinderGeometry(0.45,0.62,1.4,10),M(0x2a2a2e,0.8,0.3));c.position.set(Math.cos(a)*r,-0.7,Math.sin(a)*r);base33.add(c);
+ const f=new THREE.Mesh(new THREE.ConeGeometry(0.55,7,10,1,true),brillo(0xffb347));f.rotation.x=Math.PI;f.position.set(c.position.x,-4.8,c.position.z);f.visible=false;base33.add(f);
+ const anillo=new THREE.Mesh(new THREE.TorusGeometry(0.6,0.12,6,20),rojo);anillo.rotation.x=Math.PI/2;anillo.position.set(c.position.x,-1.45,c.position.z);anillo.visible=false;base33.add(anillo);
+ mot.push({c,f,anillo,r});}}
+const tapa=new THREE.Mesh(new THREE.CylinderGeometry(4.5,4.5,2,40),acero);tapa.position.y=1;base33.add(tapa);base33.visible=false;S.add(base33);
+// --- patas (las que NO tiene)
+const patas=new THREE.Group();for(let i=0;i<4;i++){const a=i*Math.PI/2+Math.PI/4;const p=new THREE.Mesh(new THREE.BoxGeometry(0.9,16,0.9),M(0x3a3d44,0.6,0.5));p.position.set(Math.cos(a)*7.5,4,Math.sin(a)*7.5);p.rotation.z=Math.cos(a)*0.5;p.rotation.x=-Math.sin(a)*0.5;patas.add(p);}
+booster.add(patas);patas.visible=false;
+// --- trayectoria que se dibuja sola
+function curva(pts,color,w){const c=new THREE.CatmullRomCurve3(pts.map(p=>new THREE.Vector3(...p)));const g=new THREE.TubeGeometry(c,300,w,8,false);const m=new THREE.Mesh(g,new THREE.MeshBasicMaterial({color}));m.userData.n=g.index.count;m.userData.c=c;g.setDrawRange(0,0);S.add(m);m.visible=false;return m;}
+const trSubida=curva([[0,80,0],[40,400,-60],[140,900,-150],[300,1350,-260]],0x1f4bff,7);
+const trVuelta=curva([[300,1350,-260],[260,1500,-220],[150,1200,-120],[40,500,-30],[0,110,0]],0xff8a00,7);
+const dibuja=(m,u)=>{m.visible=u>0;m.geometry.setDrawRange(0,Math.floor(m.userData.n*Math.max(0,Math.min(1,u))/6)*6);};
+// --- satélites (24) en órbita
+const sats=[];for(let i=0;i<24;i++){const g=new THREE.Group();const b=new THREE.Mesh(new THREE.BoxGeometry(6,1.2,3),acero);g.add(b);const pan=new THREE.Mesh(new THREE.BoxGeometry(18,0.3,5),M(0x1d2f5c,0.3,0.6));pan.position.x=12;g.add(pan);
+ if(i<3){const cm=new THREE.Mesh(new THREE.SphereGeometry(1.4,10,8),rojo);cm.position.z=2;g.add(cm);}tierraG.add(g);g.visible=false;sats.push(g);}
+const naveOrb=nave.clone();naveOrb.scale.setScalar(0.9);tierraG.add(naveOrb);naveOrb.visible=false;
+const naveOrb2=nave.clone();naveOrb2.scale.setScalar(0.9);tierraG.add(naveOrb2);naveOrb2.visible=false;
+// --- plasma de reentrada
+const plasma=new THREE.Group();for(let i=0;i<4;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(6+i*2.2,24,16,0,Math.PI*2,0,Math.PI/2),brillo([0xfff0c0,0xffa040,0xff5a1a,0xd02a8a][i]));m.material.opacity=0.55-i*0.11;m.scale.set(1,0.35+i*0.25,3.6);plasma.add(m);}
+const estrellas=new THREE.Points((()=>{const g=new THREE.BufferGeometry();const p=[];for(let i=0;i<1500;i++){const v=new THREE.Vector3().randomDirection().multiplyScalar(9000);p.push(v.x,v.y,v.z);}g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));return g;})(),new THREE.PointsMaterial({color:0xffffff,size:6,sizeAttenuation:false}));S.add(estrellas);estrellas.visible=false;
+const orbPos=(a,r=760,inc=Math.PI/2.3)=>new THREE.Vector3(Math.cos(a)*r,Math.sin(a)*r*Math.cos(inc),-Math.sin(a)*r*Math.sin(inc));
+const cielo=(r,g,b)=>S.background.setRGB(r,g,b);
+function reset(){llB.visible=false;llN.visible=false;humo.forEach(h=>h.m.material.opacity=0);setBrazos(1);carro.position.y=100;tierraG.visible=false;booster.visible=true;nave.visible=true;S.fog.far=1400;S.fog.near=260;
+ edificio.visible=false;base33.visible=false;patas.visible=false;[trSubida,trVuelta].forEach(m=>m.visible=false);sats.forEach(s=>s.visible=false);naveOrb.visible=false;naveOrb2.visible=false;naveMini.visible=false;estrellas.visible=false;
+ if(plasma.parent)plasma.parent.remove(plasma);booster.rotation.set(0,0,0);nave.rotation.set(0,0,0);nave.position.set(0,81,0);booster.position.set(0,10,0);torre.visible=true;carro.visible=true;suelo.visible=true;plat.visible=true;
+ mot.forEach(m=>{m.f.visible=false;m.anillo.visible=false;m.c.material=negro;});cielo(0.913,0.862,0.776);}
+window.renderAt=function(t){reset();const E=window.ESCENA||'escala',u=Math.min(1,t/DUR[E]);
+ if(E==='escala'){ // cohete entero en la plataforma, al lado de un edificio de 40 plantas; la cámara sube de la base a la punta
+  edificio.visible=true;const k=sm(u);cam.position.set(lp(40,150,k),lp(12,95,k),lp(180,230,k));cam.lookAt(30,lp(30,90,k),0);
+ }else if(E==='motores33'){ // vista desde abajo: se encienden los 33 motores, de dentro afuera
+  torre.visible=false;carro.visible=false;booster.visible=false;nave.visible=false;suelo.visible=false;plat.visible=false;base33.visible=true;base33.position.set(0,0,0);cielo(0.08,0.07,0.09);
+  mot.forEach((m,i)=>{const on=u>0.15+i*0.018;m.f.visible=on;if(on)m.f.scale.set(1,1+0.15*Math.sin(t*40+i),1);});
+  const a=t*0.25;cam.position.set(Math.cos(a)*7,lp(-16,-11,sm(u)),Math.sin(a)*7);cam.lookAt(0,0,0);
+ }else if(E==='patas'){ // el propulsor aparece con patas... y se las quitamos (la X la pone el acabado)
+  nave.visible=false;booster.position.set(0,lp(40,10,sm(u*1.4)),0);patas.visible=u<0.62;const s=u<0.5?sm(u/0.25):1-sm((u-0.5)/0.12);patas.scale.setScalar(Math.max(0.001,s));
+  cam.position.set(110,45,140);cam.lookAt(0,38,0);
+ }else if(E==='trayectoria'){ // subida azul, vuelta naranja: se dibujan solas
+  S.fog.far=6000;dibuja(trSubida,sm(u/0.45));dibuja(trVuelta,sm((u-0.5)/0.45));nave.visible=false;
+  const sub=u<0.5,v=sub?sm(u/0.45):sm((u-0.5)/0.45),cv=(sub?trSubida:trVuelta).userData.c,p=cv.getPoint(v),tg=cv.getTangent(Math.min(0.999,Math.max(0.001,v)));
+  booster.position.copy(p);booster.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),sub?tg:tg.clone().negate());booster.translateY(-35*4);llB.visible=true;llB.scale.setScalar(1.3);
+  cam.position.set(lp(1300,1450,u),760,lp(2300,2500,u));cam.lookAt(130,760,-120);
+ }else if(E==='motor_apagado'){ // encendido de aterrizaje: 13 motores (3 + 10); uno central se apaga (anillo rojo) y otro del anillo intermedio lo sustituye
+  torre.visible=false;carro.visible=false;booster.visible=false;nave.visible=false;suelo.visible=false;plat.visible=false;base33.visible=true;cielo(0.1,0.09,0.12);
+  mot.forEach((m,i)=>{if(i>=13)return;let on=i<3;if(i===0&&u>0.35)on=false;if(i===3)on=u>0.6;m.f.visible=on;if(on)m.f.scale.set(1,1+0.12*Math.sin(t*45+i),1);
+   m.anillo.visible=(i===0&&u>0.35)||(i===3&&u>0.6);m.anillo.material=(i===3)?brillo(0x22ff66):rojo;});
+  cam.position.set(2.5,-13,6);cam.lookAt(0,0,0);
+ }else if(E==='orbita'){ // la nave en órbita suelta 24 satélites; 3 con cámara (rojo) miran el escudo
+  tierraG.visible=true;S.fog.far=90000;cielo(0.03,0.035,0.07);estrellas.visible=true;torre.visible=false;booster.visible=false;nave.visible=false;
+  const a0=0.6+t*0.05,pN=orbPos(a0);naveOrb.visible=true;naveOrb.position.copy(pN);naveOrb.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),orbPos(a0+0.05).sub(pN).normalize());
+  sats.forEach((s,i)=>{const td=0.12+i*0.025;if(u<td)return;s.visible=true;const k=(u-td)*DUR.orbita;s.scale.setScalar(0.45);s.position.copy(pN).add(new THREE.Vector3(Math.cos(i*2.4)*(8+k*5),30+Math.sin(i*1.7)*k*3+k*2.5,Math.sin(i*2.4)*(8+k*5)));s.rotation.set(i,i*0.5+t*0.3,0);});
+  const tg=new THREE.Vector3().copy(pN).add(tierraG.position);cam.position.set(tg.x+lp(260,140,sm(u)),tg.y+lp(160,60,sm(u)),tg.z+lp(260,180,sm(u)));cam.lookAt(tg);
+ }else if(E==='reentrada'){ // la nave entra de panza; el aire delante se vuelve plasma
+  torre.visible=false;carro.visible=false;booster.visible=false;suelo.visible=false;plat.visible=false;cielo(lp(0.02,0.25,u),lp(0.02,0.3,u),lp(0.06,0.5,u));estrellas.visible=u<0.6;
+  nave.position.set(0,0,0);nave.rotation.set(0,0,Math.PI/2+0.25);nave.add(plasma);plasma.position.set(-6.2,22,0);plasma.rotation.set(0,0,Math.PI/2);
+  const f=1-sm((u-0.55)/0.4);plasma.children.forEach((m,i)=>{m.material.opacity=(0.55-i*0.11)*f*(0.85+0.15*Math.sin(t*30+i));});
+  const a=t*0.08;cam.position.set(Math.cos(a)*95,-35+t*2,Math.sin(a)*95+20);cam.lookAt(0,20,0);
+ }else if(E==='captura_dia'){ // la captura de la nave, de día (cierre que rima con el gancho)
+  booster.visible=false;const k=sm(u/0.75);nave.position.set(0,lp(150,92,k),0);llN.visible=u<0.7;llN.scale.setScalar(0.8+0.2*Math.sin(t*40));carro.position.y=lp(118,110,k);setBrazos(sm((u-0.5)/0.22));
+  cam.position.set(lp(140,95,u),lp(70,100,u),lp(160,110,u));cam.lookAt(-10,110,0);
+ }else if(E==='repostaje'){ // dos naves acopladas por la cola sobre la Tierra (lo que viene: repostar en órbita)
+  tierraG.visible=true;S.fog.far=90000;cielo(0.03,0.035,0.07);estrellas.visible=true;torre.visible=false;booster.visible=false;nave.visible=false;
+  const pN=orbPos(1.1);const dir=orbPos(1.15).sub(pN).normalize();const sep=lp(40,1,sm(u/0.6));
+  naveOrb.visible=naveOrb2.visible=true;naveOrb.position.copy(pN).addScaledVector(dir,sep/2);naveOrb2.position.copy(pN).addScaledVector(dir,-sep/2);
+  naveOrb.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),dir);naveOrb2.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),dir.clone().negate());
+  const tg=pN.clone().add(tierraG.position);const a=t*0.12;cam.position.set(tg.x+Math.cos(a)*170,tg.y+70,tg.z+Math.sin(a)*170);cam.lookAt(tg);
+ }
+ booster.scale.setScalar(E==='trayectoria'?4:1);
+ R.render(S,cam);return true;};
+window.ready=true;
+</script></body></html>
