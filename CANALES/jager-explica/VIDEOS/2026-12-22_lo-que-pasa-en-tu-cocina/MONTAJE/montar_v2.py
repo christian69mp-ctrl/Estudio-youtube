@@ -33,7 +33,8 @@ _acc = [t_rev - 3.15, M.t_de('encaja en ese sensor') - 3.6, M.t_de('cuando la co
         _c[4] + 0.3, M.t_de('con sal de cocina') - 0.5, _c[6], _c[7]]
 VENT = [(e, _c[e], round(_c[e + 1] - _c[e], 2), round(max(0.0, _acc[e] - _c[e]), 2)) for e in range(8)]
 # Banco de imágenes solo donde enseña exactamente lo que se dice (≤25 %): el pájaro, la carretera con sal y el helado.
-FOTOS = [(M.t_de('y un detalle precioso'), 6.0), (M.t_de('por eso echan sal'), 2.8), (M.t_de('y por lo mismo el helado'), 4.6)]
+# Revisión fotograma a fotograma (ampliación de D-047, 23/12): las fotos del pájaro VETADAS (comían bayas, no una guindilla) → 3D.
+FOTOS = [(M.t_de('por eso echan sal'), 2.8), (M.t_de('y por lo mismo el helado'), 4.6)]
 CAPS_T = [M.t_de(a) if k else 0.0 for k, (a, _) in enumerate(M.CAPS)]
 
 

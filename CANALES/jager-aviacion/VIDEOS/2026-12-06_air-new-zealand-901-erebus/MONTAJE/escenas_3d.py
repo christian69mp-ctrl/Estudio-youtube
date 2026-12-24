@@ -43,6 +43,26 @@ def tramo_aprox(D, k0, k1, alt=450, roll=0):
     return [[0, a[0], a[1], alt, RA, roll, 0], [D, b[0], b[1], alt, RA, roll, 0]]
 
 
+def mapacam(D, n, alto=(56000, 36000)):
+    """Órbita alrededor de la isla de Ross: la cámara gira y baja sin pararse (nada quieto > 4 s)."""
+    c = (166.9, -77.5); a0 = n * 1.3; ks = []; m = max(2, int(D / 4) + 1)
+    for j in range(m + 1):
+        u = j / m; a = a0 + u * (0.35 + D * 0.018)
+        lo = c[0] + 1.6 * math.cos(a); la = c[1] + 0.42 * math.sin(a)
+        ks.append([u * D, lo, la, alto[0] + (alto[1] - alto[0]) * u, c[0] + 0.15 * math.cos(a * 2), c[1] - 0.02, 0])
+    return ks
+
+
+def cabcam(D, n):
+    """Cabina: la mirada recorre panel, parabrisas y ventana lateral (cámara 3D real, cambia el encuadre cada 3-5 s)."""
+    puntos = [(21.7, 1.5, 1.4, 24.3, 0.7, -0.6), (22.3, 1.2, 0.2, 26.0, 1.4, -0.2), (22.0, 1.3, -1.0, 24.0, 1.2, -2.4),
+              (22.5, 1.0, 0.6, 24.3, 0.45, 0.2), (21.8, 1.6, 0.0, 27.0, 1.6, 0.0)]
+    m = max(2, int(D / 4) + 1); ks = []
+    for j in range(m + 1):
+        ks.append([j / m * D, *puntos[(n + j) % len(puntos)]])
+    return ks
+
+
 def construir(L):
     esc, ev, cues, golpes = ES0.construir(L)
     t = L.t
@@ -92,9 +112,7 @@ def construir(L):
             alto = alt > 3000
             av = (lambda D: [[0, 170.5, -71.0, 9400, -100, 0, 1], [D, 170.45, -71.0 - D * 0.002, 9400, -100, 0, 1]]) if alto else (lambda D: tramo_aprox(D, 0.7, 0.7 + D * 0.005))
             al = [[0, 0], [0.5, 1]] if p.get('alarma') else None
-            cams = [lambda D: [[0, 21.7, 1.5, 1.4, 24.3, 0.7, -0.6], [D, 21.8, 1.45, 1.0, 24.3, 0.65, -0.2]],
-                    lambda D: [[0, 22.3, 1.1, 0.0, 24.3, 0.5, -0.4], [D, 22.6, 1.05, 0.2, 24.3, 0.55, -0.9]],
-                    lambda D: [[0, 21.5, 1.7, -1.5, 25, 1.0, 0.6], [D, 21.6, 1.65, -1.2, 25, 1.0, 0.2]]]
+            cams = [lambda D, n=len(out): cabcam(D, n)] * 3
             G(e, avion_ll=av, nubes_techo=6500 if alto else 2000, mar=alto, cielo_azul=alto, whiteout=[[0, wo]], cabina=True, local=True, cam=cams[len(out) % 3], fov=[[0, 58]],
               **({'alarma': al} if al else {}))
         elif ty == 'vj_ventanilla':
@@ -112,9 +130,7 @@ def construir(L):
                                        hud=dict(datos='28 NOV 1979 · VUELO 901 · AUCKLAND → ANTÁRTIDA · AVIÓN GENÉRICO'))))
                 continue
             n = len(out)
-            camk = [lambda D: [[0, 166.9, -76.7, 70000, 166.7, -77.55, 0], [D, 166.6, -76.95, 52000, 166.7, -77.6, 0]],
-                    lambda D: [[0, 164.5, -77.2, 45000, 166.9, -77.6, 0], [D, 165.0, -77.0, 38000, 167.0, -77.6, 0]],
-                    lambda D: [[0, 168.8, -76.9, 50000, 166.6, -77.6, 0], [D, 168.3, -76.8, 44000, 166.5, -77.65, 0]]][n % 3]
+            camk = (lambda D, n=n: mapacam(D, n))
             G(e, rutas=dict(reunion=1 if reu else 0, cargada=1 if car else 0), etiquetas=True, ll=True, cam=camk, fov=[[0, 45]], niebla=0.000003, sin_avion=True,
               avion_ll=[[0, 166.0, -79.5, -5000, 0, 0, 0]])
         elif ty == 'ja_espiral':
@@ -147,7 +163,7 @@ def construir(L):
                            p=dict(lineas=[p.get('titulo', '')] + [(f'{a}: {b}', J.CYAN) for a, b in filas], y=170, size=70, stagger=0.5, fondo=False)))
         elif ty in ('ja_reloj', 'ja_inercial', 'ja_radioalt'):
             G(e, avion_ll=lambda D: tramo_aprox(D, 0.5, 0.5 + D * 0.004), nubes_techo=2000, whiteout=[[0, 0.6]], cabina=True, local=True,
-              cam=lambda D: [[0, 23.3, 0.9, 0.25, 24.3, 0.35, 0.15], [D, 23.7, 0.8, 0.1, 24.3, 0.32, 0.12]], fov=[[0, 45]])
+              cam=lambda D, n=len(out): cabcam(D, n + 3), fov=[[0, 48]])
         elif ty == 'ja_whiteout':
             G(e, avion_ll=lambda D: tramo_aprox(D, 0.55, 0.55 + D * 0.004), nubes_techo=2000, whiteout=lambda D: [[0, 0], [D * 0.3, 0], [D * 0.7, 0.92], [D, 0.92]],
               seguir=lambda D: dict(off_keys=[[0, -300, 40, 260], [D, -200, 30, 300]], mira=[2500, 300, 0]), fov=[[0, 45]])
@@ -173,20 +189,30 @@ def construir(L):
         libres.append((cur, fin))
     k = 0
     for a, b in libres:
-        n = max(1, math.ceil((b - a) / 7.0)); paso = (b - a) / n
+        n = max(1, math.ceil((b - a) / 6.0)); paso = (b - a) / n
         for j in range(n):
             ta = a + j * paso; D = paso
             era = 'crucero' if ta < 330 else ('hielo' if ta < 560 else 'despues')
             if era == 'despues':
-                mod = k % 3
+                mod = k % 5; ang = k * 0.9
                 if mod == 0:      # el monte, sin avión, cámara orbitando (memoria)
-                    p = dict(sin_avion=True, avion_ll=[[0, 166.0, -79.5, -5000, 0, 0, 0]], ll=True, niebla=0.000006, nubes_techo=4200,
-                             cam=[[0, 167.9, -77.25, 2600, 167.17, -77.53, 1800], [D, 167.6, -77.2, 2400, 167.17, -77.53, 1800]], fov=[[0, 45]])
+                    c = (167.17, -77.53); r0 = 0.55
+                    p = dict(sin_avion=True, avion_ll=[[0, 166.0, -79.5, -5000, 0, 0, 0]], ll=True, niebla=0.000006, nubes_techo=4400,
+                             cam=[[0, c[0] + r0 / 0.22 * 0.2 * math.cos(ang), c[1] + 0.2 * math.sin(ang), 2400, c[0], c[1], 1700],
+                                  [D, c[0] + r0 / 0.22 * 0.2 * math.cos(ang + 0.5), c[1] + 0.2 * math.sin(ang + 0.5), 2900, c[0], c[1], 1900]], fov=[[0, 45]])
                 elif mod == 1:
-                    p = dict(set='informes', cam=[[0, 1.5, 1.5, 1.2, 0.8, 0.8, 0.1], [D, 0.4, 1.35, 1.1, 0.8, 0.8, 0.1]], fov=[[0, 38]])
-                else:
                     p = dict(rutas=dict(reunion=1, cargada=1), etiquetas=True, ll=True, niebla=0.000003, avion_ll=[[0, 166.0, -79.5, -5000, 0, 0, 0]],
-                             cam=[[0, 165.5, -76.8, 60000, 166.8, -77.55, 0], [D, 166.0, -76.7, 52000, 166.8, -77.55, 0]], fov=[[0, 45]])
+                             cam=mapacam(D, k + 7), fov=[[0, 45]])
+                elif mod == 2:
+                    vis = [((0.2, 1.4, 1.4), (0.8, 0.8, 0.1)), ((1.9, 1.2, -0.6), (0.8, 0.8, 0.1)), ((0.8, 2.2, 0.2), (0.8, 0.8, 0.1)), ((-0.4, 1.1, 0.9), (0.8, 0.8, 0.1))][(k // 5) % 4]
+                    p = dict(set='informes', cam=[[0, *vis[0], *vis[1]], [D, vis[0][0] + 0.4, vis[0][1] - 0.15, vis[0][2] - 0.2, *vis[1]]], fov=[[0, 38]])
+                elif mod == 3:    # vuelo en un día claro junto a la isla (sin whiteout)
+                    p = dict(avion_ll=[[0, 168.3, -77.05, 900, rumbo_hacia((168.3, -77.05), (166.8, -77.2)), -8, 0],
+                                       [D, 168.3 - D * 0.006, -77.05 - D * 0.0006, 900, rumbo_hacia((168.3, -77.05), (166.8, -77.2)), -8, 0]],
+                             nubes_techo=4400, seguir=dict(off_keys=[[0, -160, 30, 120], [D, -110, 20, 150]], mira=[0, 0, 0]), fov=[[0, 40]])
+                else:             # ventanilla, cielo claro
+                    p = dict(avion_ll=tramo_aprox(D, 0.2, 0.2 + D * 0.004, alt=900), nubes_techo=4400, ventanilla=True, local=True,
+                             cam=[[0, 5, 0.6, -2.6, 6, -0.8, -30], [D, 5, 0.6, -2.6, 2, -0.5, -30]], fov=[[0, 55]])
             else:
                 p = exterior(D, 'crucero' if era == 'crucero' else 'hielo', k)
             out.append(dict(tipo='ja9_globo', t=ta, dur=D, p=dict(pagina=PAG, pie=PIE, **p))); k += 1

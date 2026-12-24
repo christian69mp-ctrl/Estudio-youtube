@@ -26,7 +26,7 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 21:00 · HP Short 3 Puerto Hurraco
 
 ## 30/12 (miércoles)
-- 19:00 · Aviación recopilatorio «Emergencias aéreas…» (carpeta 22, FICHA_VIGENTE_recopilatorio_v2) · CM recopilatorio «Así ENTRA la DROGA…» (carpeta 21 CM) · Explica Dinosaurios v2_MOTOR2 (carpeta 6, «ENLACE_MP4 · v2_MOTOR2 · AUDIO OK · USAR ESTE (23-12).txt» + FICHA_VIGENTE v6; banco 0 %; el enlace se renueva el 29/12) · HP Arropiero v3 (carpeta 5, «v3 · AUDIO OK · USAR ESTE · arropiero_v3_MOTOR2», banco 5 %; ficha v4 VIGENTE; el enlace se renueva el 29/12 a las 9:30)
+- 19:00 · Aviación recopilatorio «Emergencias aéreas…» (carpeta 22, FICHA_VIGENTE_recopilatorio_v2) · CM recopilatorio «Así ENTRA la DROGA…» (carpeta 21 CM) · Explica Dinosaurios v2_MOTOR2 (carpeta 6, «ENLACE_MP4 · v2_MOTOR2 · AUDIO OK · USAR ESTE (23-12).txt» + FICHA_VIGENTE v6; banco 0 %; el enlace se renueva el 29/12) · HP Arropiero v4 (carpeta 5, «v4 3D · AUDIO OK · USAR ESTE · arropiero_v4_MOTOR3D», 100 % 3D, banco 0 %; la v3 NO sale; ficha v4 VIGENTE; el enlace se renueva el 29/12 a las 9:30)
 
 ## Notas
 - Fechas de Shorts concretas: en la FICHA_VIGENTE de cada carpeta. Revisar colisiones al redactar cada PLAN_DIA.
@@ -69,3 +69,9 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
   - Las líneas anteriores de Erebus v3b el 27/12 y de Aloha v5 el 29/12 quedan SUSTITUIDAS por esta.
 - 27/12 19:00 · Aviación ALOHA 3D ENTREGADA (carpeta 21, ENLACE_MP4_3D_USAR_ESTE_aloha + PARA_CHRISTIAN_SUBIR_HOY_3D): 100 % 3D, 0 % banco; A/B «¿Y EL TECHO?» / «A 24.000 PIES». Shorts V33/V34/V35 recortados de la versión 3D.
 - EXPLICA · v2.2 (23/12, 22:55): COCINA, Tierra y Dinosaurios → «ENLACE_MP4 · v2.2 · USAR ESTE (24-12)» en cada carpeta, que sustituye a la v2 y la v2.1. Shorts 3D: «ENLACE_SHORTS_3D · USAR ESTOS» en las carpetas 8, 5 y 6. COCINA S6-S7, Dinosaurios S2-S3 y Atlántico se suben a vidIQ el 30/12.
+- 26/12 · Explica COCINA v2.3 (carpeta 8, «ENLACE_MP4 · v2.3 · USAR ESTE (24-12) · banco revisado 2,8 %»), que sustituye a la v2.2.
+- OFICINA formato C: C2–C7 _3D APROBADOS (23/12, 00:45). Christian contestó «Sí» en el chat de Oficina, según su aviso, y queda cubierto por D-036. Los _3D sustituyen a los _BUCLE en el calendario de formato C: TikTok @elputojager a las 13:00, uno al día desde el 26/12 (C2 26/12, C3 27/12, C4 28/12, C5 29/12, C6 30/12, C7 01/01). Nunca el 31/12.
+- OFICINA: motor de la Mega Fábrica adaptándose a D-047 (Christian lo aprobó en el chat de Oficina).
+- 29/12 19:00 · Aviación EREBUS 3D ENTREGADO (ENLACE_MP4_3D_USAR_ESTE_erebus + PARA_CHRISTIAN_SUBIR_HOY_3D): 14:16, 100 % 3D, A/B «¿LO VES?» / «TODO BLANCO». Verticales: V07 29/12 19:30, V09 30/12 13:00, V11 01/01 13:00. El enlace vale hasta el 31/12.
+- 30/12 · Aviación RECOPILATORIO RETIRADO (24/12, 02:35): las piezas antiguas tienen logos de aerolíneas reconocibles (Ryanair, Lufthansa, Air Berlin, FedEx, AirAsia, SWISS). Se hará uno nuevo en enero solo con piezas 3D (Aloha, Erebus, UA652…), antes del 15/01. Sustituye la excepción aprobada el 23/12. CM: revisando su recopilatorio.
+- 07/01 19:00 · Aviación RECOPILATORIO 3D (Aloha + Erebus + UA652 + MH370 3D, unos 33 min). Plan B: 14/01 si UA652 o MH370 no están publicados el 06/01.

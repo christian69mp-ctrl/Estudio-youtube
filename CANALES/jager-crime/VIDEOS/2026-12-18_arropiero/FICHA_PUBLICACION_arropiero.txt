@@ -39,7 +39,7 @@ Fuentes consultadas:
 - «Archivo Negro» (Tinta y Tacón): https://tintaytacon.substack.com/p/archivo-negro-parte-1-confeso-48
 - Wikipedia (inglés): https://en.wikipedia.org/wiki/Manuel_Delgado_Villegas
 
-Imágenes de archivo de Pixabay y recreaciones ilustrativas; no son de los lugares ni de las personas reales. Narración con voz sintética (ElevenLabs). Música y efectos compuestos por código.
+Recreaciones 3D ilustrativas; no son los lugares ni las personas reales. Narración con voz sintética (ElevenLabs). Música y efectos compuestos por código.  [texto vigente con la v4; con la v1-v3 decía «Imágenes de archivo de Pixabay y recreaciones ilustrativas…»]
 
 #elarropiero #laespañamaldita #truecrime
 
@@ -89,3 +89,12 @@ MINIATURAS (MINIATURAS_3/):
 VÍDEO: SALIDA_V2/arropiero_v2_MOTOR2.mp4 cuando esté entregado con «AUDIO OK»; si no, la v1.
 
 BANCO DE IMÁGENES (D-ESTUDIO-046), medido sobre la _v2_MOTOR2 cada 0,25 s: v2: animación propia 30 %, banco 70 %. v3 (23/12, USAR ESTA, uploadId c4fa04e1…): banco 5 % (solo lugares españoles del caso), resto dioramas 3D propios y grafismo. Banco = tiempo en que la imagen de fondo es de Pixabay; animación propia = maqueta 3D, plano, cronología, expediente, croquis u hoja. Objetivo para lo nuevo: banco ≤ 25 %.
+
+═══ VÍDEO v4 · 23/12/2026 · D-ESTUDIO-047 · USAR ESTA (aprobada por Muse 23/12; la v3 NO sale) ═══
+ARCHIVO: MONTAJE/SALIDA_V4/arropiero_v4_MOTOR3D.mp4 · 1920x1080 · 5:29 · −14,4 LUFS · pico −1,9 dBTP · 0 planos quietos >4 s (5 fps) · voz completa (Whisper).
+vidIQ uploadId: d23757b3-17e8-479d-8624-04beefa9618d (enlace solo en Drive, carpeta 5; renovación programada el 29/12).
+% 3D: 100 % · % banco: 0 %. Revisión del banco fotograma a fotograma (ampliación de D-047): las 6 fotos que quedaban en la v3 (Sevilla pf1150324, pf557748; Ibiza pf437876, pf7362963, pf7444451, pf63365) eran del lugar correcto pero ACTUALES (época ≠ 1967-1971): vetadas, pasan a dioramas 3D rotulados «RECREACIÓN 3D · NO ES EL LUGAR REAL».
+Novedad 3D: PANTALLA FINAL CON FONDO 3D VIVO (costa de noche en movimiento) detrás de los huecos FIJOS de la pantalla final (vídeo 140,340 · 960x540; suscripción a la derecha), hasta el último fotograma. Además, todos los rótulos 2D van en la MESA DEL EXPEDIENTE 3D (como Fago v4).
+Pantalla final de YouTube: colocar los elementos en los últimos 20 s (desde 5:09) sobre los huecos dibujados.
+DESCRIPCIÓN: cambia la línea de créditos de imagen (ver arriba): ya no hay imágenes de Pixabay en el vídeo.
+MINIATURA B VIGENTE (23/12, orden de Muse): MINIATURAS_3/arropiero_3_y_si_mentia_3D.jpg — legajos atados con cinta lacre sobre la MESA DEL EXPEDIENTE 3D, misma frase «¿Y SI MENTÍA?» (escena: MINIATURAS_3/3d/mini_legajos.json). Sustituye a la versión con foto de Pixabay (libros franceses: lugar/época no del caso). A (arropiero_2_7u8_de_48, maqueta 3D) no cambia. Las dos miniaturas son ya 3D propias.
