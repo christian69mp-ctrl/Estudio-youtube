@@ -50,6 +50,12 @@ const curvaPrev = P.prevista ? new THREE.CatmullRomCurve3(P.prevista.map(q => v3
 const prevista = new THREE.Mesh(new THREE.TubeGeometry(curvaPrev, nseg, (P.grosor || 0.0013) * 0.6, 6, false),
   new THREE.MeshBasicMaterial({color: 0xffffff, transparent: true, opacity: 0.25}));
 S.add(prevista); if (P.sin_ruta && !P.prevista) prevista.visible = false;
+// líneas extra (arcos, corredores, rutas secundarias): P.lineas = [{pts:[[lon,lat],...], color:'#rrggbb', t0, t1, grosor}]
+const LINEAS = (P.lineas || []).map(L => { const c = new THREE.CatmullRomCurve3(L.pts.map(q => v3(q[0], q[1], 1.0024)));
+  const m = new THREE.Mesh(new THREE.TubeGeometry(c, 300, L.grosor || (P.grosor || 0.0013) * 0.9, 6, false), new THREE.MeshBasicMaterial({color: new THREE.Color(L.color || '#ffb000')}));
+  const h = new THREE.Mesh(new THREE.TubeGeometry(c, 300, (L.grosor || (P.grosor || 0.0013) * 0.9) * 3, 6, false),
+    new THREE.MeshBasicMaterial({color: new THREE.Color(L.color || '#ffb000'), transparent: true, opacity: 0.2, blending: THREE.AdditiveBlending, depthWrite: false}));
+  S.add(m); S.add(h); return {m, h, t0: L.t0 || 0, t1: L.t1 || 0.01}; });
 // aeropuertos y rótulos
 function rotulo(txt, sub) {
   const cv = document.createElement('canvas'); cv.width = 1024; cv.height = 256; const x = cv.getContext('2d');
@@ -117,6 +123,8 @@ window.frame = function (t) {
   const k0 = Math.max(0, ka - (P.estela || 0.05)), pts = [];
   for (let i = 0; i <= 40; i++) pts.push(curva.getPointAt(Math.min(0.9999, k0 + (ka - k0) * i / 40)).normalize().multiplyScalar(alt - 0.0005));
   if (ka - k0 > 1e-4 && !P.sin_avion) { ESTELA.geometry.dispose(); ESTELA.geometry = new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 40, 0.0012, 6, false); }
+  for (const L of LINEAS) { const q = Math.min(1, Math.max(0, (t - L.t0) / Math.max(0.01, L.t1 - L.t0))); const qe = q * q * (3 - 2 * q); const n2 = L.m.geometry.index.count;
+    L.m.geometry.setDrawRange(0, Math.floor(n2 * qe / 6) * 6); L.h.geometry.setDrawRange(0, Math.floor(n2 * qe / 6) * 6); }
   // pines
   for (const q of PIN) { const ph = (t * 0.8) % 1; q.anillo.scale.setScalar((0.004 + 0.02 * ph) * (P.esc_pin || 1)); q.anillo.material.opacity = 0.9 * (1 - ph); q.sp.scale.set(0.06 * (P.esc_rot || 1), 0.015 * (P.esc_rot || 1), 1); }
   // cámara

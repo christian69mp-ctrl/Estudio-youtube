@@ -25,15 +25,16 @@ const k1 = (keys, t, d) => (keys ? kf(keys, t)[0] : d);
 const C = new THREE.PerspectiveCamera(40, W / H, 0.05, 400000);
 
 // ------------------------------------------------------------------ cielo, luz, niebla
-const cieloTarde = P.luz === 'tarde';
+const cieloTarde = P.luz === 'tarde'; const NOCHE = !!P.noche;
 const domo = new THREE.Mesh(new THREE.SphereGeometry(300000, 32, 16), new THREE.ShaderMaterial({side: THREE.BackSide, depthWrite: false, fog: false,
   uniforms: {a: {value: new THREE.Color(cieloTarde ? 0x1b3556 : 0x1d5fae)}, b: {value: new THREE.Color(cieloTarde ? 0xe9a46a : 0xbfe0f6)}, c: {value: new THREE.Color(0x2d5a7a)}},
   vertexShader: 'varying vec3 v; void main(){ v = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }',
   fragmentShader: 'uniform vec3 a; uniform vec3 b; uniform vec3 c; varying vec3 v; void main(){ float h = v.y; vec3 col = h > 0.0 ? mix(b, a, pow(clamp(h*2.2,0.0,1.0),0.6)) : mix(b, c, clamp(-h*6.0,0.0,1.0)); gl_FragColor = vec4(col,1.0); }'}));
 S.add(domo);
-S.fog = new THREE.FogExp2(cieloTarde ? 0xc9a98a : 0xa9cbe4, P.niebla || 0.000045);
-const sol = new THREE.DirectionalLight(cieloTarde ? 0xffc48a : 0xfff3e0, 3.0); sol.position.set(-0.5, 0.8, 0.35).multiplyScalar(1000); S.add(sol); S.add(sol.target);
-S.add(new THREE.HemisphereLight(0xb9d8ff, 0x2a4a5a, 0.9));
+if (NOCHE) { domo.material.uniforms.a.value.set(0x01030a); domo.material.uniforms.b.value.set(0x0b1628); domo.material.uniforms.c.value.set(0x02060c); }
+S.fog = new THREE.FogExp2(NOCHE ? 0x070d18 : (cieloTarde ? 0xc9a98a : 0xa9cbe4), P.niebla || (NOCHE ? 0.00003 : 0.000045));
+const sol = new THREE.DirectionalLight(NOCHE ? 0x8fa8d8 : (cieloTarde ? 0xffc48a : 0xfff3e0), NOCHE ? 0.95 : 3.0); sol.position.set(-0.5, 0.8, 0.35).multiplyScalar(1000); S.add(sol); S.add(sol.target);
+S.add(new THREE.HemisphereLight(NOCHE ? 0x2a3c60 : 0xb9d8ff, NOCHE ? 0x05080c : 0x2a4a5a, NOCHE ? 0.35 : 0.9));
 const rell = new THREE.DirectionalLight(0x9fc4ff, 0.6); rell.position.set(0.6, 0.3, -0.7).multiplyScalar(1000); S.add(rell);
 
 // ------------------------------------------------------------------ océano
@@ -58,9 +59,9 @@ function isla(cx, cz, rx, rz, alto, seed) {
     const c = h < 4 ? [0.50, 0.56, 0.34] : (v < 0.35 ? [0.30 + 0.2 * rnd(), 0.48, 0.22] : (v < 0.7 ? [0.36, 0.38, 0.24] : [0.45, 0.38, 0.32])); col.push(...c); }
   g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals();
   const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.95, flatShading: false})); m.position.set(cx, 0, cz); S.add(m); return m; }
-isla(0, 0, 22000, 14000, 2400, 1);            // «Maui» (esquemática)
-isla(-60000, 50000, 45000, 40000, 3800, 2);   // «isla de Hawái» (Hilo), al fondo
-isla(70000, -30000, 15000, 7000, 900, 3);     // otras islas, al fondo
+const ISLAS = [isla(0, 0, 22000, 14000, 2400, 1)];            // «Maui» (esquemática)
+ISLAS.push(isla(-60000, 50000, 45000, 40000, 3800, 2));   // «isla de Hawái» (Hilo), al fondo
+ISLAS.push(isla(70000, -30000, 15000, 7000, 900, 3)); if (P.sin_islas) ISLAS.forEach(m => m.visible = false);     // otras islas, al fondo
 // pista 02 de Kahului (esquemática): 2.100 m × 46 m en el llano costero
 const PISTA = new THREE.Vector3(600, 3.2, -10500); const PRUMBO = 20 * D2R;
 function textoTex(t, w, h, color, fondo) { const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const x = cv.getContext('2d');
@@ -92,7 +93,7 @@ const nubeTex = (() => { const cv = document.createElement('canvas'); cv.width =
     im.data[(j * 512 + i) * 4 + 3] *= f; } x.putImageData(im, 0, 0);
   return new THREE.CanvasTexture(cv); })();
 const NUBES = [];
-for (let i = 0; i < 260; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({map: nubeTex, transparent: true, depthWrite: false, color: cieloTarde ? 0xffe2c4 : 0xffffff, opacity: 0.9}));
+for (let i = 0; i < 260; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.MeshBasicMaterial({map: nubeTex, transparent: true, depthWrite: false, color: NOCHE ? 0x3a4456 : (cieloTarde ? 0xffe2c4 : 0xffffff), opacity: 0.9}));
   const alt = rnd() < 0.7 ? 1200 + rnd() * 1500 : 5000 + rnd() * 2500; const sc = 900 + rnd() * 2600;
   m.scale.set(sc * 2.2, sc * 0.6, 1); m.position.set((rnd() - 0.5) * 160000, alt, (rnd() - 0.5) * 160000); S.add(m); NUBES.push(m); }
 
@@ -152,7 +153,7 @@ const panelTex = (() => { const cv = document.createElement('canvas'); cv.width 
   const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t; })();
 const panel = new THREE.Mesh(new THREE.BoxGeometry(0.25, 0.55, 2.4), [oscuro, new THREE.MeshStandardMaterial({map: panelTex, emissive: 0x222222, emissiveMap: panelTex}), oscuro, oscuro, oscuro, oscuro]);
 panel.position.set(13.6, 0.05, 0); AV.add(panel);
-const vidMat = new THREE.MeshBasicMaterial({color: cieloTarde ? 0xf2b880 : 0x9fd2ff, side: THREE.DoubleSide, fog: false});
+const vidMat = new THREE.MeshBasicMaterial({color: NOCHE ? 0x0b1426 : (cieloTarde ? 0xf2b880 : 0x9fd2ff), side: THREE.DoubleSide, fog: false});
 for (const z of [-1.05, -0.38, 0.38, 1.05]) { const v = new THREE.Mesh(new THREE.PlaneGeometry(0.62, 0.42), vidMat); v.position.set(14.25 - Math.abs(z) * 0.45, 0.78, z * 0.92);
   v.lookAt(new THREE.Vector3(12.0, 0.5, z * 0.3)); AV.add(v);
   const marco = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.5, 0.05), oscuro); marco.position.set(14.25 - Math.abs(z) * 0.45, 0.78, z * 0.92 + (z > 0 ? 0.33 : -0.33)); AV.add(marco); }
@@ -183,6 +184,12 @@ for (let i = 0; i < 26; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry
 const grietaVis = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 0.012), new THREE.MeshBasicMaterial({color: 0x0b0b0b})); grietaVis.position.set(10.55, 0.82, -Math.sqrt(r * r - 0.82 * 0.82) - 0.004);
 grietaVis.rotation.y = Math.PI; AV.add(grietaVis);
 
+// luces de navegación (punta de ala roja a la izquierda, verde a la derecha) y destello blanco
+const NAV = []; for (const [z, col] of [[-13.6, 0xff2020], [13.6, 0x20ff40]]) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.18, 10, 8), new THREE.MeshBasicMaterial({color: col})); m.position.set(-3.8, -1.0, z); AV.add(m); NAV.push(m); }
+const ESTROBO = new THREE.Mesh(new THREE.SphereGeometry(0.25, 10, 8), new THREE.MeshBasicMaterial({color: 0xffffff})); ESTROBO.position.set(-16.5, 0.6, 0); AV.add(ESTROBO);
+if (NOCHE) { const g = new THREE.BufferGeometry(), a = []; for (let i = 0; i < 3000; i++) { const th = rnd() * 6.283, ph = Math.acos(rnd() * 0.95); a.push(250000 * Math.sin(ph) * Math.cos(th), 250000 * Math.cos(ph), 250000 * Math.sin(ph) * Math.sin(th)); }
+  g.setAttribute('position', new THREE.Float32BufferAttribute(a, 3)); const st = new THREE.Points(g, new THREE.PointsMaterial({color: 0xcfd8ff, size: 1.6, sizeAttenuation: false, fog: false})); S.add(st); window._estrellas = st; }
+if (P.escala) AV.scale.setScalar(P.escala);
 // ------------------------------------------------------------------ plataforma de Hilo (ilustrativa): asfalto, terminal, pasarela, silueta
 const HILO = new THREE.Vector3(-60000, 2, 12500); llano(HILO.x, 1.85, HILO.z, 2400, 2400);
 { const asf = new THREE.Mesh(new THREE.PlaneGeometry(900, 700), new THREE.MeshStandardMaterial({color: 0x56585c, roughness: 0.95})); asf.rotation.x = -Math.PI / 2; asf.position.set(HILO.x, HILO.y - 0.05, HILO.z); S.add(asf);
@@ -236,7 +243,8 @@ window.frame = function (t) {
   const co = k1(P.corrosion, t, 0); for (let i = 0; i < CORR.length; i++) CORR[i].visible = co > i / CORR.length;
   adh.material.color.setHex(co > 0.3 ? 0x5a3c12 : 0x8a6a2a);
   const rp = k1(P.respira, t, 0); const ss = 1 + 0.06 * rp * (0.5 - 0.5 * Math.cos(t * 2.6)); RESP.scale.set(ss, 1, ss);
-  PAX.visible = !P.sin_pasajeros;
+  PAX.visible = !P.sin_pasajeros; AV.visible = !P.sin_avion; ESTROBO.visible = Math.floor(t * 1.2) % 2 === 0 && (t * 1.2) % 1 < 0.12;
+  if (window._estrellas) window._estrellas.position.copy(C.position);
   const pa = k1(P.pasajero, t, -1); SIL.visible = pa >= 0; if (pa >= 0) SIL.position.set(PASARELA.position.x - 0.0, HILO.y + 2.2, PASARELA.position.z - 19 + pa * 17);
   // nubes mirando a la cámara
   // cámara
