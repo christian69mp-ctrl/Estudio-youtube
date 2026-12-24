@@ -74,3 +74,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - OFICINA: motor de la Mega Fábrica adaptándose a D-047 (Christian lo aprobó en el chat de Oficina).
 - 29/12 19:00 · Aviación EREBUS 3D ENTREGADO (ENLACE_MP4_3D_USAR_ESTE_erebus + PARA_CHRISTIAN_SUBIR_HOY_3D): 14:16, 100 % 3D, A/B «¿LO VES?» / «TODO BLANCO». Verticales: V07 29/12 19:30, V09 30/12 13:00, V11 01/01 13:00. El enlace vale hasta el 31/12.
 - 30/12 · Aviación RECOPILATORIO RETIRADO (24/12, 02:35): las piezas antiguas tienen logos de aerolíneas reconocibles (Ryanair, Lufthansa, Air Berlin, FedEx, AirAsia, SWISS). Se hará uno nuevo en enero solo con piezas 3D (Aloha, Erebus, UA652…), antes del 15/01. Sustituye la excepción aprobada el 23/12. CM: revisando su recopilatorio.
+- 07/01 19:00 · Aviación RECOPILATORIO 3D (Aloha + Erebus + UA652 + MH370 3D, unos 33 min). Plan B: 14/01 si UA652 o MH370 no están publicados el 06/01.
