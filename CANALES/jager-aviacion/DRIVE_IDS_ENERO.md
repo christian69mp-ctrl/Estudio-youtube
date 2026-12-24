@@ -67,3 +67,4 @@ Cada carpeta tiene el mp4 _v2 y FICHA_aviacion_NN_v2.txt (con la línea RELACION
 - Learjet: V19 1quHaH2oCov0TCe_aoroBjLQY6mPVjuWk · V23 1HMRUiu3x-nxtpK_7MXayWeWPYoW1i0an · V24 11QSGGPqJUQDtrSQVCyRAzXZf6dh3eKLS
 - Polizones: V20 1-UHdE8Qfme8b9HgWKBYBGpvHHdKo6l30 · V25 1GofMiqLHL-ljXuRqWuLprg2-R-aPEXt1 · V26 1qzExB1LFH3uQrT-Sa8bU5BvVc6N9S2wy
 - Qantas: V27 1WART7ZtZG7xQHtq3Fj9bE03repyU0A79 · V28 1cj8aPIMLBYrGk5wjYlUwG4Rb_TKSAr_6 · V29 15twcHLPY1JIRn2UhkwQ2whU6Fs4lUSkk
+- 24/12 (21:45): Operaciones aprobó los 18 _v2. AVISO_USAR_SOLO_v2.txt en las 14 carpetas (no se ha borrado nada).
