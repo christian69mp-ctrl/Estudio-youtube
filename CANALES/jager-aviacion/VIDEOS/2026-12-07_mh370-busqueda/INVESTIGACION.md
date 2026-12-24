@@ -47,3 +47,8 @@ Fecha: 2026-12-07. Fuentes por buscador (Wikipedia y webs oficiales no accesible
 - [HECHO] El 6/12/2026 se reanudó la búsqueda con el Armada 86-05. Zona de 15.000 km², «identificada mediante evaluaciones técnicas como la de mayor probabilidad» (Ministerio de Transporte de Malasia). Unos 60 días intermitentes; alguna fuente dice 55. Sin hallazgo anunciado a 21/12. — https://www.latintimes.com/mh370-search-resumes-ocean-infinity-southern-indian-ocean-602427 · https://www.aerotime.aero/articles/mh370-victims-family-new-search-missing-maylaysia-airlines-aircraft
 - [HECHO] Ocean Infinity lleva 151 días en el mar y más de 140.000 km² cartografiados desde 2018. — Latin Times
 - Críticas a la zona: Richard Godfrey y Vincent Lyne la ponen en duda. No se usan en la locución, porque no aportan hechos nuevos.
+
+## Límites de veracidad para la versión 3D (Muse, 24/12/2026)
+- [HECHO]: el giro tras el último contacto, los «pings» (handshakes) de Inmarsat, el 7.º arco y el flaperón hallado en Reunión (2015).
+- NO se sabe qué pasó en cabina. Ninguna teoría (piloto, hipoxia, secuestro) se presenta como hecho.
+- La cabina 3D va rotulada «RECREACIÓN» y sin piloto identificable. Sin caras reales de la tripulación ni del pasaje.
