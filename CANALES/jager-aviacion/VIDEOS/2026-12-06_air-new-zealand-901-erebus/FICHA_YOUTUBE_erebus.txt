@@ -110,5 +110,5 @@ VERSIÓN 3D REAL (D-ESTUDIO-047, 24/12 madrugada) · FICHA_VIGENTE
 - % 3D real: 100 · % banco: 0. −14,1 LUFS / −2,6 dBTP; 0 planos quietos de más de 4 s.
 - Novedad 3D: whiteout físico (niebla, cielo y luz animados) visto desde una cabina con las ventanas abiertas al terreno de la isla de Ross (proyectado desde lon/lat reales); rutas del 9/11 y del 28/11 como tubos sobre el hielo; sets de interior (oficina, casa, informes) dentro del mismo mundo.
 - Miniaturas A/B (aprobadas por Muse): erebus_C1_lo-ves.jpg frente a erebus_C2_todo-blanco.jpg.
-- Verticales 3D: V07 29-12 19:30 · V09 30-12 13:00 · V11 31-12 13:00 (pendiente de que Muse confirme las fechas).
+- Verticales 3D (fechas DEFINITIVAS de Muse, 24/12): V07 29-12 19:30 · V09 30-12 13:00 · V11 01-01-2027 13:00 (el 31/12 no se publica nada).
 - Descripción: sin la línea «Imágenes de apoyo: Pixabay» (ya no hay banco de imágenes).
