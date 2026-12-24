@@ -37,3 +37,9 @@ PUERTA ANTI-SCROLL
 - Pregunta abierta: ¿Se rompió en el aire? ¿Y por qué no había grabadora de datos?
 - Cierre: «SIGUIENTE: EL VÍDEO COMPLETO YA EN EL CANAL», que lleva al largo.
 - Hipótesis medible: más visitas al largo desde el Short (fuentes de tráfico) y más del 50 % de los espectadores pasa del segundo 3.
+
+
+=== ACTUALIZACIÓN 24/12/2026 (Operaciones Muse): ARCHIVO _v2 CON RÓTULO FINAL · USAR ESTE ===
+- Vídeo a subir: el mismo nombre con sufijo _v2 (lleva al final ~1,5 s «VÍDEO COMPLETO EN EL CANAL» + título corto del largo). La portada no cambia.
+- RELACIONADO: «Learjet de Florida: la cola se rompió en el aire» · COMENTARIO FIJADO: «¿Qué pasó primero: la rotura o la caída? 👇 El vídeo completo: [ENLACE DEL LARGO]»
+- El enlace del largo se pone cuando el largo sea público; si el Short sale antes, se fija el comentario sin enlace y se edita después.

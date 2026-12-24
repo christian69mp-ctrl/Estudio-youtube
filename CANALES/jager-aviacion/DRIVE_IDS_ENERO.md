@@ -58,3 +58,12 @@
 - 23/12 (22:20) · ALOHA 3D (dom 27-12 19h): carpeta 21 · ENLACE_MP4_3D_USAR_ESTE 1lmpOxJvT77xera5v8Sy1sxIDBWzlAKFt · PARA_CHRISTIAN_SUBIR_HOY_3D 1RZwrTHEAm0WoVcp0OKHKWZIWTobX6LEE · vidIQ 27ef6f7a-f144-4f95-8f38-36f415d8e46c (hasta 30/12 21:15 UTC). AVISO_NO_SUBIR de la v5 (1R08nFOj6C8aKJMvSaYN_sxlhaf8AhA51) y de la v3b de Erebus (1V442d1BSdRoAPErqsn1lb4SWT2e08sjD).
 - 23/12 (22:55) · Verticales Aloha 3D en la carpeta 21: V33 1lEO9kNmg-0Zm0155spwbY5ryyZLZKI5U · V34 1jK8zvYV3zfXM_oofgC6ESVVi2fK3xMKK · V35 1lG2SqY6fjjymGkgaU7lrb446W6unhWOG (cortados del largo 3D; −14,0 LUFS / −1,9 dBTP; 0 quietos).
 - 24/12 (02:10) · EREBUS 3D (mar 29-12 19h): carpeta 18ecmQmZZ0x1Riz1yuND7qdrTlZ8sFz9w · ENLACE_MP4_3D_USAR_ESTE 11YS1U36dL5mAkCJeeP-UtzlOeHPHPFnN · PARA_CHRISTIAN_SUBIR_HOY_3D 1OtVV9b48H7q9cjP2MLYYhZ3aYzin_7mk · V07 1e65tfTN0V0IMmXgtSwODLGs2irfrr6vH · V09 1qKcIIHot-DMtqHT0a1eg2X0devcb-j_s · V11 1s8x7_aiR4PLP5TL_34S-AwepkO-fFXMG · vidIQ 2caa6d11-da35-4067-9b36-9075f83e02c5 (hasta 31/12 00:50 UTC).
+
+## 24/12 (21:45) · Verticales _v2 con rótulo final «VÍDEO COMPLETO EN EL CANAL» (orden de Operaciones) · USAR ESTOS
+Cada carpeta tiene el mp4 _v2 y FICHA_aviacion_NN_v2.txt (con la línea RELACIONADO / COMENTARIO FIJADO). Portadas sin cambios. Todos −14,0 LUFS, pico ≤ −1,7 dBTP, 0 planos quietos >4 s, ≤6,3 MB.
+- Aloha (carpeta 21): V33 1IZ9NO1l4LuoDUG80Vi4cNnuOOQ6m4TFo · V34 11pnEYxPCKSwtF8LPQWceyfsHz-LBKWmz · V35 1ZfDCsI2KVMxOTDkZKQ8d8g1bBHTIfa79
+- Erebus (carpeta del largo): V07 1c2EKPJ52soz6pqXrGFnzT2wOUapV8jf- · V09 1j5H3HHsJLXmlspDH7adSE1PaFX32NQ6H · V11 1d9NSLNm1Kn9BlZ57EOnSvOa6Bc8tXSgk
+- MH370: V18 1yWB7H1e8KlNDiJU-HrQhq4_sbNvWplsG · V21 1gTNw29crqIrIostIUhyx--fQP3idnNXW · V22 18N-Ml2BP_jfVHSW1cdYxmHMILWsFaaLs
+- Learjet: V19 1quHaH2oCov0TCe_aoroBjLQY6mPVjuWk · V23 1HMRUiu3x-nxtpK_7MXayWeWPYoW1i0an · V24 11QSGGPqJUQDtrSQVCyRAzXZf6dh3eKLS
+- Polizones: V20 1-UHdE8Qfme8b9HgWKBYBGpvHHdKo6l30 · V25 1GofMiqLHL-ljXuRqWuLprg2-R-aPEXt1 · V26 1qzExB1LFH3uQrT-Sa8bU5BvVc6N9S2wy
+- Qantas: V27 1WART7ZtZG7xQHtq3Fj9bE03repyU0A79 · V28 1cj8aPIMLBYrGk5wjYlUwG4Rb_TKSAr_6 · V29 15twcHLPY1JIRn2UhkwQ2whU6Fs4lUSkk

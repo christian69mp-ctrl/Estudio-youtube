@@ -38,3 +38,9 @@ MEJORA APLICADA RESPECTO A LOS ANTERIORES (PROTOCOLO_ENGANCHE)
 - Los anteriores perdían a la mayoría en el segundo 1. Este empieza con el gancho a pantalla completa y la voz desde el primer fotograma, y dura 30–35 s en lugar de 50–68 s.
 
 YOUTUBE SHORT (D-ESTUDIO-040; fecha cambiada por Muse el 23/12): martes 29-12-2026 a las 19:30, después del largo de Erebus (martes 29-12 a las 19:00; cambio de Muse del 23/12). Vídeo relacionado: el largo de Erebus. Las fechas de TikTok e Instagram de arriba no cambian.
+
+
+=== ACTUALIZACIÓN 24/12/2026 (Operaciones Muse): ARCHIVO _v2 CON RÓTULO FINAL · USAR ESTE ===
+- Vídeo a subir: el mismo nombre con sufijo _v2 (lleva al final ~1,5 s «VÍDEO COMPLETO EN EL CANAL» + título corto del largo). La portada no cambia.
+- RELACIONADO: «Air New Zealand 901: la ruta que nadie les dijo» · COMENTARIO FIJADO: «¿Te imaginas descubrirlo así? 👇 El vídeo completo: [ENLACE DEL LARGO]»
+- El enlace del largo se pone cuando el largo sea público; si el Short sale antes, se fija el comentario sin enlace y se edita después.
