@@ -231,10 +231,10 @@ const FON = new THREE.Group(); S.add(FON); FON.position.set(0, -120000, 0); FON.
   g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals();
   FON.add(new THREE.Mesh(g, new THREE.MeshStandardMaterial({vertexColors: true, roughness: 1}))); }
 const SONAR = new THREE.Group(); FON.add(SONAR);
-{ const pez = new THREE.Mesh(new THREE.CapsuleGeometry(0.6, 4, 8, 16), new THREE.MeshStandardMaterial({color: 0xf2c200, roughness: 0.4, metalness: 0.3})); pez.rotation.z = Math.PI / 2; SONAR.add(pez);
+{ const pez = new THREE.Mesh(new THREE.CapsuleGeometry(0.6, 4, 8, 16), new THREE.MeshStandardMaterial({color: 0xf2c200, emissive: 0x8a6a00, roughness: 0.4, metalness: 0.3})); pez.rotation.z = Math.PI / 2; pez.scale.setScalar(3); SONAR.add(pez);
   const haz = new THREE.Mesh(new THREE.ConeGeometry(150, 280, 3, 1, true), new THREE.MeshBasicMaterial({color: 0x2fd0ff, transparent: true, opacity: 0.035, side: THREE.DoubleSide, depthWrite: false, blending: THREE.AdditiveBlending}));
   haz.rotation.z = Math.PI; haz.rotation.y = Math.PI / 2; haz.position.y = -140; haz.scale.set(1, 1, 0.08); SONAR.add(haz);
-  const foco = new THREE.SpotLight(0x9fe6ff, 22, 1200, 0.75, 0.5, 0); foco.position.set(0, -2, 0); foco.target.position.set(0, -300, 0); SONAR.add(foco); SONAR.add(foco.target);
+  const foco = new THREE.SpotLight(0x9fe6ff, 7, 1400, 0.6, 0.6, 0); foco.position.set(0, -2, 0); foco.target.position.set(0, -300, 0); SONAR.add(foco); SONAR.add(foco.target);
   const cable = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 2000, 6), new THREE.MeshBasicMaterial({color: 0x333a40})); cable.position.set(-200, 990, 0); cable.rotation.z = 0.2; SONAR.add(cable); }
 const ESCALA = new THREE.Group(); FON.add(ESCALA); ESCALA.visible = false;   // silueta de un avión de 63 m como escala (NO es un hallazgo)
 { const mat = new THREE.MeshBasicMaterial({color: 0xffb000, wireframe: true, transparent: true, opacity: 0.6});
@@ -287,7 +287,7 @@ window.frame = function (t) {
   const fo = !!P.fondo; FON.visible = fo; GRAB.visible = !!P.grabadoras; ESCALA.visible = fo && !!P.escala_avion;
   if (fo) { sol.intensity = 0.08; HEMI.intensity = 0.1; rell.intensity = 0.0; }
   respG.visible = !P.grabadoras;
-  if (fo) { const [sx, sz] = kf(P.sonar || [[0, -1500, 0], [60, 1500, 0]], t); SONAR.position.set(sx, 320 + 40 * Math.sin(sx * 0.004), sz); ESCALA.position.set(sx + 200, 420, sz + 150); }
+  if (fo) { const [sx, sz] = kf(P.sonar || [[0, -1500, 0], [60, 1500, 0]], t); SONAR.position.set(sx, 560 + 40 * Math.sin(sx * 0.004), sz); ESCALA.position.set(sx + 200, 420, sz + 150); }
   const est = !!P.estudio || fo; domo.visible = !est; mar.visible = !est && !P.sin_mar; S.fog = fo ? new THREE.FogExp2(0x041826, 0.0011) : (est ? null : S.fog); S.background = fo ? new THREE.Color(0x041826) : (est ? new THREE.Color(0x0b1016) : null);
   sol.target.position.copy(C.position); sol.position.copy(C.position).add(new THREE.Vector3(-500, 800, 350));
   R.render(S, C); return true; };

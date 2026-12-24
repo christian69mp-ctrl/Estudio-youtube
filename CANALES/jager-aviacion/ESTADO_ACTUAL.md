@@ -151,3 +151,10 @@ Actualizado: 2026-10-23
 - 24/12 (02:10) · EREBUS 3D ENTREGADA (mar 29/12 19:00): 100 % 3D real (erebus3d.html), 0 % banco, 0 quietos, −14,1 LUFS / −2,6 dBTP, 274 MB. Verticales 3D V07/V09/V11. Pendiente: UA652 (voz) y, desde el 29/12, MH370, Learjet, polizones y Qantas en 3D; separadores 3D del recopilatorio (30/12).
 - 24/12 (02:40) · Recopilatorio (30/12): montada la versión con apertura, separadores y cierre en 3D y Erebus 3D como vuelo 4 (montar_recopilatorio_3d.py). PARADO: la revisión de banco (D-047 ampliada) encuentra logos de aerolíneas en las piezas publicadas 1-3 (Air Berlin, Ryanair, Lufthansa, FedEx, AirAsia, SWISS). Propuesto a Muse: a) quitarlo del 30/12 y hacer en enero un recopilatorio solo con piezas 3D (recomendado); b) desenfocar los logos; c) tal cual. Esperando decisión.
 - Verticales con fechas DEFINITIVAS (Muse, 24/12): Aloha V33 27/12 19:30 · V34 28/12 13:00 · V35 29/12 13:00; Erebus V07 29/12 19:30 · V09 30/12 13:00 · V11 01/01 13:00.
+- 24/12 (05:40) · MH370 3D ENTREGADO (sáb 02/01 19:00)
+  - Resultado: 100 % 3D real (aloha3d.html en modo noche, fondo marino y grabadoras; globo con rutas y 7 arcos), 0 % banco, 0 planos quietos de más de 4 s, −14,0 LUFS / −1,6 dBTP, 198 MB.
+  - vidIQ: 4eeeb88d-3767-4b28-9ce9-c894983ce1b5. El enlace caduca el 31/12; la tarea del 27/12 ya incluye este ID para renovarlo.
+  - Drive, carpeta 16: ENLACE_MP4_3D_USAR_ESTE_mh370.txt y PARA_CHRISTIAN_SUBIR_HOY_3D.txt.
+  - Verticales 3D V18, V21 y V22 subidos a sus carpetas con el sufijo _3D_USAR_ESTE y portada.
+  - Búsqueda comprobada el 24/12: sin hallazgo.
+  - Siguiente: UA652 (cuando haya voz) → recopilatorio 3D (07/01) → Learjet 3D (05/01).

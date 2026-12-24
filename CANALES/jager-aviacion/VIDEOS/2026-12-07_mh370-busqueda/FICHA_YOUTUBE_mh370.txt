@@ -90,3 +90,24 @@ LÍMITES
 - No se nombra a los pilotos.
 - Sin teorías.
 - La despedida por radio se cita en texto y no se dramatiza.
+
+VERSIÓN 3D REAL (D-ESTUDIO-047, 24/12) · FICHA_VIGENTE
+- Fecha: SÁBADO 02-01-2027 a las 19:00 (Muse). La versión 2D (mh370_montaje.mp4) no se publica.
+- Archivo: mh370_3d_final.mp4 · 10:33 · 198 MB. vidIQ 4eeeb88d-3767-4b28-9ce9-c894983ce1b5. En Drive (carpeta 16): ENLACE_MP4_3D_USAR_ESTE_mh370.txt y PARA_CHRISTIAN_SUBIR_HOY_3D.txt. El enlace caduca el 31/12; lo renueva la tarea programada del 27/12.
+- Medidas: 3D real 100 %, banco 0 %. Audio −14,0 LUFS / −1,6 dBTP. 0 planos quietos de más de 4 s (auditoría a 5 fps).
+- Novedad 3D:
+  - Noche oceánica con luces de navegación y estroboscopio.
+  - Globo con las rutas reales dibujadas en directo: KUL→IGARI, el giro hacia Penang, el último eco a las 02:22, siete arcos de Inmarsat calculados alrededor del punto bajo el satélite y el corredor sur.
+  - Fondo marino con un sonar remolcado genérico, su foco y una silueta de escala de 63 m rotulada «NO es un hallazgo».
+  - Grabadoras FDR y CVR genéricas en el estudio.
+  - Troceado automático de los planos largos en tomas de 4-5 s con encuadres distintos, y nunca dos globos seguidos.
+- Veracidad:
+  - La cabina es RECREACIÓN, sin piloto ni caras. El pie dice «NO SE SABE QUÉ PASÓ EN CABINA».
+  - Los arcos van rotulados como esquema. No se presenta ninguna teoría.
+  - Búsqueda comprobada el 24/12: sin hallazgo.
+- Miniaturas A/B: las mismas (mh370_A_se-apago.jpg y mh370_B_aqui.jpg).
+- Verticales 3D (VERTICAL/SALIDA_3D, spec_3d.json; en Drive con el sufijo _3D_USAR_ESTE). Todas a −14,0 LUFS, pico de −1,8 a −1,9 dBTP, y 0 planos quietos:
+  - V18: 02-01, 19:30.
+  - V21: 03-01, 13:00.
+  - V22: 04-01, 13:00.
+- Descripción: la última línea pasa a «Las animaciones son recreaciones 3D y esquemas ilustrativos, no imágenes reales; el avión es genérico y sin librea. La voz está generada con inteligencia artificial.»
