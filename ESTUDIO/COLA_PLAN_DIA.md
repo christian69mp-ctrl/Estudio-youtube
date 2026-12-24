@@ -84,3 +84,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
   - Lágrima v4 · 27/12 (carpeta 14).
   - Redsys v4 · 28/12 (carpeta 12); no usar la v3 ni los Shorts v2, que llevan logos.
   - WAYRA v4 · 29/12 (carpeta 17), 91 % 3D.
+- 02/01 19:00 · Aviación MH370 3D ENTREGADO (carpeta 16, PARA_CHRISTIAN_SUBIR_HOY_3D; 100 % 3D; A/B «SE APAGÓ» / «¿AQUÍ?»). Verticales V18 02/01 19:30, V21 03/01 13:00, V22 04/01 13:00. Volver a comprobar la búsqueda de Ocean Infinity el 01/01. La versión 2D NO se publica.
