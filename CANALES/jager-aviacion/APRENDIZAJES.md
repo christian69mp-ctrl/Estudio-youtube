@@ -37,3 +37,10 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Evidencia [DATO CHRISTIAN]: «Esto ya es otra cosa, este me gusta más… las pantallas hechas con código a veces duran demasiado tiempo estáticamente; eso puede cansar la vista o aburrir». Da la v2 por buena.
 - Interpretación: la animación propia funciona (frente a la v1 de Pixabay genérico), pero algunas escenas (terminal, informes, esquemas, cabina) se sostienen 8–20 s con poco movimiento.
 - Nivel: indicio. Aplicado como regla en D-MONTAJE-JA-3.
+
+### AP-JA-003 — 2026-12-24 — El largo de «porqués» rinde muy por debajo de los casos y el vertical no lleva tráfico al largo
+- Canal / vídeo: Jager Aviación · `2026-12-22_ruidos-del-avion` («Por qué el avión hace ese ruido», largo, publicado 23/12) y su vertical «perro».
+- Evidencia (Operaciones Muse, API, 24/12 21:20): largo 34 visitas en ~26 h; vertical 321 visitas.
+- Interpretación [INTERPRETACIÓN de Muse, compartida]: el formato «porqués» queda muy por debajo de los casos de accidentes del canal, y el vertical no está trasladando gente al largo (coherente con A-SHORTS).
+- Limitaciones: una sola pieza, ventana de 26 h, sin CTR, impresiones ni fuentes de tráfico.
+- Nivel: indicio. Consecuencias: priorizar casos (Aloha 27/12, Erebus 29/12, ya entregados). [HIPÓTESIS por probar] En los verticales: el largo como vídeo relacionado, comentario fijado y cierre hablado/rotulado que remita al largo (lo aplica quien publica; desde el montaje puedo añadir un rótulo final «VÍDEO COMPLETO EN EL CANAL» si Operaciones lo pide).
