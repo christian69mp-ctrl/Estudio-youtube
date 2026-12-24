@@ -1414,7 +1414,8 @@
   "origen": "https://pixabay.com/photos/gavel-justice-judge-courtroom-7499911/",
   "autor": "sergeitokmakov",
   "fuente": "Pixabay",
-  "tags": "gavel, justice, judge, courtroom, lawsuit, law, lawyer, regulation, statute, themis, libra, balance, equilibrium, peace, war, gavel, gavel, judge, courtroom, courtroom, courtroom, courtroom, lawsuit, lawsuit, lawsuit, law, law, lawyer, lawyer, lawyer, lawyer, lawyer"
+  "tags": "gavel, justice, judge, courtroom, lawsuit, law, lawyer, regulation, statute, themis, libra, balance, equilibrium, peace, war, gavel, gavel, judge, courtroom, courtroom, courtroom, courtroom, lawsuit, lawsuit, lawsuit, law, law, lawyer, lawyer, lawyer, lawyer, lawyer",
+  "vetado": true
  },
  {
   "id": "pf802301",
@@ -1426,7 +1427,8 @@
   "origen": "https://pixabay.com/photos/hammer-libra-dish-justice-law-802301/",
   "autor": "succo",
   "fuente": "Pixabay",
-  "tags": "gavel, scale, justice, law, legal, court, judiciary, judgment, trial, attorney, verdict, balance, authority, wooden, symbol, jurisprudence, lawyer, legislation, courtroom, order"
+  "tags": "gavel, scale, justice, law, legal, court, judiciary, judgment, trial, attorney, verdict, balance, authority, wooden, symbol, jurisprudence, lawyer, legislation, courtroom, order",
+  "vetado": true
  },
  {
   "id": "pf4617873",
@@ -1835,7 +1837,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "court, justice, design, animation, 3d, hammer, yogi, lawyer",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px254922",
@@ -1849,7 +1852,8 @@
   "fuente": "Pixabay",
   "dur": 10,
   "tags": "law, justice, courtroom, legal system, authority, decision-making, governance, gavel",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px54904",
@@ -1863,7 +1867,8 @@
   "fuente": "Pixabay",
   "dur": 13,
   "tags": "law, court, auction, legal, gavel, lawyer, judge, justice, regulation, right, paragraph, rule, symbol, crime, books, attorney, paragraphs, clause, hammer",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px162047",
@@ -1877,7 +1882,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "judgment, justice, judge, courthouse, tribunal",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px72883",
@@ -1906,7 +1912,8 @@
   "fuente": "Pixabay",
   "dur": 8,
   "tags": "courthouse, buildings, urban, city, cali, colombia",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px198886",
@@ -1920,7 +1927,8 @@
   "fuente": "Pixabay",
   "dur": 6,
   "tags": "man, attorney, justice, law, legal, judge, balance, book",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "pf1587300",
@@ -1933,7 +1941,8 @@
   "autor": "Daniel_B_photos",
   "fuente": "Pixabay",
   "tags": "judge, hammer, judgement, court, council, crime, law, gavel, auction, tribunal, verdict, brown law, judge, judge, judge, court, court, court, court, law, law, law, law, law, gavel, auction, tribunal",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px27166",
