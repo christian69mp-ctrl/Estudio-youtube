@@ -604,3 +604,14 @@ Reparto asignado:
   - Archivos: Sábana v3; las v3 del resto, por fechas.
   - Aviación: Erebus v3b y Aloha v5; UA652 sin voz.
   - Stickman: Piratas, Prehistoria y Titanic en 3D; rehaciendo con el acabado nuevo; L2 para el 12/01.
+
+### 24/12 · 04:50 — Cierre de la noche (D-ESTUDIO-047)
+- Todos los largos hasta el 30/12 están rehechos en 3D y entregados:
+  - Stickman: los 7 hasta el 08/01.
+  - CM: Camorra, Lágrima, Redsys y WAYRA en v4.
+  - HP: Fago v4 y Arropiero v4, con sus Shorts.
+  - Explica: COCINA v2.3, Tierra y Dinosaurios v2.2, con sus Shorts.
+  - Aviación: Aloha 3D y Erebus 3D; MH370 3D en curso.
+  - Archivos: Sábana v3 (corte de voz y DOF en curso), Judas v3 y Papa v3.
+- Recopilatorios de Aviación y CM del 30/12 RETIRADOS por logos y lugares falsos. Nuevos: Aviación 07/01 y CM 13/01.
+- Bloqueos de Christian: reconectar ElevenLabs (UA652, Starship, Portabales, L2, GU, Galindos); Lewisuchus (¿3D?); miniaturas fotorrealistas (Gemini o ElevenLabs); los 4 reels de la Ruleta en enero; los publicados de CM con stock (¿dejarlos?).
