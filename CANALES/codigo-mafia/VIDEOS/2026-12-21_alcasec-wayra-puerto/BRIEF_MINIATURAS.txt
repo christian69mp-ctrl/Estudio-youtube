@@ -1,0 +1,26 @@
+BRIEF_MINIATURAS · ALCASEC / OPERACIÓN WAYRA (Código Mafia) · martes 29/12/2026 19:00
+1) TÍTULO VIGENTE: ALCASEC, desde la CÁRCEL, dentro del PUERTO de BARCELONA: lo que se SABE 💻
+2) PROMESA: ¿cómo un preso con un móvil en su celda llegó a la intranet de un puerto, y para qué lo quería el narco?
+3) DATOS VERIFICADOS:
+- Tenía un móvil en su celda (Madrid VII-Estremera) desde el que accedía a la intranet de un puerto español (nota del Ministerio del Interior, Operación WAYRA).
+- El puerto sería el de Barcelona, según fuentes de la investigación citadas por EFE (Infobae 05/12; Ara; El Independiente 12/12). La nota oficial solo dice «un puerto español».
+- El plan se frustró antes de funcionar y no consta que entrara ningún cargamento (El Independiente 12/12).
+4) TEXTOS PERMITIDOS: «UN SOLO MÓVIL» · «EL PLAN FALLÓ» · «DESDE SU CELDA» · «¿CÓMO ENTRÓ?»
+   PROHIBIDOS: «METIÓ TONELADAS» o cualquier alijo (no consta ninguno); «CONDENADO» (prisión provisional, sin juicio en esta causa); su cara o una cara inventada parecida; logo del puerto o de la Autoritat Portuària; la palabra «hackeó el puerto» como hecho probado (en la miniatura se puede usar una pregunta).
+   Idea visual sugerida: litera de celda de noche con un móvil encendido sobre la manta y, en su pantalla, un plano de contenedores; luz azul fría y barrotes.
+5) ESTILO CÓDIGO MAFIA (ESTILO.md, D-MINI + D-ESTUDIO-044)
+- Foto realista de cine negro: contraste alto, sombras oscuras, luz lateral dura y acentos cálidos (ámbar y rojo).
+- Un solo objeto protagonista nítido; figura humana sin cara visible.
+- Texto de 1-3 palabras en condensada extra gruesa (tipo Anton) con sombra negra: blanco y la palabra clave en AMARILLO (#FFCD00) o ROJO (#D7262E).
+- Banda roja pequeña arriba a la izquierda con el nombre del caso, opcional.
+- Legible a tamaño de móvil y con poco ruido.
+- La miniatura completa el título y NO repite sus palabras.
+- Referencias: las del nicho «narco/mafia» en ESTILO.md (Dieck Docs, NatGeo «El fin de El Chapo»): un objeto o lugar con luz dramática y 1-3 palabras.
+
+6) PROHIBICIONES (D-046/D-047 y CLAUDE.md §6)
+- Ninguna cara real (ni de los investigados ni de agentes) ni cara reconocible inventada.
+- Ningún logo ni marca: bancos, Visa o Mastercard, navieras, bitcoin, coches.
+- Ningún uniforme, escudo ni coche policial real, y nada de policía o juzgados extranjeros. Nada de mazos de juez: en España no se usan.
+- Ningún lugar que no sea el del caso, ni skylines ni puertos genéricos presentados como el lugar real.
+- Ningún dato que no esté en la lista de datos verificados.
+- La imagen es sintética: nunca se presenta como foto real del caso.

@@ -1,0 +1,26 @@
+BRIEF_MINIATURAS · CAMORRA EN MARBELLA (Código Mafia) · sábado 26/12/2026 19:00
+1) TÍTULO VIGENTE: Un JEFE de la CAMORRA vivía en MARBELLA: así cayó en MADRID 🇮🇹
+2) PROMESA (la pregunta que paga el vídeo): ¿cómo vivía en Marbella, a la vista de todos, el presunto cabecilla de un clan de Nápoles, y por qué la Camorra mira a la Costa del Sol?
+3) DATOS VERIFICADOS que puede usar la miniatura:
+- Era propietario de un RESTAURANTE en Marbella, que fue registrado (El Español 15/12/2026; Málaga es).
+- 23 detenidos: 1 en España y 22 en Italia (Europa Press vía Diario Siglo XXI 15/12; Estrella Digital 16/12).
+- Lo detuvieron en Madrid, de noche, cuando estaba allí de paso, con una orden europea de Italia (Málaga es; h50; Marbella24horas).
+4) TEXTOS PERMITIDOS (≤3 palabras): «SU RESTAURANTE» · «A LA VISTA» · «23 DETENIDOS» · «¿POR QUÉ AQUÍ?»
+   PROHIBIDOS: «JEFE FINANCIERO», «11 PISOS», «800.000 €» (fuente única, sin confirmar); su nombre o el del clan (no publicados); «CONDENADO» o «CULPABLE» (no hay juicio); cualquier cara o un retrato «del capo».
+   Idea visual sugerida: terraza de restaurante de lujo de noche frente al mar, mesa vacía con una sola copa; o un plato con un detalle inquietante. Sin personas reconocibles.
+5) ESTILO CÓDIGO MAFIA (ESTILO.md, D-MINI + D-ESTUDIO-044)
+- Foto realista de cine negro: contraste alto, sombras oscuras, luz lateral dura y acentos cálidos (ámbar y rojo).
+- Un solo objeto protagonista nítido; figura humana sin cara visible.
+- Texto de 1-3 palabras en condensada extra gruesa (tipo Anton) con sombra negra: blanco y la palabra clave en AMARILLO (#FFCD00) o ROJO (#D7262E).
+- Banda roja pequeña arriba a la izquierda con el nombre del caso, opcional.
+- Legible a tamaño de móvil y con poco ruido.
+- La miniatura completa el título y NO repite sus palabras.
+- Referencias: las del nicho «narco/mafia» en ESTILO.md (Dieck Docs, NatGeo «El fin de El Chapo»): un objeto o lugar con luz dramática y 1-3 palabras.
+
+6) PROHIBICIONES (D-046/D-047 y CLAUDE.md §6)
+- Ninguna cara real (ni de los investigados ni de agentes) ni cara reconocible inventada.
+- Ningún logo ni marca: bancos, Visa o Mastercard, navieras, bitcoin, coches.
+- Ningún uniforme, escudo ni coche policial real, y nada de policía o juzgados extranjeros. Nada de mazos de juez: en España no se usan.
+- Ningún lugar que no sea el del caso, ni skylines ni puertos genéricos presentados como el lugar real.
+- Ningún dato que no esté en la lista de datos verificados.
+- La imagen es sintética: nunca se presenta como foto real del caso.

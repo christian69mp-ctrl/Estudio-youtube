@@ -1,0 +1,26 @@
+BRIEF_MINIATURAS · OPERACIÓN LÁGRIMA (Código Mafia) · domingo 27/12/2026 19:00
+1) TÍTULO VIGENTE: Así ESCONDÍAN 100 KILOS de COCAÍNA: 6 DETENIDOS en la OPERACIÓN LÁGRIMA 🧅
+2) PROMESA: ¿cómo metían cocaína en cebollas falsas, mezcladas entre 20 toneladas de cebollas de verdad, y cómo los pillaron?
+3) DATOS VERIFICADOS:
+- Las cebollas falsas, muy realistas, llevaban cocaína dentro y viajaban mezcladas con unas 20 toneladas de cebollas reales (Moncloa.com 16/12/2026; Diari de Tarragona; Ara).
+- Ruta: entrada por el puerto de Barcelona, Tarragona y Valencia, en camión; unos 350 km de carretera (Diari de Tarragona).
+- Unos 100 kg de cocaína, 6 detenidos y 3 en prisión; operación conjunta de Policía Nacional, Guardia Civil y Vigilancia Aduanera (Moncloa.com; Diari de Tarragona).
+4) TEXTOS PERMITIDOS: «NO ERAN CEBOLLAS» · «CEBOLLAS FALSAS» · «20 TONELADAS» · «¿CUÁL ES?»
+   PROHIBIDOS: explicar cómo se fabrica la cebolla falsa (no se publica ni se enseña); el país de origen del envío (no publicado); «1.000 KILOS» o cualquier cifra distinta de ~100 kg; nombres de empresas o navieras.
+   Idea visual sugerida: un saco de malla de cebollas con una cebolla partida que por dentro deja ver un paquete compacto envuelto en plástico, con luz de linterna fría.
+5) ESTILO CÓDIGO MAFIA (ESTILO.md, D-MINI + D-ESTUDIO-044)
+- Foto realista de cine negro: contraste alto, sombras oscuras, luz lateral dura y acentos cálidos (ámbar y rojo).
+- Un solo objeto protagonista nítido; figura humana sin cara visible.
+- Texto de 1-3 palabras en condensada extra gruesa (tipo Anton) con sombra negra: blanco y la palabra clave en AMARILLO (#FFCD00) o ROJO (#D7262E).
+- Banda roja pequeña arriba a la izquierda con el nombre del caso, opcional.
+- Legible a tamaño de móvil y con poco ruido.
+- La miniatura completa el título y NO repite sus palabras.
+- Referencias: las del nicho «narco/mafia» en ESTILO.md (Dieck Docs, NatGeo «El fin de El Chapo»): un objeto o lugar con luz dramática y 1-3 palabras.
+
+6) PROHIBICIONES (D-046/D-047 y CLAUDE.md §6)
+- Ninguna cara real (ni de los investigados ni de agentes) ni cara reconocible inventada.
+- Ningún logo ni marca: bancos, Visa o Mastercard, navieras, bitcoin, coches.
+- Ningún uniforme, escudo ni coche policial real, y nada de policía o juzgados extranjeros. Nada de mazos de juez: en España no se usan.
+- Ningún lugar que no sea el del caso, ni skylines ni puertos genéricos presentados como el lugar real.
+- Ningún dato que no esté en la lista de datos verificados.
+- La imagen es sintética: nunca se presenta como foto real del caso.

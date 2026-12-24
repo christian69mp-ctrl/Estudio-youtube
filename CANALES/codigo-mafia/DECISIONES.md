@@ -284,3 +284,4 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - 24/12 · Redsys v4 entregada (88 % 3D) con los Shorts A y B v4; la v3 y los Shorts v2 llevan logos de tarjetas y quedan anulados.
 - 24/12 · WAYRA v4: se vetan 59 clips (puertos genéricos, ciudades de noche, Bitcoin, figura de policía, máscara de Anonymous, ambulancia). Solo se conservan 5 planos reconocibles de Barcelona. Novedad 3D: diorama de celda con móvil encendido (`diorama_celda`). banco_max 0,10. En render.
 - 24/12 04:50 · WAYRA v4 entregada (91 % 3D, diorama de celda) con los Shorts A, B y C v4 → carpeta 17, martes 29/12 a las 19:00. La semana del 26 al 29/12 queda entera en v4.
+- 24/12 · D-ESTUDIO-048: BRIEF_MINIATURAS.txt en las carpetas 16, 14, 12 y 17 (y en el repo). Muse genera dos miniaturas por vídeo; yo reviso su veracidad y legibilidad y Operaciones elige la principal. Mis 3D quedan como opción.
