@@ -335,3 +335,31 @@ def diorama_servidores(d, cam=()):
     objs.append(dict(tipo='polvo', caja=[60, 50, 260], n=400, tam=0.35, centro=[0, 25, 0]))
     camk = [dict(t=t, pos=list(p), look=list(l), fov=40) for (t, p, l) in cam]
     return dict(w=1920, h=1080, fondo='#040508', niebla=[80, 260], amb=0.10, luz=0.2, luz_col=0x6688cc, luz_pos=[0, 200, 100], cam=camk, objetos=objs)
+
+
+def diorama_celda(d, cam=()):
+    """Celda de noche: litera, lavabo, ventana con barrotes y luz de luna, puerta de reja y un móvil encendido sobre la manta."""
+    os.makedirs(d, exist_ok=True); objs = []
+    objs.append(dict(tipo='caja', size=[60, 1, 80], pos=[0, -0.5, 0], col=0x6b6862, rug=0.95))         # suelo
+    objs.append(dict(tipo='caja', size=[60, 50, 2], pos=[0, 25, -40], col=0xb8b2a6, rug=0.9))           # pared fondo
+    objs.append(dict(tipo='caja', size=[2, 50, 80], pos=[-30, 25, 0], col=0xaaa498, rug=0.9))
+    objs.append(dict(tipo='caja', size=[2, 50, 80], pos=[30, 25, 0], col=0xaaa498, rug=0.9))
+    objs.append(dict(tipo='caja', size=[16, 10, 1], pos=[8, 38, -39.2], col=0x9fb4d8, emis=0.9, emis_col=0x9fb4d8))  # ventana
+    for k in range(5):
+        objs.append(dict(tipo='cilindro', r=[0.4, 0.4], h=10, pos=[1 + k * 3.5, 38, -38.6], col=0x333333))
+    for y in (8, 22):                                                                                   # litera
+        objs.append(dict(tipo='caja', size=[18, 2, 40], pos=[-19, y, -16], col=0x4a4f57, met=0.5))
+        objs.append(dict(tipo='caja', size=[17, 1.5, 38], pos=[-19, y + 1.6, -16], col=0x56604a, rug=1.0))
+    for x, z in ((-28, -36), (-10, -36), (-28, 4), (-10, 4)):
+        objs.append(dict(tipo='cilindro', r=[0.6, 0.6], h=26, pos=[x, 13, z], col=0x3a3f46, met=0.5))
+    objs.append(dict(tipo='caja', size=[3, 0.4, 6], pos=[-17, 11.1, -10], col=0x111111))                # móvil
+    objs.append(dict(tipo='caja', size=[2.6, 0.1, 5.4], pos=[-17, 11.35, -10], col=0x8fd0ff, emis=2.5, emis_col=0x8fd0ff))
+    objs.append(dict(tipo='luz', pos=[-17, 13, -10], col=0x8fd0ff, i=60, dist=25))
+    objs.append(dict(tipo='caja', size=[8, 6, 6], pos=[20, 10, -34], col=0xdedede, rug=0.3))             # lavabo
+    for k in range(9):                                                                                   # reja frontal
+        objs.append(dict(tipo='cilindro', r=[0.5, 0.5], h=50, pos=[-24 + k * 6, 25, 38], col=0x2c2f33, met=0.6))
+    objs.append(dict(tipo='luz', pos=[10, 45, -30], col=0xbcd0ff, i=500, dist=90, bombilla=0))
+    objs.append(dict(tipo='luz', pos=[0, 48, 10], col=0xffe2b0, i=300, dist=80, bombilla=0.8, parpadeo=True))
+    objs.append(dict(tipo='polvo', caja=[55, 45, 70], n=300, tam=0.3, centro=[0, 20, 0]))
+    camk = [dict(t=t, pos=list(p), look=list(l), fov=50) for (t, p, l) in cam]
+    return dict(w=1920, h=1080, fondo='#050608', niebla=[90, 220], amb=0.35, luz=0.3, luz_col=0x8899cc, luz_pos=[50, 150, 100], cam=camk, objetos=objs)

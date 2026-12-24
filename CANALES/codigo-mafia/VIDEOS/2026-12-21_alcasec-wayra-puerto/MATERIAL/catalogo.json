@@ -42,7 +42,8 @@
   "dur": 8,
   "tags": "ai generated, hospital, corridor, abandoned hospital, empty wheelchair, loneliness, solitude, abandoned, empty, silence, nostalgia, memories, architecture, interior, deserted, melancholy, daylight, shadows, atmosphere, healthcare, decay, emotional, eerie, 4k",
   "sintetico": true,
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "px20465",
@@ -390,7 +391,8 @@
   "autor": "FotoArt-Treu",
   "fuente": "Pixabay",
   "tags": "anonymous, collective, secret, hacker, espionage, security, spying on, encryption, internet, insight, observation, privacy policy, spy, password, nsa, data theft, access data, observer, computer, laptop, screen, monitor, mask, hood, hacker, hacker, hacker, hacker, hacker",
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "pf8003399",
@@ -667,7 +669,8 @@
   "fuente": "Pixabay",
   "dur": 10,
   "tags": "surveillance, monitoring, camera, control, technology, watch, privacy, spy, recording, security, protection, guard, secure, safety, recognition, searching, search, investigation, find, discovery",
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "px320453",
@@ -721,7 +724,8 @@
   "autor": "Pic_Panther",
   "fuente": "Pixabay",
   "tags": "jail, prison, prison wall, prison courtyard, black and white",
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "pf9906199",
@@ -1219,7 +1223,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "shipping container, container terminal, cargo, freight, logistics, port, forklift, container handler, loading, lifting, transport, shipping, industrial, machinery, heavy equipment, stack, export, import, supply chain, container yard",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px23544",
@@ -1234,7 +1239,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "aerial view, bridge, cable-stayed bridge, port, container, cargo crane, harbor, shipping, roadway, vehicle, traffic, waterway, infrastructure, logistics, industrial, drone, aerial, coastal, maritime, panoramic view, camera movement",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px141044",
@@ -1249,7 +1255,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "shipping container, container port, cargo ship, port crane, gantry crane, harbor, freight, logistics, maritime, shipping, trade, drone, aerial view, container terminal, cargo, industrial, waterfront, city skyline, transport, stacked container",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px23215",
@@ -1264,7 +1271,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "container ship, cargo, shipping container, seaport, port, cargo ship, logistics, freight, shipping, trade, import, export, crane, quay, aerial view, top-down, harbor, truck, waterfront, transportation, container terminal",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px23008",
@@ -1279,7 +1287,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "container, port, cargo, crane, container ship, harbor, shipping, logistics, freight, seaport, maritime, export, import, transport, trade, industry, dock, aerial view, container terminal, global commerce",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px23759",
@@ -1294,7 +1303,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "cargo port, container, container ship, harbor, crane, dock, shipping, freight, logistics, maritime, trade, export, industry, transport, water, night, aerial view, illumination, reflection, cityscape, waterfront",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px59269",
@@ -1308,7 +1318,8 @@
   "fuente": "Pixabay",
   "dur": 10,
   "tags": "shipping-container, container, port, crane, cargo, aerial-view, container-terminal, logistics, freight, railway, rail-track, trade, industry, transport, export, import, waterfront, cityscape, infrastructure",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px216314",
@@ -1322,7 +1333,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "aerial view, port, container, cargo, cargo ship, shipping, port terminal, crane, logistics, transport, freight, coastline, waterway, waterfront, industry, cityscape, port infrastructure, drone, Southampton, United Kingdom",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px59271",
@@ -1336,7 +1348,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "port, container, crane, cargo ship, waterway, aerial view, drone, industrial, freight, logistics, shipping, trade, cityscape, factory, haze, solar panel, container terminal, infrastructure, cargo, port crane, industrial port",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px40984",
@@ -1350,7 +1363,8 @@
   "fuente": "Pixabay",
   "dur": 13,
   "tags": "port, container, cargo, harbor, shipping, crane, dock, vessel, sea, aerial, drone, coast, terminal, freight, maritime, logistics, waterfront, industrial, quay, city",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px11011",
@@ -1364,7 +1378,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "sunset, cargo ship, port, moored, the intake port, twilight, taiwan, kaohsiung city, kaohsiung, cijin",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px123143",
@@ -1378,7 +1393,8 @@
   "fuente": "Pixabay",
   "dur": 11,
   "tags": "cargo ship, ship, barge, port, cargo port, ship channel, drone, aerial view, bulk carrier, crane, cargo hold, industrial, river, waterway, maritime transport, logistics, dock, loading, unloading, transportation, United States, Alabama, Mobile",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px59268",
@@ -1392,7 +1408,8 @@
   "fuente": "Pixabay",
   "dur": 9,
   "tags": "harbor, port, cargo ship, crane, waterway, aerial view, fog, industrial, shipping, dock, warehouse, maritime, logistics, river, cityscape, shipyard, mist, waterfront, industrial port, freight",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px253635",
@@ -1407,7 +1424,8 @@
   "fuente": "Pixabay",
   "dur": 6,
   "tags": "port, seaport, container, cargo, container ship, crane, dock, harbor, aerial view, drone, night, city light, industrial area, shipping, logistics, Vietnam, Ho Chi Minh City, District 7, Tan Thuan Port, river",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px31171",
@@ -1422,7 +1440,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "harbour museum, night, hamburg, cranes, elbe, hafencity, port city, germany, flow, container port, to dye, historical, fair play, envelope, multicoloured",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "pf6631117",
@@ -1435,7 +1454,8 @@
   "autor": "dendoktoor",
   "fuente": "Pixabay",
   "tags": "container ship, container transport, seagoing vessel, boat, vessel, freighter, means of transport sea containers, transport, container ship, container ship, container ship, container ship, container ship, boat, vessel, transport, transport",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "pf7418239",
@@ -1448,7 +1468,8 @@
   "autor": "LoboStudioHamburg",
   "fuente": "Pixabay",
   "tags": "port, container ship, night, cargo ship, freighter ship, ship, evening, hamburg, waltershofer hafen, germany, evening atmosphere, port, port, container ship, container ship, container ship, cargo ship, cargo ship, cargo ship, cargo ship, ship, ship, ship, ship, ship",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "pf6849995",
@@ -1461,7 +1482,8 @@
   "autor": "Niklas9416",
   "fuente": "Pixabay",
   "tags": "hamburg, port, ship, container, logistics, export, crane, transport, elbe, port, port, ship, container, logistics, logistics, logistics, logistics, logistics, export",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px198982",
@@ -1475,7 +1497,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "river, buildings, container ship, container, ship, boat, city, aerial, drone, urban, sunshine, water, shanghai, pudong, cargo, freight, logistics, china",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px120382",
@@ -1490,7 +1513,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "cityscape, Tokyo, Japan, bridge, suspension bridge, Rainbow Bridge, waterfront, skyline, night, lightning, thunderstorm, storm cloud, harbor, reflection, illumination, turquoise, city, water, architecture, night skyline, night city",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px263199",
@@ -1505,7 +1529,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "city, cityscape, skyscraper, building, skyline, river, waterfront, bridge, boat, harbor, road, traffic, night, dusk, reflection, light, timelapse, urban, purple, orange, night skyline",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px213815",
@@ -1520,7 +1545,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "Tokyo, Japan, cityscape, Tokyo-Bay, Rainbow-Bridge, suspension-bridge, waterfront, skyline, night, dusk, twilight, timelapse, boat, illuminated, reflection, urban, architecture, harbor, cloud, travel",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px21640",
@@ -1535,7 +1561,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "Istanbul, Turkey, ferry, passenger-ship, boat, Bosphorus, lighthouse, harbor, sea, water, night, dusk, travel, tourism, reflection, wave, illuminated, maritime, cityscape, twilight",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px197283",
@@ -1550,7 +1577,8 @@
   "fuente": "Pixabay",
   "dur": 13,
   "tags": "industrial area, factory, chimney, smoke, night, coast, harbor, water, reflection, pollution, emission, power plant, refinery, environment, climate change, industrial skyline, light, steam, waterfront, energy production",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px3713",
@@ -1564,7 +1592,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "cruise ship, passenger ship, ship, harbor, Hong Kong, aerial, drone, wake, sea, coast, city skyline, waterfront, tourism, travel, vessel, deck, swimming pool, funnel, mountain, white, blue sky, port, cityscape",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px59267",
@@ -1578,7 +1607,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "port, harbor, cargo ship, crane, dock, aerial view, industrial port, shipping, maritime trade, logistics, warehouse, waterfront, port terminal, waterway, cityscape, coastal, freight, red ship, haze, industry",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px48342",
@@ -1592,7 +1622,8 @@
   "fuente": "Pixabay",
   "dur": 11,
   "tags": "port, aerial view, industrial port, waterway, river, channel, cargo terminal, shipping, logistics, dock, quay, factory, industrial plant, silo, storage tank, warehouse, chimney, infrastructure, coastline, industrial landscape, industrial zone, drone",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px48347",
@@ -1606,7 +1637,8 @@
   "fuente": "Pixabay",
   "dur": 11,
   "tags": "cargo ship, harbor, sea, water, port, maritime, shipping, vessel, pier, breakwater, aerial view, wake, navigation, coastline, horizon, calm water, red hull, transport, seascape, industrial",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px197281",
@@ -1620,7 +1652,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "port, harbor, Osaka Bay, Japan, aerial, timelapse, sunset, twilight, nightfall, city light, ship, cargo ship, sea, coastline, industrial, waterfront, terminal, cloud, landscape, illumination",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px273652",
@@ -1634,7 +1667,8 @@
   "fuente": "Pixabay",
   "dur": 9,
   "tags": "aerial-view, drone, harbor, fishing-port, fishing-boat, boat, dock, pier, quay, harbor-basin, turquoise-water, coastal-city, waterfront, coastline, Taiwan, Keelung, Badouzi, ship, port, aerial-photography",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "pf6670684",
@@ -1647,7 +1681,8 @@
   "autor": "smartschwarz",
   "fuente": "Pixabay",
   "tags": "port, ship, water, nature, sea, crane, freight, export, import, charge, logistics, container",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "pf7370411",
@@ -1660,7 +1695,8 @@
   "autor": "makabera",
   "fuente": "Pixabay",
   "tags": "port, loading, container, transport, supply chain, ship, crane, hamburg, container terminal, terminal, freight, logistics, supply chain, supply chain, supply chain, supply chain, supply chain",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "pf2879154",
@@ -1673,7 +1709,8 @@
   "autor": "distelAPPArath",
   "fuente": "Pixabay",
   "tags": "container, port, loading, stacked, container terminal, container handling, freight, transshipment point, germany, to dye, heaven, clouds, hdr, contrast, nature, high dynamic range, multicoloured",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "pf3857611",
@@ -1686,7 +1723,8 @@
   "autor": "652234",
   "fuente": "Pixabay",
   "tags": "container, container port, port, freight, transport, carrier, delivery, traffic, logistics, were, storage, import, export, shipment, trade, metal, rust, stole, stacked, transshipment point, truck, crane, container crane, workers, people, container, delivery, logistics, logistics, logistics, logistics, logistics, export, trade, truck, truck",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "pf3124294",
@@ -1699,7 +1737,8 @@
   "autor": "dimitrisvetsikas1969",
   "fuente": "Pixabay",
   "tags": "construction site, working, sea, heavy machines, nature, sky, machine, sunset, afternoon",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px23232",
@@ -1713,7 +1752,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "transport, traffic, highway, road, transportation, city, travel, driving, vehicles, architecture, industry, logistic, bridge, port, container, terminal, cars, live wallpaper",
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "px141045",
@@ -1727,7 +1767,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "container, ship, cargo, logistics",
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "px380829",
@@ -1742,7 +1783,8 @@
   "dur": 13,
   "tags": "ai generated, cruise, ship, port, harbor, night, docked, maritime, ocean, sea, vessel, terminal, cranes, industrial, travel, tourism, transport, water, reflections, lights, twilight, calm, loop",
   "sintetico": true,
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "px385123",
@@ -1757,7 +1799,8 @@
   "dur": 14,
   "tags": "port, night, cranes, harbor, cruise ship, containers, reflection, logistics, shipping, cargo, dock, industrial, trade, export, lights, loop, vertical, background, business, stillness, nocturnal, shimmer, solitude, sentinel, luminous, ai generated",
   "sintetico": true,
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "px254465",
@@ -1772,7 +1815,8 @@
   "fuente": "Pixabay",
   "dur": 7,
   "tags": "tollbooth, highway, traffic, car, truck, night, aerial, drone, long-exposure, light-trail, Mexico, San-Cristobal, Mexico-Pachuca, road, transportation, travel, urban, infrastructure, vehicle, toll, illumination, motion-blur, freeway, congestion",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px129250",
@@ -1786,7 +1830,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "crane, container, port, ship, transport, cargo, freight, boat, work, morning, evening, dock, trade, transfer",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px129249",
@@ -1800,7 +1845,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "crane, container, port, ship, transport, cargo, freight, boat, work, morning, nature, evening, dock, trade, transfer",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px141462",
@@ -1814,7 +1860,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "shipping container, cargo, freight, container yard, port, reach stacker, forklift, lifting, stacking, loading, unloading, logistics, transport, industrial, machinery, heavy equipment, shipping, supply chain, outdoor, red",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px388379",
@@ -1828,7 +1875,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "highway, traffic, road, transport, truck, cars, night, transportation, travel, lights, vehicles, motorway",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px256977",
@@ -1842,7 +1890,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "car, truck, traffic, highway, road, overpass, night, city, headlight, taillight, commute, vehicle, driving, urban, divided-road, congestion, streetlight, bridge, transport, motion",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px3943",
@@ -1856,7 +1905,8 @@
   "fuente": "Pixabay",
   "dur": 12,
   "tags": "sailboat, harbor, ship, hull, boat, water, sea, Barcelona, Spain, port, sailing, maritime, vessel, transport, tourism, waterfront, small-boat, green-boat, passenger, ripple",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px58398",
@@ -2062,7 +2112,8 @@
   "autor": "Alexas_Fotos",
   "fuente": "Pixabay",
   "tags": "taxes, tax evasion, police, handcuffs, fraud, tax consultant, finance, money, tax return, invoice, income tax, wealth, income tax return, form, files, bureaucracy, tax office, criminal, country, theft, jail, detention, penal institution, lock up, to arrest, cop, law enforcement officers, fun, taxes, taxes, police, police, police, police, police, fraud, fraud, fraud, income tax, income tax, theft, jail, jail, jail",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "pf1510597",
@@ -2090,7 +2141,8 @@
   "dur": 5,
   "tags": "ambulance, emergency, accident, rescue, paramedic, ems, help, medical, hospital, city, ai generated",
   "sintetico": true,
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "px27385",
@@ -2104,7 +2156,8 @@
   "fuente": "Pixabay",
   "dur": 10,
   "tags": "heart, health, ambulance, medical, hospital, rhythm, electrocardiogram, cardiac, pulse, clinic, healthcare, sickness, emergency, treatment, illness, sick, emt, emergency room, er, urgent, patient, medicare",
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "pf840127",
@@ -2117,7 +2170,8 @@
   "autor": "Parentingupstream",
   "fuente": "Pixabay",
   "tags": "doctor, hospital bed, delivery, labor, medicine, occupation, person, woman, healthcare, patient, bed, hospital, clinic, lying, female, surgery, professional, health, medical, gray health, gray hospital, gray medical, gray doctors, gray bed, gray medicine, gray healthcare, hospital bed, hospital bed, hospital bed, hospital bed, hospital bed, patient, hospital, hospital, hospital, hospital",
-  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel"
+  "reutilizado_de": "2026-12-05_alcasec-red-droga-carcel",
+  "vetado": true
  },
  {
   "id": "px6782",
@@ -2131,7 +2185,8 @@
   "fuente": "Pixabay",
   "dur": 6,
   "tags": "city, skyscraper, building, night, cityscape, architecture, office, window, light, darkness, skyline, high-rise, rooftop, modern, downtown, concrete, glass, tower, facade, business-district",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px213953",
@@ -2145,7 +2200,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "city, night, aerial, drone, Maspalomas, Gran Canaria, Spain, Canary Islands, hotel, resort, building, swimming pool, road, streetlight, traffic, illumination, tourism, travel, panorama, urban",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px119182",
@@ -2159,7 +2215,8 @@
   "fuente": "Pixabay",
   "dur": 14,
   "tags": "Puerto Banús, Spain, Andalusia, Marbella, night, aerial view, drone, harbor, marina, yacht, boat, sea, coast, cityscape, waterfront, city light, illumination, street, hotel, architecture, travel",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px119183",
@@ -2173,7 +2230,8 @@
   "fuente": "Pixabay",
   "dur": 8,
   "tags": "Puerto Banús, Spain, night, aerial-view, drone, marina, yacht, boat, harbor, sea, waterfront, city-light, road, illumination, Marbella, Andalusia, coast, travel, tourism, top-down, Mediterranean",
-  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego"
+  "reutilizado_de": "2026-12-20_narcopuertos-gancho-ciego",
+  "vetado": true
  },
  {
   "id": "px130584",
@@ -2213,7 +2271,8 @@
   "autor": "RoyBuri",
   "fuente": "Pixabay",
   "dur": 11,
-  "tags": "bitcoin, coin, cryptocurrency, rotation, spinning, finance, financial-chart, market, exchange-rate, price, investment, digital-currency, blockchain, cryptography, gold, token, close-up, macro, graph, currency, technology"
+  "tags": "bitcoin, coin, cryptocurrency, rotation, spinning, finance, financial-chart, market, exchange-rate, price, investment, digital-currency, blockchain, cryptography, gold, token, close-up, macro, graph, currency, technology",
+  "vetado": true
  },
  {
   "id": "px34616",

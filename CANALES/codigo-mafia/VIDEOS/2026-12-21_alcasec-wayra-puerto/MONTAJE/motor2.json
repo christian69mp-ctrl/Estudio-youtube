@@ -50,13 +50,25 @@
    2.17,
    41.37
   ],
-  "banco_max": 0.25,
+  "banco_max": 0.1,
   "conservar": [
    "Un móvil. Una celda",
    "Y, según la policía, la puerta",
    "Estaba en prisión provisional",
    "Ahora, el puerto",
    "Luego está el dinero"
-  ]
+  ],
+  "dioramas": {
+   "celda": "celda",
+   "carcel": "celda",
+   "movil": "celda",
+   "hospital": "celda",
+   "hacker": "servidores",
+   "datos": "servidores",
+   "cripto": "servidores",
+   "puerto": "puerto",
+   "contenedores": "puerto",
+   "noche": "puerto"
+  }
  }
 }
