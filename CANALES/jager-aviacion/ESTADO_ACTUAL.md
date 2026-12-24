@@ -166,3 +166,11 @@ Actualizado: 2026-10-23
   - Tareas de renovación del 27/12 y del 02/01 actualizadas con los ID 3D de MH370 y Learjet.
   - Recordatorio el 01/01 a las 10:00 para volver a comprobar la búsqueda del MH370.
   - Siguiente: polizones 3D (09/01) → Qantas 3D (12/01). El UA652 y el recopilatorio, en cuanto haya voz.
+- 24/12 (10:10) · POLIZONES 3D ENTREGADO (sáb 09/01 19:00)
+  - Resultado: mundo propio polizones3d.html con corte en rayos X. 100 % 3D, 0 % banco, 0 planos quietos, −14,0 LUFS / −1,7 dBTP, 271 MB.
+  - vidIQ: 090457f6-55d5-495c-88db-2fe0c942240a.
+  - Drive, carpeta 18: ENLACE_MP4_3D_USAR_ESTE_polizones.txt y PARA_CHRISTIAN_SUBIR_HOY_3D.txt.
+  - Verticales 3D V20, V25 y V26 subidos.
+  - Pendiente: confirmación de Muse para cambiar la miniatura A por la B3D.
+  - Qantas 3D (qantas3d.html) en render.
+  - Disco lleno a las 08:30: borré renders locales ya sustituidos (SALIDA_V2/V3 de Aloha, Learjet, Polizones y Qantas; SALIDA_V3 de Erebus; recopilatorio antiguo), los intermedios de SALIDA_3D y la caché 3D anterior a las 07:45. Todo se puede regenerar con los scripts. Los finales 3D se conservan.
