@@ -1,0 +1,74 @@
+{
+ "mp4": "learjet60_3d_montaje.mp4",
+ "episodios": {
+  "19": {
+   "slug": "aparecio-a-6-km",
+   "trozos": [
+    [
+     0.0,
+     42.5
+    ]
+   ],
+   "gancho": [
+    "APARECIÓ",
+    "A 6 KM"
+   ],
+   "titulo": [
+    "LEARJET 60 · FLORIDA",
+    "APARECIÓ A 6 KM"
+   ],
+   "siguiente": [
+    "EL VÍDEO COMPLETO",
+    "YA EN EL CANAL"
+   ],
+   "una_palabra": true,
+   "cortes": true
+  },
+  "23": {
+   "slug": "mayday-a-35000-pies",
+   "trozos": [
+    [
+     189.2,
+     243.9
+    ]
+   ],
+   "gancho": [
+    "MAYDAY",
+    "A 35.000 PIES"
+   ],
+   "titulo": [
+    "LEARJET 60 · 12:48:29",
+    "MAYDAY"
+   ],
+   "siguiente": [
+    "LA HISTORIA COMPLETA",
+    "EN EL CANAL"
+   ],
+   "una_palabra": true,
+   "cortes": true
+  },
+  "24": {
+   "slug": "la-grabadora-no-estaba",
+   "trozos": [
+    [
+     341.5,
+     392.7
+    ]
+   ],
+   "gancho": [
+    "LA GRABADORA",
+    "NO ESTABA"
+   ],
+   "titulo": [
+    "LEARJET 60 · NTSB",
+    "LA GRABADORA NO ESTABA"
+   ],
+   "siguiente": [
+    "LA HISTORIA COMPLETA",
+    "EN EL CANAL"
+   ],
+   "una_palabra": true,
+   "cortes": true
+  }
+ }
+}

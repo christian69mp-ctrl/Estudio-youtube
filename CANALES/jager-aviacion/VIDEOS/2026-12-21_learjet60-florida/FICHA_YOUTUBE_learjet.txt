@@ -114,3 +114,26 @@ Por qué gana B:
 - La A es la de referencia.
 - C y A quedan para la prueba A/B de Shorts.
 Audio: medido con ebur128 tras el render (ver ESTADO_ACTUAL).
+
+VERSIÓN 3D REAL (D-ESTUDIO-047, 24/12) · FICHA_VIGENTE
+- Fecha: MARTES 05-01-2027 a las 19:00. Las versiones v1, v2 y v3 no se publican.
+- Archivo: learjet60_3d_entrega.mp4 · 7:50 · 271 MB (dos pasadas). vidIQ 64f6a1c7-b9dc-4d32-9e3e-b5da20f31e15. En Drive (carpeta 17): ENLACE_MP4_3D_USAR_ESTE_learjet.txt y PARA_CHRISTIAN_SUBIR_HOY_3D.txt. Las tareas programadas del 27/12 y del 02/01 renuevan el enlace.
+- Medidas: 3D real 100 %, banco 0 %. Audio −14,0 LUFS / −1,6 dBTP. 0 planos quietos de más de 4 s (auditoría a 5 fps). Ningún tipo de toma dura más de unos 7 s seguidos.
+- Novedad 3D (mundo propio learjet3d.html):
+  - Cabina con instrumentos que se redibujan en directo: horizonte artificial con el alabeo de cada momento, altitud, velocidad vertical y el aviso OVERSPEED que parpadea.
+  - Tormenta con cumulonimbos, rayos con destello físico que ilumina las nubes, y lluvia.
+  - Escarcha en el parabrisas.
+  - Separación del timón de profundidad izquierdo en una cola en T genérica.
+  - Vista de radar esquemática con la traza Fort Myers → Greenacres.
+  - Suelo con el impacto y las piezas a las distancias del preliminar (2,1, 6,1 y 6,8 km; direcciones aproximadas).
+  - Estudio con las dos grabadoras: FDR «ya no estaba instalada» y CVR «dañada, en reparación».
+- Gancho: ahora es el trozo de cola que se suelta en la tormenta (versión A llevada a 3D), con tipografía cinética. El globo hasta Greenacres pasa al contexto («Uno de noviembre»).
+- Veracidad:
+  - Las dos hipótesis van rotuladas como hipótesis: «SE ROMPE, LUEGO CAE» y «CAE, LUEGO SE ROMPE».
+  - No se da causa ni culpable, y no se dice quién quitó el FDR.
+  - Pies: «RECREACIÓN 3D · AVIÓN GENÉRICO, NO EL REAL», «ESQUEMA METEOROLÓGICO ILUSTRATIVO» y «DISTANCIAS DEL PRELIMINAR · DIRECCIONES APROXIMADAS».
+- Miniaturas A/B: learjet_A_no-estaba.jpg frente a learjet_B3D_a-6-km.jpg.
+- Verticales 3D (VERTICAL/SALIDA_3D, spec_3d.json; en Drive con el sufijo _3D_USAR_ESTE). Todas a −14,0 LUFS y sin planos quietos:
+  - V19: 05-01, 19:30.
+  - V23: 06-01, 13:00.
+  - V24: 07-01, 13:00.

@@ -195,8 +195,8 @@ def construir(L):
             h = D / 2
             plano(t0, h, lambda Dc, k, j, n: cola(Dc, k, j, n, separa=(0.0, 0.9), resalta=0.8), maxd=4.5)
             plano(t0 + h, D - h, caida_alta, maxd=4.5)
-            ev.append(dict(tipo='ja_rotulo', t=t0 + 0.4, dur=min(4.0, h - 0.4), p=dict(lineas=[('HIPÓTESIS A', J.AMB), 'SE ROMPE → CAE'], y=170, size=90, stagger=0.5, fondo=False)))
-            ev.append(dict(tipo='ja_rotulo', t=t0 + h + 0.4, dur=min(4.0, D - h - 0.4), p=dict(lineas=[('HIPÓTESIS B', J.AMB), 'CAE → SE ROMPE'], y=170, size=90, stagger=0.5, fondo=False)))
+            ev.append(dict(tipo='ja_rotulo', t=t0 + 0.4, dur=min(4.0, h - 0.4), p=dict(lineas=[('HIPÓTESIS A', J.AMB), 'SE ROMPE, LUEGO CAE'], y=170, size=90, stagger=0.5, fondo=False)))
+            ev.append(dict(tipo='ja_rotulo', t=t0 + h + 0.4, dur=min(4.0, D - h - 0.4), p=dict(lineas=[('HIPÓTESIS B', J.AMB), 'CAE, LUEGO SE ROMPE'], y=170, size=90, stagger=0.5, fondo=False)))
         elif ty == 'jp_fichas':
             items = p.get('items', []); paso = p.get('paso', 3.6)
             gens = [lambda Dc, k, j, n: radar(Dc, k, j, n, 0.71, 0.78), lambda Dc, k, j, n: cabina(Dc, k, j, n, hielo=0.8, temblor=0.2),
@@ -226,6 +226,26 @@ def construir(L):
         n = max(1, math.ceil((b - a) / 5.0)); paso = (b - a) / n
         for j in range(n):
             plano(a + j * paso, paso, gens[m % len(gens)]); m += 1
+
+    # ---- D-047: nada de rachas largas del mismo tipo de toma (más de ~9 s): se intercala otro tipo
+    def tipo(p):
+        if 'pagina' not in p: return 'globo'
+        if 'radar' in p: return 'radar'
+        if p.get('estudio'): return 'estudio'
+        if p.get('local'): return 'cabina'
+        if p.get('tierra') and p.get('sin_avion'): return 'suelo'
+        return 'ext'
+    out.sort(key=lambda d: iv(d)[0])
+    prev, ini = None, 0.0
+    for i, d in enumerate(out):
+        a, b = iv(d); ty = tipo(d['p'])
+        if ty == prev and a - ini >= 7.0 and a > 12:
+            Dc = b - a; k = nm[0]; nm[0] += 1
+            alt = cabina(Dc, k, 0, 1, hielo=0.4, temblor=0.4) if ty == 'ext' else ext_torm(Dc, k, 0, 1)
+            base = dict(pagina=PAG, pie=PIE3); base.update(alt); d['p'] = base; ty = tipo(base); ini = a
+        elif ty != prev:
+            ini = a
+        prev = ty
 
     # ---- tipografía cinética en el gancho (como la v2)
     ev += G.eventos_subtitulo(L, 0.0, t('Uno de noviembre'), clave=['cola', 'seis', 'cincuenta', 'nueve', 'tormenta', 'grabadora', 'ni'], sustituir=IPA)

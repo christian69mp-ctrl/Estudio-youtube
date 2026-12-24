@@ -158,3 +158,11 @@ Actualizado: 2026-10-23
   - Verticales 3D V18, V21 y V22 subidos a sus carpetas con el sufijo _3D_USAR_ESTE y portada.
   - Búsqueda comprobada el 24/12: sin hallazgo.
   - Siguiente: UA652 (cuando haya voz) → recopilatorio 3D (07/01) → Learjet 3D (05/01).
+- 24/12 (08:40) · LEARJET 3D ENTREGADO (mar 05/01 19:00)
+  - Resultado: mundo propio learjet3d.html. 100 % 3D real, 0 % banco, 0 planos quietos de más de 4 s, −14,0 LUFS / −1,6 dBTP, 271 MB.
+  - vidIQ: 64f6a1c7-b9dc-4d32-9e3e-b5da20f31e15.
+  - Drive, carpeta 17: ENLACE_MP4_3D_USAR_ESTE_learjet.txt y PARA_CHRISTIAN_SUBIR_HOY_3D.txt.
+  - Verticales 3D V19, V23 y V24 subidos a sus carpetas.
+  - Tareas de renovación del 27/12 y del 02/01 actualizadas con los ID 3D de MH370 y Learjet.
+  - Recordatorio el 01/01 a las 10:00 para volver a comprobar la búsqueda del MH370.
+  - Siguiente: polizones 3D (09/01) → Qantas 3D (12/01). El UA652 y el recopilatorio, en cuanto haya voz.
