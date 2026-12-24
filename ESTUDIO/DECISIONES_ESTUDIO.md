@@ -351,3 +351,23 @@
 - Límites: veracidad, sin caras ni logos reales y separación de contenidos entre canales. Sin créditos de pago salvo que Christian lo apruebe.
 - Amplía: D-ESTUDIO-042, 043 y 046.
 - Ampliación de D-ESTUDIO-047 (23/12, 22:55), a partir del hallazgo de Código Mafia: el banco que quede (≤25 %) se revisa fotograma a fotograma antes de entregar. Lugar, país, época, uniformes y cuerpos policiales tienen que ser los del caso. Si no se puede identificar, se veta y pasa a 3D propio. Ejemplos detectados: un coche patrulla extranjero, la bahía de Tokio presentada como Valencia y la Policía Municipal en una detención de la Nacional.
+
+## D-ESTUDIO-048 · 24/12/2026 · Muse genera 2 miniaturas potentes por vídeo
+- Qué: Christian (24/12): «Dile a Muse que siempre te genere un par de miniaturas potentes de clickbait fuertes e impactantes, sin mentir, de lo que va a ser el vídeo, ya listas para subir, con texto de enganche y no mucha basura visual, que no se note que es IA, siempre limpia y profesional y relacionada con el tema y el estilo del canal».
+- Decisión:
+  - Para cada vídeo largo (y la portada de cada Short), Jager/Muse genera 2 miniaturas, A y B, listas para subir: 1280×720 (o 1080×1920 para la portada), JPG de menos de 2 MB.
+  - Criterios obligatorios:
+    1. Una sola idea potente, de choque o curiosidad, que sale del vídeo y no miente (D-045).
+    2. Texto de enganche de 1-3 palabras, grande y legible en el móvil, que complete el título sin repetirlo.
+    3. Limpia: un sujeto, fondo simple, contraste alto, sin acumular elementos.
+    4. Que no parezca IA: nada de manos raras, texto deformado, piel de plástico ni brillo artificial; acabado fotográfico o 3D profesional.
+    5. Estilo y paleta del canal, que se reconozca su identidad.
+    6. Sin caras reales de víctimas ni investigados, sin logos ni marcas; las recreaciones, sin fingir que son fotos reales.
+    7. A y B con ideas distintas (no la misma imagen con otro texto), para la prueba A/B de Studio.
+  - Flujo:
+    - El chat de cada canal deja en la carpeta del vídeo un BRIEF_MINIATURAS.txt: título, promesa, 3 datos verificados, textos permitidos y prohibidos, y estilo.
+    - Muse genera MINIATURA_A_MUSE.jpg y MINIATURA_B_MUSE.jpg en esa carpeta.
+    - El chat las revisa (veracidad y legibilidad) y Operaciones las aprueba.
+    - Las miniaturas 3D del chat quedan como reserva o tercera opción.
+- Límites: veracidad; sin promesas de resultado; la publicación sigue necesitando la orden del plan del día.
+- Amplía: D-ESTUDIO-044 y 045.
