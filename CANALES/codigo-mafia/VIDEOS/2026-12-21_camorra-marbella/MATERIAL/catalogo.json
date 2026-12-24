@@ -1328,7 +1328,8 @@
   "origen": "https://pixabay.com/photos/jail-kilmainham-dublin-story-irish-4533508/",
   "autor": "NakNakNak",
   "fuente": "Pixabay",
-  "tags": "Kilmainham Gaol, prison, Dublin, Ireland, history, prison interior, cell, cell block, prison architecture, museum, historic, gallery, iron railing, staircase, glass roof, atrium, incarceration, Victorian, heritage, empty"
+  "tags": "Kilmainham Gaol, prison, Dublin, Ireland, history, prison interior, cell, cell block, prison architecture, museum, historic, gallery, iron railing, staircase, glass roof, atrium, incarceration, Victorian, heritage, empty",
+  "vetado": true
  },
  {
   "id": "pf4533507",
@@ -1389,7 +1390,8 @@
   "origen": "https://pixabay.com/photos/gavel-auction-law-hammer-symbol-2492011/",
   "autor": "qimono",
   "fuente": "Pixabay",
-  "tags": "gavel, mallet, sound-block, law, legal, justice, court, courtroom, judge, judiciary, verdict, judgment, trial, authority, wooden, wood, auction, symbol, closeup, isolated"
+  "tags": "gavel, mallet, sound-block, law, legal, justice, court, courtroom, judge, judiciary, verdict, judgment, trial, authority, wooden, wood, auction, symbol, closeup, isolated",
+  "vetado": true
  },
  {
   "id": "pf898931",
@@ -1440,7 +1442,8 @@
   "origen": "https://pixabay.com/photos/law-lawyer-attorney-justice-judge-4617873/",
   "autor": "MiamiAccidentLawyer",
   "fuente": "Pixabay",
-  "tags": "law, lawyer, attorney, justice, judge, brown law, law, law, law, law, law, lawyer, lawyer, justice, judge, judge, judge"
+  "tags": "law, lawyer, attorney, justice, judge, brown law, law, law, law, law, law, lawyer, lawyer, justice, judge, judge, judge",
+  "vetado": true
  },
  {
   "id": "pf3575414",
@@ -1452,7 +1455,8 @@
   "origen": "https://pixabay.com/photos/gavel-auction-hammer-justice-legal-3575414/",
   "autor": "QuinceCreative",
   "fuente": "Pixabay",
-  "tags": "gavel, auction, hammer, justice, legal, judge, law, court, lawyer, wooden, bid, business, symbol, judgment, mallet, verdict, sentence, legislation, gold, authority, courthouse, decisions, punishment, criminal, bang, gray business, gray company, gray law, gavel, gavel, gavel, gavel, auction, justice, legal, legal, legal, legal, legal, judge, judge, law, law, court, lawyer, lawyer, lawyer, lawyer"
+  "tags": "gavel, auction, hammer, justice, legal, judge, law, court, lawyer, wooden, bid, business, symbol, judgment, mallet, verdict, sentence, legislation, gold, authority, courthouse, decisions, punishment, criminal, bang, gray business, gray company, gray law, gavel, gavel, gavel, gavel, auction, justice, legal, legal, legal, legal, legal, judge, judge, law, law, court, lawyer, lawyer, lawyer, lawyer",
+  "vetado": true
  },
  {
   "id": "pf7137958",
@@ -1810,7 +1814,8 @@
   "autor": "Falkenpost",
   "fuente": "Pixabay",
   "tags": "jail, cell, prison cell, prison wing, tract, iron door, maximum security prison, west virginia state prison, moundsville, west virginia, usa, america, north america, northern states, grid, carol m highsmith",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "pf2161656",
@@ -1823,7 +1828,8 @@
   "autor": "MarcelloRabozzi",
   "fuente": "Pixabay",
   "tags": "alcatraz, prison, in prison, maximum safety, metal, cell, san francisco",
-  "reutilizado_de": "2026-12-09_falsos-policias-ak47"
+  "reutilizado_de": "2026-12-09_falsos-policias-ak47",
+  "vetado": true
  },
  {
   "id": "px1985",
