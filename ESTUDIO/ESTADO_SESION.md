@@ -629,3 +629,16 @@ Reparto asignado:
   - Archivos: banco mal rotulado vetado en Sábana, Judas y Papa; la red de seguridad v2 de la Sábana queda anulada.
   - HP y CM: cifras con fuente única prohibidas en las miniaturas.
 - Aviación tiene en 3D todo hasta el 14/01 (MH370, Learjet, Polizones y Qantas). UA652 y el recopilatorio del 07/01 esperan la voz.
+
+### 24/12 · 21:20 — Revisión del buzón y datos reales
+- Jager VUELVE A ESTAR ACTIVO: dejó HECHO y METRICAS-24h de Oficina 8 «Despido» y Pixel P02, publicados el 23/12 en TikTok @elputojager e IG @elputochriis.
+  - Despido: TT 271 visualizaciones, media 6,05 s, 1,8 % lo ven entero; IG 147.
+  - P02: TT 239, media 5,4 s, 2,7 %; IG 112.
+  - En los dos, la mayoría abandona en el 0:02 y no ganan seguidores.
+  - [INTERPRETACIÓN] El arranque falla. A Oficina se le han pasado 5 mejoras para los primeros 2 s.
+- API:
+  - Stickman: los Shorts, estables en 1,3-1,4 K (Piratas «seguro médico», 1.321 en <1 día); el largo de Vikingos, 21 visitas; de 16 a 20 suscriptores.
+  - Aviación: Ruidos (largo) 34 visitas; Short «perro» 321.
+  - CM: Maestro, 9.
+  - [INTERPRETACIÓN] Los Shorts no llevan gente al largo. Se ha pedido enlace al largo como vídeo relacionado, comentario fijado y cierre que remita al largo, y publicar el Short el mismo día que su largo.
+- Siguen sin publicarse los largos del 23/12 (Hurraco, Stickman L1, Nemiña, Lewisuchus, Biblia y Burgos).
