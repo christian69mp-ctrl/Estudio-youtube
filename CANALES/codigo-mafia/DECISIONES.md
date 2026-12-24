@@ -273,3 +273,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Camorra v4 se vuelve a renderizar y Lágrima v4 se reinicia sin esos clips.
 - 23/12 22:35 · Segundo veto en Camorra: px29431 (Cibeles con coche de la Policía Municipal, mientras que la detención la hizo la Policía Nacional), px107453 (es Barcelona, etiquetado como Madrid) y px213953 (ciudad aérea sin identificar). Camorra v4 se vuelve a renderizar después de Lágrima. La v3b parcheada aún tiene px213953 hacia el 2:08; solo se usa si no llega la v4.
 - 23/12 23:00 · Lágrima: la v3 y la primera v4 presentaban puertos asiáticos como «Barcelona» y la bahía de Tokio cuando se hablaba de Valencia. Se vetan 91 clips de lugar no identificable; solo quedan cebollas, justicia y prisión. banco_max baja a 0,08. Hay un AVISO_NO_SUBIR_v3 en la carpeta 14. El diorama de la nave se aclara (amb 0,42, focos 2600).
+
+### 24/12/2026 · Entregas v4 y revisión del recopilatorio
+- Camorra v4 (89 % 3D, 11 % stock) + Short v4 → carpeta 16, sábado 26/12 a las 19:00. Lágrima v4 (≈ 92 % 3D, solo planos de cebollas) + Shorts A/B v4 → carpeta 14, domingo 27/12 a las 19:00. Los Shorts anteriores llevaban stock vetado y se sustituyen.
+- Corrección: la fecha de Camorra es el 26/12, no el 25/12 (orden de corrección en el buzón).
+- Recopilatorio del 30/12: la revisión plano a plano encuentra Tokio, puertos extranjeros, policía extranjera, juzgado anglosajón, el logo antiguo y la Lágrima v1. Propuesto a Operaciones: retirarlo y hacer uno en enero solo con v4. [PENDIENTE] su OK y la decisión de Christian sobre los largos publicados con el mismo stock.
