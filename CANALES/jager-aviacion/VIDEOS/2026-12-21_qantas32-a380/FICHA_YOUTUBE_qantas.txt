@@ -107,3 +107,21 @@ Por qué gana C:
 - Lo que se dice se ve: el motor aparece justo cuando la voz dice «este motor».
 - Usa las dos herramientas más fuertes del canal en 2,5 s.
 - B queda como alternativa sin 3D.
+
+VERSIÓN 3D REAL (D-ESTUDIO-047, 24/12) · FICHA_VIGENTE
+- Fecha: MARTES 12-01-2027 a las 19:00. Las versiones v1, v2 y v3 no se publican.
+- Archivo: qantas32_3d_final.mp4 · 5:34 · 233 MB. vidIQ 83433572-f981-4ca0-ba9c-9726dc6a8bc5. En Drive (carpeta 19): ENLACE_MP4_3D_USAR_ESTE_qantas.txt y PARA_CHRISTIAN_SUBIR_HOY_3D.txt. Renovaciones programadas: 27/12, 02/01 y 08/01.
+- Medidas: 3D real 100 %, banco 0 %. Audio −14,0 LUFS / −1,6 dBTP. 0 planos quietos de más de 4 s.
+- Novedad 3D (mundo propio qantas3d.html):
+  - Estallido con partículas físicas: metralla, destello y humo que se queda atrás.
+  - Fuga de combustible del ala izquierda y agujeros que aparecen uno a uno.
+  - Chorros de espuma que siguen al motor 1, que sigue girando.
+  - Pista con el margen del cálculo marcado (esquema) y neumáticos que revientan.
+  - Pantalla de avisos genérica que se llena hasta 80.
+  - Tubería de aceite en corte: pared fina, grieta, fuego.
+- Veracidad: no hay figuras humanas (no hubo heridos). Las vueltas de espera son un esquema. Los avisos de la pantalla son genéricos.
+- Miniaturas A/B: las mismas, A «+80 ALARMAS» frente a B «NO SE APAGABA». La B3D está disponible.
+- Verticales 3D (sufijo _3D_USAR_ESTE, con portada). Todas a −14,0 LUFS y sin planos quietos:
+  - V27: 12-01, 19:30.
+  - V28: 13-01, 13:00.
+  - V29: 14-01, 13:00.

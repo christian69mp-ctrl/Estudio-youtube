@@ -79,3 +79,12 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 26/12 · CM Camorra v4 + Short v4 (carpeta 16); hay que quitar el mazo de juez del 2:06. 27/12 · CM Lágrima v4 + Shorts A/B v4 (carpeta 14), banco ≈8 %.
 - 13/01 19:00 · CM RECOPILATORIO v4 (Camorra, Lágrima, Redsys y WAYRA v4), entrega antes del 11/01. 26/12 · Camorra v4.1 sin mazo (veto de 43 clips de mazos y balanzas).
 - STICKMAN: los 7 largos rehechos con D-047. Todos los archivos se llaman *_MOTOR3D_v2_USAR_ESTE.mp4 y se entregan a Christian por el chat de Stickman. Fechas: v07 Piratas 26/12 · v02 Tradiciones 27/12 · v08 Prehistoria 28/12 · v09 Sin dormir 30/12 · v10 Asquerosos 02/01 · v11 Titanic 05/01 · v12 Modas 08/01. L2 Objetos (12/01), a la espera de la voz.
+- CM, semana del 26 al 29/12 cerrada en v4, con los Shorts nuevos y revisada plano a plano:
+  - Camorra v4.1 · 26/12 (carpeta 16).
+  - Lágrima v4 · 27/12 (carpeta 14).
+  - Redsys v4 · 28/12 (carpeta 12); no usar la v3 ni los Shorts v2, que llevan logos.
+  - WAYRA v4 · 29/12 (carpeta 17), 91 % 3D.
+- 02/01 19:00 · Aviación MH370 3D ENTREGADO (carpeta 16, PARA_CHRISTIAN_SUBIR_HOY_3D; 100 % 3D; A/B «SE APAGÓ» / «¿AQUÍ?»). Verticales V18 02/01 19:30, V21 03/01 13:00, V22 04/01 13:00. Volver a comprobar la búsqueda de Ocean Infinity el 01/01. La versión 2D NO se publica.
+- 05/01 19:00 · Aviación LEARJET 3D ENTREGADO (carpeta 17, PARA_CHRISTIAN_SUBIR_HOY_3D; 100 % 3D; A «NO ESTABA» / B3D «A 6 KM»). Verticales V19 05/01 19:30, V23 06/01 13:00, V24 07/01 13:00. Las v1, v2 y v3 NO se publican.
+- 09/01 19:00 · Aviación POLIZONES 3D ENTREGADO (carpeta 18, PARA_CHRISTIAN_SUBIR_HOY_3D; 100 % 3D). A/B: B3D «AQUÍ DENTRO» (sin figura) / «11 HORAS VIVO» [la fuente del caso, en la ficha]. Verticales V20 09/01 19:30, V25 10/01 13:00, V26 11/01 13:00.
+- 12/01 19:00 · Aviación QANTAS 3D ENTREGADO (carpeta 19; 100 % 3D; A/B «+80 ALARMAS» / «NO SE APAGABA»). Verticales V27 12/01 19:30, V28 13/01 13:00, V29 14/01 13:00. Aviación tiene en 3D todos sus largos hasta el 14/01; solo faltan UA652 y el recopilatorio, que esperan la voz.

@@ -1,0 +1,220 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}</style></head>
+<body><script src="node_modules/three/build/three.min.js"></script><script>
+// Jager Aviación · POLIZONES EN EL TREN DE ATERRIZAJE en 3D real (D-ESTUDIO-047). Un solo mundo three.js, en metros:
+//   bimotor de fuselaje ancho GENÉRICO sin librea (no es ningún avión real), tren principal de 6 ruedas que se recoge en su hueco,
+//   CORTE del fuselaje que deja ver el hueco del tren y el poco espacio libre (ESQUEMA), aeropuerto y ciudad esquemáticos,
+//   y un estudio de datos: columnas 3D de altura, temperatura y oxígeno (valores aproximados), indicador del tren en cabina,
+//   fichas abstractas para las proporciones y un maniquí ESQUEMÁTICO sin rostro para el frío (núcleo / extremidades).
+//   Sin personas reales, sin caras, sin recrear muertes (D-ESTUDIO-047 y veracidad de Muse, 24/12).
+// P: fps, dur, desde, hasta, w, h · avion=[[t,x,alt,z,rumbo,alabeo,cabeceo]] · seguir · cam · local · fov · tren=[[t,0-1]] (1 abajo)
+//   corte=[[t,0-1]] · hueco=[[t,0-1]] · aeropuerto:true · ciudad:true · nubes:'arriba'|'abajo' · noche:false
+//   estudio:'columnas'|'indicador'|'fichas'|'cuerpo' · col={alt:[[t,m]], hasta, crono:[[t,0-1]], descenso} · fichas={n, vivos, t:[[t,0-1]]} · frio=[[t,0-1]]
+const P = window.P || {}; const W = P.w || 1920, H = P.h || 1080;
+const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true}); R.setSize(W, H); R.setPixelRatio(1);
+R.outputColorSpace = THREE.SRGBColorSpace; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = P.expo || 1.0;
+document.body.appendChild(R.domElement);
+const S = new THREE.Scene(); const D2R = Math.PI / 180;
+let sd = 5; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+const sm = u => u * u * (3 - 2 * u);
+function kf(keys, t, def) { if (!keys || !keys.length) return def; if (t <= keys[0][0]) return keys[0].slice(1); const n = keys.length;
+  if (t >= keys[n - 1][0]) return keys[n - 1].slice(1);
+  for (let i = 0; i < n - 1; i++) { const a = keys[i], b = keys[i + 1]; if (t >= a[0] && t <= b[0]) { const u = sm((t - a[0]) / Math.max(1e-6, b[0] - a[0]));
+    return a.slice(1).map((v, j) => v + (b[j + 1] - v) * u); } } }
+const k1 = (keys, t, d) => (keys ? kf(keys, t)[0] : d);
+const EST = P.estudio || null;
+const C = new THREE.PerspectiveCamera(40, W / H, (P.local || EST) ? 0.03 : (P.near || 0.5), 400000);
+function lienzo(w, h) { const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; return [cv, cv.getContext('2d'), tx]; }
+function cartel(w, h) { const [cv, x, tx] = lienzo(w, h); const m = new THREE.Sprite(new THREE.SpriteMaterial({map: tx, depthTest: false, transparent: true, fog: false})); m.renderOrder = 20;
+  m.userData = {cv, x, tx, asp: w / h}; return m; }
+function escribe(sp, txt, color, fondo, px) { const {cv, x, tx} = sp.userData; x.clearRect(0, 0, cv.width, cv.height);
+  if (fondo) { x.fillStyle = fondo; x.fillRect(0, 0, cv.width, cv.height); } x.fillStyle = color; const f = px || Math.min(cv.height * 0.7, cv.width / (txt.length * 0.6));
+  x.font = `bold ${f | 0}px sans-serif`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(txt, cv.width / 2, cv.height / 2); tx.needsUpdate = true; }
+
+// ------------------------------------------------------------------ cielo, luz, niebla
+const domo = new THREE.Mesh(new THREE.SphereGeometry(300000, 32, 16), new THREE.ShaderMaterial({side: THREE.BackSide, depthWrite: false, fog: false,
+  uniforms: {a: {value: new THREE.Color(0x1d5fae)}, b: {value: new THREE.Color(0xc4def4)}, c: {value: new THREE.Color(0x58708a)}},
+  vertexShader: 'varying vec3 v; void main(){ v = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }',
+  fragmentShader: 'uniform vec3 a; uniform vec3 b; uniform vec3 c; varying vec3 v; void main(){ float h = v.y; vec3 col = h > 0.0 ? mix(b, a, pow(clamp(h*2.2,0.0,1.0),0.6)) : mix(b, c, clamp(-h*6.0,0.0,1.0)); gl_FragColor = vec4(col,1.0); }'}));
+S.add(domo);
+if (P.gris) { domo.material.uniforms.a.value.set(0x56636f); domo.material.uniforms.b.value.set(0xb0b8c0); }
+S.fog = new THREE.FogExp2(P.gris ? 0x9aa4ae : 0xb4d0e6, P.niebla || 0.000035);
+const sol = new THREE.DirectionalLight(0xfff3e0, 2.6); S.add(sol); S.add(sol.target);
+const HEMI = new THREE.HemisphereLight(0xc4dcff, 0x4a5a48, 1.0); S.add(HEMI);
+
+// ------------------------------------------------------------------ suelo, mar, aeropuerto y ciudad esquemáticos
+const sueloTex = (() => { const N = 1024; const [cv, x, t] = lienzo(N, N); x.fillStyle = '#6b7a52'; x.fillRect(0, 0, N, N);
+  for (let i = 0; i < 1400; i++) { const v = rnd(); x.fillStyle = v < 0.5 ? `rgba(150,140,100,${0.3 + rnd() * 0.3})` : `rgba(70,96,58,${0.4 + rnd() * 0.3})`; x.fillRect(rnd() * N, rnd() * N, 20 + rnd() * 80, 20 + rnd() * 80); }
+  x.strokeStyle = 'rgba(160,160,150,0.6)'; x.lineWidth = 3; for (let i = 0; i < 18; i++) { x.beginPath(); x.moveTo(rnd() * N, 0); x.lineTo(rnd() * N, N); x.stroke(); }
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(60, 60); t.anisotropy = 8; return t; })();
+const SUELO = new THREE.Mesh(new THREE.PlaneGeometry(400000, 400000), new THREE.MeshStandardMaterial({map: sueloTex, roughness: 1})); SUELO.rotation.x = -Math.PI / 2; S.add(SUELO);
+const MAR = new THREE.Mesh(new THREE.PlaneGeometry(400000, 400000), new THREE.MeshStandardMaterial({color: 0x245a82, roughness: 0.35, metalness: 0.1})); MAR.rotation.x = -Math.PI / 2; MAR.position.y = 0.4; S.add(MAR);
+MAR.visible = !!P.oceano; SUELO.visible = !P.oceano;
+const AERO = new THREE.Group(); S.add(AERO); AERO.visible = !!P.aeropuerto;
+{ const [cv, x, t] = lienzo(128, 4096); x.fillStyle = '#3b3c3f'; x.fillRect(0, 0, 128, 4096); x.fillStyle = '#e8e8e8'; x.fillRect(3, 0, 3, 4096); x.fillRect(122, 0, 3, 4096);
+  for (let y = 300; y < 3800; y += 110) x.fillRect(62, y, 4, 55); for (let i = 0; i < 6; i++) { x.fillRect(10 + i * 8, 20, 5, 80); x.fillRect(113 - i * 8, 4000, 5, 80); } t.anisotropy = 16;
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(60, 3200), new THREE.MeshStandardMaterial({map: t, roughness: 0.9})); m.rotation.x = -Math.PI / 2; m.rotation.z = Math.PI / 2; m.position.set(0, 0.3, 0); AERO.add(m);
+  const tw = new THREE.MeshStandardMaterial({color: 0x9ea8b0, roughness: 0.6}); const term = new THREE.Mesh(new THREE.BoxGeometry(600, 22, 90), tw); term.position.set(200, 11, -420); AERO.add(term);
+  const vid = new THREE.Mesh(new THREE.PlaneGeometry(580, 8), new THREE.MeshStandardMaterial({color: 0x24384f, metalness: 0.4, roughness: 0.2})); vid.position.set(200, 14, -374.9); AERO.add(vid);
+  const val = new THREE.MeshStandardMaterial({color: 0x8a9096, metalness: 0.6, roughness: 0.5});
+  for (let i = -40; i < 40; i++) { const p = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 3, 6), val); p.position.set(i * 40, 1.5, 260); AERO.add(p); }
+  const malla = new THREE.Mesh(new THREE.PlaneGeometry(3200, 2.6), new THREE.MeshStandardMaterial({color: 0x9aa0a6, transparent: true, opacity: 0.35, side: THREE.DoubleSide})); malla.position.set(0, 1.6, 260); AERO.add(malla);
+  const ap = new THREE.Mesh(new THREE.PlaneGeometry(1400, 500), new THREE.MeshStandardMaterial({color: 0x56585c, roughness: 0.95})); ap.rotation.x = -Math.PI / 2; ap.position.set(200, 0.25, -200); AERO.add(ap); }
+const CIUDAD = new THREE.Group(); S.add(CIUDAD); CIUDAD.visible = !!P.ciudad;
+{ const mats = [0xb9a48e, 0x9c8f86, 0xc7bba9, 0x8a8178].map(c => new THREE.MeshStandardMaterial({color: c, roughness: 0.9})); const teja = new THREE.MeshStandardMaterial({color: 0x5a4a44, roughness: 0.8});
+  for (let i = 0; i < 1600; i++) { const x = (rnd() - 0.5) * 8000, z = (rnd() - 0.5) * 8000; if (Math.abs(z % 160) < 14) continue;
+    const h = 6 + rnd() * 8, w = 8 + rnd() * 10, d = 6 + rnd() * 8; const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mats[i % 4]); b.position.set(x, h / 2, z); CIUDAD.add(b);
+    const te = new THREE.Mesh(new THREE.BoxGeometry(w + 0.6, 0.8, d + 0.6), teja); te.position.set(x, h + 0.4, z); CIUDAD.add(te); }
+  for (let i = 0; i < 500; i++) { const a = new THREE.Mesh(new THREE.SphereGeometry(4 + rnd() * 4, 8, 6), new THREE.MeshStandardMaterial({color: 0x3f6a34, roughness: 1})); a.position.set((rnd() - 0.5) * 8000, 4, (rnd() - 0.5) * 8000); CIUDAD.add(a); } }
+
+// ------------------------------------------------------------------ nubes
+const nubeTex = (() => { const [cv, x, t] = lienzo(256, 256);
+  for (let i = 0; i < 90; i++) { const cx = 128 + (rnd() - .5) * 130, cy = 128 + (rnd() - .5) * 100, rr = 20 + rnd() * 50; const g = x.createRadialGradient(cx, cy, 0, cx, cy, rr);
+    g.addColorStop(0, 'rgba(255,255,255,0.24)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(cx - rr, cy - rr, rr * 2, rr * 2); }
+  const im = x.getImageData(0, 0, 256, 256); for (let j = 0; j < 256; j++) for (let i = 0; i < 256; i++) { const u = i / 255 - 0.5, v = j / 255 - 0.5; im.data[(j * 256 + i) * 4 + 3] *= Math.max(0, 1 - (u * u + v * v) * 4) ** 1.3; }
+  x.putImageData(im, 0, 0); t.needsUpdate = true; return t; })();
+const NUBES = []; if (P.nubes) for (let i = 0; i < 420; i++) { const m = new THREE.Sprite(new THREE.SpriteMaterial({map: nubeTex, transparent: true, depthWrite: false, color: P.gris ? 0xd0d4d8 : 0xffffff}));
+  const sc = 1500 + rnd() * 3500; m.scale.set(sc, sc * 0.5, 1); const alt = P.nubes === 'abajo' ? 2500 + rnd() * 1500 : 1400 + rnd() * 700; m.position.set((rnd() - 0.5) * 120000, alt, (rnd() - 0.5) * 120000); S.add(m); NUBES.push(m); }
+
+// ------------------------------------------------------------------ bimotor de fuselaje ancho GENÉRICO (≈ 63 m; morro +X, ala derecha +Z)
+const AV = new THREE.Group(); S.add(AV); AV.rotation.order = 'YZX';
+const r = 3.1;
+const blanco = new THREE.MeshStandardMaterial({color: 0xe8ecf0, metalness: 0.4, roughness: 0.35, side: THREE.DoubleSide, transparent: true, opacity: 1});
+const metal = new THREE.MeshStandardMaterial({color: 0xa9b1ba, metalness: 0.75, roughness: 0.3, side: THREE.DoubleSide, transparent: true, opacity: 1});
+const oscuro = new THREE.MeshStandardMaterial({color: 0x1a2028, metalness: 0.2, roughness: 0.7, side: THREE.DoubleSide});
+const goma = new THREE.MeshStandardMaterial({color: 0x121212, roughness: 0.9});
+const acero = new THREE.MeshStandardMaterial({color: 0xc9ced4, metalness: 0.9, roughness: 0.25});
+function tubo(x0, x1, ra, rb, mat) { const m = new THREE.Mesh(new THREE.CylinderGeometry(rb, ra, x1 - x0, 64, 1, true), mat); m.rotation.z = -Math.PI / 2; m.position.x = (x0 + x1) / 2; return m; }
+const CASCO = [tubo(-24, 26, r, r, blanco), tubo(-34, -24, 0.7, r, blanco)];
+CASCO.forEach(m => AV.add(m));
+const morro = new THREE.Mesh(new THREE.SphereGeometry(r, 48, 24, 0, Math.PI * 2, 0, Math.PI / 2), blanco); morro.scale.set(1, 1.7, 1); morro.rotation.z = -Math.PI / 2; morro.position.x = 26; AV.add(morro);
+for (let i = 0; i < 4; i++) { const v = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.45, 0.06), oscuro); v.position.set(29.8 - i * 0.1, 1.5, 1.3 - i * 0.85); v.lookAt(new THREE.Vector3(40, 6, (1.3 - i * 0.85) * 2)); AV.add(v); }
+for (let i = 0; i < 46; i++) for (const s of [1, -1]) { const v = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.42, 0.04), oscuro); v.position.set(22 - i * 0.98, 0.9, s * (r - 0.02)); AV.add(v); }
+// carenado ventral y alas
+const carenado = new THREE.Mesh(new THREE.BoxGeometry(18, 1.4, 5.2), blanco); carenado.position.set(-1, -r + 0.2, 0); AV.add(carenado);
+function alaShape(span, root, tip, sweep) { const sh = new THREE.Shape(); sh.moveTo(0, 0); sh.lineTo(-sweep, span); sh.lineTo(-sweep - tip, span); sh.lineTo(-root, 0); sh.lineTo(0, 0); return sh; }
+for (const s of [1, -1]) { const m = new THREE.Mesh(new THREE.ExtrudeGeometry(alaShape(28, 11, 2.4, 15), {depth: 0.5, bevelEnabled: true, bevelSize: 0.08, bevelThickness: 0.08, bevelSegments: 2}), metal);
+  m.rotation.x = s > 0 ? Math.PI / 2 : -Math.PI / 2; m.position.set(5, -2.1, s * 2.4); AV.add(m);
+  const mo = new THREE.Mesh(new THREE.CylinderGeometry(1.75, 1.55, 7, 40), metal); mo.rotation.z = Math.PI / 2; mo.position.set(5.5, -3.6, s * 9.7); AV.add(mo);
+  const bo = new THREE.Mesh(new THREE.CircleGeometry(1.6, 32), oscuro); bo.position.set(9.01, -3.6, s * 9.7); bo.rotation.y = Math.PI / 2; AV.add(bo);
+  const pil = new THREE.Mesh(new THREE.BoxGeometry(5, 1.3, 0.4), metal); pil.position.set(4.5, -2.6, s * 9.7); AV.add(pil);
+  const h = new THREE.Mesh(new THREE.ExtrudeGeometry(alaShape(9.5, 6, 2, 5), {depth: 0.25, bevelEnabled: false}), metal); h.rotation.x = s > 0 ? Math.PI / 2 : -Math.PI / 2; h.position.set(-27, 0.8, s * 0.6); AV.add(h); }
+const der = new THREE.Mesh(new THREE.ExtrudeGeometry(alaShape(11, 9, 2.8, 7.5), {depth: 0.3, bevelEnabled: false}), blanco); der.rotation.z = 0; der.position.set(-23, 2.4, -0.15); AV.add(der);
+// huecos del tren principal (cajas oscuras en el vientre) y tren de 6 ruedas que se recoge hacia dentro
+const POZOS = new THREE.Group(); AV.add(POZOS);
+const pozoMat = new THREE.MeshStandardMaterial({color: 0x3a4048, roughness: 0.8, metalness: 0.3, side: THREE.BackSide});
+const tuberia = new THREE.MeshStandardMaterial({color: 0x8a6a2a, metalness: 0.6, roughness: 0.4});
+for (const s of [1, -1]) { const b = new THREE.Mesh(new THREE.BoxGeometry(6.2, 2.4, 3.6), pozoMat); b.position.set(-2.2, -r + 1.0, s * 2.1); POZOS.add(b);
+  for (let i = 0; i < 7; i++) { const tb = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 6, 6), i % 2 ? tuberia : acero); tb.rotation.z = Math.PI / 2; tb.position.set(-2.2, -r + 1.9 - i * 0.12, s * (0.6 + 0.4 * i)); POZOS.add(tb); }
+  for (let i = 0; i < 5; i++) { const cu = new THREE.Mesh(new THREE.BoxGeometry(0.12, 2.3, 0.12), acero); cu.position.set(-5 + i * 1.4, -r + 1.0, s * 3.8); POZOS.add(cu); } }
+const LUZ_POZO = new THREE.PointLight(0x9fd6ff, 0, 9, 1.4); LUZ_POZO.position.set(-2.2, -r + 1.6, 0); AV.add(LUZ_POZO);
+const TRENES = []; const PUERTAS = [];
+for (const s of [1, -1]) { const piv = new THREE.Group(); piv.position.set(-2.2, -r + 1.4, s * 5.3); AV.add(piv);
+  const pata = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.22, 3.4, 12), acero); pata.position.y = -1.7; piv.add(pata);
+  const bog = new THREE.Mesh(new THREE.BoxGeometry(4.0, 0.25, 0.3), acero); bog.position.y = -3.4; piv.add(bog);
+  for (const dx of [-1.5, 0, 1.5]) for (const dz of [-0.55, 0.55]) { const ru = new THREE.Mesh(new THREE.CylinderGeometry(0.62, 0.62, 0.42, 28), goma); ru.rotation.x = Math.PI / 2; ru.position.set(dx, -3.45, dz); piv.add(ru);
+    const ll = new THREE.Mesh(new THREE.CylinderGeometry(0.34, 0.34, 0.44, 18), acero); ll.rotation.x = Math.PI / 2; ll.position.set(dx, -3.45, dz); piv.add(ll); }
+  piv.userData.s = s; TRENES.push(piv);
+  const pu = new THREE.Mesh(new THREE.BoxGeometry(6.0, 0.06, 3.3), blanco); const pg = new THREE.Group(); pg.position.set(-2.2, -r - 0.2, s * 0.4); pu.position.z = s * 1.65; pg.add(pu); pg.userData.s = s; AV.add(pg); PUERTAS.push(pg); }
+const TREN_M = new THREE.Group(); AV.add(TREN_M); { const pa = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.15, 2.6, 10), acero); pa.position.y = -1.3; TREN_M.add(pa);
+  for (const dz of [-0.35, 0.35]) { const ru = new THREE.Mesh(new THREE.CylinderGeometry(0.48, 0.48, 0.32, 20), goma); ru.rotation.x = Math.PI / 2; ru.position.set(0, -2.6, dz); TREN_M.add(ru); } }
+TREN_M.position.set(23, -r + 0.6, 0);
+// volumen del espacio libre (ESQUEMA)
+const HUECO = new THREE.Mesh(new THREE.BoxGeometry(2.0, 0.9, 1.2), new THREE.MeshBasicMaterial({color: 0x3fd0ff, transparent: true, opacity: 0.0, depthWrite: false, fog: false}));
+HUECO.position.set(-3.6, -r + 1.55, 1.1); AV.add(HUECO);
+const HUECO_L = new THREE.LineSegments(new THREE.EdgesGeometry(HUECO.geometry), new THREE.LineBasicMaterial({color: 0x9fe6ff, transparent: true, opacity: 0, fog: false})); HUECO.add(HUECO_L);
+const CART_H = cartel(1024, 128); CART_H.position.set(-3.6, -r + 3.3, 1.1); AV.add(CART_H); escribe(CART_H, 'ESPACIO LIBRE · ESQUEMA', '#9fe6ff', 'rgba(6,10,16,0.7)');
+if (P.escala) AV.scale.setScalar(P.escala);
+
+// ------------------------------------------------------------------ estudio de datos
+const ES = new THREE.Group(); S.add(ES); ES.position.set(0, -50000, 0); ES.visible = !!EST;
+{ const su = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), new THREE.MeshStandardMaterial({color: 0x10151c, roughness: 0.85})); su.rotation.x = -Math.PI / 2; ES.add(su);
+  const rej = new THREE.GridHelper(80, 40, 0x1d3a4a, 0x14222c); rej.position.y = 0.01; ES.add(rej);
+  const l1 = new THREE.SpotLight(0xffffff, 60, 40, 0.7, 0.5, 1.2); l1.position.set(-3, 12, 8); l1.target.position.set(0, 2, 0); ES.add(l1); ES.add(l1.target);
+  const l2 = new THREE.PointLight(0x6fa8ff, 10, 30); l2.position.set(6, 4, -6); ES.add(l2); }
+// columnas: altura, temperatura, oxígeno
+const COLS = new THREE.Group(); ES.add(COLS); COLS.visible = EST === 'columnas';
+const colDef = [[-4, 0x3fd0ff, 'ALTURA'], [0, 0x8fd8ff, 'TEMPERATURA'], [4, 0x5ad08c, 'OXÍGENO']]; const BARRAS = [], VAL = [];
+for (const [x, c, n] of colDef) { const vid = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 0.9, 8, 32, 1, true), new THREE.MeshStandardMaterial({color: 0x9fb4c8, transparent: true, opacity: 0.18, side: THREE.DoubleSide, depthWrite: false}));
+  vid.position.set(x, 4, 0); COLS.add(vid); const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.78, 0.78, 1, 32), new THREE.MeshStandardMaterial({color: c, emissive: c, emissiveIntensity: 0.35, roughness: 0.4}));
+  bar.position.set(x, 0.5, 0); COLS.add(bar); BARRAS.push(bar);
+  const t = cartel(512, 96); t.position.set(x, 9.0, 0); COLS.add(t); escribe(t, n, '#ffffff', null); t.userData.k = 0.55;
+  const v = cartel(512, 128); v.position.set(x, -0.9, 1.4); COLS.add(v); v.userData.k = 0.7; VAL.push(v); }
+const CRONO = cartel(1024, 256); CRONO.position.set(7.8, 5.5, 1); COLS.add(CRONO); CRONO.userData.k = 2.2;
+const AVISO = cartel(1024, 200); AVISO.position.set(0, 10.3, 0); COLS.add(AVISO); AVISO.userData.k = 1.4;
+// indicador del tren en cabina (ESQUEMA)
+const IND = new THREE.Group(); ES.add(IND); IND.visible = EST === 'indicador';
+{ const pan = new THREE.Mesh(new THREE.BoxGeometry(6, 3.4, 0.3), new THREE.MeshStandardMaterial({color: 0x1c2229, roughness: 0.7})); pan.position.set(0, 3, 0); IND.add(pan);
+  const pal = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 1.4, 10), acero); pal.position.set(2.0, 3, 0.4); pal.rotation.x = 0.4; IND.add(pal); IND.userData.pal = pal;
+  const pom = new THREE.Mesh(new THREE.CylinderGeometry(0.28, 0.28, 0.2, 20), new THREE.MeshStandardMaterial({color: 0xe0e0e0})); pom.rotation.x = Math.PI / 2; pom.position.y = 0.7; pal.add(pom); }
+const LUCES = []; for (const [x, y] of [[-1.4, 3.9], [-2.2, 2.6], [-0.6, 2.6]]) { const l = new THREE.Mesh(new THREE.CircleGeometry(0.34, 24), new THREE.MeshBasicMaterial({color: 0x29e05a})); l.position.set(x, y, 0.16); IND.add(l); LUCES.push(l); }
+const CART_I = cartel(1024, 160); CART_I.position.set(0, 5.0, 0.3); IND.add(CART_I); CART_I.userData.k = 1.1;
+// fichas abstractas (proporciones)
+const FICH = new THREE.Group(); ES.add(FICH); FICH.visible = EST === 'fichas'; const TOK = [];
+{ const F = P.fichas || {n: 4, vivos: 1}; const n = F.n || 4; const cols = Math.min(n, 6); const filas = Math.ceil(n / cols);
+  for (let i = 0; i < n; i++) { const x = (i % cols - (cols - 1) / 2) * 2.2, z = (Math.floor(i / cols) - (filas - 1) / 2) * 2.6;
+    const m = new THREE.Mesh(new THREE.CylinderGeometry(0.6, 0.6, 2.4, 32), new THREE.MeshStandardMaterial({color: 0x56606c, roughness: 0.5, emissive: 0x000000})); m.position.set(x, 1.2, z); FICH.add(m); TOK.push(m); } }
+const CART_F = cartel(1024, 160); CART_F.position.set(0, 3.5, -1.5); FICH.add(CART_F); CART_F.userData.k = 1.2;
+// maniquí esquemático sin rostro (frío: núcleo cálido, extremidades frías)
+const MAN = new THREE.Group(); ES.add(MAN); MAN.visible = EST === 'cuerpo'; const EXTR = []; let NUCLEO;
+{ const nu = new THREE.MeshStandardMaterial({color: 0xe67a3a, emissive: 0x6a2a0a, roughness: 0.6}); const ex = () => new THREE.MeshStandardMaterial({color: 0xe68a3a, roughness: 0.6});
+  const tr = new THREE.Mesh(new THREE.CapsuleGeometry(0.75, 1.6, 8, 20), nu); tr.position.y = 4.0; MAN.add(tr); NUCLEO = tr;
+  const ca = new THREE.Mesh(new THREE.SphereGeometry(0.55, 24, 16), nu); ca.position.y = 5.75; MAN.add(ca);
+  for (const s of [1, -1]) { const br = new THREE.Mesh(new THREE.CapsuleGeometry(0.22, 1.9, 6, 12), ex()); br.position.set(s * 1.15, 3.9, 0); br.rotation.z = s * 0.18; MAN.add(br); EXTR.push(br);
+    const pi = new THREE.Mesh(new THREE.CapsuleGeometry(0.28, 2.2, 6, 12), ex()); pi.position.set(s * 0.42, 1.35, 0); MAN.add(pi); EXTR.push(pi); }
+  const glow = new THREE.PointLight(0xff7a3a, 4, 6); glow.position.set(0, 4, 1.5); MAN.add(glow); }
+const CART_M1 = cartel(1024, 128); CART_M1.position.set(3.6, 4.6, 0); MAN.add(CART_M1); CART_M1.userData.k = 0.9; escribe(CART_M1, 'NÚCLEO: SE PROTEGE', '#ffc24a', 'rgba(6,10,16,0.7)');
+const CART_M2 = cartel(1024, 128); CART_M2.position.set(-3.6, 1.4, 0); MAN.add(CART_M2); CART_M2.userData.k = 0.9; escribe(CART_M2, 'EXTREMIDADES: SE ENFRÍAN', '#9fe6ff', 'rgba(6,10,16,0.7)');
+
+// ------------------------------------------------------------------ fotograma
+const q = new THREE.Quaternion();
+window.frame = function (t) {
+  const [x, alt, z, rumbo, alabeo, cabeceo] = kf(P.avion, t, [0, 3000, 0, 0, 0, 0]);
+  AV.position.set(x, alt, z); AV.rotation.set(alabeo * D2R, rumbo * D2R, cabeceo * D2R); AV.visible = !P.sin_avion && !EST;
+  // tren: 1 = abajo; se recoge girando hacia dentro y las puertas se cierran detrás
+  const tr = k1(P.tren, t, 0);
+  for (const g of TRENES) { const s = g.userData.s; g.rotation.x = s * (1 - tr) * (Math.PI / 2) * 1.0; }
+  const pu = Math.min(1, Math.max(0, tr * 1.6)); const mov = tr > 0.02 && tr < 0.98 ? 1 : 0;
+  for (const g of PUERTAS) { const s = g.userData.s; g.rotation.x = -s * (tr > 0.05 ? 1.4 : 0) * Math.min(1, tr * 3); }
+  TREN_M.visible = tr > 0.05; TREN_M.scale.set(1, Math.max(0.05, tr), 1);
+  // corte: el fuselaje se vuelve casi transparente para ver el hueco
+  const co = k1(P.corte, t, 0); const RX = co > 0.5;
+  for (const m of [blanco, metal]) { m.wireframe = RX; m.opacity = RX ? 0.28 : 1; m.depthWrite = !RX; m.color.setHex(RX ? 0x3fd0ff : (m === blanco ? 0xe8ecf0 : 0xa9b1ba)); m.emissive = new THREE.Color(RX ? 0x0a3a50 : 0x000000); }
+  LUZ_POZO.intensity = co * 6;
+  const hu = k1(P.hueco, t, 0); HUECO.material.opacity = hu * 0.35; HUECO_L.material.opacity = hu; CART_H.visible = hu > 0.1;
+  // estudio
+  if (EST === 'columnas') { const cfg = P.col || {}; const hasta = cfg.hasta || 11000; let a = k1(cfg.alt, t, 0); const k = Math.max(0, Math.min(1, a / 11000));
+    const temp = 15 - 75 * k, o2 = 1 - 0.75 * k; const vals = [k, (temp + 70) / 100, o2];
+    BARRAS.forEach((b, i) => { const h = Math.max(0.05, vals[i] * 8); b.scale.y = h; b.position.y = h / 2; });
+    BARRAS[1].material.color.setHex(temp > 0 ? 0xffb347 : 0x8fd8ff); BARRAS[1].material.emissive.setHex(temp > 0 ? 0xffb347 : 0x8fd8ff);
+    BARRAS[2].material.color.setHex(o2 < 0.5 ? 0xd04fd0 : 0x5ad08c); BARRAS[2].material.emissive.setHex(o2 < 0.5 ? 0xd04fd0 : 0x5ad08c);
+    escribe(VAL[0], `${Math.round(a).toLocaleString('es-ES')} m`, '#3fd0ff', null); escribe(VAL[1], `${temp > 0 ? '+' : ''}${Math.round(temp)} °C`, temp > 0 ? '#ffb347' : '#8fd8ff', null);
+    escribe(VAL[2], `${Math.round(o2 * 100)} %`, o2 < 0.5 ? '#e070e0' : '#5ad08c', null);
+    const cr = k1(cfg.crono, t, 0); CRONO.visible = cr > 0.05; if (CRONO.visible) { escribe(CRONO, '30–60 S DE CONCIENCIA ÚTIL', '#ff5a50', 'rgba(14,20,30,0.85)'); CRONO.material.opacity = cr; }
+    const txt = cfg.descenso ? (k < 0.3 ? 'VUELVE EL AIRE' : '') : (k > 0.85 && !cr ? 'INCONSCIENTE' : ''); AVISO.visible = !!txt; if (txt) escribe(AVISO, txt, cfg.descenso ? '#5ad08c' : '#ff5a50', null); }
+  if (EST === 'indicador') { const ab = k1(P.tren, t, 1); LUCES.forEach(l => l.material.color.setHex(ab > 0.5 ? 0x29e05a : 0x1a2a20)); IND.userData.pal.rotation.x = ab > 0.5 ? 0.4 : -0.4;
+    escribe(CART_I, ab > 0.5 ? 'TREN · DOWN' : 'TREN · UP · NINGÚN AVISO', '#ffffff', 'rgba(6,10,16,0.7)'); }
+  if (EST === 'fichas') { const F = P.fichas || {}; const kk = k1(F.t, t, 1); const v = F.vivos || 1; const nn = TOK.length;
+    TOK.forEach((m, i) => { const viv = i < v; const on = kk * nn > i; m.material.color.setHex(on ? (viv ? 0xf2f6fa : 0x8a2a2a) : 0x56606c); m.material.emissive.setHex(on && viv ? 0x405060 : 0x000000);
+      m.position.y = 1.2 + (on && viv ? 0.3 * Math.sin(t * 2 + i) : 0); });
+    escribe(CART_F, F.titulo || '', '#ffffff', 'rgba(6,10,16,0.7)'); CART_F.visible = !!F.titulo; }
+  if (EST === 'cuerpo') { const f = k1(P.frio, t, 0); EXTR.forEach(m => m.material.color.setRGB(0.9 - 0.35 * f, 0.54 + 0.3 * f, 0.23 + 0.77 * f)); NUCLEO.material.emissiveIntensity = 0.8 + 0.4 * Math.sin(t * 3); MAN.rotation.y = t * 0.25; }
+  // cámara
+  if (P.seguir) { const s = P.seguir; const off = new THREE.Vector3(...(s.off_keys ? kf(s.off_keys, t) : (s.off || [-80, 15, 40])));
+    q.setFromEuler(new THREE.Euler(0, rumbo * D2R, 0, 'YZX')); off.applyQuaternion(q); C.position.copy(AV.position).add(off);
+    const mi = new THREE.Vector3(...(s.mira_keys ? kf(s.mira_keys, t) : (s.mira || [0, 0, 0]))).applyQuaternion(q); C.up.set(0, 1, 0); C.lookAt(AV.position.clone().add(mi)); }
+  else { const [cx, cy, cz, mx, my, mz] = kf(P.cam, t, [0, 3000, 60, 0, 3000, 0]);
+    if (P.local) { AV.updateMatrixWorld(true); const a = new THREE.Vector3(cx, cy, cz).applyMatrix4(AV.matrixWorld), b = new THREE.Vector3(mx, my, mz).applyMatrix4(AV.matrixWorld);
+      C.position.copy(a); C.up.set(0, 1, 0).applyQuaternion(AV.quaternion); C.lookAt(b); }
+    else if (EST) { C.position.set(cx, cy - 50000, cz); C.up.set(0, 1, 0); C.lookAt(mx, my - 50000, mz); }
+    else { C.position.set(cx, cy, cz); C.up.set(0, 1, 0); C.lookAt(mx, my, mz); } }
+  C.fov = k1(P.fov, t, 40); C.updateProjectionMatrix();
+  if (CART_H.visible) { const p = new THREE.Vector3(); CART_H.getWorldPosition(p); const d = p.distanceTo(C.position); CART_H.scale.set(d * 0.045 * 8, d * 0.045, 1); }
+  for (const sp of [...VAL, CRONO, AVISO, CART_I, CART_F, CART_M1, CART_M2, ...COLS.children.filter(c => c.isSprite)]) { if (!sp.visible) continue; const p = new THREE.Vector3(); sp.getWorldPosition(p);
+    const d = p.distanceTo(C.position); const kk = (sp.userData.k || 1) * 0.045 * d; sp.scale.set(kk * sp.userData.asp, kk, 1); }
+  domo.visible = !EST && !RX; domo.position.copy(C.position); SUELO.visible = !EST && !P.oceano && !RX; MAR.visible = !EST && !!P.oceano && !RX;
+  for (const n of NUBES) n.visible = !RX;
+  S.background = EST ? new THREE.Color(0x0b1016) : (RX ? new THREE.Color(0x06101a) : null); if (EST || RX) S.fog = null;
+  sol.target.position.copy(C.position); sol.position.copy(C.position).add(new THREE.Vector3(-500, 900, 350));
+  R.render(S, C); return true; };
+window.listo = () => true;
+</script></body></html>

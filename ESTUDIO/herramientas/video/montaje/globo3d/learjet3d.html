@@ -1,0 +1,288 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}</style></head>
+<body><script src="node_modules/three/build/three.min.js"></script><script>
+// Jager Aviación · LEARJET 60 (Florida, 1/11/2026) en 3D real (D-ESTUDIO-047). Un solo mundo three.js, en metros (norte = −Z, este = +X):
+//   reactor ejecutivo GENÉRICO de cola en T (sin librea, no es el avión real), tormenta (cumulonimbos, rayos, lluvia), hielo en el parabrisas,
+//   cabina con instrumentos VIVOS (horizonte artificial, altitud, velocidad vertical, aviso de sobrevelocidad), separación del timón de profundidad
+//   izquierdo, suelo urbano esquemático con el punto de impacto y las piezas a sus distancias del informe preliminar (NTSB ERA27MA026),
+//   vista de radar (celdas de precipitación por colores y traza del vuelo, ESQUEMA) y estudio con las dos grabadoras (FDR ausente, CVR dañada).
+// P: fps, dur, desde, hasta, w, h
+//   avion=[[t, x, alt, z, rumbo°, alabeo°, cabeceo°]] (rumbo matemático: 0 → +X = este, 90 → −Z = norte) · seguir={off_keys,mira} · cam · local · fov · sacudida · temblor
+//   tormenta:true · rayos=[t,...] · lluvia=[[t,0-1]] · hielo=[[t,0-1]] · separa=[[t,0-1]] · resalta=[[t,0-1]] · cargas=[[t,0-1]]
+//   pfd: {alt:[[t,ft]], vs:[[t,fpm]], aviso:[[t,0-1]], texto:'OVERSPEED'} · tierra:true · piezas=[[t,0-1]] · radar:{traza:[[x,z]...], t:[[t,0-1]]} · estudio:true
+const P = window.P || {}; const W = P.w || 1920, H = P.h || 1080;
+const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true}); R.setSize(W, H); R.setPixelRatio(1);
+R.outputColorSpace = THREE.SRGBColorSpace; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = P.expo || 1.0;
+document.body.appendChild(R.domElement);
+const S = new THREE.Scene(); const D2R = Math.PI / 180;
+let sd = 11; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+const sm = u => u * u * (3 - 2 * u);
+function kf(keys, t, def) { if (!keys || !keys.length) return def; if (t <= keys[0][0]) return keys[0].slice(1); const n = keys.length;
+  if (t >= keys[n - 1][0]) return keys[n - 1].slice(1);
+  for (let i = 0; i < n - 1; i++) { const a = keys[i], b = keys[i + 1]; if (t >= a[0] && t <= b[0]) { const u = sm((t - a[0]) / Math.max(1e-6, b[0] - a[0]));
+    return a.slice(1).map((v, j) => v + (b[j + 1] - v) * u); } } }
+const k1 = (keys, t, d) => (keys ? kf(keys, t)[0] : d);
+const TORM = !!P.tormenta, TIERRA = !!P.tierra, RADAR = !!P.radar, EST = !!P.estudio;
+const C = new THREE.PerspectiveCamera(40, W / H, (P.local || EST) ? 0.03 : (P.near || (RADAR ? 50 : 1)), RADAR ? 3000000 : 400000);
+function texto(t, w, h, color, fondo, px) { const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const x = cv.getContext('2d');
+  if (fondo) { x.fillStyle = fondo; x.fillRect(0, 0, w, h); } x.fillStyle = color; x.font = `bold ${px || (h * 0.62 | 0)}px sans-serif`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(t, w / 2, h / 2);
+  const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; return tx; }
+function etiqueta(t, color) { const px = Math.min(64, Math.floor(980 / (t.length * 0.62))); const tx = texto(t, 1024, 128, color || '#ffffff', 'rgba(6,10,16,0.72)', px); const m = new THREE.Sprite(new THREE.SpriteMaterial({map: tx, depthTest: false, fog: false}));
+  m.userData.asp = 8; m.renderOrder = 10; return m; }
+
+// ------------------------------------------------------------------ cielo, luz, niebla
+const cielo = TORM ? [0x3a4350, 0x7d8794, 0x2a3038] : (TIERRA ? [0x5d6b7a, 0xaab4bf, 0x56606a] : [0x2a64b0, 0xc4ddf2, 0x4a6a80]);
+const domo = new THREE.Mesh(new THREE.SphereGeometry(300000, 32, 16), new THREE.ShaderMaterial({side: THREE.BackSide, depthWrite: false, fog: false,
+  uniforms: {a: {value: new THREE.Color(cielo[0])}, b: {value: new THREE.Color(cielo[1])}, c: {value: new THREE.Color(cielo[2])}, f: {value: 0}},
+  vertexShader: 'varying vec3 v; void main(){ v = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }',
+  fragmentShader: 'uniform vec3 a; uniform vec3 b; uniform vec3 c; uniform float f; varying vec3 v; void main(){ float h = v.y; vec3 col = h > 0.0 ? mix(b, a, pow(clamp(h*2.2,0.0,1.0),0.6)) : mix(b, c, clamp(-h*6.0,0.0,1.0)); gl_FragColor = vec4(mix(col, vec3(0.85,0.9,1.0), f),1.0); }'}));
+S.add(domo);
+const NIEBLA = TORM ? 0x59626e : (TIERRA ? 0x8d98a4 : 0xa9cbe4);
+S.fog = new THREE.FogExp2(NIEBLA, P.niebla || (TORM ? 0.00022 : (TIERRA ? 0.00007 : 0.00003)));
+const sol = new THREE.DirectionalLight(0xfff3e0, TORM ? 1.1 : (TIERRA ? 1.4 : 2.8)); S.add(sol); S.add(sol.target);
+const HEMI = new THREE.HemisphereLight(0xc4d4e8, 0x3a4048, TORM ? 0.9 : 1.0); S.add(HEMI);
+const RAYO_L = new THREE.PointLight(0xdfe8ff, 0, 0, 0); S.add(RAYO_L);
+
+// ------------------------------------------------------------------ suelo: Florida urbana esquemática (cuadrícula de calles, canales) y océano al este
+const sueloTex = (() => { const N = 2048, cv = document.createElement('canvas'); cv.width = cv.height = N; const x = cv.getContext('2d');
+  x.fillStyle = '#5d6b4a'; x.fillRect(0, 0, N, N);
+  for (let i = 0; i < 2600; i++) { const v = rnd(); x.fillStyle = v < 0.45 ? `rgba(196,190,170,${0.35 + rnd() * 0.3})` : (v < 0.8 ? `rgba(70,92,58,${0.4 + rnd() * 0.3})` : `rgba(150,150,150,0.4)`);
+    x.fillRect(rnd() * N, rnd() * N, 20 + rnd() * 60, 20 + rnd() * 60); }
+  x.fillStyle = '#9a9a96'; for (let k = 0; k < N; k += 128) { x.fillRect(k, 0, 6, N); x.fillRect(0, k, N, 6); }
+  x.fillStyle = '#b8b8b2'; for (let k = 0; k < N; k += 512) { x.fillRect(k, 0, 12, N); x.fillRect(0, k, N, 12); }
+  x.strokeStyle = '#3d5a6a'; x.lineWidth = 5; for (let i = 0; i < 6; i++) { x.beginPath(); x.moveTo(rnd() * N, 0); x.bezierCurveTo(rnd() * N, N / 3, rnd() * N, 2 * N / 3, rnd() * N, N); x.stroke(); }
+  const t = new THREE.CanvasTexture(cv); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(100, 100); t.anisotropy = 8; t.colorSpace = THREE.SRGBColorSpace; return t; })();
+const SUELO = new THREE.Mesh(new THREE.PlaneGeometry(400000, 400000), new THREE.MeshStandardMaterial({map: sueloTex, roughness: 1})); SUELO.rotation.x = -Math.PI / 2; S.add(SUELO);
+const OCEANO = new THREE.Mesh(new THREE.PlaneGeometry(300000, 400000), new THREE.MeshStandardMaterial({color: 0x24506e, roughness: 0.4, metalness: 0.1}));
+OCEANO.rotation.x = -Math.PI / 2; OCEANO.position.set(16000 + 150000, 0.5, 0); S.add(OCEANO);
+const GOLFO = OCEANO.clone(); GOLFO.position.set(-180000 - 150000, 0.5, 0); S.add(GOLFO);
+// zona del impacto (esquema, genérica): dos avenidas, una acera, casas prefabricadas genéricas
+const ZONA = new THREE.Group(); S.add(ZONA);
+{ const asf = new THREE.MeshStandardMaterial({color: 0x47494d, roughness: 0.95}); const lin = new THREE.MeshBasicMaterial({color: 0xd8d2b0});
+  const a1 = new THREE.Mesh(new THREE.PlaneGeometry(24, 9000), asf); a1.rotation.x = -Math.PI / 2; a1.position.set(0, 0.3, 0); ZONA.add(a1);
+  const a2 = new THREE.Mesh(new THREE.PlaneGeometry(9000, 18), asf); a2.rotation.x = -Math.PI / 2; a2.position.set(0, 0.32, -60); ZONA.add(a2);
+  for (let i = -40; i < 40; i++) { const l = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 6), lin); l.rotation.x = -Math.PI / 2; l.position.set(0, 0.35, i * 20); ZONA.add(l); }
+  const casa = new THREE.MeshStandardMaterial({color: 0xd9d6cf, roughness: 0.8}); const tej = new THREE.MeshStandardMaterial({color: 0x8c8f94, roughness: 0.7});
+  for (let i = 0; i < 14; i++) for (let j = 0; j < 9; j++) { if (rnd() < 0.12) continue; const b = new THREE.Mesh(new THREE.BoxGeometry(18, 3.2, 5), casa); b.position.set(40 + j * 24, 1.6, -200 + i * 14); ZONA.add(b);
+    const te = new THREE.Mesh(new THREE.BoxGeometry(18.4, 0.3, 5.4), tej); te.position.set(b.position.x, 3.35, b.position.z); ZONA.add(te); }
+  for (let i = 0; i < 160; i++) { const ar = new THREE.Mesh(new THREE.SphereGeometry(3 + rnd() * 3, 8, 6), new THREE.MeshStandardMaterial({color: 0x3f5a32, roughness: 1})); ar.position.set((rnd() - 0.5) * 700, 3, (rnd() - 0.5) * 700);
+    if (Math.abs(ar.position.x) < 20) ar.position.x += 40; ZONA.add(ar); } }
+// marcadores: impacto y piezas (distancias del preliminar; direcciones aproximadas: NNE, NNO, NO)
+const MARCAS = []; function marca(dist, rumboBrujula, txt, col) { const h = rumboBrujula * D2R; const x = Math.sin(h) * dist, z = -Math.cos(h) * dist;
+  const g = new THREE.Group(); g.position.set(x, 0, z); const mat = new THREE.MeshBasicMaterial({color: col, transparent: true, opacity: 0.85, fog: false});
+  const pos = new THREE.Mesh(new THREE.CylinderGeometry(22, 22, 900, 12, 1, true), mat); pos.position.y = 450; g.add(pos);
+  const an = new THREE.Mesh(new THREE.RingGeometry(90, 160, 48), new THREE.MeshBasicMaterial({color: col, side: THREE.DoubleSide, fog: false})); an.rotation.x = -Math.PI / 2; an.position.y = 2; g.add(an);
+  const e = etiqueta(txt, '#' + col.toString(16).padStart(6, '0')); e.position.y = 1050; g.add(e); S.add(g); MARCAS.push(g); return g; }
+marca(0, 0, 'IMPACTO · RUMBO 011°', 0xff3b3b);
+marca(2100, 22.5, 'TIMÓN DE PROFUNDIDAD IZQ. (2 TROZOS) · 2,1 KM', 0xffc23a);
+marca(6100, 337.5, 'TIMÓN DE PROFUNDIDAD IZQ. (3.er TROZO) · 6,1 KM', 0xffc23a);
+marca(6800, 315, 'ALETA VENTRAL DERECHA (PIEL) · 6,8 KM', 0x5fd4ff);
+// rosa de los vientos esquemática
+const NORTE = etiqueta('N ↑', '#ffffff'); NORTE.position.set(0, 1400, -7800); S.add(NORTE);
+
+// ------------------------------------------------------------------ nubes: cumulonimbos (columnas oscuras) y capa general
+const nubeTex = (() => { const cv = document.createElement('canvas'); cv.width = cv.height = 256; const x = cv.getContext('2d');
+  for (let i = 0; i < 90; i++) { const cx = 128 + (rnd() - .5) * 130, cy = 128 + (rnd() - .5) * 130, rr = 20 + rnd() * 50; const g = x.createRadialGradient(cx, cy, 0, cx, cy, rr);
+    g.addColorStop(0, 'rgba(255,255,255,0.20)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(cx - rr, cy - rr, rr * 2, rr * 2); }
+  const im = x.getImageData(0, 0, 256, 256); for (let j = 0; j < 256; j++) for (let i = 0; i < 256; i++) { const u = i / 255 - 0.5, v = j / 255 - 0.5; im.data[(j * 256 + i) * 4 + 3] *= Math.max(0, 1 - (u * u + v * v) * 4) ** 1.3; }
+  x.putImageData(im, 0, 0); return new THREE.CanvasTexture(cv); })();
+const NUBES = []; const nubeMat = c => new THREE.SpriteMaterial({map: nubeTex, color: c, transparent: true, depthWrite: false, opacity: 0.95});
+const CELDAS = [[2500, 0, 1.0], [9000, -6000, 0.9], [-5000, -9000, 0.8], [14000, 5000, 0.7], [-12000, 4000, 0.6], [6000, -16000, 0.85], [20000, -4000, 0.6]];
+if (TORM || (TIERRA && !P.sin_nubes)) for (const [cx, cz, I] of CELDAS) { const n = TORM ? 340 : 120;
+  for (let i = 0; i < n; i++) { const h = rnd(); const y = 1200 + h * 13000 * I; const rad = (2500 + 4500 * I) * (0.4 + 0.6 * (h > 0.8 ? 1.6 : 1)) * Math.sqrt(rnd());
+    const a = rnd() * 6.283; const g = 0.32 + 0.35 * h + 0.1 * rnd(); const c = new THREE.Color(g * 0.95, g, g * 1.05);
+    const m = new THREE.Sprite(nubeMat(c)); const sc = 1800 + rnd() * 3200; m.scale.set(sc, sc * 0.8, 1); m.position.set(cx + Math.cos(a) * rad, y, cz + Math.sin(a) * rad); m.userData.g = g; S.add(m); NUBES.push(m); } }
+if (TORM) for (let i = 0; i < 900; i++) { const g = 0.5 + 0.25 * rnd(); const m = new THREE.Sprite(nubeMat(new THREE.Color(g, g, g * 1.04))); const sc = 120 + rnd() * 500; m.scale.set(sc, sc * 0.7, 1);
+  m.position.set((rnd() - 0.5) * 9000, 10700 + (rnd() - 0.5) * 900, (rnd() - 0.5) * 9000); m.userData.g = g; m.userData.cerca = true; S.add(m); NUBES.push(m); }
+if (TIERRA && !P.sin_nubes) for (let i = 0; i < 260; i++) { const g = 0.62 + 0.15 * rnd(); const m = new THREE.Sprite(nubeMat(new THREE.Color(g, g, g * 1.03))); const sc = 1500 + rnd() * 3000; m.scale.set(sc, sc * 0.45, 1);
+  m.position.set((rnd() - 0.5) * 60000, 1830 + rnd() * 300, (rnd() - 0.5) * 60000); m.userData.g = g; S.add(m); NUBES.push(m); }
+// rayos (tubo quebrado, aparece solo en el destello)
+const RAYOS = []; for (let k = 0; k < 4; k++) { const pts = []; let p = new THREE.Vector3(0, 0, 0); for (let i = 0; i < 26; i++) { pts.push(p.clone()); p = p.add(new THREE.Vector3((rnd() - .5) * 220, -260 - rnd() * 160, (rnd() - .5) * 220)); }
+  const m = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 120, 9, 5), new THREE.MeshBasicMaterial({color: 0xeef3ff, fog: false})); m.visible = false; S.add(m); RAYOS.push(m); }
+// lluvia (trazos alrededor de la cámara)
+const LLUVIA = (() => { const n = 4000, g = new THREE.BufferGeometry(), a = new Float32Array(n * 6); for (let i = 0; i < n; i++) { const x = (rnd() - .5) * 60, y = (rnd() - .5) * 40, z = (rnd() - .5) * 60;
+  a.set([x, y, z, x - 0.6, y - 2.4, z], i * 6); } g.setAttribute('position', new THREE.BufferAttribute(a, 3));
+  const l = new THREE.LineSegments(g, new THREE.LineBasicMaterial({color: 0xbfcad6, transparent: true, opacity: 0.0, fog: false})); S.add(l); return l; })();
+
+// ------------------------------------------------------------------ reactor ejecutivo GENÉRICO de cola en T (≈ 17,9 m, envergadura ≈ 13,3 m) · morro +X, ala derecha +Z
+const AV = new THREE.Group(); S.add(AV); AV.rotation.order = 'YZX';
+const r = 0.95;
+const blanco = new THREE.MeshStandardMaterial({color: 0xe9edf1, metalness: 0.4, roughness: 0.35, side: THREE.DoubleSide});
+const metal = new THREE.MeshStandardMaterial({color: 0xb0b8c0, metalness: 0.7, roughness: 0.3, side: THREE.DoubleSide});
+const oscuro = new THREE.MeshStandardMaterial({color: 0x1a2028, metalness: 0.2, roughness: 0.7, side: THREE.DoubleSide});
+const inter = new THREE.MeshStandardMaterial({color: 0x4a4e55, roughness: 0.9, side: THREE.BackSide});
+function tramo(x0, x1, ra, rb, t0, tl, mat) { const m = new THREE.Mesh(new THREE.CylinderGeometry(rb, ra, x1 - x0, 64, 1, true, t0, tl), mat); m.rotation.z = -Math.PI / 2; m.position.x = (x0 + x1) / 2; return m; }
+// (tras girar −π/2: el extremo «superior» del cilindro (rb) queda en +X; θ = 0 → +Z, θ = π/2 → +Y)
+AV.add(tramo(-6.8, 5.2, r, r, 0, Math.PI * 2, blanco));
+AV.add(tramo(-9.6, -6.8, 0.32, r, 0, Math.PI * 2, blanco));                       // cono de cola
+AV.add(tramo(5.2, 7.3, r, r * 0.92, Math.PI / 2 + 0.95, Math.PI * 2 - 1.9, blanco));   // tramo de cabina, abierto arriba-delante (parabrisas)
+AV.add(tramo(-6.6, 5.2, r - 0.04, r - 0.04, 0, Math.PI * 2, inter)); AV.add(tramo(5.2, 7.25, r - 0.04, r * 0.92 - 0.04, Math.PI / 2 + 0.95, Math.PI * 2 - 1.9, inter));
+{ const tapa = new THREE.Mesh(new THREE.CircleGeometry(0.33, 24), oscuro); tapa.rotation.y = -Math.PI / 2; tapa.position.set(-9.6, 0, 0); AV.add(tapa); }               // forro interior
+const morro = new THREE.Mesh(new THREE.SphereGeometry(r * 0.92, 40, 24, 0, Math.PI * 2, 0, Math.PI / 2), new THREE.MeshStandardMaterial({color: 0xe9edf1, metalness: 0.4, roughness: 0.35})); morro.scale.set(0.72, 2.0, 0.92); morro.rotation.z = -Math.PI / 2; morro.position.set(7.3, -0.18, 0); AV.add(morro);
+// parabrisas (4 paneles con escarcha animable) y marcos
+const hieloTex = (() => { const cv = document.createElement('canvas'); cv.width = cv.height = 512; const x = cv.getContext('2d'); x.clearRect(0, 0, 512, 512);
+  for (let i = 0; i < 2600; i++) { const px = rnd() * 512, py = rnd() * 512; const e = Math.min(px, 512 - px, py, 512 - py) / 256; if (rnd() < e * 1.6) continue;
+    x.strokeStyle = `rgba(235,245,255,${0.15 + rnd() * 0.35})`; x.lineWidth = 1 + rnd() * 2; x.beginPath(); x.moveTo(px, py); const a = rnd() * 6.28, l = 4 + rnd() * 22; x.lineTo(px + Math.cos(a) * l, py + Math.sin(a) * l); x.stroke(); }
+  const t = new THREE.CanvasTexture(cv); return t; })();
+const VIDRIOS = []; const vidrio = new THREE.MeshStandardMaterial({color: 0x3c4c5c, transparent: true, opacity: 0.5, roughness: 0.05, metalness: 0.1, side: THREE.DoubleSide, depthWrite: false});
+const escarcha = new THREE.MeshBasicMaterial({map: hieloTex, transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false, fog: false});
+for (const [z, ang] of [[-0.62, -0.75], [-0.22, -0.2], [0.22, 0.2], [0.62, 0.75]]) { const g = new THREE.Group();
+  const v = new THREE.Mesh(new THREE.PlaneGeometry(0.4, 0.5), vidrio); g.add(v); const e = new THREE.Mesh(new THREE.PlaneGeometry(0.4, 0.5), escarcha); e.position.z = 0.002; g.add(e);
+  g.position.set(7.05 - Math.abs(z) * 0.35, 0.55, z); g.rotation.set(0, Math.PI / 2 - ang, 0); g.rotateX(-0.55); AV.add(g); VIDRIOS.push(g);
+  const mk = new THREE.Mesh(new THREE.BoxGeometry(0.04, 0.55, 0.04), oscuro); mk.position.set(7.05 - Math.abs(z) * 0.35, 0.55, z + (z > 0 ? 0.2 : -0.2)); mk.rotation.z = 0.55; AV.add(mk); }
+{ const lc = new THREE.PointLight(0xc8d8ff, 1.6, 3.5, 1); lc.position.set(6.1, 0.7, 0); AV.add(lc); }
+const techoCab = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.04, 1.6), inter); techoCab.position.set(6.2, 0.86, 0); AV.add(techoCab);
+// panel con dos PFD vivos (canvas que se redibuja cada fotograma)
+const pfdCv = document.createElement('canvas'); pfdCv.width = 512; pfdCv.height = 512; const pfdX = pfdCv.getContext('2d'); const pfdTex = new THREE.CanvasTexture(pfdCv); pfdTex.colorSpace = THREE.SRGBColorSpace;
+const panel = new THREE.Mesh(new THREE.BoxGeometry(0.2, 0.42, 1.6), oscuro); panel.position.set(6.75, 0.12, 0); AV.add(panel);
+const glare = new THREE.Mesh(new THREE.BoxGeometry(0.35, 0.05, 1.6), oscuro); glare.position.set(6.7, 0.36, 0); AV.add(glare);
+for (const z of [-0.42, 0.42]) { const s = new THREE.Mesh(new THREE.PlaneGeometry(0.3, 0.3), new THREE.MeshBasicMaterial({map: pfdTex, fog: false, toneMapped: false})); s.position.set(6.64, 0.13, z); s.rotation.y = -Math.PI / 2; AV.add(s); }
+{ const mfd = new THREE.Mesh(new THREE.PlaneGeometry(0.26, 0.24), new THREE.MeshBasicMaterial({map: texto('WX', 256, 256, '#3fe07a', '#06120a', 60), fog: false})); mfd.position.set(6.64, 0.12, 0); mfd.rotation.y = -Math.PI / 2; AV.add(mfd); }
+for (const z of [-0.42, 0.42]) { const s = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.8, 0.48), new THREE.MeshStandardMaterial({color: 0x2c2620, roughness: 0.9})); s.position.set(5.75, -0.35, z); AV.add(s);
+  const y = new THREE.Mesh(new THREE.TorusGeometry(0.11, 0.018, 8, 24, Math.PI), oscuro); y.position.set(6.35, -0.02, z); y.rotation.y = Math.PI / 2; AV.add(y); }
+function pfd(t, alabeo, cabeceo) { const x = pfdX; const alt = P.pfd ? k1(P.pfd.alt, t, 35000) : 35000; const vs = P.pfd ? k1(P.pfd.vs, t, 0) : 0; const av = P.pfd ? k1(P.pfd.aviso, t, 0) : 0;
+  x.save(); x.fillStyle = '#000'; x.fillRect(0, 0, 512, 512); x.beginPath(); x.rect(40, 40, 330, 400); x.clip();
+  x.translate(205, 240); x.rotate(-alabeo * D2R); const dy = cabeceo * 6;
+  x.fillStyle = '#2b7bd8'; x.fillRect(-500, -900 + dy, 1000, 900); x.fillStyle = '#8a5a2b'; x.fillRect(-500, dy, 1000, 900);
+  x.strokeStyle = '#fff'; x.lineWidth = 3; x.beginPath(); x.moveTo(-500, dy); x.lineTo(500, dy); x.stroke();
+  x.lineWidth = 2; for (let p = -30; p <= 30; p += 10) { if (!p) continue; const yy = dy - p * 6; x.beginPath(); x.moveTo(-40, yy); x.lineTo(40, yy); x.stroke(); }
+  x.restore(); x.strokeStyle = '#ffd000'; x.lineWidth = 6; x.beginPath(); x.moveTo(140, 240); x.lineTo(185, 240); x.lineTo(195, 252); x.moveTo(270, 240); x.lineTo(225, 240); x.lineTo(215, 252); x.stroke();
+  x.save(); x.translate(205, 240); x.rotate(-alabeo * D2R); x.fillStyle = '#fff'; x.beginPath(); x.moveTo(0, -190); x.lineTo(-10, -172); x.lineTo(10, -172); x.fill(); x.restore();
+  x.fillStyle = '#fff'; x.font = 'bold 22px sans-serif'; x.fillText('BANK ' + Math.round(Math.abs(alabeo)) + '°', 160, 34);
+  x.fillStyle = '#111'; x.fillRect(380, 40, 120, 400); x.fillStyle = '#fff'; x.font = 'bold 30px monospace'; x.textAlign = 'center'; x.fillText(Math.round(alt / 10) * 10, 440, 250);
+  x.font = 'bold 18px monospace'; x.fillText('ALT FT', 440, 210); x.fillStyle = vs < -6000 ? '#ff4040' : '#3fe07a'; x.font = 'bold 26px monospace'; x.fillText((vs > 0 ? '+' : '') + Math.round(vs / 100) * 100, 440, 330);
+  x.font = 'bold 16px monospace'; x.fillText('V/S FPM', 440, 300); x.textAlign = 'left';
+  if (av > 0.5 && Math.floor(t * 3) % 2 === 0) { x.fillStyle = '#ff2020'; x.fillRect(60, 446, 300, 56); x.fillStyle = '#fff'; x.font = 'bold 34px sans-serif'; x.textAlign = 'center'; x.fillText(P.pfd.texto || 'OVERSPEED', 210, 486); x.textAlign = 'left'; }
+  pfdTex.needsUpdate = true; }
+// alas bajas en flecha con winglet
+function alaShape(span, root, tip, sweep) { const sh = new THREE.Shape(); sh.moveTo(0, 0); sh.lineTo(-sweep, span); sh.lineTo(-sweep - tip, span); sh.lineTo(-root, 0); sh.lineTo(0, 0); return sh; }
+const BORDES = [];
+for (const s of [1, -1]) { const m = new THREE.Mesh(new THREE.ExtrudeGeometry(alaShape(6.1, 2.7, 1.0, 1.5), {depth: 0.16, bevelEnabled: true, bevelSize: 0.03, bevelThickness: 0.03, bevelSegments: 2}), metal);
+  m.rotation.x = s > 0 ? Math.PI / 2 : -Math.PI / 2; m.position.set(1.2, -0.62, s * 0.55); AV.add(m);
+  const wl = new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.8, 0.06), metal); wl.position.set(-0.8, -0.25, s * 6.6); wl.rotation.z = -0.3; AV.add(wl);
+  const bd = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.1, 6.1), new THREE.MeshStandardMaterial({color: 0xf4fbff, emissive: 0x6d7f90, transparent: true, opacity: 0})); bd.position.set(0.5, -0.56, s * 3.6); bd.rotation.y = s * 0.24; AV.add(bd); BORDES.push(bd); }
+// motores traseros en el fuselaje
+for (const s of [1, -1]) { const mo = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.4, 2.8, 36), metal); mo.rotation.z = Math.PI / 2; mo.position.set(-5.1, 0.45, s * 1.45); AV.add(mo);
+  const bo = new THREE.Mesh(new THREE.CircleGeometry(0.42, 28), oscuro); bo.position.set(-3.69, 0.45, s * 1.45); bo.rotation.y = Math.PI / 2; AV.add(bo);
+  const pi = new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.16, 0.6), metal); pi.position.set(-5.1, 0.4, s * 0.95); AV.add(pi); }
+// deriva y estabilizador en T con timones de profundidad (el izquierdo es pieza aparte)
+const der = new THREE.Mesh(new THREE.ExtrudeGeometry((() => { const sh = new THREE.Shape(); sh.moveTo(0, 0); sh.lineTo(-1.6, 2.6); sh.lineTo(-2.9, 2.6); sh.lineTo(-3.2, 0); sh.lineTo(0, 0); return sh; })(), {depth: 0.14, bevelEnabled: false}), blanco);
+der.position.set(-6.0, 0.6, -0.07); AV.add(der);
+const COLA_RES = [];  // piezas a resaltar
+const estab = new THREE.Mesh(new THREE.BoxGeometry(1.3, 0.1, 4.6), blanco); estab.position.set(-8.0, 3.2, 0); AV.add(estab);
+const elevMat = () => new THREE.MeshStandardMaterial({color: 0xe9edf1, metalness: 0.4, roughness: 0.35, emissive: 0x000000, side: THREE.DoubleSide});
+const elevD = new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.07, 2.1), elevMat()); elevD.position.set(-8.95, 3.2, 1.2); AV.add(elevD);
+const ELEV_I = new THREE.Group(); AV.add(ELEV_I); const elevI = new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.07, 2.1), elevMat()); ELEV_I.add(elevI); ELEV_I.position.set(-8.95, 3.2, -1.2);
+const TROZOS = []; for (let i = 0; i < 3; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.06, 0.65), elevMat()); m.visible = false; AV.add(m); TROZOS.push(m); }
+COLA_RES.push(elevI, elevD);
+// aletas ventrales («delta fins»)
+const ALETAS = []; for (const s of [1, -1]) { const sh = new THREE.Shape(); sh.moveTo(0, 0); sh.lineTo(-1.8, 0); sh.lineTo(-1.8, -0.55); sh.lineTo(0, 0);
+  const m = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, {depth: 0.05, bevelEnabled: false}), elevMat()); m.position.set(-6.4, -0.62, s * 0.35); m.rotation.x = s * 0.6; AV.add(m); ALETAS.push(m); COLA_RES.push(m); }
+// flechas de carga (esquema genérico) sobre la cola y las alas
+const FLECHAS = []; const flechaMat = new THREE.MeshBasicMaterial({color: 0xff3b3b, transparent: true, opacity: 0.9, fog: false});
+for (const [x, y, z, dir] of [[-8.9, 3.3, -1.2, 1], [-8.9, 3.3, 1.2, 1], [-6.9, -0.9, 0.6, -1], [0.0, -0.4, 4.0, 1], [0.0, -0.4, -4.0, 1]]) {
+  const g = new THREE.Group(); const c = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 1, 8), flechaMat); c.position.y = 0.5; g.add(c);
+  const pu = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.35, 12), flechaMat); pu.position.y = 1.1; g.add(pu); g.position.set(x, y, z); if (dir < 0) g.rotation.x = Math.PI; g.visible = false; AV.add(g); FLECHAS.push(g); }
+// líneas de flujo (esquema)
+const FLUJO = (() => { const n = 160, g = new THREE.BufferGeometry(), a = new Float32Array(n * 6); const l = new THREE.LineSegments(g, new THREE.LineBasicMaterial({color: 0x9fe3ff, transparent: true, opacity: 0, fog: false}));
+  for (let i = 0; i < n; i++) { const y = (rnd() - .5) * 6, z = (rnd() - .5) * 16; a.set([0, y, z, -3, y, z], i * 6); } g.setAttribute('position', new THREE.BufferAttribute(a, 3)); l.userData.base = a.slice(); AV.add(l); return l; })();
+// luces
+const NAV = []; for (const [z, col] of [[-6.6, 0xff2020], [6.6, 0x20ff40]]) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.09, 10, 8), new THREE.MeshBasicMaterial({color: col})); m.position.set(-1.2, -0.5, z); AV.add(m); NAV.push(m); }
+const ESTROBO = new THREE.Mesh(new THREE.SphereGeometry(0.14, 10, 8), new THREE.MeshBasicMaterial({color: 0xffffff})); ESTROBO.position.set(-9.5, 3.25, 0); AV.add(ESTROBO);
+if (P.escala) AV.scale.setScalar(P.escala);
+
+// ------------------------------------------------------------------ vista de radar (ESQUEMA): celdas por intensidad y traza
+const RAD = new THREE.Group(); S.add(RAD); RAD.visible = RADAR; RAD.position.set(0, 60000, 0);
+{ const fondo = new THREE.Mesh(new THREE.PlaneGeometry(3000000, 3000000), new THREE.MeshBasicMaterial({color: 0x050a10})); fondo.rotation.x = -Math.PI / 2; RAD.add(fondo);
+  const rej = new THREE.GridHelper(1200000, 120, 0x1d3a4a, 0x10222c); rej.position.y = 2; RAD.add(rej);
+  const costa = new THREE.Mesh(new THREE.PlaneGeometry(1200, 600000), new THREE.MeshBasicMaterial({color: 0x24404c})); costa.rotation.x = -Math.PI / 2; costa.position.set(16000, 3, 0); RAD.add(costa);
+  const costa2 = costa.clone(); costa2.position.set(-180000, 3, 0); RAD.add(costa2);
+  const cols = [0x1fae4a, 0xe8d23a, 0xe0582a, 0xd0202a];
+  for (const [cx, cz, I] of [[-60000, 6000, 1.0], [-40000, -8000, 0.9], [-80000, 15000, 0.8], [-25000, 4000, 0.7], [-95000, -5000, 0.6], [-50000, 22000, 0.75]]) for (let k = 0; k < 4; k++) {
+    const rr = (42000 - k * 9500) * I; if (rr <= 0) continue; const m = new THREE.Mesh(new THREE.CircleGeometry(rr, 48), new THREE.MeshBasicMaterial({color: cols[k], transparent: true, opacity: 0.6, depthWrite: false, depthTest: false})); m.renderOrder = 1 + k;
+    m.rotation.x = -Math.PI / 2; m.position.set(cx + (rnd() - .5) * 2500 * k, 6 + k * 3, cz + (rnd() - .5) * 2500 * k); m.scale.set(1, 0.7 + rnd() * 0.5, 1); RAD.add(m); } }
+let TRAZA = null; if (RADAR && P.radar.traza) { const pts = P.radar.traza.map(([x, z]) => new THREE.Vector3(x, 40, z)); const cur = new THREE.CatmullRomCurve3(pts);
+  TRAZA = new THREE.Mesh(new THREE.TubeGeometry(cur, 400, 1500, 8), new THREE.MeshBasicMaterial({color: 0x3fd0ff, depthTest: false})); TRAZA.renderOrder = 8; RAD.add(TRAZA); TRAZA.userData.n = TRAZA.geometry.index.count;
+  TRAZA.userData.cur = cur; const pu = new THREE.Mesh(new THREE.SphereGeometry(1800, 16, 12), new THREE.MeshBasicMaterial({color: 0xffffff})); RAD.add(pu); TRAZA.userData.pu = pu; }
+if (RADAR && P.radar.marcas) for (const [x, z, txt, col] of P.radar.marcas) { const e = etiqueta(txt, col || '#ffffff'); e.position.set(x, 9000, z); e.userData.radar = true; RAD.add(e);
+  const d = new THREE.Mesh(new THREE.CircleGeometry(2200, 24), new THREE.MeshBasicMaterial({color: new THREE.Color(col || '#ffffff')})); d.rotation.x = -Math.PI / 2; d.position.set(x, 50, z); RAD.add(d); }
+
+// ------------------------------------------------------------------ estudio: las dos grabadoras (FDR: hueco vacío; CVR: dañada)
+const ESTG = new THREE.Group(); S.add(ESTG); ESTG.position.set(0, -50000, 0); ESTG.visible = EST;
+{ const suelo = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshStandardMaterial({color: 0x15191f, roughness: 0.9})); suelo.rotation.x = -Math.PI / 2; ESTG.add(suelo);
+  const bandeja = new THREE.MeshStandardMaterial({color: 0x5a6470, metalness: 0.7, roughness: 0.35});
+  for (const x of [-1.1, 1.1]) { const b = new THREE.Mesh(new THREE.BoxGeometry(1.5, 0.06, 0.9), bandeja); b.position.set(x, 0.9, 0); ESTG.add(b);
+    const p = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.9, 10), bandeja); p.position.set(x, 0.45, 0); ESTG.add(p); }
+  const hueco = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.6, 0.6), new THREE.MeshBasicMaterial({color: 0xff7a1a, wireframe: true, transparent: true, opacity: 0.8})); hueco.position.set(-1.1, 1.23, 0); ESTG.add(hueco);
+  const e1 = etiqueta('DATOS (FDR) · YA NO ESTABA INSTALADA', '#ff9a4a'); e1.position.set(-1.1, 1.8, 0); e1.userData.est = 0.11; ESTG.add(e1);
+  const cvTex = (() => { const cv = document.createElement('canvas'); cv.width = 256; cv.height = 128; const c = cv.getContext('2d'); c.fillStyle = '#e8651a'; c.fillRect(0, 0, 256, 128);
+    for (let i = 0; i < 400; i++) { c.fillStyle = `rgba(20,14,10,${rnd() * 0.5})`; c.fillRect(rnd() * 256, rnd() * 128, 4 + rnd() * 20, 2 + rnd() * 10); }
+    c.fillStyle = '#111'; c.font = 'bold 50px sans-serif'; c.textAlign = 'center'; c.fillText('CVR', 128, 84); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+  const g = new THREE.BoxGeometry(1.1, 0.6, 0.6, 6, 4, 4); const pp = g.attributes.position; for (let i = 0; i < pp.count; i++) { pp.setX(i, pp.getX(i) + (rnd() - .5) * 0.06); pp.setY(i, pp.getY(i) + (rnd() - .5) * 0.06); } g.computeVertexNormals();
+  const om = new THREE.MeshStandardMaterial({color: 0xc85a1a, roughness: 0.8}); const cvr = new THREE.Mesh(g, [om, om, om, om, new THREE.MeshStandardMaterial({map: cvTex, roughness: 0.8}), om]); cvr.position.set(1.1, 1.23, 0); cvr.rotation.z = 0.08; ESTG.add(cvr);
+  const e2 = etiqueta('VOCES (CVR) · DAÑADA · EN REPARACIÓN', '#ffd24a'); e2.position.set(1.1, 1.8, 0); e2.userData.est = 0.11; ESTG.add(e2);
+  const l1 = new THREE.SpotLight(0xfff0dd, 30, 20, 0.6, 0.5, 1.2); l1.position.set(-1.5, 5, 3); l1.target.position.set(0, 1, 0); ESTG.add(l1); ESTG.add(l1.target);
+  const l2 = new THREE.PointLight(0x6fa8ff, 6, 12); l2.position.set(2, 2, -3); ESTG.add(l2); }
+
+// ------------------------------------------------------------------ fotograma
+const q = new THREE.Quaternion();
+window.frame = function (t) {
+  const [x, alt, z, rumbo, alabeo, cabeceo] = kf(P.avion, t, [0, 10700, 0, 0, 0, 0]);
+  const tem = k1(P.temblor, t, 0); const tb = tem * (Math.sin(t * 9.1) * 1.6 + Math.sin(t * 17.3) * 0.8);
+  AV.position.set(x, alt + tem * 0.4 * Math.sin(t * 6.3), z);
+  AV.rotation.set((alabeo + tb) * D2R, rumbo * D2R, (cabeceo + tem * 0.6 * Math.sin(t * 7.7)) * D2R);
+  AV.visible = !P.sin_avion && !EST && !RADAR;
+  // timón de profundidad izquierdo: vibra, se suelta, se rompe en trozos y se va hacia atrás
+  const se = k1(P.separa, t, 0);
+  const vib = se > 0.02 && se < 0.25 ? Math.sin(t * 60) * 0.25 * (se / 0.25) : 0;
+  const k = Math.max(0, (se - 0.25) / 0.75);
+  ELEV_I.visible = k < 0.35; ELEV_I.position.set(-8.95 - k * 40, 3.2 + k * 6, -1.2 - k * 8); ELEV_I.rotation.set(k * 6 + vib, k * 3, k * 4 + vib * 0.5);
+  TROZOS.forEach((m, i) => { m.visible = k >= 0.35; const kk = (k - 0.35) / 0.65; m.position.set(-22 - kk * (60 + i * 30), 5 - kk * (20 + i * 12), -4 - i * 1.5 - kk * (10 + i * 8)); m.rotation.set(kk * (8 + i * 3), kk * 5, kk * (6 - i)); });
+  // resaltado (pulso) de las superficies de cola
+  const rs = k1(P.resalta, t, 0); for (const m of COLA_RES) m.material.emissive.setRGB(rs * (0.6 + 0.4 * Math.sin(t * 5)), rs * 0.35 * (0.6 + 0.4 * Math.sin(t * 5)), 0);
+  // cargas y flujo (esquema)
+  const ca = k1(P.cargas, t, 0); FLECHAS.forEach((f, i) => { f.visible = ca > 0.02; f.scale.set(1, 0.2 + ca * (1.6 + 0.4 * Math.sin(t * 8 + i)), 1); });
+  FLUJO.material.opacity = Math.min(0.8, ca * 1.2 + k1(P.flujo, t, 0)); if (FLUJO.material.opacity > 0) { const a = FLUJO.geometry.attributes.position.array, b = FLUJO.userData.base; const v = 6 + ca * 30;
+    for (let i = 0; i < a.length; i += 6) { const off = ((t * v + i * 0.37) % 20); a[i] = 10 - off; a[i + 3] = 10 - off - (1.5 + ca * 4); } FLUJO.geometry.attributes.position.needsUpdate = true; }
+  // hielo
+  const hi = k1(P.hielo, t, 0); escarcha.opacity = hi * 0.95; BORDES.forEach(b => b.material.opacity = hi);
+  pfd(t, alabeo + tb, cabeceo);
+  ESTROBO.visible = Math.floor(t * 1.2) % 2 === 0 && (t * 1.2) % 1 < 0.12;
+  // cámara
+  if (P.seguir) { const s = P.seguir; const off = new THREE.Vector3(...(s.off_keys ? kf(s.off_keys, t) : (s.off || [-30, 6, 14])));
+    q.setFromEuler(new THREE.Euler(0, rumbo * D2R, 0, 'YZX')); off.applyQuaternion(q); C.position.copy(AV.position).add(off);
+    const mi = new THREE.Vector3(...(s.mira_keys ? kf(s.mira_keys, t) : (s.mira || [0, 0, 0]))).applyQuaternion(q); C.up.set(0, 1, 0); C.lookAt(AV.position.clone().add(mi)); }
+  else { const [cx, cy, cz, mx, my, mz] = kf(P.cam, t, [0, 3000, 60, 0, 3000, 0]);
+    if (P.local) { AV.updateMatrixWorld(true); const a = new THREE.Vector3(cx, cy, cz).applyMatrix4(AV.matrixWorld), b = new THREE.Vector3(mx, my, mz).applyMatrix4(AV.matrixWorld);
+      C.position.copy(a); C.up.set(0, 1, 0).applyQuaternion(AV.quaternion); C.lookAt(b); }
+    else if (P.relativo) { C.position.set(AV.position.x + cx, AV.position.y + cy, AV.position.z + cz); C.up.set(0, 1, 0); C.lookAt(AV.position.x + mx, AV.position.y + my, AV.position.z + mz); }
+    else if (EST) { C.position.set(cx, cy - 50000, cz); C.up.set(0, 1, 0); C.lookAt(mx, my - 50000, mz); }
+    else if (RADAR) { C.position.set(cx, cy + 60000, cz); C.up.set(0, 0, -1); C.lookAt(mx, my + 60000, mz); }
+    else { C.position.set(cx, cy, cz); C.up.set(0, 1, 0); C.lookAt(mx, my, mz); } }
+  const sh = k1(P.sacudida, t, 0); if (sh > 0) { C.rotation.z += sh * 0.012 * Math.sin(t * 31); C.rotation.x += sh * 0.008 * Math.sin(t * 23); }
+  C.fov = k1(P.fov, t, 40); C.updateProjectionMatrix();
+  // rayos: destello breve en los instantes pedidos
+  let fl = 0; for (const tr of (P.rayos || [])) { const d = t - tr; if (d >= 0 && d < 0.35) fl = Math.max(fl, d < 0.08 ? 1 : (d < 0.14 ? 0.3 : (d < 0.2 ? 0.8 : Math.max(0, 1 - (d - 0.2) / 0.15) * 0.5))); }
+  RAYOS.forEach((m, i) => { m.visible = fl > 0.25 && i === Math.floor((t * 7)) % RAYOS.length; if (m.visible) { const dir = new THREE.Vector3(); C.getWorldDirection(dir);
+    m.position.copy(C.position).add(dir.multiplyScalar(3500)).add(new THREE.Vector3((i - 1.5) * 1500, 2600, 0)); } });
+  RAYO_L.intensity = fl * 4.0; RAYO_L.position.copy(C.position).add(new THREE.Vector3(800, 1500, -1500));
+  HEMI.intensity = (TORM ? 0.9 : 1.0) + fl * 3.5; domo.material.uniforms.f.value = fl * 0.5;
+  for (const n of NUBES) { const g = n.userData.g + fl * 0.45; n.material.color.setRGB(Math.min(1, g * 0.95), Math.min(1, g), Math.min(1, g * 1.05)); }
+  if (TORM) for (const n of NUBES) if (n.userData.cerca) { const dx = n.position.x - C.position.x, dz = n.position.z - C.position.z; if (Math.abs(dx) > 4500) n.position.x -= Math.sign(dx) * 9000; if (Math.abs(dz) > 4500) n.position.z -= Math.sign(dz) * 9000;
+    n.position.y = C.position.y + ((n.position.y - C.position.y + 450) % 900 + 900) % 900 - 450; }
+  // lluvia alrededor de la cámara
+  const ll = k1(P.lluvia, t, 0); LLUVIA.material.opacity = ll * 0.55; LLUVIA.visible = ll > 0.01; LLUVIA.position.copy(C.position); LLUVIA.position.y += -((t * 45) % 20) + 10; LLUVIA.quaternion.copy(AV.quaternion);
+  // marcas del suelo: visibles con tierra; etiquetas a escala de distancia
+  const pz = k1(P.piezas, t, TIERRA ? 1 : 0); MARCAS.forEach((m, i) => { m.visible = TIERRA && pz > (i === 0 ? 0.0 : 0.15 + 0.25 * (i - 1)); });
+  for (const g of [...MARCAS, NORTE]) { const objs = g.isSprite ? [g] : g.children.filter(c => c.isSprite); for (const e of objs) { const p = new THREE.Vector3(); e.getWorldPosition(p); const d = p.distanceTo(C.position); e.scale.set(d * 0.042 * 8, d * 0.042, 1); } }
+  NORTE.visible = TIERRA && pz > 0;
+  ZONA.visible = TIERRA; SUELO.visible = !EST && !RADAR; OCEANO.visible = GOLFO.visible = !EST && !RADAR;
+  if (EST) for (const e of ESTG.children) if (e.isSprite) { const s = e.userData.est || 0.2; e.scale.set(s * 8 * 1.6, s * 1.6, 1); }
+  if (RADAR) { const kt = P.radar.t ? k1(P.radar.t, t, 1) : 1; if (TRAZA) { const n = Math.floor(TRAZA.userData.n * kt / 3) * 3; TRAZA.geometry.setDrawRange(0, n); const p = TRAZA.userData.cur.getPoint(Math.min(1, Math.max(0, kt))); TRAZA.userData.pu.position.set(p.x, 80, p.z); }
+    for (const e of RAD.children) if (e.isSprite) { const d = C.position.distanceTo(new THREE.Vector3(e.position.x, e.position.y + 60000, e.position.z)); e.scale.set(d * 0.06 * 8, d * 0.06, 1); } }
+  domo.visible = !EST && !RADAR; S.background = EST ? new THREE.Color(0x0b1016) : (RADAR ? new THREE.Color(0x050a10) : null);
+  if (EST || RADAR) S.fog = null;
+  domo.position.copy(C.position);
+  sol.target.position.copy(C.position); sol.position.copy(C.position).add(new THREE.Vector3(-500, 900, 350));
+  R.render(S, C); return true; };
+window.listo = () => true;
+</script></body></html>

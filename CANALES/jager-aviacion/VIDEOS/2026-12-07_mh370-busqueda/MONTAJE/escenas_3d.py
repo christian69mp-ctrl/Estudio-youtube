@@ -49,11 +49,32 @@ def construir(L):
     def globo(e, **p):
         d = base(e); d.update(tipo='ja9_globo', p=dict(pie=PIEG, **p)); out.append(d)
 
+    EXT = [((-140, 40, 90), (-60, 20, 140)), ((90, 14, 40), (10, 6, 95)), ((-40, 140, 20), (40, 110, -30)),
+           ((-170, 18, 10), (-100, 8, -50)), ((20, -18, 80), (-50, -8, 100)), ((60, 30, -90), (-20, 20, -130))]
+    nm = [0]
+
     def mundo(e, **p):
+        # D-047: ningún plano de más de ~5 s; los largos se trocean con cámaras distintas
         t0, t1 = tiempos(e); D = t1 - t0
-        d = base(e); d.update(tipo='ja9_globo', p=dict(pagina=PAG, pie=PIE3, noche=True, sin_islas=True, escala=1.7, sin_pasajeros=True,
-                                                         **{k: (v(D) if callable(v) else v) for k, v in p.items()}))
-        out.append(d)
+        n = max(1, math.ceil(D / 5.0)); Dc = D / n
+        for j in range(n):
+            kk = nm[0]; nm[0] += 1
+            q = {}
+            for k_, v in p.items():
+                if k_ == 'seguir' and callable(v):
+                    a, b = EXT[kk % len(EXT)]
+                    q[k_] = dict(off_keys=[[0, *a], [Dc, *b]], mira=[0, 0, 0])
+                elif callable(v):
+                    try:
+                        q[k_] = v(Dc, kk)
+                    except TypeError:
+                        q[k_] = v(Dc)
+                else:
+                    q[k_] = v
+            if 'fov' in q and n > 1:
+                f0 = q['fov'][0][1]; q['fov'] = [[0, f0 + (4 if j % 2 else -3)], [Dc, f0 + (-3 if j % 2 else 4)]]
+            out.append(dict(tipo='ja9_globo', t=t0 + j * Dc, dur=Dc,
+                            p=dict(pagina=PAG, pie=PIE3, noche=True, sin_islas=True, escala=1.7, sin_pasajeros=True, **q)))
 
     def vuelo(D, x0=-60000, z0=-60000, rumbo=40, v=240, alt=10700):
         dx, dz = math.cos(math.radians(rumbo)), -math.sin(math.radians(rumbo))
@@ -112,12 +133,12 @@ def construir(L):
                   hud=dict(datos='NORTE O SUR: EL EFECTO DOPPLER' if ty == 'jm_doppler' else 'A QUÉ DISTANCIA, NO EN QUÉ DIRECCIÓN'))
         elif ty in ('jm_fondo', 'jm_superficies'):
             mundo(e, fondo=True, sin_avion=True, avion=[[0, 0, -5000, 0, 0, 0, 0]], escala_avion=bool(p.get('avion')),
-                  sonar=lambda D: [[0, -60 - (i % 3) * 40, 0], [D, 60 + D * 3, 0]],
-                  cam=lambda D, k=i: [[0, -90 - (k % 2) * 80, 380 + (k % 3) * 60, 90 + (k % 2) * 150, 0, 260, 0], [D, 20, 360 + (k % 3) * 60, 120 + (k % 2) * 150, 60, 260, 0]], fov=[[0, 55]])
+                  sonar=lambda D, k=0: [[0, -60 - (k % 3) * 40, 0], [D, 60 + D * 3, 0]],
+                  cam=lambda D, k=0: [[0, -260 + (k % 3) * 60, 860 + (k % 2) * 60, 400 - (k % 2) * 820, -80 + (k % 3) * 30, 450, 0], [D, 40 + (k % 3) * 60, 760 + (k % 2) * 60, 330 - (k % 2) * 660, 60 + (k % 3) * 30, 450, 0]], fov=[[0, 55]])
         elif ty == 'jm_grabadoras':
-            mundo(e, estudio=True, grabadoras=True, sin_avion=True, avion=[[0, 0, -5000, 0, 0, 0, 0]], cam=lambda D: [[0, -1.8, 3.8, 5.5, 0, 3, 2], [D, 1.8, 3.5, 5.0, 0, 3, 2]], fov=[[0, 40]])
+            mundo(e, estudio=True, grabadoras=True, sin_avion=True, avion=[[0, 0, -5000, 0, 0, 0, 0]], cam=lambda D, k=0: [[0, -1.8 + (k % 2) * 3.6, 3.8, 5.5 - (k % 3), 0, 3, 2], [D, 1.8 - (k % 2) * 3.6, 3.5, 5.0 - (k % 3), 0, 3, 2]], fov=[[0, 40]])
         elif ty == 'vj_cabina':
-            mundo(e, avion=lambda D: vuelo(D), local=True, cam=lambda D, k=i: [[0, 12.2, 0.6, 0.15, 16, 0.4, -0.3 + (k % 2) * 0.6], [D, 12.6, 0.55, -0.3, 14, 0.2, 1.4]],
+            mundo(e, avion=lambda D: vuelo(D), local=True, cam=lambda D, k=0: [[[0, 12.2, 0.6, 0.15, 16, 0.4, -0.3], [D, 12.6, 0.55, -0.3, 14, 0.2, 1.4]], [[0, 11.8, 0.7, -0.4, 15, 0.1, 0.0], [D, 12.4, 0.6, 0.4, 15, 0.5, -1.2]], [[0, 12.8, 0.5, 0.5, 13, 0.3, 2.0], [D, 12.3, 0.65, -0.2, 16, 0.3, 0.3]]][k % 3],
                   fov=[[0, 60]])
         elif ty in ('vj_vuelo', 'ja_ficha_avion'):
             mundo(e, avion=lambda D: vuelo(D), seguir=lambda D: dict(off_keys=[[0, 70, 12, 45], [D, 20, 8, 80]], mira=[0, 0, 0]), fov=[[0, 38]])
@@ -125,7 +146,7 @@ def construir(L):
                 ev.append(dict(tipo='ja_rotulo', en=e['en'], off=0.8, dur=min(5.0, D - 0.8),
                                p=dict(lineas=[p.get('titulo', 'BOEING 777-200ER')] + [(f'{a}: {b}', J.CYAN) for a, b in p.get('filas', [])], y=170, size=70, stagger=0.5, fondo=False)))
         elif ty == 'ja_informe':
-            mundo(e, sin_avion=True, avion=[[0, 0, -5000, 0, 0, 0, 0]], cam=lambda D: [[0, 0, 25, 0, 900, 5, 300], [D, 60, 18, 20, 900, 8, 200]], fov=[[0, 50]])
+            mundo(e, sin_avion=True, avion=[[0, 0, -5000, 0, 0, 0, 0]], cam=lambda D, k=0: [[0, -40 + (k % 3) * 40, 25 + (k % 2) * 15, 0, 900, 5, 300 - (k % 4) * 150], [D, 20 + (k % 3) * 40, 18 + (k % 2) * 15, 20, 900, 8, 200 - (k % 4) * 150]], fov=[[0, 50]])
             if p.get('conclusion'):
                 ev.append(dict(tipo='ja_rotulo', en=e['en'], off=1.0, dur=min(4.5, D - 1.0),
                                p=dict(lineas=[(x, J.AMB) for x in p['conclusion']], y=180, size=90, stagger=0.5, fondo=False)))
@@ -139,9 +160,54 @@ def construir(L):
     for d in out:
         if callable(d['p'].get('cam')):
             d['p']['cam'] = d['p']['cam']()
+        if 'pagina' not in d['p'] and len(d['p'].get('cam', [])) == 2:
+            t0 = t(d['en']) + d.get('off', 0.0)
+            D = (t(d['hasta'], t0) if 'hasta' in d else t0 + d.get('dur', 3.0)) - t0
+            n = math.ceil(D / 4.5)
+            if n >= 2:
+                A, B = d['p']['cam']; ks = []
+                for j in range(n + 1):
+                    f = j / n; sg = (1 if j % 2 else -1) if 0 < j < n else 0
+                    k_ = [f] + [A[c] + (B[c] - A[c]) * f for c in range(1, len(A))]
+                    k_[1] += 5 * sg; k_[3] *= (1 + 0.12 * sg); k_[4] += 8 * sg
+                    ks.append(k_)
+                d['p']['cam'] = ks
+
+    def _iv(d):
+        if 't' in d:
+            return d['t'], d['t'] + d['dur']
+        a = t(d['en']) + d.get('off', 0.0)
+        return a, (t(d['hasta'], t(d['en'])) if 'hasta' in d else a + d.get('dur', 3.0))
+    # D-047: nunca dos globos seguidos sin respiro: los últimos 3,4 s de un globo largo que va pegado a otro
+    # pasan a un plano 3D distinto (exterior nocturno u océano), con las líneas ya dibujadas
+    ivs = sorted([(_iv(d), d) for d in out], key=lambda x: x[0][0])
+    ins = 0
+    for (a0, a1), d in ivs:
+        if 'pagina' in d['p']:
+            continue
+        sig = [dd for (b0, b1), dd in ivs if abs(b0 - a1) < 0.3]
+        if not sig or 'pagina' in sig[0]['p']:
+            continue
+        DA = a1 - a0
+        Dc = 3.4 if DA >= 6.5 else (DA if DA <= 3.2 else 2.4)
+        if Dc < DA:
+            for k_ in ('en', 'hasta', 'off'):
+                d.pop(k_, None)
+            d['t'] = a0; d['dur'] = DA - Dc
+        else:
+            out.remove(d)
+        m = ins % 2
+        if m == 0:
+            a, b = EXT[(ins * 3) % len(EXT)]
+            p = dict(pagina=PAG, pie=PIE3, noche=True, sin_islas=True, escala=1.7, sin_pasajeros=True, avion=vuelo(Dc),
+                     seguir=dict(off_keys=[[0, *a], [Dc, *b]], mira=[0, 0, 0]), fov=[[0, 36], [Dc, 42]])
+        else:
+            p = dict(pagina=PAG, pie=PIE3, noche=True, sin_islas=True, sin_avion=True, avion=[[0, 0, -5000, 0, 0, 0, 0]],
+                     cam=[[0, -30 + (ins % 3) * 30, 22, 0, 900, 0, 260], [Dc, 30 + (ins % 3) * 30, 34, 10, 900, 0, 120]], fov=[[0, 50]])
+        out.append(dict(tipo='ja9_globo', t=a1 - Dc, dur=Dc, p=p)); ins += 1
 
     # huecos: alternar exterior nocturno, océano y globo
-    ocup = sorted([(t(d['en']) + d.get('off', 0.0), (t(d['hasta'], t(d['en'])) if 'hasta' in d else t(d['en']) + d.get('off', 0.0) + d.get('dur', 3.0))) for d in out])
+    ocup = sorted([_iv(d) for d in out])
     fin = L.fin + 32.0; libres = []; cur = 0.3
     for a, b in ocup:
         if a > cur + 0.4:
@@ -149,11 +215,14 @@ def construir(L):
         cur = max(cur, b)
     if fin > cur + 0.4:
         libres.append((cur, fin))
+    globos_lim = [x for d in out if 'pagina' not in d['p'] for x in _iv(d)]
     k = 0
     for a, b in libres:
         n = max(1, math.ceil((b - a) / 6.0)); paso = (b - a) / n
         for j in range(n):
             ta = a + j * paso; D = paso; m = k % 3
+            if m == 2 and any(abs(x - ta) < 0.4 or abs(x - (ta + D)) < 0.4 for x in globos_lim):
+                m = 0
             if m == 0:
                 p = dict(pagina=PAG, pie=PIE3, noche=True, sin_islas=True, escala=1.7, sin_pasajeros=True,
                          avion=[[0, -60000, 10700, -60000, 40, 0, 1], [D, -60000 + 184 * D, 10700, -60000 - 154 * D, 40, 0, 1]],

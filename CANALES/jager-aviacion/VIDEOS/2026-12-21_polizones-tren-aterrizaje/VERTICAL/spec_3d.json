@@ -1,0 +1,79 @@
+{
+ "mp4": "polizones_3d_montaje.mp4",
+ "episodios": {
+  "20": {
+   "slug": "3-de-cada-4-mueren-aqui",
+   "trozos": [
+    [
+     0.0,
+     42.3
+    ]
+   ],
+   "gancho": [
+    "3 DE CADA 4",
+    "MUEREN AQUÍ"
+   ],
+   "titulo": [
+    "POLIZONES EN EL TREN",
+    "3 DE CADA 4 MUEREN AQUÍ"
+   ],
+   "siguiente": [
+    "EL VÍDEO COMPLETO",
+    "YA EN EL CANAL"
+   ],
+   "una_palabra": true,
+   "cortes": true
+  },
+  "25": {
+   "slug": "vivo-en-la-rueda",
+   "trozos": [
+    [
+     297.25,
+     298.07
+    ],
+    [
+     302.78,
+     328.4
+    ]
+   ],
+   "gancho": [
+    "LO ENCONTRARON",
+    "EN LA RUEDA",
+    "VIVO"
+   ],
+   "titulo": [
+    "POLIZONES",
+    "VIVOS EN LA RUEDA"
+   ],
+   "siguiente": [
+    "LA HISTORIA COMPLETA",
+    "EN EL CANAL"
+   ],
+   "una_palabra": true,
+   "cortes": true
+  },
+  "26": {
+   "slug": "el-frio-puede-salvarte",
+   "trozos": [
+    [
+     193.0,
+     235.2
+    ]
+   ],
+   "gancho": [
+    "EL FRÍO",
+    "PUEDE SALVARTE"
+   ],
+   "titulo": [
+    "POLIZONES EN EL TREN",
+    "EL FRÍO PUEDE SALVARTE"
+   ],
+   "siguiente": [
+    "LA HISTORIA COMPLETA",
+    "EN EL CANAL"
+   ],
+   "una_palabra": true,
+   "cortes": true
+  }
+ }
+}
