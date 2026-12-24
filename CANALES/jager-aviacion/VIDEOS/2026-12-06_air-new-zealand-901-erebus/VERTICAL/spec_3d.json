@@ -1,0 +1,9 @@
+{"mp4": "erebus_3d_montaje.mp4",
+ "episodios": {
+  "07": {"slug": "la-ruta-de-sus-hijas", "trozos": [[192.0, 223.7]], "gancho": ["COMPROBÓ LA RUTA", "CON SUS HIJAS…", "Y NO SIRVIÓ DE NADA"],
+         "titulo": ["AIR NEW ZEALAND 901", "COMPROBÓ LA RUTA CON SUS HIJAS"], "siguiente": ["LA HISTORIA COMPLETA", "EN EL CANAL"], "una_palabra": true, "cortes": true},
+  "09": {"slug": "las-fotos-de-los-pasajeros", "trozos": [[364.5, 378.9], [459.1, 476.0]], "gancho": ["SUS FOTOS", "DEMOSTRARON", "LA VERDAD"],
+         "titulo": ["AIR NEW ZEALAND 901", "LAS FOTOS DE LOS PASAJEROS"], "siguiente": ["LA HISTORIA COMPLETA", "EN EL CANAL"], "una_palabra": true, "cortes": true},
+  "11": {"slug": "cuarenta-anos-despues", "trozos": [[792.2, 823.9]], "gancho": ["40 AÑOS", "DESPUÉS", "PIDIÓ PERDÓN"],
+         "titulo": ["AIR NEW ZEALAND 901", "40 AÑOS DESPUÉS, EL PERDÓN"], "siguiente": ["LA HISTORIA COMPLETA", "EN EL CANAL"], "una_palabra": true, "cortes": true}
+ }}
