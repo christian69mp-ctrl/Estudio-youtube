@@ -77,3 +77,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 07/01 19:00 · Aviación RECOPILATORIO 3D (Aloha + Erebus + UA652 + MH370 3D, unos 33 min). Plan B: 14/01 si UA652 o MH370 no están publicados el 06/01.
 - 30/12 · CM RECOPILATORIO RETIRADO (24/12, 02:40): lugares falsos (Tokio presentado como España), policía extranjera, juzgados de estilo anglosajón y logos. Habrá uno nuevo en enero solo con las v4. [PENDIENTE de fecha]
 - 26/12 · CM Camorra v4 + Short v4 (carpeta 16); hay que quitar el mazo de juez del 2:06. 27/12 · CM Lágrima v4 + Shorts A/B v4 (carpeta 14), banco ≈8 %.
+- 13/01 19:00 · CM RECOPILATORIO v4 (Camorra, Lágrima, Redsys y WAYRA v4), entrega antes del 11/01. 26/12 · Camorra v4.1 sin mazo (veto de 43 clips de mazos y balanzas).
