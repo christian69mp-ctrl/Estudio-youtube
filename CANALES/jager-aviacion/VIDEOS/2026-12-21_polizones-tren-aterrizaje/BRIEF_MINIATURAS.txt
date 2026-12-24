@@ -1,0 +1,33 @@
+BRIEF_MINIATURAS · Jager Aviación · D-ESTUDIO-048 (24/12/2026)
+Vídeo: Polizón en el tren de aterrizaje: 3 de cada 4 mueren · publicación: sábado 09/01/2027 a las 19:00
+
+1) TÍTULO VIGENTE (la miniatura NO lo repite; lo complementa)
+Polizón en el tren de aterrizaje: 3 de cada 4 mueren
+
+2) PROMESA (la pregunta que paga el vídeo)
+¿Qué pasa ahí dentro (hueco, frío, falta de oxígeno, caída) y cómo es posible que alguno sobreviva?
+
+3) TRES DATOS VERIFICADOS QUE PUEDE USAR LA MINIATURA
+- Según los registros de un investigador de la FAA, unos 3 de cada 4 polizones en el tren de aterrizaje mueren (dato de la ficha aprobada, citado así en el vídeo). Fuente: FAA, vía prensa; estudio CAMI (1996): 11 casos, 5 supervivientes.
+- A altura de crucero, el aire exterior puede bajar hasta unos −60 °C, y sin presurización se pierde el conocimiento en poco tiempo. Fuente: FAA CAMI (1996).
+- Ámsterdam, 23/01/2022: encontraron a un hombre vivo en el hueco de la rueda delantera de un 747 de carga (Johannesburgo → Nairobi → Ámsterdam, unas 11 h de vuelo). No consta dónde subió. Fuente: NBC.
+
+4) TEXTOS (máximo 3 palabras)
+- Permitidos: «AQUÍ DENTRO» · «SOBREVIVIÓ» · «3 DE CADA 4»
+- PROHIBIDOS: «11 HORAS VIVO» o «11 HORAS ESCONDIDO» (no consta dónde subió) · cualquier figura humana: siluetas, cuerpos, caídas, personas heridas · nombres o caras de menores · logos de Air France o de cualquier aerolínea
+
+5) ESTILO DEL CANAL (Jager Aviación · «expediente de vuelo»)
+- Paleta: azul noche #0B1B2B, cian de instrumento #3FD0FF, magenta de ruta #FF3FD2, ámbar de aviso #FFB000. El rojo solo para alarma o impacto.
+- Tipografía: Barlow Condensed (títulos, muy gruesa y en mayúsculas); B612 para datos o rótulos técnicos.
+- Fórmula que funciona en el nicho (ESTILO.md, D-044): un objeto grande y protagonista (el avión, la pieza o el instrumento), luz dramática natural, poco texto, contraste alto y nada de collage. Debe parecer una «captura» o un render limpio, nunca un póster de IA.
+- Referencias propias: miniaturas 3D del canal en la carpeta (B3D), estilo «captado por cámara» de Erebus y Aloha (C1, C2).
+- Rótulo pequeño «RECREACIÓN» en una esquina si la imagen recrea el suceso.
+
+6) PROHIBICIONES
+- Caras reales (tripulación, pasajeros, víctimas, familiares) y personas identificables.
+- Logos, libreas o colores de aerolíneas reales; nombres de aerolínea pintados en el avión. El avión es genérico, blanco o gris.
+- Fotos reales del suceso o de los restos.
+- Sangre, cuerpos y dramatización morbosa.
+- Texto de más de 3 palabras; números que no estén en el punto 3; aspecto «IA» (manos raras, texto deformado, brillos de plástico).
+
+ENTREGA: MINIATURA_A_MUSE.jpg y MINIATURA_B_MUSE.jpg en esta carpeta (1280x720). Jager revisa veracidad y legibilidad y avisa a Operaciones. Las miniaturas 3D del canal quedan como opción.

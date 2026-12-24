@@ -1,0 +1,33 @@
+BRIEF_MINIATURAS · Jager Aviación · D-ESTUDIO-048 (24/12/2026)
+Vídeo: Aloha 243: el avión que perdió el techo en pleno vuelo · publicación: domingo 27/12/2026 a las 19:00
+
+1) TÍTULO VIGENTE (la miniatura NO lo repite; lo complementa)
+Aloha 243: el avión que perdió el techo en pleno vuelo
+
+2) PROMESA (la pregunta que paga el vídeo)
+¿Cómo aterriza un avión que ha perdido el techo de la cabina a 24.000 pies, y por qué se abrió?
+
+3) TRES DATOS VERIFICADOS QUE PUEDE USAR LA MINIATURA
+- El 28/04/1988, un Boeing 737-200 (Hilo → Honolulu) perdió unos 5,5 m (18 ft) del techo y del fuselaje de la cabina a 24.000 ft. Fuente: NTSB AAR-89/03.
+- Todos los pasajeros iban sentados con el cinturón. Una azafata salió despedida y no se la encontró. Aterrizaron en Maui unos 13 min después. Fuente: NTSB AAR-89/03.
+- Antes de embarcar, una pasajera vio una grieta en el fuselaje y no se lo dijo a nadie. Fuente: NTSB AAR-89/03 (declaración de la pasajera).
+
+4) TEXTOS (máximo 3 palabras)
+- Permitidos: «¿Y EL TECHO?» · «SIN TECHO» · «A 24.000 PIES»
+- PROHIBIDOS: «TODOS SOBREVIVIERON» (una azafata murió) · «EXPLOTÓ» o «SE PARTIÓ EN DOS» · cualquier cifra distinta de 24.000 ft o 5,5 m · pasajeros volando fuera del avión
+
+5) ESTILO DEL CANAL (Jager Aviación · «expediente de vuelo»)
+- Paleta: azul noche #0B1B2B, cian de instrumento #3FD0FF, magenta de ruta #FF3FD2, ámbar de aviso #FFB000. El rojo solo para alarma o impacto.
+- Tipografía: Barlow Condensed (títulos, muy gruesa y en mayúsculas); B612 para datos o rótulos técnicos.
+- Fórmula que funciona en el nicho (ESTILO.md, D-044): un objeto grande y protagonista (el avión, la pieza o el instrumento), luz dramática natural, poco texto, contraste alto y nada de collage. Debe parecer una «captura» o un render limpio, nunca un póster de IA.
+- Referencias propias: miniaturas 3D del canal en la carpeta (B3D), estilo «captado por cámara» de Erebus y Aloha (C1, C2).
+- Rótulo pequeño «RECREACIÓN» en una esquina si la imagen recrea el suceso.
+
+6) PROHIBICIONES
+- Caras reales (tripulación, pasajeros, víctimas, familiares) y personas identificables.
+- Logos, libreas o colores de aerolíneas reales; nombres de aerolínea pintados en el avión. El avión es genérico, blanco o gris.
+- Fotos reales del suceso o de los restos.
+- Sangre, cuerpos y dramatización morbosa.
+- Texto de más de 3 palabras; números que no estén en el punto 3; aspecto «IA» (manos raras, texto deformado, brillos de plástico).
+
+ENTREGA: MINIATURA_A_MUSE.jpg y MINIATURA_B_MUSE.jpg en esta carpeta (1280x720). Jager revisa veracidad y legibilidad y avisa a Operaciones. Las miniaturas 3D del canal quedan como opción.

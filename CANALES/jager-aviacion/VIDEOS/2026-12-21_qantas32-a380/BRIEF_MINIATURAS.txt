@@ -1,0 +1,33 @@
+BRIEF_MINIATURAS · Jager Aviación · D-ESTUDIO-048 (24/12/2026)
+Vídeo: Qantas 32: le explotó un motor al A380 con 469 a bordo · publicación: martes 12/01/2027 a las 19:00
+
+1) TÍTULO VIGENTE (la miniatura NO lo repite; lo complementa)
+Qantas 32: le explotó un motor al A380 con 469 a bordo
+
+2) PROMESA (la pregunta que paga el vídeo)
+¿Cómo aterrizas un A380 con un motor reventado, más de 80 avisos y 50 toneladas de más, y por qué el motor 1 no se apagaba?
+
+3) TRES DATOS VERIFICADOS QUE PUEDE USAR LA MINIATURA
+- 4/11/2010: el motor 2 de un A380 falló de forma no contenida 4 min después de despegar de Singapur; 469 a bordo y ningún herido. Fuentes: ATSB AO-2010-089; Wikipedia.
+- En cabina saltaron más de 80 avisos; aterrizaron con unas 50 t por encima del peso máximo de aterrizaje y unos 100 m de margen de pista. Fuente: Wikipedia (cita a la ATSB).
+- El motor 1 no se pudo apagar: los bomberos lo inundaron con espuma horas después. Causa: una tubería de aceite con la pared demasiado fina. Fuente: ATSB (resumen).
+
+4) TEXTOS (máximo 3 palabras)
+- Permitidos: «+80 ALARMAS» · «NO SE APAGABA» · «MOTOR REVENTADO»
+- PROHIBIDOS: «SE ESTRELLÓ», «EXPLOTÓ EL AVIÓN» o «HUBO MUERTOS» (nadie resultó herido) · el logo o el canguro de Qantas, o los colores rojo y blanco de la cola · textos de pantalla ECAM inventados que parezcan reales · pasajeros o caras
+
+5) ESTILO DEL CANAL (Jager Aviación · «expediente de vuelo»)
+- Paleta: azul noche #0B1B2B, cian de instrumento #3FD0FF, magenta de ruta #FF3FD2, ámbar de aviso #FFB000. El rojo solo para alarma o impacto.
+- Tipografía: Barlow Condensed (títulos, muy gruesa y en mayúsculas); B612 para datos o rótulos técnicos.
+- Fórmula que funciona en el nicho (ESTILO.md, D-044): un objeto grande y protagonista (el avión, la pieza o el instrumento), luz dramática natural, poco texto, contraste alto y nada de collage. Debe parecer una «captura» o un render limpio, nunca un póster de IA.
+- Referencias propias: miniaturas 3D del canal en la carpeta (B3D), estilo «captado por cámara» de Erebus y Aloha (C1, C2).
+- Rótulo pequeño «RECREACIÓN» en una esquina si la imagen recrea el suceso.
+
+6) PROHIBICIONES
+- Caras reales (tripulación, pasajeros, víctimas, familiares) y personas identificables.
+- Logos, libreas o colores de aerolíneas reales; nombres de aerolínea pintados en el avión. El avión es genérico, blanco o gris.
+- Fotos reales del suceso o de los restos.
+- Sangre, cuerpos y dramatización morbosa.
+- Texto de más de 3 palabras; números que no estén en el punto 3; aspecto «IA» (manos raras, texto deformado, brillos de plástico).
+
+ENTREGA: MINIATURA_A_MUSE.jpg y MINIATURA_B_MUSE.jpg en esta carpeta (1280x720). Jager revisa veracidad y legibilidad y avisa a Operaciones. Las miniaturas 3D del canal quedan como opción.

@@ -1,0 +1,33 @@
+BRIEF_MINIATURAS · Jager Aviación · D-ESTUDIO-048 (24/12/2026)
+Vídeo: Este avión ya había aterrizado… y volvió a despegar · publicación: 26/12 o la primera fecha libre (PENDIENTE DE VOZ; aún no hay vídeo)
+
+1) TÍTULO VIGENTE (la miniatura NO lo repite; lo complementa)
+Este avión ya había aterrizado… y volvió a despegar
+
+2) PROMESA (la pregunta que paga el vídeo)
+¿Por qué, con las ruedas ya en la pista, lo más seguro era volver a subir, y por qué la otra pista sí funcionó?
+
+3) TRES DATOS VERIFICADOS QUE PUEDE USAR LA MINIATURA
+- 22/12/2026: un 737-800 (vuelo UA652, Denver → Las Vegas) abortó la toma en la pista 26L con rachas de unos 72-80 km/h y se fue al aire. Fuentes: Simple Flying, AeroCorner, NY Post.
+- Hubo contacto de ruedas antes de irse al aire: el avión se inclinó de lado a lado al tocar. Fuente: 7NEWS Australia, El Diario NY.
+- Aterrizó sin novedad unos 12 min después en otra pista (01L, casi de cara al viento). Sin heridos. Fuentes: Simple Flying, AeroCorner.
+
+4) TEXTOS (máximo 3 palabras)
+- Permitidos: «¿CASI TOCA?» · «¿Y REMONTA?» · «RÁFAGAS 80 KM/H»
+- PROHIBIDOS: «CASI SE ESTRELLA» o «A PUNTO DE MORIR» · «EL ALA TOCÓ EL SUELO» (no consta) · cifras de viento por encima de 80 km/h · logos de United
+
+5) ESTILO DEL CANAL (Jager Aviación · «expediente de vuelo»)
+- Paleta: azul noche #0B1B2B, cian de instrumento #3FD0FF, magenta de ruta #FF3FD2, ámbar de aviso #FFB000. El rojo solo para alarma o impacto.
+- Tipografía: Barlow Condensed (títulos, muy gruesa y en mayúsculas); B612 para datos o rótulos técnicos.
+- Fórmula que funciona en el nicho (ESTILO.md, D-044): un objeto grande y protagonista (el avión, la pieza o el instrumento), luz dramática natural, poco texto, contraste alto y nada de collage. Debe parecer una «captura» o un render limpio, nunca un póster de IA.
+- Referencias propias: miniaturas 3D del canal en la carpeta (B3D), estilo «captado por cámara» de Erebus y Aloha (C1, C2).
+- Rótulo pequeño «RECREACIÓN» en una esquina si la imagen recrea el suceso.
+
+6) PROHIBICIONES
+- Caras reales (tripulación, pasajeros, víctimas, familiares) y personas identificables.
+- Logos, libreas o colores de aerolíneas reales; nombres de aerolínea pintados en el avión. El avión es genérico, blanco o gris.
+- Fotos reales del suceso o de los restos.
+- Sangre, cuerpos y dramatización morbosa.
+- Texto de más de 3 palabras; números que no estén en el punto 3; aspecto «IA» (manos raras, texto deformado, brillos de plástico).
+
+ENTREGA: MINIATURA_A_MUSE.jpg y MINIATURA_B_MUSE.jpg en esta carpeta (1280x720). Jager revisa veracidad y legibilidad y avisa a Operaciones. Las miniaturas 3D del canal quedan como opción.

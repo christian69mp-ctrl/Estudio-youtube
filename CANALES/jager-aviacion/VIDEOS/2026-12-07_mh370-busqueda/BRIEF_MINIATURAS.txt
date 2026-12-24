@@ -1,0 +1,33 @@
+BRIEF_MINIATURAS · Jager Aviación · D-ESTUDIO-048 (24/12/2026)
+Vídeo: MH370: el avión que siguió volando 7 horas · publicación: sábado 02/01/2027 a las 19:00
+
+1) TÍTULO VIGENTE (la miniatura NO lo repite; lo complementa)
+MH370: el avión que siguió volando 7 horas
+
+2) PROMESA (la pregunta que paga el vídeo)
+Si el avión dejó de decir dónde estaba, ¿cómo sabemos que siguió volando casi siete horas, y dónde se busca ahora?
+
+3) TRES DATOS VERIFICADOS QUE PUEDE USAR LA MINIATURA
+- 8/03/2014: el MH370 (Boeing 777, 239 personas) desapareció del radar civil; el radar militar lo siguió tras un giro hacia el oeste. Fuente: informe de seguridad de Malasia (2018).
+- Siguió contestando cada hora al satélite de Inmarsat, casi 7 horas más; con esos saludos se trazó el 7.º arco, en el sur del Índico. Fuente: ATSB (2015).
+- Ocean Infinity reanudó la búsqueda el 6/12/2026, en una zona de unos 15.000 km²; a 24/12 no había hallazgo. Fuentes: Al Jazeera, Latin Times.
+
+4) TEXTOS (máximo 3 palabras)
+- Permitidos: «SE APAGÓ» · «¿AQUÍ?» · «7 HORAS MÁS»
+- PROHIBIDOS: «ENCONTRADO» o «HALLAZGO» (no lo hay) · cualquier teoría como hecho: «EL PILOTO», «SECUESTRO», «HIPOXIA» · pilotos o caras en cabina · el logo de Malaysia Airlines
+
+5) ESTILO DEL CANAL (Jager Aviación · «expediente de vuelo»)
+- Paleta: azul noche #0B1B2B, cian de instrumento #3FD0FF, magenta de ruta #FF3FD2, ámbar de aviso #FFB000. El rojo solo para alarma o impacto.
+- Tipografía: Barlow Condensed (títulos, muy gruesa y en mayúsculas); B612 para datos o rótulos técnicos.
+- Fórmula que funciona en el nicho (ESTILO.md, D-044): un objeto grande y protagonista (el avión, la pieza o el instrumento), luz dramática natural, poco texto, contraste alto y nada de collage. Debe parecer una «captura» o un render limpio, nunca un póster de IA.
+- Referencias propias: miniaturas 3D del canal en la carpeta (B3D), estilo «captado por cámara» de Erebus y Aloha (C1, C2).
+- Rótulo pequeño «RECREACIÓN» en una esquina si la imagen recrea el suceso.
+
+6) PROHIBICIONES
+- Caras reales (tripulación, pasajeros, víctimas, familiares) y personas identificables.
+- Logos, libreas o colores de aerolíneas reales; nombres de aerolínea pintados en el avión. El avión es genérico, blanco o gris.
+- Fotos reales del suceso o de los restos.
+- Sangre, cuerpos y dramatización morbosa.
+- Texto de más de 3 palabras; números que no estén en el punto 3; aspecto «IA» (manos raras, texto deformado, brillos de plástico).
+
+ENTREGA: MINIATURA_A_MUSE.jpg y MINIATURA_B_MUSE.jpg en esta carpeta (1280x720). Jager revisa veracidad y legibilidad y avisa a Operaciones. Las miniaturas 3D del canal quedan como opción.
