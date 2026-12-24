@@ -72,3 +72,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 26/12 · Explica COCINA v2.3 (carpeta 8, «ENLACE_MP4 · v2.3 · USAR ESTE (24-12) · banco revisado 2,8 %»), que sustituye a la v2.2.
 - OFICINA formato C: C2–C7 _3D APROBADOS (23/12, 00:45). Christian contestó «Sí» en el chat de Oficina, según su aviso, y queda cubierto por D-036. Los _3D sustituyen a los _BUCLE en el calendario de formato C: TikTok @elputojager a las 13:00, uno al día desde el 26/12 (C2 26/12, C3 27/12, C4 28/12, C5 29/12, C6 30/12, C7 01/01). Nunca el 31/12.
 - OFICINA: motor de la Mega Fábrica adaptándose a D-047 (Christian lo aprobó en el chat de Oficina).
+- 29/12 19:00 · Aviación EREBUS 3D ENTREGADO (ENLACE_MP4_3D_USAR_ESTE_erebus + PARA_CHRISTIAN_SUBIR_HOY_3D): 14:16, 100 % 3D, A/B «¿LO VES?» / «TODO BLANCO». Verticales: V07 29/12 19:30, V09 30/12 13:00, V11 01/01 13:00. El enlace vale hasta el 31/12.
