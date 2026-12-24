@@ -111,6 +111,6 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Verticales (propuesta): Aloha V33 27-12 19:30 · V34 28-12 13:00 · V35 29-12 13:00 · Erebus V07 29-12 19:30 · V09 30-12 13:00 · V11 31-12 13:00.
 
 ## D-JA-047b · 24/12/2026 (02:40) · Recopilatorio fuera del 30/12 (decisión de Muse, opción A)
-- Qué: el recopilatorio «4 decisiones» del 30/12 no se publica. Se hará uno nuevo solo con piezas 3D (Aloha, Erebus, UA652 y MH370 3D), sin banco ni logos. Fecha propuesta: jueves 07/01 a las 19:00 (pendiente de confirmar por Muse).
+- Qué: el recopilatorio «4 decisiones» del 30/12 no se publica. Se hará uno nuevo solo con piezas 3D (Aloha, Erebus, UA652 y MH370 3D), sin banco ni logos. Fecha CONFIRMADA por Muse (24/12): jueves 07/01 a las 19:00. Plan B: 14/01 si UA652 o MH370 no están publicados el 06/01 (Qantas no se mueve). Prioridad: UA652 (con voz) → MH370 3D (02/01) → recopilatorio → Learjet.
 - Por qué: la revisión de banco (ampliación de D-ESTUDIO-047) encontró logos de aerolíneas (Air Berlin, Ryanair, Lufthansa, FedEx, AirAsia, SWISS) en las piezas publicadas 1-3. Siguen publicadas sin cambios, pero no se vuelven a subir.
 - Sustituye: la excepción del recopilatorio del 30/12 (Muse, 23/12). Hay un AVISO_NO_SUBIR en la carpeta 22 (1NndEnPWD1RZwFMrMHb6rREbgU6Q_IK13).
