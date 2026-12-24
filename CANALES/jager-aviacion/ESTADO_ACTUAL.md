@@ -174,3 +174,10 @@ Actualizado: 2026-10-23
   - Pendiente: confirmación de Muse para cambiar la miniatura A por la B3D.
   - Qantas 3D (qantas3d.html) en render.
   - Disco lleno a las 08:30: borré renders locales ya sustituidos (SALIDA_V2/V3 de Aloha, Learjet, Polizones y Qantas; SALIDA_V3 de Erebus; recopilatorio antiguo), los intermedios de SALIDA_3D y la caché 3D anterior a las 07:45. Todo se puede regenerar con los scripts. Los finales 3D se conservan.
+- 24/12 (12:30) · QANTAS 3D ENTREGADO (mar 12/01 19:00)
+  - Resultado: mundo propio qantas3d.html. 100 % 3D, 0 % banco, 0 planos quietos, −14,0 LUFS / −1,6 dBTP, 233 MB.
+  - vidIQ: 83433572-f981-4ca0-ba9c-9726dc6a8bc5. Drive, carpeta 19: ENLACE y PARA_CHRISTIAN_3D.
+  - Verticales 3D V27, V28 y V29 subidos.
+  - Con esto, todos los largos de enero (MH370, Learjet, Polizones, Qantas) están en 3D.
+  - Renovaciones de vidIQ programadas el 27/12, el 02/01 y el 08/01 (nueva: trig_01M2Q7kB5u8YjYzNxqc23c6G).
+  - Pendiente: UA652 y recopilatorio 3D (07/01), los dos bloqueados por la voz de ElevenLabs (reconectar el conector y recargar créditos).
