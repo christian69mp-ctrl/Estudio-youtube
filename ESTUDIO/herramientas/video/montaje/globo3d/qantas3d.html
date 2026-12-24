@@ -21,7 +21,7 @@ function kf(keys, t, def) { if (!keys || !keys.length) return def; if (t <= keys
     return a.slice(1).map((v, j) => v + (b[j + 1] - v) * u); } } }
 const k1 = (keys, t, d) => (keys ? kf(keys, t)[0] : d);
 const EST = P.estudio || null;
-const C = new THREE.PerspectiveCamera(40, W / H, (P.local || EST) ? 0.02 : (P.near || 0.5), 400000);
+const C = new THREE.PerspectiveCamera(40, W / H, (P.local || EST) ? 0.02 : (P.near || 1.5), 400000);
 function lienzo(w, h) { const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; return [cv, cv.getContext('2d'), tx]; }
 function cartel(w, h, k) { const [cv, x, tx] = lienzo(w, h); const m = new THREE.Sprite(new THREE.SpriteMaterial({map: tx, depthTest: false, transparent: true, fog: false})); m.renderOrder = 20;
   m.userData = {cv, x, tx, asp: w / h, k: k || 1}; return m; }
@@ -40,7 +40,7 @@ const sol = new THREE.DirectionalLight(0xfff3e0, 2.8); S.add(sol); S.add(sol.tar
 const marTex = (() => { const [cv, x, t] = lienzo(512, 512); x.fillStyle = '#1d5f80'; x.fillRect(0, 0, 512, 512);
   for (let i = 0; i < 7000; i++) { const v = 120 + rnd() * 110; x.fillStyle = `rgba(${v * 0.55 | 0},${v | 0},${(v * 1.15) | 0},${0.05 + rnd() * 0.12})`; x.fillRect(rnd() * 512, rnd() * 512, 3 + rnd() * 12, 1 + rnd() * 2); }
   t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(900, 900); return t; })();
-const MAR = new THREE.Mesh(new THREE.PlaneGeometry(400000, 400000), new THREE.MeshStandardMaterial({map: marTex, roughness: 0.35, metalness: 0.1})); MAR.rotation.x = -Math.PI / 2; S.add(MAR);
+const MAR = new THREE.Mesh(new THREE.PlaneGeometry(400000, 400000), new THREE.MeshStandardMaterial({map: marTex, roughness: 0.35, metalness: 0.1})); MAR.rotation.x = -Math.PI / 2; MAR.position.y = -4; S.add(MAR);
 const verde = new THREE.MeshStandardMaterial({color: 0x4f7a3e, roughness: 1});
 for (const [x, z, rx, rz] of [[0, 0, 9000, 6000], [-6000, 22000, 16000, 9000], [15000, 26000, 9000, 6000]]) { const m = new THREE.Mesh(new THREE.CircleGeometry(1, 64), verde); m.scale.set(rx, rz, 1); m.rotation.x = -Math.PI / 2; m.position.set(x, 0.5, z); S.add(m); }
 const PISTA = new THREE.Group(); S.add(PISTA); const LP = 4000;

@@ -75,10 +75,11 @@ def construir(L):
                     seguir=dict(off_keys=offs, mira=[0, -3, -16]), fov=[[0, 46]])
 
     def pista(Dc, k, j, n, x0=0.0, x1=0.0, margen=(1, 1), reventon=0.0, aprox=False):
-        if aprox:   # aproximación: el avión aún en el aire, la pista con el margen final marcado
+        if aprox:   # aproximación: el avión aún en el aire, por delante la pista con el margen final marcado
+            offs = [[[0, -160, 45, -70], [Dc, -130, 38, -80]], [[0, -170, 55, 60], [Dc, -140, 45, 75]], [[0, -120, 30, -40], [Dc, -100, 26, -55]]][k % 3]
             return dict(pista=True, avion=[[0, -1800 + 400 * j, 120 - 30 * j, 0, 0, 0, 3], [Dc, -1800 + 400 * (j + 1), 120 - 30 * (j + 1), 0, 0, 0, 3]], tren=[[0, 1]],
-                        estalla=[[0, 1]], fuga=[[0, 0.5]], margen=[[0, margen[0]], [Dc, margen[1]]],
-                        cam=[[0, 2600 + 200 * (k % 3), 260, 700, 2400, 0, 0], [Dc, 3000 + 200 * (k % 3), 230, 650, 2600, 0, 0]], fov=[[0, 45]])
+                        estalla=[[0, 1]], fuga=[[0, 0.5]], humo=[[0, 0.3]], margen=[[0, margen[0]], [Dc, margen[1]]],
+                        seguir=dict(off_keys=offs, mira=[400, -60, 0]), fov=[[0, 40]])
         offs = [[[0, -60, 12, 50], [Dc, -40, 10, 60]], [[0, 70, 8, 40], [Dc, 50, 10, 55]], [[0, -90, 30, -40], [Dc, -70, 26, -55]]][k % 3]
         return dict(pista=True, avion=[[0, x0, 6.4, 0, 0, 0, 0], [Dc, x1, 6.4, 0, 0, 0, 0]], tren=[[0, 1]], estalla=[[0, 1]], fuga=[[0, 0.5]], humo=[[0, 0.2]],
                     reventon=[[0, reventon]], margen=[[0, margen[0]], [Dc, margen[1]]], seguir=dict(off_keys=offs, mira=[0, 0, 0]), fov=[[0, 44]])
@@ -203,7 +204,7 @@ def construir(L):
     if fin > cur + 0.4:
         libres.append((cur, fin))
     gens = [lambda Dc, k, j, n: ext(Dc, k, j, n, humo=0.4, fuga=0.6, cab=1, alt=3000), lambda Dc, k, j, n: ala(Dc, k, j, n, 1, 1),
-            lambda Dc, k, j, n: avisos(Dc, k, j, n, 80, 80), lambda Dc, k, j, n: ext(Dc, k, j, n, humo=0.4, fuga=0.6, cab=1, alt=3000)]
+            lambda Dc, k, j, n: ext(Dc, k, j, n, humo=0.4, fuga=0.6, cab=1, alt=3000)]
     m = 0
     for a, b in libres:
         n = max(1, math.ceil((b - a) / 5.0)); paso = (b - a) / n
@@ -224,9 +225,11 @@ def construir(L):
         a, b = iv(d); ty = tipo(d['p'])
         if ty == prev_ and a - ini >= 7.0 and a > 12 and ty != 'globo':
             Dc = b - a; k = nm[0]; nm[0] += 1
-            alt = ala(Dc, k, 0, 1, 1, 1) if ty != 'ext' else avisos(Dc, k, 0, 1, 80, 80)
+            alt = ala(Dc, k, 0, 1, 1, 1) if ty != 'ext' else ext(Dc, k + 2, 0, 1, humo=0.4, fuga=0.6, cab=1, alt=3000)
             if ty == 'pista':
-                alt = pista(Dc, k, 0, 1, aprox=True, margen=(1, 1))
+                alt = ext(Dc, k, 0, 1, humo=0.3, fuga=0.5, cab=1, alt=1500)
+            if ty == 'ext' and k % 2:
+                alt = ala(Dc, k, 0, 1, 1, 1)
             base_ = dict(pagina=PAG, pie=PIE3); base_.update(alt); d['p'] = base_; ty = tipo(base_); ini = a
         elif ty != prev_:
             ini = a
