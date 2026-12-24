@@ -371,3 +371,12 @@
     - Las miniaturas 3D del chat quedan como reserva o tercera opción.
 - Límites: veracidad; sin promesas de resultado; la publicación sigue necesitando la orden del plan del día.
 - Amplía: D-ESTUDIO-044 y 045.
+- Ampliación de D-048 (24/12): Christian: «Y luego eliges la más potente».
+  - Operaciones compara las 2 de Muse con las del chat y elige la más potente como miniatura PRINCIPAL (A).
+  - Criterios de elección:
+    - legibilidad en el móvil a tamaño pequeño;
+    - una sola idea clara;
+    - curiosidad o choque frente al top 5 del tema (API);
+    - que encaje con el título;
+    - veracidad.
+  - La segunda mejor va como B en «Probar y comparar». La elección y su motivo quedan escritos en la ficha.
