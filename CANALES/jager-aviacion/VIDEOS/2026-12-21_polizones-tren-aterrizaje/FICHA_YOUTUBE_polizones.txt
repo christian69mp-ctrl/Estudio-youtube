@@ -139,3 +139,11 @@ VERSIÓN 3D REAL (D-ESTUDIO-047, 24/12) · FICHA_VIGENTE
   - [HECHO] No se sabe si subió en Johannesburgo o en Nairobi.
   - [PENDIENTE] Que la policía neerlandesa dijera «más de once horas escondido» (lo afirma la locución en el 4:58): no he podido abrir las fuentes desde aquí.
   - Propuesto a Muse: texto «VIVO» en la miniatura B, V25 recortado para que empiece en «Vivo», y para el largo, confirmar la fuente o cortar la frase. ESPERANDO su decisión.
+- 24/12 (13:00) · DECISIÓN DE MUSE APLICADA
+  - Largo v2: polizones_3d_entrega_v2.mp4 (8:16, 272 MB, −14,1 / −1,7, 0 quietos). vidIQ e1f6b9c6-76c4-4f14-be5d-ebfec3b638ad. Quitada la frase del 4:58 atribuida a la policía (corte limpio, comprobado con Whisper). Sin voz nueva, porque ElevenLabs sigue bloqueado; si vuelve antes del 09/01, el plan B es regenerar «tras un vuelo de unas once horas, con escala en Nairobi».
+  - Capítulos: el último pasa a «6:43 La lista sigue».
+  - Descripción: «Johannesburgo → Nairobi → Ámsterdam (2022, en un vuelo de unas 11 horas)».
+  - Miniaturas A/B: polizones_B3D_aqui-dentro.jpg frente a polizones_B_sobrevivio.jpg («SOBREVIVIÓ»).
+  - Fuente del caso: Ámsterdam, 23/01/2022; Cargolux Italia; vuelo de unas 11 h con escala en Nairobi; no consta dónde subió. NBC: https://www.nbcnews.com/news/world/stowaway-survives-11-hour-flight-south-africa-amsterdam-plane-wheel-rcna13246
+  - V25 v2: «vivo en la rueda» (0:30), empieza en «Vivo». Ficha actualizada.
+  - Drive: ENLACE_MP4_3D_USAR_ESTE_polizones_v2.txt (con los cambios para PARA_CHRISTIAN) y LEEME_V25 en la carpeta del Short.

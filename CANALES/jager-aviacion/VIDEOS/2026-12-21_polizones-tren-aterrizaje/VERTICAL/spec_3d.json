@@ -25,21 +25,25 @@
    "cortes": true
   },
   "25": {
-   "slug": "11-horas-vivo",
+   "slug": "vivo-en-la-rueda",
    "trozos": [
     [
-     284.1,
+     297.25,
+     298.07
+    ],
+    [
+     302.78,
      328.4
     ]
    ],
    "gancho": [
-    "11 HORAS",
+    "LO ENCONTRARON",
     "EN LA RUEDA",
-    "Y VIVO"
+    "VIVO"
    ],
    "titulo": [
-    "ÁMSTERDAM · 2022",
-    "11 HORAS VIVO"
+    "POLIZONES",
+    "VIVOS EN LA RUEDA"
    ],
    "siguiente": [
     "LA HISTORIA COMPLETA",

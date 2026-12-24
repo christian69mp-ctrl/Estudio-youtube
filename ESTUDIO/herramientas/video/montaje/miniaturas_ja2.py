@@ -34,8 +34,9 @@ def polizones(out):
         d.line([(x - 14, y), (x + 14, y)], fill=(220, 240, 255, 200), width=4); d.line([(x, y - 14), (x, y + 14)], fill=(220, 240, 255, 200), width=4)
     F = ImageFont.truetype(MJ.FB, 230)
     d.text((1480, 640), '−60 °C', font=F, fill=ICE, anchor='mm', stroke_width=12, stroke_fill=(0, 0, 0))
-    MJ.texto(im, '11 HORAS', 'VIVO', (90, 230, 140), size=190)
-    MJ.rec(im); _guardar(im, out, 'polizones_B_11-horas.jpg')
+    # 24/12: «11 HORAS» no lo sostienen las fuentes como tiempo escondido (solo el vuelo completo) → «SOBREVIVIÓ» (Muse)
+    MJ.texto(im, '', 'SOBREVIVIÓ', (90, 230, 140), size=200)
+    MJ.rec(im); _guardar(im, out, 'polizones_B_sobrevivio.jpg')
 
 
 def mh370(out):
