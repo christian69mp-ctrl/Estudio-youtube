@@ -615,3 +615,8 @@ Reparto asignado:
   - Archivos: Sábana v3 (corte de voz y DOF en curso), Judas v3 y Papa v3.
 - Recopilatorios de Aviación y CM del 30/12 RETIRADOS por logos y lugares falsos. Nuevos: Aviación 07/01 y CM 13/01.
 - Bloqueos de Christian: reconectar ElevenLabs (UA652, Starship, Portabales, L2, GU, Galindos); Lewisuchus (¿3D?); miniaturas fotorrealistas (Gemini o ElevenLabs); los 4 reels de la Ruleta en enero; los publicados de CM con stock (¿dejarlos?).
+
+### 24/12 · 09:20 — Revisión del buzón
+- Jager: nada nuevo (ni HECHO_DIA_23, ni respuesta a la orden URGENTE de títulos de CM). Hoy y mañana no se publica nada.
+- Siguiente paso: el 25/12, construir PLAN_DIA_2026-12-26 desde COLA_PLAN_DIA con las versiones 3D finales; y el PARA_CHRISTIAN consolidado de 26/12 por si Jager sigue sin publicar.
+- Aviación: entregados MH370 3D (02/01) y Learjet 3D (05/01); Polizones 3D en render.
