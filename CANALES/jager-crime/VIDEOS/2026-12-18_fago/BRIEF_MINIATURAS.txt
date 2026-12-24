@@ -1,0 +1,44 @@
+BRIEF_MINIATURAS · 2026-12-18_fago · D-ESTUDIO-048 (24/12/2026) · preparado por HP para Muse
+Publicación: domingo 27/12/2026, 19:00
+
+1) TÍTULO VIGENTE
+CRIMEN DE FAGO: confesó, se retractó… y le cayeron 20 años
+
+2) PROMESA (lo que el vídeo paga)
+Un vecino confesó haber matado al alcalde de un pueblo de unas decenas de habitantes y dos días después dijo que lo hizo «para que el pueblo descansara». El vídeo cuenta qué pesó más en la condena: la confesión o lo que la Guardia Civil encontró en el coche del alcalde.
+
+3) TRES DATOS VERIFICADOS
+- 12/01/2007: Miguel Grima, alcalde de Fago (Huesca, Pirineo), muere de un disparo de escopeta en la carretera de Majones a Fago; en la carretera aparecen cristales rotos y el cuerpo junto al río. Fuentes: Público, Libertad Digital; detalle de cristales y río: Mediaset (atribuido).
+- Santiago Mainar, vecino y agente forestal, fue detenido el 2/02/2007, se autoinculpó ante la Guardia Civil y se retractó días después. Fuentes: Mediaset, Aragón Digital.
+- Pruebas: autoinculpación + restos biológicos de Mainar en el coche de la víctima. Condena: 20 años y 9 meses (Audiencia Provincial de Huesca); el Supremo la confirmó en 2010. Fuentes: Aragón Digital (04/12/2009), Libertad Digital, LegalToday (10/11/2010).
+
+4) TEXTOS (1-3 palabras)
+Permitidos:
+- «NUNCA LLEGÓ» (sobre la carretera de montaña de noche)
+- «EN SU COCHE» (el coche con un detalle señalado; sin decir qué había)
+- «¿POR QUÉ CONFESÓ?»
+PROHIBIDOS:
+- «INOCENTE» o «¿INOCENTE?» (insinúa lo contrario de la condena firme)
+- «ASESINO» sobre una persona reconocible
+- «20 AÑOS» (repite el título)
+- Nombres propios en la imagen
+
+Escena sugerida: La carretera de montaña del Pirineo de noche con cristales en el asfalto, o un coche de 2007 parado en la cuneta con un detalle dentro señalado. Pueblo de piedra pirenaico (no alpino ni francés). Enero: invierno, frío.
+
+5) ESTILO DEL CANAL (ESTILO.md, D-ESTUDIO-044; no copiar Código Mafia)
+- Un único objeto o lugar clave ENORME en lugar de una cara (carretera, coche, casa, carpeta…). Escena oscura y realista, de noche o en interior con una sola luz cálida; sombras frías, contraste alto y algo de color (nada de sepia plano).
+- Círculo a pluma en ROJO LACRE (#CD201C) alrededor del detalle señalado (formato «captado por cámara»).
+- Texto de 1 a 3 palabras abajo, ENORME (25-40 % de la imagen): EB Garamond ExtraBold (serif) en HUESO (#F4ECDA) con contorno negro grueso; la palabra clave en lacre.
+- Sello de serie arriba a la izquierda: caja lacre con «LA ESPAÑA MALDITA» en máquina de escribir (Special Elite).
+- PROHIBIDO de marca: amarillo, Inter o palo seco, sellos de caucho (son de Código Mafia). En HP se usa lacre o cera.
+- Que no se note que es IA: nada de manos, rostros, textos inventados dentro de la imagen (carteles, matrículas, periódicos con letra falsa), brillos de plástico ni simetrías imposibles. Mejor objeto que persona.
+
+6) PROHIBICIONES
+- Caras reales de víctimas, acusados o condenados, ni retratos «parecidos». Tampoco siluetas que se puedan tomar por una persona concreta.
+- Lugares que no son (otro país, otro paisaje; nada que se presente como el sitio real si no lo es) ni épocas que no son (coches, uniformes, señales, móviles o farolas de otra época). Cuerpo policial correcto (Guardia Civil, Policía Nacional o Guardia Urbana según el caso, con su uniforme de la época) o ninguno.
+- Sangre explícita, cadáveres o armas apuntando a alguien.
+- Textos que afirmen algo que la sentencia o las fuentes no sostienen, o que insinúen otra culpa o inocencia (D-ESTUDIO-045).
+- Repetir el título en la miniatura: deben contar la misma historia sin repetirse.
+
+Opción propia (vigente): MINIATURAS_3/fago_1_nunca_llego.jpg (A) y fago_2_en_su_coche.jpg (B).
+Cuando estén MINIATURA_A_MUSE.jpg y MINIATURA_B_MUSE.jpg en esta carpeta, HP revisa su veracidad (lugar, época y texto) y su legibilidad en móvil, y avisa a Operaciones.
