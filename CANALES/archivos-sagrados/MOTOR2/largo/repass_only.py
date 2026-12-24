@@ -1,0 +1,15 @@
+"""Re-renderiza solo los segmentos indicados y rehace el montaje v3b (DOF ya en biblioteca) con desenfoque de movimiento + cortes.
+uso: python3 repass_only.py PROY i,j,k [a b ...]"""
+import sys, subprocess
+from multiprocessing import Process
+P = sys.argv[1]; L = [int(x) for x in sys.argv[2].split(',')]; cuts = sys.argv[3:]; S = '/tmp/claude-0/s/239389360154/scratchpad'; D = f'{S}/m2l/{P}'
+def run(idx): subprocess.run(['python3', f'{S}/m2l/run_segs.py', P, ','.join(map(str, idx))], stdout=open(f'{D}/ro_{idx[0]}.log', 'w'), stderr=subprocess.STDOUT)
+ps = [Process(target=run, args=(L[w::2],)) for w in range(2) if L[w::2]]; [p.start() for p in ps]; [p.join() for p in ps]
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', f'{D}/list.txt', '-c', 'copy', f'{D}/mudo_v3b.mp4'], check=True, cwd=D)
+lut = f'{S}/m3d/archivos_dorado.cube'
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{D}/mudo_v3b.mp4', '-i', f'{D}/mezcla.wav', '-filter_complex', f"[0:v]tmix=frames=3:weights='1 2 1',lut3d={lut},noise=alls=4:allf=t,format=yuv420p[v]",
+                '-map', '[v]', '-map', '1:a', '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-c:a', 'pcm_s16le', '-shortest', f'{D}/premix_v3b.mkv'], check=True)
+out = f'{D}/{P}_v3b_MOTOR2_AUDIO-OK.mp4'
+if cuts: subprocess.run(['python3', f'{S}/m2l/cut_av.py', f'{D}/premix_v3b.mkv', out] + cuts, check=True)
+else: subprocess.run(['bash', f'{S}/audiook/norm4c.sh', f'{D}/premix_v3b.mkv', out], check=True)
+print(subprocess.run(['python3', f'{S}/m2l/audit_quietos.py', out], capture_output=True, text=True).stdout); print('ok', out)

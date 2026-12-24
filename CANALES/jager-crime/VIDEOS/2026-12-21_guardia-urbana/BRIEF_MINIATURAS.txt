@@ -1,0 +1,44 @@
+BRIEF_MINIATURAS · 2026-12-21_guardia-urbana · D-ESTUDIO-048 (24/12/2026) · preparado por HP para Muse
+Publicación: domingo 03/01/2027, 19:00 (pendiente de que Christian apruebe la voz)
+
+1) TÍTULO VIGENTE
+Rosa Peral: él admitió que participó. ¿Por qué ella sigue presa?
+
+2) PROMESA (lo que el vídeo paga)
+En abril de 2024 Albert López reconoció en prisión que participó en el asesinato de Pedro Rodríguez. Rosa Peral pidió revisar su condena por eso y el Supremo lo rechazó en 2025. El vídeo explica por qué esa admisión no cambia la culpa de ella.
+
+3) TRES DATOS VERIFICADOS
+- Mayo de 2017: el cuerpo de Pedro Rodríguez, agente de la Guardia Urbana de Barcelona, aparece en un coche quemado junto al pantano de Foix. Fuentes: 3cat, Diari de Tarragona (15/05/2017).
+- Condena firme: Peral 25 años y López 20 (Audiencia de Barcelona, 2020); confirmada por el TSJC y por el Supremo en septiembre de 2021. Fuentes: poderjudicial.es, 3cat, eldiario.es.
+- Abril de 2024: López admite en prisión que participó en el crimen. En julio de 2025 el Supremo rechaza revisar la condena de Peral: no es un hecho nuevo. Fuentes: VilaWeb (16/04/2024), 3cat/ACN, poderjudicial.es.
+
+4) TEXTOS (1-3 palabras)
+Permitidos:
+- «DOS POLICÍAS» (sobre el coche quemado en un camino)
+- «25 AÑOS» (celda o pasillo vacío)
+- «¿Y ELLA?»
+PROHIBIDOS:
+- «ÉL CONFESÓ» o «CONFESÓ EL CRIMEN» (insinúa que lo hizo solo)
+- «¿INOCENTE?» / «INOCENTE»
+- Fotogramas, carátulas o estética de la serie o el documental de Netflix
+- Uniforme de la Guardia Urbana con insignias inventadas o de otra policía
+
+Escena sugerida: Coche calcinado en un camino de tierra junto a un embalse catalán, de día nublado; o un pasillo de prisión vacío. 2017 en Barcelona: coche moderno europeo, sin matrícula legible.
+
+5) ESTILO DEL CANAL (ESTILO.md, D-ESTUDIO-044; no copiar Código Mafia)
+- Un único objeto o lugar clave ENORME en lugar de una cara (carretera, coche, casa, carpeta…). Escena oscura y realista, de noche o en interior con una sola luz cálida; sombras frías, contraste alto y algo de color (nada de sepia plano).
+- Círculo a pluma en ROJO LACRE (#CD201C) alrededor del detalle señalado (formato «captado por cámara»).
+- Texto de 1 a 3 palabras abajo, ENORME (25-40 % de la imagen): EB Garamond ExtraBold (serif) en HUESO (#F4ECDA) con contorno negro grueso; la palabra clave en lacre.
+- Sello de serie arriba a la izquierda: caja lacre con «LA ESPAÑA MALDITA» en máquina de escribir (Special Elite).
+- PROHIBIDO de marca: amarillo, Inter o palo seco, sellos de caucho (son de Código Mafia). En HP se usa lacre o cera.
+- Que no se note que es IA: nada de manos, rostros, textos inventados dentro de la imagen (carteles, matrículas, periódicos con letra falsa), brillos de plástico ni simetrías imposibles. Mejor objeto que persona.
+
+6) PROHIBICIONES
+- Caras reales de víctimas, acusados o condenados, ni retratos «parecidos». Tampoco siluetas que se puedan tomar por una persona concreta.
+- Lugares que no son (otro país, otro paisaje; nada que se presente como el sitio real si no lo es) ni épocas que no son (coches, uniformes, señales, móviles o farolas de otra época). Cuerpo policial correcto (Guardia Civil, Policía Nacional o Guardia Urbana según el caso, con su uniforme de la época) o ninguno.
+- Sangre explícita, cadáveres o armas apuntando a alguien.
+- Textos que afirmen algo que la sentencia o las fuentes no sostienen, o que insinúen otra culpa o inocencia (D-ESTUDIO-045).
+- Repetir el título en la miniatura: deben contar la misma historia sin repetirse.
+
+Opción propia: «DOS POLICÍAS» / «25 AÑOS» (por hacer en 3D cuando se monte el vídeo).
+Cuando estén MINIATURA_A_MUSE.jpg y MINIATURA_B_MUSE.jpg en esta carpeta, HP revisa su veracidad (lugar, época y texto) y su legibilidad en móvil, y avisa a Operaciones.

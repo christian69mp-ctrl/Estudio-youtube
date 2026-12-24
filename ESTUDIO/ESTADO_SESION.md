@@ -620,3 +620,12 @@ Reparto asignado:
 - Jager: nada nuevo (ni HECHO_DIA_23, ni respuesta a la orden URGENTE de títulos de CM). Hoy y mañana no se publica nada.
 - Siguiente paso: el 25/12, construir PLAN_DIA_2026-12-26 desde COLA_PLAN_DIA con las versiones 3D finales; y el PARA_CHRISTIAN consolidado de 26/12 por si Jager sigue sin publicar.
 - Aviación: entregados MH370 3D (02/01) y Learjet 3D (05/01); Polizones 3D en render.
+
+### 24/12 · 14:45 — D-ESTUDIO-048 en marcha
+- BRIEF_MINIATURAS entregados por CM, Aviación, HP, Explica, Archivos, Stickman y Ruleta; Oficina, pendiente. Falta que Jager/Muse genere MINIATURA_A/B_MUSE en cada carpeta; después revisa el chat y elige Operaciones.
+- Correcciones de veracidad aplicadas hoy:
+  - Stickman: Prehistoria «-20 °C» → «FRÍO BRUTAL».
+  - Aviación: Polizones «11 HORAS» → «SOBREVIVIÓ», con la frase cortada del largo.
+  - Archivos: banco mal rotulado vetado en Sábana, Judas y Papa; la red de seguridad v2 de la Sábana queda anulada.
+  - HP y CM: cifras con fuente única prohibidas en las miniaturas.
+- Aviación tiene en 3D todo hasta el 14/01 (MH370, Learjet, Polizones y Qantas). UA652 y el recopilatorio del 07/01 esperan la voz.

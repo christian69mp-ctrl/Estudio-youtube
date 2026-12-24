@@ -1,0 +1,33 @@
+BRIEF_MINIATURAS · Jager Aviación · D-ESTUDIO-048 (24/12/2026)
+Vídeo: Air New Zealand 901: la ruta que nadie les dijo · publicación: martes 29/12/2026 a las 19:00
+
+1) TÍTULO VIGENTE (la miniatura NO lo repite; lo complementa)
+Air New Zealand 901: la ruta que nadie les dijo
+
+2) PROMESA (la pregunta que paga el vídeo)
+¿Por qué un DC-10 con visibilidad «buena» voló directo contra un volcán de casi 4.000 m que no veía?
+
+3) TRES DATOS VERIFICADOS QUE PUEDE USAR LA MINIATURA
+- El 28/11/1979, el DC-10 del vuelo turístico TE901 chocó contra el monte Erebus (Antártida); 257 muertos. Fuente: Aviation Safety Network; Britannica.
+- La madrugada del vuelo, la navegación de la aerolínea cambió el último punto de la ruta en el ordenador y la puso sobre el Erebus sin avisar a la tripulación. Fuente: Comisión Mahon (1981), vía erebus.co.nz.
+- Whiteout: con nubes bajas, la nieve del volcán y el cielo se confundían. El avisador de proximidad al terreno sonó 6 segundos antes del impacto. Fuente: informe Chippindale (1980) y Comisión Mahon.
+
+4) TEXTOS (máximo 3 palabras)
+- Permitidos: «¿LO VES?» · «TODO BLANCO» · «6 SEGUNDOS»
+- PROHIBIDOS: «PILOTOS CULPABLES» o «ERROR DEL PILOTO» · «LES MINTIERON» (la Comisión habló de una «letanía orquestada de mentiras» sobre la investigación, no de la ruta) · la ladera con restos o personas · logos de Air New Zealand
+
+5) ESTILO DEL CANAL (Jager Aviación · «expediente de vuelo»)
+- Paleta: azul noche #0B1B2B, cian de instrumento #3FD0FF, magenta de ruta #FF3FD2, ámbar de aviso #FFB000. El rojo solo para alarma o impacto.
+- Tipografía: Barlow Condensed (títulos, muy gruesa y en mayúsculas); B612 para datos o rótulos técnicos.
+- Fórmula que funciona en el nicho (ESTILO.md, D-044): un objeto grande y protagonista (el avión, la pieza o el instrumento), luz dramática natural, poco texto, contraste alto y nada de collage. Debe parecer una «captura» o un render limpio, nunca un póster de IA.
+- Referencias propias: miniaturas 3D del canal en la carpeta (B3D), estilo «captado por cámara» de Erebus y Aloha (C1, C2).
+- Rótulo pequeño «RECREACIÓN» en una esquina si la imagen recrea el suceso.
+
+6) PROHIBICIONES
+- Caras reales (tripulación, pasajeros, víctimas, familiares) y personas identificables.
+- Logos, libreas o colores de aerolíneas reales; nombres de aerolínea pintados en el avión. El avión es genérico, blanco o gris.
+- Fotos reales del suceso o de los restos.
+- Sangre, cuerpos y dramatización morbosa.
+- Texto de más de 3 palabras; números que no estén en el punto 3; aspecto «IA» (manos raras, texto deformado, brillos de plástico).
+
+ENTREGA: MINIATURA_A_MUSE.jpg y MINIATURA_B_MUSE.jpg en esta carpeta (1280x720). Jager revisa veracidad y legibilidad y avisa a Operaciones. Las miniaturas 3D del canal quedan como opción.
