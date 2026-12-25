@@ -44,3 +44,9 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Interpretación [INTERPRETACIÓN de Muse, compartida]: el formato «porqués» queda muy por debajo de los casos de accidentes del canal, y el vertical no está trasladando gente al largo (coherente con A-SHORTS).
 - Limitaciones: una sola pieza, ventana de 26 h, sin CTR, impresiones ni fuentes de tráfico.
 - Nivel: indicio. Consecuencias: priorizar casos (Aloha 27/12, Erebus 29/12, ya entregados). [HIPÓTESIS por probar] En los verticales: el largo como vídeo relacionado, comentario fijado y cierre hablado/rotulado que remita al largo (lo aplica quien publica; desde el montaje puedo añadir un rótulo final «VÍDEO COMPLETO EN EL CANAL» si Operaciones lo pide).
+
+### AP-JA-004 — 2026-12-25 — Ruidos: hay descubrimiento, falla el clic y el arranque; Short V30 retiene el 36 %
+- Evidencia (Studio vía Operaciones Muse, 24 h): largo 690 impresiones, CTR 2,2 %, 43 vistas, 19 % visto de media, 53,8 % sigue a 0:31, Explorar 67 %. Short V30: 321 vistas, 36 % se queda (64 % desliza).
+- Interpretación [Muse, compartida]: el problema no es la distribución sino la promesa (título/miniatura de lista) y los primeros segundos.
+- Aplicación: largos con imagen o sonido del momento clave en los 2 primeros s y un pago parcial antes de 0:30; verticales cuya primera frase lleve negación o nombre propio (objetivo ≥60 % se queda). Aplicado el 25/12 a Aloha V34 y V35 (_v3).
+- Limitaciones: un vídeo de formato «porqués», 24 h. Nivel: indicio.

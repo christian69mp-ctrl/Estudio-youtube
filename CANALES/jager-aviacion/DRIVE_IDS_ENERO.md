@@ -68,3 +68,4 @@ Cada carpeta tiene el mp4 _v2 y FICHA_aviacion_NN_v2.txt (con la línea RELACION
 - Polizones: V20 1-UHdE8Qfme8b9HgWKBYBGpvHHdKo6l30 · V25 1GofMiqLHL-ljXuRqWuLprg2-R-aPEXt1 · V26 1qzExB1LFH3uQrT-Sa8bU5BvVc6N9S2wy
 - Qantas: V27 1WART7ZtZG7xQHtq3Fj9bE03repyU0A79 · V28 1cj8aPIMLBYrGk5wjYlUwG4Rb_TKSAr_6 · V29 15twcHLPY1JIRn2UhkwQ2whU6Fs4lUSkk
 - 24/12 (21:45): Operaciones aprobó los 18 _v2. AVISO_USAR_SOLO_v2.txt en las 14 carpetas (no se ha borrado nada).
+- 25/12 (09:35): Aloha V34 y V35 _v3 con gancho de negación al principio (carpeta 21): V34 1qOnJlaeW2CaD0V_sghul57I49jL70sME · V35 1ciZin4IbSNWeZrLK7MGvs0HIUCV7uNry · fichas v3 1uEkwuHL13mi65smM2N4lStC5VGpo-cWy / 1l4p8PMlSZKc_wWEK52bw2w3eqyuX9rmE · AVISO_ALOHA_VERTICALES_25-12 1PY6-Oeb4TsIMCsjA7xGqMgxM8utE5H3h. V33 sigue en _v2.

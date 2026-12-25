@@ -42,3 +42,7 @@ PUERTA ANTI-SCROLL
 - Vídeo a subir: el mismo nombre con sufijo _v2 (lleva al final ~1,5 s «VÍDEO COMPLETO EN EL CANAL» + título corto del largo). La portada no cambia.
 - RELACIONADO: «Aloha 243: el avión que perdió el techo en pleno vuelo» · COMENTARIO FIJADO: «Si la hubieras visto, ¿habrías avisado? 👇 El vídeo completo: [ENLACE DEL LARGO]»
 - El enlace del largo se pone cuando el largo sea público; si el Short sale antes, se fija el comentario sin enlace y se edita después.
+
+=== ACTUALIZACIÓN 25/12/2026 (Operaciones Muse, métricas del V30): ARCHIVO _v3 · USAR ESTE (sustituye al _v2) ===
+- Vídeo a subir: aviacion_34_nadie-dijo-nada_3d_v3.mp4. Mismo contenido y rótulo final que el _v2, pero arranca con la frase de negación (gancho no descriptivo) y el resto sigue en el orden original. Portada sin cambios.
+- 34: arranca con «No se lo dijo a nadie.»
