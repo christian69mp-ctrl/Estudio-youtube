@@ -16,6 +16,10 @@ def arreglar(pal, video_dir):
     for w, s, e in pal:
         base = w.rstrip('.,;:!?»'); sig = w[len(base):]
         out.append([a.get(base, base) + sig, s, e])
+    import re
+    malas = [w for w, _, _ in out if re.search(r'[/ˈˌːɒəʃʒθðŋɪʊʌæɔɑɛɜɐʔ]', w)]
+    if malas:   # control (alerta del 25/12): nada de alfabeto fonético en el karaoke
+        raise SystemExit(f'Karaoke con caracteres fonéticos: {malas[:5]}. Corrige AUDIO/arreglos_karaoke.json')
     return out
 
 

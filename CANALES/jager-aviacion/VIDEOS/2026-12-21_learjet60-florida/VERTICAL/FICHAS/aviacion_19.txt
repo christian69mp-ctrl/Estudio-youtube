@@ -43,3 +43,7 @@ PUERTA ANTI-SCROLL
 - Vídeo a subir: el mismo nombre con sufijo _v2 (lleva al final ~1,5 s «VÍDEO COMPLETO EN EL CANAL» + título corto del largo). La portada no cambia.
 - RELACIONADO: «Learjet de Florida: la cola se rompió en el aire» · COMENTARIO FIJADO: «¿Qué pasó primero: la rotura o la caída? 👇 El vídeo completo: [ENLACE DEL LARGO]»
 - El enlace del largo se pone cuando el largo sea público; si el Short sale antes, se fija el comentario sin enlace y se edita después.
+
+
+=== ACTUALIZACIÓN 25/12/2026 (Operaciones Muse): ARCHIVO _v3 · USAR ESTE (sustituye al _v2) ===
+- Vídeo a subir: aviacion_19_aparecio-a-6-km_v3.mp4 · mismo corte; solo corrige los subtítulos de Learjet, Austin, Greenacres y West Beach (salían en alfabeto fonético). Lleva el rótulo final. Portada sin cambios. RELACIONADO y COMENTARIO FIJADO, como en la actualización del 24/12.
