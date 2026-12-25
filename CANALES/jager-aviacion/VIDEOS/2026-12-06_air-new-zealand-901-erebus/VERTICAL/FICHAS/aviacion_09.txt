@@ -44,3 +44,7 @@ YOUTUBE SHORT (D-ESTUDIO-040, 22/12): miércoles 30-12-2026 a las 13:00, despué
 - Vídeo a subir: el mismo nombre con sufijo _v2 (lleva al final ~1,5 s «VÍDEO COMPLETO EN EL CANAL» + título corto del largo). La portada no cambia.
 - RELACIONADO: «Air New Zealand 901: la ruta que nadie les dijo» · COMENTARIO FIJADO: «¿Sabías que unas fotos de pasajeros resolvieron el caso? 👇 El vídeo completo: [ENLACE DEL LARGO]»
 - El enlace del largo se pone cuando el largo sea público; si el Short sale antes, se fija el comentario sin enlace y se edita después.
+
+
+=== ACTUALIZACIÓN 25/12/2026 (Operaciones Muse): ARCHIVO _v3 · USAR ESTE (sustituye al _v2) ===
+- Vídeo a subir: aviacion_09_las-fotos-de-los-pasajeros_3d_v3.mp4 · arranca con «Esas fotos fueron decisivas: demostraban que el avión no volaba dentro de una nube.». Lleva el rótulo final. Portada sin cambios. RELACIONADO y COMENTARIO FIJADO, como en la actualización del 24/12.

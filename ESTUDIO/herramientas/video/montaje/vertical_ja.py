@@ -23,7 +23,12 @@ VY = 560
 
 
 LIMPIO = {'/ˈiːzidʒɛt/': 'easyJet', '/ɛərˈbɔːltɪk/,': 'airBaltic,', '/ɛərˈbɔːltɪk/': 'airBaltic', '/præt': 'Pratt', 'ənd': '&', 'ˈwɪtni/,': 'Whitney,',
-          'ˈwɪtni/': 'Whitney'}
+          'ˈwɪtni/': 'Whitney',
+          # 25/12: nombres propios que la línea de tiempo guarda en AFI (salían así en los subtítulos de V11, V19, V27 y V29)
+          '/dʒəˈsɪndə': 'Jacinda', 'ˈɑːdən/,': 'Ardern,', '/ˈlɪərdʒɛt/': 'Learjet', '/ˈɒstɪn/,': 'Austin,',
+          '/ˈɡriːneɪkərz/,': 'Greenacres,', '/wɛst': 'West', 'pɑːm': 'Palm', 'biːtʃ/.': 'Beach.', '/ˈkwɒntəs/.': 'Qantas.',
+          '/ˈkwɒntəs/': 'Qantas', '/əˈloʊhə/,': 'Aloha,', '/əˈloʊhə/': 'Aloha'}
+AFI = set('/ˈˌəɪʊʃʒθðŋɛɔæɑɒʌːɜɡ')
 
 
 def bloques(ws, maxc=18):
@@ -70,6 +75,9 @@ def componer(vid, ep, num, src, palabras, sal):
     ws = []
     for acc0, a, b in offs:
         ws += [(LIMPIO.get(w, w), s - a + acc0, e - a + acc0) for w, s, e in palabras if s >= a - 0.05 and e <= b + 0.05]
+    raros = [w for w, _, _ in ws if AFI & set(w)]
+    if raros:
+        raise SystemExit(f'Subtítulos con AFI sin traducir en LIMPIO: {raros}')
     una = ep.get('una_palabra', False)          # D-ESTUDIO-038: subtítulo de una palabra cada vez
     blq = [[w] for w in ws] if una else bloques(ws)
     F_SUB = V.fuente(FB, 112 if una else 76); F_TIT = V.fuente(FB, 66)
