@@ -49,3 +49,10 @@ G2 «EN MALLORCA»: (el prompt ya guardado en TITULOS_Y_MINIATURAS.md: cara fict
 
 ## 25/12/2026 · PUBLICADO sin estar en el plan vigente
 [HECHO, YouTube Data API] https://youtu.be/ME7qNgid_74, publicado el 2026-12-25 a las 19:00 (Madrid), título «La MAFIA RUSA en MALLORCA: 17 ACUSADOS y 0 CONDENADOS». D-CAL-DIC v6 lo había retirado del 26/12. Origen pendiente de que Jager lo confirme en Studio. Estado: publicado (no lo programó Claude).
+
+## 25/12/2026 · Revisión de la versión publicada (montaje de Pixelido), 1 fotograma cada 4 s
+- Lugares falsos: «MALLORCA» sobre un pueblo que no es Mallorca (0:08; 13:16-13:20); «EMBAJADA DE EE. UU.» sobre un edificio genérico (1:44; 6:28); mapa de Manhattan (3:08).
+- Símbolos vetados: mazos de juez (0:56-1:00; 8:44-8:48) y estatua de la Justicia con balanza (10:20; 12:20; 13:44).
+- Logo antiguo del canal (1:12-1:16). Caras de actores (5:24-5:36; 13:00-13:04). Canguros (8:28-8:36).
+- Guardia Civil real en 0:20 y 3:48: [PENDIENTE] comprobar que participó en Troika.
+- Veredicto propuesto a Operaciones: ocultar (privado, sin borrar) y sustituir por una v4 en enero reutilizando la locución. [PENDIENTE] decisión de Christian.
