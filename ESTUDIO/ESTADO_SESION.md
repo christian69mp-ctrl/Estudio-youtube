@@ -649,3 +649,9 @@ Reparto asignado:
   - 19:00: COCINA v2.3, Sábana v3b FINAL, Camorra v4.1 y Piratas MOTOR3D v2 (lo sube Christian); acercate_B en IG.
   - Shorts: 19:15 Sábana 01, 19:30 Camorra y Kraken, 22:00 COCINA S1.
 - Fuera: UA652 (sin voz), PH S2 (espera a Hurraco) y rezagados del 23/12 [PENDIENTE: decisión de Christian].
+
+### 25/12 · 09:20 — Revisión del buzón (métricas de Jager en Studio)
+- Aviación Ruidos 24 h: 690 impresiones, CTR 2,2 %, 43 visualizaciones, 19 % visto de media (53,8 % a 0:31). Short V30: se queda el 36 %.
+- Stickman Vikingos 48 h: 578 impresiones, CTR 0,9 %, 28 % visto de media, 0 suscriptores (su Short, 1.445).
+- CM Maestro 24 h: 66 impresiones, CTR 1,5 %, 5 % visto de media; muestra insuficiente. La prueba A/B es solo de miniatura; los títulos «raros» quedan aclarados.
+- [INTERPRETACIÓN] Patrón: los largos tienen descubrimiento, pero CTR del 1-2 % (objetivo >8 %) y caída fuerte antes de 0:30. Prioridad: título y miniatura (D-048) y pago antes de 0:30. Mejoras pasadas a Aviación, Stickman y CM.
