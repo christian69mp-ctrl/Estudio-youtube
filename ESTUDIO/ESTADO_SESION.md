@@ -666,3 +666,4 @@ Reparto asignado:
   - CM: Maestro 14.
   - ⚠ CM ha publicado hoy 25/12 «La MAFIA RUSA en MALLORCA: 17 ACUSADOS y 0 CONDENADOS» (día sin publicación). Se ha preguntado a CM el origen; se avisa a Christian.
 - [INTERPRETACIÓN] La fórmula de los Shorts de Stickman (dato absurdo pero cierto + nombre + cifra) es la referencia; se ha pasado a Oficina.
+- 25/12 · 21:25 — CM Troika (ME7qNgid_74), revisión: lugares falsos con rótulo («MALLORCA» sobre un pueblo que no es Mallorca, «EMBAJADA DE EE. UU.» sobre un edificio genérico, mapa de Manhattan), mazos y balanza, logo antiguo, caras de actores y canguros. Veredicto de CM: OCULTAR (pasar a privado, no borrar) y sustituir por una v4 en enero. [PENDIENTE: orden explícita de Christian]
