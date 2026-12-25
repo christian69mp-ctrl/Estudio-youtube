@@ -655,3 +655,14 @@ Reparto asignado:
 - Stickman Vikingos 48 h: 578 impresiones, CTR 0,9 %, 28 % visto de media, 0 suscriptores (su Short, 1.445).
 - CM Maestro 24 h: 66 impresiones, CTR 1,5 %, 5 % visto de media; muestra insuficiente. La prueba A/B es solo de miniatura; los títulos «raros» quedan aclarados.
 - [INTERPRETACIÓN] Patrón: los largos tienen descubrimiento, pero CTR del 1-2 % (objetivo >8 %) y caída fuerte antes de 0:30. Prioridad: título y miniatura (D-048) y pago antes de 0:30. Mejoras pasadas a Aviación, Stickman y CM.
+
+### 25/12 · 21:20 — Revisión y datos reales
+- Jager: métricas nuevas.
+  - Stickman, Short Piratas a 24 h: 1.386 visualizaciones en YT, se queda el 68,1 %, +4 suscriptores; 1.434 en IG.
+  - Oficina 9 «Empleado mes»: TT 259, media 3,78 s (se van en el 0:02); IG 125.
+- API:
+  - Stickman: Short del Titanic (25/12) 1.353; suscriptores de 20 a 24.
+  - Aviación: Ruidos 59; V30 325.
+  - CM: Maestro 14.
+  - ⚠ CM ha publicado hoy 25/12 «La MAFIA RUSA en MALLORCA: 17 ACUSADOS y 0 CONDENADOS» (día sin publicación). Se ha preguntado a CM el origen; se avisa a Christian.
+- [INTERPRETACIÓN] La fórmula de los Shorts de Stickman (dato absurdo pero cierto + nombre + cifra) es la referencia; se ha pasado a Oficina.
