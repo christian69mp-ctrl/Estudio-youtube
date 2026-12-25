@@ -642,3 +642,10 @@ Reparto asignado:
   - CM: Maestro, 9.
   - [INTERPRETACIÓN] Los Shorts no llevan gente al largo. Se ha pedido enlace al largo como vídeo relacionado, comentario fijado y cierre que remita al largo, y publicar el Short el mismo día que su largo.
 - Siguen sin publicarse los largos del 23/12 (Hurraco, Stickman L1, Nemiña, Lewisuchus, Biblia y Burgos).
+
+### 25/12 · 02:30 — PLAN_DIA_2026-12-26 en el buzón
+- Drive 1J1ikRCwf2j9UHqGOlkFaVdjG8QPzmnzi:
+  - 13:00: Oficina C2 A (TikTok) / B (Jaggerbomb) y Archivos Short «La lanza».
+  - 19:00: COCINA v2.3, Sábana v3b FINAL, Camorra v4.1 y Piratas MOTOR3D v2 (lo sube Christian); acercate_B en IG.
+  - Shorts: 19:15 Sábana 01, 19:30 Camorra y Kraken, 22:00 COCINA S1.
+- Fuera: UA652 (sin voz), PH S2 (espera a Hurraco) y rezagados del 23/12 [PENDIENTE: decisión de Christian].
