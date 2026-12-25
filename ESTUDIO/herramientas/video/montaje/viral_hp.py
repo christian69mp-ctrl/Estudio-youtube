@@ -152,6 +152,7 @@ def frame(cfg, planos, pal, t, dur_voz):
 def main():
     cfg = json.load(open(sys.argv[1]))
     pal, cortes, dur_voz = palabras(cfg)
+    from subtitulos_hp import comprobar; comprobar(pal, cfg.get('salida', ''))   # para si hay alfabeto fonético
     planos = [(p, cargar_plano(p)) for p in cfg['planos']]
     total = dur_voz + cfg.get('cola', 2.6)
     if len(sys.argv) > 2:
