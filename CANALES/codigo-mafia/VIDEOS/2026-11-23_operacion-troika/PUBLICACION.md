@@ -46,3 +46,6 @@ PROMPTS DE MINIATURA (Nano Banana):
 G1 «SE LA DEVOLVIERON»: Miniatura de YouTube 16:9, 1280x720, fotografía realista cinematográfica al atardecer, tonos fríos desaturados con cielo naranja. Una mansión blanca de lujo sobre un acantilado de Mallorca con piscina y mar turquesa; en primer plano, la verja de hierro de la entrada con una cinta de precinto judicial cortada colgando y unas llaves doradas puestas en la cerradura. Sin personas. En la mitad izquierda, texto enorme en dos líneas: «SE LA» en blanco y «DEVOLVIERON» en amarillo intenso, tipografía condensada extra gruesa tipo Anton con sombra negra marcada, ocupando casi toda la altura. Legible en un móvil pequeño. Sin banderas, escudos, logotipos ni rostros.
 G2 «EN MALLORCA»: (el prompt ya guardado en TITULOS_Y_MINIATURAS.md: cara ficticia de un hombre de unos 60 años, mansión de Mallorca y precinto roto; texto EN / MALLORCA)
 ```
+
+## 25/12/2026 · PUBLICADO sin estar en el plan vigente
+[HECHO, YouTube Data API] https://youtu.be/ME7qNgid_74, publicado el 2026-12-25 a las 19:00 (Madrid), título «La MAFIA RUSA en MALLORCA: 17 ACUSADOS y 0 CONDENADOS». D-CAL-DIC v6 lo había retirado del 26/12. Origen pendiente de que Jager lo confirme en Studio. Estado: publicado (no lo programó Claude).
