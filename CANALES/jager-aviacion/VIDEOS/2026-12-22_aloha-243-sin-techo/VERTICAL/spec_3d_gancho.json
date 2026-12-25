@@ -1,0 +1,97 @@
+{
+ "mp4": "aloha243_3d_montaje.mp4",
+ "episodios": {
+  "33": {
+   "slug": "sin-techo",
+   "trozos": [
+    [
+     0.45,
+     20.0
+    ],
+    [
+     41.5,
+     50.5
+    ]
+   ],
+   "gancho": [
+    "SIN TECHO",
+    "A 7.300 M"
+   ],
+   "titulo": [
+    "ALOHA 243 · 1988",
+    "SE QUEDÓ SIN TECHO"
+   ],
+   "siguiente": [
+    "LA HISTORIA COMPLETA",
+    "EN EL CANAL"
+   ],
+   "una_palabra": true,
+   "cortes": true
+  },
+  "34": {
+   "slug": "nadie-dijo-nada",
+   "trozos": [
+    [
+     172.55,
+     174.1
+    ],
+    [
+     161.5,
+     172.35
+    ],
+    [
+     174.5,
+     191.45
+    ]
+   ],
+   "gancho": [
+    "VIO LA GRIETA",
+    "Y NO DIJO",
+    "NADA"
+   ],
+   "titulo": [
+    "ALOHA 243 · HILO",
+    "LA GRIETA ANTES DE DESPEGAR"
+   ],
+   "siguiente": [
+    "LA HISTORIA COMPLETA",
+    "EN EL CANAL"
+   ],
+   "una_palabra": true,
+   "cortes": true
+  },
+  "35": {
+   "slug": "sin-poder-oirse",
+   "trozos": [
+    [
+     100.7,
+     105.12
+    ],
+    [
+     83.5,
+     100.6
+    ],
+    [
+     105.2,
+     118.8
+    ]
+   ],
+   "gancho": [
+    "SIN TECHO",
+    "Y SIN PODER",
+    "OÍRSE"
+   ],
+   "titulo": [
+    "ALOHA 243 · EL DESCENSO",
+    "SE HABLABAN POR SEÑAS"
+   ],
+   "siguiente": [
+    "LA HISTORIA COMPLETA",
+    "EN EL CANAL"
+   ],
+   "una_palabra": true,
+   "cortes": true
+  }
+ },
+ "nota": "25/12: ganchos de 34 y 35 reordenados (orden de Operaciones Muse): arrancan con la frase de negación"
+}
