@@ -180,6 +180,7 @@ def main():
     cfg = json.load(open(sys.argv[1]))
     lin = [p for fr in json.load(open(cfg['linea'])) for p in fr['palabras']]
     pal = [(w.strip(), s - a + L, e - a + L) for a, b, L in trozos(cfg) for w, s, e in lin if s >= a - 0.01 and e <= b + 0.01]
+    from subtitulos_hp import comprobar; comprobar(pal, sys.argv[1])           # para si hay alfabeto fonético
     a, b, L = trozos(cfg)[-1]; dur_voz = L + b - a; total = dur_voz + 2.6
     if len(sys.argv) > 2:
         for t in sys.argv[2:]:

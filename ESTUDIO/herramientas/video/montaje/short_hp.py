@@ -30,6 +30,7 @@ def cargar(cfg):
     else:
         pw = json.load(open(cfg['palabras']))
         pal = [(w.strip(), s + 0.35, e + 0.35) for w, s, e in pw['1'] if e + 0.35 <= cfg['t1']]
+    from subtitulos_hp import comprobar; comprobar(pal, cfg.get('salida', ''))   # para si hay alfabeto fonético
     return [pal[i:i + 3] for i in range(0, len(pal), 3)], pal
 
 
