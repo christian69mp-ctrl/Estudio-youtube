@@ -69,6 +69,10 @@ class Linea:
     def __init__(self, fs):
         self.fs = fs
         self.words = [(w, s, e, i) for i, f in enumerate(fs) for (w, s, e) in f['palabras']]
+        import re as _re
+        _malas = [w for (w, *_r) in self.words if _re.search(r"[/ˈˌɒəʃʒθðŋɪʊæɑɔɛʌɜɐ]", str(w))]
+        if _malas:   # alerta 25/12: nombres propios en alfabeto fonético en los subtítulos
+            raise SystemExit(f'PARADO: la línea de tiempo trae alfabeto fonético o «/»: {_malas[:5]}')
         self.fin = fs[-1]['fin']
 
     @staticmethod
