@@ -36,3 +36,9 @@ PUERTA ANTI-SCROLL
 - Pregunta abierta: ¿Por qué había una grieta?
 - Cierre abierto: «LA HISTORIA COMPLETA EN EL CANAL», que lleva al largo.
 - Hipótesis medible: más visitas al largo desde los Shorts (fuentes de tráfico) y más del 50 % de los espectadores pasa del segundo 3.
+
+
+=== ACTUALIZACIÓN 24/12/2026 (Operaciones Muse): ARCHIVO _v2 CON RÓTULO FINAL · USAR ESTE ===
+- Vídeo a subir: el mismo nombre con sufijo _v2 (lleva al final ~1,5 s «VÍDEO COMPLETO EN EL CANAL» + título corto del largo). La portada no cambia.
+- RELACIONADO: «Aloha 243: el avión que perdió el techo en pleno vuelo» · COMENTARIO FIJADO: «Si la hubieras visto, ¿habrías avisado? 👇 El vídeo completo: [ENLACE DEL LARGO]»
+- El enlace del largo se pone cuando el largo sea público; si el Short sale antes, se fija el comentario sin enlace y se edita después.

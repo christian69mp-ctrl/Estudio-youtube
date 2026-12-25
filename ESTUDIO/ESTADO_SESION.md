@@ -629,3 +629,29 @@ Reparto asignado:
   - Archivos: banco mal rotulado vetado en Sábana, Judas y Papa; la red de seguridad v2 de la Sábana queda anulada.
   - HP y CM: cifras con fuente única prohibidas en las miniaturas.
 - Aviación tiene en 3D todo hasta el 14/01 (MH370, Learjet, Polizones y Qantas). UA652 y el recopilatorio del 07/01 esperan la voz.
+
+### 24/12 · 21:20 — Revisión del buzón y datos reales
+- Jager VUELVE A ESTAR ACTIVO: dejó HECHO y METRICAS-24h de Oficina 8 «Despido» y Pixel P02, publicados el 23/12 en TikTok @elputojager e IG @elputochriis.
+  - Despido: TT 271 visualizaciones, media 6,05 s, 1,8 % lo ven entero; IG 147.
+  - P02: TT 239, media 5,4 s, 2,7 %; IG 112.
+  - En los dos, la mayoría abandona en el 0:02 y no ganan seguidores.
+  - [INTERPRETACIÓN] El arranque falla. A Oficina se le han pasado 5 mejoras para los primeros 2 s.
+- API:
+  - Stickman: los Shorts, estables en 1,3-1,4 K (Piratas «seguro médico», 1.321 en <1 día); el largo de Vikingos, 21 visitas; de 16 a 20 suscriptores.
+  - Aviación: Ruidos (largo) 34 visitas; Short «perro» 321.
+  - CM: Maestro, 9.
+  - [INTERPRETACIÓN] Los Shorts no llevan gente al largo. Se ha pedido enlace al largo como vídeo relacionado, comentario fijado y cierre que remita al largo, y publicar el Short el mismo día que su largo.
+- Siguen sin publicarse los largos del 23/12 (Hurraco, Stickman L1, Nemiña, Lewisuchus, Biblia y Burgos).
+
+### 25/12 · 02:30 — PLAN_DIA_2026-12-26 en el buzón
+- Drive 1J1ikRCwf2j9UHqGOlkFaVdjG8QPzmnzi:
+  - 13:00: Oficina C2 A (TikTok) / B (Jaggerbomb) y Archivos Short «La lanza».
+  - 19:00: COCINA v2.3, Sábana v3b FINAL, Camorra v4.1 y Piratas MOTOR3D v2 (lo sube Christian); acercate_B en IG.
+  - Shorts: 19:15 Sábana 01, 19:30 Camorra y Kraken, 22:00 COCINA S1.
+- Fuera: UA652 (sin voz), PH S2 (espera a Hurraco) y rezagados del 23/12 [PENDIENTE: decisión de Christian].
+
+### 25/12 · 09:20 — Revisión del buzón (métricas de Jager en Studio)
+- Aviación Ruidos 24 h: 690 impresiones, CTR 2,2 %, 43 visualizaciones, 19 % visto de media (53,8 % a 0:31). Short V30: se queda el 36 %.
+- Stickman Vikingos 48 h: 578 impresiones, CTR 0,9 %, 28 % visto de media, 0 suscriptores (su Short, 1.445).
+- CM Maestro 24 h: 66 impresiones, CTR 1,5 %, 5 % visto de media; muestra insuficiente. La prueba A/B es solo de miniatura; los títulos «raros» quedan aclarados.
+- [INTERPRETACIÓN] Patrón: los largos tienen descubrimiento, pero CTR del 1-2 % (objetivo >8 %) y caída fuerte antes de 0:30. Prioridad: título y miniatura (D-048) y pago antes de 0:30. Mejoras pasadas a Aviación, Stickman y CM.

@@ -37,3 +37,9 @@ PUERTA ANTI-SCROLL
 - Pregunta abierta: ¿Quién sobrevive ahí dentro, y cómo?
 - Cierre: «SIGUIENTE: EL VÍDEO COMPLETO YA EN EL CANAL», que lleva al largo.
 - Hipótesis medible: más visitas al largo desde el Short (fuentes de tráfico) y más del 50 % de los espectadores pasa del segundo 3.
+
+
+=== ACTUALIZACIÓN 24/12/2026 (Operaciones Muse): ARCHIVO _v2 CON RÓTULO FINAL · USAR ESTE ===
+- Vídeo a subir: el mismo nombre con sufijo _v2 (lleva al final ~1,5 s «VÍDEO COMPLETO EN EL CANAL» + título corto del largo). La portada no cambia.
+- RELACIONADO: «Polizón en el tren de aterrizaje: 3 de cada 4 mueren» · COMENTARIO FIJADO: «¿Se puede evitar del todo? Sí o no 👇 El vídeo completo: [ENLACE DEL LARGO]»
+- El enlace del largo se pone cuando el largo sea público; si el Short sale antes, se fija el comentario sin enlace y se edita después.

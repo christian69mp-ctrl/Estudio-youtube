@@ -181,3 +181,8 @@ Actualizado: 2026-10-23
   - Con esto, todos los largos de enero (MH370, Learjet, Polizones, Qantas) están en 3D.
   - Renovaciones de vidIQ programadas el 27/12, el 02/01 y el 08/01 (nueva: trig_01M2Q7kB5u8YjYzNxqc23c6G).
   - Pendiente: UA652 y recopilatorio 3D (07/01), los dos bloqueados por la voz de ElevenLabs (reconectar el conector y recargar créditos).
+
+### 24/12 · 21:45 — Verticales _v2 con rótulo final (orden de Operaciones Muse)
+- 18 verticales pendientes (Aloha V33-35, Erebus V07/09/11, MH370 V18/21/22, Learjet V19/23/24, Polizones V20/25/26, Qantas V27-29) con rótulo final de ~1,5 s «VÍDEO COMPLETO EN EL CANAL» + título corto del largo. Herramienta: ESTUDIO/herramientas/video/montaje/rotulo_final_ja.py.
+- Fichas de vertical con línea «RELACIONADO: … · COMENTARIO FIJADO: …». En Drive: mp4 _v2 + FICHA_aviacion_NN_v2.txt en cada carpeta (IDs en DRIVE_IDS_ENERO.md).
+- Briefs D-ESTUDIO-048 subidos (7 carpetas). Pendiente: revisar MINIATURA_A/B_MUSE.jpg cuando aparezcan.
