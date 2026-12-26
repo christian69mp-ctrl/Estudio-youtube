@@ -12,6 +12,7 @@ t = 0.0; L = []          # (t, d, tipo, texto, acto)
 for acto, nota, fs in G:
     for f in fs:
         if isinstance(f, tuple) and f[0] == 'S': L.append((t, f[1], 'S', f'[silencio {f[1]:.1f} s]', acto)); t += f[1]
+        elif isinstance(f, tuple) and f[0] == 'L': L.append((t, f[1], 'L', 'LOGO', acto)); t += f[1]
         elif isinstance(f, tuple) and f[0] == 'C': L.append((t, CART, 'C', CARTELA[f[1]], acto)); t += CART
         else:
             d = len(f.split()) / WPS + PAUSA; L.append((t, d, 'F', f, acto)); t += d
@@ -180,6 +181,8 @@ def fila_de(txt):
 for t0, d, tp, txt, acto in L:
     if tp == 'C':
         h.append(f"| {mmss(t0)} | — | CARTELA sobre papel envejecido | pestaña de archivo | {txt} | pestaña que se despliega + cuenta de capítulos | fundido a negro | golpe de sello + riser → silencio |"); filas += 1; ult.append('CARTELA'); prev = 'CARTELA'; continue
+    if tp == 'L':
+        h.append(f"| {mmss(t0)} | — | LOGO: sello de lacre 3D con el avatar del canal que cae y se asienta (D-049) | | | caída + asentamiento | corte | golpe sordo |"); filas += 1; continue
     if tp == 'S':
         h.append(f"| {mmss(t0)} | *{txt}* | (se mantiene el plano) | la música cae a 0 | | congelado suave | — | silencio |"); filas += 1; continue
     if tp == 'E':

@@ -1,0 +1,169 @@
+{
+ "descartes": [
+  "pf4472312",
+  "pf890947",
+  "pf905218",
+  "pf68785",
+  "pf4602489",
+  "pf5298364",
+  "pf7770411",
+  "pf374209",
+  "pf1394390",
+  "pf1044717",
+  "pf3365503",
+  "pf2324875",
+  "pf7798454",
+  "pf3783573",
+  "pf3529744",
+  "pf1548239",
+  "pf6994630",
+  "pf4760441",
+  "pf840127",
+  "pf2372511",
+  "pf2225766",
+  "pf3362041",
+  "pf1285165",
+  "pf1497298",
+  "pf6398127",
+  "pf1386208",
+  "pf8058337",
+  "pf429985",
+  "pf7068221",
+  "pf4681375",
+  "pf2775447",
+  "pf725794",
+  "pf7137121",
+  "pf4784863",
+  "pf548942",
+  "pf2735009",
+  "pf6852129",
+  "pf2543364",
+  "px56504",
+  "px19263",
+  "px173103",
+  "px120417",
+  "px98176",
+  "px137819",
+  "px360697",
+  "px9615",
+  "pf2921687",
+  "pf3160924",
+  "pf1932107",
+  "pf4834823",
+  "pf3457709",
+  "pf3650803",
+  "pf1492719",
+  "pf1528512",
+  "pf1528505",
+  "pf4619609",
+  "pf7480782",
+  "pf190471",
+  "pf7358078",
+  "pf4054728",
+  "pf89570",
+  "pf6606414",
+  "pf5511161",
+  "pf2256058",
+  "pf1016218",
+  "pf8023696",
+  "pf3243536",
+  "pf4942809",
+  "pf6310245"
+ ],
+ "retemas": {
+  "pf2715": [
+   "londres"
+  ],
+  "pf5762070": [
+   "londres"
+  ],
+  "pf1143467": [
+   "londres"
+  ],
+  "px171762": [
+   "londres"
+  ],
+  "px143615": [
+   "londres"
+  ],
+  "pf4612015": [
+   "londres",
+   "city"
+  ],
+  "pf205986": [
+   "city"
+  ],
+  "pf3833039": [
+   "city"
+  ],
+  "pf7965770": [
+   "londres",
+   "city"
+  ],
+  "pf2682501": [
+   "londres"
+  ],
+  "pf678706": [
+   "borough"
+  ],
+  "pf2582643": [
+   "borough"
+  ],
+  "pf3822975": [
+   "borough"
+  ],
+  "pf483944": [
+   "londres_calle",
+   "borough"
+  ],
+  "pf1850065": [
+   "policia_uk"
+  ],
+  "pf3952068": [
+   "madrid"
+  ],
+  "pf3021998": [
+   "madrid"
+  ],
+  "pf973501": [
+   "valencia"
+  ],
+  "pf973511": [
+   "valencia",
+   "calle_noche"
+  ],
+  "pf1049389": [
+   "valencia_dia"
+  ],
+  "pf10265095": [
+   "valencia_dia"
+  ],
+  "pf5003132": [
+   "valencia_dia"
+  ],
+  "pf4830968": [
+   "valencia_dia"
+  ],
+  "pf4791107": [
+   "valencia_dia"
+  ],
+  "pf2812063": [
+   "valencia_dia"
+  ],
+  "pf2754908": [
+   "sombra",
+   "calle_noche"
+  ],
+  "pf2616771": [
+   "camara"
+  ],
+  "pf6507350": [
+   "nyc"
+  ],
+  "pf2101053": [
+   "reloj",
+   "calle_noche"
+  ]
+ },
+ "nota": "Revisión plano a plano 26/12: fuera caras reconocibles, montajes y composiciones falsas, otro país o época incorrecta (Auschwitz, Fallas, policía de EE. UU., Tokio). Tower Bridge NO es el Puente de Londres: solo como «Londres» genérico."
+}

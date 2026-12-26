@@ -1,5 +1,5 @@
 """Guion del piloto «Murió por defender a una desconocida» (documento 3). Cada frase sale de INVESTIGACION.md.
-Marcas: ('S', s) = silencio de s segundos · ('C', 'I') = cartela de capítulo."""
+Marcas: ('S', s) = silencio de s segundos · ('C', 'I') = cartela de capítulo · ('L', s) = logo del canal tras el gancho (D-049)."""
 G = [
  ('GANCHO', 'gancho 0-2 s, apuesta, promesa', [
   "Se metió a defender a una desconocida.",
@@ -19,6 +19,7 @@ G = [
   "Y al final de este expediente vas a ver algo que lo cambia todo:",
   "lo que pasa de verdad cuando alguien pide ayuda en la calle.",
   "Porque casi todo lo que creemos sobre eso está mal contado.",
+  ('L', 1.4),
  ]),
  ('I · LA MADRUGADA', 'Valencia: hechos con fuente, caso abierto', [
   ('C', 'I'),

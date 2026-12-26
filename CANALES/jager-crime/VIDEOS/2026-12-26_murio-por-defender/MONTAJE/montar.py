@@ -1,0 +1,392 @@
+"""«Murió por defender a una desconocida» · PILOTO entero SIN VOZ (orden de Christian vía Operaciones, 26/12/2026).
+Montaje completo con el guion visual (PILOTO_04), música, diseño sonoro, textos, subtítulos HP (guion en pantalla a
+147 ppm) y logo del canal tras el gancho. Cuando Christian apruebe, se graba la voz y la línea de tiempo se recalcula.
+
+Uso: python3 montar.py fotos t1 t2 … | reparto | video [t0 t1] | audio | final | hoja
+Salida: SALIDA/murio_por_defender_PILOTO_SIN_VOZ.mp4
+"""
+import os, sys, json, math, subprocess
+from multiprocessing import Pool
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+AQUI = os.path.dirname(os.path.abspath(__file__)); VID = os.path.dirname(AQUI)
+HERR = os.path.join(VID, '../../../../ESTUDIO/herramientas/video/montaje')
+sys.path[:0] = [HERR, AQUI, os.path.join(VID, 'PILOTO')]
+import linea_tiempo as LT
+import motor as M
+import estilo_hp as S
+import motor2_hp as M2
+import guion as GU
+import anim_mpd  # noqa: F401  (hp_mapa, hp_siluetas, hp_curva, hp_negro)
+
+SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
+NOMBRE = 'murio_por_defender_PILOTO_SIN_VOZ'
+WPS, PAUSA, CART, FINAL = 2.45, 0.3, 3.0, 20.0          # mismos tiempos que PILOTO_04 (147 ppm)
+H_, R_ = S.HUESO, S.LACRE_V
+LOGO = os.path.join(AQUI, '3d', 'logo_raw')
+FONDO_FINAL = os.path.join(VID, 'MATERIAL', 'clips', 'px63973')
+
+
+# ------------------------------------------------------------------ línea de tiempo (estimada; con voz real se recalcula)
+def linea():
+    fs = []; t = 0.0; marcas = []
+    for acto, nota, frs in GU.G:
+        for f in frs:
+            if isinstance(f, tuple):
+                d = CART if f[0] == 'C' else f[1]
+                marcas.append((f[0], t, d, f[1])); t += d; continue
+            d = len(f.split()) / WPS
+            fr = {'p': len(fs), 'texto': f, 'ini': round(t, 3), 'fin': round(t + d, 3), 'acto': acto}
+            fr['palabras'] = LT._palabras(fr, t, t + d); fs.append(fr); t += d + PAUSA
+    L = LT.Linea(fs); L.marcas = marcas; L.total = t + FINAL
+    return L
+
+
+# ------------------------------------------------------------------ temas de fondo por frase (guion visual §4)
+REGLAS = [
+ (r'Se metió a defender', ['terraza'], ['pf2314410']), (r'no volvió a casa', ['farola'], ['pf2590544']),
+ (r'Valencia\. Madrugada', ['valencia'], ['pf973511']), (r'casi las tres', ['calle_noche', 'reloj'], None),
+ (r'camarera', ['bar', 'terraza'], None), (r'decide no seguir', ['sombra'], ['pf2754908']),
+ (r'Interviene\. Y lo', ['calle_noche'], None), (r'No sobrevive|no sobrevive', ['farola'], None),
+ (r'no es el primero|otros españoles', ['archivo'], None), (r'monopatín en la mano|Londres con un monopatín', ['monopatin'], ['px31215']),
+ (r'Majadahonda', ['madrid'], None), (r'lo cambia todo|pide ayuda', ['camara'], None), (r'mal contado', ['nyc'], None),
+ (r'Empecemos por Valencia', ['valencia'], ['pf973501']), (r'cara ni el nombre|Por respeto', ['archivo'], None),
+ (r'policía y la prensa', ['prensa'], None), (r'caso abierto', ['justicia'], None),
+ (r'Domingo, 6 de diciembre', ['valencia', 'calle_noche'], None), (r'Joaquín Costa', ['valencia'], ['pf973511']),
+ (r'zonas de copas', ['terraza', 'bar'], ['pf791167']), (r'agresión sexual\.$', ['bar'], None),
+ (r'No la conoce', ['sombra', 'calle_noche'], None), (r'intervino para mediar', ['policia'], None),
+ (r'Ponerse en medio', ['calle_noche'], None), (r'Y lo apuñalan', ['calle_noche'], None),
+ (r'prisión provisional, sin fianza', ['prision'], None), (r'investigados por homicidio|tribunal', ['justicia'], None),
+ (r'ningún juicio', ['archivo'], None), (r'Ayuntamiento de València anuncia', ['valencia_dia'], ['pf973501']),
+ (r'título póstumo\. De las', ['homenaje'], None), (r'auxiliar a una persona|detener a los agresores', ['calle_noche'], None),
+ (r'^Se quedó', ['farola'], None), (r'Podía haberse ido|se habría ido', ['gente'], None), (r'Guarda esa idea', ['archivo'], None),
+ (r'por qué él sí', ['ventanas'], None), (r'irse a Londres', ['londres'], ['pf2715']),
+ (r'3 de junio de 2017', ['londres'], ['pf5762070']), (r'Ferrol', ['ferrol'], ['pf3178800']), (r'blanqueo', ['city'], None),
+ (r'patinar', ['monopatin'], ['px8254']), (r'Borough Market', ['borough'], ['pf678706']),
+ (r'atentado terrorista|cuchillos a la gente|ocho personas', ['londres_calle', 'policia_uk'], None),
+ (r'atacando a alguien|a una mujer\.', ['londres_calle'], None), (r'nadie espera de un hombre|Se lanza|Con el monopatín', ['monopatin'], None),
+ (r'Ignacio no sobrevive|su familia no sabe|7 de junio', ['homenaje', 'ventanas'], None), (r'Boletín Oficial', ['archivo'], None),
+ (r'George Medal', ['londres'], None), (r'Las Rozas', ['madrid'], None), (r'héroe del monopatín', ['prensa'], None),
+ (r'Valencia y Londres|Recapitulemos', ['archivo'], None), (r'Valencia, 2026', ['valencia'], None), (r'Londres, 2017', ['borough'], None),
+ (r'misma decisión|en segundos', ['reloj'], None), (r'Ninguno', ['policia'], None),
+ (r'no todos los que intervienen|también tiene un precio', ['hospital'], None),
+ (r'Agosto de 2008', ['madrid'], ['pf2605885']), (r'profesor\.$', ['aula'], None), (r'agrediendo a una mujer|Y se mete', ['calle_noche', 'sombra'], None),
+ (r'coma', ['hospital'], None), (r'España entera|país entero', ['tv'], None), (r'Ministerio de Igualdad', ['prensa'], None),
+ (r'envía a prisión|libertad provisional', ['prision', 'justicia'], None), (r'se tuerce', ['archivo'], None),
+ (r'juicio nunca|Nunca fue juzgado', ['justicia'], None), (r'Neira sobrevivió|hemorragia', ['hospital'], None),
+ (r'no lo vamos a afirmar|Nadie ha demostrado', ['archivo'], None), (r'casi le cuesta la vida', ['silla'], None),
+ (r'Tres casos|Tres hombres', ['archivo'], None), (r'pregunta incómoda|qué hacían los demás|respuesta: nada', ['ventanas'], None),
+ (r'Nueva York, marzo de 1964', ['nyc'], ['pf6507350']), (r'Queens', ['nyc'], ['pf5226680']), (r'New York Times publica', ['prensa'], None),
+ (r'Treinta y ocho vecinos|Treinta y ocho testigos', ['ventanas', 'nyc'], None), (r'psicología|Darley', ['aula'], None),
+ (r'intercomunicador', ['intercom'], None), (r'únicos que lo oyen|más gente escuchando', ['gente'], None),
+ (r'Cuanta más gente|lo haga otro', ['gente'], None), (r'oído mil veces', ['aula'], None), (r'aquí viene el giro', ['archivo'], None),
+ (r'no era verdad', ['nyc'], None), (r'revisión publicada|Ni de que vieran', ['archivo'], None),
+ (r'propio New York Times|exagerado enormemente', ['prensa'], None), (r'dos sombras|gritó al agresor', ['ventanas', 'nyc'], None),
+ (r'gran símbolo', ['prensa'], None), (r'Fuera del laboratorio', ['gente'], None), (r'2019, un equipo', ['archivo'], None),
+ (r'cámaras de seguridad|doscientos diecinueve', ['camara'], None), (r'Lancaster', ['amsterdam', 'ciudad_cabo'], ['pf1150319']),
+ (r'Tres países|Ciudad del Cabo, que', ['ciudad_cabo'], ['pf800681']), (r'nueve de cada diez|Nueve de cada diez|todavía más sorprendente', ['gente'], None),
+ (r'héroes de película', ['gente'], None), (r'aparta al agresor', ['calle_noche'], None),
+ (r'más testigos hay|Justo lo contrario', ['gente'], None), (r'no eran una rareza|casi siempre hace alguien', ['valencia', 'borough'], None),
+ (r'mide una cosa|No mide qué|observación', ['camara'], None), (r'parte que duele', ['silla'], None),
+ (r'acaba bien|acabaron mal', ['prensa'], None), (r'tres terroristas armados', ['borough'], None),
+ (r'siguen investigadas', ['valencia'], None), (r'a quien defendieron|no estuvo solo', ['terraza', 'farola'], None),
+ (r'sigue abierta|qué pasó exactamente', ['justicia'], None), (r'tendrá su distinción', ['valencia_dia'], None),
+ (r'su medalla y su calle', ['madrid', 'ferrol'], None), (r'Jesús Neira tuvo', ['tv'], None),
+ (r'intervienen varias|Intervienen varias', ['gente'], None), (r'112', ['telefono'], None),
+ (r'te pregunto a ti|Te habrías metido', ['terraza'], None), (r'siguiente expediente', ['calle_noche'], None),
+]
+DEF = {'GANCHO': ['calle_noche'], 'I · LA MADRUGADA': ['valencia', 'calle_noche'], 'II · EL MONOPATÍN': ['londres', 'borough'],
+       'III · EL PROFESOR': ['madrid'], 'IV · EL MITO DE LOS 38': ['nyc', 'gente'], 'V · EL PRECIO': ['calle_noche']}
+AFINES = {'terraza': ['bar', 'calle_noche'], 'bar': ['terraza'], 'farola': ['calle_noche'], 'calle_noche': ['farola', 'valencia'],
+          'valencia': ['valencia_dia', 'calle_noche'], 'valencia_dia': ['valencia'], 'sombra': ['calle_noche'], 'monopatin': ['calle_noche', 'londres_calle'],
+          'londres': ['borough', 'city'], 'borough': ['londres', 'londres_calle'], 'londres_calle': ['borough', 'londres'], 'city': ['londres'],
+          'policia_uk': ['londres_calle', 'policia'], 'policia': ['calle_noche'], 'homenaje': ['farola'], 'ferrol': ['madrid'], 'madrid': ['calle_noche'],
+          'hospital': ['silla'], 'prision': ['justicia'], 'justicia': ['archivo', 'prision'], 'archivo': ['prensa'], 'prensa': ['archivo', 'tv'],
+          'tv': ['prensa'], 'aula': ['archivo'], 'nyc': ['ventanas'], 'ventanas': ['nyc', 'calle_noche'], 'intercom': ['telefono'], 'telefono': ['intercom'],
+          'gente': ['calle_noche', 'camara'], 'camara': ['gente', 'calle_noche'], 'amsterdam': ['ciudad_cabo', 'gente'], 'ciudad_cabo': ['amsterdam'],
+          'reloj': ['calle_noche'], 'silla': ['archivo']}
+COMODIN = ['calle_noche', 'archivo', 'farola']
+
+
+def pool():
+    import re  # noqa
+    cat = json.load(open(os.path.join(VID, 'MATERIAL', 'catalogo.json'))); rv = json.load(open(os.path.join(VID, 'MATERIAL', 'revision.json')))
+    return [dict(id=x['id'], temas=rv['retemas'].get(x['id'], x['temas']), rec=None) for x in cat if x['id'] not in set(rv['descartes'])]
+
+
+def escenas(L):
+    import re
+    esc = []
+    for fr in L.fs:
+        r = next(((tm, im) for pat, tm, im in REGLAS if re.search(pat, fr['texto'])), (DEF[fr['acto']], None))
+        e = dict(t=fr['ini'] if fr['p'] else 0.0, tema=r[0], plano=2.3)
+        if r[1]:
+            e['img'] = r[1]
+        esc.append(e)
+    return esc
+
+
+# ------------------------------------------------------------------ rótulos (guion visual §4b)
+def eventos(L):
+    def T(frag, desde=0.0):
+        for fr in L.fs:
+            if fr['ini'] >= desde - 0.01 and frag in fr['texto']:
+                return fr['ini'], fr['fin']
+        raise KeyError(frag)
+    ev = []
+
+    def E(tipo, frag, dur=None, hasta=None, desde=0.0, off=0.0, **p):
+        a, b = T(frag, desde)
+        t1 = (T(hasta, a)[0] if hasta else (a + dur if dur else b + 0.25))
+        ev.append(dict(tipo=tipo, t=a + off, dur=t1 - a - off, p=p))
+    ME = lambda tipo, frag, plato, dur=None, hasta=None, desde=0.0, **p: ev.append(
+        dict(tipo='hp_mesa', t=T(frag, desde)[0], dur=(T(hasta, T(frag, desde)[0])[0] - T(frag, desde)[0]) if hasta else (dur or 4.0),
+             p=dict(tipo=tipo, p=p, plato=plato)))
+    PAL = lambda frag, lineas, dur=2.4, size=150, desde=0.0, fondo=True: E('hp_palabra', frag, dur=dur, desde=desde, lineas=lineas, size=size, stagger=0.3, fondo=fondo)
+    ETQ = lambda frag, texto, dur=3.6, desde=0.0: E('hp_etiqueta', frag, dur=dur, desde=desde, texto=texto)
+    TEC = lambda frag, lineas, dur=4.4, desde=0.0: E('hp_tecleado', frag, dur=dur, desde=desde, lineas=lineas)
+    NEG = lambda frag, texto, dur=2.0, desde=0.0, col=H_: E('hp_negro', frag, dur=dur, desde=desde, texto=texto, color=col)
+    # ---- GANCHO
+    PAL('Se metió a defender', [('SE METIÓ A DEFENDER', H_), ('A UNA DESCONOCIDA', R_)], dur=3.0, size=140, fondo=False)
+    NEG('Y no volvió a casa', 'NO VOLVIÓ A CASA', dur=2.2)
+    E('hp_mapa', 'Valencia. Madrugada', dur=2.8, vistas=[(-10, 35, 5, 45), (-0.6, 39.3, -0.2, 39.6)],
+      pins=[(-0.3625, 39.4645, 'VALÈNCIA')], titulo='06 · 12 · 2026')
+    TEC('casi las tres', ['03:00 · ZONA DE CÁNOVAS', 'VALÈNCIA'], dur=4.0)
+    ETQ('camarera', 'SEGÚN LA INVESTIGACIÓN', dur=3.4)
+    ME('hp_expediente', 'Se llama José Vicente', 'mesa_c', dur=2.6, rotulo='EXPEDIENTE · VALÈNCIA', lineas_previas=['NOMBRE: JOSÉ VICENTE', 'EDAD: 43 AÑOS', 'FOTO: SIN IMAGEN (POR RESPETO)'],
+       frase='NO LA CONOCÍA', t_frase=0.4, t_subraya=1.0, atribucion='', lacre='06·12', t_lacre=1.6)
+    NEG('Interviene. Y lo apuñalan', '', dur=0.0)  # (se queda la calle; el negro va en «No sobrevive»)
+    ev.pop()
+    NEG('No sobrevive', 'NO SOBREVIVE', dur=1.9)
+    E('hp_mesa_carpetas', 'Y ahora viene lo que casi nadie', dur=5.6, carpetas=['VALÈNCIA · 2026', 'LONDRES · 2017', 'MAJADAHONDA · 2008'], titulo='NO ES EL PRIMERO')
+    E('hp_mapa', 'Hay otros españoles', dur=3.4, vistas=[(-14, 34, 6, 52), (-20, 35.5, 20, 52.5)],
+      pins=[(-0.3625, 39.4645, 'VALÈNCIA'), (-0.0877, 51.5055, 'LONDRES'), (-3.872, 40.473, 'MAJADAHONDA')], titulo='TRES ESPAÑOLES')
+    PAL('Uno se enfrentó a tres terroristas', [('TRES TERRORISTAS', H_), ('UN MONOPATÍN', R_)], dur=2.8, size=130, fondo=False)
+    ETQ('Otro, un profesor', 'MAJADAHONDA · 2008 · UN PROFESOR', dur=3.6)
+    PAL('lo que pasa de verdad', [('¿QUÉ PASA DE VERDAD', H_), ('CUANDO ALGUIEN PIDE AYUDA?', R_)], dur=3.4, size=110)
+    PAL('Porque casi todo', [('ESTÁ MAL CONTADO', R_)], dur=2.4, size=170)
+    # LOGO (D-049) — 1,4 s en el hueco entre el gancho y la cartela I
+    lg = next(m for m in L.marcas if m[0] == 'L')
+    ev.append(dict(tipo='hp_video', t=lg[1], dur=lg[2], p=dict(carpeta=LOGO, fps=30, luz=1.0, nota='', grado=False)))
+    # CARTELAS
+    for (k, t0, d, n) in L.marcas:
+        if k == 'C':
+            ev.append(dict(tipo='hp_pestana', t=t0, dur=d, p=dict(parte=f'CAPÍTULO {n}', titulo={'I': 'LA MADRUGADA', 'II': 'EL MONOPATÍN', 'III': 'EL PROFESOR', 'IV': 'EL MITO DE LOS 38', 'V': 'EL PRECIO'}[n])))
+    # ---- I · LA MADRUGADA
+    ME('hp_consta', 'Antes de seguir, una cosa', 'mesa_b', hasta='Lo que sabemos sale', consta=['Sin caras ni nombres de los investigados', 'Ningún dato de la mujer agredida', 'Solo hechos con fuente'], no=[])
+    ETQ('Y es un caso abierto', 'CAUSA ABIERTA · TRES INVESTIGADOS · PRESUNCIÓN DE INOCENCIA', dur=5.6)
+    TEC('Domingo, 6 de diciembre de 2026', ['DOMINGO, 6 DE DICIEMBRE DE 2026', 'HACIA LAS 03:00'], dur=4.6)
+    E('hp_mapa', 'Calle Joaquín Costa', dur=3.6, vistas=[(-1.2, 38.9, 0.5, 40.0), (-0.45, 39.43, -0.30, 39.50)],
+      pins=[(-0.3655, 39.4655, 'CÁNOVAS')], titulo='CALLE JOAQUÍN COSTA · VALÈNCIA')
+    ETQ('Según la investigación, una camarera está sufriendo una agresión sexual', 'SEGÚN LA INVESTIGACIÓN', dur=3.6)
+    E('hp_cifra', 'José Vicente tiene 43 años', dur=3.0, n=43, pie='AÑOS · NO LA CONOCÍA')
+    ME('hp_expediente', 'La policía lo resume', 'mesa_c', hasta='Mediar. Ponerse', rotulo='FUENTE POLICIAL · SEGÚN LA PRENSA',
+       lineas_previas=['VALÈNCIA · 06·12·2026'], frase='«INTERVINO PARA MEDIAR»', t_frase=0.3, t_subraya=1.1, atribucion='Policía, según Telecinco y El Español', lacre='MEDIAR', t_lacre=2.0)
+    PAL('Mediar. Ponerse en medio', [('PONERSE EN MEDIO.', H_), ('DECIR BASTA.', R_)], dur=3.2, size=130, fondo=False)
+    NEG('Y lo apuñalan.', 'Y LO APUÑALAN', dur=1.6, desde=T('Mediar.')[0])
+    NEG('No sobrevive.', 'NO SOBREVIVE', dur=1.6, desde=T('Mediar.')[0])
+    TEC('Dos días después', ['08·12·2026', 'PRISIÓN PROVISIONAL SIN FIANZA'], dur=5.0)
+    ME('hp_consta', 'Están investigados por homicidio', 'mesa_d', hasta='Insisto: investigados', consta=['Homicidio', 'Tentativas de homicidio o lesiones', 'Agresión sexual'], no=[], titulo='INVESTIGADOS POR')
+    PAL('Insisto: investigados', [('INVESTIGADOS', H_), ('LO DECIDE UN TRIBUNAL', R_)], dur=3.6, size=120)
+    E('hp_recorte', 'El 9 de diciembre, el Ayuntamiento', hasta='El motivo, según la nota', titular='VALÈNCIA CONDECORARÁ A JOSÉ VICENTE RIBAS',
+      fecha='09·12·2026 · NOTA DEL AYUNTAMIENTO DE VALÈNCIA (TÍTULO)', giro=-2)
+    ETQ('A título póstumo. De las que', 'DISTINCIÓN EXTRAORDINARIA DE LA POLICÍA LOCAL · A TÍTULO PÓSTUMO', dur=4.2)
+    ME('hp_expediente', 'El motivo, según la nota', 'mesa_c', hasta='Se quedó.', rotulo='AYUNTAMIENTO DE VALÈNCIA · 09·12·2026',
+       lineas_previas=['MOTIVO (RESUMEN DE LA NOTA):'], frase='SE QUEDÓ A AUXILIAR A UNA PERSONA AGREDIDA', t_frase=0.3, t_subraya=1.6,
+       atribucion='Hasta que pudieron detener a los agresores', lacre='PÓSTUMO', t_lacre=3.0)
+    NEG('Se quedó.', 'SE QUEDÓ', dur=1.4)
+    E('hp_margen', 'Y eso es lo que pensamos casi todos', hasta='Casi siempre, intervenir acaba bien', texto='¿La mayoría se habría ido?', respuesta='No: en 9 de cada 10 conflictos alguien interviene.',
+      resolver=T('En nueve de cada diez')[0] - T('Y eso es lo que pensamos casi todos')[0])
+    PAL('Antes, la pregunta', [('¿POR QUÉ', H_), ('ÉL SÍ?', R_)], dur=3.0, size=170)
+    E('hp_mapa', 'Para entenderlo hay que irse a Londres', dur=3.8, vistas=[(-2, 38, 1, 41), (-11, 36, 4, 54)],
+      pins=[(-0.3625, 39.4645, 'VALÈNCIA'), (-0.0877, 51.5055, 'LONDRES')], linea=True, titulo='NUEVE AÑOS ANTES')
+    # ---- II · EL MONOPATÍN
+    TEC('3 de junio de 2017', ['SÁBADO, 3 DE JUNIO DE 2017', 'LONDRES · HACIA LAS 22:00'], dur=4.4)
+    ME('hp_expediente', 'Ignacio Echeverría tiene 39 años', 'mesa_b', hasta='Esa noche, hacia las diez', rotulo='EXPEDIENTE · LONDRES',
+       lineas_previas=['NOMBRE: IGNACIO ECHEVERRÍA', 'NACIÓ EN FERROL · 39 AÑOS', 'ABOGADO · PREVENCIÓN DE BLANQUEO'], frase='FOTO: SIN IMAGEN', t_frase=1.2, t_subraya=2.0, atribucion='', lacre='FERROL', t_lacre=2.6)
+    ETQ('Están cerca de Borough Market', 'BOROUGH MARKET · JUNTO AL PUENTE DE LONDRES', dur=3.8)
+    PAL('No saben que, a pocos metros', [('UN ATENTADO', R_)], dur=2.4, size=170)
+    E('hp_cifra', 'Esa noche, en el Puente de Londres', dur=3.6, n=8, pie='MUERTOS ESA NOCHE')
+    ETQ('Según la mayoría de los relatos', 'A QUIÉN DEFENDÍA: UNA MUJER, SEGÚN LA MAYORÍA DE LOS RELATOS', dur=3.6)
+    PAL('Se lanza contra ellos', [('SE LANZA', H_), ('CONTRA ELLOS', R_)], dur=2.0, size=170, fondo=False)
+    PAL('Con el monopatín', [('CON EL MONOPATÍN', R_)], dur=2.2, size=150)
+    NEG('Ignacio no sobrevive', 'IGNACIO NO SOBREVIVE', dur=2.0)
+    TEC('Su muerte no se confirma', ['07·06·2017', 'CUATRO DÍAS DESPUÉS'], dur=4.2)
+    E('hp_recorte', 'El 10 de junio, el Boletín', hasta='Un año después, Reino Unido', titular='GRAN CRUZ DE LA ORDEN DEL MÉRITO CIVIL, A TÍTULO PÓSTUMO',
+      fecha='BOE-A-2017-6597 · BOE DEL 10·06·2017 · A DON IGNACIO ECHEVERRÍA', giro=2)
+    TEC('Un año después, Reino Unido', ['GEORGE MEDAL · 2018', 'REINO UNIDO'], dur=5.0)
+    ETQ('Y en 2025, Las Rozas', 'CALLE IGNACIO ECHEVERRÍA · LAS ROZAS (MADRID) · 2025', dur=4.0)
+    ETQ('La prensa lo bautizó', '«EL HÉROE DEL MONOPATÍN»', dur=3.4)
+    E('hp_cronologia', 'Recapitulemos', hasta='Pero no todos los que intervienen', titulo='RECAPITULEMOS', hitos=[
+        dict(t=0.2, fecha='LONDRES · 2017', texto='Se mete. Gran Cruz y George Medal'),
+        dict(t=2.4, fecha='VALÈNCIA · 2026', texto='Se mete. Distinción por actos heroicos')], cuenta=['NUEVE AÑOS'])
+    E('hp_tachas', 'Dos hombres. Ninguno era policía', hasta='Y los dos decidieron', items=['POLICÍA', 'ARMA', 'CONOCÍA A LA VÍCTIMA'])
+    PAL('Y los dos decidieron en segundos', [('EN SEGUNDOS', R_)], dur=2.2, size=170)
+    PAL('Algunos sobreviven', [('LO QUE VIENE DESPUÉS', H_), ('TAMBIÉN TIENE UN PRECIO', R_)], dur=4.0, size=110)
+    # ---- III · EL PROFESOR
+    E('hp_mapa', 'Agosto de 2008', dur=3.2, vistas=[(-10, 35.5, 4, 44.5), (-5.2, 39.6, -2.6, 41.3)], pins=[(-3.7038, 40.4168, 'MADRID'), (-3.872, 40.473, 'MAJADAHONDA')], titulo='AGOSTO DE 2008')
+    ME('hp_expediente', 'Jesús Neira es profesor', 'mesa_c', dur=4.6, rotulo='EXPEDIENTE · MAJADAHONDA', lineas_previas=['NOMBRE: JESÚS NEIRA', 'PROFESIÓN: PROFESOR'],
+       frase='DEFIENDE A UNA MUJER DE SU PAREJA', t_frase=1.4, t_subraya=2.4, atribucion='Legaltoday, agosto de 2008', lacre='2008', t_lacre=3.4)
+    NEG('Recibe una paliza', 'EN COMA', dur=2.4)
+    ETQ('El Ministerio de Igualdad', 'EL MINISTERIO DE IGUALDAD SE PERSONA COMO ACUSACIÓN · LEGALTODAY, 12·08·2008', dur=4.0)
+    TEC('El juez envía a prisión', ['14·08·2008', 'PRISIÓN PARA EL ACUSADO'], dur=3.8)
+    PAL('Y aquí la historia se tuerce', [('Y AQUÍ', H_), ('SE TUERCE', R_)], dur=2.2, size=160, fondo=False)
+    TEC('Tiempo después, el acusado sale', ['LIBERTAD PROVISIONAL'], dur=3.6)
+    ME('hp_consta', 'Y el juicio nunca se celebra', 'mesa_d', hasta='Neira sobrevivió', consta=['El acusado muere en 2010'], no=['Juicio', 'Sentencia', 'Su nombre en este vídeo'])
+    ME('hp_consta', 'Neira sobrevivió', 'mesa_c', hasta='Lo que sí sabemos es esto', consta=['Sobrevivió', 'Murió años después, a los 62, de una hemorragia cerebral'], no=['Relación con la agresión'])
+    NEG('casi le cuesta la vida', 'CASI LE CUESTA LA VIDA', dur=2.8)
+    E('hp_mesa_carpetas', 'Tres casos. Tres hombres', dur=3.6, carpetas=['VALÈNCIA · 2026', 'LONDRES · 2017', 'MAJADAHONDA · 2008'], titulo='TRES EXPEDIENTES')
+    PAL('Si ellos se metieron', [('¿Y LOS DEMÁS?', R_)], dur=2.6, size=170)
+    PAL('Porque llevamos sesenta años', [('SESENTA AÑOS', H_), ('LA MISMA RESPUESTA: NADA', R_)], dur=3.6, size=110)
+    # ---- IV · EL MITO DE LOS 38
+    TEC('Nueva York, marzo de 1964', ['MARZO DE 1964', 'QUEENS · NUEVA YORK'], dur=4.2)
+    E('hp_cifra', 'Treinta y ocho vecinos lo vieron', dur=4.2, n=38, pie='TESTIGOS · «NINGUNO HIZO NADA»')
+    ME('hp_expediente', 'En 1968, dos investigadores', 'mesa_b', hasta='En su experimento', rotulo='DARLEY Y LATANÉ · 1968', lineas_previas=['JOURNAL OF PERSONALITY AND', 'SOCIAL PSYCHOLOGY, 8(4)'],
+       frase='EL EFECTO ESPECTADOR', t_frase=1.0, t_subraya=2.0, atribucion='Experimento de laboratorio', lacre='1968', t_lacre=3.0)
+    E('hp_curva', 'La idea es sencilla', hasta='Lo has oído mil veces', sube=False, titulo='MÁS GENTE = MENOS AYUDA', eje_x='TESTIGOS', eje_y='AYUDA')
+    NEG('Pero aquí viene el giro', 'EL GIRO', dur=3.2, col=R_)
+    PAL('La historia de los treinta y ocho testigos', [('LOS 38 TESTIGOS', H_), ('NO ERA VERDAD', R_)], dur=3.4, size=140)
+    ME('hp_consta', 'En 2007, una revisión', 'mesa_c', hasta='Y en 2016, el propio', titulo='AMERICAN PSYCHOLOGIST · 2007', consta=[], no=['38 testigos', 'Que vieran el crimen', 'Que no hicieran nada'])
+    ME('hp_expediente', 'Y en 2016, el propio', 'mesa_d', hasta='Según esas revisiones', rotulo='THE NEW YORK TIMES · 2016', lineas_previas=['SOBRE SU PROPIO ARTÍCULO DE 1964:'],
+       frase='«EXAGERÓ ENORMEMENTE»', t_frase=0.6, t_subraya=1.6, atribucion='El número de testigos y lo que percibieron', lacre='2016', t_lacre=2.6)
+    ETQ('Y uno de ellos le gritó', 'UN VECINO GRITÓ · EL AGRESOR HUYÓ LA PRIMERA VEZ', dur=4.0)
+    PAL('El gran símbolo', [('«NADIE AYUDA»', H_), ('ESTABA MAL CONTADO', R_)], dur=3.2, size=130)
+    ME('hp_expediente', 'En 2019, un equipo', 'mesa_c', hasta='Analizan doscientos', rotulo='PHILPOT Y OTROS · AMERICAN PSYCHOLOGIST', lineas_previas=['EN LÍNEA: 03·06·2019', 'VOL. 75(1) · 2020'],
+       frase='CÁMARAS DE SEGURIDAD REALES', t_frase=1.0, t_subraya=2.2, atribucion='No encuestas, no laboratorio', lacre='2019', t_lacre=3.2)
+    E('hp_cifra', 'Analizan doscientos diecinueve', dur=3.6, n=219, pie='CONFLICTOS REALES GRABADOS')
+    E('hp_mapa', 'En tres ciudades: Lancaster', dur=6.4, vistas=[(-12, 48, 10, 57), (-35, -58, 45, 78)],
+      pins=[(-2.80, 54.05, 'LANCASTER'), (4.90, 52.37, 'ÁMSTERDAM'), (18.42, -33.92, 'CIUDAD DEL CABO')], titulo='TRES CIUDADES · TRES PAÍSES')
+    E('hp_siluetas', 'En nueve de cada diez conflictos', hasta='Y no hablamos de héroes', n=10, k=9, pie='EN 9 DE CADA 10 CONFLICTOS, ALGUIEN INTERVIENE')
+    E('hp_iconos', 'Hablamos de gente que se pone', hasta='Y hay algo todavía', items=['APARTAR AL AGRESOR', 'PEDIR CALMA', 'CONSOLAR A LA VÍCTIMA'])
+    E('hp_curva', 'Cuantos más testigos hay', hasta='Así que José Vicente', sube=True, titulo='MÁS TESTIGOS = MÁS AYUDA', eje_x='TESTIGOS', eje_y='ALGUIEN INTERVIENE')
+    PAL('Hicieron lo que, según ese estudio', [('HICIERON LO QUE', H_), ('CASI SIEMPRE HACE ALGUIEN', R_)], dur=3.6, size=110)
+    ME('hp_consta', 'Pero el estudio mide una cosa', 'mesa_b', hasta='Y ahí está la parte que duele', titulo='QUÉ MIDE EL ESTUDIO', consta=['Si alguien interviene'], no=['Qué le pasa al que interviene', 'Por qué pasa (es observacional)'])
+    NEG('Y ahí está la parte que duele', 'LA PARTE QUE DUELE', dur=2.2)
+    # ---- V · EL PRECIO
+    PAL('Estos tres casos los conocemos', [('LOS CONOCEMOS', H_), ('PORQUE ACABARON MAL', R_)], dur=3.6, size=120)
+    PAL('Alguien que, en el peor momento', [('NO ESTUVO SOLO', R_)], dur=3.0, size=170)
+    ETQ('Hoy, la causa de Valencia', 'CAUSA ABIERTA · TRES INVESTIGADOS EN PRISIÓN PROVISIONAL', dur=5.0)
+    ME('hp_consta', 'José Vicente tendrá su distinción', 'mesa_c', hasta='Si alguna vez te toca', titulo='LO QUE QUEDA', consta=['José Vicente: distinción de la Policía Local de València', 'Ignacio: Gran Cruz, George Medal y una calle', 'Jesús Neira: un país pendiente de él'], no=[])
+    E('hp_siluetas', 'Si alguna vez te toca', hasta='Llama al 112', n=10, k=4, grupo=True, pie='CASI NUNCA INTERVIENE UNA SOLA PERSONA')
+    PAL('Llama al 112', [('LLAMA AL 112', R_), ('BUSCA A OTROS · NO TE QUEDES SOLO', H_)], dur=3.4, size=120)
+    E('hp_pregunta', 'Y ahora te pregunto a ti', hasta='El siguiente expediente', lineas=['¿TE HABRÍAS', 'METIDO?'], pie='SÍ O NO · EN LOS COMENTARIOS')
+    for e in ev:          # las hojas «consta» van en 2D a pantalla completa (en la mesa se leen pequeñas)
+        if e['tipo'] == 'hp_mesa' and e['p']['tipo'] == 'hp_consta':
+            e['tipo'] = 'hp_consta'; e['p'] = e['p']['p']
+    a, _ = T('El siguiente expediente')
+    ev.append(dict(tipo='hp_final3d', t=a, dur=L.total - a + 1.0, p=dict(carpeta=FONDO_FINAL, fps=15, sub='LA ESPAÑA MALDITA', luz=1.1)))
+    return ev
+
+
+CUES = [('Se metió a defender', 'gancho'), ('Empecemos por Valencia', 'tension'), ('Dos días después', 'juicio'), ('Pero hay algo que ya no depende', 'relato'),
+        ('3 de junio de 2017', 'tension'), ('Ignacio no sobrevive', 'duelo'), ('El 10 de junio', 'relato'), ('Agosto de 2008', 'tension'), ('Neira sobrevivió', 'duelo'),
+        ('Nueva York, marzo de 1964', 'misterio'), ('La historia de los treinta y ocho testigos', 'revelacion'), ('En 2019, un equipo', 'relato'),
+        ('En nueve de cada diez conflictos', 'revelacion'), ('Casi siempre, intervenir', 'duelo'), ('Y ahora te pregunto a ti', 'final')]
+CLAVES = ['desconocida', 'apuñalan', 'sobrevive', 'primero', 'mal', 'investigadas', 'investigados', 'mediar', 'basta', 'quedó', 'póstumo', 'heroicos', 'monopatín',
+          'terroristas', 'ocho', 'coma', 'nunca', 'vida', 'nada', 'treinta', 'ocho', 'verdad', 'errónea', 'enormemente', 'nueve', 'diez', 'diecinueve', 'contrario',
+          'duele', 'solo', '112', 'metido', 'juzgado', 'abierta', 'giro']
+
+
+class MotorPiloto(M2.MotorHP2):
+    """MotorHP2 + subtítulos HP (Garamond hueso, palabra clave en lacre, 2-4 palabras, abajo) + silencios sin música."""
+    SIN = {'hp_pestana', 'hp_video', 'hp_final3d', 'hp_negro', 'hp_cifra'}
+
+    def frame(self, t):
+        a = super().frame(t)
+        if any(e['t0'] <= t < e['t1'] for e in self.ev if e['tipo'] in self.SIN):
+            return a
+        act = None
+        for i, tr in enumerate(self.trz):
+            s, e = tr[0][1], tr[-1][2]; nxt = self.trz[i + 1][0][1] if i + 1 < len(self.trz) else e + 0.5
+            if s <= t < min(e + 0.3, nxt):
+                act = tr; break
+        if not act:
+            return a
+        img = Image.fromarray(a); d = ImageDraw.Draw(img)
+        k = M.ease_back((t - act[0][1]) / 0.14); ft = S.F(S.GAR, 64 * (0.88 + 0.12 * k))
+        ws = [w.strip(',.:;') for (w, s, e) in act]; tot = sum(S.tw(w + ' ', ft) for w in ws) - S.tw(' ', ft)
+        x = (S.W - tot) / 2; y = S.H - 175
+        for w in ws:
+            col = S.LACRE_V if (M._norm(w) in self.claves or any(c.isdigit() for c in w)) else S.HUESO
+            d.text((x + 3, y + 4), w, font=ft, fill=(0, 0, 0))
+            d.text((x, y), w, font=ft, fill=col, stroke_width=5, stroke_fill=(16, 12, 10))
+            x += S.tw(w + ' ', ft)
+        return np.asarray(img)
+
+
+def motor():
+    L = linea()
+    banco = S.BancoHP(os.path.join(VID, 'MATERIAL', 'fotos'), clips=os.path.join(VID, 'MATERIAL', 'clips'))
+    mo = MotorPiloto(L, banco, escenas(L), eventos(L), claves=CLAVES, pool=pool(), duracion=L.total,
+                     max_plano=2.6, hueco=45.0, max_usos=5, afines=AFINES, comodin=COMODIN)
+    for e in mo.ev:
+        if e['tipo'] == 'hp_final3d':
+            e['t1'] = max(e['t1'], mo.dur + 1.0)
+    cues = [(L.fs[0]['ini'] if c == 'Se metió a defender' else next(f['ini'] for f in L.fs if c in f['texto']), m) for c, m in CUES]
+    cues += [(m[1], 'nada') for m in L.marcas if m[0] == 'S']           # la música cae en cada silencio…
+    cues += [(m[1] + m[2], next(mm for tt, mm in sorted(cues) if tt <= m[1])) for m in L.marcas if m[0] == 'S']   # …y vuelve
+    return mo, sorted(cues)
+
+
+def _trozo(args):
+    i, t0, t1 = args
+    mo, _ = motor(); return mo.render(os.path.join(SAL, f'parte_{i:02d}.mp4'), t0, t1, crf=21)
+
+
+def mezclar(mo):
+    import audio_hp as AU, audio as A0
+    mus = A0.leer(os.path.join(SAL, 'musica.wav')); fx = A0.leer(os.path.join(SAL, 'efectos.wav'))
+    N = max(len(mus), len(fx)); env_ = A0.suavizar(A0.vad_linea(mo, N))[:, None]
+    # SIN VOZ: la música se agacha poco donde irá la voz (preestreno); con la voz real se usa la mezcla normal
+    mix = mus[:N] * (0.46 - 0.12 * env_) + fx[:N] * 0.85
+    ruta = os.path.join(SAL, 'mezcla_sin_voz.wav'); A0.guardar(ruta, mix * 0.8)
+    out = os.path.join(SAL, NOMBRE + '.mp4')
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(SAL, 'video_mudo.mp4'), '-i', ruta, '-af', AU.AF_LIMITE,
+                    '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', out], check=True)
+    print(out)
+
+
+if __name__ == '__main__':
+    cmd = sys.argv[1]
+    if cmd == 'fotos':
+        mo, _ = motor()
+        for s in sys.argv[2:]:
+            Image.fromarray(mo.frame(float(s))).save(os.path.join(SAL, f'foto_{float(s):07.2f}.jpg'), quality=85)
+    elif cmd == 'reparto':
+        mo, _ = motor()
+        print(len(mo.planos), 'planos ·', len({p['img'] for p in mo.planos}), 'piezas distintas · dur', round(mo.dur, 1))
+        print('\n'.join(mo.avisos[:20]) or 'sin avisos')
+    elif cmd == 'video':
+        mo, _ = motor()
+        t0 = float(sys.argv[2]) if len(sys.argv) > 2 else 0.0; t1 = float(sys.argv[3]) if len(sys.argv) > 3 else mo.dur
+        n = 8; paso = (t1 - t0) / n
+        with Pool(4) as p:
+            fs = p.map(_trozo, [(i, t0 + i * paso, t0 + (i + 1) * paso) for i in range(n)])
+        lst = os.path.join(SAL, 'lista.txt'); open(lst, 'w').write(''.join(f"file '{f}'\n" for f in fs))
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', os.path.join(SAL, 'video_mudo.mp4')], check=True)
+        [os.remove(f) for f in fs]; print('ok', t0, t1)
+    elif cmd == 'audio':
+        import audio_hp as AU
+        import audio as A0
+        mo, cues = motor(); AU.componer(mo, cues, SAL)
+        fx = A0.leer(os.path.join(SAL, 'efectos.wav'))
+        for e in mo.ev:          # sonido de los rótulos propios del piloto
+            t0, tp, D = e['t0'], e['tipo'], e['t1'] - e['t0']
+            if tp == 'hp_negro':
+                A0.poner(fx, t0, AU.golpe_sordo(1.0))
+            elif tp == 'hp_mapa':
+                A0.poner(fx, t0, AU.pagina(0.9)); [A0.poner(fx, t0 + D * 0.45 + j * 0.35, AU.golpe_sordo(0.35)) for j in range(len(e['p'].get('pins', [])))]
+            elif tp == 'hp_mesa_carpetas':
+                [A0.poner(fx, t0 + 0.6 + j * 0.45, AU.golpe_sordo(0.6)) for j in range(len(e['p']['carpetas']))]
+            elif tp in ('hp_siluetas', 'hp_iconos', 'hp_tachas'):
+                n = e['p'].get('k', len(e['p'].get('items', [])) or 3)
+                [A0.poner(fx, t0 + 0.5 + j * (0.12 if tp == 'hp_siluetas' else 0.5), AU.pluma(0.3, 0.6)) for j in range(n)]
+            elif tp == 'hp_curva':
+                A0.poner(fx, t0 + 0.3, AU.pluma(1.6, 0.8))
+            elif tp == 'hp_mesa':
+                A0.poner(fx, t0, AU.pagina(0.9))
+            elif tp == 'hp_video':
+                A0.poner(fx, t0 + 0.55, AU.golpe_sordo(1.2))
+        A0.guardar(os.path.join(SAL, 'efectos.wav'), fx); print('efectos del piloto añadidos')
+    elif cmd == 'final':
+        mo, _ = motor(); mezclar(mo)
