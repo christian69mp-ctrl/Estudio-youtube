@@ -1,0 +1,4 @@
+PROPUESTA · largo «10 datos absurdos, explicados en serio» · Jager Explica · primera semana de enero (propuesta: sábado 02/01/2027 a las 19:00, si Muse confirma hueco)
+1. Formato: 10 datos [HECHO] con fuente, de 50–70 s cada uno (unos 10–11 min). Los 3 verticales ya hechos (wombat, Venus, pulpo) se reutilizan como capítulos en 16:9 con el mismo mundo 3D, y se añaden 7 nuevos con el mismo patrón: el dato en pantalla, la explicación en 3–4 pasos con una cifra, y vuelta al dato.
+2. Gancho película a los 0–30 s con el dato más fuerte (el pulpo transparente con los 3 corazones latiendo), logo 3D después del gancho y pregunta final para comentarios; rehook cada 60–90 s con «el siguiente es todavía más raro»; 3D propio ≥ 75 %.
+3. Coste: unos 1.800–2.200 créditos de ElevenLabs para la voz (7 datos nuevos + enlaces) y 0 en imagen. Los 7 datos nuevos se eligen y se verifican antes de grabar; esperar APROBADO de Christian.

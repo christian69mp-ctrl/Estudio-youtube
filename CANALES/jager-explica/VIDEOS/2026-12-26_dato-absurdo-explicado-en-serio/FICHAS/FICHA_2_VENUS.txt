@@ -29,4 +29,4 @@ GUION Y DATOS [HECHO] (fuente: en.wikipedia.org/wiki/Venus, consultada el 26/12)
 • Nota de rigor: el día solar de Venus (de amanecer a amanecer) es de ~117 días; la voz habla de «girar una sola vez sobre sí misma» (día sideral), que es lo correcto.
 ESTRUCTURA: 0–2 s el dato a pantalla completa · astrónomo sin cara que se rasca la cabeza · 3 pasos con cifra (órbita con contador hasta 224,7 · giro con bandera y contador hasta 243 · carrera de barras AÑO contra DÍA) · gira al revés (fila de planetas y amanecer por el oeste) · por qué (atmósfera + Sol = freno) · cierre que vuelve al primer plano de Venus (bucle) y pregunta.
 3D propio: 100 % · stock: 0 %. Novedad 3D: textura de nubes procedural y contador sincronizado con la órbita. Personas: astrónomo sin cara (recreación).
-Audio: −14 LUFS, pico ≤ −1,5 dBTP; música −20 dB bajo la voz; voz Pablo (ElevenLabs, 298 créditos).
+Audio: −14,0 LUFS, pico −3,1 dBTP; planos quietos > 4 s: 0 (auditoría a 5 fps); música −20 dB bajo la voz; voz Pablo (ElevenLabs, 298 créditos).

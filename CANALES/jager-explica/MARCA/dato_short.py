@@ -29,8 +29,8 @@ CFG = {
   dato=[('EN VENUS', 'blanco'), ('UN DÍA DURA', 'blanco'), ('MÁS QUE', 'amarillo'), ('UN AÑO', 'amarillo')],
   planos=[('v_dato', 0, 3.0), ('v_error', 3.0, 5.7), ('v_orbita', 5.7, 12.6), ('v_giro', 12.6, 18.0), ('v_carrera', 18.0, 21.8), ('v_reves', 21.8, 28.3),
           ('v_atmosfera', 28.3, 34.4), ('v_final', 34.4, 38.6), ('v_dato', 38.6, 41.7)],
-  rotulos=[(12.0, 12.6, [('1 AÑO', 'amarillo'), ('224,7 DÍAS', 'blanco')]), (15.3, 18.0, [('1 DÍA', 'coral'), ('243 DÍAS', 'blanco')]),
-           (18.0, 21.8, [('AÑO 224,7', 'amarillo'), ('<', 'blanco'), ('DÍA 243', 'coral')]), (22.4, 25.0, [('GIRA', 'blanco'), ('AL REVÉS', 'coral')]),
+  rotulos=[(12.3, 12.6, [('1 AÑO', 'amarillo'), ('224,7 DÍAS', 'blanco')]),
+           (18.0, 21.8, [('AÑO: 224,7', 'amarillo'), ('ANTES QUE', 'blanco'), ('DÍA: 243', 'coral')]), (22.4, 25.0, [('GIRA', 'blanco'), ('AL REVÉS', 'coral')]),
            (25.6, 28.3, [('EL SOL SALE', 'blanco'), ('POR EL OESTE', 'amarillo')]), (29.6, 31.8, [('ATMÓSFERA', 'amarillo'), ('ENORME Y DENSA', 'blanco')]),
            (31.8, 34.4, [('+ TIRÓN DEL SOL', 'amarillo'), ('= FRENO', 'coral')])],
   contador=(5.7, 11.7, 224.7, 'DÍA'), contador2=(13.2, 17.3, 243.0, 'GIRO: DÍA'),
@@ -104,7 +104,10 @@ def frame(i, pal, idx):
         pop = min(1, (t - pa) / 0.25); y = 230
         for s, col in lineas: texto(d, s, y + (1 - pop) * 40, int(120 * (0.8 + 0.2 * pop)), col); y += 140
     if t >= 2.0:
-        subt_karaoke(img, [p for p in pal if t - 6 <= p[1] <= t + 6], t, 1400, W, grande=100, peq=72)
+        i = max([k for k, w in enumerate(pal) if w[1] <= t + 0.03] or [0]); g = pal[i - i % 4:i - i % 4 + 4]
+        ancho = max(sum((FB(100) if k == j else FB(72)).getlength(x[0] + ' ') for k, x in enumerate(g)) for j in range(len(g)))
+        e = min(1.0, 990 / ancho)
+        subt_karaoke(img, pal, t, 1400, W, grande=int(100 * e), peq=int(72 * e))
     d.text((W - 200, H - 80), 'Recreación', font=FB(32), fill=(255, 255, 255, 210))
     return A.grano_vineta(img.convert('RGB'), i)
 

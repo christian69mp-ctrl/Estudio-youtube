@@ -28,4 +28,4 @@ GUION Y DATOS [HECHO] (fuente: es.wikipedia.org/wiki/Octopoda, consultada el 26/
 • La hemocianina transporta el oxígeno con más eficacia que la hemoglobina en agua fría y con poco oxígeno.
 ESTRUCTURA: 0–2 s el dato a pantalla completa · el pulpo se vuelve transparente y se ven los 3 corazones latiendo · 4 pasos (2 corazones → branquias, con la sangre que se carga de oxígeno · 1 corazón → todo el cuerpo · hemoglobina con hierro = roja · hemocianina con cobre = azul) · por qué (agua fría: los transportadores azules llegan cargados, los rojos lo pierden) · cierre que vuelve al pulpo (bucle) y pregunta.
 3D propio: 100 % · stock: 0 %. Novedad 3D: anatomía en rayos X (piel que se vuelve translúcida) con flujo de partículas por rutas. Sin personas.
-Audio: −14 LUFS, pico ≤ −1,5 dBTP; música −20 dB bajo la voz; voz Pablo (ElevenLabs, 274 créditos).
+Audio: −14,1 LUFS, pico −1,9 dBTP; planos quietos > 4 s: 0 (auditoría a 5 fps); música −20 dB bajo la voz; voz Pablo (ElevenLabs, 274 créditos).
