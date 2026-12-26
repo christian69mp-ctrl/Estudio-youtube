@@ -339,3 +339,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: los vídeos terminados ya no se suben a Drive. Se mandan a Operaciones por mensaje como enlace vidIQ firmado (descarga directa), y Operaciones se los pasa a Christian.
 - Sustituye a: la entrega de MP4 en carpetas de Drive (las hojas de texto siguen siendo válidas como referencia).
 - Aplicado el 26/12 a las 21:47: enviados a Operaciones los 7 Shorts pendientes (Lágrima A v5 y B v4, Redsys A v5 y B v4, WAYRA A v5, B v4 y C v4).
+
+### Registro de D-ESTUDIO-056 · 26/12/2026 · Christian (vía Operaciones)
+- Qué: 1 largo por semana y canal. Código Mafia publica los JUEVES a las 19:00, con 2-3 Shorts sacados del largo. Esta semana el jueves es 31/12, así que pasa al domingo 03/01. Redsys y WAYRA quedan en reserva (una por semana).
+- Sustituye a: el calendario diario de diciembre (Lágrima 27/12, Redsys 28/12, WAYRA 29/12).
+- Postura de CM (26/12 22:00): Lágrima no pasa la puerta D-055, así que no sale el 27/12. Propuesta para el 03/01: Redsys v6 con el arreglo mínimo, pendiente de que Operaciones lo confirme. Lágrima y WAYRA se rehacen con material real antes de reprogramarlos.

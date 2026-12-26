@@ -46,3 +46,4 @@ Actualizado: 2026-10-26
 - 26/12 21:35: títulos y miniaturas definitivos de Lágrima, Redsys y WAYRA (D-TITULOS-2612) puestos en las hojas de Drive; propuestas marcadas como DECIDIDO.
 - 26/12 21:36: Redsys B → «EN SILENCIO» (hoja DEFINITIVOS v2 en Drive/12).
 - 26/12 21:47: D-ESTUDIO-054 (sin Drive para MP4; enlaces vidIQ por mensaje a Operaciones). Enviados los 7 Shorts pendientes con fecha y hora.
+- 26/12 22:00: D-ESTUDIO-056 (1 largo/semana, jueves 19:00; esta semana domingo 03/01). Lágrima NO sale el 27/12 (no pasa la puerta). Propuesto Redsys v6 para el 03/01 [pendiente de confirmar].
