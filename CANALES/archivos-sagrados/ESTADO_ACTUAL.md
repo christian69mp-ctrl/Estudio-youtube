@@ -93,3 +93,9 @@ Actualizado: 2026-12-20
 - Miniaturas: arca_M1_4300-anos / arca_M2_prueba-o-error (viga 3D + círculo rojo). Drive carpeta 15.
 - D-049 (Muse, 26/12): gancho película + logo original tras el gancho. Plan: Arca v3d 30/12 · Papa v3c 31/12 · Grial v3d 02/01. Judas sale v3b (logo solo si Muse confirma).
 - Sábana no salió a las 19:00 (alerta de Muse); propuesta: dom 27/12 19:00.
+
+## 26/12/2026 noche · CAMBIO DE RUMBO (D-ESTUDIO-051 a 059)
+- No sale nada hasta nivel de canal grande (D-058). Piloto: vídeo entero de 12-15 min SIN VOZ (guion visual, música, sonido, textos, subtítulos y logo), tema reciente y no quemado.
+- Sábana y Judas: QUEMADOS (competencia.py: 8 largos de 0,8-4,8 M cada uno). Arca v3d (gancho película con maniquíes): ARCHIVADA, figuras primitivas prohibidas (D-055). Arca, Papa y Grial en reserva.
+- Candidatos enviados a Muse: (1★) tumba de Jaemuaset, hijo de Ramsés II, en Saqqara (21/12; 627 K, 284 K y 87 K en 5 días); (2) tumba intacta de Teti-Nefer en Luxor (12-15/12); (3) papiro del Apocalipsis (SBL, 18/12). Esperando elección.
+- Motor película propio: MOTOR2/pelicula (arca_pelicula.py, preview.py). Lecciones: el motor carga las texturas como sRGB (el relieve se linealiza) y la 1.ª clave sin «rot» hace desaparecer el objeto.
