@@ -686,3 +686,4 @@ Reparto asignado:
   - NO han salido: Archivos Sábana v3b (19:00) y Explica Cocina v2.3. ALERTA_2026-12-26_2125 a Jager; avisados Archivos y Explica.
   - Lectura [INTERPRETACIÓN]: los Shorts de Stickman se mantienen en 1,1-1,5 K, pero los largos siguen sin tracción en las primeras horas. Mejora pedida a Stickman: que el Short remita al largo con una promesa concreta.
   - Jager: ni HECHO ni LISTA en todo el día.
+- 26/12 22:40 · D-055/058, veredictos de los chats: todo DEVUELTO salvo Redsys (que pasa D-055 con arreglo de ritmo) y Prehistoria v6 (que pasa D-055 con reservas). Ninguno llega aún al nivel B+ de canal grande. Pilotos sin fecha: Aviación (Aloha con fotos de la NTSB), CM (Redsys v6), HP (Arropiero v6 con fotos de Commons), Explica (Tierra v4 con material de la NASA), Archivos (Judas o Sábana), Stickman (Prehistoria v7 con Poly Haven). Bloqueos de red: Wikimedia da 429 (red compartida); kenney.nl y sketchfab.com bloqueados en la sesión de Stickman.
