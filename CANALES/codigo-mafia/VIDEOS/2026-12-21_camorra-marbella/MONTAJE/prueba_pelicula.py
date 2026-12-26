@@ -48,8 +48,8 @@ def lonlat(P, lo, la, h):
 def esc1():   # 0.0–4.2 · 23 detenidos → Marbella
     spec, P = E.mapa3d(os.path.join(OUT, 's1'), 'MEDITERRANEO', puertos=[('MADRID', *MAD, 0.45), ('MARBELLA', *MARB, 2.75)], cam=[(0, (3, 30, 900), (3, 40))], escala=10)
     grande(spec); spec['objetos'] += pulsos(P, NAP, 22, 0.45, 1.7, 1) + pulsos(P, MAD, 1, 0.45, 0.45, 3, 0)
-    spec['cam'] = cam([(0.0, lonlat(P, 5, 32.0, 760), lonlat(P, 5, 40.0, 0)), (1.9, lonlat(P, 4.5, 33.0, 640), lonlat(P, 4.5, 40.0, 0)),
-                       (4.2, lonlat(P, -4.9, 35.0, 120), lonlat(P, *MARB, 0))])
+    spec['cam'] = cam([(0.0, lonlat(P, 5, 30.5, 1000), lonlat(P, 5, 39.8, 0)), (1.9, lonlat(P, 4.5, 31.5, 900), lonlat(P, 4.5, 39.8, 0)),
+                       (4.2, lonlat(P, -4.9, 35.0, 120), lonlat(P, *MARB, 0))], fov=55)
     spec['niebla'] = [1600, 4200]; spec['amb'] = 0.6
     return spec, 4.2
 
