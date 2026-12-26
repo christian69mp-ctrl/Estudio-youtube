@@ -5,6 +5,8 @@ description: Guion de altísima retención + guion visual plano a plano (texto e
 
 # Guion y guion visual (D-ESTUDIO-059)
 
+> **REVISIÓN EN CADA FASE (Christian, 26/12) · obligatoria:** al terminar CADA fase (investigación, ficha, guion, guion visual, material, montaje, sonido, título y miniatura, Short), antes de pasar a la siguiente, responde por escrito: 1) ¿es profesional?, 2) ¿lo harían así los grandes?, 3) ¿capta la atención, engancha y retiene? Si alguna respuesta es «no» o «a medias», se mejora esa fase antes de seguir. Lo que se hace a granel no puede viralizar: un vídeo tarda lo que haga falta para sacar el máximo resultado.
+
 No se renderiza nada sin que Operaciones haya revisado y aprobado los documentos 1 a 4.
 
 ## 1. Investigación previa (documento 1)
