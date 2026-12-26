@@ -42,8 +42,8 @@ Actualizado: 2026-12-16 (chat propio del canal)
 ## 2026-12-26 (noche) · D-ESTUDIO-055/056
 | Proyecto | Estado | Siguiente paso |
 |---|---|---|
-| Fago | APLAZADO (la v4 no pasa la puerta) | v6 con fotos reales de Wikimedia Commons; la que pase antes la puerta B sale el sáb 02/01 a las 19:00 |
-| El Arropiero | APLAZADO (la v5 no pasa la puerta) | v6 con fotos reales; 02/01 o 09/01 |
+| Fago | APLAZADO (la v4 no pasa la puerta) | v6 con fotos reales de Wikimedia Commons; la que pase antes la puerta B (entrega antes del 31/12 a las 13:00) sale el VIERNES 01/01 a las 19:00 |
+| El Arropiero | APLAZADO (la v5 no pasa la puerta) | v6 con fotos reales; viernes 01/01 u 08/01 |
 | Puerto Hurraco | v1 NO sale | v2 con lo real primero, después de Fago y Arropiero |
 | Guardia Urbana · Los Galindos | en espera | voz pendiente de la aprobación de Christian (3 bloques, <1.700 créditos) |
 Bloqueo: Wikimedia responde 429 desde la red compartida (26/12, 20:55 UTC); reintento programado.
