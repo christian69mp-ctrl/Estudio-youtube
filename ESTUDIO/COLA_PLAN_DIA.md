@@ -96,3 +96,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 26/12 · CM Camorra → v4.4 PELÍCULA + LOGO ORIGINAL (carpeta 16); Short v4.3. CORRECCION en el buzón: 1xMmts6ydGtVEhvq67KXlX3R3qCWf_SRB (no cambiar ningún avatar).
 - 29/12 19:00 · Archivos JUDAS v3b FINAL (carpeta 7, PARA_CHRISTIAN_SUBIR_judas_v3b_FINAL.txt): 3D 91,5 % + mapa 8,5 %, banco 0 %, papiro copto rotulado como decorativo; A/B «UNA PALABRA» / «¿NO TRAICIONÓ?» (_copto). Shorts 3D: Judas 01 (29/12, carpeta 9), Arca 02-03, Grial 01-03. Papa 03 antiguo = NO_USAR.
 - 30/12 · HP ARROPIERO v5 (gancho película 0:00-0:23 en 3D, figuras sin rostro; logo en sello de lacre a los 22-23 s): en render, entrega hoy. Si falla, sale la v4 tal cual.
+- 28/12 · Stickman PREHISTORIA: usar video08_prehistoria_REAL_v5_LOGO_USAR_ESTE.mp4 (logo a los 0:22, capítulos +1 s; hoja PARA_CHRISTIAN_v8_REAL_v5_LOGO_USAR_ESTE.txt). Sustituye a la v4. Siguen v09-v12.
