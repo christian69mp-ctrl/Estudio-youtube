@@ -10,6 +10,14 @@ Canal: Historias Prohibidas | Fecha: 26/12/2026 | Estado: PROPUESTA para Operaci
 | Ángulo propio | el mito de las hermanas y la España «cainita» (ver abajo) | 48 → 22 → 7 u 8 (ya usado en los Shorts) |
 Si Operaciones prefiere El Arropiero, hace falta el OK de Christian para la voz nueva (≈1.100 palabras, ≈1.100 créditos de ElevenLabs).
 
+## Prueba «sin conocer el caso» (ELIMINATORIO, Christian 26/12)
+Frase para alguien que no sabe nada:
+> «En un pueblo de Badajoz, una tarde de verano de 1990, dos hermanos salen a la calle con escopetas y en veinte minutos matan a nueve vecinos, dos de ellas niñas. Lo venían rumiando desde hacía treinta años.»
+- ¿Pregunta «¿y eso cómo pasó?»? Sí: queda abierto por qué treinta años y qué los empujó.
+- Emociones universales: miedo (la calle de tu pueblo convertida en una trampa), injusticia (dos niñas que no tenían nada que ver), misterio (¿quién los empujó? ¿fue el rencor o fueron sus hermanas?).
+- Sin jerga: nada de «eximente incompleta», «Audiencia Provincial» ni «pedanía» en el gancho. En el guion, solo «el juicio» y «la sentencia».
+- Comparación: El Arropiero también pasa («un hombre confesó 48 asesinatos y nunca lo juzgaron»). Fago, a medias: «matan al alcalde de un pueblo de 30 vecinos» engancha menos sin conocer el caso. [INTERPRETACIÓN]
+
 ## Tema con demanda
 - [HECHO] YouTube Data API (26/12): «Crimen de Puerto Hurraco» de Historias Innecesarias, 1,24 M (23:25); recopilatorio de WORLDCA$T, 1,03 M; RTVE Noticias, 331 k (2026); Rimembah, 368 k.
 - [INTERPRETACIÓN] El caso tiene demanda sostenida (picos en los aniversarios, el 26 de agosto) y el documental de RTVE de 2026 lo ha reactivado. Está «en su media» para los canales grandes: no es un outlier, pero sí un tema con techo alto.
