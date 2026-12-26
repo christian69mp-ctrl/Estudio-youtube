@@ -466,3 +466,10 @@
   4. Personas: siluetas a contraluz o de espaldas con modelos realistas CC0, o fuera de plano (manos, objetos, lugares). Nunca maniquíes de cápsula.
 - Se mantiene la puerta D-055. Ampliación de la skill documental-viral §3.
 - Enmienda 2 a D-056 (26/12, ~22:30, Christian: «Viernes a las 19»): el día común de los largos es el VIERNES a las 19:00 (sustituye al sábado). Primer viernes: 01/01/2027, con entrega límite el 31/12 a las 13:00; lo que no llegue, al 08/01.
+
+## D-ESTUDIO-058 · 26/12/2026 · Alto: no sale nada hasta tener nivel de canal grande
+- Qué (Christian, 26/12 ~22:35): «No sale nada hasta que hagamos las cosas como un canal grande de millones».
+- Los 6 canales de YouTube no publican ni largos ni Shorts (incluidos el Short de Venus del 28/12 y los largos del viernes 01/01) hasta que una pieza pase la puerta D-055 más el nivel B+ (comparada en 5 puntos con una referencia de más de 1 M del mismo nicho) y Christian la apruebe.
+- Supuesto de Operaciones: el alto se aplica a los 6 canales de YouTube. Oficina 3D · Personal y La Ruleta siguen con lo que Christian ya aprobó en sus chats, salvo que diga lo contrario.
+- El ritmo de un largo semanal el viernes a las 19:00 (D-056) se mantiene como formato para cuando haya piezas que pasen.
+- Los chats siguen produciendo, sin plazo de publicación, una pieza piloto por canal a nivel de canal grande.
