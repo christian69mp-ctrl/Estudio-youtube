@@ -430,3 +430,9 @@
 - Reglas en `.claude/skills/titulos-miniaturas/SKILL.md`: título de 40-55 caracteres (máximo 60), una sola promesa, 1-3 palabras en la miniatura que completan el título, sin parecer IA y sin mentir.
 - Los chats de canal proponen; el título y las miniaturas finales salen de Operaciones. Lo ya publicado no se cambia sin orden expresa de Christian.
 - Sustituye: D-ESTUDIO-048 (miniaturas de Muse).
+
+## D-ESTUDIO-054 · 26/12/2026 · Los vídeos terminados se entregan a Christian por el chat de Operaciones, no en Drive
+- Qué (Christian, 26/12 ~21:55): «Los vídeos terminados no los subas a Drive, envíalos por este chat para que los descargue», «en orden por canal».
+- Flujo: cada chat manda a Operaciones (send_message) el enlace de descarga directa (vidIQ firmado) de cada vídeo terminado. Operaciones lo descarga, comprueba que es un MP4 y se lo envía a Christian por este chat, ordenado por canal (Aviación, CM, HP, Explica, Archivos, Stickman, Oficina, Ruleta) y por fecha. Si pasa de 400 MB, se recomprime a 1080p sin cambiar el contenido. Después se borra del contenedor.
+- En Drive siguen solo las hojas de texto (PARA_CHRISTIAN, fichas), sin subir MP4.
+- Carpeta local de paso: SUBIDAS/ (fuera de git).
