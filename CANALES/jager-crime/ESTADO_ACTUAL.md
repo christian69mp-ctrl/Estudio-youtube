@@ -50,3 +50,11 @@ Bloqueo: Wikimedia responde 429 desde la red compartida (26/12, 20:55 UTC); rein
 
 ## 2026-12-26 (22:00) · D-ESTUDIO-058
 - NO SALE NADA hasta tener nivel de canal grande. Arropiero v6 = PILOTO, sin fecha, con puerta B+ (comparación con un documental de crimen de más de 1 M). Fago v6 y Puerto Hurraco v2, en reserva. Sustituye a las fechas 01/01 y 08/01.
+
+## 2026-12-26 (noche) · Piloto «Murió por defender a una desconocida»
+- Ficha APROBADA por Operaciones; Neira corregido a «casi le cuesta la vida».
+- Hechos: `VIDEOS/2026-12-26_murio-por-defender/INVESTIGACION.md`, con discrepancias marcadas y fuera del guion.
+- Documento 3: `PILOTO_03_GUION.md`, 1.668 palabras, unos 12:47.
+- Documento 4: `PILOTO_04_GUION_VISUAL.md`, 207 filas, 52 % de imagen real, nunca más de 3 filas seguidas del mismo tipo. Ambos documentos salen de `PILOTO/guion.py` y `PILOTO/documentos.py`.
+- Siguiente paso: aprobación de Operaciones de los documentos 3 y 4. Después, escena de prueba (0:00-0:35 y el giro del capítulo IV) con comparación B+.
+- La voz (unos 9.300 créditos) solo con el OK directo de Christian.
