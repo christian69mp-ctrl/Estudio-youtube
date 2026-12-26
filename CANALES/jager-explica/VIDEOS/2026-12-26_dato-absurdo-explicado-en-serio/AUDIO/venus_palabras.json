@@ -1,0 +1,597 @@
+[
+{
+"text": "En",
+"start": 0.0,
+"end": 0.16
+},
+{
+"text": "Venus,",
+"start": 0.24,
+"end": 0.88
+},
+{
+"text": "un",
+"start": 0.96,
+"end": 1.04
+},
+{
+"text": "día",
+"start": 1.12,
+"end": 1.36
+},
+{
+"text": "dura",
+"start": 1.52,
+"end": 1.76
+},
+{
+"text": "más",
+"start": 1.92,
+"end": 2.16
+},
+{
+"text": "que",
+"start": 2.24,
+"end": 2.32
+},
+{
+"text": "un",
+"start": 2.36,
+"end": 2.4
+},
+{
+"text": "año.",
+"start": 2.48,
+"end": 3.0
+},
+{
+"text": "Parece",
+"start": 3.2,
+"end": 3.44
+},
+{
+"text": "un",
+"start": 3.52,
+"end": 3.6
+},
+{
+"text": "error,",
+"start": 3.76,
+"end": 4.16
+},
+{
+"text": "pero",
+"start": 4.24,
+"end": 4.4
+},
+{
+"text": "son",
+"start": 4.48,
+"end": 4.64
+},
+{
+"text": "los",
+"start": 4.72,
+"end": 4.8
+},
+{
+"text": "números.",
+"start": 4.88,
+"end": 5.56
+},
+{
+"text": "Venus",
+"start": 5.76,
+"end": 6.16
+},
+{
+"text": "tarda",
+"start": 6.24,
+"end": 6.48
+},
+{
+"text": "doscientos",
+"start": 6.64,
+"end": 7.2
+},
+{
+"text": "veinticuatro",
+"start": 7.28,
+"end": 7.76
+},
+{
+"text": "días",
+"start": 7.92,
+"end": 8.16
+},
+{
+"text": "terrestres",
+"start": 8.24,
+"end": 8.8
+},
+{
+"text": "en",
+"start": 8.96,
+"end": 9.04
+},
+{
+"text": "dar",
+"start": 9.12,
+"end": 9.2
+},
+{
+"text": "una",
+"start": 9.44,
+"end": 9.6
+},
+{
+"text": "vuelta",
+"start": 9.68,
+"end": 9.92
+},
+{
+"text": "completa",
+"start": 10.0,
+"end": 10.4
+},
+{
+"text": "al",
+"start": 10.48,
+"end": 10.56
+},
+{
+"text": "Sol:",
+"start": 10.64,
+"end": 11.2
+},
+{
+"text": "ese",
+"start": 11.28,
+"end": 11.6
+},
+{
+"text": "es",
+"start": 11.76,
+"end": 11.92
+},
+{
+"text": "su",
+"start": 12.0,
+"end": 12.08
+},
+{
+"text": "año.",
+"start": 12.12,
+"end": 12.56
+},
+{
+"text": "Pero",
+"start": 12.72,
+"end": 12.88
+},
+{
+"text": "para",
+"start": 12.96,
+"end": 13.12
+},
+{
+"text": "girar",
+"start": 13.2,
+"end": 13.52
+},
+{
+"text": "una",
+"start": 13.6,
+"end": 13.84
+},
+{
+"text": "sola",
+"start": 13.92,
+"end": 14.08
+},
+{
+"text": "vez",
+"start": 14.16,
+"end": 14.32
+},
+{
+"text": "sobre",
+"start": 14.4,
+"end": 14.64
+},
+{
+"text": "sí",
+"start": 14.72,
+"end": 14.8
+},
+{
+"text": "misma",
+"start": 14.88,
+"end": 15.2
+},
+{
+"text": "necesita",
+"start": 15.36,
+"end": 15.92
+},
+{
+"text": "doscientos",
+"start": 16.08,
+"end": 16.64
+},
+{
+"text": "cuarenta",
+"start": 16.8,
+"end": 17.12
+},
+{
+"text": "y",
+"start": 17.16,
+"end": 17.2
+},
+{
+"text": "tres.",
+"start": 17.28,
+"end": 17.92
+},
+{
+"text": "Gira",
+"start": 18.0,
+"end": 18.24
+},
+{
+"text": "tan",
+"start": 18.4,
+"end": 18.56
+},
+{
+"text": "despacio",
+"start": 18.64,
+"end": 19.2
+},
+{
+"text": "que",
+"start": 19.36,
+"end": 19.44
+},
+{
+"text": "el",
+"start": 19.52,
+"end": 19.6
+},
+{
+"text": "año",
+"start": 19.64,
+"end": 19.84
+},
+{
+"text": "se",
+"start": 19.92,
+"end": 20.0
+},
+{
+"text": "le",
+"start": 20.04,
+"end": 20.08
+},
+{
+"text": "acaba",
+"start": 20.16,
+"end": 20.4
+},
+{
+"text": "antes",
+"start": 20.56,
+"end": 20.88
+},
+{
+"text": "que",
+"start": 20.96,
+"end": 21.0
+},
+{
+"text": "el",
+"start": 21.04,
+"end": 21.12
+},
+{
+"text": "día.",
+"start": 21.2,
+"end": 21.64
+},
+{
+"text": "Y",
+"start": 21.84,
+"end": 21.92
+},
+{
+"text": "hay",
+"start": 22.0,
+"end": 22.08
+},
+{
+"text": "más:",
+"start": 22.12,
+"end": 22.72
+},
+{
+"text": "gira",
+"start": 22.76,
+"end": 22.96
+},
+{
+"text": "al",
+"start": 23.04,
+"end": 23.12
+},
+{
+"text": "revés",
+"start": 23.2,
+"end": 23.44
+},
+{
+"text": "que",
+"start": 23.52,
+"end": 23.68
+},
+{
+"text": "casi",
+"start": 23.76,
+"end": 23.92
+},
+{
+"text": "todos",
+"start": 24.08,
+"end": 24.4
+},
+{
+"text": "los",
+"start": 24.48,
+"end": 24.56
+},
+{
+"text": "planetas,",
+"start": 24.64,
+"end": 25.36
+},
+{
+"text": "así",
+"start": 25.44,
+"end": 25.6
+},
+{
+"text": "que",
+"start": 25.64,
+"end": 25.68
+},
+{
+"text": "allí",
+"start": 25.76,
+"end": 26.0
+},
+{
+"text": "el",
+"start": 26.16,
+"end": 26.32
+},
+{
+"text": "Sol",
+"start": 26.4,
+"end": 26.64
+},
+{
+"text": "saldría",
+"start": 26.72,
+"end": 27.2
+},
+{
+"text": "por",
+"start": 27.28,
+"end": 27.36
+},
+{
+"text": "el",
+"start": 27.4,
+"end": 27.44
+},
+{
+"text": "oeste.",
+"start": 27.52,
+"end": 28.12
+},
+{
+"text": "Los",
+"start": 28.32,
+"end": 28.48
+},
+{
+"text": "científicos",
+"start": 28.6,
+"end": 29.12
+},
+{
+"text": "creen",
+"start": 29.2,
+"end": 29.36
+},
+{
+"text": "que",
+"start": 29.44,
+"end": 29.52
+},
+{
+"text": "su",
+"start": 29.6,
+"end": 29.68
+},
+{
+"text": "atmósfera,",
+"start": 29.76,
+"end": 30.48
+},
+{
+"text": "enorme",
+"start": 30.6,
+"end": 31.04
+},
+{
+"text": "y",
+"start": 31.08,
+"end": 31.12
+},
+{
+"text": "densa,",
+"start": 31.28,
+"end": 31.76
+},
+{
+"text": "y",
+"start": 31.8,
+"end": 31.84
+},
+{
+"text": "la",
+"start": 31.92,
+"end": 31.96
+},
+{
+"text": "atracción",
+"start": 32.0,
+"end": 32.48
+},
+{
+"text": "del",
+"start": 32.56,
+"end": 32.64
+},
+{
+"text": "Sol",
+"start": 32.72,
+"end": 32.96
+},
+{
+"text": "la",
+"start": 33.12,
+"end": 33.2
+},
+{
+"text": "fueron",
+"start": 33.28,
+"end": 33.6
+},
+{
+"text": "frenando.",
+"start": 33.653,
+"end": 34.28
+},
+{
+"text": "Así",
+"start": 34.48,
+"end": 34.72
+},
+{
+"text": "que",
+"start": 34.8,
+"end": 34.88
+},
+{
+"text": "ya",
+"start": 35.04,
+"end": 35.12
+},
+{
+"text": "lo",
+"start": 35.2,
+"end": 35.28
+},
+{
+"text": "sabes:",
+"start": 35.36,
+"end": 36.0
+},
+{
+"text": "en",
+"start": 36.08,
+"end": 36.16
+},
+{
+"text": "Venus,",
+"start": 36.24,
+"end": 36.8
+},
+{
+"text": "un",
+"start": 36.88,
+"end": 36.96
+},
+{
+"text": "día",
+"start": 37.04,
+"end": 37.28
+},
+{
+"text": "dura",
+"start": 37.44,
+"end": 37.68
+},
+{
+"text": "más",
+"start": 37.84,
+"end": 38.0
+},
+{
+"text": "que",
+"start": 38.08,
+"end": 38.24
+},
+{
+"text": "un",
+"start": 38.28,
+"end": 38.32
+},
+{
+"text": "año.",
+"start": 38.4,
+"end": 39.04
+},
+{
+"text": "¿Tú",
+"start": 39.067,
+"end": 39.2
+},
+{
+"text": "qué",
+"start": 39.24,
+"end": 39.28
+},
+{
+"text": "harías",
+"start": 39.36,
+"end": 39.68
+},
+{
+"text": "con",
+"start": 39.76,
+"end": 39.84
+},
+{
+"text": "un",
+"start": 39.88,
+"end": 39.92
+},
+{
+"text": "día",
+"start": 40.0,
+"end": 40.16
+},
+{
+"text": "tan",
+"start": 40.32,
+"end": 40.48
+},
+{
+"text": "largo?",
+"start": 40.56,
+"end": 41.12
+}
+]

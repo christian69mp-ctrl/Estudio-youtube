@@ -80,7 +80,7 @@ def zoom(img, z, blur=0):
 
 
 frame_v1 = M.frame
-T_LOGO = t('paloma') + 0.6          # logo animado en 3D justo después del gancho (D-ESTUDIO-049)
+T_LOGO = t('aqui', t('estariamos nosotros')) + 0.4   # logo 3D tras el gancho completo («¿Estaríamos nosotros aquí?»), sin cortar ninguna frase (D-ESTUDIO-049)
 LOGO_DIR = os.path.join(ANIM, 'fotogramas', 'logo_jager')
 
 

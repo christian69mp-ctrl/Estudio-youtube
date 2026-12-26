@@ -1,0 +1,32 @@
+FICHA · Short vertical 9:16 (YouTube Shorts + TikTok + Instagram Reels) · Jager Explica · «DATO ABSURDO, EXPLICADO EN SERIO» n.º 2
+Preparada por Claude, 26/12/2026. Formato pedido por Christian (vía Operaciones Muse, 26/12).
+CANAL: JagerExplica (@Jagerexplica) · 42 s · 1080×1920 · 25 fps
+FECHA Y HORA (Europe/Madrid): lunes 28/12/2026 a las 13:00 (no toca la franja de las 19:00).
+ARCHIVO: DATO_VENUS_9x16.mp4 (enlace en ENLACE_MP4_2_VENUS.txt). Voz y subtítulos palabra a palabra ya grabados: NO activar los subtítulos automáticos.
+PORTADA (limpia, 3 palabras): PORTADA_2_VENUS.jpg · «DÍA > AÑO»
+SIN LOGO dentro del vídeo (pedido).
+
+TÍTULO (copiar tal cual): En VENUS un día dura MÁS que un año 🪐
+DESCRIPCIÓN (copiar tal cual):
+No es un error: Venus da una vuelta al Sol en unos 224,7 días terrestres (su año), pero tarda unos 243 en girar una vez sobre sí misma (su día sideral). Además gira al revés que casi todos los planetas, así que allí el Sol saldría por el oeste. Se cree que su atmósfera densa y las mareas del Sol la fueron frenando. Animación 3D: recreación.
+#venus #astronomia #datoscuriosos #shorts
+CONTENIDO SINTÉTICO / IA: Sí (voz sintética y animación 3D generada por ordenador). No es para niños. Español (España).
+COMENTARIO FIJADO: ¿Tú qué harías con un día tan largo? 👇
+TIKTOK / INSTAGRAM: mismo vídeo y mismo texto (en IG, sin «#shorts»).
+
+TÍTULO · 5 candidatos:
+1. En VENUS un día dura MÁS que un año 🪐 ← ELEGIDO: el dato exacto, en afirmación (el top 5 lo pone en pregunta).
+2. El planeta donde el AÑO se acaba antes que el DÍA 🪐
+3. Venus: 243 días para girar, 225 para dar la vuelta al Sol 🪐 (demasiadas cifras).
+4. En Venus el Sol sale por el OESTE 🪐 (es el segundo dato; guardar para otro).
+5. Por qué un día en Venus dura MÁS que un año 🪐
+Top 5 de la API (búsqueda «venus dia mas largo que un año», Shorts, 26/12; devolvió 4): «¿Un día más largo que un año? Así es Venus 🤯» (dos canales con el mismo título) · «Venus: ¿un día más largo que un año?» · «¿Un día más largo que un año? Así es Venus 🪐». Todos en pregunta y casi iguales: el nuestro va en afirmación y con el planeta delante.
+
+GUION Y DATOS [HECHO] (fuente: en.wikipedia.org/wiki/Venus, consultada el 26/12):
+• Periodo orbital 224,701 días; día sideral 243,0226 días; rotación retrógrada.
+• Por la rotación retrógrada, el Sol sale por el oeste (visto desde la superficie, si se viera a través de las nubes).
+• Se atribuye la rotación lenta a las mareas solares y a la atmósfera masiva («se cree»: así está dicho en la voz).
+• Nota de rigor: el día solar de Venus (de amanecer a amanecer) es de ~117 días; la voz habla de «girar una sola vez sobre sí misma» (día sideral), que es lo correcto.
+ESTRUCTURA: 0–2 s el dato a pantalla completa · astrónomo sin cara que se rasca la cabeza · 3 pasos con cifra (órbita con contador hasta 224,7 · giro con bandera y contador hasta 243 · carrera de barras AÑO contra DÍA) · gira al revés (fila de planetas y amanecer por el oeste) · por qué (atmósfera + Sol = freno) · cierre que vuelve al primer plano de Venus (bucle) y pregunta.
+3D propio: 100 % · stock: 0 %. Novedad 3D: textura de nubes procedural y contador sincronizado con la órbita. Personas: astrónomo sin cara (recreación).
+Audio: −14 LUFS, pico ≤ −1,5 dBTP; música −20 dB bajo la voz; voz Pablo (ElevenLabs, 298 créditos).

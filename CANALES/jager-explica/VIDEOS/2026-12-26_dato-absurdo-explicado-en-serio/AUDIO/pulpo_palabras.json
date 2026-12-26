@@ -1,0 +1,532 @@
+[
+{
+"text": "El",
+"start": 0.0,
+"end": 0.16
+},
+{
+"text": "pulpo",
+"start": 0.2,
+"end": 0.56
+},
+{
+"text": "tiene",
+"start": 0.64,
+"end": 0.88
+},
+{
+"text": "tres",
+"start": 1.04,
+"end": 1.28
+},
+{
+"text": "corazones.",
+"start": 1.36,
+"end": 2.24
+},
+{
+"text": "Y",
+"start": 2.28,
+"end": 2.32
+},
+{
+"text": "su",
+"start": 2.4,
+"end": 2.48
+},
+{
+"text": "sangre",
+"start": 2.56,
+"end": 2.88
+},
+{
+"text": "es",
+"start": 2.96,
+"end": 3.04
+},
+{
+"text": "azul.",
+"start": 3.12,
+"end": 3.64
+},
+{
+"text": "Va",
+"start": 3.84,
+"end": 4.0
+},
+{
+"text": "en",
+"start": 4.04,
+"end": 4.08
+},
+{
+"text": "serio.",
+"start": 4.24,
+"end": 4.88
+},
+{
+"text": "Dos",
+"start": 5.12,
+"end": 5.28
+},
+{
+"text": "de",
+"start": 5.32,
+"end": 5.36
+},
+{
+"text": "esos",
+"start": 5.44,
+"end": 5.6
+},
+{
+"text": "corazones",
+"start": 5.68,
+"end": 6.32
+},
+{
+"text": "solo",
+"start": 6.36,
+"end": 6.56
+},
+{
+"text": "bombean",
+"start": 6.6,
+"end": 7.04
+},
+{
+"text": "sangre",
+"start": 7.08,
+"end": 7.36
+},
+{
+"text": "a",
+"start": 7.4,
+"end": 7.44
+},
+{
+"text": "las",
+"start": 7.52,
+"end": 7.6
+},
+{
+"text": "branquias,",
+"start": 7.68,
+"end": 8.24
+},
+{
+"text": "donde",
+"start": 8.32,
+"end": 8.48
+},
+{
+"text": "se",
+"start": 8.56,
+"end": 8.64
+},
+{
+"text": "carga",
+"start": 8.72,
+"end": 8.96
+},
+{
+"text": "de",
+"start": 9.0,
+"end": 9.04
+},
+{
+"text": "oxígeno.",
+"start": 9.12,
+"end": 10.0
+},
+{
+"text": "El",
+"start": 10.04,
+"end": 10.08
+},
+{
+"text": "tercero",
+"start": 10.16,
+"end": 10.64
+},
+{
+"text": "la",
+"start": 10.72,
+"end": 10.88
+},
+{
+"text": "reparte",
+"start": 10.96,
+"end": 11.44
+},
+{
+"text": "por",
+"start": 11.52,
+"end": 11.6
+},
+{
+"text": "todo",
+"start": 11.76,
+"end": 12.0
+},
+{
+"text": "el",
+"start": 12.04,
+"end": 12.08
+},
+{
+"text": "cuerpo.",
+"start": 12.16,
+"end": 12.56
+},
+{
+"text": "¿Y",
+"start": 12.96,
+"end": 13.04
+},
+{
+"text": "el",
+"start": 13.12,
+"end": 13.16
+},
+{
+"text": "color?",
+"start": 13.2,
+"end": 13.72
+},
+{
+"text": "Nuestra",
+"start": 13.92,
+"end": 14.16
+},
+{
+"text": "sangre",
+"start": 14.24,
+"end": 14.56
+},
+{
+"text": "usa",
+"start": 14.64,
+"end": 14.88
+},
+{
+"text": "hemoglobina,",
+"start": 14.96,
+"end": 15.84
+},
+{
+"text": "con",
+"start": 15.92,
+"end": 16.0
+},
+{
+"text": "hierro,",
+"start": 16.08,
+"end": 16.64
+},
+{
+"text": "y",
+"start": 16.68,
+"end": 16.72
+},
+{
+"text": "por",
+"start": 16.8,
+"end": 16.88
+},
+{
+"text": "eso",
+"start": 16.96,
+"end": 17.2
+},
+{
+"text": "es",
+"start": 17.36,
+"end": 17.52
+},
+{
+"text": "roja.",
+"start": 17.6,
+"end": 17.92
+},
+{
+"text": "La",
+"start": 18.32,
+"end": 18.4
+},
+{
+"text": "del",
+"start": 18.48,
+"end": 18.56
+},
+{
+"text": "pulpo",
+"start": 18.64,
+"end": 18.96
+},
+{
+"text": "usa",
+"start": 19.04,
+"end": 19.36
+},
+{
+"text": "hemocianina,",
+"start": 19.44,
+"end": 20.48
+},
+{
+"text": "con",
+"start": 20.56,
+"end": 20.64
+},
+{
+"text": "cobre,",
+"start": 20.8,
+"end": 21.28
+},
+{
+"text": "y",
+"start": 21.32,
+"end": 21.36
+},
+{
+"text": "por",
+"start": 21.44,
+"end": 21.52
+},
+{
+"text": "eso",
+"start": 21.6,
+"end": 21.84
+},
+{
+"text": "es",
+"start": 22.0,
+"end": 22.16
+},
+{
+"text": "azulada.",
+"start": 22.24,
+"end": 22.84
+},
+{
+"text": "En",
+"start": 23.04,
+"end": 23.12
+},
+{
+"text": "el",
+"start": 23.2,
+"end": 23.24
+},
+{
+"text": "agua",
+"start": 23.28,
+"end": 23.44
+},
+{
+"text": "fría",
+"start": 23.6,
+"end": 23.84
+},
+{
+"text": "y",
+"start": 23.88,
+"end": 23.92
+},
+{
+"text": "con",
+"start": 24.0,
+"end": 24.08
+},
+{
+"text": "poco",
+"start": 24.16,
+"end": 24.32
+},
+{
+"text": "oxígeno,",
+"start": 24.4,
+"end": 25.04
+},
+{
+"text": "la",
+"start": 25.08,
+"end": 25.12
+},
+{
+"text": "hemocianina",
+"start": 25.2,
+"end": 25.76
+},
+{
+"text": "transporta",
+"start": 25.84,
+"end": 26.36
+},
+{
+"text": "el",
+"start": 26.4,
+"end": 26.44
+},
+{
+"text": "oxígeno",
+"start": 26.48,
+"end": 26.96
+},
+{
+"text": "mejor",
+"start": 27.04,
+"end": 27.44
+},
+{
+"text": "que",
+"start": 27.52,
+"end": 27.6
+},
+{
+"text": "la",
+"start": 27.64,
+"end": 27.68
+},
+{
+"text": "hemoglobina.",
+"start": 27.76,
+"end": 28.52
+},
+{
+"text": "Así",
+"start": 28.72,
+"end": 28.96
+},
+{
+"text": "que",
+"start": 29.04,
+"end": 29.12
+},
+{
+"text": "ya",
+"start": 29.2,
+"end": 29.28
+},
+{
+"text": "lo",
+"start": 29.36,
+"end": 29.4
+},
+{
+"text": "sabes:",
+"start": 29.44,
+"end": 30.08
+},
+{
+"text": "el",
+"start": 30.12,
+"end": 30.16
+},
+{
+"text": "pulpo",
+"start": 30.24,
+"end": 30.56
+},
+{
+"text": "tiene",
+"start": 30.64,
+"end": 30.88
+},
+{
+"text": "tres",
+"start": 31.04,
+"end": 31.2
+},
+{
+"text": "corazones",
+"start": 31.28,
+"end": 31.84
+},
+{
+"text": "y",
+"start": 32.0,
+"end": 32.04
+},
+{
+"text": "sangre",
+"start": 32.08,
+"end": 32.4
+},
+{
+"text": "azul.",
+"start": 32.48,
+"end": 32.92
+},
+{
+"text": "¿Qué",
+"start": 33.12,
+"end": 33.2
+},
+{
+"text": "te",
+"start": 33.24,
+"end": 33.28
+},
+{
+"text": "parece",
+"start": 33.36,
+"end": 33.6
+},
+{
+"text": "más",
+"start": 33.68,
+"end": 33.76
+},
+{
+"text": "raro,",
+"start": 33.84,
+"end": 34.32
+},
+{
+"text": "lo",
+"start": 34.36,
+"end": 34.4
+},
+{
+"text": "de",
+"start": 34.48,
+"end": 34.52
+},
+{
+"text": "los",
+"start": 34.56,
+"end": 34.64
+},
+{
+"text": "corazones",
+"start": 34.72,
+"end": 35.36
+},
+{
+"text": "o",
+"start": 35.52,
+"end": 35.6
+},
+{
+"text": "lo",
+"start": 35.64,
+"end": 35.68
+},
+{
+"text": "de",
+"start": 35.72,
+"end": 35.76
+},
+{
+"text": "la",
+"start": 35.84,
+"end": 35.88
+},
+{
+"text": "sangre?",
+"start": 35.92,
+"end": 36.56
+}
+]

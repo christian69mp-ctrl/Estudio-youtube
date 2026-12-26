@@ -1,0 +1,32 @@
+FICHA · Short vertical 9:16 (YouTube Shorts + TikTok + Instagram Reels) · Jager Explica · «DATO ABSURDO, EXPLICADO EN SERIO» n.º 1
+Preparada por Claude, 26/12/2026. Formato pedido por Christian (vía Operaciones Muse, 26/12).
+CANAL: JagerExplica (@Jagerexplica) · 44 s · 1080×1920 · 25 fps
+FECHA Y HORA (Europe/Madrid): domingo 27/12/2026 a las 13:00 (no toca la franja de las 19:00 del largo de Tierra).
+ARCHIVO: DATO_WOMBAT_9x16.mp4 (enlace en ENLACE_MP4_1_WOMBAT.txt). Voz y subtítulos palabra a palabra ya grabados: NO activar los subtítulos automáticos.
+PORTADA (limpia, 2 palabras): PORTADA_1_WOMBAT.jpg · «CACA CÚBICA»
+SIN LOGO dentro del vídeo (pedido).
+
+TÍTULO (copiar tal cual): El wombat hace CACAS con forma de CUBO (y es física) 💩
+DESCRIPCIÓN (copiar tal cual):
+Es verdad: el wombat, un marsupial australiano, deja cada noche hasta un centenar de excrementos cúbicos de unos 2 cm. El secreto está en el último tramo de su intestino (unos 10 m en total): tiene franjas más rígidas y más elásticas que, al apretar, esculpen las esquinas. Así marca su territorio encima de piedras sin que ruede. Por estudiarlo, Patricia Yang y David Hu ganaron el Ig Nobel de Física de 2019. Animación 3D: recreación.
+#wombat #ciencia #datoscuriosos #shorts
+CONTENIDO SINTÉTICO / IA: Sí (voz sintética y animación 3D generada por ordenador). No es para niños. Español (España).
+COMENTARIO FIJADO: ¿Qué animal crees que gana en rareza? 👇
+TIKTOK / INSTAGRAM: mismo vídeo y mismo texto (en IG, sin «#shorts»).
+
+TÍTULO · 5 candidatos:
+1. El wombat hace CACAS con forma de CUBO (y es física) 💩 ← ELEGIDO: dice el dato tal cual y añade lo que los demás no tienen: la explicación seria.
+2. Por qué la caca del wombat sale en CUBOS 💩
+3. Este animal hace cacas CUADRADAS 💩 (no nombra al animal: peor para la búsqueda).
+4. El Ig Nobel que explicó las cacas CÚBICAS 💩
+5. El único animal con caca en forma de CUBO 💩 (descartado: «único» no está verificado).
+Top 5 de la API (YouTube Data API, búsqueda «wombat caca cubo», Shorts, 26/12): «Wombat: El Animal que Produce Heces en Forma de Cubo» · «Aquí la CACA sale en CUBOS 😳» · «Los Wómbats hacen popó cuadrada 💩» · «¡El wombat hace caca en forma de cubo! 🟫🐾» · «Why Is Wombat Poop Cube-Shaped?». Todos se quedan en el dato; el nuestro añade «y es física», que es la promesa del formato.
+
+GUION Y DATOS [HECHO]:
+• Excrementos cúbicos; hasta ~100 por noche; unos 2 cm. Fuente: en.wikipedia.org/wiki/Wombat y en.wikipedia.org/wiki/Wombat_feces (que citan a Yang et al., Soft Matter, 2021).
+• Intestino de unos 10 m; en el tramo final, regiones de distinta rigidez/elasticidad moldean las esquinas. Misma fuente.
+• Marca el territorio dejándolos en sitios altos como piedras; la forma cúbica evita que rueden (hipótesis aceptada en las fuentes). Misma fuente.
+• Ig Nobel de Física 2019 a Patricia Yang y David Hu. Fuente: en.wikipedia.org/wiki/List_of_Ig_Nobel_Prize_winners (2019, Physics).
+ESTRUCTURA: 0–2 s el dato a pantalla completa · 4 pasos (marsupial + 100 cubos de 2 cm · intestino de 10 m con 2 franjas · corte que aprieta y la masa pasa de esfera a cubo · un cubo no rueda frente a una bola que sí) · Ig Nobel · cierre que vuelve al cubo cayendo sobre la piedra (bucle) y pregunta.
+3D propio: 100 % · stock: 0 %. Novedad 3D: morphing de geometría por vértices (esfera → cubo) y wombat articulado. Personas: investigadores sin cara (recreación). Sin caras reales.
+Audio: −14,1 LUFS, pico −2,7 dBTP; planos quietos > 4 s: 0 (auditoría a 5 fps); música −20 dB bajo la voz; voz Pablo (ElevenLabs, 321 créditos).

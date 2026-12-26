@@ -1,0 +1,31 @@
+FICHA · Short vertical 9:16 (YouTube Shorts + TikTok + Instagram Reels) · Jager Explica · «DATO ABSURDO, EXPLICADO EN SERIO» n.º 3
+Preparada por Claude, 26/12/2026. Formato pedido por Christian (vía Operaciones Muse, 26/12).
+CANAL: JagerExplica (@Jagerexplica) · 37 s · 1080×1920 · 25 fps
+FECHA Y HORA (Europe/Madrid): martes 29/12/2026 a las 13:00 (no toca la franja de las 19:00).
+ARCHIVO: DATO_PULPO_9x16.mp4 (enlace en ENLACE_MP4_3_PULPO.txt). Voz y subtítulos palabra a palabra ya grabados: NO activar los subtítulos automáticos.
+PORTADA (limpia, 2 palabras): PORTADA_3_PULPO.jpg · «3 CORAZONES»
+SIN LOGO dentro del vídeo (pedido).
+
+TÍTULO (copiar tal cual): El PULPO tiene 3 corazones y sangre AZUL (va en serio) 🐙
+DESCRIPCIÓN (copiar tal cual):
+Dos de sus corazones bombean la sangre a las branquias y el tercero la reparte por el cuerpo. Es azulada porque transporta el oxígeno con hemocianina, una proteína con cobre (la nuestra usa hemoglobina, con hierro, y es roja). En agua fría y con poco oxígeno, la hemocianina lo transporta mejor. Animación 3D: recreación.
+#pulpo #ciencia #datoscuriosos #shorts
+CONTENIDO SINTÉTICO / IA: Sí (voz sintética y animación 3D generada por ordenador). No es para niños. Español (España).
+COMENTARIO FIJADO: ¿Qué te parece más raro, lo de los corazones o lo de la sangre? 👇
+TIKTOK / INSTAGRAM: mismo vídeo y mismo texto (en IG, sin «#shorts»).
+
+TÍTULO · 5 candidatos:
+1. El PULPO tiene 3 corazones y sangre AZUL (va en serio) 🐙 ← ELEGIDO: el dato completo y el tono del formato.
+2. Por qué el pulpo tiene sangre AZUL 🐙
+3. 3 corazones y sangre azul: así funciona un PULPO 🐙
+4. El animal con TRES corazones 🐙 (no lo nombra; además no es el único).
+5. Por qué el pulpo necesita TRES corazones 🐙
+Top 5 de la API (búsqueda «pulpo tres corazones sangre azul», Shorts, 26/12): «¿Por qué los pulpos tienen TRES corazones y sangre azul? 🐙💙» · «El pulpo tiene tres corazones y sangre azul» · «El pulpo: 3 corazones, sangre azul y una muerte anunciada» · «¿Por qué el pulpo tiene tres corazones y sangre azul? 🐙💙» · «🐙 ¡El pulpo tiene 3 corazones y sangre azul! 🤯». Tema muy repetido: nos diferencia el «(va en serio)» y la explicación en 3D.
+
+GUION Y DATOS [HECHO] (fuente: es.wikipedia.org/wiki/Octopoda, consultada el 26/12):
+• Tres corazones: dos branquiales (bombean a las branquias) y uno sistémico (al resto del cuerpo).
+• Sangre azulada por la hemocianina, con cobre; la hemoglobina (con hierro) es roja.
+• La hemocianina transporta el oxígeno con más eficacia que la hemoglobina en agua fría y con poco oxígeno.
+ESTRUCTURA: 0–2 s el dato a pantalla completa · el pulpo se vuelve transparente y se ven los 3 corazones latiendo · 4 pasos (2 corazones → branquias, con la sangre que se carga de oxígeno · 1 corazón → todo el cuerpo · hemoglobina con hierro = roja · hemocianina con cobre = azul) · por qué (agua fría: los transportadores azules llegan cargados, los rojos lo pierden) · cierre que vuelve al pulpo (bucle) y pregunta.
+3D propio: 100 % · stock: 0 %. Novedad 3D: anatomía en rayos X (piel que se vuelve translúcida) con flujo de partículas por rutas. Sin personas.
+Audio: −14 LUFS, pico ≤ −1,5 dBTP; música −20 dB bajo la voz; voz Pablo (ElevenLabs, 274 créditos).
