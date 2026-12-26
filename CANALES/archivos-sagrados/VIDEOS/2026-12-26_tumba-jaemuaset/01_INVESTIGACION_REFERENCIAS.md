@@ -37,3 +37,26 @@ Otros vídeos sobre el tema (5 días):
 - El Universal, 225 K (1:21).
 - Rui Martins, 76 K (29:09).
 - Largos de más de 200 K: 1 → tema NO quemado.
+
+## C. Miniaturas de referencia (i.ytimg.com, 26/12) · ref_miniaturas.jpg
+- Nat Geo (8,65 M / 6,64 M / 3 M):
+  - foto REAL del lugar (Deir el-Bahari, Guiza a vista de dron) o del equipo trabajando ante un relieve;
+  - sin texto de cebo, solo «EPISODIO COMPLETO»;
+  - un sujeto y luz natural de alto contraste.
+- Villalobos (284 K):
+  - sarcófago antropomorfo en un túnel con aspecto generado + círculo con la pirámide de Djoser;
+  - texto «HALLAZGO HISTÓRICO».
+- Egiptomanía (87 K):
+  - cara de sorpresa + «¡ESTO ES UN BOMBAZO!» sobre una escena de sarcófagos con aspecto generado.
+
+## D. 5 cosas que funcionan (las adoptamos)
+1. Nombre famoso + «tumba» + una duda que el título no resuelve (Nat Geo: «¿Encontramos la tumba de Cleopatra?»).
+2. El lugar real como protagonista visual (dron, galerías, piezas): da credibilidad.
+3. Un único sujeto en la miniatura, con contraste alto.
+4. Prólogo de 35-60 s con el clímax por delante (guía épica: LEMMiNO, Mentour Pilot).
+5. Capítulos de 2-4 min, cada uno con su pregunta.
+
+## E. 3 cosas que NO copiamos (para ser distintos)
+1. La cara de sorpresa y los textos genéricos («BOMBAZO», «HALLAZGO HISTÓRICO»): nuestro texto completa el título con una pregunta concreta.
+2. Escenas generadas presentadas como si fueran el hallazgo: lo nuestro es real con licencia o va rotulado «RECREACIÓN».
+3. El análisis hablado con muletillas y especulación sin fuente: separamos [HECHO] de [HIPÓTESIS] en pantalla.

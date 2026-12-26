@@ -59,7 +59,13 @@ Vídeo más visto sobre este hallazgo en formato largo: Villalobos, 284 K.
 → Lo superamos en al menos 2 de 5 (gancho e historia, comprobados en su transcripción).
 Para B+ frente a Nat Geo (8,65 M): pendiente de ver su metraje.
 
-## PROPUESTA TÍTULO / MINIATURA (decide Operaciones)
+## TÍTULO Y MINIATURAS · APROBADOS por Operaciones (26/12, 22:03)
+- TÍTULO: «Creyeron encontrar al hijo de RAMSÉS II… y era un toro» (52 caracteres). Retoque de veracidad de Operaciones: «creyeron encontrar», porque no lo encontraron.
+- MINIATURA A · texto «¿ESTA VEZ SÍ?»: sarcófago de granito rosa al fondo del pozo, con un haz de luz. Prompt para Gemini: el de la versión anterior (abajo).
+- MINIATURA B (nueva, porque «ERA UN TORO» repetía el título) · texto «174 AÑOS». Prompt para Gemini: «Fotografía cinematográfica 16:9, 1280x720. Sujeto único: máscara funeraria egipcia de oro, deslucida y abollada, sobre un paño de lino oscuro en una vitrina de museo en penumbra, con un único foco lateral cálido. Encuadre: primer plano, máscara en el tercio derecho; espacio libre a la izquierda para el texto. Contraste alto, ámbar, dorado y negro. Fondo negro desenfocado. Foto real, grano fino, sin aspecto de IA, sin texto, sin logotipos, sin personas.» Rótulo pequeño «RECREACIÓN».
+- Por qué A y B son ideas distintas: A, el hallazgo de 2026 y la duda; B, el tiempo (174 años de búsqueda) y el objeto de 1852.
+
+## (Versión anterior · propuesta)
 Títulos (40-55 caracteres):
 1. ★ «Encontraron al hijo de RAMSÉS II… y era un toro» (47)
 2. «Más de 170 años buscando al hijo de RAMSÉS II» (45)
