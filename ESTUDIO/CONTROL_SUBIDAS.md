@@ -24,7 +24,7 @@
 | 13:00 | Oficina | C3 (A pregunta en TikTok @elputojager · B flash en Jaggerbomb) | [carpeta Formato C A/B] | — | ☐ |
 | 19:00 | Aviación | ALOHA PELÍCULA (carpeta 21, «PARA_CHRISTIAN_SUBIR · PELÍCULA · USAR ESTE») | [hoja] | [hoja] | ☐ |
 | 19:30 | Aviación | Short V33 (_v2) de Aloha. V34 y V35 (_v3), en los días siguientes: fecha exacta en sus fichas (carpeta 21) | [ficha] | — | ☐ |
-| 19:00 | CM | LÁGRIMA v5 PELÍCULA (carpeta 14, «PARA_CHRISTIAN · LÁGRIMA · v5 PELÍCULA + LOGO ORIGINAL · USAR ESTE») | [hoja] | [hoja] | ☐ |
+| 19:00 | CM | LÁGRIMA v5 PELÍCULA (carpeta 14, «PARA_CHRISTIAN · LÁGRIMA · v5 PELÍCULA + LOGO ORIGINAL · USAR ESTE») | «La cocaína venía dentro de CEBOLLAS falsas» | A «100 KILOS» / B «20 TONELADAS» (prompts de Gemini en la hoja PROPUESTA de la carpeta 14) | ☐ |
 | 19:30 | CM | Short A «no eran cebollas» v5 PELÍCULA (Short B v4, según la hoja) | [hoja] | — | ☐ |
 | 19:00 | Explica | TIERRA v3d PELÍCULA (carpeta 5, «ENLACE_MP4 · v3d PELÍCULA · USAR ESTE») + FICHA_VIGENTE v6 | [ficha] | [ficha] | ☐ |
 | 19:00 | HP | FAGO v4 (carpeta 4, «PARA_CHRISTIAN · FAGO · LARGO 27-12 + 3 SHORTS · USAR ESTE») | [hoja] | [hoja] | ☐ |
@@ -38,8 +38,8 @@
 |---|---|---|---|---|
 | 13:00 | Explica | Short Dato absurdo n.º 2 VENUS (ENLACE_MP4_2_VENUS · USAR ESTE) | «En VENUS un día dura MÁS que un año 🪐» · portada «DÍA > AÑO» | ☐ |
 | 13:00 | Oficina | C4 (A/B) | — | ☐ |
-| 19:00 | CM | REDSYS v5 PELÍCULA (carpeta 12, «PARA_CHRISTIAN · REDSYS · v5 PELÍCULA + LOGO ORIGINAL · USAR ESTE») | [hoja] | ☐ |
-| 19:30 | CM | Short A «no te robaron» v5 PELÍCULA | «¿Tu tarjeta entre las 500.000? Así COPIARON el CVV (ataque a REDSYS) 💳 #shorts» [comprobar con la hoja] | ☐ |
+| 19:00 | CM | REDSYS v5 PELÍCULA (carpeta 12, «PARA_CHRISTIAN · REDSYS · v5 PELÍCULA + LOGO ORIGINAL · USAR ESTE») | «500.000 TARJETAS expuestas y 14 DÍAS sin avisar 💳» · A «¿LA TUYA?» / B «14 DÍAS» | ☐ |
+| 19:30 | CM | Short A «no te robaron» v5 PELÍCULA | «¿Tu tarjeta está entre las 500.000 expuestas? 💳 #shorts» | ☐ |
 | 19:00 | Stickman | PREHISTORIA video08_prehistoria_REAL_v6_USAR_ESTE.mp4 (hoja PARA_CHRISTIAN_v8_REAL_v6_USAR_ESTE.txt) | «En la PREHISTORIA NO vivías dentro de una cueva (y no aguantarías ni un invierno) 🦣» · A «FRÍO BRUTAL» | ☐ (la v4 y la v5 NO valen) |
 
 ## Martes 29/12
@@ -49,7 +49,7 @@
 | 13:00 | Oficina | C5 (A/B) | — | ☐ |
 | 19:00 | Aviación | EREBUS PELÍCULA («PARA_CHRISTIAN_SUBIR · PELÍCULA · USAR ESTE», 15SB2UZ9psviZVL9RB6jU6GzDyW3hIIWq) | [hoja] | ☐ |
 | 19:30 | Aviación | Short V07 (_v3) | [hoja] | ☐ |
-| 19:00 | CM | WAYRA v5 PELÍCULA (carpeta 17) | [hoja] | ☐ |
+| 19:00 | CM | WAYRA v5 PELÍCULA (carpeta 17) | «Acusan a ALCASEC de entrar en un puerto desde prisión» · A «UN SOLO MÓVIL» / B «¿PARA EL NARCO?» | ☐ |
 | 19:30 | CM | Short A «wayra móvil» v5 (B y C v4, según la hoja) | [hoja] | ☐ |
 | 19:00 | Archivos | JUDAS v3b FINAL (carpeta 7, PARA_CHRISTIAN_SUBIR_judas_v3b_FINAL.txt); si llega antes del 28/12 a las 19:00, la v3c (solo con el logo) | [hoja] · M1 «UNA PALABRA» / M2 «¿NO TRAICIONÓ?» (_copto) | ☐ |
 | 19:15 | Archivos | Short Judas 01 3D (carpeta 9, FICHA_v4_3D) | [ficha] | ☐ |
