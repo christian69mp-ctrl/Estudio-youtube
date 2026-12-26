@@ -263,7 +263,7 @@ const figuras = (E.figuras || []).map(F => {
   if (F.gorra) { g.add(pieza(new THREE.CylinderGeometry(0.13 * k, 0.13 * k, 0.07 * k, 16), mat(F.gorra, 1), 0, 1.75 * k, 0)); g.add(pieza(new THREE.BoxGeometry(0.2 * k, 0.015 * k, 0.12 * k), mat('#1a1a1a', 1), 0, 1.72 * k, 0.12 * k)); }
   if (F.sombrero) { g.add(pieza(new THREE.CylinderGeometry(0.2 * k, 0.2 * k, 0.02 * k, 18), mat(F.sombrero, 1), 0, 1.73 * k, 0)); g.add(pieza(new THREE.CylinderGeometry(0.11 * k, 0.12 * k, 0.12 * k, 16), mat(F.sombrero, 1), 0, 1.79 * k, 0)); }
   if (F.brazos === 'atras') { bI.rotation.x = 0.35; bD.rotation.x = 0.35; bI.rotation.z = -0.25; bD.rotation.z = 0.25; }
-  if (F.sentado) { pI.rotation.x = pD.rotation.x = -Math.PI / 2; g.position.y = -0.42 * k; }
+  if (F.sentado) { pI.rotation.x = pD.rotation.x = -Math.PI / 2; g.position.y = (F.asiento ?? 0.52) - 0.82 * k; }
   g.position.set(F.pos[0], g.position.y, F.pos[1]); g.rotation.y = (F.rot ?? 0) * Math.PI / 180; escena.add(g);
   return { F, g, bI, bD, pI, pD };
 });
@@ -322,6 +322,7 @@ for (const o of E.objetos || []) {
     const piloto = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 6), new THREE.MeshBasicMaterial({ color: 0xff2020 })); piloto.position.set(0.2, 3.05, 0.5); g.add(piloto);
   }
   g.traverse(m => { if (m.isMesh) { m.castShadow = true; m.receiveShadow = true; } });
+  g.scale.setScalar(o.esc ?? 1);
   g.position.set(o.pos[0], 0, o.pos[1]); g.rotation.y = (o.rot || 0) * Math.PI / 180; escena.add(g);
 }
 // TELEVISOR DE 1990 (novedad 3D de los Shorts de PH): salón con mesita, televisor de tubo con carcasa de madera y una
