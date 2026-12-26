@@ -90,6 +90,11 @@
 - Formato C A/B a las 13:00, del 26/12 al 01/01 (arriba).
 - Estado: todo ☐ (nada subido) hasta que lo confirmes.
 
+## La Ruleta Caliente · reels R02-R19 (solo Instagram, 19:00)
+- Vídeos: en tu Drive (enlaces de descarga en el mensaje de Ruleta del 26/12; abren con tu sesión de Google). Texto, portada y comentario fijado: «PARA_CHRISTIAN · LISTA R02-R19» (03 · Reels).
+- Calendario original: R04 26/12 · R05 27/12 · R06 28/12 · R07 29/12 · R08 30/12 · R10 01/01 · R11 02/01 … R19 10/01.
+- ⚠ R02 (24/12), R03 (25/12) y R09 (31/12) caían en días sin publicaciones: Ruleta está rehaciendo el calendario. Comprueba en Instagram si R02, R03 y R04 salieron.
+
 ## Pendiente de confirmar
 - HP PUERTO HURRACO: no han salido ni el largo (23/12) ni los Shorts S1 (23/12) y S2 (26/12). HP propone el 03/01 (largo + S1 + S2), con el S3 detrás (hoja en la carpeta 2). Decide Christian: ¿tal cual el 03/01?
 - La Ruleta: escaparate de Instagram y R02-R19, ¿hechos o programados por Jager? Hojas para comprobarlo: «PARA_CHRISTIAN · ESCAPARATE Instagram · paso a paso · 26-12» (carpeta Web/ESCAPARATE) y «PARA_CHRISTIAN · LISTA R02-R19…» (03 · Reels). R02 (24/12) y R03 (25/12) iban en días sin publicaciones (24, 25 y 31/12). Comprobar si salieron; si no, nueva fecha.
