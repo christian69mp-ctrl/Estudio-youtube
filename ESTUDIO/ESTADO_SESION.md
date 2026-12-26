@@ -667,3 +667,12 @@ Reparto asignado:
   - ⚠ CM ha publicado hoy 25/12 «La MAFIA RUSA en MALLORCA: 17 ACUSADOS y 0 CONDENADOS» (día sin publicación). Se ha preguntado a CM el origen; se avisa a Christian.
 - [INTERPRETACIÓN] La fórmula de los Shorts de Stickman (dato absurdo pero cierto + nombre + cifra) es la referencia; se ha pasado a Oficina.
 - 25/12 · 21:25 — CM Troika (ME7qNgid_74), revisión: lugares falsos con rótulo («MALLORCA» sobre un pueblo que no es Mallorca, «EMBAJADA DE EE. UU.» sobre un edificio genérico, mapa de Manhattan), mazos y balanza, logo antiguo, caras de actores y canguros. Veredicto de CM: OCULTAR (pasar a privado, no borrar) y sustituir por una v4 en enero. [PENDIENTE: orden explícita de Christian]
+
+### 26/12 · 09:30 — Alerta de títulos
+- Aviación: títulos cambiados en Studio sin orden entre las 24 y las 48 h.
+  - Largo: «…explicado por un piloto ✈️». Es FALSO: el canal no tiene ningún piloto y la voz es sintética.
+  - Short: «(y es buena señal)». Exagera: el guion dice «casi siempre es normal».
+  - Propuestas de Aviación: «…y lo que significa de verdad ✈️» / «(y casi siempre es normal) ✈️». [PENDIENTE: orden de Christian]
+  - ALERTA a Jager: 1RxaebzLX4F8JPFJKI0MWi5xbwDMZ36H3.
+- Jager: segunda lectura de 2 h con un título inexistente (CM). Se le ha pedido que copie el título exacto desde Studio.
+- Métricas a 48 h: Ruidos 859 impresiones, CTR 2,1 %, 16 % visto de media; Maestro 112 impresiones, CTR 3,6 %.
