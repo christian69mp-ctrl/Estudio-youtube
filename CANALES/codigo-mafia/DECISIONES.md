@@ -345,3 +345,10 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Sustituye a: el calendario diario de diciembre (Lágrima 27/12, Redsys 28/12, WAYRA 29/12).
 - Postura de CM (26/12 22:00): Lágrima no pasa la puerta D-055, así que no sale el 27/12. Propuesta para el 03/01: Redsys v6 con el arreglo mínimo, pendiente de que Operaciones lo confirme. Lágrima y WAYRA se rehacen con material real antes de reprogramarlos.
 - 26/12 22:10 · Cambio de Christian (vía Operaciones): todos los largos salen el SÁBADO a las 19:00 (sustituye a «jueves» de D-ESTUDIO-056). Redsys v6 → sáb 02/01 19:00; Shorts: sáb 19:30 y a las 13:00 de los días siguientes.
+
+### Registro de D-ESTUDIO-057 · 26/12/2026 · Christian (vía Operaciones)
+- Qué: las recreaciones se hacen SIN gastar créditos. Para sustituir bloques y maniquíes se usan:
+  - modelos 3D gratuitos con licencia: Poly Haven CC0 (objetos, texturas y HDRI), Sketchfab CC descargable con atribución, Kenney CC0;
+  - parallax 2,5D sobre fotos reales libres;
+  - personas en silueta o fuera de plano.
+- Se aplica en Redsys v6 y en las versiones rehechas de Lágrima y WAYRA.
