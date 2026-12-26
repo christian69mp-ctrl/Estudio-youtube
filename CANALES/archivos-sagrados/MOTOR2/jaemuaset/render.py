@@ -64,6 +64,8 @@ def resolver(nombre):
         try:
             im = Image.open(f'{IMG}/{c}'); im.load(); return im
         except Exception: pass
+    if nombre.startswith('p') and os.path.exists(f'{J}/pix/{nombre}'):
+        im = Image.open(f'{J}/pix/{nombre}'); im.load(); return im
     sus = getattr(PL, 'SUST', {}).get(nombre)
     if sus and os.path.exists(f'{J}/pix/{sus}'):
         im = Image.open(f'{J}/pix/{sus}'); im.load(); return im
@@ -304,14 +306,18 @@ def rotulo_recreacion(im, fuente_txt=None):
 
 # ------------------------------------------------------------------ capítulo
 def expandir(cap):
-    """planos → subplanos de ≤ 4,8 s (los largos se parten con un encuadre distinto)"""
-    out = []
+    """planos → subplanos de ≤ 4,8 s (los largos se parten con un encuadre distinto).
+    Fuera del prólogo, solo 1 de cada 2 whooshes (guía épica: 4-10 efectos por minuto)."""
+    out = []; nw = 0
     for sub, img, mov, txt, sfx in PL.PLAN[cap]:
+        if cap != 'PROLOGO' and 'whoosh' in sfx:
+            nw += 1
+            if nw % 2 == 0: sfx = sfx.replace('whoosh', 'none')
         d = PL.dur(sub, sfx)
         if img.startswith(('CARD', 'LOGO', 'FINAL')): d = 2.6 if img.startswith('CARD') else (1.6 if img == 'LOGO' else 3.2)
         if d > 4.8 and not img.startswith(('MAPA', '3D', 'DOC')):
             out.append(dict(sub=sub, img=img, mov=mov, txt=txt, sfx=sfx, d=d / 2, parte=(0, 2)))
-            out.append(dict(sub=sub, img=img, mov=ALTERNA.get(mov, 'kb_in'), txt='', sfx='whoosh' if 'whoosh' not in sfx else 'none', d=d / 2, parte=(1, 2)))
+            out.append(dict(sub=sub, img=img, mov=ALTERNA.get(mov, 'kb_in'), txt='', sfx='none', d=d / 2, parte=(1, 2)))
         else:
             out.append(dict(sub=sub, img=img, mov=mov, txt=txt, sfx=sfx, d=d, parte=(0, 1)))
     return out
