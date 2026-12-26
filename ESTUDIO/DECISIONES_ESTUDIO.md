@@ -398,3 +398,4 @@
      - Si un chat no encuentra el logo en Drive, lo dice y no lo inventa.
 - Límites: lo publicado no se toca; lo programado en Studio lo decide Christian; sin créditos de pago salvo aprobación.
 - Amplía: D-ESTUDIO-047 y 048.
+- Excepción a D-049 (26/12): Oficina 3D · Personal NO lleva logo en la bienvenida y mantiene su estilo actual (Christian, en el chat de Oficina: «No, para aquí no hay logo»).
