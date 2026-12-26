@@ -1,0 +1,57 @@
+PARA CHRISTIAN · LARGO «AIR NEW ZEALAND 901 · EREBUS» (Jager Aviación) · VERSIÓN PELÍCULA · USAR ESTE · listo para copiar y pegar
+=====================================================================
+Sustituye a PARA_CHRISTIAN_SUBIR_HOY_3D (renombrado a NO_USAR). Aprobado por Operaciones Muse con delegación de Christian el 26/12 (D-ESTUDIO-049). Solo si lo subes tú; si lo programa Jager, ignora este archivo.
+FECHA Y HORA: MARTES 29-12-2026 a las 19:00 (Europe/Madrid). Programado, nunca público al subirlo.
+VERSIÓN PELÍCULA: el mismo vídeo 3D aprobado, con el gancho (0:00-0:29) rehecho plano a plano con siluetas sin cara, el logo del canal animado en 3D justo después y un plano de whiteout corregido (norma de 4 s).
+
+1) ARCHIVO: erebus_3d_pelicula.mp4 · 14:17 · 1920x1080 · 284 MB. Enlace de descarga en ENLACE_MP4_PELICULA_USAR_ESTE.txt (en esta carpeta; vale hasta ~02/01). NO uses el enlace marcado RESERVA_…_NO_USAR ni la v2/v3b. Audio -14,0 LUFS, pico -1,5 dBTP.
+2) MINIATURAS · «Probar y comparar» (A/B): las que elija Operaciones (D-ESTUDIO-048: si Muse deja MINIATURA_A_MUSE.jpg / MINIATURA_B_MUSE.jpg aprobadas, esas). Si no, las de siempre:
+ - erebus_C1_lo-ves.jpg («¿LO VES?»)
+ - erebus_C2_todo-blanco.jpg («TODO BLANCO»)
+
+3) TÍTULO (copiar tal cual):
+Air New Zealand 901: la ruta que nadie les dijo
+
+DESCRIPCIÓN (copiar tal cual):
+Air New Zealand 901, monte Erebus (1979): les cambiaron la ruta sin avisar y volaron hacia un volcán.
+⏱️ 0:00 El vuelo · 1:51 La línea en el mapa · 3:45 La madrugada · 5:23 Sobre el hielo · 6:52 Blanco sobre blanco · 9:05 El veredicto · 10:37 El juez · 11:34 ¿Quién tenía razón?
+
+El 28 de noviembre de 1979, un DC-10 de Air New Zealand con 257 personas a bordo se estrelló contra el monte Erebus, en la Antártida. Los pilotos creían volar sobre un estrecho de hielo plano. La madrugada del vuelo, la ruta del ordenador se había corregido… y nadie se lo dijo. Hubo dos investigaciones oficiales con conclusiones opuestas: una culpó a los pilotos; la otra habló de «una letanía orquestada de mentiras».
+
+En este vídeo: la ruta cambiada, la ilusión del whiteout, por qué la alarma solo avisó seis segundos antes y quién tenía razón.
+
+⏱️ Capítulos
+0:00 El vuelo que no iba a ningún sitio
+1:51 La línea en el mapa
+3:45 La madrugada
+5:23 Sobre el hielo
+6:52 Blanco sobre blanco
+9:05 El primer veredicto
+10:37 El juez
+11:34 ¿Quién tenía razón?
+
+📚 Fuentes
+- Informe de la investigación de accidentes (R. Chippindale, 1980) y Comisión Real del juez Peter Mahon (1981): resumen en https://www.erebus.co.nz/Background/The-Flight-Path-Controversy
+- Aviation Safety Network: https://aviation-safety.net/wikibase/328448
+- Disculpa del Gobierno de Nueva Zelanda (28/11/2019): https://www.rnz.co.nz/news/national/404367/erebus-disaster-pm-offers-apology-on-behalf-of-nz-government-air-new-zealand
+- Universidad de Canterbury, informe sobre el accidente: https://ir.canterbury.ac.nz/server/api/core/bitstreams/d4844cf4-0003-47fc-8d1a-0ae50ab86323/content
+
+Las recreaciones y los esquemas son ilustrativos y van rotulados; Voz generada con inteligencia artificial. Música y efectos originales.
+
+En memoria de las 257 personas que viajaban en el vuelo 901.
+
+#aviación #accidentesaéreos #Erebus #AirNewZealand #documental
+
+ETIQUETAS:
+Erebus, Air New Zealand 901, TE901, monte Erebus, accidente aéreo Antártida, DC-10, whiteout, Comisión Mahon, accidentes de avión, Jager Aviación
+
+4) COMENTARIO FIJADO (publicar y fijar cuando sea público):
+Aquel día ningún sistema del avión falló: falló una información que no llegó a la cabina. ¿Tú te habrías fiado del sistema de navegación o de lo que veías por la ventana? 👇
+
+5) CONFIGURACIÓN
+- Contenido alterado o sintético: SÍ (voz con IA y recreaciones).
+- NO es contenido para niños. Idioma: español (España).
+- Pantalla final (últimos 20 s): «Volaron 32 MINUTOS sin poder controlar el avión | Japan Airlines 123» + Suscribirse. Tarjeta a las 6:52: el mismo vídeo.
+- Visibilidad: Programado · martes 29/12 a las 19:00.
+
+SHORTS (fechas confirmadas por Muse): V07 martes 29-12 a las 19:30 · V09 miércoles 30-12 a las 13:00 · V11 viernes 01-01-2027 a las 13:00 (el 31/12 no se publica). Usar SOLO los _v3 (ver AVISO_EREBUS_VERTICALES_25-12.txt), cada uno con su FICHA_aviacion_NN_v3 (RELACIONADO y COMENTARIO FIJADO). Vídeo relacionado de los tres: este largo. Capítulos desplazados +1 s respecto a la versión anterior por el logo.
