@@ -13,7 +13,8 @@ def _init(self, fs):   # Jager: nombres en AFI → grafía normal antes del cont
     _orig(self, fs)
 LT.Linea.__init__ = _init
 import montar_v2_comun as MV
-import escenas_3d
+import importlib
+escenas_3d = importlib.import_module(os.environ.get('ESC', 'escenas_3d'))
 MO = MV.preparar_modulos(AQUI, escenas_3d)
 mo, cues = MO.motor()
 fin = float(sys.argv[1]); out = sys.argv[2]; ini = float(sys.argv[3]) if len(sys.argv) > 3 else 0.35
