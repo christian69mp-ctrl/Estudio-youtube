@@ -500,3 +500,4 @@
 - Pasan a ser los objetivos de cada pieza (skill guion-visual §6b y §7). Con más de 500 impresiones: CTR < 10 % → se prueba otra miniatura o título; CTR < 3 % → se cambia ya. Retención < 60 % → se analiza la curva y la lección va al siguiente guion.
 - [INTERPRETACIÓN] Son cifras muy altas para largos de 12-15 min; se miden, no se prometen.
 - Requisito para medirlo: acceso a YouTube Analytics (capturas de Studio, o canales conectados a vidIQ). [PENDIENTE de Christian]
+- Medición (Christian, 26/12 ~23:15): retención y CTR mediante CAPTURAS DE STUDIO que Christian envía a Operaciones, a las 24 h y a las 48 h de cada publicación. Por vídeo: pestaña Alcance (impresiones, CTR, fuentes de tráfico), pestaña Interacción (curva de retención, duración media de visualización, % visto) y, en Shorts, «Vistos frente a deslizados». Operaciones lo apunta en APRENDIZAJES.md del canal y aplica las reglas de D-061.
