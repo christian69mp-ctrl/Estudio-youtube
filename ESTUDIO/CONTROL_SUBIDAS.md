@@ -5,10 +5,10 @@
 - Shorts: 2-3 por largo, sacados del propio largo: el primero el sábado a las 19:30 y los demás a las 13:00 de los días siguientes.
 - Solo sale lo que pase la puerta D-055. Si un canal no tiene pieza que la pase, ese sábado no publica.
 - PRIMER SÁBADO: **02/01/2027**. Candidatos por canal (todos sujetos a la puerta):
-  - Aviación: Erebus o Aloha, el que pase. [PENDIENTE de veredicto]
+  - Aviación: ALOHA reforzado (documentos del informe NTSB AAR-89/03, mapa, cronología y fotos CC; la librea se permite solo en las fotos del informe oficial). Erebus y el resto, a reserva. Los Shorts V33-35 actuales NO salen.
   - CM: Redsys v6 (arreglo de ritmo).
   - HP: Fago v6 o Arropiero v6 (fotos reales).
-  - Explica: Tierra v4 con NASA real.
+  - Explica: TIERRA v4 con material real de la NASA (dominio público, vía Commons); entrega antes del 01/01 a las 13:00.
   - Archivos: Judas o Sábana. [PENDIENTE de veredicto]
   - Stickman: la mejor v6. [PENDIENTE de veredicto]
 - Hasta el 02/01 no sale ningún largo (tampoco mañana, el 27/12). Short Venus NASA el lun 28/12 a las 13:00, si pasa la puerta.
