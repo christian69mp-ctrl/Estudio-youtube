@@ -465,3 +465,4 @@
   3. Documentos, mapas y cronologías animados.
   4. Personas: siluetas a contraluz o de espaldas con modelos realistas CC0, o fuera de plano (manos, objetos, lugares). Nunca maniquíes de cápsula.
 - Se mantiene la puerta D-055. Ampliación de la skill documental-viral §3.
+- Enmienda 2 a D-056 (26/12, ~22:30, Christian: «Viernes a las 19»): el día común de los largos es el VIERNES a las 19:00 (sustituye al sábado). Primer viernes: 01/01/2027, con entrega límite el 31/12 a las 13:00; lo que no llegue, al 08/01.

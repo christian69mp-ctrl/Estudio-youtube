@@ -1,17 +1,17 @@
 # CONTROL DE SUBIDAS · lo sube Christian (D-ESTUDIO-051, 26/12/2026)
 
 ## ⭐ RITMO NUEVO (D-ESTUDIO-056 + enmienda, 26/12): 1 LARGO POR SEMANA Y POR CANAL, TODOS EL MISMO DÍA
-- Día común: **SÁBADO a las 19:00** (supuesto de Operaciones; Christian solo dijo «salen todos el mismo día» y puede cambiarlo).
-- Shorts: 2-3 por largo, sacados del propio largo: el primero el sábado a las 19:30 y los demás a las 13:00 de los días siguientes.
-- Solo sale lo que pase la puerta D-055. Si un canal no tiene pieza que la pase, ese sábado no publica.
-- PRIMER SÁBADO: **02/01/2027**. Candidatos por canal (todos sujetos a la puerta):
+- Día común: **VIERNES a las 19:00** (Christian, 26/12).
+- Shorts: 2-3 por largo, sacados del propio largo: el primero el viernes a las 19:30 y los demás a las 13:00 de los días siguientes.
+- Solo sale lo que pase la puerta D-055. Si un canal no tiene pieza que la pase, ese viernes no publica.
+- PRIMER VIERNES: **01/01/2027** (entrega límite a Operaciones: 31/12 a las 13:00; lo que no llegue, al viernes 08/01). Candidatos por canal (todos sujetos a la puerta):
   - Aviación: ALOHA reforzado (documentos del informe NTSB AAR-89/03, mapa, cronología y fotos CC; la librea se permite solo en las fotos del informe oficial). Erebus y el resto, a reserva. Los Shorts V33-35 actuales NO salen.
   - CM: Redsys v6 (arreglo de ritmo).
   - HP: Fago v6 o Arropiero v6 (fotos reales).
   - Explica: TIERRA v4 con material real de la NASA (dominio público, vía Commons); entrega antes del 01/01 a las 13:00.
   - Archivos: Judas o Sábana. [PENDIENTE de veredicto]
   - Stickman: la mejor v6. [PENDIENTE de veredicto]
-- Hasta el 02/01 no sale ningún largo (tampoco mañana, el 27/12). Short Venus NASA el lun 28/12 a las 13:00, si pasa la puerta.
+- Hasta el 01/01 no sale ningún largo (tampoco mañana, el 27/12). Short Venus NASA el lun 28/12 a las 13:00, si pasa la puerta.
 - DEVUELTOS (no salen así): Explica entero (wombat, pulpo, Venus v1, Tierra v3d, Dinosaurios v3, Cocina v2.4 y Shorts); CM Lágrima v5 y WAYRA v5; HP Fago v4, Arropiero v5, sus Shorts y Puerto Hurraco v1.
 
 - La lista de piezas por fecha que sigue es ahora RESERVA: cada pieza sale solo en el hueco de su canal y si pasa la puerta.
