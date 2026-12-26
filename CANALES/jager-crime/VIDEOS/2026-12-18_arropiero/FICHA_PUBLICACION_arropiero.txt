@@ -105,3 +105,4 @@ vidIQ uploadId: 8a910033-659e-464c-9ed1-828c3198ce70 (enlace solo en Drive, carp
 GANCHO PELÍCULA 3D 0:00-0:23 (MONTAJE/3d/gancho_pelicula.py): un plano por frase con figuras de papel SIN ROSTRO; sin víctima ni cuerpos; agentes de paisano (no consta el cuerpo policial); identidad HP (papel, cartón, sepia, lacre), no la de Código Mafia.
 LOGO 24,0-25,4 s, después del gancho: avatar del canal (= logo original, [DATO CHRISTIAN] 26/12 vía ESTUDIO/MARCA/logos) en un sello de lacre 3D que cae, con golpe sordo.
 Título, descripción, miniaturas y pantalla final: los de la v4, sin cambios. 100 % 3D, banco 0 %.
+DECISIÓN 26/12 (Operaciones, D-ESTUDIO-053): título «EL ARROPIERO: confesó 48 asesinatos… y NUNCA fue juzgado»; MINIATURA A «¿Y SI MENTÍA?» / B «7 U 8 DE 48» (orden invertido: «7 U 8 DE 48» no se entiende en 1 s en móvil). Imágenes: Christian con Gemini (prompts en la hoja PARA_CHRISTIAN v3).

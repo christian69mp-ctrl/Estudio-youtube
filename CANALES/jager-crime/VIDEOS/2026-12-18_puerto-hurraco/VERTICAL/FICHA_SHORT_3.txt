@@ -28,3 +28,4 @@ VERSIÓN 3D VIGENTE (23/12, D-ESTUDIO-047) · USAR ESTA: SALIDA/short_3_la_casa_
 Montaje: short3d_hp.py + VERTICAL/short_3_3d.json (mismos tramos de voz y sellos aprobados); platos en VERTICAL/3d/casa_arde.py.
 % 3D: 100 % · % banco: 0 % · Novedad 3D: fuego de partículas (llamas, chispas y luz que parpadea). Casa genérica, de día (la hora del incendio no consta).
 Verificación: 0 planos quietos >4 s · voz completa con Whisper. vidIQ uploadId: 5b2017ac-b23b-4f69-9223-ef8122e71eaf (enlace solo en Drive, carpeta 2).
+DECISIÓN 26/12 (Operaciones, D-ESTUDIO-053): TÍTULO «Su casa ardió en 1984. En 1990, nueve muertos #shorts» (sustituye al anterior, de más de 50 caracteres). Depende de que el largo de Puerto Hurraco esté publicado (a 26/12 no lo está; fecha pendiente de Christian, propuesta 03/01).
