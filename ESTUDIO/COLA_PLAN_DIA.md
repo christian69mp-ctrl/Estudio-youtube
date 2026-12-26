@@ -110,3 +110,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 28/12 13:00 · Explica DATO ABSURDO n.º 2 VENUS «En VENUS un día dura MÁS que un año 🪐», APROBADO (APROBADO_2026-12-26_1525).
 - 02/01 19:00 · Archivos PAPA v3b FINAL (carpeta 13, PARA_CHRISTIAN_SUBIR_papa_v3b_FINAL.txt; 3D 92 %, banco 4 %, solo la vista real del Vaticano), APROBADO; las versiones anteriores no valen.
 - 28/12 19:00 · Stickman PREHISTORIA: usar video08_prehistoria_REAL_v6_USAR_ESTE.mp4 (personaje original, logo a los 0:22; hoja PARA_CHRISTIAN_v8_REAL_v6_USAR_ESTE.txt). La v4 y la v5_LOGO NO valen. Siguen v09-v12 hasta ~03:00 del 27/12.
+- 29/12 13:00 · Explica DATO ABSURDO n.º 3 PULPO «El PULPO tiene 3 corazones y sangre AZUL (va en serio) 🐙», APROBADO (APROBADO_2026-12-26_1840). Wombat: usar el ENLACE v2. Largo «10 datos absurdos» (02/01): guion sí, voz y render cuando estén las métricas del wombat y de Venus a 24 h (29/12).
