@@ -29,7 +29,7 @@ S = [
  ("Tenían 20 horas.", ('multi', [('foto', 'n:dartimp_3', 'in'), ('foto', 'n:espana_noche_3', 'in')]), dict(rot='20 HORAS', tic=1)),
  ("El 6 de octubre de 2008, un astrónomo de Arizona", ('clip', 'telescopio', 0), dict(rot='06·10·2008')),
  ("vio un punto de luz que no estaba en ningún mapa.", ('foto', 'n:observatorio_0', 'in'), dict(cr=(0.5, 0.5, 0.06))),
- ("Era una roca del espacio. E iba directa hacia la Tierra.", ('multi', [('foto', 'n:asteroide_0', 'in'), ('globo', 'linea')]), dict(g=1)),
+ ("Era una roca del espacio. E iba directa hacia la Tierra.", ('multi', [('bennu', 'pasa'), ('globo', 'linea')]), dict(g=1)),
  ("Cayó 20 horas después.", ('foto', '323213main Petersmeteorites', 'in'), dict(s=0.7, g=1)),
  ("Hoy vamos a hacer un experimento:", ('clip', 'madrid_noche', 2), dict(rot='EXPERIMENTO', rec=1)),
  ("vamos a contar lo que pasaría si esas 20 horas empezaran ahora… y el punto de impacto fuera España.", ('multi', [('globo', 'franja'), ('clip', 'bolido_cielo', 1), ('foto', 'n:dartimp_1', 'in')]), dict(rot='ESPAÑA', riser=1)),
@@ -96,8 +96,8 @@ S = [
  ("", ('cap', 4, '¿Cómo de grande es?'), dict(s=0.4)),
  ("A estas alturas, todo el mundo hace la misma pregunta: ¿dónde va a caer?", ('cont', 'H−12:00'), dict(acto=4, tic=1)),
  ("Pero los científicos están obsesionados con otra: ¿cómo de grande es?", ('texto', '¿CÓMO DE GRANDE?', 'n:asteroide_0'), dict(s=0.6, g=1)),
- ("Porque ese dato lo cambia todo. Y es justo el más difícil de saber.", ('foto', 'n:asteroide_0', 'in'), dict()),
- ("Desde tan lejos, un asteroide es solo un punto de luz. Uno pequeño y brillante se parece mucho a uno grande y oscuro.", ('multi', [('foto', 'n:observatorio_0', 'out'), ('foto', 'n:asteroide_2', 'in')]), dict()),
+ ("Porque ese dato lo cambia todo. Y es justo el más difícil de saber.", ('bennu', 'acerca'), dict()),
+ ("Desde tan lejos, un asteroide es solo un punto de luz. Uno pequeño y brillante se parece mucho a uno grande y oscuro.", ('multi', [('foto', 'n:observatorio_0', 'out'), ('bennu', 'detalle')]), dict()),
  ("2008 TC3 medía unos cuatro metros: como una furgoneta.", ('ficha', 'n:meteorito_3', '2008 TC3', '≈ 4 METROS'), dict(g=1)),
  ("¿Y qué le pasó? Que nunca tocó el suelo: explotó a 37 kilómetros de altura,", ('foto', 'n:bolido_0', 'in'), dict(rot='37 KM')),
  ("con la energía de una bomba pequeña, sobre un desierto vacío. Después se recogieron unos seiscientos meteoritos.", ('multi', [('clip', 'desierto', 4), ('foto', '323213main Petersmeteorites', 'der')]), dict(rot='600 METEORITOS')),
@@ -135,7 +135,7 @@ S = [
  ("", ('cap', 6, 'Hora cero'), dict(s=0.4)),
  ("Pero falta la pregunta que todos tenemos en la cabeza: ¿y si fuera de los que destruyen ciudades?", ('texto', '¿Y SI DESTRUYE CIUDADES?', 'Tunguska Ereignis-1'), dict(acto=7)),
  ("Hay un caso así en la historia moderna. En 1908, en Tunguska, en plena Siberia, algo explotó en el aire sobre un bosque.", ('multi', [('clip', 'taiga', 8), ('foto', 'Tunguska Ereignis-1', 'in')]), dict(rot='TUNGUSKA · 1908')),
- ("La roca medía unos 50 o 60 metros y estalló a entre 5 y 10 kilómetros de altura.", ('foto', 'n:asteroide_2', 'in'), dict(rot='50-60 METROS')),
+ ("La roca medía unos 50 o 60 metros y estalló a entre 5 y 10 kilómetros de altura.", ('bennu', 'acerca'), dict(rot='50-60 METROS')),
  ("Derribó unos 30 millones de árboles en 2.150 kilómetros cuadrados: más de tres veces toda la superficie del municipio de Madrid.", ('multi', [('foto', 'Tunguska Ereignis-1', 'out'), ('foto', 'n:madrid_1', 'out')]), dict(rot='2.150 KM²', g=1)),
  ("Por suerte, allí no vivía casi nadie.", ('clip', 'taiga', 18), dict()),
  ("Aquí viene la buena noticia: los grandes son los más fáciles de ver. Los vigilamos con años de antelación.", ('multi', [('foto', 'n:goldstone_0', 'out'), ('foto', 'n:neosurveyor_0', 'in')]), dict(calma=1)),
@@ -285,7 +285,17 @@ def vineta(img):
     return Image.fromarray(np.clip(np.asarray(img).astype(np.float32) * _vin['v'], 0, 255).astype(np.uint8))
 
 
+BENNU = os.path.join(MARCA, 'anim3d', 'fotogramas', 'ast_bennu')
+
+
+def bennu(esc, u):
+    a, n = {'acerca': (0, 175), 'pasa': (175, 125), 'detalle': (300, 175)}[esc]
+    f = os.path.join(BENNU, '%05d.jpg' % (a + min(n - 1, int(u * n))))
+    return Image.open(f).convert('RGB'), 'Modelo 3D real del asteroide Bennu (NASA, dominio público) · luz HDRI Poly Haven (CC0)'
+
+
 def plano(vis, u, dt):
+    if vis[0] == 'bennu': return bennu(vis[1], u)
     if vis[0] == 'foto': return kb(vis[1], u, vis[2])
     if vis[0] == 'globo': return globo(vis[1], u)
     if vis[0] == 'clip': return clip(vis[1], vis[2], dt, u)
@@ -321,7 +331,7 @@ def frame(i):
     if vis[0] == 'multi':
         n_ = len(vis[1]); j_ = min(n_ - 1, int(u * n_)); uu = u * n_ - j_; t0j = t0 + (t1 - t0) * j_ / n_
         base, cr = plano(vis[1][j_], uu, t - t0j); vis_eff = vis[1][j_]
-    elif vis[0] in ('foto', 'globo', 'clip'): base, cr = plano(vis, u, t - t0)
+    elif vis[0] in ('foto', 'globo', 'clip', 'bennu'): base, cr = plano(vis, u, t - t0)
     elif vis[0] == 'cap': base = Image.new('RGB', (W, H), (6, 8, 14))
     elif vis[0] in ('texto', 'cont', 'ficha', 'logo'):
         fondo = vis[2] if vis[0] == 'texto' else (vis[1] if vis[0] == 'ficha' else 'n:perseidas_1')
@@ -362,7 +372,11 @@ def frame(i):
             L = Image.open(os.path.join(LOGO, '%05d.png' % kk)).convert('RGBA'); im.alpha_composite(L)
             if kk > 14: texto_c(d, 'JAGER EXPLICA', 760, 72, AMA)
     if op.get('rot'):
-        pop = min(1, (t - t0) / 0.32); dx = int((1 - pop) * 10); f = FB(80); s = op['rot']; w = d.textlength(s, font=f)
+        pop = min(1, (t - t0) / 0.32); dx = int((1 - pop) * 10); f = FB(80); s = op['rot']
+        mnum = re.search(r'\d[\d.]*', s)
+        if mnum and (t - t0) < 0.7 and '·' not in s and ',' not in s:
+            v = int(mnum.group().replace('.', '')); cur = int(v * min(1, (t - t0) / 0.7)); txtn = f'{cur:,}'.replace(',', '.') if '.' in mnum.group() else str(cur); s = s[:mnum.start()] + txtn + s[mnum.end():]
+        w = d.textlength(s, font=f)
         d.rounded_rectangle((70 - dx, 150, 70 - dx + w + 60, 262), 16, fill=(255, 212, 0, int(235 * pop))); d.text((100 - dx, 158), s, font=f, fill=(0, 0, 0, int(255 * pop)))
     if op.get('cr'):
         x, y, r = op['cr']; rr = r * W * (0.8 + 0.2 * math.sin(t * 6)); d.ellipse((x * W - rr, y * H - rr, x * W + rr, y * H + rr), outline=CORAL, width=8)
@@ -388,7 +402,7 @@ def frame(i):
         for n, p in enumerate(grupo):
             pal_ = p[0] + ' '; col = AMA if (g0 + n == j) else BLANCO
             d.text((x, H - 230), pal_, font=f, fill=col, stroke_width=7, stroke_fill=NEGRO); x += d.textlength(pal_, font=f)
-    if cr and vis[0] in ('foto', 'globo', 'clip', 'multi'):
+    if cr and vis[0] in ('foto', 'globo', 'clip', 'multi', 'bennu'):
         f = FB(24); w = d.textlength(cr, font=f); d.text((W - w - 30, H - 48), cr, font=f, fill=(255, 255, 255, 215), stroke_width=2, stroke_fill=NEGRO)
     if op.get('rec'): d.text((W - 260, 40), 'RECREACIÓN', font=FB(34), fill=(255, 255, 255, 220), stroke_width=3, stroke_fill=NEGRO)
     out = im.convert('RGB')
@@ -399,7 +413,7 @@ def frame(i):
 def video():
     n = int(TOTAL * FPS); mudo = os.path.join(SAL, 'piloto_ast_mudo.mp4')
     pr = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                           '-vf', 'lut3d=' + A.lut_canal() + ',format=yuv420p', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', mudo], stdin=subprocess.PIPE)
+                           '-vf', 'lut3d=' + A.lut_canal() + ',format=yuv420p', '-c:v', 'libx264', '-preset', 'fast', '-crf', '19', mudo], stdin=subprocess.PIPE)
     for i in range(n):
         pr.stdin.write(frame(i).tobytes())
         if i % 1500 == 0: print('fotograma', i, 'de', n, flush=True)

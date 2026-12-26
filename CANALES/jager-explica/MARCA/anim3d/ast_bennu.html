@@ -1,0 +1,25 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head><body>
+<script type="module">
+// Piloto «asteroide en 20 horas» · asteroide REAL en 3D: modelo de Bennu (NASA, dominio público, assets.science.nasa.gov) con luz solar dura
+// e iluminación de entorno HDRI (Poly Haven «Dikhololo Night», CC0). Se sirve por http://localhost (los módulos no cargan con file://).
+// ESCENA 'acerca' (gira y se acerca a cámara) · 'pasa' (cruza el cuadro hacia la Tierra) · 'detalle' (primer plano de la superficie).
+import * as THREE from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';import {RGBELoader} from 'three/addons/loaders/RGBELoader.js';
+const W=window.W||1920,H=window.H||1080,E=window.ESCENA||'acerca',DUR=window.DUR||6;
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setPixelRatio(1);R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.1;R.outputColorSpace=THREE.SRGBColorSpace;document.body.appendChild(R.domElement);
+const S=new THREE.Scene();S.background=new THREE.Color(0x000000);const cam=new THREE.PerspectiveCamera(30,W/H,0.01,5000);
+const sm=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);},lp=(a,b,u)=>a+(b-a)*u;let sd=3;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647;};
+{const g=new THREE.BufferGeometry();const p=[],c=[];for(let i=0;i<6000;i++){const v=new THREE.Vector3(rnd()-0.5,rnd()-0.5,rnd()-0.5).normalize().multiplyScalar(1500);p.push(v.x,v.y,v.z);const b=0.4+rnd()*0.6;c.push(b,b,b*1.05);}
+ g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));g.setAttribute('color',new THREE.Float32BufferAttribute(c,3));S.add(new THREE.Points(g,new THREE.PointsMaterial({size:1.4,sizeAttenuation:false,vertexColors:true})));}
+const sol=new THREE.DirectionalLight(0xfff4e6,4.5);sol.position.set(-6,1.5,1.2);S.add(sol);S.add(new THREE.AmbientLight(0x223044,0.05));
+let roca=null;let listo=0;const ok=()=>{if(++listo===2)window.ready=true;};
+new RGBELoader().load('modelos/noche.hdr',t=>{t.mapping=THREE.EquirectangularReflectionMapping;S.environment=t;S.environmentIntensity=0.1;ok();});
+new GLTFLoader().load('modelos/bennu.glb',g=>{roca=g.scene;const b=new THREE.Box3().setFromObject(roca);const s=b.getSize(new THREE.Vector3()).length();const c=b.getCenter(new THREE.Vector3());
+ roca.position.sub(c);const piv=new THREE.Group();piv.add(roca);piv.scale.setScalar(2/s);S.add(piv);roca=piv;
+ roca.traverse(o=>{if(o.isMesh){o.material.roughness=0.95;o.material.metalness=0;}});ok();});
+window.renderAt=function(t){t=+t;const u=t/DUR;if(!roca)return;
+ if(E==='acerca'){roca.rotation.set(0.3,t*0.25,0.1);cam.position.set(lp(0.2,0.05,u),lp(0.1,0.02,u),lp(6,2.4,sm(u)));cam.lookAt(0,0,0);}
+ else if(E==='pasa'){roca.rotation.set(0.5,t*0.4,0.2);roca.position.set(lp(-2.2,2.2,u),lp(0.4,-0.4,u),0);cam.position.set(0,0,4.5);cam.lookAt(roca.position.x*0.3,0,0);}
+ else if(E==='detalle'){roca.rotation.set(0.2,t*0.08,0);cam.position.set(0.35,0.1,lp(1.6,1.25,u));cam.lookAt(0.2,0.05,0);}
+ R.render(S,cam);return true;};
+</script></body></html>

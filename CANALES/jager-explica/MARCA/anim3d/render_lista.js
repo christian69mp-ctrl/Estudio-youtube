@@ -6,7 +6,7 @@ const {chromium}=require('playwright');const fs=require('fs'),path=require('path
  const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});let k=0;
  for(const s of L){const p=await b.newPage({viewport:{width:+W,height:+H}});
   await p.addInitScript(`window.W=${W};window.H=${H};window.ESCENA='${s.escena||''}';window.VARIANTE='${s.variante||'A'}';window.TACC=${s.tacc||0};window.DUR=${s.durEscena||s.dur};`);
-  await p.goto('file://'+path.resolve(s.html));await p.waitForFunction('window.ready===true');
+  await p.goto(s.html.startsWith('http')?s.html:'file://'+path.resolve(s.html));await p.waitForFunction('window.ready===true');
   const n=Math.round(s.dur*FPS);for(let i=0;i<n;i++){await p.evaluate(t=>window.renderAt(t),s.desde+i/FPS);
    await p.locator('canvas').screenshot({path:path.join(out,String(k++).padStart(5,'0')+'.jpg'),type:'jpeg',quality:92});}
   await p.close();process.stdout.write(s.escena+' ');}
