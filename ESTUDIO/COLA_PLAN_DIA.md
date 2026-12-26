@@ -100,3 +100,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 27/12 19:00 · CM LÁGRIMA: usar «PARA_CHRISTIAN · LÁGRIMA · v5 PELÍCULA + LOGO ORIGINAL · USAR ESTE» (carpeta 14), que sustituye a la v4. Short A v5 «no eran cebollas» a las 19:30; el Short B v4 no cambia. Siguiente: gancho película de Redsys.
 - 30/12 19:00 · HP ARROPIERO v5 PELÍCULA ENTREGADA (carpeta 5, «v5 PELÍCULA · AUDIO OK · USAR ESTE»; 5:29, 100 % 3D, logo a los 24-25 s). La v4 queda de reserva.
 - 27/12 19:00 · Aviación ALOHA: APROBADA la versión PELÍCULA (gancho 3D y logo a los 0:19; carpeta 21, ENLACE_MP4_PELICULA…). Orden a Jager: APROBADO_2026-12-26_1415.
+- 28/12 · Stickman PREHISTORIA: la v5_LOGO queda ANULADA (camiseta «NATOS Y WAOR»; orden de Christian en el chat de Stickman). Se usará la _REAL_v6_USAR_ESTE (personaje original en el motor nuevo), aviso si no llega antes del 27/12 19:00. Lo mismo para v09-v12.
