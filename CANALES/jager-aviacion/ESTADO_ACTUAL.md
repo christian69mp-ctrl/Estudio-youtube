@@ -213,3 +213,5 @@ Actualizado: 2026-10-23
   - Alternativas: power banks (Pelita Air, 24-25/12) y turbulencia Ryanair–Tenerife (informe del BEA del 13/12).
   - Shorts propuestos: cargador · piloto en el baño · luces al aterrizar.
 - Siguiente paso: esperar la elección de tema de Operaciones y hacer después el doc 1. Pendiente: cifras de competencia de los Shorts (cuota de la API de YouTube agotada, 429).
+- 26/12 23:30: render 3 de Aloha reforzado terminado, con el logo después del gancho. Resultado: 268,4 s, −14,0 LUFS / −1,8 dBTP y 0 planos quietos de más de 4 s. Ya no queda 3D de bloques. El archivo está en local, en MONTAJE/SALIDA_DOC/aloha243_reforzado.mp4 (no va a git); este entorno es efímero y el render puede perderse, pero se regenera con montar_doc.py más el empalme del logo. No se sube: alto de publicación D-058. Sigue en RESERVA.
+- Piloto «Solo en la cabina»: docs 1-2 aprobados, con el título «10 MINUTOS sin piloto despierto rumbo a Sevilla» y la miniatura A «NO ABRE». Estructura del doc 3 hecha. Bloqueado por el PDF de la CIAIAC (Christian pasará el enlace). Wikimedia: esperar el turno que da Operaciones.
