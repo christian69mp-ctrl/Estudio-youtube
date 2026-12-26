@@ -1,0 +1,55 @@
+PARA CHRISTIAN · PROGRAMAR · DIARIO DEL PAPA FRANCISCO (largo) · v3b FINAL · usar ESTA (sustituye a la v3)
+Preparado por Claude (chat Archivos Sagrados), 26/12/2026. Todo listo para copiar y pegar.
+
+HORA: programar para el sábado 02/01/2027 a las 19:00 (Europe/Madrid). Nunca público al momento.
+
+1) VÍDEO (MP4 v3b FINAL · AUDIO OK: -14,3 LUFS, pico -3,6 dBTP · 4:56 · 113 MB). Descarga directa, válida hasta el 02/01 a las 14:38 (bajarlo antes; el 29/12 se renueva el enlace):
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/21bf89bb-6a51-4cec-9f7c-00ca96d1ba21.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798897122&Signature=cmKSgTYTd6IbLlIv9LTaF9NnyMha5FPyR%2BZZfFa8MbqbkV7UwIT3r0QXsxSciauN3lzXmOX9rI%2FCjFguLn9Kk7hJLMvshYK07osheurQSZuBZfcUoOg1098gIUOEQuqmgTKh0UuWpECcaM2IHrbv%2Bvb8a25Yp48DrBLAV2%2FIB6E6RxBXrJV%2BqAdHYZH2io7bqNrdebdFw5f1VsXzo5BxQu48sP50JZjwEHMu%2FQ83WTSPpD5LgkTLtHXVE6zcUyEjzD%2BGirREFj8%2F2AViMe1mtK0nlgY0NAFAWmLbvsq6qtC00xtW3h3y%2FWtmMWNWVdnCwbKy6ukxqQ3iQl3XJat3og%3D%3D
+- Textos en pantalla con atribución: 0:00 «ESCRIBIÓ QUE VIO · AL DIABLO 3 VECES» (antes decía «VIO AL DIABLO»); 1:29 «LEÓN XIV · le entregó el cuaderno · según el cardenal Fernández»; 2:35 «3 VECES · 2 como arzobispo · 1 como papa · según el libro».
+- Imágenes: 92,3 % recreación 3D propia (templo y agenda ilustrativa, con profundidad de campo y desenfoque de movimiento), 3,6 % mapa propio dentro del templo 3D y 4,1 % banco (solo la vista real del Vaticano, revisada fotograma a fotograma; el resto del banco se vetó y se sustituyó por 3D).
+- Auditoría a 5 fps: el plano quieto más largo dura 3,0 s.
+- Novedad 3D: los 8 planos de banco vetados ahora son movimientos de cámara 3D por el templo, con desenfoque de profundidad.
+
+2) MINIATURAS · «Probar y comparar» (en esta carpeta 13):
+- A: papa_M1_3-veces.jpg («3 VECES»)
+- B: papa_M2_lo-vio.jpg («¿LO VIO?»)
+- Si Muse deja MINIATURA_A_MUSE / MINIATURA_B_MUSE, elige Operaciones.
+
+3) TÍTULO (copiar exacto)
+PAPA FRANCISCO y el diablo: las 3 veces que lo vio, según el libro de su diario
+
+4) DESCRIPCIÓN (copiar exacta)
+El papa Francisco dejó escrito que había visto al diablo tres veces, según el libro que publica su diario. Lo anotó en una agenda negra que llevó entre 1992 y 2024. Salió a la luz el 24 de noviembre de 2026 en «El diario íntimo del papa Francisco», un libro del cardenal Víctor Manuel Fernández que reúne entradas seleccionadas por él, no el diario completo. ¿Qué dice de verdad y qué se ha exagerado? Separamos lo que sabemos de lo que no.
+
+00:00 Vio al diablo tres veces
+00:31 La agenda negra
+01:09 Cómo se publicó
+01:37 No es el diario completo
+02:00 El otro Francisco
+02:30 Las páginas del diablo
+02:56 La tercera: 2018
+03:40 Lo que sabemos y lo que no
+04:43 ¿Qué vio Francisco?
+
+📜 Suscríbete a Archivos Sagrados.
+
+Fuentes:
+· Fuente primaria, Vatican News (11/2026), sobre el libro del cardenal Fernández: https://www.vaticannews.va/en/vatican-city/news/2026-11/personal-diary-pope-francis-cardinal-fernandez-book.html
+· EFE en swissinfo.ch: https://www.swissinfo.ch/spa/el-papa-francisco-asegur%C3%B3-en-su-diario-personal-que-vio-al-diablo/92434601
+· ACI África (obispos de Etiopía): https://aciafrica.org/news/26009/pope-francis-diary-bishops-in-ethiopia-caution-against-misinterpreting-late-pontiffs-spiritual-experiences
+· The Dialog (crítica): https://thedialog.org/books/the-unprivate-diary-of-pope-francis-confusing-uncontextualized-snippets-and-summaries-by-cardinal-victor-manuel-fernandez
+
+Vista del Vaticano: rocky789 (Pixabay).
+
+Vídeo divulgativo. El templo, la agenda y el mapa son una recreación 3D ilustrativa: no es el diario real ni muestra al papa. La única imagen real es la vista del Vaticano. La voz está generada con inteligencia artificial.
+
+#PapaFrancisco #Vaticano #ArchivosSagrados
+
+5) ETIQUETAS (copiar exactas)
+papa francisco, diario del papa francisco, papa francisco diablo, el diario intimo del papa francisco, cardenal fernandez, vaticano, leon xiv, misterios del vaticano, archivos sagrados
+
+6) RESTO DE AJUSTES
+- Contenido alterado o sintético: SÍ (voz con IA y recreación 3D).
+- No es contenido para niños. Idioma: español (España).
+- Pantalla final: el largo del Evangelio de Judas + botón Suscribirse.
+- Comentario fijado (a los 10 minutos de que sea público): ¿Qué vio Francisco: una presencia real… o el reflejo de sus crisis? Elige una 👇

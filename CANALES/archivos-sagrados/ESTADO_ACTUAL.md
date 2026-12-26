@@ -78,3 +78,11 @@ Actualizado: 2026-12-20
 - 24/12 16:30 · SÁBANA v3b FINAL entregada (carpeta 6, PARA_CHRISTIAN_SUBIR_sabana_v3_FINAL; uploadId ce25a588): 3D 94,5 %, mapa 4,2 %, banco 1,3 % (Turín); además de la voz, corregidos los textos en pantalla del 0:19 y del 4:02 (decían «medio mundo» y «subcontinente indio»). Las hojas anteriores pasan a NO_USAR. Shorts 3D entregados: Botafumeiro, Papa 02, Papa 03 (corregido el rótulo «Su diario completo») y Arca 01. Gancho de Judas 01 convertido en pregunta.
 
 - 26/12 12:50 · JUDAS v3b FINAL entregado (carpeta 7, PARA_CHRISTIAN_SUBIR_judas_v3b_FINAL; uploadId bfdbeae6): 3D 91,5 %, mapa 8,5 %, banco 0 %, papiro copto y rótulo inicial «¿NO FUE UN TRAIDOR?». Miniaturas M1/M2 _copto; las antiguas, NO_USAR. Shorts 3D entregados: Judas 01 y 02 (copto), Arca 02 y 03, Grial 01, 02 y 03. Papa 03 antiguo: NO_USAR. Control de alfabeto fonético en los dos motores (0 casos). En marcha: Papa v3b (biblioteca con profundidad de campo, banco → 3D salvo San Pedro).
+
+## 26/12/2026 · Papa v3b FINAL entregado
+- papa_v3b_MOTOR2_AUDIO-OK.mp4 · 4:56 · -14,3 LUFS, pico -3,6 dBTP · plano quieto más largo 3,0 s · uploadId 21bf89bb-6a51-4cec-9f7c-00ca96d1ba21.
+- Composición: 92,3 % 3D propio · 3,6 % mapa en templo 3D · 4,1 % banco (solo la vista real del Vaticano, rocky789/Pixabay). Resto del banco vetado → 3D.
+- Textos con atribución: 0:00 «ESCRIBIÓ QUE VIO · AL DIABLO 3 VECES»; 1:29 León XIV «según el cardenal Fernández»; 2:35 «3 VECES … según el libro».
+- Drive carpeta 13: PARA_CHRISTIAN_SUBIR_papa_v3b_FINAL.txt; FICHA_v2 y FICHA_v3 renombradas NO_USAR.
+- Tarea de renovación de enlaces (29/12) actualizada con la v3b.
+- Arca/Grial v3: biblioteca Grial completa; la de Arca (viga carbonizada) se relanzó tras un reinicio del contenedor (cadena_ag2.sh). Estado del banco: Arca y Grial, todo vetado → 3D.
