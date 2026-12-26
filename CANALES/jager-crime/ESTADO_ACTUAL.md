@@ -38,3 +38,12 @@ Actualizado: 2026-12-16 (chat propio del canal)
 
 ## 2026-12-20
 - D-ESTUDIO-033: Christian se comunica solo por el chat Operaciones Muse. Enviadas allí las decisiones pendientes: APROBADO de Puerto Hurraco (largo 23/12 19:00 + Short 24/12 13:00), nueva fecha de Urquijo (la del 19/12 ya pasó), subida de los MP4 y ok a los guiones de Fago y El Arropiero (opción A: tal cual, ~6 min).
+
+## 2026-12-26 (noche) · D-ESTUDIO-055/056
+| Proyecto | Estado | Siguiente paso |
+|---|---|---|
+| Fago | APLAZADO (la v4 no pasa la puerta) | v6 con fotos reales de Wikimedia Commons; la que pase antes la puerta B sale el sáb 02/01 a las 19:00 |
+| El Arropiero | APLAZADO (la v5 no pasa la puerta) | v6 con fotos reales; 02/01 o 09/01 |
+| Puerto Hurraco | v1 NO sale | v2 con lo real primero, después de Fago y Arropiero |
+| Guardia Urbana · Los Galindos | en espera | voz pendiente de la aprobación de Christian (3 bloques, <1.700 créditos) |
+Bloqueo: Wikimedia responde 429 desde la red compartida (26/12, 20:55 UTC); reintento programado.

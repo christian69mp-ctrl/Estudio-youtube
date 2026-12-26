@@ -59,3 +59,11 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: Puerto Hurraco (JC-I003, 23/12), Fago (JC-I006, 27/12) y El Arropiero (JC-I007, 30/12), todos a las 19:00 (fechas propuestas, sin programar). Estilo D-ESTILO-HP, voz femenina, PROTOCOLO_ENGANCHE.
 - Sustituye a: la publicación desde enero (D-ESTUDIO-028).
 - Alcance: canal.
+
+### D-HP-PUERTA-26DIC — 2026-12-26 — Puerta de calidad D-055: Fago v4 y Arropiero v5 devueltos; v6 con fotos reales
+- Estado: decidido por Christian vía Operaciones Muse (D-ESTUDIO-055/056, 26/12).
+- Qué: Fago v4, Arropiero v5, los 6 Shorts 3D de Fago y Arropiero y Puerto Hurraco v1 (largo, S1, S2 y S3) NO salen. Se rehacen en v6 con la misma voz y el mismo guion: al menos un 40 % de imágenes REALES con licencia (Wikimedia Commons CC/PD, rotuladas y con atribución), documentos y gráficos 2,5D en la estética de papel y lacre, y recreación solo para el crimen y sin víctima. Fuera las figuras de papel y los dioramas de cajas que representan lugares reales. Sin créditos de vídeo generativo hasta que Christian diga.
+- Calendario (D-ESTUDIO-056): 1 largo por semana, el SÁBADO a las 19:00, con 2-3 Shorts sacados del largo. 02/01: la v6 que antes pase la puerta B (Fago o Arropiero); 09/01: la otra; Puerto Hurraco v2, después.
+- Por qué: control D-055 sincero. Ninguna pieza tiene material real y parecen maquetas (B1 y A5 eliminatorios). Christian, muy descontento con la calidad.
+- Sustituye a: las fechas de Fago (27/12), Arropiero (30/12) y sus Shorts, y a la propuesta de Puerto Hurraco el 03/01. Las decisiones de título y miniatura de D-ESTUDIO-053 se mantienen para las v6.
+- Alcance: canal.
