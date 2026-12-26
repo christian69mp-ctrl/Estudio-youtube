@@ -50,9 +50,9 @@ def w2():   # 2.7–6.9 · «la puerta de entrada a un puerto» (según la polic
 
 def w3():   # 6.9–10.6 · Alcasec (figura sin rostro) ya estaba en la cárcel
     d = os.path.join(OUT, 'w3'); spec = E.diorama_celda(d)
-    spec['objetos'].append(dict(tipo='figura', escala=FIG, pos=[-17, 10.2, -18], rot=math.pi / 2, col=0x2b3a4a, piel=0x6d625a, pose='sentado'))
-    spec['objetos'].append(dict(tipo='luz', pos=[-14, 16, -12], col=0x8fd0ff, i=140, dist=20))
-    spec['cam'] = cam([(0, (0, 40, 37), (-14, 14, -16)), (3.7, (-2, 20, 12), (-16, 15, -16))], fov=44)
+    spec['objetos'].append(dict(tipo='figura', escala=1.6, pos=[-12.5, 10.4, -16], rot=math.pi / 2, col=0x2b3a4a, piel=0x6d625a, pose='sentado'))
+    spec['objetos'].append(dict(tipo='luz', pos=[-8, 15, -14], col=0x8fd0ff, i=160, dist=20))
+    spec['cam'] = cam([(0, (18, 30, 30), (-12, 13, -16)), (3.7, (6, 17, 4), (-12, 14, -16))], fov=44)
     return spec, 3.7
 
 
