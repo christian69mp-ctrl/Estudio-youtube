@@ -50,9 +50,9 @@ def w2():   # 2.7–6.9 · «la puerta de entrada a un puerto» (según la polic
 
 def w3():   # 6.9–10.6 · Alcasec (figura sin rostro) ya estaba en la cárcel
     d = os.path.join(OUT, 'w3'); spec = E.diorama_celda(d)
-    spec['objetos'].append(dict(tipo='figura', escala=1.6, pos=[-12.5, 10.4, -16], rot=math.pi / 2, col=0x2b3a4a, piel=0x6d625a, pose='sentado'))
-    spec['objetos'].append(dict(tipo='luz', pos=[-8, 15, -14], col=0x8fd0ff, i=160, dist=20))
-    spec['cam'] = cam([(0, (18, 30, 30), (-12, 13, -16)), (3.7, (6, 17, 4), (-12, 14, -16))], fov=44)
+    spec['objetos'].append(dict(tipo='figura', escala=FIG, pos=[8, 0, -26], rot=math.pi, col=0x2b3a4a, piel=0x6d625a, pose='quieto'))
+    spec['objetos'].append(dict(tipo='luz', pos=[8, 16, -20], col=0x8fd0ff, i=180, dist=22))
+    spec['cam'] = cam([(0, (14, 30, 32), (6, 16, -28)), (3.7, (10, 18, 4), (8, 17, -30))], fov=44)
     return spec, 3.7
 
 
@@ -77,8 +77,8 @@ def w5():   # 14.4–18.2 · «ofrecía sus servicios al narcotráfico»: muelle
     objs.append(dict(tipo='caja', size=[14, 3, 5], pos=[-160, 1.5, 70], col=0x111418,
                      kf=[dict(t=0, pos=[-160, 1.5, 70]), dict(t=3.8, pos=[-30, 1.5, 40])]))                  # lancha sin luces
     objs.append(dict(tipo='luz', pos=[0, 40, -40], col=0xff2a1a, i=600, dist=90, aparece=1.3))
-    spec = dict(w=1920, h=1080, fondo='#04060a', niebla=[160, 520], amb=0.2, luz=0.3, luz_col=0x8899cc,
-                cam=cam([(0, (-150, 30, 160), (-40, 10, 0)), (3.8, (40, 40, 110), (-20, 12, -30))], fov=42), objetos=objs)
+    spec = dict(w=1920, h=1080, fondo='#04060a', niebla=[260, 700], amb=0.45, luz=0.3, luz_col=0x8899cc,
+                cam=cam([(0, (-170, 110, 220), (-40, 10, 0)), (3.8, (30, 70, 140), (-20, 12, -30))], fov=42), objetos=objs)
     return spec, 3.8
 
 
@@ -86,8 +86,9 @@ def w6():   # 18.2–25.8 · la nota no dice qué puerto → fuentes citadas por
     spec, P = E.mapa3d(os.path.join(OUT, 'w6'), 'ESPAÑA', puertos=[('¿?', *VAL, 0.4), ('¿?', *ALG, 0.6), ('¿?', *MAL, 0.8), ('¿?', *BIL, 1.0), ('¿?', *VIG, 1.2), ('BARCELONA', *BCN, 5.2)])
     for o in spec['objetos']:
         if o['tipo'] == 'etiqueta':
-            o['size'] = [v * 5 for v in o['size']]; o['pos'][1] += 18
-            if o.get('t', 0) < 2:
+            corto = o.get('t', 0) < 2
+            o['size'] = [v * (14 if corto else 6) for v in o['size']]; o['pos'][1] += 30 if corto else 18
+            if corto:
                 o['tf'] = 4.4
         if o['tipo'] == 'pulso':
             o['radio'] = 20
@@ -131,4 +132,4 @@ if __name__ == '__main__':
     g = PL.montar_gancho(OUT, clips, ROT, BASE, DUR, os.path.join(S2, 'wayra_gancho_pelicula.mp4'))
     if os.environ.get('SOLO_GANCHO'): sys.exit(0)
     logo = os.path.abspath(os.path.join(AQUI, '../../../MARCA/logo_canal_original.png'))
-    print(PL.empalmar(BASE, g, DUR, 35.88, 44.3, logo, os.path.join(S2, 'alcasec_wayra_v5_PELICULA_AUDIO_OK.mp4')))
+    print(PL.empalmar(BASE, g, DUR, 35.88, 44.3, logo, os.path.join(S2, 'alcasec_wayra_v5_PELICULA_AUDIO_OK.mp4'), fondo_gancho=os.path.join(OUT, 'crudo.mp4')))

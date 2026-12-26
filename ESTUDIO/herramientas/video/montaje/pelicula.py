@@ -58,7 +58,7 @@ def montar_gancho(OUT, clips, rotulos, fuente_audio, dur, sal):
     return sal
 
 
-def empalmar(final, gancho, k1, logo_t0, k2, logo_png, sal, D=2.4):
+def empalmar(final, gancho, k1, logo_t0, k2, logo_png, sal, D=2.4, fondo_gancho=False):
     """final: vídeo completo; gancho: MP4 película (dura ≥ k1); k1, k2: fotogramas clave del final que rodean la tarjeta del logo."""
     import motor
     T = sal + '.tmp'; os.makedirs(T + '/f', exist_ok=True); os.makedirs(T + '/fin', exist_ok=True)
@@ -68,7 +68,11 @@ def empalmar(final, gancho, k1, logo_t0, k2, logo_png, sal, D=2.4):
         '-preset', 'medium', '-pix_fmt', 'yuv420p', '-profile:v', 'high', T + '/a.mp4')
     fin_logo = logo_t0 + D
     run('-i', final, '-vf', f"select='gte(t,{fin_logo + 0.02})*lt(t,{k2})'", '-vsync', '0', T + '/fin/%04d.png')
-    run('-i', final, '-vf', f"select='gte(t,{fin_logo + 0.05})'", '-vsync', '0', '-frames:v', '1', T + '/bg.png')
+    if fondo_gancho:   # fondo del logo = último fotograma del gancho, oscurecido (si el plano siguiente del final ya trae rótulos)
+        src = fondo_gancho if isinstance(fondo_gancho, str) else gancho   # mejor el «crudo.mp4» sin rótulos
+        run('-sseof', '-0.1', '-i', src, '-frames:v', '1', '-vf', f'lut3d={LUT},eq=gamma=1.10:saturation=1.06:brightness=-0.10' if src != gancho else 'eq=brightness=-0.12', T + '/bg.png')
+    else:
+        run('-i', final, '-vf', f"select='gte(t,{fin_logo + 0.05})'", '-vsync', '0', '-frames:v', '1', T + '/bg.png')
     bg = Image.open(T + '/bg.png').convert('RGB'); fin = sorted(glob.glob(T + '/fin/*.png')); p = dict(ruta=logo_png); j = 0
     n = round((k2 - k1) * 30)
     for i in range(n):
