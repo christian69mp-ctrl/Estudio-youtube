@@ -12,6 +12,7 @@ No se renderiza nada sin que Operaciones haya revisado y aprobado los documentos
 - Saca 5 cosas que funcionan y 3 que NO vamos a copiar (para ser distintos).
 
 ## 2. Ficha (documento 2)
+- **Atractivo masivo (Christian, 26/12) · ELIMINATORIO:** ¿lo querría ver la mayoría de la gente SIN conocer el tema? Prueba: explica la idea en una frase a alguien que no sabe nada del asunto; si no dice «¿y eso cómo pasó?», no vale. El tema se cuenta con emociones universales (miedo, injusticia, misterio, supervivencia, dinero, «esto te podría pasar a ti»), no con jerga del nicho.
 - **Tema con demanda:** outliers o búsquedas que lo demuestran.
 - **Ángulo único:** qué contamos que nadie ha contado así (dato nuevo, conexión con España, reconstrucción propia, veredicto).
 - **Promesa en una frase**, y el título y las miniaturas A/B (skill titulos-miniaturas).

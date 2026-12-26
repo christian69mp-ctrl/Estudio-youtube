@@ -479,3 +479,4 @@
 - Skill nueva `guion-visual`. Cambios en `control-calidad-video`: 1:30, duración y variedad.
 - Cada chat entrega a Operaciones, en este orden y sin producir hasta tener el visto bueno: (1) investigación de 3 referencias de más de 1 M, (2) ficha con demanda y ángulo único, (3) guion de 12-15 min, (4) guion visual plano a plano. Después, escena de prueba (0-30 s + 20 s) con la puerta B+. Después, el montaje completo.
 - Red: añadidos al entorno (con aprobación de Christian) www.youtube.com, kenney.nl, sketchfab.com, media.sketchfab.com, images.nasa.gov, images-assets.nasa.gov, polyhaven.com y dl.polyhaven.org.
+- Añadido a D-059 (26/12, Christian: «Hay que hacer vídeos que quieran ver la mayoría de gente sin conocer el tema, que llamen la atención, que triunfen»): criterio eliminatorio de ATRACTIVO MASIVO en guion-visual (ficha) y control-calidad-video (A2). Se descartan los temas de nicho que solo interesan a quien ya los conoce.

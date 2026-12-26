@@ -11,7 +11,8 @@ Nada se entrega a Christian sin pasar esta puerta. Si falla un solo punto ELIMIN
 ELIMINATORIOS:
 1. **¿Lo vería yo hasta el final? ¿Me iría antes del 1:30?** Si la respuesta honesta es «no lo vería» o «me iría», no se produce.
 0. **Documentos 1-4 de la skill guion-visual aprobados por Operaciones** (investigación, ficha, guion, guion visual plano a plano). Largo de 12-15 min; vertical de menos de 60 s.
-2. **Tema con demanda demostrada:** hay al menos 2 vídeos del mismo tema o formato con más de 10 veces las visualizaciones medias de su canal (vidIQ `vidiq_outliers` o búsqueda en YouTube). Sin demanda, no se produce.
+2. **Atractivo masivo:** lo querría ver alguien que no conoce el tema (emoción universal y una idea que se entiende en una frase).
+2b. **Tema con demanda demostrada:** hay al menos 2 vídeos del mismo tema o formato con más de 10 veces las visualizaciones medias de su canal (vidIQ `vidiq_outliers` o búsqueda en YouTube). Sin demanda, no se produce.
 3. **Gancho de 0 a 5 s:** imagen impactante + frase que abre una pregunta concreta. Nada de «hoy vamos a ver».
 4. **Promesa cumplida antes del 0:30** y una razón para seguir cada 45-60 s (giro, dato nuevo, pregunta).
 5. **Plan visual con sentido:** cada frase tiene una imagen que la enseña, y como mínimo un 40 % es material REAL con licencia (ver documental-viral §3) o recreación de calidad cinematográfica. Formas primitivas (cubos, bolas o tubos que representan objetos reales) = NO.
