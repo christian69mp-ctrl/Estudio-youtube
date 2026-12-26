@@ -1,0 +1,35 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<script src="node_modules/three/build/three.min.js"></script>
+<script src="tierra_textura_nasa.js"></script>
+<script>
+// Piloto «asteroide en 20 horas» · globo con textura real (NASA Blue Marble, CC BY-SA 3.0 vía Commons) para planos de diagrama:
+// ESCENA 'gira' (la Tierra gira despacio), 'linea' (la trayectoria calculada llega a la Tierra), 'franja' (franja roja de caída que se estrecha sobre la península), 'acerca' (zoom a España).
+const W=window.W||1920,H=window.H||1080,E=window.ESCENA||'gira',DUR=window.DUR||6;
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setPixelRatio(1);R.toneMapping=THREE.ACESFilmicToneMapping;R.outputColorSpace=THREE.SRGBColorSpace;document.body.appendChild(R.domElement);
+const S=new THREE.Scene();const cam=new THREE.PerspectiveCamera(32,W/H,0.5,20000);
+const sm=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);},lp=(a,b,u)=>a+(b-a)*u;let sd=9;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647;};
+S.add(new THREE.AmbientLight(0x404a66,0.5));const sol=new THREE.DirectionalLight(0xfff3e0,3.2);sol.position.set(-500,200,400);S.add(sol);
+{const g=new THREE.BufferGeometry();const p=[];for(let i=0;i<4000;i++){const v=new THREE.Vector3(rnd()-0.5,rnd()-0.5,rnd()-0.5).normalize().multiplyScalar(6000);p.push(v.x,v.y,v.z);}g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));S.add(new THREE.Points(g,new THREE.PointsMaterial({color:0xffffff,size:1.6,sizeAttenuation:false})));}
+const RT=100;const tierra=new THREE.Group();S.add(tierra);
+const tl=new THREE.TextureLoader();const tex=tl.load(window.TEX_TIERRA,()=>{window.ready=true;});tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;
+tierra.add(new THREE.Mesh(new THREE.SphereGeometry(RT,128,96),new THREE.MeshStandardMaterial({map:tex,roughness:0.85})));
+S.add(new THREE.Mesh(new THREE.SphereGeometry(RT*1.025,64,48),new THREE.MeshBasicMaterial({color:0x6fb6ff,transparent:true,opacity:0.14,side:THREE.BackSide,depthWrite:false,blending:THREE.AdditiveBlending})));
+const ll=(lat,lon,r=RT)=>{const la=lat*Math.PI/180,ph=(lon+180)*Math.PI/180;return new THREE.Vector3(-r*Math.cos(la)*Math.cos(ph),r*Math.sin(la),r*Math.cos(la)*Math.sin(ph));};
+// franja de caída: banda sobre la superficie siguiendo la trayectoria (oeste→este sobre la península), anchura variable
+function banda(anch){const pts=[],idx=[];const n=60;for(let i=0;i<=n;i++){const u=i/n;const lat=lp(38.5,41.8,u),lon=lp(-12,6,u);for(const s of[-1,1]){const p=ll(lat+s*anch*0.5,lon-s*anch*0.15,RT*1.004);pts.push(p.x,p.y,p.z);}}
+ for(let i=0;i<n;i++){const a=i*2;idx.push(a,a+1,a+2,a+1,a+3,a+2);}const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pts,3));g.setIndex(idx);return g;}
+const franja=new THREE.Mesh(banda(12),new THREE.MeshBasicMaterial({color:0xff3b30,transparent:true,opacity:0.38,side:THREE.DoubleSide,depthWrite:false}));tierra.add(franja);
+const borde=new THREE.Mesh(banda(12),new THREE.MeshBasicMaterial({color:0xff6b5e,wireframe:true,transparent:true,opacity:0.25}));tierra.add(borde);
+// trayectoria calculada: curva desde el espacio hasta el punto de entrada sobre la península
+const pEnt=ll(40.2,-2.5,RT*1.01);const c=new THREE.CatmullRomCurve3([pEnt.clone().multiplyScalar(9).add(new THREE.Vector3(-300,120,-200)),pEnt.clone().multiplyScalar(4).add(new THREE.Vector3(-60,30,-20)),pEnt.clone().multiplyScalar(1.8),pEnt]);
+const tubo=new THREE.Mesh(new THREE.TubeGeometry(c,200,0.9,8,false),new THREE.MeshBasicMaterial({color:0xffd400}));tierra.add(tubo);const nT=tubo.geometry.index.count;
+const punto=new THREE.Mesh(new THREE.SphereGeometry(1.6,16,12),new THREE.MeshBasicMaterial({color:0xffffff}));tierra.add(punto);
+window.renderAt=function(t){t=+t;const u=t/DUR;franja.visible=borde.visible=false;tubo.visible=punto.visible=false;
+ const mira=(lat,lon,dist,dlat,dlon)=>{const p=ll(lat+dlat,lon+dlon,RT*dist);cam.position.copy(p);cam.lookAt(ll(lat,lon,0));sol.position.copy(cam.position).applyAxisAngle(new THREE.Vector3(0,1,0),0.7).multiplyScalar(3);};
+ if(E==='gira'){tierra.rotation.y=t*0.06;mira(25,-20,3.6,8,0);}
+ else if(E==='linea'){tierra.rotation.y=0;tubo.visible=punto.visible=true;tubo.geometry.setDrawRange(0,Math.floor(nT*sm(u*1.3)/3)*3);punto.position.copy(c.getPointAt(Math.min(1,sm(u*1.3))));mira(32,-25,lp(4.2,3.2,u),6,lp(-10,6,u));}
+ else if(E==='franja'){tierra.rotation.y=0;franja.visible=borde.visible=true;const a=lp(7,2.2,sm(u));franja.geometry.dispose();franja.geometry=banda(a);borde.geometry.dispose();borde.geometry=banda(a);
+  franja.material.opacity=0.32+0.12*Math.sin(t*4);mira(40,-3,lp(3.4,1.6,sm(u)),lp(10,4,u),0);}
+ else if(E==='acerca'){tierra.rotation.y=0;mira(40.4,-3.7,lp(3.2,1.7,sm(u)),lp(6,1,u),lp(-8,0,u));}
+ R.render(S,cam);return true;};
+</script></body></html>

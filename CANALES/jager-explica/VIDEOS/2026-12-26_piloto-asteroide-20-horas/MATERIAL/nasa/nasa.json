@@ -1,0 +1,972 @@
+{
+ "cheliab_0": {
+  "archivo": "cheliab_0.jpg",
+  "titulo": "Fireball Streaking over Russia",
+  "nasa_id": "PIA16828",
+  "centro": "JPL",
+  "autor": "Copyright M. Ahmetvaleev",
+  "fecha": "2013-02-16",
+  "desc": "This photograph of the meteor streaking through the sky above Chelyabinsk, Russia, on Feb. 15, 2013, was taken by a local, M. Ahmetvaleev. The small asteroid was about 56 to 66 feet 17 to 20 meters wide.",
+  "q": "Chelyabinsk meteor"
+ },
+ "dartsc_0": {
+  "archivo": "dartsc_0.jpg",
+  "titulo": "DART Spacecraft Arrival",
+  "nasa_id": "KSC-20211002-PH-DNQ01_0011",
+  "centro": "KSC",
+  "autor": "USSF 30th Space Wing/Danile Quin",
+  "fecha": "2021-10-02",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) spacecraft, packed in its shipping container, arrives by truck at Vandenberg Space Force Base in California on Oct. 2, 2021. DART will be transported to the Astrotech Space Operations Facility where workers will put the spacecraft through a series of fi",
+  "q": "DART spacecraft"
+ },
+ "dartsc_1": {
+  "archivo": "dartsc_1.jpg",
+  "titulo": "DART Spacecraft Arrival",
+  "nasa_id": "KSC-20211002-PH-DNQ01_0006",
+  "centro": "KSC",
+  "autor": "USSF 30th Space Wing/Danile Quin",
+  "fecha": "2021-10-02",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) spacecraft, packed in its shipping container, arrives by truck at the entrance to Vandenberg Space Force Base in California on Oct. 2, 2021. DART will be transported to the Astrotech Space Operations Facility where workers will put the spacecraft throug",
+  "q": "DART spacecraft"
+ },
+ "dartsc_2": {
+  "archivo": "dartsc_2.jpg",
+  "titulo": "DART Spacecraft Arrival",
+  "nasa_id": "KSC-20211002-PH-DNQ01_0044",
+  "centro": "KSC",
+  "autor": "USSF 30th Space Wing/Danile Quin",
+  "fecha": "2021-10-02",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) spacecraft, packed in its shipping container, is moved into the Astrotech Space Operations Facility at Vandenberg Space Force Base in California on Oct. 2, 2021. Inside the facility, workers will unpack the spacecraft and complete a series of final test",
+  "q": "DART spacecraft"
+ },
+ "dartsc_3": {
+  "archivo": "dartsc_3.jpg",
+  "titulo": "DART Spacecraft Arrival",
+  "nasa_id": "KSC-20211002-PH-DNQ01_0127",
+  "centro": "KSC",
+  "autor": "USSF 30th Space Wing/Danile Quin",
+  "fecha": "2021-10-02",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) spacecraft is moved into the Astrotech Space Operations Facility at Vandenberg Space Force Base in California on Oct. 2, 2021. Inside the facility, workers will unpack the spacecraft and complete a series of final tests and checkouts to confirm it is re",
+  "q": "DART spacecraft"
+ },
+ "pdco_0": {
+  "archivo": "pdco_0.jpg",
+  "titulo": "NASA Administrator at IAA Planetary Defense Conference",
+  "nasa_id": "NHQ201904290007",
+  "centro": "HQ",
+  "autor": "NASA/Joel Kowsky",
+  "fecha": "2019-04-29",
+  "desc": "Lindley Johnson, NASA’s Planetary Defense Officer and Program Executive of the Planetary Defense Coordination Office (PDCO), is seen in the audience at the sixth International Academy of Astronautics Planetary Defense Conference, Monday, April 29, 2019 at The Hotel at the University of Maryland in C",
+  "q": "Planetary Defense Coordination Office"
+ },
+ "pdco_1": {
+  "archivo": "pdco_1.jpg",
+  "titulo": "Coffee and Donuts with Administrator Isaacman",
+  "nasa_id": "NHQ202602240009",
+  "centro": "HQ",
+  "autor": "NASA/Aubrey Gemignani",
+  "fecha": "2026-02-24",
+  "desc": "Dr. Kelly Fast, acting planetary defense officer for NASA’s Planetary Defense Coordination Office, asks NASA Administrator Jared Isaacman and NASA Associate Administrator Amit Kshatriya a question during a monthly coffee and donuts with the Administrator event, Tuesday, Feb. 24, 2026, at the Mary W.",
+  "q": "Planetary Defense Coordination Office"
+ },
+ "pdco_2": {
+  "archivo": "pdco_2.jpg",
+  "titulo": "DART Prelaunch",
+  "nasa_id": "NHQ202111230010",
+  "centro": "HQ",
+  "autor": "NASA/Bill Ingalls",
+  "fecha": "2021-11-23",
+  "desc": "The SpaceX Falcon 9 rocket with the Double Asteroid Redirection Test, or DART, spacecraft onboard, is seen during sunrise, Tuesday, Nov. 23, 2021, at Space Launch Complex 4E, Vandenberg Space Force Base in California. DART is the world’s first full-scale planetary defense test, demonstrating one met",
+  "q": "Planetary Defense Coordination Office"
+ },
+ "pdco_3": {
+  "archivo": "pdco_3.jpg",
+  "titulo": "DART Prelaunch",
+  "nasa_id": "NHQ202111230009",
+  "centro": "HQ",
+  "autor": "NASA/Bill Ingalls",
+  "fecha": "2021-11-23",
+  "desc": "The SpaceX Falcon 9 rocket with the Double Asteroid Redirection Test, or DART, spacecraft onboard, is seen during sunrise, Tuesday, Nov. 23, 2021, at Space Launch Complex 4E, Vandenberg Space Force Base in California. DART is the world’s first full-scale planetary defense test, demonstrating one met",
+  "q": "Planetary Defense Coordination Office"
+ },
+ "bennu_0": {
+  "archivo": "bennu_0.jpg",
+  "titulo": "OSIRIS-REx Sample Analysis Team Members at NASA Goddard",
+  "nasa_id": "DSCN0123",
+  "centro": "GSFC",
+  "autor": "Molly Wasser",
+  "fecha": "2023-11-08",
+  "desc": "Researchers at NASA's Goddard Space Flight Center in Greenbelt, Maryland, pose with a cannister that contains a portion of the asteroid Bennu sample delivered to Earth by the agency's OSIRIS-REx (Origins, Spectral Interpretation, Resource Identification, and Security – Regolith Explorer) mission. Fr",
+  "q": "Bennu asteroid OSIRIS-REx"
+ },
+ "bennu_1": {
+  "archivo": "bennu_1.jpg",
+  "titulo": "Vial with Asteroid Bennu Sample",
+  "nasa_id": "jason2",
+  "centro": "GSFC",
+  "autor": "James Tralie",
+  "fecha": "2025-01-28",
+  "desc": "In this video frame, Jason Dworkin holds up a vial that contains part of the sample from asteroid Bennu delivered to Earth by NASA's OSIRIS-REx (Origins, Spectral Interpretation, Resource Identification, and Security – Regolith Explorer) mission in 2023. Dworkin is the mission's project scientist at",
+  "q": "Bennu asteroid OSIRIS-REx"
+ },
+ "bennu_2": {
+  "archivo": "bennu_2.jpg",
+  "titulo": "Jason Dworkin Examines Asteroid Bennu Sample",
+  "nasa_id": "DSCN0135",
+  "centro": "GSFC",
+  "autor": "Molly Wasser",
+  "fecha": "2023-11-08",
+  "desc": "Jason Dworkin, project scientist for NASA's OSIRIS-REx (Origins, Spectral Interpretation, Resource Identification, and Security – Regolith Explorer) mission, examines a portion of the asteroid Bennu sample delivered to Earth in a laboratory at the agency's Goddard Space Flight Center in Greenbelt, M",
+  "q": "Bennu asteroid OSIRIS-REx"
+ },
+ "bennu_3": {
+  "archivo": "bennu_3.jpg",
+  "titulo": "OSIRIS-REx Bennu Sample Arrives at NASA Goddard",
+  "nasa_id": "DSCN0120",
+  "centro": "GSFC",
+  "autor": "Molly Wasser",
+  "fecha": "2023-11-23",
+  "desc": "Photographed inside a laboratory at NASA's Goddard Space Flight Center in Greenbelt, Maryland, this cannister contains a portion of the asteroid Bennu sample delivered to Earth by the agency's OSIRIS-REx (Origins, Spectral Interpretation, Resource Identification, and Security – Regolith Explorer) mi",
+  "q": "Bennu asteroid OSIRIS-REx"
+ },
+ "bolido_0": {
+  "archivo": "bolido_0.jpg",
+  "titulo": "MISR Images Fireball Over Bering Sea",
+  "nasa_id": "PIA22825",
+  "centro": "JPL",
+  "autor": "NASA/GSFC/LaRC/JPL-Caltech, MISR Team",
+  "fecha": "2019-03-21",
+  "desc": "This image sequence shows views from five of nine cameras on the Multi-angle Imaging SpectroRadiometer (MISR) instrument taken at 23:55 Coordinated Universal Time (UTC), a few minutes after a fireball - the term used for exceptionally bright meteors that are visible over a wide area - exploded over ",
+  "q": "fireball meteor"
+ },
+ "bolido_1": {
+  "archivo": "bolido_1.jpg",
+  "titulo": "MISR Images Fireball Over Bering Sea (Anaglyph)",
+  "nasa_id": "PIA23050",
+  "centro": "JPL",
+  "autor": "NASA/GSFC/LaRC/JPL-Caltech, MISR Team",
+  "fecha": "2019-03-21",
+  "desc": "This stereo anaglyph combines two views from the Multi-angle Imaging SpectroRadiometer (MISR) instrument aboard the Terra satellite. The images were taken minutes after a fireball - the term used for exceptionally bright meteors that are visible over a wide area - exploded over the Bering Sea on Dec",
+  "q": "fireball meteor"
+ },
+ "iberia_0": {
+  "archivo": "iberia_0.jpg",
+  "titulo": "The Iberian Peninsula, comprised mainly of Spain and Portugal, is pictured from the International Space Station",
+  "nasa_id": "iss075e0225788",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2026-10-14",
+  "desc": "iss075e0225788 (Oct. 14, 2026) --- The Iberian Peninsula, comprised mainly of Spain and Portugal and bounded by the Pyrenees to the northeast (top) and the Strait of Gibraltar to the south (bottom left), is pictured from the International Space Station while orbiting above northern Africa. The micro",
+  "q": "Iberian Peninsula from space"
+ },
+ "iberia_1": {
+  "archivo": "iberia_1.jpg",
+  "titulo": "Lisbon, Portugal, and its suburbs on the River Tagus",
+  "nasa_id": "iss073e0078399",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2025-05-22",
+  "desc": "iss073e0078399 (May 22, 2025) --- Lisbon, the capital and largest city of Portugal, and its suburbs on the River Tagus that leads into the Atlantic Ocean are pictured from the International Space Station as it orbited 261 miles above the nation's coast on the Iberian Peninsula.",
+  "q": "Iberian Peninsula from space"
+ },
+ "iberia_2": {
+  "archivo": "iberia_2.jpg",
+  "titulo": "Earth observation taken by the Expedition 35 crew",
+  "nasa_id": "iss035e027420",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2013-04-23",
+  "desc": "ISS035-E-027420 (23 April 2013) --- One of the Expedition 35 crew members aboard the International Space Station photographed this high oblique image of the Iberian Peninsula on April 23, 2013.  This is one of the very few pictures in the history of the decades old NASA-managed human-tended space pr",
+  "q": "Iberian Peninsula from space"
+ },
+ "iberia_3": {
+  "archivo": "iberia_3.jpg",
+  "titulo": "Earth Observations taken by Expedition 30 crewmember",
+  "nasa_id": "iss030e060478",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2012-01-30",
+  "desc": "ISS030-E-060478 (30 Jan. 2012) --- The city lights of Madrid (just right of center) stand out in this photograph from the International Space Station. Recorded by one of the Expedition 30 crew members, the view shows almost the entire Iberian Peninsula (both Spain and Portugal) with the Strait of Gi",
+  "q": "Iberian Peninsula from space"
+ },
+ "madrid_0": {
+  "archivo": "madrid_0.jpg",
+  "titulo": "Earth observations taken from Space Shuttle Columbia during STS-78 mission",
+  "nasa_id": "sts078-742-051",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "1996-07-02",
+  "desc": "STS078-742-051 (20 June - 7 July 1996) --- One of the crew members aboard the Space Shuttle Columbia in Earth-orbit photographed this space to Earth view of Madrid, the capital of Spain as well as that country&#0146;s largest city.  Madrid represents the national center of arts and industry.  It is ",
+  "q": "Madrid Spain from space"
+ },
+ "madrid_1": {
+  "archivo": "madrid_1.jpg",
+  "titulo": "Earth Observations taken by Expedition 30 crewmember",
+  "nasa_id": "iss030e060478",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2012-01-30",
+  "desc": "ISS030-E-060478 (30 Jan. 2012) --- The city lights of Madrid (just right of center) stand out in this photograph from the International Space Station. Recorded by one of the Expedition 30 crew members, the view shows almost the entire Iberian Peninsula (both Spain and Portugal) with the Strait of Gi",
+  "q": "Madrid Spain from space"
+ },
+ "madrid_2": {
+  "archivo": "madrid_2.jpg",
+  "titulo": "Earth Observations taken by the Expedition 14 crew",
+  "nasa_id": "iss014e10547",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2007-12-30",
+  "desc": "ISS014-E-10547 (30 Dec. 2006) --- Barcelona, Spain is featured in this image photographed by an Expedition 14 crewmember on the International Space Station. Barcelona occupies a low plateau along the Mediterranean coastal plain. The city is the second largest in Spain (after the capital of Madrid), ",
+  "q": "Madrid Spain from space"
+ },
+ "madrid_3": {
+  "archivo": "madrid_3.jpg",
+  "titulo": "Earth Observations taken by Expedition 30 crewmember",
+  "nasa_id": "iss030e010008",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2011-12-04",
+  "desc": "ISS030-E-010008 (4 Dec. 2011) --- One of the Expedition 30 crew members aboard the Earth-orbiting International Space Station photographed this night time scene of the Iberian Peninsula on Dec. 4, 2011. The city lights of Spain and Portugal define the peninsula. Several large metropolitan areas are ",
+  "q": "Madrid Spain from space"
+ },
+ "espana_noche_0": {
+  "archivo": "espana_noche_0.jpg",
+  "titulo": "Night Lights Along the Mediterranean Sea",
+  "nasa_id": "iss072e000922",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2024-09-23",
+  "desc": "iss072e000922 (Sept. 23, 2024) -- The vibrant night lights of coastal cities on the Mediterranean Sea, from Spain to Italy in Europe and Algeria to Lybia in Africa, are pictured from the International Space Station as it orbited 262 miles above Barcelona. Peeking in at the bottom of the image is Mal",
+  "q": "Spain at night from space"
+ },
+ "espana_noche_1": {
+  "archivo": "espana_noche_1.jpg",
+  "titulo": "Night views of the Earth taken by the Expedition 25 crew",
+  "nasa_id": "iss025e011750",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2010-11-04",
+  "desc": "ISS025-E-011750 (4 Nov. 2010)  --- From 220 miles above Earth, one of the Expedition 25 crew members aboard the International Space Station aimed a camera  through a Cupola window and recorded this night time image of the Mediterranean Riviera and a panorama along the coastline from Valencia, Spain ",
+  "q": "Spain at night from space"
+ },
+ "espana_noche_2": {
+  "archivo": "espana_noche_2.jpg",
+  "titulo": "iss067e378764",
+  "nasa_id": "iss067e378764",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2022-09-19",
+  "desc": "iss067e378764 (Sept. 19, 2022) --- This night time photograph of the coastal city lights of Portugal, Spain, and France, with the Bay of Biscay in between, was taken from the International Space Station as it orbited 263 miles above the French city of Limoges. In the foreground, is the Soyuz MS-21 c",
+  "q": "Spain at night from space"
+ },
+ "espana_noche_3": {
+  "archivo": "espana_noche_3.jpg",
+  "titulo": "Earth Observations taken by Expedition 30 crewmember",
+  "nasa_id": "iss030e010008",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2011-12-04",
+  "desc": "ISS030-E-010008 (4 Dec. 2011) --- One of the Expedition 30 crew members aboard the Earth-orbiting International Space Station photographed this night time scene of the Iberian Peninsula on Dec. 4, 2011. The city lights of Spain and Portugal define the peninsula. Several large metropolitan areas are ",
+  "q": "Spain at night from space"
+ },
+ "amanecer_0": {
+  "archivo": "amanecer_0.jpg",
+  "titulo": "The International Space Station begins to shine brightly as it orbits into a sunrise",
+  "nasa_id": "iss074e0037338",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2025-12-20",
+  "desc": "iss074e0037338 (Dec. 20, 2025) --- The International Space Station begins to shine brightly as it orbits into a sunrise 264 miles above Volgograd, Russia. A wispy aurora intersects with the atmospheric glow in this photograph taken at approximately 5:23 a.m. local time. Credit: JAXA/Kimiya Yui",
+  "q": "orbital sunrise International Space Station"
+ },
+ "amanecer_1": {
+  "archivo": "amanecer_1.jpg",
+  "titulo": "The light from an orbital sunrise refracts through a window inside the International Space Station",
+  "nasa_id": "iss073e0299808",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2025-06-13",
+  "desc": "iss073e0299808 (June 13, 2025) --- The light from an orbital sunrise refracts through a window inside the International Space Station's \"window to the world,\" the cupola. At bottom, a portion of the orbital outpost's U.S. segment is illuminated including the SpaceX Dragon crew spacecraft docked to t",
+  "q": "orbital sunrise International Space Station"
+ },
+ "amanecer_2": {
+  "archivo": "amanecer_2.jpg",
+  "titulo": "An orbital sunrise above Namibia in Africa",
+  "nasa_id": "iss072e487315",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2025-01-16",
+  "desc": "An orbital sunrise illuminates the cloud tops in this photograph from the International Space Station as it soared 262 miles above Namibia near the Atlantic coast.",
+  "q": "orbital sunrise International Space Station"
+ },
+ "amanecer_3": {
+  "archivo": "amanecer_3.jpg",
+  "titulo": "The SpaceX Dragon above Quebec",
+  "nasa_id": "iss058e001781",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2018-12-30",
+  "desc": "iss058e001781 (Dec. 31, 2018) --- The SpaceX Dragon cargo craft is pictured attached to the International Space Station almost 257 miles above Quebec on New Year's Eve. The complex was flying into an orbital sunrise on a northwest to southeast track about to cross the Atlantic Ocean.",
+  "q": "orbital sunrise International Space Station"
+ },
+ "amanecer_4": {
+  "archivo": "amanecer_4.jpg",
+  "titulo": "An orbital sunrise colorfully illuminates the Earth's atmosphere",
+  "nasa_id": "iss071e439624",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2024-08-06",
+  "desc": "iss071e439624 (Aug. 6, 2024) --- An orbital sunrise colorfully illuminates the Earth's atmosphere and highlights the boundary between night and day, also known as the terminator, in this photograph from the International Space Station as it orbited 267 miles above the Pacific Ocean north of Auckland",
+  "q": "orbital sunrise International Space Station"
+ },
+ "cneos_0": {
+  "archivo": "cneos_0.jpg",
+  "titulo": "Three frequency false-color image of Oberpfaffenhofen supersite in Germany",
+  "nasa_id": "sts059-s-080",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "1994-04-18",
+  "desc": "STS059-S-080 (18 April 1994) --- This is a false-color three frequency image of the Oberpfaffenhofen supersite, an area just south-west of Munich in southern Germany.  The colors show the different conditions that the three radars (X-Band, C-Band and L-Band) can see on the ground.  The image covers ",
+  "q": "Center for Near Earth Object Studies JPL"
+ },
+ "goldstone_0": {
+  "archivo": "goldstone_0.jpg",
+  "titulo": "Goldstone 70-m Antenna",
+  "nasa_id": "PIA17792",
+  "centro": "JPL",
+  "autor": "NASA/JPL-Caltech",
+  "fecha": "2013-12-18",
+  "desc": "Goldstone 230-foot 70-m antenna tracks under a full moon. The Goldstone Deep Space Communications Complex is located in the Mojave Desert in California, USA.",
+  "q": "Goldstone antenna"
+ },
+ "goldstone_1": {
+  "archivo": "goldstone_1.jpg",
+  "titulo": "70m Antenna at Goldstone, California",
+  "nasa_id": "PIA10953",
+  "centro": "JPL",
+  "autor": "NASA/JPL",
+  "fecha": "2008-07-06",
+  "desc": "Night shot of the 70m antenna at Goldstone, California. The parabolic dish is 70m 230 ft. in diameter. The Goldstone Deep Space Communications Complex, located in the Mojave Desert in California, is one of three complexes which comprise NASA DSN.",
+  "q": "Goldstone antenna"
+ },
+ "goldstone_2": {
+  "archivo": "goldstone_2.jpg",
+  "titulo": "A 34-meter Antenna at Goldstone",
+  "nasa_id": "PIA26719",
+  "centro": "JPL",
+  "autor": "NASA/JPL-Caltech",
+  "fecha": "2026-01-27",
+  "desc": "A 112-foot (34-meter) antenna glows from within a nighttime scene at the Goldstone Deep Space Communications Complex near Barstow, California, in September 2025.   Goldstone is part of NASA’s Deep Space Network (DSN), which operates three complexes around the globe that support communications with d",
+  "q": "Goldstone antenna"
+ },
+ "cupula_0": {
+  "archivo": "cupula_0.jpg",
+  "titulo": "Astronaut David Saint-Jacques of the Canadian Space Agency",
+  "nasa_id": "iss058e003901",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2019-01-14",
+  "desc": "iss058e003901 (Jan. 15, 2019) --- Astronaut David Saint-Jacques of the Canadian Space Agency takes pictures of the Earth below from inside the International Space Station's \"window to the world,\" the seven-windowed cupola.",
+  "q": "astronaut Cupola window Earth"
+ },
+ "cupula_1": {
+  "archivo": "cupula_1.jpg",
+  "titulo": "The setting sun highlights Earth's horizon",
+  "nasa_id": "iss071e581260_alt",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2024-09-01",
+  "desc": "iss071e581260_alt (Sept. 1, 2024) --- The setting sun highlights Earth's horizon and reveals NASA astronaut Tracy C. Dyson's profile as she looks out the cupola, the International Space Station's \"window to the world,\" while soaring 262 miles above the South Atlantic Ocean.",
+  "q": "astronaut Cupola window Earth"
+ },
+ "cupula_2": {
+  "archivo": "cupula_2.jpg",
+  "titulo": "iss067e359828",
+  "nasa_id": "iss067e359828",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2022-09-12",
+  "desc": "iss067e359828 (Sept. 12, 2022) --- ESA (European Space Agency) astronaut and Expedition 67 Flight Engineer Samantha Cristoforetti is pictured looking out from a window on the cupola, the International Space Station's \"window to the world.\" The astronauts use the seven-windowed cupola to monitor the ",
+  "q": "astronaut Cupola window Earth"
+ },
+ "cupula_3": {
+  "archivo": "cupula_3.jpg",
+  "titulo": "iss067e359856",
+  "nasa_id": "iss067e359856",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2022-09-12",
+  "desc": "iss067e359856 (Sept. 12, 2022) --- NASA astronaut and Expedition 67 Flight Engineer Jessica Watkins is pictured looking out from a window on the cupola, the International Space Station's \"window to the world.\" The astronauts use the seven-windowed cupola to monitor the arrival of spaceships at the o",
+  "q": "astronaut Cupola window Earth"
+ },
+ "cupula_4": {
+  "archivo": "cupula_4.jpg",
+  "titulo": "iss067e359897",
+  "nasa_id": "iss067e359897",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2022-09-12",
+  "desc": "iss067e359897 (Sept. 12, 2022) --- NASA astronaut and Expedition 67 Flight Engineer Kjell Lindgren is pictured looking out from a window on the cupola, the International Space Station's \"window to the world.\" The astronauts use the seven-windowed cupola to monitor the arrival of spaceships at the or",
+  "q": "astronaut Cupola window Earth"
+ },
+ "control_0": {
+  "archivo": "control_0.jpg",
+  "titulo": "Artemis Science Evaluation Room (SER) for Mission Control in Houston -- jsc2025e057255",
+  "nasa_id": "jsc2025e057255",
+  "centro": "JSC",
+  "autor": "Helen Arase Vargas NASA-JSC",
+  "fecha": "2025-06-05",
+  "desc": "jsc2025e057255 --- NASA’s Artemis III lunar science team is pictured in the Science Evaluation Room (SER) at the agency’s Johnson Space Center in Houston. Located in the Christopher C. Kraft Jr. Mission Control Center, the SER supports the mission’s main flight control room for lunar science and pla",
+  "q": "mission control room"
+ },
+ "control_1": {
+  "archivo": "control_1.jpg",
+  "titulo": "A view inside the Science Evaluation Room (SER) in Mission Control -- jsc2026e019925",
+  "nasa_id": "jsc2026e019925",
+  "centro": "JSC",
+  "autor": "NASA/PHOTO        BILL STAFFORD",
+  "fecha": "2026-04-03",
+  "desc": "A view inside the Science Evaluation Room (SER) in Mission Control at NASA’s Johnson Space Center in Houston. The SER supports lunar science and planetary observations for the Artemis science officer in the mission’s main flight control room. Built specifically for Artemis missions with these scienc",
+  "q": "mission control room"
+ },
+ "control_2": {
+  "archivo": "control_2.jpg",
+  "titulo": "Western Aeronautical Test Range (WATR) mission control Blue room",
+  "nasa_id": "EC94-42878-1",
+  "centro": "AFRC",
+  "autor": "NASA",
+  "fecha": "1994-12-05",
+  "desc": "Mission control Blue Room, seen here, in building 4800 at NASA's Dryden Flight Research Center, is part of the Western Aeronautical Test Range (WATR). All aspects of a research mission are monitored from one of two of these control rooms at Dryden.  The WATR consists of a highly automated complex of",
+  "q": "mission control room"
+ },
+ "control_3": {
+  "archivo": "control_3.jpg",
+  "titulo": "Wide angle view of the Flight control room of Mission control center",
+  "nasa_id": "41g-90111",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "1984-10-06",
+  "desc": "Wide angle view of the flight control room (FCR) of the Mission Control Center (MCC). Some of the STS 41-G crew can be seen on a large screen at the front of the MCC along with a map tracking the progress of the orbiter.",
+  "q": "mission control room"
+ },
+ "neosurveyor_0": {
+  "archivo": "neosurveyor_0.jpg",
+  "titulo": "NEO Surveyor’s Spacecraft Bus on the ‘Shaker Table’",
+  "nasa_id": "PIA26713",
+  "centro": "JPL",
+  "autor": "BAE Systems Space & Mission Systems",
+  "fecha": "2026-01-14",
+  "desc": "The bus structure for NASA’s Near-Earth Object (NEO) Surveyor is installed on a “shaker table” at BAE Systems Space & Mission Systems in Boulder, Colorado, during vibration testing conducted in August 2025. Mass simulators that mimic the weight and size of the spacecraft’s telescope and sunshade are",
+  "q": "NEO Surveyor"
+ },
+ "neosurveyor_1": {
+  "archivo": "neosurveyor_1.jpg",
+  "titulo": "NEO Surveyor in an Infrared Starfield Filled With Asteroids (Illustration)",
+  "nasa_id": "PIA25253",
+  "centro": "JPL",
+  "autor": "NASA/JPL-Caltech/University of Arizona",
+  "fecha": "2022-12-22",
+  "desc": "In this illustration showing NEO Surveyor, NASA's next-generation near-Earth object hunter, the spacecraft floats in an infrared starfield containing stars, star clusters, gas, and dust. More than 100 asteroids can be seen as red dots, with some of them visible in a track that shows how they were ca",
+  "q": "NEO Surveyor"
+ },
+ "neosurveyor_2": {
+  "archivo": "neosurveyor_2.jpg",
+  "titulo": "NEO Surveyor’s Spacecraft Bus Undergoes Testing",
+  "nasa_id": "PIA26711",
+  "centro": "JPL",
+  "autor": "BAE Systems Space & Mission Systems",
+  "fecha": "2026-01-14",
+  "desc": "The bus structure of the Near-Earth Object (NEO) Surveyor spacecraft underwent testing at BAE Systems Space & Mission Systems in Boulder, Colorado, in August 2025. NEO Surveyor’s bus houses the power, propulsion, avionics, and communication subsystems, which are isolated from the spacecraft’s telesc",
+  "q": "NEO Surveyor"
+ },
+ "perseidas_0": {
+  "archivo": "perseidas_0.jpg",
+  "titulo": "Perseid Meteor Shower",
+  "nasa_id": "NHQ202108100009",
+  "centro": "HQ",
+  "autor": "NASA/Bill Ingalls",
+  "fecha": "2021-08-10",
+  "desc": "In this 30 second exposure, a meteor streaks across the sky during the annual Perseid meteor shower, Tuesday, Aug. 10, 2021, in Spruce Knob, West Virginia. Photo Credit: (NASA/Bill Ingalls)",
+  "q": "Perseid meteor shower"
+ },
+ "perseidas_1": {
+  "archivo": "perseidas_1.jpg",
+  "titulo": "Perseid Meteor Shower",
+  "nasa_id": "NHQ202108110003",
+  "centro": "HQ",
+  "autor": "NASA/Bill Ingalls",
+  "fecha": "2021-08-11",
+  "desc": "In this 30 second exposure, a meteor streaks across the sky during the annual Perseid meteor shower, Wednesday, Aug. 11, 2021, in Spruce Knob, West Virginia. Photo Credit: (NASA/Bill Ingalls)",
+  "q": "Perseid meteor shower"
+ },
+ "perseidas_2": {
+  "archivo": "perseidas_2.jpg",
+  "titulo": "Perseid Meteor Shower",
+  "nasa_id": "NHQ202108110001",
+  "centro": "HQ",
+  "autor": "NASA/Bill Ingalls",
+  "fecha": "2021-08-11",
+  "desc": "In this 30 second exposure, a meteor streaks across the sky during the annual Perseid meteor shower, Wednesday, Aug. 11, 2021, in Spruce Knob, West Virginia. Photo Credit: (NASA/Bill Ingalls)",
+  "q": "Perseid meteor shower"
+ },
+ "perseidas_3": {
+  "archivo": "perseidas_3.jpg",
+  "titulo": "Perseid Meteor Shower",
+  "nasa_id": "NHQ202108110005",
+  "centro": "HQ",
+  "autor": "NASA/Bill Ingalls",
+  "fecha": "2021-08-11",
+  "desc": "In this 30 second exposure, a meteor streaks across the sky during the annual Perseid meteor shower, Wednesday, Aug. 11, 2021, in Spruce Knob, West Virginia. Photo Credit: (NASA/Bill Ingalls)",
+  "q": "Perseid meteor shower"
+ },
+ "ciudad_noche_0": {
+  "archivo": "ciudad_noche_0.jpg",
+  "titulo": "iss067e302248",
+  "nasa_id": "iss067e302248",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2022-08-31",
+  "desc": "iss067e302248 (Aug. 31, 2022) --- This night time photograph from the International Space Station as it orbited 261 miles above looks across the Mediterranean Sea from north Africa to southern Europe. The city lights of Algiers, Algeria, to Tunis, Tunisia, highlight Africa's northern coast from the ",
+  "q": "city lights at night from space Europe"
+ },
+ "ciudad_noche_1": {
+  "archivo": "ciudad_noche_1.jpg",
+  "titulo": "Night Lights Along the Mediterranean Sea",
+  "nasa_id": "iss072e000922",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2024-09-23",
+  "desc": "iss072e000922 (Sept. 23, 2024) -- The vibrant night lights of coastal cities on the Mediterranean Sea, from Spain to Italy in Europe and Algeria to Lybia in Africa, are pictured from the International Space Station as it orbited 262 miles above Barcelona. Peeking in at the bottom of the image is Mal",
+  "q": "city lights at night from space Europe"
+ },
+ "ciudad_noche_2": {
+  "archivo": "ciudad_noche_2.jpg",
+  "titulo": "Earth Observations",
+  "nasa_id": "iss028e008604",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2011-06-11",
+  "desc": "ISS028-E-008604 (11 June 2011) --- A night view of the southern Italian Peninsula is featured in this image photographed by an Expedition 28 crew member on the International Space Station. The Earth’s surface at night is covered with a delicate tracery of lights, particularly in regions – such as Eu",
+  "q": "city lights at night from space Europe"
+ },
+ "ciudad_noche_3": {
+  "archivo": "ciudad_noche_3.jpg",
+  "titulo": "iss066e116300",
+  "nasa_id": "iss066e116300",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2022-01-17",
+  "desc": "iss066e116300 (Jan. 17, 2022) --- A faint aurora and the Earth's atmospheric glow crown this night time photograph of Northern Europe, as the International Space Station orbited 262 miles above. Prominent city lights include those of (from right to left) Berlin, Germany; Copenhagen, Denmark; and Osl",
+  "q": "city lights at night from space Europe"
+ },
+ "sol_0": {
+  "archivo": "sol_0.jpg",
+  "titulo": " Image of Sun From NASA's Solar Dynamics Observatory",
+  "nasa_id": "PIA26681",
+  "centro": "JPL",
+  "autor": "NASA/GSFC/Solar Dynamics Observatory",
+  "fecha": "2025-09-15",
+  "desc": "      On Sept. 10, 2025, NASA's Solar Dynamics Observatory captured this image of the Sun.      SDO is managed by NASA's Goddard Space Flight Center, Greenbelt, Maryland, for NASA's Science Mission Directorate in Washington. Its Atmosphere Imaging Assembly was built by the Lockheed Martin Solar Astr",
+  "q": "Solar Dynamics Observatory Sun"
+ },
+ "sol_1": {
+  "archivo": "sol_1.jpg",
+  "titulo": "Pulses from the Sun",
+  "nasa_id": "PIA17669",
+  "centro": "JPL",
+  "autor": "NASA/SDO/AIA",
+  "fecha": "2014-02-11",
+  "desc": "The dark region seen on the face of the sun at the end of March 2013 is a coronal hole just above and to the right of the middle of the picture, which is a source of fast solar wind leaving the sun in this image from NASA Solar Dynamic Observatory.",
+  "q": "Solar Dynamics Observatory Sun"
+ },
+ "sol_2": {
+  "archivo": "sol_2.jpg",
+  "titulo": "Substantial Coronal Hole",
+  "nasa_id": "PIA17914",
+  "centro": "JPL",
+  "autor": "NASA/GSFC/Solar Dynamics Observatory",
+  "fecha": "2015-01-29",
+  "desc": "A large, dark coronal hole at the bottom of the Sun has been the most dominant feature this week Jan. 29, 2014 as seen by NASA GSFC Solar Dynamics Observatory.",
+  "q": "Solar Dynamics Observatory Sun"
+ },
+ "dimorphos_0": {
+  "archivo": "dimorphos_0.jpg",
+  "titulo": "NASA’s Double Asteroid Redirection Test (DART) command team at",
+  "nasa_id": "LRC-2022-0926-H1_P_DART-000382",
+  "centro": "LRC",
+  "autor": "NASA, Dave C. Bowman",
+  "fecha": "2022-09-26",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University, Applied Physics Laboratory monitoring the DART spacecraft’s impact into the asteroid Dimorphos. The operation is the first of its kind test to redirect deadly asteroids from hitting Earth.  ",
+  "q": "Dimorphos"
+ },
+ "dimorphos_1": {
+  "archivo": "dimorphos_1.jpg",
+  "titulo": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University",
+  "nasa_id": "LRC-2022-0926-H1_P_DART-000395",
+  "centro": "LRC",
+  "autor": "NASA, Dave C. Bowman",
+  "fecha": "2022-09-26",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University, Applied Physics Laboratory monitoring the DART spacecraft’s impact into the asteroid Dimorphos. The operation is the first of its kind test to redirect deadly asteroids from hitting Earth.  ",
+  "q": "Dimorphos"
+ },
+ "dimorphos_2": {
+  "archivo": "dimorphos_2.jpg",
+  "titulo": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University",
+  "nasa_id": "LRC-2022-0926-H1_P_DART-000385",
+  "centro": "LRC",
+  "autor": "NASA, Dave C. Bowman",
+  "fecha": "2022-09-26",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University, Applied Physics Laboratory monitoring the DART spacecraft’s impact into the asteroid Dimorphos. The operation is the first of its kind test to redirect deadly asteroids from hitting Earth.  ",
+  "q": "Dimorphos"
+ },
+ "dimorphos_3": {
+  "archivo": "dimorphos_3.jpg",
+  "titulo": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University",
+  "nasa_id": "LRC-2022-0926-H1_P_DART-000387",
+  "centro": "LRC",
+  "autor": "NASA, Dave C. Bowman",
+  "fecha": "2022-09-26",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University, Applied Physics Laboratory monitoring the DART spacecraft’s impact into the asteroid Dimorphos. The operation is the first of its kind test to redirect deadly asteroids from hitting Earth.  ",
+  "q": "Dimorphos"
+ },
+ "dimorphos_4": {
+  "archivo": "dimorphos_4.jpg",
+  "titulo": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University",
+  "nasa_id": "LRC-2022-0926-H1_P_DART-000419",
+  "centro": "LRC",
+  "autor": "NASA, Dave C. Bowman",
+  "fecha": "2022-09-26",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University, Applied Physics Laboratory monitoring the DART spacecraft’s impact into the asteroid Dimorphos. The operation is the first of its kind test to redirect deadly asteroids from hitting Earth.  ",
+  "q": "Dimorphos"
+ },
+ "dimorphos_5": {
+  "archivo": "dimorphos_5.jpg",
+  "titulo": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University",
+  "nasa_id": "LRC-2022-0926-H1_P_DART-000381",
+  "centro": "LRC",
+  "autor": "NASA, Dave C. Bowman",
+  "fecha": "2022-09-26",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University, Applied Physics Laboratory monitoring the DART spacecraft’s impact into the asteroid Dimorphos. The operation is the first of its kind test to redirect deadly asteroids from hitting Earth.  ",
+  "q": "Dimorphos"
+ },
+ "didymos_0": {
+  "archivo": "didymos_0.jpg",
+  "titulo": "The Orbit of Asteroid Didymos",
+  "nasa_id": "PIA24565",
+  "centro": "JPL",
+  "autor": "NASA/JPL-Caltech",
+  "fecha": "2021-11-17",
+  "desc": "This diagram shows the orbit of binary asteroid Didymos around the Sun. Didymos consists of a large, nearly half-mile-wide (780-meter-wide) asteroid orbited by a smaller, 525-foot-wide (160-meter-wide) asteroid, or moonlet. Didymos' orbital path around the Sun is shown as the thin white ellipse and ",
+  "q": "Didymos"
+ },
+ "didymos_1": {
+  "archivo": "didymos_1.jpg",
+  "titulo": "NASA's DART at the Didymos System",
+  "nasa_id": "PIA25329",
+  "centro": "JPL",
+  "autor": "NASA/Johns Hopkins APL/Steve Gribben",
+  "fecha": "2022-09-22",
+  "desc": "This illustration depicts NASA's Double Asteroid Redirection Test (DART) spacecraft prior to impact at the Didymos binary asteroid system.      DART's target asteroid is the moonlet Dimorphos, which orbits the larger asteroid Didymos; the pair are not a threat to Earth. This asteroid system will be ",
+  "q": "Didymos"
+ },
+ "dartimp_0": {
+  "archivo": "dartimp_0.jpg",
+  "titulo": "NASA's DART at the Didymos System",
+  "nasa_id": "PIA25329",
+  "centro": "JPL",
+  "autor": "NASA/Johns Hopkins APL/Steve Gribben",
+  "fecha": "2022-09-22",
+  "desc": "This illustration depicts NASA's Double Asteroid Redirection Test (DART) spacecraft prior to impact at the Didymos binary asteroid system.      DART's target asteroid is the moonlet Dimorphos, which orbits the larger asteroid Didymos; the pair are not a threat to Earth. This asteroid system will be ",
+  "q": "DART impact"
+ },
+ "dartimp_1": {
+  "archivo": "dartimp_1.jpg",
+  "titulo": "NASA’s Double Asteroid Redirection Test (DART) command team at",
+  "nasa_id": "LRC-2022-0926-H1_P_DART-000382",
+  "centro": "LRC",
+  "autor": "NASA, Dave C. Bowman",
+  "fecha": "2022-09-26",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University, Applied Physics Laboratory monitoring the DART spacecraft’s impact into the asteroid Dimorphos. The operation is the first of its kind test to redirect deadly asteroids from hitting Earth.  ",
+  "q": "DART impact"
+ },
+ "dartimp_2": {
+  "archivo": "dartimp_2.jpg",
+  "titulo": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University",
+  "nasa_id": "LRC-2022-0926-H1_P_DART-000395",
+  "centro": "LRC",
+  "autor": "NASA, Dave C. Bowman",
+  "fecha": "2022-09-26",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University, Applied Physics Laboratory monitoring the DART spacecraft’s impact into the asteroid Dimorphos. The operation is the first of its kind test to redirect deadly asteroids from hitting Earth.  ",
+  "q": "DART impact"
+ },
+ "dartimp_3": {
+  "archivo": "dartimp_3.jpg",
+  "titulo": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University",
+  "nasa_id": "LRC-2022-0926-H1_P_DART-000385",
+  "centro": "LRC",
+  "autor": "NASA, Dave C. Bowman",
+  "fecha": "2022-09-26",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University, Applied Physics Laboratory monitoring the DART spacecraft’s impact into the asteroid Dimorphos. The operation is the first of its kind test to redirect deadly asteroids from hitting Earth.  ",
+  "q": "DART impact"
+ },
+ "dartimp_4": {
+  "archivo": "dartimp_4.jpg",
+  "titulo": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University",
+  "nasa_id": "LRC-2022-0926-H1_P_DART-000387",
+  "centro": "LRC",
+  "autor": "NASA, Dave C. Bowman",
+  "fecha": "2022-09-26",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University, Applied Physics Laboratory monitoring the DART spacecraft’s impact into the asteroid Dimorphos. The operation is the first of its kind test to redirect deadly asteroids from hitting Earth.  ",
+  "q": "DART impact"
+ },
+ "dartimp_5": {
+  "archivo": "dartimp_5.jpg",
+  "titulo": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University",
+  "nasa_id": "LRC-2022-0926-H1_P_DART-000419",
+  "centro": "LRC",
+  "autor": "NASA, Dave C. Bowman",
+  "fecha": "2022-09-26",
+  "desc": "NASA’s Double Asteroid Redirection Test (DART) command team at Johns Hopkins University, Applied Physics Laboratory monitoring the DART spacecraft’s impact into the asteroid Dimorphos. The operation is the first of its kind test to redirect deadly asteroids from hitting Earth.  ",
+  "q": "DART impact"
+ },
+ "meteorito_0": {
+  "archivo": "meteorito_0.jpg",
+  "titulo": "Meteorites",
+  "nasa_id": "PIA18212",
+  "centro": "JPL",
+  "autor": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+  "fecha": "2014-04-11",
+  "desc": "Meteorites",
+  "q": "meteorite"
+ },
+ "meteorito_1": {
+  "archivo": "meteorito_1.jpg",
+  "titulo": "Cleaning a Martian Meteoritean Meteorite",
+  "nasa_id": "PIA22247",
+  "centro": "JPL",
+  "autor": "NASA/JPL-Caltech",
+  "fecha": "2018-02-13",
+  "desc": "A slice of a meteorite scientists have determined came from Mars placed inside an oxygen plasma cleaner, which removes organics from the outside of surfaces. This slice will likely be used here on Earth for testing a laser instrument for NASA's Mars 2020 rover; a separate slice will go to Mars on th",
+  "q": "meteorite"
+ },
+ "meteorito_2": {
+  "archivo": "meteorito_2.jpg",
+  "titulo": "A Martian Meteorite for Mars 2020",
+  "nasa_id": "PIA22245",
+  "centro": "JPL",
+  "autor": "NASA/JPL-Caltech",
+  "fecha": "2018-02-13",
+  "desc": "Rohit Bhartia of NASA's Mars 2020 mission holds a slice of a meteorite scientists have determined came from Mars. This slice will likely be used here on Earth for testing a laser instrument for NASA's Mars 2020 rover; a separate slice will go to Mars on the rover.  Martian meteorites are believed to",
+  "q": "meteorite"
+ },
+ "meteorito_3": {
+  "archivo": "meteorito_3.jpg",
+  "titulo": "Close-up of a Mars Meteorite",
+  "nasa_id": "PIA22246",
+  "centro": "JPL",
+  "autor": "NASA/JPL-Caltech",
+  "fecha": "2018-02-13",
+  "desc": "Close-up of a slice of a meteorite scientists have determined came from Mars. This slice will likely be used here on Earth for testing a laser instrument for NASA's Mars 2020 rover; a separate slice will go to Mars on the rover.  Martian meteorites are believed to be the result of impacts to the Red",
+  "q": "meteorite"
+ },
+ "meteorito_4": {
+  "archivo": "meteorito_4.jpg",
+  "titulo": "Meteorite Linked to Rock at Meridiani",
+  "nasa_id": "PIA05759",
+  "centro": "JPL",
+  "autor": "NASA/JSC/JPL/Lunar Planetary Institute",
+  "fecha": "2004-04-15",
+  "desc": "Meteorite Linked to Rock at Meridiani",
+  "q": "meteorite"
+ },
+ "meteorito_5": {
+  "archivo": "meteorito_5.jpg",
+  "titulo": "Iron Meteorite on Mars",
+  "nasa_id": "PIA07269",
+  "centro": "JPL",
+  "autor": "NASA/JPL/Cornell",
+  "fecha": "2005-01-19",
+  "desc": "Iron Meteorite on Mars",
+  "q": "meteorite"
+ },
+ "asteroide_0": {
+  "archivo": "asteroide_0.jpg",
+  "titulo": "Portrait of Two Asteroids in Different Light",
+  "nasa_id": "PIA14736",
+  "centro": "JPL",
+  "autor": "NASA/JPL-Caltech",
+  "fecha": "2011-09-29",
+  "desc": "This frame from an animation illustrates the benefits of observing asteroids in infrared light. It begins by showing two artistic interpretations of asteroids up close.",
+  "q": "asteroid close up"
+ },
+ "asteroide_1": {
+  "archivo": "asteroide_1.jpg",
+  "titulo": "Calpurnia and Minucia Craters",
+  "nasa_id": "PIA15457",
+  "centro": "JPL",
+  "autor": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+  "fecha": "2012-03-14",
+  "desc": "This image from NASA Dawn spacecraft shows a close up image of two of the craters that make up the three Snowman craters on asteroid Vesta.",
+  "q": "asteroid close up"
+ },
+ "asteroide_2": {
+  "archivo": "asteroide_2.jpg",
+  "titulo": "Close-up of Rheasilvia Wall",
+  "nasa_id": "PIA15494",
+  "centro": "JPL",
+  "autor": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+  "fecha": "2012-03-21",
+  "desc": "This image from NASA Dawn spacecraft shows a close-up view of the wall of the Rheasilvia impact basin on asteroid Vesta.",
+  "q": "asteroid close up"
+ },
+ "asteroide_3": {
+  "archivo": "asteroide_3.jpg",
+  "titulo": "Sinuous Gullies, Close-up",
+  "nasa_id": "PIA16490",
+  "centro": "JPL",
+  "autor": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+  "fecha": "2012-12-06",
+  "desc": "This image shows a close-up of long, narrow, sinuous gullies that scientists on NASA Dawn mission have found on the giant asteroid Vesta. The crater shown here is called Cornelia.",
+  "q": "asteroid close up"
+ },
+ "asteroide_4": {
+  "archivo": "asteroide_4.jpg",
+  "titulo": "Sinuous Gullies in Cornelia Crater",
+  "nasa_id": "PIA16489",
+  "centro": "JPL",
+  "autor": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+  "fecha": "2012-12-06",
+  "desc": "This image shows a close-up of long, narrow, sinuous gullies that scientists on NASA Dawn mission have found on the giant asteroid Vesta. The crater shown here is called Cornelia.",
+  "q": "asteroid close up"
+ },
+ "asteroide_5": {
+  "archivo": "asteroide_5.jpg",
+  "titulo": "Canuleia, Up Close",
+  "nasa_id": "PIA16176",
+  "centro": "JPL",
+  "autor": "NASA/JPL-Caltech/UCLA/MPS/DLR/PSI/Brown",
+  "fecha": "2012-10-31",
+  "desc": "This image from NASA Dawn spacecraft shows a close up of part of the rim around the crater Canuleia on the giant asteroid Vesta. Canuleia, about 6 miles 10 kilometers in diameter, is the large crater at the bottom-left of this image.",
+  "q": "asteroid close up"
+ },
+ "tierra_luna_0": {
+  "archivo": "tierra_luna_0.jpg",
+  "titulo": "View of Skylab space station cluster in Earth orbit from CSM",
+  "nasa_id": "sl4-143-4707",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "1974-02-08",
+  "desc": "SL4-143-4707 (8 Feb. 1974) --- An overhead view of the Skylab space station cluster in Earth orbit as photographed from the Skylab 4 Command and Service Modules (CSM) during the final fly-around by the CSM before returning home. The space station is contrasted against a cloud-covered Earth. Note the",
+  "q": "Earth from space"
+ },
+ "tierra_luna_1": {
+  "archivo": "tierra_luna_1.jpg",
+  "titulo": "View of Skylab space station cluster in Earth orbit from CSM",
+  "nasa_id": "sl4-143-4706",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2008-08-18",
+  "desc": "SL4-143-4706 (8 Feb. 1974) --- An overhead view of the Skylab space station cluster in Earth orbit as photographed from the Skylab 4 Command and Service Modules (CSM) during the final fly-around by the CSM before returning home. The space station is contrasted against a cloud-covered Earth. Note the",
+  "q": "Earth from space"
+ },
+ "tierra_luna_2": {
+  "archivo": "tierra_luna_2.jpg",
+  "titulo": "NASA Google+ Hangout: 'Earthrise' A New Visualization - 45th Anniversary of Apollo 8 Viewing Earth from Space",
+  "nasa_id": "GSFC_20171208_Archive_e001282",
+  "centro": "GSFC",
+  "autor": "",
+  "fecha": "2017-12-08",
+  "desc": "<b>Join NASA's Google+ Hangout on Friday, December 20th 2:00 - 3:00 PM (EST) at <a href=\"http://go.nasa.gov/18S2TbC\" rel=\"nofollow\">go.nasa.gov/18S2TbC</a> </b>  It was 45 years ago, on December 24, 1968 when Apollo 8 astronauts captured 'Earthrise' – the first color photograph of Earth taken by a p",
+  "q": "Earth from space"
+ },
+ "tierra_luna_3": {
+  "archivo": "tierra_luna_3.jpg",
+  "titulo": "Earth Observation from the International Space Station",
+  "nasa_id": "iss045e013851",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2015-09-17",
+  "desc": "Night Earth Observation from the International Space Station",
+  "q": "Earth from space"
+ },
+ "observatorio_0": {
+  "archivo": "observatorio_0.jpg",
+  "titulo": "Approach of Asteroid 2012 DA14 from Samford Valley Observatory",
+  "nasa_id": "PIA16735",
+  "centro": "JPL",
+  "autor": "Courtesy of J. Bradshaw",
+  "fecha": "2013-02-15",
+  "desc": "This frame from a movie from the Samford Valley Observatory in Brisbane, Australia, shows the progress of asteroid 2012 DA14 across the night sky as it nears its closest approach. It was taken at 12:59 UTC on Feb. 15 7:59 a.m. EST, or 4:59 a.m. PST.",
+  "q": "observatory night sky"
+ },
+ "observatorio_1": {
+  "archivo": "observatorio_1.jpg",
+  "titulo": "KSC-99pp0954",
+  "nasa_id": "KSC-99pp0954",
+  "centro": "KSC",
+  "autor": "",
+  "fecha": "1999-07-23",
+  "desc": "KENNEDY SPACE CENTER, FLA. -- Clouds of smoke and steam spiral away from Space Shuttle Columbia as it shoots through the night sky on its successful liftoff from Launch Pad 39-B on mission STS-93. After two unsuccessful attempts on previous nights, liftoff occurred at 12:31 a.m. EDT. STS-93 is a fiv",
+  "q": "observatory night sky"
+ },
+ "observatorio_2": {
+  "archivo": "observatorio_2.jpg",
+  "titulo": "KSC-99pp0959",
+  "nasa_id": "KSC-99pp0959",
+  "centro": "KSC",
+  "autor": "",
+  "fecha": "1999-07-23",
+  "desc": "KENNEDY SPACE CENTER, FLA. -- Flaming exhaust spews from beneath one of the two solid rocket boosters on Space Shuttle Columbia as it roars into the night sky on mission STS-93. After two unsuccessful attempts on previous nights, liftoff occurred at 12:31 a.m. EDT. STS-93 is a five-day mission prima",
+  "q": "observatory night sky"
+ },
+ "observatorio_3": {
+  "archivo": "observatorio_3.jpg",
+  "titulo": "KSC-99pp0958",
+  "nasa_id": "KSC-99pp0958",
+  "centro": "KSC",
+  "autor": "",
+  "fecha": "1999-07-23",
+  "desc": "KENNEDY SPACE CENTER, FLA. -- Billowing clouds of smoke and steam rise with the roaring Space Shuttle Columbia as it launches into the night sky on mission STS-93. After two unsuccessful attempts on previous nights, liftoff occurred at 12:31 a.m. EDT. STS-93 is a five-day mission primarily to releas",
+  "q": "observatory night sky"
+ },
+ "observatorio_4": {
+  "archivo": "observatorio_4.jpg",
+  "titulo": "Surface of TRAPPIST-1f",
+  "nasa_id": "PIA21423",
+  "centro": "JPL",
+  "autor": "NASA/JPL-Caltech",
+  "fecha": "2017-02-22",
+  "desc": "This artist's concept allows us to imagine what it would be like to stand on the surface of the exoplanet TRAPPIST-1f, located in the TRAPPIST-1 system in the constellation Aquarius.  Because this planet is thought to be tidally locked to its star, meaning the same face of the planet is always point",
+  "q": "observatory night sky"
+ },
+ "crater_0": {
+  "archivo": "crater_0.jpg",
+  "titulo": "Meteor Crater in Arizona",
+  "nasa_id": "iss074e0208832",
+  "centro": "JSC",
+  "autor": "",
+  "fecha": "2026-01-26",
+  "desc": "iss074e0208832 (Jan. 26, 2026) --- Meteor Crater in Arizona, a meteorite impact site approximately 4,000 feet in diameter and formed about 50,000 years ago in the high desert of the Colorado Plateau, is pictured from the International Space Station as it orbited 260 miles above the southwestern Unit",
+  "q": "Meteor Crater Arizona"
+ },
+ "crater_1": {
+  "archivo": "crater_1.jpg",
+  "titulo": "Barringer Meteor Crater, Arizona",
+  "nasa_id": "PIA03212",
+  "centro": "JPL",
+  "autor": "NASA/JPL",
+  "fecha": "2001-02-09",
+  "desc": "Barringer Crater, also known as Meteor Crater, is a 1,300-meter 0.8 mile diameter, 174-meter 570-feet deep hole in the flat-lying desert sandstones 30 kilometers 18.6 miles west of Winslow, Arizona.",
+  "q": "Meteor Crater Arizona"
+ },
+ "crater_2": {
+  "archivo": "crater_2.jpg",
+  "titulo": "Slam!",
+  "nasa_id": "PIA08637",
+  "centro": "JPL",
+  "autor": "NASA/JPL/Malin Space Science Systems",
+  "fecha": "2006-08-02",
+  "desc": "This MOC image shows an impact crater on the martian northern plains. This crater is roughly the size of the famous Meteor Crater in Arizona on the North American continent",
+  "q": "Meteor Crater Arizona"
+ }
+}
