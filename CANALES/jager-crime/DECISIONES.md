@@ -67,3 +67,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Por qué: control D-055 sincero. Ninguna pieza tiene material real y parecen maquetas (B1 y A5 eliminatorios). Christian, muy descontento con la calidad.
 - Sustituye a: las fechas de Fago (27/12), Arropiero (30/12) y sus Shorts, y a la propuesta de Puerto Hurraco el 03/01. Las decisiones de título y miniatura de D-ESTUDIO-053 se mantienen para las v6.
 - Alcance: canal.
+
+### D-HP-PILOTO-26DIC — 2026-12-26 — Nada sale hasta tener nivel de canal grande (D-ESTUDIO-058)
+- Estado: decidido por Christian vía Operaciones Muse.
+- Qué: no se publica NADA de HP hasta tener nivel de canal grande. Puerta nueva B+: comparar la hoja de contactos con un documental de crimen de más de 1 M de visualizaciones (LEMMiNO o equivalente en español) en imagen, % de material real, ritmo, gancho e historia. Solo pasa si el nivel es comparable, y después decide Christian. Arropiero v6 es el PILOTO, sin fecha. Se envía la comparación a Operaciones.
+- Sustituye a: el calendario de los viernes 01/01 y 08/01 (D-ESTUDIO-056, cambio final) para este canal.
+- Alcance: canal.

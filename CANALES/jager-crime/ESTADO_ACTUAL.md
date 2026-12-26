@@ -47,3 +47,6 @@ Actualizado: 2026-12-16 (chat propio del canal)
 | Puerto Hurraco | v1 NO sale | v2 con lo real primero, después de Fago y Arropiero |
 | Guardia Urbana · Los Galindos | en espera | voz pendiente de la aprobación de Christian (3 bloques, <1.700 créditos) |
 Bloqueo: Wikimedia responde 429 desde la red compartida (26/12, 20:55 UTC); reintento programado.
+
+## 2026-12-26 (22:00) · D-ESTUDIO-058
+- NO SALE NADA hasta tener nivel de canal grande. Arropiero v6 = PILOTO, sin fecha, con puerta B+ (comparación con un documental de crimen de más de 1 M). Fago v6 y Puerto Hurraco v2, en reserva. Sustituye a las fechas 01/01 y 08/01.
