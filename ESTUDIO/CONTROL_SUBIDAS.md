@@ -78,10 +78,10 @@
 |---|---|---|---|
 | 19:00 | Aviación | MH370 3D (carpeta 16) + V18 a las 19:30 | ☐ (gancho película en camino) |
 | 19:00 | Archivos | PAPA v3b FINAL (carpeta 13) · «PAPA FRANCISCO y el diablo: las 3 veces que lo vio, según el libro de su diario» | ☐ (posible v3c con logo) |
-| 19:00 | Stickman | ASQUEROSOS v10 REAL_v6 | ⏳ |
+| 19:00 | Stickman | ASQUEROSOS v10 REAL_v6 · «No aguantarías ni 1 hora en estos TRABAJOS» · A «HASTA EL CUELLO» | ⏳ |
 
 ## Siguientes (ya entregados)
-- 05/01 Aviación Learjet 3D · Stickman Titanic v11 v6 · 06-10/01 Shorts de Arca/Grial (Archivos) · 08/01 Stickman Modas v12 v6 · 09/01 Aviación Polizones · 12/01 Aviación Qantas · Stickman L2 Objetos (sin voz) · 13/01 CM recopilatorio v4.
+- 05/01 Aviación Learjet 3D · Stickman Titanic v11 v6 («¿Sobrevivirías al TITANIC? NO había bote para ti» · A «1 DE 6» / B «¿LO VES?») · 06-10/01 Shorts de Arca/Grial (Archivos) · 08/01 Stickman Modas v12 v6 («Estas 10 modas de la historia te habrían MATADO» · A «EN LA CARA» / B «ES VENENO») · 09/01 Aviación Polizones · 12/01 Aviación Qantas · Stickman L2 Objetos (sin voz) · 13/01 CM recopilatorio v4.
 
 ## Oficina 3D · Personal (lo tienes todo en tu chat de Oficina)
 - Orden de subida: PARA_CHRISTIAN_orden_subida.txt (75 piezas, sin repetir formato seguido). Destinos: TikTok @elputojager, IG @elputochriis y Shorts de Jaggerbomb.
