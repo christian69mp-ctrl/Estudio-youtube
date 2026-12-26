@@ -49,7 +49,7 @@ REGLAS = [
  (r'camarera', ['bar', 'terraza'], None), (r'decide no seguir', ['sombra'], ['pf2754908']),
  (r'Interviene\. Y lo', ['calle_noche'], None), (r'No sobrevive|no sobrevive', ['farola'], None),
  (r'no es el primero|otros españoles', ['archivo'], None), (r'monopatín en la mano|Londres con un monopatín', ['monopatin'], ['px31215']),
- (r'Majadahonda', ['madrid'], None), (r'lo cambia todo|pide ayuda', ['camara'], None), (r'mal contado', ['nyc'], None),
+ (r'Majadahonda', ['madrid'], None), (r'lo cambia todo|pide ayuda', ['camara'], None), (r'mal contado', ['prensa', 'archivo'], None),
  (r'Empecemos por Valencia', ['valencia'], ['pf973501']), (r'cara ni el nombre|Por respeto', ['archivo'], None),
  (r'policía y la prensa', ['prensa'], None), (r'caso abierto', ['justicia'], None),
  (r'Domingo, 6 de diciembre', ['valencia', 'calle_noche'], None), (r'Joaquín Costa', ['valencia'], ['pf973511']),
@@ -64,19 +64,19 @@ REGLAS = [
  (r'3 de junio de 2017', ['londres'], ['pf5762070']), (r'Ferrol', ['ferrol'], ['pf3178800']), (r'blanqueo', ['city'], None),
  (r'patinar', ['monopatin'], ['px8254']), (r'Borough Market', ['borough'], ['pf678706']),
  (r'atentado terrorista|cuchillos a la gente|ocho personas', ['londres_calle', 'policia_uk'], None),
- (r'atacando a alguien|a una mujer\.', ['londres_calle'], None), (r'nadie espera de un hombre|Se lanza|Con el monopatín', ['monopatin'], None),
+ (r'atacando a alguien|relatos, a una mujer', ['londres_calle'], None), (r'nadie espera de un hombre|Se lanza|Con el monopatín', ['monopatin'], None),
  (r'Ignacio no sobrevive|su familia no sabe|7 de junio', ['homenaje', 'ventanas'], None), (r'Boletín Oficial', ['archivo'], None),
  (r'George Medal', ['londres'], None), (r'Las Rozas', ['madrid'], None), (r'héroe del monopatín', ['prensa'], None),
  (r'Valencia y Londres|Recapitulemos', ['archivo'], None), (r'Valencia, 2026', ['valencia'], None), (r'Londres, 2017', ['borough'], None),
  (r'misma decisión|en segundos', ['reloj'], None), (r'Ninguno', ['policia'], None),
  (r'no todos los que intervienen|también tiene un precio', ['hospital'], None),
- (r'Agosto de 2008', ['madrid'], ['pf2605885']), (r'profesor\.$', ['aula'], None), (r'agrediendo a una mujer|Y se mete', ['calle_noche', 'sombra'], None),
+ (r'Agosto de 2008', ['madrid'], ['pf2605885']), (r'profesor\.$', ['aula'], None), (r'agrediendo a una mujer|Y se mete', [], ['pf89197', 'pf4316208']),
  (r'coma', ['hospital'], None), (r'España entera|país entero', ['tv'], None), (r'Ministerio de Igualdad', ['prensa'], None),
  (r'envía a prisión|libertad provisional', ['prision', 'justicia'], None), (r'se tuerce', ['archivo'], None),
  (r'juicio nunca|Nunca fue juzgado', ['justicia'], None), (r'Neira sobrevivió|hemorragia', ['hospital'], None),
  (r'no lo vamos a afirmar|Nadie ha demostrado', ['archivo'], None), (r'casi le cuesta la vida', ['silla'], None),
  (r'Tres casos|Tres hombres', ['archivo'], None), (r'pregunta incómoda|qué hacían los demás|respuesta: nada', ['ventanas'], None),
- (r'Nueva York, marzo de 1964', ['nyc'], ['pf6507350']), (r'Queens', ['nyc'], ['pf5226680']), (r'New York Times publica', ['prensa'], None),
+ (r'Nueva York, marzo de 1964', ['nyc'], ['pf6507350']), (r'Queens', [], ['pf5226680']), (r'New York Times publica', ['prensa'], None),
  (r'Treinta y ocho vecinos|Treinta y ocho testigos', ['ventanas', 'nyc'], None), (r'psicología|Darley', ['aula'], None),
  (r'intercomunicador', ['intercom'], None), (r'únicos que lo oyen|más gente escuchando', ['gente'], None),
  (r'Cuanta más gente|lo haga otro', ['gente'], None), (r'oído mil veces', ['aula'], None), (r'aquí viene el giro', ['archivo'], None),
@@ -97,7 +97,7 @@ REGLAS = [
 ]
 DEF = {'GANCHO': ['calle_noche'], 'I · LA MADRUGADA': ['valencia', 'calle_noche'], 'II · EL MONOPATÍN': ['londres', 'borough'],
        'III · EL PROFESOR': ['madrid'], 'IV · EL MITO DE LOS 38': ['nyc', 'gente'], 'V · EL PRECIO': ['calle_noche']}
-AFINES = {'terraza': ['bar', 'calle_noche'], 'bar': ['terraza'], 'farola': ['calle_noche'], 'calle_noche': ['farola', 'valencia'],
+AFINES = {'terraza': ['bar', 'calle_noche'], 'bar': ['terraza'], 'farola': ['calle_noche'], 'calle_noche': ['farola'],
           'valencia': ['valencia_dia', 'calle_noche'], 'valencia_dia': ['valencia'], 'sombra': ['calle_noche'], 'monopatin': ['calle_noche', 'londres_calle'],
           'londres': ['borough', 'city'], 'borough': ['londres', 'londres_calle'], 'londres_calle': ['borough', 'londres'], 'city': ['londres'],
           'policia_uk': ['londres_calle', 'policia'], 'policia': ['calle_noche'], 'homenaje': ['farola'], 'ferrol': ['madrid'], 'madrid': ['calle_noche'],
@@ -119,7 +119,9 @@ def escenas(L):
     esc = []
     for fr in L.fs:
         r = next(((tm, im) for pat, tm, im in REGLAS if re.search(pat, fr['texto'])), (DEF[fr['acto']], None))
-        e = dict(t=fr['ini'] if fr['p'] else 0.0, tema=r[0], plano=2.3)
+        e = dict(t=fr['ini'] if fr['p'] else 0.0, plano=2.3)
+        if r[0]:
+            e['tema'] = r[0]
         if r[1]:
             e['img'] = r[1]
         esc.append(e)
@@ -195,7 +197,7 @@ def eventos(L):
        lineas_previas=['MOTIVO (RESUMEN DE LA NOTA):'], frase='SE QUEDÓ A AUXILIAR A UNA PERSONA AGREDIDA', t_frase=0.3, t_subraya=1.6,
        atribucion='Hasta que pudieron detener a los agresores', lacre='PÓSTUMO', t_lacre=3.0)
     NEG('Se quedó.', 'SE QUEDÓ', dur=1.4)
-    E('hp_margen', 'Y eso es lo que pensamos casi todos', hasta='Casi siempre, intervenir acaba bien', texto='¿La mayoría se habría ido?', respuesta='No: en 9 de cada 10 conflictos alguien interviene.',
+    E('hp_margen', 'Y eso es lo que pensamos casi todos', dur=T('En nueve de cada diez')[0] - T('Y eso es lo que pensamos casi todos')[0] + 5.0, texto='¿La mayoría se habría ido?', respuesta='No: en 9 de cada 10 conflictos alguien interviene.',
       resolver=T('En nueve de cada diez')[0] - T('Y eso es lo que pensamos casi todos')[0])
     PAL('Antes, la pregunta', [('¿POR QUÉ', H_), ('ÉL SÍ?', R_)], dur=3.0, size=170)
     E('hp_mapa', 'Para entenderlo hay que irse a Londres', dur=3.8, vistas=[(-2, 38, 1, 41), (-11, 36, 4, 54)],
@@ -254,7 +256,7 @@ def eventos(L):
     ME('hp_expediente', 'En 2019, un equipo', 'mesa_c', hasta='Analizan doscientos', rotulo='PHILPOT Y OTROS · AMERICAN PSYCHOLOGIST', lineas_previas=['EN LÍNEA: 03·06·2019', 'VOL. 75(1) · 2020'],
        frase='CÁMARAS DE SEGURIDAD REALES', t_frase=1.0, t_subraya=2.2, atribucion='No encuestas, no laboratorio', lacre='2019', t_lacre=3.2)
     E('hp_cifra', 'Analizan doscientos diecinueve', dur=3.6, n=219, pie='CONFLICTOS REALES GRABADOS')
-    E('hp_mapa', 'En tres ciudades: Lancaster', dur=6.4, vistas=[(-12, 48, 10, 57), (-35, -58, 45, 78)],
+    E('hp_mapa', 'En tres ciudades: Lancaster', dur=6.4, vistas=[(-12, 48, 10, 57), (-35, -58, 45, 82)],
       pins=[(-2.80, 54.05, 'LANCASTER'), (4.90, 52.37, 'ÁMSTERDAM'), (18.42, -33.92, 'CIUDAD DEL CABO')], titulo='TRES CIUDADES · TRES PAÍSES')
     E('hp_siluetas', 'En nueve de cada diez conflictos', hasta='Y no hablamos de héroes', n=10, k=9, pie='EN 9 DE CADA 10 CONFLICTOS, ALGUIEN INTERVIENE')
     E('hp_iconos', 'Hablamos de gente que se pone', hasta='Y hay algo todavía', items=['APARTAR AL AGRESOR', 'PEDIR CALMA', 'CONSOLAR A LA VÍCTIMA'])

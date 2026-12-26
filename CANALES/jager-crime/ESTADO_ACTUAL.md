@@ -58,3 +58,10 @@ Bloqueo: Wikimedia responde 429 desde la red compartida (26/12, 20:55 UTC); rein
 - Documento 4: `PILOTO_04_GUION_VISUAL.md`, 207 filas, 52 % de imagen real, nunca más de 3 filas seguidas del mismo tipo. Ambos documentos salen de `PILOTO/guion.py` y `PILOTO/documentos.py`.
 - Siguiente paso: aprobación de Operaciones de los documentos 3 y 4. Después, escena de prueba (0:00-0:35 y el giro del capítulo IV) con comparación B+.
 - La voz (unos 9.300 créditos) solo con el OK directo de Christian.
+
+## 2026-12-26 (23:50) · Piloto SIN VOZ montado
+- Operaciones aprobó los documentos 3 y 4. Orden de Christian: vídeo entero sin voz.
+- Hecho: `VIDEOS/2026-12-26_murio-por-defender/MONTAJE/SALIDA/murio_por_defender_PILOTO_SIN_VOZ.mp4`, de 12:48. Montado con `MONTAJE/montar.py` y `MONTAJE/anim_mpd.py`.
+- El enlace de vidIQ se mandó a Operaciones por mensaje.
+- Control de calidad: `PILOTO_05_CONTROL_CALIDAD.md`. Puerta B+ honesta: NO PASA por el % de material real DEL CASO; el resto mejor o igual. El arreglo depende de abrir boe.es, valencia.es y la API de Commons, o de pagar archivo de agencia.
+- Siguiente paso: decisión de Operaciones o de Christian sobre ese arreglo. La voz (unos 9.300 créditos) solo con el OK directo de Christian.
