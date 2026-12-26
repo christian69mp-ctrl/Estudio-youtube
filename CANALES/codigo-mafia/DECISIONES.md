@@ -317,3 +317,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Sustituye a: «MARBELLA, refugio de la MAFIA: cae el JEFE de un clan de la CAMORRA 🇮🇹» (D-CAMORRA-2612).
 - Por qué: decisión directa de Christian. Encaja con la miniatura A «SU RESTAURANTE»: cada una hace una promesa distinta y no se repiten.
 - Comunicado a Operaciones a las 18:03 para que Jager lo aplique antes de las 19:00.
+
+### Registro de D-ESTUDIO-051 · 26/12/2026 · Christian (vía Operaciones)
+- Qué: desde ahora Christian sube y programa todo; Muse/Jager ya no publica. Código Mafia entrega siempre en la hoja «PARA_CHRISTIAN… USAR ESTE» de cada carpeta, avisa a Operaciones y NO deja órdenes de programación a Jager. El control lo lleva Operaciones en ESTUDIO/CONTROL_SUBIDAS.md.
+- Sustituye a: el flujo de órdenes a Jager para publicar (D-ESTUDIO-033 en lo que toca a publicar).
+- Efecto inmediato: ORDEN_2026-12-26_camorra-titulo-y-version.txt marcada como ANULADA en Drive.
