@@ -492,3 +492,4 @@
 - Sin promesas: es la apuesta con más probabilidad según nuestros datos, no una garantía.
 - Añadido a D-058 (26/12, Christian: «Si no tienes opción de montarlo mejor que la competencia, no se monta; recoge todo lo bueno y móntalo para superar a la competencia en vistas»): la puerta B+ exige SUPERAR a la referencia en al menos 2 de 5 puntos sin quedar por debajo en ninguno, y se comprueba también sobre el guion visual antes de producir.
 - Añadido a D-059 (26/12, Christian: «deben estar editados como los youtubers más grandes editan para retener y viralizar»): sección 4b «Edición estilo grandes youtubers» en guion-visual (interrupciones cada 3-7 s, capas, J/L-cut, sincronía musical, diseño sonoro, recursos de énfasis, etalonaje, subtítulos dinámicos, bucles en pantalla).
+- Confirmado por Christian (26/12, ~23:15): el alto D-058 es SOLO para los 6 canales de YouTube. Oficina 3D · Personal y La Ruleta siguen con lo aprobado.

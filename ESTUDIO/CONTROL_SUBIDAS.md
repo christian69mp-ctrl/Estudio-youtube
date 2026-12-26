@@ -1,6 +1,6 @@
 # CONTROL DE SUBIDAS · lo sube Christian (D-ESTUDIO-051, 26/12/2026)
 
-## ⛔ ALTO (D-ESTUDIO-058, 26/12 ~22:35): NO SALE NADA de los 6 canales de YouTube (ni largos ni Shorts) hasta que una pieza esté a nivel de canal grande, comparada con una referencia de más de 1 M, y Christian la apruebe. El calendario de abajo queda en suspenso: es solo el ritmo que se usará cuando haya piezas que pasen.
+## ⛔ ALTO (D-ESTUDIO-058, 26/12 ~22:35; Oficina y Ruleta siguen, confirmado por Christian): NO SALE NADA de los 6 canales de YouTube (ni largos ni Shorts) hasta que una pieza esté a nivel de canal grande, comparada con una referencia de más de 1 M, y Christian la apruebe. El calendario de abajo queda en suspenso: es solo el ritmo que se usará cuando haya piezas que pasen.
 
 ## ⭐ RITMO NUEVO (D-ESTUDIO-056 + enmienda, 26/12): 1 LARGO POR SEMANA Y POR CANAL, TODOS EL MISMO DÍA
 - Día común: **VIERNES a las 19:00** (Christian, 26/12).
