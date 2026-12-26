@@ -27,7 +27,7 @@ def render_escenas(OUT, ESC):
     for nom, f in ESC:
         mp4 = os.path.join(OUT, nom + '.mp4')
         if not os.path.exists(mp4) or os.environ.get('REHACER') in ('1', nom):
-            spec, dur = f(); E.render(spec, os.path.join(OUT, nom), mp4, dur)
+            spec, dur = f(); os.makedirs(os.path.join(OUT, nom), exist_ok=True); E.render(spec, os.path.join(OUT, nom), mp4, dur)
         clips.append(mp4)
     return clips
 
