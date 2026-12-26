@@ -82,8 +82,11 @@
 - 05/01 Aviación Learjet 3D · Stickman Titanic v11 v6 · 06-10/01 Shorts de Arca/Grial (Archivos) · 08/01 Stickman Modas v12 v6 · 09/01 Aviación Polizones · 12/01 Aviación Qantas · Stickman L2 Objetos (sin voz) · 13/01 CM recopilatorio v4.
 
 ## Oficina 3D · Personal (lo tienes todo en tu chat de Oficina)
-- Lote grande aprobado el 26/12 (70 piezas: episodios 12-43, PIXEL de consejos de IA, IA1-IA2, 3D, dron/Mega Fábrica), en el orden alternado de la hoja «Orden de subida alternando formatos v2» del buzón. Destinos: TikTok @elputojager, IG @elputochriis y Shorts de Jaggerbomb.
+- Orden de subida: PARA_CHRISTIAN_orden_subida.txt (75 piezas, sin repetir formato seguido). Destinos: TikTok @elputojager, IG @elputochriis y Shorts de Jaggerbomb.
+- Aprobado: IA1 e IA2 (las versiones corregidas que llegaron después), PIXEL (17), Oficina 12-43 HQ (34), 3D (T1, C8, C9 con voz, C4 A/B v2, D1, K1-K4 sin canción), Dron/Fábrica (D2, D3, D4, E1 sin canción, F2-F5).
+- PENDIENTE de tu OK: IA3-IA6 y los carruseles de IG de IA4-IA6. Lote G descartado.
 - Formato C A/B a las 13:00, del 26/12 al 01/01 (arriba).
+- Estado: todo ☐ (nada subido) hasta que lo confirmes.
 
 ## Pendiente de confirmar
 - La Ruleta: escaparate de Instagram y R02-R19, ¿hechos o programados por Jager? Esperando LISTA_PROGRAMADO de Jager.
