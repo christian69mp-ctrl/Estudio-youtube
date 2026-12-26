@@ -204,3 +204,12 @@ Actualizado: 2026-10-23
 - Pendiente de Operaciones: ¿librea visible en las fotos del informe oficial? ¿presupuesto vidIQ para 2-3 planos de recreación cinematográfica?
 - Reserva (un sábado cada uno, reforzados): Erebus → MH370 → Learjet → Polizones → Qantas. UA652 sin voz.
 - No enviar los Shorts V33-35/V07/V09/V11 actuales (salen de largos que no pasan la puerta).
+
+## 2026-12-26 (noche) — D-ESTUDIO-058/059/060: alto de publicación y piloto de 12-15 min
+- Aloha 243 reforzado: el 3D pobre que quedaba (cilindro, ala, remaches, avión de bloques) se ha sustituido por páginas reales del informe NTSB AAR-89/03: p. 10, aproximación con flaps 5 y 170 nudos; fig. 4A; fig. 5, cronología de avisos desde 1970; conclusiones 12 y 13. Las etiquetas de las marcas llevan ahora fondo oscuro (tecnica_ja10). Dura 4:28, así que no vale como piloto de D-059 → **RESERVA**. Commit c30647b.
+- Encargo de Operaciones: el largo piloto será el vídeo entero de 12-15 min sin voz, más 3 Shorts de curiosidad. No se produce nada sin aprobación, en este orden: doc 1 (3 referencias de más de 1 M), doc 2 (ficha), doc 3 (guion), doc 4 (guion visual plano a plano), escena de prueba con puerta B+ y montaje.
+- Enviado a Operaciones (26/12 ~23:30):
+  - Candidato recomendado: «Solo en la cabina», con United 800 (24/12, copiloto incapacitado) y Lufthansa Fráncfort–Sevilla 2024 (10 min sin nadie consciente a los mandos; informe de la CIAIAC). Competencia: 1 largo de más de 200 K, así que no está quemado.
+  - Alternativas: power banks (Pelita Air, 24-25/12) y turbulencia Ryanair–Tenerife (informe del BEA del 13/12).
+  - Shorts propuestos: cargador · piloto en el baño · luces al aterrizar.
+- Siguiente paso: esperar la elección de tema de Operaciones y hacer después el doc 1. Pendiente: cifras de competencia de los Shorts (cuota de la API de YouTube agotada, 429).
