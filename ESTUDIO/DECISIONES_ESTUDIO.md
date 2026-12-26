@@ -494,3 +494,9 @@
 - Añadido a D-059 (26/12, Christian: «deben estar editados como los youtubers más grandes editan para retener y viralizar»): sección 4b «Edición estilo grandes youtubers» en guion-visual (interrupciones cada 3-7 s, capas, J/L-cut, sincronía musical, diseño sonoro, recursos de énfasis, etalonaje, subtítulos dinámicos, bucles en pantalla).
 - Confirmado por Christian (26/12, ~23:15): el alto D-058 es SOLO para los 6 canales de YouTube. Oficina 3D · Personal y La Ruleta siguen con lo aprobado.
 - Añadido a D-059 (26/12, Christian: «temas que no estén muy quemados y que no se repitan mucho; si pueden ser recientes y virales, mejor»): criterio eliminatorio de TEMA NO QUEMADO (menos de 4 documentales largos parecidos con más de 200 K) y preferencia por noticias de los últimos 30 días con señal viral. Consecuencia: Alcasec 2 (WAYRA, diciembre de 2026) encaja; Puerto Hurraco está muy cubierto (Historias Innecesarias 1,24 M, WORLDCA$T 1,03 M, Rimembah 368 K, RTVE 331 K, Raúl Madrid 246 K…) y pasa a reserva.
+
+## D-ESTUDIO-061 · 26/12/2026 · Objetivos: retención > 60 % y CTR > 10 %
+- Qué (Christian, 26/12 ~23:10): «Hay que mantener la retención por encima del 60 % y el CTR por encima del 10 %; si no, nunca funcionarán».
+- Pasan a ser los objetivos de cada pieza (skill guion-visual §6b y §7). Con más de 500 impresiones: CTR < 10 % → se prueba otra miniatura o título; CTR < 3 % → se cambia ya. Retención < 60 % → se analiza la curva y la lección va al siguiente guion.
+- [INTERPRETACIÓN] Son cifras muy altas para largos de 12-15 min; se miden, no se prometen.
+- Requisito para medirlo: acceso a YouTube Analytics (capturas de Studio, o canales conectados a vidIQ). [PENDIENTE de Christian]

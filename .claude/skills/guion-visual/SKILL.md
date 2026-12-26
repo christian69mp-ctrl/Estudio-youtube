@@ -65,5 +65,10 @@ Antes del montaje completo: los 0-30 s y otra escena de unos 20 s, con su hoja d
 ## 6. Paquete de publicación
 Título y miniaturas A/B (skill titulos-miniaturas) · prueba A/B en Studio · Short de apoyo de menos de 60 s (el momento más fuerte + promesa concreta que remite al largo) · comentario fijado con una pregunta de dos opciones · descripción con fuentes y licencias · declarar la IA realista.
 
+## 6b. Objetivos de Christian (D-ESTUDIO-061): RETENCIÓN > 60 % y CTR > 10 %
+- Se diseña para eso desde el guion: gancho de 0-2 s que cumple la miniatura, prólogo con el clímax adelantado, reenganches cada 60-90 s, final sin despedida.
+- Miniatura y título: cada combinación se juzga pensando en ese 10 % (ver titulos-miniaturas). Prueba A/B en Studio siempre.
+- [INTERPRETACIÓN] Son cifras muy altas: en largos de 12-15 min, una visualización media del 60 % es excepcional; en los Shorts es más alcanzable (Stickman llegó al 68 %). Se miden, no se prometen.
+
 ## 7. Analítica y corrección
-A las 24 h y a las 48 h: CTR, visualización media, % a los 30 s y al 1:30, y el punto de mayor caída. Corrección: título o miniatura si el CTR es menor del 3 % con más de 500 impresiones, y una lección para el siguiente guion en APRENDIZAJES.md.
+A las 24 h y a las 48 h: CTR, visualización media, % a los 30 s y al 1:30, y el punto de mayor caída. Corrección: con más de 500 impresiones, si el CTR es menor del 10 %, se prueba otra miniatura o título (y si es menor del 3 %, se cambia de inmediato); si la retención media es menor del 60 %, se estudia la curva y el punto de caída va al siguiente guion; y una lección para el siguiente guion en APRENDIZAJES.md.
