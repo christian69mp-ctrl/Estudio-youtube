@@ -311,3 +311,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 ### D-LOGO-ORIGINAL · 26/12/2026 13:30 · Christian (en el chat)
 - Qué: cuando sale el nombre del canal se usa el LOGO ORIGINAL del canal (el avatar de YouTube, MARCA/logo_canal_original.png).
 - Sustituye a: el cambio al logo «CM» (marca_cm_v2.png) del 22-23/12. motor2_upgrade usa ya el logo original por defecto. [PENDIENTE] que Christian decida si el avatar del canal sigue siendo el original (el ESCAPARATE de 24/12 proponía «CM»).
+
+### D-CAMORRA-TITULO-2 · 26/12/2026 18:02 · Christian (en el chat)
+- Qué: el título de Camorra pasa a ser solo «Cae el jefe de un clan de la Camorra».
+- Sustituye a: «MARBELLA, refugio de la MAFIA: cae el JEFE de un clan de la CAMORRA 🇮🇹» (D-CAMORRA-2612).
+- Por qué: decisión directa de Christian. Encaja con la miniatura A «SU RESTAURANTE»: cada una hace una promesa distinta y no se repiten.
+- Comunicado a Operaciones a las 18:03 para que Jager lo aplique antes de las 19:00.
