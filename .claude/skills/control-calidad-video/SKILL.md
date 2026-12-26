@@ -43,4 +43,11 @@ A1-A6: ✔/✘ … | B1-B5: ✔/✘ …
 ¿Lo vería hasta el final?: sí/no, porque …
 VEREDICTO: ENTREGAR / DEVOLVER (arreglo: …)
 ```
-Sin promesas de viralidad: la puerta sube el suelo, no garantiza millones.
+## D. Entrega a Christian (cuando pasa)
+Vídeo + «POR QUÉ PUEDE FUNCIONAR» en 5 líneas, con datos y no con adjetivos:
+1. Demanda: cifras de la competencia y de los Shorts del tema.
+2. Hueco: por qué no está quemado (largos parecidos con más de 200 K).
+3. Ángulo único y en qué 2 de 5 puntos superamos a la referencia de más de 1 M.
+4. Retención: gancho de 0-2 s, giro al 1:30 y a mitad, ritmo medido (cambios por minuto).
+5. Paquete: título, miniatura A/B y Short de apoyo.
+Y una línea de riesgos. Sin promesas de viralidad: la puerta sube el suelo, no garantiza millones.
