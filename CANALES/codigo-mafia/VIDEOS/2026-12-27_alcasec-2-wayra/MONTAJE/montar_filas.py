@@ -22,6 +22,14 @@ FIL = os.path.join(AQUI, 'FILAS'); os.makedirs(FIL, exist_ok=True)
 SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
 R = json.load(open(os.path.join(VID, 'frases_tiempos.json')))
 exec(open(os.path.join(VID, 'plan_visual.py')).read())   # V
+
+
+def IDX(sub):
+    for j, x in enumerate(R):
+        if sub in x['voz']: return j
+    return -1
+
+
 _F = {}
 def font(p, s):
     if (p, s) not in _F: _F[(p, s)] = ImageFont.truetype(p, s)
@@ -61,20 +69,32 @@ REGLAS = [  # (palabras, tipo)
 ]
 
 
+def _punch():
+    out, last = set(), -99
+    for j, x in enumerate(R):
+        an, inte = V[j][2].lower(), V[j][5]
+        if ('punch' in an or inte == 'punch-in') and x['t'] - last >= 20: out.add(j); last = x['t']
+    return out
+
+
 def tipo_de(im):
     s = im.lower()
-    if s.startswith('graf'): return 'MAPA' if 'mapa' in s else 'GRAF'
+    if s.startswith('graf'): return 'MAPA' if ('mapa' in s or 'ruta ecuador' in s) else 'GRAF'
     if s.startswith('nota/'): return 'NOTA'
     for ws, t in REGLAS:
         if any(w in s for w in ws): return t
     return 'GRAF'
 
 
+PUNCH = None
+LOGO_I = max(j for j, x in enumerate(R) if x['b'].startswith('0:02'))
+
+
 def segmentos():
     seg = []
     for i, x in enumerate(R):
         a = x['t']; b = R[i + 1]['t'] if i + 1 < len(R) else x['t'] + x['d'] + 0.4
-        if i == 12:
+        if i == LOGO_I:
             b12 = x['t'] + x['d'] + 0.15; seg.append(dict(i=i, a=a, b=b12)); seg.append(dict(i='L', a=b12, b=b)); continue
         seg.append(dict(i=i, a=a, b=b))
     fin = seg[-1]['b']; seg.append(dict(i='E', a=fin, b=fin + 12.0))
@@ -90,14 +110,15 @@ def frames_fondo(src, n, seed, mov):
         dx, dy = rng.uniform(-1, 1), rng.uniform(-1, 1)
         for k in range(n):
             u = k / max(1, n - 1)
-            z = 1.0 + (0.10 * u if mov != 'out' else 0.10 * (1 - u))
+            z = 1.0 + (0.06 * u if mov != 'out' else 0.06 * (1 - u)) + (0.12 * (1 - ease(k / 5)) if mov == 'punch' else 0)
             w2, h2 = int(im.width / 1.25 / z), int(im.height / 1.25 / z)
             cx = im.width / 2 + dx * 60 * (u - .5); cy = im.height / 2 + dy * 40 * (u - .5)
             yield np.asarray(im.crop((int(cx - w2 / 2), int(cy - h2 / 2), int(cx + w2 / 2), int(cy + h2 / 2))).resize((W, HH), Image.BILINEAR))
         return
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout or 5)
     off = rng.uniform(0, max(0, dur - n / FPS - 0.2))
-    zexp = {'push': f"1+0.0012*on", 'out': f"1.12-0.0012*on", 'punch': "if(lt(on,5),1+0.03*on,1.15-0.0008*(on-5))"}.get(mov, "1+0.0006*on")
+    v = 0.06 / max(1, n)
+    zexp = {'push': f"1+{v:.6f}*on", 'out': f"1.07-{v:.6f}*on", 'punch': f"if(lt(on,4),1+0.04*on,1.16-{v:.6f}*(on-4))"}.get(mov, f"1+{v:.6f}*on")
     cmd = ['ffmpeg', '-v', 'error', '-ss', f'{off:.2f}', '-stream_loop', '-1', '-i', src, '-frames:v', str(n),
            '-vf', f"scale={W}:{HH}:force_original_aspect_ratio=increase,crop={W}:{HH},fps={FPS},zoompan=z='{zexp}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{HH}:fps={FPS}",
            '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-']
@@ -127,12 +148,16 @@ def fondo_oscuro(k, n, seed):
 def ease(u): u = max(0, min(1, u)); return 1 - (1 - u) ** 3
 
 
+DUR_T = [0]
+
+
 def texto_grande(img, txt, u, y=None, size=118, color=WHT, clave=None, anim=''):
     if not txt or txt == '—': return
     d = ImageDraw.Draw(img, 'RGBA'); f = font(FA, size)
     lines = [txt] if d.textlength(txt, font=f) < W - 160 else _partir(txt, f, d)
     y0 = y if y is not None else 110
-    a = ease(u / 0.18); sc = 1 + 0.25 * (1 - ease(u / 0.22)) if 'escribe' not in anim else 1
+    a = ease(u / 0.27) * (1 - ease((u - (DUR_T[0] - 0.2)) / 0.2)) if DUR_T[0] else ease(u / 0.27); sc = 1.0
+    y0 += 10 * (1 - ease(u / 0.27))
     for j, ln in enumerate(lines):
         if 'escribe' in anim:
             ln = ln[:max(1, int(len(ln) * min(1, u / 0.6)))]
@@ -210,7 +235,27 @@ SITIOS = {'ESTREMERA': (-3.11, 40.06), 'MADRID': (-3.70, 40.42), 'CANTABRIA': (-
           'VALENCIA': (-0.32, 39.45), 'ALGECIRAS': (-5.44, 36.13), 'BILBAO': (-3.03, 43.34), 'VIGO': (-8.73, 42.24)}
 
 
+RUTA = [(-79.9, -2.2), (-76.8, 18.0), (2.17, 41.36)]
+
+
+def ruta_frame(k, n):
+    bb = (-90, 10, -8, 50); base = mapa_png(bb, [], os.path.join(FIL, 'mapa_atl.png')).convert('RGBA')
+    X = lambda lo: (lo - bb[0]) / (bb[1] - bb[0]) * base.width; Y = lambda la: (bb[3] - la) / (bb[3] - bb[2]) * base.height
+    u = k / max(1, n - 1); d = ImageDraw.Draw(base, 'RGBA'); pts = [(X(a), Y(b)) for a, b in RUTA]
+    tot = ease(u / 0.8) * 2
+    for j in range(2):
+        f = max(0, min(1, tot - j))
+        if f <= 0: continue
+        (x0, y0), (x1, y1) = pts[j], pts[j + 1]; d.line([x0, y0, x0 + (x1 - x0) * f, y0 + (y1 - y0) * f], fill=RED + (255,), width=9)
+    for j, (nom, (x, y)) in enumerate(zip(['ECUADOR', 'JAMAICA', 'BARCELONA'], pts)):
+        if tot >= j - 0.05:
+            d.ellipse([x - 14, y - 14, x + 14, y + 14], fill=RED + (255,)); d.text((x + 24, y - 40), nom, font=font(FA, 70), fill=WHT + (255,), stroke_width=6, stroke_fill=(0, 0, 0, 220))
+    z = 1.05 + 0.05 * u; cw, ch = base.width / z, base.height / z
+    return base.crop((int((base.width - cw) / 2), int((base.height - ch) / 2), int((base.width + cw) / 2), int((base.height + ch) / 2))).resize((W, HH), Image.BILINEAR)
+
+
 def mapa_frame(k, n, row, txt):
+    if 'ruta' in (row or '').lower() and 'ecuador' in (row or '').lower(): return ruta_frame(k, n)
     bb = (-10.5, 4.8, 35.5, 44.3); base = mapa_png(bb, [], os.path.join(FIL, 'mapa_esp.png'))
     s = (row or '').upper() + ' ' + (txt or '').upper()
     pins = [p for p in SITIOS if p in s]
@@ -238,10 +283,14 @@ def mapa_frame(k, n, row, txt):
     return im
 
 
-BOARD = [('ALCASEC', 0, 'apodo'), ('ESTREMERA', 16, 'prisión'), ('PUNTO NEUTRO', 35, 'oct. 2022'), ('HOLALUZ', 54, '37.000 clientes'),
-         ('BORRASKA', 64, 'mayo 2025'), ('F. MARTÍNEZ', 66, 'ex n.º 2 de Interior'), ('WAYRA', 96, 'dic. 2026'), ('EL PUERTO', 104, 'según la policía')]
-BPOS = [(1200, 380), (560, 420), (1840, 420), (420, 900), (900, 980), (1500, 980), (1980, 900), (1200, 700)]
-FOCO = {8: 0, 25: 1, 26: 1, 27: 1, 36: 0, 55: 3, 66: 5, 69: 4, 70: 4, 76: 4, 100: 6, 102: 6, 159: 7, 160: 7, 172: 0, 180: 7, 182: 6}
+BOARD = [('ALCASEC', 0, 'apodo'), ('ESTREMERA', IDX('módulos cinco y seis'), 'prisión'), ('PUNTO NEUTRO', IDX('Octubre de 2022'), 'oct. 2022'), ('HOLALUZ', IDX('Holaluz'), '37.000 clientes'),
+         ('BORRASKA', IDX('Operación Borraska'), 'mayo 2025'), ('F. MARTÍNEZ', IDX('Francisco Martínez.'), 'ex n.º 2 de Interior'), ('WAYRA', IDX('Operación Wayra'), 'dic. 2026'), ('EL PUERTO', IDX('Según la policía, accedía'), 'según la policía'),
+         ('PLÁTANOS', IDX('episodio que los investigadores'), 'Ecuador → Barcelona')]
+BPOS = [(1200, 380), (560, 420), (1840, 420), (420, 900), (900, 980), (1500, 980), (1980, 900), (1200, 700), (2100, 620)]
+FOCO0 = {'El hacker más famoso': 0, 'cómo los pillan': 1, 'tira del hilo': 1, 'lleva a una celda': 1, 'José Luis Huertas tiene': 0, 'detenciones empiezan': 3, 'Francisco Martínez.': 5,
+         'En la misma causa': 4, 'No eran los únicos': 4, 'novena detención': 4, 'su madre y su novia': 6, 'Hasta aquí, droga': 6, 'episodio que los investigadores': 8,
+         'cómo terminó el plan': 7, 'lo más sorprendente de todo': 7, 'imposible de pillar': 0, 'una madre detenida': 7, 'nueva investigación': 6}
+FOCO = {IDX(k): v for k, v in FOCO0.items()}
 
 
 def corcho_frame(k, n, row, txt, seed):
@@ -297,17 +346,18 @@ def corcho_frame_viejo(k, n, row, txt, seed):
     return base.crop((int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))).resize((W, HH), Image.BILINEAR)
 
 
-NOTA_TXT = {
- 3: ('SEGÚN LA POLICÍA NACIONAL', 'Un preso dirigía una organización desde su celda y, con un móvil, accedía a la intranet de un puerto español.', 'Fuente: nota de prensa del Ministerio del Interior (resumen)'),
- 32: ('SEGÚN LA NOTA OFICIAL', 'Desde el móvil de su celda accedía a la intranet de un puerto español.', 'Fuente: nota de prensa del Ministerio del Interior (resumen)'),
- 74: ('SU VERSIÓN, SEGÚN LO PUBLICADO', 'Francisco Martínez: solo dio asesoramiento legal y creía que era un buscador con inteligencia artificial.', 'Fuente: Telemadrid y Confilegal, 29/05/2025'),
- 99: ('DELITOS QUE RECOGE LA NOTA', 'Organización criminal · tráfico de drogas · blanqueo de capitales · falsedad documental · descubrimiento y revelación de secretos', 'Fuente: nota de prensa del Ministerio del Interior'),
- 103: ('NOTA OFICIAL · OPERACIÓN WAYRA', 'Siete detenidos en Madrid y Cantabria… y una última frase.', 'Fuente: nota de prensa del Ministerio del Interior'),
- 104: ('SEGÚN LA NOTA OFICIAL', 'Accedía a la intranet de un puerto español y ofrecía sus servicios a organizaciones de narcotráfico.', 'Fuente: nota de prensa del Ministerio del Interior (resumen)'),
- 119: ('SEGÚN LA POLICÍA, CITADA POR LA PRENSA', 'El acceso le permitía modificar la logística portuaria.', 'Fuente: periodicopolicial.es, citando la nota'),
- 131: ('LO QUE DICE LA NOTA', 'Habla de «un puerto español». No dice cuál.', 'Fuente: nota de prensa del Ministerio del Interior'),
- 162: ('SEGÚN EL INDEPENDIENTE', 'Los agentes consideran real el acceso al sistema de contenedores. Pero el plan se frustró antes de funcionar.', 'Fuente: El Independiente, 12/12/2026'),
+NOTA_TXT0 = {
+ 'Eso es lo que dice': ('SEGÚN LA POLICÍA NACIONAL', 'Un preso dirigía una organización desde su celda y, con un móvil, accedía a la intranet de un puerto español.', 'Fuente: nota de prensa del Ministerio del Interior (resumen)'),
+ 'Y acceso a la intranet': ('SEGÚN LA INVESTIGACIÓN', 'En el móvil: comunicaciones con personas de redes de narcotráfico y acceso a la intranet de un puerto.', 'Fuente: Infobae, 05/12/2026, con información de EFE'),
+ 'Martínez lo negó': ('SU VERSIÓN, SEGÚN LO PUBLICADO', 'Francisco Martínez: solo le ofreció apoyo y asesoramiento como abogado.', 'Fuente: Infobae/EFE, 04/12/2026'),
+ 'cuatro pasan a disposición': ('A DISPOSICIÓN JUDICIAL, COMO PRESUNTOS AUTORES', 'Organización criminal · contra la salud pública · blanqueo de capitales · daños informáticos · falsedad documental', 'Fuente: Infobae, 05/12/2026'),
+ 'hizo saltar todas las alarmas': ('OPERACIÓN WAYRA', 'Siete detenidos en Madrid y Cantabria… y una última frase.', 'Fuente: Infobae, 05/12/2026'),
+ 'Según la policía, accedía': ('SEGÚN LA POLICÍA', 'Accedía desde la cárcel a la intranet de un puerto español y ofrecía sus servicios a organizaciones de narcotráfico.', 'Fuente: Infobae, 05/12/2026 (resumen de la nota policial)'),
+
+ 'La nota oficial no lo dice': ('LO QUE DICE LA NOTA', 'Habla de «un puerto español». No dice cuál.', 'Fuente: nota de prensa del Ministerio del Interior'),
+ 'consideran real el acceso': ('SEGÚN EL INDEPENDIENTE', 'Un acceso real al sistema de gestión de contenedores. El plan se desarticuló «antes de que el sistema manipulado llegara a funcionar».', 'Fuente: El Independiente, 12/12/2026'),
 }
+NOTA_TXT = {IDX(k): v for k, v in NOTA_TXT0.items()}
 
 
 def nota_frame(k, n, row, txt, voz, i=None):
@@ -355,6 +405,21 @@ def graf_frame(k, n, row, txt, seed, fr=None):
 
 
 # ------------------------------------------------------------------ render de un segmento
+CAPS0 = [('Todo empieza con un número', 'CAPÍTULO 1', 'VEINTIOCHO'), ('Octubre de 2022', 'CAPÍTULO 2', 'EL CHAVAL QUE ENTRÓ EN TODO'),
+         ('una oficina dentro de una celda', 'CAPÍTULO 3', 'LA OFICINA EN LA CELDA'), ('Gran parte de la cocaína', 'CAPÍTULO 4', 'EL PUERTO'), ('Porque aquí viene el dato', 'CAPÍTULO 5', 'POR QUÉ FALLÓ')]
+CAPS = {IDX(a): (b, c) for a, b, c in CAPS0}
+
+
+def tarjeta_capitulo(img, u, num, tit):
+    if u > 2.0: return img
+    a = ease(u / 0.25) * (1 - ease((u - 1.7) / 0.3))
+    L = Image.new('RGBA', (W, HH), (0, 0, 0, int(150 * a))); d = ImageDraw.Draw(L)
+    d.text((W / 2, HH / 2 - 70), num, font=font(FA, 64), fill=YEL + (int(255 * a),), anchor='mm')
+    d.text((W / 2, HH / 2 + 20), tit, font=font(FA, 120), fill=WHT + (int(255 * a),), anchor='mm', stroke_width=6, stroke_fill=(0, 0, 0, int(200 * a)))
+    tw = d.textlength(tit, font=font(FA, 120)); d.rectangle([W / 2 - tw / 2 * ease(u / 0.6), HH / 2 + 100, W / 2 + tw / 2 * ease(u / 0.6), HH / 2 + 108], fill=RED + (int(255 * a),))
+    img.alpha_composite(L); return img
+
+
 def render_seg(sg):
     i = sg['i']; n = max(1, round((sg['b'] - sg['a']) * FPS)); out = os.path.join(FIL, f'f_{i}.mp4')
     if os.path.exists(out) and not os.environ.get('REHACER'): return out
@@ -370,7 +435,8 @@ def render_seg(sg):
             enc.stdin.write(np.asarray(img.convert('RGB')).tobytes())
         enc.stdin.close(); enc.wait(); return out
     im_s, tx, an, tr, so, inte, ca = V[i]; voz = R[i]['voz']; T = tipo_de(im_s); low = im_s.lower(); al = an.lower()
-    mov = 'punch' if ('punch' in al or inte == 'punch-in') else ('out' if 'zoom out' in al else 'push')
+    mov = 'punch' if i in PUNCH else ('out' if 'zoom out' in al else 'push')
+    DUR_T[0] = n / FPS
     fondo = None
     if T in POOL:
         pool = POOL[T]; fondo = frames_fondo(pool[(i * 7 + 3) % len(pool)], n, i, mov)
@@ -399,7 +465,7 @@ def render_seg(sg):
         if T in ('CELDA', 'MOVIL') and i > 0: rotulo_fuente(img, 'Imagen de archivo · recreación')
         if 'círculo rojo' in ca or 'círculo rojo' in al: circulo(img, u)
         if 'sello' in al and tx and tx != '—': sello(img, tx.split('·')[0].strip()[:14], u)
-        elif tx and tx != '—' and T != 'NOTA' and not (T == 'GRAF' and img.info.get('num')):
+        elif tx and tx != '—' and T != 'NOTA' and not (T == 'MAPA' and 'ruta' in low) and not (T == 'GRAF' and img.info.get('num')):
             big = T == 'GRAF' and 'silueta' not in low
             y = HH / 2 - 90 if big else (110 if T != 'MAPA' else 70)
             col = YEL if ('amarillo' in ca or 'rojo' in ca.lower() and False) else WHT
@@ -407,7 +473,8 @@ def render_seg(sg):
             texto_grande(img, tx, u, y=y, size=150 if big else 112, color=col, anim=al + (' subray' if 'subrayado' in ca else ''))
         if inte == 'temblor' and u < 0.3:
             img = img.transform(img.size, Image.AFFINE, (1, 0, random.uniform(-8, 8), 0, 1, random.uniform(-6, 6)))
-        if k < 4 and tr.startswith('fundido'):
+        if i in CAPS: img = tarjeta_capitulo(img, u, *CAPS[i])
+        if k < 4 and (tr.startswith('fundido') or i in CAPS):
             img = Image.blend(Image.new('RGBA', (W, HH), (0, 0, 0, 255)), img, k / 4)
         enc.stdin.write(np.asarray(img.convert('RGB')).tobytes())
     enc.stdin.close(); enc.wait(); return out
@@ -446,7 +513,8 @@ def ass():
 
 
 # ------------------------------------------------------------------ audio
-MODOS = {13: 'tension', 34: 'relato', 62: 'carcel', 95: 'tension', 108: 'revelacion', 139: 'gancho_suave', 154: 'suave', 180: 'final', 190: 'final'}
+MODOS = {IDX('Todo empieza con un número'): 'tension', IDX('Octubre de 2022'): 'relato', IDX('Mayo de 2025'): 'carcel', IDX('una oficina dentro'): 'tension', IDX('Según la policía, accedía'): 'revelacion',
+         IDX('Gran parte de la cocaína'): 'gancho_suave', IDX('no solo vendía accesos'): 'tension', IDX('Antes de llegar al final'): 'suave', IDX('Porque aquí viene el dato'): 'revelacion', IDX('Las leyendas tienen'): 'final'}
 
 
 def audio():
@@ -471,7 +539,7 @@ def audio():
         if 'alarma' in so or 'sirena' in so: A.poner(fx, t, A.sirena(min(2.0, x['d'])), 0.25)
         if 'viento' in so: A.poner(fx, t, A.viento(min(2.5, x['d'])), 0.4)
         if 'tic-tac' in so: A.poner(fx, t, A.ticks(int(min(2, x['d']) * A.SR), t, 120, 0.8), 0.6)
-    A.poner(fx, R[12]['t'] + R[12]['d'] + 0.15, A.golpe(1.0))
+    A.poner(fx, R[LOGO_I]['t'] + R[LOGO_I]['d'] + 0.15, A.golpe(1.0))
     mix = mus + fx; mix = mix / max(1e-6, np.abs(mix).max()) * 0.9
     A.guardar(os.path.join(SAL, 'mezcla.wav'), mix)
 
@@ -491,11 +559,13 @@ def final():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', crudo], check=True)
     sal = os.path.join(SAL, 'alcasec2_SIN_VOZ.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', crudo, '-i', os.path.join(SAL, 'mezcla.wav'),
-                    '-vf', f"lut3d={LUT},eq=gamma=1.06:saturation=1.05,noise=alls=5:allf=t,ass={os.path.join(SAL, 'subs.ass')}",
+                    '-vf', f"lut3d={LUT},eq=gamma=1.06:saturation=0.95:contrast=1.04,vignette=PI/5,noise=alls=6:allf=t+u,crop=iw-16:ih-16:x='8+3*sin(t*1.3)':y='8+3*cos(t*1.1)',scale=1920:1080,ass={os.path.join(SAL, 'subs.ass')}",
                     '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
                     '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-shortest', '-movflags', '+faststart', sal], check=True)
     print(sal)
 
+
+PUNCH = _punch()
 
 if __name__ == '__main__':
     c = sys.argv[1]

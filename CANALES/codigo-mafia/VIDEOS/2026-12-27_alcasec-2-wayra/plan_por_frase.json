@@ -1,0 +1,1964 @@
+{
+"Desde una celda.": [
+"CELDA-a: móvil encendido sobre la manta, barrotes desenfocados (recreación, sin persona)",
+"DESDE UNA CELDA",
+"punch-in 115 % al golpe",
+"corte en negro→imagen",
+"golpe grave + zumbido del móvil",
+"punch-in",
+"fondo celda + texto Anton amarillo"
+],
+"Con un móvil escondido.": [
+"CELDA-b: primer plano del móvil, luz azul en la pared",
+"CON UN MÓVIL",
+"push lento + temblor suave",
+"corte seco",
+"vibración del móvil",
+"texto entra",
+"fondo + brillo azul + texto"
+],
+"Dentro de un puerto.": [
+"SAT: zoom desde el satélite (NASA Blue Marble, DP) → foto aérea CC de una terminal de contenedores de noche",
+"DENTRO DE UN PUERTO",
+"zoom de mapa en 1,6 s",
+"whip",
+"riser corto → golpe",
+"cambio de escala",
+"mapa + círculo rojo"
+],
+"Eso es lo que dice la Policía Nacional.": [
+"NOTA: captura de la nota de Interior, cabecera recortada",
+"SEGÚN LA POLICÍA",
+"subrayado amarillo animado",
+"corte seco",
+"papel + clic",
+"documento",
+"foto de fondo desenfocada + documento recortado + subrayado"
+],
+"Un preso de la cárcel de Estremera, en Madrid, se metía en el sistema informático de un puerto español.": [
+"PRISION_EXT (garita y muro de noche, archivo) → PUERTO_N (grúas iluminadas)",
+"ESTREMERA → UN PUERTO",
+"flecha roja que viaja del muro a las grúas",
+"match cut (luz de la garita = luz de la grúa)",
+"ambiente nocturno + whoosh",
+"flecha",
+"dos planos en pantalla partida + flecha"
+],
+"Y ofrecía ese acceso a organizaciones de narcotráfico.": [
+"CONT_CERCA: contenedor en primer plano, linterna",
+"NARCOTRÁFICO",
+"congelado de 0,4 s + texto",
+"corte seco",
+"golpe grave",
+"congelado",
+"fondo + viñeta + texto rojo"
+],
+"No es un preso cualquiera.": [
+"SILUETA: figura encapuchada de espaldas frente a una pantalla (archivo, sin cara)",
+null,
+"push lento",
+"fundido corto",
+"drone grave",
+"ángulo",
+"fondo oscuro + viñeta"
+],
+"Es Alcasec.": [
+"Tarjeta de nombre sobre silueta",
+"ALCASEC",
+"texto que se escribe letra a letra",
+"corte seco",
+"teclas + golpe",
+"texto entra",
+"fondo + rótulo Anton blanco/amarillo"
+],
+"El hacker más famoso de España.": [
+"Recortes de titulares REAL-ESTILO (sin logos de medios): «el hacker más famoso»",
+"EL HACKER MÁS FAMOSO",
+"recortes que caen en capas",
+"whip",
+"whoosh + papel",
+"capas",
+"corcho + recortes"
+],
+"Hoy vas a entender cómo pudo pasar.": [
+"Montaje rápido de 4 planos de lo que viene (móvil, mapa, billetes, folios), 0,5 s cada uno",
+null,
+"cortes al ritmo",
+"cortes al golpe",
+"4 golpes al ritmo",
+"adelanto del clímax",
+"—"
+],
+"Paso a paso.": [
+"GRAF: hoja de ruta con 3 iconos (móvil → servidor → puerto)",
+"PASO A PASO",
+"iconos que se encienden",
+"corte seco",
+"tres clics",
+"texto entra",
+"fondo + diagrama"
+],
+"Desde el móvil… hasta el puerto.": [
+"GRAF: la flecha recorre el diagrama hasta el puerto",
+"DEL MÓVIL AL PUERTO",
+"línea luminosa",
+"—",
+"whoosh largo",
+"movimiento",
+"diagrama + línea"
+],
+"Y por qué, al final, el plan no funcionó.": [
+"PUERTO_N con filtro rojo → se congela",
+"EL PLAN FALLÓ",
+"congelado + sello rojo «FALLÓ»",
+"fundido a negro 0,3 s",
+"silencio 0,5 s → golpe",
+"congelado",
+"fondo + sello"
+],
+"Todo empieza con un número.": [
+"Negro → número que entra",
+null,
+"—",
+"fundido desde negro",
+"cama musical acto 1 (pulso grave)",
+"cambio de música",
+"—"
+],
+"Veintiocho.": [
+"GRAF: contador 0→28 sobre pasillo de prisión desenfocado",
+"28",
+"contador rápido",
+"corte seco",
+"tic-tac + golpe en el 28",
+"contador",
+"fondo + número gigante"
+],
+"Veintiocho casos de intoxicación aguda y sobredosis dentro de la misma prisión.": [
+"ENFERMERIA (camilla vacía, luz fría, archivo)",
+"28 INTOXICADOS",
+"push lento",
+"corte seco",
+"monitor cardíaco suave",
+"texto",
+"fondo + texto"
+],
+"Estremera.": [
+"SAT: zoom España → Madrid → Estremera (etiqueta)",
+"ESTREMERA",
+"zoom de mapa",
+"zoom",
+"whoosh",
+"cambio de escala",
+"mapa + pin"
+],
+"En una cárcel, todo lo que entra se revisa.": [
+"PASILLO de prisión (archivo), cámara avanza",
+null,
+"travelling",
+"corte seco",
+"pasos + puerta metálica",
+"ángulo",
+"fondo"
+],
+"Las visitas.": [
+"Icono VISITAS sobre pasillo",
+"LAS VISITAS",
+"icono que entra con rebote",
+"corte al golpe",
+"clic",
+"texto",
+"fondo + icono"
+],
+"Los paquetes.": [
+"Icono PAQUETES",
+"LOS PAQUETES",
+"rebote",
+"corte al golpe",
+"clic",
+"texto",
+"fondo + icono"
+],
+"Las cartas.": [
+"Icono CARTAS",
+"LAS CARTAS",
+"rebote",
+"corte al golpe",
+"clic",
+"texto",
+"fondo + icono"
+],
+"Y aun así, alguien estaba metiendo droga.": [
+"Los tres iconos se tachan en rojo",
+null,
+"tachado rojo",
+"—",
+"golpe grave",
+"sonido",
+"fondo + iconos tachados"
+],
+"Según los investigadores, entraba en papel impregnado.": [
+"FOLIOS: pila de folios bajo luz de lámpara (archivo)",
+"PAPEL IMPREGNADO",
+"punch-in 110 %",
+"corte seco",
+"papel",
+"punch-in",
+"fondo + texto"
+],
+"Folios que parecían folios.": [
+"FOLIOS: un folio en primer plano",
+null,
+"rack focus",
+"corte seco",
+"papel lento",
+"ángulo",
+"fondo"
+],
+"Y no vamos a explicar cómo se hace, porque esto no es un manual.": [
+"Rótulo de canal sobre folios desenfocados",
+"NO ES UN MANUAL",
+"texto con subrayado rojo",
+"corte seco",
+"golpe suave",
+"texto",
+"fondo desenfocado + texto"
+],
+"Aquí contamos cómo los pillan.": [
+"CORCHO: el tablero de investigación se ilumina",
+"CÓMO LOS PILLAN",
+"foco que se enciende",
+"whip",
+"interruptor + riser",
+"luz",
+"corcho + hilo"
+],
+"La policía empieza a tirar del hilo.": [
+"CORCHO: hilo rojo que se tensa",
+null,
+"hilo animado",
+"corte seco",
+"cuerda",
+"movimiento",
+"corcho + hilo"
+],
+"Y el hilo lleva a una celda.": [
+"CORCHO → zoom a la foto de una celda (recreación)",
+"UNA CELDA",
+"zoom a la foto",
+"zoom",
+"whoosh",
+"cambio de escala",
+"corcho + foto + círculo rojo"
+],
+"Y en esa celda encuentran algo que no debería estar ahí.": [
+"CELDA-c: barrotes en primer plano, luz de linterna que barre",
+null,
+"barrido de luz",
+"corte seco",
+"linterna + pasos",
+"luz",
+"fondo"
+],
+"Un teléfono móvil.": [
+"CELDA-b: el móvil encendido, se congela",
+"UN MÓVIL",
+"congelado + círculo rojo",
+"corte seco",
+"silencio 0,5 s → golpe",
+"congelado",
+"fondo + círculo rojo + texto"
+],
+"Encerrar a un hacker y que tenga un móvil es como encerrar a un pirómano… y dejarle un mechero en la mesilla.": [
+"Montaje irónico: CELDA-a → mechero en una mesilla (archivo), 2 planos",
+"PIRÓMANO + MECHERO",
+"cortes cómicos al golpe",
+"corte seco",
+"chasquido de mechero",
+"sonido",
+"fondo + texto"
+],
+"Pero la droga no era lo más grave.": [
+"Negro 0,8 s → CELDA-b con el móvil que vibra",
+"PERO…",
+"congelado",
+"fundido a negro (revelación)",
+"silencio 0,8 s → riser",
+"silencio",
+"fondo + texto"
+],
+"Porque cuando los agentes miraron qué se hacía desde ese móvil, según la nota oficial de Interior, encontraron otra cosa: acceso a la intranet de un puerto.": [
+"NOTA: zoom a la frase «intranet de un puerto español», subrayado amarillo → PUERTO_N",
+"INTRANET DE UN PUERTO",
+"zoom al documento + subrayado",
+"match cut (pantalla del móvil → documento)",
+"papel + golpe grave",
+"documento",
+"foto de fondo + documento + subrayado + círculo rojo"
+],
+"Para entender cómo se llega hasta ahí, hay que volver al principio.": [
+"Rebobinado visual: la imagen corre hacia atrás (efecto cinta)",
+"2022",
+"rebobinado + contador de años 2026→2022",
+"rebobinado",
+"cinta rebobinando",
+"efecto",
+"fondo + años"
+],
+"Al día en que un chaval de dieciocho años se coló en el Estado.": [
+"Habitación juvenil de noche con portátil encendido (archivo, sin persona)",
+"18 AÑOS",
+"push lento",
+"fundido corto",
+"cama musical acto 2 (electrónica tensa)",
+"cambio de música",
+"fondo + texto"
+],
+"Octubre de 2022.": [
+"GRAF: línea de tiempo de la carrera; se enciende «OCT 2022»",
+"OCT 2022",
+"punto que se enciende",
+"corte seco",
+"clic",
+"texto",
+"fondo + línea de tiempo"
+],
+"José Luis Huertas tiene dieciocho años.": [
+"Tarjeta-ficha (sin foto real): «JOSÉ LUIS HUERTAS · 18»",
+"JOSÉ LUIS HUERTAS",
+"máquina de escribir",
+"corte seco",
+"teclas",
+"texto",
+"corcho + ficha"
+],
+"En internet le conocen como Alcasec.": [
+"SILUETA ante pantalla, alias que se superpone",
+"ALCASEC",
+"glitch suave",
+"glitch",
+"glitch",
+"texto",
+"fondo + alias"
+],
+"Según lo publicado, ese mes entra en el Punto Neutro Judicial: el sistema que conecta a los juzgados con los datos de otras administraciones.": [
+"GRAF: diagrama del Punto Neutro Judicial (juzgados ↔ administraciones) → AUDIENCIA (Wikimedia CC)",
+"PUNTO NEUTRO JUDICIAL",
+"líneas que conectan edificios",
+"corte seco",
+"pulsos de datos",
+"diagrama",
+"fondo + diagrama"
+],
+"Datos de ciudadanos.": [
+"GRAF: ficha genérica de ciudadano (DNI ficticio, borroso)",
+"DATOS DE CIUDADANOS",
+"escaneo",
+"corte seco",
+"escáner",
+"texto",
+"fondo + ficha"
+],
+"Datos fiscales.": [
+"GRAF: documento fiscal genérico",
+"DATOS FISCALES",
+"escaneo",
+"corte seco",
+"escáner",
+"texto",
+"fondo + documento"
+],
+"Datos que, en teoría, solo puede ver la justicia.": [
+"BALANZA de la justicia (archivo, estatua, sin mazo)",
+"SOLO LA JUSTICIA",
+"push lento",
+"corte seco",
+"golpe suave",
+"ángulo",
+"fondo + texto"
+],
+"Imagínatelo así: es como si alguien se colara en la cámara acorazada del Banco de España… y encima dejara su firma en la pared.": [
+"BANCO_ESP (Wikimedia CC, fachada) → puerta de cámara acorazada (archivo)",
+"CÁMARA ACORAZADA",
+"2 planos; firma garabateada en la pared",
+"whip",
+"cerrojo + golpe",
+"cambio de lugar",
+"fondo + texto"
+],
+"Con dieciocho años.": [
+"Habitación juvenil (recuperada)",
+"CON 18 AÑOS",
+"punch-in",
+"corte seco",
+"golpe",
+"punch-in",
+"fondo + texto"
+],
+"Desde su casa.": [
+"Manos tecleando (archivo, sin cara)",
+"DESDE SU CASA",
+"primer plano",
+"corte seco",
+"teclas",
+"ángulo",
+"fondo + texto"
+],
+"Y presume.": [
+"Pantalla con mensaje de foro genérico (recreado, sin nombres reales)",
+null,
+"scroll",
+"corte seco",
+"notificaciones",
+"sonido",
+"fondo + capa de pantalla"
+],
+"Según los titulares de la época, decía tener datos del noventa por ciento de los españoles.": [
+"GRAF: mapa de España que se llena de puntos",
+"90 %",
+"contador 0→90 %",
+"corte seco",
+"pulsos que suben",
+"contador",
+"mapa + contador"
+],
+"Nueve de cada diez.": [
+"GRAF: 10 siluetas, 9 se encienden en rojo",
+"9 DE CADA 10",
+"encendido",
+"corte seco",
+"9 golpes",
+"contador",
+"fondo + siluetas"
+],
+"Probablemente, también los tuyos.": [
+"Mano anónima con móvil mirando la pantalla (archivo)",
+"¿LOS TUYOS?",
+"punch-in 120 %",
+"corte seco",
+"silencio 0,3 s → golpe",
+"punch-in",
+"fondo + texto amarillo"
+],
+"¿Y por qué valen tanto unos datos?": [
+"Pregunta en pantalla",
+null,
+"texto",
+"corte seco",
+"riser corto",
+"texto",
+"fondo oscuro + texto"
+],
+"Con tu nombre, tu DNI, tu dirección y tu teléfono se puede pedir un préstamo a tu nombre, suplantarte o mandarte un mensaje que parezca de tu banco.": [
+"Montaje 3 planos: formulario de préstamo genérico → SMS falso genérico «tu banco» (sin marca) → mapa de una calle",
+"PRÉSTAMO · SUPLANTACIÓN · SMS",
+"3 cortes al ritmo",
+"cortes al golpe",
+"3 golpes",
+"cortes",
+"fondo + 3 textos"
+],
+"En el cibercrimen, los datos son la materia prima.": [
+"PANTALLA: filas de datos que pasan (archivo)",
+"MATERIA PRIMA",
+"scroll rápido",
+"corte seco",
+"datos",
+"movimiento",
+"fondo + texto"
+],
+"Se compran y se venden como cualquier mercancía.": [
+"Mercado/lonja genérico → pantalla de datos (match cut)",
+"SE COMPRAN Y SE VENDEN",
+"match cut",
+"match cut",
+"whoosh",
+"match",
+"fondo + texto"
+],
+"Y una base de datos con millones de personas puede valer una fortuna.": [
+"GRAF: contador de euros que sube",
+"UNA FORTUNA",
+"contador",
+"corte seco",
+"caja registradora",
+"contador",
+"fondo + contador"
+],
+"Ese mismo año, la prensa le relaciona con el ataque a la eléctrica Holaluz: datos de unos treinta y siete mil clientes.": [
+"GRAF: línea de tiempo «2022 · HOLALUZ · 37.000»; enchufe y bombilla (archivo)",
+"37.000 CLIENTES",
+"contador",
+"corte seco",
+"chispa eléctrica",
+"contador",
+"línea de tiempo + icono"
+],
+"Y las detenciones empiezan a acumularse.": [
+"CORCHO: van apareciendo fichas de detención (sin caras)",
+"DETENCIONES",
+"fichas que caen",
+"corte seco",
+"golpes de sello",
+"capas",
+"corcho + fichas"
+],
+"Una de ellas, según la prensa, por conducir con un carné que se habría fabricado él mismo.": [
+"Carné de conducir GENÉRICO borroso (no real) con sello «FALSO» → coche de noche (archivo)",
+"UN CARNÉ HECHO POR ÉL",
+"sello animado",
+"corte seco",
+"sello + motor",
+"sonido",
+"fondo + carné + sello"
+],
+"Hay gente que suspende el práctico tres veces.": [
+"Señal de autoescuela / coche de prácticas (archivo)",
+"3 SUSPENSOS",
+"tic-tac",
+"corte seco",
+"golpe cómico",
+"texto",
+"fondo + texto"
+],
+"Y hay gente que, según la policía, decide que el examen es opcional.": [
+"Carné con sello girando",
+"¿EXAMEN? OPCIONAL",
+"rebote",
+"corte seco",
+"golpe",
+"texto",
+"fondo + texto"
+],
+"Él mismo ha contado en pódcasts otras historias que le dieron fama.": [
+"Micrófono de pódcast en estudio oscuro (archivo, sin persona)",
+"«SEGÚN CONTÓ ÉL»",
+"push lento",
+"corte seco",
+"ambiente de estudio",
+"ángulo",
+"fondo + texto"
+],
+"Pero lo que importa aquí es lo que consta en la prensa y en los juzgados.": [
+"CORCHO: se apartan las anécdotas, quedan las fichas oficiales",
+null,
+"hilo que se tensa",
+"corte seco",
+"papel",
+"movimiento",
+"corcho"
+],
+"Y eso estaba a punto de subir de nivel.": [
+"Escalera que sube (archivo) → negro",
+"SUBE DE NIVEL",
+"riser visual",
+"fundido a negro",
+"riser → golpe",
+"silencio",
+"fondo + texto"
+],
+"Mayo de 2025.": [
+"GRAF: línea de tiempo «MAYO 2025»",
+"MAYO 2025",
+"punto que se enciende",
+"corte seco",
+"clic + cama acto 3",
+"cambio de música",
+"línea de tiempo"
+],
+"Audiencia Nacional.": [
+"AUDIENCIA (Wikimedia CC, fachada)",
+"AUDIENCIA NACIONAL",
+"push lento",
+"whip",
+"ambiente urbano",
+"cambio de lugar",
+"fondo + rótulo"
+],
+"Operación Borraska.": [
+"Carpeta de expediente genérica que se abre",
+"OPERACIÓN BORRASKA",
+"carpeta que se abre",
+"corte seco",
+"papel",
+"texto",
+"fondo + carpeta + texto"
+],
+"Según la acusación, una red que robaba y vendía datos de organismos públicos y de empresas.": [
+"GRAF: red de nodos (organismos públicos y empresas) con flechas hacia un centro",
+"ROBO Y VENTA DE DATOS",
+"red que se dibuja",
+"corte seco",
+"pulsos",
+"diagrama",
+"fondo + red"
+],
+"Y entre los detenidos, junto a Alcasec, un nombre que nadie esperaba: Francisco Martínez.": [
+"CORCHO: entra una segunda ficha sin foto «FRANCISCO MARTÍNEZ»",
+"FRANCISCO MARTÍNEZ",
+"ficha que cae + círculo rojo",
+"corte seco",
+"golpe grave",
+"capas",
+"corcho + ficha + círculo"
+],
+"El antiguo número dos del Ministerio del Interior.": [
+"MINISTERIO (Wikimedia CC, sede de Interior)",
+"EX N.º 2 DE INTERIOR",
+"push lento",
+"corte seco",
+"ambiente",
+"cambio de lugar",
+"fondo + rótulo"
+],
+"El hacker que se coló en los sistemas del Estado… y el que fue responsable de la seguridad de ese mismo Estado.": [
+"Pantalla partida: silueta del hacker / fachada del Ministerio",
+"EL HACKER · EL MINISTERIO",
+"partición que se cierra",
+"match cut",
+"dos golpes",
+"pantalla partida",
+"dos fondos + textos"
+],
+"En la misma causa.": [
+"Las dos fichas unidas por hilo rojo",
+"LA MISMA CAUSA",
+"hilo",
+"corte seco",
+"cuerda tensa",
+"movimiento",
+"corcho"
+],
+"No eran los únicos.": [
+"CORCHO: aparecen 2 fichas más (sin caras)",
+null,
+"fichas que caen",
+"corte seco",
+"golpes",
+"capas",
+"corcho"
+],
+"Según lo publicado, también cayeron un youtuber conocido como Valyrio, detenido en Andorra, y otro joven, Adrián Molina, que acabó en prisión provisional.": [
+"Fichas «VALYRIO · ANDORRA» y «ADRIÁN MOLINA» + mapa con pin en Andorra",
+"+2",
+"pin en el mapa",
+"zoom",
+"whoosh",
+"cambio de escala",
+"corcho + mapa"
+],
+"Y lo que preocupaba a los investigadores no era solo lo que la trama había hecho.": [
+"Servidores (archivo) en penumbra",
+null,
+"travelling",
+"corte seco",
+"ventiladores",
+"ángulo",
+"fondo"
+],
+"Era lo que todavía podía tener guardado.": [
+"Disco duro en primer plano (archivo)",
+"LO QUE TENÍAN GUARDADO",
+"punch-in",
+"corte seco",
+"golpe",
+"punch-in",
+"fondo + texto"
+],
+"Martínez lo negó: dijo que solo dio asesoramiento legal y que creía que Alcasec desarrollaba un buscador con inteligencia artificial.": [
+"Cita en pantalla (resumen de su versión), sobre fondo de despacho",
+"«SOLO ASESORAMIENTO»",
+"texto que se escribe",
+"corte seco",
+"teclas",
+"texto",
+"fondo + cita"
+],
+"Con el tiempo salió en libertad.": [
+"Puerta que se abre a la calle (archivo)",
+"EN LIBERTAD",
+"luz que entra",
+"corte seco",
+"puerta",
+"luz",
+"fondo + texto"
+],
+"Según El Independiente, aquella era ya la novena detención de Alcasec.": [
+"CORCHO: contador de fichas «9»",
+"9.ª DETENCIÓN",
+"contador 1→9",
+"corte seco",
+"9 golpes",
+"contador",
+"corcho + contador"
+],
+"La jueza María Tardón le envió a prisión provisional.": [
+"Mazo NO (los jueces españoles no lo usan): toga y estrado vacío (archivo)",
+"PRISIÓN PROVISIONAL",
+"push lento",
+"corte seco",
+"golpe grave",
+"ángulo",
+"fondo + texto"
+],
+"¿El motivo, según lo publicado?": [
+"Pregunta en pantalla",
+"¿POR QUÉ?",
+"texto",
+"corte seco",
+"riser corto",
+"texto",
+"fondo oscuro"
+],
+"Asegurar las bases de datos de la trama antes de que desaparecieran.": [
+"Disco duro + candado digital (gráfico)",
+"ASEGURAR LOS DATOS",
+"candado que se cierra",
+"corte seco",
+"clic",
+"icono",
+"fondo + icono"
+],
+"Prisión provisional no es una condena.": [
+"Rótulo explicativo sobre fondo neutro",
+"NO ES UNA CONDENA",
+"texto con tachado de «CONDENA»",
+"corte seco",
+"—",
+"texto",
+"fondo + texto"
+],
+"Es una medida mientras se investiga.": [
+"Reloj de arena (archivo)",
+"MIENTRAS SE INVESTIGA",
+"rampa lenta",
+"corte seco",
+"tic-tac",
+"rampa",
+"fondo + texto"
+],
+"Y una de sus razones es evitar que el delito se repita.": [
+"Icono «repetir» tachado",
+"QUE NO SE REPITA",
+"tachado",
+"corte seco",
+"golpe",
+"icono",
+"fondo + icono"
+],
+"Así que Alcasec entra en Estremera.": [
+"PRISION_EXT: muro con alambre al anochecer",
+"ESTREMERA",
+"push lento",
+"whip",
+"viento + alambre",
+"cambio de lugar",
+"fondo + rótulo"
+],
+"Sin ordenador.": [
+"Portátil cerrado (archivo)",
+"SIN ORDENADOR",
+"punch-in",
+"corte seco",
+"golpe",
+"punch-in",
+"fondo + texto"
+],
+"Vigilado.": [
+"Cámara de vigilancia (archivo)",
+"VIGILADO",
+"giro de la cámara",
+"corte seco",
+"servo",
+"movimiento",
+"fondo + texto"
+],
+"Fuera de juego.": [
+"CELDA-c: puerta que se cierra",
+"FUERA DE JUEGO",
+"golpe de puerta + temblor",
+"corte seco",
+"puerta metálica (golpe)",
+"temblor",
+"fondo + texto"
+],
+"Para cualquier otro, la cárcel habría sido el final de la historia.": [
+"PASILLO vacío de noche",
+null,
+"travelling lento",
+"fundido",
+"cama baja",
+"cambio de música",
+"fondo"
+],
+"Un sitio donde no hay redes, ni portátiles, ni conexiones.": [
+"Iconos wifi, portátil y cable tachados",
+"SIN REDES",
+"tachados en cascada",
+"corte seco",
+"tres clics",
+"iconos",
+"fondo + iconos"
+],
+"Donde todo lo que entra se mira dos veces.": [
+"Escáner de paquetes (archivo genérico)",
+"TODO SE MIRA DOS VECES",
+"barrido del escáner",
+"corte seco",
+"pitido",
+"luz",
+"fondo + texto"
+],
+"O eso parecía.": [
+"CELDA-b: la pantalla del móvil se enciende en la oscuridad",
+"O ESO PARECÍA",
+"encendido + punch-in",
+"corte seco",
+"silencio 0,5 s → vibración",
+"silencio",
+"fondo + texto"
+],
+"Lo que la policía describe después es, básicamente, una oficina dentro de una celda.": [
+"CELDA-a convertida en «oficina»: aparecen iconos flotantes (chat, mapa, dinero)",
+"UNA OFICINA EN UNA CELDA",
+"iconos que flotan",
+"corte seco",
+"notificaciones",
+"capas",
+"fondo + iconos"
+],
+"Un móvil.": [
+"CELDA-b: el móvil",
+"UN MÓVIL",
+"punch-in",
+"corte seco",
+"golpe",
+"punch-in",
+"fondo + texto"
+],
+"Y desde ese móvil, según los investigadores, la red que metía la droga en la prisión.": [
+"GRAF: del móvil salen líneas hacia el pasillo de la prisión",
+"LA RED DE LA DROGA",
+"líneas animadas",
+"corte seco",
+"pulsos",
+"diagrama",
+"fondo + líneas"
+],
+"La misma droga que, según la investigación, está detrás de esas veintiocho intoxicaciones.": [
+"GRAF: las 28 siluetas vuelven, en rojo",
+"28",
+"contador",
+"corte seco",
+"golpe grave",
+"contador",
+"fondo + siluetas"
+],
+"Cuatro de diciembre de 2026.": [
+"GRAF: calendario «4 DIC 2026»",
+"4 DIC 2026",
+"página que cae",
+"corte seco",
+"papel + cama acto 4",
+"cambio de música",
+"fondo + calendario"
+],
+"Operación Wayra.": [
+"Rótulo de operación sobre patio de prisión de noche (archivo)",
+"OPERACIÓN WAYRA",
+"sello que golpea",
+"corte seco",
+"sello + golpe",
+"texto",
+"fondo + sello"
+],
+"La Policía Nacional, con el propio centro penitenciario, entra a detener a alguien que ya estaba preso.": [
+"Luces azules reflejadas en un muro (archivo, sin vehículos ni insignias reconocibles)",
+"DETENIDO… DENTRO",
+"pulso azul",
+"corte seco",
+"sirena lejana",
+"luz",
+"fondo + texto"
+],
+"Siete detenidos en Madrid y en Cantabria.": [
+"SAT: mapa de España con pins en Madrid y Cantabria",
+"7 DETENIDOS",
+"pins que caen + contador",
+"zoom",
+"golpes",
+"contador",
+"mapa + pins"
+],
+"Los delitos de la nota oficial: organización criminal, tráfico de drogas, blanqueo de capitales, falsedad documental y descubrimiento y revelación de secretos.": [
+"NOTA: lista de delitos subrayada uno a uno",
+"5 DELITOS",
+"subrayado secuencial",
+"corte seco",
+"5 golpes",
+"documento",
+"foto de fondo + documento + subrayados"
+],
+"Según la prensa, entre los detenidos están su madre y su novia.": [
+"CORCHO: dos fichas sin cara «MADRE» «NOVIA» (según la prensa)",
+"SU MADRE · SU NOVIA",
+"fichas que caen",
+"corte seco",
+"golpes",
+"capas",
+"corcho + fichas"
+],
+"Y un colaborador de un programa de televisión, detenido por falsedad documental y puesto en libertad.": [
+"Plató de televisión vacío (archivo, sin logotipos)",
+"UN COLABORADOR DE TV",
+"push lento",
+"corte seco",
+"ambiente de plató",
+"cambio de lugar",
+"fondo + texto"
+],
+"Hasta aquí, droga y una red en la cárcel.": [
+"CORCHO: plano general del tablero",
+null,
+"zoom out",
+"corte seco",
+"—",
+"cambio de escala",
+"corcho"
+],
+"Pero la frase que hizo saltar todas las alarmas venía al final de la nota.": [
+"NOTA: scroll hasta el final del documento",
+"LA ÚLTIMA FRASE",
+"scroll + foco",
+"corte seco",
+"riser",
+"documento",
+"documento + viñeta"
+],
+"Según la nota, accedía a la intranet de un puerto español y ofrecía sus servicios a organizaciones de narcotráfico.": [
+"Negro 0,8 s → NOTA: la frase literal, palabra a palabra, subrayada",
+"«INTRANET DE UN PUERTO»",
+"texto palabra a palabra",
+"fundido a negro (revelación)",
+"silencio 0,8 s → golpe grave",
+"silencio",
+"documento + subrayado + círculo rojo"
+],
+"Un preso.": [
+"CELDA-c",
+"UN PRESO",
+"punch-in",
+"corte seco",
+"golpe",
+"punch-in",
+"fondo + texto"
+],
+"Sin salir de su celda.": [
+"CELDA-a",
+"SIN SALIR",
+"ángulo nuevo",
+"corte seco",
+"golpe",
+"ángulo",
+"fondo + texto"
+],
+"Dentro del sistema de un puerto.": [
+"SAT: zoom satélite → terminal de contenedores (foto aérea CC)",
+"DENTRO DE UN PUERTO",
+"zoom de mapa",
+"zoom",
+"riser → golpe",
+"cambio de escala",
+"mapa + círculo rojo"
+],
+"Y para entender por qué eso da tanto miedo, tienes que saber cómo entra la cocaína en Europa.": [
+"PUERTO_N: grúas de noche, plano general",
+"CÓMO ENTRA LA COCAÍNA",
+"push lento",
+"whip",
+"cama acto 5 (puerto: grave y metálica)",
+"cambio de música",
+"fondo + texto"
+],
+"Gran parte de la cocaína que llega a Europa viaja escondida en contenedores.": [
+"Barco portacontenedores en el mar (archivo)",
+"EN CONTENEDORES",
+"travelling",
+"corte seco",
+"mar + motor",
+"ángulo",
+"fondo + texto"
+],
+"Millones de contenedores al año, y solo se puede revisar una parte.": [
+"Pilas de contenedores, cámara que sube; contador «MILLONES»",
+"SOLO SE REVISA UNA PARTE",
+"contador + grúa",
+"corte seco",
+"metal",
+"contador",
+"fondo + contador"
+],
+"Para una organización, la pregunta del millón es siempre la misma: ¿qué contenedor van a mirar… y cuál no?": [
+"GRAF: rejilla de contenedores desde arriba; uno se ilumina en rojo",
+"¿CUÁL MIRAN?",
+"foco que salta entre contenedores",
+"corte seco",
+"pulsos",
+"foco",
+"fondo + rejilla"
+],
+"Durante décadas, la respuesta costaba dinero.": [
+"Billetes (archivo)",
+"COSTABA DINERO",
+"punch-in",
+"corte seco",
+"billetes",
+"punch-in",
+"fondo + texto"
+],
+"Había que comprar a alguien de dentro: un estibador, un transportista, un funcionario.": [
+"Siluetas de trabajadores portuarios a contraluz (archivo, sin caras) → camión",
+"ESTIBADOR · TRANSPORTISTA · FUNCIONARIO",
+"3 rótulos al ritmo",
+"cortes al golpe",
+"3 golpes",
+"texto",
+"fondo + rótulos"
+],
+"Personas.": [
+"Silueta a contraluz",
+"PERSONAS",
+"congelado",
+"corte seco",
+"golpe",
+"congelado",
+"fondo + texto"
+],
+"Que hablan, que se arrepienten, que cobran.": [
+"3 iconos: bocadillo, cara triste, billete",
+"HABLAN · SE ARREPIENTEN · COBRAN",
+"rebotes al ritmo",
+"corte seco",
+"3 clics",
+"iconos",
+"fondo + iconos"
+],
+"Lo que plantea este caso es otra cosa.": [
+"Transición a pantalla de datos sobre el puerto",
+null,
+"match cut (luces de grúa = píxeles)",
+"match cut",
+"whoosh",
+"match",
+"fondo"
+],
+"Que no haga falta comprar a nadie.": [
+"Rótulo grande",
+"SIN COMPRAR A NADIE",
+"texto",
+"corte seco",
+"golpe grave",
+"texto",
+"fondo + texto"
+],
+"Que baste con entrar en el sistema.": [
+"PANTALLA: cursor que entra en un sistema genérico (recreación, sin interfaz real)",
+"ENTRAR EN EL SISTEMA",
+"glitch",
+"glitch",
+"glitch",
+"glitch",
+"fondo + texto"
+],
+"Según la policía, el acceso le permitía modificar la logística portuaria.": [
+"NOTA/cita: «modificar la logística portuaria» (según la policía)",
+"LOGÍSTICA PORTUARIA",
+"subrayado",
+"corte seco",
+"papel",
+"documento",
+"documento + subrayado"
+],
+"Y según varios medios, se conectaba a través de un servidor en el extranjero y podía alterar datos de transportistas.": [
+"GRAF: diagrama móvil → servidor en el extranjero (globo) → puerto",
+"SERVIDOR EN EL EXTRANJERO",
+"línea que da la vuelta al globo",
+"corte seco",
+"whoosh largo",
+"diagrama",
+"fondo + diagrama"
+],
+"Dicho de otra forma: no movía los contenedores.": [
+"Grúa moviendo un contenedor (archivo); tachado",
+"NO MOVÍA CONTENEDORES",
+"tachado",
+"corte seco",
+"metal",
+"texto",
+"fondo + texto"
+],
+"Movía la información sobre los contenedores.": [
+"Pantalla con tabla genérica que cambia una fila",
+"MOVÍA LA INFORMACIÓN",
+"fila que cambia en amarillo",
+"corte seco",
+"clic",
+"punch-in",
+"fondo + tabla"
+],
+"Y en un puerto, la información lo es todo.": [
+"PUERTO_N: plano aéreo de noche",
+null,
+"dron",
+"corte seco",
+"ambiente",
+"ángulo",
+"fondo"
+],
+"Quién transporta qué, a qué hora, por qué puerta sale cada camión.": [
+"Camión saliendo por una puerta de terminal (archivo); etiquetas QUIÉN · QUÉ · CUÁNDO",
+"QUIÉN · QUÉ · CUÁNDO",
+"etiquetas que siguen al camión",
+"corte seco",
+"motor",
+"capas",
+"fondo + etiquetas"
+],
+"Si alguien puede tocar esos datos, puede intentar que un contenedor concreto pase sin llamar la atención.": [
+"GRAF: un contenedor pasa por un arco de control y la luz se queda verde",
+"PASAR SIN LLAMAR LA ATENCIÓN",
+"luz verde",
+"corte seco",
+"pitido suave",
+"luz",
+"fondo + gráfico"
+],
+"No hace falta un túnel ni una lancha.": [
+"Lancha de noche (archivo) tachada",
+"NI TÚNEL NI LANCHA",
+"tachado",
+"corte seco",
+"motor de lancha",
+"texto",
+"fondo + texto"
+],
+"Basta con una línea en una pantalla.": [
+"PANTALLA: una línea de texto que parpadea",
+"UNA LÍNEA EN UNA PANTALLA",
+"cursor",
+"corte seco",
+"teclas",
+"punch-in",
+"fondo + texto"
+],
+"Por eso este caso preocupa tanto a los que protegen los puertos: el punto débil ya no es solo una persona sobornable.": [
+"PUERTO_N: valla y cámaras del puerto (archivo)",
+"EL PUNTO DÉBIL",
+"push lento",
+"corte seco",
+"ambiente",
+"ángulo",
+"fondo + texto"
+],
+"Es un sistema conectado.": [
+"GRAF: red de puntos conectados sobre el puerto",
+"UN SISTEMA CONECTADO",
+"red que se dibuja",
+"corte seco",
+"pulsos",
+"diagrama",
+"fondo + red"
+],
+"Y entonces llega la pregunta obvia: ¿qué puerto?": [
+"Pregunta en pantalla sobre mapa",
+"¿QUÉ PUERTO?",
+"texto",
+"corte seco",
+"riser",
+"texto",
+"mapa + texto"
+],
+"La nota oficial no lo dice.": [
+"NOTA: zoom a «un puerto español»",
+"«UN PUERTO ESPAÑOL»",
+"subrayado",
+"corte seco",
+"papel",
+"documento",
+"documento + subrayado"
+],
+"Solo habla de «un puerto español».": [
+"SAT: mapa de España con varios puertos con «¿?»",
+"¿?",
+"interrogantes que laten",
+"zoom",
+"pulsos",
+"cambio de escala",
+"mapa + iconos"
+],
+"Pero fuentes de la investigación citadas por la agencia EFE apuntan al de Barcelona.": [
+"SAT: zoom a Barcelona; foto aérea CC del puerto (rotulada «puerto de Barcelona · imagen de archivo»)",
+"BARCELONA · SEGÚN EFE",
+"zoom de mapa",
+"zoom",
+"whoosh + golpe",
+"cambio de escala",
+"mapa + rótulo de fuente"
+],
+"Uno de los mayores del Mediterráneo.": [
+"Puerto de Barcelona (Wikimedia CC), plano general",
+"UNO DE LOS MAYORES",
+"push lento",
+"corte seco",
+"ambiente portuario",
+"ángulo",
+"fondo + texto"
+],
+"Que quede claro: eso no lo dice la nota oficial, lo dicen fuentes citadas por la prensa.": [
+"Rótulo de veracidad sobre fondo desenfocado",
+"FUENTES CITADAS POR EFE",
+"texto",
+"corte seco",
+"—",
+"texto",
+"fondo + texto"
+],
+"Y si se confirmara, hablaríamos de una de las grandes puertas de entrada de mercancías del sur de Europa.": [
+"Grúas al amanecer (Wikimedia CC/archivo)",
+"PUERTA DE EUROPA",
+"travelling",
+"corte seco",
+"gaviotas + metal",
+"ángulo",
+"fondo + texto"
+],
+"Un lugar donde un solo dato cambiado, en el sitio adecuado, puede valer más que cualquier soborno.": [
+"Pantalla: un dato cambia de color",
+"UN DATO > UN SOBORNO",
+"fila que cambia",
+"corte seco",
+"clic + golpe",
+"punch-in",
+"fondo + texto"
+],
+"Y aquí aparece la parte que casi nadie ha contado.": [
+"Negro → billetes",
+"LA PARTE QUE NADIE CONTÓ",
+"fundido",
+"fundido a negro",
+"riser",
+"silencio",
+"fondo + texto"
+],
+"Según lo publicado, la red no solo vendía accesos.": [
+"Pantalla con icono de «acceso» vendido (gráfico)",
+"NO SOLO ACCESOS",
+"icono",
+"corte seco",
+"cama acto 6 (dinero: pulsante)",
+"cambio de música",
+"fondo + icono"
+],
+"También cambiaba dinero.": [
+"Billetes contados a mano (archivo, sin cara)",
+"TAMBIÉN DINERO",
+"punch-in",
+"corte seco",
+"billetes",
+"punch-in",
+"fondo + texto"
+],
+"Efectivo por criptomonedas, con una comisión de hasta el tres por ciento.": [
+"GRAF: billete → moneda digital genérica (sin marcas); 3 %",
+"EFECTIVO → CRIPTO · 3 %",
+"transformación",
+"morph",
+"whoosh + moneda",
+"efecto",
+"fondo + gráfico"
+],
+"Algunos medios lo describen como un «centro de negocios».": [
+"Rótulo-cita",
+"«CENTRO DE NEGOCIOS»",
+"texto",
+"corte seco",
+"golpe",
+"texto",
+"fondo + cita"
+],
+"¿Por qué eso importa?": [
+"Pregunta en pantalla",
+"¿POR QUÉ IMPORTA?",
+"texto",
+"corte seco",
+"riser",
+"texto",
+"fondo oscuro"
+],
+"Porque el gran problema de cualquier negocio ilegal no es ganar dinero.": [
+"Billetes en mesa",
+"GANAR DINERO NO ES EL PROBLEMA",
+"push",
+"corte seco",
+"—",
+"ángulo",
+"fondo + texto"
+],
+"Es poder usarlo.": [
+"Bolsa de billetes que se cierra",
+"USARLO",
+"punch-in",
+"corte seco",
+"cremallera",
+"punch-in",
+"fondo + texto"
+],
+"Una bolsa de billetes llama la atención.": [
+"Bolsa de billetes bajo una luz de control",
+"LLAMA LA ATENCIÓN",
+"foco",
+"corte seco",
+"alarma suave",
+"luz",
+"fondo + texto"
+],
+"Una cartera digital, mucho menos.": [
+"Pantalla con monedero digital genérico",
+"MUCHO MENOS",
+"rack focus",
+"corte seco",
+"clic",
+"ángulo",
+"fondo + texto"
+],
+"Quien convierte el efectivo en algo que se puede mover sin preguntas tiene algo que todas las organizaciones necesitan.": [
+"GRAF: flujo efectivo → cartera → «sin preguntas»",
+"SIN PREGUNTAS",
+"flechas",
+"corte seco",
+"whoosh",
+"diagrama",
+"fondo + flujo"
+],
+"Piénsalo un segundo: droga dentro de la prisión, acceso a un puerto fuera y un servicio de blanqueo en medio.": [
+"GRAF: tres iconos (droga · puerto · dinero) alrededor de la celda",
+"DROGA · PUERTO · DINERO",
+"iconos que orbitan",
+"corte seco",
+"3 golpes",
+"capas",
+"fondo + iconos"
+],
+"Según la acusación, todo gestionado desde una celda de unos pocos metros cuadrados.": [
+"CELDA-a vista desde arriba: plano cenital pequeño",
+"UNOS METROS CUADRADOS",
+"zoom out",
+"corte seco",
+"eco",
+"cambio de escala",
+"fondo + texto"
+],
+"Si la policía tiene razón, Alcasec no era el hacker del encapuchado y la pantalla verde.": [
+"Estereotipo: encapuchado con pantalla verde (archivo) → se tacha",
+"NO ERA ESTE",
+"tachado",
+"corte seco",
+"glitch",
+"texto",
+"fondo + tachado"
+],
+"Era un proveedor de servicios para el crimen organizado.": [
+"Rótulo grande sobre puerto de noche",
+"PROVEEDOR DEL CRIMEN",
+"congelado + texto",
+"corte seco",
+"golpe grave",
+"congelado",
+"fondo + texto"
+],
+"Y aun así… algo salió mal.": [
+"Pantalla que falla y se apaga",
+"ALGO SALIÓ MAL",
+"glitch + apagado",
+"glitch",
+"silencio 0,5 s",
+"silencio",
+"fondo + texto"
+],
+"Antes de llegar al final, hay que ser honestos con lo que no se sabe.": [
+"Fondo neutro de despacho; libreta",
+"LO QUE NO SABEMOS",
+"texto",
+"corte seco",
+"cama acto 7 (contenida)",
+"cambio de música",
+"fondo + texto"
+],
+"Porque esta causa es secreta y hay preguntas sin respuesta pública.": [
+"Carpeta con sello «SECRETO»",
+"CAUSA SECRETA",
+"sello",
+"corte seco",
+"sello",
+"texto",
+"fondo + sello"
+],
+"No sabemos cómo llegó ese móvil a la celda de uno de los presos más vigilados de España.": [
+"CELDA-b: el móvil con un «?» encima",
+"¿CÓMO ENTRÓ EL MÓVIL?",
+"interrogante",
+"corte seco",
+"pulso",
+"texto",
+"fondo + interrogante"
+],
+"No sabemos qué organizaciones, si alguna, llegaron a pagar por ese acceso.": [
+"Puerto de noche con interrogante",
+"¿QUIÉN PAGÓ?",
+"interrogante",
+"corte seco",
+"pulso",
+"texto",
+"fondo + interrogante"
+],
+"Y la nota oficial tampoco confirma qué puerto era.": [
+"SAT: mapa con «¿?» en el puerto",
+"¿QUÉ PUERTO?",
+"pulso",
+"corte seco",
+"pulso",
+"texto",
+"mapa + interrogante"
+],
+"Lo que sí se ha publicado es cómo terminó el plan.": [
+"CORCHO: foco en una ficha boca abajo",
+"CÓMO TERMINÓ",
+"foco",
+"corte seco",
+"riser",
+"luz",
+"corcho + foco"
+],
+"Y eso es lo más sorprendente de todo.": [
+"La ficha se gira lentamente",
+null,
+"giro",
+"corte seco",
+"papel + riser",
+"movimiento",
+"corcho"
+],
+"Porque aquí viene el dato que cambia la historia.": [
+"Negro 0,8 s → rótulo",
+"EL DATO QUE LO CAMBIA",
+"fundido",
+"fundido a negro (revelación)",
+"silencio 0,8 s → golpe",
+"silencio",
+"fondo + texto"
+],
+"Según El Independiente, los agentes consideran real el acceso al sistema de contenedores.": [
+"Cita en pantalla atribuida (El Independiente)",
+"ACCESO REAL",
+"texto que se escribe + subrayado",
+"corte seco",
+"teclas + golpe",
+"texto",
+"fondo + cita + subrayado"
+],
+"Pero el plan se frustró antes de que el sistema manipulado llegara a funcionar.": [
+"Pantalla del sistema que se congela con un sello «FRUSTRADO»",
+"FRUSTRADO",
+"sello + congelado",
+"corte seco",
+"sello + golpe grave",
+"congelado",
+"fondo + sello"
+],
+"No consta que entrara ni un solo cargamento gracias a él.": [
+"Contenedor cerrado a la luz del día (archivo)",
+"NI UN CARGAMENTO",
+"punch-in",
+"corte seco",
+"silencio → golpe",
+"punch-in",
+"fondo + texto"
+],
+"El acceso existía.": [
+"Icono acceso ✔",
+"EL ACCESO EXISTÍA",
+"rebote",
+"corte seco",
+"clic",
+"texto",
+"fondo + icono"
+],
+"El plan existía.": [
+"Icono plan ✔",
+"EL PLAN EXISTÍA",
+"rebote",
+"corte seco",
+"clic",
+"texto",
+"fondo + icono"
+],
+"Pero lo pararon antes.": [
+"Icono ✋",
+"LO PARARON",
+"golpe + temblor",
+"corte seco",
+"golpe grave",
+"temblor",
+"fondo + icono"
+],
+"Primero, por veintiocho intoxicaciones que nadie podía esconder.": [
+"GRAF: las 28 siluetas",
+"28 INTOXICACIONES",
+"contador",
+"corte seco",
+"pulsos",
+"contador",
+"fondo + siluetas"
+],
+"Después, por un móvil que no debería haber estado en esa celda.": [
+"CELDA-b: el móvil se apaga",
+"UN MÓVIL",
+"apagado",
+"corte seco",
+"clic seco",
+"luz",
+"fondo + texto"
+],
+"Es la paradoja de toda esta historia.": [
+"Pantalla partida: pantalla de código / folios",
+"LA PARADOJA",
+"partición",
+"corte seco",
+"whoosh",
+"pantalla partida",
+"dos fondos + texto"
+],
+"El hacker que según la policía se metió en un puerto… cayó por lo más analógico del mundo: unos folios y un teléfono escondido.": [
+"Folios + teléfono sobre la mesa (archivo)",
+"FOLIOS Y UN TELÉFONO",
+"punch-in lento",
+"corte seco",
+"papel",
+"punch-in",
+"fondo + texto"
+],
+"Durante años, su leyenda fue la del chaval imposible de pillar: el que entraba donde quería y se reía del sistema.": [
+"Montaje de recortes «leyenda» que vuelan (sin logos)",
+"EL CHAVAL IMPOSIBLE DE PILLAR",
+"recortes en capas",
+"whip",
+"whoosh + papel",
+"capas",
+"corcho + recortes"
+],
+"Y al final, según la investigación, lo que le delata no es un rastro digital perfecto.": [
+"PANTALLA: rastro digital que se borra",
+"NO FUE UN RASTRO DIGITAL",
+"borrado",
+"glitch",
+"glitch",
+"glitch",
+"fondo + texto"
+],
+"Son veintiocho personas intoxicadas en la enfermería de una cárcel.": [
+"ENFERMERIA: camillas",
+"28 PERSONAS",
+"push lento",
+"corte seco",
+"monitor",
+"ángulo",
+"fondo + texto"
+],
+"Veintiocho internos que tomaron algo sin saber qué llevaba ni cuánto.": [
+"GRAF: las 28 siluetas, una a una, en rojo",
+"SIN SABER QUÉ TOMABAN",
+"encendido en cascada",
+"corte seco",
+"pulsos suaves",
+"contador",
+"fondo + siluetas"
+],
+"Con la droga en papel nadie conoce la dosis.": [
+"FOLIOS: gota sobre papel (archivo), a cámara lenta",
+"NADIE CONOCE LA DOSIS",
+"rampa de velocidad",
+"corte seco",
+"gota",
+"rampa",
+"fondo + texto"
+],
+"Por eso esta investigación nunca empezó por un hacker.": [
+"SILUETA desenfocada que se aparta",
+"NO EMPEZÓ POR UN HACKER",
+"rack focus",
+"corte seco",
+"—",
+"ángulo",
+"fondo + texto"
+],
+"Empezó porque había gente en peligro.": [
+"ENFERMERIA: luz roja de alarma",
+"GENTE EN PELIGRO",
+"pulso rojo",
+"corte seco",
+"alarma lejana",
+"luz",
+"fondo + texto"
+],
+"Las leyendas tienen un problema: con el tiempo dejan de hacer gracia.": [
+"Recortes que se queman o se apagan",
+"SE ACABÓ LA GRACIA",
+"apagado",
+"fundido",
+"fuego suave",
+"efecto",
+"corcho + recortes"
+],
+"Y cuando aparecen una madre detenida, una causa secreta en la Audiencia Nacional y un puerto en el expediente, ya no queda nada de leyenda.": [
+"CORCHO: plano final del tablero completo (madre, Audiencia, puerto)",
+"MADRE · AUDIENCIA · PUERTO",
+"zoom out lento",
+"corte seco",
+"cama acto 8 (cierre)",
+"cambio de música",
+"corcho"
+],
+"Queda un caso judicial.": [
+"Carpeta judicial cerrada",
+"UN CASO JUDICIAL",
+"congelado",
+"corte seco",
+"golpe",
+"congelado",
+"fondo + texto"
+],
+"Hoy la jueza María Tardón ha abierto una nueva investigación por narcotráfico y falsedad documental.": [
+"Ficha «PIEZA SEPARADA · JUEZA TARDÓN»",
+"NUEVA INVESTIGACIÓN",
+"ficha que cae",
+"corte seco",
+"papel",
+"capas",
+"corcho + ficha"
+],
+"Alcasec sigue en prisión provisional.": [
+"PRISION_EXT de noche",
+"SIGUE EN PRISIÓN",
+"push lento",
+"corte seco",
+"viento",
+"ángulo",
+"fondo + texto"
+],
+"La causa es secreta.": [
+"Sello «SECRETO»",
+"CAUSA SECRETA",
+"sello",
+"corte seco",
+"sello",
+"texto",
+"fondo + sello"
+],
+"Y nadie ha sido juzgado: todo esto son acusaciones hasta que haya sentencia.": [
+"Rótulo blanco sobre negro",
+"NADIE HA SIDO JUZGADO",
+"texto",
+"corte seco",
+"—",
+"texto",
+"fondo + texto"
+],
+"Pero hay una pregunta que esta historia deja en el aire, y no es sobre él.": [
+"PUERTO_N: plano general de noche",
+null,
+"travelling lento",
+"fundido",
+"música baja",
+"ángulo",
+"fondo"
+],
+"Si alguien pudo llegar a un puerto desde una celda, ¿cuántos sistemas más están igual de abiertos?": [
+"SAT: zoom out desde el puerto a la Tierra entera; luces de ciudades",
+"¿CUÁNTOS SISTEMAS MÁS?",
+"zoom out largo",
+"zoom",
+"riser → silencio",
+"cambio de escala",
+"mapa + texto"
+],
+"¿Cambiarías cómo se protegen los puertos, o crees que esto fue un caso aislado?": [
+"Encuesta A/B en pantalla",
+"¿PROTEGER MÁS LOS PUERTOS?",
+"opciones que entran",
+"corte seco",
+"clic",
+"texto",
+"fondo + encuesta"
+],
+"Te leo en los comentarios.": [
+"Icono de comentario",
+"TE LEO",
+"rebote",
+"corte seco",
+"clic",
+"texto",
+"fondo + icono"
+],
+"Y si quieres ver cómo empezó todo, la droga en folios y la detención dentro de la cárcel, tienes nuestro primer vídeo de Alcasec aquí mismo.": [
+"Pantalla final (12 s): vídeo del 06/12 + suscribirse, sobre la CELDA",
+"—",
+"—",
+"fundido",
+"cama de cierre",
+"—",
+"pantalla final"
+],
+"Veintiocho presos con intoxicación aguda y sobredosis.": [
+"ENFERMERIA: camilla vacía, luz fría (archivo)",
+"28 INTOXICADOS",
+"push lento",
+"corte seco",
+"monitor cardíaco suave",
+"texto",
+"fondo + texto"
+],
+"Entre febrero y marzo.": [
+"GRAF: calendario de febrero y marzo que se tachan",
+"FEBRERO · MARZO",
+"páginas que caen",
+"corte seco",
+"papel",
+"texto",
+"fondo + calendario"
+],
+"En los módulos cinco y seis de la misma prisión: Estremera.": [
+"GRAF: mapa de España → zoom a Estremera; etiqueta «MÓDULOS 5 Y 6»",
+"ESTREMERA",
+"zoom de mapa",
+"zoom",
+"whoosh",
+"cambio de escala",
+"mapa + pin"
+],
+"La sustancia, según la investigación, era un cannabinoide sintético.": [
+"PANTALLA: química/datos en pantalla oscura (archivo)",
+"CANNABINOIDE SINTÉTICO",
+"push",
+"corte seco",
+"pulso grave",
+"texto",
+"fondo + texto"
+],
+"Muy tóxico.": [
+"ENFERMERIA: pasillo de hospital, luz roja",
+"MUY TÓXICO",
+"punch-in",
+"corte seco",
+"golpe",
+"punch-in",
+"fondo + texto rojo"
+],
+"Y muy difícil de detectar.": [
+"Escáner de paquetes (gráfico): la luz pasa sin detectar nada",
+"DIFÍCIL DE DETECTAR",
+"barrido",
+"corte seco",
+"pitido suave",
+"luz",
+"fondo + texto"
+],
+"Folios enviados por correo que parecían cartas normales.": [
+"FOLIOS: sobres y folios bajo la lámpara (archivo)",
+"PARECÍAN CARTAS",
+"rack focus",
+"corte seco",
+"papel",
+"ángulo",
+"fondo + texto"
+],
+"En septiembre, los agentes interceptan un envío: cincuenta folios dirigidos a uno de los presuntos miembros de la trama.": [
+"GRAF: contador de folios 0→50; sello «INTERCEPTADO»",
+"50 FOLIOS",
+"contador",
+"corte seco",
+"sello + golpe",
+"contador",
+"fondo + contador"
+],
+"La policía tira del hilo.": [
+"CORCHO: hilo rojo que se tensa entre fichas",
+null,
+"hilo animado",
+"corte seco",
+"cuerda",
+"movimiento",
+"corcho + hilo"
+],
+"Allí, los funcionarios de la prisión encuentran algo que no debería estar ahí.": [
+"CELDA-c: barrotes, luz de linterna que barre",
+null,
+"barrido de luz",
+"corte seco",
+"linterna + pasos",
+"luz",
+"fondo"
+],
+"Porque cuando los agentes miraron qué se hacía desde ese móvil, según la investigación, encontraron conversaciones con gente de redes de narcotráfico.": [
+"PANTALLA: chat genérico borroso (recreado, sin nombres) sobre la pantalla del móvil",
+"CONVERSACIONES",
+"mensajes que entran",
+"match cut",
+"notificaciones",
+"capas",
+"fondo + capa de chat"
+],
+"Y acceso a la intranet de un puerto.": [
+"SAT: zoom satélite → terminal de contenedores (puerto)",
+"INTRANET DE UN PUERTO",
+"zoom de mapa + círculo rojo",
+"zoom",
+"golpe grave",
+"cambio de escala",
+"mapa + círculo rojo"
+],
+"Según lo publicado, cuatro pasan a disposición judicial como presuntos autores de organización criminal, delitos contra la salud pública, blanqueo de capitales, daños informáticos y falsedad documental.": [
+"NOTA: lista de delitos subrayada uno a uno",
+"5 DELITOS",
+"subrayado secuencial",
+"corte seco",
+"5 golpes",
+"documento",
+"documento + subrayados"
+],
+"Según la policía, accedía a la intranet de un puerto español.": [
+"Negro 0,8 s → NOTA: la frase, palabra a palabra, subrayada",
+"INTRANET DE UN PUERTO",
+"texto palabra a palabra",
+"fundido a negro (revelación)",
+"silencio 0,8 s → golpe grave",
+"silencio",
+"documento + subrayado + círculo rojo"
+],
+"Y ofrecía sus servicios a organizaciones de narcotráfico.": [
+"PUERTO_N: grúas de noche, filtro rojo",
+"AL SERVICIO DEL NARCO",
+"punch-in",
+"corte seco",
+"golpe grave",
+"punch-in",
+"fondo + texto rojo"
+],
+"Según la investigación citada por EFE, la idea era esta: cambiar los datos del conductor encargado de retirar un contenedor con mercancía legal.": [
+"GRAF: ficha de recogida genérica (CONTENEDOR · CONDUCTOR) donde el nombre del conductor cambia",
+"CAMBIAR AL CONDUCTOR",
+"campo que se reescribe",
+"corte seco",
+"teclas + clic",
+"texto",
+"fondo + ficha"
+],
+"Así, alguien de la red podía recogerlo… y sacar la droga antes de la entrega final.": [
+"CAMION: camión saliendo de la terminal (archivo)",
+"ANTES DE LA ENTREGA",
+"push",
+"corte seco",
+"motor",
+"ángulo",
+"fondo + texto"
+],
+"Y hay un episodio que los investigadores están analizando.": [
+"CORCHO: foco en una ficha nueva «PLÁTANOS»",
+null,
+"foco",
+"corte seco",
+"riser",
+"luz",
+"corcho + foco"
+],
+"Un contenedor de plátanos que salió de Ecuador y que, según la investigación, habría sido contaminado con cocaína en Jamaica antes de llegar a Barcelona.": [
+"GRAF: mapa del Atlántico con la ruta ECUADOR → JAMAICA → BARCELONA que se dibuja",
+"ECUADOR → JAMAICA → BARCELONA",
+"ruta animada",
+"zoom",
+"whoosh largo",
+"diagrama",
+"mapa + ruta"
+],
+"Si se confirma, el puerto ya no sería una sospecha.": [
+"BARCO: portacontenedores en el mar (archivo)",
+"YA NO UNA SOSPECHA",
+"travelling",
+"corte seco",
+"mar + motor",
+"ángulo",
+"fondo + texto"
+],
+"Sería una ruta.": [
+"GRAF: la ruta se ilumina en rojo",
+"UNA RUTA",
+"congelado + texto",
+"corte seco",
+"golpe grave",
+"congelado",
+"mapa + texto"
+],
+"Efectivo de actividades delictivas a cambio de criptomonedas, cobrando una comisión.": [
+"GRAF: billete → moneda digital genérica (sin marcas)",
+"EFECTIVO → CRIPTO",
+"transformación",
+"morph",
+"whoosh + moneda",
+"efecto",
+"fondo + gráfico"
+],
+"Y lo que apareció en los registros no parece cosa de un chaval con un portátil: más de tres kilos y medio de hachís, MDMA, máquinas de envasado, criptoactivos, un coche de alta gama… y placas con emblemas policiales.": [
+"GRAF: lista de lo intervenido que se va tachando como en un inventario",
+"LO QUE HALLARON",
+"lista que crece",
+"corte seco",
+"5 sellos",
+"capas",
+"fondo + inventario"
+],
+"Y, según El Independiente, ni siquiera era el único: también usaba el teléfono de otro recluso de la celda de al lado.": [
+"CELDA-a: dos luces de móvil en celdas contiguas (recreación)",
+"UN SEGUNDO MÓVIL",
+"encendido",
+"corte seco",
+"vibración",
+"luz",
+"fondo + texto"
+],
+"Ni la investigación ha determinado aún si la trama completó otras operaciones.": [
+"PUERTO_N con interrogante",
+"¿OTRAS OPERACIONES?",
+"interrogante",
+"corte seco",
+"pulso",
+"texto",
+"fondo + interrogante"
+],
+"Por eso, todavía se desconoce de dónde procedía la droga que pretendían introducir por el puerto.": [
+"Contenedor cerrado a la luz del día (archivo)",
+"¿DE DÓNDE VENÍA?",
+"punch-in",
+"corte seco",
+"silencio → golpe",
+"punch-in",
+"fondo + texto"
+],
+"Después, por un móvil que los funcionarios encontraron donde no debía estar.": [
+"CELDA-b: el móvil se apaga",
+"UN MÓVIL",
+"apagado",
+"corte seco",
+"clic seco",
+"luz",
+"fondo + texto"
+]
+}
