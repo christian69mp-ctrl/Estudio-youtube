@@ -288,3 +288,12 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - 25/12 · Redsys v4.1: rótulo condicional «SI TU TARJETA ESTÁ ENTRE LAS 500.000…» de 0:00 a 0:05 (veracidad, pedido por Operaciones) y Short A rehecho con el texto «¿TU TARJETA, ENTRE LAS 500.000?». Propuesto título del Short A en forma de pregunta. [PENDIENTE] regrabar la frase en condicional cuando haya créditos de ElevenLabs.
 - 25/12 · Redsys v4.1 y Short A aprobados. Título vigente del Short A: «¿Tu tarjeta entre las 500.000? Así COPIARON el CVV (ataque a REDSYS) 💳 #shorts» (archivo en la carpeta 12).
 - 25/12 · Aviso: Troika («La MAFIA RUSA en MALLORCA: 17 ACUSADOS y 0 CONDENADOS», ME7qNgid_74) se publicó el 25/12 a las 19:00, aunque D-CAL-DIC v6 lo había retirado. No lo programó Claude. [INTERPRETACIÓN] Probablemente quedó programado en Studio con la fecha propuesta al principio. Informado a Operaciones; no se toca nada publicado sin orden de Christian.
+
+### D-CAMORRA-2612 · 26/12/2026 12:15 · Orden directa de Christian en el chat
+- Qué: «mejóralo todo para muchísimas vistas; título agresivo y directo; miniatura limpia que haga Muse, sin que se note la IA».
+- Hecho:
+  - Vídeo v4.2: más luminoso y con la pantalla final de 12 s; dura 3:19.
+  - Título nuevo: «MARBELLA, refugio de la MAFIA: cae el JEFE de un clan de la CAMORRA 🇮🇹». Sustituye a «Un JEFE de la CAMORRA vivía en MARBELLA: así cayó en MADRID». vidIQ puntúa todas las opciones probadas entre 85 y 88; se eligió por la referencia del nicho «El fenómeno Marbella con las mafias» (3,2 M).
+  - BRIEF_MINIATURAS_v2 para Muse con prompts cerrados y normas anti-IA.
+  - Todo está en la carpeta 16 y se ha avisado a Operaciones para el plan de las 19:00.
+- [INTERPRETACIÓN] «Refugio de la mafia» es una lectura respaldada por el vídeo (Costa del Sol, detenciones de 2025) y por el contexto publicado; no es un dato cifrado.
