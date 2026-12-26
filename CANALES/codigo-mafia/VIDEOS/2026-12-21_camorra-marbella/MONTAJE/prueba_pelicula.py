@@ -26,8 +26,19 @@ def pulsos(P, centro, n, t0, t1, seed, dispersion=0.35):
     rng = random.Random(seed); out = []
     for k in range(n):
         lo = centro[0] + rng.uniform(-dispersion, dispersion); la = centro[1] + rng.uniform(-dispersion, dispersion) * 0.7
-        x, z = P.xz(lo, la); out.append(dict(tipo='pulso', pos=[x, 6, z], t=t0 + (t1 - t0) * k / max(1, n - 1), radio=5))
+        x, z = P.xz(lo, la); tt = t0 + (t1 - t0) * k / max(1, n - 1)
+        out.append(dict(tipo='pulso', pos=[x, 6, z], t=tt, radio=30))
+        out.append(dict(tipo='cilindro', r=[2.2, 0.6], h=16, pos=[x, 10, z], col=0xff2a2a, emis=2.5, emis_col=0xff2a2a, aparece=tt))
     return out
+
+
+def grande(spec, k=7):
+    for o in spec['objetos']:
+        if o['tipo'] == 'etiqueta':
+            o['size'] = [v * k for v in o['size']]; o['pos'][1] += 28
+        if o['tipo'] == 'pulso':
+            o['radio'] = max(o.get('radio', 6), 30)
+    return spec
 
 
 def lonlat(P, lo, la, h):
@@ -36,8 +47,8 @@ def lonlat(P, lo, la, h):
 
 def esc1():   # 0.0–4.2 · 23 detenidos → Marbella
     spec, P = E.mapa3d(os.path.join(OUT, 's1'), 'MEDITERRANEO', puertos=[('MADRID', *MAD, 0.45), ('MARBELLA', *MARB, 2.75)], cam=[(0, (3, 30, 900), (3, 40))], escala=10)
-    spec['objetos'] += pulsos(P, NAP, 22, 0.45, 1.7, 1)
-    spec['cam'] = cam([(0.0, lonlat(P, 4, 31.0, 1150), lonlat(P, 4, 40.0, 0)), (1.9, lonlat(P, 3, 32.5, 900), lonlat(P, 3.5, 40.0, 0)),
+    grande(spec); spec['objetos'] += pulsos(P, NAP, 22, 0.45, 1.7, 1) + pulsos(P, MAD, 1, 0.45, 0.45, 3, 0)
+    spec['cam'] = cam([(0.0, lonlat(P, 5, 32.0, 760), lonlat(P, 5, 40.0, 0)), (1.9, lonlat(P, 4.5, 33.0, 640), lonlat(P, 4.5, 40.0, 0)),
                        (4.2, lonlat(P, -4.9, 35.0, 120), lonlat(P, *MARB, 0))])
     spec['niebla'] = [1600, 4200]; spec['amb'] = 0.6
     return spec, 4.2
@@ -86,14 +97,14 @@ def esc3():   # 9.2–13.1 · Madrid de noche: coche sin rotular con luz azul, d
     objs.append(dict(tipo='figura', escala=FIG, pos=[18, 0, 14], rot=-math.pi / 2, pose='esposado', col=0x15181e))
     objs.append(dict(tipo='polvo', caja=[400, 80, 200], n=500, tam=0.4, centro=[0, 30, 0]))
     spec = dict(w=1920, h=1080, fondo='#04060a', niebla=[160, 520], amb=0.2, luz=0.25, luz_col=0x8899cc, luz_pos=[100, 300, 150],
-                cam=cam([(0.0, (-80, 140, 160), (-20, 0, 0)), (1.7, (-30, 40, 110), (0, 10, 4)), (3.9, (52, 9, 46), (2, 15, 2))], fov=40), objetos=objs)
+                cam=cam([(0.0, (-120, 120, 8), (-40, 0, 0)), (1.7, (-45, 34, 26), (-5, 8, 0)), (3.9, (34, 10, 30), (6, 15, 8))], fov=42), objetos=objs)
     return spec, 3.9
 
 
 def esc4():   # 13.1–15.9 · vuelo a Nápoles: 22 detenidos
     spec, P = E.mapa3d(os.path.join(OUT, 's4'), 'MEDITERRANEO', puertos=[('NÁPOLES', *NAP, 0.35)], cam=[(0, (3, 30, 900), (3, 40))], escala=10,
                        rutas=[dict(puntos=[MAD, (2, 40.5), (8, 40.8), NAP], t=0.1, dur=1.6, alto=8, radio=1.4)])
-    spec['objetos'] += pulsos(P, NAP, 22, 0.4, 1.8, 2)
+    grande(spec); spec['objetos'] += pulsos(P, NAP, 22, 0.4, 1.8, 2)
     spec['cam'] = cam([(0.0, lonlat(P, -3, 35.5, 320), lonlat(P, *MAD, 0)), (1.6, lonlat(P, 7, 35.0, 300), lonlat(P, 9, 40.5, 0)),
                        (2.8, lonlat(P, 14.25, 38.6, 140), lonlat(P, *NAP, 0))])
     spec['niebla'] = [900, 3000]; spec['amb'] = 0.6
@@ -102,7 +113,7 @@ def esc4():   # 13.1–15.9 · vuelo a Nápoles: 22 detenidos
 
 def esc5():   # 15.9–23.2 · tres carpetas: cómo llegaron / qué se le atribuye / por qué Marbella
     d = os.path.join(OUT, 's5')
-    spec = E.mesa3d(d, cam=[(0, (0, 80, 60), (0, 0, 0))], hojas=(('CÓMO LLEGARON', None), ('QUÉ SE LE ATRIBUYE', None), ('POR QUÉ MARBELLA', None)))
+    spec = E.mesa3d(d, cam=[(0, (0, 80, 60), (0, 0, 0))], hojas=(('CÓMO LLEGARON', None), ('LOS DELITOS', None), ('POR QUÉ MARBELLA', None)))
     hs = [o for o in spec['objetos'] if o['tipo'] == 'plano' and o['img'].startswith('hoja')]
     p = [h['pos'] for h in hs]
     vista = lambda q, a=34, dz=26: (q[0], a, q[2] + dz)
