@@ -113,3 +113,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 29/12 13:00 · Explica DATO ABSURDO n.º 3 PULPO «El PULPO tiene 3 corazones y sangre AZUL (va en serio) 🐙», APROBADO (APROBADO_2026-12-26_1840). Wombat: usar el ENLACE v2. Largo «10 datos absurdos» (02/01): guion sí, voz y render cuando estén las métricas del wombat y de Venus a 24 h (29/12).
 - Aviación: hojas «PARA_CHRISTIAN_SUBIR · PELÍCULA · USAR ESTE» listas. Aloha (27/12, carpeta 21) y Erebus (29/12; Shorts V07 29/12 19:30, V09 30/12 13:00, V11 01/01 13:00, en _v3). Las hojas anteriores pasan a NO_USAR.
 - 30/12 19:00 · Explica DINOSAURIOS v3 PELÍCULA (carpeta 6, «ENLACE_MP4 · v3 PELÍCULA · USAR ESTE»; logo a los 32,8 s, tras el gancho), que sustituye a la v2.2; ficha vigente.
+- 30/12 19:00 · Stickman SIN DORMIR: usar video09_sin_dormir_REAL_v6_USAR_ESTE.mp4 (personaje original, logo a los 0:40; hoja PARA_CHRISTIAN_v9_REAL_v6_USAR_ESTE.txt), que sustituye a la v4.
