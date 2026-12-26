@@ -480,3 +480,13 @@
 - Cada chat entrega a Operaciones, en este orden y sin producir hasta tener el visto bueno: (1) investigación de 3 referencias de más de 1 M, (2) ficha con demanda y ángulo único, (3) guion de 12-15 min, (4) guion visual plano a plano. Después, escena de prueba (0-30 s + 20 s) con la puerta B+. Después, el montaje completo.
 - Red: añadidos al entorno (con aprobación de Christian) www.youtube.com, kenney.nl, sketchfab.com, media.sketchfab.com, images.nasa.gov, images-assets.nasa.gov, polyhaven.com y dl.polyhaven.org.
 - Añadido a D-059 (26/12, Christian: «Hay que hacer vídeos que quieran ver la mayoría de gente sin conocer el tema, que llamen la atención, que triunfen»): criterio eliminatorio de ATRACTIVO MASIVO en guion-visual (ficha) y control-calidad-video (A2). Se descartan los temas de nicho que solo interesan a quien ya los conoce.
+
+## D-ESTUDIO-060 · 26/12/2026 · Plan de choque basado en nuestros propios datos
+- Qué (Christian, 26/12 ~22:50): «Tienes muchos datos guardados… saca un buen vídeo ya de una vez».
+- Datos: ESTUDIO/REFERENCIAS/TOP_VIDEOS_POR_CANAL_2026-12-26.md.
+- Decisión, con la puerta D-055/058/059 en pie:
+  1. PIEZA BANDERA: Código Mafia, ALCASEC 2 (Operación WAYRA) como largo de 12-15 min con la fórmula de sus éxitos (caso español, poder o tecnología, material real o de banco con licencia, revisado plano a plano). Continúa el Alcasec del 06/12 (15 K). Objetivo: viernes 01/01 a las 19:00, si pasa la puerta.
+  2. Aviación: volver a los SHORTS de curiosidad que hicieron 25-65 K (además del largo piloto).
+  3. HP: caso español famoso al estilo de «La viuda negra de Valencia».
+  4. Banco de vídeo y fotos con licencia, revisado plano a plano (lugar y época correctos), vuelve a estar PERMITIDO junto al material real libre: el 3D obligatorio (D-047) queda sustituido.
+- Sin promesas: es la apuesta con más probabilidad según nuestros datos, no una garantía.
