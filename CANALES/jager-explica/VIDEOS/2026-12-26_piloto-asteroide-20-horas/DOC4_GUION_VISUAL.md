@@ -101,3 +101,16 @@ Comprobación: un cambio cada 2-4 s · capas en todos los planos (ficha + mapa +
 - Lo que necesito confirmar antes:
   1. Acceso a assets: NASA 3D, Poly Haven y Pexels/Unsplash para siluetas (Operaciones dice que NASA y Poly Haven ya están en la red).
   2. Para la escena de prueba no hace falta voz de pago: uso un texto de prueba con la voz ya generada de otros vídeos, o subtítulos sin voz, para juzgar la imagen. Si Operaciones quiere la escena con su voz definitiva (~400 caracteres), hace falta el OK de créditos.
+
+## Revisión de fase (norma de Christian, 26/12) · montaje v2
+- **¿Es profesional?** Mucho más que la v1. Ahora hay imagen real en casi todo: vídeo de Madrid, pisos, desierto, taiga y Normandía de Pixabay, y la NASA de dominio público. A medias en dos puntos:
+  1. Bólidos: el clip de bólido es una animación (rotulada como recreación) y no tengo metraje real con licencia de Cheliábinsk.
+  2. Los textos son todos del mismo tipo (cartela amarilla).
+- **¿Lo harían así los grandes?** Capítulos con tarjeta, cortes secos, cuenta atrás y silencios antes de las revelaciones: sí. Lo que no tenemos todavía:
+  - parallax 2,5D con las fotos recortadas;
+  - mapas con la ruta que se dibuja sobre el satélite real;
+  - una pieza 3D con un modelo real de asteroide (NASA 3D + HDRI de Poly Haven).
+
+  Son las tres mejoras de la v3.
+- **¿Capta, engancha y retiene?** Capta, porque el primer plano es un meteoro real sobre el cielo. Engancha, con el prólogo de planos rápidos. Retiene a medias en el tramo técnico.
+- **Decisión:** no se entrega hasta revisar la hoja de contactos completa de la v2 frente a las referencias. Si no está a la altura, primero va la v3 con parallax, mapas y modelo 3D.

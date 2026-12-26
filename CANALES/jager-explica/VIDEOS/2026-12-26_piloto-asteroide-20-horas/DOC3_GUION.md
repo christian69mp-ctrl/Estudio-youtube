@@ -132,3 +132,15 @@ Y si te ha gustado mirar hacia arriba, en el siguiente vídeo vamos a ver qué p
 
 ## Recuento (v2)
 - Voz: ~1696 palabras (~11.3 min a 150 ppm). Con los silencios de 0,5-1 s antes de cada revelación y el logo, la duración prevista es de ~12 min. Sin pendientes de verificación. Los tiempos de los títulos están reescalados a esta duración.
+
+## Revisión de fase (norma de Christian, 26/12)
+- **¿Es profesional?** Sí en estructura y en veracidad: cada cifra tiene fuente y el aviso de experimento está a los 20 s. A medias en la voz: hay frases largas (por ejemplo, la de la ESA o la de la compresión del aire) que en boca de un narrador cansan; en la v3 se parten.
+- **¿Lo harían así los grandes?** El esqueleto, sí: cuenta atrás tipo «minuto a minuto» como Kurzgesagt y reenganche por capítulos como Mentour Pilot. Lo que nos falta frente a ellos es una escena con tensión humana más larga; Lucía aparece en frases sueltas.
+- **¿Capta, engancha y retiene?**
+  - Capta: sí, con el gancho de 6 palabras sobre un caso real.
+  - Engancha: sí, con el giro de «ya ha pasado varias veces».
+  - Retiene: a medias entre los minutos 4 y 6 (ESA y franja roja). Es el tramo más técnico y el que antes perdería audiencia.
+- **Mejora antes de grabar la voz:**
+  1. Partir las frases de más de 20 palabras.
+  2. Darle a Lucía una microescena en el capítulo 3 (se despierta a las 4:00 por un ruido y mira el móvil).
+  3. Recortar 15 s del bloque de Frascati.
