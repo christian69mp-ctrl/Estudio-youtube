@@ -27,7 +27,7 @@
 | 19:00 | CM | LÁGRIMA v5 PELÍCULA (carpeta 14, «PARA_CHRISTIAN · LÁGRIMA · v5 PELÍCULA + LOGO ORIGINAL · USAR ESTE») | «La cocaína venía dentro de CEBOLLAS falsas» | A «100 KILOS» / B «20 TONELADAS» (hoja «TÍTULO Y MINIATURAS DEFINITIVOS · USAR ESTE», carpeta 14) | ☐ |
 | 19:30 | CM | Short A «no eran cebollas» v5 PELÍCULA (Short B v4, según la hoja) | [hoja] | — | ☐ |
 | 19:00 | Explica | TIERRA v3d PELÍCULA (carpeta 5, «ENLACE_MP4 · v3d PELÍCULA · USAR ESTE») + FICHA_VIGENTE v6 | [ficha] | [ficha] | ☐ |
-| 19:00 | HP | FAGO v4 (carpeta 4, hoja v2 «… con PROPUESTA TÍTULO-MINIATURA · USAR ESTE») | «CRIMEN DE FAGO: confesó, se retractó… y le cayeron 20 años» | A «NUNCA LLEGÓ» / B «EN SU COCHE» (estilo HP: Garamond hueso + lacre) | ☐ |
+| 19:00 | HP | ⚠ CONTROL D-055: DEVUELTO (escenas low-poly vacías y repetidas, sin imágenes reales). FAGO v4 (carpeta 4, hoja v2 «… con PROPUESTA TÍTULO-MINIATURA · USAR ESTE») | «CRIMEN DE FAGO: confesó, se retractó… y le cayeron 20 años» | A «NUNCA LLEGÓ» / B «EN SU COCHE» (estilo HP: Garamond hueso + lacre) | ☐ |
 | 21:00 | HP | Short Fago 1 3D (misma hoja; los otros dos, el 28/12 y el 29/12 a las 13:00) | [hoja] | — | ☐ |
 | 19:00 | Archivos | SÁBANA v3b FINAL (carpeta 6, PARA_CHRISTIAN_SUBIR_sabana_v3_FINAL.txt) | [hoja] | [hoja] | ☐ |
 | 19:15 | Archivos | Short Sábana 01 | [hoja] | — | ☐ |
