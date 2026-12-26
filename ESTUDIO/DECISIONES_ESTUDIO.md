@@ -501,3 +501,4 @@
 - [INTERPRETACIÓN] Son cifras muy altas para largos de 12-15 min; se miden, no se prometen.
 - Requisito para medirlo: acceso a YouTube Analytics (capturas de Studio, o canales conectados a vidIQ). [PENDIENTE de Christian]
 - Medición (Christian, 26/12 ~23:15): retención y CTR mediante CAPTURAS DE STUDIO que Christian envía a Operaciones, a las 24 h y a las 48 h de cada publicación. Por vídeo: pestaña Alcance (impresiones, CTR, fuentes de tráfico), pestaña Interacción (curva de retención, duración media de visualización, % visto) y, en Shorts, «Vistos frente a deslizados». Operaciones lo apunta en APRENDIZAJES.md del canal y aplica las reglas de D-061.
+- Christian (26/12 ~23:20): «Que tarden lo que sea, no hay prisa; quiero un resultado perfecto y profesional. Un contenido viral no se hace en un momento». Sin plazos para los pilotos: prima la calidad. Se anulan las horas de entrega dadas antes («antes del 31/12 a las 13:00», «mañana a las 14:00»).
