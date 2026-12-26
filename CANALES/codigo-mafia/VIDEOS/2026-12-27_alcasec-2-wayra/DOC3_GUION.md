@@ -67,7 +67,7 @@ Según la prensa, entre los detenidos están su madre y su novia. Y un colaborad
 Hasta aquí, droga y una red en la cárcel. Pero la frase que hizo saltar todas las alarmas venía al final de la nota.
 
 ## 6:20 · SEGUNDO GANCHO · MITAD DEL VÍDEO
-«Accedía a la intranet de un puerto español y ofrecía sus servicios a organizaciones de narcotráfico.»
+Según la nota, accedía a la intranet de un puerto español y ofrecía sus servicios a organizaciones de narcotráfico.
 Un preso. Sin salir de su celda. Dentro del sistema de un puerto.
 Y para entender por qué eso da tanto miedo, tienes que saber cómo entra la cocaína en Europa.
 

@@ -1,0 +1,507 @@
+"""Montaje por filas de Alcasec 2 (doc 4 → vídeo SIN VOZ). Uso:
+  python3 montar_filas.py filas [i0 i1]   # renderiza los planos (caché en FILAS/)
+  python3 montar_filas.py audio           # música por actos + efectos
+  python3 montar_filas.py final           # concatena + LUT + grano + subtítulos ASS + audio
+Imagen: banco Pixabay revisado (MATERIAL/), gráficos propios generados aquí. Sin caras, sin logos, sin maniquíes."""
+import os, sys, json, math, random, re, subprocess
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps
+from multiprocessing import Pool
+
+AQUI = os.path.dirname(os.path.abspath(__file__)); VID = os.path.dirname(AQUI)
+H = os.path.abspath(os.path.join(VID, '../../../../ESTUDIO/herramientas/video/montaje'))
+sys.path.insert(0, H); sys.path.insert(0, os.path.join(H, '3d'))
+W, HH, FPS = 1920, 1080, 30
+FA = os.path.join(H, 'datos', 'fuentes', 'Anton-Regular.ttf')
+FI = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'
+FIB = '/usr/share/fonts/opentype/inter/Inter-Black.otf'
+LUT = os.path.join(H, 'datos', 'lut_codigo_mafia.cube')
+LOGO = os.path.abspath(os.path.join(VID, '../../MARCA/logo_canal_original.png'))
+YEL, RED, WHT = (255, 205, 0), (226, 38, 46), (255, 255, 255)
+FIL = os.path.join(AQUI, 'FILAS'); os.makedirs(FIL, exist_ok=True)
+SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
+R = json.load(open(os.path.join(VID, 'frases_tiempos.json')))
+exec(open(os.path.join(VID, 'plan_visual.py')).read())   # V
+_F = {}
+def font(p, s):
+    if (p, s) not in _F: _F[(p, s)] = ImageFont.truetype(p, s)
+    return _F[(p, s)]
+
+M = os.path.join(VID, 'MATERIAL'); C = lambda f: os.path.join(M, 'clips', f); P = lambda f: os.path.join(M, 'fotos', f)
+POOL = {
+ 'CELDA': [P('CELDA_F_553836.jpg'), C('CELDA_202987.mp4'), C('PASILLO_5175.mp4')],
+ 'MOVIL': [C('CELDA_202987.mp4')],
+ 'ENFERMERIA': [C('ENFERMERIA_142527.mp4'), C('ENFERMERIA_356489.mp4'), C('ENFERMERIA_142506.mp4')],
+ 'PASILLO': [C('PASILLO_20837.mp4'), C('PASILLO_144319.mp4'), C('PASILLO_5175.mp4')],
+ 'PRISION': [C('PRISION_EXT_218979.mp4'), C('PRISION_EXT_12411.mp4'), P('CELDA_F_553836.jpg')],
+ 'BCN': [P('BCN_PUERTO_2197678.jpg'), P('BCN_PUERTO_8000071.jpg'), P('BCN_PUERTO_2251323.jpg'), P('BCN_PUERTO_3596502.jpg')],
+ 'PUERTO': [C('PUERTO_N_24255.mp4'), C('PUERTO_N_23759.mp4'), C('PUERTO_N_380829.mp4'), C('PUERTO_N_385123.mp4'), P('BCN_PUERTO_2197678.jpg'), C('GRUAS_AMANECER_360536.mp4')],
+ 'BARCO': [C('BARCO_32052.mp4'), C('BARCO_23544.mp4')], 'CAMION': [C('CAMION_145455.mp4'), C('CAMION_98445.mp4')], 'LANCHA': [C('LANCHA_2946.mp4')],
+ 'GRUAS': [C('GRUAS_AMANECER_129250.mp4'), C('GRUAS_AMANECER_360823.mp4'), C('GRUAS_AMANECER_360536.mp4')],
+ 'BILLETES': [C('BILLETES_133501.mp4'), C('BILLETES_3816.mp4'), C('BILLETES_187588.mp4')], 'CRIPTO': [C('CRIPTO_34616.mp4')],
+ 'SILUETA': [C('SILUETA_289001.mp4'), C('SILUETA_289007.mp4'), C('SILUETA_201748.mp4'), C('SILUETA_44424.mp4')],
+ 'PANTALLA': [C('PANTALLA_27706.mp4'), C('PANTALLA_380334.mp4'), C('PANTALLA_391370.mp4'), C('PANTALLA_380332.mp4')],
+ 'FOLIOS': [C('FOLIOS_143683.mp4')], 'GOTA': [C('GOTA_199596.mp4')], 'HABITACION': [C('HABITACION_181093.mp4'), C('HABITACION_377388.mp4')],
+ 'CAMARA': [C('CAMARA_320453.mp4')], 'MECHERO': [C('MECHERO_34413.mp4'), C('MECHERO_38618.mp4')], 'RELOJ': [C('RELOJ_26452.mp4'), C('RELOJ_113733.mp4')],
+ 'VAULT': [C('CAMARA_ACOR_192924.mp4'), P('BANCO_F_4715104.jpg')], 'JUSTICIA': [C('JUSTICIA_198896.mp4')], 'ESCALERA': [C('ESCALERA_49421.mp4')],
+ 'DISCO': [C('DISCO_19179.mp4'), C('DISCO_73328.mp4')], 'PUERTA': [C('PUERTA_6714.mp4'), C('PUERTA_153991.mp4')], 'TIERRA': [C('TIERRA_8947.mp4'), C('TIERRA_26070.mp4'), C('TIERRA_4788.mp4')],
+ 'MADRID': [P('MADRID_SKY_2287775.jpg'), P('MADRID_SKY_1999645.jpg'), P('MADRID_F_2708993.jpg'), P('MADRID_SKY_6795304.jpg')],
+}
+REGLAS = [  # (palabras, tipo)
+ (['pantalla final'], 'END'), (['logo original'], 'LOGO'), (['sat:', 'sat ', 'zoom desde el satélite', 'mapa de españa', 'mapa con'], 'MAPA'),
+ (['nota:', 'nota ', 'cita en pantalla', 'cita '], 'NOTA'), (['corcho', 'ficha', 'tablero', 'recortes'], 'CORCHO'),
+ (['tierra entera', 'earth'], 'TIERRA'), (['mano anónima con móvil', 'el móvil', 'móvil encendido', 'pantalla del móvil'], 'MOVIL'), (['celda'], 'CELDA'),
+ (['enfermer', 'hospital', 'camilla'], 'ENFERMERIA'), (['pasillo'], 'PASILLO'), (['prision_ext', 'muro', 'garita', 'patio de prisión', 'alambre'], 'PRISION'),
+ (['barcelona'], 'BCN'), (['barco'], 'BARCO'), (['camión'], 'CAMION'), (['lancha'], 'LANCHA'), (['grúas al amanecer'], 'GRUAS'),
+ (['puerto', 'grúa', 'contenedor', 'terminal'], 'PUERTO'), (['billete', 'bolsa de', 'dinero'], 'BILLETES'), (['cripto', 'monedero', 'moneda digital'], 'CRIPTO'),
+ (['silueta', 'manos tecleando', 'encapuchado'], 'SILUETA'), (['servidor', 'pantalla:', 'pantalla con', 'cursor', 'tabla', 'filas de datos', 'datos que pasan'], 'PANTALLA'),
+ (['folio', 'papel'], 'FOLIOS'), (['gota'], 'GOTA'), (['habitación', 'portátil'], 'HABITACION'), (['cámara de vigilancia'], 'CAMARA'), (['mechero'], 'MECHERO'),
+ (['reloj'], 'RELOJ'), (['cámara acorazada', 'banco_esp', 'disco duro + candado'], 'VAULT'), (['balanza', 'estatua', 'toga', 'estrado'], 'JUSTICIA'),
+ (['escalera'], 'ESCALERA'), (['disco duro'], 'DISCO'), (['puerta que se abre', 'puerta que se cierra'], 'PUERTA'), (['audiencia', 'ministerio', 'madrid'], 'MADRID'),
+]
+
+
+def tipo_de(im):
+    s = im.lower()
+    if s.startswith('graf'): return 'MAPA' if 'mapa' in s else 'GRAF'
+    if s.startswith('nota/'): return 'NOTA'
+    for ws, t in REGLAS:
+        if any(w in s for w in ws): return t
+    return 'GRAF'
+
+
+def segmentos():
+    seg = []
+    for i, x in enumerate(R):
+        a = x['t']; b = R[i + 1]['t'] if i + 1 < len(R) else x['t'] + x['d'] + 0.4
+        if i == 12:
+            b12 = x['t'] + x['d'] + 0.15; seg.append(dict(i=i, a=a, b=b12)); seg.append(dict(i='L', a=b12, b=b)); continue
+        seg.append(dict(i=i, a=a, b=b))
+    fin = seg[-1]['b']; seg.append(dict(i='E', a=fin, b=fin + 12.0))
+    return seg
+
+
+# ------------------------------------------------------------------ fondos
+def frames_fondo(src, n, seed, mov):
+    """Devuelve generador de n frames RGB (np) del clip o foto con movimiento."""
+    rng = random.Random(seed)
+    if src.endswith('.jpg'):
+        im = Image.open(src).convert('RGB'); im = ImageOps.fit(im, (int(W * 1.25), int(HH * 1.25)), Image.LANCZOS)
+        dx, dy = rng.uniform(-1, 1), rng.uniform(-1, 1)
+        for k in range(n):
+            u = k / max(1, n - 1)
+            z = 1.0 + (0.10 * u if mov != 'out' else 0.10 * (1 - u))
+            w2, h2 = int(im.width / 1.25 / z), int(im.height / 1.25 / z)
+            cx = im.width / 2 + dx * 60 * (u - .5); cy = im.height / 2 + dy * 40 * (u - .5)
+            yield np.asarray(im.crop((int(cx - w2 / 2), int(cy - h2 / 2), int(cx + w2 / 2), int(cy + h2 / 2))).resize((W, HH), Image.BILINEAR))
+        return
+    dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout or 5)
+    off = rng.uniform(0, max(0, dur - n / FPS - 0.2))
+    zexp = {'push': f"1+0.0012*on", 'out': f"1.12-0.0012*on", 'punch': "if(lt(on,5),1+0.03*on,1.15-0.0008*(on-5))"}.get(mov, "1+0.0006*on")
+    cmd = ['ffmpeg', '-v', 'error', '-ss', f'{off:.2f}', '-stream_loop', '-1', '-i', src, '-frames:v', str(n),
+           '-vf', f"scale={W}:{HH}:force_original_aspect_ratio=increase,crop={W}:{HH},fps={FPS},zoompan=z='{zexp}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{HH}:fps={FPS}",
+           '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-']
+    pr = subprocess.Popen(cmd, stdout=subprocess.PIPE); last = None
+    for k in range(n):
+        b = pr.stdout.read(W * HH * 3)
+        if len(b) < W * HH * 3:
+            b = last if last is not None else bytes(W * HH * 3)
+        last = b; yield np.frombuffer(b, np.uint8).reshape(HH, W, 3)
+    pr.stdout.close(); pr.wait()
+
+
+def fondo_oscuro(k, n, seed):
+    rng = np.random.default_rng(seed); y, x = np.mgrid[0:HH:4, 0:W:4]
+    g = np.exp(-(((x - W / 2) / (W * 0.7)) ** 2 + ((y - HH / 2) / (HH * 0.7)) ** 2))
+    base = (np.stack([12 + 22 * g, 14 + 24 * g, 20 + 30 * g], -1)).astype(np.uint8)
+    im = Image.fromarray(base).resize((W, HH), Image.BILINEAR)
+    d = ImageDraw.Draw(im, 'RGBA'); off = (k * 0.6) % 80
+    for gx in range(-80, W + 80, 80):
+        d.line([(gx + off, 0), (gx + off, HH)], fill=(255, 255, 255, 10))
+    for gy in range(0, HH, 80):
+        d.line([(0, gy), (W, gy)], fill=(255, 255, 255, 8))
+    return im
+
+
+# ------------------------------------------------------------------ capas
+def ease(u): u = max(0, min(1, u)); return 1 - (1 - u) ** 3
+
+
+def texto_grande(img, txt, u, y=None, size=118, color=WHT, clave=None, anim=''):
+    if not txt or txt == '—': return
+    d = ImageDraw.Draw(img, 'RGBA'); f = font(FA, size)
+    lines = [txt] if d.textlength(txt, font=f) < W - 160 else _partir(txt, f, d)
+    y0 = y if y is not None else 110
+    a = ease(u / 0.18); sc = 1 + 0.25 * (1 - ease(u / 0.22)) if 'escribe' not in anim else 1
+    for j, ln in enumerate(lines):
+        if 'escribe' in anim:
+            ln = ln[:max(1, int(len(ln) * min(1, u / 0.6)))]
+        fs = font(FA, int(size * sc)); tw = d.textlength(ln, font=fs)
+        x = (W - tw) / 2; yy = y0 + j * int(size * 1.05) - (sc - 1) * size / 2
+        col = YEL if (clave and clave in ln) or color == YEL else color
+        d.text((x, yy), ln, font=fs, fill=col + (int(255 * a),), stroke_width=7, stroke_fill=(0, 0, 0, int(230 * a)))
+        if 'subray' in anim and j == len(lines) - 1:
+            bw = tw * ease((u - 0.15) / 0.4); d.rectangle([x, yy + size * 1.02, x + bw, yy + size * 1.02 + 10], fill=YEL + (int(255 * a),))
+        if 'tach' in anim:
+            bw = tw * ease((u - 0.25) / 0.3); d.rectangle([x - 10, yy + size * 0.55, x - 10 + bw + 20, yy + size * 0.55 + 12], fill=RED + (240,))
+
+
+def _partir(txt, f, d):
+    ws = txt.split(); out = ['']
+    for w in ws:
+        if d.textlength((out[-1] + ' ' + w).strip(), font=f) > W - 200: out.append(w)
+        else: out[-1] = (out[-1] + ' ' + w).strip()
+    return out
+
+
+def circulo(img, u, cx=W / 2, cy=HH * 0.56, r=230):
+    d = ImageDraw.Draw(img, 'RGBA'); k = ease(u / 0.35)
+    d.arc([cx - r, cy - r * 0.62, cx + r, cy + r * 0.62], start=-90, end=-90 + 360 * k, fill=RED + (235,), width=12)
+
+
+def sello(img, txt, u):
+    if u < 0.1: return
+    L = Image.new('RGBA', (900, 260), (0, 0, 0, 0)); d = ImageDraw.Draw(L)
+    d.rounded_rectangle([10, 10, 890, 250], radius=24, outline=RED + (255,), width=14)
+    d.text((450, 130), txt, font=font(FA, 150), fill=RED + (255,), anchor='mm')
+    sc = 1.6 - 0.6 * ease((u - 0.1) / 0.15); L = L.rotate(-8, expand=True, resample=Image.BICUBIC)
+    L = L.resize((int(L.width * sc * 0.8), int(L.height * sc * 0.8)), Image.BILINEAR)
+    img.alpha_composite(L, (int(W / 2 - L.width / 2), int(HH * 0.55 - L.height / 2)))
+
+
+def vineta(img, fuerza=0.55):
+    if not hasattr(vineta, 'm'):
+        y, x = np.mgrid[0:HH, 0:W]; r = np.sqrt(((x - W / 2) / (W / 2)) ** 2 + ((y - HH / 2) / (HH / 2)) ** 2)
+        vineta.m = Image.fromarray(np.uint8(np.clip((r - 0.55) / 0.8, 0, 1) * 255))
+    blk = Image.new('RGBA', (W, HH), (0, 0, 0, 0)); blk.putalpha(vineta.m.point(lambda v: int(v * fuerza)))
+    img.alpha_composite(blk)
+
+
+def rotulo_fuente(img, txt):
+    d = ImageDraw.Draw(img, 'RGBA'); f = font(FI, 30); tw = d.textlength(txt, font=f)
+    d.rectangle([40, HH - 210, 40 + tw + 30, HH - 165], fill=(0, 0, 0, 170)); d.text((55, HH - 205), txt, font=f, fill=(230, 230, 230, 255))
+
+
+# ------------------------------------------------------------------ gráficos
+def siluetas(img, n, encendidas, u, col=RED):
+    d = ImageDraw.Draw(img, 'RGBA'); cols = 14 if n > 14 else n; filas = math.ceil(n / cols)
+    s = 70; x0 = W / 2 - cols * s / 2; y0 = HH * 0.5 - filas * s * 1.4 / 2
+    for k in range(n):
+        x = x0 + (k % cols) * s + s / 2; y = y0 + (k // cols) * s * 1.5
+        on = k < encendidas * ease(u / 0.8) * 1.0 + 0.001
+        c = col + (255,) if on else (90, 96, 110, 255)
+        d.ellipse([x - 12, y - 34, x + 12, y - 10], fill=c); d.rounded_rectangle([x - 20, y - 6, x + 20, y + 40], radius=16, fill=c)
+
+
+def mapa_png(bb, pins, ruta):
+    if os.path.exists(ruta): return Image.open(ruta)
+    import escenas3d as E3
+    pol = E3._ne_poligonos(bb, 0.5); w, h = 2400, 1350
+    im = Image.new('RGB', (w, h), (7, 12, 20)); d = ImageDraw.Draw(im, 'RGBA')
+    X = lambda lo: (lo - bb[0]) / (bb[1] - bb[0]) * w; Y = lambda la: (bb[3] - la) / (bb[3] - bb[2]) * h
+    for pl in pol:
+        pts = [(X(a), Y(b)) for a, b in pl]
+        if len(pts) > 2: d.polygon(pts, fill=(34, 40, 48), outline=(120, 160, 200))
+    g = im.filter(ImageFilter.GaussianBlur(6)); im = Image.blend(im, g, 0.25)
+    im.save(ruta); return im
+
+
+SITIOS = {'ESTREMERA': (-3.11, 40.06), 'MADRID': (-3.70, 40.42), 'CANTABRIA': (-3.80, 43.30), 'BARCELONA': (2.17, 41.36), 'ANDORRA': (1.52, 42.51),
+          'VALENCIA': (-0.32, 39.45), 'ALGECIRAS': (-5.44, 36.13), 'BILBAO': (-3.03, 43.34), 'VIGO': (-8.73, 42.24)}
+
+
+def mapa_frame(k, n, row, txt):
+    bb = (-10.5, 4.8, 35.5, 44.3); base = mapa_png(bb, [], os.path.join(FIL, 'mapa_esp.png'))
+    s = (row or '').upper() + ' ' + (txt or '').upper()
+    pins = [p for p in SITIOS if p in s]
+    if 'MADRID Y CANTABRIA' in s or 'MADRID Y EN CANTABRIA' in s: pins = ['MADRID', 'CANTABRIA']
+    if not pins: pins = ['BARCELONA'] if 'PUERTO' in s or 'BARCELONA' in s else ['MADRID']
+    if '¿?' in s or 'VARIOS PUERTOS' in s: pins = ['BARCELONA', 'VALENCIA', 'ALGECIRAS', 'BILBAO', 'VIGO']
+    tgt = SITIOS[pins[0]]; u = k / max(1, n - 1)
+    X = (tgt[0] - bb[0]) / (bb[1] - bb[0]) * base.width; Y = (bb[3] - tgt[1]) / (bb[3] - bb[2]) * base.height
+    z = 1.0 + (2.2 if len(pins) == 1 else 0.6) * ease(u * 1.1)
+    if 'zoom out' in (row or '').lower(): z = 3.2 - 2.2 * ease(u)
+    cw, ch = base.width / z, base.height / z
+    cx = base.width / 2 + (X - base.width / 2) * min(1, (z - 1) / 2.2 + 0.2); cy = base.height / 2 + (Y - base.height / 2) * min(1, (z - 1) / 2.2 + 0.2)
+    cx = min(max(cx, cw / 2), base.width - cw / 2); cy = min(max(cy, ch / 2), base.height - ch / 2)
+    im = base.crop((int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))).resize((W, HH), Image.BILINEAR).convert('RGBA')
+    d = ImageDraw.Draw(im, 'RGBA')
+    for j, p in enumerate(pins):
+        lo, la = SITIOS[p]; px = ((lo - bb[0]) / (bb[1] - bb[0]) * base.width - (cx - cw / 2)) * W / cw; py = ((bb[3] - la) / (bb[3] - bb[2]) * base.height - (cy - ch / 2)) * HH / ch
+        a = ease((u - 0.15 - j * 0.1) / 0.2)
+        if a <= 0: continue
+        pr = 18 + 30 * ((k / 12 + j) % 1)
+        d.ellipse([px - pr, py - pr, px + pr, py + pr], outline=RED + (int(180 * (1 - (k / 12 + j) % 1)),), width=4)
+        d.ellipse([px - 11, py - 11, px + 11, py + 11], fill=RED + (255,))
+        lab = '¿?' if len(pins) > 3 else p
+        d.text((px + 22, py - 30), lab, font=font(FA, 54), fill=WHT + (int(255 * a),), stroke_width=5, stroke_fill=(0, 0, 0, 200))
+    return im
+
+
+BOARD = [('ALCASEC', 0, 'apodo'), ('ESTREMERA', 16, 'prisión'), ('PUNTO NEUTRO', 35, 'oct. 2022'), ('HOLALUZ', 54, '37.000 clientes'),
+         ('BORRASKA', 64, 'mayo 2025'), ('F. MARTÍNEZ', 66, 'ex n.º 2 de Interior'), ('WAYRA', 96, 'dic. 2026'), ('EL PUERTO', 104, 'según la policía')]
+BPOS = [(1200, 380), (560, 420), (1840, 420), (420, 900), (900, 980), (1500, 980), (1980, 900), (1200, 700)]
+FOCO = {8: 0, 25: 1, 26: 1, 27: 1, 36: 0, 55: 3, 66: 5, 69: 4, 70: 4, 76: 4, 100: 6, 102: 6, 159: 7, 160: 7, 172: 0, 180: 7, 182: 6}
+
+
+def corcho_frame(k, n, row, txt, seed):
+    rt = os.path.join(FIL, 'corcho.png')
+    if not os.path.exists(rt):
+        import escenas3d as E3; E3.corcho_png(rt, 2400, 1400)
+    base = Image.open(rt).convert('RGBA'); d = ImageDraw.Draw(base, 'RGBA'); u = k / max(1, n - 1)
+    vis = [j for j, b in enumerate(BOARD) if b[1] <= seed]; foco = FOCO.get(seed)
+    for a_, b_ in ((0, 1), (0, 2), (2, 3), (0, 4), (4, 5), (1, 6), (6, 7), (0, 7)):
+        if a_ in vis and b_ in vis:
+            d.line([BPOS[a_][0], BPOS[a_][1] - 120, BPOS[b_][0], BPOS[b_][1] - 120], fill=RED + (200,), width=5)
+    rng = random.Random(7)
+    for j in vis:
+        nom, _, sub = BOARD[j]; x, y = BPOS[j]; on = (foco == j) or foco is None
+        card = Image.new('RGBA', (440, 270), (236, 230, 216, 255) if on else (170, 165, 155, 255)); cd = ImageDraw.Draw(card)
+        cd.rectangle([0, 0, 440, 54], fill=(40, 40, 46, 255)); cd.text((18, 10), 'EXPEDIENTE', font=font(FIB, 28), fill=(230, 230, 230))
+        cd.text((220, 140), nom, font=font(FA, 70 if len(nom) < 10 else 54), fill=(20, 20, 24), anchor='mm'); cd.text((220, 215), sub, font=font(FI, 30), fill=(70, 70, 76), anchor='mm')
+        card = card.rotate(rng.uniform(-5, 5), expand=True, resample=Image.BICUBIC)
+        sh = Image.new('RGBA', card.size, (0, 0, 0, 120)); base.alpha_composite(sh, (int(x - card.width / 2 + 12), int(y - card.height / 2 + 14)))
+        base.alpha_composite(card, (int(x - card.width / 2), int(y - card.height / 2)))
+        d.ellipse([x - 13, y - 140, x + 13, y - 114], fill=RED + (255,))
+        if foco == j:
+            r_ = 260; kk = ease(u / 0.4); d.arc([x - r_, y - r_ * 0.7, x + r_, y + r_ * 0.7], -90, -90 + 360 * kk, fill=RED + (240,), width=12)
+    if foco is not None:
+        fx, fy = BPOS[foco]; z = 1.25 + 0.25 * ease(u)
+    else:
+        fx, fy = 1200, 700; z = 1.0 + 0.1 * u
+    cw, ch = 2400 / z, 1350 / z; cx = min(max(fx, cw / 2), 2400 - cw / 2); cy = min(max(fy, ch / 2), 1400 - ch / 2)
+    return base.crop((int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))).resize((W, HH), Image.BILINEAR)
+
+
+def corcho_frame_viejo(k, n, row, txt, seed):
+    rt = os.path.join(FIL, 'corcho.png')
+    if not os.path.exists(rt):
+        import escenas3d as E3; E3.corcho_png(rt, 2400, 1400)
+    base = Image.open(rt).convert('RGBA'); d = ImageDraw.Draw(base, 'RGBA'); rng = random.Random(seed)
+    etiquetas = [e.strip() for e in re.split(r'[·→]', txt or '') if e.strip() and e.strip() != '—'] or ['EXPEDIENTE']
+    pos = [(700, 560), (1500, 480), (1150, 960), (520, 1050), (1800, 1000)][:len(etiquetas)]
+    u = k / max(1, n - 1)
+    for j, (et, (x, y)) in enumerate(zip(etiquetas, pos)):
+        a = ease((u - j * 0.15) / 0.2)
+        if a <= 0: continue
+        card = Image.new('RGBA', (520, 300), (236, 230, 216, 255)); cd = ImageDraw.Draw(card)
+        cd.rectangle([0, 0, 520, 60], fill=(40, 40, 46, 255)); cd.text((20, 12), 'EXPEDIENTE', font=font(FIB, 30), fill=(230, 230, 230))
+        f = font(FA, 64 if len(et) < 14 else 46); cd.text((260, 180), et, font=f, fill=(20, 20, 24), anchor='mm')
+        card = card.rotate(rng.uniform(-6, 6), expand=True, resample=Image.BICUBIC)
+        base.alpha_composite(card, (int(x - card.width / 2), int(y - card.height / 2)))
+        d.ellipse([x - 14, y - 160, x + 14, y - 132], fill=RED + (255,))
+    for j in range(1, len(pos)):
+        if u > 0.2 + j * 0.15: d.line([pos[j - 1][0], pos[j - 1][1] - 146, pos[j][0], pos[j][1] - 146], fill=RED + (230,), width=6)
+    z = 1.0 + 0.12 * u; cw, ch = 2400 / 1.25 / z, 1350 / 1.25 / z
+    cx, cy = 1200 + 80 * math.sin(seed + u), 700
+    return base.crop((int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))).resize((W, HH), Image.BILINEAR)
+
+
+NOTA_TXT = {
+ 3: ('SEGÚN LA POLICÍA NACIONAL', 'Un preso dirigía una organización desde su celda y, con un móvil, accedía a la intranet de un puerto español.', 'Fuente: nota de prensa del Ministerio del Interior (resumen)'),
+ 32: ('SEGÚN LA NOTA OFICIAL', 'Desde el móvil de su celda accedía a la intranet de un puerto español.', 'Fuente: nota de prensa del Ministerio del Interior (resumen)'),
+ 74: ('SU VERSIÓN, SEGÚN LO PUBLICADO', 'Francisco Martínez: solo dio asesoramiento legal y creía que era un buscador con inteligencia artificial.', 'Fuente: Telemadrid y Confilegal, 29/05/2025'),
+ 99: ('DELITOS QUE RECOGE LA NOTA', 'Organización criminal · tráfico de drogas · blanqueo de capitales · falsedad documental · descubrimiento y revelación de secretos', 'Fuente: nota de prensa del Ministerio del Interior'),
+ 103: ('NOTA OFICIAL · OPERACIÓN WAYRA', 'Siete detenidos en Madrid y Cantabria… y una última frase.', 'Fuente: nota de prensa del Ministerio del Interior'),
+ 104: ('SEGÚN LA NOTA OFICIAL', 'Accedía a la intranet de un puerto español y ofrecía sus servicios a organizaciones de narcotráfico.', 'Fuente: nota de prensa del Ministerio del Interior (resumen)'),
+ 119: ('SEGÚN LA POLICÍA, CITADA POR LA PRENSA', 'El acceso le permitía modificar la logística portuaria.', 'Fuente: periodicopolicial.es, citando la nota'),
+ 131: ('LO QUE DICE LA NOTA', 'Habla de «un puerto español». No dice cuál.', 'Fuente: nota de prensa del Ministerio del Interior'),
+ 162: ('SEGÚN EL INDEPENDIENTE', 'Los agentes consideran real el acceso al sistema de contenedores. Pero el plan se frustró antes de funcionar.', 'Fuente: El Independiente, 12/12/2026'),
+}
+
+
+def nota_frame(k, n, row, txt, voz, i=None):
+    im = fondo_oscuro(k, n, 3).convert('RGBA'); u = k / max(1, n - 1)
+    paper = Image.new('RGBA', (1280, 760), (244, 241, 233, 255)); d = ImageDraw.Draw(paper)
+    cab, cita, fuente = NOTA_TXT.get(i, ('INFORMACIÓN PUBLICADA', voz, 'Fuente: ver descripción'))
+    d.rectangle([0, 0, 1280, 90], fill=(28, 32, 40, 255)); d.text((40, 24), cab, font=font(FIB, 34), fill=(235, 235, 235))
+    f = font('/usr/share/fonts/opentype/inter/Inter-SemiBold.otf', 52); lines = []; cur = ''
+    for w in cita.split():
+        if d.textlength((cur + ' ' + w).strip(), font=f) > 1160: lines.append(cur); cur = w
+        else: cur = (cur + ' ' + w).strip()
+    lines.append(cur)
+    for j, ln in enumerate(lines[:7]):
+        y = 150 + j * 80; d.text((60, y), ln, font=f, fill=(25, 25, 30))
+        hl = ease((u - 0.2 - j * 0.08) / 0.3)
+        if hl > 0: d.rectangle([56, y + 58, 56 + d.textlength(ln, font=f) * hl, y + 70], fill=YEL + (255,))
+    d.text((60, 700), fuente, font=font(FI, 28), fill=(90, 90, 96))
+    sc = 0.92 + 0.08 * ease(u); p2 = paper.resize((int(1280 * sc), int(760 * sc)), Image.BILINEAR).rotate(-1.5, expand=True, resample=Image.BICUBIC)
+    im.alpha_composite(p2, (int(W / 2 - p2.width / 2), int(HH / 2 - p2.height / 2 + 40)))
+    return im
+
+
+CTX = ['PASILLO', 'PANTALLA', 'PUERTO', 'SILUETA', 'PRISION', 'BILLETES']
+
+
+def graf_frame(k, n, row, txt, seed, fr=None):
+    u = k / max(1, n - 1); low = (row or '').lower()
+    if fr is not None:
+        b = Image.fromarray(fr).resize((240, 135), Image.BILINEAR).filter(ImageFilter.GaussianBlur(4)).resize((W, HH), Image.BILINEAR)
+        im = Image.blend(b, Image.new('RGB', (W, HH), (6, 8, 12)), 0.62).convert('RGBA'); vineta(im, 0.7)
+    else:
+        im = fondo_oscuro(k, n, seed).convert('RGBA')
+    m = re.search(r'(\d+)', txt or '')
+    mg = re.match(r'^(\d[\d.]*)\s*(%|\.ª)?\s*(.*)$', (txt or '').strip())
+    if mg and 'silueta' not in low:
+        val = int(mg.group(1).replace('.', '')); cur = int(val * ease(u / 0.7)) if val > 3 else val
+        num = f"{cur:,}".replace(',', '.') + (mg.group(2) or ''); d = ImageDraw.Draw(im, 'RGBA')
+        d.text((W / 2, HH / 2 - 60), num, font=font(FA, 330), fill=YEL + (255,), anchor='mm', stroke_width=10, stroke_fill=(0, 0, 0, 220))
+        if mg.group(3): d.text((W / 2, HH / 2 + 170), mg.group(3), font=font(FA, 90), fill=WHT + (255,), anchor='mm', stroke_width=6, stroke_fill=(0, 0, 0, 220))
+        im.info['num'] = True
+    if 'silueta' in low and m:
+        tot = 10 if '10 siluetas' in low else int(m.group(1)); on = 9 if '9 se encienden' in low else int(m.group(1))
+        siluetas(im, tot, on, u)
+    return im
+
+
+# ------------------------------------------------------------------ render de un segmento
+def render_seg(sg):
+    i = sg['i']; n = max(1, round((sg['b'] - sg['a']) * FPS)); out = os.path.join(FIL, f'f_{i}.mp4')
+    if os.path.exists(out) and not os.environ.get('REHACER'): return out
+    enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{HH}', '-r', str(FPS), '-i', '-',
+                            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+    if i in ('L', 'E'):
+        import motor as MO
+        bg = Image.open(P('CELDA_F_553836.jpg')).convert('RGB'); bg = ImageOps.fit(bg, (W, HH)).filter(ImageFilter.GaussianBlur(3))
+        bg = Image.blend(bg, Image.new('RGB', (W, HH), (0, 0, 0)), 0.45)
+        for k in range(n):
+            img = bg.copy().convert('RGBA'); u = k / FPS
+            img = MO.logo(img, u, n / FPS, dict(ruta=LOGO)) if i == 'L' else MO.pantalla_final(img, u, n / FPS, {})
+            enc.stdin.write(np.asarray(img.convert('RGB')).tobytes())
+        enc.stdin.close(); enc.wait(); return out
+    im_s, tx, an, tr, so, inte, ca = V[i]; voz = R[i]['voz']; T = tipo_de(im_s); low = im_s.lower(); al = an.lower()
+    mov = 'punch' if ('punch' in al or inte == 'punch-in') else ('out' if 'zoom out' in al else 'push')
+    fondo = None
+    if T in POOL:
+        pool = POOL[T]; fondo = frames_fondo(pool[(i * 7 + 3) % len(pool)], n, i, mov)
+    elif T == 'GRAF' and 'negro' not in low:
+        ctx = 'PRISION' if any(w in low for w in ('carta', 'paquete', 'visita', 'cárcel', 'prisión')) else ('PUERTO' if any(w in low for w in ('puerto', 'contenedor')) else ('BILLETES' if any(w in low for w in ('euro', 'efectivo', 'dinero', 'cartera')) else CTX[i % len(CTX)]))
+        pool = POOL[ctx]; fondo = frames_fondo(pool[(i * 5 + 1) % len(pool)], n, i + 100, 'push')
+    congel = None; t_cong = 0.45 * n if ('congel' in al or inte == 'congelado') else None
+    clave = None
+    for k in range(n):
+        u = k / FPS
+        if T == 'MAPA': img = mapa_frame(k, n, im_s, tx)
+        elif T == 'CORCHO': img = corcho_frame(k, n, im_s, tx, i).convert('RGBA')
+        elif T == 'NOTA': img = nota_frame(k, n, im_s, tx, voz, i)
+        elif T == 'GRAF': img = graf_frame(k, n, im_s, tx, i, next(fondo) if fondo else None)
+        else:
+            fr = next(fondo)
+            if t_cong is not None and k >= t_cong:
+                if congel is None: congel = fr
+                fr = congel
+            img = Image.fromarray(fr).convert('RGBA')
+            if T in ('PASILLO', 'PRISION', 'CELDA', 'ENFERMERIA', 'SILUETA', 'PUERTO'):
+                vineta(img, 0.6)
+        # capas
+        if T in ('BCN',): rotulo_fuente(img, 'Puerto de Barcelona · imagen de archivo')
+        if T == 'MADRID': rotulo_fuente(img, 'Madrid · imagen de archivo')
+        if T in ('CELDA', 'MOVIL') and i > 0: rotulo_fuente(img, 'Imagen de archivo · recreación')
+        if 'círculo rojo' in ca or 'círculo rojo' in al: circulo(img, u)
+        if 'sello' in al and tx and tx != '—': sello(img, tx.split('·')[0].strip()[:14], u)
+        elif tx and tx != '—' and T != 'NOTA' and not (T == 'GRAF' and img.info.get('num')):
+            big = T == 'GRAF' and 'silueta' not in low
+            y = HH / 2 - 90 if big else (110 if T != 'MAPA' else 70)
+            col = YEL if ('amarillo' in ca or 'rojo' in ca.lower() and False) else WHT
+            if 'texto rojo' in ca: col = RED
+            texto_grande(img, tx, u, y=y, size=150 if big else 112, color=col, anim=al + (' subray' if 'subrayado' in ca else ''))
+        if inte == 'temblor' and u < 0.3:
+            img = img.transform(img.size, Image.AFFINE, (1, 0, random.uniform(-8, 8), 0, 1, random.uniform(-6, 6)))
+        if k < 4 and tr.startswith('fundido'):
+            img = Image.blend(Image.new('RGBA', (W, HH), (0, 0, 0, 255)), img, k / 4)
+        enc.stdin.write(np.asarray(img.convert('RGB')).tobytes())
+    enc.stdin.close(); enc.wait(); return out
+
+
+def filas(rango=None):
+    seg = segmentos()
+    if rango: seg = [s for s in seg if isinstance(s['i'], str) or rango[0] <= s['i'] <= rango[1]]
+    with Pool(4) as p:
+        for o in p.imap_unordered(render_seg, seg): print(os.path.basename(o), flush=True)
+
+
+# ------------------------------------------------------------------ subtítulos
+def ass():
+    seg = segmentos(); L = ["[Script Info]", "ScriptType: v4.00+", "PlayResX: 1920", "PlayResY: 1080", "", "[V4+ Styles]",
+        "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
+        "Style: S,Anton,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,6,2,2,80,80,70,1", "", "[Events]",
+        "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
+    ts = lambda t: f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
+    for i, x in enumerate(R):
+        ws = x['voz'].split(); tx = (V[i][1] or '').upper(); grupos = []; g = []
+        for w in ws:
+            g.append(w)
+            if len(g) >= 3 or w[-1:] in '.,:;?!…»': grupos.append(g); g = []
+        if g: grupos.append(g)
+        tot = sum(len(' '.join(gg)) for gg in grupos); t = x['t']
+        for gg in grupos:
+            dur = x['d'] * len(' '.join(gg)) / tot
+            pal = []
+            for w in gg:
+                limpio = re.sub(r'[^\wÁÉÍÓÚÑÜáéíóúñü%]', '', w).upper()
+                hl = (len(limpio) > 3 and limpio in tx) or any(c.isdigit() for c in w)
+                pal.append('{\\c&H00CDFF&}' + w.upper() + '{\\c&HFFFFFF&}' if hl else w.upper())
+            L.append(f"Dialogue: 0,{ts(t)},{ts(t + dur)},S,,0,0,0,,{' '.join(pal)}"); t += dur
+    open(os.path.join(SAL, 'subs.ass'), 'w').write('\n'.join(L))
+
+
+# ------------------------------------------------------------------ audio
+MODOS = {13: 'tension', 34: 'relato', 62: 'carcel', 95: 'tension', 108: 'revelacion', 139: 'gancho_suave', 154: 'suave', 180: 'final', 190: 'final'}
+
+
+def audio():
+    import audio as A
+    seg = segmentos(); dur = seg[-1]['b']
+    cues = [(0.0, 'gancho')] + [(R[i]['t'] - 0.2, m) for i, m in MODOS.items()]
+    for i, x in enumerate(R):
+        if 'silencio' in V[i][4]: cues.append((x['t'] - 0.7, 'silencio_corto')); cues.append((x['t'] + 0.05, _modo_en(i)))
+    mus = A.componer_musica(dur, sorted(cues)) * 0.55
+    N = int(dur * A.SR); fx = np.zeros((N, 2))
+    for i, x in enumerate(R):
+        so = V[i][4].lower(); tr = V[i][3].lower(); t = x['t']
+        if 'golpe' in so: A.poner(fx, t, A.golpe(0.8))
+        if 'whoosh' in so or 'whip' in tr or 'zoom' in tr: A.poner(fx, max(0, t - 0.25), A.whoosh(0.5), 0.6)
+        if 'riser' in so: A.poner(fx, max(0, t - 1.2), A.riser(1.2), 0.6)
+        if 'clic' in so: A.poner(fx, t + 0.05, A.clic(), 0.8)
+        if 'sello' in so: A.poner(fx, t + 0.12, A.sello_sfx(), 0.9)
+        if 'teclas' in so: A.poner(fx, t, A.tecleo(min(1.5, x['d'])), 0.5)
+        if 'glitch' in so: A.poner(fx, t, A.glitch(), 0.7)
+        if 'papel' in so: A.poner(fx, t, A.ruido(0.25, 800, 6000, 0.08), 0.35)
+        if 'pulsos' in so or 'pop' in so: A.poner(fx, t + 0.1, A.pop(), 0.5)
+        if 'alarma' in so or 'sirena' in so: A.poner(fx, t, A.sirena(min(2.0, x['d'])), 0.25)
+        if 'viento' in so: A.poner(fx, t, A.viento(min(2.5, x['d'])), 0.4)
+        if 'tic-tac' in so: A.poner(fx, t, A.ticks(int(min(2, x['d']) * A.SR), t, 120, 0.8), 0.6)
+    A.poner(fx, R[12]['t'] + R[12]['d'] + 0.15, A.golpe(1.0))
+    mix = mus + fx; mix = mix / max(1e-6, np.abs(mix).max()) * 0.9
+    A.guardar(os.path.join(SAL, 'mezcla.wav'), mix)
+
+
+def _modo_en(i):
+    m = 'gancho'
+    for j in sorted(MODOS):
+        if j <= i: m = MODOS[j]
+    return m
+
+
+def final():
+    seg = segmentos(); lst = os.path.join(FIL, 'lista.txt')
+    open(lst, 'w').write(''.join(f"file '{os.path.join(FIL, 'f_' + str(s['i']) + '.mp4')}'\n" for s in seg))
+    ass()
+    crudo = os.path.join(FIL, 'crudo.mp4')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', crudo], check=True)
+    sal = os.path.join(SAL, 'alcasec2_SIN_VOZ.mp4')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', crudo, '-i', os.path.join(SAL, 'mezcla.wav'),
+                    '-vf', f"lut3d={LUT},eq=gamma=1.06:saturation=1.05,noise=alls=5:allf=t,ass={os.path.join(SAL, 'subs.ass')}",
+                    '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
+                    '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-shortest', '-movflags', '+faststart', sal], check=True)
+    print(sal)
+
+
+if __name__ == '__main__':
+    c = sys.argv[1]
+    if c == 'filas': filas((int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else None)
+    elif c == 'audio': audio()
+    elif c == 'final': final()
+    elif c == 'tipos':
+        from collections import Counter; print(Counter(tipo_de(V[i][0]) for i in V))
+        for i in V: print(i, tipo_de(V[i][0]), '|', V[i][0][:70])
