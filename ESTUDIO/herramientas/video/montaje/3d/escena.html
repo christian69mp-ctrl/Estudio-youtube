@@ -86,6 +86,11 @@ async function init(spec) {
       const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
       m = new THREE.Points(g, new THREE.PointsMaterial({ color: 0xffe9c0, size: o.tam || 1.2, transparent: true, opacity: 0.5, depthWrite: false }));
       m.position.set(...(o.centro || [0, 0, 0]));
+    } else if (o.tipo === 'esfera') {
+      const g = o.media ? new THREE.SphereGeometry(o.r, 32, 20, 0, Math.PI * 2, 0, Math.PI / 2) : new THREE.SphereGeometry(o.r, 32, 24);
+      const mm = new THREE.MeshStandardMaterial({ color: o.col ?? 0xc98a3c, roughness: o.rug ?? 0.6, emissive: o.emis ? (o.emis_col ?? 0xffffff) : 0x000000, emissiveIntensity: o.emis || 0, side: THREE.DoubleSide });
+      m = new THREE.Mesh(g, mm); m.castShadow = true; m.receiveShadow = true;
+      m.position.set(...o.pos); m.rotation.set(...(o.rot || [0, 0, 0])); if (o.sy) m.scale.set(1, o.sy, 1);
     } else if (o.tipo === 'figura') {
       m = figura(o);
     } else if (o.tipo === 'coche') {
@@ -123,7 +128,8 @@ function coche(o) {
 function kfAt(K, t) {   // [{t,pos,rot}] interpolación suave
   if (t <= K[0].t) return K[0]; const L = K[K.length - 1]; if (t >= L.t) return L;
   for (let i = 0; i < K.length - 1; i++) { const a = K[i], b = K[i + 1]; if (t <= b.t) { const k = ss((t - a.t) / (b.t - a.t));
-    return { pos: lerp(a.pos, b.pos, k), rot: (a.rot ?? 0) + ((b.rot ?? a.rot ?? 0) - (a.rot ?? 0)) * k, mov: true }; } }
+    const o2 = { pos: lerp(a.pos, b.pos, k), rot: (a.rot ?? 0) + ((b.rot ?? a.rot ?? 0) - (a.rot ?? 0)) * k, mov: true };
+    if (a.rx !== undefined) o2.rx = a.rx + ((b.rx ?? a.rx) - a.rx) * k; if (a.rz !== undefined) o2.rz = a.rz + ((b.rz ?? a.rz) - a.rz) * k; return o2; } }
 }
 function animFigura(m, o, t) {
   const P = m.userData.p; let pose = o.pose || 'quieto';
@@ -143,7 +149,7 @@ function render(t) {
       const vis = t >= (o.aparece ?? -1) && t < (o.tf ?? 1e9); m.visible = vis;
       if (o.aparece !== undefined && vis && o.tipo !== 'tubo') { const k = ease((t - o.aparece) / 0.45); const b = o.escala || 1; if (o.tipo === 'figura' || o.tipo === 'coche' || o.tipo === 'caja' || o.tipo === 'cilindro') m.scale.setScalar(b * (0.6 + 0.4 * k)); }
     }
-    if (o.kf) { const k = kfAt(o.kf, t); m.position.set(...k.pos); m.rotation.y = k.rot; }
+    if (o.kf) { const k = kfAt(o.kf, t); m.position.set(...k.pos); m.rotation.y = k.rot; if (k.rx !== undefined) m.rotation.x = k.rx; if (k.rz !== undefined) m.rotation.z = k.rz; }
     if (o.tipo === 'figura') animFigura(m, o, t);
     if (o.tipo === 'coche' && m.userData.sir) { const on = Math.sin(t * 18) > 0 && t >= (o.sirena_t ?? 0); m.userData.sir[0].intensity = on ? 900 : 0; m.userData.sir[1].material.color.setHex(on ? 0x4f7bff : 0x101836); }
     if (o.tipo === 'tubo') {
