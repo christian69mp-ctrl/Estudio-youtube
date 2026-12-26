@@ -31,7 +31,8 @@ NO ELIMINATORIOS (se anotan): subtítulos, pantalla final, comentario fijado.
 ## B+. Nivel de canal grande (D-ESTUDIO-058, ELIMINATORIO)
 - Elige un vídeo de referencia del mismo nicho con más de 1 M de visualizaciones (Aviación: Mentour Pilot o Green Dot; crimen: LEMMiNO o similares en español; mafias: MagnatesMedia o Johnny Harris; explicación: Kurzgesagt o Memorias de Pez).
 - Compara nuestra hoja de contactos con la suya en 5 puntos: calidad de la imagen, % de material real, ritmo visual, gancho de 0-10 s y claridad de la historia.
-- Solo pasa si en los 5 puntos estamos a un nivel comparable. «Está bien para ser hecho con código» NO vale.
+- Solo pasa si SUPERAMOS a la competencia en al menos 2 de los 5 puntos y no estamos por debajo en ninguno (Christian, 26/12: «si no tienes opción de montarlo mejor que la competencia, no se monta»). «Está bien para ser hecho con código» NO vale.
+- Esta comparación se hace también ANTES de producir, sobre el guion visual: si en el papel no podemos superarla, no se monta.
 - Lo decide Operaciones y se envía a Christian con la comparación. Christian da el visto bueno final antes de que salga nada.
 
 ## C. Veredicto (formato fijo)
