@@ -86,3 +86,10 @@ Actualizado: 2026-12-20
 - Drive carpeta 13: PARA_CHRISTIAN_SUBIR_papa_v3b_FINAL.txt; FICHA_v2 y FICHA_v3 renombradas NO_USAR.
 - Tarea de renovación de enlaces (29/12) actualizada con la v3b.
 - Arca/Grial v3: biblioteca Grial completa; la de Arca (viga carbonizada) se relanzó tras un reinicio del contenedor (cadena_ag2.sh). Estado del banco: Arca y Grial, todo vetado → 3D.
+
+## 26/12/2026 · Arca v3c (base 3D) entregada · D-049 en curso
+- arca_v3c_MOTOR2_AUDIO-OK.mp4 · 5:49 · -14,3 LUFS, pico -2,8 dBTP · plano quieto máx. 3,0 s · uploadId 3e405758-5938-4b22-bc5b-51c92be5fc01. 95,2 % 3D (viga carbonizada) + 4,8 % mapa; banco 0 %.
+- Corregido: la re-pasada no rehacía los segmentos de mapa (quedaba banco vetado en 20 y 25) y el premix flojo (-24,6 LUFS) daba pico -0,1 dBTP → 2.º limitador 0,72. norm4c.sh usa ya un temporal por proceso (carrera entre largos).
+- Miniaturas: arca_M1_4300-anos / arca_M2_prueba-o-error (viga 3D + círculo rojo). Drive carpeta 15.
+- D-049 (Muse, 26/12): gancho película + logo original tras el gancho. Plan: Arca v3d 30/12 · Papa v3c 31/12 · Grial v3d 02/01. Judas sale v3b (logo solo si Muse confirma).
+- Sábana no salió a las 19:00 (alerta de Muse); propuesta: dom 27/12 19:00.

@@ -1,0 +1,55 @@
+PARA CHRISTIAN · PROGRAMAR · ARCA DE NOÉ (largo) · v3c FINAL · usar ESTA (sustituye a la v2 y a la ficha vigente; las anteriores se llaman NO_USAR)
+Preparado por Claude (chat Archivos Sagrados), 26/12/2026. Todo listo para copiar y pegar.
+
+HORA: programar para el martes 05/01/2027 a las 19:00 (Europe/Madrid). Nunca público al momento.
+
+1) VÍDEO (MP4 v3c FINAL · AUDIO OK: -14,3 LUFS, pico -2,8 dBTP · 5:49 · 103 MB). Descarga directa, válida hasta el 02/01 a las 19:59 (el 29/12 se renueva el enlace):
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/3e405758-5938-4b22-bc5b-51c92be5fc01.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798916345&Signature=ojVFaP%2BLRdMEyXuyxoPpThu%2BE47tCJXFlDFSoUR7GfCK7NhRbpd2dh0kfFvutPvOhW%2BAatqnWJ5vzE%2BIuB2y6fetFzF%2FPqyrhORPMDc6Kuj%2BCY7f8TIkrfy8jeL8AeVsYXbx1FglzEzBkJSrIpN0D0H%2BgFcDWHTs9xAuvgF7jMZWcdIMJehE2b0suT8tn7fdnf2NvuoqWL%2FdBEME%2FtGhRa2yyfuLL1oGv0iSjbkcdH9J1k9pG2zL63LXGR1qUIg6zTbt%2FV%2B3trJG5lQwir2%2F6EWiKzmOwofhUPxaU6f5SpiLAKZHOqlfH7AJJuz%2BNlfbtYpoIdzX3o49mZ6JDVK7eg%3D%3D
+- Imágenes: 95,2 % recreación 3D propia (viga de madera carbonizada en un atril del templo, con profundidad de campo y desenfoque de movimiento) y 4,8 % mapa propio (Ararat → Durupınar; Sivas → Durupınar). Banco de imágenes: 0 % (todo el banco se vetó: ningún plano era de Durupınar).
+- Auditoría a 5 fps: el plano quieto más largo dura 3,0 s.
+- Novedad 3D: la viga carbonizada (objeto nuevo) sustituye a la tabla de la v2. Rotulada «RECREACIÓN 3D · madera ilustrativa, no la muestra real».
+
+2) MINIATURAS · «Probar y comparar» (en esta carpeta 15; las dos son la viga 3D con CÍRCULO ROJO y llevan «RECREACIÓN 3D»):
+- A: arca_M1_4300-anos.jpg («4.300 AÑOS»)
+- B: arca_M2_prueba-o-error.jpg («¿PRUEBA O ERROR?»)
+- El círculo marca una grieta de la madera ilustrativa, no de la muestra real.
+- Si Muse deja MINIATURA_A_MUSE / MINIATURA_B_MUSE, elige Operaciones.
+
+3) TÍTULO (copiar exacto; el aprobado)
+ARCA DE NOÉ: la madera de 4.300 años, ¿prueba o error?
+
+4) DESCRIPCIÓN (copiar exacta)
+En noviembre de 2026, un equipo de búsqueda anunció que dos trozos de madera quemada, sacados a unos 9 metros bajo la formación de Durupınar (Turquía), tienen unos 4.300 años. ¿Es el Arca de Noé? Separamos lo que dice el Génesis, lo que cuentan los relatos más antiguos del diluvio y lo que muestran —y no muestran— las pruebas.
+
+00:00 ¿Encontrada?
+00:34 El texto: «los montes de Ararat»
+01:10 No es el único diluvio
+02:02 La formación de Durupınar
+02:46 2026: perforar
+03:29 Las grietas
+04:22 Ya pasó antes
+04:59 Lo que sabemos y lo que no
+
+📜 Suscríbete a Archivos Sagrados.
+
+Fuentes:
+· Fox News, resultados del equipo (11/2026): https://www.foxnews.com/media/noahs-ark-search-team-lab-results-wood-found-mount-ararat-match-flood-timeline
+· Newsweek: https://www.newsweek.com/noahs-ark-hunters-say-lab-results-line-up-with-biblical-dates-12758131
+· Wood Central (el abeto): https://woodcentral.com.au/noahs-ark-wood-fir/
+· Collins y Fasold (1996), resumen: https://www.csun.edu/~vcgeo005/bogus.html
+· Searches for Noah's Ark (Wikipedia): https://en.wikipedia.org/wiki/Searches_for_Noah%27s_Ark
+· Mountains of Ararat (Wikipedia): https://en.wikipedia.org/wiki/Mountains_of_Ararat
+· National Geographic, la epopeya de Gilgamesh: https://www.nationalgeographic.com/history/history-magazine/article/history-gilgamesh-epic-discovery
+
+Vídeo divulgativo. El templo y la madera son una recreación 3D ilustrativa: no es la muestra real ni la formación de Durupınar. Los mapas son una animación propia. La datación de 4.300 años es una afirmación del equipo de búsqueda y no se ha publicado en ninguna revista científica. La voz está generada con inteligencia artificial.
+
+#ArcaDeNoé #Biblia #ArchivosSagrados
+
+5) ETIQUETAS (copiar exactas)
+arca de noe, arca de noe encontrada, arca de noe 2026, durupinar, monte ararat, diluvio universal, gilgamesh, carbono 14, arqueologia biblica, archivos sagrados
+
+6) RESTO DE AJUSTES
+- Contenido alterado o sintético: SÍ (voz con IA y recreación 3D).
+- No es contenido para niños. Idioma: español (España).
+- Pantalla final: el largo de la Sábana Santa + botón Suscribirse.
+- Comentario fijado (a los 10 minutos de que sea público): ¿Madera del arca… o madera de otra historia? Elige una 👇
