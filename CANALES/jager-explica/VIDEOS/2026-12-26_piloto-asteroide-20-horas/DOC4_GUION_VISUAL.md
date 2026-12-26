@@ -1,0 +1,103 @@
+# PILOTO Jager Explica · Documento 4 · Guion visual plano a plano (skill guion-visual §4 y §4b)
+«Te avisan: un asteroide caerá en España dentro de 20 horas» · v1 · 26/12/2026
+
+**Alcance de este v1:**
+- Plano a plano: los primeros 2:15, que contienen las dos escenas de prueba.
+- Del resto, la planificación por bloques con el patrón de planos.
+- El plano a plano completo del resto lo hago después de la puerta B+ de la escena de prueba, para no planificar 12 min sobre un estilo que aún no está aprobado.
+
+## Reglas visuales del piloto
+- **Paleta Jager Explica** (ESTILO.md):
+  - Noches azul profundo, con el amarillo del canal (#FFD400) para datos.
+  - Coral (#FF5A4E) para alarma.
+  - Etalonaje: LUT del canal + grano fino en todo el vídeo.
+- **Imagen real primero** (D-055/057). Fuentes previstas, todas con licencia libre y atribución en la descripción:
+  - NASA, dominio público: Tierra desde la ISS, imágenes de DART y de Didymos-Dimorphos, meteoritos de Almahata Sitta (foto NASA/SETI).
+  - Wikimedia Commons, CC: telescopio del monte Lemmon (Catalina Sky Survey), estela de Cheliábinsk, 2023 CX1 sobre Francia, ESRIN en Frascati, Madrid real.
+  - Kulik, 1929 (dominio público): fotos de los árboles caídos en Tunguska.
+- **Licencias:**
+  - Las imágenes de la ESA van con CC BY-SA 3.0 IGO, solo las que la ESA publica así.
+  - Lo que no tenga licencia libre no entra.
+- **3D:** solo con assets con licencia (D-057):
+  - Modelo 3D de asteroide de NASA 3D Resources (dominio público) con HDRI de Poly Haven (CC0).
+  - La Tierra, con la textura real Blue Marble de la NASA (ya preparada).
+  - Nada de formas primitivas.
+- **Mapas propios:**
+  - España desde satélite (Blue Marble).
+  - La «franja roja» de caída, que se estrecha.
+  - Contador de cuenta atrás siempre visible arriba a la izquierda: «H−20:00:00».
+- **Personaje:**
+  - Lucía y su hijo, solo en silueta o fuera de plano: manos, pasillo, ventana, persianas.
+  - Fotos reales de stock con licencia CC0 (Pexels o Unsplash, si están en la red), o 3D con un modelo humano con licencia (Mixamo/Sketchfab CC) a contraluz.
+  - [PENDIENTE: comprobar que esos hosts son accesibles].
+- **Logo:** la moneda 3D con el avatar, 1-1,5 s y con sonido, justo después de la apuesta (≈0:26), sin cortar ninguna frase.
+- **Subtítulos:** 2-4 palabras por pantalla, con la palabra clave en amarillo, en el tercio inferior y sin tapar los rótulos.
+
+## Leyenda
+- **Imagen:** R = real con licencia · M = mapa propio · 3D = recreación con assets con licencia · D = documento o captura oficial.
+- **Transición:** CS = corte seco · WH = whip · MC = match cut · ZM = zoom de mapa · FN = fundido a negro · PI = punch-in del 110-120 %.
+- **Sonido:** W = whoosh · G = golpe grave · R = riser · S = silencio · A = ambiente · F = foley.
+
+## ESCENA DE PRUEBA 1 · 0:00–0:30 (gancho, apuesta, logo)
+| t | voz | imagen | texto en pantalla | animación / capa | transición | sonido |
+|---|---|---|---|---|---|---|
+| 0:00 | «Esto pasó de verdad.» | R: cúpula del telescopio del monte Lemmon de noche, estrellas | — | dolly lento hacia la cúpula; viñeta | entrada en negro → CS | A: viento nocturno + G seco en «verdad» |
+| 0:01 | «Tenían 20 horas.» | R: el cielo; un punto de luz que se mueve (realce animado sobre la foto) | **20 HORAS** | contador «H−20:00:00» que arranca; círculo coral alrededor del punto | PI 115 % | tic de reloj que arranca |
+| 0:03 | «El 6 de octubre de 2008, un astrónomo de Arizona…» | D: fecha en tipografía de archivo sobre un mapa de Arizona | 06·10·2008 | la fecha se escribe | WH | W + F de teclado |
+| 0:06 | «…vio un punto de luz que no estaba en ningún mapa.» | M: carta del cielo; el punto que no casa con nada | — | capa: retícula de telescopio | CS | R corto |
+| 0:09 | «Era una roca del espacio. E iba directa hacia la Tierra.» | 3D: asteroide real (modelo NASA) girando, con la Tierra Blue Marble al fondo | — | cámara que acompaña la roca | MC (el punto → la roca) | G grave en «Tierra» |
+| 0:12 | «Cayó 20 horas después.» | R: Almahata Sitta, meteoritos en la arena del desierto (NASA/SETI) | — | congelado + destello | FN corto | **S 0,6 s** y luego G |
+| 0:14 | «Hoy vamos a hacer un experimento:» | M: zoom desde el espacio hasta la península (Blue Marble) | EXPERIMENTO | ZM desde satélite | ZM | W largo |
+| 0:17 | «…si esas 20 horas empezaran ahora… y el punto de impacto fuera España.» | M: la franja roja cae sobre España | ESPAÑA | la franja se dibuja; temblor suave | PI | R → G |
+| 0:20 | «Que quede claro: no hay ningún asteroide conocido que vaya a chocar contra nosotros.» | R: sala de seguimiento (ESA/NASA, con licencia) o Tierra tranquila desde la ISS | ✔ NINGUNO CONOCIDO | rótulo con aspa verde | CS | la música baja (calma) |
+| 0:23 | «…pero lo que vas a ver es exactamente lo que harían los científicos, hora a hora.» | M: el contador ocupa la pantalla y salta H−20 → H−19 → H−15… | HORA A HORA | contador estilo aeropuerto | WH | tics rápidos |
+| 0:26 | **[LOGO]** | moneda 3D con el avatar (render con transparencia) | JAGER EXPLICA | entra girando 1,2 s | — | W + G del logo |
+| 0:28 | «Y al final sabrás lo único que tendrías que hacer tú. No es huir.» | R: silueta a contraluz frente a una ventana (stock CC0) | NO ES HUIR | punch-in sobre la ventana; desenfoque fuera | PI | **S 0,5 s** antes de «No es huir» |
+
+Comprobación de la skill: 11 cambios en 30 s (cada 2-3 s) · ningún tipo de plano más de 2 veces seguido · 4 tipos de transición · silencio antes de la revelación · logo después de la apuesta.
+
+## 0:30–1:07 · H−20: el punto de luz (enlace entre escenas)
+| t | voz (resumen) | imagen | texto | capa / transición | sonido |
+|---|---|---|---|---|---|
+| 0:30 | Lucía cena en Madrid; no sabe nada | R: ventana de un piso de Madrid de noche (CC) | H−20:00 | contador · CS | A: ciudad, cubiertos (F) |
+| 0:34 | un telescopio que vigila el cielo cada noche | R: monte Lemmon de día y de noche (CC) | — | WH | W |
+| 0:38 | el programa lo marca; lo mira dos veces | D: recreación de la pantalla de detección (rotulada) | ¿? | PI sobre el punto | tic |
+| 0:43 | pide ayuda al Centro de Planetas Menores | M: mapa del mundo con líneas que llegan a un punto | MINOR PLANET CENTER | líneas animadas · ZM | W |
+| 0:48 | con 4-5 medidas se traza una línea | 3D: órbita que se dibuja hacia la Tierra | 4 MEDIDAS | contador de medidas | R |
+| 0:53 | la línea no pasa cerca: choca | 3D: la línea atraviesa la Tierra | CHOQUE | congelado + texto · CS | **S** → G |
+| 0:58 | «esto no es una película» | R: Tierra desde la ISS | — | FN corto | la música cambia (acto 2) |
+| 1:02 | «ya ha pasado varias veces… y casi nadie se ha enterado» | collage: 3 fotos reales (2008, 2023, 2024) | 3 VECES | las fotos entran de una en una | G × 3 |
+
+## ESCENA DE PRUEBA 2 · ~1:07–1:30 (los casos reales)
+| t | voz | imagen | texto | animación / capa | transición | sonido |
+|---|---|---|---|---|---|---|
+| 1:07 | «En 2008 fue 2008 TC3: 20 horas de aviso.» | R: meteoritos de Almahata Sitta (NASA/SETI) | 2008 · 20 H | ficha estilo expediente que entra desde un lado | CS | F de papel |
+| 1:11 | «Cayó sobre el desierto de Nubia, en Sudán.» | M: zoom al norte de Sudán; punto rojo | SUDÁN | ZM | ZM | W |
+| 1:15 | «En 2023, otro de un metro: lo vieron menos de siete horas antes.» | R: foto real de 2023 CX1 entrando sobre Francia (Commons; comprobar licencia) | 2023 · −7 H | ficha 2 encima de la 1 | WH | G |
+| 1:19 | «Se deshizo en el cielo sobre Normandía.» | M: costa de Normandía | NORMANDÍA | ZM | MC (ficha → mapa) | A: mar |
+| 1:22 | «En diciembre de 2024, otro más, sobre Siberia: el undécimo choque predicho de la historia…» | M: Yakutia nevada (Blue Marble) | N.º 11 | contador 1 → 11 | CS | tics que suben |
+| 1:26 | «…y el cuarto de ese año.» | M: los 11 puntos en el globo | 4 EN 2024 | punch-in | PI | G |
+| 1:28 | «Casi siempre caen en el mar o en el desierto. Pero en nuestro experimento…» | M: el globo gira hasta España | — | la franja roja aparece | WH | R → **S** |
+
+Comprobación: un cambio cada 2-4 s · capas en todos los planos (ficha + mapa + contador) · 4 tipos de transición · J-cut: el ambiente del mar entra antes del corte a Normandía.
+
+## Resto del vídeo · planificación por bloques (patrón de planos)
+| Bloque | Imagen dominante | Recursos y capas | Música / sonido |
+|---|---|---|---|
+| ¿Por qué no lo vimos antes? | M: escala (grano de arena en un campo de fútbol de noche) + R: el Sol de la SDO de la NASA | comparativa animada; zona ciega del Sol en un diagrama | cama suave; G en «el Sol» |
+| H−19: el mundo mira arriba | R: telescopios de aficionado y observatorios (CC) | contador de observaciones 0 → 586; mapa con puntos que se encienden | ritmo que sube; tics |
+| H−15: la franja roja | M: franja que se estrecha sobre la península | punch-ins sucesivos; nombres de ciudades que aparecen | riser continuo |
+| H−14: sala en Italia | R: ESRIN, Frascati (ESA CC BY-SA IGO) + R: JPL (NASA) | reloj doble Frascati / California | ambiente de oficina; F de teclado |
+| H−12: ¿cómo de grande? | 3D: asteroide a escala junto a una furgoneta y un autobús | escala comparativa; compresión del aire (diagrama de la onda de choque) | G grave por cada tamaño |
+| H−6: 20 metros | R: estela real de Cheliábinsk (CC) + R: cristales rotos (CC) | congelado + «1.491 HERIDOS»; cronómetro destello → onda | **S de 1 s** antes de la onda; G y cristal (F) |
+| H−3: el mensaje | R: móvil con alerta (recreación rotulada) + R: persianas y pasillo (stock CC0) | Lucía en silueta; lista de acciones con ✔ | tono de alerta; la música se detiene |
+| ¿Y si fuera más grande? | R: Tunguska 1929, de Kulik (dominio público) + R: imágenes reales de DART (NASA) | mapa de Tunguska sobre Madrid (3,5 veces); gráfico del 3,1 % que baja a 0; −32 MIN | riser → alivio; cambio de música |
+| H0: el cielo de España | 3D: bólido sobre el horizonte real de Madrid (foto CC con composición 3D rotulada «RECREACIÓN») | dos soles; temblor de cámara; cristales que vibran | **S de 1 s** → estruendo grave |
+| Cierre | R: buscadores de meteoritos (NASA/SETI, Sudán) → la pregunta | «¿QUÉ HARÍAS EN 20 H?» | salida musical y puente |
+
+## Escenas de prueba que haré cuando Operaciones lo apruebe
+- Escena 1 (0:00-0:30) y escena 2 (1:07-1:30), a 1080p, con hoja de contactos (1 fotograma cada 3 s).
+- Al lado, capturas de las referencias. Las referencias son vídeos públicos que no se descargan, así que se compararán por escrito.
+- Lo que necesito confirmar antes:
+  1. Acceso a assets: NASA 3D, Poly Haven y Pexels/Unsplash para siluetas (Operaciones dice que NASA y Poly Haven ya están en la red).
+  2. Para la escena de prueba no hace falta voz de pago: uso un texto de prueba con la voz ya generada de otros vídeos, o subtítulos sin voz, para juzgar la imagen. Si Operaciones quiere la escena con su voz definitiva (~400 caracteres), hace falta el OK de créditos.

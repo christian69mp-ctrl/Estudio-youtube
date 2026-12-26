@@ -15,7 +15,7 @@
 ## 0:00–0:02 · GANCHO (imagen: telescopio real del Catalina Sky Survey de noche; un punto de luz que se mueve)
 Esto pasó de verdad. Tenían 20 horas.
 
-## 0:01–0:26 · APUESTA Y PROMESA
+## 0:02–0:26 · APUESTA Y PROMESA
 El 6 de octubre de 2008, un astrónomo de Arizona vio un punto de luz que no estaba en ningún mapa. Era una roca del espacio. E iba directa hacia la Tierra.
 Cayó 20 horas después.
 Hoy vamos a hacer un experimento: vamos a contar lo que pasaría si esas 20 horas empezaran ahora… y el punto de impacto fuera España.
