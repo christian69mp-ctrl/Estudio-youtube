@@ -1,0 +1,1187 @@
+{
+ "tramos": [
+  {
+   "acto": "GANCHO",
+   "nota": "gancho 0-2 s: la cifra (voz repetida a propósito)",
+   "src": [
+    21.6,
+    24.3
+   ],
+   "t0": 0.0,
+   "t1": 2.7,
+   "frases": [
+    {
+     "t": 0.07,
+     "d": 2.56,
+     "texto": "En pocos minutos, nueve personas mueren."
+    }
+   ]
+  },
+  {
+   "acto": "GANCHO",
+   "nota": "«Nos vamos de caza» · contradicción",
+   "src": [
+    0.3,
+    4.1
+   ],
+   "t0": 3.2,
+   "t1": 7.0,
+   "frases": [
+    {
+     "t": 3.25,
+     "d": 0.98,
+     "texto": "«Nos vamos de caza»."
+    },
+    {
+     "t": 4.67,
+     "d": 0.84,
+     "texto": "Eso dijeron."
+    },
+    {
+     "t": 5.95,
+     "d": 1.0,
+     "texto": "No iban de caza."
+    }
+   ]
+  },
+  {
+   "acto": "GANCHO",
+   "nota": "la escena en presente",
+   "src": [
+    4.9,
+    21.05
+   ],
+   "t0": 7.3,
+   "t1": 23.45,
+   "frases": [
+    {
+     "t": 7.41,
+     "d": 2.88,
+     "texto": "Domingo, 26 de agosto de 1990."
+    },
+    {
+     "t": 11.35,
+     "d": 3.96,
+     "texto": "Está atardeciendo en Puerto Hurraco, una pequeña aldea de Badajoz."
+    },
+    {
+     "t": 15.79,
+     "d": 2.76,
+     "texto": "Dos niñas, dos hermanas, juegan en la calle."
+    },
+    {
+     "t": 19.03,
+     "d": 4.38,
+     "texto": "Y entonces, de un callejón a oscuras, salen dos hombres con escopetas."
+    }
+   ]
+  },
+  {
+   "acto": "GANCHO",
+   "nota": "heridos y las niñas (silencio antes)",
+   "src": [
+    24.7,
+    29.0
+   ],
+   "t0": 24.05,
+   "t1": 28.35,
+   "frases": [
+    {
+     "t": 24.08,
+     "d": 1.48,
+     "texto": "Una docena más quedan heridas."
+    },
+    {
+     "t": 26.2,
+     "d": 2.1,
+     "texto": "Las dos niñas están entre las víctimas."
+    }
+   ]
+  },
+  {
+   "acto": "GANCHO",
+   "nota": "no eran forasteros → 30 años antes",
+   "src": [
+    29.4,
+    47.55
+   ],
+   "t0": 28.75,
+   "t1": 46.9,
+   "frases": [
+    {
+     "t": 28.84,
+     "d": 2.34,
+     "texto": "Los dos hombres no eran forasteros."
+    },
+    {
+     "t": 31.56,
+     "d": 3.88,
+     "texto": "Eran hermanos, se apellidaban Izquierdo, y habían nacido allí."
+    },
+    {
+     "t": 35.98,
+     "d": 2.6,
+     "texto": "Lo que hicieron esa tarde no empezó esa tarde."
+    },
+    {
+     "t": 39.06,
+     "d": 7.78,
+     "texto": "Empezó treinta años antes, con una pelea por unas tierras, una muerte a cuchilladas y un incendio que nadie supo explicar."
+    }
+   ]
+  },
+  {
+   "acto": "GANCHO",
+   "nota": "LA PROMESA: la versión que señalaba a dos mujeres (silencio antes)",
+   "src": [
+    48.05,
+    57.7
+   ],
+   "t0": 47.7,
+   "t1": 57.35,
+   "frases": [
+    {
+     "t": 47.76,
+     "d": 6.66,
+     "texto": "Durante tres décadas, España se contó a sí misma una versión muy concreta de quién había cargado aquellas escopetas."
+    },
+    {
+     "t": 54.9,
+     "d": 2.42,
+     "texto": "Una versión que señalaba a dos mujeres."
+    }
+   ]
+  },
+  {
+   "acto": "GANCHO",
+   "nota": "promesa explícita: qué dijo el tribunal",
+   "src": [
+    58.2,
+    67.45
+   ],
+   "t0": 57.65,
+   "t1": 66.9,
+   "frases": [
+    {
+     "t": 57.68,
+     "d": 3.76,
+     "texto": "Al final de este expediente vas a ver qué dijo de verdad el tribunal."
+    },
+    {
+     "t": 61.44,
+     "d": 5.4,
+     "texto": "Y por qué esa historia, la que todo el mundo repetía, puede que no fuera la historia."
+    }
+   ]
+  },
+  {
+   "acto": "I · LA TARDE",
+   "nota": "CARTELA de capítulo: I · LA TARDE",
+   "src": null,
+   "t0": 66.9,
+   "t1": 69.3,
+   "frases": []
+  },
+  {
+   "acto": "I · LA TARDE",
+   "nota": "giro ~1:30: «la primera pieza del expediente»",
+   "src": [
+    68.0,
+    103.6
+   ],
+   "t0": 69.8,
+   "t1": 105.4,
+   "frases": [
+    {
+     "t": 69.85,
+     "d": 1.02,
+     "texto": "Volvamos a la plaza."
+    },
+    {
+     "t": 71.47,
+     "d": 2.22,
+     "texto": "Los hermanos se llaman Emilio y Antonio."
+    },
+    {
+     "t": 74.19,
+     "d": 1.96,
+     "texto": "Emilio tiene cincuenta y tantos años."
+    },
+    {
+     "t": 76.61,
+     "d": 1.44,
+     "texto": "Antonio, unos pocos menos."
+    },
+    {
+     "t": 78.63,
+     "d": 8.88,
+     "texto": "Esa tarde, según contarían después sus propias hermanas, salieron de su casa en el pueblo de al lado, Monterrubio de la Serena, diciendo que se iban de caza."
+    },
+    {
+     "t": 87.51,
+     "d": 1.84,
+     "texto": "Ya sabes que no era verdad."
+    },
+    {
+     "t": 89.87,
+     "d": 2.28,
+     "texto": "Disparan contra quienes se encuentran en la calle."
+    },
+    {
+     "t": 92.63,
+     "d": 4.08,
+     "texto": "La mayoría de las víctimas pertenecen a una misma familia: los Cabanillas."
+    },
+    {
+     "t": 97.35,
+     "d": 7.98,
+     "texto": "Y aquí está la primera pieza del expediente: entre los Izquierdo y los Cabanillas había una cuenta pendiente que todo el pueblo conocía."
+    }
+   ]
+  },
+  {
+   "acto": "I · LA TARDE",
+   "nota": "el herido, la Guardia Civil, la huida; «la primera página no es de 1990»",
+   "src": [
+    104.0,
+    145.55
+   ],
+   "t0": 105.8,
+   "t1": 147.35,
+   "frases": [
+    {
+     "t": 105.87,
+     "d": 4.38,
+     "texto": "Uno de los heridos es un joven que acababa de terminar la carrera de ingeniero industrial."
+    },
+    {
+     "t": 110.71,
+     "d": 4.18,
+     "texto": "Según contaría años después la prensa, aquella noche quedó parapléjico."
+    },
+    {
+     "t": 114.89,
+     "d": 6.82,
+     "texto": "Estaba en el sitio equivocado, a la hora equivocada, en un pueblo que no tenía ni una calle donde esconderse."
+    },
+    {
+     "t": 122.15,
+     "d": 4.96,
+     "texto": "Cuando llega una patrulla de la Guardia Civil desde Monterrubio, los hermanos también le disparan."
+    },
+    {
+     "t": 127.47,
+     "d": 3.32,
+     "texto": "Después, desaparecen en la oscuridad, hacia la sierra."
+    },
+    {
+     "t": 131.45,
+     "d": 5.78,
+     "texto": "En Puerto Hurraco se quedan los muertos, los heridos, y un silencio que todavía hoy pesa."
+    },
+    {
+     "t": 137.57,
+     "d": 6.74,
+     "texto": "Pero para entender cómo dos hombres llegan a esa plaza con dos escopetas, hay que abrir el expediente por la primera página."
+    },
+    {
+     "t": 144.31,
+     "d": 2.98,
+     "texto": "Y la primera página no es de 1990."
+    }
+   ]
+  },
+  {
+   "acto": "I · LA TARDE",
+   "nota": "bucle: «la primera víctima no murió en 1990» (se quita el «suscríbete» de 146 s)",
+   "src": [
+    154.85,
+    165.9
+   ],
+   "t0": 147.95,
+   "t1": 159.0,
+   "frases": [
+    {
+     "t": 147.99,
+     "d": 10.96,
+     "texto": "Porque lo que vas a escuchar ahora es lo que casi nadie cuenta de Puerto Hurraco: que la venganza tenía fecha, y que la primera víctima de esta historia no murió en 1990."
+    }
+   ]
+  },
+  {
+   "acto": "II · LA PRIMERA PÁGINA",
+   "nota": "CARTELA de capítulo: II · LA PRIMERA PÁGINA",
+   "src": null,
+   "t0": 159.0,
+   "t1": 161.4,
+   "frases": []
+  },
+  {
+   "acto": "II · LA PRIMERA PÁGINA",
+   "nota": "años 50-60, la linde, el noviazgo (versión)",
+   "src": [
+    167.2,
+    208.65
+   ],
+   "t0": 162.0,
+   "t1": 203.45,
+   "frases": [
+    {
+     "t": 162.07,
+     "d": 3.16,
+     "texto": "Puerto Hurraco, años cincuenta y sesenta."
+    },
+    {
+     "t": 165.23,
+     "d": 6.02,
+     "texto": "Una España rural, pobre, donde un trozo de tierra era la diferencia entre comer o no comer."
+    },
+    {
+     "t": 171.79,
+     "d": 3.46,
+     "texto": "Las familias Izquierdo y Cabanillas tienen tierras que lindan."
+    },
+    {
+     "t": 175.57,
+     "d": 2.7,
+     "texto": "Y en el campo, una linde es una frontera."
+    },
+    {
+     "t": 178.85,
+     "d": 7.16,
+     "texto": "Según las crónicas del caso, el conflicto empieza por ahí: por unos límites de terreno que cada familia veía de una manera."
+    },
+    {
+     "t": 186.51,
+     "d": 1.3,
+     "texto": "Hay quien añade algo más."
+    },
+    {
+     "t": 188.37,
+     "d": 9.64,
+     "texto": "Según algunas versiones, uno de los Cabanillas, Amadeo, había tenido un noviazgo con Luciana, una de las hermanas Izquierdo, y ese noviazgo se rompió."
+    },
+    {
+     "t": 198.49,
+     "d": 4.9,
+     "texto": "Es una versión que se ha repetido mucho y que conviene tratar como lo que es: una versión."
+    }
+   ]
+  },
+  {
+   "acto": "II · LA PRIMERA PÁGINA",
+   "nota": "REVELACIÓN: la primera muerte la causaron los Izquierdo (silencio antes)",
+   "src": [
+    209.2,
+    231.9
+   ],
+   "t0": 204.25,
+   "t1": 226.95,
+   "frases": [
+    {
+     "t": 204.32,
+     "d": 3.28,
+     "texto": "Lo que sí consta es lo que pasa en 1961."
+    },
+    {
+     "t": 207.6,
+     "d": 5.88,
+     "texto": "Jerónimo Izquierdo, el hermano mayor, mata a cuchilladas a Amadeo Cabanillas."
+    },
+    {
+     "t": 214.02,
+     "d": 2.48,
+     "texto": "Es condenado y pasa años en prisión."
+    },
+    {
+     "t": 216.9,
+     "d": 2.4,
+     "texto": "Según las crónicas, unos catorce."
+    },
+    {
+     "t": 219.3,
+     "d": 5.46,
+     "texto": "Así que guarda este dato: la primera muerte de esta historia no la causaron los Cabanillas."
+    },
+    {
+     "t": 225.36,
+     "d": 1.54,
+     "texto": "La causaron los Izquierdo."
+    }
+   ]
+  },
+  {
+   "acto": "II · LA PRIMERA PÁGINA",
+   "nota": "el pueblo partido; convivir con el enemigo",
+   "src": [
+    232.25,
+    266.9
+   ],
+   "t0": 227.35,
+   "t1": 262.0,
+   "frases": [
+    {
+     "t": 227.39,
+     "d": 2.72,
+     "texto": "Y a partir de ahí, el pueblo se parte en dos."
+    },
+    {
+     "t": 230.61,
+     "d": 1.76,
+     "texto": "Pero eso no es lo peor."
+    },
+    {
+     "t": 232.83,
+     "d": 5.74,
+     "texto": "Lo que de verdad lo cambió todo llegó más de veinte años después, y empezó con humo."
+    },
+    {
+     "t": 239.03,
+     "d": 3.38,
+     "texto": "Ahora quiero que imagines lo que es eso en una aldea tan pequeña."
+    },
+    {
+     "t": 242.93,
+     "d": 0.92,
+     "texto": "No hay otro bar."
+    },
+    {
+     "t": 244.19,
+     "d": 1.06,
+     "texto": "No hay otra plaza."
+    },
+    {
+     "t": 245.67,
+     "d": 1.88,
+     "texto": "No hay otro camino para ir al campo."
+    },
+    {
+     "t": 248.01,
+     "d": 3.9,
+     "texto": "Te cruzas cada día con la familia del hombre que mató a tu hermano."
+    },
+    {
+     "t": 251.91,
+     "d": 2.88,
+     "texto": "O con la familia de la que dices que te ha robado la tierra."
+    },
+    {
+     "t": 254.79,
+     "d": 1.32,
+     "texto": "Durante años."
+    },
+    {
+     "t": 256.59,
+     "d": 0.9,
+     "texto": "Durante décadas."
+    },
+    {
+     "t": 258.09,
+     "d": 3.84,
+     "texto": "Y ahora llega el hecho que, para los Izquierdo, lo cambió todo."
+    }
+   ]
+  },
+  {
+   "acto": "II · LA PRIMERA PÁGINA",
+   "nota": "EL INCENDIO de 1984 (silencio antes)",
+   "src": [
+    267.4,
+    298.6
+   ],
+   "t0": 262.8,
+   "t1": 294.0,
+   "frases": [
+    {
+     "t": 262.89,
+     "d": 2.32,
+     "texto": "18 de octubre de 1984."
+    },
+    {
+     "t": 266.31,
+     "d": 2.26,
+     "texto": "La casa de la familia Izquierdo arde."
+    },
+    {
+     "t": 269.03,
+     "d": 1.3,
+     "texto": "Dentro está la madre."
+    },
+    {
+     "t": 270.89,
+     "d": 1.08,
+     "texto": "Muere en el incendio."
+    },
+    {
+     "t": 271.97,
+     "d": 2.64,
+     "texto": "La investigación se cierra sin culpables."
+    },
+    {
+     "t": 275.11,
+     "d": 2.74,
+     "texto": "Para la justicia, no hay nadie a quien acusar."
+    },
+    {
+     "t": 278.23,
+     "d": 2.26,
+     "texto": "Pero los Izquierdo nunca lo aceptaron."
+    },
+    {
+     "t": 281.03,
+     "d": 3.12,
+     "texto": "Desde ese día, culparon a los Cabanillas de aquel fuego."
+    },
+    {
+     "t": 284.67,
+     "d": 1.08,
+     "texto": "Nunca se demostró."
+    },
+    {
+     "t": 286.07,
+     "d": 1.14,
+     "texto": "Nadie fue juzgado."
+    },
+    {
+     "t": 287.63,
+     "d": 6.32,
+     "texto": "Pero en la cabeza de cuatro hermanos, el incendio dejó de ser un accidente y se convirtió en un crimen."
+    }
+   ]
+  },
+  {
+   "acto": "II · LA PRIMERA PÁGINA",
+   "nota": "los cuatro hermanos; el ataque de Jerónimo",
+   "src": [
+    298.95,
+    328.75
+   ],
+   "t0": 294.4,
+   "t1": 324.2,
+   "frases": [
+    {
+     "t": 294.46,
+     "d": 6.22,
+     "texto": "En aquella casa vivían cuatro hermanos Izquierdo: Emilio, Antonio, Luciana y Ángela."
+    },
+    {
+     "t": 301.18,
+     "d": 6.18,
+     "texto": "En 1990 ya no vivían en Puerto Hurraco, sino en Monterrubio de la Serena, el pueblo de al lado."
+    },
+    {
+     "t": 307.8,
+     "d": 1.38,
+     "texto": "Pero no se fueron del todo."
+    },
+    {
+     "t": 309.46,
+     "d": 4.34,
+     "texto": "Porque hay heridas que no se quedan en un sitio: se las lleva uno consigo."
+    },
+    {
+     "t": 314.86,
+     "d": 6.78,
+     "texto": "Años después, Jerónimo, el mayor, ya fuera de la cárcel, vuelve a atacar a un Cabanillas con un cuchillo."
+    },
+    {
+     "t": 322.2,
+     "d": 1.96,
+     "texto": "Antonio Cabanillas sobrevive."
+    }
+   ]
+  },
+  {
+   "acto": "II · LA PRIMERA PÁGINA",
+   "nota": "pregunta a la audiencia",
+   "src": [
+    329.25,
+    346.35
+   ],
+   "t0": 324.7,
+   "t1": 341.8,
+   "frases": [
+    {
+     "t": 324.76,
+     "d": 8.5,
+     "texto": "Y ahora te pregunto a ti, antes de seguir: con todo esto encima de la mesa, ¿crees que lo de 1990 se podía haber evitado?"
+    },
+    {
+     "t": 333.78,
+     "d": 2.72,
+     "texto": "¿Alguien tendría que haber visto venir lo que iba a pasar?"
+    },
+    {
+     "t": 337.12,
+     "d": 4.62,
+     "texto": "Déjamelo en los comentarios, porque esta es la pregunta que se hizo media España."
+    }
+   ]
+  },
+  {
+   "acto": "III · LA DETENCIÓN",
+   "nota": "CARTELA de capítulo: III · LA DETENCIÓN",
+   "src": null,
+   "t0": 341.8,
+   "t1": 344.2,
+   "frases": []
+  },
+  {
+   "acto": "III · LA DETENCIÓN",
+   "nota": "la huida, dormidos en el campo, Castuera, el linchamiento",
+   "src": [
+    347.1,
+    386.98
+   ],
+   "t0": 344.8,
+   "t1": 384.68,
+   "frases": [
+    {
+     "t": 344.85,
+     "d": 3.32,
+     "texto": "Volvemos a la noche del 26 de agosto de 1990."
+    },
+    {
+     "t": 349.17,
+     "d": 2.44,
+     "texto": "Los hermanos Izquierdo han huido hacia el monte."
+    },
+    {
+     "t": 352.23,
+     "d": 2.44,
+     "texto": "El pueblo está cercado por la angustia."
+    },
+    {
+     "t": 355.21,
+     "d": 1.44,
+     "texto": "Nadie sabe si van a volver."
+    },
+    {
+     "t": 357.27,
+     "d": 3.12,
+     "texto": "Y a la mañana siguiente, la Guardia Civil los encuentra."
+    },
+    {
+     "t": 360.97,
+     "d": 3.58,
+     "texto": "No están escondidos en una cueva ni preparados para resistir."
+    },
+    {
+     "t": 365.03,
+     "d": 1.46,
+     "texto": "Están dormidos en el campo."
+    },
+    {
+     "t": 367.15,
+     "d": 2.28,
+     "texto": "Se dejan detener sin oponer resistencia."
+    },
+    {
+     "t": 369.43,
+     "d": 3.24,
+     "texto": "Fíjate en ese detalle, porque dice mucho."
+    },
+    {
+     "t": 373.21,
+     "d": 2.88,
+     "texto": "Los guardias no los llevan a Puerto Hurraco."
+    },
+    {
+     "t": 376.09,
+     "d": 1.96,
+     "texto": "Los llevan al juzgado de Castuera."
+    },
+    {
+     "t": 378.51,
+     "d": 0.38,
+     "texto": "¿Por qué?"
+    },
+    {
+     "t": 379.37,
+     "d": 5.28,
+     "texto": "Porque en el pueblo hay miedo a algo más: a que los vecinos los linchen."
+    }
+   ]
+  },
+  {
+   "acto": "III · LA TELEVISIÓN",
+   "nota": "SEGUNDO GANCHO (mitad): la segunda historia, la televisión y el mito (silencio antes)",
+   "src": [
+    386.95,
+    455.75
+   ],
+   "t0": 385.58,
+   "t1": 454.38,
+   "frases": [
+    {
+     "t": 385.58,
+     "d": 3.5,
+     "texto": "Y aquí la historia da un giro que casi nadie recuerda."
+    },
+    {
+     "t": 389.54,
+     "d": 2.92,
+     "texto": "Empieza la segunda historia de Puerto Hurraco."
+    },
+    {
+     "t": 392.46,
+     "d": 2.76,
+     "texto": "La que no se cuenta en la plaza, sino en la televisión."
+    },
+    {
+     "t": 395.76,
+     "d": 3.88,
+     "texto": "En 1990, España estrena televisiones privadas."
+    },
+    {
+     "t": 399.64,
+     "d": 16.44,
+     "texto": "Y Puerto Hurraco se convierte en uno de los primeros grandes sucesos que se cuentan en directo, con cámaras en la puerta de las casas, vecinos llorando ante el micrófono y una pregunta repetida una y otra vez: ¿cómo puede pasar esto en la España de 1990?"
+    },
+    {
+     "t": 417.14,
+     "d": 3.36,
+     "texto": "La respuesta que se dio fue la de la «España negra»."
+    },
+    {
+     "t": 420.5,
+     "d": 4.94,
+     "texto": "La de los pueblos atrasados, las venganzas de sangre, el odio de siglos."
+    },
+    {
+     "t": 425.9,
+     "d": 2.6,
+     "texto": "Y en esa historia hacían falta personajes."
+    },
+    {
+     "t": 429.1,
+     "d": 6.46,
+     "texto": "Y los personajes que se eligieron fueron dos mujeres: Luciana y Ángela, las hermanas Izquierdo."
+    },
+    {
+     "t": 436.1,
+     "d": 4.74,
+     "texto": "La versión que recorrió el país decía que ellas habían empujado a sus hermanos."
+    },
+    {
+     "t": 441.14,
+     "d": 2.36,
+     "texto": "Que ellas habían alimentado el rencor."
+    },
+    {
+     "t": 443.5,
+     "d": 3.98,
+     "texto": "Que ellas, en el fondo, habían cargado las escopetas."
+    },
+    {
+     "t": 448.12,
+     "d": 0.92,
+     "texto": "Guarda esa frase."
+    },
+    {
+     "t": 449.74,
+     "d": 4.56,
+     "texto": "Porque el tribunal tenía que decidir algo muy distinto a lo que decidía la televisión."
+    }
+   ]
+  },
+  {
+   "acto": "IV · EL JUICIO",
+   "nota": "CARTELA de capítulo: IV · EL JUICIO",
+   "src": null,
+   "t0": 454.38,
+   "t1": 456.78,
+   "frases": []
+  },
+  {
+   "acto": "IV · EL JUICIO",
+   "nota": "enero de 1994; «no están locos e irán a la cárcel»",
+   "src": [
+    456.15,
+    488.7
+   ],
+   "t0": 457.38,
+   "t1": 489.93,
+   "frases": [
+    {
+     "t": 457.44,
+     "d": 1.6,
+     "texto": "Enero de 1994."
+    },
+    {
+     "t": 459.94,
+     "d": 1.88,
+     "texto": "Audiencia Provincial de Badajoz."
+    },
+    {
+     "t": 462.08,
+     "d": 2.54,
+     "texto": "Se juzga a Emilio y Antonio Izquierdo."
+    },
+    {
+     "t": 465.1,
+     "d": 3.34,
+     "texto": "La defensa intenta demostrar que no estaban en sus cabales."
+    },
+    {
+     "t": 468.44,
+     "d": 5.82,
+     "texto": "Y el tribunal reconoce algo: una eximente incompleta por alteración mental."
+    },
+    {
+     "t": 474.72,
+     "d": 1.52,
+     "texto": "Pero solo incompleta."
+    },
+    {
+     "t": 476.74,
+     "d": 7.06,
+     "texto": "El titular de aquellos días lo resume en una frase: los hermanos Izquierdo no están locos e irán a la cárcel."
+    },
+    {
+     "t": 484.42,
+     "d": 2.86,
+     "texto": "Las condenas suman cientos de años de prisión."
+    },
+    {
+     "t": 487.86,
+     "d": 2.04,
+     "texto": "Y ahora, lo que te prometí al principio."
+    }
+   ]
+  },
+  {
+   "acto": "IV · EL JUICIO",
+   "nota": "CLÍMAX: la sentencia condena a los que dispararon, no a las hermanas (silencio de 1 s)",
+   "src": [
+    489.35,
+    538.6
+   ],
+   "t0": 490.93,
+   "t1": 540.18,
+   "frases": [
+    {
+     "t": 490.99,
+     "d": 2.54,
+     "texto": "La sentencia condena a los dos hermanos."
+    },
+    {
+     "t": 493.87,
+     "d": 1.04,
+     "texto": "A los que dispararon."
+    },
+    {
+     "t": 495.33,
+     "d": 0.96,
+     "texto": "No a las hermanas."
+    },
+    {
+     "t": 496.91,
+     "d": 3.8,
+     "texto": "Luciana y Ángela no fueron condenadas como autoras de la matanza."
+    },
+    {
+     "t": 501.25,
+     "d": 7.64,
+     "texto": "Acabaron internadas en el hospital psiquiátrico de Mérida, y allí murieron las dos, según las crónicas, en el año 2005."
+    },
+    {
+     "t": 509.39,
+     "d": 8.48,
+     "texto": "Es decir: la historia que España se contó durante años, la de las dos mujeres que movían los hilos, nunca quedó probada ante un tribunal."
+    },
+    {
+     "t": 518.37,
+     "d": 9.28,
+     "texto": "Y hoy hay periodistas que la ven como lo que pudo ser: un relato cómodo, un mito de la «España cainita», que servía para explicar lo inexplicable."
+    },
+    {
+     "t": 528.17,
+     "d": 1.52,
+     "texto": "¿Influyeron en sus hermanos?"
+    },
+    {
+     "t": 530.13,
+     "d": 0.5,
+     "texto": "Es posible."
+    },
+    {
+     "t": 531.15,
+     "d": 2.64,
+     "texto": "Vivían juntos, compartían el mismo rencor."
+    },
+    {
+     "t": 534.27,
+     "d": 2.64,
+     "texto": "Pero «es posible» no es una prueba."
+    },
+    {
+     "t": 537.45,
+     "d": 2.68,
+     "texto": "Y en este expediente, esa diferencia importa."
+    }
+   ]
+  },
+  {
+   "acto": "V · LA ÚLTIMA PÁGINA",
+   "nota": "CARTELA de capítulo: V · LA ÚLTIMA PÁGINA",
+   "src": null,
+   "t0": 540.18,
+   "t1": 542.58,
+   "frases": []
+  },
+  {
+   "acto": "V · LA ÚLTIMA PÁGINA",
+   "nota": "Emilio 2006, Antonio 2010 (se quita «mándale este vídeo» de 539 s)",
+   "src": [
+    544.15,
+    569.7
+   ],
+   "t0": 543.18,
+   "t1": 568.73,
+   "frases": [
+    {
+     "t": 543.22,
+     "d": 2.78,
+     "texto": "Pero el expediente aún guarda una última página."
+    },
+    {
+     "t": 546.56,
+     "d": 1.3,
+     "texto": "Y es la más triste."
+    },
+    {
+     "t": 548.71,
+     "d": 6.46,
+     "texto": "Emilio Izquierdo muere en la prisión de Badajoz el 13 de diciembre de 2006, por causas naturales."
+    },
+    {
+     "t": 555.53,
+     "d": 1.4,
+     "texto": "Tenía setenta y dos años."
+    },
+    {
+     "t": 557.67,
+     "d": 1.22,
+     "texto": "Antonio se queda solo."
+    },
+    {
+     "t": 559.41,
+     "d": 1.84,
+     "texto": "El último de los cuatro hermanos."
+    },
+    {
+     "t": 561.79,
+     "d": 3.98,
+     "texto": "En abril de 2010, se quita la vida en su celda de la misma prisión."
+    },
+    {
+     "t": 566.15,
+     "d": 2.52,
+     "texto": "Con él se cierra la familia Izquierdo."
+    }
+   ]
+  },
+  {
+   "acto": "V · LA ÚLTIMA PÁGINA",
+   "nota": "las víctimas y el pueblo",
+   "src": [
+    570.1,
+    610.5
+   ],
+   "t0": 569.23,
+   "t1": 609.63,
+   "frases": [
+    {
+     "t": 569.31,
+     "d": 3.3,
+     "texto": "Pero el expediente de Puerto Hurraco no se cierra con ellos."
+    },
+    {
+     "t": 573.05,
+     "d": 3.38,
+     "texto": "Porque en la aldea se quedaron los que no tenían ninguna culpa."
+    },
+    {
+     "t": 576.43,
+     "d": 3.62,
+     "texto": "Las familias de las nueve personas que murieron aquella tarde."
+    },
+    {
+     "t": 580.63,
+     "d": 3.1,
+     "texto": "Los heridos que cargaron con las secuelas el resto de su vida."
+    },
+    {
+     "t": 584.21,
+     "d": 2.6,
+     "texto": "Un joven ingeniero que nunca volvió a caminar."
+    },
+    {
+     "t": 587.17,
+     "d": 5.92,
+     "texto": "Y dos niñas que estaban jugando en la calle, y que hoy serían dos mujeres de casi cincuenta años."
+    },
+    {
+     "t": 593.77,
+     "d": 3.66,
+     "texto": "Durante años, el nombre de Puerto Hurraco fue un insulto."
+    },
+    {
+     "t": 597.69,
+     "d": 2.74,
+     "texto": "Un sinónimo de barbarie, de pueblo maldito."
+    },
+    {
+     "t": 600.93,
+     "d": 1.96,
+     "texto": "Sus vecinos tuvieron que vivir con eso."
+    },
+    {
+     "t": 603.23,
+     "d": 2.54,
+     "texto": "Con que cada aniversario volvieran las cámaras."
+    },
+    {
+     "t": 605.77,
+     "d": 3.8,
+     "texto": "Con que su pueblo fuera, para media España, solo esa tarde."
+    }
+   ]
+  },
+  {
+   "acto": "CIERRE",
+   "nota": "lo que consta / lo que no consta",
+   "src": [
+    611.0,
+    652.45
+   ],
+   "t0": 610.23,
+   "t1": 651.68,
+   "frases": [
+    {
+     "t": 610.29,
+     "d": 2.22,
+     "texto": "Ordenemos el expediente por última vez."
+    },
+    {
+     "t": 612.81,
+     "d": 0.82,
+     "texto": "Lo que consta."
+    },
+    {
+     "t": 614.03,
+     "d": 9.98,
+     "texto": "Que el 26 de agosto de 1990 dos hermanos, Emilio y Antonio Izquierdo, mataron a nueve personas e hirieron a una docena en Puerto Hurraco."
+    },
+    {
+     "t": 624.01,
+     "d": 2.34,
+     "texto": "Que fueron condenados en 1994."
+    },
+    {
+     "t": 627.23,
+     "d": 9.84,
+     "texto": "Que detrás había una enemistad de décadas, con una muerte a cuchilladas en 1961 y un incendio en 1984 en el que murió su madre."
+    },
+    {
+     "t": 637.73,
+     "d": 1.18,
+     "texto": "Lo que no consta."
+    },
+    {
+     "t": 639.31,
+     "d": 3.04,
+     "texto": "Quién provocó aquel incendio, si es que alguien lo provocó."
+    },
+    {
+     "t": 642.67,
+     "d": 3.66,
+     "texto": "Si las hermanas empujaron a sus hermanos, como se dijo en todas partes."
+    },
+    {
+     "t": 646.69,
+     "d": 4.96,
+     "texto": "Y si alguien pudo haber parado aquello antes de que llegara la tarde del 26 de agosto."
+    }
+   ]
+  },
+  {
+   "acto": "CIERRE",
+   "nota": "la respuesta del tribunal (silencio antes)",
+   "src": [
+    653.0,
+    682.4
+   ],
+   "t0": 652.48,
+   "t1": 681.88,
+   "frases": [
+    {
+     "t": 652.56,
+     "d": 3.4,
+     "texto": "Al principio te pregunté quién había cargado aquellas escopetas."
+    },
+    {
+     "t": 656.5,
+     "d": 5.3,
+     "texto": "La respuesta del tribunal es la más simple y la más dura: las cargaron los que dispararon."
+    },
+    {
+     "t": 661.8,
+     "d": 6.24,
+     "texto": "Todo lo demás, el rencor, la tierra, el fuego, las hermanas, explica el camino."
+    },
+    {
+     "t": 668.36,
+     "d": 2.08,
+     "texto": "Pero no cambia quién apretó el gatillo."
+    },
+    {
+     "t": 671.04,
+     "d": 3.26,
+     "texto": "Y quizá eso es lo más inquietante de Puerto Hurraco."
+    },
+    {
+     "t": 674.3,
+     "d": 2.02,
+     "texto": "No que fuera una venganza de otro siglo."
+    },
+    {
+     "t": 676.74,
+     "d": 5.06,
+     "texto": "Sino que todo el pueblo sabía que algo iba a pasar, y nadie supo cómo pararlo."
+    }
+   ]
+  },
+  {
+   "acto": "CIERRE",
+   "nota": "pregunta + puente al siguiente expediente → pantalla final 20 s",
+   "src": [
+    682.95,
+    702.35
+   ],
+   "t0": 682.18,
+   "t1": 701.58,
+   "frases": [
+    {
+     "t": 682.25,
+     "d": 7.16,
+     "texto": "Ahora dime tú en los comentarios: ¿crees que las hermanas Izquierdo tuvieron culpa, o fueron el personaje que España necesitaba?"
+    },
+    {
+     "t": 689.41,
+     "d": 7.68,
+     "texto": "El próximo expediente de La España maldita nos lleva a otro pueblo diminuto, en el Pirineo, donde asesinaron a su alcalde."
+    },
+    {
+     "t": 697.49,
+     "d": 4.04,
+     "texto": "Mientras tanto, te dejo aquí el expediente de «La España maldita»."
+    }
+   ]
+  }
+ ],
+ "voz_fin": 701.58,
+ "pantalla_final": 20.0,
+ "total": 721.58
+}
