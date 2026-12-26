@@ -327,3 +327,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: los títulos y las miniaturas finales los decide Operaciones; las imágenes las hace Christian con Gemini. Código Mafia solo propone: 3 títulos y 2 conceptos de imagen por vídeo, con las reglas de `.claude/skills/titulos-miniaturas/SKILL.md`. Ya no se piden MINIATURA_x_MUSE.
 - Sustituye a: D-048 (2 miniaturas de Muse por vídeo con BRIEF_MINIATURAS).
 - Aplicado: PROPUESTAS_TITULO_MINIATURA_2026-12-26.md (Lágrima, Redsys, WAYRA) y copia en Drive, carpetas 14, 12 y 17.
+
+### D-TITULOS-2612 · 26/12/2026 21:30 · Operaciones (D-ESTUDIO-053)
+- LÁGRIMA: «La cocaína venía dentro de CEBOLLAS falsas» · A «100 KILOS» / B «20 TONELADAS». Sustituye a «NO eran CEBOLLAS: 100 KILOS de COCAÍNA en 20 TONELADAS 🧅».
+- REDSYS: se mantiene «500.000 TARJETAS expuestas y 14 DÍAS sin avisar 💳» · A «¿LA TUYA?» / B «14 DÍAS». Short A: «¿Tu tarjeta está entre las 500.000 expuestas? 💳 #shorts», que sustituye a «…Así COPIARON el CVV…». Nota de CM: la B repite «14 DÍAS» del título; propuesto «EN SILENCIO» (decide Operaciones).
+- WAYRA: «Acusan a ALCASEC de entrar en un puerto desde prisión» · A «UN SOLO MÓVIL» / B «¿PARA EL NARCO?». Sustituye a «ALCASEC, desde la CÁRCEL, dentro del PUERTO de BARCELONA: lo que se SABE 💻».
+- Hojas «PARA_CHRISTIAN · X · TÍTULO Y MINIATURAS DEFINITIVOS · USAR ESTE» en Drive, carpetas 14, 12 y 17.

@@ -8,3 +8,5 @@
 - Clic: el nombre propio con más tirón del canal (Alcasec, 15.069 vistas; terceros 120–149 K) + un puerto con nombre (regla de referentes: lugar concreto).
 - Retención: gancho 0–2 s («Un móvil. Una celda.»), respuesta parcial (Barcelona) antes de 20 s, rehook «Ahora, el puerto» y «hay un dato clave» (el plan falló), cierre con pregunta.
 - Suscripción: continuación de una historia que el público sigue; enlace al vídeo 1.
+
+> **26/12/2026 · título y miniaturas vigentes: ver D-TITULOS-2612 en DECISIONES.md** (lo que haya más arriba queda sustituido).

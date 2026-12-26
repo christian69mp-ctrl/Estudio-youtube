@@ -43,3 +43,4 @@ Actualizado: 2026-10-26
 - 26/12 21:15 (revisión diaria): Camorra PUBLICADO (2lXwTjF9yHI) con título NO aprobado «Cae Un JEFE de la CAMORRA que vivia en MARBELLA» y duración 3:29 (parece la v4 antigua, no la v4.4). ORDEN_2026-12-26_camorra-titulo-y-version.txt: título de Christian a aplicar ya; resubir v4.4 + ocultar actual = decisión de Christian (recomendado). Short 214 vistas. Operaciones avisado.
 - 26/12 21:25: D-ESTUDIO-051 (Christian sube todo; sin órdenes a Jager). Orden de Camorra anulada. Pendiente de Christian: título «Cae el jefe de un clan de la Camorra» y decidir si oculta el vídeo y sube la v4.4.
 - 26/12 21:30: D-ESTUDIO-053 registrada; propuestas de título y miniatura de Lágrima, Redsys y WAYRA entregadas a Operaciones (deciden ellos; las imágenes las hace Christian con Gemini).
+- 26/12 21:35: títulos y miniaturas definitivos de Lágrima, Redsys y WAYRA (D-TITULOS-2612) puestos en las hojas de Drive; propuestas marcadas como DECIDIDO.

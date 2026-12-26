@@ -49,3 +49,5 @@ COMENTARIO FIJADO (publicar y fijar en cuanto el vídeo sea público):
 MEJORA APLICADA RESPECTO AL ANTERIOR (PROTOCOLO_ENGANCHE): negación en los 2 primeros segundos con el objeto de la miniatura; reenganche cada 60–90 s (rótulos y candado abierto hasta el último capítulo); vídeo corto (sin relleno) porque Spider mostró que la retención aguanta y el freno es el alcance; título con cifra y conflicto en los primeros ~55 caracteres.
 PROGRAMAR SOLO CON EL «OK» DE CHRISTIAN. Al terminar, dejar HECHO.txt con el enlace y, a las 24/48 h, las métricas.
 ```
+
+> **26/12/2026 · título y miniaturas vigentes: ver D-TITULOS-2612 en DECISIONES.md** (lo que haya más arriba queda sustituido).
