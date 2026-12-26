@@ -26,7 +26,7 @@ Estructura base (se adapta al formato de cada canal, §4):
 Orden de preferencia:
 1. **Material real con licencia:** dominio público (archivos oficiales de EE. UU., NASA, NTSB, Library of Congress), Wikimedia Commons con licencia CC (con atribución en la descripción), fotos de prensa oficiales cuando su licencia lo permita, banco de vídeo con licencia de pago (si Christian lo contrata).
 2. **Mapas, documentos y gráficos animados 2,5D** hechos por nosotros: rutas, cronologías, cifras.
-3. **Recreación de calidad cinematográfica** (vídeo generativo tipo Veo o Kling vía vidIQ, o 3D de calidad), siempre rotulada «RECREACIÓN» y sin caras reales de víctimas.
+3. **Recreación de calidad SIN GASTAR (D-ESTUDIO-057):** parallax 2,5D sobre fotos reales; modelos 3D gratuitos con licencia (Poly Haven CC0, NASA 3D en dominio público, Sketchfab CC descargable con atribución, Kenney CC0) con HDRI y materiales PBR; personas en silueta, de espaldas o fuera de plano. Siempre rotulada «RECREACIÓN». El vídeo generativo de pago NO está autorizado.
 4. 3D por código solo para diagramas o explicaciones técnicas, nunca para representar animales, personas u objetos reales con formas primitivas.
 PROHIBIDO: metraje de televisión o de otros youtubers, fotos de agencias sin licencia, caras de víctimas o investigados, logos y marcas.
 

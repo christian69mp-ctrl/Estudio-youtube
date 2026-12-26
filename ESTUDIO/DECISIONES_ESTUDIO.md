@@ -456,3 +456,12 @@
 - Sustituye: el ritmo diario de largos (D-ESTUDIO-040 y los PLAN_DIA). Días asignados por Operaciones (decisión reversible).
 - Enmienda a D-056 (26/12, ~22:20, Christian: «Salen todos el mismo día»): los largos semanales de los 6 canales salen el MISMO día. Operaciones fija el sábado a las 19:00 como supuesto reversible; el primero, el 02/01/2027. Hasta entonces no sale ningún largo. Shorts: 19:30 del sábado y 13:00 de los días siguientes.
 - Aclaración de la norma de logos (26/12, Operaciones, reversible): la librea o el logo del avión REAL del suceso se permiten solo en fotos de documentos oficiales de dominio público (p. ej., el informe NTSB AAR-89/03), rotulados con la fuente. Siguen prohibidos en recreaciones, en fotos de banco y en cualquier imagen de otra aerolínea.
+
+## D-ESTUDIO-057 · 26/12/2026 · Recreaciones sin gastar créditos
+- Qué (Christian, 26/12 ~22:25): «No, hazlo recreado sin gastar». No se autorizan créditos de vídeo generativo (Veo/Kling vía vidIQ, ElevenLabs vídeo).
+- Cómo se recrea gratis, sin formas primitivas:
+  1. Fotos reales libres con movimiento: parallax 2,5D (separar planos), zooms lentos, recorridos sobre la foto.
+  2. Modelos 3D gratuitos con licencia: Poly Haven (CC0: modelos, texturas y HDRI), NASA 3D Resources (dominio público), Sketchfab con licencia CC descargable (con atribución), Kenney y otras bibliotecas CC0. Iluminación HDRI y materiales PBR en el motor 3D propio.
+  3. Documentos, mapas y cronologías animados.
+  4. Personas: siluetas a contraluz o de espaldas con modelos realistas CC0, o fuera de plano (manos, objetos, lugares). Nunca maniquíes de cápsula.
+- Se mantiene la puerta D-055. Ampliación de la skill documental-viral §3.
