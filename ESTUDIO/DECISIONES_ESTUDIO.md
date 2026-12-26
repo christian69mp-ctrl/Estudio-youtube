@@ -423,3 +423,10 @@
 - Este chat coordina los 8 chats (CM, Aviación, HP, Explica, Archivos, Stickman, Oficina, Ruleta), revisa sus entregas, mantiene ESTUDIO/CONTROL_SUBIDAS.md como calendario único y le pasa a Christian cada día lo que tiene que subir.
 - Tareas programadas: revisión cada 3 h (trig_01DqKvJjZfwY9uKRdbJBSfS3, actualizada a D-051/052; datos de la API entre las 21:00 y las 22:00) y lista diaria de subidas a las 10:43 de Madrid.
 - Sigue sin producir aquí (D-030/033). Amplía D-051.
+
+## D-ESTUDIO-053 · 26/12/2026 · Títulos y miniaturas: los decide Operaciones y las imágenes las hace Christian con Gemini
+- Qué (Christian, 26/12 ~21:50): «Yo haré las miniaturas con Gemini y tú tendrás las skills para hacer títulos y miniaturas y seleccionar la mejor combinación, y no como Muse, que los ponía muy largos y no convertían».
+- Operaciones decide el título final, el concepto y el texto de las miniaturas A/B y el prompt para Gemini, y elige la combinación. Christian genera las imágenes con Gemini y añade el texto.
+- Reglas en `.claude/skills/titulos-miniaturas/SKILL.md`: título de 40-55 caracteres (máximo 60), una sola promesa, 1-3 palabras en la miniatura que completan el título, sin parecer IA y sin mentir.
+- Los chats de canal proponen; el título y las miniaturas finales salen de Operaciones. Lo ya publicado no se cambia sin orden expresa de Christian.
+- Sustituye: D-ESTUDIO-048 (miniaturas de Muse).

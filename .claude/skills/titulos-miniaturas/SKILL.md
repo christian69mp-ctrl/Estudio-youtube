@@ -1,0 +1,67 @@
+---
+name: titulos-miniaturas
+description: Crea el título y las 2 miniaturas (A/B) de un vídeo o Short de los canales de Christian, y elige la mejor combinación. Entrega títulos cortos y prompts listos para Gemini. Úsala siempre que haya que titular, hacer miniatura o portada, o elegir entre opciones (D-ESTUDIO-053).
+---
+
+# Títulos y miniaturas (D-ESTUDIO-053)
+
+Christian hace las imágenes con Gemini. Operaciones decide el título, el concepto de las dos miniaturas, el prompt para Gemini y la combinación ganadora. Los chats de canal solo proponen.
+
+## 0. Antes de empezar
+1. Lee del canal: `CANALES/[id]/IDENTIDAD.md`, `ESTILO.md` y `APRENDIZAJES.md`, y la hoja o ficha del vídeo (qué se ve y qué se dice de verdad).
+2. Saca del guion la **promesa única**: el dato o la pregunta más fuerte que el vídeo SÍ responde.
+3. Comprueba la demanda: búsquedas de YouTube o vidIQ (`vidiq_keyword_research`, `vidiq_outliers`) y los 5 primeros resultados. Copia el patrón, no las palabras.
+
+## 1. Título: reglas duras
+- **Largo: 40-55 caracteres, como máximo 60** (en móvil se corta hacia los 50). Short: menos de 50 + #shorts.
+- Lo potente en las **3 primeras palabras**: nombre propio, número o palabra de choque.
+- **Una sola promesa.** Sin dos puntos encadenados, sin «| Caso X», sin listas de datos.
+- Como mucho **1-2 palabras en MAYÚSCULAS**. Como mucho 1 emoji, y al final.
+- Castellano de España, con tildes. Nada de mentiras ni exageraciones: «jefe de un clan» ≠ «jefe de la Camorra» (D-045).
+- Fórmulas que funcionan aquí:
+  - Dato absurdo pero cierto + nombre concreto + número (Stickman: 68 % de retención y +4 subs).
+  - Afirmación sorprendente frente a la creencia común («Los vikingos no llevaban cuernos»).
+  - Consecuencia concreta para quien lo ve («¿Tu tarjeta entre las 500.000?»).
+- Haz 5 candidatos y elige 1. Descarta los de más de 60 caracteres, los que repiten el texto de la miniatura y los que el vídeo no cumple en los primeros 30 s.
+
+## 2. Miniaturas A y B
+- **Una imagen, un sujeto, una emoción.** Fondo limpio, contraste alto, legible a tamaño de móvil (168 px de ancho).
+- **Texto: 1-3 palabras**, que COMPLETAN el título sin repetirlo. Tipografía gruesa (tipo Anton), blanco o amarillo con contorno.
+- A y B con **ideas distintas** (no la misma imagen con otro texto).
+- Que no parezca IA: nada de manos raras, piel de plástico, brillo artificial ni texto deformado. Gemini no pone el texto: lo añade Christian después.
+- Prohibido: caras reales de víctimas o investigados, logos y marcas, falsas fotos de sucesos reales (una recreación es una recreación), contenido sexual (La Ruleta).
+- Respeta la paleta y el estilo del canal (ESTILO.md). Stickman: su personaje original del avatar.
+
+## 3. Prompt para Gemini (plantilla)
+```
+Fotografía [editorial / cinematográfica] en formato horizontal 16:9, 1280x720.
+Sujeto único: [qué], en [dónde/época exacta], [acción o estado que crea tensión].
+Encuadre: [primer plano / plano medio], sujeto en el tercio [izquierdo/derecho]; deja espacio libre en el [lado contrario] para texto.
+Luz: [dura lateral / contraluz / nocturna ámbar], contraste alto, colores [paleta del canal].
+Fondo: simple y desenfocado, sin elementos que distraigan.
+Estilo: foto real con cámara réflex, grano fino, sin aspecto de IA, sin texto, sin logotipos, sin marcas, sin caras reconocibles.
+```
+Para la portada de un Short: 9:16, 1080x1920, sujeto en el tercio central y espacio arriba para el texto.
+
+## 4. Elegir la combinación ganadora
+Puntúa cada pareja título + miniatura de 0 a 2 en cada punto y quédate con la más alta:
+1. ¿Se entiende en 1 segundo en el móvil?
+2. ¿Abre una pregunta que solo el vídeo cierra?
+3. ¿Título y miniatura se complementan sin repetirse?
+4. ¿Es 100 % cierto y el vídeo lo cumple antes del 0:30?
+5. ¿Se distingue de los 5 primeros resultados de la misma búsqueda?
+6. ¿Encaja con la identidad del canal?
+La más alta es la **A** (principal); la segunda, la **B** para la prueba A/B de Studio. Si hay `vidiq_score_title` o `vidiq_score_thumbnail`, úsalos solo como desempate.
+
+## 5. Entrega a Christian (formato fijo)
+```
+[Canal] · [vídeo] · [fecha/hora]
+TÍTULO: … (NN caracteres)
+MINIATURA A · texto «…» · prompt Gemini: …
+MINIATURA B · texto «…» · prompt Gemini: …
+Por qué gana A: [1 línea]
+```
+Apúntalo en `ESTUDIO/CONTROL_SUBIDAS.md`, en su fecha.
+
+## 6. Después de publicar
+A las 24 h y a las 48 h, apunta el CTR y el % de los primeros 30 s en `APRENDIZAJES.md` del canal (nivel: hipótesis, indicio o patrón). Si a las 48 h el CTR es menor del 3 % con más de 500 impresiones, propón cambiar el título o la miniatura.
