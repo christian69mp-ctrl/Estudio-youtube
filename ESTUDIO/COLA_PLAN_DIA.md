@@ -105,3 +105,4 @@ Piezas aprobadas y listas en Drive que hay que meter en el PLAN_DIA de su fecha.
 - 27/12 19:00 · Explica TIERRA v3 PELÍCULA (carpeta 5, «ENLACE_MP4 · v3 PELÍCULA · USAR ESTE»), que sustituye a la v2.2; ficha v6. Pendiente: confirmar que el logo de los 5,9 s no corta el gancho.
 - 27/12 19:00 · Explica TIERRA: usar la v3d PELÍCULA (logo a los 34,7 s, tras el gancho; carpeta 5, «ENLACE_MP4 · v3d PELÍCULA · USAR ESTE»), que sustituye a la v3. Dato absurdo: wombat montándose, Venus en render, pulpo después.
 - 27/12 13:00 · Explica DATO ABSURDO n.º 1 WOMBAT «El wombat hace CACAS con forma de CUBO (y es física) 💩» (carpeta «10 · DATO ABSURDO»), APROBADO; orden a Jager APROBADO_2026-12-26_1445. Siguen Venus (28/12) y Pulpo (29/12).
+- 29/12 19:00 · CM WAYRA: usar «PARA_CHRISTIAN · WAYRA · v5 PELÍCULA + LOGO ORIGINAL · USAR ESTE» (carpeta 17), que sustituye al vídeo y al Short A de la v4. Short A v5 «wayra móvil» a las 19:30; B y C sin cambios.
