@@ -23,6 +23,7 @@
 | 13:00 | Explica | Short Dato absurdo n.º 1 WOMBAT (carpeta «10 · DATO ABSURDO», ENLACE_MP4_1_WOMBAT · USAR ESTE, el v2) | «El wombat hace CACAS con forma de CUBO (y es física) 💩» | PORTADA_1_WOMBAT «CACA CÚBICA» | ☐ |
 | 13:00 | Oficina | C3 (A pregunta en TikTok @elputojager · B flash en Jaggerbomb) | [carpeta Formato C A/B] | — | ☐ |
 | 19:00 | Aviación | ALOHA PELÍCULA (carpeta 21, «PARA_CHRISTIAN_SUBIR · PELÍCULA · USAR ESTE») | [hoja] | [hoja] | ☐ |
+| 19:30 | Aviación | Short V33 (_v2) de Aloha. V34 y V35 (_v3), en los días siguientes: fecha exacta en sus fichas (carpeta 21) | [ficha] | — | ☐ |
 | 19:00 | CM | LÁGRIMA v5 PELÍCULA (carpeta 14, «PARA_CHRISTIAN · LÁGRIMA · v5 PELÍCULA + LOGO ORIGINAL · USAR ESTE») | [hoja] | [hoja] | ☐ |
 | 19:30 | CM | Short A «no eran cebollas» v5 PELÍCULA (Short B v4, según la hoja) | [hoja] | — | ☐ |
 | 19:00 | Explica | TIERRA v3d PELÍCULA (carpeta 5, «ENLACE_MP4 · v3d PELÍCULA · USAR ESTE») + FICHA_VIGENTE v6 | [ficha] | [ficha] | ☐ |
