@@ -186,3 +186,8 @@ Actualizado: 2026-10-23
 - 18 verticales pendientes (Aloha V33-35, Erebus V07/09/11, MH370 V18/21/22, Learjet V19/23/24, Polizones V20/25/26, Qantas V27-29) con rótulo final de ~1,5 s «VÍDEO COMPLETO EN EL CANAL» + título corto del largo. Herramienta: ESTUDIO/herramientas/video/montaje/rotulo_final_ja.py.
 - Fichas de vertical con línea «RELACIONADO: … · COMENTARIO FIJADO: …». En Drive: mp4 _v2 + FICHA_aviacion_NN_v2.txt en cada carpeta (IDs en DRIVE_IDS_ENERO.md).
 - Briefs D-ESTUDIO-048 subidos (7 carpetas). Pendiente: revisar MINIATURA_A/B_MUSE.jpg cuando aparezcan.
+
+### 26/12 · Ruidos: títulos cambiados en Studio por un tercero (aviso de Operaciones Muse)
+- Largo, ahora: «Ese ruido del avión que te asusta... explicado por un piloto ✈️». FALSO: no consta piloto en IDENTIDAD/ESTILO/DECISIONES; la locución es sintética (ElevenLabs, Pepe García, D-VOZ-JA) y el guion se basa en informes oficiales (NTSB DCA12IA096).
+- Short, ahora: «El ruido del A320 que asusta a todos (y es buena señal) ✈️». «A320» correcto; «es buena señal» exagera: el guion dice «casi siempre es normal», y en el caso narrado era el aviso de una avería.
+- Propuestas enviadas a Muse; no se toca nada publicado (decide Christian).
