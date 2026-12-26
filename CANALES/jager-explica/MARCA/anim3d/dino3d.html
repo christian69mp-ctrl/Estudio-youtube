@@ -1,6 +1,7 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
 <script src="node_modules/three/build/three.min.js"></script>
 <script src="tierra_textura.js"></script>
+<script src="peli_maniqui.js"></script>
 <script>
 // «¿Y si los dinosaurios no se hubieran extinguido?» (Jager Explica) · mundo 3D propio (recreación). window.ESCENA, window.TACC, renderAt(t).
 const W=window.W||1920,H=window.H||1080;
@@ -99,7 +100,12 @@ const gr=grupo('dinosauroide',0,0,600);
   const p=sh(new THREE.Mesh(new THREE.CapsuleGeometry(1.2,9,6,10),piel));p.position.set(0,5.5,z*0.45);f.add(p);}
  const st=teropodo(0x8a6a4a);st.scale.setScalar(0.45);st.position.set(12,3,0);gr.add(st);gr.userData.st=st;
  const L=new THREE.SpotLight(0xfff0d0,12000,200,0.5,0.6);L.position.set(30,70,50);L.castShadow=true;gr.add(L);L.target.position.set(0,15,0);gr.add(L.target);}
-function solo(n){for(const k in G)G[k].visible=(k===n||(Array.isArray(n)&&n.includes(k)));est.visible=false;}
+
+// ===== ESTILO PELÍCULA (D-ESTUDIO-049): una persona sin cara en casa se gira hacia la ventana =====
+const persona=maniqui(THREE,{ropa:0xb5543c,pantalon:0x2b2f3a,pelo:0x3a2a1e});persona.position.set(8,0,24);gv.add(persona);persona.visible=false;
+const sueloCasa=new THREE.Mesh(new THREE.PlaneGeometry(200,120),M(0x8a6a4c,0.8));sueloCasa.rotation.x=-Math.PI/2;sueloCasa.position.set(0,-14,40);gv.add(sueloCasa);sueloCasa.visible=false;
+const luzCasa=new THREE.PointLight(0xffe2c4,2500,160);luzCasa.position.set(20,40,60);gv.add(luzCasa);luzCasa.visible=false;
+function solo(n){for(const k in G)G[k].visible=(k===n||(Array.isArray(n)&&n.includes(k)));est.visible=false;persona.visible=false;sueloCasa.visible=false;luzCasa.visible=false;}
 function reset(){S.background=new THREE.Color(0xe9dcc6);S.fog=null;hemi.intensity=0.9;sol.intensity=2.4;sol.position.set(80,160,120);sol.target.position.set(0,0,0);luna.intensity=0;cam.up.set(0,1,0);}
 window.renderAt=function(t){reset();const E=window.ESCENA||'paloma',tt=Math.max(0,t-(window.TACC||0)),D=window.DUR||10,u=t/D;
  const corte=Math.floor(t/6)%3,lt=(t%6)/6;   // cambio de encuadre cada 6 s
@@ -134,5 +140,12 @@ window.renderAt=function(t){reset();const E=window.ESCENA||'paloma',tt=Math.max(
   const f=gr.userData.fig,st=gr.userData.st;const k=sm((tt)/2);f.scale.setScalar(Math.max(0.001,k));st.position.x=lp(0,12,k);f.rotation.y=Math.sin(t*0.3)*0.3;
   if(k<0.05){st.position.x=0;st.rotation.y=Math.sin(t*0.3)*0.4;if(corte===0){cam.position.set(lp(34,26,lt),14,600+34);cam.lookAt(0,8,600);}else if(corte===1){cam.position.set(14,11,600+12);cam.lookAt(5,9,600);}else{cam.position.set(-28,18,600+26);cam.lookAt(0,7,600);}}
   else if(corte===0){cam.position.set(lp(50,40,lt),24,600+60);cam.lookAt(0,16,600);}else if(corte===1){cam.position.set(12,27,600+20);cam.lookAt(-8,26,600);}else{cam.position.set(-50,14,600+40);cam.lookAt(0,14,600);}}
+ else if(E==='peli_ventana'){ // «Uno te está mirando ahora mismo desde la ventana»: la persona se gira y ve a la paloma
+  solo('ventana');persona.visible=true;sueloCasa.visible=true;luzCasa.visible=true;sol.position.set(60,80,-60);
+  persona.scale.setScalar(1.7);persona.position.set(10,-14,32);const g=sm((t-0.4)/0.9);persona.rotation.y=lp(0.2,Math.PI*0.95,g);persona.pose({cabX:lp(0.35,-0.05,g),cabY:lp(0,0.3,g),biX:lp(-0.9,0,g),bdX:lp(-0.9,0,g),bicX:lp(-1.2,0,g),bdcX:lp(-1.2,0,g)});
+  const pk=Math.max(0,Math.sin(t*3));pal.userData.cabeza.position.y=7.8-pk*0.6;pal.rotation.y=lp(0,-0.9,sm((t-1)/0.8));  // la paloma gira la cabeza hacia la casa
+  if(t<1.3){cam.position.set(lp(-34,-28,t/1.3),10,lp(66,60,t/1.3));cam.lookAt(10,6,32);}            // plano de la persona
+  else{const q=sm((t-1.3)/1.4);cam.position.set(lp(20,10,q),lp(16,11,q),lp(62,26,q));cam.lookAt(-4,7,0);}  // sobre su hombro, hacia la paloma
+ }
  R.render(S,cam);return true;};
 </script></body></html>

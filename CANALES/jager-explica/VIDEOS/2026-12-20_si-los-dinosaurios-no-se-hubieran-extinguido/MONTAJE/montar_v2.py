@@ -21,7 +21,8 @@ SAL = M.SAL; W, H, FPS = M.W, M.H, M.FPS
 SALIDA = os.path.join(SAL, 'dinos_v2_MOTOR2.mp4')
 t = M.t_de
 # (frase ancla, escena 3D, segundo de la acción: None, o la frase en la que debe ocurrir, o el número de segundos)
-PLAN = [('los dinosaurios no se extinguieron', 'paloma', 0.3), ('si esa paloma', 'arbol', ('las aves son dinosaurios', -0.8)),
+PLAN = [('los dinosaurios no se extinguieron', 'cretacico', None), ('uno te esta mirando', 'peli_ventana', 0.0),   # gancho estilo película (D-ESTUDIO-049)
+        ('si esa paloma', 'paloma', 0.3), ('las aves son dinosaurios', 'arbol', 0.0),
         ('pero hoy vamos a hacer', 'cretacico', None), ('primero lo que paso', 'asteroide', ('chixulub', -2.2)),
         ('como lo sabemos', 'estratos', ('la pista era', -1.0)), ('30 anos despues', 'estratos', 0.5), ('y aqui viene lo bestia', 'asteroide', 0.0),
         ('pero lo peor vino despues', 'invierno', 0.3), ('es como si un dia apagaran', 'invierno', 0.0), ('si te gustan estos', 'cretacico', None),
@@ -37,10 +38,10 @@ _fin = _ini[1:] + [M.VOZ + 0.6]
 VENT = []
 for k, (a, esc, acc) in enumerate(PLAN):
     t0, dur = _ini[k], round(_fin[k] - _ini[k], 2)
-    tacc = 0.0 if acc is None else (acc if isinstance(acc, (int, float)) else t(acc[0], t0) + acc[1] - t0)
-    VENT.append((k, esc, t0, dur, round(max(0.0, tacc), 2)))
+    tacc = 0.0 if acc is None else (acc if isinstance(acc, (int, float)) else max(0.0, t(acc[0], t0) + acc[1] - t0))
+    VENT.append((k, esc, t0, dur, round(tacc, 2)))
 FOTOS = []
-FONDO_FINAL = '9'   # tramo 3D con mucho movimiento para la pantalla final
+FONDO_FINAL = '11'   # tramo 3D con mucho movimiento para la pantalla final
 CAPS_T = [t(a) if k else 0.0 for k, (a, _) in enumerate(M.CAPS)]
 
 
@@ -79,6 +80,21 @@ def zoom(img, z, blur=0):
 
 
 frame_v1 = M.frame
+T_LOGO = t('paloma') + 0.6          # logo animado en 3D justo después del gancho (D-ESTUDIO-049)
+LOGO_DIR = os.path.join(ANIM, 'fotogramas', 'logo_jager')
+
+
+def logo(img, tt):
+    k = int((tt - T_LOGO) * FPS)
+    if 0 <= k < 30:
+        L = Image.open(os.path.join(LOGO_DIR, '%05d.png' % k)).convert('RGBA'); img.alpha_composite(L)
+        if k > 14:
+            from cuaderno import FB as _FB
+            d = ImageDraw.Draw(img); f = _FB(72); s = 'JAGER EXPLICA'; w = d.textlength(s, font=f)
+            for dx in (-4, 0, 4):
+                for dy in (-4, 0, 4): d.text(((W - w) / 2 + dx, 740 + dy), s, font=f, fill=(0, 0, 0))
+            d.text(((W - w) / 2, 740), s, font=f, fill=(255, 212, 0))
+
 
 
 def frame(i, P, ts, caps_t, post):
@@ -99,6 +115,7 @@ def frame(i, P, ts, caps_t, post):
         M.regla(img, tt, caps_t); M.postit(img, tt, *post)
         ImageDraw.Draw(img).text((W - 230, H - 52), 'Recreación', font=M.FT['m24'], fill=(255, 255, 255, 220))
         subt_karaoke(img, [p for p in PAL_ALL if tt - 6 <= p[1] <= tt + 6], tt, H - 230, W, grande=86, peq=62)
+        logo(img, tt)
         out = img.convert('RGB')
     else:
         out = frame_v1(i, P, ts, caps_t, post)
@@ -143,7 +160,7 @@ def musica_bloques(dur):
 
 
 def eventos_sfx():
-    ts = M.tiempos(); ev = [(max(0, tc - 0.3), 'whoosh') for tc in CAPS_T[1:]]
+    ts = M.tiempos(); ev = [(max(0, tc - 0.3), 'whoosh') for tc in CAPS_T[1:]] + [(T_LOGO, 'whoosh'), (T_LOGO + 0.8, 'golpe')]
     for k, esc, t0, dur, tacc in VENT:
         if k: ev.append((t0, 'whoosh'))
         if tacc and tacc < dur: ev.append((t0 + tacc, 'golpe'))
@@ -177,7 +194,7 @@ def audio():
 def final():
     tmp = SALIDA + '.tmp.mp4'; lim = SALIDA + '.lim.mp4'
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(SAL, 'video_mudo_v2.mp4'), '-i', os.path.join(SAL, 'mezcla_v2.wav'), '-c:v', 'copy',
-                    '-af', 'alimiter=limit=0.35:attack=2:release=50:level=false', '-ar', '48000', '-c:a', 'aac', '-b:a', '256k', '-shortest', tmp], check=True)
+                    '-af', 'alimiter=limit=0.28:attack=1:release=40:level=false', '-ar', '48000', '-c:a', 'aac', '-b:a', '256k', '-shortest', tmp], check=True)
     subprocess.run(['bash', '/home/user/Estudio-youtube/CANALES/jager-explica/MARCA/normalizar_audio.sh', tmp, SALIDA.replace('.mp4', '_audioOK.mp4')], check=True)
     os.remove(tmp); print('final:', SALIDA.replace('.mp4', '_audioOK.mp4'))
 
