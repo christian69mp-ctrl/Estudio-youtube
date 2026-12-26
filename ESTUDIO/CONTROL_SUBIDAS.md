@@ -1,0 +1,86 @@
+# CONTROL DE SUBIDAS · lo sube Christian (D-ESTUDIO-051, 26/12/2026)
+
+> Christian sube y programa todo. Muse/Jager ya no sube ni programa. Operaciones lleva este control.
+> Estados: ☐ por subir · ✅ subido/programado (confirmado por Christian o por la API) · ⚠ problema · ⏳ esperando entrega.
+> Archivo: usa SIEMPRE la hoja «PARA_CHRISTIAN… USAR ESTE» o el «ENLACE… USAR ESTE» indicado. Nunca uno NO_USAR.
+> En títulos, miniaturas y descripción, copia exactamente lo que pone la hoja. «[hoja]» = está en la hoja; aquí no se repite.
+> Nada se publica el 31/12.
+
+## Sábado 26/12
+| Hora | Canal | Pieza y archivo | Título | Estado |
+|---|---|---|---|---|
+| 19:00 | CM | Camorra v4.4 PELÍCULA (carpeta 16) | «Cae el jefe de un clan de la Camorra» | ⚠ Publicado (2lXwTjF9yHI) con el título «Cae Un JEFE de la CAMORRA que vivia en MARBELLA» y, casi seguro, la v4 antigua (3:29). Decide Christian: ¿solo cambiar el título, u ocultar y volver a subir la v4.4? |
+| 19:30 | CM | Short Camorra v4.3 | [hoja] | ✅ Publicado (217 visualizaciones a las 21:20) |
+| 19:00 | Stickman | Piratas MOTOR3D v2 | «Los piratas NO enterraban tesoros…» | ✅ Publicado |
+| — | Stickman | Short «RADIO en la cara» | — | ✅ Publicado |
+| — | Aviación | easyJet Palma (largo) | «easyJet Palma: aterrizó sin flaps a toda velocidad» | ✅ Publicado |
+| 19:00 | Archivos | Sábana v3b FINAL (carpeta 6, PARA_CHRISTIAN_SUBIR_sabana_v3_FINAL.txt) | [hoja] | ⚠ NO ha salido. Archivos propone fecha nueva |
+| — | Explica | Cocina v2.3 | — | ⚠ NO ha salido → pasa al 29/12 en v2.4 película |
+
+## Domingo 27/12
+| Hora | Canal | Pieza y archivo | Título | Miniatura | Estado |
+|---|---|---|---|---|---|
+| 13:00 | Explica | Short Dato absurdo n.º 1 WOMBAT (carpeta «10 · DATO ABSURDO», ENLACE_MP4_1_WOMBAT · USAR ESTE, el v2) | «El wombat hace CACAS con forma de CUBO (y es física) 💩» | PORTADA_1_WOMBAT «CACA CÚBICA» | ☐ |
+| 13:00 | Oficina | C3 (A pregunta en TikTok @elputojager · B flash en Jaggerbomb) | [carpeta Formato C A/B] | — | ☐ |
+| 19:00 | Aviación | ALOHA PELÍCULA (carpeta 21, «PARA_CHRISTIAN_SUBIR · PELÍCULA · USAR ESTE») | [hoja] | [hoja] | ☐ |
+| 19:00 | CM | LÁGRIMA v5 PELÍCULA (carpeta 14, «PARA_CHRISTIAN · LÁGRIMA · v5 PELÍCULA + LOGO ORIGINAL · USAR ESTE») | [hoja] | [hoja] | ☐ |
+| 19:30 | CM | Short A «no eran cebollas» v5 PELÍCULA (Short B v4, según la hoja) | [hoja] | — | ☐ |
+| 19:00 | Explica | TIERRA v3d PELÍCULA (carpeta 5, «ENLACE_MP4 · v3d PELÍCULA · USAR ESTE») + FICHA_VIGENTE v6 | [ficha] | [ficha] | ☐ |
+| 19:00 | HP | FAGO v4 (carpeta 4, «v4 · AUDIO OK · USAR ESTE · fago_v4_MOTOR3D») | [hoja] | [hoja] | ☐ |
+| 19:00 | Stickman | TRADICIONES MOTOR3D v2 (chat de Stickman) | «Tu NAVIDAD no da miedo… estas 10 TRADICIONES sí 💀🎄» | [hoja] | ☐ |
+
+## Lunes 28/12
+| Hora | Canal | Pieza y archivo | Título | Estado |
+|---|---|---|---|---|
+| 13:00 | Explica | Short Dato absurdo n.º 2 VENUS (ENLACE_MP4_2_VENUS · USAR ESTE) | «En VENUS un día dura MÁS que un año 🪐» · portada «DÍA > AÑO» | ☐ |
+| 13:00 | Oficina | C4 (A/B) | — | ☐ |
+| 19:00 | CM | REDSYS v5 PELÍCULA (carpeta 12, «PARA_CHRISTIAN · REDSYS · v5 PELÍCULA + LOGO ORIGINAL · USAR ESTE») | [hoja] | ☐ |
+| 19:30 | CM | Short A «no te robaron» v5 PELÍCULA | «¿Tu tarjeta entre las 500.000? Así COPIARON el CVV (ataque a REDSYS) 💳 #shorts» [comprobar con la hoja] | ☐ |
+| 19:00 | Stickman | PREHISTORIA video08_prehistoria_REAL_v6_USAR_ESTE.mp4 (hoja PARA_CHRISTIAN_v8_REAL_v6_USAR_ESTE.txt) | «En la PREHISTORIA NO vivías dentro de una cueva (y no aguantarías ni un invierno) 🦣» · A «FRÍO BRUTAL» | ☐ (la v4 y la v5 NO valen) |
+
+## Martes 29/12
+| Hora | Canal | Pieza y archivo | Título | Estado |
+|---|---|---|---|---|
+| 13:00 | Explica | Short Dato absurdo n.º 3 PULPO | «El PULPO tiene 3 corazones y sangre AZUL (va en serio) 🐙» · portada «3 CORAZONES» | ☐ |
+| 13:00 | Oficina | C5 (A/B) | — | ☐ |
+| 19:00 | Aviación | EREBUS PELÍCULA («PARA_CHRISTIAN_SUBIR · PELÍCULA · USAR ESTE», 15SB2UZ9psviZVL9RB6jU6GzDyW3hIIWq) | [hoja] | ☐ |
+| 19:30 | Aviación | Short V07 (_v3) | [hoja] | ☐ |
+| 19:00 | CM | WAYRA v5 PELÍCULA (carpeta 17) | [hoja] | ☐ |
+| 19:30 | CM | Short A «wayra móvil» v5 (B y C v4, según la hoja) | [hoja] | ☐ |
+| 19:00 | Archivos | JUDAS v3b FINAL (carpeta 7, PARA_CHRISTIAN_SUBIR_judas_v3b_FINAL.txt) | [hoja] · M1 «UNA PALABRA» / M2 «¿NO TRAICIONÓ?» (_copto) | ☐ |
+| 19:15 | Archivos | Short Judas 01 3D (carpeta 9, FICHA_v4_3D) | [ficha] | ☐ |
+| 19:00 | Explica | COCINA v2.4 PELÍCULA | [ficha] | ⏳ entrega antes del 28/12 a las 19:00 |
+
+## Miércoles 30/12
+| Hora | Canal | Pieza y archivo | Estado |
+|---|---|---|---|
+| 13:00 | Aviación | Short V09 (_v3) | ☐ |
+| 13:00 | Oficina | C6 (A/B) | ☐ |
+| — | Archivos | Short Judas 02 | ⏳ |
+| 19:00 | HP | ARROPIERO v5 PELÍCULA (carpeta 5, «v5 PELÍCULA · AUDIO OK · USAR ESTE…») | ☐ |
+| 19:00 | Explica | DINOSAURIOS v3 PELÍCULA (carpeta 6, «ENLACE_MP4 · v3 PELÍCULA · USAR ESTE») + FICHA_VIGENTE | ☐ |
+| 19:00 | Stickman | SIN DORMIR video09_sin_dormir_REAL_v6_USAR_ESTE.mp4 (hoja PARA_CHRISTIAN_v9_REAL_v6) | ☐ |
+
+## Jueves 31/12 · NO SE PUBLICA NADA
+
+## Viernes 01/01
+| 13:00 | Aviación | Short V11 (_v3) | ☐ |
+|---|---|---|---|
+| 13:00 | Oficina | C7 (A/B) | ☐ |
+
+## Sábado 02/01
+| Hora | Canal | Pieza | Estado |
+|---|---|---|---|
+| 19:00 | Aviación | MH370 3D (carpeta 16) + V18 a las 19:30 | ☐ (gancho película en camino) |
+| 19:00 | Archivos | PAPA v3b FINAL (carpeta 13) · «PAPA FRANCISCO y el diablo: las 3 veces que lo vio, según el libro de su diario» | ☐ (posible v3c con logo) |
+| 19:00 | Stickman | ASQUEROSOS v10 REAL_v6 | ⏳ |
+
+## Siguientes (ya entregados)
+- 05/01 Aviación Learjet 3D · Stickman Titanic v11 v6 · 06-10/01 Shorts de Arca/Grial (Archivos) · 08/01 Stickman Modas v12 v6 · 09/01 Aviación Polizones · 12/01 Aviación Qantas · Stickman L2 Objetos (sin voz) · 13/01 CM recopilatorio v4.
+
+## Oficina 3D · Personal (lo tienes todo en tu chat de Oficina)
+- Lote grande aprobado el 26/12 (70 piezas: episodios 12-43, PIXEL de consejos de IA, IA1-IA2, 3D, dron/Mega Fábrica), en el orden alternado de la hoja «Orden de subida alternando formatos v2» del buzón. Destinos: TikTok @elputojager, IG @elputochriis y Shorts de Jaggerbomb.
+- Formato C A/B a las 13:00, del 26/12 al 01/01 (arriba).
+
+## Registro de cambios
+- 26/12 21:40 · Creado tras la decisión de Christian: «Ahora lo subo yo todo».

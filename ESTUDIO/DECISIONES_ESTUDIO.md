@@ -410,3 +410,10 @@
 - Orden en Drive: ORDEN_2026-12-26_1345_PROGRAMAR-LO-MAS-NUEVO… (19TQObJhOxiU4Qpq4CdIY5qDcvQ4zfj_V). Encargos enviados a los chats de Explica y Oficina.
 - Límites: lo publicado no se toca; nada el 31/12; si una versión tuvo errores de veracidad, la anterior no vale como alternativa.
 - Enmienda a D-050 (26/12, 17:20, Christian: «Promocionar lo hago yo y solo promocionaré mis perfiles personales»): queda anulado el punto de «clics semilla» a cargo de Muse. Muse no hace historias, posts de Comunidad ni reposts de promoción; la promoción la hace Christian, solo en sus perfiles personales. Se mantienen el comentario fijado, el vídeo relacionado y los verticales de cada ficha en su propio canal. Orden en el buzón: CAMBIO_DE_NORMA_2026-12-26_1720.
+
+## D-ESTUDIO-051 · 26/12/2026 · Christian sube todo; Operaciones lleva el control
+- Qué (Christian, 26/12 ~21:35): «Ahora lo subo yo todo, debes llevar un control de todo porque no lo hará Muse, lo haré yo».
+- Muse/Jager deja de subir y programar. Lo ya programado no se toca; Muse debe entregar la lista para evitar duplicados (CAMBIO_DE_NORMA_2026-12-26_2140).
+- Operaciones lleva ESTUDIO/CONTROL_SUBIDAS.md: por fecha, archivo exacto, título, miniatura y estado (☐ / ✅ / ⚠ / ⏳). Lo actualiza con cada entrega y lo comprueba con la API cada noche.
+- Los chats entregan a Christian (hoja PARA_CHRISTIAN… USAR ESTE) y avisan a Operaciones; ya no dejan órdenes a Jager para programar.
+- Sustituye: la función de publicación de Muse en D-ESTUDIO-027/036/040. D-048 (miniaturas generadas por Muse) queda [PENDIENTE de confirmar con Christian].
