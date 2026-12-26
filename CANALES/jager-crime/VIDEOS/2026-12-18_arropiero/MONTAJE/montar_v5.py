@@ -1,7 +1,7 @@
 """El Arropiero · _v5_PELICULA (D-ESTUDIO-049): la v4 aprobada (100 % 3D, mesa, pantalla final 3D) + GANCHO PELÍCULA
 0:00-0:23: un plano 3D por frase con FIGURAS DE PAPEL SIN ROSTRO (3d/gancho_pelicula.py). Identidad HP, no la de otro
 canal: maqueta de papel y cartón, sepia, lacre. Sin víctima ni cuerpos; agentes de paisano (no consta el cuerpo policial).
-Pendiente: LOGO animado tras el gancho (a la espera del archivo; el avatar no se usa sin confirmación).
+LOGO tras el gancho (D-049): el avatar del canal (= logo original, [DATO CHRISTIAN] 26/12, ESTUDIO/MARCA/logos) en un sello de lacre 3D que cae y se asienta (1,35 s) con golpe sordo.
 Uso: python3 montar_v5.py auditoria|fotos t…|video|audio|final   (salida en SALIDA_V5/arropiero_v5_PELICULA.mp4)
 """
 import os, sys, subprocess
@@ -30,10 +30,24 @@ def con_gancho(L):
     esc, ev, cues, golpes = _c4(L)
     ev = [e for e in ev if not (e['tipo'] == 'hp_video' and 'gancho_archivo' in e['p'].get('carpeta', ''))]
     nuevos = [dict(tipo='hp_video', en=a, hasta=b, p=dict(carpeta=os.path.join(G, n), fps=30, luz=1.3, nota='')) for n, a, b in GANCHO]
+    nuevos.append(dict(tipo='hp_video', en='Le llaman', off=0.6, dur=1.35,                  # aterriza en «el Arropiero», antes del corte
+                       p=dict(carpeta=os.path.join(G, 'logo'), fps=30, luz=1.0, nota='', grado=False)))      # LOGO tras el gancho
     return esc, nuevos + ev, cues, golpes
 
 
 ES.construir = con_gancho
+_motor = MO.motor
+
+
+def motor_logo():
+    mo, cues = _motor()
+    for e in mo.ev:
+        if e['tipo'] == 'hp_video' and e['p'].get('carpeta', '').endswith('/logo'):
+            mo.golpes = sorted(list(mo.golpes) + [round(e['t0'] + 0.5, 3)])           # golpe sordo cuando se asienta el sello
+    return mo, cues
+
+
+MO.motor = motor_logo
 
 if __name__ == '__main__':
     cmd = sys.argv[1]
