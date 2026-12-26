@@ -1,0 +1,36 @@
+---
+name: control-calidad-video
+description: Puerta de calidad obligatoria antes de producir o entregar CUALQUIER vídeo o Short a Christian. Comprueba si puede retener, entretener y expandirse; si no la pasa, no se entrega. Úsala siempre antes de enviar un vídeo y antes de aprobar un guion (D-ESTUDIO-055).
+---
+
+# Control de calidad (D-ESTUDIO-055)
+
+Nada se entrega a Christian sin pasar esta puerta. Si falla un solo punto ELIMINATORIO, no se entrega: se devuelve al chat con el motivo y el arreglo concreto.
+
+## A. Antes de producir (guion y plan visual)
+ELIMINATORIOS:
+1. **¿Lo vería yo hasta el final?** Si la respuesta honesta es «no» o «a medias», no se produce.
+2. **Tema con demanda demostrada:** hay al menos 2 vídeos del mismo tema o formato con más de 10 veces las visualizaciones medias de su canal (vidIQ `vidiq_outliers` o búsqueda en YouTube). Sin demanda, no se produce.
+3. **Gancho de 0 a 5 s:** imagen impactante + frase que abre una pregunta concreta. Nada de «hoy vamos a ver».
+4. **Promesa cumplida antes del 0:30** y una razón para seguir cada 45-60 s (giro, dato nuevo, pregunta).
+5. **Plan visual con sentido:** cada frase tiene una imagen que la enseña, y como mínimo un 40 % es material REAL con licencia (ver documental-viral §3) o recreación de calidad cinematográfica. Formas primitivas (cubos, bolas o tubos que representan objetos reales) = NO.
+6. **Veracidad:** datos con fuente; recreaciones rotuladas.
+
+## B. Antes de entregar (el vídeo terminado)
+Haz la hoja de contactos (un fotograma cada 3 s: `ffmpeg -vf "fps=1/3,scale=320:-1,tile=5x5"`) y míralo:
+ELIMINATORIOS:
+1. **Calidad visual:** ¿parece un documental profesional o una maqueta? Animales, personas y objetos tienen que parecer lo que son. Si hay figuras de bloques, objetos genéricos o fondos vacíos → NO.
+2. **Primer fotograma:** sirve de miniatura en el móvil.
+3. **Ritmo:** ningún plano quieto de más de 4 s; un cambio visual cada 2-5 s.
+4. **Audio:** voz clara y con intención, −14 LUFS, música que no tapa.
+5. **Título + miniatura:** pasan la skill titulos-miniaturas (6 criterios, ≥9/12).
+NO ELIMINATORIOS (se anotan): subtítulos, pantalla final, comentario fijado.
+
+## C. Veredicto (formato fijo)
+```
+CONTROL · [canal] · [pieza]
+A1-A6: ✔/✘ … | B1-B5: ✔/✘ …
+¿Lo vería hasta el final?: sí/no, porque …
+VEREDICTO: ENTREGAR / DEVOLVER (arreglo: …)
+```
+Sin promesas de viralidad: la puerta sube el suelo, no garantiza millones.

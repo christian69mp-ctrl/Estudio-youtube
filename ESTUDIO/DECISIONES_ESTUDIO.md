@@ -436,3 +436,13 @@
 - Flujo: cada chat manda a Operaciones (send_message) el enlace de descarga directa (vidIQ firmado) de cada vídeo terminado. Operaciones lo descarga, comprueba que es un MP4 y se lo envía a Christian por este chat, ordenado por canal (Aviación, CM, HP, Explica, Archivos, Stickman, Oficina, Ruleta) y por fecha. Si pasa de 400 MB, se recomprime a 1080p sin cambiar el contenido. Después se borra del contenedor.
 - En Drive siguen solo las hojas de texto (PARA_CHRISTIAN, fichas), sin subir MP4.
 - Carpeta local de paso: SUBIDAS/ (fuera de git).
+
+## D-ESTUDIO-055 · 26/12/2026 · Puerta de calidad antes de producir y antes de entregar; documentales con imágenes reales con licencia
+- Qué (Christian, 26/12 ~22:00): «¿Esto qué mierda de vídeos son?… antes de entregarme nada pregúntate si tiene opciones de viralizar en millones, si entretiene, si retiene y si título y miniatura cumplen… usa imágenes de los temas reales o imágenes con sentido, y ayúdate de las animaciones con el modo película… cada canal un formato diferente… pregúntate si lo verías hasta el final… crea multiskills de YouTube».
+- Comprobación de Operaciones [HECHO, hoja de contactos]: el Short del wombat y Cocina v2.4 usan figuras primitivas (cubos, bolas, tubos) en lugar de animales y objetos creíbles. No se entregan.
+- Decisión:
+  - Skills nuevas `documental-viral` (proceso completo y formato por canal) y `control-calidad-video` (puerta eliminatoria), además de `titulos-miniaturas`.
+  - Nada se produce ni se entrega sin pasar la puerta.
+  - Prioridad: material real con licencia y recreaciones de calidad cinematográfica; el 3D por código, solo para diagramas.
+  - Menos volumen y más calidad.
+- Sustituye en parte: D-ESTUDIO-047 (motor 3D obligatorio con ≥75 % de 3D propio), que pasa a «material real con licencia + recreación de calidad». [PENDIENTE: confirmar con Christian el presupuesto de banco de vídeo y de créditos de vídeo generativo.]
