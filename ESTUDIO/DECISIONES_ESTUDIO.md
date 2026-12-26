@@ -417,3 +417,9 @@
 - Operaciones lleva ESTUDIO/CONTROL_SUBIDAS.md: por fecha, archivo exacto, título, miniatura y estado (☐ / ✅ / ⚠ / ⏳). Lo actualiza con cada entrega y lo comprueba con la API cada noche.
 - Los chats entregan a Christian (hoja PARA_CHRISTIAN… USAR ESTE) y avisan a Operaciones; ya no dejan órdenes a Jager para programar.
 - Sustituye: la función de publicación de Muse en D-ESTUDIO-027/036/040. D-048 (miniaturas generadas por Muse) queda [PENDIENTE de confirmar con Christian].
+
+## D-ESTUDIO-052 · 26/12/2026 · Operaciones gestiona todos los chats y lleva el calendario de subidas
+- Qué (Christian, 26/12 ~21:45): «Aquí serás el agente que gestionará todos los chats y llevará el calendario de subidas».
+- Este chat coordina los 8 chats (CM, Aviación, HP, Explica, Archivos, Stickman, Oficina, Ruleta), revisa sus entregas, mantiene ESTUDIO/CONTROL_SUBIDAS.md como calendario único y le pasa a Christian cada día lo que tiene que subir.
+- Tareas programadas: revisión cada 3 h (trig_01DqKvJjZfwY9uKRdbJBSfS3, actualizada a D-051/052; datos de la API entre las 21:00 y las 22:00) y lista diaria de subidas a las 10:43 de Madrid.
+- Sigue sin producir aquí (D-030/033). Amplía D-051.
