@@ -197,3 +197,10 @@ Actualizado: 2026-10-23
 - Erebus (mar 29/12 19:00): ENLACE_MP4_PELICULA_USAR_ESTE · vidIQ b040e42e-9739-4a8c-8c18-6ec8c349a577, con corrección del whiteout quieto. Aprobado 15:10 (APROBADO_2026-12-26_1510).
 - Los ENLACE 3D anteriores quedan como RESERVA_…_NO_USAR. Renovaciones vidIQ del 27/12, 02/01 y 08/01 actualizadas con los IDs nuevos.
 - Siguiente: vídeos completos en película desde enero (MH370 02/01, Learjet 05/01, Polizones 09/01, Qantas 12/01; UA652 cuando haya voz). Herramientas: globo3d/logo3d.html, gancho_pelicula_ja.py.
+
+### 26/12 (22:00) · Calendario nuevo (Christian vía Operaciones): todos los largos el SÁBADO a las 19:00; Shorts sábado 19:30 y 13:00 de los días siguientes
+- Puerta D-ESTUDIO-055: Aloha y Erebus película DEVUELTOS (0 % material real, figuras primitivas). El domingo 27/12 NO sale Aloha.
+- Sábado 02/01: Aloha 243 REFORZADO (informe NTSB AAR-89/03 de dominio público descargado en scratchpad, fotos CC de Wikimedia, mapa y cronología; fuera siluetas y planos de maqueta; ≥40 % material real). Entrega a Operaciones el jueves 31/12 antes de las 20:00, con puerta A+B.
+- Pendiente de Operaciones: ¿librea visible en las fotos del informe oficial? ¿presupuesto vidIQ para 2-3 planos de recreación cinematográfica?
+- Reserva (un sábado cada uno, reforzados): Erebus → MH370 → Learjet → Polizones → Qantas. UA652 sin voz.
+- No enviar los Shorts V33-35/V07/V09/V11 actuales (salen de largos que no pasan la puerta).
