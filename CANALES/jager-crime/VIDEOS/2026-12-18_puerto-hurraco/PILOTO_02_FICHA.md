@@ -18,6 +18,23 @@ Frase para alguien que no sabe nada:
 - Sin jerga: nada de «eximente incompleta», «Audiencia Provincial» ni «pedanía» en el gancho. En el guion, solo «el juicio» y «la sentencia».
 - Comparación: El Arropiero también pasa («un hombre confesó 48 asesinatos y nunca lo juzgaron»). Fago, a medias: «matan al alcalde de un pueblo de 30 vecinos» engancha menos sin conocer el caso. [INTERPRETACIÓN]
 
+## ¿Lo montamos MEJOR que la competencia? (regla de Christian, 26/12)
+Vídeo con más visualizaciones del caso: **Historias Innecesarias, «Crimen de Puerto Hurraco - La masacre que conmocionó a España»** (1,24 M · 23:25 · 2,6 M de suscriptores).
+| Punto | Ellos | Nosotros (sobre el papel) | ¿Ganamos? |
+|---|---|---|---|
+| Imagen | Fotos reales de prensa de 1990 con caras (la detención) | Lugares reales con licencia, banco con licencia revisado, documentos y croquis en papel y lacre; sin caras | **NO** (sus fotos del suceso son insustituibles) |
+| % real | Casi todo foto de archivo real | Objetivo ≥40-60 % real con licencia | **NO** |
+| Ritmo | Narración larga sobre fotos con zoom lento (formato habitual del canal) [INTERPRETACIÓN; sin transcripción] | Cambio de imagen cada 2-5 s, textos animados, cama musical por bloque y silencios antes de cada revelación (guion visual plano a plano) | **SÍ** |
+| Gancho | Fecha, lugar y «el silencio de la noche se quiebra» (arranque de crónica) | 0-2 s: la imagen más fuerte + «Nueve muertos en veinte minutos» y la pregunta abierta (¿quién los empujó?) | **SÍ** |
+| Historia | La venganza de dos hermanos, contada de principio a fin | El mismo caso desde otro ángulo: lo que consta frente al mito de las hermanas y la «España cainita»; veredicto «lo que consta / lo que no consta» | **SÍ** (ángulo nuevo con fuentes) |
+Veredicto sobre el papel: los superamos en 3 de 5 (ritmo, gancho e historia) y perdemos en imagen y % real. **Se puede producir**, con la condición de que la escena de prueba confirme el ritmo y el gancho en la puerta B+.
+
+## Lección de nuestro mejor vídeo (D-ESTUDIO-060)
+«La VIUDA NEGRA de VALENCIA… La HISTORIA REAL que ATERRORIZÓ a ESPAÑA» (05/12/2025 · 18:06 · 8.570 visualizaciones · 119 likes; su Short, 871).
+- Por qué funcionó [INTERPRETACIÓN]: un caso español FAMOSO que el público reconoce por su apodo, un título emocional («aterrorizó a España») y 18 min. Los casos menos conocidos del canal (Caso Sala, 31; Urquijo, 30; Baraja, 50) se hundieron.
+- Lo que superamos: aquel vídeo no cita fuentes y promete en mayúsculas («CALCULADO, ATERRADOR…») sin un dato concreto. El piloto lleva fuentes, un dato de choque en el segundo 1 y un ángulo nuevo.
+- Puerto Hurraco cumple el nivel de fama: «la matanza de Puerto Hurraco» es un caso conocido en toda España. Arropiero también entraría, pero «el mayor asesino en serie de España» habría que formularlo como «el hombre que más asesinatos confesó en España» (D-045: 48 confesados, 7 u 8 atribuidos).
+
 ## Tema con demanda
 - [HECHO] YouTube Data API (26/12): «Crimen de Puerto Hurraco» de Historias Innecesarias, 1,24 M (23:25); recopilatorio de WORLDCA$T, 1,03 M; RTVE Noticias, 331 k (2026); Rimembah, 368 k.
 - [INTERPRETACIÓN] El caso tiene demanda sostenida (picos en los aniversarios, el 26 de agosto) y el documental de RTVE de 2026 lo ha reactivado. Está «en su media» para los canales grandes: no es un outlier, pero sí un tema con techo alto.
