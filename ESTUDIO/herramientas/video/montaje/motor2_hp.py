@@ -34,7 +34,8 @@ def video(img, u, D, p):
     if a.size != (W, H):
         a = a.resize((W, H), Image.BICUBIC)
     a = ImageEnhance.Brightness(a).enhance(p.get('luz', 1.35))
-    a = S.BancoHP._grado(a)
+    if p.get('grado', True):
+        a = S.BancoHP._grado(a)                                            # grado=False: logo con su color
     d = ImageDraw.Draw(a)
     d.text((W - 60, H - 40), p.get('nota', 'RECREACIÓN · ESQUEMA, NO A ESCALA'), font=S.F(S.CPB, 24), fill=S.HUESO, anchor='rs')
     k = S.fade(u, D, 0.01, 0.25)

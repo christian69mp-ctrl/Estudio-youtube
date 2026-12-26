@@ -400,3 +400,12 @@
 - Amplía: D-ESTUDIO-047 y 048.
 - Excepción a D-049 (26/12): Oficina 3D · Personal NO lleva logo en la bienvenida y mantiene su estilo actual (Christian, en el chat de Oficina: «No, para aquí no hay logo»).
 - Aclaración de D-049 (26/12, Christian: «El logo es solo para los canales de YouTube»): el logo en la bienvenida va SOLO en los 6 canales de YouTube (CM, Aviación, HP, Explica, Archivos, Stickman). Sin logo en La Ruleta (IG/TikTok) ni en Oficina. El estilo película 3D sigue valiendo para todos.
+
+## D-ESTUDIO-050 · 26/12/2026 · Programar lo más nuevo + clics semilla reales + 2 formatos nuevos a prueba
+- Qué (Christian, 26/12 ~13:40, chat Operaciones Muse): Muse programa en todos los perfiles la versión más nueva de cada pieza, con prioridad para el 26 y el 27/12. Títulos directos y miniaturas limpias que complementan el título. «Clics semilla» para ganar impresiones. Formatos nuevos a probar:
+  - A) «Dato absurdo, explicado en serio» → Jager Explica (3 verticales: 27, 28 y 29/12 a las 13:00).
+  - B) «Saca más a tu IA» (consejos para guardar y compartir) → Oficina 3D · Personal (3 reels + carrusel IG: 27, 28 y 29/12).
+- Canal asignado por Operaciones como supuesto explícito y reversible (Explica: línea de ciencia y explicación; Oficina: el personaje en la oficina). Christian puede cambiarlo. Son [HIPÓTESIS] por probar, con métricas a 2 h y 24 h (vistas, % que se quedó, guardados, compartidos).
+- «Clics semilla» = solo tráfico real con los medios propios de cada canal: historia, Comunidad, comentario fijado, Short → largo. Quedan prohibidos los bots, la compra de clics y los grupos de intercambio.
+- Orden en Drive: ORDEN_2026-12-26_1345_PROGRAMAR-LO-MAS-NUEVO… (19TQObJhOxiU4Qpq4CdIY5qDcvQ4zfj_V). Encargos enviados a los chats de Explica y Oficina.
+- Límites: lo publicado no se toca; nada el 31/12; si una versión tuvo errores de veracidad, la anterior no vale como alternativa.
