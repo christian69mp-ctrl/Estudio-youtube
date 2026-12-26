@@ -246,6 +246,45 @@ if (E.velas) {
   }
   luzVelas = new THREE.PointLight(0xffa860, 60, 40, 1.4); luzVelas.position.set(V.origen[0], 3, V.origen[1] - 2); escena.add(luzVelas);
 }
+// FIGURAS DE PAPEL SIN ROSTRO (D-ESTUDIO-049, «película 3D» con identidad HP): maniquí de cartón (cabeza lisa SIN cara,
+// torso, brazos y piernas articulados), abrigo y sombrero/gorra opcionales. Nunca reconocibles: nadie tiene rasgos.
+// E.figuras = [{pos:[x,z], rot (grados), alto (1.75), tono (abrigo), pantalon, gorra|sombrero, ruta:[{t, pos:[x,z]}], anda, brazos:'atras'|'caidos', sentado}]
+const figuras = (E.figuras || []).map(F => {
+  const g = new THREE.Group(), al = F.alto ?? 1.75, k = al / 1.75;
+  const piel = mat('#d8c7a8', 1), ropa = mat(F.tono ?? '#3a3a40', 1), pant = mat(F.pantalon ?? '#2a2a2e', 1);
+  const pieza = (geo, m, x, y, z) => { const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.castShadow = o.receiveShadow = true; return o; };
+  const cabeza = pieza(new THREE.SphereGeometry(0.12 * k, 18, 14), piel, 0, 1.62 * k, 0); cabeza.scale.set(0.9, 1.1, 0.95); g.add(cabeza);
+  g.add(pieza(new THREE.CylinderGeometry(0.05 * k, 0.06 * k, 0.1 * k, 10), piel, 0, 1.47 * k, 0));
+  const torso = pieza(new THREE.BoxGeometry(0.42 * k, 0.6 * k, 0.24 * k), ropa, 0, 1.14 * k, 0); g.add(torso);
+  if (F.abrigo !== false) g.add(pieza(new THREE.BoxGeometry(0.44 * k, 0.32 * k, 0.26 * k), ropa, 0, 0.76 * k, 0));
+  const miembro = (r, l, m) => { const pv = new THREE.Group(); const o = pieza(new THREE.CylinderGeometry(r, r * 0.85, l, 10), m, 0, -l / 2, 0); pv.add(o); return pv; };
+  const bI = miembro(0.05 * k, 0.6 * k, ropa), bD = miembro(0.05 * k, 0.6 * k, ropa); bI.position.set(-0.26 * k, 1.42 * k, 0); bD.position.set(0.26 * k, 1.42 * k, 0); g.add(bI, bD);
+  const pI = miembro(0.07 * k, 0.8 * k, pant), pD = miembro(0.07 * k, 0.8 * k, pant); pI.position.set(-0.1 * k, 0.82 * k, 0); pD.position.set(0.1 * k, 0.82 * k, 0); g.add(pI, pD);
+  if (F.gorra) { g.add(pieza(new THREE.CylinderGeometry(0.13 * k, 0.13 * k, 0.07 * k, 16), mat(F.gorra, 1), 0, 1.75 * k, 0)); g.add(pieza(new THREE.BoxGeometry(0.2 * k, 0.015 * k, 0.12 * k), mat('#1a1a1a', 1), 0, 1.72 * k, 0.12 * k)); }
+  if (F.sombrero) { g.add(pieza(new THREE.CylinderGeometry(0.2 * k, 0.2 * k, 0.02 * k, 18), mat(F.sombrero, 1), 0, 1.73 * k, 0)); g.add(pieza(new THREE.CylinderGeometry(0.11 * k, 0.12 * k, 0.12 * k, 16), mat(F.sombrero, 1), 0, 1.79 * k, 0)); }
+  if (F.brazos === 'atras') { bI.rotation.x = 0.35; bD.rotation.x = 0.35; bI.rotation.z = -0.25; bD.rotation.z = 0.25; }
+  if (F.sentado) { pI.rotation.x = pD.rotation.x = -Math.PI / 2; g.position.y = -0.42 * k; }
+  g.position.set(F.pos[0], g.position.y, F.pos[1]); g.rotation.y = (F.rot ?? 0) * Math.PI / 180; escena.add(g);
+  return { F, g, bI, bD, pI, pD };
+});
+function moverFiguras(t) {
+  for (const { F, g, bI, bD, pI, pD } of figuras) {
+    const R = F.ruta; let andando = false;
+    if (R && R.length > 1) {
+      let i = 0; while (i < R.length - 2 && t > R[i + 1].t) i++;
+      const a = R[i], b = R[i + 1], u = Math.min(1, Math.max(0, (t - a.t) / (b.t - a.t)));
+      const x = a.pos[0] + (b.pos[0] - a.pos[0]) * u, z = a.pos[1] + (b.pos[1] - a.pos[1]) * u;
+      andando = u > 0 && u < 1 && (Math.abs(b.pos[0] - a.pos[0]) + Math.abs(b.pos[1] - a.pos[1]) > 0.01);
+      if (andando) g.rotation.y = Math.atan2(b.pos[0] - a.pos[0], b.pos[1] - a.pos[1]);
+      g.position.x = x; g.position.z = z;
+    }
+    if ((andando || F.anda) && !F.sentado) {
+      const f = Math.sin(t * 7.5); pI.rotation.x = 0.45 * f; pD.rotation.x = -0.45 * f;
+      if (F.brazos !== 'atras') { bI.rotation.x = -0.35 * f; bD.rotation.x = 0.35 * f; }
+      g.position.y = Math.abs(Math.cos(t * 7.5)) * 0.03;
+    } else if (!F.sentado) { pI.rotation.x = pD.rotation.x = 0; if (F.brazos !== 'atras') bI.rotation.x = bD.rotation.x = 0; }
+  }
+}
 // MESA DEL EXPEDIENTE (D-ESTUDIO-047, novedad 3D): mesa de madera con lámpara, carpetas, pluma y taza, y una HOJA
 // (plano 16:9) cuyo contorno proyectado se exporta por fotograma para incrustar en ella el grafismo con perspectiva real.
 let hoja = null;
@@ -334,6 +373,7 @@ function interp(t) {
 const easeBack = x => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
 
 window.frameEn = (t) => {
+  moverFiguras(t);
   const c = interp(t); cam.position.set(...c.pos); cam.lookAt(...c.mira);
   if (cam.fov !== c.fov) { cam.fov = c.fov; cam.updateProjectionMatrix(); }
   for (const { m, g, pin, onda, r } of marcas) {
