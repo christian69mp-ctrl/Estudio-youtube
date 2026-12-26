@@ -322,3 +322,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: desde ahora Christian sube y programa todo; Muse/Jager ya no publica. Código Mafia entrega siempre en la hoja «PARA_CHRISTIAN… USAR ESTE» de cada carpeta, avisa a Operaciones y NO deja órdenes de programación a Jager. El control lo lleva Operaciones en ESTUDIO/CONTROL_SUBIDAS.md.
 - Sustituye a: el flujo de órdenes a Jager para publicar (D-ESTUDIO-033 en lo que toca a publicar).
 - Efecto inmediato: ORDEN_2026-12-26_camorra-titulo-y-version.txt marcada como ANULADA en Drive.
+
+### Registro de D-ESTUDIO-053 · 26/12/2026 · Christian (vía Operaciones)
+- Qué: los títulos y las miniaturas finales los decide Operaciones; las imágenes las hace Christian con Gemini. Código Mafia solo propone: 3 títulos y 2 conceptos de imagen por vídeo, con las reglas de `.claude/skills/titulos-miniaturas/SKILL.md`. Ya no se piden MINIATURA_x_MUSE.
+- Sustituye a: D-048 (2 miniaturas de Muse por vídeo con BRIEF_MINIATURAS).
+- Aplicado: PROPUESTAS_TITULO_MINIATURA_2026-12-26.md (Lágrima, Redsys, WAYRA) y copia en Drive, carpetas 14, 12 y 17.
