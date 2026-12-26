@@ -20,7 +20,7 @@ SERSARC = 'Sacrophag_in_the_Serapeum_without_cover.jpg'
 SER9, SER11 = 'The_Serapeum_at_Saqqara__1550-30_BCE__9_.jpg', 'The_Serapeum_at_Saqqara__1550-30_BCE__11_.jpg'
 SERGATE = 'Serapeum_gate.jpg'
 G1856 = 'Serapeum_of_Saqqara__Greater_Vaults__1856.png'
-RHONE = 'Serapeum_Map_ARTHUR_RHONE_Full.png'
+RHONE = 'Serapeum_Map_ARTHUR_RHONÉ_Full.png'
 OVMAP = 'Serapeum_of_Saqqara_Overview_Map.png'
 STONES = 'Stones_piled_on_a_sacrophagus_in_the_Serapeum_of_Saqqara.png'
 TOMBG = 'Pl._11_-_Shabitis_and_jewelry_from_isolated_tomb_G_of_the_Serapeum_of_Saqqa'
@@ -44,6 +44,7 @@ CART = 'Abydos_Tempelrelief_Ramses_II._28__Cartouches_.JPG'
 JEROG = 'Ancient_Egypt_Hieroglyphic_Relief__28387995716_.jpg'
 STELAE = 'Stèles_privées_du_Sérapéum_650.jpg'
 KARNAK = 'Karnak_temple__Großer_Säulensaal_9509.JPG'
+SENET = 'Senet'   # foto real de un tablero de senet de museo (pendiente de descargar; prefijo)
 
 # (subtítulo, imagen, movimiento, texto en pantalla, sonido)
 PLAN = {
@@ -51,7 +52,7 @@ PLAN = {
     ('Lo encontraron con una máscara de oro.', MASK, 'kb_in', '', 'riser'),
     ('Era un toro.', APIS, 'punch', 'ERA UN TORO', 'silence+hit'),
     ('Saqqara, Egipto, 1852.', ROBERTS, 'pan_r', 'SAQQARA · 1852', 'wind'),
-    ('Un arqueólogo francés vuela con pólvora una roca bajo tierra.', '3D:galeria_explosion', 'shake', '', 'boom'),
+    ('Un arqueólogo francés vuela con pólvora una roca bajo tierra.', G1856, 'flash', '', 'boom'),
     ('Debajo, un ataúd que nadie había abierto en tres mil años.', STONES, 'kb_in', '3.000 AÑOS', 'hit'),
     ('Dentro, una momia con la cara cubierta de oro…', MASK2, 'plx', '', 'whoosh'),
     ('…y joyas con un nombre: Jaemuaset, hijo de Ramsés II.', PECT1, 'kb_in', 'JAEMUASET', 'hit'),
@@ -59,7 +60,7 @@ PLAN = {
     ('Pero bajo la máscara no había un hombre: había resina… y huesos de toro.', TESORO, 'kb_in', '', 'silence+hit'),
     ('Ciento setenta y cuatro años después, a pocos kilómetros, un pozo de once metros.', 'MAPA:saqqara_zoom', 'map', '11 METROS', 'whoosh'),
     ('Sarcófagos de granito rosa. Su nombre grabado en la piedra.', CART, 'kb_in', '', 'hit'),
-    ('Y una cámara sellada a la que nunca llegaron los ladrones.', '3D:pozo_descenso', 'tilt_d', 'SELLADA', 'drip'),
+    ('Y una cámara sellada a la que nunca llegaron los ladrones.', 'ESQ:3', 'esq', 'SELLADA', 'drip'),
     ('Egipto lo llama su hallazgo más importante en décadas.', SAQ2, 'pan_l', '21 · 12 · 2026', 'whoosh'),
     ('Pero un egiptólogo ya dice que han leído mal el nombre.', CART, 'punch', '¿OTRO NOMBRE?', 'riser'),
     ('Entonces… ¿esta vez sí es él?', MASK, 'freeze', '¿ESTA VEZ SÍ?', 'silence+boom'),
@@ -89,7 +90,7 @@ PLAN = {
     ('Casi todos están abiertos. Saqueados hace siglos.', SER19, 'kb_in', '', 'none'),
     ('Hasta que, en una galería que se había derrumbado, le corta el paso una roca enorme.', G1856, 'kb_in', '', 'riser'),
     ('No hay manera de moverla.', G1856, 'punch', '', 'hit'),
-    ('Usa explosivos.', '3D:galeria_explosion', 'shake', '', 'silence+boom'),
+    ('Usa explosivos.', G1856, 'flash', '', 'silence+boom'),
     ('Cuando el polvo se asienta, aparece un ataúd de madera, aplastado pero intacto.', STONES, 'kb_in', '', 'drip'),
     ('Y dentro, lo que parece un hombre.', MASK2, 'plx', '', 'riser'),
     ('Una máscara de oro. Amuletos. Joyas.', MASK, 'kb_in', '', 'hit'),
@@ -152,8 +153,8 @@ PLAN = {
     ('En ellas ya no es un sacerdote. Es Setne, un mago.', 'DOC:setne', 'doc', 'TRADICIÓN · CUENTO DEMÓTICO', 'riser'),
     ('Y la más famosa empieza así: Setne entra en una tumba antigua para robar un libro escrito por el dios Thot.', SER6, 'tilt_d', 'EL LIBRO DE THOT', 'drip'),
     ('Dentro le espera el fantasma de su dueño.', SER9, 'kb_in', '', 'riser'),
-    ('Le reta a un juego de mesa. Setne pierde.', '3D:senet', 'plx', '', 'hit'),
-    ('Y a cada partida perdida, se hunde en el suelo: hasta las rodillas… hasta la cintura… hasta las orejas.', '3D:senet', 'tilt_d', '', 'boom'),
+    ('Le reta a un juego de mesa. Setne pierde.', SENET, 'plx', '', 'hit'),
+    ('Y a cada partida perdida, se hunde en el suelo: hasta las rodillas… hasta la cintura… hasta las orejas.', SENET, 'tilt_d', '', 'boom'),
     ('Escapa con el libro. Pero la maldición le persigue hasta que lo devuelve a la tumba.', SER11, 'kb_out', '', 'whoosh'),
     ('El hombre que restauró las tumbas de los demás…', SHABTI, 'kb_in', '', 'none'),
     ('la leyenda lo convirtió en el que se atrevió a profanarlas.', SER19, 'punch', 'PROFANAR', 'hit'),
@@ -177,17 +178,17 @@ PLAN = {
     ('Tabbet el-Geish. Saqqara Sur.', 'MAPA:saqqara_zoom', 'map', 'TABBET EL-GEISH', 'whoosh'),
     ('Un equipo del Consejo Supremo de Antigüedades de Egipto y de la Universidad Misr de Ciencia y Tecnología.', 'DOC:equipo', 'doc', 'CSA + MUST', 'paper'),
     ('Cinco temporadas de excavación.', SAQ3, 'kb_in', '5 TEMPORADAS', 'hit'),
-    ('Y, hace unos dos meses, la boca de un pozo.', '3D:pozo_descenso', 'tilt_d', '', 'riser'),
-    ('Once metros hacia abajo.', '3D:pozo_descenso', 'tilt_d', '11 METROS', 'drip'),
-    ('Al fondo, una cámara.', '3D:camara', 'plx', '', 'silence+hit'),
-    ('Y en ella, un sarcófago de granito rosa.', '3D:camara', 'kb_in', 'GRANITO ROSA', 'hit'),
+    ('Y, hace unos dos meses, la boca de un pozo.', 'ESQ:0', 'esq', '', 'riser'),
+    ('Once metros hacia abajo.', 'ESQ:1', 'esq', '', 'drip'),
+    ('Al fondo, una cámara.', 'ESQ:2', 'esq', '', 'silence+hit'),
+    ('Y en ella, un sarcófago de granito rosa.', SERSARC, 'kb_in', 'GRANITO ROSA', 'hit'),
     ('Las inscripciones dan un nombre y unos títulos: la reina Isetnofret. La madre de Jaemuaset.', CART, 'kb_in', 'REINA ISETNOFRET', 'hit'),
-    ('Justo al lado, al oeste, un segundo sarcófago de granito rosa, pintado por dentro y por fuera.', '3D:camara', 'pan_r', '', 'whoosh'),
+    ('Justo al lado, al oeste, un segundo sarcófago de granito rosa, pintado por dentro y por fuera.', 'ESQ:2', 'esq', '', 'whoosh'),
     ('Y en él, el nombre del príncipe.', CART, 'punch', 'JAEMUASET', 'silence+hit'),
     ('Pero aún había más.', 'NEGRO', 'none', '', 'riser'),
-    ('Una segunda cámara. Sellada.', '3D:camara_sellada', 'kb_in', 'SELLADA', 'boom'),
-    ('A la que, según el equipo, nunca llegaron los saqueadores.', '3D:camara_sellada', 'plx', 'según el equipo', 'none'),
-    ('Dentro, otro sarcófago de piedra con su nombre y sus títulos.', '3D:camara_sellada', 'kb_in', '', 'hit'),
+    ('Una segunda cámara. Sellada.', 'ESQ:3', 'esq', 'SELLADA', 'boom'),
+    ('A la que, según el equipo, nunca llegaron los saqueadores.', SER9, 'kb_in', 'según el equipo', 'none'),
+    ('Dentro, otro sarcófago de piedra con su nombre y sus títulos.', 'ESQ:3', 'esq', '', 'hit'),
     ('Vasos canopos de alabastro, donde los egipcios guardaban las vísceras del difunto.', 'Canopic_jars.jpg', 'pan_r', 'VASOS CANOPOS', 'whoosh'),
     ('Amuletos de cornalina, turquesa y fayenza.', AMUL, 'kb_in', '', 'hit'),
     ('Una cámara que nadie toca en tres mil años es lo más raro que puede encontrar un arqueólogo en Saqqara.', SER6, 'kb_out', '', 'none'),
@@ -201,8 +202,8 @@ PLAN = {
 ],
 'CAP5': [
     ('', 'CARD:5 · ¿ESTA VEZ SÍ ES ÉL?', 'card', '', 'hit'),
-    ('Primero: hay dos sarcófagos con su nombre.', '3D:camara', 'kb_in', '1 · DOS SARCÓFAGOS', 'hit'),
-    ('¿Por qué un hombre iba a necesitar dos?', '3D:camara_sellada', 'punch', '', 'riser'),
+    ('Primero: hay dos sarcófagos con su nombre.', 'ESQ:4', 'esq', '1 · DOS SARCÓFAGOS', 'hit'),
+    ('¿Por qué un hombre iba a necesitar dos?', 'ESQ:4', 'esq', '', 'riser'),
     ('El propio ministro apunta una hipótesis: que el primero se hiciera cuando el príncipe aún era joven.', SHABTI, 'plx', 'HIPÓTESIS', 'none'),
     ('Pero es solo eso: una hipótesis, pendiente de estudio.', SHABTI, 'kb_out', '', 'none'),
     ('Y segundo: un egiptólogo veterano, Mansour Boraik, cree que el sarcófago que está junto al de la reina no es de Jaemuaset.', CART, 'kb_in', '2 · ¿OTRO PRÍNCIPE?', 'hit'),
@@ -214,7 +215,7 @@ PLAN = {
     ('Así que esto es lo que sabemos.', 'CARD2:LO QUE SABEMOS', 'card', '', 'hit'),
     ('Hay un pozo, hay una reina y hay un nombre grabado en la piedra.', CART, 'kb_in', 'POZO · REINA · NOMBRE', 'hit'),
     ('Y esto es lo que no sabemos.', 'CARD2:LO QUE NO SABEMOS', 'card', '', 'hit'),
-    ('Si dentro de los sarcófagos hay alguien. Egipto no lo ha dicho.', '3D:camara_sellada', 'kb_in', '¿HAY ALGUIEN?', 'riser'),
+    ('Si dentro de los sarcófagos hay alguien. Egipto no lo ha dicho.', SERSARC, 'kb_in', '¿HAY ALGUIEN?', 'riser'),
     ('Si es su tumba original… o un escondite donde se reunió lo que quedaba de su entierro.', SER6, 'kb_out', '', 'none'),
     ('Y si el nombre es el suyo, o el de su hermano.', CART, 'punch', '', 'hit'),
     ('En 1852, el nombre del príncipe también estaba allí.', MASK, 'kb_in', '1852', 'riser'),
