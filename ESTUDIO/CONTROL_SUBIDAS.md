@@ -12,8 +12,16 @@
 | Domingo | sin largo (reserva) |
 - Shorts: 2-3 por largo, sacados del propio largo. El primero, el mismo día a las 19:30; los demás, a las 13:00 de los días siguientes de esa semana.
 - Solo sale lo que pase la puerta D-055. Si un canal no tiene pieza que la pase, esa semana no publica largo.
-- Semana del 28/12 (el 31/12 no se publica): lun 28 Explica · mar 29 Aviación · mié 30 Archivos · jue 31 → CM pasa al dom 03/01 · vie 01/01 Stickman · sáb 02/01 HP.
-- Domingo 27/12 (antes del ritmo nuevo): como mucho 1 largo, el que mejor pase la puerta (candidatos: Aloha o Lágrima). [PENDIENTE: veredictos de los chats]
+- Semana del 28/12, tras los controles de los chats (26/12, 22:15):
+  - dom 27/12: NADA de Explica, CM ni HP (Lágrima, Tierra, Fago y wombat DEVUELTOS). Solo Aloha, si Aviación confirma que pasa el control. [PENDIENTE]
+  - lun 28: Short Venus v2 con imagen real de la NASA a las 13:00 (si pasa el control). Sin largo de Explica (Tierra v4 NASA → lun 04/01).
+  - mar 29: Aviación (Erebus, si pasa). [PENDIENTE de veredicto]
+  - mié 30: Archivos (Judas o Sábana, la que pase). [PENDIENTE de veredicto]
+  - jue 31: nada.
+  - vie 01/01: Stickman (la mejor v6 que pase). [PENDIENTE de veredicto]
+  - sáb 02/01: HP Fago v6 o Arropiero v6, con fotos reales; la que pase antes.
+  - dom 03/01: CM Redsys v6 (arreglo de ritmo) + 2-3 Shorts.
+  - DEVUELTOS (no salen así): Explica entero (wombat, pulpo, Venus v1, Tierra v3d, Dinosaurios v3, Cocina v2.4 y Shorts); CM Lágrima v5 y WAYRA v5; HP Fago v4, Arropiero v5, sus Shorts y Puerto Hurraco v1.
 - La lista de piezas por fecha que sigue es ahora RESERVA: cada pieza sale solo en el hueco de su canal y si pasa la puerta.
 
 
