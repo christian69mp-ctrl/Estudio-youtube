@@ -216,4 +216,35 @@ def construir(L):
             else:
                 p = exterior(D, 'crucero' if era == 'crucero' else 'hielo', k)
             out.append(dict(tipo='ja9_globo', t=ta, dur=D, p=dict(pagina=PAG, pie=PIE, **p))); k += 1
+    # ===== GANCHO PELÍCULA (D-ESTUDIO-049, 26/12): un plano por frase, siluetas sin cara, cámara de cine =====
+    h1 = t('Esta es la historia')
+    out = [d for d in out if (tiempos(d)[0] if 'en' in d else d.get('t', d.get('t0', 0))) >= h1 - 0.01]
+    gan = []
+    def GG(en, hasta, **p):
+        D = t(hasta) - t(en)
+        gan.append(dict(tipo='ja9_globo', en=en, hasta=hasta, p=dict(pagina=PAG, pie=PIE, **{k: (v(D) if callable(v) else v) for k, v in p.items()})))
+    CAB_ = dict(cabina=True, local=True, nubes_techo=2000)
+    GG('Veintiocho de noviembre', 'Un DC-10 con', avion_ll=lambda D: tramo_aprox(D, 0.08, 0.08 + D * 0.004), nubes_techo=2000, whiteout=[[0, 0.25]],
+       seguir=lambda D: dict(off_keys=[[0, -420, 130, 260], [D, -300, 90, 290]], mira=[60, 0, 0]), fov=[[0, 42]])
+    GG('Un DC-10 con', 'vuela a menos de', avion_ll=lambda D: tramo_aprox(D, 0.2, 0.2 + D * 0.004), nubes_techo=2000, whiteout=[[0, 0.3]],
+       seguir=lambda D: dict(off_keys=[[0, 45, -5, 48], [D, 8, -3, 42]], mira=[0, 0, 0]), fov=[[0, 42]])
+    GG('vuela a menos de', 'Los pilotos creen', avion_ll=lambda D: tramo_aprox(D, 0.3, 0.3 + D * 0.004), nubes_techo=2000, whiteout=[[0, 0.3]],
+       seguir=lambda D: dict(off_keys=[[0, 160, -425, 70], [D, -40, -430, 95]], mira=[0, 0, 0]), fov=[[0, 50]])
+    GG('Los pilotos creen', 'Plana', avion_ll=lambda D: tramo_aprox(D, 0.5, 0.5 + D * 0.005), whiteout=[[0, 0.85]], **CAB_,
+       cam=lambda D: [[0, 21.35, 1.45, 0.05, 26, 0.95, 0], [D, 21.8, 1.38, 0.1, 26, 0.95, 0]], fov=[[0, 60]], sacudida=[[0, 0.1]])
+    GG('Plana', 'Delante hay un volcán', avion_ll=lambda D: tramo_aprox(D, 0.6, 0.6 + D * 0.005), whiteout=[[0, 0.9]], **CAB_,
+       cam=lambda D: [[0, 23.5, 1.35, -0.45, 40, 1.2, -0.4], [D, 23.8, 1.3, -0.3, 40, 1.2, -0.2]], fov=[[0, 62]])
+    GG('Delante hay un volcán', 'Y no lo ven', avion_ll=lambda D: tramo_aprox(D, 0.72, 0.72 + D * 0.005), nubes_techo=2000, whiteout=[[0, 0.0]],
+       seguir=lambda D: dict(off_keys=[[0, -110, -9, 40], [D, -80, -7, 32]], mira=[2500, 500, 0]), fov=[[0, 50]])
+    GG('Y no lo ven', 'No por la niebla', avion_ll=lambda D: tramo_aprox(D, 0.84, 0.84 + D * 0.004), whiteout=[[0, 0.92]], **CAB_,
+       cam=lambda D: [[0, 23.3, 1.4, 0.2, 40, 1.2, 0.0], [D, 23.7, 1.35, 0.15, 40, 1.2, 0.0]], fov=[[0, 60]])
+    GG('No por la niebla', 'muestran el aire limpio', avion_ll=lambda D: tramo_aprox(D, 0.4, 0.4 + D * 0.004), nubes_techo=2000, whiteout=[[0, 0.3]],
+       salon=True, local=True, near=0.05, flashes=[1.2], cam=lambda D: [[0, 12.6, 0.4, 1.2, 11.4, 0.25, 2.9], [D, 12.1, 0.42, 1.35, 11.0, 0.25, 2.9]], fov=[[0, 50]])
+    GG('muestran el aire limpio', 'No lo ven porque esa misma', avion_ll=lambda D: tramo_aprox(D, 0.3, 0.3 + D * 0.004, alt=600), nubes_techo=2000,
+       whiteout=[[0, 0.12]], ventanilla=True, local=True, flashes=[0.6], cam=lambda D: [[0, 5, 0.6, -2.6, 6, -0.6, -30], [D, 5, 0.6, -2.6, 3, -0.4, -30]], fov=[[0, 55]])
+    GG('No lo ven porque esa misma', 'Y nadie se lo dijo', set='oficina', operador=True, lineas=ES0.TERM, cambio=[4, ES0.NUEVO, 2.6],
+       cam=lambda D: [[0, 1.35, 1.45, 1.5, 0.15, 1.0, -0.25], [D, 1.0, 1.35, 1.25, 0.15, 1.0, -0.25]], fov=[[0, 44]])
+    GG('Y nadie se lo dijo', 'Esta es la historia', avion_ll=lambda D: tramo_aprox(D, 0.9, 0.9 + D * 0.003), whiteout=[[0, 0.88]], **CAB_,
+       cam=lambda D: [[0, 21.2, 1.5, 0.0, 24.5, 0.9, 0], [D, 21.7, 1.4, 0.0, 24.5, 0.9, 0]], fov=[[0, 58]])
+    out = gan + out
     return esc, ev + out, cues, golpes
