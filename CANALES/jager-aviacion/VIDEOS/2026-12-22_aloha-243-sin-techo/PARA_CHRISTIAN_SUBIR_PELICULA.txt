@@ -1,6 +1,6 @@
 PARA CHRISTIAN · LARGO «ALOHA 243» (Jager Aviación) · VERSIÓN PELÍCULA · USAR ESTE · listo para copiar y pegar
 =====================================================================
-Sustituye a PARA_CHRISTIAN_SUBIR_HOY_3D (renombrado a NO_USAR). Aprobado por Operaciones Muse con delegación de Christian el 26/12 (D-ESTUDIO-049). Solo si lo subes tú; si lo programa Jager, ignora este archivo.
+Sustituye a PARA_CHRISTIAN_SUBIR_HOY_3D (renombrado a NO_USAR). Aprobado por Operaciones Muse con delegación de Christian el 26/12 (D-ESTUDIO-049). Lo sube y lo programa Christian (D-ESTUDIO-051).
 FECHA Y HORA: DOMINGO 27-12-2026 a las 19:00 (Europe/Madrid). Programado, nunca público al subirlo.
 VERSIÓN PELÍCULA: el mismo vídeo 3D aprobado, con el gancho (0:00-0:19) rehecho plano a plano con siluetas sin cara y el logo del canal animado en 3D justo después.
 
@@ -45,4 +45,15 @@ Si hubieras visto esa grieta al embarcar, ¿habrías avisado? 👇
 - Pantalla final: JAL 123 (largo ya publicado) + Suscribirse.
 - Visibilidad: Programado · domingo 27/12 a las 19:00.
 
-SHORTS: ver AVISO_ALOHA_VERTICALES_25-12.txt (V33 _v2, V34 y V35 _v3, cada uno con su FICHA con RELACIONADO y COMENTARIO FIJADO). Capítulos desplazados +0,8 s respecto a la versión anterior por el logo.
+SHORTS (fechas confirmadas por Muse): V33 domingo 27-12 a las 19:30 (aviacion_33_sin-techo_3d_v2.mp4) · V34 lunes 28-12 a las 13:00 (aviacion_34_nadie-dijo-nada_3d_v3.mp4) · V35 martes 29-12 a las 13:00 (aviacion_35_sin-poder-oirse_3d_v3.mp4). Cada uno con su FICHA (_v2 para V33, _v3 para V34 y V35) con RELACIONADO y COMENTARIO FIJADO; ver AVISO_ALOHA_VERTICALES_25-12.txt. NO usar los archivos «…_3D_USAR_ESTE.mp4» antiguos. Capítulos desplazados +0,8 s respecto a la versión anterior por el logo.
+
+PROPUESTA TÍTULO/MINIATURA (D-ESTUDIO-053: decide Operaciones; las imágenes las hace Christian con Gemini)
+TÍTULOS (el 1 es el actual):
+1. Aloha 243: el avión que perdió el techo en pleno vuelo (54 caracteres)
+2. Perdió el TECHO a 24.000 pies y aterrizó (40)
+3. Aloha 243: volaron 13 minutos SIN TECHO (39)
+MINIATURA A · texto «¿Y EL TECHO?» (Barlow Condensed blanco + «TECHO» en ámbar #FFB000, etiqueta pequeña «RECREACIÓN») · prompt Gemini:
+Ilustración 3D cinematográfica (no foto) en formato 16:9, 1280x720. Sujeto único: un avión de pasajeros bimotor genérico de los años 80, blanco, sin librea ni logotipos, volando sobre un océano azul, visto desde arriba y desde atrás; le falta un tramo del techo de la cabina delantera y se ven las filas de asientos azules al aire libre. Sujeto en el tercio derecho; espacio libre a la izquierda para texto. Luz de mediodía, cielo azul intenso, nubes bajas, contraste alto, tonos azul noche #0B1B2B y cian. Sin personas visibles, sin texto, sin logotipos, sin marcas.
+MINIATURA B · texto «95 A BORDO» (mismo estilo) · prompt Gemini:
+Ilustración 3D cinematográfica (no foto) 16:9, 1280x720. Interior de la cabina de un avión antiguo sin techo, visto desde la parte delantera mirando hacia atrás: filas de asientos azules con siluetas oscuras de pasajeros sentados de espaldas, sin caras ni rasgos, cinturones puestos; encima, cielo azul abierto y bordes de chapa arrancada. Luz dura de sol, contraste alto. Espacio libre arriba a la izquierda para texto. Sin texto, sin logotipos, sin caras.
+Por qué A: el título dice qué pasó; la imagen enseña lo imposible (un avión sin techo volando) y la pregunta empuja a entrar. Cierto y cumplido en los 3 primeros segundos.

@@ -1,6 +1,6 @@
 PARA CHRISTIAN · LARGO «AIR NEW ZEALAND 901 · EREBUS» (Jager Aviación) · VERSIÓN PELÍCULA · USAR ESTE · listo para copiar y pegar
 =====================================================================
-Sustituye a PARA_CHRISTIAN_SUBIR_HOY_3D (renombrado a NO_USAR). Aprobado por Operaciones Muse con delegación de Christian el 26/12 (D-ESTUDIO-049). Solo si lo subes tú; si lo programa Jager, ignora este archivo.
+Sustituye a PARA_CHRISTIAN_SUBIR_HOY_3D (renombrado a NO_USAR). Aprobado por Operaciones Muse con delegación de Christian el 26/12 (D-ESTUDIO-049). Lo sube y lo programa Christian (D-ESTUDIO-051).
 FECHA Y HORA: MARTES 29-12-2026 a las 19:00 (Europe/Madrid). Programado, nunca público al subirlo.
 VERSIÓN PELÍCULA: el mismo vídeo 3D aprobado, con el gancho (0:00-0:29) rehecho plano a plano con siluetas sin cara, el logo del canal animado en 3D justo después y un plano de whiteout corregido (norma de 4 s).
 
@@ -55,3 +55,14 @@ Aquel día ningún sistema del avión falló: falló una información que no lle
 - Visibilidad: Programado · martes 29/12 a las 19:00.
 
 SHORTS (fechas confirmadas por Muse): V07 martes 29-12 a las 19:30 · V09 miércoles 30-12 a las 13:00 · V11 viernes 01-01-2027 a las 13:00 (el 31/12 no se publica). Usar SOLO los _v3 (ver AVISO_EREBUS_VERTICALES_25-12.txt), cada uno con su FICHA_aviacion_NN_v3 (RELACIONADO y COMENTARIO FIJADO). Vídeo relacionado de los tres: este largo. Capítulos desplazados +1 s respecto a la versión anterior por el logo.
+
+PROPUESTA TÍTULO/MINIATURA (D-ESTUDIO-053: decide Operaciones; las imágenes las hace Christian con Gemini)
+TÍTULOS (el 1 es el actual):
+1. Air New Zealand 901: la ruta que nadie les dijo (47 caracteres)
+2. Les cambiaron la RUTA y nadie se lo dijo (40)
+3. Erebus: volaron hacia un volcán que NO veían (44)
+MINIATURA A · texto «¿LO VES?» (Barlow Condensed blanco + «VES» en ámbar #FFB000, etiqueta pequeña «RECREACIÓN») · prompt Gemini:
+Ilustración 3D cinematográfica (no foto) 16:9, 1280x720. Vista desde detrás de dos pilotos en la cabina de un avión de los años 70, solo siluetas oscuras de espaldas, sin caras ni rasgos; por el parabrisas solo se ve un blanco uniforme y lechoso (whiteout antártico), y muy tenue, casi invisible, la forma de una ladera nevada. Panel de instrumentos analógicos iluminado en ámbar. Contraste alto entre la cabina oscura y el blanco de fuera. Espacio libre a la izquierda para texto. Sin texto, sin logotipos.
+MINIATURA B · texto «UNA LÍNEA» (mismo estilo) · prompt Gemini:
+Ilustración 3D cinematográfica (no foto) 16:9, 1280x720. Primer plano de una terminal de ordenador de 1979 en una oficina a oscuras: pantalla de fósforo verde con líneas de coordenadas, una de ellas resaltada en amarillo; teclado beige, luz de flexo cálida. Sujeto en el tercio derecho, espacio libre a la izquierda para texto. Sin personas, sin texto legible real, sin logotipos.
+Por qué A: el título explica el engaño; la miniatura pone al espectador en el asiento del piloto ante el blanco donde no se ve la montaña. Cierto (whiteout, informe Mahon) y se ve en los primeros 15 s.

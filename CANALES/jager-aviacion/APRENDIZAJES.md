@@ -50,3 +50,9 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Interpretación [Muse, compartida]: el problema no es la distribución sino la promesa (título/miniatura de lista) y los primeros segundos.
 - Aplicación: largos con imagen o sonido del momento clave en los 2 primeros s y un pago parcial antes de 0:30; verticales cuya primera frase lleve negación o nombre propio (objetivo ≥60 % se queda). Aplicado el 25/12 a Aloha V34 y V35 (_v3).
 - Limitaciones: un vídeo de formato «porqués», 24 h. Nivel: indicio.
+
+### AP-JA-005 — 2026-12-26 — Puerta B (D-ESTUDIO-055): el 3D por código de Aloha y Erebus parece maqueta
+- Evidencia: hoja de contactos completa de aloha243_3d_pelicula y erebus_3d_pelicula; Christian «muy enfadado con la calidad» (vía Operaciones).
+- Interpretación: avión de baja calidad poligonal, siluetas de cápsula, islas planas, cabina repetida y blanco vacío (Erebus). Material real: 0 %. No pasa B1 ni A5.
+- Consecuencia: veredicto DEVOLVER en los dos. Propuesta: reforzar con documentos y fotos de dominio público (NTSB AAR-89/03, descargado), fotos CC de Wikimedia y recreación cinematográfica (vidIQ) en lugar de formas primitivas. Pendiente de decisión de Operaciones/Christian.
+- Nivel: patrón repetido (AP-JA-001/002 ya apuntaban a lo mismo).
