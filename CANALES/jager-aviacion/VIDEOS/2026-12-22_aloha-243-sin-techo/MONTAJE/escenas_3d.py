@@ -49,21 +49,44 @@ def construir(L):
         out.append(d)
 
     CRU = (-30000.0, 25000.0); A = 7300.0
-    # 1 · GANCHO: crucero, el techo se arranca al segundo 1,1; sacudida y restos
-    E('A veinticuatro mil pies', 'Noventa y cinco personas',
-      avion=lambda D: vuelo(CRU[0], CRU[1], A, 40, 130, D), techo=[[0.9, 0], [1.6, 1]], restos=[[1.0, 0], [3.2, 1]],
-      seguir=dict(off_keys=[[0, -26, 9, 22], [3.2, -18, 12, 16]], mira=[4, 0, 0]), sacudida=[[0.9, 0], [1.1, 1], [2.6, 0.3]], fov=[[0, 42], [3, 36]])
-    # 2 · pasillo: pasajeros sentados con el cinturón, cielo encima
-    E('Noventa y cinco personas', 'Y todos sobrevivieron', techo=[[0, 1]], local=True,
-      avion=lambda D: vuelo(CRU[0] + 600, CRU[1] - 500, A, 40, 130, D), temblor=[[0, 0.5]],
-      cam=lambda D: [[0, -9, 0.95, 0.05, 9, 0.7, 0], [D, -3.5, 1.05, 0.1, 10, 1.3, 0]], fov=[[0, 58]])
-    # 3 · todos sobrevivieron: plano general, Maui al fondo
-    E('Y todos sobrevivieron', 'Pero lo más inquietante', techo=[[0, 1]],
-      avion=lambda D: vuelo(-12000, 9000, 2600, 40, 95, D, 2300, pitch=(-2, -2)),
-      seguir=dict(off_keys=[[0, -90, 20, -60], [4, -140, 35, -40]], mira=[60, -20, 0]), fov=[[0, 40]])
-    # 4 · Hilo, antes de despegar: plataforma y pasarela
-    E('Pero lo más inquietante', 'Veintiocho de abril', avion=[[0, H[0], 5.75, H[2], 0, 0, 0]], sin_mar=True, pasajero=[[0, 0.1], [6, 0.7]],
-      cam=lambda D: [[0, H[0] + 60, 14, H[2] - 45, H[0] + 6, 5, H[2] - 4], [D, H[0] + 34, 9, H[2] - 26, H[0] + 9, 5.5, H[2] - 2]], fov=[[0, 38]])
+    # ===== GANCHO PELÍCULA (D-ESTUDIO-049, 26/12): un plano por frase, siluetas sin cara, cámara de cine =====
+    # P1 · travelling bajo junto al fuselaje: crucero tranquilo, sol
+    E('A veinticuatro mil pies', 'se quedó sin techo', avion=lambda D: vuelo(CRU[0], CRU[1], A, 40, 130, D),
+      seguir=lambda D: dict(off_keys=[[0, 34, -3, 15], [D, 14, -1, 12]], mira=[0, 1, 0]), fov=[[0, 38]])
+    # P2 · picado desde atrás: el techo se arranca con la palabra «techo»
+    E('se quedó sin techo', 'Noventa y cinco personas', avion=lambda D: vuelo(CRU[0] + 300, CRU[1] - 250, A, 40, 130, D),
+      techo=[[0.55, 0], [1.0, 1]], restos=[[0.6, 0], [2.4, 1]], viento=[[0.6, 0], [0.9, 1]],
+      seguir=lambda D: dict(off_keys=[[0, -16, 9, 7], [D, -13, 10.5, 5]], mira=[5, 0, 0]), sacudida=[[0.5, 0], [0.62, 1], [1.1, 0.5]], fov=[[0, 44]])
+    # P3 · cabina abierta: 95 siluetas sentadas bajo el cielo, travelling hacia atrás
+    E('Noventa y cinco personas', 'Pero todos los pasajeros', techo=[[0, 1]], local=True, viento=[[0, 1]], temblor=[[0, 0.6]],
+      avion=lambda D: vuelo(CRU[0] + 600, CRU[1] - 500, A, 40, 130, D),
+      cam=lambda D: [[0, 10.2, 1.25, 0.15, -6, 0.2, 0], [D, 10.9, 1.7, 0.05, -6, 0.0, 0]], fov=[[0, 64]], sacudida=[[0, 0.3]])
+    # P4 · detalle: los cinturones abrochados, travelling lateral a la altura del regazo
+    E('Pero todos los pasajeros', 'Y todos sobrevivieron', techo=[[0, 1]], local=True, temblor=[[0, 0.7]], viento=[[0, 0.6]],
+      avion=lambda D: vuelo(CRU[0] + 900, CRU[1] - 760, A, 40, 130, D),
+      cam=lambda D: [[0, 5.52, 0.2, -1.15, 4.85, -0.02, -0.95], [D, 5.5, 0.24, -0.55, 4.85, 0.0, -0.75]], fov=[[0, 72]])
+    # P5 · contraplano cenital: desde el cielo, mirando dentro del hueco; la cámara sube
+    E('Y todos sobrevivieron', 'El avión aterrizó trece', techo=[[0, 1]], local=True, viento=[[0, 1]], temblor=[[0, 0.4]],
+      avion=lambda D: vuelo(CRU[0] + 1500, CRU[1] - 1260, A, 40, 130, D),
+      cam=lambda D: [[0, 4.4, 3.6, 0.2, 6.0, 0, 0], [D, 3.6, 8.5, 0.6, 6.0, 0, 0]], fov=[[0, 52]])
+    # P6 · la toma en Maui: cámara baja que corre junto al avión, bomberos al fondo
+    def toma_g(D):
+        a = pista(-420, 0); b = pista(40, 0); c = pista(380, 0)
+        return [[0, a[0], 34, a[2], 70, 0, 3], [1.6, b[0], SUELO, b[2], 70, 0, 4], [D, c[0], SUELO, c[2], 70, 0, 0.5]]
+    E('El avión aterrizó trece', 'Pero lo más inquietante', techo=[[0, 1]], flaps=[[0, 0.3]], tren=[[0, 1]], avion=toma_g,
+      seguir=lambda D: dict(off_keys=[[0, 6, -3.5, 34], [D, -22, -4.5, 30]], mira=[2, -1.5, 0]), fov=[[0, 40]], sacudida=[[1.5, 0], [1.65, 0.8], [2.2, 0]])
+    # P7 · grúa sobre Hilo, horas antes: plataforma, terminal y el avión en la pasarela
+    E('Pero lo más inquietante', 'pasó antes de despegar', avion=[[0, H[0], 5.75, H[2], 0, 0, 0]], sin_mar=True, pasajero=[[0, 0.2]],
+      cam=lambda D: [[0, H[0] - 70, 55, H[2] + 85, H[0] + 6, 4, H[2] - 6], [D, H[0] - 12, 9, H[2] + 24, H[0] + 8, 5, H[2] - 5]], fov=[[0, 40]])
+    # P8 · por encima del hombro: la pasajera (silueta sin cara) avanza por la pasarela hacia la puerta
+    E('pasó antes de despegar', 'Y nadie dijo nada', avion=[[0, H[0], 5.75, H[2], 0, 0, 0]], sin_mar=True, grieta=[[0, 1]],
+      pasajero=lambda D: [[0, 0.5], [D, 0.78]],
+      cam=lambda D: [[0, H[0] + 10.55, 6.15, H[2] - 2.3 - 19 + 0.5 * 17 - 2.4, H[0] + 10.3, 5.7, H[2] - 1.9],
+                     [D, H[0] + 10.5, 6.1, H[2] - 2.3 - 19 + 0.78 * 17 - 2.0, H[0] + 10.3, 5.8, H[2] - 1.9]], fov=[[0, 46]])
+    # P9 · empuje lento hacia la grieta de la fila de remaches; la silueta, parada, mira el fuselaje
+    E('Y nadie dijo nada', 'Veintiocho de abril', avion=[[0, H[0], 5.75, H[2], 0, 0, 0]], sin_mar=True, grieta=[[0, 1]],
+      pasajero=[[0, 0.84]], sil_gira=[[0, 90]],
+      cam=lambda D: [[0, H[0] + 9.5, 6.6, H[2] - 3.1, H[0] + 10.4, 6.6, H[2] - 1.75], [D, H[0] + 10.3, 6.63, H[2] - 2.35, H[0] + 10.55, 6.6, H[2] - 1.75]], fov=lambda D: [[0, 40], [D, 30]])
     # 5 · globo 3D: Hilo → Honolulu (real)
     out.append(dict(tipo='ja9_globo', en='Veintiocho de abril', hasta='A la una y cuarenta y seis',
                     p=dict(ruta=(ITO, HNL), avion=[[0, 0.0], [0.25, 0.0], [1, 0.25]], t_ruta=0.6, escala_avion=0.006, alt_vis=0.004,

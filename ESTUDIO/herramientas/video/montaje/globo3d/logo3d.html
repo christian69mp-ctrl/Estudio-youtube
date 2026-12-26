@@ -1,0 +1,71 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}</style></head>
+<body><script src="node_modules/three/build/three.min.js"></script><script>
+// Jager Aviación · logo animado en 3D (D-ESTUDIO-049, 26/12/2026). 1,2 s por defecto.
+// El piloto del canal entra girando desde el fondo, un reactor genérico cruza detrás con estela cian,
+// rebote suave, destello que barre el logo y el nombre JAGER AVIACIÓN debajo. Fondo azul noche del canal.
+// P: fps, dur, desde, hasta, w, h, logo (ruta absoluta del PNG con transparencia), texto
+const P = window.P || {}; const W = P.w || 1920, H = P.h || 1080; const DUR = P.dur || 1.2;
+const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true}); R.setSize(W, H); R.setPixelRatio(1);
+R.outputColorSpace = THREE.SRGBColorSpace; document.body.appendChild(R.domElement);
+const S = new THREE.Scene(); const C = new THREE.PerspectiveCamera(32, W / H, 0.1, 500); C.position.set(0, 0, 16);
+const sm = u => u * u * (3 - 2 * u); const cl = (u) => Math.max(0, Math.min(1, u));
+const backOut = u => { const s = 1.70158; u = u - 1; return u * u * ((s + 1) * u + s) + 1; };
+// fondo: degradado radial + rejilla tenue (tipo pantalla de cabina)
+const fondo = (() => { const cv = document.createElement('canvas'); cv.width = 1920; cv.height = 1080; const x = cv.getContext('2d');
+  const g = x.createRadialGradient(960, 520, 60, 960, 540, 1100); g.addColorStop(0, '#16324d'); g.addColorStop(0.55, '#0b1b2b'); g.addColorStop(1, '#03080e');
+  x.fillStyle = g; x.fillRect(0, 0, 1920, 1080); x.strokeStyle = 'rgba(63,208,255,0.06)'; x.lineWidth = 1;
+  for (let i = 0; i < 1920; i += 64) { x.beginPath(); x.moveTo(i, 0); x.lineTo(i, 1080); x.stroke(); }
+  for (let j = 0; j < 1080; j += 64) { x.beginPath(); x.moveTo(0, j); x.lineTo(1920, j); x.stroke(); }
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+S.background = fondo;
+S.add(new THREE.AmbientLight(0xffffff, 1.0));
+let listoTex = false, listoFuente = false;
+const LOGO = new THREE.Group(); S.add(LOGO);
+const capas = [];
+new THREE.TextureLoader().load('file://' + (P.logo || ''), tx => { tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8;
+  const asp = tx.image.width / tx.image.height; const h = 5.2, w = h * asp;
+  // falso volumen: capas oscurecidas detrás (canto) y la cara delante
+  for (let i = 6; i >= 0; i--) { const m = new THREE.MeshBasicMaterial({map: tx, transparent: true, alphaTest: 0.04, color: i === 0 ? 0xffffff : new THREE.Color(0.10 + 0.02 * i, 0.16, 0.24), depthWrite: i === 0});
+    const pl = new THREE.Mesh(new THREE.PlaneGeometry(w, h), m); pl.position.z = -i * 0.035; pl.renderOrder = 10 - i; LOGO.add(pl); capas.push(pl); }
+  // destello: banda brillante que barre la cara (máscara = alfa del logo)
+  const gm = new THREE.ShaderMaterial({transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: {map: {value: tx}, u: {value: -1}},
+    vertexShader: 'varying vec2 v; void main(){ v = uv; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.0); }',
+    fragmentShader: 'uniform sampler2D map; uniform float u; varying vec2 v; void main(){ vec4 c = texture2D(map, v); float d = abs((v.x + v.y*0.6) - u); float k = smoothstep(0.12, 0.0, d); gl_FragColor = vec4(vec3(1.0,0.97,0.9)*k*0.75*c.a, k*c.a); }'});
+  const gl = new THREE.Mesh(new THREE.PlaneGeometry(w, h), gm); gl.position.z = 0.01; gl.renderOrder = 20; LOGO.add(gl); window._glint = gm; listoTex = true; });
+// anillo cian detrás del logo
+const anillo = new THREE.Mesh(new THREE.RingGeometry(3.05, 3.18, 128), new THREE.MeshBasicMaterial({color: 0x3fd0ff, transparent: true, opacity: 0.0}));
+anillo.position.z = -0.6; LOGO.add(anillo);
+// reactor genérico (silueta) que cruza detrás con estela
+const JET = new THREE.Group(); S.add(JET); { const m = new THREE.MeshBasicMaterial({color: 0xcfe6f5});
+  const f = new THREE.Mesh(new THREE.CapsuleGeometry(0.16, 1.6, 4, 12), m); f.rotation.z = Math.PI / 2; JET.add(f);
+  const a = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.03, 2.2), m); a.position.x = 0.05; a.rotation.y = 0; JET.add(a);
+  const c = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.5, 0.03), m); c.position.set(-0.85, 0.25, 0); JET.add(c); JET.rotation.x = 0.35; }
+const estela = new THREE.Mesh(new THREE.PlaneGeometry(1, 0.07), new THREE.MeshBasicMaterial({color: 0x3fd0ff, transparent: true, opacity: 0.8, blending: THREE.AdditiveBlending, depthWrite: false}));
+estela.renderOrder = -10; JET.renderOrder = -10; S.add(estela);
+// nombre del canal
+let nombre = null;
+const ff = new FontFace('Barlow', 'url(../../fuentes/BarlowCondensed-ExtraBold.ttf)');
+ff.load().then(f => { document.fonts.add(f); const cv = document.createElement('canvas'); cv.width = 2048; cv.height = 256; const x = cv.getContext('2d');
+  x.font = '170px Barlow'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillStyle = '#ffffff'; const t = (P.texto || 'JAGER AVIACIÓN');
+  x.shadowColor = 'rgba(0,0,0,0.6)'; x.shadowBlur = 18; x.fillText(t, 1024, 130);
+  const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace;
+  nombre = new THREE.Mesh(new THREE.PlaneGeometry(9.6, 1.2), new THREE.MeshBasicMaterial({map: tx, transparent: true, opacity: 0})); nombre.position.set(0, -3.55, 0.3); S.add(nombre);
+  const lin = new THREE.Mesh(new THREE.PlaneGeometry(1, 0.035), new THREE.MeshBasicMaterial({color: 0xffb000, transparent: true, opacity: 0})); lin.position.set(0, -2.95, 0.3); S.add(lin); window._lin = lin;
+  listoFuente = true; }).catch(() => { listoFuente = true; });
+window.frame = function (t) {
+  const k = t / DUR;                                   // 0 → 1
+  const e = cl(k / 0.42);                              // entrada
+  const z = -34 * (1 - sm(e)); const ry = (1 - sm(e)) * 1.3; const s = 0.55 + 0.45 * backOut(cl(k / 0.55));
+  LOGO.position.set(0, 0.55 + (1 - sm(e)) * 1.2, z); LOGO.rotation.set(-(1 - sm(e)) * 0.25, ry, (1 - sm(e)) * 0.12); LOGO.scale.setScalar(s);
+  LOGO.position.y += 0.05 * Math.sin(t * 5) * cl((k - 0.5) / 0.3);
+  anillo.material.opacity = 0.55 * cl((k - 0.35) / 0.2) * (1 - 0.4 * cl((k - 0.8) / 0.2)); anillo.scale.setScalar(0.9 + 0.12 * cl((k - 0.35) / 0.4));
+  if (window._glint) window._glint.uniforms.u.value = -0.4 + 2.4 * cl((k - 0.45) / 0.4);
+  const j = cl((k - 0.05) / 0.55); JET.position.set(-11 + 22 * j, 4.4 - 0.9 * j, -6); JET.visible = j > 0 && j < 1;
+  const cola = Math.max(0.01, 22 * j * 0.6); estela.scale.set(cola, 1, 1); estela.position.set(JET.position.x - cola / 2 - 0.8, JET.position.y + 0.04 + cola * 0.027, -6.05); estela.rotation.z = -0.055;
+  estela.material.opacity = 0.75 * (1 - cl((k - 0.7) / 0.3));
+  if (nombre) { const n = cl((k - 0.42) / 0.25); nombre.material.opacity = n; nombre.position.y = -3.55 - 0.3 * (1 - sm(n)); }
+  if (window._lin) { const n = cl((k - 0.5) / 0.3); window._lin.material.opacity = n; window._lin.scale.x = 0.01 + 3.6 * sm(n); }
+  C.position.set(0.25 * Math.sin(k * 2), 0.1, 16 - 0.8 * k); C.lookAt(0, -0.2, 0);
+  R.render(S, C); return true; };
+window.listo = () => listoTex && listoFuente;
+</script></body></html>
