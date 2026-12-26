@@ -676,3 +676,4 @@ Reparto asignado:
   - ALERTA a Jager: 1RxaebzLX4F8JPFJKI0MWi5xbwDMZ36H3.
 - Jager: segunda lectura de 2 h con un título inexistente (CM). Se le ha pedido que copie el título exacto desde Studio.
 - Métricas a 48 h: Ruidos 859 impresiones, CTR 2,1 %, 16 % visto de media; Maestro 112 impresiones, CTR 3,6 %.
+- 26/12 15:20 · Revisión automática del buzón: ningún documento nuevo de Jager (ni HECHO, ni LISTA, ni RESPUESTA, ni métricas). Desde las 13:30 entraron y se registraron: Judas v3b + Shorts 3D de Archivos; ganchos película de Arropiero v5, Lágrima v5, Redsys v5, WAYRA v5, Tierra v3d, Aloha (APROBADO) y Erebus (APROBADO); Stickman v5 ANULADA (llega la v6 con el personaje original). D-ESTUDIO-050: formatos nuevos; wombat (27/12) y Venus (28/12) APROBADOS; Papa v3b APROBADO para el 02/01. Siguen pendientes la LISTA y el HECHO de Jager, y los reels IA de Oficina.
