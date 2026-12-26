@@ -399,3 +399,4 @@
 - Límites: lo publicado no se toca; lo programado en Studio lo decide Christian; sin créditos de pago salvo aprobación.
 - Amplía: D-ESTUDIO-047 y 048.
 - Excepción a D-049 (26/12): Oficina 3D · Personal NO lleva logo en la bienvenida y mantiene su estilo actual (Christian, en el chat de Oficina: «No, para aquí no hay logo»).
+- Aclaración de D-049 (26/12, Christian: «El logo es solo para los canales de YouTube»): el logo en la bienvenida va SOLO en los 6 canales de YouTube (CM, Aviación, HP, Explica, Archivos, Stickman). Sin logo en La Ruleta (IG/TikTok) ni en Oficina. El estilo película 3D sigue valiendo para todos.
