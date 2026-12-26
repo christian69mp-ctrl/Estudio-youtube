@@ -14,6 +14,7 @@ No se renderiza nada sin que Operaciones haya revisado y aprobado los documentos
 ## 2. Ficha (documento 2)
 - **Atractivo masivo (Christian, 26/12) · ELIMINATORIO:** ¿lo querría ver la mayoría de la gente SIN conocer el tema? Prueba: explica la idea en una frase a alguien que no sabe nada del asunto; si no dice «¿y eso cómo pasó?», no vale. El tema se cuenta con emociones universales (miedo, injusticia, misterio, supervivencia, dinero, «esto te podría pasar a ti»), no con jerga del nicho.
 - **Tema con demanda:** outliers o búsquedas que lo demuestran.
+- **Tema NO quemado (Christian, 26/12) · ELIMINATORIO:** con `python3 ESTUDIO/scripts/competencia.py "tema"` cuenta los vídeos de más de 200 K sobre el tema. Si ya hay 4 o más documentales largos parecidos, el tema está quemado: descártalo salvo que tengamos un dato nuevo que cambie la historia. Preferencia: temas RECIENTES (noticia de los últimos 30 días) con señal viral (Shorts o clips del tema con mucho tirón y pocos largos de calidad).
 - **Ángulo único:** qué contamos que nadie ha contado así (dato nuevo, conexión con España, reconstrucción propia, veredicto).
 - **Promesa en una frase**, y el título y las miniaturas A/B (skill titulos-miniaturas).
 

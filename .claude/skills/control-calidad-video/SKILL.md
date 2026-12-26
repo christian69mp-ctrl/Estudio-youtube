@@ -12,6 +12,7 @@ ELIMINATORIOS:
 1. **¿Lo vería yo hasta el final? ¿Me iría antes del 1:30?** Si la respuesta honesta es «no lo vería» o «me iría», no se produce.
 0. **Documentos 1-4 de la skill guion-visual aprobados por Operaciones** (investigación, ficha, guion, guion visual plano a plano). Largo de 12-15 min; vertical de menos de 60 s.
 2. **Atractivo masivo:** lo querría ver alguien que no conoce el tema (emoción universal y una idea que se entiende en una frase).
+2c. **No quemado y, si puede ser, reciente:** menos de 4 documentales largos parecidos con más de 200 K; preferencia por noticias de los últimos 30 días.
 2b. **Tema con demanda demostrada:** hay al menos 2 vídeos del mismo tema o formato con más de 10 veces las visualizaciones medias de su canal (vidIQ `vidiq_outliers` o búsqueda en YouTube). Sin demanda, no se produce.
 3. **Gancho de 0 a 5 s:** imagen impactante + frase que abre una pregunta concreta. Nada de «hoy vamos a ver».
 4. **Promesa cumplida antes del 0:30** y una razón para seguir cada 45-60 s (giro, dato nuevo, pregunta).
