@@ -36,6 +36,19 @@ No se renderiza nada sin que Operaciones haya revisado y aprobado los documentos
 - **Subtítulos** quemados, palabra a palabra o por frases cortas, legibles en móvil, sin tapar el texto en pantalla.
 - **Imagen:** lo real con licencia primero; 3D con assets gratuitos con licencia (D-057) y nunca formas primitivas; personas en silueta o fuera de plano.
 
+## 4b. Edición estilo grandes youtubers (Christian, 26/12) · obligatoria
+- **Interrupción de patrón cada 3-7 s:** cambio de plano, zoom de golpe (punch-in del 110-120 %) en la frase clave, texto que entra, cambio de ángulo o sonido. El ojo nunca se queda sin novedad.
+- **Capas:** imagen de fondo + recurso encima (documento, foto recortada, mapa, flecha, círculo rojo) + texto animado. Los planos clave nunca van «limpios y quietos».
+- **J-cut y L-cut:** la voz o el sonido del siguiente plano entra antes del corte; así se gana fluidez.
+- **Sincronía con la música:** los cortes caen en el golpe del ritmo; la música cambia en cada acto y desaparece antes de la revelación.
+- **Diseño sonoro:** whoosh en cada transición, golpe grave en cada dato o revelación, «riser» antes de un giro, ambiente del lugar y foley de lo que se ve (papel, pasos, motor).
+- **Recursos de énfasis:** congelado + texto en el momento clave, rampas de velocidad, temblor de cámara suave en los impactos, viñeta o desenfoque para focalizar, mapas con zoom desde el satélite hasta el lugar.
+- **Etalonaje coherente** por canal (paleta del ESTILO.md) y el mismo tratamiento en todo el vídeo.
+- **Subtítulos dinámicos:** 2-4 palabras por pantalla, con la palabra clave resaltada en el color del canal.
+- **Bucles de retención en pantalla:** «en 2 minutos verás por qué…», cuenta atrás de capítulos y un adelanto visual del clímax en el gancho.
+- **Final:** el último bloque enlaza directamente con la pantalla final y el siguiente vídeo, sin despedida.
+- En el guion visual (doc 4), cada fila indica la interrupción, la capa y el sonido. Si dos filas seguidas son iguales, se rehace.
+
 ## 5. Escena de prueba
 Antes del montaje completo: los 0-30 s y otra escena de unos 20 s, con su hoja de contactos al lado de las capturas de la referencia (puerta B+). Si no está a nivel, se corrige antes de seguir.
 
