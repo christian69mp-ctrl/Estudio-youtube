@@ -473,3 +473,9 @@
 - Supuesto de Operaciones: el alto se aplica a los 6 canales de YouTube. Oficina 3D · Personal y La Ruleta siguen con lo que Christian ya aprobó en sus chats, salvo que diga lo contrario.
 - El ritmo de un largo semanal el viernes a las 19:00 (D-056) se mantiene como formato para cuando haya piezas que pasen.
 - Los chats siguen produciendo, sin plazo de publicación, una pieza piloto por canal a nivel de canal grande.
+
+## D-ESTUDIO-059 · 26/12/2026 · Prueba de contenido por canal con el proceso viral completo
+- Qué (Christian, 26/12 ~22:45): prueba de contenido para cada canal. Proceso completo: tema con demanda, ángulo único, gancho de 0-2 s, guion de retención, ritmo de cortes, visual 3D, voz, subtítulos, título y miniatura sin repetir, A/B, Short de apoyo, comentario, analítica y corrección. Guiones visuales antes de hacer nada (textos, animaciones, transiciones y sonidos sin repetir). Investigar antes los canales grandes. Antes de entregar: «¿lo verías?, ¿te irías antes del minuto y medio?». Único, interesante, viral. **Largos de 12-15 min; verticales de menos de 1 min.**
+- Skill nueva `guion-visual`. Cambios en `control-calidad-video`: 1:30, duración y variedad.
+- Cada chat entrega a Operaciones, en este orden y sin producir hasta tener el visto bueno: (1) investigación de 3 referencias de más de 1 M, (2) ficha con demanda y ángulo único, (3) guion de 12-15 min, (4) guion visual plano a plano. Después, escena de prueba (0-30 s + 20 s) con la puerta B+. Después, el montaje completo.
+- Red: añadidos al entorno (con aprobación de Christian) www.youtube.com, kenney.nl, sketchfab.com, media.sketchfab.com, images.nasa.gov, images-assets.nasa.gov, polyhaven.com y dl.polyhaven.org.

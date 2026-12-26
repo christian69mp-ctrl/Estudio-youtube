@@ -9,7 +9,8 @@ Nada se entrega a Christian sin pasar esta puerta. Si falla un solo punto ELIMIN
 
 ## A. Antes de producir (guion y plan visual)
 ELIMINATORIOS:
-1. **¿Lo vería yo hasta el final?** Si la respuesta honesta es «no» o «a medias», no se produce.
+1. **¿Lo vería yo hasta el final? ¿Me iría antes del 1:30?** Si la respuesta honesta es «no lo vería» o «me iría», no se produce.
+0. **Documentos 1-4 de la skill guion-visual aprobados por Operaciones** (investigación, ficha, guion, guion visual plano a plano). Largo de 12-15 min; vertical de menos de 60 s.
 2. **Tema con demanda demostrada:** hay al menos 2 vídeos del mismo tema o formato con más de 10 veces las visualizaciones medias de su canal (vidIQ `vidiq_outliers` o búsqueda en YouTube). Sin demanda, no se produce.
 3. **Gancho de 0 a 5 s:** imagen impactante + frase que abre una pregunta concreta. Nada de «hoy vamos a ver».
 4. **Promesa cumplida antes del 0:30** y una razón para seguir cada 45-60 s (giro, dato nuevo, pregunta).
@@ -21,7 +22,7 @@ Haz la hoja de contactos (un fotograma cada 3 s: `ffmpeg -vf "fps=1/3,scale=320:
 ELIMINATORIOS:
 1. **Calidad visual:** ¿parece un documental profesional o una maqueta? Animales, personas y objetos tienen que parecer lo que son. Si hay figuras de bloques, objetos genéricos o fondos vacíos → NO.
 2. **Primer fotograma:** sirve de miniatura en el móvil.
-3. **Ritmo:** ningún plano quieto de más de 4 s; un cambio visual cada 2-5 s.
+3. **Ritmo:** ningún plano quieto de más de 4 s; un cambio visual cada 2-5 s; transiciones, textos y sonidos variados (nada repetido más de 2-3 veces seguidas). Duración: largo de 12-15 min, vertical de menos de 60 s.
 4. **Audio:** voz clara y con intención, −14 LUFS, música que no tapa.
 5. **Título + miniatura:** pasan la skill titulos-miniaturas (6 criterios, ≥9/12).
 NO ELIMINATORIOS (se anotan): subtítulos, pantalla final, comentario fijado.
