@@ -333,3 +333,4 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - REDSYS: se mantiene «500.000 TARJETAS expuestas y 14 DÍAS sin avisar 💳» · A «¿LA TUYA?» / B «14 DÍAS». Short A: «¿Tu tarjeta está entre las 500.000 expuestas? 💳 #shorts», que sustituye a «…Así COPIARON el CVV…». Nota de CM: la B repite «14 DÍAS» del título; propuesto «EN SILENCIO» (decide Operaciones).
 - WAYRA: «Acusan a ALCASEC de entrar en un puerto desde prisión» · A «UN SOLO MÓVIL» / B «¿PARA EL NARCO?». Sustituye a «ALCASEC, desde la CÁRCEL, dentro del PUERTO de BARCELONA: lo que se SABE 💻».
 - Hojas «PARA_CHRISTIAN · X · TÍTULO Y MINIATURAS DEFINITIVOS · USAR ESTE» en Drive, carpetas 14, 12 y 17.
+- 26/12 21:36 · REDSYS miniatura B: «EN SILENCIO» (sustituye a «14 DÍAS»; Operaciones). Hoja DEFINITIVOS v2 en Drive/12.

@@ -44,3 +44,4 @@ Actualizado: 2026-10-26
 - 26/12 21:25: D-ESTUDIO-051 (Christian sube todo; sin órdenes a Jager). Orden de Camorra anulada. Pendiente de Christian: título «Cae el jefe de un clan de la Camorra» y decidir si oculta el vídeo y sube la v4.4.
 - 26/12 21:30: D-ESTUDIO-053 registrada; propuestas de título y miniatura de Lágrima, Redsys y WAYRA entregadas a Operaciones (deciden ellos; las imágenes las hace Christian con Gemini).
 - 26/12 21:35: títulos y miniaturas definitivos de Lágrima, Redsys y WAYRA (D-TITULOS-2612) puestos en las hojas de Drive; propuestas marcadas como DECIDIDO.
+- 26/12 21:36: Redsys B → «EN SILENCIO» (hoja DEFINITIVOS v2 en Drive/12).
