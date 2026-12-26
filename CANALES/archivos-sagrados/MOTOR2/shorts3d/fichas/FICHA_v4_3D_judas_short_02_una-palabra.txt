@@ -1,0 +1,22 @@
+FICHA v4_3D · judas_short_02_una-palabra (miércoles 30-12-2026, 13:00) · USAR ESTE (sustituye al MP4 anterior)
+Preparada por Claude (chat Archivos Sagrados) el 26/12/2026 (D-ESTUDIO-047). Título, descripción, hora, etiquetas y vídeo relacionado: los de FICHA_SHORT_02_una-palabra, salvo lo que se indica abajo.
+
+ARCHIVO
+- judas_short_02_una-palabra_3D.mp4 · 9:16, 1080x1920 · 30.2 s · 24 MB · voz y música del largo (0 créditos).
+- Audio: -14,2 LUFS, pico -4,1 dBFS.
+- Descarga directa, válida unos 7 días (uploadId 7191a0a2-5594-4b1a-95d7-6f2af3bde34d):
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/7191a0a2-5594-4b1a-95d7-6f2af3bde34d.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798893928&Signature=PKv9enZ8GP4ADX8Sd7ehsnZYtuzBomiyzusJRKZO%2F7MzXF9LmACYKIB3lR0b20poRIAGlg54%2Bmas74JDbiddyvX4hZsNtCQN8yydCGvwjUAa2hSIRQoSDWAdrD2sE0fZey9bT93qZS1T4e7oS%2F1fA0FdYUmcfswbVtDMYo4UsgP3q8I4MvhD27eD%2BBormOn0hxRHk9%2FauWK7orSoj0lf%2BHmFDjmmY%2BUROf3GH76KIGflkzN%2Bhn2IRpPqrPrBe45w3bBPnAsAFLnAMB415VCzA5Qm%2BOzJEr9fSm06cBVdBO0wD%2FRzbzB%2F7%2BaQ74jcVjjyfVbvH%2FncJZ2cNRDI2mZGKA%3D%3D
+- Portada: portada_judas_short_02_una-palabra_3D.jpg (fotograma del segundo 2, con el gancho).
+
+D-047
+- Escena 3D propia: 100 %. Banco: 0 %. Papiro recreado con escritura COPTA, de pie en un atril del templo, con cámara 3D real y profundidad de campo.
+- 8 planos, uno cada 3.8 s de media, cortados en la frase. Nunca el mismo movimiento dos veces seguidas (push, macro, orbitR, crane, low, orbitL, back).
+- Auditoría a 5 fps: plano quieto más largo 0.0 s.
+- Acabado: LUT dorada, grano y desenfoque de movimiento. Subtítulo de una palabra cada vez.
+- Novedad 3D: papiro con letras coptas reales en escritura continua y luz roja en «demonio».
+- Rótulo fijo: «RECREACIÓN 3D · no es el códice real».
+
+CAMBIOS EN LA DESCRIPCIÓN
+- Donde diga «imágenes de recurso», poner: «Escenas: recreación 3D ilustrativa, no el objeto real.»
+- Contenido alterado o sintético: SÍ (voz IA y recreación 3D).
+- Si la versión 3D no llegara a tiempo, sale la anterior a su hora; no se deja hueco (D-047).

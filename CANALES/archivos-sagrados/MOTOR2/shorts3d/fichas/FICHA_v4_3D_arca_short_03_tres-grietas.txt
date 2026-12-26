@@ -1,0 +1,22 @@
+FICHA v4_3D · arca_short_03_tres-grietas (jueves 07-01-2027, 13:00) · USAR ESTE (sustituye al MP4 anterior)
+Preparada por Claude (chat Archivos Sagrados) el 26/12/2026 (D-ESTUDIO-047). Título, descripción, hora, etiquetas y vídeo relacionado: los de FICHA_SHORT_03_tres-grietas, salvo lo que se indica abajo.
+
+ARCHIVO
+- arca_short_03_tres-grietas_3D.mp4 · 9:16, 1080x1920 · 44.2 s · 16 MB · voz y música del largo (0 créditos).
+- Audio: -14,1 LUFS, pico -3,0 dBFS.
+- Descarga directa, válida unos 7 días (uploadId 49294d33-44eb-4a8b-89da-8ac536f3ed64):
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/49294d33-44eb-4a8b-89da-8ac536f3ed64.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798889619&Signature=Nui2b%2Bk653%2FGfc7zP2tRdWVLrKUeqT86Uv%2FchyLLcLn34R6gLGboFO3ffD55FduZyrfFjNGhOBPYvXrldq7%2Bo26UMuQ%2F08OiATg4ZpuzZgtaltkjYBRENT5aGiXA6eWrm2cRdjCFtAp4PrVdZDMDRJeTy7thwRdYcPFXoSnSdYJTzIHkRATB2bIcq0OZhmuWveZnyPE9y%2BA4y3uTPuC2ToiEYHD81aVYRnVqSeQMtKWsDI3NLhNE9Lu%2BUOFFEpg5cRem9u%2BBERB5gESm%2BOzft9g9tf%2BWcSlhto5sXcF19oNMOXxsVfLLttcf%2FV3wCOxcg5cAYsD6HzwrYwo%2BUpvUrA%3D%3D
+- Portada: portada_arca_short_03_tres-grietas_3D.jpg (fotograma del segundo 2, con el gancho).
+
+D-047
+- Escena 3D propia: 100 %. Banco: 0 %. Fragmento de viga carbonizada recreado con tres grietas visibles, sobre una peana del templo, con cámara 3D real y profundidad de campo.
+- 12 planos, uno cada 3.7 s de media, cortados en la frase. Nunca el mismo movimiento dos veces seguidas (push, low, orbitL, macro, orbitR, crane, back, reveal).
+- Auditoría a 5 fps: plano quieto más largo 0.2 s.
+- Acabado: LUT dorada, grano y desenfoque de movimiento. Subtítulo de una palabra cada vez.
+- Novedad 3D: las tres grietas de la viga se ven en primer plano en los planos macro.
+- Rótulo fijo: «RECREACIÓN 3D · no es la madera real».
+
+CAMBIOS EN LA DESCRIPCIÓN
+- Donde diga «imágenes de recurso», poner: «Escenas: recreación 3D ilustrativa, no el objeto real.»
+- Contenido alterado o sintético: SÍ (voz IA y recreación 3D).
+- Si la versión 3D no llegara a tiempo, sale la anterior a su hora; no se deja hueco (D-047).

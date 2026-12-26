@@ -1,0 +1,23 @@
+FICHA v4_3D · judas_short_01_no-fue-traidor (martes 29-12-2026, 19:15) · USAR ESTE (sustituye al MP4 anterior)
+Preparada por Claude (chat Archivos Sagrados) el 26/12/2026 (D-ESTUDIO-047). Título, descripción, hora, etiquetas y vídeo relacionado: los de FICHA_SHORT_01_no-fue-traidor, salvo lo que se indica abajo.
+
+ARCHIVO
+- judas_short_01_no-fue-traidor_3D.mp4 · 9:16, 1080x1920 · 32.0 s · 25 MB · voz y música del largo (0 créditos).
+- Audio: -14,1 LUFS, pico -3,9 dBFS.
+- Descarga directa, válida unos 7 días (uploadId 95d76fb7-4f5b-4dc0-9e54-9bc10b6b0ef4):
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/95d76fb7-4f5b-4dc0-9e54-9bc10b6b0ef4.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798892368&Signature=M8mNsEizhkBIg5l45rqyn6XoXk50VaxXruvywRy8iZIv4hqqLQr0wZjDDKwi%2BXZeZI3tSMVkOLEDvVUtB72JXIf%2FSdAA8nZcHTkmk%2B%2BDK3kcHXCGk%2FBNgJhG7%2FHJeiYDDF6x%2BnvVugGtOctTIJpphnAUEorc1JlPyOFXfNuUn%2BNmJP0DH8LJ%2FQuGQ1HxCyn70OkuPnpUK%2BNYXw%2BUgI0UghvGlcbL7zEs8eSay7NLrDc9bkqT8YG8xCRvZdV3C3r7bcnbLRW8PhaAd%2FVEsWuMR0J9hGFlBm0WHuhqJwLR3I9y2807YXh58KIuKchyRTD4NedqDBppidjWzEuAAvD8Dw%3D%3D
+- Portada: portada_judas_short_01_no-fue-traidor_3D.jpg (fotograma del segundo 2, con el gancho).
+
+D-047
+- Escena 3D propia: 100 %. Banco: 0 %. Papiro recreado con escritura COPTA (el códice es copto), de pie en un atril del templo, con cámara 3D real y profundidad de campo.
+- 9 planos, uno cada 3.6 s de media, cortados en la frase. Nunca el mismo movimiento dos veces seguidas (push, orbitL, macro, low, crane, orbitR, back, reveal).
+- Auditoría a 5 fps: plano quieto más largo 0.0 s.
+- Acabado: LUT dorada, grano y desenfoque de movimiento. Subtítulo de una palabra cada vez.
+- Novedad 3D: textura de papiro nueva, generada con letras coptas reales (fuente FreeSerif) en escritura continua; sustituye a la anterior, que parecía árabe.
+- Rótulo fijo: «RECREACIÓN 3D · no es el códice real».
+
+CAMBIOS EN LA DESCRIPCIÓN
+- Donde diga «imágenes de recurso», poner: «Escenas: recreación 3D ilustrativa, no el objeto real.»
+- Contenido alterado o sintético: SÍ (voz IA y recreación 3D).
+- CAMBIO: el gancho pasa de «NO FUE UN TRAIDOR» a pregunta: «¿NO FUE UN TRAIDOR?» (aprobado por Muse, 24/12).
+- Si la versión 3D no llegara a tiempo, sale la anterior a su hora; no se deja hueco (D-047).

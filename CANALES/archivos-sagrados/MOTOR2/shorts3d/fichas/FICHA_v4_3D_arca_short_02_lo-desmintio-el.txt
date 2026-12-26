@@ -1,0 +1,22 @@
+FICHA v4_3D · arca_short_02_lo-desmintio-el (miércoles 06-01-2027, 13:00) · USAR ESTE (sustituye al MP4 anterior)
+Preparada por Claude (chat Archivos Sagrados) el 26/12/2026 (D-ESTUDIO-047). Título, descripción, hora, etiquetas y vídeo relacionado: los de FICHA_SHORT_02_lo-desmintio-el, salvo lo que se indica abajo.
+
+ARCHIVO
+- arca_short_02_lo-desmintio-el_3D.mp4 · 9:16, 1080x1920 · 44.2 s · 16 MB · voz y música del largo (0 créditos).
+- Audio: -14,1 LUFS, pico -4,0 dBFS.
+- Descarga directa, válida unos 7 días (uploadId 8080fa09-1584-492a-ad4e-9645f2801db5):
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/8080fa09-1584-492a-ad4e-9645f2801db5.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798889619&Signature=tsISxN1mKKbfxeX0w2PhmxVISLBoJucymdEngQgnnVbGCofy2dUMyolXTi6qw7ezbcVto6DSAi%2BVrpdcWtOD6UsISLpHCZt4L3lQKIUTjn405xfvMmQ8INFYWFxB0HtgSMVl7KIk6bB0DzlKGrQ8z7MI10H4Yp3J74UieCKsRii1%2BWENZNhLltc2mBYCaHK882bgJKcCls1CEVMwAr4YOK2PHS7DSIQmBhGiy%2BP6IY%2Fhi0ijWJDMONpudz2fiddezBgJZTOzBD5YO%2FM8sXShIkaen4gtL45oBOL1MteY2L04ZQjEkVbNBBIL3jwhtnNMbbo0xVXjnUxPZuH3OLG8Sw%3D%3D
+- Portada: portada_arca_short_02_lo-desmintio-el_3D.jpg (fotograma del segundo 2, con el gancho).
+
+D-047
+- Escena 3D propia: 100 %. Banco: 0 %. Fragmento de viga carbonizada recreado, de pie sobre una peana del templo, con cámara 3D real y profundidad de campo.
+- 12 planos, uno cada 3.7 s de media, cortados en la frase. Nunca el mismo movimiento dos veces seguidas (push, macro, orbitR, low, crane, orbitL, back, reveal).
+- Auditoría a 5 fps: plano quieto más largo 0.2 s.
+- Acabado: LUT dorada, grano y desenfoque de movimiento. Subtítulo de una palabra cada vez.
+- Novedad 3D: orden de cámara con macro y órbita sobre las grietas; luz roja en «diluvio», «falsa» y «quemada».
+- Rótulo fijo: «RECREACIÓN 3D · no es la madera real».
+
+CAMBIOS EN LA DESCRIPCIÓN
+- Donde diga «imágenes de recurso», poner: «Escenas: recreación 3D ilustrativa, no el objeto real.»
+- Contenido alterado o sintético: SÍ (voz IA y recreación 3D).
+- Si la versión 3D no llegara a tiempo, sale la anterior a su hora; no se deja hueco (D-047).

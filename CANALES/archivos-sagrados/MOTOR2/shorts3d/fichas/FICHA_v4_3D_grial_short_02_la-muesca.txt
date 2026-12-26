@@ -1,0 +1,22 @@
+FICHA v4_3D · grial_short_02_la-muesca (sábado 09-01-2027, 13:00) · USAR ESTE (sustituye al MP4 anterior)
+Preparada por Claude (chat Archivos Sagrados) el 26/12/2026 (D-ESTUDIO-047). Título, descripción, hora, etiquetas y vídeo relacionado: los de FICHA_SHORT_02_la-muesca, salvo lo que se indica abajo.
+
+ARCHIVO
+- grial_short_02_la-muesca_3D.mp4 · 9:16, 1080x1920 · 50.6 s · 20 MB · voz y música del largo (0 créditos).
+- Audio: -14,2 LUFS, pico -3,9 dBFS.
+- Descarga directa, válida unos 7 días (uploadId 8fe028fb-61ad-44a4-b2a6-77a263dad842):
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/8fe028fb-61ad-44a4-b2a6-77a263dad842.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798891663&Signature=M6oDLcjGelTDpO%2FJtqIwT3eJPJdQ2E7kBt6DM2%2BRth%2FXcCudyPjPL7I7sTFo40iwwIn61hfVPrc1j0BtbQwr7tFLNf1xah%2FYvlAGiGBCPjA4VgjTjA5ub9lPk%2BOrAiDEbkTNnG6mgvKk%2BMn9IlML1xMOBJGj1p3xA2dAv7Wrm1wSFCoGr7OgK1wmoaE1d8MudEm7Y9aCnnchYWOqnI7hJ3o32F03vOlcYi2QQbIqLfWUaxK%2Bu76IodIYD%2BVA5J56jDdXzy4Plex9rXwUznjyWrkTpLhM00RT3mncvg0a%2BnY9FftM25Z7bZMlGT7eUOvRMrPazTrnvwcKvRsJI0K8Gg%3D%3D
+- Portada: portada_grial_short_02_la-muesca_3D.jpg (fotograma del segundo 2, con el gancho).
+
+D-047
+- Escena 3D propia: 100 %. Banco: 0 %. Cáliz recreado sobre el altar del templo, con cámara 3D real y profundidad de campo.
+- 14 planos, uno cada 3.6 s de media, cortados en la frase. Nunca el mismo movimiento dos veces seguidas (push, macro, orbitR, low, crane, orbitL, back, reveal).
+- Auditoría a 5 fps: plano quieto más largo 0.0 s.
+- Acabado: LUT dorada, grano y desenfoque de movimiento. Subtítulo de una palabra cada vez.
+- Novedad 3D: orden de cámara con macro sobre el pie y el borde del cáliz (el cáliz 3D es genérico e ilustrativo: no reproduce la muesca real del cáliz de León).
+- Rótulo fijo: «RECREACIÓN 3D · no es el cáliz real».
+
+CAMBIOS EN LA DESCRIPCIÓN
+- Donde diga «imágenes de recurso», poner: «Escenas: recreación 3D ilustrativa, no el objeto real.»
+- Contenido alterado o sintético: SÍ (voz IA y recreación 3D).
+- Si la versión 3D no llegara a tiempo, sale la anterior a su hora; no se deja hueco (D-047).

@@ -44,6 +44,10 @@ for i in range(0, len(wt) - 1, 2):
         a, b = wt[i].split('-'); WORDS.append((float(a), float(b), wt[i + 1]))
     except Exception:
         pass
+import re as _re
+_IPA=_re.compile(r"[/ˈˌɒəʃʒθðŋɪʊɛæɑɔʌɜɹɾʔː]")
+if any(_IPA.search(w[2]) for w in WORDS): raise SystemExit('PARADO: subtítulo con alfabeto fonético o barra')
+
 KEY = tuple(CFG.get('keywords', []))
 
 def is_num(s):

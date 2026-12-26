@@ -22,6 +22,11 @@ for a, b in C['segs']:
     off += b - a
 DUR = off
 
+import re as _re
+_IPA=_re.compile(r"[/ˈˌɒəʃʒθðŋɪʊɛæɑɔʌɜɹɾʔː]")
+_bad=[w for _,_,w in W if _IPA.search(w)]+[x for x in (C['hook1'],C['hook2'],C['end']) if _IPA.search(x.replace('\\N',''))]
+if _bad: raise SystemExit(f'PARADO: subtítulo con alfabeto fonético o barra: {_bad[:5]}')
+
 # --- cortes: ~3,6 s, en el arranque de una palabra (mejor tras puntuación)
 cuts = [0.0]; t = 0.0
 while DUR - t > 5.2:

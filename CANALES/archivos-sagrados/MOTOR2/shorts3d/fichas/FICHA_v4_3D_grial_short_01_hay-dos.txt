@@ -1,0 +1,22 @@
+FICHA v4_3D · grial_short_01_hay-dos (viernes 08-01-2027, 19:15) · USAR ESTE (sustituye al MP4 anterior)
+Preparada por Claude (chat Archivos Sagrados) el 26/12/2026 (D-ESTUDIO-047). Título, descripción, hora, etiquetas y vídeo relacionado: los de FICHA_SHORT_01_hay-dos, salvo lo que se indica abajo.
+
+ARCHIVO
+- grial_short_01_hay-dos_3D.mp4 · 9:16, 1080x1920 · 31.5 s · 12 MB · voz y música del largo (0 créditos).
+- Audio: -14,2 LUFS, pico -2,4 dBFS.
+- Descarga directa, válida unos 7 días (uploadId 950ef2ca-2edf-40e6-abcf-eb9bd973c68b):
+https://storage.googleapis.com/vidiq-user-videos/d1d5dff9-0963-45ed-9a09-4cca63298fc9/950ef2ca-2edf-40e6-abcf-eb9bd973c68b.mp4?GoogleAccessId=ai-proxy-20261001%40studious-pen-429.vid.io.iam.gserviceaccount.com&Expires=1798890323&Signature=j7UFf9vxukY6Wq2FCu1wX34dK2vk0yvwL9VOoDBjBRozcm3O8wwNvoBZzwEp5b8snbQCDe4fITV%2BEgSnxoAPwu%2FtuwQXPfEGUCMLmFLsddDBVPsTedmBAHo1Exh875VegpmjRbzefwH2jQs6S4S5jzTmsOhOl0Jim7%2BYvPNgolGplbr5rxOj1U5oR5ol2%2B0si4sGkCce4r3HoequhCABuHCxcqzUqsTwxv%2BuwkAAL5BD6l38F4Kh4UgrlriGpwDjJxoIB8LBo9g2M%2FnozMvip4RRtgcsH2pzZ5eGsve0Dk2%2F7Y2SadSw92Xmi4EwHpI2q1%2BtrJp4cRhxBydEkx7xCg%3D%3D
+- Portada: portada_grial_short_01_hay-dos_3D.jpg (fotograma del segundo 2, con el gancho).
+
+D-047
+- Escena 3D propia: 100 %. Banco: 0 %. Cáliz recreado sobre el altar del templo, con cámara 3D real y profundidad de campo.
+- 8 planos, uno cada 3.9 s de media, cortados en la frase. Nunca el mismo movimiento dos veces seguidas (push, orbitL, macro, crane, low, orbitR, back).
+- Auditoría a 5 fps: plano quieto más largo 0.0 s.
+- Acabado: LUT dorada, grano y desenfoque de movimiento. Subtítulo de una palabra cada vez.
+- Novedad 3D: cáliz de revolución modelado en 3D, con reflejos de las velas que cambian con cada movimiento de cámara.
+- Rótulo fijo: «RECREACIÓN 3D · no es el cáliz real».
+
+CAMBIOS EN LA DESCRIPCIÓN
+- Donde diga «imágenes de recurso», poner: «Escenas: recreación 3D ilustrativa, no el objeto real.»
+- Contenido alterado o sintético: SÍ (voz IA y recreación 3D).
+- Si la versión 3D no llegara a tiempo, sale la anterior a su hora; no se deja hueco (D-047).
