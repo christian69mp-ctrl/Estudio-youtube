@@ -64,6 +64,9 @@ def resolver(nombre):
         try:
             im = Image.open(f'{IMG}/{c}'); im.load(); return im
         except Exception: pass
+    sus = getattr(PL, 'SUST', {}).get(nombre)
+    if sus and os.path.exists(f'{J}/pix/{sus}'):
+        im = Image.open(f'{J}/pix/{sus}'); im.load(); return im
     return None
 
 
@@ -243,6 +246,24 @@ def esquema(etapa, t, dur):
     return out
 
 
+_LG = {}
+def logo_frame(t, dur, final=False):
+    """logo original (avatar) en círculo con aro dorado: entra con escala y gira el aro; en el final, con el nombre del canal"""
+    if 'av' not in _LG:
+        av = Image.open(LOGO).convert('RGBA'); m = Image.new('L', av.size, 0); ImageDraw.Draw(m).ellipse((0, 0, av.size[0] - 1, av.size[1] - 1), fill=255); av.putalpha(m); _LG['av'] = av
+    im = Image.new('RGB', (W, H), NEG).convert('RGBA'); a = min(1, t / 0.2) * min(1, (dur - t) / 0.3)
+    k = min(1, t / 0.35); sc = 1.25 - 0.25 * (1 - (1 - k) ** 3); sz = int((440 if final else 520) * sc)
+    l = _LG['av'].resize((sz, sz), Image.LANCZOS)
+    if a < 1: l.putalpha(l.getchannel('A').point(lambda v: int(v * a)))
+    cy = H // 2 - (90 if final else 20); im.alpha_composite(l, ((W - sz) // 2, cy - sz // 2))
+    d = ImageDraw.Draw(im); r = sz // 2 + 16; ang = 360 * min(1, t / 0.6)
+    d.arc((W // 2 - r, cy - r, W // 2 + r, cy + r), -90, -90 + ang, fill=AMB + (int(255 * a),), width=6)
+    if final:
+        d.text((W / 2, cy + r + 70), 'ARCHIVOS SAGRADOS', font=F(FT, 72), fill=PERG + (int(255 * a),), anchor='mm')
+        d.text((W / 2, cy + r + 140), 'lo que dicen de verdad los textos y las piedras', font=F(FS, 40), fill=AMB + (int(255 * a),), anchor='mm')
+    return im.convert('RGB')
+
+
 def texto_pantalla(im, txt, t, dur):
     """texto en pantalla (≤5 palabras): entra con desplazamiento de 10 px en 8 fotogramas, sale con fundido"""
     if not txt: return im
@@ -313,7 +334,7 @@ def render_cap(cap):
             tsub = t + (p['parte'][0] * p['d']); dsub = p['d'] * p['parte'][1]
             if img.startswith('CARD'): fr = tarjeta(img.split(':', 1)[1], t, p['d'])
             elif img == 'NEGRO': fr = Image.new('RGB', (W, H), NEG)
-            elif img in ('LOGO', 'FINAL'): fr = Image.new('RGB', (W, H), NEG)   # el logo y el final se componen en «montar»
+            elif img in ('LOGO', 'FINAL'): fr = logo_frame(t, p['d'], final=(img == 'FINAL'))
             elif img.startswith('MAPA:'): fr = plano_clip(f'{CL}/map_{img[5:]}.mp4', u, p['d'])
             elif img.startswith('3D:'): fr = plano_clip(f'{CL}/esc_{img[3:]}.mp4', u, p['d'])
             elif img.startswith('DOC:'): fr = documento(img[4:], t, p['d'])
@@ -322,7 +343,7 @@ def render_cap(cap):
             fr = fr.convert('RGB')
             if img.startswith(('3D:',)): fr = rotulo_recreacion(fr)
             elif img.startswith('MAPA:'): fr = rotulo_recreacion(fr, 'MAPA · ilustración propia')
-            if p['parte'][0] == 0: fr = texto_pantalla(fr, p['txt'], t, p['d'])
+            if p['parte'][0] == 0 and not img.startswith(('DOC:', 'ESQ:4')): fr = texto_pantalla(fr, p['txt'], t, p['d'])   # el documento y el esquema final ya llevan su título
             fr = subtitulo(fr, p['sub'], tsub, dsub)
             ff.stdin.write(np.asarray(fr).tobytes())
         t_abs += n / FPS
