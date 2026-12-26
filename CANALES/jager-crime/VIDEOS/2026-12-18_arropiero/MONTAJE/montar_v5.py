@@ -30,6 +30,7 @@ def con_gancho(L):
     esc, ev, cues, golpes = _c4(L)
     ev = [e for e in ev if not (e['tipo'] == 'hp_video' and 'gancho_archivo' in e['p'].get('carpeta', ''))]
     nuevos = [dict(tipo='hp_video', en=a, hasta=b, p=dict(carpeta=os.path.join(G, n), fps=30, luz=1.3, nota='')) for n, a, b in GANCHO]
+    nuevos[0]['off'] = -0.35                                                    # las velas desde el fotograma 0 (no el plano anterior)
     nuevos.append(dict(tipo='hp_video', en='Y cuando empieza a hablar', off=0.5, dur=1.35,  # DESPUÉS del gancho, sin cortarlo (tras la transición)
                        p=dict(carpeta=os.path.join(G, 'logo'), fps=30, luz=1.0, nota='', grado=False)))      # LOGO tras el gancho
     return esc, nuevos + ev, cues, golpes

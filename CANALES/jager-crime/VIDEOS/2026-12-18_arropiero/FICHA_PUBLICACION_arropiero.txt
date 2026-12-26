@@ -98,3 +98,10 @@ Novedad 3D: PANTALLA FINAL CON FONDO 3D VIVO (costa de noche en movimiento) detr
 Pantalla final de YouTube: colocar los elementos en los últimos 20 s (desde 5:09) sobre los huecos dibujados.
 DESCRIPCIÓN: cambia la línea de créditos de imagen (ver arriba): ya no hay imágenes de Pixabay en el vídeo.
 MINIATURA B VIGENTE (23/12, orden de Muse): MINIATURAS_3/arropiero_3_y_si_mentia_3D.jpg — legajos atados con cinta lacre sobre la MESA DEL EXPEDIENTE 3D, misma frase «¿Y SI MENTÍA?» (escena: MINIATURAS_3/3d/mini_legajos.json). Sustituye a la versión con foto de Pixabay (libros franceses: lugar/época no del caso). A (arropiero_2_7u8_de_48, maqueta 3D) no cambia. Las dos miniaturas son ya 3D propias.
+
+═══ VÍDEO v5 PELÍCULA · 26/12/2026 · D-ESTUDIO-049 · USAR ESTA (la v4 queda de reserva) ═══
+ARCHIVO: MONTAJE/SALIDA_V5/arropiero_v5_PELICULA.mp4 · 1920x1080 · 5:29 · −14,4 LUFS · pico −2,0 dBTP · 0 planos quietos >4 s · hoja de contactos completa revisada.
+vidIQ uploadId: 8a910033-659e-464c-9ed1-828c3198ce70 (enlace solo en Drive, carpeta 5; válido hasta el 02/01).
+GANCHO PELÍCULA 3D 0:00-0:23 (MONTAJE/3d/gancho_pelicula.py): un plano por frase con figuras de papel SIN ROSTRO; sin víctima ni cuerpos; agentes de paisano (no consta el cuerpo policial); identidad HP (papel, cartón, sepia, lacre), no la de Código Mafia.
+LOGO 24,0-25,4 s, después del gancho: avatar del canal (= logo original, [DATO CHRISTIAN] 26/12 vía ESTUDIO/MARCA/logos) en un sello de lacre 3D que cae, con golpe sordo.
+Título, descripción, miniaturas y pantalla final: los de la v4, sin cambios. 100 % 3D, banco 0 %.
