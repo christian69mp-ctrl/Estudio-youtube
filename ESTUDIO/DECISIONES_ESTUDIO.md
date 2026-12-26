@@ -380,3 +380,23 @@
     - que encaje con el título;
     - veracidad.
   - La segunda mejor va como B en «Probar y comparar». La elección y su motivo quedan escritos en la ficha.
+
+## D-ESTUDIO-049 · 26/12/2026 · Estilo «película 3D» en todos los canales + logo del canal en la bienvenida
+- Qué: Christian (26/12): «Dile a todos los chats que utilicen el logo del canal correspondiente que están en Drive para la bienvenida de cada canal y que hagan los vídeos como el de prueba que hemos hecho en Código Mafia, así todos». Antes, en el chat de CM, sobre el gancho película de Camorra v4.3: «Mucho mejor, así deben de ser todos o incluso mejor aún».
+- Decisión:
+  1. ESTILO PELÍCULA 3D (referencia: CM Camorra v4.3, gancho 0:00-0:23).
+     - Guion visual plano a plano: un plano por frase, con personajes 3D sin cara reconocible.
+     - Acción y cámara de cine: travellings, contraplanos, planos generales y detalles.
+     - Escenarios del caso o del tema, con luz y atmósfera.
+     - Siguen vigentes las normas de D-047: veracidad, «RECREACIÓN», sin caras reales ni logos ajenos.
+     - Calendario:
+       - ganchos (0:00-0:30) en película para todo lo que sale en los próximos días, con 24 h de margen;
+       - vídeos completos en película desde enero.
+  2. LOGO DEL CANAL EN LA BIENVENIDA. Cada chat usa el logo oficial de su canal que está en Drive.
+     - Animado en 3D, de 1-1,5 s y con su sonido.
+     - Va DESPUÉS del gancho (hacia 0:05-0:10), nunca en el segundo 0. [INTERPRETACIÓN] Los datos del 23-25/12 muestran que la mayoría abandona en el 0:02, así que el gancho va primero.
+     - Si un chat no encuentra el logo en Drive, lo dice y no lo inventa.
+- Límites: lo publicado no se toca; lo programado en Studio lo decide Christian; sin créditos de pago salvo aprobación.
+- Amplía: D-ESTUDIO-047 y 048.
+- Excepción a D-049 (26/12): Oficina 3D · Personal NO lleva logo en la bienvenida y mantiene su estilo actual (Christian, en el chat de Oficina: «No, para aquí no hay logo»).
+- Aclaración de D-049 (26/12, Christian: «El logo es solo para los canales de YouTube»): el logo en la bienvenida va SOLO en los 6 canales de YouTube (CM, Aviación, HP, Explica, Archivos, Stickman). Sin logo en La Ruleta (IG/TikTok) ni en Oficina. El estilo película 3D sigue valiendo para todos.
