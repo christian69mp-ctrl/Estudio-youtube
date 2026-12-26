@@ -1,5 +1,22 @@
 # CONTROL DE SUBIDAS · lo sube Christian (D-ESTUDIO-051, 26/12/2026)
 
+## ⭐ RITMO NUEVO (D-ESTUDIO-056, 26/12): 1 LARGO POR SEMANA Y POR CANAL, a las 19:00
+| Día | Canal |
+|---|---|
+| Lunes | Jager Explica |
+| Martes | Jager Aviación |
+| Miércoles | Archivos Sagrados |
+| Jueves | Código Mafia |
+| Viernes | Jager Stickman |
+| Sábado | Historias Prohibidas |
+| Domingo | sin largo (reserva) |
+- Shorts: 2-3 por largo, sacados del propio largo. El primero, el mismo día a las 19:30; los demás, a las 13:00 de los días siguientes de esa semana.
+- Solo sale lo que pase la puerta D-055. Si un canal no tiene pieza que la pase, esa semana no publica largo.
+- Semana del 28/12 (el 31/12 no se publica): lun 28 Explica · mar 29 Aviación · mié 30 Archivos · jue 31 → CM pasa al dom 03/01 · vie 01/01 Stickman · sáb 02/01 HP.
+- Domingo 27/12 (antes del ritmo nuevo): como mucho 1 largo, el que mejor pase la puerta (candidatos: Aloha o Lágrima). [PENDIENTE: veredictos de los chats]
+- La lista de piezas por fecha que sigue es ahora RESERVA: cada pieza sale solo en el hueco de su canal y si pasa la puerta.
+
+
 > Christian sube y programa todo. Muse/Jager ya no sube ni programa. Operaciones lleva este control.
 > Estados: ☐ por subir · ✅ subido/programado (confirmado por Christian o por la API) · ⚠ problema · ⏳ esperando entrega.
 > Archivo: usa SIEMPRE la hoja «PARA_CHRISTIAN… USAR ESTE» o el «ENLACE… USAR ESTE» indicado. Nunca uno NO_USAR.

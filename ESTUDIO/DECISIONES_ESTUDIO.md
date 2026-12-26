@@ -446,3 +446,11 @@
   - Prioridad: material real con licencia y recreaciones de calidad cinematográfica; el 3D por código, solo para diagramas.
   - Menos volumen y más calidad.
 - Sustituye en parte: D-ESTUDIO-047 (motor 3D obligatorio con ≥75 % de 3D propio), que pasa a «material real con licencia + recreación de calidad». [PENDIENTE: confirmar con Christian el presupuesto de banco de vídeo y de créditos de vídeo generativo.]
+
+## D-ESTUDIO-056 · 26/12/2026 · Un largo por semana y por canal
+- Qué (Christian, 26/12 ~22:10): «Un largo por semana y por canal».
+- Día fijo por canal, a las 19:00: lun Explica · mar Aviación · mié Archivos · jue CM · vie Stickman · sáb HP · dom reserva. Shorts: 2-3 sacados de cada largo (el primero a las 19:30 del mismo día; los demás, a las 13:00 de esa semana).
+- Solo sale lo que pase la puerta D-055. Si no hay pieza que la pase, esa semana el canal no publica largo.
+- Lo ya producido pasa a ser reserva: sale en el hueco de su canal si pasa la puerta (o tras reforzarlo con imágenes reales).
+- Motivo añadido: política de YouTube sobre contenido «no auténtico» (en serie o de plantilla), ver ESTUDIO/REFERENCIAS/INVESTIGACION_DOCUMENTALES_VIRALES_2026-12-26.md.
+- Sustituye: el ritmo diario de largos (D-ESTUDIO-040 y los PLAN_DIA). Días asignados por Operaciones (decisión reversible).
