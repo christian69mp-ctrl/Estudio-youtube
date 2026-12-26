@@ -47,7 +47,7 @@ def marco(px0, py0, px1, py1, t, y=0.32, col=0xff3a2a):
 
 
 def tarjeta(x, y, z, **k):
-    return dict(tipo='caja', size=[CW, 0.3, CD], pos=[x, y, z], img='reverso.png', col=0xffffff, rug=0.35, met=0.2, **k)
+    o = dict(tipo='caja', size=[CW, 0.3, CD], pos=[x, y, z], img='reverso.png', col=0xffffff, rug=0.35, met=0.2); o.update(k); return o
 
 
 def mesa(objs, col=0x16130f):
