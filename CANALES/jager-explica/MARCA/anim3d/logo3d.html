@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent}canvas{display:block}</style></head><body>
+<script src="node_modules/three/build/three.min.js"></script><script src="logo_textura.js"></script>
+<script>
+// Logo de Jager Explica animado en 3D (D-ESTUDIO-049): moneda con el logo que entra girando y se asienta, 1,2 s, fondo transparente.
+const W=window.W||1920,H=window.H||1080;const R=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setClearColor(0x000000,0);R.outputColorSpace=THREE.SRGBColorSpace;document.body.appendChild(R.domElement);
+const S=new THREE.Scene();const cam=new THREE.PerspectiveCamera(30,W/H,0.1,100);cam.position.set(0,0,14);
+S.add(new THREE.AmbientLight(0xffffff,0.8));const L=new THREE.DirectionalLight(0xffffff,2.2);L.position.set(-4,5,8);S.add(L);const L2=new THREE.PointLight(0xffd400,40,30);L2.position.set(4,-2,5);S.add(L2);
+const sm=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);};
+const ld=new THREE.TextureLoader();ld.crossOrigin=undefined;const tx=ld.load(window.TEX_LOGO,()=>{window.ready=true;});tx.colorSpace=THREE.SRGBColorSpace;
+const moneda=new THREE.Group();S.add(moneda);
+const canto=new THREE.Mesh(new THREE.CylinderGeometry(2.2,2.2,0.4,64,1,true),new THREE.MeshStandardMaterial({color:0xffd400,metalness:0.8,roughness:0.25}));canto.rotation.x=Math.PI/2;moneda.add(canto);
+for(const z of[0.2,-0.2]){const c=new THREE.Mesh(new THREE.CircleGeometry(2.2,64),new THREE.MeshStandardMaterial({map:tx,roughness:0.5}));c.position.z=z;if(z<0)c.rotation.y=Math.PI;moneda.add(c);
+ const aro=new THREE.Mesh(new THREE.TorusGeometry(2.2,0.12,12,64),new THREE.MeshStandardMaterial({color:0xffd400,metalness:0.9,roughness:0.2}));aro.position.z=z;moneda.add(aro);}
+window.renderAt=function(t){const u=t/1.2;const e=sm(u/0.7);moneda.rotation.y=(1-e)*Math.PI*3;moneda.position.set((1-e)*-6,(1-e)*1.5,(1-e)*-8);const s=1+0.12*Math.sin(Math.min(1,Math.max(0,(u-0.7)/0.3))*Math.PI);moneda.scale.setScalar(s);
+ R.render(S,cam);return true;};
+</script></body></html>

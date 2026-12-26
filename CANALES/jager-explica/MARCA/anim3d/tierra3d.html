@@ -1,6 +1,7 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
 <script src="node_modules/three/build/three.min.js"></script>
 <script src="tierra_textura.js"></script>
+<script src="peli_maniqui.js"></script>
 <script>
 // «Si la Tierra girara al revés» (Jager Explica) · mundo 3D propio. window.ESCENA = nombre; renderAt(t); window.TACC = segundo en que arranca la acción.
 // Textura: tierra_textura.jpg, generada desde la máscara de tierra/mar de global-land-mask (GLOBE, NOAA); colores estilizados.
@@ -68,8 +69,27 @@ const pizza=new THREE.Group();S.add(pizza);pizza.position.set(3000,0,0);
  const que=new THREE.Mesh(new THREE.CylinderGeometry(25,25,0.9,64),M(0xffe08a,0.5));que.position.y=2.4;pizza.add(que);
  for(let i=0;i<9;i++){const a=i*0.7,r=8+(i%3)*6;const p=new THREE.Mesh(new THREE.CylinderGeometry(3.2,3.2,1,24),M(0x9e2a1c,0.6));p.position.set(Math.cos(a)*r,3.1,Math.sin(a)*r);pizza.add(p);}
  const L=new THREE.PointLight(0xffe0b0,4000,300);L.position.set(30,80,60);pizza.add(L);}
+
+// ===== ESTILO PELÍCULA (D-ESTUDIO-049): personaje sin cara que vive la explicación =====
+const balcon=new THREE.Group();balcon.position.set(0,6000,0);S.add(balcon);
+{const suelo=new THREE.Mesh(new THREE.PlaneGeometry(60,30),M(0xb8a58a,0.9));suelo.rotation.x=-Math.PI/2;suelo.receiveShadow=true;balcon.add(suelo);
+ for(let i=-14;i<=14;i++){const b=new THREE.Mesh(new THREE.CylinderGeometry(0.25,0.25,9,8),M(0x2e2e33,0.4,0.6));b.position.set(i*2,4.5,-8);balcon.add(b);}
+ const pas=new THREE.Mesh(new THREE.BoxGeometry(58,0.8,1.4),M(0x2e2e33,0.4,0.6));pas.position.set(0,9,-8);balcon.add(pas);
+ const mesa=new THREE.Mesh(new THREE.CylinderGeometry(3,3,0.4,24),M(0xe9e2d4,0.5));mesa.position.set(9,7,-3);balcon.add(mesa);const pata=new THREE.Mesh(new THREE.CylinderGeometry(0.3,0.3,7,8),M(0x2e2e33));pata.position.set(9,3.5,-3);balcon.add(pata);
+ const taza=new THREE.Mesh(new THREE.CylinderGeometry(0.7,0.55,1.4,16),M(0xffffff,0.3));taza.position.set(8.2,7.9,-2.4);balcon.add(taza);
+ const bruj=new THREE.Group();bruj.position.set(10,7.3,-3.2);balcon.add(bruj);const bc=new THREE.Mesh(new THREE.CylinderGeometry(1.3,1.3,0.3,32),M(0xc9a227,0.3,0.7));bruj.add(bc);
+ const ag=new THREE.Mesh(new THREE.ConeGeometry(0.25,2.2,8),B(0xff3b30));ag.rotation.z=Math.PI/2;ag.position.y=0.3;bruj.add(ag);balcon.userData.aguja=ag;
+ for(let i=0;i<26;i++){const h=20+rnd()*70;const e=new THREE.Mesh(new THREE.BoxGeometry(14+rnd()*20,h,14+rnd()*20),M(0x3a4656,0.9));e.position.set(40+i*16,h/2-40,-300-rnd()*120);balcon.add(e);}
+ const relleno=new THREE.PointLight(0xffe2c4,1600,120);relleno.position.set(6,20,30);balcon.add(relleno);
+ const mar=new THREE.Mesh(new THREE.PlaneGeometry(3000,2000),B(0x2b4f7a));mar.rotation.x=-Math.PI/2;mar.position.set(0,-40,-900);balcon.add(mar);
+ const cielo=new THREE.Mesh(new THREE.SphereGeometry(2500,32,16),new THREE.MeshBasicMaterial({color:0xffb98a,side:THREE.BackSide}));balcon.add(cielo);balcon.userData.cielo=cielo;
+ const sp=new THREE.Mesh(new THREE.SphereGeometry(70,32,24),B(0xffc24a));const halo=new THREE.Mesh(new THREE.SphereGeometry(130,32,24),new THREE.MeshBasicMaterial({color:0xffa040,transparent:true,opacity:0.3,depthWrite:false}));sp.add(halo);balcon.add(sp);balcon.userData.sol=sp;}
+const heroe=maniqui(THREE,{ropa:0x3b6ea5});heroe.position.set(2,0,-3);balcon.add(heroe);
+const cientifico=maniqui(THREE,{ropa:0xf2f2f2,pantalon:0x33363d,pelo:0x8a8a8a});cientifico.position.set(-14,0,-1);sala.add(cientifico);
+{const consola=new THREE.Mesh(new THREE.BoxGeometry(12,6,5),M(0x2a3142,0.4,0.6));consola.position.set(-14,3,-6);sala.add(consola);
+ const pant=new THREE.Mesh(new THREE.PlaneGeometry(11,6),B(0x2fa8ff,0.85));pant.position.set(-14,11,-8.6);const lc=new THREE.PointLight(0x9fd0ff,1500,60);lc.position.set(-14,14,6);sala.add(lc);sala.add(pant);sala.userData.pant=pant;}
 function enfoca(lat,lon,dist,dLat=0,dLon=0){const p=ll(lat+dLat,lon+dLon,RT*dist);p.applyQuaternion(tierra.quaternion);cam.position.copy(p);cam.up.set(0,1,0);cam.lookAt(ll(lat,lon,RT*0.6).applyQuaternion(tierra.quaternion));}
-function reset(){[flecha,huracan,sala,playa,pizza,atl,pac].forEach(o=>o.visible=false);[pES,mEU,mSI,mIND].forEach(o=>o.visible=false);ciano.forEach(c=>c.visible=false);vientos.forEach(v=>v.g.visible=false);tormentas.forEach(e=>e.visible=false);
+function reset(){[flecha,huracan,sala,playa,pizza,atl,pac,balcon].forEach(o=>o.visible=false);[pES,mEU,mSI,mIND].forEach(o=>o.visible=false);ciano.forEach(c=>c.visible=false);vientos.forEach(v=>v.g.visible=false);tormentas.forEach(e=>e.visible=false);
  tierra.visible=true;atm.visible=true;est.visible=true;solM.visible=true;tierra.rotation.set(0,0,0);S.background=new THREE.Color(0x02030a);sol.intensity=3.0;amb.intensity=0.35;}
 window.renderAt=function(t){reset();const E=window.ESCENA||'globo_sol',tt=Math.max(0,t-(window.TACC||0)),D=window.DUR||10,u=t/D;
  if(E==='globo_sol'||E==='final'){ // la Tierra gira, frena y gira al revés (flecha amarilla)
@@ -108,6 +128,28 @@ window.renderAt=function(t){reset();const E=window.ESCENA||'globo_sol',tt=Math.m
  else if(E==='tormentas'){ // del mar a la tierra
   tormentas.forEach((e,i)=>{e.visible=true;const k=sm((tt-i*0.3)/3);const la=40+i*4,lo=lp(-40+i*6,-95+i*25,k);e.position.copy(ll(la,lo,RT*1.02));e.lookAt(ll(la,lo,RT*3));e.rotateX(Math.PI/2);e.rotateY(t*2);e.scale.setScalar(1.2);});
   enfoca(45,-50,3.0,5,Math.sin(t*0.05)*15);}
+ else if(E==='peli_balcon'){ // «el Sol no saldría por el este… y eso sería lo de menos»: amanece por el lado equivocado y el personaje se encoge de hombros
+  tierra.visible=false;atm.visible=false;est.visible=false;solM.visible=false;balcon.visible=true;
+  const k=sm(t/3.5);balcon.userData.sol.position.set(-380,lp(-90,170,k),-1400);balcon.userData.cielo.material.color.setRGB(lp(0.25,1,k),lp(0.2,0.7,k),lp(0.35,0.5,k));
+  sol.position.set(-420,6000+lp(0,200,k),-1400).normalize().multiplyScalar(500).add(new THREE.Vector3(0,6000,0));sol.target.position.set(0,6000,0);sol.intensity=lp(0.6,2.6,k);amb.intensity=lp(0.25,0.6,k);
+  balcon.userData.aguja.rotation.y=Math.PI+Math.sin(t*3)*0.05;
+  const enc=sm((tt-0.2)/0.6)*(1-sm((tt-1.6)/0.5));  // encogimiento de hombros en «lo de menos»
+  const gir=sm((tt)/0.8);heroe.rotation.y=lp(Math.PI,Math.PI*0.15,gir);
+  heroe.pose({cabY:lp(-0.5,0,gir),cabX:-0.1,biZ:0.12+enc*0.9,bdZ:-0.12-enc*0.9,bicX:-enc*1.4,bdcX:-enc*1.4,torX:0.04});
+  if(t<2.0){cam.position.set(lp(16,12,t/2),6019,lp(14,11,t/2));cam.lookAt(-90,6040,-300);}          // sobre el hombro, hacia el Sol
+  else{const q=sm((t-2)/2.5);cam.position.set(lp(-6,-3,q),6014,lp(28,22,q));cam.lookAt(2,6012,-3);}  // de frente: se gira y se encoge de hombros
+ }
+ else if(E==='peli_cientifico'){ // el científico en el superordenador: «le dieron la vuelta al planeta en su modelo»
+  tierra.visible=false;atm.visible=false;est.visible=false;solM.visible=false;sala.visible=true;S.background=new THREE.Color(0x05070d);amb.intensity=0.8;
+  sala.userData.holo.rotation.y=-t*0.6;sala.children.forEach(c=>{if(c.userData.f!==undefined)c.visible=Math.sin(t*6+c.userData.f*40)>-0.3;});
+  const tec=Math.sin(t*14);cientifico.rotation.y=Math.PI*(t%8<4?1:0.8);cientifico.pose({biX:-1.1+tec*0.08,bdX:-1.1-tec*0.08,bicX:-0.6,bdcX:-0.6,cabX:0.25,cabY:t%8<4?0:0.6});
+  sala.userData.pant.material.color.setHSL(0.58,0.9,0.45+0.1*Math.sin(t*3));
+  const j=Math.floor(t/4)%4,lt=(t%4)/4,y=-3000;
+  if(j===0){cam.position.set(lp(-40,-32,lt),y+16,lp(16,12,lt));cam.lookAt(-14,y+12,-4);}
+  else if(j===1){cam.position.set(lp(-8,-9,lt),y+18,lp(8,6,lt));cam.lookAt(-14,y+11,-8);}
+  else if(j===2){cam.position.set(lp(30,20,lt),y+30,lp(34,26,lt));cam.lookAt(0,y+26,0);}
+  else{cam.position.set(lp(-26,-24,lt),y+10,lp(-1,-3,lt));cam.lookAt(-14,y+7,-5);}
+ }
  atm.visible=tierra.visible;
  if(tierra.visible&&E!=='globo_sol'&&E!=='final'){sol.position.copy(cam.position).applyAxisAngle(new THREE.Vector3(0,1,0),0.6).multiplyScalar(3);sol.position.y+=200;}else if(tierra.visible){sol.position.set(-600,150,400);}
  R.render(S,cam);return true;};
