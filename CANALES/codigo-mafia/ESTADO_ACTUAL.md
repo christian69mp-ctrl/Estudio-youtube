@@ -45,3 +45,4 @@ Actualizado: 2026-10-26
 - 26/12 21:30: D-ESTUDIO-053 registrada; propuestas de título y miniatura de Lágrima, Redsys y WAYRA entregadas a Operaciones (deciden ellos; las imágenes las hace Christian con Gemini).
 - 26/12 21:35: títulos y miniaturas definitivos de Lágrima, Redsys y WAYRA (D-TITULOS-2612) puestos en las hojas de Drive; propuestas marcadas como DECIDIDO.
 - 26/12 21:36: Redsys B → «EN SILENCIO» (hoja DEFINITIVOS v2 en Drive/12).
+- 26/12 21:47: D-ESTUDIO-054 (sin Drive para MP4; enlaces vidIQ por mensaje a Operaciones). Enviados los 7 Shorts pendientes con fecha y hora.

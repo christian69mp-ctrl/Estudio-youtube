@@ -334,3 +334,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - WAYRA: «Acusan a ALCASEC de entrar en un puerto desde prisión» · A «UN SOLO MÓVIL» / B «¿PARA EL NARCO?». Sustituye a «ALCASEC, desde la CÁRCEL, dentro del PUERTO de BARCELONA: lo que se SABE 💻».
 - Hojas «PARA_CHRISTIAN · X · TÍTULO Y MINIATURAS DEFINITIVOS · USAR ESTE» en Drive, carpetas 14, 12 y 17.
 - 26/12 21:36 · REDSYS miniatura B: «EN SILENCIO» (sustituye a «14 DÍAS»; Operaciones). Hoja DEFINITIVOS v2 en Drive/12.
+
+### Registro de D-ESTUDIO-054 · 26/12/2026 · Christian (vía Operaciones)
+- Qué: los vídeos terminados ya no se suben a Drive. Se mandan a Operaciones por mensaje como enlace vidIQ firmado (descarga directa), y Operaciones se los pasa a Christian.
+- Sustituye a: la entrega de MP4 en carpetas de Drive (las hojas de texto siguen siendo válidas como referencia).
+- Aplicado el 26/12 a las 21:47: enviados a Operaciones los 7 Shorts pendientes (Lágrima A v5 y B v4, Redsys A v5 y B v4, WAYRA A v5, B v4 y C v4).
