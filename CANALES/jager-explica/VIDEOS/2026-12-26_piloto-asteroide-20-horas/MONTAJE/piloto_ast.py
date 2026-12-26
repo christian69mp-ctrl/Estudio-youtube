@@ -57,12 +57,12 @@ S = [
  ("En 2023, otro de un metro: lo vieron menos de siete horas antes.", ('ficha', 'Sar2667', '2023 CX1', 'MENOS DE 7 HORAS'), dict(g=1)),
  ("Se deshizo en el cielo sobre la costa de Normandía, en Francia, y hay fotos.", ('multi', [('clip', 'etretat', 0), ('foto', 'Sar2667', 'in')]), dict(rot='NORMANDÍA')),
  ("En diciembre de 2024, otro más, sobre Siberia: lo vio mucha gente.", ('clip', 'taiga', 0), dict(rot='SIBERIA · 2024')),
- ("Era el undécimo choque predicho de la historia… y el cuarto de ese año.", ('texto', 'N.º 11', 'n:perseidas_1'), dict(g=1, tic=1)),
+ ("Era el undécimo choque predicho de la historia… y el cuarto de ese año.", ('texto', 'N.º 11', 'n:observatorio_0'), dict(g=1, tic=1)),
  ("Lo que antes era imposible, ver una roca antes de que llegue, ahora pasa varias veces al año.", ('foto', 'n:perseidas_0', 'in'), dict()),
  ("Casi siempre son piedras pequeñas que caen en el mar o en el desierto.", ('multi', [('clip', 'desierto', 8), ('foto', 'n:crater_0', 'in')]), dict()),
  ("Pero en nuestro experimento la línea no termina en un desierto. Termina en España.", ('globo', 'franja'), dict(s=0.5, rot='ESPAÑA', g=1)),
  ("Te estarás preguntando: si hay telescopios vigilando el cielo cada noche,", ('clip', 'telescopio', 3), dict()),
- ("¿cómo es posible que una roca aparezca con solo 20 horas de margen?", ('texto', '¿SOLO 20 HORAS?', 'n:perseidas_1'), dict()),
+ ("¿cómo es posible que una roca aparezca con solo 20 horas de margen?", ('texto', '¿SOLO 20 HORAS?', 'n:cupula_1'), dict()),
  ("La respuesta es el tamaño. Una piedra de cuatro metros, a millones de kilómetros,", ('foto', 'n:meteorito_3', 'in'), dict(rot='4 METROS')),
  ("refleja tan poca luz como una vela vista desde el otro lado del país. Solo se ve cuando ya está muy cerca.", ('multi', [('foto', 'n:iberia_3', 'out'), ('clip', 'guadarrama', 5)]), dict()),
  ("Es como intentar ver un grano de arena en un campo de fútbol de noche.", ('foto', 'n:perseidas_2', 'izq'), dict()),
@@ -73,7 +73,7 @@ S = [
  ("", ('cap', 3, 'La franja roja'), dict(s=0.4)),
  ("Cuando se supo lo de 2008 TC3, pasó algo precioso:", ('cont', 'H−19:00'), dict(acto=3, tic=1)),
  ("astrónomos profesionales y aficionados de todo el mundo se pusieron a apuntar sus telescopios al mismo punto.", ('multi', [('clip', 'telescopio', 5), ('foto', 'n:perseidas_3', 'izq'), ('foto', 'Mountlemmonobservatory', 'der')]), dict()),
- ("En menos de 19 horas enviaron casi seiscientas medidas.", ('texto', '586 MEDIDAS', 'n:perseidas_1'), dict(g=1, tic=1)),
+ ("En menos de 19 horas enviaron casi seiscientas medidas.", ('texto', '586 MEDIDAS', 'n:goldstone_0'), dict(g=1, tic=1)),
  ("Cada medida afina la línea. Primero sabes que choca con la Tierra.", ('globo', 'linea'), dict()),
  ("Luego, en qué mitad. Luego, en qué país.", ('globo', 'acerca'), dict(tic=1)),
  ("En nuestro experimento, a las tres de la mañana, la línea cruza la península.", ('globo', 'franja'), dict(rec=1)),
@@ -157,8 +157,8 @@ S = [
  ("en tres días encontraron los primeros quince. Aquí, a lo mejor, alguno cae en tu pueblo.", ('multi', [('foto', 'n:meteorito_3', 'in'), ('clip', 'calle_vacia', 10)]), dict(rot='15 EN 3 DÍAS')),
  # ---- CIERRE ----
  ("La lección de 2008 y de 2013 es la misma: si algún día te avisan, no mires por la ventana. Aléjate de ella.", ('multi', [('clip', 'ventana_mujer', 4), ('clip', 'ventana2', 0)]), dict(acto=9, g=1, rot='ALÉJATE DE LA VENTANA', rec=1)),
- ("¿Y tú qué harías con 20 horas de aviso? Te leo en los comentarios.", ('texto', '¿QUÉ HARÍAS EN 20 HORAS?', 'n:perseidas_1'), dict()),
- ("Y si te ha gustado mirar hacia arriba, en el siguiente vídeo vamos a ver qué pasaría si la Tierra girara… al revés.", ('globo', 'gira'), dict()),
+ ("¿Y tú qué harías con 20 horas de aviso? Te leo en los comentarios.", ('texto', '¿QUÉ HARÍAS EN 20 HORAS?', 'n:iberia_3'), dict()),
+ ("Y si te ha gustado mirar hacia arriba, suscríbete: el próximo experimento ya está en marcha.", ('globo', 'gira'), dict()),
 ]
 WPM = 150
 
@@ -315,11 +315,13 @@ def texto_c(d, s, y, tam, col=BLANCO, sombra=True):
     d.text(((W - w) / 2, y), s, font=f, fill=col, stroke_width=max(4, tam // 14), stroke_fill=NEGRO); return w
 
 
+FONDO_CONT = {'H−19:00': 'n:cupula_2', 'H−12:00': 'n:iberia_3', 'H−6:00': 'n:madrid_1'}
+
 def frame(i):
     t = i / FPS
     if t >= TOTAL - 18:
-        u = (t - (TOTAL - 18)) / 18; base, _ = globo('gira', u % 1); im = base.filter(ImageFilter.GaussianBlur(3)).convert('RGBA')
-        d = ImageDraw.Draw(im); texto_c(d, 'SIGUIENTE EXPERIMENTO', 120, 70, AMA); texto_c(d, 'Si la Tierra girara al revés', 210, 54)
+        u = (t - (TOTAL - 18)) / 18; base, _ = clip('madrid_noche', 4, t - (TOTAL - 18), u); im = ImageEnhance.Brightness(base).enhance(0.6).convert('RGBA')
+        d = ImageDraw.Draw(im); texto_c(d, 'PRÓXIMO EXPERIMENTO', 120, 70, AMA); texto_c(d, 'Muy pronto en Jager Explica', 210, 54)
         return vineta(im.convert('RGB'))
     cur = None
     for t0, t1, k in SEG:
@@ -333,9 +335,12 @@ def frame(i):
         base, cr = plano(vis[1][j_], uu, t - t0j); vis_eff = vis[1][j_]
     elif vis[0] in ('foto', 'globo', 'clip', 'bennu'): base, cr = plano(vis, u, t - t0)
     elif vis[0] == 'cap': base = Image.new('RGB', (W, H), (6, 8, 14))
+    elif vis[0] in ('texto', 'cont', 'ficha') and t1 - t0 > 4.2 and t - t0 > 2.8:
+        fondo = vis[2] if vis[0] == 'texto' else (vis[1] if vis[0] == 'ficha' else FONDO_CONT.get(vis[1], 'n:perseidas_0'))
+        base, cr = kb(fondo, (t - t0 - 2.8) / max(0.5, t1 - t0 - 2.8), 'in'); op = dict(op); op['rot'] = vis[1] if vis[0] in ('texto', 'cont') else vis[3]; vis = ('foto', fondo, 'in')
     elif vis[0] in ('texto', 'cont', 'ficha', 'logo'):
-        fondo = vis[2] if vis[0] == 'texto' else (vis[1] if vis[0] == 'ficha' else 'n:perseidas_1')
-        b, cr = kb(fondo, u, 'in'); base = ImageEnhance.Brightness(b.filter(ImageFilter.GaussianBlur(9))).enhance(0.45)
+        fondo = vis[2] if vis[0] == 'texto' else (vis[1] if vis[0] == 'ficha' else FONDO_CONT.get(vis[1], 'n:perseidas_1'))
+        b, cr = kb(fondo, u, 'izq' if (k % 2) else 'der'); base = ImageEnhance.Brightness(b.filter(ImageFilter.GaussianBlur(6))).enhance(0.5)
     else: base = Image.new('RGB', (W, H), (0, 0, 0))
     # nuevo encuadre cada ~3,2 s dentro de los planos largos (ningún plano quieto más de 4 s)
     if t1 - t0 > 4.2 and vis[0] in ('foto', 'globo', 'clip'):

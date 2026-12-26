@@ -114,3 +114,42 @@ Comprobación: un cambio cada 2-4 s · capas en todos los planos (ficha + mapa +
   Son las tres mejoras de la v3.
 - **¿Capta, engancha y retiene?** Capta, porque el primer plano es un meteoro real sobre el cielo. Engancha, con el prólogo de planos rápidos. Retiene a medias en el tramo técnico.
 - **Decisión:** no se entrega hasta revisar la hoja de contactos completa de la v2 frente a las referencias. Si no está a la altura, primero va la v3 con parallax, mapas y modelo 3D.
+
+## Puerta B+ · montaje v3.1 sin voz (26/12, noche)
+**Técnico (cumplido):**
+- 744,7 s (12:25), 1080p y 25 fps.
+- Máster a −14,0 LUFS con pico de −2,7 dBTP.
+- SRT sincronizado con el ritmo previsto.
+- Auditoría de planos quietos (más de 4 s): **0** tramos. La v3 tenía 10. Para corregirlo:
+  - las cartelas largas pasan a la foto real con etiqueta;
+  - la pantalla final va sobre un clip en movimiento.
+- Seis tarjetas de capítulo con cambio de música, logo tras el gancho y la mención RECREACIÓN donde toca.
+- Créditos y licencias en cada plano: NASA en dominio público, Pixabay Content License, Commons verificado y Bennu 3D de la NASA con HDRI CC0.
+
+**Corrección v3.1:**
+- Cinco cartelas compartían el mismo fondo oscuro de bosque. Ahora cada una tiene fondo propio: observatorio, cúpula, Goldstone, Iberia de noche y Madrid.
+- La pantalla final prometía «Tierra al revés», un tema ya descartado por falta de demanda. Ahora dice «PRÓXIMO EXPERIMENTO · muy pronto».
+
+**Hoja de contactos frente a las referencias** (Kurzgesagt ES «todas las bombas» 9,8 M, «dinosaurios minuto a minuto» 4,7 M; What If ES «dejara de girar 5 s» 3,7 M). La comparación es por escrito porque las referencias no se descargan.
+
+| Criterio | Referencias | Piloto v3.1 | Veredicto |
+|---|---|---|---|
+| Imagen | Kurzgesagt: ilustración propia en cada plano. What If: CGI fotorrealista en los momentos espectáculo. | Imagen real en ~70 % (NASA, Pixabay, Commons), globo 3D con textura NASA y Bennu 3D real. | **Por debajo** en los momentos espectáculo: el impacto y la onda de Cheliábinsk no tienen CGI propio, y el bólido es un clip de stock rotulado. **A la par o por encima** en veracidad: es imagen real. |
+| % real o recreación | No aplica (animación). | ≥ 40 % cumplido con holgura. | OK |
+| Ritmo | Cambio cada 2-4 s, sin planos muertos. | Cambio cada ~3 s, 0 planos quietos, punch-ins y cuenta atrás. | **A la par** |
+| Gancho | Pregunta y consecuencia en menos de 10 s. | Meteoro real, «06-10-2008», «iba directa hacia la Tierra» y «cayó 20 horas después» en unos 20 s. Prólogo de unos 48 s. | **A la par** (pendiente de la voz) |
+| Historia | Escalada clara y payoff. | Cuenta atrás H−20 → H−0 con casos reales (2008 TC3, 2023 CX1, Cheliábinsk, YR4, DART, Tunguska). | **A la par** en estructura. El tramo técnico (min 4-6) es más flojo, como ya decía la revisión del guion. |
+| Grafismo | Sistema propio y variado. | Una sola familia: cartela amarilla, ficha y contador. | **Por debajo**: falta parallax 2,5D y mapas con la ruta dibujada. |
+
+**Veredicto honesto:** técnicamente está terminado. Visualmente **no está todavía a la altura de Kurzgesagt ni de What If**: está al nivel de un documental de archivo bien montado. La distancia que queda es estructural:
+- CGI propio para el impacto y la onda;
+- parallax 2,5D;
+- mapas animados;
+- y, sobre todo, la voz, sin la que no se puede juzgar la retención.
+
+Con las herramientas actuales sin coste, lo siguiente que más subiría el nivel:
+1. Escena 3D del bólido sobre la península: globo + estela + destello, en three.js.
+2. Parallax 2,5D en las 10 fotos clave.
+3. Mapa de Tunguska sobre Madrid con el contorno dibujándose.
+
+**Decisión:** se envía a Operaciones como versión de trabajo con este veredicto, **no** como pieza aprobada. Christian decide si se itera la v4 con esos tres puntos o si se graba antes la voz para juzgar el ritmo real.
