@@ -4,7 +4,7 @@ la pizza, los alisios, la cinta del Atlántico, el Índico, Europa y Siberia, y 
 Encima se mantienen las fichas, titulares, listas, encuestas, la regla de capítulos y el post-it del v1. Hay cambio de encuadre cada 6 s
 dentro de cada escena, zoom a través en los capítulos, música por bloques, sonido, LUT y grano, y −14 LUFS.
 Uso: python3 montar_v2.py [render3d|video|audio|final|prueba t1 t2 …]"""
-import os, sys, glob, subprocess
+import os, sys, glob, subprocess, json
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 import montar as M
@@ -41,7 +41,7 @@ for k, (a, esc, acc) in enumerate(PLAN):
     tacc = 0.0 if acc is None else (acc if isinstance(acc, (int, float)) else max(0.0, t(acc[0], t0) + acc[1] - t0))
     VENT.append((k, esc, t0, dur, round(tacc, 2)))
 FOTOS = []
-FONDO_FINAL = '2'   # tramo 3D con mucho movimiento para la pantalla final
+FONDO_FINAL = '0'   # v4: el globo con la textura real de la NASA (el '2' era el maniquí del superordenador)
 CAPS_T = [t(a) if k else 0.0 for k, (a, _) in enumerate(M.CAPS)]
 
 
@@ -49,7 +49,7 @@ def render3d():
     js = os.path.join(ANIM, 'render3d.js')
     for k, esc, t0, dur, tacc in VENT:
         out = os.path.join(F3D, str(k)); os.makedirs(out, exist_ok=True)
-        if len(glob.glob(os.path.join(out, '*.jpg'))) >= int(dur * FPS):
+        if k in REAL or len(glob.glob(os.path.join(out, '*.jpg'))) >= int(dur * FPS):
             continue
         html = os.path.join(ANIM, f'_tierra_{k}.html')
         src = open(os.path.join(ANIM, 'tierra3d.html')).read().replace('<script>\n//', f"<script>window.ESCENA='{esc}';window.DUR={dur};window.TACC={tacc};</script>\n<script>\n//", 1)
@@ -80,6 +80,35 @@ def zoom(img, z, blur=0):
 
 
 frame_v1 = M.frame
+
+# ---------- v4 (D-ESTUDIO-055): material REAL con licencia en lugar de maniquíes y objetos primitivos ----------
+# REAL[k] = lista de (archivo en MATERIAL/reales, crédito en pantalla). Cada foto ~4 s con movimiento de cámara y fundido de 0,4 s.
+RDIR = os.path.join(M.VID, 'MATERIAL', 'reales')
+REAL = json.load(open(os.path.join(RDIR, 'reales.json'))) if os.path.exists(os.path.join(RDIR, 'reales.json')) else {}
+REAL = {int(k): v for k, v in REAL.items()}
+_cache = {}
+
+
+def _foto(nombre):
+    if nombre not in _cache:
+        im = Image.open(os.path.join(RDIR, nombre)).convert('RGB'); r = max(W * 1.25 / im.width, H * 1.25 / im.height)
+        _cache[nombre] = im.resize((int(im.width * r) + 1, int(im.height * r) + 1), Image.LANCZOS)
+    return _cache[nombre]
+
+
+def _kb(nombre, u, j):
+    im = _foto(nombre); z = 1.0 + 0.12 * u if j % 2 == 0 else 1.12 - 0.12 * u          # acercar / alejar, alternando
+    cw, ch = im.width / (1.25 * z) * 1.0, im.height / (1.25 * z)
+    cw, ch = min(cw, im.width), min(ch, im.height); dx = (im.width - cw) * (0.3 + 0.4 * (u if j % 3 else 1 - u)); dy = (im.height - ch) * 0.5
+    return im.resize((W, H), Image.BILINEAR, box=(dx, dy, dx + cw, dy + ch))
+
+
+def foto_real(k, tl, dur):
+    lista = REAL[k]; n = len(lista); seg = dur / n; j = min(int(tl // seg), n - 1); u = (tl - j * seg) / seg
+    img = _kb(lista[j][0], u, j)
+    if j + 1 < n and (j + 1) * seg - tl < 0.4:
+        img = Image.blend(img, _kb(lista[j + 1][0], 0.0, j + 1), 1 - ((j + 1) * seg - tl) / 0.4)
+    return img, lista[j][1]
 T_LOGO = t('final', t('la respuesta')) + 0.45   # logo 3D tras el gancho completo («La respuesta, al final.»), sin cortar ninguna frase (D-ESTUDIO-049)
 LOGO_DIR = os.path.join(ANIM, 'fotogramas', 'logo_jager')
 
@@ -103,17 +132,24 @@ def frame(i, P, ts, caps_t, post):
         return A.grano_vineta(C2.pantalla_final_3d(tt, M.VOZ + 0.6, os.path.join(F3D, FONDO_FINAL), puente='la Tierra con anillos'), i).convert('RGB')
     v = en_3d(tt)
     if v:
-        k, tl, dur = v; n = int(dur * FPS); j = min(int(tl * FPS), n - 1)
-        cur = foto3d(k, j); prev = foto3d(k, j - 1)
-        base = Image.blend(prev, cur, 0.6) if prev else cur
-        base = zoom(base, [1.0, 1.16, 1.07][int(tl // 6) % 3])          # cambio de encuadre cada 6 s
+        k, tl, dur = v; n = int(dur * FPS); j = min(int(tl * FPS), n - 1); credito = None
+        if k in REAL:
+            base, credito = foto_real(k, tl, dur)
+        else:
+            cur = foto3d(k, j); prev = foto3d(k, j - 1)
+            base = Image.blend(prev, cur, 0.6) if prev else cur
+            base = zoom(base, [1.0, 1.16, 1.07][int(tl // 6) % 3])          # cambio de encuadre cada 6 s
         img = base.convert('RGBA')
         for kk, (a, temas, s, extras) in enumerate(M.SEG):
             for ex in extras:
                 fn = M.EXTRAS_FN[ex[0]]; args = list(ex[1:]); t0, t1 = ts[kk] + args[-2], ts[kk] + args[-1]
                 fn(img, tt, t0, t1, *args[:-2])
         M.regla(img, tt, caps_t); M.postit(img, tt, *post)
-        ImageDraw.Draw(img).text((W - 230, H - 52), 'Recreación', font=M.FT['m24'], fill=(255, 255, 255, 220))
+        if credito:
+            dd = ImageDraw.Draw(img); wcr = dd.textlength(credito, font=M.FT['m24'])
+            dd.text((W - wcr - 30, H - 52), credito, font=M.FT['m24'], fill=(255, 255, 255, 230), stroke_width=2, stroke_fill=(0, 0, 0))
+        else:
+            ImageDraw.Draw(img).text((W - 230, H - 52), 'Animación', font=M.FT['m24'], fill=(255, 255, 255, 220))
         subt_karaoke(img, [p for p in PAL_ALL if tt - 6 <= p[1] <= tt + 6], tt, H - 230, W, grande=86, peq=62)
         logo(img, tt)
         out = img.convert('RGB')
