@@ -352,3 +352,10 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
   - parallax 2,5D sobre fotos reales libres;
   - personas en silueta o fuera de plano.
 - Se aplica en Redsys v6 y en las versiones rehechas de Lágrima y WAYRA.
+
+### Registro de D-ESTUDIO-058 a 060 y cambios del 26/12 (Christian, vía Operaciones)
+- D-058: no sale nada hasta tener nivel de canal grande (puerta B+, comparada con una referencia de más de 1 M).
+- D-059: largos de 12-15 min, verticales de menos de 60 s, gancho de 0-2 s, nadie se va antes del 1:30; docs 1-4 aprobados antes de producir; skill guion-visual (4b, edición estilo grandes youtubers).
+- D-060: pieza bandera = ALCASEC 2 (WAYRA), 12-15 min, objetivo viernes 01/01 a las 19:00. Vuelve a estar permitido el banco con licencia revisado plano a plano. Redsys v6 (ya montada) pasa a reserva.
+- Largos los viernes a las 19:00. La prueba de Alcasec 2 es el vídeo entero SIN VOZ; la voz se graba cuando Christian lo apruebe.
+- Temas no quemados (`competencia.py`: 4 o más documentales largos de más de 200 K = quemado).

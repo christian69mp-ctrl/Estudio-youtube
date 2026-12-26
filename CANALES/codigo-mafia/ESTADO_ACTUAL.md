@@ -49,3 +49,4 @@ Actualizado: 2026-10-26
 - 26/12 22:00: D-ESTUDIO-056 (1 largo/semana, jueves 19:00; esta semana domingo 03/01). Lágrima NO sale el 27/12 (no pasa la puerta). Propuesto Redsys v6 para el 03/01 [pendiente de confirmar].
 - 26/12 22:05: Operaciones confirma REDSYS v6 para dom 03/01 19:00 (arreglo mínimo + 2-3 Shorts + puerta B).
 - 26/12 22:10: Redsys v6 pasa al sábado 02/01 a las 19:00 (largos los sábados).
+- 26/12 23:00: docs 1-2 de Alcasec 2 entregados a Operaciones (VIDEOS/2026-12-27_alcasec-2-wayra/). Redsys v6 montada (sin mapas) y en reserva. vidIQ a 0 créditos hasta el 07/01.
