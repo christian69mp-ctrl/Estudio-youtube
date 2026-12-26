@@ -50,6 +50,15 @@ No se renderiza nada sin que Operaciones haya revisado y aprobado los documentos
 - **Final:** el último bloque enlaza directamente con la pantalla final y el siguiente vídeo, sin despedida.
 - En el guion visual (doc 4), cada fila indica la interrupción, la capa y el sonido. Si dos filas seguidas son iguales, se rehace.
 
+## 4c. Guía de edición épica (obligatoria): ESTUDIO/REFERENCIAS/GUIA_EDICION_EPICA.md
+- Prólogo de 35-60 s con el clímax adelantado (es lo que hacen Mentour Pilot, MagnatesMedia, Kurzgesagt y LEMMiNO). Tramos al estilo MrBeast: minuto 1 (cumplir la miniatura), 1-3, 3-6 y 6-final, con reenganches hacia el 3 y el 6.
+- Microrreenganche cada 60-90 s; tarjeta de capítulo + cambio de música cada 3-5 min (corte seco de música, 0,3-0,8 s de silencio, golpe grave y tema nuevo).
+- Ninguna imagen fija más de 4 s; zoom del 3-8 % por plano; punch-in cada 20-40 s; el 90 % de las transiciones, cortes secos.
+- Aspecto épico con cámara virtual sobre capas (parallax 2,5D en FFmpeg o planos en Blender con profundidad, luz volumétrica y partículas), más grano y viñeta. Recetas de FFmpeg probadas en la guía.
+- Sonido: −14 LUFS, ducking de la música bajo la voz, 4-10 efectos por minuto ligados a la imagen, un tema por acto.
+- Evitar: el mismo zoom siempre, voz monótona, música plana, transiciones vistosas, textos que repiten la voz y la misma plantilla en todos los vídeos.
+- Revisa la lista de 20 puntos de la guía antes de entregar.
+
 ## 5. Escena de prueba
 Antes del montaje completo: los 0-30 s y otra escena de unos 20 s, con su hoja de contactos al lado de las capturas de la referencia (puerta B+). Si no está a nivel, se corrige antes de seguir.
 
