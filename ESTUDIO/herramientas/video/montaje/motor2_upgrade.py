@@ -176,8 +176,9 @@ def _render_base(vid, cfg):
     out3 = os.path.join(vid, 'MONTAJE', '3d'); os.makedirs(out3, exist_ok=True)
     zona = cfg['base'].get('zona', 'ESPAÑA'); cx, cy = cfg['base'].get('centro', (-3.7, 40.2))
     D = 15.0; specs = {}
-    specs['3d_b_mapa_esp'] = lambda d: E3.mapa_vuelo(d, 'ESPAÑA', cam=[(0, (-6.5, 33.5, 330), (-3.5, 40.0)), (D, (-1.0, 34.5, 260), (-3.0, 40.0))], escala=10)
-    specs['3d_b_mapa_zona'] = lambda d: E3.mapa_vuelo(d, zona if isinstance(zona, str) else tuple(zona), cam=[(0, (cx - 0.6, cy - 1.3, 95), (cx, cy)), (D, (cx + 0.5, cy - 1.0, 70), (cx, cy))], escala=14)
+    if not cfg['base'].get('sin_mapas'):   # D-055: el mapa vacío como relleno no aporta nada; los casos sin geografía lo desactivan
+        specs['3d_b_mapa_esp'] = lambda d: E3.mapa_vuelo(d, 'ESPAÑA', cam=[(0, (-6.5, 33.5, 330), (-3.5, 40.0)), (D, (-1.0, 34.5, 260), (-3.0, 40.0))], escala=10)
+        specs['3d_b_mapa_zona'] = lambda d: E3.mapa_vuelo(d, zona if isinstance(zona, str) else tuple(zona), cam=[(0, (cx - 0.6, cy - 1.3, 95), (cx, cy)), (D, (cx + 0.5, cy - 1.0, 70), (cx, cy))], escala=14)
     specs['3d_b_mesa_a'] = lambda d: E3.mesa3d(d, cam=[(0, (-80, 55, 70), (-30, 0, 0)), (D, (40, 40, 60), (10, 0, -5))])
     specs['3d_b_mesa_b'] = lambda d: E3.mesa3d(d, cam=[(0, (60, 30, -50), (0, 0, 0)), (D, (-50, 70, 30), (-10, 0, 0))])
     tb = cfg.get('tablero')
@@ -242,6 +243,9 @@ def _base3d(L, esc, vid, cfg):
             cand = noms[k % len(noms):] + noms[:k % len(noms)]
         uso = usos_d if cand and cand[0].startswith('3d_d') else {}
         cand = sorted(cand, key=lambda c: uso.get(c, 0))
+        lim = cfg['base'].get('max_usos_diorama')
+        if lim and cand and cand[0].startswith('3d_d') and all(uso.get(c, 0) >= lim for c in cand):
+            cand = noms[k % len(noms):] + noms[:k % len(noms)]; uso = {}
         elige = next((c for c in cand if tipo(c) != prev), cand[0]); usos_d[elige] = usos_d.get(elige, 0) + 1
         e.pop('tema', None); e['img'] = [elige]; e['plano'] = 99; e.setdefault('tr', 'zoom'); k += 1; prev = tipo(elige)
         if elige.startswith('3d_d'):

@@ -45,7 +45,7 @@
    -3.7,
    40.4
   ],
-  "banco_max": 0.12,
+  "banco_max": 0.25,
   "conservar": [
    "No te han robado",
    "Te han copiado el código",
@@ -60,6 +60,8 @@
    "datos": "servidores",
    "servidores": "servidores",
    "internet": "servidores"
-  }
+  },
+  "sin_mapas": true,
+  "max_usos_diorama": 2
  }
 }
