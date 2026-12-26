@@ -74,3 +74,9 @@ Estilo: foto real con cámara réflex, grano fino, sin aspecto de IA, sin texto,
 
 ## Siguiente paso
 Con el visto bueno a los docs 1-2 y con el PDF de la CIAIAC en Drive → doc 3 (guion de 12-15 min).
+
+## Revisión de fase (norma de Christian, 26/12)
+- **¿Es profesional?** Sí, con dos reservas: (1) los hechos base están sacados de la prensa y hay que confirmarlos con el PDF de la CIAIAC; (2) la licencia de los documentos está sin confirmar. Ninguna de las dos se da por buena hasta tener el informe.
+- **¿Lo harían así los grandes?** Sí: miedo universal, dato nuevo (24/12), ángulo local (Sevilla y Barajas) y una miniatura de una sola idea («NO ABRE»), al estilo «LOCK OUT» de Mentour pero sin librea.
+- **¿Capta, engancha y retiene?** Capta: la frase de una línea provoca el «¿y eso cómo pasó?». Engancha y retiene: depende del guion y de la imagen. **Riesgo abierto: la imagen frente al 3D de Mentour.** Se decide con la escena de prueba antes de montar.
+- Corregido tras la revisión de Operaciones: título «10 MINUTOS sin piloto despierto rumbo a Sevilla» (45), porque el copiloto estaba a los mandos, pero inconsciente; miniatura A «NO ABRE». La B tendrá otra idea en el doc 3.

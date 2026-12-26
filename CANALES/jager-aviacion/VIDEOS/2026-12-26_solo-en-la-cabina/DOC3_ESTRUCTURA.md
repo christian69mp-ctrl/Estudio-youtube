@@ -18,3 +18,8 @@ Título aprobado: «10 MINUTOS sin piloto despierto rumbo a Sevilla» · Miniatu
 
 Capítulos con cambio de música cada 2-3 min (guía épica); microrreenganche cada 60-90 s.
 Short de apoyo: «Si el piloto va al BAÑO…» (aprobado).
+
+## Revisión de fase (estructura)
+- **¿Es profesional?** A medias: el esqueleto es sólido, pero sin las cifras del informe no se puede escribir. No se pasa al texto hasta tener el PDF.
+- **¿Lo harían así los grandes?** Sí: prólogo con el clímax adelantado (Mentour y LEMMiNO), giro hacia el 1:30, segundo gancho a mitad y capítulos cortos.
+- **¿Capta, engancha y retiene?** Riesgo detectado: entre el 2:30 y el 5:30 (la puerta) hay explicación técnica. → Mejora prevista: contarla dentro de la escena, mientras el comandante espera ante la puerta (con una cuenta atrás en pantalla), nunca como una clase aparte.

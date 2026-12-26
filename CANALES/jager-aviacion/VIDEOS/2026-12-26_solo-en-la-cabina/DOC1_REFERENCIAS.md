@@ -52,3 +52,8 @@ Fecha: 26/12/2026. Datos: API de YouTube Data v3 (visualizaciones, duración, ca
 1. **Nada de 20 minutos de explicación antes de la historia.** Empezamos dentro del vuelo, con el comandante llamando a una puerta que no se abre, y explicamos el sistema a trozos, cuando la historia lo pide.
 2. **Nada de logos ni librea en la miniatura ni en las recreaciones** (norma del canal; la librea, solo en fotos oficiales rotuladas).
 3. **Nada de audio real de control sin licencia, ni vídeos de 40-70 min, ni patrocinios a mitad.** 12-15 min con un ritmo de cortes de canal grande (guía épica).
+
+## Revisión de fase (norma de Christian, 26/12)
+- **¿Es profesional?** A medias. Las cifras, los capítulos y las miniaturas son reales y están comprobados, pero falta la transcripción de los primeros 30 s de cada referencia. → Mejora: completarla en cuanto haya créditos de vidIQ o una descripción de Christian. No bloquea el guion, porque la estructura de Mentour (capítulos) ya está clara.
+- **¿Lo harían así los grandes?** Sí: estudiar al competidor directo y detectar su punto débil (la historia empieza en el minuto 20).
+- **¿Capta, engancha y retiene?** No aplica a este documento. Las 3 cosas que no copiamos van todas en favor de la retención.
