@@ -119,3 +119,7 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: orden de Christian vía Operaciones Muse («que hagan los vídeos como el de prueba de Código Mafia, así todos»). En Jager: guion visual plano a plano (un plano por frase), siluetas 3D sin cara para pasajeros y tripulación, cámara de cine (travelling, contraplano, general, detalle) y logo del canal animado en 3D (1-1,2 s, con sonido) justo después del gancho, nunca en el segundo 0. Siguen vigentes la veracidad, el rótulo RECREACIÓN y los aviones sin librea. Identidad visual propia de Jager: no se copia la estética de Código Mafia, solo la técnica.
 - Primera aplicación: gancho de Aloha 243 (26/12), pendiente de aprobación de Operaciones. Herramientas: globo3d/logo3d.html y MONTAJE/gancho_pelicula.py (Aloha).
 - Calendario: gancho de Erebus antes del 28/12 a las 13:00; vídeos completos en película desde enero (MH370, Learjet, Polizones, Qantas, UA652).
+
+### D-ESTUDIO-051 (aplicación en Jager) — 2026-12-26 — Christian sube y programa todo
+- Qué: desde el 26/12 Christian sube y programa todos los vídeos; Muse/Jager ya no publica. Cada entrega va en una hoja «PARA_CHRISTIAN… USAR ESTE» en la carpeta de Drive, con aviso a Operaciones. No se dejan órdenes de programación a Jager. Control: ESTUDIO/CONTROL_SUBIDAS.md (lo lleva Operaciones). Las renovaciones de enlaces vidIQ siguen siendo de este chat.
+- Sustituye a: la línea «Solo si lo subes tú; si lo programa Jager, ignora este archivo» de las hojas PARA_CHRISTIAN (ya no aplica: siempre sube Christian).
