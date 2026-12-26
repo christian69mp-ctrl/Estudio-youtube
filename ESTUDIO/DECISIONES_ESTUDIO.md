@@ -454,3 +454,4 @@
 - Lo ya producido pasa a ser reserva: sale en el hueco de su canal si pasa la puerta (o tras reforzarlo con imágenes reales).
 - Motivo añadido: política de YouTube sobre contenido «no auténtico» (en serie o de plantilla), ver ESTUDIO/REFERENCIAS/INVESTIGACION_DOCUMENTALES_VIRALES_2026-12-26.md.
 - Sustituye: el ritmo diario de largos (D-ESTUDIO-040 y los PLAN_DIA). Días asignados por Operaciones (decisión reversible).
+- Enmienda a D-056 (26/12, ~22:20, Christian: «Salen todos el mismo día»): los largos semanales de los 6 canales salen el MISMO día. Operaciones fija el sábado a las 19:00 como supuesto reversible; el primero, el 02/01/2027. Hasta entonces no sale ningún largo. Shorts: 19:30 del sábado y 13:00 de los días siguientes.
