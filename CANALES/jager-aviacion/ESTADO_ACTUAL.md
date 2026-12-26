@@ -191,3 +191,9 @@ Actualizado: 2026-10-23
 - Largo, ahora: «Ese ruido del avión que te asusta... explicado por un piloto ✈️». FALSO: no consta piloto en IDENTIDAD/ESTILO/DECISIONES; la locución es sintética (ElevenLabs, Pepe García, D-VOZ-JA) y el guion se basa en informes oficiales (NTSB DCA12IA096).
 - Short, ahora: «El ruido del A320 que asusta a todos (y es buena señal) ✈️». «A320» correcto; «es buena señal» exagera: el guion dice «casi siempre es normal», y en el caso narrado era el aviso de una avería.
 - Propuestas enviadas a Muse; no se toca nada publicado (decide Christian).
+
+### 26/12 · D-ESTUDIO-049 · Aloha y Erebus en versión PELÍCULA (APROBADAS por Operaciones con delegación de Christian)
+- Aloha (dom 27/12 19:00): ENLACE_MP4_PELICULA_USAR_ESTE (carpeta 21) · vidIQ 647e9883-52e7-403a-9217-f7a8d5dfbadf. Aprobado 14:15 (APROBADO_2026-12-26_1415).
+- Erebus (mar 29/12 19:00): ENLACE_MP4_PELICULA_USAR_ESTE · vidIQ b040e42e-9739-4a8c-8c18-6ec8c349a577, con corrección del whiteout quieto. Aprobado 15:10 (APROBADO_2026-12-26_1510).
+- Los ENLACE 3D anteriores quedan como RESERVA_…_NO_USAR. Renovaciones vidIQ del 27/12, 02/01 y 08/01 actualizadas con los IDs nuevos.
+- Siguiente: vídeos completos en película desde enero (MH370 02/01, Learjet 05/01, Polizones 09/01, Qantas 12/01; UA652 cuando haya voz). Herramientas: globo3d/logo3d.html, gancho_pelicula_ja.py.
