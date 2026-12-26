@@ -26,7 +26,7 @@ Christian hace las imágenes con Gemini. Operaciones decide el título, el conce
 
 ## 2. Miniaturas A y B
 - **Una imagen, un sujeto, una emoción.** Fondo limpio, contraste alto, legible a tamaño de móvil (168 px de ancho).
-- **Texto: 1-3 palabras**, que COMPLETAN el título sin repetirlo. Tipografía gruesa (tipo Anton), blanco o amarillo con contorno.
+- **Texto: 1-3 palabras**, que COMPLETAN el título sin repetirlo. **Tipografía y colores: los del ESTILO.md de cada canal**, nunca los de otro canal (cada canal tiene su marca; ningún vídeo se parece a los de otro canal). Ejemplos: Código Mafia, Anton blanco/amarillo; Historias Prohibidas, Garamond hueso con la palabra en lacre y el sello «LA ESPAÑA MALDITA». Si el ESTILO.md no lo dice, pregunta al chat del canal.
 - A y B con **ideas distintas** (no la misma imagen con otro texto).
 - Que no parezca IA: nada de manos raras, piel de plástico, brillo artificial ni texto deformado. Gemini no pone el texto: lo añade Christian después.
 - Prohibido: caras reales de víctimas o investigados, logos y marcas, falsas fotos de sucesos reales (una recreación es una recreación), contenido sexual (La Ruleta).

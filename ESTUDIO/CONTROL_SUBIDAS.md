@@ -27,7 +27,7 @@
 | 19:00 | CM | LÁGRIMA v5 PELÍCULA (carpeta 14, «PARA_CHRISTIAN · LÁGRIMA · v5 PELÍCULA + LOGO ORIGINAL · USAR ESTE») | «La cocaína venía dentro de CEBOLLAS falsas» | A «100 KILOS» / B «20 TONELADAS» (prompts de Gemini en la hoja PROPUESTA de la carpeta 14) | ☐ |
 | 19:30 | CM | Short A «no eran cebollas» v5 PELÍCULA (Short B v4, según la hoja) | [hoja] | — | ☐ |
 | 19:00 | Explica | TIERRA v3d PELÍCULA (carpeta 5, «ENLACE_MP4 · v3d PELÍCULA · USAR ESTE») + FICHA_VIGENTE v6 | [ficha] | [ficha] | ☐ |
-| 19:00 | HP | FAGO v4 (carpeta 4, «PARA_CHRISTIAN · FAGO · LARGO 27-12 + 3 SHORTS · USAR ESTE») | [hoja] | [hoja] | ☐ |
+| 19:00 | HP | FAGO v4 (carpeta 4, hoja v2 «… con PROPUESTA TÍTULO-MINIATURA · USAR ESTE») | «CRIMEN DE FAGO: confesó, se retractó… y le cayeron 20 años» | A «NUNCA LLEGÓ» / B «EN SU COCHE» (estilo HP: Garamond hueso + lacre) | ☐ |
 | 21:00 | HP | Short Fago 1 3D (misma hoja; los otros dos, el 28/12 y el 29/12 a las 13:00) | [hoja] | — | ☐ |
 | 19:00 | Archivos | SÁBANA v3b FINAL (carpeta 6, PARA_CHRISTIAN_SUBIR_sabana_v3_FINAL.txt) | [hoja] | [hoja] | ☐ |
 | 19:15 | Archivos | Short Sábana 01 | [hoja] | — | ☐ |
@@ -40,7 +40,7 @@
 | 13:00 | Oficina | C4 (A/B) | — | ☐ |
 | 19:00 | CM | REDSYS v5 PELÍCULA (carpeta 12, «PARA_CHRISTIAN · REDSYS · v5 PELÍCULA + LOGO ORIGINAL · USAR ESTE») | «500.000 TARJETAS expuestas y 14 DÍAS sin avisar 💳» · A «¿LA TUYA?» / B «14 DÍAS» | ☐ |
 | 19:30 | CM | Short A «no te robaron» v5 PELÍCULA | «¿Tu tarjeta está entre las 500.000 expuestas? 💳 #shorts» | ☐ |
-| 19:00 | Stickman | PREHISTORIA video08_prehistoria_REAL_v6_USAR_ESTE.mp4 (hoja PARA_CHRISTIAN_v8_REAL_v6_USAR_ESTE.txt) | «En la PREHISTORIA NO vivías dentro de una cueva (y no aguantarías ni un invierno) 🦣» · A «FRÍO BRUTAL» | ☐ (la v4 y la v5 NO valen) |
+| 19:00 | Stickman | PREHISTORIA video08_prehistoria_REAL_v6_USAR_ESTE.mp4 (hoja PARA_CHRISTIAN_v8_REAL_v6_USAR_ESTE_con_miniaturas.txt; B «¿QUIÉN FUE?») | «En la PREHISTORIA NO vivías dentro de una cueva (y no aguantarías ni un invierno) 🦣» · A «FRÍO BRUTAL» | ☐ (la v4 y la v5 NO valen) |
 
 ## Martes 29/12
 | Hora | Canal | Pieza y archivo | Título | Estado |
@@ -61,10 +61,10 @@
 | 13:00 | Aviación | Short V09 (_v3) | ☐ |
 | 13:00 | Oficina | C6 (A/B) | ☐ |
 | — | Archivos | Short Judas 02 | ⏳ |
-| 19:00 | HP | ARROPIERO v5 PELÍCULA (carpeta 5, «PARA_CHRISTIAN · ARROPIERO · LARGO v5 PELÍCULA 30-12 + 3 SHORTS · USAR ESTE») | ☐ |
+| 19:00 | HP | ARROPIERO v5 PELÍCULA (carpeta 5, hoja v2 con PROPUESTA) · «EL ARROPIERO: confesó 48 asesinatos… y NUNCA fue juzgado» · A «¿Y SI MENTÍA?» / B «7 U 8 DE 48» | ☐ |
 | 21:00 | HP | Short Arropiero 1 (los otros dos, el 01/01 y el 02/01 a las 13:00) | ☐ |
 | 19:00 | Explica | DINOSAURIOS v3 PELÍCULA (carpeta 6, «ENLACE_MP4 · v3 PELÍCULA · USAR ESTE») + FICHA_VIGENTE | ☐ |
-| 19:00 | Stickman | SIN DORMIR video09_sin_dormir_REAL_v6_USAR_ESTE.mp4 (hoja PARA_CHRISTIAN_v9_REAL_v6) | ☐ |
+| 19:00 | Stickman | SIN DORMIR video09_sin_dormir_REAL_v6_USAR_ESTE.mp4 (hoja PARA_CHRISTIAN_v9_REAL_v6_USAR_ESTE_con_miniaturas.txt) · A «ALUCINAS» / B «NO ESTÁ AHÍ» | ☐ |
 
 ## Jueves 31/12 · NO SE PUBLICA NADA
 
