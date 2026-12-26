@@ -12,11 +12,28 @@ FIG = 2.3
 CEB = 0xb87a34
 
 
+def textura_cebolla(d):
+    """Piel de cebolla: dorado-cobrizo con vetas verticales (meridianos) y polos más oscuros. Equirectangular 1024×512."""
+    import numpy as np
+    from PIL import Image
+    os.makedirs(d, exist_ok=True); rng = np.random.default_rng(7)
+    h, w = 512, 1024; y = np.linspace(0, 1, h)[:, None]; x = np.linspace(0, 1, w)[None, :]
+    vetas = 0.5 + 0.5 * np.sin(x * 2 * np.pi * 26 + np.sin(y * 9) * 0.8)
+    vetas = vetas ** 6
+    ruido = rng.normal(0, 1, (h // 8, w // 8)).astype(np.float32)
+    ruido = np.asarray(Image.fromarray(np.uint8(np.clip(ruido * 25 + 128, 0, 255))).resize((w, h), Image.BICUBIC)).astype(np.float32) / 255
+    polo = np.clip(np.abs(y - 0.5) * 2, 0, 1) ** 3
+    base = np.stack([196 + 0 * x, 128 + 0 * x, 58 + 0 * x], -1) * (0.85 + 0.3 * ruido[..., None])
+    col = base * (1 - 0.35 * vetas[..., None]) * (1 - 0.45 * polo[..., None]) + np.array([90, 50, 20]) * 0.25 * vetas[..., None]
+    Image.fromarray(np.clip(col, 0, 255).astype(np.uint8)).save(os.path.join(d, 'cebolla.png'))
+
+
 def cebolla(x, y, z, r=3.0, **k):
-    return dict(tipo='esfera', r=r, pos=[x, y, z], col=k.pop('col', CEB), rug=0.75, sy=0.86, **k)
+    return dict(tipo='esfera', r=r, pos=[x, y, z], col=k.pop('col', 0xffffff), img='cebolla.png', rug=0.8, sy=0.86, **k)
 
 
-def l1():   # 0–4.13 · dentro de un contenedor con sacos y cebollas
+def l1():
+    textura_cebolla(os.path.join(OUT, 'l1'))   # 0–4.13 · dentro de un contenedor con sacos y cebollas
     objs = [dict(tipo='caja', size=[44, 1, 130], pos=[0, -0.5, -60], col=0x4d4a44),
             dict(tipo='caja', size=[1, 28, 130], pos=[-22, 14, -60], col=0x2f5d7c, rug=0.5, met=0.4),
             dict(tipo='caja', size=[1, 28, 130], pos=[22, 14, -60], col=0x2f5d7c, rug=0.5, met=0.4),
@@ -42,7 +59,8 @@ def l2():   # 4.13–6.77 · nave con el camión y palés: 20 toneladas
     return spec, 2.64
 
 
-def l3():   # 6.77–11.17 · montón de cebollas: una es distinta
+def l3():
+    textura_cebolla(os.path.join(OUT, 'l3'))   # 6.77–11.17 · montón de cebollas: una es distinta
     rng = random.Random(5); objs = [dict(tipo='caja', size=[200, 1, 200], pos=[0, -0.5, 0], col=0x2a2622),
                                     dict(tipo='caja', size=[40, 2, 30], pos=[0, 1, 0], col=0x8b6a3e)]
     for i in range(90):
@@ -57,13 +75,14 @@ def l3():   # 6.77–11.17 · montón de cebollas: una es distinta
     return spec, 4.4
 
 
-def l4():   # 11.17–16.75 · la cebolla se abre: dentro, un paquete (sin detalles de cómo se hace)
+def l4():
+    textura_cebolla(os.path.join(OUT, 'l4'))   # 11.17–16.75 · la cebolla se abre: dentro, un paquete (sin detalles de cómo se hace)
     S = 2.52
     objs = [dict(tipo='caja', size=[200, 1, 200], pos=[0, -0.5, 0], col=0x0e0d0c),
             cebolla(0, 10, 0, r=8, tf=S, kf=[dict(t=0, pos=[0, 10, 0], rot=0), dict(t=S, pos=[0, 10, 0], rot=1.4)]),
-            dict(tipo='esfera', media=True, r=8, pos=[0, 10, 0], col=CEB, rug=0.75, sy=0.86, aparece=S,
+            dict(tipo='esfera', media=True, r=8, pos=[0, 10, 0], col=0xffffff, img='cebolla.png', rug=0.75, sy=0.86, aparece=S,
                  kf=[dict(t=S, pos=[0, 10, 0], rot=1.4, rx=0), dict(t=S + 1.2, pos=[0, 20, -4], rot=1.6, rx=-0.6)]),
-            dict(tipo='esfera', media=True, r=8, pos=[0, 10, 0], col=CEB, rug=0.75, sy=0.86, aparece=S,
+            dict(tipo='esfera', media=True, r=8, pos=[0, 10, 0], col=0xffffff, img='cebolla.png', rug=0.75, sy=0.86, aparece=S,
                  kf=[dict(t=S, pos=[0, 10, 0], rot=1.4, rx=math.pi), dict(t=S + 1.2, pos=[0, 3, 3], rot=1.2, rx=math.pi + 0.4)]),
             dict(tipo='caja', size=[6, 4, 6], pos=[0, 10, 0], col=0xf2f2ee, rug=0.4, emis=0.25, emis_col=0xffffff, aparece=S + 0.15,
                  kf=[dict(t=S, pos=[0, 10, 0], rot=0), dict(t=5.58, pos=[0, 11, 0], rot=0.8)]),
@@ -109,18 +128,19 @@ def l6():   # 19.13–26.25 · aeropuerto (según la prensa): iba a irse de Espa
     return spec, 7.12
 
 
-def l7():   # 26.25–30.7 · una cebolla cortada… y una lágrima
+def l7():
+    textura_cebolla(os.path.join(OUT, 'l7'))   # 26.25–30.7 · una cebolla cortada… y una lágrima
     C = 1.0
     objs = [dict(tipo='caja', size=[200, 1, 200], pos=[0, -0.5, 0], col=0x151210),
             dict(tipo='caja', size=[40, 2, 26], pos=[0, 1, 0], col=0x8b6a3e, rug=0.8),
             cebolla(0, 8, 0, r=6, tf=C),
-            dict(tipo='esfera', media=True, r=6, pos=[0, 8, 0], col=CEB, rug=0.75, sy=0.86, aparece=C,
+            dict(tipo='esfera', media=True, r=6, pos=[0, 8, 0], col=0xffffff, img='cebolla.png', rug=0.75, sy=0.86, aparece=C,
                  kf=[dict(t=C, pos=[0, 8, 0], rot=0, rz=math.pi / 2), dict(t=C + 0.8, pos=[-3, 7, 0], rot=0, rz=math.pi / 2 + 0.3)]),
-            dict(tipo='esfera', media=True, r=6, pos=[0, 8, 0], col=CEB, rug=0.75, sy=0.86, aparece=C,
+            dict(tipo='esfera', media=True, r=6, pos=[0, 8, 0], col=0xffffff, img='cebolla.png', rug=0.75, sy=0.86, aparece=C,
                  kf=[dict(t=C, pos=[0, 8, 0], rot=0, rz=-math.pi / 2), dict(t=C + 0.8, pos=[3, 7, 0], rot=0, rz=-math.pi / 2 - 0.3)]),
             dict(tipo='caja', size=[0.6, 22, 5], pos=[0, 30, 0], col=0xc8ccd2, rug=0.2, met=0.9,
                  kf=[dict(t=0, pos=[0, 30, 0]), dict(t=0.25, pos=[0, 30, 0]), dict(t=C, pos=[0, 13, 0]), dict(t=C + 0.6, pos=[0, 32, 0])]),
-            dict(tipo='esfera', r=0.9, pos=[9, 16, 8], col=0xbfe3ff, rug=0.05, emis=0.6, emis_col=0x9fd0ff, sy=1.3, aparece=2.75,
+            dict(tipo='esfera', r=0.55, pos=[9, 16, 8], col=0xbfe3ff, rug=0.02, emis=0.5, emis_col=0x9fd0ff, sy=1.45, opac=0.75, aparece=2.75,
                  kf=[dict(t=2.75, pos=[9, 16, 8]), dict(t=4.45, pos=[9, 2.4, 8])]),
             dict(tipo='luz', pos=[14, 30, 20], col=0xffd9a8, i=1300, dist=90), dict(tipo='luz', pos=[-20, 16, -8], col=0x5b7cff, i=400, dist=70)]
     spec = dict(w=1920, h=1080, fondo='#030303', amb=0.12, luz=0.3, cam=cam([(0, (0, 20, 38), (0, 9, 0)), (2.4, (10, 14, 30), (2, 9, 2)), (4.45, (14, 9, 20), (8, 6, 8))], fov=38), objetos=objs)

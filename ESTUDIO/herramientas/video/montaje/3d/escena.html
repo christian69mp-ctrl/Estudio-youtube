@@ -88,7 +88,8 @@ async function init(spec) {
       m.position.set(...(o.centro || [0, 0, 0]));
     } else if (o.tipo === 'esfera') {
       const g = o.media ? new THREE.SphereGeometry(o.r, 32, 20, 0, Math.PI * 2, 0, Math.PI / 2) : new THREE.SphereGeometry(o.r, 32, 24);
-      const mm = new THREE.MeshStandardMaterial({ color: o.col ?? 0xc98a3c, roughness: o.rug ?? 0.6, emissive: o.emis ? (o.emis_col ?? 0xffffff) : 0x000000, emissiveIntensity: o.emis || 0, side: THREE.DoubleSide });
+      const mm = new THREE.MeshStandardMaterial({ color: o.col ?? 0xc98a3c, roughness: o.rug ?? 0.6, emissive: o.emis ? (o.emis_col ?? 0xffffff) : 0x000000, emissiveIntensity: o.emis || 0, side: THREE.DoubleSide, transparent: !!o.opac, opacity: o.opac ?? 1 });
+      if (o.img) mm.map = await tex(o.img);
       m = new THREE.Mesh(g, mm); m.castShadow = true; m.receiveShadow = true;
       m.position.set(...o.pos); m.rotation.set(...(o.rot || [0, 0, 0])); if (o.sy) m.scale.set(1, o.sy, 1);
     } else if (o.tipo === 'figura') {
