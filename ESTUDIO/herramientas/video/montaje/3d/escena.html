@@ -23,12 +23,13 @@ async function init(spec) {
   R = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
   R.setSize(spec.w || 1920, spec.h || 1080); R.setPixelRatio(1);
   R.toneMapping = THREE.ACESFilmicToneMapping; R.outputColorSpace = THREE.SRGBColorSpace;
-  R.shadowMap.enabled = true;
+  R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
   document.body.appendChild(R.domElement);
   S = new THREE.Scene(); S.background = new THREE.Color(spec.fondo || '#05080d');
   if (spec.niebla) S.fog = new THREE.Fog(spec.fondo || '#05080d', spec.niebla[0], spec.niebla[1]);
   C = new THREE.PerspectiveCamera(spec.cam[0].fov || 40, (spec.w || 1920) / (spec.h || 1080), 0.1, 5000);
   S.add(new THREE.AmbientLight(0xffffff, spec.amb ?? 0.35));
+  if (spec.hemi) S.add(new THREE.HemisphereLight(spec.hemi[0], spec.hemi[1], spec.hemi[2]));
   const dl = new THREE.DirectionalLight(spec.luz_col || 0xfff1dc, spec.luz ?? 2.2);
   dl.position.set(...(spec.luz_pos || [-300, 400, 200])); dl.castShadow = true;
   dl.shadow.mapSize.set(2048, 2048); Object.assign(dl.shadow.camera, { left: -600, right: 600, top: 600, bottom: -600, far: 3000 });
@@ -85,14 +86,66 @@ async function init(spec) {
       const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
       m = new THREE.Points(g, new THREE.PointsMaterial({ color: 0xffe9c0, size: o.tam || 1.2, transparent: true, opacity: 0.5, depthWrite: false }));
       m.position.set(...(o.centro || [0, 0, 0]));
+    } else if (o.tipo === 'figura') {
+      m = figura(o);
+    } else if (o.tipo === 'coche') {
+      m = coche(o);
     }
     m.userData.o = o; S.add(m); OBJ.push(m);
   }
   return true;
 }
+
+// --- personajes sin cara (maniquí estilizado) y coche genérico ---
+function mat(c, r) { return new THREE.MeshStandardMaterial({ color: c, roughness: r ?? 0.55, metalness: 0.05 }); }
+function figura(o) {
+  const g = new THREE.Group(), sc = o.escala || 1, cr = mat(o.col ?? 0x1c1f26), cp = mat(o.piel ?? 0xc9b9a6, 0.7);
+  const add = (geo, m, x, y, z) => { const me = new THREE.Mesh(geo, m); me.position.set(x, y, z); me.castShadow = true; me.receiveShadow = true; g.add(me); return me; };
+  const torso = add(new THREE.CapsuleGeometry(0.9, 2.0, 6, 12), cr, 0, 4.6, 0); torso.scale.set(1, 1, 0.62);
+  add(new THREE.SphereGeometry(0.72, 20, 16), cp, 0, 6.85, 0);
+  const pivot = (x, y) => { const p = new THREE.Group(); p.position.set(x, y, 0); g.add(p); return p; };
+  const bI = pivot(-1.15, 5.7), bD = pivot(1.15, 5.7), pI = pivot(-0.45, 3.3), pD = pivot(0.45, 3.3);
+  const brazo = (p) => { const me = new THREE.Mesh(new THREE.CapsuleGeometry(0.3, 2.0, 4, 8), cr); me.position.y = -1.3; me.castShadow = true; p.add(me); };
+  const pierna = (p) => { const me = new THREE.Mesh(new THREE.CapsuleGeometry(0.38, 2.4, 4, 8), mat(o.col2 ?? 0x15171c)); me.position.y = -1.55; me.castShadow = true; p.add(me); };
+  brazo(bI); brazo(bD); pierna(pI); pierna(pD);
+  g.userData.p = { bI, bD, pI, pD, torso }; g.scale.setScalar(sc); g.position.set(...o.pos); g.rotation.y = o.rot ?? 0;
+  return g;
+}
+function coche(o) {
+  const g = new THREE.Group(), c = mat(o.col ?? 0x2b2f36, 0.35);
+  const b = new THREE.Mesh(new THREE.BoxGeometry(18, 4, 8), c); b.position.y = 3; b.castShadow = true; g.add(b);
+  const t = new THREE.Mesh(new THREE.BoxGeometry(10, 3.2, 7.4), mat(0x11151b, 0.2)); t.position.set(-1, 6.4, 0); t.castShadow = true; g.add(t);
+  for (const x of [-5.5, 5.5]) for (const z of [-4, 4]) { const w = new THREE.Mesh(new THREE.CylinderGeometry(1.6, 1.6, 1.2, 16), mat(0x0a0a0a, 0.9)); w.rotation.x = Math.PI / 2; w.position.set(x, 1.6, z); g.add(w); }
+  for (const z of [-2.6, 2.6]) { const f = new THREE.Mesh(new THREE.BoxGeometry(0.4, 1, 1.6), new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xfff2c8, emissiveIntensity: 2 })); f.position.set(9.1, 3.4, z); g.add(f); }
+  if (o.sirena) { const l = new THREE.PointLight(0x3060ff, 0, 60, 1.4); l.position.set(-1, 9, 0); g.add(l); const bb = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.6, 1), new THREE.MeshBasicMaterial({ color: 0x2244ff })); bb.position.set(-1, 8.3, 0); g.add(bb); g.userData.sir = [l, bb]; }
+  g.position.set(...o.pos); g.rotation.y = o.rot ?? 0; return g;
+}
+function kfAt(K, t) {   // [{t,pos,rot}] interpolación suave
+  if (t <= K[0].t) return K[0]; const L = K[K.length - 1]; if (t >= L.t) return L;
+  for (let i = 0; i < K.length - 1; i++) { const a = K[i], b = K[i + 1]; if (t <= b.t) { const k = ss((t - a.t) / (b.t - a.t));
+    return { pos: lerp(a.pos, b.pos, k), rot: (a.rot ?? 0) + ((b.rot ?? a.rot ?? 0) - (a.rot ?? 0)) * k, mov: true }; } }
+}
+function animFigura(m, o, t) {
+  const P = m.userData.p; let pose = o.pose || 'quieto';
+  if (o.poses) for (const [tt, ps] of o.poses) if (t >= tt) pose = ps;
+  const w = Math.sin(t * 7.5);
+  const set = (bi, bd, pi, pd) => { P.bI.rotation.x = bi; P.bD.rotation.x = bd; P.pI.rotation.x = pi; P.pD.rotation.x = pd; };
+  P.bI.rotation.z = 0; P.bD.rotation.z = 0; P.torso.position.y = 4.6;
+  if (pose === 'andar') { set(0.5 * w, -0.5 * w, -0.55 * w, 0.55 * w); P.torso.position.y = 4.6 + Math.abs(w) * 0.12; }
+  else if (pose === 'sentado') { set(-0.9, -0.9, -1.5, -1.5); }
+  else if (pose === 'esposado') { set(0.35, 0.35, 0, 0); P.bI.rotation.z = -0.25; P.bD.rotation.z = 0.25; }
+  else { const r = Math.sin(t * 1.3 + o.pos[0]) * 0.04; set(r, -r, 0, 0); }
+}
 function render(t) {
   for (const m of OBJ) {
     const o = m.userData.o, t0 = o.t ?? 0;
+    if (o.aparece !== undefined || o.tf !== undefined) {
+      const vis = t >= (o.aparece ?? -1) && t < (o.tf ?? 1e9); m.visible = vis;
+      if (o.aparece !== undefined && vis && o.tipo !== 'tubo') { const k = ease((t - o.aparece) / 0.45); const b = o.escala || 1; if (o.tipo === 'figura' || o.tipo === 'coche' || o.tipo === 'caja' || o.tipo === 'cilindro') m.scale.setScalar(b * (0.6 + 0.4 * k)); }
+    }
+    if (o.kf) { const k = kfAt(o.kf, t); m.position.set(...k.pos); m.rotation.y = k.rot; }
+    if (o.tipo === 'figura') animFigura(m, o, t);
+    if (o.tipo === 'coche' && m.userData.sir) { const on = Math.sin(t * 18) > 0 && t >= (o.sirena_t ?? 0); m.userData.sir[0].intensity = on ? 900 : 0; m.userData.sir[1].material.color.setHex(on ? 0x4f7bff : 0x101836); }
     if (o.tipo === 'tubo') {
       const k = ease((t - t0) / (o.dur || 2)); m.geometry.setDrawRange(0, Math.floor(m.userData.total * k / 3) * 3);
     } else if (o.tipo === 'etiqueta') {

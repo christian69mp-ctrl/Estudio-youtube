@@ -19,7 +19,7 @@ YEL = (255, 210, 0); RED = (228, 32, 42)
 U = 100.0   # unidades por grado de longitud
 
 ZONAS3D = {   # lon0, lon1, lat0, lat1
-    'GALICIA': (-9.6, -6.6, 41.75, 43.85), 'ESPAÑA': (-10.0, 4.4, 35.6, 44.2), 'SUR': (-7.6, -3.4, 35.6, 37.6),
+    'GALICIA': (-9.6, -6.6, 41.75, 43.85), 'MEDITERRANEO': (-9.8, 16.5, 35.0, 44.8), 'CAMPANIA': (13.6, 15.8, 40.0, 41.5), 'ESPAÑA': (-10.0, 4.4, 35.6, 44.2), 'SUR': (-7.6, -3.4, 35.6, 37.6),
 }
 
 
@@ -37,13 +37,31 @@ class Proy:
         return ((lon - (self.lon0 + self.lon1) / 2) * U, -(lat - self.latm) * self.ky)
 
 
+NE = os.path.join(AQUI, '..', 'datos', 'natural_earth_10m.npz')
+
+
+def _ne_poligonos(bb, margen=1.0):
+    z = np.load(NE); out = []
+    for clave in ('land', 'islas'):
+        pts, idx = z[clave + '_pts'], z[clave + '_idx']
+        for a, b in zip(idx[:-1], idx[1:]):
+            pl = pts[a:b]
+            if pl[:, 0].max() < bb[0] - margen or pl[:, 0].min() > bb[1] + margen or pl[:, 1].max() < bb[2] - margen or pl[:, 1].min() > bb[3] + margen:
+                continue
+            out.append([(float(x), float(y)) for x, y in pl])
+    return out
+
+
 def _terreno(d, bb, res=2048, escala=14.0):
     P = Proy(bb); w = res; h = int(res * P.alto / P.ancho)
-    g = json.load(open(GEO))
     m = Image.new('L', (w, h), 0); dm = ImageDraw.Draw(m)
     px = lambda lo, la: ((lo - P.lon0) / (P.lon1 - P.lon0) * w, (P.lat1 - la) / (P.lat1 - P.lat0) * h)
-    for pl in g['iberia_tierra']:
-        dm.polygon([px(lo, la) for lo, la in pl], fill=255)
+    if bb[1] <= 6.0 and bb[2] >= 34.0 and bb[3] <= 46.0 and bb[0] >= -10.0:      # solo península: costa detallada propia
+        for pl in json.load(open(GEO))['iberia_tierra']:
+            dm.polygon([px(lo, la) for lo, la in pl], fill=255)
+    else:                                                                            # cualquier otra zona: Natural Earth 10 m
+        for pl in _ne_poligonos(bb):
+            if len(pl) > 2: dm.polygon([px(lo, la) for lo, la in pl], fill=255)
     mask = np.asarray(m).astype(np.float32) / 255
     # altura: suma de desenfoques de la máscara (sube tierra adentro) + ruido fractal, solo sobre tierra
     alt = np.zeros_like(mask)
