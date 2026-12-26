@@ -93,7 +93,7 @@
 ## La Ruleta Caliente · reels R02-R19 (solo Instagram, 19:00)
 - Vídeos: en tu Drive (enlaces de descarga en el mensaje de Ruleta del 26/12; abren con tu sesión de Google). Texto, portada y comentario fijado: «PARA_CHRISTIAN · LISTA R02-R19» (03 · Reels).
 - Calendario original: R04 26/12 · R05 27/12 · R06 28/12 · R07 29/12 · R08 30/12 · R10 01/01 · R11 02/01 … R19 10/01.
-- ⚠ R02 (24/12), R03 (25/12) y R09 (31/12) caían en días sin publicaciones: Ruleta está rehaciendo el calendario. Comprueba en Instagram si R02, R03 y R04 salieron.
+- Calendario NUEVO (sin el 24, el 25 ni el 31/12), todos a las 19:00: R05 27/12 · R06 28/12 · R07 v2 29/12 · R09 v2 30/12 · (31/12 nada) · R10 01/01 · R11 02/01 · R12 03/01 · R13 04/01 · R14 05/01 · R15 06/01 · R16 07/01 · R17 08/01 · R18 09/01 · R19 10/01 · R08 v2 11/01. Si R02 y R03 no salieron: R02 12/01 y R03 v2 13/01 (y R04 14/01 si tampoco salió). Las v2 están en tu Drive: 03 · Reels › «CORRECCIONES calendario». En R09 se cambia «Última noche del año» por «Últimos días del año».
 
 ## Pendiente de confirmar
 - HP PUERTO HURRACO: no han salido ni el largo (23/12) ni los Shorts S1 (23/12) y S2 (26/12). HP propone el 03/01 (largo + S1 + S2), con el S3 detrás (hoja en la carpeta 2). Decide Christian: ¿tal cual el 03/01?
