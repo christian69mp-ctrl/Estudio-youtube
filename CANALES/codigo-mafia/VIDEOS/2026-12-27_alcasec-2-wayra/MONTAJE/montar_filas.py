@@ -440,6 +440,8 @@ def render_seg(sg):
     fondo = None
     if T in POOL:
         pool = POOL[T]; fondo = frames_fondo(pool[(i * 7 + 3) % len(pool)], n, i, mov)
+    elif T not in ('GRAF', 'MAPA', 'CORCHO', 'NOTA'):
+        T = 'CELDA'; fondo = frames_fondo(POOL['CELDA'][0], n, i, 'push')
     elif T == 'GRAF' and 'negro' not in low:
         ctx = 'PRISION' if any(w in low for w in ('carta', 'paquete', 'visita', 'cárcel', 'prisión')) else ('PUERTO' if any(w in low for w in ('puerto', 'contenedor')) else ('BILLETES' if any(w in low for w in ('euro', 'efectivo', 'dinero', 'cartera')) else CTX[i % len(CTX)]))
         pool = POOL[ctx]; fondo = frames_fondo(pool[(i * 5 + 1) % len(pool)], n, i + 100, 'push')
