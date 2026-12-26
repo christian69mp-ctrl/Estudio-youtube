@@ -80,3 +80,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 ## D-ESTUDIO-040 · 22/12/2026 (vía Operaciones Muse)
 - Desde el 23/12, Jager recibe un único PLAN_DIA. Calendario CONGELADO salvo error.
 - Lewisuchus: largo el miércoles 23/12 a las 13:00 y Short 2 «noche» (v2) a las 21:15 del mismo día. Sustituye al 22/12 19:00.
+
+## 26/12/2026 · Puerta de calidad D-ESTUDIO-055: ninguna pieza de Explica la pasa
+- Qué: revisadas con la skill control-calidad-video todas las piezas pendientes (Tierra v3d, Dinosaurios v3, Cocina v2.4, Dato absurdo wombat, Venus y pulpo, y los Shorts 3D de Tierra y Dinosaurios). Veredicto: DEVOLVER todas, porque fallan en A5 y B1 (formas primitivas: maniquíes, animales hechos con esferas, objetos-cubo) y en ninguna se comprobó la demanda con outliers (A2).
+- Propuesto a Operaciones: no publicar nada de Explica del 27 al 30/12; rehacer primero Venus (vertical) y después Tierra v4 con material real de dominio público de la NASA, sin gastar créditos. Animales y personas, solo con vídeo generativo o metraje con licencia (créditos: decide Christian).
+- Sustituye: las entregas del 26/12 (fichas en las carpetas 5, 6, 8 y 10) quedan en suspenso hasta que haya respuesta.
