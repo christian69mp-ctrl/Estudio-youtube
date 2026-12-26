@@ -25,9 +25,8 @@ Según los investigadores, entraba en papel impregnado. Folios que parecían fol
 La policía empieza a tirar del hilo. Y el hilo lleva a una celda. Y en esa celda encuentran algo que no debería estar ahí.
 Un teléfono móvil.
 Encerrar a un hacker y que tenga un móvil es como encerrar a un pirómano… y dejarle un mechero en la mesilla.
-Y ojo, porque detrás de ese número hay personas. Veintiocho internos que tomaron algo sin saber qué llevaba ni cuánto. Con la droga en papel nadie conoce la dosis. Por eso esta investigación no empezó por un hacker. Empezó porque había gente en peligro.
 
-## 1:30 · GIRO (el mayor de la primera parte)
+## 1:35 · GIRO (el mayor de la primera parte; con el logo en el 0:37)
 Pero la droga no era lo más grave.
 Porque cuando los agentes miraron qué se hacía desde ese móvil, según la nota oficial de Interior, encontraron otra cosa: acceso a la intranet de un puerto.
 Para entender cómo se llega hasta ahí, hay que volver al principio. Al día en que un chaval de dieciocho años se coló en el Estado.
@@ -112,6 +111,7 @@ No consta que entrara ni un solo cargamento gracias a él.
 El acceso existía. El plan existía. Pero lo pararon antes. Primero, por veintiocho intoxicaciones que nadie podía esconder. Después, por un móvil que no debería haber estado en esa celda.
 Es la paradoja de toda esta historia. El hacker que según la policía se metió en un puerto… cayó por lo más analógico del mundo: unos folios y un teléfono escondido.
 Durante años, su leyenda fue la del chaval imposible de pillar: el que entraba donde quería y se reía del sistema. Y al final, según la investigación, lo que le delata no es un rastro digital perfecto. Son veintiocho personas intoxicadas en la enfermería de una cárcel.
+Veintiocho internos que tomaron algo sin saber qué llevaba ni cuánto. Con la droga en papel nadie conoce la dosis. Por eso esta investigación nunca empezó por un hacker. Empezó porque había gente en peligro.
 Las leyendas tienen un problema: con el tiempo dejan de hacer gracia. Y cuando aparecen una madre detenida, una causa secreta en la Audiencia Nacional y un puerto en el expediente, ya no queda nada de leyenda. Queda un caso judicial.
 Hoy la jueza María Tardón ha abierto una nueva investigación por narcotráfico y falsedad documental. Alcasec sigue en prisión provisional. La causa es secreta. Y nadie ha sido juzgado: todo esto son acusaciones hasta que haya sentencia.
 Pero hay una pregunta que esta historia deja en el aire, y no es sobre él.
