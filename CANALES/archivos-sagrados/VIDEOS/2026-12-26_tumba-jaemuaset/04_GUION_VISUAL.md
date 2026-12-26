@@ -177,3 +177,9 @@
 | 13:04 |  | FINAL | end | ARCHIVOS SAGRADOS | boom |
 
 Duración estimada sin silencios añadidos: 13:07
+
+## REVISIÓN DE FASE (27/12)
+- ¿Es profesional? A MEDIAS. El motor sí (movimiento siempre, capas, mapas, esquema, subtítulos, sonido). Pero 80 de los 125 planos de imagen esperan las piezas de museo de Wikimedia (bloqueo de la IP compartida).
+- ¿Lo harían así los grandes? Sí en la mezcla (piezas reales con parallax, mapas con zoom, esquema infográfico). No en la VARIEDAD actual: las cartelas de Abydos se repiten 12 veces y el shabti 9. Con las imágenes nuevas hay que bajar cualquier imagen a ≤ 4 usos.
+- ¿Capta, engancha y retiene? El prólogo sí, en cuanto tenga la máscara y el Apis reales. Hoy NO: los fondos oscuros de relleno no retienen.
+- Decisión: NO se entrega hasta tener las imágenes, repartir los usos y pasar la hoja de contactos cada 3 s y la puerta B+.

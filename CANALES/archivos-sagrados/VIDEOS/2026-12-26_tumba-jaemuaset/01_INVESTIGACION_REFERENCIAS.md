@@ -60,3 +60,9 @@ Otros vídeos sobre el tema (5 días):
 1. La cara de sorpresa y los textos genéricos («BOMBAZO», «HALLAZGO HISTÓRICO»): nuestro texto completa el título con una pregunta concreta.
 2. Escenas generadas presentadas como si fueran el hallazgo: lo nuestro es real con licencia o va rotulado «RECREACIÓN».
 3. El análisis hablado con muletillas y especulación sin fuente: separamos [HECHO] de [HIPÓTESIS] en pantalla.
+
+## REVISIÓN DE FASE (norma de Christian, 27/12)
+- ¿Es profesional? Sí en método (demanda con cifras, rival leído entero). A MEDIAS en referencias: de los Nat Geo solo tengo miniaturas y metadatos, no su metraje.
+- ¿Lo harían así los grandes? Sí: tema reciente con un ángulo que el rival no tiene.
+- ¿Capta, engancha y retiene? La historia sí (giro del toro + pregunta abierta).
+- Mejora pendiente: ver 10-20 s del gancho de una referencia de más de 1 M antes de la puerta B+.

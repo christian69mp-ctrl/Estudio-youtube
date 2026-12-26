@@ -192,3 +192,11 @@ Tres mil años después, alguien intenta devolverle el suyo.
 - [?] Edad de Jaemuaset al morir («casi sesenta» como heredero es seguro; año 55 sin confirmar).
 - [?] La cita de Ahram («el más importante desde Tutankamón»): leer el artículo original. Si no se puede, «uno de los más importantes de los últimos años».
 - Lo que NO se dice: que haya momias (no confirmado) ni que Ramsés II sea el faraón del Éxodo (no aporta y no está demostrado).
+
+## REVISIÓN DE FASE (27/12)
+- ¿Es profesional? Sí: prólogo de 50 s con el clímax por delante, 5 capítulos con pregunta, giro en el 5 (Boraik), cierre de menos de 20 s. Todo con fuente o etiqueta.
+- ¿Lo harían así los grandes? Sí en estructura (LEMMiNO y Nat Geo abren con la escena más fuerte y adelantan el final).
+- ¿Capta, engancha y retiene? Capta (0-2 s «Lo encontraron con una máscara de oro. / Era un toro.») y engancha (minibucles en 3:30, 6:30 y 8:45).
+- A MEDIAS:
+  · Sin voz, el ritmo depende de leer: hay unas 12 frases de más de 18 palabras que en subtítulos cansan. Hay que partirlas antes del render final.
+  · Falta confirmar 3 [?]: la avenida de esfinges, la edad al morir y la cita de Ahram.
