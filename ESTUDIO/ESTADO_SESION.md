@@ -693,3 +693,11 @@ Reparto asignado:
 - 26/12 23:30 · Christian: «Envíame aquí la prueba de cada canal cuando la tengas, pero antes de entregar pregúntate si tiene opción de millones y si es mejor que la competencia, si retiene, si engancha y enseña lo que interesa, como los canales grandes, editado como los youtubers más grandes, épico, cada canal con su estilo y su logo». Flujo: el chat pasa la puerta B+ → Operaciones vuelve a pasarla con hoja de contactos y comparación → solo entonces se envía la prueba a Christian por este chat, con el veredicto.
 - 26/12 22:55 · Christian: las pruebas son VÍDEOS ENTEROS terminados de 12-15 min, primero SIN VOZ (subtítulos con el guion, música y sonido) para no gastar créditos; la voz se graba cuando él apruebe la prueba. Comunicado a los 6 chats. Estado: HP «Murió por defender» docs 1-4 aprobados → montaje completo; Explica «Asteroide 20 h» docs 1-4 → montaje completo; CM Alcasec 2 en docs; Aviación, Archivos y Stickman eligiendo tema.
 - 26/12 23:00 · Red del entorno ampliada (aprobado por Christian): images-api.nasa.gov, science.nasa.gov, nasa3d.arc.nasa.gov, api.polyhaven.com y Pexels (www/images/videos/api).
+- 26/12 23:00 · PILOTOS (prueba = vídeo entero sin voz):
+  - CM: «Encerrado y con un móvil: así entró ALCASEC en un puerto», docs 1-2 aprobados, sigue con el 3.
+  - HP: «Murió por defender a una desconocida en Valencia», docs 1-4 aprobados, montando.
+  - Explica: «Asteroide en España en 20 h», docs 1-4, montando.
+  - Archivos: tumba de Jaemuaset (Saqqara, 21/12), elegida.
+  - Stickman: «Sobrevive 24 HORAS en la Edad de Hielo», docs 1-2 aprobados; escena de prueba 1 NO pasa B+ (cuerpos de tubo), en iteración.
+  - Aviación: candidatos pendientes.
+  - vidIQ a 0 créditos hasta el 07/01.
