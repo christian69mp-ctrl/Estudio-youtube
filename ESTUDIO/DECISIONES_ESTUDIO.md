@@ -409,3 +409,4 @@
 - «Clics semilla» = solo tráfico real con los medios propios de cada canal: historia, Comunidad, comentario fijado, Short → largo. Quedan prohibidos los bots, la compra de clics y los grupos de intercambio.
 - Orden en Drive: ORDEN_2026-12-26_1345_PROGRAMAR-LO-MAS-NUEVO… (19TQObJhOxiU4Qpq4CdIY5qDcvQ4zfj_V). Encargos enviados a los chats de Explica y Oficina.
 - Límites: lo publicado no se toca; nada el 31/12; si una versión tuvo errores de veracidad, la anterior no vale como alternativa.
+- Enmienda a D-050 (26/12, 17:20, Christian: «Promocionar lo hago yo y solo promocionaré mis perfiles personales»): queda anulado el punto de «clics semilla» a cargo de Muse. Muse no hace historias, posts de Comunidad ni reposts de promoción; la promoción la hace Christian, solo en sus perfiles personales. Se mantienen el comentario fijado, el vídeo relacionado y los verticales de cada ficha en su propio canal. Orden en el buzón: CAMBIO_DE_NORMA_2026-12-26_1720.
