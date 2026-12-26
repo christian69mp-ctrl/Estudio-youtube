@@ -701,3 +701,9 @@ Reparto asignado:
   - Stickman: «Sobrevive 24 HORAS en la Edad de Hielo», docs 1-2 aprobados; escena de prueba 1 NO pasa B+ (cuerpos de tubo), en iteración.
   - Aviación: candidatos pendientes.
   - vidIQ a 0 créditos hasta el 07/01.
+
+### 27/12/2026 ~00:40 — HP: primer piloto entero sin voz
+- «Murió por defender a una desconocida en Valencia»: 12:48, 1080p, un plano cada 2,1 s, 44 % de imagen real con licencia (Pixabay genérico) y mapas de Natural Earth.
+- Puerta B+: NO PASA, según HP y según Operaciones. Contra Historias Innecesarias / Puerto Hurraco (1,24 M) gana en ritmo y gancho, empata en imagen y claridad, y PIERDE en material real del caso.
+- Órdenes: usar boe.es y valencia.es (ya abiertos); Commons en el turno 2 tras las 03:13; reducir la pegatina y las fichas seguidas; rehacer el gancho con un plano real. No se licencia agencia sin aprobación.
+- No se entrega a Christian como prueba aprobada.
