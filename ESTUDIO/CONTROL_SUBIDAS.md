@@ -89,7 +89,7 @@
 - Estado: todo ☐ (nada subido) hasta que lo confirmes.
 
 ## Pendiente de confirmar
-- La Ruleta: escaparate de Instagram y R02-R19, ¿hechos o programados por Jager? Esperando LISTA_PROGRAMADO de Jager.
+- La Ruleta: escaparate de Instagram y R02-R19, ¿hechos o programados por Jager? Hojas para comprobarlo: «PARA_CHRISTIAN · ESCAPARATE Instagram · paso a paso · 26-12» (carpeta Web/ESCAPARATE) y «PARA_CHRISTIAN · LISTA R02-R19…» (03 · Reels). R02 (24/12) y R03 (25/12) iban en días sin publicaciones (24, 25 y 31/12). Comprobar si salieron; si no, nueva fecha.
 
 ## Registro de cambios
 - 26/12 21:40 · Creado tras la decisión de Christian: «Ahora lo subo yo todo».
