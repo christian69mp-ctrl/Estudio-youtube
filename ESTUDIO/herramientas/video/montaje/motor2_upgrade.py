@@ -104,8 +104,8 @@ def aplicar(L, esc, ev, vid):
                 e['tipo'] = 'cifra'
                 e['p'] = dict(n=n, sufijo=(' ' + suf) if suf else '', pie=e['p'].get('pie'), dur=min(1.4, max(0.6, e.get('dur', 2.0) - 0.8)),
                               size=300, sep=n >= 10000, desde=None)
-        elif e['tipo'] == 'logo':                           # logo nuevo «CM» (escaparate aprobado 22/12)
-            nuevo = os.path.join(vid, '..', '..', 'MARCA', 'marca_cm_v2.png')
+        elif e['tipo'] == 'logo':                           # logo ORIGINAL del canal (avatar de YouTube), orden de Christian 26/12
+            nuevo = os.path.join(vid, '..', '..', 'MARCA', 'logo_canal_original.png')
             if os.path.exists(nuevo):
                 e['p'] = dict(e['p'], ruta=os.path.abspath(nuevo))
         elif e['tipo'] == 'contador':

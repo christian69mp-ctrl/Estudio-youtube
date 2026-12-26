@@ -297,3 +297,17 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
   - BRIEF_MINIATURAS_v2 para Muse con prompts cerrados y normas anti-IA.
   - Todo está en la carpeta 16 y se ha avisado a Operaciones para el plan de las 19:00.
 - [INTERPRETACIÓN] «Refugio de la mafia» es una lectura respaldada por el vídeo (Costa del Sol, detenciones de 2025) y por el contexto publicado; no es un dato cifrado.
+
+### D-PELICULA-3D · 26/12/2026 13:20 · Christian (en el chat): «Mucho mejor, así deben de ser todos o incluso mejor aún»
+- Qué: todos los vídeos de Código Mafia se hacen con un GUION VISUAL plano a plano (una imagen por frase de la locución) y se renderizan en estilo película de animación 3D:
+  - personajes estilizados sin cara;
+  - acción (caminar, sentarse, detenciones, coches);
+  - cámara de cine (grúa, travelling, picado, órbita);
+  - ningún plano quieto más de 4 s.
+- Objetivo: retención y viralidad. Ejemplo de referencia: GUION_VISUAL_PRUEBA_PELICULA.md + MONTAJE/prueba_pelicula.py (Camorra 0:00-0:23).
+- Aplicación inmediata: Camorra v4.3/v4.4 con el gancho película (26/12). Siguen los ganchos película de Lágrima (27/12), Redsys (28/12) y WAYRA (29/12), y los vídeos completos en película desde enero.
+- Sustituye en parte a: D-047 (que sigue vigente como mínimo: ≥75 % 3D, stock ≤25 %).
+
+### D-LOGO-ORIGINAL · 26/12/2026 13:30 · Christian (en el chat)
+- Qué: cuando sale el nombre del canal se usa el LOGO ORIGINAL del canal (el avatar de YouTube, MARCA/logo_canal_original.png).
+- Sustituye a: el cambio al logo «CM» (marca_cm_v2.png) del 22-23/12. motor2_upgrade usa ya el logo original por defecto. [PENDIENTE] que Christian decida si el avatar del canal sigue siendo el original (el ESCAPARATE de 24/12 proponía «CM»).
