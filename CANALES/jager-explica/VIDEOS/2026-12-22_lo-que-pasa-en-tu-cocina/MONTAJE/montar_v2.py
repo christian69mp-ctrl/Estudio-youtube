@@ -22,7 +22,7 @@ ANIM = '/home/user/Estudio-youtube/CANALES/jager-explica/MARCA/anim3d'
 F3D = os.path.join(ANIM, 'fotogramas', 'cocina')
 SAL = M.SAL; W, H, FPS = M.W, M.H, M.FPS
 GANCHO = os.path.join(SAL, 'cocina_gancho_DESPUES_v2.mp4'); T_GANCHO = 15.9
-SALIDA = os.path.join(SAL, 'cocina_v2_MOTOR2.mp4')
+SALIDA = os.path.join(SAL, 'cocina_v2_4_PELI.mp4')
 
 # v2.1 (D-ESTUDIO-046): la encimera 3D es la BASE de todo el vídeo. Cada estación cubre su capítulo entero
 # (estación, inicio, duración, TACC = segundo de la ventana en que arranca la acción, para que caiga en su frase).
@@ -64,8 +64,34 @@ def en_3d(t):
 GDIR = os.path.join(F3D, 'gancho')   # fotogramas del gancho v2 (ffmpeg -i cocina_gancho_DESPUES_v2.mp4 -q:v 2 %05d.jpg)
 
 
-def gancho(i):
+def gancho_v23(i):
     n = len(os.listdir(GDIR)); return Image.open(os.path.join(GDIR, '%05d.jpg' % (min(i, n - 1) + 1))).convert('RGB')
+
+
+# v2.4 (D-ESTUDIO-049, OK de Muse 26/12): gancho PELÍCULA en 3D (MARCA/anim3d/cocina_peli.html): persona sin cara en su cocina,
+# el grano revienta en «atmósferas», la olla estalla en «explosión», travelling por las 7 cosas y el pan a la nevera en «la estás haciendo mal».
+PDIR = os.path.join(F3D, 'peli')
+LOGO_DIR = os.path.join(ANIM, 'fotogramas', 'logo_jager')
+T_LOGO = M.t_de('haciendo mal', 14) + 0.65          # justo después de «…la estás haciendo mal.» (gancho completo)
+
+
+def gancho(i):
+    n = len(os.listdir(PDIR)); k = min(i, n - 1)
+    cur = Image.open(os.path.join(PDIR, '%05d.jpg' % k)).convert('RGB')
+    prev = Image.open(os.path.join(PDIR, '%05d.jpg' % (k - 1))).convert('RGB') if k > 0 else None
+    img = (Image.blend(prev, cur, 0.6) if prev else cur).convert('RGBA'); t = i / FPS
+    subt_karaoke(img, [p for p in PAL_ALL if t - 6 <= p[1] <= t + 6 and p[1] < T_GANCHO], t, H - 230, W, grande=86, peq=62)
+    d0 = ImageDraw.Draw(img); d0.text((W - 230, H - 52), 'Recreación', font=M.FT['m24'], fill=(255, 255, 255, 220))
+    return img
+
+
+def logo(img, t):
+    k = int((t - T_LOGO) * FPS)
+    if 0 <= k < 30:
+        L = Image.open(os.path.join(LOGO_DIR, '%05d.png' % k)).convert('RGBA'); img.alpha_composite(L)
+        if k > 14:
+            d = ImageDraw.Draw(img); f = FB(72); s = 'JAGER EXPLICA'; w = d.textlength(s, font=f)
+            d.text(((W - w) / 2, 760), s, font=f, fill=(255, 212, 0), stroke_width=5, stroke_fill=(0, 0, 0))
 
 
 def foto3d(e, i):
@@ -90,7 +116,7 @@ def frame(i, P, ts, caps_t, post):
     if t >= M.VOZ + 0.6:
         return A.grano_vineta(C2.pantalla_final_3d(t, M.VOZ + 0.6, os.path.join(F3D, '7'), puente='el cocodrilo que no lo es'), i).convert('RGB')
     if t < T_GANCHO:
-        return A.grano_vineta(gancho(i), i).convert('RGB')
+        g = gancho(i); logo(g, t); return A.grano_vineta(g.convert('RGB'), i).convert('RGB')
     v = en_3d(t)
     if v:
         e, tl, d = v; k = min(int(tl * FPS), int(d * FPS) - 1); cur = foto3d(e, k); prev = foto3d(e, k - 1)
@@ -105,7 +131,7 @@ def frame(i, P, ts, caps_t, post):
         d0 = ImageDraw.Draw(img); d0.text((W - 230, H - 52), 'Recreación', font=M.FT['m24'], fill=(255, 255, 255, 220))
         if e != 7:
             subt_karaoke(img, [p for p in PAL_ALL if v[1] >= 0 and t - 6 <= p[1] <= t + 6], t, H - 230, W, grande=86, peq=62)
-        out = img.convert('RGB')
+        logo(img, t); out = img.convert('RGB')
     else:
         cc = [(tc + 0.4 if 0 < tc <= t < tc + 0.36 else tc, n) for tc, n in caps_t]   # sin barrido de papel: lo sustituye el zoom
         out = frame_v1(i, P, ts, cc, post)
@@ -168,6 +194,7 @@ def eventos_sfx():
     for e, t0, d, _ in VENT:
         if e: ev.append((t0, 'rumor', min(d, 6.0)))
     ev.append((t_rev, 'golpe'))
+    ev += [(M.t_de('atmosferas', 0) + 0.05, 'golpe'), (M.t_de('explosion', 0), 'golpe'), (T_LOGO, 'whoosh'), (T_LOGO + 0.8, 'golpe')]   # v2.4
     for k, (a, temas, s, extras) in enumerate(M.SEG):
         for ex in extras:
             t0 = ts[k] + ex[-2]
