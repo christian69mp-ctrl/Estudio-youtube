@@ -20,8 +20,25 @@ Preguntas: ¿es profesional? · ¿lo harían así los grandes? · ¿capta, engan
 - **¿Como los grandes?** No del todo: ellos tienen archivo del protagonista. Nuestro límite legal y ético (sin caras reales sin licencia) lo impide.
 - **Veredicto:** suficiente para el montaje de prueba; se refuerza con Wikimedia en el turno.
 
-## 4. Montaje (v2 sin voz)
-- Pendiente de revisión con la hoja de contactos y la comparación con la referencia (puerta B+).
+## 4. Montaje
+### v2 (26/12, 15:07, sin voz) · hoja de contactos de 1 fotograma cada 4 s
+- **¿Profesional?** A medias. Coherente, con identidad (Anton, LUT, capítulos, tablero, documentos, ruta), pero con fallos de aficionado:
+  - planos de texto de 6-9 s sin cambio;
+  - años contados como cifras («2.022»);
+  - flecha «→» invisible en Anton;
+  - mapas oscuros y casi vacíos;
+  - un plano de croma verde;
+  - audio a −16 LUFS con picos por encima de 0.
+- **¿Como los grandes?** No todavía: demasiada tarjeta de texto sobre fondo desenfocado frente al archivo real abundante de MagnatesMedia; repetición del mismo plano de manos con móvil.
+- **¿Capta, engancha, retiene?** El gancho y los capítulos sí; los tramos de texto largos, no.
+- **Arreglos (v3):**
+  - las frases de más de 4,6 s se parten en dos planos con corte seco y otro fondo;
+  - los años ya no son contadores;
+  - flecha «›»;
+  - mapas más claros, con etiquetas grandes y zoom moderado;
+  - fuera el croma;
+  - audio con loudnorm y limitador a −14 LUFS / −1,5 dBTP.
+- **Veredicto:** NO se entrega; sigue la iteración.
 
 ## 5. Sonido · 6. Título y miniatura · 7. Short
 - Pendiente.

@@ -51,7 +51,7 @@ POOL = {
  'PANTALLA': [C('PANTALLA_27706.mp4'), C('PANTALLA_380334.mp4'), C('PANTALLA_391370.mp4'), C('PANTALLA_380332.mp4')],
  'FOLIOS': [C('FOLIOS_143683.mp4')], 'GOTA': [C('GOTA_199596.mp4')], 'HABITACION': [C('HABITACION_181093.mp4'), C('HABITACION_377388.mp4')],
  'CAMARA': [C('CAMARA_320453.mp4')], 'MECHERO': [C('MECHERO_34413.mp4'), C('MECHERO_38618.mp4')], 'RELOJ': [C('RELOJ_26452.mp4'), C('RELOJ_113733.mp4')],
- 'VAULT': [C('CAMARA_ACOR_192924.mp4'), P('BANCO_F_4715104.jpg')], 'JUSTICIA': [C('JUSTICIA_198896.mp4')], 'ESCALERA': [C('ESCALERA_49421.mp4')],
+ 'VAULT': [P('BANCO_F_4715104.jpg')], 'JUSTICIA': [C('JUSTICIA_198896.mp4')], 'ESCALERA': [C('ESCALERA_49421.mp4')],
  'DISCO': [C('DISCO_19179.mp4'), C('DISCO_73328.mp4')], 'PUERTA': [C('PUERTA_6714.mp4'), C('PUERTA_153991.mp4')], 'TIERRA': [C('TIERRA_8947.mp4'), C('TIERRA_26070.mp4'), C('TIERRA_4788.mp4')],
  'MADRID': [P('MADRID_SKY_2287775.jpg'), P('MADRID_SKY_1999645.jpg'), P('MADRID_F_2708993.jpg'), P('MADRID_SKY_6795304.jpg')],
 }
@@ -153,6 +153,7 @@ DUR_T = [0]
 
 def texto_grande(img, txt, u, y=None, size=118, color=WHT, clave=None, anim=''):
     if not txt or txt == '—': return
+    txt = txt.replace('→', '›').replace('↔', '·')
     d = ImageDraw.Draw(img, 'RGBA'); f = font(FA, size)
     lines = [txt] if d.textlength(txt, font=f) < W - 160 else _partir(txt, f, d)
     y0 = y if y is not None else 110
@@ -222,11 +223,14 @@ def mapa_png(bb, pins, ruta):
     if os.path.exists(ruta): return Image.open(ruta)
     import escenas3d as E3
     pol = E3._ne_poligonos(bb, 0.5); w, h = 2400, 1350
-    im = Image.new('RGB', (w, h), (7, 12, 20)); d = ImageDraw.Draw(im, 'RGBA')
+    y_, x_ = np.mgrid[0:h, 0:w]; sea = np.stack([10 + 8 * (y_ / h), 20 + 14 * (y_ / h), 34 + 20 * (y_ / h)], -1).astype(np.uint8)
+    im = Image.fromarray(sea); d = ImageDraw.Draw(im, 'RGBA')
+    for gx in range(0, w, 120): d.line([(gx, 0), (gx, h)], fill=(120, 160, 200, 18))
+    for gy in range(0, h, 120): d.line([(0, gy), (w, gy)], fill=(120, 160, 200, 18))
     X = lambda lo: (lo - bb[0]) / (bb[1] - bb[0]) * w; Y = lambda la: (bb[3] - la) / (bb[3] - bb[2]) * h
     for pl in pol:
         pts = [(X(a), Y(b)) for a, b in pl]
-        if len(pts) > 2: d.polygon(pts, fill=(34, 40, 48), outline=(120, 160, 200))
+        if len(pts) > 2: d.polygon(pts, fill=(58, 66, 78), outline=(170, 205, 235))
     g = im.filter(ImageFilter.GaussianBlur(6)); im = Image.blend(im, g, 0.25)
     im.save(ruta); return im
 
@@ -264,7 +268,7 @@ def mapa_frame(k, n, row, txt):
     if '¿?' in s or 'VARIOS PUERTOS' in s: pins = ['BARCELONA', 'VALENCIA', 'ALGECIRAS', 'BILBAO', 'VIGO']
     tgt = SITIOS[pins[0]]; u = k / max(1, n - 1)
     X = (tgt[0] - bb[0]) / (bb[1] - bb[0]) * base.width; Y = (bb[3] - tgt[1]) / (bb[3] - bb[2]) * base.height
-    z = 1.0 + (2.2 if len(pins) == 1 else 0.6) * ease(u * 1.1)
+    z = 1.0 + (1.3 if len(pins) == 1 else 0.4) * ease(u * 1.1)
     if 'zoom out' in (row or '').lower(): z = 3.2 - 2.2 * ease(u)
     cw, ch = base.width / z, base.height / z
     cx = base.width / 2 + (X - base.width / 2) * min(1, (z - 1) / 2.2 + 0.2); cy = base.height / 2 + (Y - base.height / 2) * min(1, (z - 1) / 2.2 + 0.2)
@@ -277,9 +281,9 @@ def mapa_frame(k, n, row, txt):
         if a <= 0: continue
         pr = 18 + 30 * ((k / 12 + j) % 1)
         d.ellipse([px - pr, py - pr, px + pr, py + pr], outline=RED + (int(180 * (1 - (k / 12 + j) % 1)),), width=4)
-        d.ellipse([px - 11, py - 11, px + 11, py + 11], fill=RED + (255,))
+        d.ellipse([px - 16, py - 16, px + 16, py + 16], fill=RED + (255,), outline=WHT + (255,), width=3)
         lab = '¿?' if len(pins) > 3 else p
-        d.text((px + 22, py - 30), lab, font=font(FA, 54), fill=WHT + (int(255 * a),), stroke_width=5, stroke_fill=(0, 0, 0, 200))
+        d.text((px + 26, py - 44), lab, font=font(FA, 84), fill=WHT + (int(255 * a),), stroke_width=7, stroke_fill=(0, 0, 0, 220))
     return im
 
 
@@ -392,9 +396,10 @@ def graf_frame(k, n, row, txt, seed, fr=None):
         im = fondo_oscuro(k, n, seed).convert('RGBA')
     m = re.search(r'(\d+)', txt or '')
     mg = re.match(r'^(\d[\d.]*)\s*(%|\.ª)?\s*(.*)$', (txt or '').strip())
+    if mg and 1900 <= int(mg.group(1).replace('.', '')) <= 2100 and not mg.group(2): mg = None
     if mg and 'silueta' not in low:
         val = int(mg.group(1).replace('.', '')); cur = int(val * ease(u / 0.7)) if val > 3 else val
-        num = f"{cur:,}".replace(',', '.') + (mg.group(2) or ''); d = ImageDraw.Draw(im, 'RGBA')
+        num = (f"{cur:,}".replace(',', '.') if val >= 10000 else str(cur)) + (mg.group(2) or ''); d = ImageDraw.Draw(im, 'RGBA')
         d.text((W / 2, HH / 2 - 60), num, font=font(FA, 330), fill=YEL + (255,), anchor='mm', stroke_width=10, stroke_fill=(0, 0, 0, 220))
         if mg.group(3): d.text((W / 2, HH / 2 + 170), mg.group(3), font=font(FA, 90), fill=WHT + (255,), anchor='mm', stroke_width=6, stroke_fill=(0, 0, 0, 220))
         im.info['num'] = True
@@ -446,15 +451,24 @@ def render_seg(sg):
         ctx = 'PRISION' if any(w in low for w in ('carta', 'paquete', 'visita', 'cárcel', 'prisión')) else ('PUERTO' if any(w in low for w in ('puerto', 'contenedor')) else ('BILLETES' if any(w in low for w in ('euro', 'efectivo', 'dinero', 'cartera')) else CTX[i % len(CTX)]))
         pool = POOL[ctx]; fondo = frames_fondo(pool[(i * 5 + 1) % len(pool)], n, i + 100, 'push')
     congel = None; t_cong = 0.45 * n if ('congel' in al or inte == 'congelado') else None
+    corte = None; fondo2 = None
+    if n > 4.6 * FPS and T not in ('MAPA', 'CORCHO', 'NOTA'):
+        corte = n // 2
+        if T in POOL and len(POOL[T]) > 1: src2 = POOL[T][(i * 7 + 4) % len(POOL[T])]
+        else:
+            ctx2 = CTX[(i + 3) % len(CTX)]; src2 = POOL[ctx2][(i * 3 + 2) % len(POOL[ctx2])]
+        fondo2 = frames_fondo(src2, n - corte, i + 500, 'out')
     clave = None
     for k in range(n):
         u = k / FPS
         if T == 'MAPA': img = mapa_frame(k, n, im_s, tx)
         elif T == 'CORCHO': img = corcho_frame(k, n, im_s, tx, i).convert('RGBA')
         elif T == 'NOTA': img = nota_frame(k, n, im_s, tx, voz, i)
+        elif T == 'GRAF' and corte is not None and k >= corte:
+            img = Image.fromarray(next(fondo2)).convert('RGBA'); vineta(img, 0.6)
         elif T == 'GRAF': img = graf_frame(k, n, im_s, tx, i, next(fondo) if fondo else None)
         else:
-            fr = next(fondo)
+            fr = next(fondo2) if (corte is not None and k >= corte) else next(fondo)
             if t_cong is not None and k >= t_cong:
                 if congel is None: congel = fr
                 fr = congel
@@ -468,7 +482,7 @@ def render_seg(sg):
         if 'círculo rojo' in ca or 'círculo rojo' in al: circulo(img, u)
         if 'sello' in al and tx and tx != '—': sello(img, tx.split('·')[0].strip()[:14], u)
         elif tx and tx != '—' and T != 'NOTA' and not (T == 'MAPA' and 'ruta' in low) and not (T == 'GRAF' and img.info.get('num')):
-            big = T == 'GRAF' and 'silueta' not in low
+            big = T == 'GRAF' and 'silueta' not in low and not (corte is not None and k >= corte)
             y = HH / 2 - 90 if big else (110 if T != 'MAPA' else 70)
             col = YEL if ('amarillo' in ca or 'rojo' in ca.lower() and False) else WHT
             if 'texto rojo' in ca: col = RED
@@ -542,7 +556,7 @@ def audio():
         if 'viento' in so: A.poner(fx, t, A.viento(min(2.5, x['d'])), 0.4)
         if 'tic-tac' in so: A.poner(fx, t, A.ticks(int(min(2, x['d']) * A.SR), t, 120, 0.8), 0.6)
     A.poner(fx, R[LOGO_I]['t'] + R[LOGO_I]['d'] + 0.15, A.golpe(1.0))
-    mix = mus + fx; mix = mix / max(1e-6, np.abs(mix).max()) * 0.9
+    mix = mus + fx; mix = mix / max(1e-6, np.abs(mix).max()) * 0.7
     A.guardar(os.path.join(SAL, 'mezcla.wav'), mix)
 
 
@@ -563,7 +577,7 @@ def final():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', crudo, '-i', os.path.join(SAL, 'mezcla.wav'),
                     '-vf', f"lut3d={LUT},eq=gamma=1.06:saturation=0.95:contrast=1.04,vignette=PI/5,noise=alls=6:allf=t+u,crop=iw-16:ih-16:x='8+3*sin(t*1.3)':y='8+3*cos(t*1.1)',scale=1920:1080,ass={os.path.join(SAL, 'subs.ass')}",
                     '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
-                    '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-shortest', '-movflags', '+faststart', sal], check=True)
+                    '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:linear=false,alimiter=limit=0.84:level=false', '-ar', '48000', '-shortest', '-movflags', '+faststart', sal], check=True)
     print(sal)
 
 
