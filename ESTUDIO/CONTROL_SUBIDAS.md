@@ -27,7 +27,8 @@
 | 19:00 | CM | LÁGRIMA v5 PELÍCULA (carpeta 14, «PARA_CHRISTIAN · LÁGRIMA · v5 PELÍCULA + LOGO ORIGINAL · USAR ESTE») | [hoja] | [hoja] | ☐ |
 | 19:30 | CM | Short A «no eran cebollas» v5 PELÍCULA (Short B v4, según la hoja) | [hoja] | — | ☐ |
 | 19:00 | Explica | TIERRA v3d PELÍCULA (carpeta 5, «ENLACE_MP4 · v3d PELÍCULA · USAR ESTE») + FICHA_VIGENTE v6 | [ficha] | [ficha] | ☐ |
-| 19:00 | HP | FAGO v4 (carpeta 4, «v4 · AUDIO OK · USAR ESTE · fago_v4_MOTOR3D») | [hoja] | [hoja] | ☐ |
+| 19:00 | HP | FAGO v4 (carpeta 4, «PARA_CHRISTIAN · FAGO · LARGO 27-12 + 3 SHORTS · USAR ESTE») | [hoja] | [hoja] | ☐ |
+| 21:00 | HP | Short Fago 1 3D (misma hoja; los otros dos, el 28/12 y el 29/12 a las 13:00) | [hoja] | — | ☐ |
 | 19:00 | Archivos | SÁBANA v3b FINAL (carpeta 6, PARA_CHRISTIAN_SUBIR_sabana_v3_FINAL.txt) | [hoja] | [hoja] | ☐ |
 | 19:15 | Archivos | Short Sábana 01 | [hoja] | — | ☐ |
 | 19:00 | Stickman | TRADICIONES MOTOR3D v2 (chat de Stickman) | «Tu NAVIDAD no da miedo… estas 10 TRADICIONES sí 💀🎄» | [hoja] | ☐ |
@@ -60,7 +61,8 @@
 | 13:00 | Aviación | Short V09 (_v3) | ☐ |
 | 13:00 | Oficina | C6 (A/B) | ☐ |
 | — | Archivos | Short Judas 02 | ⏳ |
-| 19:00 | HP | ARROPIERO v5 PELÍCULA (carpeta 5, «v5 PELÍCULA · AUDIO OK · USAR ESTE…») | ☐ |
+| 19:00 | HP | ARROPIERO v5 PELÍCULA (carpeta 5, «PARA_CHRISTIAN · ARROPIERO · LARGO v5 PELÍCULA 30-12 + 3 SHORTS · USAR ESTE») | ☐ |
+| 21:00 | HP | Short Arropiero 1 (los otros dos, el 01/01 y el 02/01 a las 13:00) | ☐ |
 | 19:00 | Explica | DINOSAURIOS v3 PELÍCULA (carpeta 6, «ENLACE_MP4 · v3 PELÍCULA · USAR ESTE») + FICHA_VIGENTE | ☐ |
 | 19:00 | Stickman | SIN DORMIR video09_sin_dormir_REAL_v6_USAR_ESTE.mp4 (hoja PARA_CHRISTIAN_v9_REAL_v6) | ☐ |
 
@@ -89,6 +91,7 @@
 - Estado: todo ☐ (nada subido) hasta que lo confirmes.
 
 ## Pendiente de confirmar
+- HP PUERTO HURRACO: no han salido ni el largo (23/12) ni los Shorts S1 (23/12) y S2 (26/12). HP propone el 03/01 (largo + S1 + S2), con el S3 detrás (hoja en la carpeta 2). Decide Christian: ¿tal cual el 03/01?
 - La Ruleta: escaparate de Instagram y R02-R19, ¿hechos o programados por Jager? Hojas para comprobarlo: «PARA_CHRISTIAN · ESCAPARATE Instagram · paso a paso · 26-12» (carpeta Web/ESCAPARATE) y «PARA_CHRISTIAN · LISTA R02-R19…» (03 · Reels). R02 (24/12) y R03 (25/12) iban en días sin publicaciones (24, 25 y 31/12). Comprobar si salieron; si no, nueva fecha.
 
 ## Registro de cambios
