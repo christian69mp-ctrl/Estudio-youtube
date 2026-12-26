@@ -14,7 +14,7 @@
 | 19:00 | Stickman | Piratas MOTOR3D v2 | «Los piratas NO enterraban tesoros…» | ✅ Publicado |
 | — | Stickman | Short «RADIO en la cara» | — | ✅ Publicado |
 | — | Aviación | easyJet Palma (largo) | «easyJet Palma: aterrizó sin flaps a toda velocidad» | ✅ Publicado |
-| 19:00 | Archivos | Sábana v3b FINAL (carpeta 6, PARA_CHRISTIAN_SUBIR_sabana_v3_FINAL.txt) | [hoja] | ⚠ NO ha salido. Archivos propone fecha nueva |
+| 19:00 | Archivos | Sábana v3b FINAL | — | ⚠ NO salió → pasa al 27/12 a las 19:00 |
 | — | Explica | Cocina v2.3 | — | ⚠ NO ha salido → pasa al 29/12 en v2.4 película |
 
 ## Domingo 27/12
@@ -27,6 +27,8 @@
 | 19:30 | CM | Short A «no eran cebollas» v5 PELÍCULA (Short B v4, según la hoja) | [hoja] | — | ☐ |
 | 19:00 | Explica | TIERRA v3d PELÍCULA (carpeta 5, «ENLACE_MP4 · v3d PELÍCULA · USAR ESTE») + FICHA_VIGENTE v6 | [ficha] | [ficha] | ☐ |
 | 19:00 | HP | FAGO v4 (carpeta 4, «v4 · AUDIO OK · USAR ESTE · fago_v4_MOTOR3D») | [hoja] | [hoja] | ☐ |
+| 19:00 | Archivos | SÁBANA v3b FINAL (carpeta 6, PARA_CHRISTIAN_SUBIR_sabana_v3_FINAL.txt) | [hoja] | [hoja] | ☐ |
+| 19:15 | Archivos | Short Sábana 01 | [hoja] | — | ☐ |
 | 19:00 | Stickman | TRADICIONES MOTOR3D v2 (chat de Stickman) | «Tu NAVIDAD no da miedo… estas 10 TRADICIONES sí 💀🎄» | [hoja] | ☐ |
 
 ## Lunes 28/12
@@ -47,7 +49,7 @@
 | 19:30 | Aviación | Short V07 (_v3) | [hoja] | ☐ |
 | 19:00 | CM | WAYRA v5 PELÍCULA (carpeta 17) | [hoja] | ☐ |
 | 19:30 | CM | Short A «wayra móvil» v5 (B y C v4, según la hoja) | [hoja] | ☐ |
-| 19:00 | Archivos | JUDAS v3b FINAL (carpeta 7, PARA_CHRISTIAN_SUBIR_judas_v3b_FINAL.txt) | [hoja] · M1 «UNA PALABRA» / M2 «¿NO TRAICIONÓ?» (_copto) | ☐ |
+| 19:00 | Archivos | JUDAS v3b FINAL (carpeta 7, PARA_CHRISTIAN_SUBIR_judas_v3b_FINAL.txt); si llega antes del 28/12 a las 19:00, la v3c (solo con el logo) | [hoja] · M1 «UNA PALABRA» / M2 «¿NO TRAICIONÓ?» (_copto) | ☐ |
 | 19:15 | Archivos | Short Judas 01 3D (carpeta 9, FICHA_v4_3D) | [ficha] | ☐ |
 | 19:00 | Explica | COCINA v2.4 PELÍCULA | [ficha] | ⏳ entrega antes del 28/12 a las 19:00 |
 
@@ -81,6 +83,9 @@
 ## Oficina 3D · Personal (lo tienes todo en tu chat de Oficina)
 - Lote grande aprobado el 26/12 (70 piezas: episodios 12-43, PIXEL de consejos de IA, IA1-IA2, 3D, dron/Mega Fábrica), en el orden alternado de la hoja «Orden de subida alternando formatos v2» del buzón. Destinos: TikTok @elputojager, IG @elputochriis y Shorts de Jaggerbomb.
 - Formato C A/B a las 13:00, del 26/12 al 01/01 (arriba).
+
+## Pendiente de confirmar
+- La Ruleta: escaparate de Instagram y R02-R19, ¿hechos o programados por Jager? Esperando LISTA_PROGRAMADO de Jager.
 
 ## Registro de cambios
 - 26/12 21:40 · Creado tras la decisión de Christian: «Ahora lo subo yo todo».
