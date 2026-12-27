@@ -217,3 +217,9 @@ Actualizado: 2026-10-23
 - Piloto «Solo en la cabina»: docs 1-2 aprobados, con el título «10 MINUTOS sin piloto despierto rumbo a Sevilla» y la miniatura A «NO ABRE». Estructura del doc 3 hecha. Bloqueado por el PDF de la CIAIAC (Christian pasará el enlace). Wikimedia: esperar el turno que da Operaciones.
 - 27/12 09:02 UTC: desactivadas (enabled=false, no borradas) las 3 tareas de renovación de vidIQ: trig_01WBaqPaNzKzBpTJLpZxFTEi, trig_01VdZyYcT9rV4VCyERz9PM2B y trig_01M2Q7kB5u8YjYzNxqc23c6G, por indicación de Operaciones (D-058/D-054). No se renueva ni se sube nada a Drive; si una pieza de reserva se reaprovecha, se vuelve a renderizar con el estándar nuevo.
 - 27/12: guion v1.1 de «Solo en la cabina» (≈11:10). Los datos que dependen del informe van marcados [PENDIENTE PDF]. Christian subirá el PDF de la CIAIAC a Drive (www.transportes.gob.es da 404 también a la IP de Operaciones).
+- 27/12: D-ESTUDIO-062. Cinco fases, cada una con el visto bueno de Operaciones: (1) investigación y sentido, (2) guion definitivo, (3) guion visual con cada plano motivado, (4) guion sonoro plano a plano con banco y auditoría, (5) montaje. Ningún render completo antes de aprobar las fases 3 y 4; plazo de días.
+  «Solo en la cabina» está así:
+  - fase 1: hecha, menos el cotejo con el PDF de la CIAIAC;
+  - fase 2: guion v1.1, que pasará a definitivo con el PDF;
+  - fase 3: DOC4_GUION_VISUAL v1, enviado a revisión;
+  - fase 4: pendiente de ESTUDIO/SFX_BANCO; la columna de sonido del doc 4 es su borrador.
