@@ -14,12 +14,11 @@ VOZ: Llamó a la puerta. Y nadie abrió.
 VOZ: Doscientas cinco personas volaban hacia Sevilla.
 Al otro lado de esa puerta, el único piloto que quedaba en la cabina no podía oír nada. Ni el timbre, ni los golpes, ni a su comandante.
 Durante diez minutos, el avión voló solo.
-Y lo más inquietante no es eso.
-Lo más inquietante es que la puerta que estaba ahí para protegerles… era la que impedía entrar al único que podía ayudar.
-Esto no es una película. Lo investigó un organismo español, la Comisión de Investigación de Accidentes e Incidentes de Aviación Civil. Y su informe cuenta, segundo a segundo, lo que pasó dentro.
-Al final vas a saber si en tu próximo vuelo puede pasar lo mismo. Porque hace dos días, en Nochebuena, otro piloto se quedó solo en su cabina.
+Y lo peor: la puerta que estaba ahí para protegerles… era la que impedía entrar al único que podía ayudar.
+Esto no es una película. Lo investigó la comisión española de accidentes aéreos, y su informe lo cuenta segundo a segundo.
+Al final vas a saber si en tu próximo vuelo puede pasar lo mismo. Porque esta última Nochebuena, otro piloto se quedó solo en su cabina.
 
-**[0:42 · logo 3D del piloto (D-049)]**
+**[≈0:40 · logo 3D del piloto (D-049)]**
 
 ---
 
@@ -27,7 +26,7 @@ Al final vas a saber si en tu próximo vuelo puede pasar lo mismo. Porque hace d
 VOZ: Diecisiete de febrero de 2024. Aeropuerto de Fráncfort.
 Un Airbus A321 de Lufthansa despega rumbo a Sevilla. Ciento noventa y nueve pasajeros y seis tripulantes.
 Un vuelo de unas dos horas y media [PENDIENTE PDF]. Rutina.
-Durante el crucero, en la cabina, los dos pilotos hablan del tiempo y de la operación. Una conversación normal [PENDIENTE PDF].
+En crucero, los dos pilotos charlan del tiempo y de la operación [PENDIENTE PDF].
 Y entonces el comandante hace algo que cualquier piloto hace en un vuelo así: se levanta para ir al aseo.
 Son las diez y treinta y uno, hora universal.
 A las diez, treinta y uno y treinta segundos, la puerta de la cabina se cierra detrás de él.
@@ -139,7 +138,7 @@ Es decir: depende de la aerolínea con la que vueles.
 ---
 
 ## CAPÍTULO 5 · «NOCHEBUENA» (10:40)
-VOZ: Y ahora, lo que pasó hace solo dos días.
+VOZ: Y ahora, lo que pasó esta última Nochebuena.
 Veinticuatro de diciembre de 2026. Un vuelo de United Airlines, de Boston a Denver. En plena tormenta de Nochebuena.
 Poco después de despegar, el copiloto queda incapacitado.
 El comandante lo comunica a control: está solo en la cabina, y a bordo no hay ningún otro piloto.
