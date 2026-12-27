@@ -70,13 +70,20 @@ def contenedor(u):
     # sombra de contacto en el suelo
     sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).polygon([(fx0 - 20 * S, fy1), (fx1, fy1 + 10 * S), (sx1 + 30 * S, sy1 + 10 * S), (sx1, sy1)], fill=(0, 0, 0, 200))
     img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14 * S)))
+    # hormigón mojado: reflejo del contenedor, desenfocado y roto por el agua
+    reg = img.crop((0, int(fy0), W, int(fy1))).transpose(Image.FLIP_TOP_BOTTOM)
+    rf = np.asarray(reg, np.float32); rf[..., :3] *= 0.45
+    rf[..., 3] = 255 * np.linspace(0.75, 0, rf.shape[0])[:, None] * (0.6 + 0.4 * ruido(rf.shape[0], W, 6, 2, 141))
+    refl = Image.fromarray(rf.clip(0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(3 * S)); refl = refl.resize((W, int(refl.height * 0.55)))
+    img.alpha_composite(refl, (0, int(fy1)))
     # linterna: cono volumétrico desde abajo a la izquierda + mancha definida en la puerta
     cx = fx0 + (fx1 - fx0) * (0.15 + 0.7 * ease(u)); cy = fy0 + (fy1 - fy0) * 0.50
     a = np.asarray(img.convert('RGB'), np.float32)
     amb = 0.42
     spot = np.exp(-(((x - cx) / (175 * S)) ** 2 + ((y - cy) / (150 * S)) ** 2) ** 2)
     borde = np.exp(-(((x - cx) / (300 * S)) ** 2 + ((y - cy) / (260 * S)) ** 2))
-    luz = amb + 1.25 * spot + 0.35 * borde
+    suelo_luz = np.exp(-(((x - cx) / (260 * S)) ** 2 + ((y - (fy1 + 90 * S)) / (70 * S)) ** 2)) * (y > fy1)
+    luz = amb + 1.25 * spot + 0.35 * borde + 0.9 * suelo_luz
     a = a * luz[..., None]
     ox, oy = -60 * S, H + 40 * S  # origen de la linterna (fuera de cuadro)
     ang = np.arctan2(y - oy, x - ox) - np.arctan2(cy - oy, cx - ox); dist = np.hypot(x - ox, y - oy) / np.hypot(cx - ox, cy - oy)
@@ -158,8 +165,9 @@ def siluetas(u, total=28, encendidas=28, titulo='28 INTERNOS', etiqueta='INTOXIC
 
 
 # ------------------------------------------------------------------ filas 22-25 · controles de la cárcel (✔ y luego ✖)
-def tarjeta_control(nombre, icono, estado, seed):
+def tarjeta_control(nombre, icono, estado, seed, st=None):
     w, h = 430 * S, 520 * S; p = papel(w, h, (238, 236, 228), seed); d = ImageDraw.Draw(p)
+    if st is not None: p.alpha_composite(st, (int(w - st.width - 6 * S), int(96 * S))); d = ImageDraw.Draw(p)
     d.rectangle([0, 0, w, 86 * S], fill=(36, 38, 44, 255)); d.text((w / 2, 44 * S), 'CONTROL', font=F(FIB, 30), fill=(220, 220, 220, 255), anchor='mm')
     cx, cy = w / 2, 236 * S; c = (40, 40, 44, 255); g = 9 * S
     if icono == 'visitas':
@@ -187,14 +195,13 @@ def controles(u, fallan=False):
     img = Image.fromarray(fondo.clip(0, 255).astype(np.uint8)).convert('RGBA')
     items = [('LAS VISITAS', 'visitas'), ('LOS PAQUETES', 'paquetes'), ('LAS CARTAS', 'cartas')]
     for k, (n, ic) in enumerate(items):
-        x = W * (0.22 + 0.28 * k); y = H * 0.56; t = tarjeta_control(n, ic, None, 120 + k)
-        pegar_con_sombra(img, t, (x, y), (-2, 1, 3)[k], off=(16, 26), blur=26, opac=0.7)
-        ok_u = ease((u * 3 - k) / 0.6)
+        x = W * (0.22 + 0.28 * k); y = H * 0.56; ok_u = ease((u * 3 - k) / 0.6); st = None
         if ok_u > 0:
-            st = sello('✓' if False else 'OK', (30, 150, 60, int(230 * ok_u)), -12 + 8 * k)
+            st = sello('OK', (30, 150, 60, int(230 * ok_u)), -12 + 8 * k)
             if fallan and u > 0.5 + 0.15 * k:
                 st = sello('X', (205, 25, 25, 240), -8 + 6 * k)
-            img.alpha_composite(st, (int(x + 108 * S - st.width / 2), int(y - 66 * S - st.height / 2)))
+        t = tarjeta_control(n, ic, None, 120 + k, st)
+        pegar_con_sombra(img, t, (x, y), (-2, 1, 3)[k], off=(16, 26), blur=26, opac=0.7)
     return titular(img, 'TODO LO QUE ENTRA SE REVISA' if not fallan else 'Y AUN ASÍ, ENTRABA')
 
 
