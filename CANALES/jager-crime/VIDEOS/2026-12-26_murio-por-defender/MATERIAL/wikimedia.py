@@ -75,5 +75,23 @@ def bajar():
     json.dump(cat, open(cat_f, 'w'), ensure_ascii=False, indent=1)
 
 
+def fichas():
+    """Comprueba con la API (2 peticiones) las licencias de los archivos de LISTA_IMAGENES_PARA_CHRISTIAN.txt y los añade a candidatos."""
+    ts = ['File:' + l.split('|')[1].strip()[5:].replace('_', ' ') for l in open(os.path.join(V, 'LISTA_IMAGENES_PARA_CHRISTIAN.txt'))
+          if re.match(r'^\d+\s*\|\s*File:', l)]
+    cands = {c['titulo']: c for c in (json.load(open(CAND)) if os.path.exists(CAND) else [])}
+    for i in range(0, len(ts), 40):
+        d = api('en', action='query', titles='|'.join(ts[i:i + 40]), prop='imageinfo', iiprop='url|extmetadata|size', iiurlwidth=1920)
+        for pg in d['query']['pages']:
+            ii = (pg.get('imageinfo') or [{}])[0]; m = ii.get('extmetadata', {})
+            g = lambda k: re.sub('<[^>]+>', '', (m.get(k) or {}).get('value', ''))[:200]
+            lic = g('LicenseShortName')
+            cands[pg['title']] = dict(titulo=pg['title'], tema='lista', wiki='en', articulo='lista', url=ii.get('thumburl') or ii.get('url'),
+                                      ancho=ii.get('width'), alto=ii.get('height'), licencia=lic, autor=g('Artist'), descripcion=g('ImageDescription'),
+                                      pagina=ii.get('descriptionurl'), libre=any(x in lic.lower() for x in LIBRES), usar=any(x in lic.lower() for x in LIBRES))
+            print(pg['title'], '·', lic or 'SIN DATOS')
+    json.dump(list(cands.values()), open(CAND, 'w'), ensure_ascii=False, indent=1)
+
+
 if __name__ == '__main__':
-    {'listar': listar, 'bajar': bajar}[sys.argv[1]]()
+    {'listar': listar, 'bajar': bajar, 'fichas': fichas}[sys.argv[1]]()

@@ -1,0 +1,32 @@
+LISTA DE IMÁGENES DE WIKIMEDIA COMMONS · Piloto «Murió por defender a una desconocida» (Historias Prohibidas)
+27/12/2026. Plan B por si hay que descargarlas a mano: abrir cada enlace, botón «Descargar», tamaño de 1.920 px o el original.
+Licencia: la que figura en cada página. Las marcadas «por confirmar» se comprueban en el turno con la API (wikimedia.py fichas).
+Solo se usan las de licencia libre (CC0, CC BY, CC BY-SA, dominio público). La Crown Copyright NO se usa salvo licencia OGL explícita.
+
+#  | Archivo (Commons) | Uso en el vídeo | Licencia
+1  | File:Gran_Via_del_Marqués_del_Túria_-_Carrer_Joaquín_Costa,_València.jpg | Cap. I · «el cruce de Borriana y Joaquín Costa» (la esquina de Joaquín Costa con la Gran Vía) | por confirmar
+2  | File:Gran_Via_del_Marqués_del_Túria_des_de_la_plaça_de_Cànovas_del_Castillo,_València.JPG | «zona de Cánovas» · gancho 0-10 s | CC BY-SA 3.0 (Joanbanjo)
+3  | File:Vista_de_la_Plaza_de_Canovas_del_Castillo,_en_Valencia,_España.jpg | «zona de copas más conocida» | por confirmar (CRESPO-AZORIN, obra propia)
+4  | File:Gran_Via_del_Marqués_del_Túria,_València_09.jpg | planos de València | CC BY-SA 4.0
+5  | File:Gran_Via_del_Marqués_del_Túria,_València_03.jpg | planos de València | por confirmar
+6  | File:Valencia,_Spain_police_car.JPG | «la Policía Local hizo las detenciones» / distinción | por confirmar (Jeffrey Beall)
+7  | File:Policía_Local_Valencia_3º_Unidad_Distrito_Patraix_01.jpg | Policía Local de València | por confirmar
+8  | File:London_Bridge_floral_tributes.jpg | «su familia no sabe nada / 7 de junio» | por confirmar
+9  | File:London_Bridge_terrorist_attack_aftermath_images_02.jpg | flores en Borough High Street (07/06/2017) | por confirmar
+10 | File:Flower_tribute,_London_Bridge_(35080031096).jpg | homenaje en el Puente de Londres | por confirmar
+11 | File:Flower_tribute,_Borough_High_Street_(35119549365).jpg | homenaje en Borough | por confirmar
+12 | File:London_Bridge_tributes.jpg | homenaje | por confirmar
+13 | File:Southwark_view_point,_2017_London_Bridge_memorial.jpg | el memorial (2023) en el cierre | por confirmar
+14 | File:George_Medal_obverse.jpg | George Medal | Crown Copyright → solo con OGL; si no, NO
+15 | File:Majadahonda_-_Plaza_Mayor_y_Ayuntamiento_3.jpg | Cap. III · Majadahonda | por confirmar (Zarateman)
+16 | File:Majadahonda_-_Plaza_de_Colón_2.jpg | Cap. III · Majadahonda | por confirmar (Zarateman)
+17 | File:Majadahonda_estación.jpg | Cap. III · Majadahonda | por confirmar
+18 | File:KewGardensLeffertsBlvd.jpg | Cap. IV · Kew Gardens (Queens), el barrio del caso Genovese | por confirmar
+19 | File:Forest_Hills_Austin_Street.jpg | Austin Street (OJO: tramo de Forest Hills, no el de Kew Gardens → sin rótulo de lugar exacto) | por confirmar
+20 | File:Market_Street,_Lancaster_city_centre_-_geograph.org.uk_-_1755109.jpg | Lancaster (estudio de cámaras) | CC BY-SA 2.0 (Geograph)
+21 | File:Market_Square,_Lancaster_-_geograph.org.uk_-_2547238.jpg | Lancaster | CC BY-SA 2.0 (Geograph)
+22 | (pendiente de buscar en el turno) Ciudad del Cabo, centro | estudio de cámaras | —
+23 | (pendiente de buscar en el turno) Ámsterdam, Leidseplein o Rembrandtplein de noche | estudio de cámaras | —
+24 | (pendiente de buscar en el turno) Ferrol, puerto o calle Real | Echeverría, Ferrol | —
+25 | (pendiente de buscar en el turno) Las Rozas, pistas de patinaje Ignacio Echeverría | homenaje | —
+Fuente de los nombres: búsqueda web restringida a commons.wikimedia.org, 27/12/2026 03:20. No se ha leído ninguna página de Commons desde este entorno (pausa de Wikimedia).
