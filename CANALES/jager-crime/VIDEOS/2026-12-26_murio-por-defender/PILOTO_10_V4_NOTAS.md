@@ -76,3 +76,8 @@ Canal: Historias Prohibidas | 27/12/2026 | Para Operaciones
    - frase 4 del gancho, frase 23 del capítulo I (justo después del mapa OSM del cruce) y frase 143 del cierre;
    - 5 s cada uno, con empuje lento en dos encuadres;
    - entran solos al guardar `MATERIAL/commons/cc_cruce_borriana_1.jpg` (y `_2`).
+
+## v7 revisada por Operaciones (27/12 22:00): «LISTA A FALTA DE LA FOTO» · retoques ya aplicados para la v8
+1. «SI NO PUEDES SOCORRER / PIDE AUXILIO CON URGENCIA»: ahora va sobre fondo oscurecido y se lee.
+2. Fuera pf4684995 (personas con gorro): se veía la cara de un niño. Se retira del plan (P2 de la frase 40 → pf400811, multitud desenfocada) y del relleno por tema. Comprobado con fotogramas: en esas frases no queda ninguna cara reconocible.
+- La v8 se renderiza en cuanto Christian suba el cruce: `MATERIAL/commons/cc_cruce_borriana_1.jpg`.

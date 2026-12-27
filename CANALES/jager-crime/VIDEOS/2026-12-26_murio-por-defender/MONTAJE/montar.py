@@ -20,7 +20,7 @@ import guion as GU
 import anim_mpd  # noqa: F401  (hp_mapa, hp_siluetas, hp_curva, hp_negro)
 
 SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
-NOMBRE = 'murio_por_defender_PILOTO_v7'
+NOMBRE = 'murio_por_defender_PILOTO_v8'
 CART, FINAL, LOGO_D, CRED, STING = 3.0, 20.0, 1.5, 4.0, 0.7   # v5: norma de marca (logo ~1,5 s · stinger 0,7 s)
 BLO = ['0_gancho', '1_madrugada', '2_monopatin', '3_profesor', '4_mito38', '5_precio']
 TJ = json.load(open(os.path.join(VID, 'AUDIO', 'voz', 'tiempos.json')))
@@ -173,7 +173,7 @@ def _ids(txt):
 
 
 NIEVE = {'px63970', 'px63974', 'px90453', 'pf6895856'}   # v4: nieve; en València en diciembre induce a error → fuera (px63973 solo bajo la pantalla final)
-FUERA = NIEVE | {'pf5226680'}                  # + cartel «SUNNYSIDE»: el caso Genovese fue en Kew Gardens (barrio equivocado)
+FUERA = NIEVE | {'pf5226680', 'pf4684995'}   # + pf4684995: cara de un niño reconocible (Operaciones, v7)                  # + cartel «SUNNYSIDE»: el caso Genovese fue en Kew Gardens (barrio equivocado)
 OVR = {7: ['pf3265966'], 8: ['pf2590544'], 96: ['cc18_kew_gardens'],   # 7-8: sin nieve · 96: Kew Gardens real (Commons n.º 18)
        23: ['cc03_canovas'], 35: ['cc06_policia_local_valencia'], 59: ['cc13_memorial_southwark']}   # v5: fotos de Commons que bajó Christian
 CIUDADES = [(1.3, 'cc21_lancaster'), (3.3, 'pf1150319'), (5.35, 'pf800681')]   # frase 121: cada ciudad entra con su nombre (marcas de Whisper)
@@ -187,7 +187,7 @@ CRUCE_D = 5.0                              # 4-6 s con empuje lento
 
 def _hay(nombre):
     return os.path.exists(os.path.join(VID, 'MATERIAL', 'commons', nombre + '.jpg'))
-P2OVR = {40: ['pf4684995']}                     # sustituye a px63974 (nieve)
+P2OVR = {40: ['pf400811']}                     # sustituye a px63974 (nieve)
 
 
 def escenas(L):
@@ -389,7 +389,7 @@ def eventos(L):
        atribucion='Art. 195.2: «demande con urgencia auxilio ajeno»', lacre='195', t_lacre=4.0)
     ME('hp_consta', 'La ley no te pide que seas', 'mesa_b', hasta='Te pide lo que la alcaldesa', titulo='CÓDIGO PENAL · ART. 195',
        consta=['Socorrer, si puedes hacerlo sin riesgo', 'Si no puedes, pedir auxilio con urgencia'], no=['Ser un héroe', 'Enfrentarte a nadie', 'Arriesgar tu vida'], cabeceras=('LO QUE PIDE', 'LO QUE NO PIDE'))
-    PAL('Y añade una segunda parte', [('SI NO PUEDES SOCORRER,', H_), ('PIDE AUXILIO CON URGENCIA', R_)], dur=4.2, size=100, fondo=False)   # art. 195.2
+    PAL('Y añade una segunda parte', [('SI NO PUEDES SOCORRER,', H_), ('PIDE AUXILIO CON URGENCIA', R_)], dur=4.2, size=100, fondo=True)   # v8: fondo oscurecido (se leía mal)   # art. 195.2
     PAL('Te pide lo que la alcaldesa', [('NO PASAR DE LARGO', H_)], dur=2.6, size=150, fondo=False)
     E('hp_siluetas', 'Si alguna vez te toca', hasta='Llama al 112', n=10, k=4, grupo=True, pie='CASI NUNCA INTERVIENE UNA SOLA PERSONA')
     PAL('Llama al 112', [('LLAMA AL 112', H_), ('BUSCA A OTROS · NO TE QUEDES SOLO', H_)], dur=3.4, size=120)   # v4: lacre sobre madera no se leía
