@@ -37,7 +37,7 @@ def font(p, s):
 
 M = os.path.join(VID, 'MATERIAL'); C = lambda f: os.path.join(M, 'clips', f); P = lambda f: os.path.join(M, 'fotos', f)
 POOL = {
- 'CELDA': [P('CELDA_F_553836.jpg'), C('CELDA2_51771.mp4'), C('PASILLO_144319.mp4')],
+ 'CELDA': [P('CELDA_F_553836.jpg'), C('PASILLO_144319.mp4')],
  'MOVIL': [C('CELDA_202987.mp4'), C('MOVIL2_169445.mp4')],
  'ENFERMERIA': [C('PASILLO2_397781.mp4'), C('ENFERMERIA_142527.mp4'), C('ENFERMERIA_356489.mp4'), C('ENFERMERIA_142506.mp4')],
  'PASILLO': [C('PASILLO_20837.mp4'), C('PASILLO_144319.mp4'), C('PASILLO2_28237.mp4'), C('PASILLO2_126336.mp4'), C('PASILLO2_149450.mp4'), C('PASILLO2_212475.mp4')],
