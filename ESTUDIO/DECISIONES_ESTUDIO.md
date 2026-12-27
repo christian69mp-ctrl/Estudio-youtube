@@ -515,3 +515,11 @@
 - **Plazo:** ni mínimo ni prisa; se espera que un piloto tarde varios días. Ningún render completo antes de tener aprobadas las fases 3 y 4.
 - **Por qué:** Christian, 27/12: «No puedes tardar tan poco en hacer un vídeo bien hecho como un canal grande… llevan tiempo detrás, investigación, sentido en lo que dice y enseña, y está bien currado y editado para que no sea todo el rato lo mismo». Las v3, v4 y v5 en pocas horas repetían efectos y planos.
 - **Sustituye a:** nada; desarrolla D-055/059.
+
+## D-ESTUDIO-063 · 27/12/2026 · Voz de los pilotos autorizada
+- **Qué:** Christian autoriza gastar créditos de ElevenLabs en las locuciones de los pilotos: «Recargo créditos de eleven labs y me envías las pruebas listas».
+- **Cómo:**
+  - Prioridad para Explica, cuya v7 está aprobada.
+  - Los demás canales graban sobre su guion definitivo y montan sobre los tiempos reales de la voz.
+  - Cada MP4 final con voz pasa la revisión completa de Operaciones, viendo y escuchando el vídeo entero, antes de enviarlo a Christian.
+- **Sigue vigente:** D-058 (no se publica nada sin la aprobación de Christian) y D-062 (fases).
