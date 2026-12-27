@@ -483,17 +483,21 @@ def g_cuatro():
         glow_texto(im, (W / 2, 120), 'PRIMERA CRISIS EN VUELO', 50, BL, blur=8)
         d = ImageDraw.Draw(im)
         # 10.000 pilotos = rejilla de 200 x 50 puntos
-        x0, y0, paso = 260, 230, 7
+        x0, y0, paso = 160, 200, 8
+        panel(im, (x0 - 30, y0 - 30, x0 + 200 * paso + 20, y0 + 50 * paso + 20), 200)
+        d = ImageDraw.Draw(im)
         k = ease(min(1, t / 0.4)); nvis = int(10000 * k)
         for q in range(nvis):
             j, i = divmod(q, 200)
-            d.rectangle([x0 + i * paso, y0 + j * paso, x0 + i * paso + 3, y0 + j * paso + 3], fill=(90, 160, 205, 255))
-        if t > 0.9:
-            px_, py_ = x0 + 137 * paso + 2, y0 + 31 * paso + 2
-            al = int(255 * ease((t - 0.9) / 0.3))
-            d.ellipse([px_ - 10, py_ - 10, px_ + 10, py_ + 10], fill=(*ROJO, al))
-            glow_texto(im, (W / 2, 640), '10.000 PILOTOS → ≈ 0,25 AL AÑO', 46, BL, a=al, blur=6)
-            glow_texto(im, (W / 2, 710), '1 CADA 4 AÑOS', 80, ROJO, FM, a=al, blur=12)
+            d.rectangle([x0 + i * paso, y0 + j * paso, x0 + i * paso + 5, y0 + j * paso + 5], fill=(120, 195, 240, 255))
+        glow_texto(im, (W / 2, y0 + 50 * paso + 40), '10.000 PILOTOS · cada cuadrado, un piloto', 30, (205, 218, 230), blur=3)
+        if t > 0.6:
+            px_, py_ = x0 + 137 * paso + 3, y0 + 31 * paso + 3
+            al = int(255 * ease((t - 0.6) / 0.25))
+            d.ellipse([px_ - 9, py_ - 9, px_ + 9, py_ + 9], fill=(*ROJO, al)); rr = 26 + 6 * math.sin(t * 6)
+            d.ellipse([px_ - rr, py_ - rr, px_ + rr, py_ + rr], outline=(*ROJO, al), width=4)
+            glow_texto(im, (W / 2, 690), '≈ 0,25 AL AÑO', 46, BL, a=al, blur=6)
+            glow_texto(im, (W / 2, 745), '1 CADA 4 AÑOS', 80, ROJO, FM, a=al, blur=12)
         pie_fuente(im, f'{FUENTE_DOC} · pág. 22 (estudio para EASA, 2019)')
     return g_tarjeta(dib, 'CV')
 
@@ -520,7 +524,7 @@ def g_split():
 
 
 def g_tres():
-    items = [('UN PILOTO SALE', 0.12), ('UNA PUERTA QUE SOLO SE ABRE DESDE DENTRO', 0.38), ('NADIE MÁS EN LA CABINA', 0.62)]
+    items = [('UN PILOTO SALE', 0.12), ('UNA PUERTA BLINDADA CON ESPERA', 0.38), ('NADIE MÁS EN LA CABINA', 0.62)]
 
     def dib(im, u, t):
         for i, (txt, t0) in enumerate(items):
@@ -620,7 +624,7 @@ def g_fin():
             texto_c(d, 'CRÉDITOS', 220, 54, CY)
             lin = ['Imágenes y vídeos: Pixabay (licencia de Pixabay)', 'Documento: Informe técnico CIAIAC IN-001/2024 (Ministerio de Transportes)',
                    'EASA SIB 2015-04, 2016-09 y 2016-09R1', 'Nochebuena 2026: Fox Business, Fox LA y WCVB',
-                   'Puerta, gráficos y globo: Jager Aviación · las recreaciones van rotuladas', 'Música: provisional']
+                   'Puerta, gráficos y globo: Jager Aviación · las recreaciones van rotuladas', 'Música: Jager Aviación (original)']
             for i, l in enumerate(lin):
                 texto_c(d, l, 340 + i * 62, 34, BL)
         else:

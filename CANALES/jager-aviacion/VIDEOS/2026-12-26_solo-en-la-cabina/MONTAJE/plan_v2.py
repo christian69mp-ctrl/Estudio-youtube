@@ -252,13 +252,13 @@ P = [
 ('CLÍMAX · ¿TE PUEDE PASAR A TI? · M6', 'Entonces, ¿puede pasar en tu próximo vuelo?', 'VEN', '', 'rack focus', 'corte', [], 0),
 ('', 'Que un piloto se encuentre mal en pleno vuelo, sí. Es raro, pero pasa. Para eso hay dos pilotos, y cada uno puede volar el avión solo.', 'PIL2', '', 'deriva', 'corte', [], 0),
 ('', 'Lo que convirtió el vuelo a Sevilla en diez minutos sin nadie a los mandos no fue el desmayo.', 'NUB', '', 'plano estable', 'corte', [(B+'drone_agudo_04.flac', 0.0, -12)], 0),
-('', 'Fue la suma de tres cosas: un piloto que sale, una puerta que solo se abre desde dentro y nadie más en la cabina.', 'TRES', 'SALE · PUERTA · NADIE', 'tres iconos uno a uno', 'corte', [(F+'foley_obturador_04.flac', 2.0, -10), (F+'foley_obturador_05.flac', 3.4, -10)], 0),
+('', 'Fue la suma de tres cosas: un piloto que sale, una puerta blindada que desde fuera no se abre al momento, y nadie más en la cabina.', 'TRES', 'SALE · PUERTA CON ESPERA · NADIE', 'tres iconos uno a uno', 'corte', [(F+'foley_obturador_04.flac', 2.0, -10), (F+'foley_obturador_05.flac', 3.4, -10)], 0),
 ('', 'La puerta blindada protege de lo que viene de fuera.', 'D2', '', 'teclado, LED apagado (otro encuadre)', 'corte', [], 0),
 ('', 'Aquel día el peligro estaba dentro.', 'CV', 'DENTRO', 'texto', 'corte', [(B+'braam_cine_07.flac', 0.2, -6)], 0),
 ('', 'Y la puerta hizo exactamente lo que tenía que hacer.', 'TXT', 'LA PUERTA HIZO SU TRABAJO', 'entrada con escala', 'corte', [(I+'impacto_cine_11.flac', 0.4, -4)], 0.5),
 ('', 'La próxima vez que veas a un tripulante de cabina entrar cuando sale un piloto… ya sabes por qué está ahí.', 'PAX2', '', 'dolly hacia la proa', 'corte', [], 0.4),
 # ===== CIERRE · M6 =====
-('CIERRE · M6', 'Diez minutos. Doscientas cinco personas. Y una puerta que solo se abría desde dentro.', 'D8', '10 MIN · 205', 'eco del encuadre del gancho', 'match', [('propio:timbre', 3.8, -10)], 0),
+('CIERRE · M6', 'Diez minutos. Doscientas cinco personas. Y una puerta que, desde fuera, no se abría al momento.', 'D8', '10 MIN · 205', 'eco del encuadre del gancho', 'match', [('propio:timbre', 3.8, -10)], 0),
 ('', 'Te dejo aquí otra historia del canal.', 'LUNA', '', 'deriva lenta', 'fundido-negro', [(R+'riser_shepard_02.flac', 0.0, -14)], 1.5),
 ('', '', 'FIN', 'CRÉDITOS DE IMAGEN', 'pantalla final 20 s con créditos de 3-5 s', 'corte', [], 20.0),
 ]

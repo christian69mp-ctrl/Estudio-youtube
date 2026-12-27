@@ -707,10 +707,6 @@
     "Lo que convirtió el vuelo a Sevilla en diez minutos sin nadie a los mandos no fue el desmayo."
    ],
    [
-    161,
-    "Fue la suma de tres cosas: un piloto que sale, una puerta que solo se abre desde dentro y nadie más en la cabina."
-   ],
-   [
     162,
     "La puerta blindada protege de lo que viene de fuera."
    ],
@@ -733,12 +729,7 @@
  {
   "id": "B15",
   "nombre": "CIERRE · M6",
-  "filas": [
-   [
-    166,
-    "Diez minutos. Doscientas cinco personas. Y una puerta que solo se abría desde dentro."
-   ]
-  ],
+  "filas": [],
   "texto": "Diez minutos. Doscientas cinco personas. Y una puerta que solo se abría desde dentro. Hubo otro avión en el que nadie despertó en toda la tarde: el vuelo fantasma de Helios. Te lo cuento aquí.",
   "prompt": "[slow, grave] Diez minutos. Doscientas cinco personas. Y una puerta que solo se abría desde dentro. Hubo otro avión en el que nadie despertó en toda la tarde: el vuelo fantasma de Helios. Te lo cuento aquí."
  },
@@ -753,5 +744,25 @@
   ],
   "texto": "Te dejo aquí otra historia del canal.",
   "prompt": "[slow, grave] Te dejo aquí otra historia del canal."
+ },
+ {
+  "id": "B17",
+  "nombre": "CLÍMAX v2.2 (veracidad puerta)",
+  "filas": [
+   [
+    161,
+    "Fue la suma de tres cosas: un piloto que sale, una puerta blindada que desde fuera no se abre al momento, y nadie más en la cabina."
+   ]
+  ]
+ },
+ {
+  "id": "B18",
+  "nombre": "CIERRE v2.2 (veracidad puerta)",
+  "filas": [
+   [
+    166,
+    "Diez minutos. Doscientas cinco personas. Y una puerta que, desde fuera, no se abría al momento."
+   ]
+  ]
  }
 ]

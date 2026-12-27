@@ -205,14 +205,15 @@ Pero fíjate en la diferencia con el vuelo a Sevilla: esta vez había alguien m�
 VOZ: Entonces, ¿puede pasar en tu próximo vuelo?
 Que un piloto se encuentre mal en pleno vuelo, sí. Es raro, pero pasa. Para eso hay dos pilotos, y cada uno puede volar el avión solo.
 Lo que convirtió el vuelo a Sevilla en diez minutos sin nadie a los mandos no fue el desmayo.
-Fue la suma de tres cosas: un piloto que sale, una puerta que solo se abre desde dentro y nadie más en la cabina.
+Fue la suma de tres cosas: un piloto que sale, una puerta blindada que desde fuera no se abre al momento, y nadie más en la cabina.
 La puerta blindada protege de lo que viene de fuera. Aquel día el peligro estaba dentro. Y la puerta hizo exactamente lo que tenía que hacer.
 **[Texto: «LA PUERTA HIZO SU TRABAJO»]**
 La próxima vez que veas a un tripulante de cabina entrar cuando sale un piloto… ya sabes por qué está ahí.
 
 ## 13:45 · CIERRE (≤20 s, sin despedida)
-VOZ: Diez minutos. Doscientas cinco personas. Y una puerta que solo se abría desde dentro.
+VOZ: Diez minutos. Doscientas cinco personas. Y una puerta que, desde fuera, no se abría al momento.
 Te dejo aquí otra historia del canal.
+> v2.2 (27/12, Operaciones, veracidad): «una puerta que solo se abre/abría desde dentro» se sustituye en el clímax y el cierre. Desde fuera existe el código de emergencia, que desbloquea la puerta tras una espera. El comandante lo marcó a las 10:41:52 y, antes de que venciera, le abrió el copiloto a las 10:42:04 (págs. 7, 10 y 14). El cap. 2 mantiene «en condiciones normales solo se abren desde dentro», que es literal del informe (pág. 9).
 > v2.1 (27/12, Operaciones): sustituye a «Hubo otro avión… el vuelo fantasma de Helios. Te lo cuento aquí», porque el vídeo de Helios no existe todavía. No se promete lo que no existe; la pantalla final apunta a un vídeo publicado.
 **[Pantalla final + créditos de imagen 3-5 s]**
 
