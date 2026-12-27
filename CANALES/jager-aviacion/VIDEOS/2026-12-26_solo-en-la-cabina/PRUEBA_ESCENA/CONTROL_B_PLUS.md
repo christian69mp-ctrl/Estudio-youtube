@@ -26,3 +26,33 @@ Limitación: el vídeo de Mentour no se puede ver desde este entorno (YouTube bl
 3. **Animar el gráfico de la puerta** de verdad (el LED de rojo a ámbar, la cuenta atrás en el panel y un dolly de cámara) en vez de usar dos imágenes fijas con zoom.
 4. **El banco de SFX** y la mezcla a −14 LUFS.
 5. Sustituir las tarjetas de reloj por relojes integrados en la imagen (sobreimpresos en la foto de cabina o de pasillo).
+
+---
+# v2 de la escena (27/12, tarde)
+Archivo: `solo_cabina_escena_prueba_v2.mp4` (2:04). Hojas de contactos: `v2_hoja_contactos_1/2.png`. Auditoría: `v2_auditoria_sfx.txt` y `v2_eventos_sfx.csv`.
+
+## Qué cambia
+- **Sin vídeos generados con IA:** los dos clips de Pixabay etiquetados «ai generated» (gratis, no de pago) quedan sustituidos por clips reales (alas sobre nubes, nubes al atardecer, ciudad de noche desde la ventanilla).
+- **Puerta animada** (`MONTAJE/puerta_anim.py` + `grafico_puerta.py`) con un dolly de cámara real y 3 usos, cada uno con encuadre y estado distintos:
+  1. el gancho, plano general que se acerca al teclado con el LED rojo latiendo;
+  2. el primer plano del teclado con las teclas iluminándose una a una;
+  3. el contraplano desde el otro lado, con el LED parpadeando y «NO ABRE».
+- **Relojes integrados en la imagen**: sobre la ciudad de noche, las nubes, el ala y el pasillo, en vez de tarjetas planas.
+- **Repeticiones:** la puerta, 3 (leitmotiv); el resto de recursos, como mucho 2 en la escena. Material nuevo de Pixabay: 562590, 2171956, 100624, 5706266 (fotos) y 9761, 32564, 255761, 26569, 22245 (vídeos). Licencia de Pixabay; sin librea ni caras.
+- **Sonido del banco ESTUDIO/SFX_BANCO** (sin riser_ruido) más 5 foley propios del gráfico (golpes en la puerta, golpes sordos, timbre de acceso, teclado y sting del logo). Cama musical aún **provisional** (síntesis por bloques: drone, pulso y ostinato); falta un banco de música.
+- **Mezcla:** −14,1 LUFS / −4,8 dBTP ✓.
+
+## Auditoría de SFX (auditoria_sfx.py)
+- Sin repeticiones (cada archivo, 1 uso), 7 familias ✓ y el 50 % de los cortes en seco ✓ (19 de 38 planos).
+- **«NO CUMPLE» por un solo criterio: 27 archivos distintos, y el mínimo es 40.** El mínimo de 40 es para el vídeo largo completo (12-15 min). En una escena de 2 min con 38 planos no se pueden tener a la vez 40 sonidos distintos y la mitad de los cortes en seco. He priorizado el 50 % en seco. En el montaje completo se cumplirán los 40.
+
+## B+ frente a Mentour (v2)
+| Punto | Resultado |
+|---|---|
+| Gancho | Mejor |
+| Historia | Mejor |
+| Ritmo | Igual o mejor |
+| % real | Igual (fotos y vídeos reales; falta el documento real de la CIAIAC) |
+| Imagen | **Más cerca, pero creo que aún algo por debajo** de su 3D propio. Ya no hay repeticiones ni planos generados. Puntos débiles: la cabina f100624 de día y en pista, para «la puerta que estaba ahí para protegerles», y el teclado, que de frente se ve plano |
+
+**Veredicto propio: casi.** Lo que falta para pasar con seguridad es el PDF de la CIAIAC (páginas reales y horas exactas) y quitar el plano de cabina de día.

@@ -226,47 +226,50 @@ def logo():
 # ------------------------------------------------------------------ guion de planos (dur, fuente, texto en pantalla, rótulo, subtítulo, sfx)
 PR, PA = f'{ES}/puerta_rojo.png', f'{ES}/puerta_ambar.png'
 CDP, CV, PAS = f'{PX}/f2576889_noche.jpg', f'{PX}/f1669254.jpg', f'{PX}/f3274568.jpg'   # CDP: parabrisas sustituido por cielo nocturno (está en tierra en el original)
+DA = f'{ES}/puerta_anim'
+CK, P737, CW, AIS = f'{PX}/f5706266.jpg', f'{PX}/f562590.jpg', f'{PX}/f100624.jpg', f'{PX}/f2171956.jpg'
+T = lambda h, m, s_: h * 3600 + m * 60 + s_
+# (dur, imagen, texto en pantalla, rótulo, subtítulo, sonido [(archivo_del_banco | propio:..., desfase_s, ganancia_dB)])
 P = [
-    (2.0, foto(PR, (0.36, 0.48, 1.6), (0.34, 0.47, 2.0), tono=(1, 1, 1)), None, None, 'Llamó a la puerta.', ['golpes']),
-    (1.4, foto(PR, (0.5, 0.5, 1.0), (0.5, 0.5, 1.06), tono=(1, 1, 1)), None, None, 'Y nadie abrió.', ['silencio', 'drone']),
+    (3.4, fotogramas(f'{DA}/D1'), None, None, 'Llamó a la puerta. Y nadie abrió.', [('propio:golpes', 0.05, 0), ('braam_drone/drone_tenso_03.flac', 1.9, -6)]),
     (2.7, foto(PAS, (0.5, 0.55, 1.0), (0.5, 0.5, 1.12)), ('205', 'grande'), None, 'Doscientas cinco personas volaban hacia Sevilla.', []),
-    (2.6, fotogramas(GLOBOS['fra_svq']), ('FRA → SVQ', 'arriba'), None, None, ['whoosh']),
-    (4.2, foto(CDP, (0.76, 0.5, 1.45), (0.75, 0.48, 1.6)), None, None, 'Al otro lado de esa puerta, el único piloto que quedaba en la cabina no podía oír nada.', ['motor']),
-    (4.0, foto(PR, (0.33, 0.47, 1.7), (0.33, 0.47, 1.9), temblor=0.6, tono=(1, 1, 1)), None, None, 'Ni el timbre, ni los golpes, ni a su comandante.', ['timbre', 'golpes_sordos']),
-    (3.1, video(f'{PX}/v276550.mp4', 0.5), ('10 MIN', 'grande'), 'RECREACIÓN', 'Durante diez minutos, el avión voló solo.', ['impacto']),
-    (3.6, foto(PA, (0.5, 0.5, 1.15), (0.42, 0.48, 1.4), tono=(1, 1, 1)), None, None, 'Y lo peor: la puerta que estaba ahí para protegerles…', []),
-    (4.2, foto(PAS, (0.5, 0.5, 1.2), (0.5, 0.45, 1.45)), None, None, '…era la que impedía entrar al único que podía ayudar.', ['riser']),
-    (4.6, informe(), None, None, 'Esto no es una película. Lo investigó la comisión española de accidentes aéreos, y su informe lo cuenta segundo a segundo.', ['papel']),
-    (2.6, reloj(10 * 3600 + 31 * 60 + 30, 10 * 3600 + 42 * 60 + 4), None, None, None, ['tic']),
+    (2.6, fotogramas(GLOBOS['fra_svq']), ('FRA → SVQ', 'arriba'), None, None, [('whoosh/whoosh_aire_03.flac', 0.0, -4)]),
+    (4.2, foto(CDP, (0.76, 0.5, 1.45), (0.75, 0.48, 1.6)), None, None, 'Al otro lado de esa puerta, el único piloto que quedaba en la cabina no podía oír nada.', [('ambiente/ambiente_cabina_avion_01.flac', 0.0, -2)]),
+    (4.0, foto(CK, (0.55, 0.5, 1.05), (0.6, 0.5, 1.25), temblor=0.4), None, None, 'Ni el timbre, ni los golpes, ni a su comandante.', [('propio:timbre', 0.3, -3), ('propio:golpes_sordos', 1.6, -4)]),
+    (3.1, video(f'{PX}/v9761.mp4', 2.0), ('10 MIN', 'grande'), None, 'Durante diez minutos, el avión voló solo.', [('impacto/impacto_cine_02.flac', 0.0, -2)]),
+    (3.6, foto(CW, (0.5, 0.55, 1.0), (0.5, 0.5, 1.2)), None, None, 'Y lo peor: la puerta que estaba ahí para protegerles…', []),
+    (4.2, foto(P737, (0.5, 0.6, 1.0), (0.5, 0.65, 1.25)), None, None, '…era la que impedía entrar al único que podía ayudar.', [('riser/riser_tension_02.flac', -1.5, -6)]),
+    (4.6, informe(), None, None, 'Esto no es una película. Lo investigó la comisión española de accidentes aéreos, y su informe lo cuenta segundo a segundo.', [('foley/foley_papel_hoja_02.flac', 0.2, -4)]),
+    (2.6, video(f'{PX}/v255761.mp4', 3.0), ((T(10, 31, 30), T(10, 42, 4)), 'reloj_corre'), None, None, [('foley/foley_reloj_01.flac', 0.0, -6)]),
     (3.4, video(f'{PX}/v10834.mp4', 1.0), None, None, 'Al final vas a saber si en tu próximo vuelo puede pasar lo mismo.', []),
-    (3.6, fotogramas(GLOBOS['bos_den']), ('24 DIC 2026', 'arriba'), None, 'Porque esta última Nochebuena, otro piloto se quedó solo en su cabina.', ['whoosh2']),
-    (1.2, logo(), None, None, None, ['logo']),
-    (2.6, capitulo('1', 'UN SÁBADO NORMAL'), None, None, None, ['capitulo']),
+    (3.6, fotogramas(GLOBOS['bos_den']), ('24 DIC 2026', 'arriba'), None, 'Porque esta última Nochebuena, otro piloto se quedó solo en su cabina.', [('whoosh/whoosh_doppler_02.flac', 0.0, -5)]),
+    (1.2, logo(), None, None, None, [('propio:logo', 0.0, -4)]),
+    (2.6, capitulo('1', 'UN SÁBADO NORMAL'), None, None, None, [('impacto/impacto_tambor_02.flac', 0.0, -2), ('silencio', 0, 0)]),
     (4.0, fotogramas(GLOBOS['fra_zoom']), ('17 · 02 · 2024', 'arriba'), None, 'Diecisiete de febrero de 2024. Aeropuerto de Fráncfort.', []),
-    (3.6, video(f'{PX}/v264862.mp4', 1.5), None, 'RECREACIÓN', 'Un Airbus A321 de Lufthansa despega rumbo a Sevilla.', ['motor_potencia']),
-    (3.6, puntos_205(), None, None, 'Ciento noventa y nueve pasajeros y seis tripulantes.', ['clics']),
+    (3.6, video(f'{PX}/v26569.mp4', 2.0), None, None, 'Un Airbus A321 de Lufthansa despega rumbo a Sevilla.', [('ambiente/ambiente_viento_02.flac', 0.0, -2)]),
+    (3.6, puntos_205(), None, None, 'Ciento noventa y nueve pasajeros y seis tripulantes.', []),
     (3.5, fotogramas(GLOBOS['fra_svq_vuelo']), None, None, 'Un vuelo de unas dos horas y media. Rutina.', []),
-    (2.6, foto(CDP, (0.5, 0.55, 1.35), (0.5, 0.58, 1.5)), None, None, 'En crucero, los dos pilotos charlan…', ['ambiente_cabina']),
+    (2.6, foto(CDP, (0.5, 0.55, 1.35), (0.5, 0.58, 1.5)), None, None, 'En crucero, los dos pilotos charlan…', [('ambiente/ambiente_cabina_avion_02.flac', 0.0, -2)]),
     (2.6, video(f'{PX}/v83156.mp4', 2.0), None, None, '…del tiempo y de la operación.', []),
-    (3.2, foto(CDP, (0.27, 0.5, 1.45), (0.28, 0.52, 1.6)), None, None, 'Y entonces el comandante hace algo que cualquier piloto hace en un vuelo así:', ['hebilla']),
+    (3.2, foto(P737, (0.3, 0.55, 1.4), (0.32, 0.57, 1.55)), None, None, 'Y entonces el comandante hace algo que cualquier piloto hace en un vuelo así:', [('foley/foley_cerrojo_01.flac', 2.4, -6)]),
     (3.0, foto(CV, (0.5, 0.62, 1.2), (0.42, 0.62, 1.4)), None, None, 'se levanta para ir al aseo.', []),
-    (3.6, reloj(10 * 3600 + 31 * 60, 10 * 3600 + 31 * 60 + 30), None, None, 'Son las diez y treinta y uno, hora universal.', ['tic2']),
-    (4.4, foto(PR, (0.58, 0.55, 1.4), (0.6, 0.55, 1.7), tono=(1, 1, 1)), ('10:31:30', 'arriba'), None, 'A las diez, treinta y uno y treinta segundos, la puerta de la cabina se cierra detrás de él.', ['cierre_puerta']),
-    (2.6, foto(CV, (0.5, 0.55, 1.0), (0.5, 0.55, 1.1)), ('SOLO', 'grande'), None, 'Dentro queda el copiloto. Solo.', ['drone2']),
-    (4.4, foto(PAS, (0.5, 0.6, 1.1), (0.5, 0.45, 1.5)), None, None, 'Con un avión en piloto automático y doscientas cinco personas detrás.', ['ambiente_pasaje']),
-    (0.8, negro(), None, None, None, ['silencio']),
-    (5.2, reloj(10 * 3600 + 32 * 60 + 6, 10 * 3600 + 32 * 60 + 6, col=ROJO), None, None, 'Treinta y seis segundos después, a las diez, treinta y dos y seis segundos…', ['impacto_seco']),
-    (5.0, onda(), None, None, '…la grabadora de la cabina recoge algo que no debería estar ahí.', ['tension']),
-    (2.8, video(f'{PX}/v242.mp4', 40.0, (0.5, 0.5, 1.1), (0.45, 0.5, 1.35)), None, None, 'El copiloto acaba de quedar incapacitado.', ['impacto_grave']),
-    (2.2, foto(CV, (0.5, 0.6, 1.35), (0.5, 0.6, 1.37)), None, None, 'De golpe. Sin aviso.', []),
-    (3.6, video(f'{PX}/v276550.mp4', 5.0, (0.5, 0.5, 1.15), (0.5, 0.5, 1.0)), None, 'RECREACIÓN', 'Y nadie, en todo el avión, lo sabe.', ['viento']),
+    (3.6, video(f'{PX}/v32564.mp4', 2.0), ((T(10, 31, 0), T(10, 31, 30)), 'reloj_corre'), None, 'Son las diez y treinta y uno, hora universal.', []),
+    (4.4, foto(CK, (0.5, 0.5, 1.3), (0.45, 0.5, 1.5)), ('10:31:30', 'arriba'), None, 'A las diez, treinta y uno y treinta segundos, la puerta de la cabina se cierra detrás de él.', [('foley/foley_puerta_golpe_01.flac', 2.6, -3)]),
+    (2.6, foto(CV, (0.5, 0.55, 1.0), (0.5, 0.55, 1.1)), ('SOLO', 'grande'), None, 'Dentro queda el copiloto. Solo.', []),
+    (4.4, foto(PAS, (0.5, 0.6, 1.1), (0.5, 0.45, 1.5)), None, None, 'Con un avión en piloto automático y doscientas cinco personas detrás.', []),
+    (0.8, negro(), None, None, None, [('silencio', 0, 0)]),
+    (5.2, video(f'{PX}/v22245.mp4', 4.0, (0.5, 0.5, 1.15), (0.5, 0.5, 1.3)), ((T(10, 32, 6), T(10, 32, 6)), 'reloj_rojo'), None, 'Treinta y seis segundos después, a las diez, treinta y dos y seis segundos…', [('impacto/impacto_seco_03.flac', 0.0, -2)]),
+    (5.0, onda(), None, None, '…la grabadora de la cabina recoge algo que no debería estar ahí.', [('braam_drone/drone_tenso_06.flac', 0.0, -9), ('digital/digital_glitch_04.flac', 1.9, -8)]),
+    (2.8, video(f'{PX}/v242.mp4', 40.0, (0.5, 0.5, 1.1), (0.45, 0.5, 1.35)), None, None, 'El copiloto acaba de quedar incapacitado.', [('impacto/impacto_cine_07.flac', 0.0, -3)]),
+    (2.2, video(f'{PX}/v83156.mp4', 8.0, (0.6, 0.4, 1.3), (0.6, 0.4, 1.32)), None, None, 'De golpe. Sin aviso.', []),
+    (3.6, video(f'{PX}/v32564.mp4', 9.0, (0.5, 0.5, 1.0), (0.5, 0.5, 1.12)), None, None, 'Y nadie, en todo el avión, lo sabe.', [('ambiente/ambiente_viento_01.flac', 0.0, -3)]),
     # salto a la fila 52 (3:00)
-    (0.6, negro(), None, None, None, []),
-    (5.4, foto(PAS, (0.5, 0.45, 1.3), (0.5, 0.4, 1.55)), None, None, 'Mientras tanto, al otro lado de la puerta, el comandante sale del aseo.', ['pestillo']),
-    (3.0, reloj(10 * 3600 + 39 * 60, 10 * 3600 + 39 * 60), None, None, 'Son las diez y treinta y nueve.', []),
+    (0.6, negro(), None, None, None, [('whoosh/whoosh_succion_reverse_03.flac', -0.6, -6)]),
+    (5.4, foto(AIS, (0.5, 0.5, 1.0), (0.5, 0.45, 1.25)), None, None, 'Mientras tanto, al otro lado de la puerta, el comandante sale del aseo.', [('foley/foley_puerta_chirrido_01.flac', 0.3, -8)]),
+    (3.0, foto(AIS, (0.45, 0.4, 1.45), (0.47, 0.4, 1.6)), ((T(10, 39, 0), T(10, 39, 0)), 'reloj'), None, 'Son las diez y treinta y nueve.', []),
     (2.4, barra_ocho(), None, None, 'Lleva fuera unos ocho minutos.', []),
-    (3.0, foto(PR, (0.34, 0.47, 2.4), (0.34, 0.47, 2.8), tono=(1, 1, 1)), None, None, 'Va hacia la cabina. Marca el código.', ['teclado']),
-    (3.2, foto(PR, (0.42, 0.5, 1.2), (0.42, 0.5, 1.3), tono=(1, 1, 1)), ('NO ABRE', 'grande'), None, 'Y la puerta no se abre.', ['impacto_seco2']),
+    (3.0, fotogramas(f'{DA}/D2'), None, None, 'Va hacia la cabina. Marca el código.', [('propio:teclado', 0.0, -3)]),
+    (3.2, fotogramas(f'{DA}/D3'), ('NO ABRE', 'grande'), None, 'Y la puerta no se abre.', [('digital/digital_alarma_02.flac', 0.1, -12), ('impacto/impacto_metal_03.flac', 0.0, -3)]),
 ]
 
 
@@ -286,7 +289,7 @@ def subtitulos(txt, d):
 
 def pintar_capas(img, u, t, d, txt, rot, subs):
     im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA'); dr = ImageDraw.Draw(im)
-    if txt:
+    if txt and not txt[1].startswith('reloj'):
         s, modo = txt; a = int(255 * ease(min(1, u * d / 0.35)))
         if modo == 'grande':
             fo = fuente(FB, 170); w = dr.textlength(s, font=fo); sc = 1 + 0.08 * (1 - ease(min(1, u * d / 0.4)))
@@ -294,10 +297,24 @@ def pintar_capas(img, u, t, d, txt, rot, subs):
             dr.text(((W - w) / 2, H / 2 - 110), s, font=fo, fill=(*BL, a))
         else:
             fo = fuente(FB, 54); w = dr.textlength(s, font=fo)
-            dr.rectangle([(W - w) / 2 - 24, 70, (W + w) / 2 + 24, 150], fill=(6, 14, 24, int(a * 0.75)))
+            caja = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(caja).rectangle([(W - w) / 2 - 24, 70, (W + w) / 2 + 24, 150], fill=(6, 14, 24, int(a * 0.75)))
+            im.alpha_composite(caja); dr = ImageDraw.Draw(im)
             dr.text(((W - w) / 2, 82), s, font=fo, fill=(*CY, a))
+    if txt and txt[1].startswith('reloj'):
+        (a0, a1), modo = txt; sv = a0 + (a1 - a0) * ease(u)
+        hh, mm, ss = int(sv // 3600), int(sv % 3600 // 60), int(sv % 60)
+        s_ = f'{hh:02d}:{mm:02d}:{ss:02d}'; col = ROJO if modo == 'reloj_rojo' else BL
+        fo = fuente(FM, 190); w = dr.textlength(s_, font=fo); al = int(255 * ease(min(1, u * d / 0.3)))
+        capa_ = Image.new('RGBA', im.size, (0, 0, 0, 0)); dc = ImageDraw.Draw(capa_)
+        dc.text(((W - w) / 2, H / 2 - 150), s_, font=fo, fill=(*col, al))
+        glow = Image.fromarray(cv2.GaussianBlur(np.asarray(capa_), (0, 0), 14))
+        velo = Image.new('RGBA', im.size, (0, 0, 0, int(80 * al / 255)))
+        im.alpha_composite(velo); im.alpha_composite(glow); im.alpha_composite(capa_); dr = ImageDraw.Draw(im)
+        fo2 = fuente(FB, 40); w2 = dr.textlength('UTC', font=fo2); dr.text(((W - w2) / 2, H / 2 + 70), 'UTC', font=fo2, fill=(*CY, al))
+        txt = None
     if rot:
-        fo = fuente(FB, 24); dr.rectangle([50, 46, 60 + dr.textlength(rot, font=fo) + 20, 88], fill=(6, 14, 24, 190))
+        fo = fuente(FB, 24); caja = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(caja).rectangle([50, 46, 60 + dr.textlength(rot, font=fo) + 20, 88], fill=(6, 14, 24, 190))
+        im.alpha_composite(caja); dr = ImageDraw.Draw(im)
         dr.text((65, 52), rot, font=fo, fill=(*BL, 230))
     for t0, t1, s in subs:
         if t0 <= t < t1:
@@ -402,34 +419,53 @@ AMBIENTES = {'motor': (110, 0.10), 'motor_potencia': (160, 0.18), 'ambiente_cabi
              'drone': (55, 0.10), 'drone2': (46, 0.12), 'tension': (73, 0.10)}
 
 
+BANCO = os.path.abspath(os.path.join(AQUI, '../../../../../ESTUDIO/SFX_BANCO'))
+FAM_PROPIO = {'golpes': 'foley', 'golpes_sordos': 'foley', 'timbre': 'digital', 'teclado': 'digital', 'logo': 'impacto'}
+
+
+def leer_flac(ruta):
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-i', ruta, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True)
+    return np.frombuffer(r.stdout, np.float32).astype(np.float64)
+
+
 def componer_audio(dur_tot, inicios):
+    """Mezcla con el banco ESTUDIO/SFX_BANCO (más 5 foley propios del gráfico de la puerta) y escribe eventos_sfx.csv."""
     rng = np.random.default_rng(7); n = int(SR * (dur_tot + 1)); a = np.zeros(n)
-    # cama musical provisional por bloques: prólogo (drone), cap. 1 (pulso suave), salto a 3:00 (ostinato)
     t = np.arange(n) / SR
-    cama = 0.06 * np.sin(2 * np.pi * 55 * t) + 0.03 * np.sin(2 * np.pi * 82.4 * t) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.25 * t))
-    pulso = 0.05 * np.sin(2 * np.pi * 110 * t) * (np.sin(2 * np.pi * 1.6 * t) > 0.6)
-    silencios = []
-    for (t0, d, nombres) in inicios:
-        for nm in nombres:
-            s = int(t0 * SR)
-            if nm == 'silencio':
-                silencios.append((t0, t0 + d)); continue
-            if nm in AMBIENTES:
-                f0, g = AMBIENTES[nm]; m = int(d * SR); tt = np.arange(m) / SR
-                r = cv2.GaussianBlur(rng.normal(0, 1, m).reshape(1, -1), (0, 0), sigmaX=SR / f0 / 2).ravel()
-                x = (r / (np.abs(r).max() + 1e-9)) * g * np.minimum(1, tt / 0.3) * np.minimum(1, (d - tt) / 0.3)
-                a[s:s + m] += x[:len(a) - s]; continue
-            x = sfx(nm, rng); a[s:s + len(x)] += x[:len(a) - s]
-    mus = cama.copy(); i_cap = [t0 for t0, d, nm in inicios if 'capitulo' in nm]
-    if i_cap:
-        s = int(i_cap[0] * SR); mus[s:] = cama[s:] * 0.6 + pulso[s:]
-    for s0, s1 in silencios:
-        i0, i1 = int(s0 * SR), int(s1 * SR); mus[i0:i1] = 0; a[i0:i1] *= 0
+    # cama musical PROVISIONAL (síntesis): prólogo = drone grave; cap. 1 = pulso; tramo del 3:00 = ostinato más tenso
+    drone = 0.05 * np.sin(2 * np.pi * 55 * t) + 0.025 * np.sin(2 * np.pi * 82.4 * t) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.2 * t))
+    pulso = 0.04 * np.sin(2 * np.pi * 110 * t) * (np.sin(2 * np.pi * 1.6 * t) > 0.6) + 0.03 * np.sin(2 * np.pi * 55 * t)
+    osti = 0.035 * np.sin(2 * np.pi * 146.8 * t) * (np.sin(2 * np.pi * 3.2 * t) > 0.3) + 0.03 * np.sin(2 * np.pi * 73.4 * t)
+    mus = drone.copy(); filas = ['t_segundos,archivo,familia']
+    t_cap = next((t0 for t0, d, l in inicios if any(x[0] == 'impacto/impacto_tambor_02.flac' for x in l)), None)
+    t_300 = next((t0 for t0, d, l in inicios if any(x[0] == 'whoosh/whoosh_succion_reverse_03.flac' for x in l)), None)
+    if t_cap is not None:
+        s0 = int(t_cap * SR); mus[s0:] = pulso[s0:]
+    if t_300 is not None:
+        s0 = int(t_300 * SR); mus[s0:] = osti[s0:]
+    for (t0, d, lista) in inicios:
+        for nombre, off, gdb in lista:
+            if nombre == 'silencio':
+                i0, i1 = int(t0 * SR), int((t0 + d) * SR); mus[i0:i1] = 0; continue
+            if nombre.startswith('propio:'):
+                k = nombre.split(':')[1]; x = sfx(k, rng); fam = FAM_PROPIO[k]; clave = f'propio_{k}'
+            else:
+                x = leer_flac(os.path.join(BANCO, nombre)); fam = ''; clave = nombre
+                if nombre.startswith('ambiente/'):
+                    m = int(d * SR); x = x[:m]; ft = np.minimum(1, np.minimum(np.arange(len(x)), len(x) - np.arange(len(x))) / (0.6 * SR)); x = x * ft
+            x = x * 10 ** (gdb / 20)
+            s0 = int((t0 + off) * SR)
+            if s0 < 0:
+                x = x[-s0:]; s0 = 0
+            e = min(len(a), s0 + len(x)); a[s0:e] += x[:e - s0]
+            filas.append(f'{t0 + off:.2f},{clave},{fam}')
     out = a + mus
-    out = out / (np.abs(out).max() + 1e-9) * 0.8
-    ruta = os.path.join(SAL, 'audio_provisional.wav')
+    out = out / (np.abs(out).max() + 1e-9)
+    out = np.tanh(out * 2.2) / np.tanh(2.2) * 0.89      # saturación suave: sube la sonoridad sin picos (los picos los limita el máster)
+    ruta = os.path.join(SAL, 'audio_banco.wav')
     with wave.open(ruta, 'w') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out * 32767).astype(np.int16).tobytes())
+    open(os.path.join(SAL, 'eventos_sfx.csv'), 'w').write('\n'.join(filas) + '\n')
     return ruta
 
 

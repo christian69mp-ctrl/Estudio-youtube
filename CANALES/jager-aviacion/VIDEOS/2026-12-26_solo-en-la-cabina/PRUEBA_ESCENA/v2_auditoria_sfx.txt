@@ -1,0 +1,45 @@
+AUDITORÍA DE VARIEDAD SONORA
+Eventos: 27 · archivos distintos: 27 · familias: 7
+Manifiesto: /home/user/Estudio-youtube/ESTUDIO/SFX_BANCO/MANIFIESTO.csv
+
+archivo                                              familia      usos  int. mín.  estado
+--------------------------------------------------------------------------------------------
+ambiente_cabina_avion_01.flac                        ambiente        1          —  OK
+ambiente_cabina_avion_02.flac                        ambiente        1          —  OK
+ambiente_viento_01.flac                              ambiente        1          —  OK
+ambiente_viento_02.flac                              ambiente        1          —  OK
+drone_tenso_03.flac                                  braam_drone     1          —  OK
+drone_tenso_06.flac                                  braam_drone     1          —  OK
+digital_alarma_02.flac                               digital         1          —  OK
+digital_glitch_04.flac                               digital         1          —  OK
+propio_teclado                                       digital         1          —  OK
+propio_timbre                                        digital         1          —  OK
+foley_cerrojo_01.flac                                foley           1          —  OK
+foley_papel_hoja_02.flac                             foley           1          —  OK
+foley_puerta_chirrido_01.flac                        foley           1          —  OK
+foley_puerta_golpe_01.flac                           foley           1          —  OK
+foley_reloj_01.flac                                  foley           1          —  OK
+propio_golpes                                        foley           1          —  OK
+propio_golpes_sordos                                 foley           1          —  OK
+impacto_cine_02.flac                                 impacto         1          —  OK
+impacto_cine_07.flac                                 impacto         1          —  OK
+impacto_metal_03.flac                                impacto         1          —  OK
+impacto_seco_03.flac                                 impacto         1          —  OK
+impacto_tambor_02.flac                               impacto         1          —  OK
+propio_logo                                          impacto         1          —  OK
+riser_tension_02.flac                                riser           1          —  OK
+whoosh_aire_03.flac                                  whoosh          1          —  OK
+whoosh_doppler_02.flac                               whoosh          1          —  OK
+whoosh_succion_reverse_03.flac                       whoosh          1          —  OK
+
+Archivos por familia:
+  ambiente       4
+  braam_drone    2
+  digital        4
+  foley          7
+  impacto        6
+  riser          1
+  whoosh         3
+
+RESULTADO: NO CUMPLE (1 incumplimientos). No se entrega.
+  - solo 27 archivos distintos (mínimo 40)

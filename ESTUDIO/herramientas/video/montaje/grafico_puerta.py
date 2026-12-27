@@ -21,6 +21,15 @@ _r = np.cross(_f, np.array([0.0, 1.0, 0.0])); _r = _r / np.linalg.norm(_r)
 _u = np.cross(_r, _f)
 
 
+def poner_camara(cam, obj, foc):
+    """Cambia la cámara (para animar un dolly fotograma a fotograma)."""
+    global CAM, OBJ, FOC, _f, _r, _u
+    CAM, OBJ, FOC = np.array(cam, float), np.array(obj, float), foc * K
+    _f = OBJ - CAM; _f = _f / np.linalg.norm(_f)
+    _r = np.cross(_f, np.array([0.0, 1.0, 0.0])); _r = _r / np.linalg.norm(_r)
+    _u = np.cross(_r, _f)
+
+
 def proy(p):
     v = np.asarray(p, float) - CAM
     x, y, z = v @ _r, v @ _u, v @ _f
@@ -52,7 +61,7 @@ def degradado_poli(img, pts3, c0, c1, eje=1):
     img.paste(gi, (0, 0), m)
 
 
-def main(salida, led='rojo', textos=True, grande=False):
+def main(salida, led='rojo', textos=True, grande=False, led_rgb=None, led_gan=1.0, tecla=None):
     base = np.zeros((HH, WW, 3), np.float32)
     yy, xx = np.mgrid[0:HH, 0:WW]
     d = np.sqrt(((xx - WW * 0.55) / WW) ** 2 + ((yy - HH * 0.5) / HH) ** 2)
@@ -117,19 +126,19 @@ def main(salida, led='rojo', textos=True, grande=False):
     for i in range(4):
         for j in range(3):
             tx, ty = x0 + 0.018 + j * 0.042, y1 - 0.03 - i * 0.045
-            poli(dt, [(tx, ty - 0.03, pz + 0.004), (tx + 0.032, ty - 0.03, pz + 0.004), (tx + 0.032, ty, pz + 0.004), (tx, ty, pz + 0.004)], fill=(20, 60, 80, 255), outline=(*CY, 255))
+            poli(dt, [(tx, ty - 0.03, pz + 0.004), (tx + 0.032, ty - 0.03, pz + 0.004), (tx + 0.032, ty, pz + 0.004), (tx, ty, pz + 0.004)], fill=((120, 230, 255, 255) if tecla == i * 3 + j else (20, 60, 80, 255)), outline=(*CY, 255))
     tl = np.asarray(teclas).astype(np.float32)
     teclas = Image.fromarray(np.clip(tl + cv2.GaussianBlur(tl, (0, 0), 6 * K) * 0.8, 0, 255).astype(np.uint8))
     img = Image.alpha_composite(img, teclas); dr = ImageDraw.Draw(img)
     linea(dr, [frente[0], frente[1], frente[2], frente[3], frente[0]], (*CY, 200), 2 * K)
 
     # LED que ilumina de verdad: luz aditiva sobre la pared y la puerta
-    col = ROJO if led == 'rojo' else AMB
+    col = led_rgb if led_rgb is not None else (ROJO if led == 'rojo' else AMB)
     lx, ly = proy((x0 + 0.075, y0 + 0.02, pz + 0.005))
     luz = np.zeros((HH, WW, 3), np.float32)
     rr = np.sqrt((xx - lx) ** 2 + ((yy - ly) * 1.15) ** 2)
     for i in range(3):
-        luz[..., i] = col[i] * (np.exp(-(rr / (300 * K)) ** 2) * 0.5 + np.exp(-(rr / (30 * K)) ** 2) * 0.7)
+        luz[..., i] = col[i] * led_gan * (np.exp(-(rr / (300 * K)) ** 2) * 0.5 + np.exp(-(rr / (30 * K)) ** 2) * 0.7)
     a = np.asarray(img.convert('RGB')).astype(np.float32) + luz
     dr2 = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert('RGBA')
     ImageDraw.Draw(dr2).ellipse([lx - 9 * K, ly - 9 * K, lx + 9 * K, ly + 9 * K], fill=(*[min(255, c + 60) for c in col], 255))
