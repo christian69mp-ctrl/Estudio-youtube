@@ -777,6 +777,16 @@ def efecto(n, img, t, d):
     return np.clip(img, 0, 255)
 
 
+
+_fg = None
+
+
+def fondo_globo():
+    global _fg
+    if _fg is None:
+        _fg = E.fondo_noche() * 1.25 + 6
+    return _fg
+
 # ------------------------------------------------------------------ fuente de cada fila
 PUERTAS = {'D1': ('D1', 30), 'D2': ('D2', 15), 'D2b': ('D2b', 15), 'D3': ('D3', 30), 'D4': ('D4', 15), 'D5': ('D5', 15), 'D5c': ('D5c', 15),
            'D6': ('D6', 15), 'D7': ('D7', 15), 'D8a': ('D8a', 15), 'D8b': ('D8b', 15)}
@@ -802,7 +812,8 @@ def fuente_fila(f, tomas_previas, n_toma_ini, t_en_toma, dur_toma):
         g = {'G_FRASVQ': 'fra_svq', 'G_FRAZ': 'fra_zoom', 'G_DESVIO': 'desvio_mad', 'G_MADZ': 'mad_zoom', 'G_BOSDEN': 'bos_den', 'G_BOSDEN_N': 'bos_den_noche'}.get(k)
         if k == 'G_VUELO':
             g = 'peninsula' if 'NM' in txt else ('zaragoza' if 'ZARAGOZA' in txt else 'fra_svq_vuelo')
-        return src_frames(GL[g], 30, t_en_toma, (0.5, 0.5, 1.0), (0.5, 0.5, 1.08)), False
+        base = src_frames(GL[g], 30, t_en_toma, (0.5, 0.5, 1.0), (0.5, 0.5, 1.08))
+        return (lambda u, t: np.maximum(base(u, t), fondo_globo())), False      # el espacio negro del globo pasa a azul noche (sin bordes negros)
     if k.startswith('D') and not k.startswith('DOC'):
         kp = clave_puerta(f); carpeta, fps = PUERTAS[kp]
         ini = tomas_previas.get(kp, 0.0)
