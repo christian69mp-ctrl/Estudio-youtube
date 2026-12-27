@@ -201,3 +201,90 @@ def carpetas(img, u, D, p):
 M.ANIM.update(hp_mapa=mapa, hp_negro=negro, hp_siluetas=siluetas, hp_curva=curva, hp_tachas=tachas, hp_iconos=iconos, hp_mesa_carpetas=carpetas)
 M.CENTRALES |= {'hp_mapa', 'hp_negro', 'hp_siluetas', 'hp_curva', 'hp_tachas', 'hp_iconos', 'hp_mesa_carpetas'}
 M2.QUIETOS |= {'hp_siluetas', 'hp_curva', 'hp_tachas', 'hp_iconos', 'hp_mesa_carpetas', 'hp_mapa'}
+
+
+# ------------------------------------------------------------------ v2: documentos reales y mapas de calle (OSM)
+from PIL import ImageFilter, ImageEnhance
+import json as _js
+MAT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'MATERIAL')
+_IMG = {}
+
+
+def _img(ruta):
+    if ruta not in _IMG:
+        _IMG[ruta] = Image.open(ruta).convert('RGB')
+    return _IMG[ruta]
+
+
+def documento(img, u, D, p):
+    """Captura REAL de un documento (página escaneada o web): inclinada 2-3°, sombra, foco en las líneas clave (resto a −55 %),
+    subrayado de lacre que se dibuja y empuje de cámara. p: ruta, rects=[[x,y,w,h] en px de la imagen], ancho (px de la imagen que
+    caben en pantalla), fuente (pie), giro, t_sub."""
+    src = _img(p['ruta']); rs = p['rects']
+    cx = sum(r[0] + r[2] / 2 for r in rs) / len(rs); cy = sum(r[1] + r[3] / 2 for r in rs) / len(rs)
+    k = M.ease(S.cl(u / max(D, 0.5))); anch = p.get('ancho', 1500) / (1 + 0.07 * k)
+    alto = anch * H / W * 0.86
+    x0 = max(0, min(src.width - anch, cx - anch / 2)); y0 = max(0, min(src.height - alto, cy - alto / 2))
+    caja = (int(x0), int(y0), int(x0 + anch), int(y0 + alto))
+    pag = src.crop(caja)
+    esc = (W * 0.86) / pag.width; pag = pag.resize((int(pag.width * esc), int(pag.height * esc)), Image.LANCZOS)
+    ks = S.cl((u - 0.25) / 0.35)
+    if ks > 0:                                      # foco: lo que no es la frase se oscurece y se desenfoca
+        m = Image.new('L', pag.size, 0); dm = ImageDraw.Draw(m)
+        for r in rs:
+            dm.rectangle([(r[0] - x0) * esc - 14, (r[1] - y0) * esc - 10, (r[0] + r[2] - x0) * esc + 14, (r[1] + r[3] - y0) * esc + 10], fill=255)
+        m = m.filter(ImageFilter.GaussianBlur(8))
+        osc = ImageEnhance.Brightness(pag.filter(ImageFilter.GaussianBlur(1.4))).enhance(1 - 0.55 * ks)
+        pag = Image.composite(pag, osc, m)
+    dp = ImageDraw.Draw(pag); kl = S.cl((u - p.get('t_sub', 0.7)) / 0.45)
+    if kl > 0:
+        tot = sum(r[2] for r in rs); hecho = tot * kl
+        for r in rs:
+            l = min(r[2], max(0, hecho)); hecho -= r[2]
+            if l > 0:
+                y = (r[1] + r[3] - y0) * esc + 6
+                dp.line([((r[0] - x0) * esc, y), ((r[0] - x0 + l) * esc, y)], fill=S.LACRE_V, width=max(4, int(5 * esc)))
+    pag = S.BancoHP._grado(pag)
+    fondo = S.textura_papel(W, H, (58, 44, 34), 97).convert('RGB')
+    sombra = Image.new('L', (pag.width + 80, pag.height + 80), 0); ImageDraw.Draw(sombra).rectangle([40, 40, pag.width + 40, pag.height + 40], fill=170)
+    sombra = sombra.filter(ImageFilter.GaussianBlur(18))
+    g = p.get('giro', 2.2) * (1 - 0.4 * k)
+    pr = pag.convert('RGBA').rotate(g, expand=True, resample=Image.BICUBIC); sr = sombra.rotate(g, expand=True)
+    ox = (W - pr.width) // 2; oy = (H - pr.height) // 2 - 10
+    fondo.paste((0, 0, 0), (ox - 20 + 18, oy - 20 + 24), sr.resize((pr.width + 40, pr.height + 40)))
+    fondo.paste(pr, (ox, oy), pr)
+    d = ImageDraw.Draw(fondo)
+    d.rectangle([60, H - 92, 60 + S.tw(p['fuente'], S.F(S.CPB, 30)) + 40, H - 40], fill=S.HUESO)
+    d.text((80, H - 66), p['fuente'], font=S.F(S.CPB, 30), fill=S.TINTA, anchor='lm')
+    a = S.fade(u, D, 0.01, 0.2)
+    return fondo if a >= 1 else Image.blend(img.convert('RGB'), fondo, a)
+
+
+def calle(img, u, D, p):
+    """Mapa de calle REAL (OpenStreetMap) con zoom continuo entre mosaicos y pin de lacre. p: base ('valencia'), zs=[z0, z1],
+    zooms (disponibles), pin (texto), titulo."""
+    Z = p['zs'][0] + (p['zs'][1] - p['zs'][0]) * M.ease(S.cl(u / max(D * 0.75, 0.5)))
+    zm = max(z for z in p['zooms'] if z <= Z + 1e-6); s = 2 ** (Z - zm)
+    meta = _js.load(open(os.path.join(MAT, 'osm', f"{p['base']}_z{zm}.json"))); mos = _img(os.path.join(MAT, 'osm', f"{p['base']}_z{zm}.png"))
+    cw, ch = W / s, H / s; px, py = meta['px']
+    x0 = max(0, min(mos.width - cw, px - cw / 2)); y0 = max(0, min(mos.height - ch, py - ch / 2))
+    im = mos.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.LANCZOS if s < 1.5 else Image.BICUBIC)
+    im = S.BancoHP._grado(ImageEnhance.Contrast(im).enhance(1.15))
+    L, d = S.capa(); X = (px - x0) * s; Y = (py - y0) * s
+    kp = M.ease_back(S.cl((u - D * 0.55) / 0.35))
+    if kp > 0:
+        r = 22 * kp; pul = 1 + 0.25 * math.sin(u * 6)
+        d.ellipse([X - r * 2.2 * pul, Y - r * 2.2 * pul, X + r * 2.2 * pul, Y + r * 2.2 * pul], outline=S.LACRE_V + (200,), width=5)
+        d.ellipse([X - r, Y - r, X + r, Y + r], fill=S.LACRE + (255,), outline=S.CARBON + (255,), width=3)
+        ft = S.F(S.ELI, 40); t = p.get('pin', ''); tw_ = S.tw(t, ft)
+        d.rectangle([X + 40, Y - 34, X + 60 + tw_, Y + 28], fill=S.HUESO + (int(235 * kp),)); d.text((X + 50, Y - 28), t, font=ft, fill=S.TINTA + (255,))
+    if p.get('titulo'):
+        ft = S.F(S.CPB, 44); d.rectangle([90, 70, 130 + S.tw(p['titulo'], ft), 140], fill=S.HUESO + (235,)); d.text((110, 80), p['titulo'], font=ft, fill=S.TINTA + (255,))
+    d.text((W - 50, H - 36), '© OpenStreetMap contributors', font=S.F(S.CPB, 24), fill=S.HUESO + (230,), anchor='rs')
+    out = S.pegar(im, L)
+    a = S.fade(u, D, 0.01, 0.25)
+    return out if a >= 1 else Image.blend(img.convert('RGB'), out, a)
+
+
+M.ANIM.update(hp_documento=documento, hp_calle=calle)
+M.CENTRALES |= {'hp_documento', 'hp_calle'}

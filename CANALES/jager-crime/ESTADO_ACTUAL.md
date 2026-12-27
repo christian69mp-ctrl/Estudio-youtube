@@ -65,3 +65,9 @@ Bloqueo: Wikimedia responde 429 desde la red compartida (26/12, 20:55 UTC); rein
 - El enlace de vidIQ se mandó a Operaciones por mensaje.
 - Control de calidad: `PILOTO_05_CONTROL_CALIDAD.md`. Puerta B+ honesta: NO PASA por el % de material real DEL CASO; el resto mejor o igual. El arreglo depende de abrir boe.es, valencia.es y la API de Commons, o de pagar archivo de agencia.
 - Siguiente paso: decisión de Operaciones o de Christian sobre ese arreglo. La voz (unos 9.300 créditos) solo con el OK directo de Christian.
+
+## 2026-12-27 (madrugada) · Piloto v2 sin voz
+- Hecho: guía de edición épica aplicada; capturas reales del BOE y de valencia.es; mapas de calle OSM; −14,7 LUFS; SRT aparte. Vídeo de 13:05.
+- Revisión por fases: `VIDEOS/2026-12-26_murio-por-defender/PILOTO_06_REVISION_FASES.md`.
+- Puerta B+: mejor en 3 de 5, pero todavía por debajo en material real del caso (12 %).
+- Siguiente paso: turno de Wikimedia (lugares exactos) y decisión de Christian sobre planos de agencia. Después, v3.

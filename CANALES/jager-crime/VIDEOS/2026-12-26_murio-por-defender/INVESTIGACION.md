@@ -82,3 +82,28 @@ Presunción de inocencia. Ni nombres ni caras de los investigados. Ningún dato 
 - https://www.psypost.org/cross-national-cctv-footage-reveals-that-bystanders-intervene-in-9-out-of-10-public-conflicts/
 
 Nota: hoy (26/12) valencia.es, telecinco.es y elespanol.com no se pueden abrir desde este entorno (DNS bloqueado); los datos de esas fuentes vienen de búsquedas anteriores y de los resúmenes del buscador. Antes de publicar, alguien con acceso debe releer las cuatro piezas.
+
+## Fuentes primarias leídas el 26/12/2026 (noche), tras abrirse boe.es y valencia.es
+### Ayuntamiento de València, nota del 09/12/2026 (captura y texto en MATERIAL/documentos/val1_*)
+- [HECHO] Titular: «El Ayuntamiento condecorará a José Vicente Riba, el ciudadano fallecido tras ser apuñalado este domingo al mediar en una agresión». La nota escribe el apellido «Riba» y, una vez, «Rivas».
+- [HECHO] 43 años. El suceso fue «en la madrugada del pasado domingo, 6 de diciembre, en la confluencia de las calles Borriana y Joaquín Costa».
+- [HECHO] Cómo lo describe la nota: «al parecer, mediaba en una pelea»; «situación de enfrentamiento y conflicto que todavía se investiga». La nota NO habla de agresión sexual; eso sale de la prensa («según la investigación»).
+- [HECHO] Cita literal de la alcaldesa: «su gesto de no pasar de largo, sino de quedarse atendiendo a una persona que estaba sufriendo una agresión» y «por permanecer para que las personas que habían generado esa agresión fueran detenidas». Según la alcaldesa, «eso le costó la vida».
+- [HECHO] Las detenciones las hizo la Policía Local. Hubo otras personas heridas.
+- [HECHO] Moción para incluirle en las «distinciones extraordinarias que hace la Policía Local» «por su gesto heroico que le costó la vida». Se entrega en el aniversario de la Policía Local, en febrero.
+### Ayuntamiento de València, nota del 11/12/2026 (val2_*)
+- [HECHO] La Junta de Gobierno Local «ha ratificado este viernes el reconocimiento institucional a título póstumo».
+- [HECHO] Del acuerdo: «según los testimonios recogidos en las actuaciones policiales», intervino «para prestar ayuda en una situación de violencia, e intentó mediar en el enfrentamiento». Valores que destaca: «la valentía de no permanecer indiferente ante la violencia».
+- [HECHO] Base legal: artículo 143 del Reglamento de la Policía Local de València (medallas por colaboración). El reconocimiento se extiende a otras personas que auxiliaron.
+### BOE-A-2017-6597 (BOE núm. 138, sábado 10/06/2017, pág. 48332; PDF en MATERIAL/documentos/boe-1.png)
+- [HECHO] Real Decreto 593/2017, de 9 de junio, por el que se concede la Gran Cruz de la Orden del Mérito Civil, a título póstumo, a don Ignacio Echeverría Miralles de Imperial.
+- [HECHO] Texto literal: «por su heroico comportamiento con motivo de los crueles ataques terroristas del 3 de junio en Londres, constituyendo por ello un modelo de solidaridad y ejemplo de valor en defensa de vidas humanas». Dado en Astaná el 9/06/2017. Lo firma FELIPE R. y lo refrenda el ministro Alfonso María Dastis Quecedo.
+### Cruce en el mapa
+- [HECHO] Nodo común de «Carrer de Joaquín Costa» y «Carrer de Borriana»: 39,4652037 N, −0,3665163 (API de OpenStreetMap, 26/12/2026). Mapas © OpenStreetMap contributors (ODbL).
+
+### Cambios en el guion por estas fuentes (frases precisadas, no cambia el sentido)
+- «Calle Joaquín Costa, en pleno barrio de Cánovas» pasa a «En el cruce de las calles Borriana y Joaquín Costa, en la zona de Cánovas».
+- El «motivo» resumido pasa a la cita LITERAL de la alcaldesa (dos frases).
+- Se añade la cita literal del BOE («por su heroico comportamiento» / «ejemplo de valor en defensa de vidas humanas»).
+- «José Vicente tendrá su distinción» pasa a «recibirá en febrero su distinción».
+- Pendiente de vigilar: la versión de la agresión sexual sigue atribuida a la investigación según la prensa, y la nota oficial no la menciona. Se mantiene «según la investigación».
