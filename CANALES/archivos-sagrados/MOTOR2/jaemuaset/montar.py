@@ -44,7 +44,7 @@ def banco():
         n = int(d * SR); x = ruido_filtrado(n, f0, f1, 40 + i)[::-1]; B[f'reverse_{i+1:02d}'] = ('reverse', 0.3 * x * np.linspace(0, 1, n) ** 2.2)
     for i, (f0, d) in enumerate([(41, 2.6), (36, 3.0), (46, 2.2), (33, 3.4), (49, 2.0), (39, 2.8)]):
         n = int(d * SR); t = np.arange(n) / SR
-        s2 = sum(np.sign(np.sin(2 * np.pi * f0 * h * t)) / h for h in (1, 2, 3, 5)) * np.minimum(1, t / .04) * np.exp(-t * (1.2 + .1 * i))
+        s2 = sum(np.sin(2 * np.pi * f0 * h * t + h) / h ** 1.3 for h in range(1, 8)) * np.minimum(1, t / .04) * np.exp(-t * (1.2 + .1 * i))
         B[f'braam_{i+1:02d}'] = ('braam', 0.22 * s2 + 0.3 * np.sin(2 * np.pi * f0 * t) * np.exp(-t * 1.5))
     fol = {
         'papel_01': lambda: 0.2 * ruido_filtrado(int(.5 * SR), 3000, 5000, 50) * env(int(.5 * SR), .01, .12),
@@ -64,6 +64,16 @@ def banco():
         'arena_01': lambda: 0.1 * ruido_filtrado(int(2.2 * SR), 2500, 3500, 58) * np.sin(np.pi * np.linspace(0, 1, int(2.2 * SR))),
     }
     for k, fn in fol.items(): B[f'foley_{k}'] = ('foley', fn())
+    for i, (f0, cola) in enumerate([(42, 2.6), (36, 3.2), (48, 2.2)]):   # explosión creíble: transitorio + cuerpo grave + cola + cascotes
+        n = int((cola + 0.6) * SR); t = np.arange(n) / SR; rng = np.random.default_rng(70 + i)
+        crack = ruido_filtrado(n, 2500, 1200, 71 + i) * np.exp(-t / 0.035)
+        cuerpo = np.sin(2 * np.pi * (f0 - 14 * np.minimum(t, 1)) * t) * np.exp(-t / 0.55)
+        retumbo = ruido_filtrado(n, 180, 60, 72 + i) * np.minimum(1, t / 0.05) * np.exp(-t / (cola / 3))
+        casc = np.zeros(n)
+        for j in range(40):
+            a = int(rng.uniform(0.15, cola * 0.7) * SR); L = int(0.03 * SR); casc[a:a + L] += rng.uniform(.05, .2) * ruido_filtrado(L, 3500, 1800, 80 + j) * np.exp(-np.arange(L) / (0.008 * SR))
+        x = 0.55 * crack + 0.9 * cuerpo + 0.6 * retumbo + casc
+        B[f'explosion_{i+1:02d}'] = ('explosion', x / (np.abs(x).max() + 1e-9) * 0.95)
     # banco compartido del estudio (ESTUDIO/SFX_BANCO, propio y sintetizado): solo familias y foleys acordes con la época
     import csv
     raiz = '/home/user/Estudio-youtube/ESTUDIO/SFX_BANCO'; mapa = {'whoosh': 'whoosh', 'impacto': 'impacto', 'riser': 'riser', 'braam_drone': 'braam'}
@@ -75,7 +85,7 @@ def banco():
                 sub = re.sub(r'_\d+$', '', base.replace('foley_', ''))
                 if sub not in foley_ok: continue
                 fam = 'foley'; nombre = f"foley_{foley_ok[sub]}_est_{base}"
-            elif fam is None: continue
+            elif fam is None or ('ruido' in base and fam == 'riser'): continue
             else: nombre = f'est_{base}'
             raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f"{raiz}/{r['archivo']}", '-t', '4', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
             x = np.frombuffer(raw, np.float32).astype(np.float64)
@@ -99,7 +109,7 @@ def familia(tipo, img):
     exterior = img.startswith('p') or 'Saqqara' in img or 'Sphinx' in img or 'Gizah' in img
     if tipo == 'whoosh': return 'whoosh'
     if tipo == 'hit': return 'reverse' if img.startswith('CARD') else 'impacto'
-    if tipo == 'boom': return 'braam'
+    if tipo == 'boom': return 'explosion' if img.startswith('EXPLOSION') else 'braam'
     if tipo == 'riser': return 'riser'
     if tipo == 'paper' or img.startswith('DOC'): return 'foley:papel'
     if tipo == 'drip': return 'foley:gota' if galeria else 'foley:piedra'

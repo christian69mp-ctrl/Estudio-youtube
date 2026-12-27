@@ -177,18 +177,18 @@ def documento(clave, t, dur):
     pl = pie.lower()
     etiqueta = 'PARÁFRASIS' if 'paráfrasis' in pl else 'RESUMEN' if ('resumen' in pl or 'nota oficial' in pl) else 'TRADUCCIÓN' if 'traducción' in pl else 'TRADICIÓN' if 'tradición' in pl else 'DATOS'
     im = fondo_oscuro().copy().convert('RGBA'); a = eout(t / 0.35)
-    pw, ph = 1360, 600; px, py = (W - pw) // 2, (H - ph) // 2 + int((1 - a) * 14)
+    pw, ph = 1560, 680; px, py = (W - pw) // 2, (H - ph) // 2 + int((1 - a) * 14)
     pan = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(pan)
-    d.rounded_rectangle((px, py, px + pw, py + ph), 18, fill=(14, 10, 6, int(225 * a)), outline=AMB + (int(220 * a),), width=3)
+    d.rounded_rectangle((px, py, px + pw, py + ph), 18, fill=(46, 34, 22, int(235 * a)), outline=AMB + (int(230 * a),), width=4)
     ew = d.textlength(etiqueta, font=F(FT, 34)) + 44
     d.rounded_rectangle((px + 40, py - 26, px + 40 + ew, py + 26), 10, fill=AMB + (int(255 * a),))
     d.text((px + 62, py), etiqueta, font=F(FT, 34), fill=(20, 12, 6, int(255 * a)), anchor='lm')
-    d.text((px + pw / 2, py + 80), tit, font=F(FT, 40), fill=AMB + (int(255 * a),), anchor='mm')
+    d.text((px + pw / 2, py + 84), tit, font=F(FT, 46), fill=AMB + (int(255 * a),), anchor='mm')
     d.line((px + 160, py + 120, px + pw - 160, py + 120), fill=AMB + (int(120 * a),), width=2)
     vis = min(len(lineas), 1 + int(t / 0.9))
     for i, l in enumerate(lineas[:vis]):
-        al = eout((t - i * 0.9) / 0.4); d.text((px + pw / 2, py + 210 + i * 82), l, font=F(FS, 54), fill=PERG + (int(255 * al * a),), anchor='mm')
-    d.text((px + pw / 2, py + ph - 46), pie, font=F(FS, 32), fill=(200, 180, 150, int(220 * a)), anchor='mm')
+        al = eout((t - i * 0.9) / 0.4); d.text((px + pw / 2, py + 230 + i * 104), l, font=F(FS, 70), fill=(252, 244, 226, int(255 * al * a)), anchor='mm')
+    d.text((px + pw / 2, py + ph - 50), pie, font=F(FS, 38), fill=(225, 205, 170, int(235 * a)), anchor='mm')
     im.alpha_composite(pan)
     return im.convert('RGB')
 
@@ -291,22 +291,60 @@ LINEAS = {   # línea de tiempo propia: (año, rótulo, sub); años negativos = 
     'busqueda': [(1852, '1852', 'Serapeo'), (1991, '1991', 'Waseda'), (1995, '1995', 'KV5'), (2026, '2026', 'Saqqara Sur')],
     '2020-2026': [(2020, '2020', 'empieza la excavación'), (2026, '2026', 'anuncio · 21 dic.')],
 }
+_PAP = {}
+def papiro():
+    if 'p' not in _PAP:
+        rng = np.random.default_rng(12); n = rng.random((H // 4, W // 4)); n = np.asarray(Image.fromarray((n * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC)).astype(np.float32) / 255
+        up = lambda h, w: np.asarray(Image.fromarray((rng.random((h, w)) * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC)).astype(np.float32) / 255 - .5
+        fib = 0.8 * up(H // 2, W // 30) + 0.4 * up(H // 30, W // 2)   # fibras horizontales y verticales del papiro
+        base = np.stack([200 + 24 * n + 30 * fib, 172 + 20 * n + 26 * fib, 120 + 14 * n + 18 * fib], -1)
+        im = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8))
+        v = Image.new('L', (W, H), 0); ImageDraw.Draw(v).ellipse((-W * .2, -H * .25, W * 1.2, H * 1.25), fill=255); v = v.filter(ImageFilter.GaussianBlur(220))
+        _PAP['p'] = Image.composite(im, Image.new('RGB', (W, H), (60, 40, 22)), v)
+    return _PAP['p']
+
+
 def linea(clave, t, dur):
-    pts = LINEAS[clave]; im = fondo_oscuro().copy(); d = ImageDraw.Draw(im, 'RGBA')
-    ys = [y for y, _, _ in pts]; y0, y1 = min(ys), max(ys); x0, x1 = 260, W - 260; Y = H // 2 + 20
-    orden = sorted(ys); X = lambda y: x0 + (x1 - x0) * (orden.index(y) / max(1, len(orden) - 1))   # espaciado uniforme: legible
-    rev = clave == '1852'
-    k = eout(t / (dur * 0.6))
-    if rev: d.line((x1 - (x1 - x0) * k, Y, x1, Y), fill=AMB + (230,), width=5)
-    else: d.line((x0, Y, x0 + (x1 - x0) * k, Y), fill=AMB + (230,), width=5)
-    for i, (y, rot, sub) in enumerate(pts):
-        ap = (i / max(1, len(pts) - 1)) * 0.6 * dur if not rev else (1 - (X(y) - x0) / (x1 - x0)) * 0.6 * dur
-        a = eout((t - ap) / 0.35)
+    """línea de tiempo sobre papiro: marcas de años intermedios, cámara que viaja hasta el punto activo y destello al llegar"""
+    pts = LINEAS[clave]; rev = clave == '1852'
+    LW = int(W * 1.2); LH = int(H * 1.2); im = papiro().resize((LW, LH)); d = ImageDraw.Draw(im, 'RGBA')
+    ys = sorted(y for y, _, _ in pts); x0, x1 = 320, LW - 320; Y = LH // 2 + 30
+    if ys[0] > 0 and len(ys) == 2: X = lambda y: x0 + (x1 - x0) * (y - ys[0]) / (ys[-1] - ys[0])
+    else: X = lambda y: x0 + (x1 - x0) * (ys.index(y) / max(1, len(ys) - 1))
+    TIN = (64, 36, 14)
+    d.line((x0 - 120, Y, x1 + 120, Y), fill=TIN + (255,), width=6)
+    # marcas intermedias: cada tramo dividido en 4 con año interpolado (solo para años modernos) y marcas especiales
+    extra = {'1852': [(1991, 'Waseda'), (1995, 'KV5')], '1852-2026': [(1991, 'Waseda'), (1995, 'KV5')]}.get(clave, [])
+    for i in range(len(ys) - 1):
+        for k in range(1, 4):
+            xm = X(ys[i]) + (X(ys[i + 1]) - X(ys[i])) * k / 4; d.line((xm, Y - 12, xm, Y + 12), fill=TIN + (200,), width=3)
+    if len(ys) == 2 and ys[0] > 0:
+        for k, (yr, txt) in enumerate(extra):
+            xm = X(ys[0]) + (X(ys[1]) - X(ys[0])) * (yr - ys[0]) / (ys[1] - ys[0]); d.line((xm, Y - 22, xm, Y + 22), fill=TIN + (255,), width=4)
+            al = 'rt' if k == 0 else 'lt'; xo = -10 if k == 0 else 10
+            d.text((xm + xo, Y + 36), f'{yr}', font=F(FT, 40), fill=TIN + (235,), anchor=al); d.text((xm + xo, Y + 84), txt, font=F(FS, 32), fill=(110, 60, 30, 235), anchor=al)
+    orden = list(range(len(pts))) if not rev else list(range(len(pts)))[::-1]
+    dur_v = dur * 0.75
+    for j, i in enumerate(orden):
+        y, rot, sub = pts[i]; ap = j / max(1, len(pts) - 1) * dur_v
+        a = eout((t - ap) / 0.3)
         if a <= 0: continue
-        x = X(y); d.ellipse((x - 14, Y - 14, x + 14, Y + 14), fill=(150, 28, 20, int(255 * a)), outline=PERG + (int(255 * a),), width=3)
-        up = i % 2 == 0; d.text((x, Y - 60 if up else Y + 40), rot, font=F(FT, 54), fill=PERG + (int(255 * a),), anchor='ms' if up else 'mt')
-        d.text((x, Y - 120 if up else Y + 110), sub, font=F(FS, 38), fill=AMB + (int(230 * a),), anchor='ms' if up else 'mt')
-    return im
+        x = X(y); d.ellipse((x - 18, Y - 18, x + 18, Y + 18), fill=(150, 28, 20, int(255 * a)), outline=TIN + (int(255 * a),), width=4)
+        d.text((x, Y - 74), rot, font=F(FT, 76), fill=TIN + (int(255 * a),), anchor='ms')
+        d.text((x, Y - 156), sub, font=F(FS, 50), fill=(120, 40, 20, int(235 * a)), anchor='ms')
+    # cámara: arranca cerca del primer punto y viaja abriendo plano hasta que se ven todos
+    u = ease(min(1, t / dur_v)); xa = X(pts[orden[0]][0]); xb = X(pts[orden[-1]][0])
+    xs = [X(y) for y in ys]; ce = (xs[0] + xs[-1]) / 2; ze = max(W / LW, min(1.2, W / (xs[-1] - xs[0] + 480)))
+    cx = xa + (ce - xa) * u; z = 1.3 + (ze - 1.3) * u; cw, ch = W / z, H / z
+    bx = min(max(0, cx - cw / 2), LW - cw); by = (LH - ch) / 2
+    out = im.resize((W, H), Image.LANCZOS, box=(bx, by, bx + cw, by + ch))
+    jf = next((j for j, i in enumerate(orden) if pts[i][0] == 1852), len(orden) - 1)   # destello en 1852 (o en el último punto)
+    tl = t - jf / max(1, len(pts) - 1) * dur_v; xf = X(pts[orden[jf]][0])
+    if 0 < tl < 0.5:
+        k = 1 - tl / 0.5; g = Image.new('L', (W, H), 0); px = (xf - bx) * z
+        ImageDraw.Draw(g).ellipse((px - 220, (Y - by) * z - 220, px + 220, (Y - by) * z + 220), fill=int(220 * k)); g = g.filter(ImageFilter.GaussianBlur(70))
+        out = Image.composite(Image.new('RGB', (W, H), (255, 236, 190)), out, g)
+    return out
 
 
 def explosion(base_img, t, dur):
