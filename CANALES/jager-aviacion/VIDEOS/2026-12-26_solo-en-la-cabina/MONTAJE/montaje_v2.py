@@ -628,11 +628,69 @@ def g_fin():
             for i, l in enumerate(lin):
                 texto_c(d, l, 340 + i * 62, 34, BL)
         else:
-            texto_c(d, 'JAGER AVIACIÓN', 220, 64, CY)
-            texto_c(d, 'Otra historia del canal', 330, 44, BL)
-            texto_c(d, 'Gracias por ver el vídeo hasta el final', 800, 34, (190, 204, 218))
+            tt = t - 5.0; esc = 0.7 + 0.3 * ease(min(1, tt / 0.6)) + 0.02 * math.sin(tt * 2)
+            pegar_logo(im, W / 2, 400, 420 * esc, 1.0, 0.8 + 0.4 * math.sin(tt * 2.5) ** 2)
+            d = ImageDraw.Draw(im)
+            texto_c(d, 'JAGER AVIACIÓN', 640, 64, CY)
+            texto_c(d, 'Otra historia del canal', 730, 40, BL)
         return np.asarray(im.convert('RGB')).astype(np.float32)
     return f
+
+
+
+# ------------------------------------------------------------------ marca: logo del canal (avatar con cascos)
+LOGO_PNG = os.path.abspath(os.path.join(AQUI, '../../../MARCA/logo_piloto.png'))
+_logo = {}
+
+
+def logo_rgba(alto):
+    if alto not in _logo:
+        im = Image.open(LOGO_PNG).convert('RGBA'); w = int(im.width * alto / im.height)
+        _logo[alto] = im.resize((w, alto), Image.LANCZOS)
+    return _logo[alto]
+
+
+def pegar_logo(im, cx, cy, alto, alfa=1.0, brillo=0.0):
+    lg = logo_rgba(max(8, int(alto)))
+    if alfa < 1:
+        a = np.asarray(lg).copy(); a[..., 3] = (a[..., 3] * alfa).astype(np.uint8); lg = Image.fromarray(a)
+    if brillo > 0:
+        g = np.asarray(lg).astype(np.float32); halo = cv2.GaussianBlur(g, (0, 0), 18) * brillo
+        halo[..., :3] = np.array(CY, np.float32); hl = Image.fromarray(np.clip(halo, 0, 255).astype(np.uint8))
+        im.alpha_composite(hl, dest=(int(cx - lg.width / 2), int(cy - lg.height / 2)))
+    im.alpha_composite(lg, dest=(int(cx - lg.width / 2), int(cy - lg.height / 2)))
+
+
+def stinger(t, dur=0.7):
+    """Stinger de marca (0,7 s): el logo entra con escala, destella y sale."""
+    im = Image.fromarray(np.clip(E.fondo_noche(), 0, 255).astype(np.uint8)).convert('RGBA')
+    u = t / dur
+    esc = 0.6 + 0.55 * ease(min(1, u / 0.45)) - 0.15 * ease(max(0, (u - 0.45) / 0.2))
+    alfa = 1.0 if u < 0.8 else max(0.0, 1 - (u - 0.8) / 0.2)
+    brillo = 1.6 * max(0.0, 1 - abs(u - 0.45) / 0.15)
+    pegar_logo(im, W / 2, H / 2, 520 * esc, alfa, brillo)
+    a = np.asarray(im.convert('RGB')).astype(np.float32)
+    if abs(u - 0.45) < 0.06:
+        a = a + 45 * (1 - abs(u - 0.45) / 0.06)
+    return np.clip(a, 0, 255)
+
+
+# ------------------------------------------------------------------ momentos «sorpresa» (efectos sobre la imagen ya compuesta)
+def efecto(n, img, t, d):
+    if n == 31 and t < 0.6:                       # 10:32:06: el tiempo se congela (punch, desatura, tinte rojo)
+        k = 1 - t / 0.6
+        img = encuadre(img, 0.5, 0.5, 1.0 + 0.18 * k)
+        gris = img.mean(axis=2, keepdims=True); img = img * (1 - 0.8 * k) + gris * 0.8 * k
+        img[..., 0] += 60 * k
+    if n == 51:                                   # la aguja se clava en 488 N: sacudida
+        t0 = d / 1.3
+        if t0 <= t < t0 + 0.3:
+            k = 1 - (t - t0) / 0.3; dx, dy = 14 * k * math.sin(t * 90), 9 * k * math.cos(t * 70)
+            img = cv2.warpAffine(img, np.float32([[1, 0, dx], [0, 1, dy]]), (W, H), borderMode=cv2.BORDER_REFLECT)
+    if n == 92 and 1.15 <= t < 1.5:               # la puerta se abre: destello de luz
+        k = 1 - (t - 1.15) / 0.35
+        img = img + np.array((255, 236, 200), np.float32) * 0.85 * k
+    return np.clip(img, 0, 255)
 
 
 # ------------------------------------------------------------------ fuente de cada fila
@@ -695,8 +753,8 @@ def fuente_fila(f, tomas_previas, n_toma_ini, t_en_toma, dur_toma):
     if k == 'TXT':
         return g_txt(txt, n), True
     if k == 'CAP':
-        num, tit = txt.split(' · ', 1)
-        return E.capitulo(num, tit), True
+        num, tit = txt.split(' · ', 1); cap = E.capitulo(num, tit); d_ = f['dur']
+        return (lambda u, t: stinger(t) if t < 0.7 else cap(min(1, (t - 0.7) / max(0.1, d_ - 0.7)), t - 0.7)), True
     if k == 'P205':
         return E.puntos_205(), True
     if k == 'ONDA':
@@ -799,6 +857,7 @@ def render_plano(arg):
             else:
                 ug = (t_base + t) / max(dt, 1e-3); img = fuente_(min(1, ug), t_base + t)
             tx, rt = txt, rot
+        img = efecto(n, img, t, d)
         img = E.pintar_capas(img, k / max(1, nfr - 1), t, d, tx, rt, subs)
         pr.stdin.write(E.acabado(img, n * 1000 + k).tobytes())
     pr.stdin.close(); pr.wait()
