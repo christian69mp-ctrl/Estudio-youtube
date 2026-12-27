@@ -24,26 +24,66 @@ def ruido_filtrado(n, f0, f1, seed=0):
     return out / (np.abs(out).max() + 1e-9)
 
 
-def sfx(tipo):
-    if tipo == 'whoosh':
-        n = int(0.7 * SR); x = ruido_filtrado(n, 250, 3500, 1); return 0.35 * x * np.sin(np.pi * np.linspace(0, 1, n)) ** 1.6
-    if tipo == 'hit':
-        n = int(1.2 * SR); t = np.arange(n) / SR; return 0.6 * np.sin(2 * np.pi * (58 - 18 * t) * t) * env(n, 0.004, 0.35) + 0.12 * ruido_filtrado(n, 900, 300, 2) * env(n, 0.002, 0.05)
-    if tipo == 'boom':
-        n = int(2.2 * SR); t = np.arange(n) / SR; return 0.8 * np.sin(2 * np.pi * (46 - 14 * t) * t) * env(n, 0.006, 0.7) + 0.35 * ruido_filtrado(n, 600, 80, 3) * env(n, 0.003, 0.5)
-    if tipo == 'riser':
-        n = int(1.6 * SR); x = ruido_filtrado(n, 300, 6000, 4); t = np.linspace(0, 1, n); return 0.25 * x * t ** 2 + 0.08 * np.sin(2 * np.pi * (110 + 330 * t ** 2) * np.arange(n) / SR) * t
-    if tipo == 'drip':
-        n = int(1.4 * SR); t = np.arange(n) / SR; d = 0.25 * np.sin(2 * np.pi * (1400 - 600 * t) * t) * env(n, 0.001, 0.06)
-        eco = np.zeros(n); k = int(0.23 * SR); eco[k:] = d[:-k] * 0.4; eco[2 * k:] += d[:-2 * k] * 0.15; return d + eco
-    if tipo == 'wind':
-        n = int(3.0 * SR); return 0.12 * ruido_filtrado(n, 500, 700, 5) * np.sin(np.pi * np.linspace(0, 1, n))
-    if tipo == 'paper':
-        n = int(0.5 * SR); return 0.18 * ruido_filtrado(n, 3000, 5000, 6) * env(n, 0.01, 0.12)
-    if tipo == 'logo':
-        n = int(1.5 * SR); t = np.arange(n) / SR
-        return (0.5 * np.sin(2 * np.pi * 55 * t) * np.exp(-6 * t) + 0.22 * np.sin(2 * np.pi * 880 * t) * np.exp(-9 * t) + 0.16 * np.sin(2 * np.pi * 1320 * t) * np.exp(-12 * t))
-    return np.zeros(1)
+# ------------------------------------------------------------------ banco de SFX (regla de variedad sonora)
+def _tono(n, f0, f1, dec):
+    t = np.arange(n) / SR; return np.sin(2 * np.pi * (f0 + (f1 - f0) * t / max(t[-1], 1e-3) / 2) * t) * np.exp(-t * dec)
+
+
+def banco():
+    """46 variantes en 6 familias. Cada una es un «archivo» distinto (parámetros propios)."""
+    B = {}
+    for i, (f0, f1, d) in enumerate([(200, 3200, .6), (400, 5000, .45), (150, 1800, .8), (600, 6000, .35), (250, 2600, .55), (180, 4200, .7), (900, 3000, .4), (120, 1500, .9)]):
+        n = int(d * SR); B[f'whoosh_{i+1:02d}'] = ('whoosh', 0.33 * ruido_filtrado(n, f0, f1, 10 + i) * np.sin(np.pi * np.linspace(0, 1, n)) ** (1.2 + 0.2 * i))
+    for i, (f0, dec, ru) in enumerate([(58, 5, .12), (46, 3.5, .2), (72, 7, .08), (38, 2.8, .25), (64, 6, .15), (52, 4.2, .3), (80, 9, .1), (44, 3, .18)]):
+        n = int(1.3 * SR); t = np.arange(n) / SR
+        B[f'impacto_{i+1:02d}'] = ('impacto', 0.62 * np.sin(2 * np.pi * (f0 - 16 * t) * t) * np.exp(-t * dec) + ru * ruido_filtrado(n, 1200 - 90 * i, 250, 20 + i) * np.exp(-t * 30))
+    for i, (f0, f1, d) in enumerate([(300, 6000, 1.6), (200, 4000, 2.0), (500, 8000, 1.2), (150, 3000, 2.4), (400, 5000, 1.8), (250, 7000, 1.4)]):
+        n = int(d * SR); tt = np.linspace(0, 1, n)
+        B[f'riser_{i+1:02d}'] = ('riser', 0.24 * ruido_filtrado(n, f0, f1, 30 + i) * tt ** (1.6 + .2 * i) + 0.07 * np.sin(2 * np.pi * (90 + 40 * i + 400 * tt ** 2) * np.arange(n) / SR) * tt)
+    for i, (f0, f1, d) in enumerate([(5000, 300, .7), (4000, 200, .9), (6000, 500, .5), (3000, 150, 1.1), (7000, 400, .6), (4500, 250, .8)]):
+        n = int(d * SR); x = ruido_filtrado(n, f0, f1, 40 + i)[::-1]; B[f'reverse_{i+1:02d}'] = ('reverse', 0.3 * x * np.linspace(0, 1, n) ** 2.2)
+    for i, (f0, d) in enumerate([(41, 2.6), (36, 3.0), (46, 2.2), (33, 3.4), (49, 2.0), (39, 2.8)]):
+        n = int(d * SR); t = np.arange(n) / SR
+        s2 = sum(np.sign(np.sin(2 * np.pi * f0 * h * t)) / h for h in (1, 2, 3, 5)) * np.minimum(1, t / .04) * np.exp(-t * (1.2 + .1 * i))
+        B[f'braam_{i+1:02d}'] = ('braam', 0.22 * s2 + 0.3 * np.sin(2 * np.pi * f0 * t) * np.exp(-t * 1.5))
+    fol = {
+        'papel_01': lambda: 0.2 * ruido_filtrado(int(.5 * SR), 3000, 5000, 50) * env(int(.5 * SR), .01, .12),
+        'papel_02': lambda: 0.18 * ruido_filtrado(int(.7 * SR), 2200, 4200, 51) * env(int(.7 * SR), .03, .2),
+        'papel_03': lambda: 0.16 * ruido_filtrado(int(.35 * SR), 4000, 6500, 52) * env(int(.35 * SR), .005, .08),
+        'pergamino_01': lambda: 0.14 * ruido_filtrado(int(1.0 * SR), 1500, 3500, 53) * np.sin(np.pi * np.linspace(0, 1, int(1.0 * SR))),
+        'piedra_01': lambda: 0.3 * ruido_filtrado(int(.9 * SR), 400, 900, 54) * env(int(.9 * SR), .02, .4),
+        'piedra_02': lambda: 0.26 * ruido_filtrado(int(1.4 * SR), 250, 600, 55) * np.sin(np.pi * np.linspace(0, 1, int(1.4 * SR))),
+        'piedra_03': lambda: 0.3 * ruido_filtrado(int(.4 * SR), 700, 1500, 56) * env(int(.4 * SR), .002, .07),
+        'gota_01': lambda: _gota(1400, 0.23), 'gota_02': lambda: _gota(1100, 0.31), 'gota_03': lambda: _gota(1750, 0.19),
+        'viento_01': lambda: 0.12 * ruido_filtrado(int(3 * SR), 500, 700, 57) * np.sin(np.pi * np.linspace(0, 1, int(3 * SR))),
+        'arena_01': lambda: 0.1 * ruido_filtrado(int(2.2 * SR), 2500, 3500, 58) * np.sin(np.pi * np.linspace(0, 1, int(2.2 * SR))),
+    }
+    for k, fn in fol.items(): B[f'foley_{k}'] = ('foley', fn())
+    return B
+
+
+def _gota(f0, eco):
+    n = int(1.4 * SR); t = np.arange(n) / SR; d = 0.25 * np.sin(2 * np.pi * (f0 - 600 * t) * t) * env(n, .001, .06)
+    out = d.copy(); k = int(eco * SR); out[k:] += d[:-k] * .4; out[2 * k:] += d[:-2 * k] * .15; return out
+
+
+def logo_sting():
+    n = int(1.5 * SR); t = np.arange(n) / SR
+    return 0.5 * np.sin(2 * np.pi * 55 * t) * np.exp(-6 * t) + 0.22 * np.sin(2 * np.pi * 880 * t) * np.exp(-9 * t) + 0.16 * np.sin(2 * np.pi * 1320 * t) * np.exp(-12 * t)
+
+
+def familia(tipo, img):
+    """sonido de la hoja de plan → familia; el foley sale de lo que se ve (regla 4)"""
+    galeria = any(k in img for k in ('Serapeum', 'Sacrophag', 'Stones', 'G1856', 'ovedc', 'Pl._', 'Diagram', 'ESQ'))
+    exterior = img.startswith('p') or 'Saqqara' in img or 'Sphinx' in img or 'Gizah' in img
+    if tipo == 'whoosh': return 'whoosh'
+    if tipo == 'hit': return 'reverse' if img.startswith('CARD') else 'impacto'
+    if tipo == 'boom': return 'braam'
+    if tipo == 'riser': return 'riser'
+    if tipo == 'paper' or img.startswith('DOC'): return 'foley:papel'
+    if tipo == 'drip': return 'foley:gota' if galeria else 'foley:piedra'
+    if tipo == 'wind': return 'foley:arena' if exterior and 'p4' in img else 'foley:viento'
+    return None
 
 
 def leer_wav(p):
@@ -59,31 +99,55 @@ def montar():
     lst = f'{CL}/lista.txt'; open(lst, 'w').write(''.join(f"file '{CL}/{c}.mp4'\n" for c in CAPS))
     crudo = f'{CL}/crudo.mp4'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', crudo], check=True)
-    # 2) línea de tiempo de eventos
-    t0 = 0.0; ev = []; bloques = []; silencios = []
-    temas = {'PROLOGO': 0, 'CAP1': 2, 'CAP2': 1, 'CAP3': 3, 'CAP4': 0, 'CAP5': 2, 'CIERRE': 1}
+    # 2) línea de tiempo desde el plan (misma partición y redondeo que render.py)
+    import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import render as R
+    t0 = 0.0; ev = []; silencios = []; bloques = []; cortes = 0
     for c in CAPS:
-        e = json.load(open(f'{CL}/{c}_eventos.json')); bloques.append([t0, temas[c]])
-        for x in e['eventos']:
-            if x['tipo'] == 'silence': silencios.append(t0 + x['t'])
-            else: ev.append((t0 + x['t'], x['tipo']))
-        t0 += e['dur']
+        e = json.load(open(f'{CL}/{c}_eventos.json')); a0 = t0; tl = t0
+        for p in R.expandir(c):
+            nfr = int(round(p['d'] * 30)); cortes += 1
+            for k in p['sfx'].split('+'):
+                if k == 'silence': silencios.append(tl)
+                elif k == 'logo': ev.append((tl, 'logo', p['img']))
+                elif k and k != 'none': ev.append((tl, k, p['img']))
+            tl += nfr / 30
+        t0 += e['dur']; bloques.append([a0, t0, c])
     DUR = t0
-    # 3) música propia por acto
-    cfg = f'{CL}/musica.json'; json.dump(dict(blocks=bloques, swells=[[t, 3] for t, k in ev if k in ('boom',)]), open(cfg, 'w'))
+    # 3) música propia: un tema distinto por capítulo, con variación cada 60 s
+    cfg = f'{CL}/musica.json'; json.dump(dict(bloques=bloques), open(cfg, 'w'))
     mus_w = f'{CL}/musica.wav'
-    subprocess.run(['python3', f'{S}/m2l/music.py', str(DUR + 1), cfg, mus_w], check=True)
+    subprocess.run(['python3', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'musica.py'), cfg, mus_w], check=True)
     mus = leer_wav(mus_w)[:int(DUR * SR)]; mus = np.pad(mus, (0, max(0, int(DUR * SR) - len(mus))))
     g = np.ones_like(mus)
-    for t in silencios:   # la música se va antes de la revelación y vuelve después
+    for t in silencios:
         a, b = int((t - 0.05) * SR), int((t + 0.65) * SR); g[max(0, a):min(len(g), b)] = 0.04
     g = np.convolve(g, np.ones(2400) / 2400, mode='same'); mus *= g
-    # 4) sonido
-    fx = np.zeros(int(DUR * SR) + SR * 3); cache = {}
-    for t, k in ev:
-        if k not in cache: cache[k] = sfx(k)
-        x = cache[k]; i = int(t * SR); fx[i:i + len(x)] += x
+    # 4) SFX con la regla de variedad: mismo archivo ≥ 90 s y ≤ 3 usos; ≥ 50 % de cortes en seco
+    B = banco(); usos = {k: [] for k in B}; fx = np.zeros(int(DUR * SR) + SR * 4); auditoria = []; seco = 0
+    max_con = int(cortes * 0.5)
+    for t, k, img in ev:
+        if k == 'logo':
+            x = logo_sting(); i = int(t * SR); fx[i:i + len(x)] += x; auditoria.append((t, 'logo_sintonia')); continue
+        fam = familia(k, img)
+        if fam is None: continue
+        if len(auditoria) >= max_con and fam in ('whoosh',): seco += 1; continue
+        cand = [n for n, (fa, _) in B.items() if (fa == fam.split(':')[0] and (':' not in fam or fam.split(':')[1] in n))]
+        if ':' in fam and not cand: cand = [n for n, (fa, _) in B.items() if fa == 'foley']
+        libres = [n for n in cand if len(usos[n]) < 3 and all(t - u >= 90 for u in usos[n])]
+        if not libres: seco += 1; continue
+        n = min(libres, key=lambda z: (len(usos[z]), z)); usos[n].append(t); x = B[n][1]; i = int(t * SR); fx[i:i + len(x)] += x; auditoria.append((t, n))
     fx = fx[:len(mus)]
+    # auditoría (se adjunta a la puerta B+)
+    filas = ['# Auditoría de SFX · piloto Jaemuaset', '', f'Cortes: {cortes} · con SFX: {len(auditoria)} ({100 * len(auditoria) / cortes:.0f} %) · en seco: {cortes - len(auditoria)}',
+             f'Archivos distintos usados: {sum(1 for v in usos.values() if v)} de {len(B)} · familias: {len(set(B[k][0] for k, v in usos.items() if v))}', '',
+             '| archivo | usos | marcas de tiempo | intervalo mínimo |', '|---|---|---|---|']
+    ok = True
+    for k, v in sorted(usos.items()):
+        if not v: continue
+        mi = min((b - a for a, b in zip(v, v[1:])), default=None); ok &= (len(v) <= 3 and (mi is None or mi >= 90))
+        filas.append(f"| {k} | {len(v)} | {', '.join(f'{int(x // 60)}:{int(x % 60):02d}' for x in v)} | {'—' if mi is None else f'{mi:.0f} s'} |")
+    filas.append(f"\nRegla 2 (≥ 90 s, ≤ 3 usos): {'CUMPLE' if ok else 'NO CUMPLE'} · Regla 3 (≥ 50 % en seco): {'CUMPLE' if len(auditoria) <= cortes * 0.5 else 'NO CUMPLE'}")
+    open(f'{J}/AUDITORIA_SFX.md', 'w').write('\n'.join(filas) + '\n'); print('\n'.join(filas[:5]))
     mezcla = 0.55 * mus / (np.abs(mus).max() + 1e-9) + 0.75 * fx
     mezcla = np.stack([mezcla, mezcla], 1)
     pre = f'{CL}/mezcla_pre.wav'
@@ -91,6 +155,7 @@ def montar():
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(mezcla, -1, 1) * 32767).astype(np.int16).tobytes())
     norm = f'{CL}/mezcla.wav'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', pre, '-af', 'loudnorm=I=-14:TP=-2.5:LRA=11:linear=false,aresample=48000', norm], check=True)
+    if os.environ.get('SOLO_AUDIO'): print('solo audio', norm); return norm
     # 5) acabado de imagen + audio
     vf = (f"lut3d={LUT},eq=contrast=1.04:saturation=0.95,vignette=PI/5,noise=alls=5:allf=t+u,"
           f"crop=iw-16:ih-16:x='8+3*sin(t*1.3)':y='8+3*cos(t*1.1)',scale=1920:1080,format=yuv420p")
