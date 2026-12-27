@@ -526,7 +526,7 @@ def g_cifras(fase):
         if fase == 'num':
             for i, (n, a1, a2) in enumerate(((30, 'INCAPACITACIONES EN ESPAÑA', 'en 10 años'), (287, 'EN EL REPOSITORIO EUROPEO', '2019 - octubre de 2024'))):
                 x = W / 2 + (-420 if i == 0 else 420)
-                k = ease(min(1, (u - i * 0.25) * 2))
+                k = ease(min(1, (t - i * 0.3) / 0.6))
                 if k > 0:
                     glow_texto(im, (x, 300), str(int(round(n * k))), 200, CY if i == 0 else BL, FM, blur=16)
                     glow_texto(im, (x, 560), a1, 34, CY if i == 0 else BL, blur=5)
