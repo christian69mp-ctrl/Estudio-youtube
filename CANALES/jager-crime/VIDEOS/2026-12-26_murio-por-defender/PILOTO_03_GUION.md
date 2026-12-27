@@ -1,6 +1,6 @@
 # PILOTO · Documento 3 · Guion de altísima retención · «Murió por defender a una desconocida» (D-ESTUDIO-059)
-Canal: Historias Prohibidas | 26/12/2026 | Estado: para aprobar por Operaciones. Voz NUEVA: 1707 palabras (unos 9.481 caracteres ≈ el mismo número de créditos de ElevenLabs), **solo con el OK directo de Christian**.
-Duración estimada: 13:05.0 (a 2.45 palabras/s, con 5 cartelas y pantalla final de 20 s). Cada dato sale de INVESTIGACION.md; lo [PENDIENTE] no se dice.
+Canal: Historias Prohibidas | 26/12/2026 | Estado: para aprobar por Operaciones. Voz NUEVA: 1705 palabras (unos 9.472 caracteres ≈ el mismo número de créditos de ElevenLabs), **solo con el OK directo de Christian**.
+Duración estimada: 13:04.2 (a 2.45 palabras/s, con 5 cartelas y pantalla final de 20 s). Cada dato sale de INVESTIGACION.md; lo [PENDIENTE] no se dice.
 
 ## Normas del caso, comprobadas frase a frase
 - Presunción de inocencia: «investigados» siempre; ni nombres ni caras de los investigados; el acusado de Neira no se nombra (nunca fue juzgado).
@@ -122,75 +122,75 @@ Duración estimada: 13:05.0 (a 2.45 palabras/s, con 5 cartelas y pantalla final 
 - `6:50.7` Neira sobrevivió.
 - `6:51.8` Murió años después, a los 62, de una hemorragia cerebral.
 - `6:56.2` Nadie ha demostrado que una cosa tenga que ver con la otra, y aquí no lo vamos a afirmar.
-- `7:04.3` Lo que sí sabemos es esto: por meterse, casi le cuesta la vida.
-- `7:09.9` Tres casos. Tres hombres que no miraron hacia otro lado.
-- `7:14.3` Y entonces llega la pregunta incómoda.
-- `7:17.0` Si ellos se metieron, ¿qué hacían los demás?
-- `7:20.6` Porque llevamos sesenta años oyendo la misma respuesta: nada.
+- `7:04.3` Lo que sí sabemos es esto: por meterse, acabó en coma.
+- `7:09.1` Tres casos. Tres hombres que no miraron hacia otro lado.
+- `7:13.4` Y entonces llega la pregunta incómoda.
+- `7:16.2` Si ellos se metieron, ¿qué hacían los demás?
+- `7:19.8` Porque llevamos sesenta años oyendo la misma respuesta: nada.
 
 ### IV · EL MITO DE LOS 38 — segundo gancho a mitad: el giro científico
-- `7:27.5` Nueva York, marzo de 1964.
-- `7:29.9` Una mujer joven, Kitty Genovese, es asesinada de madrugada en el barrio de Queens.
-- `7:35.9` Poco después, el New York Times publica la historia que dará la vuelta al mundo.
-- `7:42.3` Treinta y ocho vecinos lo vieron, o lo oyeron. Y ninguno hizo nada.
-- `7:47.9` Treinta y ocho testigos. La cifra se convierte en un símbolo.
-- `7:52.7` Y de ahí sale una de las ideas más famosas de la psicología.
-- `7:58.3` En 1968, dos investigadores, Darley y Latané, la ponen a prueba en el laboratorio y le dan nombre: el efecto espectador.
-- `8:07.2` En su experimento, los participantes oyen por un intercomunicador que otra persona está sufriendo un ataque.
-- `8:14.0` Cuando creen que son los únicos que lo oyen, casi todos salen a ayudar.
-- `8:20.0` Cuando creen que hay más gente escuchando, muchos menos.
-- `8:24.0` La idea es sencilla. Cuanta más gente hay delante, menos probable es que cada uno ayude.
-- `8:30.8` Todos esperan a que lo haga otro.
-- `8:34.0` Lo has oído mil veces. Lo hemos oído todos.
-- `8:38.0` Pero aquí viene el giro.
-- `8:40.3` *[silencio 1.0 s]*
-- `8:41.3` La historia de los treinta y ocho testigos no era verdad.
-- `8:46.1` En 2007, una revisión publicada en la revista American Psychologist concluyó que no hay pruebas de que hubiera treinta y ocho testigos.
-- `8:55.4` Ni de que vieran el crimen. Ni de que se quedaran sin hacer nada.
-- `9:01.4` Y en 2016, el propio New York Times escribió que aquella imagen de testigos impasibles era errónea.
-- `9:08.6` Que el artículo había exagerado enormemente cuántos fueron y lo que vieron.
-- `9:13.8` Según esas revisiones, algunos vecinos solo vieron dos sombras y pensaron que era una pareja discutiendo.
-- `9:20.7` Y uno de ellos le gritó al agresor desde la ventana. Y el agresor huyó la primera vez.
-- `9:28.3` El gran símbolo de que nadie ayuda estaba mal contado.
-- `9:32.7` Pero quedaba la pregunta de verdad. Fuera del laboratorio, en la calle, ¿qué hace la gente?
-- `9:39.5` En 2019, un equipo de investigadores de varios países publica la respuesta.
-- `9:44.7` Y no la sacan de encuestas ni de experimentos. La sacan de cámaras de seguridad.
-- `9:51.2` Analizan doscientos diecinueve conflictos reales grabados en la calle.
-- `9:55.1` En tres ciudades: Lancaster, en Reino Unido. Ámsterdam, en Países Bajos. Y Ciudad del Cabo, en Sudáfrica.
-- `10:02.4` Tres países muy distintos. Y el resultado se repite.
-- `10:06.3` Incluso en Ciudad del Cabo, que se suele ver como la menos segura de las tres, la gente interviene casi igual.
-- `10:15.2` *[silencio 0.8 s]*
-- `10:16.0` En nueve de cada diez conflictos, al menos una persona interviene.
-- `10:20.8` Nueve de cada diez.
-- `10:22.7` Y no hablamos de héroes de película.
-- `10:25.9` Hablamos de gente que se pone en medio, que aparta al agresor, que pide calma con las manos o que consuela a la víctima.
-- `10:36.0` Y hay algo todavía más sorprendente.
-- `10:38.7` Cuantos más testigos hay, más probable es que alguien ayude.
-- `10:43.1` Justo lo contrario de lo que nos habían contado.
-- `10:47.1` Así que José Vicente, Ignacio y Jesús no eran una rareza en un mundo de gente que mira hacia otro lado.
-- `10:56.0` Hicieron lo que, según ese estudio, casi siempre hace alguien.
-- `11:00.3` Pero el estudio mide una cosa, y no otra.
-- `11:04.3` Mide si alguien interviene. No mide qué le pasa al que interviene.
-- `11:09.5` Y sus propios autores advierten de que es un estudio de observación: muestra lo que pasa, no por qué pasa.
-- `11:18.0` Y ahí está la parte que duele.
+- `7:26.7` Nueva York, marzo de 1964.
+- `7:29.1` Una mujer joven, Kitty Genovese, es asesinada de madrugada en el barrio de Queens.
+- `7:35.1` Poco después, el New York Times publica la historia que dará la vuelta al mundo.
+- `7:41.5` Treinta y ocho vecinos lo vieron, o lo oyeron. Y ninguno hizo nada.
+- `7:47.1` Treinta y ocho testigos. La cifra se convierte en un símbolo.
+- `7:51.9` Y de ahí sale una de las ideas más famosas de la psicología.
+- `7:57.5` En 1968, dos investigadores, Darley y Latané, la ponen a prueba en el laboratorio y le dan nombre: el efecto espectador.
+- `8:06.4` En su experimento, los participantes oyen por un intercomunicador que otra persona está sufriendo un ataque.
+- `8:13.2` Cuando creen que son los únicos que lo oyen, casi todos salen a ayudar.
+- `8:19.2` Cuando creen que hay más gente escuchando, muchos menos.
+- `8:23.2` La idea es sencilla. Cuanta más gente hay delante, menos probable es que cada uno ayude.
+- `8:30.0` Todos esperan a que lo haga otro.
+- `8:33.2` Lo has oído mil veces. Lo hemos oído todos.
+- `8:37.2` Pero aquí viene el giro.
+- `8:39.5` *[silencio 1.0 s]*
+- `8:40.5` La historia de los treinta y ocho testigos no era verdad.
+- `8:45.3` En 2007, una revisión publicada en la revista American Psychologist concluyó que no hay pruebas de que hubiera treinta y ocho testigos.
+- `8:54.6` Ni de que vieran el crimen. Ni de que se quedaran sin hacer nada.
+- `9:00.6` Y en 2016, el propio New York Times escribió que aquella imagen de testigos impasibles era errónea.
+- `9:07.8` Que el artículo había exagerado enormemente cuántos fueron y lo que vieron.
+- `9:13.0` Según esas revisiones, algunos vecinos solo vieron dos sombras y pensaron que era una pareja discutiendo.
+- `9:19.9` Y uno de ellos le gritó al agresor desde la ventana. Y el agresor huyó la primera vez.
+- `9:27.5` El gran símbolo de que nadie ayuda estaba mal contado.
+- `9:31.9` Pero quedaba la pregunta de verdad. Fuera del laboratorio, en la calle, ¿qué hace la gente?
+- `9:38.7` En 2019, un equipo de investigadores de varios países publica la respuesta.
+- `9:43.9` Y no la sacan de encuestas ni de experimentos. La sacan de cámaras de seguridad.
+- `9:50.3` Analizan doscientos diecinueve conflictos reales grabados en la calle.
+- `9:54.3` En tres ciudades: Lancaster, en Reino Unido. Ámsterdam, en Países Bajos. Y Ciudad del Cabo, en Sudáfrica.
+- `10:01.5` Tres países muy distintos. Y el resultado se repite.
+- `10:05.5` Incluso en Ciudad del Cabo, que se suele ver como la menos segura de las tres, la gente interviene casi igual.
+- `10:14.4` *[silencio 0.8 s]*
+- `10:15.2` En nueve de cada diez conflictos, al menos una persona interviene.
+- `10:20.0` Nueve de cada diez.
+- `10:21.9` Y no hablamos de héroes de película.
+- `10:25.1` Hablamos de gente que se pone en medio, que aparta al agresor, que pide calma con las manos o que consuela a la víctima.
+- `10:35.2` Y hay algo todavía más sorprendente.
+- `10:37.9` Cuantos más testigos hay, más probable es que alguien ayude.
+- `10:42.3` Justo lo contrario de lo que nos habían contado.
+- `10:46.3` Así que José Vicente, Ignacio y Jesús no eran una rareza en un mundo de gente que mira hacia otro lado.
+- `10:55.1` Hicieron lo que, según ese estudio, casi siempre hace alguien.
+- `10:59.5` Pero el estudio mide una cosa, y no otra.
+- `11:03.5` Mide si alguien interviene. No mide qué le pasa al que interviene.
+- `11:08.7` Y sus propios autores advierten de que es un estudio de observación: muestra lo que pasa, no por qué pasa.
+- `11:17.2` Y ahí está la parte que duele.
 
 ### V · EL PRECIO — clímax = respuesta al gancho; cierre con pregunta y puente
-- `11:24.1` Casi siempre, intervenir acaba bien. Y entonces no sale en ninguna noticia.
-- `11:29.3` Estos tres casos los conocemos precisamente porque acabaron mal.
-- `11:33.3` En Londres, Ignacio se enfrentó a tres terroristas armados con cuchillos.
-- `11:38.1` En Valencia, según la investigación, había tres personas, que hoy siguen investigadas.
-- `11:43.3` Y en los tres casos hay alguien a quien defendieron.
-- `11:47.7` Alguien que, en el peor momento de su vida, no estuvo solo.
-- `11:52.9` *[silencio 1.0 s]*
-- `11:53.9` Hoy, la causa de Valencia sigue abierta.
-- `11:57.0` Los tres investigados están en prisión provisional, y un juez tendrá que decidir qué pasó exactamente esa madrugada.
-- `12:04.7` José Vicente recibirá en febrero su distinción de la Policía Local de València.
-- `12:10.3` Ignacio tiene su Gran Cruz, su medalla y su calle.
-- `12:14.7` Y Jesús Neira tuvo a un país entero pendiente de él.
-- `12:19.5` Si alguna vez te toca, recuerda lo que describe ese estudio: casi nunca interviene una sola persona. Intervienen varias.
-- `12:27.5` Llama al 112. Busca a otros. No te quedes solo.
-- `12:31.9` Y ahora te pregunto a ti, con la mano en el corazón.
-- `12:37.1` ¿Te habrías metido? Sí o no. Te leo en los comentarios.
-- `12:41.9` El siguiente expediente te está esperando aquí.
+- `11:23.3` Casi siempre, intervenir acaba bien. Y entonces no sale en ninguna noticia.
+- `11:28.5` Estos tres casos los conocemos precisamente porque acabaron mal.
+- `11:32.5` En Londres, Ignacio se enfrentó a tres terroristas armados con cuchillos.
+- `11:37.3` En Valencia, según la investigación, había tres personas, que hoy siguen investigadas.
+- `11:42.5` Y en los tres casos hay alguien a quien defendieron.
+- `11:46.9` Alguien que, en el peor momento de su vida, no estuvo solo.
+- `11:52.1` *[silencio 1.0 s]*
+- `11:53.1` Hoy, la causa de Valencia sigue abierta.
+- `11:56.2` Los tres investigados están en prisión provisional, y un juez tendrá que decidir qué pasó exactamente esa madrugada.
+- `12:03.9` José Vicente recibirá en febrero su distinción de la Policía Local de València.
+- `12:09.5` Ignacio tiene su Gran Cruz, su medalla y su calle.
+- `12:13.8` Y Jesús Neira tuvo a un país entero pendiente de él.
+- `12:18.6` Si alguna vez te toca, recuerda lo que describe ese estudio: casi nunca interviene una sola persona. Intervienen varias.
+- `12:26.7` Llama al 112. Busca a otros. No te quedes solo.
+- `12:31.1` Y ahora te pregunto a ti, con la mano en el corazón.
+- `12:36.3` ¿Te habrías metido? Sí o no. Te leo en los comentarios.
+- `12:41.1` El siguiente expediente te está esperando aquí.
 
-**Total: 1707 palabras · 13:05.0.**
+**Total: 1705 palabras · 13:04.2.**

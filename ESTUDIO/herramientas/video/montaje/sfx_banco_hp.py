@@ -188,9 +188,21 @@ FAMILIAS = {  # nombre: (generador, nº de variantes)
 }
 
 
+COMPARTIDO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'SFX_BANCO')
+# prefijo del banco compartido ESTUDIO/SFX_BANCO (225 SFX) → familia de HP
+MAPA_COMPARTIDO = [('whoosh/whoosh_succion_reverse', 'reverse'), ('whoosh/', 'whoosh'), ('riser/', 'riser'), ('impacto/', 'impacto'),
+                   ('braam_drone/braam_', 'braam'), ('foley/foley_papel', 'foley:papel'), ('foley/foley_sello', 'foley:sello'),
+                   ('foley/foley_maquina', 'foley:maquina'), ('foley/foley_obturador', 'foley:obturador'), ('foley/foley_reloj', 'foley:reloj'),
+                   ('foley/foley_puerta', 'foley:puerta'), ('foley/foley_cristal', 'foley:cristal'), ('foley/foley_cerrojo', 'foley:puerta'),
+                   ('foley/foley_latido', 'foley:latido'), ('foley/foley_pasos', 'foley:pasos'), ('digital/digital_teletipo', 'foley:teletipo')]
+# parejas casi iguales del banco compartido: nunca seguidas dentro de su familia (Operaciones, 27/12)
+PAREJAS = [('foley_latido_01', 'foley_latido_02'), ('foley_latido_04', 'foley_latido_05'), ('whoosh_grave_02', 'whoosh_grave_03'),
+           ('whoosh_aire_05', 'whoosh_aire_06'), ('impacto_cine_01', 'impacto_cine_05')]
+
+
 class Banco:
-    def __init__(self, carpeta, semilla=2712):
-        self.d = carpeta; os.makedirs(carpeta, exist_ok=True); self.sfx = {}
+    def __init__(self, carpeta, semilla=2712, compartido=True):
+        self.d = carpeta; os.makedirs(carpeta, exist_ok=True); self.sfx = {}; self.rutas = {}
         for k, (fam, (gen, n)) in enumerate(sorted(FAMILIAS.items())):
             for v in range(n):
                 nombre = f"{fam.replace(':', '_')}_{v + 1:02d}"; ruta = os.path.join(carpeta, nombre + '.wav')
@@ -198,10 +210,22 @@ class Banco:
                     rng = np.random.default_rng(semilla + 1000 * k + v); x = gen(rng)
                     x = x / max(1e-6, np.abs(x).max()) * 0.7          # mismo pico para todos; la ganancia la pone la agenda
                     A.guardar(ruta, x)
-                self.sfx.setdefault(fam, []).append(nombre)
+                self.sfx.setdefault(fam, []).append(nombre); self.rutas[nombre] = ruta
+        if compartido and os.path.isdir(COMPARTIDO):
+            for sub in sorted(os.listdir(COMPARTIDO)):
+                dsub = os.path.join(COMPARTIDO, sub)
+                if not os.path.isdir(dsub):
+                    continue
+                for f in sorted(os.listdir(dsub)):
+                    if not f.endswith('.flac'):
+                        continue
+                    clave = f'{sub}/{f}'; fam = next((fa for pre, fa in MAPA_COMPARTIDO if clave.startswith(pre)), None)
+                    if fam:
+                        n = 'SB:' + f[:-5]; self.sfx.setdefault(fam, []).append(n); self.rutas[n] = os.path.join(dsub, f)
 
     def leer(self, nombre):
-        return A.leer(os.path.join(self.d, nombre + '.wav'))
+        x = A.leer(self.rutas[nombre])
+        return x / max(1e-6, np.abs(x).max()) * 0.7          # mismo pico que el banco propio
 
 
 class Agenda:
@@ -212,11 +236,24 @@ class Agenda:
 
     def poner(self, fam, t, gan=1.0, motivo=''):
         """Elige la variante menos usada de la familia que cumpla la regla (≥90 s desde su último uso, ≤3 usos). Si no hay, se queda en seco."""
-        cand = [n for n in self.b.sfx[fam] if len(self.usos.get(n, [])) < self.MAX and all(abs(t - u[0]) >= self.HUECO for u in self.usos.get(n, []))]
+        ult = getattr(self, '_ult', {}).get(fam)
+        pareja = {b for a, b in PAREJAS if ult and ult.endswith(a)} | {a for a, b in PAREJAS if ult and ult.endswith(b)}
+        cand = [n for n in self.b.sfx[fam] if len(self.usos.get(n, [])) < self.MAX and all(abs(t - u[0]) >= self.HUECO for u in self.usos.get(n, []))
+                and not any(n.endswith(p) for p in pareja)]
         if not cand:
             self.saltados.append((round(t, 2), fam, motivo)); return None
-        n = min(cand, key=lambda x: (len(self.usos.get(x, [])), x))
-        self.usos.setdefault(n, []).append((t, gan, motivo)); return n
+        n = min(cand, key=lambda x: (len(self.usos.get(x, [])), __import__("zlib").crc32(f"{x}{round(t)}".encode()) % 997))   # rota entre propios y compartidos (determinista)
+        self.usos.setdefault(n, []).append((t, gan, motivo)); self.__dict__.setdefault('_ult', {})[fam] = n; return n
+
+    def eventos_csv(self, ruta):
+        """Hoja de eventos para ESTUDIO/scripts/auditoria_sfx.py (t_segundos, archivo, familia)."""
+        filas = sorted((u[0], n) for n, us in self.usos.items() for u in us)
+        with open(ruta, 'w') as f:
+            f.write('t_segundos,archivo,familia\n')
+            for t, n in filas:
+                arch = os.path.relpath(self.b.rutas[n], COMPARTIDO) if n.startswith('SB:') else n + '.wav'
+                fam = next((k for k, v in self.b.sfx.items() if n in v), '').split(':')[0]
+                f.write(f'{t:.2f},{arch},{fam}\n')
 
     def mezcla(self, dur):
         fx = np.zeros((int(dur * SR) + SR, 2)); cache = {}

@@ -102,7 +102,7 @@ V = {
  87: ('PX pf3952068 Madrid de día + texto', 'sobrevivió: vuelve la luz, en su ciudad', 'deriva', 'SOBREVIVIÓ'),
  88: ('FICHA (documento en la mesa) «murió a los 62…» / NO CONSTA: relación con la agresión', 'lo que se sabe y lo que no', 'cámara de mesa', ''),
  89: ('PX pf8357749 flores sobre una lápida', 'respeto: no afirmamos lo que no consta (separa la ficha del negro)', 'empuje lento', ''),
- 90: ('NEGRO', 'golpe de verdad 3 de 4', '—', 'CASI LE CUESTA LA VIDA'),
+ 90: ('NEGRO', 'golpe de verdad 3 de 4 (lo verificado: «lo dejó en coma»)', '—', 'LO DEJÓ EN COMA'),
  91: ('GRAF las tres carpetas en fila', 'los tres casos', 'travelling', 'TRES EXPEDIENTES'),
  92: ('PX pf2148190 fachada de bloque con ventanas iluminadas', 'los demás: las ventanas de los que miran', 'empuje', ''),
  93: ('PX pf4861938 bloques de noche', '¿qué hacían?', 'deriva', '¿Y LOS DEMÁS?'),
@@ -304,7 +304,7 @@ if __name__ == '__main__':
                 tt = t - 1.1 if (f == 'riser' or f == 'reverse') else t + (0.15 if k else 0)
                 n = ag.poner(f, tt, 0.8, mot); arch.append(n or 'SECO (sin variante libre)')
         s.append(f"| {mmss(t)} | {fr['texto'][:70]}{'…' if len(fr['texto']) > 70 else ''} | {fam} | {' → '.join(arch) or '—'} | {mot} |")
-    mal = ag.auditoria(os.path.join(AQ, 'AUDITORIA_SFX_FASE4.md'))
+    mal = ag.auditoria(os.path.join(AQ, 'AUDITORIA_SFX_FASE4.md')); ag.eventos_csv(os.path.join(AQ, 'eventos_sfx_fase4.csv'))
     s += ['', f'**Frases en seco:** {secos} de {len(S)} ({100 * secos / len(S):.0f} %). Los cortes de plano internos van todos en seco salvo los punch-ins.',
           f'Auditoría de este guion (archivo por archivo, con marcas de tiempo): PILOTO/AUDITORIA_SFX_FASE4.md · incumplimientos: {mal} · SFX distintos: {len(ag.usos)}. En el montaje se regenera (AUDITORIA_SFX.md) con los punch-ins y el foley de los rótulos.', '',
           '## Revisión de la fase',

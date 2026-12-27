@@ -130,97 +130,97 @@ Cada fila = una interrupción (plano, punch-in, texto o sonido). Frases de más 
 | 6:51.8 | Murió años después, a los 62, de una hemorragia cerebral. | DOC: hoja del expediente con la frase clave subrayada | subrayado de lacre |  | subrayado animado | match cut | papel + pluma |
 | 6:56.2 | Nadie ha demostrado que una cosa tenga que v… | DOC: hoja «LO QUE NO CONSTA» | interrogación de lacre | NO CONSTA | aparición | corte | riser suave |
 | 7:00.2 | …er con la otra, y aquí no lo vamos a afirmar. | BANCO: detalle nocturno de ciudad (licencia revisada: país y época) | viñeta + grano |  | punch-in 115 % en la palabra clave | corte en el golpe | golpe grave |
-| 7:04.3 | Lo que sí sabemos es esto: por meterse, casi le cuesta la vida. | NEGRO | texto en hueso | CASI LE CUESTA LA VIDA | aparición lenta | fundido a negro | silencio 0,6 s |
-| 7:09.9 | Tres casos. Tres hombres que no miraron hacia otro lado. | DOC: las tres carpetas cerradas en fila | sello en cada una | TRES EXPEDIENTES | travelling lateral | match cut | tres golpes |
-| 7:14.3 | Y entonces llega la pregunta incómoda. | GRAF: palabra clave en hueso sobre papel | trazo de lacre |  | trazo | whip | whoosh |
-| 7:17.0 | Si ellos se metieron, ¿qué hacían los demás? | BANCO: ventanas iluminadas de un bloque de pisos de noche | interrogación de lacre | ¿Y LOS DEMÁS? | push-in lento | corte | silencio + riser |
-| 7:20.6 | Porque llevamos sesenta años oyendo la misma respuesta: nada. | MAPA: el lugar del capítulo (OpenStreetMap) | pin de lacre |  | zoom de mapa | zoom de mapa | whoosh |
-| 7:24.5 | — | CARTELA sobre papel envejecido | pestaña de archivo | IV · EL MITO DE LOS 38 | pestaña que se despliega + cuenta de capítulos | fundido a negro | golpe de sello + riser → silencio |
-| 7:27.5 | Nueva York, marzo de 1964. | CC: Austin Street, Kew Gardens (Queens), lugar real (Commons) | parallax + rótulo | QUEENS · 1964 | parallax lento | zoom de mapa | tráfico de época lejano |
-| 7:29.9 | Una mujer joven, Kitty Genovese, es asesi… | CC: calle real del lugar del capítulo (Commons) | parallax 2,5D + rótulo |  | push-in 110 % | L-cut | ambiente del lugar |
-| 7:32.9 | …nada de madrugada en el barrio de Queens. | CC: Austin Street, Kew Gardens (Queens), lugar real (Commons) | parallax + rótulo | QUEENS · 1964 | parallax lento | zoom de mapa | tráfico de época lejano |
-| 7:35.9 | Poco después, el New York Times publica … | DOC: titular recreado solo con la cifra «38» (sin reproducir la portada del NYT) | subrayado de lacre en «38» | 38 | máquina de escribir | whip | rotativa de imprenta |
-| 7:39.1 | …la historia que dará la vuelta al mundo. | DOC: otro encuadre del mismo recurso (detalle) | subrayado de lacre en «38» |  | punch-in 120 % / cambio de ángulo | corte en el golpe | rotativa de imprenta |
-| 7:42.3 | Treinta y ocho vecinos lo vieron, o lo oyeron. Y ninguno hizo nada. | BANCO: fachada de bloque de ladrillo neoyorquino de noche, ventanas iluminadas | contador 0→38 en las ventanas | 38 TESTIGOS | contador | corte en el golpe | golpe por decena |
-| 7:47.9 | Treinta y ocho testigos. La cifra se convierte en un símbolo. | DOC: hoja del expediente con la frase clave subrayada | subrayado de lacre |  | subrayado animado | match cut | papel + pluma |
-| 7:52.7 | Y de ahí sale una de las ideas más famosas de la psicología. | DOC: ficha «DARLEY Y LATANÉ · 1968 · EFECTO ESPECTADOR» (cita: JPSP 8(4)) | sello | EFECTO ESPECTADOR | ficha que entra | match cut | papel |
-| 7:58.3 | En 1968, dos investigadores, Darley y Latané, la ponen a pru… | BANCO: detalle nocturno de ciudad (licencia revisada: país y época) | viñeta + grano |  | punch-in 115 % en la palabra clave | corte en el golpe | golpe grave |
-| 8:02.8 | …eba en el laboratorio y le dan nombre: el efecto espectador. | DOC: ficha «DARLEY Y LATANÉ · 1968 · EFECTO ESPECTADOR» (cita: JPSP 8(4)) | sello | EFECTO ESPECTADOR | ficha que entra | match cut | papel |
-| 8:07.2 | En su experimento, los participantes oyen por un inter… | BANCO: intercomunicador antiguo de pared (licencia revisada) | GRAF: icono de una persona → de varias |  | punch-in | corte | estática de intercomunicador |
-| 8:10.6 | …comunicador que otra persona está sufriendo un ataque. | BANCO: otro encuadre del mismo recurso (detalle) | GRAF: icono de una persona → de varias |  | punch-in 120 % / cambio de ángulo | corte en el golpe | estática de intercomunicador |
-| 8:14.0 | Cuando creen que son los únicos que… | BANCO: intercomunicador antiguo de pared (licencia revisada) | GRAF: icono de una persona → de varias |  | punch-in | corte | estática de intercomunicador |
-| 8:17.0 | … lo oyen, casi todos salen a ayudar. | GRAF: palabra clave en hueso sobre papel | trazo de lacre |  | trazo | whip | whoosh |
-| 8:20.0 | Cuando creen que hay más gente escuchando, muchos menos. | BANCO: intercomunicador antiguo de pared (licencia revisada) | GRAF: icono de una persona → de varias |  | punch-in | corte | estática de intercomunicador |
-| 8:24.0 | La idea es sencilla. Cuanta más gente hay de… | GRAF: gráfico propio: a más gente, menos ayuda (curva descendente, sin cifras) |  | MÁS GENTE = MENOS AYUDA | curva que se dibuja | corte | tono descendente |
-| 8:27.4 | …lante, menos probable es que cada uno ayude. | GRAF: otro encuadre del mismo recurso (detalle) |  |  | punch-in 120 % / cambio de ángulo | corte en el golpe | tono descendente |
-| 8:30.8 | Todos esperan a que lo haga otro. | GRAF: gráfico propio: a más gente, menos ayuda (curva descendente, sin cifras) |  | MÁS GENTE = MENOS AYUDA | curva que se dibuja | corte | tono descendente |
-| 8:34.0 | Lo has oído mil veces. Lo hemos oído todos. | BANCO: aula universitaria vacía con pizarra |  |  | push-in | corte | eco de aula |
-| 8:38.0 | Pero aquí viene el giro. | NEGRO |  | EL GIRO | punch-in seco | corte a negro | silencio 1 s → golpe |
-| 8:40.3 | *[silencio 1.0 s]* | (se mantiene el plano) | la música cae a 0 | | congelado suave | — | silencio |
-| 8:41.3 | La historia de los treinta y ocho testigos no era verdad. | GRAF: la cifra «38» que se tacha en lacre |  | NO ERA VERDAD | tachón | corte seco | golpe grave |
-| 8:46.1 | En 2007, una revisión publicada en la revista American Psychologist… | DOC: ficha «MANNING, LEVINE Y COLLINS · 2007 · AMERICAN PSYCHOLOGIST» | tres líneas tachadas: 38 TESTIGOS · VIERON EL CRIMEN · NO HICIERON NADA | 2007 | tachón por línea | match cut | pluma |
-| 8:50.7 | … concluyó que no hay pruebas de que hubiera treinta y ocho testigos. | DOC: otro encuadre del mismo recurso (detalle) | tres líneas tachadas: 38 TESTIGOS · VIERON EL CRIMEN · NO HICIERON NADA |  | punch-in 120 % / cambio de ángulo | corte en el golpe | pluma |
-| 8:55.4 | Ni de que vieran el crimen. Ni d… | MAPA: el lugar del capítulo (OpenStreetMap) | pin de lacre |  | zoom de mapa | zoom de mapa | whoosh |
-| 8:58.4 | …e que se quedaran sin hacer nada. | MAPA: otro encuadre del mismo recurso (detalle) | pin de lacre |  | punch-in 120 % / cambio de ángulo | corte en el golpe | whoosh |
-| 9:01.4 | Y en 2016, el propio New York Times escribió que … | DOC: cita atribuida «exageró enormemente» (NYT, 2016) en tarjeta de papel | subrayado | NYT · 2016 | máquina de escribir | whip | teclas |
-| 9:05.0 | …aquella imagen de testigos impasibles era errónea. | DOC: otro encuadre del mismo recurso (detalle) | subrayado |  | punch-in 120 % / cambio de ángulo | corte en el golpe | teclas |
-| 9:08.6 | Que el artículo había exagerado enormemente cuántos fueron y lo que vieron. | DOC: cita atribuida «exageró enormemente» (NYT, 2016) en tarjeta de papel | subrayado | NYT · 2016 | máquina de escribir | whip | teclas |
-| 9:13.8 | Según esas revisiones, algunos vecinos solo vieron d… | REC: ventana de noche con dos sombras lejanas en la calle (2,5D, sin caras) |  |  | desenfoque | J-cut | voces lejanas indistinguibles |
-| 9:17.3 | …os sombras y pensaron que era una pareja discutiendo. | REC: otro encuadre del mismo recurso (detalle) |  |  | punch-in 120 % / cambio de ángulo | corte en el golpe | voces lejanas indistinguibles |
-| 9:20.7 | Y uno de ellos le gritó al agresor desde la… | BANCO: ventana abierta de noche con luz dentro |  | UNO GRITÓ | punch-in | corte en el golpe | grito lejano no verbal + golpe |
-| 9:24.5 | … ventana. Y el agresor huyó la primera vez. | BANCO: otro encuadre del mismo recurso (detalle) |  |  | punch-in 120 % / cambio de ángulo | corte en el golpe | grito lejano no verbal + golpe |
-| 9:28.3 | El gran símbolo de que nadie ayuda estaba mal contado. | GRAF: la cifra «38» en papel que se rasga | interrogación de lacre | ¿MAL CONTADO? | rasgado de papel | corte seco | riser corto → golpe |
-| 9:32.7 | Pero quedaba la pregunta de verdad. Fuera del… | BANCO: calle de ciudad europea de noche con gente de espaldas, desenfocada |  | ¿EN LA CALLE? | push-in | L-cut | ciudad |
-| 9:36.1 | … laboratorio, en la calle, ¿qué hace la gente? | BANCO: otro encuadre del mismo recurso (detalle) |  |  | punch-in 120 % / cambio de ángulo | corte en el golpe | ciudad |
-| 9:39.5 | En 2019, un equipo de investigadores de varios países publica la respuesta. | DOC: ficha «PHILPOT Y OTROS · AMERICAN PSYCHOLOGIST · 2019/2020» | sello | 2019 | ficha que entra | match cut | papel |
-| 9:44.7 | Y no la sacan de encuestas ni de experim… | BANCO: pared de monitores de videovigilancia (sin imágenes identificables) | punto REC | CÁMARAS DE SEGURIDAD | zoom a un monitor | corte | zumbido de monitores |
-| 9:47.9 | …entos. La sacan de cámaras de seguridad. | BANCO: otro encuadre del mismo recurso (detalle) | punto REC |  | punch-in 120 % / cambio de ángulo | corte en el golpe | zumbido de monitores |
-| 9:51.2 | Analizan doscientos diecinueve conflictos reales grabados en la calle. | GRAF: 219 marcas que se rellenan en una cuadrícula |  | 219 CONFLICTOS | contador 0→219 | corte en el golpe | tic por marca, acelerando |
-| 9:55.1 | En tres ciudades: Lancaster, en Reino Unido. Ámsterd… | CC: Lancaster, centro de noche (Commons) → Ámsterdam (Commons) → Ciudad del Cabo (Commons), tres planos de 1,5 s | rótulo por ciudad | LANCASTER · ÁMSTERDAM · CIUDAD DEL CABO | corte rítmico | corte en el golpe | golpe por ciudad |
-| 9:58.7 | …am, en Países Bajos. Y Ciudad del Cabo, en Sudáfrica. | CC: otro encuadre del mismo recurso (detalle) | rótulo por ciudad |  | punch-in 120 % / cambio de ángulo | corte en el golpe | golpe por ciudad |
-| 10:02.4 | Tres países muy distintos. Y el resultado se repite. | CC: Ciudad del Cabo, calle del centro (Commons) | parallax |  | parallax | L-cut | ciudad |
-| 10:06.3 | Incluso en Ciudad del Cabo, que se suele ver como la me… | DOC: hoja del expediente con la frase clave subrayada | subrayado de lacre |  | subrayado animado | match cut | papel + pluma |
-| 10:10.8 | …nos segura de las tres, la gente interviene casi igual. | CC: Ciudad del Cabo, calle del centro (Commons) | parallax |  | parallax | L-cut | ciudad |
-| 10:15.2 | *[silencio 0.8 s]* | (se mantiene el plano) | la música cae a 0 | | congelado suave | — | silencio |
-| 10:16.0 | En nueve de cada diez conflictos, al menos una persona interviene. | GRAF: 10 siluetas de papel, 9 se iluminan en lacre |  | 9 DE CADA 10 | encendido una a una | corte seco | golpe por silueta → silencio |
-| 10:20.8 | Nueve de cada diez. | BANCO: detalle nocturno de ciudad (licencia revisada: país y época) | viñeta + grano |  | punch-in 115 % en la palabra clave | corte en el golpe | golpe grave |
-| 10:22.7 | Y no hablamos de héroes de película. | BANCO: butacas de cine vacías |  |  | push-in | corte | proyector |
-| 10:25.9 | Hablamos de gente que se pone en medio, que aparta al agreso… | GRAF: tres iconos a tinta: APARTAR · PEDIR CALMA · CONSOLAR |  |  | iconos que se dibujan | corte | pluma por icono |
-| 10:30.9 | …r, que pide calma con las manos o que consuela a la víctima. | GRAF: otro encuadre del mismo recurso (detalle) |  |  | punch-in 120 % / cambio de ángulo | corte en el golpe | pluma por icono |
-| 10:36.0 | Y hay algo todavía más sorprendente. | GRAF: la curva de antes se da la vuelta: a más testigos, MÁS ayuda |  | MÁS TESTIGOS = MÁS AYUDA | la curva gira | match cut | tono ascendente |
-| 10:38.7 | Cuantos más testigos hay, más probable es que alguien ayude. | MAPA: el lugar del capítulo (OpenStreetMap) | pin de lacre |  | zoom de mapa | zoom de mapa | whoosh |
-| 10:43.1 | Justo lo contrario de lo que nos habían contado. | GRAF: la curva de antes se da la vuelta: a más testigos, MÁS ayuda |  | MÁS TESTIGOS = MÁS AYUDA | la curva gira | match cut | tono ascendente |
-| 10:47.1 | Así que José Vicente, Ignacio y Jesús no eran una r… | DOC: las tres carpetas, ahora con el sello «NO ERAN UNA RAREZA» |  |  | sello | match cut | golpe de sello |
-| 10:51.5 | …areza en un mundo de gente que mira hacia otro lado. | DOC: otro encuadre del mismo recurso (detalle) |  |  | punch-in 120 % / cambio de ángulo | corte en el golpe | golpe de sello |
-| 10:56.0 | Hicieron lo que, según ese estudio, casi siempre hace alguien. | DOC: las tres carpetas, ahora con el sello «NO ERAN UNA RAREZA» |  |  | sello | match cut | golpe de sello |
-| 11:00.3 | Pero el estudio mide una cosa, y no otra. | GRAF: balanza a tinta: INTERVIENE ✓ · LE PASA ALGO ? |  |  | trazo | corte | pluma |
-| 11:04.3 | Mide si alguien interviene. No mide qué le pasa al que interviene. | CC: calle real del lugar del capítulo (Commons) | parallax 2,5D + rótulo |  | push-in 110 % | L-cut | ambiente del lugar |
-| 11:09.5 | Y sus propios autores advierten de que es un estudio … | GRAF: balanza a tinta: INTERVIENE ✓ · LE PASA ALGO ? |  |  | trazo | corte | pluma |
-| 11:13.7 | …de observación: muestra lo que pasa, no por qué pasa. | GRAF: otro encuadre del mismo recurso (detalle) |  |  | punch-in 120 % / cambio de ángulo | corte en el golpe | pluma |
-| 11:18.0 | Y ahí está la parte que duele. | NEGRO |  |  | fundido | fundido a negro | silencio + tono grave |
-| 11:21.1 | — | CARTELA sobre papel envejecido | pestaña de archivo | V · EL PRECIO | pestaña que se despliega + cuenta de capítulos | fundido a negro | golpe de sello + riser → silencio |
-| 11:24.1 | Casi siempre, intervenir acaba bien. Y entonces no sale en ninguna noticia. | BANCO: periódicos apilados, sin cabeceras legibles |  | ACABARON MAL | push-in | corte | papel |
-| 11:29.3 | Estos tres casos los conocemos precisamente porque acabaron mal. | DOC: hoja del expediente con la frase clave subrayada | subrayado de lacre |  | subrayado animado | match cut | papel + pluma |
-| 11:33.3 | En Londres, Ignacio se enfrentó a tres terroristas armados con cuchillos. | CC: Puente de Londres con las barreras de seguridad instaladas después (Commons) | viñeta fuerte |  | temblor suave | corte seco | sirena lejana |
-| 11:38.1 | En Valencia, según la investigación, había tres personas, que hoy siguen investigadas. | CC: plaza de Cánovas de día (Commons) | rótulo «CAUSA ABIERTA» |  | parallax | whip | ciudad |
-| 11:43.3 | Y en los tres casos hay alguien a quien defendieron. | REC: silla volcada del inicio, ahora levantada (2,5D, sin personas) |  | NO ESTUVO SOLO | la silla se endereza | fundido cruzado | nota sostenida |
-| 11:47.7 | Alguien que, en el peor momento de su vida, no estuvo solo. | BANCO: detalle nocturno de ciudad (licencia revisada: país y época) | viñeta + grano |  | punch-in 115 % en la palabra clave | corte en el golpe | golpe grave |
-| 11:52.9 | *[silencio 1.0 s]* | (se mantiene el plano) | la música cae a 0 | | congelado suave | — | silencio |
-| 11:53.9 | Hoy, la causa de Valencia sigue abierta. | DOC: carpeta «CAUSA ABIERTA · VALÈNCIA» | cinta roja sin cerrar | SIGUE ABIERTA | push-in | corte | papel |
-| 11:57.0 | Los tres investigados están en prisión provisional, y un j… | BANCO: puerta exterior de un centro penitenciario español (licencia revisada) | fecha en lacre | 08·12 · PRISIÓN PROVISIONAL | push-in lento | fundido cruzado | puerta metálica |
-| 12:00.9 | …uez tendrá que decidir qué pasó exactamente esa madrugada. | BANCO: otro encuadre del mismo recurso (detalle) | fecha en lacre |  | punch-in 120 % / cambio de ángulo | corte en el golpe | puerta metálica |
-| 12:04.7 | José Vicente recibirá en febrero su distinción de la Policía Local de València. | GRAF: palabra clave en hueso sobre papel | trazo de lacre |  | trazo | whip | whoosh |
-| 12:10.3 | Ignacio tiene su Gran Cruz, su medalla y su calle. | DOCR: BOE-A-2017-6597 (BOE del 10/06/2017), página real | subrayado en lacre del nombre | BOE · 10·06·2017 | zoom al texto | match cut | papel + golpe de sello |
-| 12:14.7 | Y Jesús Neira tuvo a un país entero pendiente de él. | BANCO: televisor de los 2000 en un salón, encendido (pantalla sin imagen reconocible) | barrido de líneas |  | zoom a pantalla | corte en el golpe | murmullo de noticiario |
-| 12:19.5 | Si alguna vez te toca, recuerda lo que describe ese estudio:… | REC: acera mojada de noche, unos pasos que se detienen (solo sombra en el suelo) | sombra 2,5D |  | desenfoque → foco | J-cut (pasos antes del corte) | pasos que se paran |
-| 12:23.5 | … casi nunca interviene una sola persona. Intervienen varias. | REC: otro encuadre del mismo recurso (detalle) | sombra 2,5D |  | punch-in 120 % / cambio de ángulo | corte en el golpe | pasos que se paran |
-| 12:27.5 | Llama al 112. Busca a otros. No te quedes solo. | GRAF: «112» en hueso sobre papel, grande |  | LLAMA AL 112 | aparición seca | corte | golpe |
-| 12:31.9 | Y ahora te pregunto a ti, con la mano en el corazón. | BANCO: la terraza del inicio, vacía, con la luz de la farola | texto de pregunta | ¿TE HABRÍAS METIDO? | cursor que parpadea | corte | música baja |
-| 12:37.1 | ¿Te habrías metido? Sí o no. Te leo en los comentarios. | MAPA: el lugar del capítulo (OpenStreetMap) | pin de lacre |  | zoom de mapa | zoom de mapa | whoosh |
-| 12:41.9 | El siguiente expediente te está esperando aquí. | BANCO: la misma terraza, de día | entrada de los huecos de pantalla final | SIGUIENTE EXPEDIENTE | entrada del recuadro | corte | golpe final + cama |
-| 12:45.0 | — | PANTALLA FINAL: fondo BANCO de la terraza de día con huecos fijos (hp_final3d no: aquí fondo real) | sello LA ESPAÑA MALDITA | SIGUIENTE EXPEDIENTE | entrada de recuadros | corte | cama musical 20 s |
+| 7:04.3 | Lo que sí sabemos es esto: por meterse, acabó en coma. | BANCO: monitor de constantes de hospital en penumbra (licencia revisada) | viñeta | EN COMA | plano fijo | fundido cruzado | pitido de monitor muy bajo |
+| 7:09.1 | Tres casos. Tres hombres que no miraron hacia otro lado. | DOC: las tres carpetas cerradas en fila | sello en cada una | TRES EXPEDIENTES | travelling lateral | match cut | tres golpes |
+| 7:13.4 | Y entonces llega la pregunta incómoda. | GRAF: palabra clave en hueso sobre papel | trazo de lacre |  | trazo | whip | whoosh |
+| 7:16.2 | Si ellos se metieron, ¿qué hacían los demás? | BANCO: ventanas iluminadas de un bloque de pisos de noche | interrogación de lacre | ¿Y LOS DEMÁS? | push-in lento | corte | silencio + riser |
+| 7:19.8 | Porque llevamos sesenta años oyendo la misma respuesta: nada. | MAPA: el lugar del capítulo (OpenStreetMap) | pin de lacre |  | zoom de mapa | zoom de mapa | whoosh |
+| 7:23.7 | — | CARTELA sobre papel envejecido | pestaña de archivo | IV · EL MITO DE LOS 38 | pestaña que se despliega + cuenta de capítulos | fundido a negro | golpe de sello + riser → silencio |
+| 7:26.7 | Nueva York, marzo de 1964. | CC: Austin Street, Kew Gardens (Queens), lugar real (Commons) | parallax + rótulo | QUEENS · 1964 | parallax lento | zoom de mapa | tráfico de época lejano |
+| 7:29.1 | Una mujer joven, Kitty Genovese, es asesi… | CC: calle real del lugar del capítulo (Commons) | parallax 2,5D + rótulo |  | push-in 110 % | L-cut | ambiente del lugar |
+| 7:32.1 | …nada de madrugada en el barrio de Queens. | CC: Austin Street, Kew Gardens (Queens), lugar real (Commons) | parallax + rótulo | QUEENS · 1964 | parallax lento | zoom de mapa | tráfico de época lejano |
+| 7:35.1 | Poco después, el New York Times publica … | DOC: titular recreado solo con la cifra «38» (sin reproducir la portada del NYT) | subrayado de lacre en «38» | 38 | máquina de escribir | whip | rotativa de imprenta |
+| 7:38.3 | …la historia que dará la vuelta al mundo. | DOC: otro encuadre del mismo recurso (detalle) | subrayado de lacre en «38» |  | punch-in 120 % / cambio de ángulo | corte en el golpe | rotativa de imprenta |
+| 7:41.5 | Treinta y ocho vecinos lo vieron, o lo oyeron. Y ninguno hizo nada. | BANCO: fachada de bloque de ladrillo neoyorquino de noche, ventanas iluminadas | contador 0→38 en las ventanas | 38 TESTIGOS | contador | corte en el golpe | golpe por decena |
+| 7:47.1 | Treinta y ocho testigos. La cifra se convierte en un símbolo. | DOC: hoja del expediente con la frase clave subrayada | subrayado de lacre |  | subrayado animado | match cut | papel + pluma |
+| 7:51.9 | Y de ahí sale una de las ideas más famosas de la psicología. | DOC: ficha «DARLEY Y LATANÉ · 1968 · EFECTO ESPECTADOR» (cita: JPSP 8(4)) | sello | EFECTO ESPECTADOR | ficha que entra | match cut | papel |
+| 7:57.5 | En 1968, dos investigadores, Darley y Latané, la ponen a pru… | BANCO: detalle nocturno de ciudad (licencia revisada: país y época) | viñeta + grano |  | punch-in 115 % en la palabra clave | corte en el golpe | golpe grave |
+| 8:01.9 | …eba en el laboratorio y le dan nombre: el efecto espectador. | DOC: ficha «DARLEY Y LATANÉ · 1968 · EFECTO ESPECTADOR» (cita: JPSP 8(4)) | sello | EFECTO ESPECTADOR | ficha que entra | match cut | papel |
+| 8:06.4 | En su experimento, los participantes oyen por un inter… | BANCO: intercomunicador antiguo de pared (licencia revisada) | GRAF: icono de una persona → de varias |  | punch-in | corte | estática de intercomunicador |
+| 8:09.8 | …comunicador que otra persona está sufriendo un ataque. | BANCO: otro encuadre del mismo recurso (detalle) | GRAF: icono de una persona → de varias |  | punch-in 120 % / cambio de ángulo | corte en el golpe | estática de intercomunicador |
+| 8:13.2 | Cuando creen que son los únicos que… | BANCO: intercomunicador antiguo de pared (licencia revisada) | GRAF: icono de una persona → de varias |  | punch-in | corte | estática de intercomunicador |
+| 8:16.2 | … lo oyen, casi todos salen a ayudar. | GRAF: palabra clave en hueso sobre papel | trazo de lacre |  | trazo | whip | whoosh |
+| 8:19.2 | Cuando creen que hay más gente escuchando, muchos menos. | BANCO: intercomunicador antiguo de pared (licencia revisada) | GRAF: icono de una persona → de varias |  | punch-in | corte | estática de intercomunicador |
+| 8:23.2 | La idea es sencilla. Cuanta más gente hay de… | GRAF: gráfico propio: a más gente, menos ayuda (curva descendente, sin cifras) |  | MÁS GENTE = MENOS AYUDA | curva que se dibuja | corte | tono descendente |
+| 8:26.6 | …lante, menos probable es que cada uno ayude. | GRAF: otro encuadre del mismo recurso (detalle) |  |  | punch-in 120 % / cambio de ángulo | corte en el golpe | tono descendente |
+| 8:30.0 | Todos esperan a que lo haga otro. | GRAF: gráfico propio: a más gente, menos ayuda (curva descendente, sin cifras) |  | MÁS GENTE = MENOS AYUDA | curva que se dibuja | corte | tono descendente |
+| 8:33.2 | Lo has oído mil veces. Lo hemos oído todos. | BANCO: aula universitaria vacía con pizarra |  |  | push-in | corte | eco de aula |
+| 8:37.2 | Pero aquí viene el giro. | NEGRO |  | EL GIRO | punch-in seco | corte a negro | silencio 1 s → golpe |
+| 8:39.5 | *[silencio 1.0 s]* | (se mantiene el plano) | la música cae a 0 | | congelado suave | — | silencio |
+| 8:40.5 | La historia de los treinta y ocho testigos no era verdad. | GRAF: la cifra «38» que se tacha en lacre |  | NO ERA VERDAD | tachón | corte seco | golpe grave |
+| 8:45.3 | En 2007, una revisión publicada en la revista American Psychologist… | DOC: ficha «MANNING, LEVINE Y COLLINS · 2007 · AMERICAN PSYCHOLOGIST» | tres líneas tachadas: 38 TESTIGOS · VIERON EL CRIMEN · NO HICIERON NADA | 2007 | tachón por línea | match cut | pluma |
+| 8:49.9 | … concluyó que no hay pruebas de que hubiera treinta y ocho testigos. | DOC: otro encuadre del mismo recurso (detalle) | tres líneas tachadas: 38 TESTIGOS · VIERON EL CRIMEN · NO HICIERON NADA |  | punch-in 120 % / cambio de ángulo | corte en el golpe | pluma |
+| 8:54.6 | Ni de que vieran el crimen. Ni d… | MAPA: el lugar del capítulo (OpenStreetMap) | pin de lacre |  | zoom de mapa | zoom de mapa | whoosh |
+| 8:57.6 | …e que se quedaran sin hacer nada. | MAPA: otro encuadre del mismo recurso (detalle) | pin de lacre |  | punch-in 120 % / cambio de ángulo | corte en el golpe | whoosh |
+| 9:00.6 | Y en 2016, el propio New York Times escribió que … | DOC: cita atribuida «exageró enormemente» (NYT, 2016) en tarjeta de papel | subrayado | NYT · 2016 | máquina de escribir | whip | teclas |
+| 9:04.2 | …aquella imagen de testigos impasibles era errónea. | DOC: otro encuadre del mismo recurso (detalle) | subrayado |  | punch-in 120 % / cambio de ángulo | corte en el golpe | teclas |
+| 9:07.8 | Que el artículo había exagerado enormemente cuántos fueron y lo que vieron. | DOC: cita atribuida «exageró enormemente» (NYT, 2016) en tarjeta de papel | subrayado | NYT · 2016 | máquina de escribir | whip | teclas |
+| 9:13.0 | Según esas revisiones, algunos vecinos solo vieron d… | REC: ventana de noche con dos sombras lejanas en la calle (2,5D, sin caras) |  |  | desenfoque | J-cut | voces lejanas indistinguibles |
+| 9:16.4 | …os sombras y pensaron que era una pareja discutiendo. | REC: otro encuadre del mismo recurso (detalle) |  |  | punch-in 120 % / cambio de ángulo | corte en el golpe | voces lejanas indistinguibles |
+| 9:19.9 | Y uno de ellos le gritó al agresor desde la… | BANCO: ventana abierta de noche con luz dentro |  | UNO GRITÓ | punch-in | corte en el golpe | grito lejano no verbal + golpe |
+| 9:23.7 | … ventana. Y el agresor huyó la primera vez. | BANCO: otro encuadre del mismo recurso (detalle) |  |  | punch-in 120 % / cambio de ángulo | corte en el golpe | grito lejano no verbal + golpe |
+| 9:27.5 | El gran símbolo de que nadie ayuda estaba mal contado. | GRAF: la cifra «38» en papel que se rasga | interrogación de lacre | ¿MAL CONTADO? | rasgado de papel | corte seco | riser corto → golpe |
+| 9:31.9 | Pero quedaba la pregunta de verdad. Fuera del… | BANCO: calle de ciudad europea de noche con gente de espaldas, desenfocada |  | ¿EN LA CALLE? | push-in | L-cut | ciudad |
+| 9:35.3 | … laboratorio, en la calle, ¿qué hace la gente? | BANCO: otro encuadre del mismo recurso (detalle) |  |  | punch-in 120 % / cambio de ángulo | corte en el golpe | ciudad |
+| 9:38.7 | En 2019, un equipo de investigadores de varios países publica la respuesta. | DOC: ficha «PHILPOT Y OTROS · AMERICAN PSYCHOLOGIST · 2019/2020» | sello | 2019 | ficha que entra | match cut | papel |
+| 9:43.9 | Y no la sacan de encuestas ni de experim… | BANCO: pared de monitores de videovigilancia (sin imágenes identificables) | punto REC | CÁMARAS DE SEGURIDAD | zoom a un monitor | corte | zumbido de monitores |
+| 9:47.1 | …entos. La sacan de cámaras de seguridad. | BANCO: otro encuadre del mismo recurso (detalle) | punto REC |  | punch-in 120 % / cambio de ángulo | corte en el golpe | zumbido de monitores |
+| 9:50.3 | Analizan doscientos diecinueve conflictos reales grabados en la calle. | GRAF: 219 marcas que se rellenan en una cuadrícula |  | 219 CONFLICTOS | contador 0→219 | corte en el golpe | tic por marca, acelerando |
+| 9:54.3 | En tres ciudades: Lancaster, en Reino Unido. Ámsterd… | CC: Lancaster, centro de noche (Commons) → Ámsterdam (Commons) → Ciudad del Cabo (Commons), tres planos de 1,5 s | rótulo por ciudad | LANCASTER · ÁMSTERDAM · CIUDAD DEL CABO | corte rítmico | corte en el golpe | golpe por ciudad |
+| 9:57.9 | …am, en Países Bajos. Y Ciudad del Cabo, en Sudáfrica. | CC: otro encuadre del mismo recurso (detalle) | rótulo por ciudad |  | punch-in 120 % / cambio de ángulo | corte en el golpe | golpe por ciudad |
+| 10:01.5 | Tres países muy distintos. Y el resultado se repite. | CC: Ciudad del Cabo, calle del centro (Commons) | parallax |  | parallax | L-cut | ciudad |
+| 10:05.5 | Incluso en Ciudad del Cabo, que se suele ver como la me… | DOC: hoja del expediente con la frase clave subrayada | subrayado de lacre |  | subrayado animado | match cut | papel + pluma |
+| 10:10.0 | …nos segura de las tres, la gente interviene casi igual. | CC: Ciudad del Cabo, calle del centro (Commons) | parallax |  | parallax | L-cut | ciudad |
+| 10:14.4 | *[silencio 0.8 s]* | (se mantiene el plano) | la música cae a 0 | | congelado suave | — | silencio |
+| 10:15.2 | En nueve de cada diez conflictos, al menos una persona interviene. | GRAF: 10 siluetas de papel, 9 se iluminan en lacre |  | 9 DE CADA 10 | encendido una a una | corte seco | golpe por silueta → silencio |
+| 10:20.0 | Nueve de cada diez. | BANCO: detalle nocturno de ciudad (licencia revisada: país y época) | viñeta + grano |  | punch-in 115 % en la palabra clave | corte en el golpe | golpe grave |
+| 10:21.9 | Y no hablamos de héroes de película. | BANCO: butacas de cine vacías |  |  | push-in | corte | proyector |
+| 10:25.1 | Hablamos de gente que se pone en medio, que aparta al agreso… | GRAF: tres iconos a tinta: APARTAR · PEDIR CALMA · CONSOLAR |  |  | iconos que se dibujan | corte | pluma por icono |
+| 10:30.1 | …r, que pide calma con las manos o que consuela a la víctima. | GRAF: otro encuadre del mismo recurso (detalle) |  |  | punch-in 120 % / cambio de ángulo | corte en el golpe | pluma por icono |
+| 10:35.2 | Y hay algo todavía más sorprendente. | GRAF: la curva de antes se da la vuelta: a más testigos, MÁS ayuda |  | MÁS TESTIGOS = MÁS AYUDA | la curva gira | match cut | tono ascendente |
+| 10:37.9 | Cuantos más testigos hay, más probable es que alguien ayude. | MAPA: el lugar del capítulo (OpenStreetMap) | pin de lacre |  | zoom de mapa | zoom de mapa | whoosh |
+| 10:42.3 | Justo lo contrario de lo que nos habían contado. | GRAF: la curva de antes se da la vuelta: a más testigos, MÁS ayuda |  | MÁS TESTIGOS = MÁS AYUDA | la curva gira | match cut | tono ascendente |
+| 10:46.3 | Así que José Vicente, Ignacio y Jesús no eran una r… | DOC: las tres carpetas, ahora con el sello «NO ERAN UNA RAREZA» |  |  | sello | match cut | golpe de sello |
+| 10:50.7 | …areza en un mundo de gente que mira hacia otro lado. | DOC: otro encuadre del mismo recurso (detalle) |  |  | punch-in 120 % / cambio de ángulo | corte en el golpe | golpe de sello |
+| 10:55.1 | Hicieron lo que, según ese estudio, casi siempre hace alguien. | DOC: las tres carpetas, ahora con el sello «NO ERAN UNA RAREZA» |  |  | sello | match cut | golpe de sello |
+| 10:59.5 | Pero el estudio mide una cosa, y no otra. | GRAF: balanza a tinta: INTERVIENE ✓ · LE PASA ALGO ? |  |  | trazo | corte | pluma |
+| 11:03.5 | Mide si alguien interviene. No mide qué le pasa al que interviene. | CC: calle real del lugar del capítulo (Commons) | parallax 2,5D + rótulo |  | push-in 110 % | L-cut | ambiente del lugar |
+| 11:08.7 | Y sus propios autores advierten de que es un estudio … | GRAF: balanza a tinta: INTERVIENE ✓ · LE PASA ALGO ? |  |  | trazo | corte | pluma |
+| 11:12.9 | …de observación: muestra lo que pasa, no por qué pasa. | GRAF: otro encuadre del mismo recurso (detalle) |  |  | punch-in 120 % / cambio de ángulo | corte en el golpe | pluma |
+| 11:17.2 | Y ahí está la parte que duele. | NEGRO |  |  | fundido | fundido a negro | silencio + tono grave |
+| 11:20.3 | — | CARTELA sobre papel envejecido | pestaña de archivo | V · EL PRECIO | pestaña que se despliega + cuenta de capítulos | fundido a negro | golpe de sello + riser → silencio |
+| 11:23.3 | Casi siempre, intervenir acaba bien. Y entonces no sale en ninguna noticia. | BANCO: periódicos apilados, sin cabeceras legibles |  | ACABARON MAL | push-in | corte | papel |
+| 11:28.5 | Estos tres casos los conocemos precisamente porque acabaron mal. | DOC: hoja del expediente con la frase clave subrayada | subrayado de lacre |  | subrayado animado | match cut | papel + pluma |
+| 11:32.5 | En Londres, Ignacio se enfrentó a tres terroristas armados con cuchillos. | CC: Puente de Londres con las barreras de seguridad instaladas después (Commons) | viñeta fuerte |  | temblor suave | corte seco | sirena lejana |
+| 11:37.3 | En Valencia, según la investigación, había tres personas, que hoy siguen investigadas. | CC: plaza de Cánovas de día (Commons) | rótulo «CAUSA ABIERTA» |  | parallax | whip | ciudad |
+| 11:42.5 | Y en los tres casos hay alguien a quien defendieron. | REC: silla volcada del inicio, ahora levantada (2,5D, sin personas) |  | NO ESTUVO SOLO | la silla se endereza | fundido cruzado | nota sostenida |
+| 11:46.9 | Alguien que, en el peor momento de su vida, no estuvo solo. | BANCO: detalle nocturno de ciudad (licencia revisada: país y época) | viñeta + grano |  | punch-in 115 % en la palabra clave | corte en el golpe | golpe grave |
+| 11:52.1 | *[silencio 1.0 s]* | (se mantiene el plano) | la música cae a 0 | | congelado suave | — | silencio |
+| 11:53.1 | Hoy, la causa de Valencia sigue abierta. | DOC: carpeta «CAUSA ABIERTA · VALÈNCIA» | cinta roja sin cerrar | SIGUE ABIERTA | push-in | corte | papel |
+| 11:56.2 | Los tres investigados están en prisión provisional, y un j… | BANCO: puerta exterior de un centro penitenciario español (licencia revisada) | fecha en lacre | 08·12 · PRISIÓN PROVISIONAL | push-in lento | fundido cruzado | puerta metálica |
+| 12:00.0 | …uez tendrá que decidir qué pasó exactamente esa madrugada. | BANCO: otro encuadre del mismo recurso (detalle) | fecha en lacre |  | punch-in 120 % / cambio de ángulo | corte en el golpe | puerta metálica |
+| 12:03.9 | José Vicente recibirá en febrero su distinción de la Policía Local de València. | GRAF: palabra clave en hueso sobre papel | trazo de lacre |  | trazo | whip | whoosh |
+| 12:09.5 | Ignacio tiene su Gran Cruz, su medalla y su calle. | DOCR: BOE-A-2017-6597 (BOE del 10/06/2017), página real | subrayado en lacre del nombre | BOE · 10·06·2017 | zoom al texto | match cut | papel + golpe de sello |
+| 12:13.8 | Y Jesús Neira tuvo a un país entero pendiente de él. | BANCO: televisor de los 2000 en un salón, encendido (pantalla sin imagen reconocible) | barrido de líneas |  | zoom a pantalla | corte en el golpe | murmullo de noticiario |
+| 12:18.6 | Si alguna vez te toca, recuerda lo que describe ese estudio:… | REC: acera mojada de noche, unos pasos que se detienen (solo sombra en el suelo) | sombra 2,5D |  | desenfoque → foco | J-cut (pasos antes del corte) | pasos que se paran |
+| 12:22.7 | … casi nunca interviene una sola persona. Intervienen varias. | REC: otro encuadre del mismo recurso (detalle) | sombra 2,5D |  | punch-in 120 % / cambio de ángulo | corte en el golpe | pasos que se paran |
+| 12:26.7 | Llama al 112. Busca a otros. No te quedes solo. | GRAF: «112» en hueso sobre papel, grande |  | LLAMA AL 112 | aparición seca | corte | golpe |
+| 12:31.1 | Y ahora te pregunto a ti, con la mano en el corazón. | BANCO: la terraza del inicio, vacía, con la luz de la farola | texto de pregunta | ¿TE HABRÍAS METIDO? | cursor que parpadea | corte | música baja |
+| 12:36.3 | ¿Te habrías metido? Sí o no. Te leo en los comentarios. | MAPA: el lugar del capítulo (OpenStreetMap) | pin de lacre |  | zoom de mapa | zoom de mapa | whoosh |
+| 12:41.1 | El siguiente expediente te está esperando aquí. | BANCO: la misma terraza, de día | entrada de los huecos de pantalla final | SIGUIENTE EXPEDIENTE | entrada del recuadro | corte | golpe final + cama |
+| 12:44.2 | — | PANTALLA FINAL: fondo BANCO de la terraza de día con huecos fijos (hp_final3d no: aquí fondo real) | sello LA ESPAÑA MALDITA | SIGUIENTE EXPEDIENTE | entrada de recuadros | corte | cama musical 20 s |
 
-**Resumen:** 212 filas en 13:05.0 → un cambio cada 3.7 s de media (objetivo 3-7 s). Filas con imagen REAL (CC/MAPA/BANCO/DOCR): 107 de 212 (50 %; objetivo ≥40 %). Máximo de filas seguidas del mismo tipo: 3.
+**Resumen:** 212 filas en 13:04.2 → un cambio cada 3.7 s de media (objetivo 3-7 s). Filas con imagen REAL (CC/MAPA/BANCO/DOCR): 108 de 212 (51 %; objetivo ≥40 %). Máximo de filas seguidas del mismo tipo: 3.
 
 ## Riesgos y pendientes
 - [PENDIENTE] Fotos CC concretas (Joaquín Costa/Cánovas, Borough Market, Puente de Londres, Ferrol, Majadahonda, Austin Street, Lancaster, Ámsterdam, Ciudad del Cabo, George Medal): localizarlas y bajarlas por upload.wikimedia.org con autor y licencia. Si falta alguna, pasa a BANCO revisado o MAPA, nunca a recreación con personas.

@@ -74,7 +74,7 @@ REGLAS = [
  (r'coma', ['hospital'], None), (r'España entera|país entero', ['tv'], None), (r'Ministerio de Igualdad', ['prensa'], None),
  (r'envía a prisión|libertad provisional', ['prision', 'justicia'], None), (r'se tuerce', ['archivo'], None),
  (r'juicio nunca|Nunca fue juzgado', ['justicia'], None), (r'Neira sobrevivió|hemorragia', ['hospital'], None),
- (r'no lo vamos a afirmar|Nadie ha demostrado', ['archivo'], None), (r'casi le cuesta la vida', ['silla'], None),
+ (r'no lo vamos a afirmar|Nadie ha demostrado', ['archivo'], None), (r'acabó en coma\.$', ['silla'], None),
  (r'Tres casos|Tres hombres', ['archivo'], None), (r'pregunta incómoda|qué hacían los demás|respuesta: nada', ['ventanas'], None),
  (r'Nueva York, marzo de 1964', ['nyc'], ['pf6507350']), (r'Queens', [], ['pf5226680']), (r'New York Times publica', ['prensa'], None),
  (r'Treinta y ocho vecinos|Treinta y ocho testigos', ['ventanas', 'nyc'], None), (r'psicología|Darley', ['aula'], None),
@@ -245,7 +245,7 @@ def eventos(L):
     TEC('Tiempo después, el acusado sale', ['LIBERTAD PROVISIONAL'], dur=3.6)
     ME('hp_consta', 'Y el juicio nunca se celebra', 'mesa_d', hasta='Neira sobrevivió', consta=['El acusado muere en 2010'], no=['Juicio', 'Sentencia', 'Su nombre en este vídeo'])
     ME('hp_consta', 'Neira sobrevivió', 'mesa_c', hasta='Lo que sí sabemos es esto', consta=['Sobrevivió', 'Murió años después, a los 62, de una hemorragia cerebral'], no=['Relación con la agresión'])
-    NEG('casi le cuesta la vida', 'CASI LE CUESTA LA VIDA', dur=2.8)
+    NEG('por meterse, acabó en coma', 'LO DEJÓ EN COMA', dur=2.8)
     E('hp_mesa_carpetas', 'Tres casos. Tres hombres', dur=3.6, carpetas=['VALÈNCIA · 2026', 'LONDRES · 2017', 'MAJADAHONDA · 2008'], titulo='TRES EXPEDIENTES')
     PAL('Si ellos se metieron', [('¿Y LOS DEMÁS?', R_)], dur=2.6, size=170)
     PAL('Porque llevamos sesenta años', [('SESENTA AÑOS', H_), ('LA MISMA RESPUESTA: NADA', R_)], dur=3.6, size=110)
@@ -445,7 +445,7 @@ if __name__ == '__main__':
             if tp == 'hp_negro':
                 if p.get('texto'):
                     P('riser', t0 - 1.1, 0.35, 'antes de revelación')
-                    P('braam' if p.get('texto') in ('EL GIRO', 'LA PARTE QUE DUELE', 'CASI LE CUESTA LA VIDA') else 'impacto', t0 + 0.15, 0.9, p['texto'])
+                    P('braam' if p.get('texto') in ('EL GIRO', 'LA PARTE QUE DUELE', 'LO DEJÓ EN COMA') else 'impacto', t0 + 0.15, 0.9, p['texto'])
             elif tp == 'hp_pestana':
                 P('reverse', t0 - 0.9, 0.5, 'entrada de capítulo'); P('impacto', t0 + 0.6, 1.0, 'cartela'); P('foley:papel', t0 + 0.2, 0.7, 'pestaña')
             elif tp == 'hp_video':

@@ -134,84 +134,84 @@ Cada CC★ lleva su alternativa entre paréntesis. Sin ellas, el vídeo pierde e
 | 6:50.7 | Neira sobrevivió. | PX pf3952068 Madrid de día + texto | sobrevivió: vuelve la luz, en su ciudad | deriva | SOBREVIVIÓ |
 | 6:51.8 | Murió años después, a los 62, de una hemorragia cerebral. | FICHA (documento en la mesa) «murió a los 62…» / NO CONSTA: relación con la agresión | lo que se sabe y lo que no | cámara de mesa |  |
 | 6:56.2 | Nadie ha demostrado que una cosa tenga que ver con la otra, y aquí no lo vamos a afirmar. | PX pf8357749 flores sobre una lápida | respeto: no afirmamos lo que no consta (separa la ficha del negro) | empuje lento |  |
-| 7:04.3 | Lo que sí sabemos es esto: por meterse, casi le cuesta la vida. | NEGRO | golpe de verdad 3 de 4 | — | CASI LE CUESTA LA VIDA |
-| 7:09.9 | Tres casos. Tres hombres que no miraron hacia otro lado. | GRAF las tres carpetas en fila | los tres casos | travelling | TRES EXPEDIENTES |
-| 7:14.3 | Y entonces llega la pregunta incómoda. | PX pf2148190 fachada de bloque con ventanas iluminadas | los demás: las ventanas de los que miran | empuje |  |
-| 7:17.0 | Si ellos se metieron, ¿qué hacían los demás? | PX pf4861938 bloques de noche | ¿qué hacían? | deriva | ¿Y LOS DEMÁS? |
-| 7:20.6 | Porque llevamos sesenta años oyendo la misma respuesta: nada. | PX pf10545076 patio de luces | «nada»: la respuesta de siempre | contrapicado | LA MISMA RESPUESTA: NADA |
-| 7:24.5 | — | CARTELA IV (corte seco de música, 0,6 s de silencio, golpe y tema nuevo) | — | — | — |
+| 7:04.3 | Lo que sí sabemos es esto: por meterse, acabó en coma. | NEGRO | golpe de verdad 3 de 4 (lo verificado: «lo dejó en coma») | — | LO DEJÓ EN COMA |
+| 7:09.1 | Tres casos. Tres hombres que no miraron hacia otro lado. | GRAF las tres carpetas en fila | los tres casos | travelling | TRES EXPEDIENTES |
+| 7:13.4 | Y entonces llega la pregunta incómoda. | PX pf2148190 fachada de bloque con ventanas iluminadas | los demás: las ventanas de los que miran | empuje |  |
+| 7:16.2 | Si ellos se metieron, ¿qué hacían los demás? | PX pf4861938 bloques de noche | ¿qué hacían? | deriva | ¿Y LOS DEMÁS? |
+| 7:19.8 | Porque llevamos sesenta años oyendo la misma respuesta: nada. | PX pf10545076 patio de luces | «nada»: la respuesta de siempre | contrapicado | LA MISMA RESPUESTA: NADA |
+| 7:23.7 | — | CARTELA IV (corte seco de música, 0,6 s de silencio, golpe y tema nuevo) | — | — | — |
 
 ## IV · EL MITO DE LOS 38
 
 | t | frase | plano | qué enseña y por qué | movimiento | texto |
 |---|---|---|---|---|---|
-| 7:27.5 | Nueva York, marzo de 1964. | PX pf6507350 calle de Nueva York en blanco y negro (SIN rótulo de barrio) | Nueva York, la época | deriva | MARZO DE 1964 |
-| 7:29.9 | Una mujer joven, Kitty Genovese, es asesinada de madrugada en el barrio de Queens. | CC★18 Kew Gardens, Lefferts Blvd (si no llega: PX pf5226680 Sunnyside, Queens)<br>**+ 2.º plano:** CC★19 Austin Street, Forest Hills, SIN rótulo (si no llega: PX pf4754135) | el barrio del caso | deriva | KEW GARDENS · QUEENS |
-| 7:35.9 | Poco después, el New York Times publica la historia que dará la vuelta al mundo. | PX pf3488861 periódicos<br>**+ 2.º plano:** PX pf1853667 pila de periódicos | el periódico que lo cuenta | empuje |  |
-| 7:42.3 | Treinta y ocho vecinos lo vieron, o lo oyeron. Y ninguno hizo nada. | GRAF cifra «38» | la cifra del mito | contador | «NINGUNO HIZO NADA» |
-| 7:47.9 | Treinta y ocho testigos. La cifra se convierte en un símbolo. | PX pf1745122 fachada de ladrillo con escalera de incendios | los 38 vecinos, sus ventanas | contrapicado | 38 TESTIGOS |
-| 7:52.7 | Y de ahí sale una de las ideas más famosas de la psicología. | PX pf1699745 aula vacía<br>**+ 2.º plano:** PX pf1248088 máquina de escribir (se escribe el estudio) | de ahí sale la psicología | empuje |  |
-| 7:58.3 | En 1968, dos investigadores, Darley y Latané, la ponen a prueba en el laboratorio y le dan nombre: el efecto espectador. | FICHA mesa 3D «DARLEY Y LATANÉ · 1968 · EFECTO ESPECTADOR» | quién y cuándo | cámara de mesa |  |
-| 8:07.2 | En su experimento, los participantes oyen por un intercomunicador que otra persona está sufriendo un ataque. | PX pf2567401 intercomunicador antiguo<br>**+ 2.º plano:** intercomunicador, detalle de la rejilla | el aparato del experimento | empuje |  |
-| 8:14.0 | Cuando creen que son los únicos que lo oyen, casi todos salen a ayudar. | PX pf143467 timbre «PRESS FOR ATTENTION»<br>**+ 2.º plano:** GRAF una sola silueta encendida (solo: se ayuda) | solo: se pulsa, se ayuda | empuje |  |
-| 8:20.0 | Cuando creen que hay más gente escuchando, muchos menos. | PX pf400811 multitud | con más gente: menos ayuda | deriva |  |
-| 8:24.0 | La idea es sencilla. Cuanta más gente hay delante, menos probable es que cada uno ayude. | GRAF curva descendente (sin cifras) | la idea en un gráfico | curva | MÁS GENTE = MENOS AYUDA |
-| 8:30.8 | Todos esperan a que lo haga otro. | (misma curva) | — | — |  |
-| 8:34.0 | Lo has oído mil veces. Lo hemos oído todos. | PX pf1844964 televisor antiguo | lo hemos oído en la tele y en clase durante décadas | empuje |  |
-| 8:38.0 | Pero aquí viene el giro. | NEGRO | golpe de verdad 4 de 4: el giro | — | EL GIRO |
-| 8:40.3 | — | SILENCIO 1.0 s antes de la revelación | — | — | — |
-| 8:41.3 | La historia de los treinta y ocho testigos no era verdad. | GRAF «38» tachado en lacre | no era verdad | tachón | NO ERA VERDAD |
-| 8:46.1 | En 2007, una revisión publicada en la revista American Psychologist concluyó que no hay pruebas de que hubiera treinta y ocho testigos. | FICHA (hoja tecleada «no consta») «AMERICAN PSYCHOLOGIST · 2007»: 38 testigos… | la revisión, punto por punto | tecleado |  |
-| 8:55.4 | Ni de que vieran el crimen. Ni de que se quedaran sin hacer nada. | (misma ficha) | — | — |  |
-| 9:01.4 | Y en 2016, el propio New York Times escribió que aquella imagen de testigos impasibles era errónea. | PX pf4565916 periódico real doblado + cita superpuesta «EXAGERÓ ENORMEMENTE» (NYT, 2016) | la rectificación del propio periódico | cámara de mesa |  |
-| 9:08.6 | Que el artículo había exagerado enormemente cuántos fueron y lo que vieron. | (misma) | — | — |  |
-| 9:13.8 | Según esas revisiones, algunos vecinos solo vieron dos sombras y pensaron que era una pareja discutiendo. | PX pf4028734 fachada de pisos de noche<br>**+ 2.º plano:** PX pf2098351 calle de ladrillo de Nueva York | vecinos que vieron dos sombras | deriva |  |
-| 9:20.7 | Y uno de ellos le gritó al agresor desde la ventana. Y el agresor huyó la primera vez. | PX pf5146246 edificio esquinero<br>**+ 2.º plano:** PX pf7665799 esquina de Nueva York | uno gritó desde la ventana | contrapicado | UNO GRITÓ |
-| 9:28.3 | El gran símbolo de que nadie ayuda estaba mal contado. | GRAF «NADIE AYUDA» que se rompe | el símbolo cae | rotura | ESTABA MAL CONTADO |
-| 9:32.7 | Pero quedaba la pregunta de verdad. Fuera del laboratorio, en la calle, ¿qué hace la gente? | PX pf6895856 gente en la calle<br>**+ 2.º plano:** PX pf4753837 cámara en una esquina (la calle vista por cámaras) | la calle de verdad | deriva |  |
-| 9:39.5 | En 2019, un equipo de investigadores de varios países publica la respuesta. | FICHA mesa 3D «PHILPOT Y OTROS · 2019» | quién y cuándo | cámara de mesa |  |
-| 9:44.7 | Y no la sacan de encuestas ni de experimentos. La sacan de cámaras de seguridad. | PX pf2616771 muro de cámaras<br>**+ 2.º plano:** PX pf1944039 farola con cámara | el método: cámaras de seguridad | empuje | CÁMARAS DE SEGURIDAD |
-| 9:51.2 | Analizan doscientos diecinueve conflictos reales grabados en la calle. | GRAF cifra «219» | el tamaño de la muestra | contador | CONFLICTOS REALES |
-| 9:55.1 | En tres ciudades: Lancaster, en Reino Unido. Ámsterdam, en Países Bajos. Y Ciudad del Cabo, en Sudáfrica. | NE mapa: Lancaster · Ámsterdam · Ciudad del Cabo + CC★20 Lancaster + PX pf1150319 Ámsterdam + PX pf800681 Ciudad del Cabo (1,5 s cada una) | las tres ciudades que se nombran, en orden | zoom de mapa + cortes |  |
-| 10:02.4 | Tres países muy distintos. Y el resultado se repite. | PX pf4625104 Ámsterdam, canal | países muy distintos | deriva |  |
-| 10:06.3 | Incluso en Ciudad del Cabo, que se suele ver como la menos segura de las tres, la gente interviene casi igual. | PX pf3541607 Ciudad del Cabo de noche<br>**+ 2.º plano:** PX pf4013231 Ciudad del Cabo, calle del centro | la ciudad que se nombra | deriva |  |
-| 10:15.2 | — | SILENCIO 0.8 s antes de la revelación | — | — | — |
-| 10:16.0 | En nueve de cada diez conflictos, al menos una persona interviene. | GRAF 10 siluetas, 9 en lacre | el dato, visible | encendido | 9 DE CADA 10 |
-| 10:20.8 | Nueve de cada diez. | (mismo gráfico) | — | — |  |
-| 10:22.7 | Y no hablamos de héroes de película. | PX pf4684995 gente corriente de espaldas por la calle | no son héroes de película: gente normal | empuje |  |
-| 10:25.9 | Hablamos de gente que se pone en medio, que aparta al agresor, que pide calma con las manos o que consuela a la víctima. | GRAF tres tarjetas: APARTAR · PEDIR CALMA · CONSOLAR | qué hace la gente, según el estudio | tarjetas |  |
-| 10:36.0 | Y hay algo todavía más sorprendente. | PX pf400811 multitud (detalle) | algo más sorprendente | punch-in |  |
-| 10:38.7 | Cuantos más testigos hay, más probable es que alguien ayude. | GRAF curva ascendente | más testigos, más ayuda | curva | MÁS TESTIGOS = MÁS AYUDA |
-| 10:43.1 | Justo lo contrario de lo que nos habían contado. | (misma curva) | — | — |  |
-| 10:47.1 | Así que José Vicente, Ignacio y Jesús no eran una rareza en un mundo de gente que mira hacia otro lado. | GRAF las tres carpetas con sello «NO ERAN UNA RAREZA» | vuelta a los tres casos | sello |  |
-| 10:56.0 | Hicieron lo que, según ese estudio, casi siempre hace alguien. | PX pf3822975 Southwark (Londres) → PX pf973511 València | lo que hicieron en sus calles | corte |  |
-| 11:00.3 | Pero el estudio mide una cosa, y no otra. | FICHA (tarjeta de expediente) «QUÉ MIDE EL ESTUDIO» | el límite del estudio | tarjeta |  |
-| 11:04.3 | Mide si alguien interviene. No mide qué le pasa al que interviene. | (misma ficha) | — | — |  |
-| 11:09.5 | Y sus propios autores advierten de que es un estudio de observación: muestra lo que pasa, no por qué pasa. | PX pf7267551 cámaras (detalle)<br>**+ 2.º plano:** PX pf2847442 cámara de poste | observación: lo que ve una cámara | punch-in |  |
-| 11:18.0 | Y ahí está la parte que duele. | PX pf2847442 cámara de poste (mismo plano) + texto | lo que la cámara no ve: la parte que duele (sin negro) | empuje | LA PARTE QUE DUELE |
-| 11:21.1 | — | CARTELA V (corte seco de música, 0,6 s de silencio, golpe y tema nuevo) | — | — | — |
+| 7:26.7 | Nueva York, marzo de 1964. | PX pf6507350 calle de Nueva York en blanco y negro (SIN rótulo de barrio) | Nueva York, la época | deriva | MARZO DE 1964 |
+| 7:29.1 | Una mujer joven, Kitty Genovese, es asesinada de madrugada en el barrio de Queens. | CC★18 Kew Gardens, Lefferts Blvd (si no llega: PX pf5226680 Sunnyside, Queens)<br>**+ 2.º plano:** CC★19 Austin Street, Forest Hills, SIN rótulo (si no llega: PX pf4754135) | el barrio del caso | deriva | KEW GARDENS · QUEENS |
+| 7:35.1 | Poco después, el New York Times publica la historia que dará la vuelta al mundo. | PX pf3488861 periódicos<br>**+ 2.º plano:** PX pf1853667 pila de periódicos | el periódico que lo cuenta | empuje |  |
+| 7:41.5 | Treinta y ocho vecinos lo vieron, o lo oyeron. Y ninguno hizo nada. | GRAF cifra «38» | la cifra del mito | contador | «NINGUNO HIZO NADA» |
+| 7:47.1 | Treinta y ocho testigos. La cifra se convierte en un símbolo. | PX pf1745122 fachada de ladrillo con escalera de incendios | los 38 vecinos, sus ventanas | contrapicado | 38 TESTIGOS |
+| 7:51.9 | Y de ahí sale una de las ideas más famosas de la psicología. | PX pf1699745 aula vacía<br>**+ 2.º plano:** PX pf1248088 máquina de escribir (se escribe el estudio) | de ahí sale la psicología | empuje |  |
+| 7:57.5 | En 1968, dos investigadores, Darley y Latané, la ponen a prueba en el laboratorio y le dan nombre: el efecto espectador. | FICHA mesa 3D «DARLEY Y LATANÉ · 1968 · EFECTO ESPECTADOR» | quién y cuándo | cámara de mesa |  |
+| 8:06.4 | En su experimento, los participantes oyen por un intercomunicador que otra persona está sufriendo un ataque. | PX pf2567401 intercomunicador antiguo<br>**+ 2.º plano:** intercomunicador, detalle de la rejilla | el aparato del experimento | empuje |  |
+| 8:13.2 | Cuando creen que son los únicos que lo oyen, casi todos salen a ayudar. | PX pf143467 timbre «PRESS FOR ATTENTION»<br>**+ 2.º plano:** GRAF una sola silueta encendida (solo: se ayuda) | solo: se pulsa, se ayuda | empuje |  |
+| 8:19.2 | Cuando creen que hay más gente escuchando, muchos menos. | PX pf400811 multitud | con más gente: menos ayuda | deriva |  |
+| 8:23.2 | La idea es sencilla. Cuanta más gente hay delante, menos probable es que cada uno ayude. | GRAF curva descendente (sin cifras) | la idea en un gráfico | curva | MÁS GENTE = MENOS AYUDA |
+| 8:30.0 | Todos esperan a que lo haga otro. | (misma curva) | — | — |  |
+| 8:33.2 | Lo has oído mil veces. Lo hemos oído todos. | PX pf1844964 televisor antiguo | lo hemos oído en la tele y en clase durante décadas | empuje |  |
+| 8:37.2 | Pero aquí viene el giro. | NEGRO | golpe de verdad 4 de 4: el giro | — | EL GIRO |
+| 8:39.5 | — | SILENCIO 1.0 s antes de la revelación | — | — | — |
+| 8:40.5 | La historia de los treinta y ocho testigos no era verdad. | GRAF «38» tachado en lacre | no era verdad | tachón | NO ERA VERDAD |
+| 8:45.3 | En 2007, una revisión publicada en la revista American Psychologist concluyó que no hay pruebas de que hubiera treinta y ocho testigos. | FICHA (hoja tecleada «no consta») «AMERICAN PSYCHOLOGIST · 2007»: 38 testigos… | la revisión, punto por punto | tecleado |  |
+| 8:54.6 | Ni de que vieran el crimen. Ni de que se quedaran sin hacer nada. | (misma ficha) | — | — |  |
+| 9:00.6 | Y en 2016, el propio New York Times escribió que aquella imagen de testigos impasibles era errónea. | PX pf4565916 periódico real doblado + cita superpuesta «EXAGERÓ ENORMEMENTE» (NYT, 2016) | la rectificación del propio periódico | cámara de mesa |  |
+| 9:07.8 | Que el artículo había exagerado enormemente cuántos fueron y lo que vieron. | (misma) | — | — |  |
+| 9:13.0 | Según esas revisiones, algunos vecinos solo vieron dos sombras y pensaron que era una pareja discutiendo. | PX pf4028734 fachada de pisos de noche<br>**+ 2.º plano:** PX pf2098351 calle de ladrillo de Nueva York | vecinos que vieron dos sombras | deriva |  |
+| 9:19.9 | Y uno de ellos le gritó al agresor desde la ventana. Y el agresor huyó la primera vez. | PX pf5146246 edificio esquinero<br>**+ 2.º plano:** PX pf7665799 esquina de Nueva York | uno gritó desde la ventana | contrapicado | UNO GRITÓ |
+| 9:27.5 | El gran símbolo de que nadie ayuda estaba mal contado. | GRAF «NADIE AYUDA» que se rompe | el símbolo cae | rotura | ESTABA MAL CONTADO |
+| 9:31.9 | Pero quedaba la pregunta de verdad. Fuera del laboratorio, en la calle, ¿qué hace la gente? | PX pf6895856 gente en la calle<br>**+ 2.º plano:** PX pf4753837 cámara en una esquina (la calle vista por cámaras) | la calle de verdad | deriva |  |
+| 9:38.7 | En 2019, un equipo de investigadores de varios países publica la respuesta. | FICHA mesa 3D «PHILPOT Y OTROS · 2019» | quién y cuándo | cámara de mesa |  |
+| 9:43.9 | Y no la sacan de encuestas ni de experimentos. La sacan de cámaras de seguridad. | PX pf2616771 muro de cámaras<br>**+ 2.º plano:** PX pf1944039 farola con cámara | el método: cámaras de seguridad | empuje | CÁMARAS DE SEGURIDAD |
+| 9:50.3 | Analizan doscientos diecinueve conflictos reales grabados en la calle. | GRAF cifra «219» | el tamaño de la muestra | contador | CONFLICTOS REALES |
+| 9:54.3 | En tres ciudades: Lancaster, en Reino Unido. Ámsterdam, en Países Bajos. Y Ciudad del Cabo, en Sudáfrica. | NE mapa: Lancaster · Ámsterdam · Ciudad del Cabo + CC★20 Lancaster + PX pf1150319 Ámsterdam + PX pf800681 Ciudad del Cabo (1,5 s cada una) | las tres ciudades que se nombran, en orden | zoom de mapa + cortes |  |
+| 10:01.5 | Tres países muy distintos. Y el resultado se repite. | PX pf4625104 Ámsterdam, canal | países muy distintos | deriva |  |
+| 10:05.5 | Incluso en Ciudad del Cabo, que se suele ver como la menos segura de las tres, la gente interviene casi igual. | PX pf3541607 Ciudad del Cabo de noche<br>**+ 2.º plano:** PX pf4013231 Ciudad del Cabo, calle del centro | la ciudad que se nombra | deriva |  |
+| 10:14.4 | — | SILENCIO 0.8 s antes de la revelación | — | — | — |
+| 10:15.2 | En nueve de cada diez conflictos, al menos una persona interviene. | GRAF 10 siluetas, 9 en lacre | el dato, visible | encendido | 9 DE CADA 10 |
+| 10:20.0 | Nueve de cada diez. | (mismo gráfico) | — | — |  |
+| 10:21.9 | Y no hablamos de héroes de película. | PX pf4684995 gente corriente de espaldas por la calle | no son héroes de película: gente normal | empuje |  |
+| 10:25.1 | Hablamos de gente que se pone en medio, que aparta al agresor, que pide calma con las manos o que consuela a la víctima. | GRAF tres tarjetas: APARTAR · PEDIR CALMA · CONSOLAR | qué hace la gente, según el estudio | tarjetas |  |
+| 10:35.2 | Y hay algo todavía más sorprendente. | PX pf400811 multitud (detalle) | algo más sorprendente | punch-in |  |
+| 10:37.9 | Cuantos más testigos hay, más probable es que alguien ayude. | GRAF curva ascendente | más testigos, más ayuda | curva | MÁS TESTIGOS = MÁS AYUDA |
+| 10:42.3 | Justo lo contrario de lo que nos habían contado. | (misma curva) | — | — |  |
+| 10:46.3 | Así que José Vicente, Ignacio y Jesús no eran una rareza en un mundo de gente que mira hacia otro lado. | GRAF las tres carpetas con sello «NO ERAN UNA RAREZA» | vuelta a los tres casos | sello |  |
+| 10:55.1 | Hicieron lo que, según ese estudio, casi siempre hace alguien. | PX pf3822975 Southwark (Londres) → PX pf973511 València | lo que hicieron en sus calles | corte |  |
+| 10:59.5 | Pero el estudio mide una cosa, y no otra. | FICHA (tarjeta de expediente) «QUÉ MIDE EL ESTUDIO» | el límite del estudio | tarjeta |  |
+| 11:03.5 | Mide si alguien interviene. No mide qué le pasa al que interviene. | (misma ficha) | — | — |  |
+| 11:08.7 | Y sus propios autores advierten de que es un estudio de observación: muestra lo que pasa, no por qué pasa. | PX pf7267551 cámaras (detalle)<br>**+ 2.º plano:** PX pf2847442 cámara de poste | observación: lo que ve una cámara | punch-in |  |
+| 11:17.2 | Y ahí está la parte que duele. | PX pf2847442 cámara de poste (mismo plano) + texto | lo que la cámara no ve: la parte que duele (sin negro) | empuje | LA PARTE QUE DUELE |
+| 11:20.3 | — | CARTELA V (corte seco de música, 0,6 s de silencio, golpe y tema nuevo) | — | — | — |
 
 ## V · EL PRECIO
 
 | t | frase | plano | qué enseña y por qué | movimiento | texto |
 |---|---|---|---|---|---|
-| 11:24.1 | Casi siempre, intervenir acaba bien. Y entonces no sale en ninguna noticia. | PX pf3488861 periódicos<br>**+ 2.º plano:** PX pf1853667 pila de periódicos | lo que no sale en las noticias | empuje |  |
-| 11:29.3 | Estos tres casos los conocemos precisamente porque acabaron mal. | PX pf4565916 periódico doblado | los conocemos porque acabaron mal | deriva | ACABARON MAL |
-| 11:33.3 | En Londres, Ignacio se enfrentó a tres terroristas armados con cuchillos. | PX pf678706 Borough Market (otro encuadre) | Londres, el lugar del atentado | deriva |  |
-| 11:38.1 | En Valencia, según la investigación, había tres personas, que hoy siguen investigadas. | PX pf4830968 calle de València<br>**+ 2.º plano:** PX pf3265966 València de noche | Valencia, causa abierta | deriva |  |
-| 11:43.3 | Y en los tres casos hay alguien a quien defendieron. | PX pf2590544 farola en calle vacía | alguien a quien defendieron | empuje lento |  |
-| 11:47.7 | Alguien que, en el peor momento de su vida, no estuvo solo. | PX pf6843880 farolillo encendido<br>**+ 2.º plano:** farolillo, detalle de la llama (leitmotiv) | no estuvo solo | empuje lento | NO ESTUVO SOLO |
-| 11:52.9 | — | SILENCIO 1.0 s antes de la revelación | — | — | — |
-| 11:53.9 | Hoy, la causa de Valencia sigue abierta. | PX pf2812063 calle de València + etiqueta «CAUSA ABIERTA» | el estado del caso hoy, sobre la ciudad | deriva | SIGUE ABIERTA |
-| 11:57.0 | Los tres investigados están en prisión provisional, y un juez tendrá que decidir qué pasó exactamente esa madrugada. | PX pf2492011 mazo<br>**+ 2.º plano:** PX pf719066 mazo y libro | decidirá un juez | empuje |  |
-| 12:04.7 | José Vicente recibirá en febrero su distinción de la Policía Local de València. | DOC val2 · «ha ratificado este viernes el reconocimiento institucional» | la distinción, documento oficial | subrayado |  |
-| 12:10.3 | Ignacio tiene su Gran Cruz, su medalla y su calle. | DOC BOE · título (otro encuadre) | Gran Cruz | deriva |  |
-| 12:14.7 | Y Jesús Neira tuvo a un país entero pendiente de él. | PX pf1116587 televisor | un país pendiente de él | empuje |  |
-| 12:19.5 | Si alguna vez te toca, recuerda lo que describe ese estudio: casi nunca interviene una sola persona. Intervienen varias. | GRAF 10 siluetas, 4 juntas en lacre | intervienen varias | agrupación | CASI NUNCA UNA SOLA |
-| 12:27.5 | Llama al 112. Busca a otros. No te quedes solo. | GRAF «112» grande | el consejo mínimo | — | LLAMA AL 112 |
-| 12:31.9 | Y ahora te pregunto a ti, con la mano en el corazón. | PX pf2314410 callejón con bar de noche<br>**+ 2.º plano:** PX pf789626 calle nocturna | vuelta al tipo de calle del principio | empuje lento |  |
-| 12:37.1 | ¿Te habrías metido? Sí o no. Te leo en los comentarios. | GRAF pregunta final sobre el mismo plano | la pregunta a la audiencia | — | ¿TE HABRÍAS METIDO? |
-| 12:41.9 | El siguiente expediente te está esperando aquí. | PANTALLA FINAL con clip real px63973 de fondo | siguiente expediente | — | SIGUIENTE EXPEDIENTE |
+| 11:23.3 | Casi siempre, intervenir acaba bien. Y entonces no sale en ninguna noticia. | PX pf3488861 periódicos<br>**+ 2.º plano:** PX pf1853667 pila de periódicos | lo que no sale en las noticias | empuje |  |
+| 11:28.5 | Estos tres casos los conocemos precisamente porque acabaron mal. | PX pf4565916 periódico doblado | los conocemos porque acabaron mal | deriva | ACABARON MAL |
+| 11:32.5 | En Londres, Ignacio se enfrentó a tres terroristas armados con cuchillos. | PX pf678706 Borough Market (otro encuadre) | Londres, el lugar del atentado | deriva |  |
+| 11:37.3 | En Valencia, según la investigación, había tres personas, que hoy siguen investigadas. | PX pf4830968 calle de València<br>**+ 2.º plano:** PX pf3265966 València de noche | Valencia, causa abierta | deriva |  |
+| 11:42.5 | Y en los tres casos hay alguien a quien defendieron. | PX pf2590544 farola en calle vacía | alguien a quien defendieron | empuje lento |  |
+| 11:46.9 | Alguien que, en el peor momento de su vida, no estuvo solo. | PX pf6843880 farolillo encendido<br>**+ 2.º plano:** farolillo, detalle de la llama (leitmotiv) | no estuvo solo | empuje lento | NO ESTUVO SOLO |
+| 11:52.1 | — | SILENCIO 1.0 s antes de la revelación | — | — | — |
+| 11:53.1 | Hoy, la causa de Valencia sigue abierta. | PX pf2812063 calle de València + etiqueta «CAUSA ABIERTA» | el estado del caso hoy, sobre la ciudad | deriva | SIGUE ABIERTA |
+| 11:56.2 | Los tres investigados están en prisión provisional, y un juez tendrá que decidir qué pasó exactamente esa madrugada. | PX pf2492011 mazo<br>**+ 2.º plano:** PX pf719066 mazo y libro | decidirá un juez | empuje |  |
+| 12:03.9 | José Vicente recibirá en febrero su distinción de la Policía Local de València. | DOC val2 · «ha ratificado este viernes el reconocimiento institucional» | la distinción, documento oficial | subrayado |  |
+| 12:09.5 | Ignacio tiene su Gran Cruz, su medalla y su calle. | DOC BOE · título (otro encuadre) | Gran Cruz | deriva |  |
+| 12:13.8 | Y Jesús Neira tuvo a un país entero pendiente de él. | PX pf1116587 televisor | un país pendiente de él | empuje |  |
+| 12:18.6 | Si alguna vez te toca, recuerda lo que describe ese estudio: casi nunca interviene una sola persona. Intervienen varias. | GRAF 10 siluetas, 4 juntas en lacre | intervienen varias | agrupación | CASI NUNCA UNA SOLA |
+| 12:26.7 | Llama al 112. Busca a otros. No te quedes solo. | GRAF «112» grande | el consejo mínimo | — | LLAMA AL 112 |
+| 12:31.1 | Y ahora te pregunto a ti, con la mano en el corazón. | PX pf2314410 callejón con bar de noche<br>**+ 2.º plano:** PX pf789626 calle nocturna | vuelta al tipo de calle del principio | empuje lento |  |
+| 12:36.3 | ¿Te habrías metido? Sí o no. Te leo en los comentarios. | GRAF pregunta final sobre el mismo plano | la pregunta a la audiencia | — | ¿TE HABRÍAS METIDO? |
+| 12:41.1 | El siguiente expediente te está esperando aquí. | PANTALLA FINAL con clip real px63973 de fondo | siguiente expediente | — | SIGUIENTE EXPEDIENTE |
 
 **Negros:** 4 (reservados para 4 golpes de verdad). **Fichas:** 13, en cuatro formas (documento en la mesa, tarjeta de expediente, recorte de prensa, hoja tecleada). **Ficha o negro pegados a otra ficha o negro:** ninguno.
 

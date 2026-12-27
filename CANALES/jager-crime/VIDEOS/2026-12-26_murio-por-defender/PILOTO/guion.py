@@ -88,7 +88,7 @@ G = [
   "Pero no todos los que intervienen mueren.",
   "Algunos sobreviven. Y entonces descubren que lo que viene después también tiene un precio.",
  ]),
- ('III · EL PROFESOR', 'Neira: «casi le cuesta la vida» (corrección de Operaciones)', [
+ ('III · EL PROFESOR', 'Neira: «acabó en coma» (lo verificado)', [
   ('C', 'III'),
   "Agosto de 2008. Majadahonda, Madrid.",
   "Jesús Neira es profesor.",
@@ -106,7 +106,7 @@ G = [
   "Neira sobrevivió.",
   "Murió años después, a los 62, de una hemorragia cerebral.",
   "Nadie ha demostrado que una cosa tenga que ver con la otra, y aquí no lo vamos a afirmar.",
-  "Lo que sí sabemos es esto: por meterse, casi le cuesta la vida.",
+  "Lo que sí sabemos es esto: por meterse, acabó en coma.",
   "Tres casos. Tres hombres que no miraron hacia otro lado.",
   "Y entonces llega la pregunta incómoda.",
   "Si ellos se metieron, ¿qué hacían los demás?",
