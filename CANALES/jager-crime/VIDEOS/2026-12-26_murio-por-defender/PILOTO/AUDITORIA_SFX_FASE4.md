@@ -52,8 +52,8 @@
 | SB:impacto_seco_06 | 1 | — | 11:23.5 | ✔ |
 | SB:impacto_tambor_01 | 1 | — | 8:40.5 | ✔ |
 | SB:impacto_tambor_02 | 1 | — | 0:03.2 | ✔ |
-| SB:riser_ruido_01 | 1 | — | 11:16.1 | ✔ |
 | SB:riser_shepard_01 | 1 | — | 8:36.1 | ✔ |
+| SB:riser_shepard_03 | 1 | — | 11:16.1 | ✔ |
 | SB:riser_tension_02 | 1 | — | 0:24.6 | ✔ |
 | SB:riser_tension_05 | 1 | — | 7:03.2 | ✔ |
 | SB:riser_tonal_07 | 1 | — | 4:34.6 | ✔ |

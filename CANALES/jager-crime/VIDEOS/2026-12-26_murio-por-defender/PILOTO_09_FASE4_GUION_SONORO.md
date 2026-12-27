@@ -149,7 +149,7 @@ Banco: ESTUDIO/herramientas/video/montaje/sfx_banco_hp.py (86 SFX propios, 6 fam
 | 10:59.5 | Pero el estudio mide una cosa, y no otra. | foley:maquina | SB:foley_maquina_escribir_04 | ficha |
 | 11:03.5 | Mide si alguien interviene. No mide qué le pasa al que interviene. | seco | — |  |
 | 11:08.7 | Y sus propios autores advierten de que es un estudio de observación: m… | whoosh | SB:whoosh_grave_04 | punch-in |
-| 11:17.2 | Y ahí está la parte que duele. | riser→braam | SB:riser_ruido_01 → braam_02 | revelación |
+| 11:17.2 | Y ahí está la parte que duele. | riser→braam | SB:riser_shepard_03 → braam_02 | revelación |
 | 11:23.3 | Casi siempre, intervenir acaba bien. Y entonces no sale en ninguna not… | reverse→impacto | reverse_04 → SB:impacto_seco_06 | cartela V |
 | 11:28.5 | Estos tres casos los conocemos precisamente porque acabaron mal. | impacto | SB:impacto_distorsion_04 | texto |
 | 11:32.5 | En Londres, Ignacio se enfrentó a tres terroristas armados con cuchill… | seco | — |  |

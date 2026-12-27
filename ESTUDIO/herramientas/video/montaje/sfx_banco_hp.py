@@ -63,8 +63,8 @@ def impacto(rng):
 def riser(rng):
     dur = rng.uniform(0.8, 2.0); n = int(dur * SR); t = np.arange(n) / SR; k = t / dur
     f = rng.uniform(120, 300) + rng.uniform(500, 1400) * k ** rng.uniform(1.5, 3)
-    y = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.10 * k ** 2
-    y += _ruido(rng, n, rng.uniform(400, 1200), rng.uniform(4000, 9000)) * 0.25 * k ** rng.uniform(2, 4)
+    y = sum(a * np.sin(2 * np.pi * np.cumsum(f * h) / SR) for h, a in ((1, 0.12), (1.5, 0.05), (2, 0.04))) * k ** 2   # riser tonal
+    y += _ruido(rng, n, rng.uniform(1500, 3000), rng.uniform(5000, 8000)) * 0.04 * k ** 4                                 # solo un soplo de aire
     return _st(y)
 
 
@@ -79,9 +79,10 @@ def reverse(rng):
 def braam(rng):
     dur = rng.uniform(1.6, 3.2); n = int(dur * SR); t = np.arange(n) / SR
     f = rng.uniform(38, 70); y = np.zeros(n)
-    for d in (0, 0.3, -0.25, 7.02):
-        ph = 2 * np.pi * f * 2 ** (d / 12) * t; y += 2 * (ph / (2 * np.pi) % 1) - 1
-    y = A.filtro(y, 25, rng.uniform(500, 1400)) * _env(n, rng.uniform(0.05, 0.3), rng.uniform(0.8, 1.8)) * 0.18
+    for d in (0, 0.12, -0.1, 7.02):                       # armónicos suaves (senos), nada de diente de sierra ni onda cuadrada
+        for h, a in ((1, 1.0), (2, 0.45), (3, 0.22), (4, 0.1)):
+            y += a * np.sin(2 * np.pi * f * h * 2 ** (d / 12) * t + rng.uniform(0, 6.28))
+    y = A.filtro(y, 25, rng.uniform(400, 900)) * _env(n, rng.uniform(0.08, 0.3), rng.uniform(0.8, 1.8)) * 0.12
     return A.reverb(_st(y), 2.2, 0.3, 3000)
 
 
@@ -190,7 +191,8 @@ FAMILIAS = {  # nombre: (generador, nº de variantes)
 
 COMPARTIDO = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'SFX_BANCO')
 # prefijo del banco compartido ESTUDIO/SFX_BANCO (225 SFX) → familia de HP
-MAPA_COMPARTIDO = [('whoosh/whoosh_succion_reverse', 'reverse'), ('whoosh/', 'whoosh'), ('riser/', 'riser'), ('impacto/', 'impacto'),
+MAPA_COMPARTIDO = [('riser/riser_ruido', None),   # suenan a estática (aviso del banco, 27/12): no se usan
+                   ('whoosh/whoosh_succion_reverse', 'reverse'), ('whoosh/', 'whoosh'), ('riser/', 'riser'), ('impacto/', 'impacto'),
                    ('braam_drone/braam_', 'braam'), ('foley/foley_papel', 'foley:papel'), ('foley/foley_sello', 'foley:sello'),
                    ('foley/foley_maquina', 'foley:maquina'), ('foley/foley_obturador', 'foley:obturador'), ('foley/foley_reloj', 'foley:reloj'),
                    ('foley/foley_puerta', 'foley:puerta'), ('foley/foley_cristal', 'foley:cristal'), ('foley/foley_cerrojo', 'foley:puerta'),
