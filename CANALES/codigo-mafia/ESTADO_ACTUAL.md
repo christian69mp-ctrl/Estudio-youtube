@@ -64,3 +64,4 @@ Actualizado: 2026-10-26
   - cruces título/subtítulo contados con `MONTAJE/cruces_titulo_subtitulo.py`: v10 = 273 fotogramas en 4 planos → v12 = 0 (gráficos encuadrados al 82 %, borde inferior en 900 px; subtítulo en 940-1010 px);
   - tarjeta final con el logo grande centrado y animado, y fondo en movimiento.
   Enviada (vidIQ 024427a0-…). Revisión diaria de Drive del 27/12: sin novedades de Jager para Código Mafia.
+- 27/12 22:40: Alcasec 2 **v13** (la «v11.1» de Operaciones, que aprobaba la v11 salvo los mapas). Encuadre de mapas recalculado: todos los pines y rótulos dentro y ≥60 px bajo el título; Cantabria entera; BARCELONA de la ruta sin cortar. Sigue con 0 cruces título/subtítulo. Enviada (vidIQ bfe8c225-…). Pendiente: aprobación de Operaciones, título y miniatura, B+ y OK de Christian.

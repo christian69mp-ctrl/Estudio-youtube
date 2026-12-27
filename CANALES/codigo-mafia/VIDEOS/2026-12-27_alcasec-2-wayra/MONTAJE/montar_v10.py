@@ -192,6 +192,73 @@ def stinger(img, t):
     img = img.copy(); img.alpha_composite(L); return img
 
 
+def mapa_v(k, n, row, txt):
+    """Mapa de España con pines: el encuadre contiene TODOS los pines con sus rótulos (margen superior para el título)."""
+    bb = (-10.5, 4.8, 35.5, 44.3); b0 = MF.mapa_png(bb, [], os.path.join(MF.FIL, 'mapa_esp.png')).convert('RGBA')
+    PAD = 700; mar = (13, 24, 39, 255); base = Image.new('RGBA', (b0.width, b0.height + PAD), mar); base.paste(b0, (0, PAD))
+    fade = Image.new('RGBA', (b0.width, 160), mar); fm = Image.linear_gradient('L').resize((b0.width, 160)).point(lambda v: 255 - v)
+    fade.putalpha(fm); base.alpha_composite(fade, (0, PAD))
+    gd = ImageDraw.Draw(base)
+    for gx in range(0, base.width, 120): gd.line([(gx, 0), (gx, PAD)], fill=(120, 160, 200, 18))
+    for gy in range(PAD % 120, PAD, 120): gd.line([(0, gy), (base.width, gy)], fill=(120, 160, 200, 18))
+    S_ = (row or '').upper() + ' ' + (txt or '').upper()
+    pins = [p for p in MF.SITIOS if p in S_]
+    if 'MADRID Y CANTABRIA' in S_ or 'MADRID Y EN CANTABRIA' in S_: pins = ['MADRID', 'CANTABRIA']
+    if not pins: pins = ['MADRID']
+    if '¿?' in S_: pins = ['BARCELONA', 'VALENCIA', 'ALGECIRAS', 'BILBAO', 'VIGO']
+    X = lambda lo: (lo - bb[0]) / (bb[1] - bb[0]) * base.width; Y = lambda la: PAD + (bb[3] - la) / (bb[3] - bb[2]) * b0.height
+    P = [(X(MF.SITIOS[p][0]), Y(MF.SITIOS[p][1])) for p in pins]
+    u = k / max(1, n - 1)
+    lab = lambda p: '¿?' if len(pins) > 3 else p
+    f = MF.font(MF.FA, 84); dd = ImageDraw.Draw(base)
+    # caja que debe verse: pines + rótulos (rótulo a la derecha, o a la izquierda si no cabe)
+    x0 = min(x for x, y in P) - 60; x1 = max(x + 40 + dd.textlength(lab(p), font=f) for (x, y), p in zip(P, pins)) + 60
+    y0 = min(y for x, y in P) - 120; y1 = max(y for x, y in P) + 80
+    aspect = W / HH; bw, bh = x1 - x0, y1 - y0
+    # zona libre: arriba se reserva el 30 % del cuadro para el título; resto con margen
+    bh_tot = bh / 0.70; bw_tot = max(bw * 1.15, bh_tot * aspect); bh_tot = bw_tot / aspect
+    cx = (x0 + x1) / 2; cy = y0 - 0.30 * bh_tot + bh_tot / 2
+    if len(pins) == 1:   # un pin: acercamiento progresivo, sin cortar el rótulo
+        bw_end = max(bw_tot, b0.width / 2.3); bw_tot = b0.width - (b0.width - bw_end) * B1.ease(u * 1.1); bh_tot = bw_tot / aspect
+        kk = min(1, (b0.width - bw_tot) / max(1, b0.width - bw_end))
+        cx = b0.width / 2 + ((x0 + x1) / 2 - b0.width / 2) * kk
+        cy = PAD + b0.height / 2 + ((y0 + y1) / 2 - 0.10 * bh_tot - PAD - b0.height / 2) * kk
+    bw_tot = min(bw_tot, base.width); bh_tot = min(bw_tot / aspect, base.height); bw_tot = bh_tot * aspect
+    cx = min(max(cx, bw_tot / 2), base.width - bw_tot / 2); cy = min(max(cy, bh_tot / 2), base.height - bh_tot / 2)
+    im = base.crop((int(cx - bw_tot / 2), int(cy - bh_tot / 2), int(cx + bw_tot / 2), int(cy + bh_tot / 2))).resize((W, HH), Image.BILINEAR).convert('RGBA')
+    d = ImageDraw.Draw(im, 'RGBA'); sx = W / bw_tot
+    for j, ((px, py), p) in enumerate(zip(P, pins)):
+        qx, qy = (px - (cx - bw_tot / 2)) * sx, (py - (cy - bh_tot / 2)) * sx
+        a = B1.ease((u - 0.15 - j * 0.1) / 0.2)
+        if a <= 0: continue
+        pr = 18 + 30 * ((k / 12 + j) % 1)
+        d.ellipse([qx - pr, qy - pr, qx + pr, qy + pr], outline=MF.RED + (int(180 * (1 - (k / 12 + j) % 1)),), width=4)
+        d.ellipse([qx - 16, qy - 16, qx + 16, qy + 16], fill=MF.RED + (255,), outline=MF.WHT + (255,), width=3)
+        t_ = lab(p); tw = d.textlength(t_, font=f)
+        tx_ = qx + 26 if qx + 26 + tw < W - 30 else qx - 26 - tw
+        d.text((tx_, qy - 44), t_, font=f, fill=MF.WHT + (int(255 * a),), stroke_width=7, stroke_fill=(0, 0, 0, 220))
+    return im
+
+
+def ruta_v(k, n):
+    """Ruta Ecuador → Jamaica → Barcelona con los tres rótulos dentro del cuadro y lejos del borde superior."""
+    bb = (-90, 10, -8, 50); base = MF.mapa_png(bb, [], os.path.join(MF.FIL, 'mapa_atl.png')).convert('RGBA')
+    X = lambda lo: (lo - bb[0]) / (bb[1] - bb[0]) * base.width; Y = lambda la: (bb[3] - la) / (bb[3] - bb[2]) * base.height
+    u = k / max(1, n - 1); d = ImageDraw.Draw(base, 'RGBA'); pts = [(X(a), Y(b)) for a, b in MF.RUTA]
+    tot = B1.ease(u / 0.8) * 2; f = MF.font(MF.FA, 70)
+    for j in range(2):
+        fr = max(0, min(1, tot - j))
+        if fr <= 0: continue
+        (x0, y0), (x1, y1) = pts[j], pts[j + 1]; d.line([x0, y0, x0 + (x1 - x0) * fr, y0 + (y1 - y0) * fr], fill=MF.RED + (255,), width=9)
+    for j, (nom, (x, y)) in enumerate(zip(['ECUADOR', 'JAMAICA', 'BARCELONA'], pts)):
+        if tot >= j - 0.05:
+            d.ellipse([x - 14, y - 14, x + 14, y + 14], fill=MF.RED + (255,))
+            tw = d.textlength(nom, font=f); tx_ = x + 24 if x + 24 + tw < base.width - 40 else x - 24 - tw
+            d.text((tx_, y - 40 if nom != 'BARCELONA' else y + 20), nom, font=f, fill=MF.WHT + (255,), stroke_width=6, stroke_fill=(0, 0, 0, 220))
+    z = 1.0 + 0.03 * u; cw, ch = base.width / z, base.height / z
+    return base.crop((int((base.width - cw) / 2), int((base.height - ch) / 2), int((base.width + cw) / 2), int((base.height + ch) / 2))).resize((W, HH), Image.BILINEAR)
+
+
 ESC = 0.82
 def encuadre(img):
     """Reduce el gráfico y lo sube para dejar libre la franja de subtítulos (los títulos nunca pisan el subtítulo)."""
@@ -358,11 +425,11 @@ def _render_parte(p, i, k0, n, total_n, enc, tx, big=False):
                 img = encuadre(B1.grano(img.convert('RGB'), 4)); ult = img
             img = ult.copy()
         elif t == 'mapa':
-            img = encuadre(MF.mapa_frame(k, n, p['row'], tx if 'estremera' not in p['row'] else 'ESTREMERA'))
+            img = encuadre(mapa_v(k, n, p['row'], tx if 'estremera' not in p['row'] else 'ESTREMERA'))
             if tx and tx not in ('¿?',) and not any(w in p['row'] for w in ('barcelona', 'andorra', 'estremera')):
                 MF.DUR_T[0] = total_n / FPS; MF.texto_grande(img, tx, us, y=40, size=96)
         elif t == 'ruta':
-            img = encuadre(MF.ruta_frame(k, n))
+            img = encuadre(ruta_v(k, n))
         else:
             img = Image.new('RGBA', (W, HH), (0, 0, 0, 255))
         if i in CAPS:
@@ -525,7 +592,7 @@ def final():
     js = json.loads(m[m.rindex('{'):m.rindex('}') + 1])
     af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,"
           "alimiter=limit=0.70:level=false:attack=0.5:release=50")
-    sal = os.path.join(SAL, 'alcasec2_CON_VOZ_v12.mp4')
+    sal = os.path.join(SAL, 'alcasec2_CON_VOZ_v13.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', pre, '-map', '0:v', '-map', '0:a', '-c:v', 'copy', '-af', af, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', sal], check=True)
     m2 = subprocess.run(['ffmpeg', '-hide_banner', '-i', sal, '-vn', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
     j2 = json.loads(m2[m2.rindex('{'):m2.rindex('}') + 1]); print(sal, 'LUFS', j2['input_i'], 'TP', j2['input_tp'])
