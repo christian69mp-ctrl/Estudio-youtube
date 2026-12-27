@@ -52,7 +52,7 @@ def bolido(base, u, esc):
             d.line([(a[0] * hw, a[1] * hh), (b[0] * hw, b[1] * hh)], fill=int(170 * (0.3 + 0.7 * i / n) * (1 - 0.5 * cl(edad / 0.45))), width=int(3 + 5 * e['ancho'] + 30 * edad))
         hm = hm.filter(ImageFilter.GaussianBlur(4 + 14 * edad))
         al = np.asarray(hm.resize((W, H), Image.BILINEAR)).astype(np.float32)[..., None] / 255 * 0.75
-        img = Image.fromarray(np.clip(np.asarray(img).astype(np.float32) * (1 - al) + np.array([150, 144, 138]) * al, 0, 255).astype(np.uint8))
+        img = Image.fromarray(np.clip(np.asarray(img).astype(np.float32) * (1 - al) + np.array([118, 112, 108]) * al, 0, 255).astype(np.uint8))
     # cabeza incandescente + estela caliente
     if u < ub + 0.02:
         m = Image.new('L', (hw, hh)); d = ImageDraw.Draw(m); n = 30; t1 = sm(ut) * 0.6 + ut * 0.4; lg = 0.22 + 0.1 * ut
@@ -75,7 +75,11 @@ def bolido(base, u, esc):
         y, x = np.ogrid[0:H, 0:W]; dd = np.sqrt((x - p2[0] * W) ** 2 + (y - p2[1] * H) ** 2) / W
         capa += (np.exp(-dd * 2.2) * 255 * 1.6 * a + 255 * 0.55 * a * a)[..., None] * np.array([1.0, 0.97, 0.9])
         sol = math.exp(-max(0, uf) * 0.18) * cl((uf + 0.3) / 0.3)
-        capa += (np.exp(-(dd / 0.03) ** 2) * 255 * 1.4 * sol + np.exp(-dd * 9) * 160 * sol)[..., None] * np.array([1.0, 0.95, 0.85])
+        if e.get('dia'):   # segundo sol visible de día: disco blanco y halo cálido pintados encima, no sumados
+            al = np.clip(np.exp(-(dd / 0.022) ** 2) * 1.2 + np.exp(-dd * 7) * 0.55, 0, 1)[..., None] * min(1.0, sol * 1.3)
+            col = np.array([255, 250, 238]) * np.exp(-(dd / 0.03) ** 2)[..., None] + np.array([255, 196, 120]) * (1 - np.exp(-(dd / 0.03) ** 2))[..., None]
+            img = Image.fromarray(np.clip(np.asarray(img).astype(np.float32) * (1 - al) + col * al, 0, 255).astype(np.uint8))
+        else: capa += (np.exp(-(dd / 0.03) ** 2) * 255 * 1.4 * sol + np.exp(-dd * 9) * 160 * sol)[..., None] * np.array([1.0, 0.95, 0.85])
     # onda expansiva (vista desde la órbita: elipse aplanada que se abre sobre el terreno)
     if e['onda'] and u > ub + 0.05:
         uo = cl((u - ub - 0.05) / (1 - ub - 0.05)); m = Image.new('L', (hw, hh)); d = ImageDraw.Draw(m)

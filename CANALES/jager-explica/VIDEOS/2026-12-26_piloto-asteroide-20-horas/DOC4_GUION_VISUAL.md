@@ -153,3 +153,50 @@ Con las herramientas actuales sin coste, lo siguiente que más subiría el nivel
 3. Mapa de Tunguska sobre Madrid con el contorno dibujándose.
 
 **Decisión:** se envía a Operaciones como versión de trabajo con este veredicto, **no** como pieza aprobada. Christian decide si se itera la v4 con esos tres puntos o si se graba antes la voz para juzgar el ritmo real.
+
+## Puerta B+ · montaje v4 sin voz (27/12)
+Correcciones de Operaciones a la v3.1, todas aplicadas:
+1. **Rectángulo naranja → contorno real de España** (Natural Earth, dominio público), con brillo, marcador con pulso y empuje de cámara. El pasillo de caída ahora es difuso y se estrecha sobre el marcador (`MARCA/anim3d/ast_peninsula.html`).
+2. **Repeticiones:**
+   - Globo: de ~8 apariciones a 3 en el cuerpo del vídeo (contorno, pasillo e impacto, con encuadres distintos), más un avance de 2 s en el prólogo.
+   - Silueta en la ventana: 3 apariciones con encuadre propio. El resto pasa a cristal roto real (Pixabay) y persianas.
+   - Desierto de Namibia: de 5 a 3. Asteroide 2012 DA14: de 5 a 4.
+3. **«Arizona»:** el clip era del observatorio de La Palma. Ahora es la foto real de Mount Lemmon (Arizona), donde el Catalina Sky Survey descubrió 2008 TC3 (Commons, dominio público). La revisión encontró más casos de «lugar parecido», corregidos así:
+   - «SUDÁN» sobre un desierto de Namibia: rótulo retirado.
+   - «ESA · FRASCATI» sobre salas de la NASA: ahora es una cartela.
+   - «MINOR PLANET CENTER» sobre la antena de Goldstone: ahora es una cartela.
+   - El bólido del mar de Bering de 2018 en el tramo de Cheliábinsk: retirado.
+   - La imagen anaglifo (rojo y cian): retirada.
+   - La lámina de meteorito marciano en la ficha de 2008 TC3 y en «15 en 3 días»: retirada.
+   - El estudio de grabación como sala de un astrónomo: retirado.
+   - El equipo de DART de 2022 en el prólogo de 2008: retirado.
+   - **Cada imagen de la NASA lleva ahora un pie que dice lo que es** (`DESC` en `piloto_ast.py`).
+4. **Planos oscuros:** «Silencio» y «la onda» ya no son negro. «Silencio» es el cielo real de Madrid con la estela y el segundo sol que se apaga. «La onda» es cristal roto con temblor. H−0 combina pasillo y Madrid de día.
+5. **Escena espectáculo**, unos 14 s, la más trabajada del vídeo:
+   - 3D propio: el bólido entra desde el Atlántico sobre el globo, con estela, destello y onda.
+   - Compuesto sobre la foto real de la ISS de la península (NASA): trayectoria, fogonazo y onda elíptica.
+   - Desde el suelo, sobre el skyline real de Madrid de día: «dos soles» y estela de humo.
+   - Sonido sincronizado: rumor de aproximación, doble golpe en el destello y retumbe.
+   - Anticipada en el prólogo (0:23-0:31).
+   - Cheliábinsk se recrea sobre taiga real de Siberia, rotulada RECREACIÓN.
+
+Además:
+- Mapa de Tunguska con límites reales: los 2.150 km² centrados en Madrid sobre la Comunidad.
+- Gráfico de las 4-5 medidas trazando la línea.
+- Parallax 2,5D en 4 fotos (perseidas).
+- Glifos que la fuente no tenía (≈ → ⚠), corregidos.
+
+**Técnico:** 750,4 s, −14,0 LUFS con pico de −2,5 dBTP, **0 tramos quietos**, SRT regenerado.
+
+| Criterio | v3.1 | v4 | Frente a las referencias |
+|---|---|---|---|
+| Imagen | real, pero repetida y con lugares «parecidos» | real y veraz, con pies descriptivos y repeticiones como máximo de 3 | Por encima en veracidad. Por debajo de What If en CGI fotorrealista. |
+| Espectáculo | clip de stock | escena propia (3D + compuesto sobre ISS + suelo de Madrid) con sonido | Cerca de What If en concepto. Por debajo en acabado: la estela 2D no es una simulación volumétrica. |
+| Grafismo | una familia | contorno con brillo, pasillo difuso, mapa con límites reales, gráfico de medidas, parallax | Mejor. Por debajo de Kurzgesagt, que tiene ilustración propia en cada plano. |
+| Ritmo y gancho | a la par | a la par, con avance del espectáculo en el prólogo | A la par (pendiente de voz) |
+
+**Veredicto honesto:**
+- Es la primera versión que veo **digna de revisión seria**: cumple las 5 correcciones y no tiene planos quietos ni lugares falsos.
+- **No la llamaría «a la altura de Kurzgesagt»:** ellos tienen ilustración original en cada plano y nosotros, imagen real con grafismo encima. Es otro estilo, más cercano a What If con material real.
+- Sin voz no se puede cerrar el juicio de retención.
+- Lo siguiente que más subiría el nivel es **la voz**, que necesita el OK de créditos de Christian.

@@ -28,7 +28,7 @@ S = [
  # ---- PRÓLOGO (0-~50 s): imágenes «de tráiler» de lo mejor del vídeo ----
  ("Esto pasó de verdad.", ('clip', 'meteoro', 0), dict(g=1, acto=0)),
  ("Tenían 20 horas.", ('multi', [('par', 'n:perseidas_3'), ('foto', 'n:espana_noche_3', 'in')]), dict(rot='20 HORAS', tic=1)),
- ("El 6 de octubre de 2008, un astrónomo de Arizona", ('par', 'Mountlemmonobservatory'), dict(rot='06·10·2008')),
+ ("El 6 de octubre de 2008, un astrónomo de Arizona", ('foto', 'Mountlemmonobservatory', 'in'), dict(rot='06·10·2008')),
  ("vio un punto de luz que no estaba en ningún mapa.", ('foto', 'n:observatorio_0', 'in'), dict(cr=(0.5, 0.5, 0.06))),
  ("Era una roca del espacio. E iba directa hacia la Tierra.", ('bennu', 'pasa'), dict(g=1)),
  ("Cayó 20 horas después.", ('foto', '323213main Petersmeteorites', 'in'), dict(s=0.7, g=1)),
@@ -46,7 +46,7 @@ S = [
  ("Al otro lado del mundo, un telescopio que vigila el cielo cada noche", ('multi', [('clip', 'guadarrama', 0), ('foto', 'Mountlemmonobservatory', 'izq')]), dict()),
  ("encuentra un punto que se mueve deprisa. El programa lo marca. Un astrónomo lo mira dos veces.", ('foto', 'n:observatorio_0', 'in2'), dict(cr=(0.5, 0.5, 0.06), tic=1)),
  ("Lo primero que hace no es avisar a nadie. Es pedir ayuda:", ('foto', 'n:perseidas_2', 'izq'), dict()),
- ("manda los datos a un centro que recoge las observaciones de todo el planeta, el Centro de Planetas Menores.", ('multi', [('foto', 'n:goldstone_2', 'in'), ('foto', 'n:goldstone_0', 'izq')]), dict(rot='MINOR PLANET CENTER')),
+ ("manda los datos a un centro que recoge las observaciones de todo el planeta, el Centro de Planetas Menores.", ('texto', 'MINOR PLANET CENTER', 'n:goldstone_2'), dict()),
  ("Con cuatro o cinco medidas ya se puede trazar una línea.", ('med', 'n:observatorio_0'), dict(rot='4-5 MEDIDAS')),
  ("Y esa línea dice algo que no gusta: el punto no pasa cerca de la Tierra. Choca con ella.", ('foto', 'The Earth seen from Apollo 17', 'in'), dict(s=0.6, rot='CHOCA', g=1)),
  ("Y aquí viene lo que casi nadie sabe: esto no es una película.", ('foto', 'n:amanecer_2', 'in'), dict(riser=1)),
@@ -60,7 +60,7 @@ S = [
  ("En diciembre de 2024, otro más, sobre Siberia: lo vio mucha gente.", ('clip', 'taiga', 0), dict(rot='SIBERIA · 2024')),
  ("Era el undécimo choque predicho de la historia… y el cuarto de ese año.", ('texto', 'N.º 11', 'n:observatorio_0'), dict(g=1, tic=1)),
  ("Lo que antes era imposible, ver una roca antes de que llegue, ahora pasa varias veces al año.", ('par', 'n:perseidas_0'), dict()),
- ("Casi siempre son piedras pequeñas que caen en el mar o en el desierto.", ('multi', [('clip', 'desierto', 8), ('foto', 'n:crater_0', 'in')]), dict()),
+ ("Casi siempre son piedras pequeñas que caen en el mar o en el desierto.", ('foto', 'n:crater_0', 'in'), dict()),
  ("Pero en nuestro experimento la línea no termina en un desierto. Termina en España.", ('pen', 'contorno', 0, 1), dict(s=0.5, rot='ESPAÑA', g=1)),
  ("Te estarás preguntando: si hay telescopios vigilando el cielo cada noche,", ('clip', 'telescopio', 3), dict()),
  ("¿cómo es posible que una roca aparezca con solo 20 horas de margen?", ('texto', '¿SOLO 20 HORAS?', 'n:cupula_1'), dict()),
@@ -75,7 +75,7 @@ S = [
  ("Cuando se supo lo de 2008 TC3, pasó algo precioso:", ('cont', 'H−19:00'), dict(acto=3, tic=1)),
  ("astrónomos profesionales y aficionados de todo el mundo se pusieron a apuntar sus telescopios al mismo punto.", ('multi', [('clip', 'telescopio', 5), ('par', 'n:perseidas_3')]), dict()),
  ("En menos de 19 horas enviaron casi seiscientas medidas.", ('texto', '586 MEDIDAS', 'n:goldstone_0'), dict(g=1, tic=1)),
- ("Cada medida afina la línea. Primero sabes que choca con la Tierra.", ('med', 'n:observatorio_0'), dict()),
+ ("Cada medida afina la línea. Primero sabes que choca con la Tierra.", ('clip', 'telescopio', 10), dict()),
  ("Luego, en qué mitad. Luego, en qué país.", ('foto', 'n:iberia_0', 'out'), dict(tic=1)),
  ("En nuestro experimento, a las tres de la mañana, la línea cruza la península.", ('foto', 'n:iberia_3', 'in'), dict(rec=1)),
  ("Los organismos de defensa planetaria avisan a los gobiernos", ('foto', 'n:pdco_1', 'in'), dict()),
@@ -99,11 +99,11 @@ S = [
  ("Pero los científicos están obsesionados con otra: ¿cómo de grande es?", ('texto', '¿CÓMO DE GRANDE?', 'n:asteroide_0'), dict(s=0.6, g=1)),
  ("Porque ese dato lo cambia todo. Y es justo el más difícil de saber.", ('bennu', 'acerca'), dict()),
  ("Desde tan lejos, un asteroide es solo un punto de luz. Uno pequeño y brillante se parece mucho a uno grande y oscuro.", ('multi', [('foto', 'n:observatorio_0', 'out'), ('bennu', 'detalle')]), dict()),
- ("2008 TC3 medía unos cuatro metros: como una furgoneta.", ('texto', '≈ 4 METROS', 'n:perseidas_2'), dict(g=1)),
+ ("2008 TC3 medía unos cuatro metros: como una furgoneta.", ('texto', 'UNOS 4 METROS', 'n:perseidas_2'), dict(g=1)),
  ("¿Y qué le pasó? Que nunca tocó el suelo: explotó a 37 kilómetros de altura,", ('foto', 'n:bolido_0', 'in'), dict(rot='37 KM')),
- ("con la energía de una bomba pequeña, sobre un desierto vacío. Después se recogieron unos seiscientos meteoritos.", ('clip', 'desierto', 4), dict(rot='600 METEORITOS')),
+ ("con la energía de una bomba pequeña, sobre un desierto vacío. Después se recogieron unos seiscientos meteoritos.", ('foto', '323213main Petersmeteorites', 'der'), dict(rot='600 METEORITOS')),
  ("¿Y por qué explotan en el aire en vez de chocar? Por la velocidad.", ('clip', 'bolido_cielo', 0), dict(rec=1)),
- ("Una roca así entra a decenas de miles de kilómetros por hora y aplasta el aire que tiene delante.", ('foto', 'n:bolido_1', 'in'), dict()),
+ ("Una roca así entra a decenas de miles de kilómetros por hora y aplasta el aire que tiene delante.", ('clip', 'meteoro', 4), dict()),
  ("Ese aire comprimido se calienta muchísimo, y no por el roce, sino por la compresión, igual que se calienta una bomba de bici al inflar.", ('multi', [('foto', 'n:bolido_0', 'out'), ('clip', 'bolido_cielo', 4)]), dict(rot='COMPRESIÓN', rec=1)),
  ("La presión acaba rompiendo la roca en pedazos, y toda su energía se libera de golpe, en el cielo.", ('clip', 'bolido_cielo', 1), dict(g=1, rec=1)),
  ("Si nuestra roca fuera así, España tendría el amanecer más espectacular de su historia… y poco más.", ('clip', 'amanecer', 0), dict(rec=1)),
@@ -140,9 +140,9 @@ S = [
  ("Derribó unos 30 millones de árboles en 2.150 kilómetros cuadrados: más de tres veces toda la superficie del municipio de Madrid.", ('tung',), dict(g=1)),
  ("Por suerte, allí no vivía casi nadie.", ('clip', 'taiga', 18), dict()),
  ("Aquí viene la buena noticia: los grandes son los más fáciles de ver. Los vigilamos con años de antelación.", ('multi', [('foto', 'n:goldstone_0', 'out'), ('foto', 'n:neosurveyor_0', 'in')]), dict(calma=1)),
- ("En 2024 se descubrió uno de unos 60 metros, 2024 YR4.", ('ficha', 'n:asteroide_0', '2024 YR4', '≈ 60 METROS'), dict(g=1)),
+ ("En 2024 se descubrió uno de unos 60 metros, 2024 YR4.", ('ficha', 'n:asteroide_0', '2024 YR4', 'UNOS 60 METROS'), dict(g=1)),
  ("Durante unas semanas, la probabilidad de que chocara en 2032 llegó al 3,1 %. El mundo se asustó.", ('foto', 'n:didymos_0', 'in'), dict(rot='3,1 %')),
- ("Siguieron observándolo… y en menos de un mes quedó descartado.", ('texto', '3,1 % → 0 %', 'n:asteroide_0'), dict(g=1)),
+ ("Siguieron observándolo… y en menos de un mes quedó descartado.", ('texto', 'DE 3,1 % A 0 %', 'n:asteroide_0'), dict(g=1)),
  ("Y si alguno viniera de verdad, ya sabemos qué hacer.", ('foto', 'n:dartsc_2', 'in'), dict()),
  ("En 2022, la NASA estrelló a propósito una nave contra un asteroide para ver si podía desviarlo.", ('multi', [('foto', 'n:dartimp_0', 'in'), ('foto', 'n:dartimp_2', 'in')]), dict(rot='DART · 2022')),
  ("Cambió su órbita 32 minutos. El objetivo era cambiarla poco más de un minuto.", ('foto', 'n:dartimp_3', 'in'), dict(rot='−32 MINUTOS', g=1)),
@@ -155,7 +155,7 @@ S = [
  ("Y entonces, el estruendo: la onda llega, las ventanas vibran… y aguantan. O se rompen, pero no hay nadie detrás.", ('clip', 'persiana', 3), dict(g=2, rec=1, tiembla=1)),
  ("Esa noche, cientos de personas saldrían al campo a buscar meteoritos.", ('clip', 'miran_cielo', 12), dict(calma=1, rec=1)),
  ("En 2008, en Sudán, lo hicieron 45 estudiantes y profesores de la Universidad de Jartum, con un científico del Instituto SETI:", ('foto', '323213main Petersmeteorites', 'in2'), dict()),
- ("en tres días encontraron los primeros quince. Aquí, a lo mejor, alguno cae en tu pueblo.", ('multi', [('foto', 'n:meteorito_3', 'in'), ('clip', 'calle_vacia', 10)]), dict(rot='15 EN 3 DÍAS')),
+ ("en tres días encontraron los primeros quince. Aquí, a lo mejor, alguno cae en tu pueblo.", ('clip', 'calle_vacia', 10), dict(rot='15 EN 3 DÍAS')),
  # ---- CIERRE ----
  ("La lección de 2008 y de 2013 es la misma: si algún día te avisan, no mires por la ventana. Aléjate de ella.", ('multi', [('clip', 'ventana_mujer', 4, (1.32, 0.62, 0.4)), ('clip', 'ventana2', 3)]), dict(acto=9, g=1, rot='ALÉJATE DE LA VENTANA', rec=1)),
  ("¿Y tú qué harías con 20 horas de aviso? Te leo en los comentarios.", ('texto', '¿QUÉ HARÍAS EN 20 HORAS?', 'n:iberia_3'), dict()),
@@ -402,10 +402,10 @@ def frame(i):
     elif vis[0] in ('foto', 'globo', 'clip', 'bennu', 'pen', 'bol', 'med', 'tung', 'par'): base, cr = plano(vis, u, t - t0)
     elif vis[0] == 'cap': base = Image.new('RGB', (W, H), (6, 8, 14))
     elif vis[0] in ('texto', 'cont', 'ficha') and t1 - t0 > 4.2 and t - t0 > 2.8:
-        fondo = vis[2] if vis[0] == 'texto' else (vis[1] if vis[0] == 'ficha' else FONDO_CONT.get(vis[1], 'n:perseidas_0'))
+        fondo = vis[2] if vis[0] == 'texto' else (vis[1] if vis[0] == 'ficha' else FONDO_CONT.get(vis[1] if len(vis) > 1 else '', 'n:perseidas_0'))
         base, cr = kb(fondo, (t - t0 - 2.8) / max(0.5, t1 - t0 - 2.8), 'in'); op = dict(op); op['rot'] = vis[1] if vis[0] in ('texto', 'cont') else vis[3]; vis = ('foto', fondo, 'in')
     elif vis[0] in ('texto', 'cont', 'ficha', 'logo'):
-        fondo = vis[2] if vis[0] == 'texto' else (vis[1] if vis[0] == 'ficha' else FONDO_CONT.get(vis[1], 'n:perseidas_1'))
+        fondo = vis[2] if vis[0] == 'texto' else (vis[1] if vis[0] == 'ficha' else FONDO_CONT.get(vis[1] if len(vis) > 1 else '', 'n:perseidas_1'))
         b, cr = kb(fondo, u, 'izq' if (k % 2) else 'der'); base = ImageEnhance.Brightness(b.filter(ImageFilter.GaussianBlur(6))).enhance(0.5)
     else: base = Image.new('RGB', (W, H), (0, 0, 0))
     # nuevo encuadre cada ~3,2 s dentro de los planos largos (ningún plano quieto más de 4 s)
@@ -453,7 +453,7 @@ def frame(i):
         x, y, r = op['cr']; rr = r * W * (0.8 + 0.2 * math.sin(t * 6)); d.ellipse((x * W - rr, y * H - rr, x * W + rr, y * H + rr), outline=CORAL, width=8)
     if op.get('alerta'):
         d.rounded_rectangle((W / 2 - 520, 300, W / 2 + 520, 620), 34, fill=(30, 30, 34, 235), outline=CORAL, width=6)
-        d.text((W / 2 - 470, 330), '⚠ ALERTA · PROTECCIÓN CIVIL', font=FB(56), fill=CORAL)
+        d.text((W / 2 - 470, 330), 'ALERTA · PROTECCIÓN CIVIL', font=FB(56), fill=CORAL)
         d.text((W / 2 - 470, 430), 'Posible caída de un objeto del cielo.', font=FB(44), fill=BLANCO); d.text((W / 2 - 470, 500), 'Aléjese de las ventanas.', font=FB(44), fill=AMA)
     if op.get('nota'):
         d.text((70, H - 150), op['nota'], font=FB(30), fill=(255, 255, 255, 230), stroke_width=3, stroke_fill=NEGRO)
