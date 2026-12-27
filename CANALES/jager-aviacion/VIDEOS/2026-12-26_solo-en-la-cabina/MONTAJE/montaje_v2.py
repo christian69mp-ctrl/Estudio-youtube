@@ -16,7 +16,8 @@ from escena_prueba import W, H, FPS, FB, FM, CY, AMB, ROJO, BL, fuente, ease, en
 
 S = E.S; PX = E.PX; ES = E.ES
 PAG = os.path.join(os.path.dirname(AQUI), 'INFORME_PAGINAS')
-SAL = os.path.join(AQUI, 'SALIDA_V2'); os.makedirs(SAL, exist_ok=True)
+SAL = os.path.join(AQUI, 'SALIDA_V3' if PL.USAR_VOZ else 'SALIDA_V2'); os.makedirs(SAL, exist_ok=True)
+VOZ_DIR = os.path.join(os.path.dirname(AQUI), 'AUDIO')
 DA = f'{ES}/puerta_anim'
 VERDE = (80, 230, 140)
 GL = {**json.load(open(f'{ES}/globos.json')), **json.load(open(f'{ES}/globos2.json')), **json.load(open(f'{ES}/globos3.json'))}
@@ -779,7 +780,7 @@ def render_plano(arg):
     txt, rot = texto_capa(f)
     if sin_txt:
         txt = None
-    subs = E.subtitulos(f['voz'], d)
+    subs = E.subtitulos(f['voz'], f['clip'] if f.get('clip') else d)
     nfr = int(round(d * FPS))
     pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
@@ -865,9 +866,34 @@ def componer_audio(total, F):
             if s0 < 0:
                 x = x[-s0:]; s0 = 0
             e = min(n, s0 + len(x)); a[s0:e] += x[:e - s0]
-    out = a + musica(total, F)
-    out = out / (np.abs(out).max() + 1e-9)
-    out = np.tanh(out * 2.2) / np.tanh(2.2) * 0.89
+    mus = musica(total, F)
+    if PL.USAR_VOZ:
+        # locución: cada fila con voz coloca su tramo del bloque en su segundo; nivel común por bloque
+        voz = np.zeros(n); cache = {}
+        for f in F:
+            if not f.get('voz_bloque'):
+                continue
+            b = f['voz_bloque']
+            if b not in cache:
+                x = E.leer_flac(os.path.join(VOZ_DIR, f'{b}.mp3'))
+                rms = np.sqrt(np.mean(x[np.abs(x) > 0.01] ** 2) + 1e-12)
+                cache[b] = x * (0.12 / rms)          # misma sonoridad para todos los bloques
+            x = cache[b][int(f['a0'] * SR):int(f['a1'] * SR)]
+            fade = np.minimum(1, np.minimum(np.arange(len(x)), len(x) - np.arange(len(x))) / (0.012 * SR))
+            s0 = int(f['t'] * SR); e = min(n, s0 + len(x)); voz[s0:e] += (x * fade)[:e - s0]
+        # ducking: la música baja ≈ 12 dB y los efectos ≈ 4 dB mientras habla la voz (envolvente suavizada)
+        def media(x, k):
+            c = np.cumsum(np.concatenate([[0.0], x])); i = np.arange(len(x))
+            lo = np.clip(i - k // 2, 0, len(x)); hi = np.clip(i + k // 2, 0, len(x))
+            return (c[hi] - c[lo]) / np.maximum(1, hi - lo)
+        env = media(np.abs(voz), int(0.25 * SR))
+        act = media(np.clip(env / 0.02, 0, 1), int(0.3 * SR))
+        out = voz + a * (1 - 0.37 * act) * 0.8 + mus * (1 - 0.75 * act) * 1.6
+        out = out / max(1.0, np.abs(out).max() / 0.95)
+    else:
+        out = a + mus
+        out = out / (np.abs(out).max() + 1e-9)
+        out = np.tanh(out * 2.2) / np.tanh(2.2) * 0.89
     ruta = os.path.join(SAL, 'audio_v2.wav')
     with wave.open(ruta, 'w') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out * 32767).astype(np.int16).tobytes())
@@ -900,6 +926,6 @@ if __name__ == '__main__':
     mudo = os.path.join(SAL, 'mudo.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', mudo], check=True)
     au = componer_audio(total, F)
-    final = os.path.join(SAL, 'v2_sin_norm.mp4')
+    final = os.path.join(SAL, 'sin_norm.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mudo, '-i', au, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ac', '2', '-shortest', final], check=True)
     print('duración', round(total, 1), final)

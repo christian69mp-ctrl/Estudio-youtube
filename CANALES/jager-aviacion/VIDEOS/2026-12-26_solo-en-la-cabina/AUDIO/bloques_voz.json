@@ -1,0 +1,749 @@
+[
+ {
+  "id": "B00",
+  "nombre": "GANCHO (prueba de tono)",
+  "filas": [
+   [
+    1,
+    "Llamó a la puerta."
+   ],
+   [
+    2,
+    "Y nadie abrió."
+   ],
+   [
+    3,
+    "Doscientas cinco personas volaban hacia Sevilla."
+   ],
+   [
+    5,
+    "Al otro lado de esa puerta, el único piloto que quedaba en la cabina no podía oír nada."
+   ],
+   [
+    6,
+    "Ni el timbre, ni el interfono, ni a su comandante."
+   ],
+   [
+    7,
+    "Durante diez minutos, el avión voló solo."
+   ],
+   [
+    8,
+    "No lo digo yo: lo dice el informe oficial."
+   ],
+   [
+    9,
+    "Y lo peor: la puerta que estaba ahí para protegerles…"
+   ],
+   [
+    10,
+    "…era la que impedía entrar al único que podía ayudar."
+   ]
+  ],
+  "texto": "Llamó a la puerta. Y nadie abrió. Doscientas cinco personas volaban hacia Sevilla. Al otro lado de esa puerta, el único piloto que quedaba en la cabina no podía oír nada. Ni el timbre, ni el interfono, ni a su comandante. Durante diez minutos, el avión voló solo. No lo digo yo: lo dice el informe oficial. Y lo peor: la puerta que estaba ahí para protegerles… …era la que impedía entrar al único que podía ayudar."
+ },
+ {
+  "id": "B01",
+  "nombre": "PRÓLOGO (resto)",
+  "filas": [
+   [
+    11,
+    "Lo investigó la comisión española de accidentes aéreos, y su informe lo cuenta segundo a segundo."
+   ],
+   [
+    13,
+    "Al final vas a saber si en tu próximo vuelo puede pasar lo mismo."
+   ],
+   [
+    14,
+    "Porque esta última Nochebuena, otro piloto se quedó solo en su cabina."
+   ]
+  ],
+  "texto": "Lo investigó la comisión española de accidentes aéreos, y su informe lo cuenta segundo a segundo. Al final vas a saber si en tu próximo vuelo puede pasar lo mismo. Porque esta última Nochebuena, otro piloto se quedó solo en su cabina.",
+  "prompt": "[measured, documentary tone] Lo investigó la comisión española de accidentes aéreos, y su informe lo cuenta segundo a segundo. Al final vas a saber si en tu próximo vuelo puede pasar lo mismo. Porque esta última Nochebuena, otro piloto se quedó solo en su cabina."
+ },
+ {
+  "id": "B02",
+  "nombre": "CAPÍTULO 1 · UN SÁBADO NORMAL · M2",
+  "filas": [
+   [
+    17,
+    "Sábado, diecisiete de febrero de 2024. Aeropuerto de Fráncfort."
+   ],
+   [
+    18,
+    "Un Airbus A321 de Lufthansa despega rumbo a Sevilla."
+   ],
+   [
+    19,
+    "Ciento noventa y nueve pasajeros y seis tripulantes: dos pilotos y cuatro tripulantes de cabina."
+   ],
+   [
+    20,
+    "Para los pilotos es el último día de una rotación de cuatro."
+   ],
+   [
+    21,
+    "El copiloto lleva el avión; el comandante se ocupa de la radio."
+   ],
+   [
+    22,
+    "Según el comandante, en esos días su compañero había trabajado de forma impecable."
+   ],
+   [
+    23,
+    "Ya en crucero, a treinta y cinco mil pies sobre la Península,"
+   ],
+   [
+    24,
+    "los dos hablan del tiempo que les espera y de la operación. El copiloto está bien. Alerta. Normal."
+   ],
+   [
+    25,
+    "Y entonces el comandante hace algo que cualquier piloto hace en un vuelo así: se levanta para ir al aseo."
+   ],
+   [
+    26,
+    "A las diez, treinta y uno y treinta segundos, hora universal, la puerta de la cabina se cierra detrás de él."
+   ],
+   [
+    27,
+    "Quedan doscientas noventa y tres millas hasta Sevilla. Madrid está a ochenta y ocho."
+   ],
+   [
+    28,
+    "Piloto automático y gases automáticos conectados."
+   ],
+   [
+    29,
+    "Dentro queda el copiloto. Solo."
+   ],
+   [
+    31,
+    "Treinta y seis segundos después, a las diez, treinta y dos y seis segundos,"
+   ],
+   [
+    32,
+    "la grabadora de la cabina empieza a recoger sonidos compatibles con una incapacitación súbita y grave."
+   ],
+   [
+    33,
+    "El copiloto acaba de perder el conocimiento. De golpe. Sin tiempo para avisar a nadie."
+   ],
+   [
+    34,
+    "Y nadie, en todo el avión, lo sabe."
+   ]
+  ],
+  "texto": "Sábado, diecisiete de febrero de 2024. Aeropuerto de Fráncfort. Un Airbus A321 de Lufthansa despega rumbo a Sevilla. Ciento noventa y nueve pasajeros y seis tripulantes: dos pilotos y cuatro tripulantes de cabina. Para los pilotos es el último día de una rotación de cuatro. El copiloto lleva el avión; el comandante se ocupa de la radio. Según el comandante, en esos días su compañero había trabajado de forma impecable. Ya en crucero, a treinta y cinco mil pies sobre la Península, los dos hablan del tiempo que les espera y de la operación. El copiloto está bien. Alerta. Normal. Y entonces el comandante hace algo que cualquier piloto hace en un vuelo así: se levanta para ir al aseo. A las diez, treinta y uno y treinta segundos, hora universal, la puerta de la cabina se cierra detrás de él. Quedan doscientas noventa y tres millas hasta Sevilla. Madrid está a ochenta y ocho. Piloto automático y gases automáticos conectados. Dentro queda el copiloto. Solo. Treinta y seis segundos después, a las diez, treinta y dos y seis segundos, la grabadora de la cabina empieza a recoger sonidos compatibles con una incapacitación súbita y grave. El copiloto acaba de perder el conocimiento. De golpe. Sin tiempo para avisar a nadie. Y nadie, en todo el avión, lo sabe.",
+  "prompt": "[measured, documentary tone] Sábado, diecisiete de febrero de 2024. Aeropuerto de Fráncfort. Un Airbus A trescientos veintiuno de Lufthansa despega rumbo a Sevilla. Ciento noventa y nueve pasajeros y seis tripulantes: dos pilotos y cuatro tripulantes de cabina. Para los pilotos es el último día de una rotación de cuatro. El copiloto lleva el avión; el comandante se ocupa de la radio. Según el comandante, en esos días su compañero había trabajado de forma impecable. Ya en crucero, a treinta y cinco mil pies sobre la Península, los dos hablan del tiempo que les espera y de la operación. El copiloto está bien. Alerta. Normal. Y entonces el comandante hace algo que cualquier piloto hace en un vuelo así: se levanta para ir al aseo. A las diez, treinta y uno y treinta segundos, hora universal, la puerta de la cabina se cierra detrás de él. Quedan doscientas noventa y tres millas hasta Sevilla. Madrid está a ochenta y ocho. Piloto automático y gases automáticos conectados. Dentro queda el copiloto. Solo. Treinta y seis segundos después, a las diez, treinta y dos y seis segundos, la grabadora de la cabina empieza a recoger sonidos compatibles con una incapacitación súbita y grave. El copiloto acaba de perder el conocimiento. De golpe. Sin tiempo para avisar a nadie. Y nadie, en todo el avión, lo sabe."
+ },
+ {
+  "id": "B03",
+  "nombre": "CUARENTA Y SEIS SEGUNDOS · M2 (variación)",
+  "filas": [
+   [
+    35,
+    "Lo que pasa en los cuarenta y seis segundos siguientes está en la grabadora."
+   ],
+   [
+    36,
+    "Diez, treinta y dos y quince. Un interruptor del panel del techo pasa a apagado: uno de los ordenadores de mandos de vuelo se desconecta."
+   ],
+   [
+    37,
+    "Se enciende la alarma ámbar. Dos de los spoilers dejan de estar disponibles."
+   ],
+   [
+    38,
+    "Diez, treinta y dos y diecinueve. Una fuerza brusca sobre el pedal derecho del timón. Llega a cuatrocientos ochenta y ocho newtons."
+   ],
+   [
+    39,
+    "Como si alguien lo pisara a fondo."
+   ],
+   [
+    40,
+    "Salta un aviso rojo: STOP RUDDER INPUT. Deja de mover el timón."
+   ],
+   [
+    41,
+    "Diez, treinta y dos y veintinueve. El radar meteorológico cambia de modo."
+   ],
+   [
+    42,
+    "Diez, treinta y dos y cuarenta y nueve. En los auriculares empieza a sonar el código morse de una radioayuda."
+   ],
+   [
+    43,
+    "Nadie ha decidido nada de eso. Es el cuerpo del copiloto, sin control, golpeando mandos e interruptores."
+   ],
+   [
+    44,
+    "No hay nadie para leer los avisos."
+   ]
+  ],
+  "texto": "Lo que pasa en los cuarenta y seis segundos siguientes está en la grabadora. Diez, treinta y dos y quince. Un interruptor del panel del techo pasa a apagado: uno de los ordenadores de mandos de vuelo se desconecta. Se enciende la alarma ámbar. Dos de los spoilers dejan de estar disponibles. Diez, treinta y dos y diecinueve. Una fuerza brusca sobre el pedal derecho del timón. Llega a cuatrocientos ochenta y ocho newtons. Como si alguien lo pisara a fondo. Salta un aviso rojo: STOP RUDDER INPUT. Deja de mover el timón. Diez, treinta y dos y veintinueve. El radar meteorológico cambia de modo. Diez, treinta y dos y cuarenta y nueve. En los auriculares empieza a sonar el código morse de una radioayuda. Nadie ha decidido nada de eso. Es el cuerpo del copiloto, sin control, golpeando mandos e interruptores. No hay nadie para leer los avisos.",
+  "prompt": "[tense, documentary tone] Lo que pasa en los cuarenta y seis segundos siguientes está en la grabadora. Diez, treinta y dos y quince. Un interruptor del panel del techo pasa a apagado: uno de los ordenadores de mandos de vuelo se desconecta. Se enciende la alarma ámbar. Dos de los spoilers dejan de estar disponibles. Diez, treinta y dos y diecinueve. Una fuerza brusca sobre el pedal derecho del timón. Llega a cuatrocientos ochenta y ocho newtons. Como si alguien lo pisara a fondo. Salta un aviso rojo: «stop rudder input». Deja de mover el timón. Diez, treinta y dos y veintinueve. El radar meteorológico cambia de modo. Diez, treinta y dos y cuarenta y nueve. En los auriculares empieza a sonar el código morse de una radioayuda. Nadie ha decidido nada de eso. Es el cuerpo del copiloto, sin control, golpeando mandos e interruptores. No hay nadie para leer los avisos."
+ },
+ {
+  "id": "B04",
+  "nombre": "¿QUIÉN VUELA EL AVIÓN? · M2 (variación)",
+  "filas": [
+   [
+    45,
+    "¿Y quién pilota ahora el avión?"
+   ],
+   [
+    46,
+    "Nadie. Lo lleva el piloto automático."
+   ],
+   [
+    47,
+    "Un A321 en crucero puede mantener solo su altitud, su rumbo y su velocidad. Para eso está."
+   ],
+   [
+    48,
+    "El golpe en el pedal inclina el avión cinco grados y lo desvía dos. El piloto automático lo corrige."
+   ],
+   [
+    49,
+    "Pero aquí viene el dato que pone los pelos de punta."
+   ],
+   [
+    50,
+    "Según el informe, para que el pedal desconecte el piloto automático hace falta un esfuerzo de entre cuatrocientos cincuenta y quinientos newtons."
+   ],
+   [
+    51,
+    "El pedal llegó a cuatrocientos ochenta y ocho."
+   ],
+   [
+    52,
+    "El piloto automático siguió conectado. El informe no dice cuánto faltó, así que yo tampoco lo diré. Pero esa cifra está ahí."
+   ],
+   [
+    53,
+    "A las diez, treinta y cuatro y once, el avión llega a un punto de la ruta y gira solo, siguiendo la aerovía, como estaba programado."
+   ],
+   [
+    54,
+    "Un avión con doscientas cinco personas, girando sin que nadie despierto lo decida."
+   ]
+  ],
+  "texto": "¿Y quién pilota ahora el avión? Nadie. Lo lleva el piloto automático. Un A321 en crucero puede mantener solo su altitud, su rumbo y su velocidad. Para eso está. El golpe en el pedal inclina el avión cinco grados y lo desvía dos. El piloto automático lo corrige. Pero aquí viene el dato que pone los pelos de punta. Según el informe, para que el pedal desconecte el piloto automático hace falta un esfuerzo de entre cuatrocientos cincuenta y quinientos newtons. El pedal llegó a cuatrocientos ochenta y ocho. El piloto automático siguió conectado. El informe no dice cuánto faltó, así que yo tampoco lo diré. Pero esa cifra está ahí. A las diez, treinta y cuatro y once, el avión llega a un punto de la ruta y gira solo, siguiendo la aerovía, como estaba programado. Un avión con doscientas cinco personas, girando sin que nadie despierto lo decida.",
+  "prompt": "[measured, documentary tone] ¿Y quién pilota ahora el avión? Nadie. Lo lleva el piloto automático. Un A trescientos veintiuno en crucero puede mantener solo su altitud, su rumbo y su velocidad. Para eso está. El golpe en el pedal inclina el avión cinco grados y lo desvía dos. El piloto automático lo corrige. Pero aquí viene el dato que pone los pelos de punta. Según el informe, para que el pedal desconecte el piloto automático hace falta un esfuerzo de entre cuatrocientos cincuenta y quinientos newtons. El pedal llegó a cuatrocientos ochenta y ocho. El piloto automático siguió conectado. El informe no dice cuánto faltó, así que yo tampoco lo diré. Pero esa cifra está ahí. A las diez, treinta y cuatro y once, el avión llega a un punto de la ruta y gira solo, siguiendo la aerovía, como estaba programado. Un avión con doscientas cinco personas, girando sin que nadie despierto lo decida."
+ },
+ {
+  "id": "B05",
+  "nombre": "REENGANCHE · LA RADIO · M2 (variación)",
+  "filas": [
+   [
+    55,
+    "Y entonces llama el control aéreo."
+   ],
+   [
+    56,
+    "Diez, treinta y cuatro y cincuenta y uno. El controlador del sector de Madrid tiene que pasar el avión al siguiente sector."
+   ],
+   [
+    57,
+    "Llama una vez. Dos. Tres."
+   ],
+   [
+    58,
+    "Nadie contesta."
+   ],
+   [
+    59,
+    "Cuarenta segundos después ocurre algo que parece de guion."
+   ],
+   [
+    60,
+    "El controlador avisa al siguiente sector… y justo en ese momento llama otro avión de la misma aerolínea."
+   ],
+   [
+    61,
+    "El controlador oye el indicativo y cree que es el que buscaba. El del sector siguiente también se confunde: llama al otro avión con el indicativo del nuestro."
+   ],
+   [
+    62,
+    "En tierra, por unos minutos, nadie echa en falta al avión que no contesta."
+   ],
+   [
+    63,
+    "Mientras tanto, al otro lado de la puerta, el comandante sale del aseo."
+   ]
+  ],
+  "texto": "Y entonces llama el control aéreo. Diez, treinta y cuatro y cincuenta y uno. El controlador del sector de Madrid tiene que pasar el avión al siguiente sector. Llama una vez. Dos. Tres. Nadie contesta. Cuarenta segundos después ocurre algo que parece de guion. El controlador avisa al siguiente sector… y justo en ese momento llama otro avión de la misma aerolínea. El controlador oye el indicativo y cree que es el que buscaba. El del sector siguiente también se confunde: llama al otro avión con el indicativo del nuestro. En tierra, por unos minutos, nadie echa en falta al avión que no contesta. Mientras tanto, al otro lado de la puerta, el comandante sale del aseo.",
+  "prompt": "[tense, documentary tone] Y entonces llama el control aéreo. Diez, treinta y cuatro y cincuenta y uno. El controlador del sector de Madrid tiene que pasar el avión al siguiente sector. Llama una vez. Dos. Tres. Nadie contesta. Cuarenta segundos después ocurre algo que parece de guion. El controlador avisa al siguiente sector… y justo en ese momento llama otro avión de la misma aerolínea. El controlador oye el indicativo y cree que es el que buscaba. El del sector siguiente también se confunde: llama al otro avión con el indicativo del nuestro. En tierra, por unos minutos, nadie echa en falta al avión que no contesta. Mientras tanto, al otro lado de la puerta, el comandante sale del aseo."
+ },
+ {
+  "id": "B06",
+  "nombre": "CAPÍTULO 2 · LA PUERTA · M3",
+  "filas": [
+   [
+    65,
+    "Para entender lo que viene, tienes que saber cómo funciona esa puerta."
+   ],
+   [
+    66,
+    "Después de los atentados del once de septiembre de 2001, las puertas de las cabinas se blindaron."
+   ],
+   [
+    67,
+    "En vuelo van cerradas con llave, y en condiciones normales solo se abren desde dentro."
+   ],
+   [
+    68,
+    "Desde fuera, quien quiere entrar marca un código en un teclado junto a la puerta. Suena un timbre en la cabina."
+   ],
+   [
+    69,
+    "Y el piloto de dentro, con un interruptor en la consola, abre."
+   ],
+   [
+    70,
+    "Esa es la clave: alguien de dentro tiene que abrir."
+   ],
+   [
+    71,
+    "A las diez, treinta y nueve y veintisiete, el comandante marca el código."
+   ],
+   [
+    72,
+    "Nada."
+   ],
+   [
+    73,
+    "Piensa que se ha equivocado de número. O que su compañero está ocupado con algo. Vuelve a marcar."
+   ],
+   [
+    74,
+    "Nada."
+   ],
+   [
+    75,
+    "Lo intenta hasta cinco veces."
+   ],
+   [
+    76,
+    "Llevaba fuera unos ocho minutos. Y la puerta no se abría."
+   ],
+   [
+    77,
+    "A las diez, cuarenta y cuarenta y siete, una tripulante de cabina llama a la cabina por el interfono."
+   ],
+   [
+    78,
+    "Silencio."
+   ],
+   [
+    79,
+    "Él sabe que dentro solo hay una persona. Y que esa persona no contesta."
+   ],
+   [
+    80,
+    "Para esto existe una última opción: el código de emergencia."
+   ]
+  ],
+  "texto": "Para entender lo que viene, tienes que saber cómo funciona esa puerta. Después de los atentados del once de septiembre de 2001, las puertas de las cabinas se blindaron. En vuelo van cerradas con llave, y en condiciones normales solo se abren desde dentro. Desde fuera, quien quiere entrar marca un código en un teclado junto a la puerta. Suena un timbre en la cabina. Y el piloto de dentro, con un interruptor en la consola, abre. Esa es la clave: alguien de dentro tiene que abrir. A las diez, treinta y nueve y veintisiete, el comandante marca el código. Nada. Piensa que se ha equivocado de número. O que su compañero está ocupado con algo. Vuelve a marcar. Nada. Lo intenta hasta cinco veces. Llevaba fuera unos ocho minutos. Y la puerta no se abría. A las diez, cuarenta y cuarenta y siete, una tripulante de cabina llama a la cabina por el interfono. Silencio. Él sabe que dentro solo hay una persona. Y que esa persona no contesta. Para esto existe una última opción: el código de emergencia.",
+  "prompt": "[measured, documentary tone] Para entender lo que viene, tienes que saber cómo funciona esa puerta. Después de los atentados del once de septiembre de 2001, las puertas de las cabinas se blindaron. En vuelo van cerradas con llave, y en condiciones normales solo se abren desde dentro. Desde fuera, quien quiere entrar marca un código en un teclado junto a la puerta. Suena un timbre en la cabina. Y el piloto de dentro, con un interruptor en la consola, abre. Esa es la clave: alguien de dentro tiene que abrir. A las diez, treinta y nueve y veintisiete, el comandante marca el código. Nada. Piensa que se ha equivocado de número. O que su compañero está ocupado con algo. Vuelve a marcar. Nada. Lo intenta hasta cinco veces. Llevaba fuera unos ocho minutos. Y la puerta no se abría. A las diez, cuarenta y cuarenta y siete, una tripulante de cabina llama a la cabina por el interfono. Silencio. Él sabe que dentro solo hay una persona. Y que esa persona no contesta. Para esto existe una última opción: el código de emergencia."
+ },
+ {
+  "id": "B07",
+  "nombre": "EL CÓDIGO DE EMERGENCIA · M3",
+  "filas": [
+   [
+    81,
+    "El código de emergencia no abre la puerta al momento."
+   ],
+   [
+    82,
+    "Suena una alarma más fuerte dentro de la cabina y empieza una espera. Pasado ese tiempo, la puerta se desbloquea sola."
+   ],
+   [
+    83,
+    "¿Por qué no se abre al instante? Porque está pensada contra un secuestro."
+   ],
+   [
+    84,
+    "Desde dentro, el piloto puede poner el interruptor en «bloqueado», y entonces la puerta no se abre aunque fuera marquen el código de emergencia."
+   ],
+   [
+    85,
+    "Pensado para un secuestrador, tiene todo el sentido."
+   ],
+   [
+    86,
+    "Pero ahora imagina ese interruptor a un palmo de un piloto inconsciente, que mueve las manos sin control."
+   ],
+   [
+    87,
+    "Ya había apagado un ordenador y cambiado el radar sin querer."
+   ],
+   [
+    88,
+    "Aquella mañana, el problema era el contrario: había que entrar."
+   ],
+   [
+    89,
+    "El informe no publica cuánto dura esa espera en este avión. Solo dice que es «un retardo determinado»."
+   ],
+   [
+    90,
+    "A las diez, cuarenta y uno y cincuenta y dos, el comandante marca el código de emergencia."
+   ],
+   [
+    92,
+    "Doce segundos después… la puerta se abre."
+   ],
+   [
+    93,
+    "No se abre sola. La cuenta atrás no ha terminado."
+   ],
+   [
+    94,
+    "La abre alguien desde dentro."
+   ]
+  ],
+  "texto": "El código de emergencia no abre la puerta al momento. Suena una alarma más fuerte dentro de la cabina y empieza una espera. Pasado ese tiempo, la puerta se desbloquea sola. ¿Por qué no se abre al instante? Porque está pensada contra un secuestro. Desde dentro, el piloto puede poner el interruptor en «bloqueado», y entonces la puerta no se abre aunque fuera marquen el código de emergencia. Pensado para un secuestrador, tiene todo el sentido. Pero ahora imagina ese interruptor a un palmo de un piloto inconsciente, que mueve las manos sin control. Ya había apagado un ordenador y cambiado el radar sin querer. Aquella mañana, el problema era el contrario: había que entrar. El informe no publica cuánto dura esa espera en este avión. Solo dice que es «un retardo determinado». A las diez, cuarenta y uno y cincuenta y dos, el comandante marca el código de emergencia. Doce segundos después… la puerta se abre. No se abre sola. La cuenta atrás no ha terminado. La abre alguien desde dentro.",
+  "prompt": "[tense, documentary tone] El código de emergencia no abre la puerta al momento. Suena una alarma más fuerte dentro de la cabina y empieza una espera. Pasado ese tiempo, la puerta se desbloquea sola. ¿Por qué no se abre al instante? Porque está pensada contra un secuestro. Desde dentro, el piloto puede poner el interruptor en «bloqueado», y entonces la puerta no se abre aunque fuera marquen el código de emergencia. Pensado para un secuestrador, tiene todo el sentido. Pero ahora imagina ese interruptor a un palmo de un piloto inconsciente, que mueve las manos sin control. Ya había apagado un ordenador y cambiado el radar sin querer. Aquella mañana, el problema era el contrario: había que entrar. El informe no publica cuánto dura esa espera en este avión. Solo dice que es «un retardo determinado». A las diez, cuarenta y uno y cincuenta y dos, el comandante marca el código de emergencia. Doce segundos después… la puerta se abre. No se abre sola. La cuenta atrás no ha terminado. La abre alguien desde dentro."
+ },
+ {
+  "id": "B08",
+  "nombre": "CAPÍTULO 3 · DENTRO · M4",
+  "filas": [
+   [
+    96,
+    "Es el copiloto."
+   ],
+   [
+    97,
+    "Diez, cuarenta y dos y cuatro segundos. El copiloto abre la puerta a mano, desde dentro."
+   ],
+   [
+    98,
+    "El comandante entra. Su compañero está pálido, sudando, y se mueve de forma extraña."
+   ],
+   [
+    99,
+    "Habían pasado nueve minutos y cincuenta y ocho segundos desde que perdió el conocimiento."
+   ],
+   [
+    100,
+    "Y el comandante había pasado dos y medio de esos minutos al otro lado de la puerta."
+   ],
+   [
+    101,
+    "¿Cómo llegó el copiloto a abrir? El informe no lo explica."
+   ],
+   [
+    102,
+    "Lo único que cuenta es lo que él recuerda: lo último, sobrevolar Zaragoza."
+   ],
+   [
+    103,
+    "Lo siguiente, a la tripulación y a un médico atendiéndole."
+   ],
+   [
+    104,
+    "Diez minutos que no existen en su memoria."
+   ],
+   [
+    105,
+    "Ahora el comandante tiene que hacer el trabajo de dos. Y decidir rápido."
+   ]
+  ],
+  "texto": "Es el copiloto. Diez, cuarenta y dos y cuatro segundos. El copiloto abre la puerta a mano, desde dentro. El comandante entra. Su compañero está pálido, sudando, y se mueve de forma extraña. Habían pasado nueve minutos y cincuenta y ocho segundos desde que perdió el conocimiento. Y el comandante había pasado dos y medio de esos minutos al otro lado de la puerta. ¿Cómo llegó el copiloto a abrir? El informe no lo explica. Lo único que cuenta es lo que él recuerda: lo último, sobrevolar Zaragoza. Lo siguiente, a la tripulación y a un médico atendiéndole. Diez minutos que no existen en su memoria. Ahora el comandante tiene que hacer el trabajo de dos. Y decidir rápido.",
+  "prompt": "[low, intense] Es el copiloto. Diez, cuarenta y dos y cuatro segundos. El copiloto abre la puerta a mano, desde dentro. El comandante entra. Su compañero está pálido, sudando, y se mueve de forma extraña. Habían pasado nueve minutos y cincuenta y ocho segundos desde que perdió el conocimiento. Y el comandante había pasado dos y medio de esos minutos al otro lado de la puerta. ¿Cómo llegó el copiloto a abrir? El informe no lo explica. Lo único que cuenta es lo que él recuerda: lo último, sobrevolar Zaragoza. Lo siguiente, a la tripulación y a un médico atendiéndole. Diez minutos que no existen en su memoria. Ahora el comandante tiene que hacer el trabajo de dos. Y decidir rápido."
+ },
+ {
+  "id": "B09",
+  "nombre": "LA DECISIÓN · M4",
+  "filas": [
+   [
+    106,
+    "A las diez y cuarenta y dos toma los mandos. Pide ayuda a la tripulación de cabina."
+   ],
+   [
+    107,
+    "Entre los pasajeros viaja un médico. Atiende al copiloto en el office, junto a la tripulación."
+   ],
+   [
+    108,
+    "Su primera impresión es un posible problema de corazón."
+   ],
+   [
+    109,
+    "El copiloto ya no vuelve a la cabina."
+   ],
+   [
+    110,
+    "A las diez, cuarenta y tres y cincuenta y uno, el comandante habla con control: pide descender, explica que tiene un problema médico a bordo y pide rumbo a Madrid-Barajas."
+   ],
+   [
+    111,
+    "Declara emergencia médica y pide una ambulancia."
+   ],
+   [
+    112,
+    "En tierra, los controladores lo coordinan con el aeropuerto: le asignan un puesto de estacionamiento cerca de la pista y una ambulancia esperando."
+   ],
+   [
+    113,
+    "Unos veinte minutos después, el A321 aterriza en la pista treinta y dos izquierda de Barajas."
+   ],
+   [
+    114,
+    "Un coche «sígame» lo lleva al puesto diez. Allí espera la ambulancia."
+   ],
+   [
+    115,
+    "El copiloto pasa unas horas en el hospital."
+   ],
+   [
+    116,
+    "Nadie resulta herido. El avión, sin un rasguño."
+   ]
+  ],
+  "texto": "A las diez y cuarenta y dos toma los mandos. Pide ayuda a la tripulación de cabina. Entre los pasajeros viaja un médico. Atiende al copiloto en el office, junto a la tripulación. Su primera impresión es un posible problema de corazón. El copiloto ya no vuelve a la cabina. A las diez, cuarenta y tres y cincuenta y uno, el comandante habla con control: pide descender, explica que tiene un problema médico a bordo y pide rumbo a Madrid-Barajas. Declara emergencia médica y pide una ambulancia. En tierra, los controladores lo coordinan con el aeropuerto: le asignan un puesto de estacionamiento cerca de la pista y una ambulancia esperando. Unos veinte minutos después, el A321 aterriza en la pista treinta y dos izquierda de Barajas. Un coche «sígame» lo lleva al puesto diez. Allí espera la ambulancia. El copiloto pasa unas horas en el hospital. Nadie resulta herido. El avión, sin un rasguño.",
+  "prompt": "[measured, documentary tone] A las diez y cuarenta y dos toma los mandos. Pide ayuda a la tripulación de cabina. Entre los pasajeros viaja un médico. Atiende al copiloto en el office, junto a la tripulación. Su primera impresión es un posible problema de corazón. El copiloto ya no vuelve a la cabina. A las diez, cuarenta y tres y cincuenta y uno, el comandante habla con control: pide descender, explica que tiene un problema médico a bordo y pide rumbo a Madrid-Barajas. Declara emergencia médica y pide una ambulancia. En tierra, los controladores lo coordinan con el aeropuerto: le asignan un puesto de estacionamiento cerca de la pista y una ambulancia esperando. Unos veinte minutos después, el A trescientos veintiuno aterriza en la pista treinta y dos izquierda de Barajas. Un coche «sígame» lo lleva al puesto diez. Allí espera la ambulancia. El copiloto pasa unas horas en el hospital. Nadie resulta herido. El avión, sin un rasguño."
+ },
+ {
+  "id": "B10",
+  "nombre": "CAPÍTULO 4 · ¿POR QUÉ? · M5",
+  "filas": [
+   [
+    118,
+    "Lo primero que pregunta todo el mundo es: ¿cómo puede pasarle algo así a un piloto de línea aérea?"
+   ],
+   [
+    119,
+    "Los pilotos pasan reconocimientos médicos exigentes."
+   ],
+   [
+    120,
+    "El copiloto tenía el certificado médico de clase uno en vigor y sin limitaciones."
+   ],
+   [
+    121,
+    "Había pasado el último nueve meses antes. Decía encontrarse bien y no tomaba ninguna medicación."
+   ],
+   [
+    122,
+    "El informe lo describe así: un trastorno convulsivo, síntoma de una enfermedad neurológica que no habían detectado ni él mismo ni los reconocimientos médicos."
+   ],
+   [
+    123,
+    "Según la autoridad médica española, solo se habría podido detectar si hubiera tenido síntomas antes. No los tenía."
+   ],
+   [
+    125,
+    "Y un detalle: ese mismo mes, febrero de 2024, el copiloto había hecho su entrenamiento para actuar cuando el otro piloto queda incapacitado."
+   ],
+   [
+    126,
+    "El comandante, el mes anterior."
+   ],
+   [
+    127,
+    "Ese entrenamiento sirvió: el informe dice que el comandante gestionó una situación compleja, con mucha carga de trabajo, y que la formación resultó eficaz."
+   ],
+   [
+    128,
+    "¿Es tan raro? El informe hace la cuenta para el primer ataque de este tipo en vuelo: en una población de diez mil pilotos, uno cada cuatro años."
+   ],
+   [
+    129,
+    "Y como el primero no se puede prever, es muy difícil poner una barrera antes."
+   ],
+   [
+    130,
+    "En España, la comisión contó treinta incapacitaciones en diez años. En el repositorio europeo, doscientas ochenta y siete entre 2019 y 2024."
+   ],
+   [
+    131,
+    "Y encontró tres casos en los que un piloto se desplomó y tocó los mandos sin querer. En dos, se desconectó el piloto automático."
+   ],
+   [
+    132,
+    "Pero en los tres había otro piloto en su asiento, que tomó el control al momento."
+   ],
+   [
+    133,
+    "Con dos pilotos en la cabina, un desmayo es una emergencia médica."
+   ],
+   [
+    134,
+    "Con uno solo, y la puerta cerrada, es otra cosa."
+   ]
+  ],
+  "texto": "Lo primero que pregunta todo el mundo es: ¿cómo puede pasarle algo así a un piloto de línea aérea? Los pilotos pasan reconocimientos médicos exigentes. El copiloto tenía el certificado médico de clase uno en vigor y sin limitaciones. Había pasado el último nueve meses antes. Decía encontrarse bien y no tomaba ninguna medicación. El informe lo describe así: un trastorno convulsivo, síntoma de una enfermedad neurológica que no habían detectado ni él mismo ni los reconocimientos médicos. Según la autoridad médica española, solo se habría podido detectar si hubiera tenido síntomas antes. No los tenía. Y un detalle: ese mismo mes, febrero de 2024, el copiloto había hecho su entrenamiento para actuar cuando el otro piloto queda incapacitado. El comandante, el mes anterior. Ese entrenamiento sirvió: el informe dice que el comandante gestionó una situación compleja, con mucha carga de trabajo, y que la formación resultó eficaz. ¿Es tan raro? El informe hace la cuenta para el primer ataque de este tipo en vuelo: en una población de diez mil pilotos, uno cada cuatro años. Y como el primero no se puede prever, es muy difícil poner una barrera antes. En España, la comisión contó treinta incapacitaciones en diez años. En el repositorio europeo, doscientas ochenta y siete entre 2019 y 2024. Y encontró tres casos en los que un piloto se desplomó y tocó los mandos sin querer. En dos, se desconectó el piloto automático. Pero en los tres había otro piloto en su asiento, que tomó el control al momento. Con dos pilotos en la cabina, un desmayo es una emergencia médica. Con uno solo, y la puerta cerrada, es otra cosa.",
+  "prompt": "[measured, documentary tone] Lo primero que pregunta todo el mundo es: ¿cómo puede pasarle algo así a un piloto de línea aérea? Los pilotos pasan reconocimientos médicos exigentes. El copiloto tenía el certificado médico de clase uno en vigor y sin limitaciones. Había pasado el último nueve meses antes. Decía encontrarse bien y no tomaba ninguna medicación. El informe lo describe así: un trastorno convulsivo, síntoma de una enfermedad neurológica que no habían detectado ni él mismo ni los reconocimientos médicos. Según la autoridad médica española, solo se habría podido detectar si hubiera tenido síntomas antes. No los tenía. Y un detalle: ese mismo mes, febrero de 2024, el copiloto había hecho su entrenamiento para actuar cuando el otro piloto queda incapacitado. El comandante, el mes anterior. Ese entrenamiento sirvió: el informe dice que el comandante gestionó una situación compleja, con mucha carga de trabajo, y que la formación resultó eficaz. ¿Es tan raro? El informe hace la cuenta para el primer ataque de este tipo en vuelo: en una población de diez mil pilotos, uno cada cuatro años. Y como el primero no se puede prever, es muy difícil poner una barrera antes. En España, la comisión contó treinta incapacitaciones en diez años. En el repositorio europeo, doscientas ochenta y siete entre 2019 y 2024. Y encontró tres casos en los que un piloto se desplomó y tocó los mandos sin querer. En dos, se desconectó el piloto automático. Pero en los tres había otro piloto en su asiento, que tomó el control al momento. Con dos pilotos en la cabina, un desmayo es una emergencia médica. Con uno solo, y la puerta cerrada, es otra cosa."
+ },
+ {
+  "id": "B11",
+  "nombre": "LA REGLA DE LAS DOS PERSONAS · M5",
+  "filas": [
+   [
+    135,
+    "Para eso existe la regla de las dos personas."
+   ],
+   [
+    136,
+    "Cuando un piloto sale, entra otro miembro de la tripulación, normalmente un tripulante de cabina."
+   ],
+   [
+    137,
+    "No vuela el avión. Pero puede darse cuenta de que el piloto se ha desmayado, avisar y abrir la puerta."
+   ],
+   [
+    138,
+    "En Europa llegó en marzo de 2015, tres días después del accidente de Germanwings: la agencia europea de seguridad aérea, EASA, recomendó que siempre hubiera dos personas en la cabina."
+   ],
+   [
+    139,
+    "Un año después, en julio de 2016, EASA cambió de criterio: cada aerolínea haría su propia evaluación de riesgos y decidiría."
+   ],
+   [
+    140,
+    "Y aquí está lo más incómodo de todo el informe."
+   ],
+   [
+    141,
+    "La aerolínea de este vuelo había tenido esa regla. Y la había quitado: tras su evaluación, concluyó que no aumentaba la seguridad de su operación."
+   ],
+   [
+    142,
+    "Era legal. Las normas europeas permiten que un piloto salga en crucero por necesidades fisiológicas."
+   ],
+   [
+    144,
+    "Cuando el comandante salió aquel día, nadie entró."
+   ]
+  ],
+  "texto": "Para eso existe la regla de las dos personas. Cuando un piloto sale, entra otro miembro de la tripulación, normalmente un tripulante de cabina. No vuela el avión. Pero puede darse cuenta de que el piloto se ha desmayado, avisar y abrir la puerta. En Europa llegó en marzo de 2015, tres días después del accidente de Germanwings: la agencia europea de seguridad aérea, EASA, recomendó que siempre hubiera dos personas en la cabina. Un año después, en julio de 2016, EASA cambió de criterio: cada aerolínea haría su propia evaluación de riesgos y decidiría. Y aquí está lo más incómodo de todo el informe. La aerolínea de este vuelo había tenido esa regla. Y la había quitado: tras su evaluación, concluyó que no aumentaba la seguridad de su operación. Era legal. Las normas europeas permiten que un piloto salga en crucero por necesidades fisiológicas. Cuando el comandante salió aquel día, nadie entró.",
+  "prompt": "[measured, documentary tone] Para eso existe la regla de las dos personas. Cuando un piloto sale, entra otro miembro de la tripulación, normalmente un tripulante de cabina. No vuela el avión. Pero puede darse cuenta de que el piloto se ha desmayado, avisar y abrir la puerta. En Europa llegó en marzo de 2015, tres días después del accidente de Germanwings: la agencia europea de seguridad aérea, EASA, recomendó que siempre hubiera dos personas en la cabina. Un año después, en julio de 2016, EASA cambió de criterio: cada aerolínea haría su propia evaluación de riesgos y decidiría. Y aquí está lo más incómodo de todo el informe. La aerolínea de este vuelo había tenido esa regla. Y la había quitado: tras su evaluación, concluyó que no aumentaba la seguridad de su operación. Era legal. Las normas europeas permiten que un piloto salga en crucero por necesidades fisiológicas. Cuando el comandante salió aquel día, nadie entró."
+ },
+ {
+  "id": "B12",
+  "nombre": "LO QUE DIJO EL INFORME · M5",
+  "filas": [
+   [
+    145,
+    "La comisión lo escribe sin rodeos: si hubiera habido otra persona autorizada en la cabina, habría detectado enseguida la incapacitación, habría avisado al resto y habría abierto la puerta para que el comandante tomara el control."
+   ],
+   [
+    146,
+    "Su recomendación, la 02/25, va dirigida a EASA: que informe a las aerolíneas de este caso para que vuelvan a evaluar el riesgo de dejar a un piloto solo en la cabina."
+   ],
+   [
+    147,
+    "Y en mayo de 2026 EASA revisó su boletín: vuelve a recomendar, como opción preferida, que haya dos personas autorizadas en la cabina en todo momento."
+   ],
+   [
+    148,
+    "Recomendar. No obligar."
+   ],
+   [
+    149,
+    "Es decir: depende de la aerolínea con la que vueles."
+   ]
+  ],
+  "texto": "La comisión lo escribe sin rodeos: si hubiera habido otra persona autorizada en la cabina, habría detectado enseguida la incapacitación, habría avisado al resto y habría abierto la puerta para que el comandante tomara el control. Su recomendación, la 02/25, va dirigida a EASA: que informe a las aerolíneas de este caso para que vuelvan a evaluar el riesgo de dejar a un piloto solo en la cabina. Y en mayo de 2026 EASA revisó su boletín: vuelve a recomendar, como opción preferida, que haya dos personas autorizadas en la cabina en todo momento. Recomendar. No obligar. Es decir: depende de la aerolínea con la que vueles.",
+  "prompt": "[measured, documentary tone] La comisión lo escribe sin rodeos: si hubiera habido otra persona autorizada en la cabina, habría detectado enseguida la incapacitación, habría avisado al resto y habría abierto la puerta para que el comandante tomara el control. Su recomendación, la cero dos barra veinticinco, va dirigida a EASA: que informe a las aerolíneas de este caso para que vuelvan a evaluar el riesgo de dejar a un piloto solo en la cabina. Y en mayo de 2026 EASA revisó su boletín: vuelve a recomendar, como opción preferida, que haya dos personas autorizadas en la cabina en todo momento. Recomendar. No obligar. Es decir: depende de la aerolínea con la que vueles."
+ },
+ {
+  "id": "B13",
+  "nombre": "CAPÍTULO 5 · NOCHEBUENA · M6",
+  "filas": [
+   [
+    151,
+    "Y ahora, lo que pasó esta última Nochebuena, según la prensa estadounidense."
+   ],
+   [
+    152,
+    "Veinticuatro de diciembre de 2026. Un vuelo de United Airlines, de Boston a Denver."
+   ],
+   [
+    153,
+    "En pleno vuelo, el copiloto queda incapacitado. El comandante avisa a control: está solo en la cabina y no hay otro piloto a bordo."
+   ],
+   [
+    154,
+    "Entonces entra alguien. Una azafata, que se queda en la cabina para ayudar al comandante."
+   ],
+   [
+    155,
+    "El copiloto mejora y, antes de aterrizar, vuelve a su puesto. Aterrizan bien en Denver, con un equipo médico esperando."
+   ],
+   [
+    156,
+    "Todavía no se sabe qué le pasó. No hay informe, y aquí no vamos a especular."
+   ],
+   [
+    157,
+    "Pero fíjate en la diferencia con el vuelo a Sevilla: esta vez había alguien más dentro."
+   ]
+  ],
+  "texto": "Y ahora, lo que pasó esta última Nochebuena, según la prensa estadounidense. Veinticuatro de diciembre de 2026. Un vuelo de United Airlines, de Boston a Denver. En pleno vuelo, el copiloto queda incapacitado. El comandante avisa a control: está solo en la cabina y no hay otro piloto a bordo. Entonces entra alguien. Una azafata, que se queda en la cabina para ayudar al comandante. El copiloto mejora y, antes de aterrizar, vuelve a su puesto. Aterrizan bien en Denver, con un equipo médico esperando. Todavía no se sabe qué le pasó. No hay informe, y aquí no vamos a especular. Pero fíjate en la diferencia con el vuelo a Sevilla: esta vez había alguien más dentro.",
+  "prompt": "[measured, documentary tone] Y ahora, lo que pasó esta última Nochebuena, según la prensa estadounidense. Veinticuatro de diciembre de 2026. Un vuelo de United Airlines, de Boston a Denver. En pleno vuelo, el copiloto queda incapacitado. El comandante avisa a control: está solo en la cabina y no hay otro piloto a bordo. Entonces entra alguien. Una azafata, que se queda en la cabina para ayudar al comandante. El copiloto mejora y, antes de aterrizar, vuelve a su puesto. Aterrizan bien en Denver, con un equipo médico esperando. Todavía no se sabe qué le pasó. No hay informe, y aquí no vamos a especular. Pero fíjate en la diferencia con el vuelo a Sevilla: esta vez había alguien más dentro."
+ },
+ {
+  "id": "B14",
+  "nombre": "CLÍMAX · ¿TE PUEDE PASAR A TI? · M6",
+  "filas": [
+   [
+    158,
+    "Entonces, ¿puede pasar en tu próximo vuelo?"
+   ],
+   [
+    159,
+    "Que un piloto se encuentre mal en pleno vuelo, sí. Es raro, pero pasa. Para eso hay dos pilotos, y cada uno puede volar el avión solo."
+   ],
+   [
+    160,
+    "Lo que convirtió el vuelo a Sevilla en diez minutos sin nadie a los mandos no fue el desmayo."
+   ],
+   [
+    161,
+    "Fue la suma de tres cosas: un piloto que sale, una puerta que solo se abre desde dentro y nadie más en la cabina."
+   ],
+   [
+    162,
+    "La puerta blindada protege de lo que viene de fuera."
+   ],
+   [
+    163,
+    "Aquel día el peligro estaba dentro."
+   ],
+   [
+    164,
+    "Y la puerta hizo exactamente lo que tenía que hacer."
+   ],
+   [
+    165,
+    "La próxima vez que veas a un tripulante de cabina entrar cuando sale un piloto… ya sabes por qué está ahí."
+   ]
+  ],
+  "texto": "Entonces, ¿puede pasar en tu próximo vuelo? Que un piloto se encuentre mal en pleno vuelo, sí. Es raro, pero pasa. Para eso hay dos pilotos, y cada uno puede volar el avión solo. Lo que convirtió el vuelo a Sevilla en diez minutos sin nadie a los mandos no fue el desmayo. Fue la suma de tres cosas: un piloto que sale, una puerta que solo se abre desde dentro y nadie más en la cabina. La puerta blindada protege de lo que viene de fuera. Aquel día el peligro estaba dentro. Y la puerta hizo exactamente lo que tenía que hacer. La próxima vez que veas a un tripulante de cabina entrar cuando sale un piloto… ya sabes por qué está ahí.",
+  "prompt": "[measured, reflective] Entonces, ¿puede pasar en tu próximo vuelo? Que un piloto se encuentre mal en pleno vuelo, sí. Es raro, pero pasa. Para eso hay dos pilotos, y cada uno puede volar el avión solo. Lo que convirtió el vuelo a Sevilla en diez minutos sin nadie a los mandos no fue el desmayo. Fue la suma de tres cosas: un piloto que sale, una puerta que solo se abre desde dentro y nadie más en la cabina. La puerta blindada protege de lo que viene de fuera. Aquel día el peligro estaba dentro. Y la puerta hizo exactamente lo que tenía que hacer. La próxima vez que veas a un tripulante de cabina entrar cuando sale un piloto… ya sabes por qué está ahí."
+ },
+ {
+  "id": "B15",
+  "nombre": "CIERRE · M6",
+  "filas": [
+   [
+    166,
+    "Diez minutos. Doscientas cinco personas. Y una puerta que solo se abría desde dentro."
+   ],
+   [
+    167,
+    "Hubo otro avión en el que nadie despertó en toda la tarde: el vuelo fantasma de Helios. Te lo cuento aquí."
+   ]
+  ],
+  "texto": "Diez minutos. Doscientas cinco personas. Y una puerta que solo se abría desde dentro. Hubo otro avión en el que nadie despertó en toda la tarde: el vuelo fantasma de Helios. Te lo cuento aquí.",
+  "prompt": "[slow, grave] Diez minutos. Doscientas cinco personas. Y una puerta que solo se abría desde dentro. Hubo otro avión en el que nadie despertó en toda la tarde: el vuelo fantasma de Helios. Te lo cuento aquí."
+ }
+]

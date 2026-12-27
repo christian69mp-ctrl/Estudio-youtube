@@ -11,7 +11,7 @@ Cada fila: (bloque, voz, imagen, texto_en_pantalla, animación, transición, sfx
 Duración de la fila = palabras / 2,5 (150 ppm) + pausa_extra; mínimo 1,6 s.
 Uso: python3 plan_v2.py  (escribe los documentos y comprueba las reglas)
 """
-import csv, os, re, subprocess, sys
+import csv, json, os, re, subprocess, sys
 from collections import defaultdict
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -267,12 +267,26 @@ P = [
 def palabras(t):
     return len(re.findall(r"[\wÁÉÍÓÚÜÑáéíóúüñ0-9/·]+", t))
 
+TIEMPOS_VOZ = os.path.join(PROY, 'AUDIO', 'tiempos_voz.json')
+USAR_VOZ = os.path.exists(TIEMPOS_VOZ) and os.environ.get('SIN_VOZ') != '1'
+
+
 def filas():
+    """Con la locución grabada (AUDIO/tiempos_voz.json), cada fila dura lo que dura su tramo de voz
+    más las pausas dramáticas del plan (≥ 0,5 s); sin locución, el cálculo a 160 ppm."""
+    tv = json.load(open(TIEMPOS_VOZ)) if USAR_VOZ else {}
     t = 0.0; out = []; bloque = ''
     for i, (blq, voz, img, txt, anim, trans, sfx, pausa) in enumerate(P, 1):
         if blq: bloque = blq
-        dur = round(max(1.6, palabras(voz) / PPS + pausa) if voz else max(pausa, 0.6), 2)
-        out.append(dict(n=i, bloque=bloque, nuevo=bool(blq), t=t, dur=dur, voz=voz, img=img, txt=txt, anim=anim, trans=trans, sfx=sfx))
+        v = tv.get(str(i)) if voz else None
+        if v:
+            clip = v['a1'] - v['a0']
+            dur = round(clip + (pausa if pausa >= 0.5 else 0.0), 2)
+        else:
+            clip = 0.0
+            dur = round(max(1.6, palabras(voz) / PPS + pausa) if voz else max(pausa, 0.6), 2)
+        out.append(dict(n=i, bloque=bloque, nuevo=bool(blq), t=t, dur=dur, voz=voz, img=img, txt=txt, anim=anim, trans=trans, sfx=sfx,
+                        voz_bloque=v['bloque'] if v else None, a0=v['a0'] if v else None, a1=v['a1'] if v else None, clip=clip))
         t += dur
     return out, t
 
