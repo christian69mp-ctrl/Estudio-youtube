@@ -13,6 +13,7 @@ MARCA = '/home/user/Estudio-youtube/CANALES/jager-explica/MARCA'
 sys.path.insert(0, os.path.join(MARCA, 'anim')); sys.path.insert(0, os.path.join(MARCA, 'anim3d'))
 from cuaderno import FB
 import acabado as A
+import v4fx
 W, H, FPS, SR = 1920, 1080, 25, 48000
 AMA, CORAL, BLANCO, NEGRO = (255, 212, 0), (255, 90, 78), (255, 255, 255), (0, 0, 0)
 RDIR = os.path.join(VID, 'MATERIAL', 'reales'); LIC = json.load(open(os.path.join(RDIR, 'licencias.json'))) if os.path.exists(os.path.join(RDIR, 'licencias.json')) else {}
@@ -26,13 +27,13 @@ APOLLO = '/tmp/claude-0/s/559610332127/scratchpad/real/t.jpg'   # The Earth seen
 S = [
  # ---- PRÓLOGO (0-~50 s): imágenes «de tráiler» de lo mejor del vídeo ----
  ("Esto pasó de verdad.", ('clip', 'meteoro', 0), dict(g=1, acto=0)),
- ("Tenían 20 horas.", ('multi', [('foto', 'n:dartimp_3', 'in'), ('foto', 'n:espana_noche_3', 'in')]), dict(rot='20 HORAS', tic=1)),
- ("El 6 de octubre de 2008, un astrónomo de Arizona", ('clip', 'telescopio', 0), dict(rot='06·10·2008')),
+ ("Tenían 20 horas.", ('multi', [('par', 'n:perseidas_3'), ('foto', 'n:espana_noche_3', 'in')]), dict(rot='20 HORAS', tic=1)),
+ ("El 6 de octubre de 2008, un astrónomo de Arizona", ('par', 'Mountlemmonobservatory'), dict(rot='06·10·2008')),
  ("vio un punto de luz que no estaba en ningún mapa.", ('foto', 'n:observatorio_0', 'in'), dict(cr=(0.5, 0.5, 0.06))),
- ("Era una roca del espacio. E iba directa hacia la Tierra.", ('multi', [('bennu', 'pasa'), ('globo', 'linea')]), dict(g=1)),
+ ("Era una roca del espacio. E iba directa hacia la Tierra.", ('bennu', 'pasa'), dict(g=1)),
  ("Cayó 20 horas después.", ('foto', '323213main Petersmeteorites', 'in'), dict(s=0.7, g=1)),
  ("Hoy vamos a hacer un experimento:", ('clip', 'madrid_noche', 2), dict(rot='EXPERIMENTO', rec=1)),
- ("vamos a contar lo que pasaría si esas 20 horas empezaran ahora… y el punto de impacto fuera España.", ('multi', [('globo', 'franja'), ('clip', 'bolido_cielo', 1), ('foto', 'n:dartimp_1', 'in')]), dict(rot='ESPAÑA', riser=1)),
+ ("vamos a contar lo que pasaría si esas 20 horas empezaran ahora… y el punto de impacto fuera España.", ('multi', [('foto', 'n:iberia_0', 'in'), ('bol', 'previo', 'madrid_dia', 4), ('pen', 'impacto', 0.35, 1.0)]), dict(rot='ESPAÑA', riser=1, rec=1)),
  ("Que quede claro desde el principio: no hay ningún asteroide conocido que vaya a chocar contra nosotros.", ('multi', [('foto', 'The Earth seen from Apollo 17', 'out'), ('foto', 'n:pdco_0', 'in')]), dict(rot='NINGUNO CONOCIDO', calma=1)),
  ("Esto es un ejercicio basado en casos reales.", ('foto', 'n:control_1', 'in'), dict(rot='CASOS REALES')),
  ("Pero lo que vas a ver es exactamente lo que harían los científicos, hora a hora.", ('cont', 'H−20:00'), dict(tic=1)),
@@ -44,63 +45,63 @@ S = [
  ("Lucía está en Madrid, terminando de cenar con su hijo. No sabe nada.", ('multi', [('clip', 'madrid_noche', 12), ('clip', 'cena', 3)]), dict(acto=1, cont='H−20:00', rec=1)),
  ("Al otro lado del mundo, un telescopio que vigila el cielo cada noche", ('multi', [('clip', 'guadarrama', 0), ('foto', 'Mountlemmonobservatory', 'izq')]), dict()),
  ("encuentra un punto que se mueve deprisa. El programa lo marca. Un astrónomo lo mira dos veces.", ('foto', 'n:observatorio_0', 'in2'), dict(cr=(0.5, 0.5, 0.06), tic=1)),
- ("Lo primero que hace no es avisar a nadie. Es pedir ayuda:", ('clip', 'sala_control', 0), dict()),
- ("manda los datos a un centro que recoge las observaciones de todo el planeta, el Centro de Planetas Menores.", ('multi', [('globo', 'gira'), ('foto', 'n:goldstone_0', 'in')]), dict(rot='MINOR PLANET CENTER')),
- ("Con cuatro o cinco medidas ya se puede trazar una línea.", ('globo', 'linea'), dict(rot='4-5 MEDIDAS')),
- ("Y esa línea dice algo que no gusta: el punto no pasa cerca de la Tierra. Choca con ella.", ('globo', 'linea2'), dict(s=0.6, rot='CHOCA', g=1)),
+ ("Lo primero que hace no es avisar a nadie. Es pedir ayuda:", ('foto', 'n:perseidas_2', 'izq'), dict()),
+ ("manda los datos a un centro que recoge las observaciones de todo el planeta, el Centro de Planetas Menores.", ('multi', [('foto', 'n:goldstone_2', 'in'), ('foto', 'n:goldstone_0', 'izq')]), dict(rot='MINOR PLANET CENTER')),
+ ("Con cuatro o cinco medidas ya se puede trazar una línea.", ('med', 'n:observatorio_0'), dict(rot='4-5 MEDIDAS')),
+ ("Y esa línea dice algo que no gusta: el punto no pasa cerca de la Tierra. Choca con ella.", ('foto', 'The Earth seen from Apollo 17', 'in'), dict(s=0.6, rot='CHOCA', g=1)),
  ("Y aquí viene lo que casi nadie sabe: esto no es una película.", ('foto', 'n:amanecer_2', 'in'), dict(riser=1)),
  ("Ya ha pasado varias veces. Y casi nadie se ha enterado.", ('texto', '3 VECES', 'n:amanecer_2'), dict(g=1)),
  # ---- CAPÍTULO 2 ----
  ("", ('cap', 2, 'Ya ha pasado'), dict(s=0.4)),
  ("En 2008 fue 2008 TC3: 20 horas de aviso.", ('ficha', '323213main Petersmeteorites', '2008 TC3', '20 HORAS DE AVISO'), dict(acto=2, g=1)),
- ("Cayó sobre el desierto de Nubia, en Sudán.", ('clip', 'desierto', 0), dict(rot='SUDÁN')),
+ ("Cayó sobre el desierto de Nubia, en Sudán.", ('clip', 'desierto', 0), dict(rot='2008 TC3')),
  ("En 2023, otro de un metro: lo vieron menos de siete horas antes.", ('ficha', 'Sar2667', '2023 CX1', 'MENOS DE 7 HORAS'), dict(g=1)),
  ("Se deshizo en el cielo sobre la costa de Normandía, en Francia, y hay fotos.", ('multi', [('clip', 'etretat', 0), ('foto', 'Sar2667', 'in')]), dict(rot='NORMANDÍA')),
  ("En diciembre de 2024, otro más, sobre Siberia: lo vio mucha gente.", ('clip', 'taiga', 0), dict(rot='SIBERIA · 2024')),
  ("Era el undécimo choque predicho de la historia… y el cuarto de ese año.", ('texto', 'N.º 11', 'n:observatorio_0'), dict(g=1, tic=1)),
- ("Lo que antes era imposible, ver una roca antes de que llegue, ahora pasa varias veces al año.", ('foto', 'n:perseidas_0', 'in'), dict()),
+ ("Lo que antes era imposible, ver una roca antes de que llegue, ahora pasa varias veces al año.", ('par', 'n:perseidas_0'), dict()),
  ("Casi siempre son piedras pequeñas que caen en el mar o en el desierto.", ('multi', [('clip', 'desierto', 8), ('foto', 'n:crater_0', 'in')]), dict()),
- ("Pero en nuestro experimento la línea no termina en un desierto. Termina en España.", ('globo', 'franja'), dict(s=0.5, rot='ESPAÑA', g=1)),
+ ("Pero en nuestro experimento la línea no termina en un desierto. Termina en España.", ('pen', 'contorno', 0, 1), dict(s=0.5, rot='ESPAÑA', g=1)),
  ("Te estarás preguntando: si hay telescopios vigilando el cielo cada noche,", ('clip', 'telescopio', 3), dict()),
  ("¿cómo es posible que una roca aparezca con solo 20 horas de margen?", ('texto', '¿SOLO 20 HORAS?', 'n:cupula_1'), dict()),
- ("La respuesta es el tamaño. Una piedra de cuatro metros, a millones de kilómetros,", ('foto', 'n:meteorito_3', 'in'), dict(rot='4 METROS')),
+ ("La respuesta es el tamaño. Una piedra de cuatro metros, a millones de kilómetros,", ('par', 'n:perseidas_2'), dict(rot='4 METROS')),
  ("refleja tan poca luz como una vela vista desde el otro lado del país. Solo se ve cuando ya está muy cerca.", ('multi', [('foto', 'n:iberia_3', 'out'), ('clip', 'guadarrama', 5)]), dict()),
- ("Es como intentar ver un grano de arena en un campo de fútbol de noche.", ('foto', 'n:perseidas_2', 'izq'), dict()),
+ ("Es como intentar ver un grano de arena en un campo de fútbol de noche.", ('par', 'n:perseidas_1'), dict()),
  ("Y hay un punto ciego peor todavía: el Sol.", ('foto', 'n:sol_0', 'in'), dict(s=0.5, rot='EL SOL', g=1)),
  ("Los telescopios no pueden mirar hacia él. Lo que llega desde esa dirección llega sin avisar.", ('multi', [('foto', 'n:amanecer_4', 'in'), ('foto', 'n:sol_1', 'out')]), dict()),
  ("Guárdate esto, porque vuelve dentro de unos minutos.", ('texto', 'GUÁRDATE ESTO', 'n:sol_0'), dict()),
  # ---- CAPÍTULO 3 ----
  ("", ('cap', 3, 'La franja roja'), dict(s=0.4)),
  ("Cuando se supo lo de 2008 TC3, pasó algo precioso:", ('cont', 'H−19:00'), dict(acto=3, tic=1)),
- ("astrónomos profesionales y aficionados de todo el mundo se pusieron a apuntar sus telescopios al mismo punto.", ('multi', [('clip', 'telescopio', 5), ('foto', 'n:perseidas_3', 'izq'), ('foto', 'Mountlemmonobservatory', 'der')]), dict()),
+ ("astrónomos profesionales y aficionados de todo el mundo se pusieron a apuntar sus telescopios al mismo punto.", ('multi', [('clip', 'telescopio', 5), ('par', 'n:perseidas_3')]), dict()),
  ("En menos de 19 horas enviaron casi seiscientas medidas.", ('texto', '586 MEDIDAS', 'n:goldstone_0'), dict(g=1, tic=1)),
- ("Cada medida afina la línea. Primero sabes que choca con la Tierra.", ('globo', 'linea'), dict()),
- ("Luego, en qué mitad. Luego, en qué país.", ('globo', 'acerca'), dict(tic=1)),
- ("En nuestro experimento, a las tres de la mañana, la línea cruza la península.", ('globo', 'franja'), dict(rec=1)),
+ ("Cada medida afina la línea. Primero sabes que choca con la Tierra.", ('med', 'n:observatorio_0'), dict()),
+ ("Luego, en qué mitad. Luego, en qué país.", ('foto', 'n:iberia_0', 'out'), dict(tic=1)),
+ ("En nuestro experimento, a las tres de la mañana, la línea cruza la península.", ('foto', 'n:iberia_3', 'in'), dict(rec=1)),
  ("Los organismos de defensa planetaria avisan a los gobiernos", ('foto', 'n:pdco_1', 'in'), dict()),
  ("y Protección Civil recibe un mensaje que nadie había recibido nunca.", ('clip', 'sala_control', 3), dict(rec=1)),
  ("Lucía duerme. Su móvil, en la mesilla, todavía no ha sonado.", ('clip', 'calle_vacia', 0), dict(rec=1)),
- ("Con cada nueva medida, los ordenadores dibujan sobre el mapa una franja: los sitios donde podría caer.", ('globo', 'franja'), dict(cont='H−15:00')),
- ("Al principio cruza medio planeta. Hora a hora se va estrechando, como cuando haces zoom en el móvil.", ('globo', 'franja2'), dict(riser=1)),
- ("En 2008, la NASA llegó a calcular la zona de caída con tanta precisión", ('foto', 'n:iberia_0', 'in'), dict()),
+ ("Con cada nueva medida, los ordenadores dibujan sobre el mapa una franja: los sitios donde podría caer.", ('pen', 'estrecha', 0, 0.45), dict(cont='H−15:00')),
+ ("Al principio cruza medio planeta. Hora a hora se va estrechando, como cuando haces zoom en el móvil.", ('pen', 'estrecha', 0.45, 1), dict(riser=1)),
+ ("En 2008, la NASA llegó a calcular la zona de caída con tanta precisión", ('clip', 'desierto', 16), dict()),
  ("que meses después la usaron como mapa del tesoro: una búsqueda guiada por esos cálculos encontró los primeros meteoritos en el desierto.", ('multi', [('foto', '323213main Petersmeteorites', 'izq'), ('clip', 'desierto', 12)]), dict(g=1)),
- ("En nuestro experimento, de madrugada la franja ya no cruza medio planeta: cruza España.", ('globo', 'franja'), dict(rec=1)),
- ("Primero de Portugal a Cataluña. Luego, más estrecha. Y empieza a pasar por encima de ciudades.", ('multi', [('foto', 'n:iberia_0', 'in2'), ('foto', 'n:madrid_1', 'in')]), dict(rec=1, g=1)),
- ("Mientras tanto, en Frascati, cerca de Roma, se encienden las luces de una oficina que casi nadie conoce:", ('foto', 'n:control_0', 'in'), dict(cont='H−14:00')),
- ("el Centro de Coordinación de Objetos Cercanos a la Tierra, de la Agencia Espacial Europea. Es la oficina de defensa planetaria de Europa.", ('multi', [('globo', 'gira'), ('foto', 'n:control_2', 'in')]), dict(rot='ESA · FRASCATI')),
+ ("En nuestro experimento, de madrugada la franja ya no cruza medio planeta: cruza España.", ('foto', 'n:espana_noche_2', 'in'), dict(rec=1)),
+ ("Primero de Portugal a Cataluña. Luego, más estrecha. Y empieza a pasar por encima de ciudades.", ('multi', [('foto', 'n:iberia_2', 'in2'), ('foto', 'n:madrid_1', 'in')]), dict(rec=1, g=1)),
+ ("Mientras tanto, en Frascati, cerca de Roma, se encienden las luces de una oficina que casi nadie conoce:", ('foto', 'n:espana_noche_0', 'izq'), dict(cont='H−14:00')),
+ ("el Centro de Coordinación de Objetos Cercanos a la Tierra, de la Agencia Espacial Europea. Es la oficina de defensa planetaria de Europa.", ('texto', 'ESA · DEFENSA PLANETARIA', 'n:espana_noche_0'), dict()),
  ("Allí, y en su equivalente de la NASA en California,", ('foto', 'n:goldstone_1', 'in'), dict(rot='NASA · JPL')),
  ("toman todas las medidas que llegan de los telescopios del mundo y hacen dos cálculos: la órbita exacta y el riesgo.", ('multi', [('foto', 'n:goldstone_0', 'in'), ('foto', 'n:didymos_0', 'in')]), dict()),
  ("Dos equipos, a nueve horas de diferencia, comprobando el trabajo del otro.", ('texto', '9 HORAS', 'n:goldstone_2'), dict(tic=1)),
- ("Porque, en un caso así, equivocarse en un decimal significa equivocarse de país.", ('globo', 'acerca'), dict(s=0.5, g=1)),
+ ("Porque, en un caso así, equivocarse en un decimal significa equivocarse de país.", ('foto', 'n:espana_noche_1', 'in'), dict(s=0.5, g=1)),
  # ---- CAPÍTULO 4 ----
  ("", ('cap', 4, '¿Cómo de grande es?'), dict(s=0.4)),
  ("A estas alturas, todo el mundo hace la misma pregunta: ¿dónde va a caer?", ('cont', 'H−12:00'), dict(acto=4, tic=1)),
  ("Pero los científicos están obsesionados con otra: ¿cómo de grande es?", ('texto', '¿CÓMO DE GRANDE?', 'n:asteroide_0'), dict(s=0.6, g=1)),
  ("Porque ese dato lo cambia todo. Y es justo el más difícil de saber.", ('bennu', 'acerca'), dict()),
  ("Desde tan lejos, un asteroide es solo un punto de luz. Uno pequeño y brillante se parece mucho a uno grande y oscuro.", ('multi', [('foto', 'n:observatorio_0', 'out'), ('bennu', 'detalle')]), dict()),
- ("2008 TC3 medía unos cuatro metros: como una furgoneta.", ('ficha', 'n:meteorito_3', '2008 TC3', '≈ 4 METROS'), dict(g=1)),
+ ("2008 TC3 medía unos cuatro metros: como una furgoneta.", ('texto', '≈ 4 METROS', 'n:perseidas_2'), dict(g=1)),
  ("¿Y qué le pasó? Que nunca tocó el suelo: explotó a 37 kilómetros de altura,", ('foto', 'n:bolido_0', 'in'), dict(rot='37 KM')),
- ("con la energía de una bomba pequeña, sobre un desierto vacío. Después se recogieron unos seiscientos meteoritos.", ('multi', [('clip', 'desierto', 4), ('foto', '323213main Petersmeteorites', 'der')]), dict(rot='600 METEORITOS')),
+ ("con la energía de una bomba pequeña, sobre un desierto vacío. Después se recogieron unos seiscientos meteoritos.", ('clip', 'desierto', 4), dict(rot='600 METEORITOS')),
  ("¿Y por qué explotan en el aire en vez de chocar? Por la velocidad.", ('clip', 'bolido_cielo', 0), dict(rec=1)),
  ("Una roca así entra a decenas de miles de kilómetros por hora y aplasta el aire que tiene delante.", ('foto', 'n:bolido_1', 'in'), dict()),
  ("Ese aire comprimido se calienta muchísimo, y no por el roce, sino por la compresión, igual que se calienta una bomba de bici al inflar.", ('multi', [('foto', 'n:bolido_0', 'out'), ('clip', 'bolido_cielo', 4)]), dict(rot='COMPRESIÓN', rec=1)),
@@ -108,15 +109,15 @@ S = [
  ("Si nuestra roca fuera así, España tendría el amanecer más espectacular de su historia… y poco más.", ('clip', 'amanecer', 0), dict(rec=1)),
  ("Pero, ¿y si fuera más grande?", ('texto', '¿Y SI FUERA MÁS GRANDE?', 'n:bolido_1'), dict(s=0.6, riser=1)),
  ("Vamos con el caso que da miedo de verdad, porque también pasó.", ('cont', 'H−6:00'), dict(acto=5, tic=1)),
- ("15 de febrero de 2013. Cheliábinsk, Rusia.", ('texto', 'CHELIÁBINSK · 15·02·2013', 'n:bolido_1'), dict(g=1)),
- ("Una roca de unos 17 a 20 metros entra en la atmósfera. Nadie la había visto venir.", ('foto', 'n:bolido_1', 'in2'), dict(rot='17-20 METROS')),
+ ("15 de febrero de 2013. Cheliábinsk, Rusia.", ('texto', 'CHELIÁBINSK · 15·02·2013', 'n:sol_1'), dict(g=1)),
+ ("Una roca de unos 17 a 20 metros entra en la atmósfera. Nadie la había visto venir.", ('bol', 'entrada', 'taiga', 2), dict(rot='17-20 METROS', rec=1)),
  ("¿Te acuerdas del punto ciego? Llegaba justo desde la dirección del Sol.", ('foto', 'n:sol_0', 'in'), dict(g=1)),
- ("Explotó en el cielo con un destello más brillante que el Sol.", ('clip', 'bolido_cielo', 2), dict(flash=1, rec=1)),
- ("Y la gente hizo lo que haríamos todos: correr a la ventana a mirar.", ('clip', 'ventana_mujer', 3), dict(rec=1)),
- ("Minutos después llegó la onda expansiva.", ('negro',), dict(s=1.0, g=2)),
+ ("Explotó en el cielo con un destello más brillante que el Sol.", ('bol', 'suelo', 'taiga', 10), dict(rec=1)),
+ ("Y la gente hizo lo que haríamos todos: correr a la ventana a mirar.", ('clip', 'ventana_mujer', 3, (1.22, 0.38, 0.45)), dict(rec=1)),
+ ("Minutos después llegó la onda expansiva.", ('clip', 'cristal_roto', 0), dict(s=1.0, g=2, rec=1, tiembla=1)),
  ("Rompió los cristales de unos 7.200 edificios. Hubo casi 1.500 heridos.", ('texto', '1.491 HERIDOS', 'n:espana_noche_3'), dict(g=1)),
  ("Y aquí está el dato que tienes que recordar: ninguno fue por la roca.", ('texto', 'NINGUNO POR LA ROCA', 'n:espana_noche_2'), dict(s=0.5)),
- ("Casi todos fueron por los cristales de las ventanas a las que se habían asomado.", ('clip', 'ventana_mujer', 6), dict(rot='LOS CRISTALES', g=1, rec=1)),
+ ("Casi todos fueron por los cristales de las ventanas a las que se habían asomado.", ('clip', 'cristal_roto', 12), dict(rot='LOS CRISTALES', g=1, rec=1)),
  ("Ahora imagina eso sobre Madrid, Sevilla o Valencia. Con aviso, la historia cambia por completo.", ('multi', [('foto', 'n:madrid_1', 'in'), ('clip', 'madrid_noche', 20)]), dict(rec=1)),
  # ---- CAPÍTULO 5 ----
  ("", ('cap', 5, 'El mensaje'), dict(s=0.4)),
@@ -124,7 +125,7 @@ S = [
  ("El mensaje es corto: posible caída de un objeto en el cielo a primera hora de la tarde.", ('texto', 'ALERTA', 'n:espana_noche_1'), dict(rec=1)),
  ("Aléjese de las ventanas. No se asome. Quédese en el interior.", ('clip', 'persiana', 0), dict(rot='ALÉJESE DE LAS VENTANAS', g=1, rec=1)),
  ("¿Evacuar una ciudad entera en tres horas? Imposible, y peligroso.", ('clip', 'atasco', 0), dict(rec=1)),
- ("Para una roca de este tamaño, lo que salva vidas es mucho más simple: no estar detrás de un cristal cuando llegue la onda.", ('multi', [('clip', 'ventana_mujer', 5), ('clip', 'persiana', 6)]), dict(rec=1)),
+ ("Para una roca de este tamaño, lo que salva vidas es mucho más simple: no estar detrás de un cristal cuando llegue la onda.", ('multi', [('clip', 'cristal_roto', 20), ('clip', 'persiana', 6)]), dict(rec=1)),
  ("Lucía hace lo que haría cualquiera con un poco de cabeza. Baja las persianas.", ('clip', 'persiana', 9), dict(rec=1)),
  ("Llena un par de botellas de agua, por si se va la luz. Busca la linterna.", ('multi', [('clip', 'agua', 5), ('clip', 'linterna', 2)]), dict(rec=1)),
  ("Y elige el sitio de la casa sin ventanas: el pasillo.", ('clip', 'pasillo', 0), dict(rec=1)),
@@ -134,9 +135,9 @@ S = [
  # ---- CAPÍTULO 6 ----
  ("", ('cap', 6, 'Hora cero'), dict(s=0.4)),
  ("Pero falta la pregunta que todos tenemos en la cabeza: ¿y si fuera de los que destruyen ciudades?", ('texto', '¿Y SI DESTRUYE CIUDADES?', 'Tunguska Ereignis-1'), dict(acto=7)),
- ("Hay un caso así en la historia moderna. En 1908, en Tunguska, en plena Siberia, algo explotó en el aire sobre un bosque.", ('multi', [('clip', 'taiga', 8), ('foto', 'Tunguska Ereignis-1', 'in')]), dict(rot='TUNGUSKA · 1908')),
+ ("Hay un caso así en la historia moderna. En 1908, en Tunguska, en plena Siberia, algo explotó en el aire sobre un bosque.", ('multi', [('clip', 'taiga', 8), ('foto', 'Tunguska Ereignis-1', 'in')]), dict(rot='1908')),
  ("La roca medía unos 50 o 60 metros y estalló a entre 5 y 10 kilómetros de altura.", ('bennu', 'acerca'), dict(rot='50-60 METROS')),
- ("Derribó unos 30 millones de árboles en 2.150 kilómetros cuadrados: más de tres veces toda la superficie del municipio de Madrid.", ('multi', [('foto', 'Tunguska Ereignis-1', 'out'), ('foto', 'n:madrid_1', 'out')]), dict(rot='2.150 KM²', g=1)),
+ ("Derribó unos 30 millones de árboles en 2.150 kilómetros cuadrados: más de tres veces toda la superficie del municipio de Madrid.", ('tung',), dict(g=1)),
  ("Por suerte, allí no vivía casi nadie.", ('clip', 'taiga', 18), dict()),
  ("Aquí viene la buena noticia: los grandes son los más fáciles de ver. Los vigilamos con años de antelación.", ('multi', [('foto', 'n:goldstone_0', 'out'), ('foto', 'n:neosurveyor_0', 'in')]), dict(calma=1)),
  ("En 2024 se descubrió uno de unos 60 metros, 2024 YR4.", ('ficha', 'n:asteroide_0', '2024 YR4', '≈ 60 METROS'), dict(g=1)),
@@ -146,19 +147,19 @@ S = [
  ("En 2022, la NASA estrelló a propósito una nave contra un asteroide para ver si podía desviarlo.", ('multi', [('foto', 'n:dartimp_0', 'in'), ('foto', 'n:dartimp_2', 'in')]), dict(rot='DART · 2022')),
  ("Cambió su órbita 32 minutos. El objetivo era cambiarla poco más de un minuto.", ('foto', 'n:dartimp_3', 'in'), dict(rot='−32 MINUTOS', g=1)),
  ("Para eso hacen falta años de aviso, no horas. Por eso los que llegan con 20 horas son siempre pequeños.", ('multi', [('foto', 'n:dartimp_5', 'in'), ('foto', 'n:dartimp_4', 'out')]), dict()),
- ("Las tres y cuarto de la tarde. Lucía está en el pasillo de casa, lejos de las ventanas, con su hijo.", ('multi', [('clip', 'pasillo', 0), ('clip', 'linterna', 10)]), dict(cont='H−0:00', rec=1, acto=8)),
+ ("Las tres y cuarto de la tarde. Lucía está en el pasillo de casa, lejos de las ventanas, con su hijo.", ('multi', [('clip', 'pasillo', 0), ('clip', 'tejados', 2)]), dict(cont='H−0:00', rec=1, acto=8)),
  ("Fuera, media España mira al cielo por la tele.", ('clip', 'ventana2', 0), dict(rec=1)),
- ("Un destello cruza la península de oeste a este.", ('clip', 'bolido_cielo', 3), dict(flash=1, rec=1)),
- ("Durante un segundo, en Madrid hay dos soles.", ('clip', 'amanecer', 6), dict(flash=2, rec=1)),
- ("Silencio.", ('negro',), dict(s=1.0)),
+ ("Un destello cruza la península de oeste a este.", ('multi', [('pen', 'impacto', 0, 0.62), ('bol', 'iss', 'n:iberia_2', 0)]), dict(rec=1, dur=7.5)),
+ ("Durante un segundo, en Madrid hay dos soles.", ('bol', 'soles', 'tejados', 8), dict(rec=1, dur=4.2)),
+ ("Silencio.", ('bol', 'calma', 'tejados', 12), dict(s=1.0, rec=1, dur=2.4)),
  ("Y entonces, el estruendo: la onda llega, las ventanas vibran… y aguantan. O se rompen, pero no hay nadie detrás.", ('clip', 'persiana', 3), dict(g=2, rec=1, tiembla=1)),
  ("Esa noche, cientos de personas saldrían al campo a buscar meteoritos.", ('clip', 'miran_cielo', 12), dict(calma=1, rec=1)),
  ("En 2008, en Sudán, lo hicieron 45 estudiantes y profesores de la Universidad de Jartum, con un científico del Instituto SETI:", ('foto', '323213main Petersmeteorites', 'in2'), dict()),
  ("en tres días encontraron los primeros quince. Aquí, a lo mejor, alguno cae en tu pueblo.", ('multi', [('foto', 'n:meteorito_3', 'in'), ('clip', 'calle_vacia', 10)]), dict(rot='15 EN 3 DÍAS')),
  # ---- CIERRE ----
- ("La lección de 2008 y de 2013 es la misma: si algún día te avisan, no mires por la ventana. Aléjate de ella.", ('multi', [('clip', 'ventana_mujer', 4), ('clip', 'ventana2', 0)]), dict(acto=9, g=1, rot='ALÉJATE DE LA VENTANA', rec=1)),
+ ("La lección de 2008 y de 2013 es la misma: si algún día te avisan, no mires por la ventana. Aléjate de ella.", ('multi', [('clip', 'ventana_mujer', 4, (1.32, 0.62, 0.4)), ('clip', 'ventana2', 3)]), dict(acto=9, g=1, rot='ALÉJATE DE LA VENTANA', rec=1)),
  ("¿Y tú qué harías con 20 horas de aviso? Te leo en los comentarios.", ('texto', '¿QUÉ HARÍAS EN 20 HORAS?', 'n:iberia_3'), dict()),
- ("Y si te ha gustado mirar hacia arriba, suscríbete: el próximo experimento ya está en marcha.", ('globo', 'gira'), dict()),
+ ("Y si te ha gustado mirar hacia arriba, suscríbete: el próximo experimento ya está en marcha.", ('clip', 'tejados', 20), dict()),
 ]
 WPM = 150
 
@@ -173,7 +174,8 @@ def plan():
         if vis[0] == 'cap':
             seg.append((t, t + 2.6, i)); t += 2.6; continue
         ws = txt.split(); d = max(1.6, len(ws) * 60 / WPM)
-        if vis[0] == 'negro' and txt == 'Silencio.': d = 1.6
+        if txt == 'Silencio.': d = 1.6
+        d = max(d, op.get('dur', 0))
         for k, w in enumerate(ws): pal.append((w, t + k * d / len(ws), i))
         seg.append((t, t + d + 0.25, i)); t += d + 0.25
     return seg, pal, t + 18.0                                         # + pantalla final
@@ -197,12 +199,21 @@ ALIAS = {'Starry Night at La Silla': 'n:perseidas_1', 'Comet ISON Oct 08 2013': 
          'Aftermath of DART Collision': 'n:dartimp_1', 'Webb and Hubble Capture Detailed Views of DART Impact': 'n:dartimp_4', 'Meteorite Saint-Pierre-le-Viger': 'n:meteorito_3', 'Sar2667': 'Sar2667'}
 
 
+DESC = {'n:observatorio_0': 'Asteroide 2012 DA14 visto desde Australia (2013)', 'n:bolido_0': 'Bólido real sobre el mar de Bering (2018), satélite Terra', 'n:bolido_1': 'Bólido real sobre el mar de Bering (2018), satélite Terra',
+        'n:control_0': 'Control de misión de la NASA (archivo)', 'n:control_1': 'Control de misión de la NASA (archivo)', 'n:control_2': 'Control de misión de la NASA (archivo)', 'n:control_3': 'Control de misión de la NASA (archivo)',
+        'n:pdco_0': 'Oficina de Defensa Planetaria de la NASA', 'n:pdco_1': 'Oficina de Defensa Planetaria de la NASA', 'n:goldstone_0': 'Antena de Goldstone (NASA/JPL), California', 'n:goldstone_1': 'Antena de Goldstone (NASA/JPL), California',
+        'n:goldstone_2': 'Antena de Goldstone (NASA/JPL), California', 'n:didymos_0': 'Órbita del asteroide Didymos (NASA)', 'n:asteroide_0': 'Ilustración de asteroides (NASA)', 'n:meteorito_3': 'Meteorito (NASA)',
+        'n:dartimp_1': 'Equipo de DART (NASA/APL), 2022', 'n:dartimp_2': 'Equipo de DART (NASA/APL), 2022', 'n:dartimp_3': 'Equipo de DART (NASA/APL), 2022', 'n:dartimp_4': 'Equipo de DART (NASA/APL), 2022', 'n:dartimp_5': 'Equipo de DART (NASA/APL), 2022',
+        'n:iberia_0': 'La península desde la ISS', 'n:iberia_2': 'La península desde la ISS', 'n:iberia_3': 'Madrid de noche desde la ISS', 'n:perseidas_0': 'Perseidas', 'n:perseidas_1': 'Perseidas', 'n:perseidas_2': 'Perseidas', 'n:perseidas_3': 'Perseidas'}
+
+
 def busca(clave):
     clave = ALIAS.get(clave, clave)
     if clave.startswith('n:'):
         m = NASA.get(clave[2:])
         if m and os.path.exists(os.path.join(NDIR, m['archivo'])):
             a = re.sub(r'\s+', ' ', m.get('autor') or '').strip()
+            if clave in DESC: return os.path.join(NDIR, m['archivo']), DESC[clave] + ' · NASA · dominio público'
             return os.path.join(NDIR, m['archivo']), 'NASA' + (' · ' + a[:50] if a and 'NASA' not in a[:6] else (' · ' + a[:50] if a else '')) + ' · dominio público'
         return None, None
     for k, v in LIC.items():
@@ -264,15 +275,18 @@ class Clip:
         return self.ult or Image.new('RGB', (W, H), (0, 0, 0))
 
 
-def clip(clave, ini, dt, u):
+def clip(clave, ini, dt, u, enc=None):
     key = (clave, ini)
     if key not in _lect:
         if len(_lect) > 6:
             for kk in list(_lect)[:3]: _lect[kk].p.kill(); del _lect[kk]
         _lect[key] = Clip(clave, ini)
     im = _lect[key].get(int(dt * FPS))
-    z = 1.02 + 0.04 * u; cw, ch = W / z, H / z
     m = PIX.get(clave, {}); cr = 'Pixabay · ' + (m.get('autor') or '') if m else 'Pixabay'
+    if enc:
+        z = enc[0] + 0.04 * u; cw, ch = W / z, H / z; x0 = min(W - cw, max(0, enc[1] * W - cw / 2)); y0 = min(H - ch, max(0, enc[2] * H - ch / 2))
+        return im.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch)), cr
+    z = 1.02 + 0.04 * u; cw, ch = W / z, H / z
     return im.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2)), cr
 
 
@@ -298,8 +312,60 @@ def plano(vis, u, dt):
     if vis[0] == 'bennu': return bennu(vis[1], u)
     if vis[0] == 'foto': return kb(vis[1], u, vis[2])
     if vis[0] == 'globo': return globo(vis[1], u)
-    if vis[0] == 'clip': return clip(vis[1], vis[2], dt, u)
+    if vis[0] == 'clip': return clip(vis[1], vis[2], dt, u, vis[3] if len(vis) > 3 else None)
+    if vis[0] == 'pen': return pen(vis[1], vis[2] + (vis[3] - vis[2]) * u if len(vis) > 2 else u)
+    if vis[0] == 'bol': return bol(vis, u, dt)
+    if vis[0] == 'med':
+        b, cr = kb(vis[1], u, 'in2'); return v4fx.medidas(b, u), cr
+    if vis[0] == 'tung': return tung(u)
+    if vis[0] == 'par': return par(vis[1], u)
     return Image.new('RGB', (W, H), (0, 0, 0)), None
+
+
+PEN = os.path.join(MARCA, 'anim3d', 'fotogramas', 'ast_pen')
+
+
+def pen(esc, u):
+    a, n = {'contorno': (0, 150), 'estrecha': (150, 225), 'impacto': (375, 175)}[esc]
+    f = os.path.join(PEN, '%05d.jpg' % (a + min(n - 1, max(0, int(u * n)))))
+    return Image.open(f).convert('RGB'), 'Globo: NASA Blue Marble (CC BY-SA 3.0) · límites: Natural Earth (dominio público)' + (' · bólido: recreación' if esc == 'impacto' else '')
+
+
+MAPU = {'soles': ('suelo', 0.53, 1.0), 'calma': ('suelo', 0.88, 1.0), 'entrada': ('previo', 0.0, 0.72)}
+
+
+def bol(vis, u, dt):
+    esc, src, ini = vis[1], vis[2], vis[3]
+    if esc in MAPU: esc, a, b = MAPU[esc]; uu = a + (b - a) * u
+    else: uu = u
+    base, cr = kb(src, u, 'in') if src.startswith('n:') or src in LIC or ' ' in src else clip(src, ini, dt, u)
+    return v4fx.bolido(base, uu, esc), cr + ' · bólido: recreación'
+
+
+def tung(u):
+    im, (cx, cy) = v4fx.mapa_tunguska(u, os.path.join(VID, 'MATERIAL', 'provincias_ne.json')); d = ImageDraw.Draw(im)
+    a = min(1, max(0, (u - 0.25) / 0.2))
+    if a > 0: d.text((cx + 40, cy - 250), 'COMUNIDAD DE MADRID', font=FB(40), fill=(255, 190, 60), stroke_width=4, stroke_fill=NEGRO)
+    d.text((cx + 22, cy - 18), 'Madrid', font=FB(36), fill=BLANCO, stroke_width=4, stroke_fill=NEGRO)
+    b = min(1, max(0, (u - 0.7) / 0.15))
+    if b > 0:
+        d.text((cx - 330, cy + 170), 'Tunguska: 2.150 km²', font=FB(54), fill=(255, 120, 100), stroke_width=5, stroke_fill=NEGRO)
+        d.text((cx - 330, cy + 236), 'Unas 3,5 veces el municipio de Madrid', font=FB(38), fill=BLANCO, stroke_width=4, stroke_fill=NEGRO)
+    return im, 'Límites: Natural Earth (dominio público) · círculo de superficie equivalente'
+
+
+_capas = {}
+
+
+def par(clave, u):
+    im, cr = img(clave)
+    if clave not in _capas: _capas[clave] = v4fx.capas(im)
+    fondo, fg, m = _capas[clave]; iw, ih = im.size; e = u * u * (3 - 2 * u)
+    def rec(src, z, fx):
+        cw, ch = min(iw, W * (iw / (W * 1.3)) / z), min(ih, H * (ih / (H * 1.3)) / z); x0, y0 = (iw - cw) * fx, (ih - ch) * 0.55
+        return src.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+    zf, ff = 1.04 + 0.10 * e, 0.5 + 0.05 * e
+    return Image.composite(rec(fg, zf, ff), rec(fondo, 1.04 + 0.025 * e, 0.5 - 0.03 * e), rec(m, zf, ff)), cr
 
 
 def globo(esc, u):
@@ -333,7 +399,7 @@ def frame(i):
     if vis[0] == 'multi':
         n_ = len(vis[1]); j_ = min(n_ - 1, int(u * n_)); uu = u * n_ - j_; t0j = t0 + (t1 - t0) * j_ / n_
         base, cr = plano(vis[1][j_], uu, t - t0j); vis_eff = vis[1][j_]
-    elif vis[0] in ('foto', 'globo', 'clip', 'bennu'): base, cr = plano(vis, u, t - t0)
+    elif vis[0] in ('foto', 'globo', 'clip', 'bennu', 'pen', 'bol', 'med', 'tung', 'par'): base, cr = plano(vis, u, t - t0)
     elif vis[0] == 'cap': base = Image.new('RGB', (W, H), (6, 8, 14))
     elif vis[0] in ('texto', 'cont', 'ficha') and t1 - t0 > 4.2 and t - t0 > 2.8:
         fondo = vis[2] if vis[0] == 'texto' else (vis[1] if vis[0] == 'ficha' else FONDO_CONT.get(vis[1], 'n:perseidas_0'))
@@ -343,7 +409,7 @@ def frame(i):
         b, cr = kb(fondo, u, 'izq' if (k % 2) else 'der'); base = ImageEnhance.Brightness(b.filter(ImageFilter.GaussianBlur(6))).enhance(0.5)
     else: base = Image.new('RGB', (W, H), (0, 0, 0))
     # nuevo encuadre cada ~3,2 s dentro de los planos largos (ningún plano quieto más de 4 s)
-    if t1 - t0 > 4.2 and vis[0] in ('foto', 'globo', 'clip'):
+    if t1 - t0 > 4.2 and vis[0] in ('foto', 'globo', 'clip', 'par'):
         jj = int((t - t0) / 3.2) % 3
         if jj:
             z = [1.0, 1.16, 1.08][jj]; cx, cy = [(0.5, 0.5), (0.42, 0.45), (0.58, 0.56)][jj]; cw, ch = W / z, H / z
@@ -407,7 +473,7 @@ def frame(i):
         for n, p in enumerate(grupo):
             pal_ = p[0] + ' '; col = AMA if (g0 + n == j) else BLANCO
             d.text((x, H - 230), pal_, font=f, fill=col, stroke_width=7, stroke_fill=NEGRO); x += d.textlength(pal_, font=f)
-    if cr and vis[0] in ('foto', 'globo', 'clip', 'multi', 'bennu'):
+    if cr and vis[0] in ('foto', 'globo', 'clip', 'multi', 'bennu', 'pen', 'bol', 'med', 'tung', 'par'):
         f = FB(24); w = d.textlength(cr, font=f); d.text((W - w - 30, H - 48), cr, font=f, fill=(255, 255, 255, 215), stroke_width=2, stroke_fill=NEGRO)
     if op.get('rec'): d.text((W - 260, 40), 'RECREACIÓN', font=FB(34), fill=(255, 255, 255, 220), stroke_width=3, stroke_fill=NEGRO)
     out = im.convert('RGB')
@@ -469,6 +535,19 @@ def audio():
         if op.get('riser'): ev.append((t0, 'rumor', min(3.0, SEG[k][1] - t0 if k < len(SEG) else 3.0)))
         if S[k][0] == 'LOGO': ev += [(t0, 'whoosh'), (t0 + 0.8, 'golpe')]
         if S[k][1][0] == 'cap': ev += [(t0 + 0.05, 'golpe'), (t0 + 0.06, 'golpe')]
+        # bólidos (v4): rumor de aproximación y doble golpe sincronizado con el destello
+        t1s = SEG[k][1]; vs = S[k][1][1] if S[k][1][0] == 'multi' else [S[k][1]]
+        for j, v in enumerate(vs):
+            a_, b_ = t0 + (t1s - t0) * j / len(vs), t0 + (t1s - t0) * (j + 1) / len(vs); ub = None
+            if v[0] == 'bol':
+                e_ = v[1]; ra = MAPU.get(e_, (e_, 0, 1)); ubs = v4fx.ESC[ra[0]]['ub']
+                if ra[1] <= ubs <= ra[2]: ub = (ubs - ra[1]) / (ra[2] - ra[1])
+                if ra[1] < ubs: ev.append((a_, 'rumor', min(3.0, (b_ - a_) * (ub if ub is not None else 1))))
+            if v[0] == 'pen' and v[1] == 'impacto':
+                ra = (v[2], v[3]) if len(v) > 2 else (0, 1)
+                if ra[0] <= 0.55 <= ra[1]: ub = (0.55 - ra[0]) / (ra[1] - ra[0])
+                if ra[0] < 0.55: ev.append((a_, 'rumor', min(3.0, (b_ - a_) * (ub if ub is not None else 1))))
+            if ub is not None: tb = a_ + (b_ - a_) * ub; ev += [(tb, 'golpe'), (tb + 0.04, 'golpe'), (tb + 0.5, 'rumor', 2.0)]
     s48 = A.sfx(TOTAL, ev); s = np.pad(s48, (0, max(0, n - len(s48))))[:n]
     mez = mus + s * 0.45; mez[-int(2 * SR):] *= np.linspace(1, 0, int(2 * SR)); mez = np.clip(mez / max(1.0, np.abs(mez).max() / 0.95), -1, 1)
     A.escribir_wav(os.path.join(SAL, 'piloto_ast_mezcla.wav'), mez); print('audio listo')

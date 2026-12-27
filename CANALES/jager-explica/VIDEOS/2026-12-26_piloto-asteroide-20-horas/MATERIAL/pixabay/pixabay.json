@@ -205,5 +205,32 @@
   "dur": 6,
   "licencia": "Pixabay Content License",
   "url": "https://pixabay.com/videos/id-315095/"
+ },
+ "madrid_dia": {
+  "archivo": "madrid_dia.mp4",
+  "id": 138613,
+  "autor": "BreakDownPictures",
+  "tags": "Madrid, Spain, city, cityscape, urban, skyline, building, apartment building, residential, architecture, tree, park, clo",
+  "dur": 56,
+  "licencia": "Pixabay Content License",
+  "url": "https://pixabay.com/videos/id-138613/"
+ },
+ "tejados": {
+  "archivo": "tejados.mp4",
+  "id": 198064,
+  "autor": "LaDoncella",
+  "tags": "Madrid, Spain, skyline, cityscape, city, urban, architecture, skyscraper, rooftop, residential building, business distri",
+  "dur": 40,
+  "licencia": "Pixabay Content License",
+  "url": "https://pixabay.com/videos/id-198064/"
+ },
+ "cristal_roto": {
+  "archivo": "cristal_roto.mp4",
+  "id": 63747,
+  "autor": "Matthias_Groeneveld",
+  "tags": "shattered glass, broken window, frosted glass, windowpane, crack, opening, abandoned building, decay, ruin, derelict, ar",
+  "dur": 28,
+  "licencia": "Pixabay Content License",
+  "url": "https://pixabay.com/videos/id-63747/"
  }
 }

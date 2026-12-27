@@ -1,0 +1,64 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<script src="node_modules/three/build/three.min.js"></script>
+<script src="tierra_textura_nasa.js"></script>
+<script src="iberia_contorno.js"></script>
+<script>
+// Piloto asteroide · v4. Globo NASA Blue Marble + contorno REAL de España (Natural Earth, dominio público).
+// ESCENA 'contorno' (el contorno se dibuja con brillo y la cámara empuja hacia España; marcador con pulso)
+// 'estrecha' (pasillo de caída difuso que se estrecha sobre la península, encuadre oblicuo)
+// 'impacto' (RECREACIÓN: el bólido entra desde el Atlántico, destello y onda sobre la península)
+const W=window.W||1920,H=window.H||1080,E=window.ESCENA||'contorno',DUR=window.DUR||6;
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setPixelRatio(1);R.toneMapping=THREE.ACESFilmicToneMapping;R.outputColorSpace=THREE.SRGBColorSpace;document.body.appendChild(R.domElement);
+const S=new THREE.Scene();const cam=new THREE.PerspectiveCamera(32,W/H,0.5,20000);
+const sm=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);},lp=(a,b,u)=>a+(b-a)*u,cl=x=>Math.max(0,Math.min(1,x));let sd=9;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647;};
+S.add(new THREE.AmbientLight(0x404a66,0.55));const sol=new THREE.DirectionalLight(0xfff3e0,3.0);S.add(sol);
+{const g=new THREE.BufferGeometry();const p=[];for(let i=0;i<5000;i++){const v=new THREE.Vector3(rnd()-0.5,rnd()-0.5,rnd()-0.5).normalize().multiplyScalar(6000);p.push(v.x,v.y,v.z);}g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));S.add(new THREE.Points(g,new THREE.PointsMaterial({color:0xffffff,size:1.5,sizeAttenuation:false})));}
+const RT=100;const tierra=new THREE.Group();S.add(tierra);
+const tex=new THREE.TextureLoader().load(window.TEX_TIERRA,()=>{window.ready=true;});tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;
+tierra.add(new THREE.Mesh(new THREE.SphereGeometry(RT,160,120),new THREE.MeshStandardMaterial({map:tex,roughness:0.85})));
+S.add(new THREE.Mesh(new THREE.SphereGeometry(RT*1.025,64,48),new THREE.MeshBasicMaterial({color:0x6fb6ff,transparent:true,opacity:0.16,side:THREE.BackSide,depthWrite:false,blending:THREE.AdditiveBlending})));
+const ll=(lat,lon,r=RT)=>{const la=lat*Math.PI/180,ph=(lon+180)*Math.PI/180;return new THREE.Vector3(-r*Math.cos(la)*Math.cos(ph),r*Math.sin(la),r*Math.cos(la)*Math.sin(ph));};
+const add=(c,o)=>new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:o,depthWrite:false,blending:THREE.AdditiveBlending});
+// contorno real con brillo (3 capas)
+function contorno(pts,col,k){const v=pts.map(([lon,lat])=>ll(lat,lon,RT*1.003));const c=new THREE.CatmullRomCurve3(v,true,'centripetal',0);const g=[];
+ for(const [r,o,cc] of [[0.07,1.0,0xfff4c0],[0.2,0.5*k,col],[0.45,0.18*k,col]]){const m=new THREE.Mesh(new THREE.TubeGeometry(c,v.length*3,r,6,true),add(cc,o));tierra.add(m);g.push(m);}return g;}
+const ES=contorno(window.CONT_ES,0xffb020,1),PT=contorno(window.CONT_PT,0x8fb8ff,0.5);
+const relleno=(()=>{const sh=new THREE.Shape(window.CONT_ES.map(([x,y])=>new THREE.Vector2(x,y)));const g=new THREE.ShapeGeometry(sh,4);const p=g.attributes.position;
+ for(let i=0;i<p.count;i++){const v=ll(p.getY(i),p.getX(i),RT*1.002);p.setXYZ(i,v.x,v.y,v.z);}const m=new THREE.Mesh(g,add(0xffa020,0.0));m.material.side=THREE.DoubleSide;tierra.add(m);return m;})();
+// marcador con pulso (punto + 3 anillos que se expanden)
+const PI0=[40.1,-3.4];const nrm=ll(PI0[0],PI0[1],1).normalize();
+const marca=new THREE.Group();marca.position.copy(ll(PI0[0],PI0[1],RT*1.004));marca.quaternion.setFromUnitVectors(new THREE.Vector3(0,0,1),nrm);tierra.add(marca);
+const nucleo=new THREE.Mesh(new THREE.CircleGeometry(0.55,32),add(0xffffff,1));marca.add(nucleo);
+const anillos=[0,1,2].map(()=>{const m=new THREE.Mesh(new THREE.RingGeometry(0.85,1.0,64),add(0xff5a3c,0.9));marca.add(m);return m;});
+// pasillo de caída difuso (shader): distancia angular al gran círculo de la trayectoria
+const A=ll(35.0,-32,1).normalize(),P0=ll(40.1,-3.4,1).normalize(),B=P0.clone().multiplyScalar(2*A.dot(P0)).sub(A).normalize(),N=new THREE.Vector3().crossVectors(A,B).normalize();
+const pas=new THREE.Mesh(new THREE.SphereGeometry(RT*1.0025,160,120),new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,
+ uniforms:{n:{value:N},a:{value:A},b:{value:B},w:{value:0.1},op:{value:0}},
+ vertexShader:'varying vec3 vp;void main(){vp=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',
+ fragmentShader:'uniform vec3 n,a,b;uniform float w,op;varying vec3 vp;void main(){float d=asin(clamp(dot(vp,n),-1.0,1.0));float al=smoothstep(0.0,0.22,dot(cross(a,vp),n))*smoothstep(0.0,0.22,dot(cross(vp,b),n));float g=exp(-pow(d/w,2.0));float e=exp(-pow((abs(d)-w)/(w*0.08+0.002),2.0));gl_FragColor=vec4(vec3(1.0,0.28,0.12)*(0.55*g)+vec3(1.0,0.6,0.4)*0.6*e,1.0)*al*op;}'}));tierra.add(pas);
+// bólido (recreación): cabeza + estela de sprites aditivos, destello y onda
+const spr=(()=>{const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');const g=x.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(0.18,'rgba(255,240,200,0.9)');g.addColorStop(0.45,'rgba(255,150,60,0.35)');g.addColorStop(1,'rgba(255,90,20,0)');x.fillStyle=g;x.fillRect(0,0,128,128);return new THREE.CanvasTexture(c);})();
+const sm2=(c,o)=>new THREE.SpriteMaterial({map:spr,color:c,transparent:true,opacity:o,depthWrite:false,depthTest:false,blending:THREE.AdditiveBlending});
+const pB=ll(40.1,-3.4,RT*1.012),pS=ll(37,-32,RT*1.55);const tray=new THREE.CatmullRomCurve3([pS,ll(38.5,-18,RT*1.13),ll(39.6,-9,RT*1.035),pB]);
+const cab=new THREE.Sprite(sm2(0xffffff,1));S.add(cab);const est=[];for(let i=0;i<70;i++){const s=new THREE.Sprite(sm2(0xffa050,0.5));S.add(s);est.push(s);}
+const fl=new THREE.Sprite(sm2(0xfff2d8,1));S.add(fl);
+const onda=new THREE.Mesh(new THREE.RingGeometry(0.9,1.0,96),add(0xdfeaff,0.9));onda.material.side=THREE.DoubleSide;onda.position.copy(ll(40.1,-3.4,RT*1.005));onda.quaternion.setFromUnitVectors(new THREE.Vector3(0,0,1),ll(40.1,-3.4,1).normalize());tierra.add(onda);
+const ondaB=new THREE.Mesh(new THREE.CircleGeometry(1,96),add(0xffffff,0.3));ondaB.material.side=THREE.DoubleSide;onda.add(ondaB);
+const mira=(lat,lon,dist,dlat,dlon)=>{cam.position.copy(ll(lat+dlat,lon+dlon,RT*dist));cam.up.set(0,1,0);cam.lookAt(ll(lat,lon,RT));sol.position.copy(ll(lat+20,lon-35,RT*30));};
+function trazo(g,u){g.forEach(m=>{const n=m.geometry.index.count;m.geometry.setDrawRange(0,Math.floor(n*cl(u)/3)*3);});}
+window.renderAt=function(t){t=+t;const u=t/DUR;R.toneMappingExposure=1;
+ [...ES,...PT].forEach(m=>m.visible=true);relleno.material.opacity=0;marca.visible=false;pas.material.uniforms.op.value=0;cab.visible=fl.visible=onda.visible=false;est.forEach(s=>s.visible=false);
+ const pulso=(k)=>{marca.visible=true;nucleo.material.opacity=0.6+0.4*Math.sin(t*6);anillos.forEach((m,i)=>{const f=((t*0.9+i/3)%1);m.scale.setScalar(k*(1+f*5));m.material.opacity=0.9*(1-f)*cl(u*4);});nucleo.scale.setScalar(k);};
+ if(E==='contorno'){trazo(ES,sm(u*1.6));trazo(PT,sm(u*1.6-0.3));relleno.material.opacity=0.10*sm((u-0.5)*3);if(u>0.55)pulso(1.0);
+  mira(40.0,-3.6,lp(3.6,1.62,sm(u*0.95)),lp(14,3,sm(u)),lp(-16,2,sm(u)));}
+ else if(E==='estrecha'){trazo(ES,1);trazo(PT,1);pas.material.uniforms.op.value=cl(u*5);pas.material.uniforms.w.value=lp(0.17,0.022,sm(u*1.1));relleno.material.opacity=0.06;
+  mira(40.0,-3.5,lp(2.0,1.7,sm(u)),lp(-9,-6,u),lp(-14,-9,u));pulso(0.8);}
+ else if(E==='impacto'){trazo(ES,1);trazo(PT,1);relleno.material.opacity=0.05;const ub=cl(u/0.55);
+  mira(40.2,-4.5,lp(1.95,1.7,sm(u)),lp(-3,-2,u),lp(-22,-17,u));
+  if(ub<1){cab.visible=true;const p=tray.getPointAt(sm(ub)*0.999);cab.position.copy(p);cab.scale.setScalar(lp(2.2,4.5,ub));
+   est.forEach((s,i)=>{const q=sm(ub)-i*0.006;if(q<0)return;s.visible=true;s.position.copy(tray.getPointAt(q));const k=1-i/est.length;s.scale.setScalar(lp(0.4,3.6,ub)*k+0.3);s.material.opacity=0.55*k*lp(0.4,1,ub);});}
+  else{est.forEach((s,i)=>{const q=1-i*0.006;s.visible=true;s.position.copy(tray.getPointAt(Math.max(0,q)));const k=1-i/est.length;const fade=cl(1-(u-0.55)/0.4);s.scale.setScalar((3.6*k+0.3)*(1+(u-0.55)*2));s.material.opacity=0.35*k*fade;s.material.color.setHex(0xc8b8a8);});}
+  const uf=(u-0.55)/0.12;if(uf>-0.15&&uf<3){fl.visible=true;fl.position.copy(pB);const a=Math.exp(-Math.max(0,uf)*1.3)*cl((uf+0.15)/0.15);fl.scale.setScalar(10+60*a);fl.material.opacity=a;R.toneMappingExposure=1+1.6*a;}
+  const uo=(u-0.6)/0.4;if(uo>0){onda.visible=true;onda.scale.setScalar(0.5+uo*14);onda.material.opacity=0.85*(1-uo);ondaB.material.opacity=0.22*(1-uo);}}
+ R.render(S,cam);return true;};
+</script></body></html>
