@@ -122,24 +122,19 @@ def fase4():
     import plan2 as P2
     for cap in P2.PLAN2:
         for p in R.expandir(cap): planos.append((cap, t, p)); t += round(p['d'] * 30) / 30
-    max_con = int(len(planos) * 0.5)
+    ev = []
     for cap, t0, p in planos:
-        cortes += 1; sonidos = []; motivo_s = ''
         for k in p['sfx'].split('+'):
-            if k in ('', 'none'): continue
-            if k == 'silence': sonidos.append('SILENCIO 0,6 s (música fuera)'); continue
-            if k == 'logo': sonidos.append('sintonía del logo'); consfx += 1; continue
-            fam = M.familia(k, p['img'])
-            if fam is None: continue
-            if consfx >= max_con and fam == 'whoosh': sonidos.append('seco (cupo de cortes con SFX)'); continue
-            cand = [n for n, (fa, _) in B.items() if (fa == fam.split(':')[0] and (':' not in fam or fam.split(':')[1] in n))] or [n for n, (fa, _) in B.items() if fa == 'foley']
-            lib = [n for n in cand if len(usos[n]) < 3 and all(t0 - u >= 90 for u in usos[n])]
-            if not lib: sonidos.append(f'seco ({fam} sin variante libre)'); continue
-            n = min(lib, key=lambda z: (len(usos[z]), z)); usos[n].append(t0); sonidos.append(n); consfx += 1
-            motivo_s = {'whoosh': 'cambio de lugar o de plano', 'impacto': 'dato o revelación en pantalla', 'reverse': 'entrada de capítulo', 'braam': 'golpe dramático',
-                        'riser': 'tensión antes del giro', 'foley': 'sonido de lo que se ve'}[fam.split(':')[0]]
-        filas.append(f"| {int(t0 // 60)}:{int(t0 % 60):02d} | {cap} | {que_se_ve(p['img'])[:60]} | {' + '.join(sonidos) or 'seco'} | {motivo_s} | {temas[cap]} |")
-    con = sum(len(v) for v in usos.values()) + 1
+            if k not in ('', 'none', 'silence'): ev.append((t0, k, p['img']))
+    asign, usos = M.asignar(ev, len(planos), B); por_t = {}
+    for t1, n, k, img, mot in asign: por_t.setdefault(round(t1, 3), []).append(n or f'seco ({mot})')
+    MOT = {'whoosh': 'cambio de lugar o de plano', 'impacto': 'dato o revelación en pantalla', 'reverse': 'entrada de capítulo', 'braam': 'golpe dramático', 'riser': 'tensión antes del giro', 'foley': 'sonido de lo que se ve'}
+    for cap, t0, p in planos:
+        cortes += 1; sonidos = list(por_t.get(round(t0, 3), []))
+        if 'silence' in p['sfx']: sonidos.insert(0, 'SILENCIO 0,6 s (música fuera)')
+        fam0 = next((B[x][0] for x in sonidos if x in B), '')
+        filas.append(f"| {int(t0 // 60)}:{int(t0 % 60):02d} | {cap} | {que_se_ve(p['img'])[:60]} | {' + '.join(sonidos) or 'seco'} | {MOT.get(fam0, '')} | {temas[cap]} |")
+    con = sum(len(v) for v in usos.values()) + 1   # + sintonía del logo
     L = ['# FASE 4 · Guion sonoro plano a plano (D-ESTUDIO-062) · piloto Jaemuaset', '',
          'Reglas: banco propio de 46 SFX (6 familias); el mismo archivo nunca antes de 90 s y como mucho 3 veces; ≥ 50 % de cortes en seco; foley ligado a la imagen; un tema musical distinto por capítulo con variación cada 60 s. Generado con las mismas funciones que montar.py.',
          f'Resumen: {cortes} cortes · {con} con sonido ({100 * con / cortes:.0f} %) · en seco {cortes - con} · archivos distintos {sum(1 for v in usos.values() if v)} de {len(B)}', '',

@@ -56,6 +56,11 @@ def banco():
         'piedra_03': lambda: 0.3 * ruido_filtrado(int(.4 * SR), 700, 1500, 56) * env(int(.4 * SR), .002, .07),
         'gota_01': lambda: _gota(1400, 0.23), 'gota_02': lambda: _gota(1100, 0.31), 'gota_03': lambda: _gota(1750, 0.19),
         'viento_01': lambda: 0.12 * ruido_filtrado(int(3 * SR), 500, 700, 57) * np.sin(np.pi * np.linspace(0, 1, int(3 * SR))),
+        'viento_02': lambda: 0.11 * ruido_filtrado(int(3.4 * SR), 350, 520, 61) * np.sin(np.pi * np.linspace(0, 1, int(3.4 * SR))) ** 0.7,
+        'viento_03': lambda: 0.12 * ruido_filtrado(int(2.6 * SR), 700, 1100, 62) * np.sin(np.pi * np.linspace(0, 1, int(2.6 * SR))),
+        'viento_04': lambda: 0.10 * ruido_filtrado(int(4.0 * SR), 260, 900, 63) * np.sin(np.pi * np.linspace(0, 1, int(4.0 * SR))) ** 1.5,
+        'viento_05': lambda: 0.11 * ruido_filtrado(int(3.0 * SR), 900, 450, 64) * np.sin(np.pi * np.linspace(0, 1, int(3.0 * SR))),
+        'arena_02': lambda: 0.09 * ruido_filtrado(int(2.0 * SR), 3200, 2200, 65) * np.sin(np.pi * np.linspace(0, 1, int(2.0 * SR))),
         'arena_01': lambda: 0.1 * ruido_filtrado(int(2.2 * SR), 2500, 3500, 58) * np.sin(np.pi * np.linspace(0, 1, int(2.2 * SR))),
     }
     for k, fn in fol.items(): B[f'foley_{k}'] = ('foley', fn())
@@ -102,6 +107,27 @@ def familia(tipo, img):
     return None
 
 
+def asignar(ev, cortes, B=None):
+    """ev: [(t, tipo, img)] ordenados. Devuelve ([(t, archivo|None, tipo, img, motivo_seco)], usos).
+    Reglas: mismo archivo ≥ 90 s y ≤ 3 usos; ≥ 50 % de cortes en seco (sobran whooshes primero, luego foley; nunca golpes de revelación)."""
+    B = B or banco(); fams = [(t, k, img, familia(k, img) if k != 'logo' else 'logo') for t, k, img in ev]
+    fams = [x for x in fams if x[3] is not None]
+    limite = int(cortes * 0.5)
+    for quitar in ('whoosh', 'foley'):
+        while len(fams) > limite:
+            idx = [i for i, x in enumerate(fams) if x[3].split(':')[0] == quitar]
+            if not idx: break
+            del fams[idx[len(idx) // 2] if len(idx) > 2 else idx[0]]
+    usos = {k: [] for k in B}; out = []
+    for t, k, img, fam in fams:
+        if fam == 'logo': out.append((t, 'logo_sintonia', k, img, '')); continue
+        cand = [n for n, (fa, _) in B.items() if (fa == fam.split(':')[0] and (':' not in fam or fam.split(':')[1] in n))] or [n for n, (fa, _) in B.items() if fa == 'foley']
+        lib = [n for n in cand if len(usos[n]) < 3 and all(t - u >= 90 for u in usos[n])]
+        if not lib: out.append((t, None, k, img, f'{fam} sin variante libre')); continue
+        n = min(lib, key=lambda z: (len(usos[z]), z)); usos[n].append(t); out.append((t, n, k, img, ''))
+    return out, usos
+
+
 def leer_wav(p):
     w = wave.open(p); n = w.getnframes(); ch = w.getnchannels(); sr = w.getframerate()
     x = np.frombuffer(w.readframes(n), np.int16).astype(np.float32) / 32768
@@ -139,19 +165,10 @@ def montar():
         a, b = int((t - 0.05) * SR), int((t + 0.65) * SR); g[max(0, a):min(len(g), b)] = 0.04
     g = np.convolve(g, np.ones(2400) / 2400, mode='same'); mus *= g
     # 4) SFX con la regla de variedad: mismo archivo ≥ 90 s y ≤ 3 usos; ≥ 50 % de cortes en seco
-    B = banco(); usos = {k: [] for k in B}; fx = np.zeros(int(DUR * SR) + SR * 4); auditoria = []; seco = 0
-    max_con = int(cortes * 0.5)
-    for t, k, img in ev:
-        if k == 'logo':
-            x = logo_sting(); i = int(t * SR); fx[i:i + len(x)] += x; auditoria.append((t, 'logo_sintonia')); continue
-        fam = familia(k, img)
-        if fam is None: continue
-        if len(auditoria) >= max_con and fam in ('whoosh',): seco += 1; continue
-        cand = [n for n, (fa, _) in B.items() if (fa == fam.split(':')[0] and (':' not in fam or fam.split(':')[1] in n))]
-        if ':' in fam and not cand: cand = [n for n, (fa, _) in B.items() if fa == 'foley']
-        libres = [n for n in cand if len(usos[n]) < 3 and all(t - u >= 90 for u in usos[n])]
-        if not libres: seco += 1; continue
-        n = min(libres, key=lambda z: (len(usos[z]), z)); usos[n].append(t); x = B[n][1]; i = int(t * SR); fx[i:i + len(x)] += x; auditoria.append((t, n))
+    B = banco(); asign, usos = asignar(ev, cortes, B); fx = np.zeros(int(DUR * SR) + SR * 6); auditoria = []
+    for t, n, k, img, _ in asign:
+        if n is None: continue
+        x = logo_sting() if n == 'logo_sintonia' else B[n][1]; i = int(t * SR); fx[i:i + len(x)] += x; auditoria.append((t, n))
     fx = fx[:len(mus)]
     # auditoría (se adjunta a la puerta B+)
     filas = ['# Auditoría de SFX · piloto Jaemuaset', '', f'Cortes: {cortes} · con SFX: {len(auditoria)} ({100 * len(auditoria) / cortes:.0f} %) · en seco: {cortes - len(auditoria)}',
