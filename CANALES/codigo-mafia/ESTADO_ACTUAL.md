@@ -50,3 +50,4 @@ Actualizado: 2026-10-26
 - 26/12 22:05: Operaciones confirma REDSYS v6 para dom 03/01 19:00 (arreglo mínimo + 2-3 Shorts + puerta B).
 - 26/12 22:10: Redsys v6 pasa al sábado 02/01 a las 19:00 (largos los sábados).
 - 26/12 23:00: docs 1-2 de Alcasec 2 entregados a Operaciones (VIDEOS/2026-12-27_alcasec-2-wayra/). Redsys v6 montada (sin mapas) y en reserva. vidIQ a 0 créditos hasta el 07/01.
+- 27/12 05:10: Alcasec 2 montaje sin voz v9 (15:07, −14,5 LUFS) técnicamente limpio; NO entregado: falta archivo real (6 fotos Wikimedia en turno de Operaciones) y bajar la proporción de tarjetas de texto en 4:00-7:30. Detalle en VIDEOS/2026-12-27_alcasec-2-wayra/REVISION_POR_FASE.md. Siguiente paso: turno Wikimedia → integrar fotos → v10 → puerta B+ contra la referencia.
