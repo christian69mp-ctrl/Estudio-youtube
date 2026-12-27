@@ -2,7 +2,7 @@
 - Música: music.py (propia, generada por código): un tema por capítulo; se corta a silencio 0,6 s antes de cada revelación.
 - Sonido: síntesis propia vectorizada (whoosh, golpe grave, riser, boom, gota en la galería, viento, papel, sintonía del logo).
 - Acabado: LUT dorada del canal, grano fino, viñeta y deriva de cámara de ±3 px; −14 LUFS y pico ≤ −1,5 dBTP."""
-import os, json, subprocess, numpy as np, wave
+import os, re, json, subprocess, numpy as np, wave
 S = '/tmp/claude-0/s/239389360154/scratchpad'; J = f'{S}/jaem'; CL = f'{J}/clips'
 CAPS = ['PROLOGO', 'CAP1', 'CAP2', 'CAP3', 'CAP4', 'CAP5', 'CIERRE']
 SR = 48000
@@ -59,6 +59,22 @@ def banco():
         'arena_01': lambda: 0.1 * ruido_filtrado(int(2.2 * SR), 2500, 3500, 58) * np.sin(np.pi * np.linspace(0, 1, int(2.2 * SR))),
     }
     for k, fn in fol.items(): B[f'foley_{k}'] = ('foley', fn())
+    # banco compartido del estudio (ESTUDIO/SFX_BANCO, propio y sintetizado): solo familias y foleys acordes con la época
+    import csv
+    raiz = '/home/user/Estudio-youtube/ESTUDIO/SFX_BANCO'; mapa = {'whoosh': 'whoosh', 'impacto': 'impacto', 'riser': 'riser', 'braam_drone': 'braam'}
+    foley_ok = {'papel_arrugar': 'papel', 'papel_hoja': 'papel', 'pasos': 'piedra', 'puerta_golpe': 'piedra', 'latido': 'piedra'}
+    if os.path.exists(f'{raiz}/MANIFIESTO.csv'):
+        for r in csv.DictReader(open(f'{raiz}/MANIFIESTO.csv')):
+            fam = mapa.get(r['familia']); base = os.path.basename(r['archivo']).replace('.flac', '')
+            if r['familia'] == 'foley':
+                sub = re.sub(r'_\d+$', '', base.replace('foley_', ''))
+                if sub not in foley_ok: continue
+                fam = 'foley'; nombre = f"foley_{foley_ok[sub]}_est_{base}"
+            elif fam is None: continue
+            else: nombre = f'est_{base}'
+            raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f"{raiz}/{r['archivo']}", '-t', '4', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout
+            x = np.frombuffer(raw, np.float32).astype(np.float64)
+            if len(x): B[nombre] = (fam, 0.5 * x / (np.abs(x).max() + 1e-9))
     return B
 
 
