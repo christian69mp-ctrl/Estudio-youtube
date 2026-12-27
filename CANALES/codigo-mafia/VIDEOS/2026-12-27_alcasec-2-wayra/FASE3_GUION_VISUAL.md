@@ -148,7 +148,7 @@ Las versiones anteriores elegían el fondo de un «banco» por categoría. Mucha
 | 108 | 7:12 | Hasta aquí, droga y una red. | Plano general del tablero | Recapitulación | ✎G CORCHO |
 | 109 | 7:16 | La frase del final de la nota. | Documento: scroll hasta la última línea | Suspense | ✎G NOTA |
 | 110 | 7:23 | Accedía a la intranet de un puerto. | Negro → la frase, palabra a palabra, subrayada | Revelación | ✎G NOTA |
-| 111 | 7:27 | Ofrecía sus servicios al narco. | Terminal de contenedores de noche con viraje rojo | Consecuencia | A·PUERTO_NOCHE_F_6849995 (revisar marcas) |
+| 111 | 7:27 | Ofrecía sus servicios al narco. | Terminal de contenedores de noche con viraje rojo | Consecuencia | A·PUERTO_N_380829 (la foto 6849995 se excluye: Maersk legible) |
 | 112 | 7:31 | Un preso. | Celda (recreación) | Contraste 1 | A·CELDA_F_553836 · R |
 | 113 | 7:33 | Sin salir de su celda. | Puerta de celda cerrada, desde dentro | Contraste 2 | A·PUERTA_6714 · R |
 | 114 | 7:35 | Dentro del sistema de un puerto. | Mapa: zoom satélite a una terminal | Contraste 3 | ✎G mapa |
@@ -177,7 +177,7 @@ Las versiones anteriores elegían el fondo de un «banco» por categoría. Mucha
 | 133 | 9:03 | Ni túnel ni lancha. | Lancha de noche, tachada | Métodos clásicos descartados | A·LANCHA_2946 |
 | 134 | 9:06 | Una línea en una pantalla. | Una línea de texto que parpadea | El nuevo método en un plano | ✎G línea |
 | 135 | 9:10 | El punto débil ya no es una persona. | Valla y cámara del puerto | Seguridad física superada | A·CAMARA_320453 → A·PRISION2_20466 (valla) |
-| 136 | 9:19 | Es un sistema conectado. | Red de puntos conectados sobre el puerto | El nuevo punto débil | ✎G red sobre A·PUERTO_N_23759 |
+| 136 | 9:19 | Es un sistema conectado. | Red de puntos conectados sobre el puerto | El nuevo punto débil | ✎G red sobre A·PUERTO_N_385123 (23759 excluido: Maersk y COSCO legibles) |
 | 137 | 9:20 | ¿Qué puerto? | Pregunta sobre el mapa de España | Pregunta natural | ✎G |
 | 138 | 9:24 | La nota no lo dice. | Documento: zoom a «un puerto español» | Veracidad | ✎G NOTA |
 | 139 | 9:26 | Solo «un puerto español». | Mapa con varios puertos marcados «¿?» | Incertidumbre | ✎G mapa |
@@ -188,7 +188,7 @@ Las versiones anteriores elegían el fondo de un «banco» por categoría. Mucha
 | 144 | 9:52 | Un dato cambiado vale más que un soborno. | Un dato cambia de color en una tabla | El concepto | ✎G tabla |
 | 145 | 9:59 | Un episodio que analizan. | Tablero: ficha nueva «PLÁTANOS» | Nuevo hilo | ✎G CORCHO |
 | 146 | 10:03 | Ecuador → Jamaica → Barcelona. | Mapa del Atlántico con la ruta animada | La ruta | ✎G mapa |
-| 147 | 10:13 | Ya no sería una sospecha. | Portacontenedores en el mar | Ruta real | A·BARCO_23544 |
+| 147 | 10:13 | Ya no sería una sospecha. | Portacontenedores en el mar | Ruta real | A·BARCO_23544 (solo s. 0-13; en el 16 se lee Yang Ming) |
 | 148 | 10:18 | Sería una ruta. | La ruta se ilumina en rojo | Remate | ✎G mapa |
 | 149 | 10:19 | La parte que nadie contó. | Negro → billetes que se cuentan | Nuevo bloque: dinero | A·BILLETES_3816 |
 | 150 | 10:24 | No solo vendía accesos. | Icono «ACCESO» con etiqueta de precio | Servicio 1 | ✎G icono |
@@ -266,5 +266,6 @@ Las versiones anteriores elegían el fondo de un «banco» por categoría. Mucha
   - en el tramo final de PUERTO_N_24255 se leen «CMA CGM» y «APL» en los contenedores del barco;
   - CONT_CERCA_23544 es un plano aéreo lejano, sin logos legibles, pero no sirve para un primer plano.
   Decisión: la fila 5 pasa a gráfico propio. Antes del montaje se revisarán a resolución completa TODOS los clips de puerto, y los tramos con marca legible se excluyen o se recortan.
-- **Revisar marcas** en PUERTO_NOCHE_F_6849995, PUERTO_NOCHE_F_6670684, CONT_CERCA_141044 y CONT_CERCA_23544 (navieras visibles), y en LUCES_AZULES_7315 (insignias). Lo que tenga marca se descarta.
+- **Auditoría OCR de marcas hecha:** `MATERIAL/AUDITORIA_MARCAS.md` y `MATERIAL/excluir_marcas.json`.
+- (Histórico) **Revisar marcas** en PUERTO_NOCHE_F_6849995, PUERTO_NOCHE_F_6670684, CONT_CERCA_141044 y CONT_CERCA_23544 (navieras visibles), y en LUCES_AZULES_7315 (insignias). Lo que tenga marca se descarta.
 - **Proporción resultante (estimada):** ≈ 45 % archivo real o de stock motivado, ≈ 40 % gráfico explicativo con contenido propio (mapa, tablero, documento, diagrama) y ≤ 15 % rótulo de texto.
