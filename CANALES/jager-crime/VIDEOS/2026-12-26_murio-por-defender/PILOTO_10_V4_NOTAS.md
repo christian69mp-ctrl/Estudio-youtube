@@ -36,3 +36,15 @@ Canal: Historias Prohibidas | 27/12/2026 | Para Operaciones
 6. **Kitty Genovese (frase 96).** El plan tenía como alternativa pf5226680, con el cartel «SUNNYSIDE». El caso fue en Kew Gardens, así que el cartel señala un barrio equivocado. Va pf4754135 (calle de Queens sin rótulo) y pf5226680 queda fuera del montaje.
 7. **Capítulo III (Majadahonda).** El relleno por tema «madrid» metía la Gran Vía y el edificio Metrópolis mientras la voz hablaba de Majadahonda. Ahora el relleno es neutro (calle de noche, archivo). La frase 12 del gancho («acabó en coma en Majadahonda») lleva el mapa OSM real de Majadahonda, que era la alternativa del plan. Se mantiene pf3952068 (Madrid de día) en «Neira sobrevivió», como en el plan.
 8. **«LLAMA AL 112».** Pasa a color hueso: el lacre sobre la madera del teléfono no se leía en la hoja de contactos.
+
+## Revisión de Operaciones (27/12, 18:48) y preparación de la v5
+- **Revisión de Operaciones:**
+  - La v4 queda revisada: voz limpia, pausas reales, fondo bajo y buen ritmo.
+  - B+ falla solo en material real del caso.
+  - No pasa a Christian. Operaciones le pide las 10 fotos ★ de la lista. Agencia: no, de momento. Si en 24-48 h no llegan, se decide con él.
+- **Candidata para la v5 (capítulo IV, frase 96):** Library of Congress, «Barton's, business at 116-30 Queens Blvd., Kew Gardens, New York. Exterior» (1950).
+  - Ficha: https://www.loc.gov/item/2018723519/
+  - Derechos: «No known restrictions on publication».
+  - Crédito: «Gottscho-Schleisner Collection, Library of Congress, Prints and Photographs Division».
+  - Es Kew Gardens propiamente dicho, no el lugar exacto del crimen (Austin Street). Se rotula solo «KEW GARDENS · QUEENS», sin decir que sea el sitio.
+  - OJO: los resultados «Kew Gardens Hills» son OTRO barrio, así que se descartan.
