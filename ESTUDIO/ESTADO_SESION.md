@@ -759,3 +759,5 @@ Reparto asignado:
 - 27/12 20:00 · Aviación v3 (13:45) revisada: NO PASA. Audio perfecto y puerta corregida. Falla en: norma de marca sin aplicar; 8-10 páginas del informe en inglés sin traducir; rótulos ilegibles en el móvil; tipografía por defecto; confirmar momentos sorpresa; panel de cabina repetido. Notas enviadas para la v4 sin regenerar la voz. Explica ha relanzado la v10 con las 5 correcciones; CM está codificando la v10.1; Stickman está renderizando (~1,5 h).
 
 - 27/12 20:05 · Christian aclara: la comparación B+ es SIEMPRE contra la competencia (el vídeo grande de referencia de cada canal), nunca contra vídeos propios del canal. Todo (guion, título, miniatura, montaje) pensado para que se vea mucho.
+
+- 27/12 20:20 · Aviación v4 revisada: la marca está bien, pero NO PASA. Siguen las páginas del informe en inglés, los rótulos pequeños, la tipografía por defecto y el panel repetido. Las cifras de incapacitación han cambiado de la v3 a la v4 (26/56 → 25/41): pedida la verificación.
