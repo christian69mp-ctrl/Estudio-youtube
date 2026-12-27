@@ -746,3 +746,4 @@ Reparto asignado:
 - v7 revisada: 48 fotogramas, prólogo cada 2,5 s, ebur128 −13,9 LUFS, sin tramos largos de ruido (solo transitorios de whoosh/impacto), SFX solo del banco propio, créditos fuera de pantalla. Se envía a Christian como prueba aprobada por Operaciones, sin voz. Pendiente: OK de voz.
 - Aviación: escena v2 «casi»; corrigiendo el tic continuo, la coherencia de los «10 minutos» y el plano de día. CM: 4 bloques de gráficos aprobados; montaje completo en marcha. HP y Archivos: fases aprobadas, a la espera de las imágenes de Christian.
 - 15:17 Madrid: 4.º intento, la API de Wikimedia sigue en 429. Sin más pruebas automáticas. Plan B manual: Christian descarga las listas de Drive (Archivos 31, HP 20, CM 4).
+- 15:20 Madrid: Christian subió el PDF de la CIAIAC a Drive («Guardado desde Chrome», id 198_QKUXMwiOwFs0D9yNIpo4NjW93YpdN, 12:20). Pasado a Aviación para cerrar la v2 del guion. En Drive no hay más novedades.
