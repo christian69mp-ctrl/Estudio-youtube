@@ -763,3 +763,5 @@ Reparto asignado:
 - 27/12 20:20 · Aviación v4 revisada: la marca está bien, pero NO PASA. Siguen las páginas del informe en inglés, los rótulos pequeños, la tipografía por defecto y el panel repetido. Las cifras de incapacitación han cambiado de la v3 a la v4 (26/56 → 25/41): pedida la verificación.
 
 - 27/12 20:25 · Archivos v2 (11:26) revisada: NO PASA. Subtítulos y títulos ilegibles (serif pequeña sin contorno); falta el logo tras el gancho y los stingers; plano «SIN TUMBA» vacío. Aprobado el tramo extra de ~50 s «Cómo se demuestra de quién es una tumba» (~350 créditos de voz, verificando antes los títulos de Jaemuaset).
+
+- 27/12 20:30 · CM v10.1: marca OK, pero NO PASA: los títulos siguen pisando los subtítulos (0:03, 5:52) y el logo final es pequeño. Pedida la v10.2 con detección por script.
