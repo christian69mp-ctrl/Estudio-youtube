@@ -773,3 +773,5 @@ Reparto asignado:
 - 27/12 21:00 · HP v6: textos corregidos. Falta: la foto del cruce (Christian) y la duración (11:29 < 12 min). Pedido un tramo de 45-60 s sobre el deber de socorro (art. 195 CP) y cómo intervenir con seguridad, con fuentes oficiales.
 
 - 27/12 21:05 · HP: aprobado el tramo del art. 195 CP (~55 s, con texto del BOE y la cita de la alcaldesa). La v7 dura ~12:25.
+
+- 27/12 21:15 · Stickman piloto M (8:37) revisado: muy bien; solo falta arreglar la pantalla partida vacía y los textos pegados en el bloque n.º 7 (≈3:03). Pedido rerender de ese bloque; después se aprueba.
