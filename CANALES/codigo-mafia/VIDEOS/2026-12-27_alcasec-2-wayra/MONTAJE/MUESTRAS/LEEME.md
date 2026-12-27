@@ -17,11 +17,10 @@ Son fotogramas fijos a 1920×1080 generados por `MONTAJE/graficos_v2.py`. Todo e
   - el pulso de luz recorre el cable de izquierda a derecha en 1,2 s y, al llegar, se enciende el halo del puerto;
   - la cámara hace un empujón lento del 3 % durante todo el plano.
 
-## M3 · Nota de la Policía con subrayado (planos 3, 105, 109-110 y 138)
-- **Look:** hoja sobre la mesa de madera bajo el flexo, papel con fibra, máquina de escribir, rotulador fluorescente irregular y círculo rojo a mano. Hay profundidad de campo hacia los bordes.
-- **Veracidad:** es un RESUMEN del canal y lo dice dos veces: en la cabecera de la hoja y arriba a la derecha, junto a su fuente. No imita el documento oficial (ni escudo ni membrete).
+## M3 · «Lo que dice la nota» (planos 3, 105, 109-110 y 138) · v3, tras la revisión de veracidad de Operaciones
+- **Concepto:** ya NO es una hoja que imite la nota oficial. Es una ficha del canal clavada en el tablero, con la estética de M1. Se titula «LO QUE DICE LA NOTA · RESUMEN» y lleva la fuente visible: «Policía Nacional · 04/12/2026 · vía Infobae / EFE». El texto está en nuestras palabras, y la frase clave va atribuida («según la policía»).
+- **Por qué no es una cita literal:** no tenemos verificado el texto literal de la nota. El guion ya usa «Según la policía, accedía…» sin comillas.
 - **Movimiento previsto:**
-  - la cámara baja despacio por la hoja (tilt) hasta la frase clave;
+  - la ficha se clava en el tablero con un cambio de foco desde las piezas del fondo;
   - el fluorescente se pinta línea a línea siguiendo la voz;
-  - al decir «un puerto español» se dibuja el círculo rojo y la cámara hace un empujón del 6 % hacia él;
-  - debajo suena el papel o el rotulador del guion sonoro.
+  - en «un puerto español» se dibuja el círculo rojo y la cámara hace un empujón del 6 %.

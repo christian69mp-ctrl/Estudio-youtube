@@ -556,6 +556,54 @@ def muestra_nota():
     return final(img, 'M3_nota_policial_subrayado.png')
 
 
+
+def muestra_nota():
+    """v3 (veracidad, Operaciones 27/12): no imita un documento oficial. Es una FICHA DEL CANAL en el tablero de corcho:
+    «LO QUE DICE LA NOTA (resumen)», con la fuente visible y el texto en nuestras palabras."""
+    base = textura_corcho2(H, W) * luz_flexo(H, W, W * 0.5, H * 0.45, W * 0.55, 0.30, 1.22)[..., None]
+    base *= np.array([1.0, 0.95, 0.86]); img = Image.fromarray(base.clip(0, 255).astype(np.uint8)).convert('RGBA')
+    # piezas de contexto desenfocadas al fondo
+    lejos = Image.new('RGBA', img.size, (0, 0, 0, 0))
+    pegar_con_sombra(lejos, recorte_prensa('7 DETENIDOS', 'Madrid y Cantabria', 3), (W * 0.12, H * 0.30), -6, opac=0.6)
+    pegar_con_sombra(lejos, polaroid('ALCASEC', 'apodo', 5), (W * 0.90, H * 0.70), 7, opac=0.6)
+    img.alpha_composite(lejos.filter(ImageFilter.GaussianBlur(4 * S)))
+    fw, fh = 1240 * S, 620 * S; fi = papel(fw, fh, (244, 238, 222), 61, 0.03); d = ImageDraw.Draw(fi)
+    for k in range(14): d.line([(0, (210 + 40 * k) * S), (fw, (210 + 40 * k) * S)], fill=(150, 175, 210, 110), width=2 * S)
+    d.line([(90 * S, 0), (90 * S, fh)], fill=(210, 80, 80, 150), width=3 * S)
+    d.rectangle([0, 0, fw, 118 * S], fill=(26, 26, 30, 255))
+    d.text((120 * S, 60 * S), 'LO QUE DICE LA NOTA', font=F(FA, 66), fill=(255, 255, 255, 255), anchor='lm')
+    d.text((fw - 40 * S, 60 * S), 'RESUMEN', font=F(FIB, 30), fill=(255, 204, 0, 255), anchor='rm')
+    d.text((120 * S, 166 * S), 'Policía Nacional · 04/12/2026 · vía Infobae / EFE', font=F(FIB, 28), fill=(120, 40, 40, 255), anchor='lm')
+    fn = F(FM, 34); fb = F(FMB, 36); x = 120 * S; ancho = fw - x - 60 * S
+    filas = [('·  Siete detenidos en Madrid y Cantabria.', fn), ('·  Droga en prisión en folios impregnados por correo.', fn)]
+    y = 250 * S
+    for t, f in filas:
+        d.text((x, y), t, font=f, fill=(38, 38, 40, 255), anchor='lm'); y += 62 * S
+    y += 26 * S
+    clave = partir('·  Uno de los internos, según la policía, accedía a la intranet de un puerto español y ofrecía sus servicios al narcotráfico.', fb, ancho, d)
+    capa = Image.new('RGBA', fi.size, (0, 0, 0, 0)); dm = ImageDraw.Draw(capa); r = np.random.default_rng(5)
+    for k, ln in enumerate(clave):
+        wl = d.textlength(ln, font=fb); yy = y + k * 62 * S
+        for j in range(5):
+            o = r.normal(0, 2 * S); dm.line([(x - 10 * S, yy + o), (x + wl + 12 * S, yy + o + r.normal(0, 3 * S))], fill=(255, 224, 30, 70), width=44 * S)
+    fi.alpha_composite(capa.filter(ImageFilter.GaussianBlur(1.2 * S))); d = ImageDraw.Draw(fi)
+    for k, ln in enumerate(clave):
+        yy = y + k * 62 * S; d.text((x, yy), ln, font=fb, fill=(18, 18, 20, 255), anchor='lm')
+        if 'un puerto español' in ln:
+            x0 = x + d.textlength(ln.split('un puerto español')[0], font=fb); x1 = x0 + d.textlength('un puerto español', font=fb)
+            for j in range(3):
+                jj = r.normal(0, 3 * S, 4); d.ellipse([x0 - 22 * S + jj[0], yy - 40 * S + jj[1], x1 + 22 * S + jj[2], yy + 40 * S + jj[3]], outline=(200, 22, 22, 225), width=6 * S)
+    pegar_con_sombra(img, fi, (W * 0.50, H * 0.55), -1.5, off=(22, 34), blur=34, opac=0.75)
+    for p_ in [(W * 0.50 - 560 * S, H * 0.55 - 300 * S), (W * 0.50 + 560 * S, H * 0.55 - 316 * S)]:
+        pegar_con_sombra(img, chincheta((200, 30, 30)), p_, 0, off=(6, 10), blur=6, opac=0.7, contacto=False)
+    img = vineta(img, 1.0).convert('RGBA')
+    band = Image.new('RGBA', img.size, (0, 0, 0, 0)); bd = ImageDraw.Draw(band)
+    for k in range(200 * S): bd.line([(0, k), (W, k)], fill=(0, 0, 0, int(190 * (1 - k / (200 * S)) ** 1.6)))
+    img.alpha_composite(band); d = ImageDraw.Draw(img)
+    d.text((W / 2, 92 * S), 'LA ÚLTIMA FRASE', font=F(FA, 100), fill=(255, 255, 255, 255), anchor='mm')
+    return final(img, 'M3_nota_policial_subrayado.png')
+
+
 if __name__ == '__main__':
     for f in (muestra_corcho, muestra_diagrama, muestra_nota):
         print(f())
