@@ -39,3 +39,8 @@ Short de apoyo: «Si el piloto va al BAÑO…» (aprobado).
   3. Foley motivado: el teclado suena cuando se ve el teclado, el timbre cuando se llama a la puerta, el silencio antes de «la abre alguien desde dentro».
   4. Un tema musical por capítulo (6 capítulos = 6 temas), con variación si pasan de 2 min.
   5. Un script de auditoría (archivo → usos → intervalo mínimo), que se entrega con la puerta B+. Si hay un solo incumplimiento, no se entrega.
+
+## Regla de créditos de imagen (Christian, 27/12)
+- En pantalla solo van «RECREACIÓN» y, cuando se muestre el informe, su fuente: «Informe CIAIAC IN-001/2024». Nada de rótulos de licencia o de fuente en la esquina.
+- Créditos completos: `CREDITOS_IMAGEN.txt` (para la descripción) y un rótulo final de 3-5 s.
+- Técnica: en `tecnica_ja10` ya se puede pasar `pie=None` y no sale ningún rótulo de fuente.

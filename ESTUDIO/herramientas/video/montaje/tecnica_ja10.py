@@ -98,9 +98,10 @@ def doc(img, u, D, p):
         c.drawRect(skia.Rect(56, 60, 62, 124), T8.pintura(T8.CYAN, a))
         T8.texto(c, p['titulo'], 78, 107, BCX, 46, T8.WHT, a, alinear='l', sombra=False)
     pie = p.get('pie', 'FIGURA: NTSB, INFORME AAR-89/03 (DOMINIO PÚBLICO)')
-    fp = T8.fuente(B6, 22); wpie = fp.measureText(pie)
-    c.drawRect(skia.Rect(W - 60 - wpie, H - 66, W - 24, H - 26), T8.pintura(MESA, 200))
-    T8.texto(c, pie, W - 42, H - 38, B6, 22, (220, 226, 232), 240, alinear='r', sombra=False)
+    if pie:   # pie=None o '' → sin rótulo de fuente (regla de créditos, 27/12: créditos al final y en la descripción)
+        fp = T8.fuente(B6, 22); wpie = fp.measureText(pie)
+        c.drawRect(skia.Rect(W - 60 - wpie, H - 66, W - 24, H - 26), T8.pintura(MESA, 200))
+        T8.texto(c, pie, W - 42, H - 38, B6, 22, (220, 226, 232), 240, alinear='r', sombra=False)
     return T8.acabado(sk, u, grano=0.02 if modo != 'pagina' else 0.012, vineta=0.5)
 
 
