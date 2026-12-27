@@ -72,3 +72,6 @@ Cada archivo tiene una semilla fija derivada de su nombre: con la misma versión
 - **Licencia:** propia; uso comercial libre en los canales del estudio. No requiere atribución.
 - **No se incluyeron packs de Kenney (CC0):** en la sesión de creación (27/12/2026) kenney.nl respondía 403 desde este entorno. Si se añaden más adelante, comprobar el `License.txt` de cada pack (debe decir CC0), guardarlos en su carpeta de familia con el prefijo de la familia y añadir sus filas al manifiesto con origen «Kenney + nombre del pack» y licencia «CC0».
 - No añadir sonidos de YouTube, Freesound sin licencia clara, Zapsplat ni packs «free» sin licencia explícita.
+
+## AVISO (27/12/2026): risers de «ruido»
+En la escena de prueba de Archivos, `riser_ruido_*` se ve en el espectrograma como un muro de ruido de banda ancha que puede sonar a estática. Hasta que se revisen al oído, NO usar `riser_ruido_*` en transiciones; usar `riser_tonal`, `riser_shepard` o `riser_tension`. Si se usan, con filtro paso bajo (≈ 6 kHz) y como mucho 1-2 s.
