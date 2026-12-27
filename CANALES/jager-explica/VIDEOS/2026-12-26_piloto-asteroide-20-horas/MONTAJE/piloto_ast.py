@@ -187,9 +187,9 @@ def plan():
     for i, (txt, vis, op) in enumerate(S):
         t += op.get('s', 0)
         if txt == 'LOGO':
-            seg.append((t, t + 1.3, i)); t += 1.3; continue
+            seg.append((t, t + 1.5, i)); t += 1.5; continue            # norma de marca 27/12: logo tras el gancho ~1,5 s
         if vis[0] == 'cap':
-            seg.append((t, t + 2.6, i)); t += 2.6; continue
+            seg.append((t, t + 3.0, i)); t += 3.0; continue            # 0,7 s de stinger de logo + tarjeta
         ws = txt.split()
         if str(i) in VOZT:                                            # v8: tiempos de la LOCUCIÓN REAL (AUDIO/tiempos.json, alinear.py)
             bq, a_, b_ = VOZT[str(i)]; vd = b_ - a_; VOZ.append((t, bq, a_, b_))
@@ -463,6 +463,21 @@ CREDITOS_FINAL = ['Imágenes: NASA (dominio público) · globo con NASA Blue Mar
                   'Wikimedia Commons: Mount Lemmon Observatory y expedición de Kulik a Tunguska (dominio público)',
                   'Modelo 3D de Bennu (NASA) · iluminación Poly Haven (CC0) · vídeo: Pixabay (Pixabay Content License)',
                   'Bólido y escenas de impacto: recreación propia · Sonido y música: propios']
+_LC = {}
+def logo_fr(kk, esc=1.0):
+    """Fotograma kk (0-29) de la moneda 3D del logo (MARCA/anim3d/logo3d.html), escalado; centro de la moneda = centro del lienzo."""
+    kk = max(0, min(29, int(kk))); c = (kk, round(esc, 3))
+    if c not in _LC:
+        L = Image.open(os.path.join(LOGO, '%05d.png' % kk)).convert('RGBA')
+        _LC[c] = L if esc == 1.0 else L.resize((int(W * esc), int(H * esc)), Image.LANCZOS)
+        if len(_LC) > 200: _LC.pop(next(iter(_LC)))
+    return _LC[c]
+
+def pon_logo(im, kk, esc, cx, cy, alfa=1.0):
+    L = logo_fr(kk, esc)
+    if alfa < 1: L = L.copy(); L.putalpha(L.getchannel('A').point(lambda a: int(a * alfa)))
+    im.alpha_composite(L, (int(cx - L.width / 2), int(cy - L.height / 2)))
+
 FONDO_CONT = {'H−19:00': 'n:perseidas_3', 'H−12:00': 'n:iberia_3', 'H−6:00': 'n:madrid_1'}
 
 def frame(i):
@@ -471,10 +486,15 @@ def frame(i):
         u = (t - (TOTAL - 18)) / 18; base, _ = clip('madrid_noche', 4, t - (TOTAL - 18), u); im = ImageEnhance.Brightness(base).enhance(0.6).convert('RGBA')
         d = ImageDraw.Draw(im)
         if t >= TOTAL - 4.5:                                   # rótulo de créditos (norma 27/12: créditos al final, no por plano)
-            im.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, 170))); d = ImageDraw.Draw(im); texto_c(d, 'CRÉDITOS', 300, 56, AMA)
+            im.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, 170))); pon_logo(im, 29, 0.24, W / 2, 165); d = ImageDraw.Draw(im); texto_c(d, 'CRÉDITOS', 300, 56, AMA)
             for q, l in enumerate(CREDITOS_FINAL): texto_c(d, l, 420 + q * 62, 30)
             texto_c(d, 'Lista completa en la descripción', 700, 28, (200, 200, 200))
-        else: texto_c(d, 'PRÓXIMO EXPERIMENTO', 120, 70, AMA); texto_c(d, 'Muy pronto en Jager Explica', 210, 54)
+        else:                                                  # tarjeta final con el logo grande animado (norma de marca 27/12)
+            tf = t - (TOTAL - 18); al = min(1, (TOTAL - 4.5 - t) / 0.4)
+            pon_logo(im, tf * FPS, 0.72 * (1 + 0.015 * math.sin(tf * 1.6)) if tf > 1.2 else 0.72, W / 2, 390, al); d = ImageDraw.Draw(im)
+            if tf > 0.8:
+                a2 = min(1, (tf - 0.8) / 0.4) * al; texto_c(d, 'JAGER EXPLICA', 680, 84, tuple(int(c * a2) for c in AMA))
+                texto_c(d, 'PRÓXIMO EXPERIMENTO: MUY PRONTO', 800, 50, tuple(int(c * a2) for c in BLANCO))
         return vineta(im.convert('RGB'))
     cur = None
     for t0, t1, k in SEG:
@@ -521,14 +541,15 @@ def frame(i):
         cd.text((850, 70), 'EXPEDIENTE', font=FB(46), fill=(150, 40, 30)); cd.text((850, 150), vis[2], font=FB(110), fill=(20, 20, 20)); cd.text((850, 300), vis[3], font=FB(64), fill=(180, 30, 20))
         cd.rectangle((850, 400, 1440, 408), fill=(150, 40, 30)); im.alpha_composite(card.rotate(-2, expand=True, fillcolor=(0, 0, 0, 0)), (x + 60, 190)); d = ImageDraw.Draw(im)
     elif vis[0] == 'cap':
-        al = min(1, (t - t0) / 0.3) * min(1, (t1 - t) / 0.3); col = lambda c: tuple(int(x * al) for x in c)
-        texto_c(d, f'CAPÍTULO {vis[1]}', H / 2 - 120 + (1 - min(1, (t - t0) / 0.3)) * 12, 56, col(AMA)); texto_c(d, vis[2].upper(), H / 2 - 40, 130, col(BLANCO))
-        d.rectangle((W / 2 - 220 * al, H / 2 + 130, W / 2 + 220 * al, H / 2 + 136), fill=col(AMA))
+        # stinger de logo (norma de marca 27/12): la moneda entra girando en 0,7 s, siempre igual, y queda sobre el título
+        ts_ = t - t0; out = min(1, (t1 - t) / 0.3); pon_logo(im, ts_ / 0.7 * 29, 0.42, W / 2, 250, out); d = ImageDraw.Draw(im)
+        tc = max(0, ts_ - 0.55); al = min(1, tc / 0.3) * out; col = lambda c: tuple(int(x * al) for x in c)
+        if al > 0.04: texto_c(d, f'CAPÍTULO {vis[1]}', H / 2 - 100 + (1 - min(1, tc / 0.3)) * 12, 56, col(AMA)); texto_c(d, vis[2].upper(), H / 2 - 20, 130, col(BLANCO)) if al > 0.04 else None
+        d.rectangle((W / 2 - 220 * al, H / 2 + 150, W / 2 + 220 * al, H / 2 + 156), fill=col(AMA))
     elif vis[0] == 'logo':
-        kk = int((t - t0) * FPS)
-        if kk < 30:
-            L = Image.open(os.path.join(LOGO, '%05d.png' % kk)).convert('RGBA'); im.alpha_composite(L)
-            if kk > 14: texto_c(d, 'JAGER EXPLICA', 760, 72, AMA)
+        kk = int((t - t0) * FPS); out = min(1, (t1 - t) / 0.15)
+        pon_logo(im, kk, 1.0, W / 2, H / 2, out); d = ImageDraw.Draw(im)
+        if kk > 14: texto_c(d, 'JAGER EXPLICA', 900, 72, tuple(int(c * out) for c in AMA))
     if op.get('rot'):
         pop = min(1, (t - t0) / 0.32); dx = int((1 - pop) * 10); f = FB(80); s = op['rot']
         mnum = re.search(r'\d[\d.]*', s)

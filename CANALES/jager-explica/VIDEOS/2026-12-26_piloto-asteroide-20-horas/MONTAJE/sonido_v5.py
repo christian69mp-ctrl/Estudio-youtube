@@ -79,7 +79,7 @@ class Banco:
 
 def disenar(SEG, S, TOTAL, MAPU, ESC):
     """Dos pasadas: 1) momentos clave (bólidos, onda, capítulos, logo, golpes fuertes) eligen primero; 2) el resto. La regla de 90 s / 3 usos no depende del orden."""
-    b = Banco(); cortes = len(SEG) - 1; con_sfx = set()
+    b = Banco(); cortes = len(SEG) - 1; con_sfx = set(); sting = set(); n_cap = 0
     for fase in (0, 1, 2):
         n_reg = 0; n_g = 0; ult_destello = -99
         for i, (t0, t1, k) in enumerate(SEG):
@@ -90,8 +90,10 @@ def disenar(SEG, S, TOTAL, MAPU, ESC):
             if i > 0:
                 puesto = None
                 if fase == 1:
-                    if vis[0] == 'cap':
-                        b.pon(G['reverse'], t0, 0.8, motivo='tarjeta de capítulo (succión)', fin=t0); puesto = b.pon(G['golpe'], t0, 0.9, motivo='tarjeta de capítulo')
+                    if vis[0] == 'cap':   # stinger de logo: mismo diseño, SFX distinto en cada capítulo (no se repite ningún archivo entre stingers)
+                        n_cap += 1; b.pon(G['reverse'], t0, 0.8, motivo='tarjeta de capítulo (succión)', fin=t0)
+                        w_ = b.pon([f for f in G['whoosh'] if f not in sting], t0, 0.8, motivo=f'stinger de logo {n_cap}: giro'); sting.add(w_)
+                        puesto = b.pon([f for f in G['golpe'] if f not in sting], t0 + 0.6, 0.9, motivo=f'stinger de logo {n_cap}: asiento'); sting.add(puesto)
                     elif txt == 'LOGO':
                         puesto = b.pon(grupo('whoosh_doppler') + G['whoosh'], max(0, t0 - 0.1), 0.8, motivo='logo')
                         b.pon(G['golpe'], t0 + 0.8, 0.7, motivo='logo')
@@ -138,6 +140,9 @@ def disenar(SEG, S, TOTAL, MAPU, ESC):
                 if op.get('tic') or vis[0] == 'cont': b.pon(G['reloj'], t0, 0.7, dur=min(3.0, dur), fade=0.2, motivo='cuenta atrás: reloj')
                 if op.get('riser'): b.pon(G['riser'], t0, 0.8, dur=min(4.0, dur), fade=0.3, motivo='tensión', fin=t0 + min(4.0, dur))
                 if op.get('alerta'): b.pon(grupo('digital_alarma'), t0 + 0.3, 0.8, motivo='alerta al móvil')
+        if fase == 1:   # tarjeta final con el logo grande
+            tf = TOTAL - 18; b.pon([f for f in grupo('whoosh_doppler', 'whoosh_grave') if f not in sting], max(0, tf - 0.1), 0.8, motivo='tarjeta final: logo')
+            b.pon([f for f in G['golpe_grande'] if f not in sting], tf + 0.9, 0.8, motivo='tarjeta final: asiento del logo')
     return b, cortes, cortes - len(con_sfx)
 
 
