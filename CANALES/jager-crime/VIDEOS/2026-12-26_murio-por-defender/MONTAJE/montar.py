@@ -161,7 +161,10 @@ def _ids(txt):
 
 NIEVE = {'px63970', 'px63974', 'px90453', 'pf6895856'}   # v4: nieve; en València en diciembre induce a error → fuera (px63973 solo bajo la pantalla final)
 FUERA = NIEVE | {'pf5226680'}                  # + cartel «SUNNYSIDE»: el caso Genovese fue en Kew Gardens (barrio equivocado)
-OVR = {7: ['pf3265966'], 8: ['pf2590544'], 96: ['pf4754135']}   # 7-8: sin nieve · 96: Queens sin rótulo de barrio
+OVR = {7: ['pf3265966'], 8: ['pf2590544'], 96: ['cc18_kew_gardens'],   # 7-8: sin nieve · 96: Kew Gardens real (Commons n.º 18)
+       23: ['cc03_canovas'], 35: ['cc06_policia_local_valencia'], 59: ['cc13_memorial_southwark']}   # v5: fotos de Commons que bajó Christian
+CIUDADES = [(1.3, 'cc21_lancaster'), (3.3, 'pf1150319'), (5.35, 'pf800681')]   # frase 121: cada ciudad entra con su nombre (marcas de Whisper)
+MAPA121 = 1.3
 P2SKIP = {96}
 P2OVR = {40: ['pf4684995']}                     # sustituye a px63974 (nieve)
 
@@ -185,6 +188,9 @@ def escenas(L):
             if r[1]:
                 e['img'] = r[1]
         esc.append(e)
+        if i == 121:
+            esc += [dict(t=round(fr['ini'] + dt, 3), plano=9.0, img=[im]) for dt, im in CIUDADES]
+            continue
         if i in P2 and i not in P2SKIP and fr['fin'] - fr['ini'] > 4.6:
             ids2 = [x for x in (P2OVR.get(i) or _ids(P2[i])) if x not in FUERA]
             if ids2:
@@ -313,6 +319,7 @@ def eventos(L):
     PAL('Porque llevamos sesenta años', [('SESENTA AÑOS', H_), ('LA MISMA RESPUESTA: NADA', R_)], dur=3.6, size=110)
     # ---- IV · EL MITO DE LOS 38
     TEC('Nueva York, marzo de 1964', ['MARZO DE 1964', 'NUEVA YORK'], dur=4.2)
+    ETQ('Una mujer joven, Kitty Genovese', 'KEW GARDENS · QUEENS', dur=3.6)                # v5: el barrio real (foto de Commons)
     E('hp_cifra', 'Treinta y ocho vecinos lo vieron', dur=4.2, n=38, pie='TESTIGOS · «NINGUNO HIZO NADA»')
     ME('hp_expediente', 'En 1968, dos investigadores', 'mesa_b', hasta='En su experimento', rotulo='DARLEY Y LATANÉ · 1968', lineas_previas=['JOURNAL OF PERSONALITY AND', 'SOCIAL PSYCHOLOGY, 8(4)'],
        frase='EL EFECTO ESPECTADOR', t_frase=1.0, t_subraya=2.0, atribucion='Experimento de laboratorio', lacre='1968', t_lacre=3.0)
@@ -326,7 +333,7 @@ def eventos(L):
     ME('hp_expediente', 'En 2019, un equipo', 'mesa_c', hasta='Analizan doscientos', rotulo='PHILPOT Y OTROS · AMERICAN PSYCHOLOGIST', lineas_previas=['EN LÍNEA: 03·06·2019', 'VOL. 75(1) · 2020'],
        frase='CÁMARAS DE SEGURIDAD REALES', t_frase=1.0, t_subraya=2.2, atribucion='No encuestas, no laboratorio', lacre='2019', t_lacre=3.2)
     E('hp_cifra', 'Analizan doscientos diecinueve', dur=3.6, n=219, pie='CONFLICTOS REALES GRABADOS')
-    E('hp_mapa', 'En tres ciudades: Lancaster', dur=6.4, vistas=[(-12, 48, 10, 57), (-35, -58, 45, 82)],
+    E('hp_mapa', 'En tres ciudades: Lancaster', dur=MAPA121, vistas=[(-12, 48, 10, 57), (-35, -58, 45, 82)],
       pins=[(-2.80, 54.05, 'LANCASTER'), (4.90, 52.37, 'ÁMSTERDAM'), (18.42, -33.92, 'CIUDAD DEL CABO')], titulo='TRES CIUDADES · TRES PAÍSES')
     E('hp_siluetas', 'En nueve de cada diez conflictos', dur=5.0, n=10, k=9, pie='EN 9 DE CADA 10 CONFLICTOS, ALGUIEN INTERVIENE')
     E('hp_iconos', 'Hablamos de gente que se pone', dur=4.8, items=['APARTAR AL AGRESOR', 'PEDIR CALMA', 'CONSOLAR A LA VÍCTIMA'])
@@ -351,7 +358,7 @@ def eventos(L):
     ev.append(dict(tipo='hp_creditos', t=L.total - CRED, dur=CRED + 1.0, p=dict(lineas=[          # regla de créditos: tarjeta final de 4 s
         ('DOCUMENTOS', 'BOE-A-2017-6597 · Ayuntamiento de València (09/12 y 11/12/2026)'),
         ('MAPAS', '© OpenStreetMap contributors (ODbL) · Natural Earth'),
-        ('FOTOGRAFÍAS Y CLIPS', 'Pixabay · autores y enlaces en la descripción'),
+        ('FOTOGRAFÍAS Y CLIPS', 'Wikimedia Commons y Pixabay · autores y licencias en la descripción'),
         ('MÚSICA Y SONIDO', 'Originales del canal'),
         ('FUENTES DEL GUION', 'En la descripción del vídeo')])))
     return ev
@@ -424,7 +431,7 @@ class MotorPiloto(M2.MotorHP2):
 
 def motor():
     L = linea()
-    banco = S.BancoHP(os.path.join(VID, 'MATERIAL', 'fotos'), clips=os.path.join(VID, 'MATERIAL', 'clips'))
+    banco = S.BancoHP(os.path.join(VID, 'MATERIAL', 'fotos'), clips=os.path.join(VID, 'MATERIAL', 'clips'), extra=[os.path.join(VID, 'MATERIAL', 'commons')])
     mo = MotorPiloto(L, banco, escenas(L), eventos(L), claves=CLAVES, pool=pool(), duracion=L.total,
                      max_plano=3.6, hueco=45.0, max_usos=5, afines=AFINES, comodin=COMODIN)
     for e in mo.ev:

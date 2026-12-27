@@ -8,17 +8,13 @@ Mapas:
 - Mapas de calle: © OpenStreetMap contributors (ODbL). https://www.openstreetmap.org/copyright
 - Mapas generales: Natural Earth (dominio público). https://www.naturalearthdata.com
 
-Fotografías de Wikimedia Commons (si entran en el montaje final; autor · licencia · enlace):
-- «Gran Via del Marqués del Túria - Carrer Joaquín Costa, València» · Dorieo (Jerónimo Roure Pérez) · CC BY-SA 4.0
-- «Gran Via del Marqués del Túria des de la plaça de Cànovas del Castillo, València» · Joanbanjo · CC BY-SA 3.0
-- «Gran Via del Marqués del Túria, València 09» · CC BY-SA 4.0
-- «Valencia, Spain police car» · Jeffrey Beall · CC BY 4.0
-- «London Bridge terrorist attack aftermath images 02» · John Lubbock · CC BY-SA 4.0
-- «Southwark view point, 2017 London Bridge memorial» · CC BY-SA 4.0
-- «Majadahonda - Plaza Mayor y Ayuntamiento 3» · Zarateman · CC0 1.0
-- «KewGardensLeffertsBlvd» · Newyorker1987 · CC BY 3.0
-- «Market Street, Lancaster city centre» y «Market Square, Lancaster» · Geograph · CC BY-SA 2.0
-(enlaces exactos en MATERIAL/LISTA_IMAGENES_PARA_CHRISTIAN.txt; la lista definitiva se cierra con el montaje)
+Fotografías de Wikimedia Commons usadas en el vídeo (autor · licencia · archivo):
+- «Vista de la Plaza de Canovas del Castillo, en Valencia, España» · CRESPO-AZORIN · dominio público · https://commons.wikimedia.org/wiki/File:Vista_de_la_Plaza_de_Canovas_del_Castillo,_en_Valencia,_Espa%C3%B1a.jpg
+- «Valencia, Spain police car» · Jeffrey Beall · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Valencia,_Spain_police_car.JPG
+- «Southwark view point, 2017 London Bridge memorial» · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Southwark_view_point,_2017_London_Bridge_memorial.jpg
+- «KewGardensLeffertsBlvd» · Newyorker1987 · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:KewGardensLeffertsBlvd.jpg
+- «Market Square, Lancaster» · Geograph · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Market_Square,_Lancaster_-_geograph.org.uk_-_2547238.jpg
+(Antes de publicar: completar el nombre del autor del memorial de Southwark con su ficha de Commons.)
 
 Fotografías y clips de Pixabay (licencia de contenido de Pixabay): lista completa con autor y enlace en CREDITOS.md.
 Música y efectos de sonido: originales del canal.
