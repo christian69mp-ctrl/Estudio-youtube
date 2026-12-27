@@ -761,3 +761,5 @@ Reparto asignado:
 - 27/12 20:05 · Christian aclara: la comparación B+ es SIEMPRE contra la competencia (el vídeo grande de referencia de cada canal), nunca contra vídeos propios del canal. Todo (guion, título, miniatura, montaje) pensado para que se vea mucho.
 
 - 27/12 20:20 · Aviación v4 revisada: la marca está bien, pero NO PASA. Siguen las páginas del informe en inglés, los rótulos pequeños, la tipografía por defecto y el panel repetido. Las cifras de incapacitación han cambiado de la v3 a la v4 (26/56 → 25/41): pedida la verificación.
+
+- 27/12 20:25 · Archivos v2 (11:26) revisada: NO PASA. Subtítulos y títulos ilegibles (serif pequeña sin contorno); falta el logo tras el gancho y los stingers; plano «SIN TUMBA» vacío. Aprobado el tramo extra de ~50 s «Cómo se demuestra de quién es una tumba» (~350 créditos de voz, verificando antes los títulos de Jaemuaset).
