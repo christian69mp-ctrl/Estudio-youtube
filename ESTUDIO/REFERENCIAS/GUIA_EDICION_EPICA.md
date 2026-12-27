@@ -145,3 +145,11 @@ ffmpeg -i voz.wav -i musica.wav -filter_complex \
 4. Foley motivado: el sonido sale de lo que se ve (un sello que golpea, el obturador de una cámara, un teletipo), no de un whoosh genérico.
 5. Música: un tema distinto por capítulo, sin bucles audibles; si un tema dura más de 2 min, lleva variación.
 6. AUDITORÍA OBLIGATORIA antes de entregar: listado de SFX con su marca de tiempo (archivo → nº de usos → intervalo mínimo entre usos). Si algún archivo incumple la regla 2, no se entrega. La auditoría se adjunta a la puerta B+.
+
+## REGLA DE CRÉDITOS DE IMAGEN (Christian, 27/12/2026: «no pongas en la esquina inferior derecha el destino de las imágenes, no queda profesional»)
+1. Prohibido el rótulo de fuente o licencia sobre cada plano (esquina inferior derecha ni en ninguna otra).
+2. La atribución que exigen las licencias (CC BY, CC BY-SA, NASA…) va en:
+   a) la DESCRIPCIÓN del vídeo: bloque «Créditos de imagen», con autor, licencia y enlace por imagen;
+   b) un rótulo final de créditos de 3-5 s en el cierre, tras la pantalla final, con letra pequeña y desplazamiento.
+3. Se mantienen en pantalla solo los rótulos que afectan a la veracidad: «RECREACIÓN» (discreto, en la esquina superior) y la fuente de una CITA o DOCUMENTO cuando forma parte de la narración (p. ej., «BOE · Real Decreto 593/2017» sobre la captura del BOE).
+4. La lista de créditos se entrega junto al vídeo (CREDITOS_IMAGEN.txt) para pegarla en la descripción.
