@@ -171,6 +171,27 @@ def _foto_osc(nombre, osc):
     a = np.asarray(im, np.float32) * osc * np.array([0.75, 0.9, 1.15]); return Image.fromarray(a.clip(0, 255).astype(np.uint8)).convert('RGBA')
 
 
+STG = 0.7
+_LG = {}
+def _logo():
+    if 'l' not in _LG: _LG['l'] = Image.open(MF.LOGO).convert('RGBA')
+    return _LG['l']
+
+
+def stinger(img, t):
+    """Stinger de marca de 0,7 s al inicio de cada capítulo: siempre el mismo diseño (destello, logo que entra con escala y aro rojo)."""
+    if t >= STG: return img
+    u = t / STG; a = math.sin(math.pi * u)
+    L = Image.new('RGBA', (W, HH), (0, 0, 0, int(235 * min(1, a * 1.6)))); d = ImageDraw.Draw(L)
+    sz = int(420 * (1.35 - 0.35 * B1.ease(u / 0.5)))
+    lg = _logo().resize((sz, sz), Image.BILINEAR); al = min(1, a * 1.8)
+    lg.putalpha(lg.getchannel('A').point(lambda v: int(v * al)))
+    r = 260 + 40 * u; d.arc([W / 2 - r, HH / 2 - r, W / 2 + r, HH / 2 + r], -90, -90 + 360 * B1.ease(u / 0.8), fill=(226, 38, 46, int(230 * al)), width=8)
+    L.alpha_composite(lg, (W // 2 - sz // 2, HH // 2 - sz // 2))
+    if u < 0.12: L.alpha_composite(Image.new('RGBA', (W, HH), (255, 255, 255, int(200 * (1 - u / 0.12)))))
+    img = img.copy(); img.alpha_composite(L); return img
+
+
 def negro(u): return Image.new('RGBA', (W, HH), (0, 0, 0, 255))
 
 
@@ -332,8 +353,9 @@ def _render_parte(p, i, k0, n, total_n, enc, tx, big=False):
             img = MF.ruta_frame(k, n).convert('RGBA')
         else:
             img = Image.new('RGBA', (W, HH), (0, 0, 0, 255))
-        if i in CAPS: img = MF.tarjeta_capitulo(img, kk / FPS, *CAPS[i])
-        if kk < 4 and i in CAPS: img = Image.blend(Image.new('RGBA', (W, HH), (0, 0, 0, 255)), img, kk / 4)
+        if i in CAPS:
+            if kk / FPS >= STG: img = MF.tarjeta_capitulo(img, kk / FPS - STG, *CAPS[i])
+            img = stinger(img, kk / FPS)
         enc.stdin.write(np.asarray(img.convert('RGB')).tobytes())
 
 
@@ -343,6 +365,8 @@ def _final_frames(enc, n, u0, D):
     bg = Image.blend(bg, Image.new('RGB', (W, HH), (0, 0, 0)), 0.45)
     for k in range(n):
         img = MO.pantalla_final(bg.copy().convert('RGBA'), u0 + k / FPS, D, {})
+        a = B1.ease((u0 + k / FPS) / 0.8); lg = _logo().resize((300, 300), Image.LANCZOS)
+        lg.putalpha(lg.getchannel('A').point(lambda v: int(v * a))); img.alpha_composite(lg, (1500 - 150, 40))
         enc.stdin.write(np.asarray(img.convert('RGB')).tobytes())
 
 
@@ -411,10 +435,23 @@ def audio():
     cues = sorted(cues)
     mus = A.componer_musica(dur, cues) * 0.55
     N = int(dur * SR); fx = np.zeros((N, 2))
-    for t, n, an in usados:
+    for t, n, an in list(usados):
         snd = SB.sonido(n); h = zlib.crc32(n.encode())
         A.poner(fx, max(0, t), snd * 0.5, 0.9 * 10 ** ((((zlib.crc32((n + str(round(t))).encode()) % 7) - 3) / 20) * 0.5), pan=((h % 5) - 2) * 0.08)
-    # impacto del logo
+    # stinger de marca en cada capítulo: mismo diseño, SFX distinto cada vez (planificador con la regla de variedad)
+    extra = []
+    for fam, i in zip(('glitch', 'impacto', 'succion', 'whoosh', 'braam'), sorted(CAPS)):
+        n = pl.elige(fam, R[i]['t'])
+        if n: usados.append((R[i]['t'], n, 'corte')); extra.append((R[i]['t'], n))
+    for t, n in extra:
+        snd = SB.sonido(n); A.poner(fx, max(0, t), snd * 0.5, 1.0)
+    import csv
+    ev_csv = os.path.join(AQUI, 'eventos_sfx.csv')
+    with open(ev_csv, 'a', newline='') as fh:
+        w_ = csv.writer(fh)
+        for t, n in extra: w_.writerow([f'{t:.2f}', n[6:] if n.startswith('BANCO/') else f'MONTAJE/SFX/{n}.wav', '' if n.startswith('BANCO/') else SB.familia_de(n)])
+    au = subprocess.run([sys.executable, os.path.abspath(os.path.join(VID, '../../../../ESTUDIO/scripts/auditoria_sfx.py')), ev_csv], capture_output=True, text=True)
+    print('stingers', extra, '· auditoría con stingers', au.returncode, au.stdout.strip().splitlines()[-1:] )
     L = [s for s in seg if s['i'] == 'L'][0]
     # voz
     with wave.open(os.path.join(VID, 'AUDIO', 'voz_completa.wav')) as wf:
