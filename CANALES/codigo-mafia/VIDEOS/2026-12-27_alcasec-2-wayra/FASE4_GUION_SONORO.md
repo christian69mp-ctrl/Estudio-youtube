@@ -5,7 +5,7 @@ Estado: **propuesto a Operaciones, pendiente de OK**. Se basa en la FASE 3 propu
 - **Música:** un tema distinto por capítulo, sin bucles audibles; el tema de más de 2 min (capítulo 4) lleva variación a mitad. Los silencios antes de las revelaciones son parte de la música.
 - **SFX motivado:** cada efecto sale de lo que se ve (sello, papel, chincheta del tablero, motor del camión, agua del barco, vibración del móvil, puerta metálica, mechero, arena del reloj…). Los de transición (braam, golpe, whoosh, succión) se reservan para aperturas de capítulo, revelaciones y movimientos de mapa.
 - **Seco:** lo humano (enfermería, las 28 personas) y lo solemne («nadie ha sido juzgado») van sin efectos, solo música o silencio.
-- **Banco:** el compartido del estudio, `ESTUDIO/SFX_BANCO` (FLAC, síntesis propia, licencia propia), combinado con el propio de este vídeo, `MONTAJE/SFX` (foley específico: vibración del móvil, chincheta, cremallera, tapa de portátil, arena, billetes, motor, agua…). En total hay 266 sonidos en 27 familias. El planificador prefiere el banco compartido y alterna descriptores.
+- **Banco:** el compartido del estudio, `ESTUDIO/SFX_BANCO` (FLAC, síntesis propia, licencia propia), combinado con el propio de este vídeo, `MONTAJE/SFX` (foley específico: vibración del móvil, chincheta, cremallera, tapa de portátil, arena, billetes, motor, agua…). En total hay 263 sonidos en 27 familias. El planificador prefiere el banco compartido y alterna descriptores.
 
 ## Auditoría (regla de variedad sonora)
 - **Auditoría oficial** (`ESTUDIO/scripts/auditoria_sfx.py MONTAJE/eventos_sfx.csv`): código 0 → **CUMPLE**
@@ -97,7 +97,7 @@ Estado: **propuesto a Operaciones, pendiente de OK**. Se basa en la FASE 3 propu
 | 64 | 4:02 | El carné gira y cae sobre la mesa | ↳ | **SECO** | corte en seco sobre la música |
 | 65 | 4:08 | Icono de micrófono animado / estudio de pódcast vacío | ↳ | `clic_6` | icono que aparece |
 | 66 | 4:13 | Tablero: se apartan los recortes de anécdota y quedan las fichas oficiales | ↳ | `chincheta_7` | chincheta o ficha en el corcho |
-| 67 | 4:19 | Escalera que sube → negro | ↳ | `riser_ruido_01.flac` (en el corte) + `impacto_cine_03.flac` (en el corte) | subida; golpe tras el negro |
+| 67 | 4:19 | Escalera que sube → negro | ↳ | `riser_shepard_01.flac` (en el corte) + `impacto_cine_03.flac` (en el corte) | subida; golpe tras el negro |
 | 68 | 4:23 | Línea de tiempo «MAYO 2025» | carcel | **SECO** | corte en seco sobre la música |
 | 69 | 4:25 | Fachada de la Audiencia Nacional (sede real) | ↳ | **SECO** | corte en seco sobre la música |
 | 70 | 4:27 | Carpeta de expediente que se abre: «OPERACIÓN BORRASKA» | ↳ | `foley_papel_hoja_02.flac` | la carpeta |
@@ -363,7 +363,7 @@ Estado: **propuesto a Operaciones, pendiente de OK**. Se basa en la FASE 3 propu
 | MONTAJE/SFX/pop_1.wav | pop | 1 | 3:01 | — |
 | foley/foley_puerta_golpe_01.flac | puerta_metal | 1 | 5:59 | — |
 | MONTAJE/SFX/puerta_metal_0.wav | puerta_metal | 1 | 7:32 | — |
-| riser/riser_ruido_01.flac | riser | 1 | 4:19 | — |
+| riser/riser_shepard_01.flac | riser | 1 | 4:19 | — |
 | foley/foley_sello_01.flac | sello | 1 | 0:16 | — |
 | foley/foley_sello_02.flac | sello | 1 | 1:27 | — |
 | foley/foley_sello_03.flac | sello | 1 | 11:44 | — |
@@ -406,7 +406,7 @@ papel_0.wav                                          papel           1          
 pop_0.wav                                            pop             1          —  OK
 pop_1.wav                                            pop             1          —  OK
 puerta_metal_0.wav                                   puerta_metal    1          —  OK
-riser_ruido_01.flac                                  riser           1          —  OK
+riser_shepard_01.flac                                riser           1          —  OK
 sello_0.wav                                          sello           1          —  OK
 sello_1.wav                                          sello           1          —  OK
 sello_2.wav                                          sello           1          —  OK

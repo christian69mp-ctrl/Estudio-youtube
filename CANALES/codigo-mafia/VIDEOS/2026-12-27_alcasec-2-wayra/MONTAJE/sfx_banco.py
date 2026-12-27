@@ -263,7 +263,7 @@ def _del_banco(desc):
 
 MAPA_BANCO = {
     'whoosh': ['whoosh_aire', 'whoosh_rapido', 'whoosh_doppler', 'whoosh_grave'], 'succion': ['whoosh_succion_reverse', 'whoosh_aspiracion'],
-    'impacto': ['impacto_cine', 'impacto_seco', 'impacto_tambor', 'impacto_distorsion'], 'braam': ['braam_cine'], 'riser': ['riser_ruido', 'riser_tonal', 'riser_tension'],
+    'impacto': ['impacto_cine', 'impacto_seco', 'impacto_tambor', 'impacto_distorsion'], 'braam': ['braam_cine'], 'riser': ['riser_tonal', 'riser_shepard', 'riser_tension'],
     'papel': ['foley_papel_hoja', 'foley_papel_arrugar'], 'sello': ['foley_sello'], 'obturador': ['foley_obturador'], 'bips': ['digital_bip', 'digital_escaneo'],
     'glitch': ['digital_glitch'], 'puerta_metal': ['foley_puerta_golpe'], 'candado': ['foley_cerrojo'], 'pasos': ['foley_pasos'], 'viento': ['ambiente_viento'],
     'motor': ['ambiente_sala_maquinas'], 'tecleo': ['digital_teletipo'],
