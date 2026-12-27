@@ -136,5 +136,10 @@ Operaciones paró los renders completos hasta aprobar las fases 3 y 4. Se cortó
   - 89 de 204 planos totalmente secos.
 - **Banco:** propio, en `MONTAJE/SFX`. Se cambiará por `ESTUDIO/SFX_BANCO` cuando exista, familia por familia.
 
+### Guion v2.1 (27/12) · cambio de veracidad pedido por Operaciones
+- **Antes:** «una de ellas, según la prensa, por conducir con un carné que se habría fabricado él mismo». La fuente era Genbeta, y no se puede abrir desde aquí para confirmar el medio, la fecha y el texto.
+- **Ahora:** «Según El Independiente, la policía le atribuye haber registrado decenas de carnés de conducir falsos con credenciales reales». Fuente: El Independiente, 31/10/2023 (Irene Dorta), leída el 27/12.
+- **Pendiente:** al grabar la voz, volver a calcular los tiempos con `retimar.py`.
+
 ## 5. Sonido · 6. Título y miniatura · 7. Short
 - Pendiente.

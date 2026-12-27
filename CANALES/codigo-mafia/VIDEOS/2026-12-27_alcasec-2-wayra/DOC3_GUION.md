@@ -41,7 +41,7 @@ Y presume. Según los titulares de la época, decía tener datos del noventa por
 Nueve de cada diez. Probablemente, también los tuyos.
 ¿Y por qué valen tanto unos datos? Con tu nombre, tu DNI, tu dirección y tu teléfono se puede pedir un préstamo a tu nombre, suplantarte o mandarte un mensaje que parezca de tu banco. En el cibercrimen, los datos son la materia prima. Se compran y se venden como cualquier mercancía. Y una base de datos con millones de personas puede valer una fortuna.
 Ese mismo año, la prensa le relaciona con el ataque a la eléctrica Holaluz: datos de unos treinta y siete mil clientes.
-Y las detenciones empiezan a acumularse. Una de ellas, según la prensa, por conducir con un carné que se habría fabricado él mismo.
+Y las detenciones empiezan a acumularse. Y con ellas, los carnés. Según El Independiente, la policía le atribuye haber registrado decenas de carnés de conducir falsos con credenciales reales.
 Hay gente que suspende el práctico tres veces. Y hay gente que, según la policía, decide que el examen es opcional.
 Él mismo ha contado en pódcasts otras historias que le dieron fama. Pero lo que importa aquí es lo que consta en la prensa y en los juzgados. Y eso estaba a punto de subir de nivel.
 
@@ -143,7 +143,7 @@ Y si quieres ver cómo empezó todo, la droga en folios y la detención dentro d
   - El Independiente 12/12/2026 (Belén Armas Nistal): «acceso real» al sistema de gestión de contenedores; «los investigadores lograron desarticular el plan antes de que el sistema manipulado llegara a funcionar», y «todavía se desconoce de dónde procedía la droga»; 22 años. https://www.elindependiente.com/espana/2026/12/12/alcasec-planeaba-dar-el-salto-al-trafico-internacional-de-drogas-mediante-el-hackeo-al-puerto-de-barcelona/
   - El Independiente 05/12/2026: usaba también el móvil de otro recluso de la celda contigua. https://www.elindependiente.com/espana/2026/12/05/alcasec-hackeo-puerto-barcelona-carcel-estremera-droga/
 - **Quitado por no verificarse:** el «3 %» de comisión y «no consta ningún cargamento», que se cambia por la frase literal de El Independiente.
-- Carrera: Mediaset (Punto Neutro Judicial, oct. 2022); Genbeta (90 %, Holaluz 37.000, carné); El Independiente 01/06/2025 (Borraska = novena detención); Telemadrid y Confilegal 29/05/2025 (Borraska, Francisco Martínez, prisión provisional).
+- Carrera: Mediaset (Punto Neutro Judicial, oct. 2022); Genbeta (90 %, Holaluz 37.000); carnés falsos: El Independiente 31/10/2023, «'Alcasec' registró decenas de carnés de conducir falsos como el del 'Pequeño Nicolás' con credenciales reales del CNI» (Irene Dorta), https://www.elindependiente.com/espana/tribunales/2023/10/31/alcasec-registro-decenas-de-carnes-de-conducir-falsos-como-el-del-pequeno-nicolas-con-credenciales-reales-del-cni/ [HECHO, leído 27/12/2026]. La detención «por conducir con un carné expedido por él mismo» (Genbeta) no se ha podido abrir desde aquí; queda fuera del guion hasta verificarla; El Independiente 01/06/2025 (Borraska = novena detención); Telemadrid y Confilegal 29/05/2025 (Borraska, Francisco Martínez, prisión provisional).
 - [PENDIENTE antes de la voz] Comprobar de nuevo los enlaces de periodicopolicial, El Independiente y eldiario (se citaron en la investigación del 21/12).
 - Las anécdotas de Telecinco y Burger King se quedan fuera (solo salen de su relato en pódcasts).
 - Andaloussi va sin nombre («un colaborador de televisión»), porque no está vinculado al narcotráfico.

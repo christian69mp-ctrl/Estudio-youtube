@@ -95,7 +95,7 @@ Las versiones anteriores elegían el fondo de un «banco» por categoría. Mucha
 | 59 | 3:35 | Una base de datos vale una fortuna. | Contador de euros que sube sobre filas de datos | Valor económico | ✎G contador |
 | 60 | 3:41 | Holaluz: 37.000 clientes. | Línea de tiempo «2022 · ATAQUE A UNA ELÉCTRICA · 37.000» y enchufe que chispea | Hecho concreto (sin logo de la empresa) | ✎G + ⬇P «electric plug spark» |
 | 61 | 3:50 | Las detenciones se acumulan. | Tablero: aparecen fichas de detención | Patrón | ✎G CORCHO |
-| 62 | 3:52 | Un carné que se habría fabricado él. | Carné de conducir genérico, borroso, con sello «FALSO» | El dato curioso | ✎G carné ficticio |
+| 62 | 3:52 | Decenas de carnés falsos (según El Independiente). | Abanico de carnés claramente FICTICIOS que caen sobre la mesa | Hecho atribuido con fuente y fecha (guion v2.1) | ✎G carnés ficticios |
 | 63 | 3:59 | Gente que suspende el práctico 3 veces. | Coche de autoescuela / señal «L» | Humor con imagen | ⬇P «driving school car» |
 | 64 | 4:03 | El examen es opcional. | El carné gira y cae sobre la mesa | Remate | ✎G |
 | 65 | 4:08 | Ha contado historias en pódcasts. | Icono de micrófono animado / estudio de pódcast vacío | Fuente distinta: su relato | A·PODCAST_112468 |
