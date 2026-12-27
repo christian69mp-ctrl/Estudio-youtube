@@ -246,7 +246,7 @@ P = [
     (4.2, foto(CDP, (0.76, 0.5, 1.45), (0.75, 0.48, 1.6)), None, None, 'Al otro lado de esa puerta, el único piloto que quedaba en la cabina no podía oír nada.', [('ambiente/ambiente_cabina_avion_01.flac', 0.0, -2)]),
     (4.0, foto(CK, (0.55, 0.5, 1.05), (0.6, 0.5, 1.25), temblor=0.4), None, None, 'Ni el timbre, ni los golpes, ni a su comandante.', [('propio:timbre', 0.3, -3), ('propio:golpes_sordos', 1.6, -4)]),
     (3.1, video(f'{PX}/v9761.mp4', 2.0), ('10 MIN', 'grande'), None, 'Durante diez minutos, el avión voló solo.', [('impacto/impacto_cine_02.flac', 0.0, -2)]),
-    (3.6, video(f'{PX}/v242.mp4', 70.0, (0.5, 0.5, 1.2), (0.5, 0.5, 1.05)), None, None, 'Y lo peor: la puerta que estaba ahí para protegerles…', []),
+    (3.6, foto(f'{PX}/f4936557.jpg', (0.5, 0.62, 1.0), (0.5, 0.6, 1.15), tono=(0.55, 0.65, 0.95)), None, None, 'Y lo peor: la puerta que estaba ahí para protegerles…', []),
     (4.2, foto(P737, (0.5, 0.6, 1.0), (0.5, 0.65, 1.25)), None, None, '…era la que impedía entrar al único que podía ayudar.', [('riser/riser_tension_02.flac', -1.5, -6)]),
     (4.6, informe(), None, None, 'Esto no es una película. Lo investigó la comisión española de accidentes aéreos, y su informe lo cuenta segundo a segundo.', [('foley/foley_papel_hoja_02.flac', 0.2, -4)]),
     (2.6, video(f'{PX}/v255761.mp4', 3.0), ((T(10, 31, 30), T(10, 42, 4)), 'reloj_corre'), None, None, [('foley/foley_reloj_01.flac', 0.0, -6)]),
