@@ -2,7 +2,7 @@
 Cada frase lleva una imagen MOTIVADA por lo que se dice («qué enseña y por qué»); sin genéricos ni fichas de relleno.
 Genera PILOTO_08_FASE3_GUION_VISUAL.md y PILOTO_09_FASE4_GUION_SONORO.md. Tiempos de la línea de tiempo estimada (147 ppm)."""
 import os, sys
-AQ = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [os.path.join(AQ, '..', 'MONTAJE'), AQ]
+AQ = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [os.path.join(AQ, '..', 'MONTAJE'), AQ, os.path.join(AQ, '../../../../../ESTUDIO/herramientas/video/montaje')]
 import montar as MO
 L = MO.linea()
 mmss = lambda t: f"{int(t // 60)}:{t % 60:04.1f}"
@@ -28,14 +28,14 @@ V = {
  13: ('PX pf4753837 cámara de seguridad en una esquina', 'adelanto del giro: el estudio con cámaras de seguridad', 'empuje 6 %', ''),
  14: ('PX pf7267551 dos cámaras de seguridad en una pared', 'la calle vista por las cámaras: de ahí sale la respuesta', 'deriva 4 %', '¿QUÉ PASA DE VERDAD?'),
  15: ('GRAF «38» en papel que se rasga', 'el mito que se va a desmontar', 'rasgado', 'ESTÁ MAL CONTADO'),
- 16: ('PX pf973511 calle nocturna de València', 'volvemos al primer caso', 'empuje 5 %', ''),
+ 16: ('PX pf3265968 València de noche', 'volvemos al primer caso', 'empuje 5 %', ''),
  17: ('FICHA «NORMAS DE ESTE EXPEDIENTE» (3 líneas)', 'el pacto con el espectador: sin caras ni nombres', 'cámara de mesa', 'SIN CARAS · SIN NOMBRES'),
  18: ('PX pf6843880 farolillo encendido en la calle', 'respeto: una luz encendida', 'empuje lento', ''),
  19: ('PX pf1853667 pila de periódicos', 'de dónde sale lo que sabemos: prensa', 'deriva 4 %', ''),
  20: ('FICHA «CAUSA ABIERTA · TRES INVESTIGADOS · PRESUNCIÓN DE INOCENCIA»', 'la norma legal, a la vista', 'cámara de mesa', 'CAUSA ABIERTA'),
- 21: ('CC★4 Gran Vía del Marqués del Túria (si no llega: PX pf973501, edificio de València)', 'la ciudad del caso, con la fecha', 'deriva', 'DOMINGO 6 · 03:00'),
+ 21: ('CC★4 Gran Vía del Marqués del Túria (si no llega: PX pf2812063 calle de València)', 'la ciudad del caso, con la fecha', 'deriva', 'DOMINGO 6 · 03:00'),
  22: ('OSM València z15→17,4, pin «BORRIANA × JOAQUÍN COSTA»', 'el cruce EXACTO de la nota del Ayuntamiento', 'zoom de mapa', ''),
- 23: ('CC★1 esquina Gran Vía y Joaquín Costa (si no llega: CC★3 / PX pf791167)', 'la calle real de la que se habla', 'deriva 4 %', ''),
+ 23: ('CC★1 esquina Gran Vía y Joaquín Costa (si no llega: CC★3 / PX pf4791107 calle de València)', 'la calle real de la que se habla', 'deriva 4 %', ''),
  24: ('PX pf791167 interior de un bar vacío de noche', 'el lugar de trabajo, vacío: nada de la víctima', 'empuje 5 %', 'SEGÚN LA INVESTIGACIÓN'),
  25: ('GRAF cifra «43»', 'el dato: 43 años, no la conocía', 'contador', 'NO LA CONOCÍA'),
  26: ('FICHA mesa 3D «INTERVINO PARA MEDIAR» (atribuido a la policía)', 'la frase de la policía, literal', 'cámara de mesa', '«PARA MEDIAR»'),
@@ -67,7 +67,7 @@ V = {
  52: ('PX pf5622133 orilla sur del Támesis, de noche', 'el entorno donde Ignacio lo ve', 'deriva', ''),
  53: ('FICHA etiqueta «A QUIÉN DEFENDÍA: UNA MUJER, SEGÚN LA MAYORÍA DE LOS RELATOS»', 'la discrepancia de fuentes, a la vista', '—', ''),
  54: ('PX px31215 monopatín (clip, segundo tramo)', 'un hombre con un monopatín', 'clip', ''),
- 55: ('PX px8254 rueda girando (clip, detalle)', 'el gesto', 'punch-in 12 %', 'SE LANZA'),
+ 55: ('PX px31215 monopatín (mismo clip, punch-in)', 'el gesto, en el mismo plano: continuidad', 'punch-in 12 %', 'SE LANZA'),
  56: ('GRAF texto grande', 'el remate', '—', 'CON EL MONOPATÍN'),
  57: ('NEGRO', '—', '—', 'IGNACIO NO SOBREVIVE'),
  58: ('CC★9 flores en Borough High Street, 07/06/2017 (si no llega: PX pf4871606 vela)', 'los días de espera, en el lugar real', 'empuje lento', ''),
@@ -84,7 +84,7 @@ V = {
  69: ('GRAF cronología Londres 2017 → València 2026', 'recapitulación para quien llega tarde', 'línea que se dibuja', 'RECAPITULEMOS'),
  70: ('GRAF (cronología, hito València)', '—', '—', ''),
  71: ('GRAF (cronología, hito Londres)', '—', '—', ''),
- 72: ('PX pf2101053 reloj (detalle)', 'la misma decisión en un instante', 'punch-in', ''),
+ 72: ('GRAF las dos carpetas que se cierran a la vez', 'la misma decisión en los dos casos', 'cierre', ''),
  73: ('PX pf5979689 pasillo de hospital', 'hay quien sobrevive', 'travelling', ''),
  74: ('PX pf1686956 pasillo de hospital antiguo', 'el precio de después', 'travelling', 'TAMBIÉN TIENE UN PRECIO'),
  75: ('OSM Majadahonda z11→13,4, pin', 'dónde', 'zoom de mapa', 'AGOSTO DE 2008'),
@@ -119,7 +119,7 @@ V = {
  104: ('PX pf400811 multitud', 'con más gente: menos ayuda', 'deriva', ''),
  105: ('GRAF curva descendente (sin cifras)', 'la idea en un gráfico', 'curva', 'MÁS GENTE = MENOS AYUDA'),
  106: ('(misma curva)', '—', '—', ''),
- 107: ('PX pf1699745 aula (detalle)', 'lo que se enseña en clase', 'punch-in', ''),
+ 107: ('PX pf1844964 televisor antiguo', 'lo hemos oído en la tele y en clase durante décadas', 'empuje', ''),
  108: ('NEGRO', 'el giro, solo', '—', 'EL GIRO'),
  109: ('GRAF «38» tachado en lacre', 'no era verdad', 'tachón', 'NO ERA VERDAD'),
  110: ('FICHA «AMERICAN PSYCHOLOGIST · 2007»: NO CONSTA 38 testigos…', 'la revisión, punto por punto', 'tecleado', ''),
@@ -138,7 +138,7 @@ V = {
  123: ('PX pf3541607 Ciudad del Cabo de noche', 'la ciudad que se nombra', 'deriva', ''),
  124: ('GRAF 10 siluetas, 9 en lacre', 'el dato, visible', 'encendido', '9 DE CADA 10'),
  125: ('(mismo gráfico)', '—', '—', ''),
- 126: ('PX pf6895856 gente corriente de espaldas', 'no son héroes de película', 'empuje', ''),
+ 126: ('PX pf4684995 gente corriente de espaldas por la calle', 'no son héroes de película: gente normal', 'empuje', ''),
  127: ('GRAF tres tarjetas: APARTAR · PEDIR CALMA · CONSOLAR', 'qué hace la gente, según el estudio', 'tarjetas', ''),
  128: ('PX pf400811 multitud (detalle)', 'algo más sorprendente', 'punch-in', ''),
  129: ('GRAF curva ascendente', 'más testigos, más ayuda', 'curva', 'MÁS TESTIGOS = MÁS AYUDA'),
@@ -152,7 +152,7 @@ V = {
  137: ('PX pf3488861 periódicos', 'lo que no sale en las noticias', 'empuje', ''),
  138: ('PX pf4565916 periódico doblado', 'los conocemos porque acabaron mal', 'deriva', 'ACABARON MAL'),
  139: ('PX pf678706 Borough Market (otro encuadre)', 'Londres, el lugar del atentado', 'deriva', ''),
- 140: ('PX pf973511 València', 'Valencia, causa abierta', 'deriva', ''),
+ 140: ('PX pf4830968 calle de València', 'Valencia, causa abierta', 'deriva', ''),
  141: ('PX pf2590544 farola en calle vacía', 'alguien a quien defendieron', 'empuje lento', ''),
  142: ('PX pf6843880 farolillo encendido', 'no estuvo solo', 'empuje lento', 'NO ESTUVO SOLO'),
  143: ('FICHA «CAUSA ABIERTA»', 'el estado del caso hoy', '—', 'SIGUE ABIERTA'),
@@ -166,6 +166,20 @@ V = {
  151: ('GRAF pregunta final sobre el mismo plano', 'la pregunta a la audiencia', '—', '¿TE HABRÍAS METIDO?'),
  152: ('PANTALLA FINAL con clip real px63973 de fondo', 'siguiente expediente', '—', 'SIGUIENTE EXPEDIENTE'),
 }
+# ---- segundo plano MOTIVADO de las frases de más de 4,6 s (regla: ningún plano quieto > 4 s)
+P2 = {3: 'PX pf2314410 callejón con bar abierto de noche (la «calle de bares»)', 13: 'PX pf1944039 farola con cámara de vigilancia',
+      14: 'PX pf2847442 cámara de poste', 18: 'farolillo, detalle de la llama (leitmotiv «se quedó»)', 19: 'PX pf4565916 periódico doblado, titular ilegible',
+      21: 'CC★5 Gran Vía 03 (si no llega: PX pf1049389 Ciutat de les Arts)', 30: 'pasillo de prisión, otro encuadre (puerta de celda)', 32: 'PX pf719066 mazo y libro',
+      40: 'PX px63974 calle de noche con gente lejos (clip)', 46: 'PX pf3833039 rascacielos de la City al atardecer', 49: 'PX pf661294 el Shard y el Támesis',
+      50: 'PX pf5758893 calle de Londres de noche', 54: 'mismo clip, detalle de las ruedas', 59: 'CC★10 flores en el Puente de Londres (si no llega: PX pf4587034 rosas y vela)',
+      62: 'PX pf7965770 Londres desde lo alto', 74: 'PX pf2813139 pasillo con luz al fondo', 96: 'CC★19 Austin Street, Forest Hills, SIN rótulo (si no llega: PX pf4754135)',
+      97: 'PX pf1853667 pila de periódicos', 100: 'PX pf1248088 máquina de escribir (se escribe el estudio)', 102: 'intercomunicador, detalle de la rejilla',
+      103: 'GRAF una sola silueta encendida (solo: se ayuda)', 114: 'PX pf2098351 calle de ladrillo de Nueva York', 115: 'PX pf7665799 esquina de Nueva York',
+      117: 'PX pf4753837 cámara en una esquina (la calle vista por cámaras)', 119: 'PX pf1944039 farola con cámara', 123: 'PX pf4013231 Ciudad del Cabo, calle del centro',
+      135: 'PX pf2847442 cámara de poste', 137: 'PX pf1853667 pila de periódicos', 140: 'PX pf3265966 València de noche', 142: 'farolillo, detalle de la llama (leitmotiv)',
+      144: 'PX pf719066 mazo y libro', 150: 'PX pf789626 calle nocturna'}
+LEITMOTIV = {'pf2754908': 'la silueta del que se mete (frases 5, 27 y 78)', 'px31215': 'secuencia continua del monopatín (54-56)', 'pf6843880': 'el farolillo encendido: «se quedó» / «no estuvo solo» (18 y 142)',
+             'tres carpetas': 'los tres expedientes (9, 65, 91 y 131)', '«38»': 'la cifra del mito (15, 98 y 109)'}
 # ---- sonido por frase: (familia o foley, motivo). «seco» = sin SFX. La música va por capítulo.
 S = {
  0: ('foley:papel', 'aparece la página'), 1: ('impacto', 'negro'), 2: ('whoosh', 'zoom de mapa'), 3: ('foley:viento', 'calle de madrugada'), 4: ('seco', ''),
@@ -212,6 +226,21 @@ if __name__ == '__main__':
          'Códigos: **DOC** captura de documento oficial · **OSM** mapa de calle real · **CC★n** foto de Commons de la lista de Drive (licencia confirmada; '
          'entre paréntesis la alternativa si Christian no la sube) · **PX** Pixabay revisado (lugar u objeto CONCRETO que se nombra) · **FICHA** hoja del expediente con texto literal · '
          '**GRAF** gráfico propio · **NE** mapa Natural Earth · **NEGRO**.', '',
+         '## Qué cambia respecto a las v1-v3',
+         'Las versiones anteriores elegían el fondo por «tema» desde un banco: muchas frases acababan con un plano que no enseñaba lo que decía la voz '
+         '(una persiana, un mercado de fruta, una tormenta). Aquí cada frase tiene su plano elegido a mano y el porqué editorial al lado. Si no hay imagen '
+         'real que lo explique, va un documento, un mapa exacto o un gráfico propio que sí lo explica; nunca un plano cualquiera.', '',
+         '## Reglas de este guion visual',
+         '1. Cada plano responde a «¿qué aprende el espectador al verlo?».',
+         '2. Un mismo recurso no se repite antes de 2 min, salvo los leitmotivs intencionados: ' + '; '.join(f'{k}: {v}' for k, v in LEITMOTIV.items()) + '.',
+         '3. Las frases de más de 4,6 s llevan un 2.º plano, también motivado.',
+         '4. El texto en pantalla es una idea corta (≤5 palabras) y no repite la voz palabra por palabra.',
+         '5. Nunca caras ni datos de la víctima, de la camarera ni de los investigados; sin recrear la agresión.',
+         '6. Créditos: nada de rótulos de fuente por plano; solo la fuente del documento citado y «© OpenStreetMap contributors» sobre el mapa de calle.', '',
+         '## Si NO llegan las fotos de Commons',
+         'Cada CC★ lleva su alternativa entre paréntesis. Sin ellas, el vídeo pierde el lugar exacto en 9 planos (esquina de Joaquín Costa, Cánovas, Policía Local, '
+         'flores del 7 de junio, memorial, Majadahonda y Kew Gardens): se sustituyen por OSM (mapa del lugar exacto), un documento o la foto de Pixabay del mismo '
+         'tipo de lugar sin rótulo de lugar exacto.', '',
          '| t | frase | plano | qué enseña y por qué | movimiento | texto |', '|---|---|---|---|---|---|']
     marcas = {round(m[1], 1): m for m in L.marcas}
     filas = []
@@ -221,8 +250,19 @@ if __name__ == '__main__':
                 etq = {'C': f'CARTELA {m[3]} (corte seco de música, 0,6 s de silencio, golpe y tema nuevo)', 'L': 'LOGO: sello de lacre 3D con el avatar', 'S': f'SILENCIO {m[2]:.1f} s antes de la revelación'}[m[0]]
                 filas.append(f"| {mmss(m[1])} | — | {etq} | — | — | — |")
         r, q, mv, tx = V[i]
-        filas.append(f"| {mmss(fr['ini'])} | {fr['texto']} | {r} | {q} | {mv} | {tx} |")
-    h += filas
+        if i and fr['acto'] != L.fs[i - 1]['acto'] or i == 0:
+            filas += ['', f"## {fr['acto']}", '', '| t | frase | plano | qué enseña y por qué | movimiento | texto |', '|---|---|---|---|---|---|']
+        p2 = f"<br>**+ 2.º plano:** {P2[i]}" if i in P2 else ''
+        filas.append(f"| {mmss(fr['ini'])} | {fr['texto']} | {r}{p2} | {q} | {mv} | {tx} |")
+    import re as _re
+    vistos = {}; avisos = []
+    for i, fr in enumerate(L.fs):
+        for rr in [V[i][0], P2.get(i, '')]:
+            for idp in _re.findall(r'\b(p[fx]\d+)', rr):
+                if idp in vistos and fr['ini'] - vistos[idp] < 120 and idp not in LEITMOTIV:
+                    avisos.append(f'{idp} a {fr["ini"] - vistos[idp]:.0f} s (frase {i})')
+                vistos[idp] = fr['ini']
+    h = h[:-2] + filas + ['', f"**Repeticiones de un mismo recurso a menos de 2 min (fuera de los leitmotivs):** {', '.join(avisos) or 'ninguna'}."]
     tipos = {}; prev = 'NEGRO'
     for i in sorted(V):
         r = V[i][0]; k = r.split()[0]
@@ -248,11 +288,19 @@ if __name__ == '__main__':
         ['- En cada cartela: la música se corta en seco, 0,6 s de silencio, golpe y entra el tema nuevo. En cada silencio marcado, la música cae a 0.', '',
          '| t | frase | SFX (familia) | motivo |', '|---|---|---|---|']
     secos = 0
+    import sfx_banco_hp as SB
+    ag = SB.Agenda(SB.Banco(os.path.join(AQ, '..', 'MONTAJE', 'sfx')))
+    s[-2:] = ['| t | frase | SFX (familia) | archivo del banco (agenda) | motivo |', '|---|---|---|---|---|']
     for i, fr in enumerate(L.fs):
-        fam, mot = S[i]; secos += fam == 'seco'
-        s.append(f"| {mmss(fr['ini'])} | {fr['texto'][:70]}{'…' if len(fr['texto']) > 70 else ''} | {fam} | {mot} |")
+        fam, mot = S[i]; secos += fam == 'seco'; t = fr['ini']; arch = []
+        if fam != 'seco':
+            for k, f in enumerate(fam.split('→')):
+                tt = t - 1.1 if (f == 'riser' or f == 'reverse') else t + (0.15 if k else 0)
+                n = ag.poner(f, tt, 0.8, mot); arch.append(n or 'SECO (sin variante libre)')
+        s.append(f"| {mmss(t)} | {fr['texto'][:70]}{'…' if len(fr['texto']) > 70 else ''} | {fam} | {' → '.join(arch) or '—'} | {mot} |")
+    mal = ag.auditoria(os.path.join(AQ, 'AUDITORIA_SFX_FASE4.md'))
     s += ['', f'**Frases en seco:** {secos} de {len(S)} ({100 * secos / len(S):.0f} %). Los cortes de plano internos van todos en seco salvo los punch-ins.',
-          'Auditoría real (archivo por archivo, con marcas de tiempo): PILOTO/AUDITORIA_SFX.md, regenerada en cada render.', '',
+          f'Auditoría de este guion (archivo por archivo, con marcas de tiempo): PILOTO/AUDITORIA_SFX_FASE4.md · incumplimientos: {mal} · SFX distintos: {len(ag.usos)}. En el montaje se regenera (AUDITORIA_SFX.md) con los punch-ins y el foley de los rótulos.', '',
           '## Revisión de la fase',
           '- ¿Profesional? Sí: cada sonido sale de algo que se ve (sello, pluma, máquina, teletipo, rueda, sirena, monitor, puerta) o marca una revelación (riser→impacto/braam).',
           '- ¿Lo harían así los grandes? Sí: un tema por capítulo, silencio antes de revelar, mayoría de cortes en seco.',
