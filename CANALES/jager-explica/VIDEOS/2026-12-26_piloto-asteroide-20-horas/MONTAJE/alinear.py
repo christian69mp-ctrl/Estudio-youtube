@@ -4,6 +4,7 @@ punto/interrogación → pausa larga, dos puntos → media, coma → corta; cada
 Salida: AUDIO/tiempos.json {indice_S: [bloque, inicio, fin]}."""
 import json, os, re, subprocess
 AU = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'AUDIO')
+os.environ['SIN_VOZ'] = '1'
 import piloto_ast as P
 B = json.load(open(os.path.join(AU, 'bloques.json'))); out = {}
 U = 'cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete dieciocho diecinueve veinte'.split()
@@ -38,7 +39,7 @@ for bi, b in enumerate(B):
     voz0 = sil[0][1] if sil and sil[0][0] < 0.05 else 0.0
     vozf = sil[-1][0] if sil and sil[-1][1] > dur - 0.05 else dur
     Ps = [((a + c) / 2, c - a) for a, c in sil if voz0 + 0.1 < (a + c) / 2 < vozf - 0.1]
-    textos = [hablado(P.S[P.SEG[i][2]][0]) for i in b['segs']]; texto = ' '.join(textos); N = len(texto)
+    textos = [hablado(P.S[k][0]) for k in b['sidx']]; texto = ' '.join(textos); N = len(texto)
     # fronteras: signos de puntuación + finales de segmento
     fr = {}
     for m in re.finditer(r'[.?!…]+(?=\s)|[:;](?=\s)|,(?=\s)', texto):
@@ -75,6 +76,6 @@ for bi, b in enumerate(B):
     tb_ = {Bd[q][0]: t[q] for q in t}
     cortes = [voz0] + [tb_.get(c, tiempo(c)) for c in finseg] + [vozf]
     for q in range(1, len(cortes)): cortes[q] = max(cortes[q], cortes[q - 1] + 0.3)
-    for jj, i_ in enumerate(b['segs']): out[P.SEG[i_][2]] = [bi, round(cortes[jj], 3), round(cortes[jj + 1], 3)]
+    for jj, k_ in enumerate(b['sidx']): out[k_] = [bi, round(cortes[jj], 3), round(cortes[jj + 1], 3)]
     print(bi, round(dur, 1), 'pausas', m, 'fronteras', n, 'emparejadas', len(t))
 json.dump(out, open(os.path.join(AU, 'tiempos.json'), 'w'), indent=0); print('segmentos', len(out))

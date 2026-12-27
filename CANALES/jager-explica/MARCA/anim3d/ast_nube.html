@@ -1,0 +1,63 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<script src="node_modules/three/build/three.min.js"></script>
+<script src="tierra_textura_nasa.js"></script>
+<script>
+// Piloto asteroide · tramo extra «¿Cómo saben dónde va a caer?» · ASTEROIDES VIRTUALES (concepto de NASA/JPL CNEOS, Sentry).
+// Una nube de 2.000 asteroides virtuales, todos compatibles con las medidas, se estira a lo largo de la órbita y avanza hacia la Tierra.
+// Cada uno se mueve en línea recta (dirección d); choca si su punto en el «plano de impacto» cae dentro del disco terrestre.
+// ESCENA 'nace' · 'cuenta' (≈3 % chocan y se ponen rojos) · 'franja' (los impactos dibujan el pasillo) · 'encoge' (más medidas: la nube se encoge) · 'converge' (2008 TC3: todo cae en el norte de Sudán)
+const W=window.W||1920,H=window.H||1080,E=window.ESCENA||'nace',DUR=window.DUR||6;
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setPixelRatio(1);R.toneMapping=THREE.ACESFilmicToneMapping;R.outputColorSpace=THREE.SRGBColorSpace;document.body.appendChild(R.domElement);
+const S=new THREE.Scene();const cam=new THREE.PerspectiveCamera(32,W/H,0.5,40000);
+const sm=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);},lp=(a,b,u)=>a+(b-a)*u,cl=x=>Math.max(0,Math.min(1,x));let sd=11;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647;};
+const gauss=()=>{let u=0,v=0;while(u===0)u=rnd();while(v===0)v=rnd();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);};
+S.add(new THREE.AmbientLight(0x404a66,0.6));const sol=new THREE.DirectionalLight(0xfff3e0,2.8);S.add(sol);
+{const g=new THREE.BufferGeometry();const p=[];for(let i=0;i<5000;i++){const v=new THREE.Vector3(rnd()-0.5,rnd()-0.5,rnd()-0.5).normalize().multiplyScalar(15000);p.push(v.x,v.y,v.z);}g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));const est=new THREE.Points(g,new THREE.PointsMaterial({color:0xffffff,size:1.4,sizeAttenuation:false}));S.add(est);window.EST=est;}
+const RT=100;const tex=new THREE.TextureLoader().load(window.TEX_TIERRA,()=>{window.ready=true;});tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;
+S.add(new THREE.Mesh(new THREE.SphereGeometry(RT,160,120),new THREE.MeshStandardMaterial({map:tex,roughness:0.85})));
+S.add(new THREE.Mesh(new THREE.SphereGeometry(RT*1.025,64,48),new THREE.MeshBasicMaterial({color:0x6fb6ff,transparent:true,opacity:0.16,side:THREE.BackSide,depthWrite:false,blending:THREE.AdditiveBlending})));
+const ll=(lat,lon,r=RT)=>{const la=lat*Math.PI/180,ph=(lon+180)*Math.PI/180;return new THREE.Vector3(-r*Math.cos(la)*Math.cos(ph),r*Math.sin(la),r*Math.cos(la)*Math.sin(ph));};
+// geometría del encuentro: punto de impacto real de 2008 TC3 (entrada ≈ 20,9° N 31,4° E, NASA/JPL) y dirección de llegada oblicua
+const P0=ll(20.9,31.4,1).normalize();const este=new THREE.Vector3(0,1,0).cross(P0).normalize();
+const d=P0.clone().multiplyScalar(-0.55).add(este.clone().multiplyScalar(0.84)).normalize();       // dirección de movimiento
+const e1=new THREE.Vector3().crossVectors(d,P0).normalize(),e2=new THREE.Vector3().crossVectors(d,e1).normalize();   // base del plano de impacto
+const bP0=new THREE.Vector2(P0.clone().multiplyScalar(RT*0.999).dot(e1),P0.clone().multiplyScalar(RT*0.999).dot(e2));   // dónde cae P0 en el plano de impacto
+// nube: coordenadas en el plano de impacto (z1 a lo largo de la «línea de variaciones», z2 transversal) y desfase a lo largo de la órbita
+const N=2000,Z=[];for(let i=0;i<N;i++)Z.push({z1:gauss(),z2:gauss(),s:gauss(),j:rnd()});
+const spr=(()=>{const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d');const g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.35,'rgba(255,255,255,.6)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,64,64);return new THREE.CanvasTexture(c);})();
+const pos=new Float32Array(N*3),col=new Float32Array(N*3);const gN=new THREE.BufferGeometry();gN.setAttribute('position',new THREE.BufferAttribute(pos,3));gN.setAttribute('color',new THREE.BufferAttribute(col,3));
+const nube=new THREE.Points(gN,new THREE.PointsMaterial({size:7,map:spr,vertexColors:true,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));S.add(nube);
+const posI=new Float32Array(N*3),colI=new Float32Array(N*3);const gI=new THREE.BufferGeometry();gI.setAttribute('position',new THREE.BufferAttribute(posI,3));gI.setAttribute('color',new THREE.BufferAttribute(colI,3));
+const imp=new THREE.Points(gI,new THREE.PointsMaterial({size:12,map:spr,vertexColors:true,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));S.add(imp);
+// marcas de impacto en la superficie (los virtuales que chocan)
+const posH=new Float32Array(N*3),colH=new Float32Array(N*3);const gH=new THREE.BufferGeometry();gH.setAttribute('position',new THREE.BufferAttribute(posH,3));gH.setAttribute('color',new THREE.BufferAttribute(colH,3));
+const marcas=new THREE.Points(gH,new THREE.PointsMaterial({size:5.5,map:spr,vertexColors:true,transparent:true,depthWrite:false,alphaTest:0.25}));S.add(marcas);
+// marcador del punto final (2008 TC3)
+const mk=new THREE.Group();mk.position.copy(P0.clone().multiplyScalar(RT*1.004));mk.quaternion.setFromUnitVectors(new THREE.Vector3(0,0,1),P0);S.add(mk);
+const ani=[0,1,2].map(()=>{const m=new THREE.Mesh(new THREE.RingGeometry(0.9,1.05,64),new THREE.MeshBasicMaterial({color:0xff5a3c,transparent:true,opacity:0,depthWrite:false,blending:THREE.AdditiveBlending}));mk.add(m);return m;});
+// fracción de impactos para un centro y una dispersión dados (para ajustar el «3 de cada 100»)
+function frac(c1,c2,s1,s2){let h=0;for(const z of Z){const b1=c1+z.z1*s1,b2=c2+z.z2*s2;if(b1*b1+b2*b2<RT*RT)h++;}return h/N;}
+let C1=RT*1.5;{let a=0,b=RT*4;for(let k=0;k<40;k++){const m=(a+b)/2;if(frac(bP0.x+m,bP0.y,RT*0.85,RT*0.12)>0.03)a=m;else b=m;}C1=bP0.x+(a+b)/2;}   // ≈ 3 % exacto; la línea de la nube pasa por el punto real
+const mira=(lat,lon,dist,dlat,dlon)=>{cam.position.copy(ll(lat+dlat,lon+dlon,RT*dist));cam.up.set(0,1,0);cam.lookAt(ll(lat,lon,RT*0.6));};
+window.renderAt=function(t){t=+t;const u=t/DUR;sol.position.copy(ll(25,10,RT*40));nube.material.size=(E==='nace'||E==='cuenta')?9:3.2;
+ // parámetros de la nube por escena: centro (c1,c2) y dispersión (s1,s2) en el plano de impacto, distancia K a lo largo de la órbita y alargamiento ss
+ let c1=C1,c2=bP0.y,s1=RT*0.85,s2=RT*0.12,K,ss=RT*1.4,alfa=1,dejar=false,anil=0;
+ if(E==='nace'){K=lp(-1400,-1100,u);alfa=cl(u*2.5);ss=lp(RT*0.3,RT*1.4,sm(u*1.3));
+  const cc=e1.clone().multiplyScalar(C1).add(e2.clone().multiplyScalar(bP0.y)).add(d.clone().multiplyScalar(-1250));cam.position.copy(cc.clone().add(e2.clone().multiplyScalar(lp(-560,-470,u))).add(d.clone().multiplyScalar(-260)));cam.lookAt(cc.clone().add(d.clone().multiplyScalar(380)));sol.position.copy(cam.position).multiplyScalar(3);}
+ else if(E==='cuenta'){K=lp(-900,260,u);dejar=true;
+  cam.position.copy(d.clone().multiplyScalar(lp(-420,-160,u)).add(e2.clone().multiplyScalar(-640)).add(e1.clone().multiplyScalar(220)));cam.lookAt(d.clone().multiplyScalar(lp(-330,-40,u)).add(e1.clone().multiplyScalar(90)));sol.position.copy(cam.position).multiplyScalar(3);}
+ else if(E==='franja'){K=240;dejar=true;c1=bP0.x+RT*0.25;s1=RT*1.25;s2=RT*0.05;mira(18,30,lp(2.6,2.1,sm(u)),lp(16,12,u),lp(-22,-16,u));}
+ else if(E==='encoge'){const q=sm(u);c1=lp(C1,bP0.x,q);c2=bP0.y;s1=lp(RT*0.85,RT*0.09,q);s2=lp(RT*0.12,RT*0.03,q);K=lp(-500,240,cl(u*1.15));dejar=true;mira(18,30,lp(2.3,1.9,q),lp(14,10,u),lp(-20,-14,u));}
+ else{c1=bP0.x;c2=bP0.y;s1=RT*0.006;s2=RT*0.003;K=lp(-420,240,cl(u*1.6));dejar=true;anil=cl((u-0.62)/0.2);mira(20.9,31.4,lp(2.0,1.32,sm(u)),lp(10,4,u),lp(-14,-5,u));}
+ let nh=0,ni=0;
+ for(let i=0;i<N;i++){const z=Z[i];const b1=c1+z.z1*s1,b2=c2+z.z2*s2,r2=b1*b1+b2*b2;const k=K+z.s*ss;
+  const base=e1.clone().multiplyScalar(b1).add(e2.clone().multiplyScalar(b2));let p,c,a=alfa*0.75;
+  if(r2<RT*RT){const ke=-Math.sqrt(RT*RT-r2);   // entrada en la esfera
+   if(k>=ke){p=base.clone().add(d.clone().multiplyScalar(ke));c=[1,0.25,0.15];if(dejar){posH.set([p.x*1.004,p.y*1.004,p.z*1.004],nh*3);colH.set([1,0.12,0.06],nh*3);nh++;}a=0;}
+   else{p=base.clone().add(d.clone().multiplyScalar(k));posI.set([p.x,p.y,p.z],ni*3);colI.set([1.3*alfa,0.25*alfa,0.15*alfa],ni*3);ni++;c=[0,0,0];}}
+  else{p=base.clone().add(d.clone().multiplyScalar(k));c=[0.15,0.5,1.5];}
+  pos.set([p.x,p.y,p.z],i*3);col.set([c[0]*a,c[1]*a,c[2]*a],i*3);}
+ gN.attributes.position.needsUpdate=true;gN.attributes.color.needsUpdate=true;gH.setDrawRange(0,nh);gI.setDrawRange(0,ni);gI.attributes.position.needsUpdate=true;gI.attributes.color.needsUpdate=true;imp.material.size=(E==='nace'||E==='cuenta')?12:5;marcas.material.size=E==='franja'?7:5.5;window.EST.visible=!(E==='nace'||E==='cuenta');gH.attributes.position.needsUpdate=true;gH.attributes.color.needsUpdate=true;
+ ani.forEach((m,i)=>{const f=((t*0.9+i/3)%1);m.scale.setScalar(1+f*5);m.material.opacity=0.9*(1-f)*anil;});
+ R.render(S,cam);return true;};
+</script></body></html>

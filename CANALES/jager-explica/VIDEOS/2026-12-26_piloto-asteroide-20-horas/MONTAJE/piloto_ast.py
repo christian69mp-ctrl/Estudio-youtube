@@ -78,6 +78,18 @@ S = [
  ("En menos de 19 horas enviaron casi seiscientas medidas.", ('texto', '586 MEDIDAS', 'n:goldstone_0'), dict(g=1, tic=1)),
  ("Cada medida afina la línea. Primero sabes que choca con la Tierra.", ('clip', 'telescopio', 10), dict()),
  ("Luego, en qué mitad. Luego, en qué país.", ('foto', 'n:iberia_0', 'out'), dict(tic=1)),
+ ("Pero, ¿cómo pueden saber dónde va a caer algo que casi ni se ve?", ('foto', 'n:observatorio_0', 'in2'), dict(cr=(0.5, 0.5, 0.05))),
+ ("Cada vez que un telescopio ve el punto, apunta dos datos: dónde está en el cielo y a qué hora exacta.", ('ret',), dict()),
+ ("Para describir una órbita hacen falta seis números. Cada observación da dos.", ('texto', '6 NÚMEROS · 2 POR MEDIDA', 'n:perseidas_1'), dict(g=1)),
+ ("Con tres observaciones ya se puede calcular una órbita. Con cientos, se afina muchísimo.", ('med3',), dict()),
+ ("Pero ninguna medida es perfecta. Siempre queda un pequeño margen de error.", ('elip',), dict()),
+ ("Y aquí está el truco: en lugar de calcular una sola órbita, los ordenadores calculan miles. Asteroides virtuales, todos compatibles con las medidas.", ('nube', 'nace'), dict(rot='ASTEROIDES VIRTUALES', rec=1, riser=1)),
+ ("En su versión más sencilla, los hacen avanzar en el tiempo y cuentan cuántos chocan. Si de cada cien chocan tres, la probabilidad de impacto es del tres por ciento.", ('nube', 'cuenta'), dict(rot='3 DE CADA 100', rec=1)),
+ ("Eso es lo que pasó con 2024 YR4: durante unas semanas, una parte de esos asteroides virtuales caía sobre la Tierra.", ('texto', '2024 YR4 · 3,1 %', 'n:asteroide_0'), dict(g=1)),
+ ("Y donde caen, dibujan la franja.", ('nube', 'franja'), dict(rec=1)),
+ ("Cada nueva medida elimina los que ya no encajan. La nube se encoge… y la franja se estrecha.", ('nube', 'encoge'), dict(rec=1)),
+ ("Con 2008 TC3, menos de una hora después de recibir los primeros datos, la NASA predijo que entraría sobre el norte de Sudán hacia las 2:46 de la madrugada. Entró a las 2:45 y 40 segundos.", ('nube', 'converge'), dict(rot='02:45:40 UT · NORTE DE SUDÁN', rec=1)),
+ ("Ya no era una probabilidad. Era una cita.", ('texto', 'ERA UNA CITA', 'n:perseidas_0'), dict(s=0.6, g=1)),
  ("En nuestro experimento, a las tres de la mañana, la línea cruza la península.", ('foto', 'n:iberia_3', 'in'), dict(rec=1)),
  ("Los organismos de defensa planetaria avisan a los gobiernos", ('foto', 'n:pdco_1', 'in'), dict()),
  ("y Protección Civil recibe un mensaje que nadie había recibido nunca.", ('texto', 'AVISO A PROTECCIÓN CIVIL', 'n:espana_noche_1'), dict(rec=1)),
@@ -335,6 +347,9 @@ def plano(vis, u, dt):
     if vis[0] == 'med':
         b, cr = kb(vis[1], u, 'in2'); return v4fx.medidas(b, u), cr
     if vis[0] == 'tung': return tung(u)
+    if vis[0] == 'nube': return nube(vis[1], u)
+    if vis[0] in ('ret', 'med3', 'elip'):
+        b, cr = kb('n:observatorio_0', u, 'in'); return graf(vis[0], b, u), cr
     if vis[0] == 'comp': return comp(vis[1], vis[2] + (vis[3] - vis[2]) * u)
     if vis[0] == 'par': return par(vis[1], u)
     return Image.new('RGB', (W, H), (0, 0, 0)), None
@@ -356,6 +371,41 @@ def comp(esc, u):
     a, n = {'cono': (0, 300), 'detalle': (300, 150), 'rompe': (450, 150)}[esc]
     f = os.path.join(COMP, '%05d.jpg' % (a + min(n - 1, max(0, int(u * n)))))
     return Image.open(f).convert('RGB'), 'Gráfico propio: compresión del aire ante una roca (forma: modelo 3D de Bennu, NASA)'
+
+
+NUBE = os.path.join(MARCA, 'anim3d', 'fotogramas', 'ast_nube')
+
+
+def nube(esc, u):
+    a, n = {'nace': (0, 150), 'cuenta': (150, 250), 'franja': (400, 125), 'encoge': (525, 150), 'converge': (675, 200)}[esc]
+    f = os.path.join(NUBE, '%05d.jpg' % (a + min(n - 1, max(0, int(u * n)))))
+    return Image.open(f).convert('RGB'), 'Gráfico propio: asteroides virtuales (concepto de NASA/JPL CNEOS, Sentry) · globo NASA Blue Marble (CC BY-SA 3.0)'
+
+
+def graf(tipo, base, u):
+    """Gráficos del tramo «¿cómo saben dónde va a caer?»: retícula de una observación, 3 medidas → cientos, y elipses de error."""
+    im = base.convert('RGBA'); ov = Image.new('RGBA', (W, H)); d = ImageDraw.Draw(ov); cx, cy = W * 0.5, H * 0.5
+    if tipo == 'ret':
+        a = min(1, u / 0.25); r = 90 + 60 * (1 - a)
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(255, 212, 0, int(255 * a)), width=4)
+        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)): d.line([(cx + dx * (r - 25), cy + dy * (r - 25)), (cx + dx * (r + 45), cy + dy * (r + 45))], fill=(255, 212, 0, int(255 * a)), width=4)
+        b1 = min(1, max(0, (u - 0.3) / 0.15)); b2 = min(1, max(0, (u - 0.6) / 0.15))
+        if b1: d.text((cx + 170, cy - 70), 'POSICIÓN EN EL CIELO', font=FB(48), fill=(255, 255, 255, int(255 * b1)), stroke_width=4, stroke_fill=(0, 0, 0, int(255 * b1)))
+        if b2: d.text((cx + 170, cy + 10), 'HORA EXACTA', font=FB(48), fill=(255, 212, 0, int(255 * b2)), stroke_width=4, stroke_fill=(0, 0, 0, int(255 * b2)))
+    else:
+        rng = np.random.default_rng(5); n = 3 if tipo == 'elip' else (3 if u < 0.45 else int(3 + 140 * min(1, (u - 0.45) / 0.4)))
+        xs = np.linspace(0.18, 0.82, max(n, 3)) if n <= 3 else np.sort(rng.uniform(0.15, 0.85, n)); xs = xs[:n]
+        for i, x in enumerate(xs):
+            y = 0.62 - 0.3 * x + (rng.normal(0, 0.012) if n > 3 else 0); px, py = x * W, y * H
+            if tipo == 'elip':
+                aa = min(1, max(0, (u - 0.15 - 0.12 * i) / 0.2))
+                for k in range(6, 0, -1): rx, ry = 70 * k / 6, 30 * k / 6; d.ellipse([px - rx, py - ry, px + rx, py + ry], fill=(255, 90, 70, int(28 * aa)))
+            r = 10 if n <= 3 else 5; d.ellipse([px - r, py - r, px + r, py + r], fill=(255, 255, 255, 255), outline=(255, 70, 60, 255), width=3 if n <= 3 else 1)
+        if tipo == 'med3' and u > 0.15:
+            L = min(1, (u - 0.15) / 0.25); d.line([(0.1 * W, (0.62 - 0.03) * H), ((0.1 + 0.8 * L) * W, (0.62 - 0.3 * (0.1 + 0.8 * L) - 0.0 + 0.0) * H)], fill=(255, 212, 0, 230), width=6 if n <= 3 else 3)
+        if tipo == 'elip' and u > 0.6:
+            d.text((0.5 * W - 330, 0.16 * H), 'MARGEN DE ERROR', font=FB(64), fill=(255, 120, 100, 255), stroke_width=5, stroke_fill=NEGRO)
+    im.alpha_composite(ov.filter(ImageFilter.GaussianBlur(3))); im.alpha_composite(ov); return im.convert('RGB')
 
 
 MAPU = {'abre': ('suelo', 0.30, 0.85), 'soles': ('suelo', 0.53, 1.0), 'calma': ('suelo', 0.88, 1.0), 'entrada': ('previo', 0.0, 0.72)}
@@ -436,7 +486,7 @@ def frame(i):
     if vis[0] == 'multi':
         n_ = len(vis[1]); j_ = min(n_ - 1, int(u * n_)); uu = u * n_ - j_; t0j = t0 + (t1 - t0) * j_ / n_
         base, cr = plano(vis[1][j_], uu, t - t0j); vis_eff = vis[1][j_]
-    elif vis[0] in ('foto', 'globo', 'clip', 'bennu', 'pen', 'bol', 'med', 'tung', 'par', 'comp'): base, cr = plano(vis, u, t - t0)
+    elif vis[0] in ('foto', 'globo', 'clip', 'bennu', 'pen', 'bol', 'med', 'tung', 'par', 'comp', 'nube', 'ret', 'med3', 'elip'): base, cr = plano(vis, u, t - t0)
     elif vis[0] == 'cap': base = Image.new('RGB', (W, H), (6, 8, 14))
     elif vis[0] in ('texto', 'cont', 'ficha') and t1 - t0 > 4.2 and t - t0 > 2.8:
         fondo = vis[2] if vis[0] == 'texto' else (vis[1] if vis[0] == 'ficha' else FONDO_CONT.get(vis[1] if len(vis) > 1 else '', 'n:perseidas_0'))
