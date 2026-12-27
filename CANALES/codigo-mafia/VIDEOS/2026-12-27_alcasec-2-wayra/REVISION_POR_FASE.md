@@ -68,5 +68,21 @@ Preguntas: ¿es profesional? · ¿lo harían así los grandes? · ¿capta, engan
   - se añade una banda oscura superior detrás del título en el tablero.
 - **Veredicto:** NO se entrega; sigue la iteración.
 
+### v5 (27/12) · 15:07 · audio −14,5 LUFS / −1,2 dBTP
+- **Resuelto:**
+  - ya no hay negros dentro del primer minuto;
+  - el encapuchado verde solo sale en «NO ERA ESTE»;
+  - hay menos barrotes.
+- **Fallos:**
+  - la repetición se ha desplazado al pasillo iluminado, que sale unas 17 veces;
+  - siguen muchos gráficos sobre fondo desenfocado oscuro (unos 11);
+  - en el tablero, el título aún roza las fichas en los planos de foco alto (13:52, 13:56).
+- **Causa de fondo:** el banco era pequeño para 15 minutos y la elección de fondo por índice repetía siempre los mismos clips.
+- **Arreglos (v6):**
+  - segunda tanda de Pixabay revisada, con 89 descargados y 27 aceptados: pasillos, barrotes, móviles en la oscuridad, cartas escritas a mano, datos, vallas, puertas con luz y enfermería;
+  - los que tenían croma, dibujos, marcas en contenedores o vehículos militares quedan rechazados;
+  - el fondo se elige equilibrando el uso: cada fila toma el clip menos usado de su banco, y el máximo de repeticiones pasa de unas 17 a 7, en tramos distintos del clip.
+- **Veredicto:** NO se entrega; sigue la iteración.
+
 ## 5. Sonido · 6. Título y miniatura · 7. Short
 - Pendiente.

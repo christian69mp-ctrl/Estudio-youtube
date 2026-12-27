@@ -37,22 +37,22 @@ def font(p, s):
 
 M = os.path.join(VID, 'MATERIAL'); C = lambda f: os.path.join(M, 'clips', f); P = lambda f: os.path.join(M, 'fotos', f)
 POOL = {
- 'CELDA': [P('CELDA_F_553836.jpg'), C('PASILLO_144319.mp4'), C('CELDA_202987.mp4')],
- 'MOVIL': [C('CELDA_202987.mp4')],
- 'ENFERMERIA': [C('ENFERMERIA_142527.mp4'), C('ENFERMERIA_356489.mp4'), C('ENFERMERIA_142506.mp4')],
- 'PASILLO': [C('PASILLO_20837.mp4'), C('PASILLO_144319.mp4')],
- 'PRISION': [C('PRISION_EXT_218979.mp4'), C('PRISION_EXT_12411.mp4'), C('PASILLO_20837.mp4')],
+ 'CELDA': [P('CELDA_F_553836.jpg'), C('CELDA2_51771.mp4'), C('PASILLO2_190010.mp4'), C('PASILLO_144319.mp4')],
+ 'MOVIL': [C('CELDA_202987.mp4'), C('MOVIL2_169445.mp4'), C('MOVIL2_53701.mp4'), C('MOVIL2_89612.mp4')],
+ 'ENFERMERIA': [C('PASILLO2_397781.mp4'), C('ENFERMERIA_142527.mp4'), C('ENFERMERIA_356489.mp4'), C('ENFERMERIA_142506.mp4')],
+ 'PASILLO': [C('PASILLO_20837.mp4'), C('PASILLO_144319.mp4'), C('PASILLO2_28237.mp4'), C('PASILLO2_190010.mp4'), C('PASILLO2_126336.mp4'), C('PASILLO2_149450.mp4'), C('PASILLO2_212475.mp4')],
+ 'PRISION': [C('PRISION_EXT_218979.mp4'), C('PRISION_EXT_12411.mp4'), C('PASILLO_20837.mp4'), C('PRISION2_20466.mp4'), C('PRISION2_49346.mp4')],
  'BCN': [P('BCN_PUERTO_2197678.jpg'), P('BCN_PUERTO_8000071.jpg'), P('BCN_PUERTO_2251323.jpg'), P('BCN_PUERTO_3596502.jpg')],
- 'PUERTO': [C('PUERTO_N_24255.mp4'), C('PUERTO_N_23759.mp4'), C('PUERTO_N_380829.mp4'), C('PUERTO_N_385123.mp4'), P('BCN_PUERTO_2197678.jpg'), C('GRUAS_AMANECER_360536.mp4')],
+ 'PUERTO': [C('PUERTO_N_24255.mp4'), C('PUERTO_N_23759.mp4'), C('PUERTO_N_380829.mp4'), C('PUERTO_N_385123.mp4'), P('BCN_PUERTO_2197678.jpg'), C('GRUAS_AMANECER_360536.mp4'), C('PUERTO2_216314.mp4')],
  'BARCO': [C('BARCO_32052.mp4'), C('BARCO_23544.mp4')], 'CAMION': [C('CAMION_145455.mp4'), C('CAMION_98445.mp4')], 'LANCHA': [C('LANCHA_2946.mp4')],
  'GRUAS': [C('GRUAS_AMANECER_129250.mp4'), C('GRUAS_AMANECER_360823.mp4'), C('GRUAS_AMANECER_360536.mp4')],
  'BILLETES': [C('BILLETES_133501.mp4'), C('BILLETES_3816.mp4')], 'CRIPTO': [C('CRIPTO_34616.mp4')],
  'SILUETA': [C('SILUETA_289001.mp4'), C('SILUETA_289007.mp4'), C('SILUETA_31806.mp4'), C('SILUETA_44424.mp4')],
- 'PANTALLA': [C('PANTALLA_27706.mp4'), C('PANTALLA_380334.mp4'), C('PANTALLA_391370.mp4'), C('PANTALLA_380332.mp4')],
- 'FOLIOS': [C('FOLIOS_143683.mp4')], 'GOTA': [C('GOTA_199596.mp4')], 'HABITACION': [C('HABITACION_181093.mp4'), C('HABITACION_377388.mp4')],
+ 'PANTALLA': [C('PANTALLA_27706.mp4'), C('PANTALLA_380334.mp4'), C('PANTALLA_391370.mp4'), C('PANTALLA_380332.mp4'), C('DATOS_2176.mp4'), C('DATOS_12716.mp4'), C('DATOS_5364.mp4')],
+ 'FOLIOS': [C('FOLIOS_143683.mp4'), C('CARTA_100344.mp4'), C('CARTA_8851.mp4')], 'GOTA': [C('GOTA_199596.mp4')], 'HABITACION': [C('HABITACION_181093.mp4'), C('HABITACION_377388.mp4')],
  'CAMARA': [C('CAMARA_320453.mp4')], 'MECHERO': [C('MECHERO_34413.mp4'), C('MECHERO_38618.mp4')], 'RELOJ': [C('RELOJ_26452.mp4'), C('RELOJ_113733.mp4')],
  'VAULT': [P('BANCO_F_4715104.jpg')], 'JUSTICIA': [C('JUSTICIA_198896.mp4')], 'ESCALERA': [C('ESCALERA_49421.mp4')],
- 'DISCO': [C('DISCO_19179.mp4'), C('DISCO_73328.mp4')], 'PUERTA': [C('PUERTA_6714.mp4'), C('PUERTA_153991.mp4')], 'TIERRA': [C('TIERRA_8947.mp4'), C('TIERRA_26070.mp4'), C('TIERRA_4788.mp4')],
+ 'DISCO': [C('DISCO_19179.mp4'), C('DISCO_73328.mp4')], 'PUERTA': [C('PUERTA_6714.mp4'), C('PUERTA_153991.mp4'), C('CELDA2_203363.mp4'), C('CELDA2_187666.mp4')], 'TIERRA': [C('TIERRA_8947.mp4'), C('TIERRA_26070.mp4'), C('TIERRA_4788.mp4')],
  'MADRID': [P('MADRID_SKY_2287775.jpg'), P('MADRID_SKY_1999645.jpg'), P('MADRID_F_2708993.jpg'), P('MADRID_SKY_6795304.jpg')],
 }
 REGLAS = [  # (palabras, tipo)
@@ -447,23 +447,12 @@ def render_seg(sg):
     im_s, tx, an, tr, so, inte, ca = V[i]; voz = R[i]['voz']; tx = TX_OVR.get(i, tx); T = tipo_de(im_s); low = im_s.lower(); al = an.lower()
     mov = 'punch' if i in PUNCH else ('out' if 'zoom out' in al else 'push')
     DUR_T[0] = n / FPS
-    fondo = None
-    if T in POOL:
-        pool = POOL[T]; src1 = C('SILUETA_201748.mp4') if 'pantalla verde' in low else pool[(i * 7 + 3) % len(pool)]
-        fondo = frames_fondo(src1, n, i, mov)
-    elif T not in ('GRAF', 'MAPA', 'CORCHO', 'NOTA'):
-        T = 'CELDA'; fondo = frames_fondo(POOL['CELDA'][i % 2], n, i, 'push')
-    elif T == 'GRAF':
-        ctx = 'PRISION' if i in CAPS or any(w in low for w in ('carta', 'paquete', 'visita', 'cárcel', 'prisión')) else ('PUERTO' if any(w in low for w in ('puerto', 'contenedor')) else ('BILLETES' if any(w in low for w in ('euro', 'efectivo', 'dinero', 'cartera')) else CTX[i % len(CTX)]))
-        pool = POOL[ctx]; fondo = frames_fondo(pool[(i * 5 + 1) % len(pool)], n, i + 100, 'push')
+    fondo = None; T, s1, s2, sg1 = FUENTES[i]
+    if s1: fondo = frames_fondo(s1, n, i if sg1 == 0 else i + 100, mov if sg1 == 0 else 'push')
     congel = None; t_cong = 0.45 * n if ('congel' in al or inte == 'congelado') else None
     corte = None; fondo2 = None
-    if n > 4.6 * FPS and T not in ('MAPA', 'CORCHO', 'NOTA'):
-        corte = n // 2
-        if T in POOL and len(POOL[T]) > 1: src2 = POOL[T][(i * 7 + 4) % len(POOL[T])]
-        else:
-            ctx2 = CTX[(i + 3) % len(CTX)]; src2 = POOL[ctx2][(i * 3 + 2) % len(POOL[ctx2])]
-        fondo2 = frames_fondo(src2, n - corte, i + 500, 'out')
+    if s2:
+        corte = n // 2; fondo2 = frames_fondo(s2, n - corte, i + 500, 'out')
     clave = None
     for k in range(n):
         u = k / FPS
@@ -591,6 +580,36 @@ def final():
 
 PUNCH = _punch()
 
+USO = {}
+def _elige(pool, sal, evita=()):
+    c = [x for x in pool if x not in evita] or pool
+    return min(c, key=lambda x: (USO.get(x, 0), (pool.index(x) * 7 + sal) % len(pool)))
+
+
+def _fuentes():
+    out = {}
+    for sg in segmentos():
+        i = sg['i']
+        if i in ('L', 'E'): continue
+        n = max(1, round((sg['b'] - sg['a']) * FPS))
+        im_s = V[i][0]; low = im_s.lower(); T = tipo_de(im_s); s1 = s2 = None; sg1 = 0
+        if T in POOL:
+            s1 = C('SILUETA_201748.mp4') if 'pantalla verde' in low else _elige(POOL[T], i)
+        elif T not in ('GRAF', 'MAPA', 'CORCHO', 'NOTA'):
+            T = 'CELDA'; s1 = _elige(POOL['CELDA'], i)
+        elif T == 'GRAF':
+            ctx = 'PRISION' if i in CAPS or any(w in low for w in ('carta', 'paquete', 'visita', 'cárcel', 'prisión')) else ('PUERTO' if any(w in low for w in ('puerto', 'contenedor')) else ('BILLETES' if any(w in low for w in ('euro', 'efectivo', 'dinero', 'cartera')) else CTX[i % len(CTX)]))
+            s1 = _elige(POOL[ctx], i); sg1 = 1
+        if s1: USO[s1] = USO.get(s1, 0) + 1
+        if n > 4.6 * FPS and T not in ('MAPA', 'CORCHO', 'NOTA'):
+            p2 = POOL[T] if (T in POOL and len(POOL[T]) > 1) else POOL[CTX[(i + 3) % len(CTX)]]
+            s2 = _elige(p2, i + 1, evita=(s1,)); USO[s2] = USO.get(s2, 0) + 1
+        out[i] = (T, s1, s2, sg1)
+    return out
+
+
+FUENTES = _fuentes()
+
 if __name__ == '__main__':
     c = sys.argv[1]
     if c == 'filas': filas((int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else None)
@@ -599,3 +618,5 @@ if __name__ == '__main__':
     elif c == 'tipos':
         from collections import Counter; print(Counter(tipo_de(V[i][0]) for i in V))
         for i in V: print(i, tipo_de(V[i][0]), '|', V[i][0][:70])
+    elif c == 'usos':
+        for k, v in sorted(USO.items(), key=lambda z: -z[1])[:25]: print(v, os.path.basename(k))
