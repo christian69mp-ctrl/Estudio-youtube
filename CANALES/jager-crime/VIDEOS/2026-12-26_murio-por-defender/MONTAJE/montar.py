@@ -372,7 +372,6 @@ class MotorPiloto(M2.MotorHP2):
 
     """MotorHP2 + subtítulos HP (Garamond hueso, palabra clave en lacre, 2-4 palabras, abajo) + silencios sin música."""
     SIN = {'hp_pestana', 'hp_video', 'hp_final3d', 'hp_negro', 'hp_cifra', 'hp_creditos', 'hp_stinger'}
-    SIN_MARCA = {'hp_documento', 'hp_video', 'hp_final3d', 'hp_creditos', 'hp_stinger'}   # v5: marca de agua salvo sobre documentos y pantallas de logo/final
 
     def frame(self, t):
         a = super().frame(t)
@@ -385,9 +384,7 @@ class MotorPiloto(M2.MotorHP2):
             if k > 0:
                 im = Image.fromarray(a); lg = anim_mpd.logo_circ(392).copy(); lg.putalpha(lg.split()[3].point(lambda v: int(v * k)))
                 im.paste(lg, (1334, 404), lg); a = np.asarray(im)
-        if not any(e['t0'] <= t < e['t1'] for e in self.ev if e['tipo'] in self.SIN_MARCA):      # v5: marca de agua 80 px al 28 %
-            im = Image.fromarray(a); lg = anim_mpd.logo_circ(80); al = lg.split()[3].point(lambda v: int(v * 0.28))
-            lg = lg.copy(); lg.putalpha(al); im.paste(lg, (S.W - 80 - 44, S.H - 80 - 40), lg); a = np.asarray(im)
+        # (sin marca de agua: la pone Christian desde YouTube Studio · corrección 27/12)
         if any(e['t0'] <= t < e['t1'] for e in self.ev if e['tipo'] in self.SIN):
             return a
         act = None
