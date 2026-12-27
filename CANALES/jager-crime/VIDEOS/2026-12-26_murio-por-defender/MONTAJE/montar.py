@@ -45,7 +45,7 @@ def linea():
 # ------------------------------------------------------------------ temas de fondo por frase (guion visual §4)
 REGLAS = [
  (r'Se metió a defender', ['terraza'], ['pf2314410']), (r'no volvió a casa', ['farola'], ['pf2590544']),
- (r'Valencia\. Madrugada', ['valencia'], ['pf973511']), (r'casi las tres', ['calle_noche', 'reloj'], None),
+ (r'Valencia\. Madrugada', ['valencia'], ['pf973511']), (r'casi las tres', [], ['pf973511', 'pf3265968']),
  (r'camarera', ['bar', 'terraza'], None), (r'decide no seguir', ['sombra'], ['pf2754908']),
  (r'Interviene\. Y lo', ['calle_noche'], None), (r'No sobrevive|no sobrevive', ['farola'], None),
  (r'no es el primero|otros españoles', ['archivo'], None), (r'monopatín en la mano|Londres con un monopatín', ['monopatin'], ['px31215']),
@@ -66,7 +66,7 @@ REGLAS = [
  (r'atentado terrorista|cuchillos a la gente|ocho personas', ['londres_calle', 'policia_uk'], None),
  (r'atacando a alguien|relatos, a una mujer', ['londres_calle'], None), (r'nadie espera de un hombre|Se lanza|Con el monopatín', ['monopatin'], None),
  (r'Ignacio no sobrevive|su familia no sabe|7 de junio', ['homenaje', 'ventanas'], None), (r'Boletín Oficial', ['archivo'], None),
- (r'George Medal', ['londres'], None), (r'Las Rozas', ['madrid'], None), (r'héroe del monopatín', ['prensa'], None),
+ (r'George Medal', ['londres'], None), (r'Las Rozas', ['archivo', 'prensa'], None), (r'héroe del monopatín', ['prensa'], None),
  (r'Valencia y Londres|Recapitulemos', ['archivo'], None), (r'Valencia, 2026', ['valencia'], None), (r'Londres, 2017', ['borough'], None),
  (r'misma decisión|en segundos', ['reloj'], None), (r'Ninguno', ['policia'], None),
  (r'no todos los que intervienen|también tiene un precio', ['hospital'], None),
@@ -173,7 +173,7 @@ def eventos(L):
     E('hp_mapa', 'Hay otros españoles', dur=3.4, vistas=[(-14, 34, 6, 52), (-20, 35.5, 20, 52.5)],
       pins=[(-0.3625, 39.4645, 'VALÈNCIA'), (-0.0877, 51.5055, 'LONDRES'), (-3.872, 40.473, 'MAJADAHONDA')], titulo='TRES ESPAÑOLES')
     PAL('Uno se enfrentó a tres terroristas', [('TRES TERRORISTAS', H_), ('UN MONOPATÍN', R_)], dur=2.8, size=130, fondo=False)
-    ETQ('Otro, un profesor', 'MAJADAHONDA · 2008 · UN PROFESOR', dur=3.6)
+    ETQ('Otro, un profesor', 'UN PROFESOR · 2008', dur=3.6)
     PAL('lo que pasa de verdad', [('¿QUÉ PASA DE VERDAD', H_), ('CUANDO ALGUIEN PIDE AYUDA?', R_)], dur=3.4, size=110)
     PAL('Porque casi todo', [('ESTÁ MAL CONTADO', R_)], dur=2.4, size=170)
     # LOGO (D-049) — 1,4 s en el hueco entre el gancho y la cartela I
@@ -250,7 +250,7 @@ def eventos(L):
     PAL('Si ellos se metieron', [('¿Y LOS DEMÁS?', R_)], dur=2.6, size=170)
     PAL('Porque llevamos sesenta años', [('SESENTA AÑOS', H_), ('LA MISMA RESPUESTA: NADA', R_)], dur=3.6, size=110)
     # ---- IV · EL MITO DE LOS 38
-    TEC('Nueva York, marzo de 1964', ['MARZO DE 1964', 'QUEENS · NUEVA YORK'], dur=4.2)
+    TEC('Nueva York, marzo de 1964', ['MARZO DE 1964', 'NUEVA YORK'], dur=4.2)
     E('hp_cifra', 'Treinta y ocho vecinos lo vieron', dur=4.2, n=38, pie='TESTIGOS · «NINGUNO HIZO NADA»')
     ME('hp_expediente', 'En 1968, dos investigadores', 'mesa_b', hasta='En su experimento', rotulo='DARLEY Y LATANÉ · 1968', lineas_previas=['JOURNAL OF PERSONALITY AND', 'SOCIAL PSYCHOLOGY, 8(4)'],
        frase='EL EFECTO ESPECTADOR', t_frase=1.0, t_subraya=2.0, atribucion='Experimento de laboratorio', lacre='1968', t_lacre=3.0)
@@ -267,9 +267,9 @@ def eventos(L):
     E('hp_cifra', 'Analizan doscientos diecinueve', dur=3.6, n=219, pie='CONFLICTOS REALES GRABADOS')
     E('hp_mapa', 'En tres ciudades: Lancaster', dur=6.4, vistas=[(-12, 48, 10, 57), (-35, -58, 45, 82)],
       pins=[(-2.80, 54.05, 'LANCASTER'), (4.90, 52.37, 'ÁMSTERDAM'), (18.42, -33.92, 'CIUDAD DEL CABO')], titulo='TRES CIUDADES · TRES PAÍSES')
-    E('hp_siluetas', 'En nueve de cada diez conflictos', hasta='Y no hablamos de héroes', n=10, k=9, pie='EN 9 DE CADA 10 CONFLICTOS, ALGUIEN INTERVIENE')
-    E('hp_iconos', 'Hablamos de gente que se pone', hasta='Y hay algo todavía', items=['APARTAR AL AGRESOR', 'PEDIR CALMA', 'CONSOLAR A LA VÍCTIMA'])
-    E('hp_curva', 'Cuantos más testigos hay', hasta='Así que José Vicente', sube=True, titulo='MÁS TESTIGOS = MÁS AYUDA', eje_x='TESTIGOS', eje_y='ALGUIEN INTERVIENE')
+    E('hp_siluetas', 'En nueve de cada diez conflictos', dur=5.0, n=10, k=9, pie='EN 9 DE CADA 10 CONFLICTOS, ALGUIEN INTERVIENE')
+    E('hp_iconos', 'Hablamos de gente que se pone', dur=4.8, items=['APARTAR AL AGRESOR', 'PEDIR CALMA', 'CONSOLAR A LA VÍCTIMA'])
+    E('hp_curva', 'Cuantos más testigos hay', dur=4.2, sube=True, titulo='MÁS TESTIGOS = MÁS AYUDA', eje_x='TESTIGOS', eje_y='ALGUIEN INTERVIENE')
     PAL('Hicieron lo que, según ese estudio', [('HICIERON LO QUE', H_), ('CASI SIEMPRE HACE ALGUIEN', R_)], dur=3.6, size=110)
     ME('hp_consta', 'Pero el estudio mide una cosa', 'mesa_b', hasta='Y ahí está la parte que duele', titulo='QUÉ MIDE EL ESTUDIO', consta=['Si alguien interviene'], no=['Qué le pasa al que interviene', 'Por qué pasa (es observacional)'])
     NEG('Y ahí está la parte que duele', 'LA PARTE QUE DUELE', dur=2.2)
@@ -277,7 +277,7 @@ def eventos(L):
     PAL('Estos tres casos los conocemos', [('LOS CONOCEMOS', H_), ('PORQUE ACABARON MAL', R_)], dur=3.6, size=120)
     PAL('Alguien que, en el peor momento', [('NO ESTUVO SOLO', R_)], dur=3.0, size=170)
     ETQ('Hoy, la causa de Valencia', 'CAUSA ABIERTA · TRES INVESTIGADOS EN PRISIÓN PROVISIONAL', dur=5.0)
-    ME('hp_consta', 'José Vicente recibirá en febrero', 'mesa_c', hasta='Si alguna vez te toca', titulo='LO QUE QUEDA', consta=['José Vicente: distinción de la Policía Local de València', 'Ignacio: Gran Cruz, George Medal y una calle', 'Jesús Neira: un país pendiente de él'], no=[])
+    ME('hp_consta', 'José Vicente recibirá en febrero', 'mesa_c', hasta='Y Jesús Neira tuvo', titulo='LO QUE QUEDA', consta=['José Vicente: distinción de la Policía Local de València', 'Ignacio: Gran Cruz, George Medal y una calle', 'Jesús Neira: un país pendiente de él'], no=[])
     E('hp_siluetas', 'Si alguna vez te toca', hasta='Llama al 112', n=10, k=4, grupo=True, pie='CASI NUNCA INTERVIENE UNA SOLA PERSONA')
     PAL('Llama al 112', [('LLAMA AL 112', R_), ('BUSCA A OTROS · NO TE QUEDES SOLO', H_)], dur=3.4, size=120)
     E('hp_pregunta', 'Y ahora te pregunto a ti', hasta='El siguiente expediente', lineas=['¿TE HABRÍAS', 'METIDO?'], pie='SÍ O NO · EN LOS COMENTARIOS')
