@@ -93,3 +93,9 @@ Bloqueo: Wikimedia responde 429 desde la red compartida (26/12, 20:55 UTC); rein
 - Material real del caso: 11,4 %. El objetivo de Operaciones es al menos un 20 %.
 - Siguiente paso: Christian baja el cruce exacto de Commons («Carrer Joaquin Costa - Carrer de Borriana, València 02.jpg», CC BY-SA 4.0). Guardarlo como `VIDEOS/2026-12-26_murio-por-defender/MATERIAL/commons/cc_cruce_borriana_1.jpg` y renderizar: los huecos ya están preparados.
 - Pendiente: licencias de las flores del London Bridge (n.º 8) y de Majadahonda (n.º 15 o 16); autor del memorial de Southwark para los créditos.
+
+## 2026-12-27 (22:00) · Piloto v7 enviado a Operaciones
+- Tramo «deber de socorro» (art. 195 CP, literal del BOE): Operaciones lo aprobó, se grabó con Carmen (333 créditos) y se montó. Duración: 12:14, ya por encima del mínimo de 12 min.
+- Revisión propia corregida antes de enviar: la ficha del art. 195 pasa de 19 s a 7,5 s; quitados los tres mazos seguidos.
+- −14,1 LUFS; auditor SFX: CUMPLE. Material real del caso: 10,7 %.
+- Siguiente paso: veredicto de Operaciones sobre la v7 y foto del cruce exacto (Christian). Con la foto, solo hay que renderizar.

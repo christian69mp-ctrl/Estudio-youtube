@@ -1,9 +1,9 @@
 # Auditoría de SFX (regla de variedad sonora)
 
-- SFX distintos usados: **135** (mínimo 40) · familias: **7** (mínimo 6: whoosh, impacto, riser, reverse, braam, foley)
+- SFX distintos usados: **136** (mínimo 40) · familias: **7** (mínimo 6: whoosh, impacto, riser, reverse, braam, foley)
 - Incumplimientos de la regla 2 (≥90 s entre usos, ≤3 usos): **0**
 - Eventos que se quedaron en seco por falta de variante libre: 3
-- Cortes de plano: 288; con SFX propio: 65 (23 %) → en seco: 77 % (mínimo 50 %)
+- Cortes de plano: 288; con SFX propio: 66 (23 %) → en seco: 77 % (mínimo 50 %)
 
 | archivo | usos | intervalo mínimo | marcas de tiempo | regla |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@
 | SB:impacto_metal_04 | 1 | — | 3:57.0 | ✔ |
 | SB:impacto_metal_05 | 1 | — | 4:51.3 | ✔ |
 | SB:impacto_metal_06 | 1 | — | 3:03.5 | ✔ |
+| SB:impacto_seco_01 | 1 | — | 11:04.3 | ✔ |
 | SB:impacto_seco_02 | 1 | — | 3:40.0 | ✔ |
 | SB:impacto_seco_03 | 1 | — | 9:30.3 | ✔ |
 | SB:impacto_seco_04 | 1 | — | 6:47.6 | ✔ |
