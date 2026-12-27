@@ -1,6 +1,6 @@
 # Fase 4 · Guion sonoro plano a plano (generado del montaje)
 
-Cortes: 131 · en seco: 78 (60 %) · archivos distintos: 119 · eventos: 139. Auditoría oficial: `ESTUDIO/scripts/auditoria_sfx.py SALIDA/eventos_sfx.csv` → CUMPLE.
+Cortes: 131 · en seco: 78 (60 %) · archivos distintos: 120 · eventos: 140. Auditoría oficial: `ESTUDIO/scripts/auditoria_sfx.py SALIDA/eventos_sfx.csv` → CUMPLE.
 
 Leyenda: **seco** = corte sin efecto (va sobre la música); **silencio** = la música baja casi a cero antes de la frase (revelación).
 
@@ -14,16 +14,16 @@ Leyenda: **seco** = corte sin efecto (va sobre la música); **silencio** = la m�
 | 5 | 0:16.1 | Era una roca del espacio. E iba directa hacia la Tierra. | bennu | Prólogo · 66 ppm, suave, la menor −2 | seco |
 | 6 | 0:21.4 | Cayó 20 horas después. | foto 323213main Petersmeteorites | Prólogo · 66 ppm, suave, la menor −2 | **silencio** 0.7 s antes<br>ambiente_viento_01 → foley: 323213main Petersmeteorites<br>digital_glitch_05 → golpe |
 | 7 | 0:23.3 | Hoy vamos a hacer un experimento: | vídeo madrid_noche | Prólogo · 66 ppm, suave, la menor −2 | ambiente_ciudad_noche_01 → foley: madrid_noche |
-| 8 | 0:25.9 | vamos a contar lo que pasaría si esas 20 horas empezaran ahora… y el p | foto NASA iberia_0 + bólido (recreación) sobre madrid_dia · previo + 3D península: impacto | Prólogo · 66 ppm, suave, la menor −2 | riser_tension_03 → tensión<br>riser_tonal_02 → bólido: aproximación<br>whoosh_succion_reverse_04 → bólido: destello (la onda aún no ha llegado)<br>braam_cine_03 → bólido: destello<br>ambiente_tormenta_01 → bólido: retumbe<br>whoosh_aspiracion_01 → bólido 3D: aproximación |
+| 8 | 0:25.9 | vamos a contar lo que pasaría si esas 20 horas empezaran ahora… y el p | foto NASA iberia_0 + bólido (recreación) sobre madrid_dia · previo + 3D península: impacto | Prólogo · 66 ppm, suave, la menor −2 | riser_tension_03 → tensión<br>riser_tonal_02 → bólido: aproximación<br>whoosh_succion_reverse_04 → bólido: destello (la onda aún no ha llegado)<br>braam_cine_03 → bólido: destello<br>impacto_distorsion_02 → bólido: retumbe<br>whoosh_aspiracion_01 → bólido 3D: aproximación |
 | 9 | 0:33.8 | Que quede claro desde el principio: no hay ningún asteroide conocido q | foto NASA pdco_0 | Prólogo · 66 ppm, suave, la menor −2 | whoosh_aire_06 → transición |
 | 10 | 0:40.8 | Esto es un ejercicio basado en casos reales. | foto NASA bolido_0 | Prólogo · 66 ppm, suave, la menor −2 | seco |
 | 11 | 0:44.2 | Pero lo que vas a ver es exactamente lo que harían los científicos, ho | cuenta atrás H−20:00 | Prólogo · 66 ppm, suave, la menor −2 | foley_reloj_03 → cuenta atrás: reloj |
-| 12 | 0:50.9 | Y al final sabrás la única cosa que tendrías que hacer tú para salvart | 3D península: estrecha | Prólogo · 66 ppm, suave, la menor −2 | whoosh_doppler_01 → transición |
+| 12 | 0:50.9 | Y al final sabrás la única cosa que tendrías que hacer tú para salvart | vídeo persiana | Prólogo · 66 ppm, suave, la menor −2 | whoosh_doppler_01 → transición |
 | 13 | 0:57.2 | Te adelanto que no es huir. | vídeo ventana_mujer | Prólogo · 66 ppm, suave, la menor −2 | **silencio** 0.5 s antes<br>seco |
 | 14 | 0:59.9 | LOGO | logo | Prólogo · 66 ppm, suave, la menor −2 | whoosh_aire_05 → logo<br>whoosh_aspiracion_02 → tarjeta de capítulo (succión) |
 | 15 | 1:01.6 | (sin voz) | tarjeta de capítulo 1 · El punto de luz | Prólogo · 66 ppm, suave, la menor −2 | **silencio** 0.4 s antes<br>impacto_seco_02 → tarjeta de capítulo |
-| 16 | 1:04.2 | Lucía está en Madrid, terminando de cenar con su hijo. No sabe nada. | vídeo madrid_noche + vídeo cena | Cap. 1 · 84 ppm, pulso | ambiente_ciudad_noche_02 → foley: madrid_noche |
-| 17 | 1:09.6 | Al otro lado del mundo, un telescopio que vigila el cielo cada noche | vídeo guadarrama + foto Mountlemmonobservatory | Cap. 1 · 84 ppm, pulso | ambiente_campo_noche_01 → foley: guadarrama |
+| 16 | 1:04.2 | Lucía está en Madrid, terminando de cenar con su hijo. No sabe nada. | vídeo madrid_noche | Cap. 1 · 84 ppm, pulso | ambiente_ciudad_noche_02 → foley: madrid_noche |
+| 17 | 1:09.6 | Al otro lado del mundo, un telescopio que vigila el cielo cada noche | vídeo telescopio + foto Mountlemmonobservatory | Cap. 1 · 84 ppm, pulso | ambiente_campo_noche_01 → foley: telescopio |
 | 18 | 1:15.1 | encuentra un punto que se mueve deprisa. El programa lo marca. Un astr | foto NASA observatorio_0 | Cap. 1 · 84 ppm, pulso | whoosh_grave_02 → transición<br>foley_latido_05 → cuenta atrás: reloj<br>foley_obturador_01 → foley: n:observatorio_0 |
 | 19 | 1:22.1 | Lo primero que hace no es avisar a nadie. Es pedir ayuda: | foto NASA perseidas_2 | Cap. 1 · 84 ppm, pulso | seco |
 | 20 | 1:27.2 | manda los datos a un centro que recoge las observaciones de todo el pl | cartela «MINOR PLANET CENTER» | Cap. 1 · 84 ppm, pulso | seco |
@@ -44,7 +44,7 @@ Leyenda: **seco** = corte sin efecto (va sobre la música); **silencio** = la m�
 | 35 | 2:49.6 | Te estarás preguntando: si hay telescopios vigilando el cielo cada noc | vídeo telescopio | Cap. 2 · 92 ppm | ambiente_campo_noche_01 → foley: telescopio |
 | 36 | 2:54.2 | ¿cómo es posible que una roca aparezca con solo 20 horas de margen? | cartela «¿SOLO 20 HORAS?» | Cap. 2 · 92 ppm | seco |
 | 37 | 2:59.7 | La respuesta es el tamaño. Una piedra de cuatro metros, a millones de  | parallax NASA perseidas_2 | Cap. 2 · 92 ppm | whoosh_grave_03 → transición |
-| 38 | 3:05.5 | refleja tan poca luz como una vela vista desde el otro lado del país.  | foto NASA iberia_3 + vídeo guadarrama | Cap. 2 · 92 ppm | seco |
+| 38 | 3:05.5 | refleja tan poca luz como una vela vista desde el otro lado del país.  | foto NASA iberia_3 + bennu | Cap. 2 · 92 ppm | seco |
 | 39 | 3:14.6 | Es como intentar ver un grano de arena en un campo de fútbol de noche. | parallax NASA perseidas_1 | Cap. 2 · 92 ppm | seco |
 | 40 | 3:21.3 | Y hay un punto ciego peor todavía: el Sol. | foto NASA sol_0 | Cap. 2 · 92 ppm | **silencio** 0.5 s antes<br>impacto_seco_05 → golpe |
 | 41 | 3:25.2 | Los telescopios no pueden mirar hacia él. Lo que llega desde esa direc | foto NASA amanecer_4 + foto NASA sol_1 | Cap. 2 · 92 ppm | whoosh_rapido_02 → transición |
@@ -57,14 +57,14 @@ Leyenda: **seco** = corte sin efecto (va sobre la música); **silencio** = la m�
 | 48 | 3:58.5 | Luego, en qué mitad. Luego, en qué país. | foto NASA iberia_0 | Cap. 3 · 76 ppm, suave, −3 | foley_latido_02 → cuenta atrás: reloj |
 | 49 | 4:01.9 | En nuestro experimento, a las tres de la mañana, la línea cruza la pen | foto NASA iberia_3 | Cap. 3 · 76 ppm, suave, −3 | whoosh_aire_08 → transición |
 | 50 | 4:07.8 | Los organismos de defensa planetaria avisan a los gobiernos | foto NASA pdco_1 | Cap. 3 · 76 ppm, suave, −3 | seco |
-| 51 | 4:11.6 | y Protección Civil recibe un mensaje que nadie había recibido nunca. | foto NASA control_2 | Cap. 3 · 76 ppm, suave, −3 | seco |
+| 51 | 4:11.6 | y Protección Civil recibe un mensaje que nadie había recibido nunca. | cartela «AVISO A PROTECCIÓN CIVIL» | Cap. 3 · 76 ppm, suave, −3 | seco |
 | 52 | 4:16.3 | Imagina que Lucía duerme. Su móvil, en la mesilla, todavía no ha sonad | vídeo madrid_noche | Cap. 3 · 76 ppm, suave, −3 | whoosh_aire_10 → transición<br>ambiente_ciudad_noche_01 → foley: madrid_noche |
 | 53 | 4:21.7 | Mañana le toca llevar al niño al colegio. | vídeo colegio | Cap. 3 · 76 ppm, suave, −3 | seco |
 | 54 | 4:25.2 | Con cada nueva medida, los ordenadores dibujan sobre el mapa una franj | 3D península: estrecha2 | Cap. 3 · 76 ppm, suave, −3 | seco |
 | 55 | 4:32.2 | Al principio cruza medio planeta. Hora a hora se va estrechando, como  | 3D península: estrecha2 | Cap. 3 · 76 ppm, suave, −3 | whoosh_doppler_03 → transición<br>riser_shepard_01 → tensión |
-| 56 | 4:39.7 | En 2008, la NASA llegó a calcular la zona de caída con tanta precisión | vídeo desierto | Cap. 3 · 76 ppm, suave, −3 | ambiente_viento_02 → foley: desierto |
-| 57 | 4:45.5 | que meses después la usaron como mapa del tesoro. | foto 323213main Petersmeteorites | Cap. 3 · 76 ppm, suave, −3 | ambiente_viento_03 → foley: 323213main Petersmeteorites<br>impacto_tambor_03 → golpe |
-| 58 | 4:49.4 | Una búsqueda guiada por esos cálculos encontró los primeros meteoritos | vídeo desierto | Cap. 3 · 76 ppm, suave, −3 | ambiente_viento_01 → foley: desierto |
+| 56 | 4:39.7 | En 2008, la NASA llegó a calcular la zona de caída con tanta precisión | gráfico: 5 medidas → línea | Cap. 3 · 76 ppm, suave, −3 | digital_bip_03 → foley: med |
+| 57 | 4:45.5 | que meses después la usaron como mapa del tesoro. | foto 323213main Petersmeteorites | Cap. 3 · 76 ppm, suave, −3 | ambiente_viento_02 → foley: 323213main Petersmeteorites<br>impacto_tambor_03 → golpe |
+| 58 | 4:49.4 | Una búsqueda guiada por esos cálculos encontró los primeros meteoritos | vídeo desierto | Cap. 3 · 76 ppm, suave, −3 | ambiente_viento_03 → foley: desierto |
 | 59 | 4:54.8 | Primero de Portugal a Cataluña. Luego, más estrecha. Y empieza a pasar | foto NASA iberia_2 + foto NASA madrid_1 | Cap. 3 · 76 ppm, suave, −3 | seco |
 | 60 | 5:01.5 | Mientras tanto, cerca de Roma, se encienden las luces de la oficina de | foto NASA espana_noche_0 | Cap. 3 · 76 ppm, suave, −3 | whoosh_grave_04 → transición |
 | 61 | 5:08.5 | Allí, y en su equivalente de la NASA en California, cruzan las medidas | foto NASA goldstone_1 | Cap. 3 · 76 ppm, suave, −3 | digital_escaneo_03 → foley: n:goldstone_1 |
@@ -78,7 +78,7 @@ Leyenda: **seco** = corte sin efecto (va sobre la música); **silencio** = la m�
 | 69 | 5:50.8 | Desde tan lejos, un asteroide es solo un punto de luz. Uno pequeño y b | foto NASA observatorio_0 + bennu | Cap. 4 · 96 ppm | whoosh_aire_02 → transición<br>foley_obturador_02 → foley: n:observatorio_0 |
 | 70 | 6:00.2 | 2008 TC3 medía unos cuatro metros: como una furgoneta. | cartela «UNOS 4 METROS» | Cap. 4 · 96 ppm | impacto_metal_06 → golpe |
 | 71 | 6:04.1 | ¿Y qué le pasó? Que nunca tocó el suelo: explotó a 37 kilómetros de al | foto NASA bolido_0 | Cap. 4 · 96 ppm | seco |
-| 72 | 6:10.4 | con la energía de una bomba pequeña, sobre un desierto vacío. Después  | foto 323213main Petersmeteorites | Cap. 4 · 96 ppm | ambiente_viento_02 → foley: 323213main Petersmeteorites |
+| 72 | 6:10.4 | con la energía de una bomba pequeña, sobre un desierto vacío. Después  | foto 323213main Petersmeteorites | Cap. 4 · 96 ppm | ambiente_viento_01 → foley: 323213main Petersmeteorites |
 | 73 | 6:17.4 | ¿Y por qué explotan en el aire en vez de chocar? Por la velocidad. | gráfico 3D propio: compresión del aire · cono | Cap. 4 · 96 ppm | whoosh_aire_09 → transición<br>whoosh_doppler_04 → foley: comp:cono |
 | 74 | 6:23.3 | Una roca así entra a decenas de miles de kilómetros por hora y aplasta | gráfico 3D propio: compresión del aire · cono | Cap. 4 · 96 ppm | whoosh_grave_05 → foley: comp:cono |
 | 75 | 6:31.1 | Ese aire comprimido se calienta muchísimo. | gráfico 3D propio: compresión del aire · cono | Cap. 4 · 96 ppm | whoosh_doppler_05 → foley: comp:cono |
@@ -90,7 +90,7 @@ Leyenda: **seco** = corte sin efecto (va sobre la música); **silencio** = la m�
 | 81 | 7:04.0 | 15 de febrero de 2013. Cheliábinsk, Rusia. | cartela «CHELIÁBINSK · 15·02·2013» | H−6 Cheliábinsk · 100 ppm, +2 | impacto_seco_06 → golpe |
 | 82 | 7:07.1 | Una roca de unos 17 a 20 metros entra en la atmósfera. Nadie la había  | bólido (recreación) sobre taiga · entrada | H−6 Cheliábinsk · 100 ppm, +2 | whoosh_aire_03 → transición<br>riser_tension_01 → bólido: aproximación |
 | 83 | 7:14.1 | ¿Te acuerdas del punto ciego? Llegaba justo desde la dirección del Sol | foto NASA sol_0 | H−6 Cheliábinsk · 100 ppm, +2 | seco |
-| 84 | 7:19.2 | Explotó en el cielo con un destello más brillante que el Sol. | bólido (recreación) sobre taiga · suelo | H−6 Cheliábinsk · 100 ppm, +2 | riser_tonal_03 → bólido: aproximación<br>impacto_cine_07 → bólido: destello<br>impacto_distorsion_02 → bólido: retumbe |
+| 84 | 7:19.2 | Explotó en el cielo con un destello más brillante que el Sol. | bólido (recreación) sobre taiga · suelo | H−6 Cheliábinsk · 100 ppm, +2 | riser_tonal_03 → bólido: aproximación<br>impacto_cine_07 → bólido: destello<br>impacto_distorsion_03 → bólido: retumbe |
 | 85 | 7:24.2 | Y la gente hizo lo que haríamos todos: correr a la ventana a mirar. | vídeo ventana_mujer (encuadre propio) | H−6 Cheliábinsk · 100 ppm, +2 | seco |
 | 86 | 7:31.1 | Minutos después llegó la onda expansiva. | vídeo cristal_roto | H−6 Cheliábinsk · 100 ppm, +2 | **silencio** 1.0 s antes<br>braam_cine_04 → golpe fuerte<br>braam_cine_02 → onda expansiva (impacto)<br>foley_cristal_02 → foley: cristal_roto<br>impacto_distorsion_05 → onda expansiva (retumbe)<br>foley_cristal_01 → onda: cristales que vibran |
 | 87 | 7:33.7 | Rompió los cristales de unos 7.200 edificios. Hubo casi 1.500 heridos. | cartela «1.491 HERIDOS» | H−6 Cheliábinsk · 100 ppm, +2 | impacto_tambor_04 → golpe |
@@ -113,12 +113,12 @@ Leyenda: **seco** = corte sin efecto (va sobre la música); **silencio** = la m�
 | 104 | 9:06.8 | Y millones de personas, por primera vez en su vida, miran el cielo a l | vídeo miran_cielo | Cap. 5 · 88 ppm, −1 | whoosh_aire_05 → transición<br>riser_tonal_06 → tensión<br>whoosh_succion_reverse_02 → tarjeta de capítulo (succión) |
 | 105 | 9:14.7 | (sin voz) | tarjeta de capítulo 6 · Hora cero | Cap. 5 · 88 ppm, −1 | **silencio** 0.4 s antes<br>impacto_seco_04 → tarjeta de capítulo |
 | 106 | 9:17.3 | Pero falta la pregunta que todos tenemos en la cabeza: ¿y si fuera de  | cartela «¿Y SI DESTRUYE CIUDADES?» | Cap. 6 · 80 ppm, suave, −2 | drone_tenso_04 → inicio de tramo tenso (drone) |
-| 107 | 9:24.7 | Hay un caso así en la historia moderna. En 1908, en Tunguska, en plena | vídeo taiga + foto Tunguska Ereignis-1 | Cap. 6 · 80 ppm, suave, −2 | ambiente_viento_03 → foley: taiga |
+| 107 | 9:24.7 | Hay un caso así en la historia moderna. En 1908, en Tunguska, en plena | vídeo taiga + foto Tunguska Ereignis-1 | Cap. 6 · 80 ppm, suave, −2 | ambiente_viento_02 → foley: taiga |
 | 108 | 9:34.2 | La roca medía unos 50 o 60 metros y estalló a entre 5 y 10 kilómetros  | bennu | Cap. 6 · 80 ppm, suave, −2 | whoosh_grave_01 → transición |
 | 109 | 9:41.6 | Derribó unos 30 millones de árboles en 2.150 kilómetros cuadrados. | foto Tunguska Ereignis-1 | Cap. 6 · 80 ppm, suave, −2 | seco |
 | 110 | 9:45.9 | Más de tres veces la superficie del municipio de Madrid. | mapa Tunguska sobre Comunidad de Madrid | Cap. 6 · 80 ppm, suave, −2 | digital_escaneo_04 → foley: tung |
-| 111 | 9:50.1 | Por suerte, allí no vivía casi nadie. | vídeo taiga | Cap. 6 · 80 ppm, suave, −2 | seco |
-| 112 | 9:53.2 | Aquí viene la buena noticia: los grandes son los más fáciles de ver. L | foto NASA goldstone_0 + foto NASA neosurveyor_0 | Cap. 6 · 80 ppm, suave, −2 | whoosh_aire_06 → transición<br>digital_bip_03 → foley: n:goldstone_0 |
+| 111 | 9:50.1 | Por suerte, allí no vivía casi nadie. | vídeo taiga | Cap. 6 · 80 ppm, suave, −2 | ambiente_viento_03 → foley: taiga |
+| 112 | 9:53.2 | Aquí viene la buena noticia: los grandes son los más fáciles de ver. L | foto NASA goldstone_0 + foto NASA neosurveyor_0 | Cap. 6 · 80 ppm, suave, −2 | whoosh_aire_06 → transición<br>digital_bip_04 → foley: n:goldstone_0 |
 | 113 | 10:01.0 | En 2024 se descubrió uno de unos 60 metros, 2024 YR4. | ficha «2024 YR4» | Cap. 6 · 80 ppm, suave, −2 | digital_glitch_08 → golpe<br>foley_sello_01 → foley: ficha |
 | 114 | 10:05.7 | Durante unas semanas, la probabilidad de que chocara en 2032 llegó al  | foto NASA didymos_0 | Cap. 6 · 80 ppm, suave, −2 | seco |
 | 115 | 10:13.1 | Siguieron observándolo… y en menos de un mes quedó descartado. | cartela «DE 3,1 % A 0 %» | Cap. 6 · 80 ppm, suave, −2 | seco |
@@ -128,7 +128,7 @@ Leyenda: **seco** = corte sin efecto (va sobre la música); **silencio** = la m�
 | 119 | 10:34.5 | Para eso hacen falta años de aviso, no horas. Por eso los que llegan c | foto NASA dartimp_5 + foto NASA dartimp_4 | Cap. 6 · 80 ppm, suave, −2 | seco |
 | 120 | 10:42.8 | Las tres y cuarto de la tarde. Lucía está en el pasillo de casa, lejos | vídeo pasillo + vídeo madrid_dia | H−0 · 104 ppm, +3 | drone_agudo_02 → inicio de tramo tenso (drone)<br>foley_pasos_02 → foley: pasillo<br>ambiente_ciudad_noche_02 → foley: madrid_dia |
 | 121 | 10:51.4 | Fuera, media España mira al cielo por la tele. | vídeo madrid_dia | H−0 · 104 ppm, +3 | whoosh_grave_02 → transición |
-| 122 | 10:55.3 | Un destello cruza la península de oeste a este. | 3D península: impacto + bólido (recreación) sobre NASA iberia_2 · iss | H−0 · 104 ppm, +3 | riser_tension_02 → bólido 3D: aproximación<br>whoosh_succion_reverse_03 → bólido: destello (la onda aún no ha llegado)<br>impacto_cine_01 → bólido: destello<br>ambiente_tormenta_02 → bólido: retumbe<br>riser_tonal_04 → bólido: aproximación<br>whoosh_aspiracion_01 → bólido: destello (la onda aún no ha llegado) |
+| 122 | 10:55.3 | Un destello cruza la península de oeste a este. | 3D península: impacto + bólido (recreación) sobre NASA iberia_2 · iss | H−0 · 104 ppm, +3 | riser_tension_02 → bólido 3D: aproximación<br>whoosh_succion_reverse_03 → bólido: destello (la onda aún no ha llegado)<br>impacto_cine_01 → bólido: destello<br>impacto_distorsion_04 → bólido: retumbe<br>riser_tonal_04 → bólido: aproximación<br>whoosh_aspiracion_01 → bólido: destello (la onda aún no ha llegado) |
 | 123 | 11:03.0 | Durante un segundo, en Madrid hay dos soles. | bólido (recreación) sobre tejados · soles | H−0 · 104 ppm, +3 | seco |
 | 124 | 11:08.5 | Silencio. | bólido (recreación) sobre tejados · calma | H−0 · 104 ppm, +3 | **silencio** 1.0 s antes<br>seco |
 | 125 | 11:11.1 | Y entonces, el estruendo: la onda llega, las ventanas vibran… y aguant | vídeo persiana | H−0 · 104 ppm, +3 | impacto_cine_08 → golpe fuerte<br>braam_cine_09 → onda expansiva (impacto)<br>impacto_distorsion_06 → onda expansiva (retumbe)<br>foley_cristal_02 → onda: cristales que vibran |

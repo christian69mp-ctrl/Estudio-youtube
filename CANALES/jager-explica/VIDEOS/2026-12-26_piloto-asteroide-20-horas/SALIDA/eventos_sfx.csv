@@ -13,7 +13,7 @@ t_segundos,archivo
 28.52,riser/riser_tonal_02.flac
 29.28,whoosh/whoosh_succion_reverse_04.flac
 30.61,braam_drone/braam_cine_03.flac
-31.01,ambiente/ambiente_tormenta_01.flac
+31.01,impacto/impacto_distorsion_02.flac
 31.13,whoosh/whoosh_aspiracion_01.flac
 33.63,whoosh/whoosh_aire_06.flac
 44.25,foley/foley_reloj_03.flac
@@ -58,10 +58,10 @@ t_segundos,archivo
 256.30,ambiente/ambiente_ciudad_noche_01.flac
 272.13,whoosh/whoosh_doppler_03.flac
 272.25,riser/riser_shepard_01.flac
-279.70,ambiente/ambiente_viento_02.flac
-285.55,ambiente/ambiente_viento_03.flac
+279.85,digital/digital_bip_03.flac
+285.55,ambiente/ambiente_viento_02.flac
 285.55,impacto/impacto_tambor_03.flac
-289.40,ambiente/ambiente_viento_01.flac
+289.40,ambiente/ambiente_viento_03.flac
 301.38,whoosh/whoosh_grave_04.flac
 308.70,digital/digital_escaneo_03.flac
 319.73,whoosh/whoosh_rapido_03.flac
@@ -73,7 +73,7 @@ t_segundos,archivo
 350.68,whoosh/whoosh_aire_02.flac
 350.95,foley/foley_obturador_02.flac
 360.25,impacto/impacto_metal_06.flac
-370.35,ambiente/ambiente_viento_02.flac
+370.35,ambiente/ambiente_viento_01.flac
 377.28,whoosh/whoosh_aire_09.flac
 377.55,whoosh/whoosh_doppler_04.flac
 383.40,whoosh/whoosh_grave_05.flac
@@ -88,7 +88,7 @@ t_segundos,archivo
 428.92,riser/riser_tension_01.flac
 439.15,riser/riser_tonal_03.flac
 441.93,impacto/impacto_cine_07.flac
-442.33,impacto/impacto_distorsion_02.flac
+442.33,impacto/impacto_distorsion_03.flac
 451.05,braam_drone/braam_cine_04.flac
 451.10,braam_drone/braam_cine_02.flac
 451.20,foley/foley_cristal_02.flac
@@ -113,11 +113,12 @@ t_segundos,archivo
 552.46,whoosh/whoosh_succion_reverse_02.flac
 554.65,impacto/impacto_seco_04.flac
 557.25,braam_drone/drone_tenso_04.flac
-564.70,ambiente/ambiente_viento_03.flac
+564.70,ambiente/ambiente_viento_02.flac
 574.03,whoosh/whoosh_grave_01.flac
 586.00,digital/digital_escaneo_04.flac
+590.10,ambiente/ambiente_viento_03.flac
 593.03,whoosh/whoosh_aire_06.flac
-593.30,digital/digital_bip_03.flac
+593.30,digital/digital_bip_04.flac
 601.00,digital/digital_glitch_08.flac
 601.15,foley/foley_sello_01.flac
 621.48,whoosh/whoosh_doppler_01.flac
@@ -129,7 +130,7 @@ t_segundos,archivo
 655.25,riser/riser_tension_02.flac
 657.96,whoosh/whoosh_succion_reverse_03.flac
 658.69,impacto/impacto_cine_01.flac
-659.09,ambiente/ambiente_tormenta_02.flac
+659.09,impacto/impacto_distorsion_04.flac
 659.13,riser/riser_tonal_04.flac
 661.67,whoosh/whoosh_aspiracion_01.flac
 671.10,impacto/impacto_cine_08.flac

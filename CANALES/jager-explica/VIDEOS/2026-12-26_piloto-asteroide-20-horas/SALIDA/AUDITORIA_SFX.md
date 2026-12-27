@@ -1,7 +1,7 @@
 # Auditoría de SFX · piloto asteroide v5
 
-- Archivos distintos usados: **119** (banco: 225) · familias: **7** (ambiente, braam_drone, digital, foley, impacto, riser, whoosh)
-- Cortes: 131 · en seco: 78 (**60 %**) · eventos de sonido: 139
+- Archivos distintos usados: **120** (banco: 225) · familias: **7** (ambiente, braam_drone, digital, foley, impacto, riser, whoosh)
+- Cortes: 131 · en seco: 78 (**60 %**) · eventos de sonido: 140
 - Regla 2 (≥ 90 s entre usos, ≤ 3 usos): **CUMPLE**
 - Origen: banco compartido ESTUDIO/SFX_BANCO (síntesis propia, licencia propia, apta para uso comercial sin atribución).
 
@@ -15,13 +15,13 @@
 | whoosh_grave_01 | whoosh | 2 | 11.3, 574.0 | 563 s |
 | foley_obturador_06 | foley | 1 | 11.6 | — |
 | digital_glitch_05 | digital | 1 | 21.4 | — |
-| ambiente_viento_01 | ambiente | 3 | 21.4, 139.0, 289.4 | 118 s |
+| ambiente_viento_01 | ambiente | 3 | 21.4, 139.0, 370.4 | 118 s |
 | ambiente_ciudad_noche_01 | ambiente | 3 | 23.3, 256.3, 502.8 | 233 s |
 | riser_tension_03 | riser | 1 | 25.9 | — |
 | riser_tonal_02 | riser | 1 | 28.5 | — |
 | whoosh_succion_reverse_04 | whoosh | 1 | 29.3 | — |
 | braam_cine_03 | braam_drone | 1 | 30.6 | — |
-| ambiente_tormenta_01 | ambiente | 1 | 31.0 | — |
+| impacto_distorsion_02 | impacto | 1 | 31.0 | — |
 | whoosh_aspiracion_01 | whoosh | 2 | 31.1, 661.7 | 631 s |
 | whoosh_aire_06 | whoosh | 2 | 33.6, 593.0 | 559 s |
 | foley_reloj_03 | foley | 1 | 44.2 | — |
@@ -43,10 +43,10 @@
 | impacto_metal_03 | impacto | 1 | 118.6 | — |
 | digital_glitch_06 | digital | 1 | 121.2 | — |
 | foley_papel_hoja_04 | foley | 1 | 121.4 | — |
-| ambiente_viento_02 | ambiente | 3 | 125.1, 279.7, 370.4 | 91 s |
+| ambiente_viento_02 | ambiente | 3 | 125.1, 285.5, 564.7 | 160 s |
 | foley_papel_hoja_05 | foley | 1 | 128.7 | — |
 | whoosh_aire_07 | whoosh | 2 | 133.9, 708.6 | 575 s |
-| ambiente_viento_03 | ambiente | 3 | 134.0, 285.5, 564.7 | 152 s |
+| ambiente_viento_03 | ambiente | 3 | 134.0, 289.4, 590.1 | 155 s |
 | impacto_metal_05 | impacto | 1 | 144.1 | — |
 | foley_reloj_04 | foley | 1 | 144.1 | — |
 | whoosh_doppler_02 | whoosh | 1 | 157.3 | — |
@@ -63,6 +63,7 @@
 | whoosh_aire_10 | whoosh | 1 | 256.2 | — |
 | whoosh_doppler_03 | whoosh | 1 | 272.1 | — |
 | riser_shepard_01 | riser | 1 | 272.2 | — |
+| digital_bip_03 | digital | 1 | 279.8 | — |
 | impacto_tambor_03 | impacto | 1 | 285.5 | — |
 | whoosh_grave_04 | whoosh | 1 | 301.4 | — |
 | digital_escaneo_03 | digital | 1 | 308.7 | — |
@@ -89,7 +90,7 @@
 | riser_tension_01 | riser | 1 | 428.9 | — |
 | riser_tonal_03 | riser | 1 | 439.2 | — |
 | impacto_cine_07 | impacto | 1 | 441.9 | — |
-| impacto_distorsion_02 | impacto | 1 | 442.3 | — |
+| impacto_distorsion_03 | impacto | 1 | 442.3 | — |
 | braam_cine_04 | braam_drone | 1 | 451.1 | — |
 | braam_cine_02 | braam_drone | 1 | 451.1 | — |
 | impacto_distorsion_05 | impacto | 1 | 451.4 | — |
@@ -111,7 +112,7 @@
 | impacto_seco_04 | impacto | 1 | 554.7 | — |
 | drone_tenso_04 | braam_drone | 1 | 557.3 | — |
 | digital_escaneo_04 | digital | 1 | 586.0 | — |
-| digital_bip_03 | digital | 1 | 593.3 | — |
+| digital_bip_04 | digital | 1 | 593.3 | — |
 | digital_glitch_08 | digital | 1 | 601.0 | — |
 | foley_sello_01 | foley | 1 | 601.2 | — |
 | digital_glitch_10 | digital | 1 | 628.7 | — |
@@ -120,7 +121,7 @@
 | riser_tension_02 | riser | 1 | 655.3 | — |
 | whoosh_succion_reverse_03 | whoosh | 1 | 658.0 | — |
 | impacto_cine_01 | impacto | 1 | 658.7 | — |
-| ambiente_tormenta_02 | ambiente | 1 | 659.1 | — |
+| impacto_distorsion_04 | impacto | 1 | 659.1 | — |
 | riser_tonal_04 | riser | 1 | 659.1 | — |
 | impacto_cine_08 | impacto | 1 | 671.1 | — |
 | braam_cine_09 | braam_drone | 1 | 671.2 | — |
@@ -145,7 +146,7 @@
 | 28.5 | riser_tonal_02 | bólido: aproximación |
 | 29.3 | whoosh_succion_reverse_04 | bólido: destello (la onda aún no ha llegado) |
 | 30.6 | braam_cine_03 | bólido: destello |
-| 31.0 | ambiente_tormenta_01 | bólido: retumbe |
+| 31.0 | impacto_distorsion_02 | bólido: retumbe |
 | 31.1 | whoosh_aspiracion_01 | bólido 3D: aproximación |
 | 33.6 | whoosh_aire_06 | transición |
 | 44.2 | foley_reloj_03 | cuenta atrás: reloj |
@@ -155,7 +156,7 @@
 | 60.7 | impacto_metal_02 | logo |
 | 61.6 | impacto_seco_02 | tarjeta de capítulo |
 | 64.2 | ambiente_ciudad_noche_02 | foley: madrid_noche |
-| 69.6 | ambiente_campo_noche_01 | foley: guadarrama |
+| 69.6 | ambiente_campo_noche_01 | foley: telescopio |
 | 75.0 | whoosh_grave_02 | transición |
 | 75.1 | foley_latido_05 | cuenta atrás: reloj |
 | 75.2 | foley_obturador_01 | foley: n:observatorio_0 |
@@ -190,10 +191,10 @@
 | 256.3 | ambiente_ciudad_noche_01 | foley: madrid_noche |
 | 272.1 | whoosh_doppler_03 | transición |
 | 272.2 | riser_shepard_01 | tensión |
-| 279.7 | ambiente_viento_02 | foley: desierto |
-| 285.5 | ambiente_viento_03 | foley: 323213main Petersmeteorites |
+| 279.8 | digital_bip_03 | foley: med |
+| 285.5 | ambiente_viento_02 | foley: 323213main Petersmeteorites |
 | 285.5 | impacto_tambor_03 | golpe |
-| 289.4 | ambiente_viento_01 | foley: desierto |
+| 289.4 | ambiente_viento_03 | foley: desierto |
 | 301.4 | whoosh_grave_04 | transición |
 | 308.7 | digital_escaneo_03 | foley: n:goldstone_1 |
 | 319.7 | whoosh_rapido_03 | transición |
@@ -205,7 +206,7 @@
 | 350.7 | whoosh_aire_02 | transición |
 | 350.9 | foley_obturador_02 | foley: n:observatorio_0 |
 | 360.2 | impacto_metal_06 | golpe |
-| 370.4 | ambiente_viento_02 | foley: 323213main Petersmeteorites |
+| 370.4 | ambiente_viento_01 | foley: 323213main Petersmeteorites |
 | 377.3 | whoosh_aire_09 | transición |
 | 377.6 | whoosh_doppler_04 | foley: comp:cono |
 | 383.4 | whoosh_grave_05 | foley: comp:cono |
@@ -220,7 +221,7 @@
 | 428.9 | riser_tension_01 | bólido: aproximación |
 | 439.2 | riser_tonal_03 | bólido: aproximación |
 | 441.9 | impacto_cine_07 | bólido: destello |
-| 442.3 | impacto_distorsion_02 | bólido: retumbe |
+| 442.3 | impacto_distorsion_03 | bólido: retumbe |
 | 451.1 | braam_cine_04 | golpe fuerte |
 | 451.1 | braam_cine_02 | onda expansiva (impacto) |
 | 451.2 | foley_cristal_02 | foley: cristal_roto |
@@ -245,11 +246,12 @@
 | 552.5 | whoosh_succion_reverse_02 | tarjeta de capítulo (succión) |
 | 554.7 | impacto_seco_04 | tarjeta de capítulo |
 | 557.3 | drone_tenso_04 | inicio de tramo tenso (drone) |
-| 564.7 | ambiente_viento_03 | foley: taiga |
+| 564.7 | ambiente_viento_02 | foley: taiga |
 | 574.0 | whoosh_grave_01 | transición |
 | 586.0 | digital_escaneo_04 | foley: tung |
+| 590.1 | ambiente_viento_03 | foley: taiga |
 | 593.0 | whoosh_aire_06 | transición |
-| 593.3 | digital_bip_03 | foley: n:goldstone_0 |
+| 593.3 | digital_bip_04 | foley: n:goldstone_0 |
 | 601.0 | digital_glitch_08 | golpe |
 | 601.2 | foley_sello_01 | foley: ficha |
 | 621.5 | whoosh_doppler_01 | transición |
@@ -261,7 +263,7 @@
 | 655.3 | riser_tension_02 | bólido 3D: aproximación |
 | 658.0 | whoosh_succion_reverse_03 | bólido: destello (la onda aún no ha llegado) |
 | 658.7 | impacto_cine_01 | bólido: destello |
-| 659.1 | ambiente_tormenta_02 | bólido: retumbe |
+| 659.1 | impacto_distorsion_04 | bólido: retumbe |
 | 659.1 | riser_tonal_04 | bólido: aproximación |
 | 661.7 | whoosh_aspiracion_01 | bólido: destello (la onda aún no ha llegado) |
 | 671.1 | impacto_cine_08 | golpe fuerte |

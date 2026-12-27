@@ -14,12 +14,12 @@
 | 9 | 0:33.8 | 0:40.8 | Que quede claro desde el principio: no hay ningún asteroide conocido que vaya a chocar contra nosotros. | foto NASA pdco_0 |
 | 10 | 0:40.8 | 0:44.2 | Esto es un ejercicio basado en casos reales. | foto NASA bolido_0 |
 | 11 | 0:44.2 | 0:50.9 | Pero lo que vas a ver es exactamente lo que harían los científicos, hora a hora. | cuenta atrás H−20:00 |
-| 12 | 0:50.9 | 0:56.8 | Y al final sabrás la única cosa que tendrías que hacer tú para salvarte. | 3D península: estrecha |
+| 12 | 0:50.9 | 0:56.8 | Y al final sabrás la única cosa que tendrías que hacer tú para salvarte. | vídeo persiana |
 | 13 | 0:57.2 | 0:59.9 | Te adelanto que no es huir. | vídeo ventana_mujer |
 | 14 | 0:59.9 | 1:01.2 | LOGO | logo |
 | 15 | 1:01.6 | 1:04.2 | (sin voz) | tarjeta de capítulo 1 · El punto de luz |
-| 16 | 1:04.2 | 1:09.6 | Lucía está en Madrid, terminando de cenar con su hijo. No sabe nada. | vídeo madrid_noche + vídeo cena |
-| 17 | 1:09.6 | 1:15.1 | Al otro lado del mundo, un telescopio que vigila el cielo cada noche | vídeo guadarrama + foto Mountlemmonobservatory |
+| 16 | 1:04.2 | 1:09.6 | Lucía está en Madrid, terminando de cenar con su hijo. No sabe nada. | vídeo madrid_noche |
+| 17 | 1:09.6 | 1:15.1 | Al otro lado del mundo, un telescopio que vigila el cielo cada noche | vídeo telescopio + foto Mountlemmonobservatory |
 | 18 | 1:15.1 | 1:22.1 | encuentra un punto que se mueve deprisa. El programa lo marca. Un astrónomo lo mira dos veces. | foto NASA observatorio_0 |
 | 19 | 1:22.1 | 1:27.2 | Lo primero que hace no es avisar a nadie. Es pedir ayuda: | foto NASA perseidas_2 |
 | 20 | 1:27.2 | 1:35.0 | manda los datos a un centro que recoge las observaciones de todo el planeta, el Centro de Planetas Menores. | cartela «MINOR PLANET CENTER» |
@@ -40,7 +40,7 @@
 | 35 | 2:49.6 | 2:54.2 | Te estarás preguntando: si hay telescopios vigilando el cielo cada noche, | vídeo telescopio |
 | 36 | 2:54.2 | 2:59.7 | ¿cómo es posible que una roca aparezca con solo 20 horas de margen? | cartela «¿SOLO 20 HORAS?» |
 | 37 | 2:59.7 | 3:05.5 | La respuesta es el tamaño. Una piedra de cuatro metros, a millones de kilómetros, | parallax NASA perseidas_2 |
-| 38 | 3:05.5 | 3:14.6 | refleja tan poca luz como una vela vista desde el otro lado del país. Solo se ve cuando ya está muy cerca. | foto NASA iberia_3 + vídeo guadarrama |
+| 38 | 3:05.5 | 3:14.6 | refleja tan poca luz como una vela vista desde el otro lado del país. Solo se ve cuando ya está muy cerca. | foto NASA iberia_3 + bennu |
 | 39 | 3:14.6 | 3:20.8 | Es como intentar ver un grano de arena en un campo de fútbol de noche. | parallax NASA perseidas_1 |
 | 40 | 3:21.3 | 3:25.2 | Y hay un punto ciego peor todavía: el Sol. | foto NASA sol_0 |
 | 41 | 3:25.2 | 3:31.8 | Los telescopios no pueden mirar hacia él. Lo que llega desde esa dirección llega sin avisar. | foto NASA amanecer_4 + foto NASA sol_1 |
@@ -53,12 +53,12 @@
 | 48 | 3:58.5 | 4:01.9 | Luego, en qué mitad. Luego, en qué país. | foto NASA iberia_0 |
 | 49 | 4:01.9 | 4:07.8 | En nuestro experimento, a las tres de la mañana, la línea cruza la península. | foto NASA iberia_3 |
 | 50 | 4:07.8 | 4:11.6 | Los organismos de defensa planetaria avisan a los gobiernos | foto NASA pdco_1 |
-| 51 | 4:11.6 | 4:16.3 | y Protección Civil recibe un mensaje que nadie había recibido nunca. | foto NASA control_2 |
+| 51 | 4:11.6 | 4:16.3 | y Protección Civil recibe un mensaje que nadie había recibido nunca. | cartela «AVISO A PROTECCIÓN CIVIL» |
 | 52 | 4:16.3 | 4:21.7 | Imagina que Lucía duerme. Su móvil, en la mesilla, todavía no ha sonado. | vídeo madrid_noche |
 | 53 | 4:21.7 | 4:25.2 | Mañana le toca llevar al niño al colegio. | vídeo colegio |
 | 54 | 4:25.2 | 4:32.2 | Con cada nueva medida, los ordenadores dibujan sobre el mapa una franja: los sitios donde podría caer. | 3D península: estrecha2 |
 | 55 | 4:32.2 | 4:39.7 | Al principio cruza medio planeta. Hora a hora se va estrechando, como cuando haces zoom en el móvil. | 3D península: estrecha2 |
-| 56 | 4:39.7 | 4:45.5 | En 2008, la NASA llegó a calcular la zona de caída con tanta precisión | vídeo desierto |
+| 56 | 4:39.7 | 4:45.5 | En 2008, la NASA llegó a calcular la zona de caída con tanta precisión | gráfico: 5 medidas → línea |
 | 57 | 4:45.5 | 4:49.4 | que meses después la usaron como mapa del tesoro. | foto 323213main Petersmeteorites |
 | 58 | 4:49.4 | 4:54.8 | Una búsqueda guiada por esos cálculos encontró los primeros meteoritos en el desierto. | vídeo desierto |
 | 59 | 4:54.8 | 5:01.5 | Primero de Portugal a Cataluña. Luego, más estrecha. Y empieza a pasar por encima de ciudades. | foto NASA iberia_2 + foto NASA madrid_1 |

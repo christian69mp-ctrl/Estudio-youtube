@@ -42,7 +42,7 @@ G = {
     'drone': grupo('drone_tenso', 'drone_agudo'),
     'glitch': grupo('digital_glitch'),
     'reloj': grupo('foley_reloj', 'foley_latido'),
-    'trueno': grupo('impacto_distorsion') + grupo('ambiente_tormenta'),
+    'trueno': grupo('impacto_distorsion'),   # v7: nunca un ambiente de 20 s como retumbe (era el ruido de 0:31 y 10:59)
 }
 CIUDAD, VIENTO, CAMPO = grupo('ambiente_ciudad_noche'), grupo('ambiente_viento'), grupo('ambiente_campo_noche')
 FOLEY = {   # clave del plano → (archivos, modo, ganancia). Sin equivalente en el banco (agua, mar, aplausos, restaurante): se dejan en seco.
@@ -71,6 +71,7 @@ class Banco:
         for fid in sorted(cands, key=lambda f: (len(self.usos.get(f, [])), sum(map(ord, f)) % 7)):
             if fin is not None: t = max(0.0, fin - min(MAN.get(fid, {}).get('dur', 1.0), dur or 99))
             if fid in MAN and self.libre(fid, t):
+                if MAN[fid]['familia'] == 'ambiente': dur, fade, gan = min(dur or 6.0, 12.0), max(fade, 0.8), min(gan, 1.4)   # ambientes: siempre cama, nunca protagonistas
                 self.usos.setdefault(fid, []).append(t); self.ev.append((t, fid, gan, dur, fade, motivo)); return fid
         return None
 
