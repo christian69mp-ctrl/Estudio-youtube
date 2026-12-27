@@ -192,6 +192,18 @@ def stinger(img, t):
     img = img.copy(); img.alpha_composite(L); return img
 
 
+ESC = 0.84
+def encuadre(img):
+    """Reduce el gráfico y lo sube para dejar libre la franja de subtítulos (los títulos nunca pisan el subtítulo)."""
+    w2, h2 = int(W * ESC), int(HH * ESC)
+    peq = img.convert('RGB').resize((w2, h2), Image.BILINEAR)
+    bg = img.convert('RGB').resize((192, 108), Image.BILINEAR).filter(ImageFilter.GaussianBlur(4)).resize((W, HH), Image.BILINEAR)
+    bg = Image.fromarray((np.asarray(bg, np.float32) * 0.38).astype(np.uint8)).convert('RGBA')
+    sh = Image.new('RGBA', (w2 + 60, h2 + 60), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle([30, 30, w2 + 30, h2 + 30], fill=(0, 0, 0, 170))
+    bg.alpha_composite(sh.filter(ImageFilter.GaussianBlur(16)), ((W - w2) // 2 - 30, 14 - 30 + 8))
+    bg.paste(peq, ((W - w2) // 2, 14)); return bg
+
+
 def negro(u): return Image.new('RGBA', (W, HH), (0, 0, 0, 255))
 
 
@@ -343,14 +355,14 @@ def _render_parte(p, i, k0, n, total_n, enc, tx, big=False):
             if k % 2 == 0 or ult is None:
                 img = p['fn'](u).convert('RGBA')
                 if img.size != (W, HH): img = img.resize((W, HH), Image.LANCZOS)
-                img = B1.grano(img.convert('RGB'), 4).convert('RGBA'); ult = img
+                img = encuadre(B1.grano(img.convert('RGB'), 4)); ult = img
             img = ult.copy()
         elif t == 'mapa':
-            img = MF.mapa_frame(k, n, p['row'], tx if 'estremera' not in p['row'] else 'ESTREMERA').convert('RGBA')
+            img = encuadre(MF.mapa_frame(k, n, p['row'], tx if 'estremera' not in p['row'] else 'ESTREMERA'))
             if tx and tx not in ('¿?',) and not any(w in p['row'] for w in ('barcelona', 'andorra', 'estremera')):
-                MF.DUR_T[0] = total_n / FPS; MF.texto_grande(img, tx, us, y=HH - 250, size=112)
+                MF.DUR_T[0] = total_n / FPS; MF.texto_grande(img, tx, us, y=40, size=96)
         elif t == 'ruta':
-            img = MF.ruta_frame(k, n).convert('RGBA')
+            img = encuadre(MF.ruta_frame(k, n))
         else:
             img = Image.new('RGBA', (W, HH), (0, 0, 0, 255))
         if i in CAPS:
@@ -363,10 +375,20 @@ def _final_frames(enc, n, u0, D):
     import motor as MO
     bg = Image.open(os.path.join(M, 'fotos', 'CELDA_F_553836.jpg')).convert('RGB'); bg = ImageOps.fit(bg, (W, HH)).filter(ImageFilter.GaussianBlur(3))
     bg = Image.blend(bg, Image.new('RGB', (W, HH), (0, 0, 0)), 0.45)
+    big = bg.resize((int(W * 1.15), int(HH * 1.15)), Image.BILINEAR); lg0 = _logo()
     for k in range(n):
-        img = MO.pantalla_final(bg.copy().convert('RGBA'), u0 + k / FPS, D, {})
-        a = B1.ease((u0 + k / FPS) / 0.8); lg = _logo().resize((300, 300), Image.LANCZOS)
-        lg.putalpha(lg.getchannel('A').point(lambda v: int(v * a))); img.alpha_composite(lg, (1500 - 150, 40))
+        t = u0 + k / FPS; z = 1.0 + 0.12 * (t / D)
+        cw, ch = big.width / z / 1.15 * 1.0, big.height / z / 1.15
+        cx = big.width / 2 + 40 * math.sin(t * 0.25); cy = big.height / 2
+        fr = big.crop((int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))).resize((W, HH), Image.BILINEAR)
+        img = MO.pantalla_final(fr.convert('RGBA'), t, D, {})
+        a = B1.ease(t / 0.8); sc = (1.25 - 0.25 * B1.ease(t / 0.6)) * (1 + 0.025 * math.sin(t * 2.2)); sz = int(250 * sc)
+        lg = lg0.resize((sz, sz), Image.BILINEAR); lg.putalpha(lg.getchannel('A').point(lambda v: int(v * a)))
+        cxl, cyl = 1500, 175; d = ImageDraw.Draw(img, 'RGBA')
+        for j in range(2):
+            r = 150 + j * 18; a0 = (t * 90 * (1 if j else -1) + j * 90) % 360
+            d.arc([cxl - r, cyl - r, cxl + r, cyl + r], a0, a0 + 230, fill=((226, 38, 46) if j else (255, 205, 0)) + (int(210 * a),), width=6)
+        img.alpha_composite(lg, (cxl - sz // 2, cyl - sz // 2))
         enc.stdin.write(np.asarray(img.convert('RGB')).tobytes())
 
 
@@ -494,8 +516,8 @@ def final():
     m = subprocess.run(['ffmpeg', '-hide_banner', '-i', pre, '-vn', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
     js = json.loads(m[m.rindex('{'):m.rindex('}') + 1])
     af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,"
-          "alimiter=limit=0.84:level=false:attack=1:release=60")
-    sal = os.path.join(SAL, 'alcasec2_CON_VOZ_v10.mp4')
+          "alimiter=limit=0.70:level=false:attack=0.5:release=50")
+    sal = os.path.join(SAL, 'alcasec2_CON_VOZ_v11.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', pre, '-map', '0:v', '-map', '0:a', '-c:v', 'copy', '-af', af, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', sal], check=True)
     m2 = subprocess.run(['ffmpeg', '-hide_banner', '-i', sal, '-vn', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
     j2 = json.loads(m2[m2.rindex('{'):m2.rindex('}') + 1]); print(sal, 'LUFS', j2['input_i'], 'TP', j2['input_tp'])

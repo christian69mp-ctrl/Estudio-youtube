@@ -376,10 +376,10 @@ def capa_candado(img, u):
 
 def capa_contador_barra(img, u, txt='MILLONES', sub='de contenedores al año', barra='REVISADOS', frac=0.12):
     d = ImageDraw.Draw(img, 'RGBA'); v = ease(u / 0.4)
-    d.rectangle([0, H * 0.62, W, H], fill=(0, 0, 0, int(150 * v)))
-    d.text((W / 2, H * 0.70), txt, font=F(FA, 170), fill=YEL + (int(255 * v),), anchor='mm', stroke_width=6 * S, stroke_fill=(0, 0, 0, 200))
-    d.text((W / 2, H * 0.80), sub, font=F(FIB, 40), fill=(240, 240, 240, int(255 * v)), anchor='mm')
-    bx0, bx1, by = W * 0.25, W * 0.75, H * 0.90; b = ease((u - 0.35) / 0.4)
+    d.rectangle([0, H * 0.44, W, H * 0.80], fill=(0, 0, 0, int(150 * v)))
+    d.text((W / 2, H * 0.53), txt, font=F(FA, 170), fill=YEL + (int(255 * v),), anchor='mm', stroke_width=6 * S, stroke_fill=(0, 0, 0, 200))
+    d.text((W / 2, H * 0.63), sub, font=F(FIB, 40), fill=(240, 240, 240, int(255 * v)), anchor='mm')
+    bx0, bx1, by = W * 0.25, W * 0.75, H * 0.72; b = ease((u - 0.35) / 0.4)
     d.rounded_rectangle([bx0, by - 18 * S, bx1, by + 18 * S], radius=18 * S, outline=(255, 255, 255, int(200 * v)), width=3 * S)
     if b > 0: d.rounded_rectangle([bx0, by - 18 * S, bx0 + (bx1 - bx0) * frac * b, by + 18 * S], radius=18 * S, fill=RED + (255,))
     d.text((bx0 - 20 * S, by), barra, font=F(FIB, 30), fill=(255, 255, 255, int(255 * v)), anchor='rm')
