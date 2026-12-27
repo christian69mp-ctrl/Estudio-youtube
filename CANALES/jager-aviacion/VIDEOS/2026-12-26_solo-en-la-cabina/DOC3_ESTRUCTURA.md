@@ -23,3 +23,19 @@ Short de apoyo: «Si el piloto va al BAÑO…» (aprobado).
 - **¿Es profesional?** A medias: el esqueleto es sólido, pero sin las cifras del informe no se puede escribir. No se pasa al texto hasta tener el PDF.
 - **¿Lo harían así los grandes?** Sí: prólogo con el clímax adelantado (Mentour y LEMMiNO), giro hacia el 1:30, segundo gancho a mitad y capítulos cortos.
 - **¿Capta, engancha y retiene?** Riesgo detectado: entre el 2:30 y el 5:30 (la puerta) hay explicación técnica. → Mejora prevista: contarla dentro de la escena, mientras el comandante espera ante la puerta (con una cuenta atrás en pantalla), nunca como una clase aparte.
+
+## Preparación del doc 4 · regla de variedad sonora (Christian, 27/12; GUIA_EDICION_EPICA.md)
+- **Diagnóstico honesto:** el motor de audio de Jager (`audio_ja.py`) sintetiza unos 10 tipos de efecto (aire, golpe grave, clic, obturador, bips, pasada de avión, tecleo…) y los repite en todas las transiciones. Eso explica el «todo el rato el mismo sonido» y **no cumple** la regla (40 o más, en 6 familias).
+- **Plan para este vídeo:**
+  1. Un banco de 40 o más SFX con licencia, en 6 familias:
+     - whoosh y succión;
+     - golpe e impacto;
+     - riser;
+     - braam y drone;
+     - foley de cabina: puerta blindada, teclado, timbre de acceso, interfono, cinturón, carro de cabina, aseo, motor en crucero, aviso de cabina;
+     - ambiente: cabina de pasaje, pista de Barajas.
+     Fuentes: efectos de Pixabay (licencia de Pixabay) y síntesis propia con variaciones reales (no el mismo archivo con otro volumen). [PENDIENTE: comprobar que se puedan descargar los efectos de Pixabay desde el entorno; si no, se pide el banco a Operaciones.]
+  2. En el doc 4, cada fila lleva el ID de su SFX (o «seco»): al menos el 50 % de los cortes en seco; el mismo archivo nunca antes de 90 s y como mucho 3 veces.
+  3. Foley motivado: el teclado suena cuando se ve el teclado, el timbre cuando se llama a la puerta, el silencio antes de «la abre alguien desde dentro».
+  4. Un tema musical por capítulo (6 capítulos = 6 temas), con variación si pasan de 2 min.
+  5. Un script de auditoría (archivo → usos → intervalo mínimo), que se entrega con la puerta B+. Si hay un solo incumplimiento, no se entrega.
