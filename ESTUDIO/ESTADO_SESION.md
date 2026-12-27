@@ -707,3 +707,7 @@ Reparto asignado:
 - Puerta B+: NO PASA, según HP y según Operaciones. Contra Historias Innecesarias / Puerto Hurraco (1,24 M) gana en ritmo y gancho, empata en imagen y claridad, y PIERDE en material real del caso.
 - Órdenes: usar boe.es y valencia.es (ya abiertos); Commons en el turno 2 tras las 03:13; reducir la pegatina y las fichas seguidas; rehacer el gancho con un plano real. No se licencia agencia sin aprobación.
 - No se entrega a Christian como prueba aprobada.
+
+### 27/12/2026 ~01:10 — Explica v3.1 y Stickman
+- Explica, piloto asteroide v3.1 sin voz: 12:25, 70 % de imagen real, −14 LUFS. NO PASA B+ (le faltan el CGI del momento espectáculo, el parallax y los mapas animados). Aprobada la v4 sin coste, con correcciones: el rectángulo naranja del globo, las repeticiones del globo y la ventana, verificar «Arizona», los planos oscuros y el bólido como escena principal. La voz, después y con el OK de Christian.
+- Stickman: escena de prueba de imagen (1:45) entregada a Christian por su chat. Capa de animación nueva; renderiza la prueba 3. El vídeo entero pasará por Operaciones.
