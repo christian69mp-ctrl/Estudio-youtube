@@ -757,3 +757,5 @@ Reparto asignado:
 - 27/12 19:50 · CM v10 (13:21) revisada: CASI, no pasa. Audio limpio, buen ritmo, logo tras el gancho. Falla en: títulos que pisan el subtítulo al entrar; falta el logo grande en la pantalla final; confirmar los stingers de capítulo. Notas enviadas para la v11 sin regenerar la voz. Explica está renderizando la v10 con la norma de marca.
 
 - 27/12 20:00 · Aviación v3 (13:45) revisada: NO PASA. Audio perfecto y puerta corregida. Falla en: norma de marca sin aplicar; 8-10 páginas del informe en inglés sin traducir; rótulos ilegibles en el móvil; tipografía por defecto; confirmar momentos sorpresa; panel de cabina repetido. Notas enviadas para la v4 sin regenerar la voz. Explica ha relanzado la v10 con las 5 correcciones; CM está codificando la v10.1; Stickman está renderizando (~1,5 h).
+
+- 27/12 20:05 · Christian aclara: la comparación B+ es SIEMPRE contra la competencia (el vídeo grande de referencia de cada canal), nunca contra vídeos propios del canal. Todo (guion, título, miniatura, montaje) pensado para que se vea mucho.
