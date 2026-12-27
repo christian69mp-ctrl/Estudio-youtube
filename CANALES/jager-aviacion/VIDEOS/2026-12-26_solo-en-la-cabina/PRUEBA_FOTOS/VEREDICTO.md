@@ -14,3 +14,16 @@ Descartados en la revisión:
 - Avionetas, cazas y maquetas.
 - Fráncfort 2364914: se ve un avión con la librea de Lufthansa, así que la fila 17 pasa a mapa.
 Vídeos útiles para el detalle: 83156 (panel de radio de un 737, en 4K) y 242 (NASA, pantallas de cabina).
+
+## Gráfico de la puerta v2 (27/12, tras la revisión de Operaciones)
+Archivos: `puerta_grafico_v2_rojo.jpg` y `puerta_grafico_v2_ambar.jpg` (LED rojo antes del código, ámbar durante la cuenta atrás). Script: `ESTUDIO/herramientas/video/montaje/grafico_puerta.py`.
+- **Veracidad:** fuera el «SOLO SE ABRE DESDE DENTRO». Ahora dice «DESDE FUERA: código de emergencia + espera» y «DESDE DENTRO: se puede abrir o bloquear». Sin cifras, que vendrán del PDF.
+- **Nivel:**
+  - vista 3/4 con cámara real (look-at) y suelo en perspectiva;
+  - la hoja de la puerta, retranqueada y con el canto en corte (acero / núcleo / acero, marcado «no a escala»);
+  - textura cepillada, mirilla, manilla y ventilación;
+  - el panel del teclado con volumen (cara, canto y tapa);
+  - el LED ilumina la pared y la puerta (luz aditiva);
+  - profundidad de campo en los laterales, bloom, viñeta y grano.
+- **Corregido:** el título ya no roza la puerta; no hay cotas que crucen el teclado.
+- Autocrítica: sigue siendo un gráfico, no una foto, y es lo que pretende. La flecha «DESDE DENTRO» apunta a la cara exterior (la vista es desde el pasaje); en la animación se resuelve con un corte al lado de cabina o con la flecha en la cerradura.
