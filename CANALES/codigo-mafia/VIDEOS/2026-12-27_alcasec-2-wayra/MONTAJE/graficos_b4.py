@@ -181,6 +181,58 @@ def encuesta(u):
     return titular(img, 'TE LEO EN LOS COMENTARIOS')
 
 
+
+
+# ================================================================== retoques de legibilidad (Operaciones, 27/12)
+def preguntas(u):
+    """Cada pregunta entra una a una con la voz, grande, y la cámara se sitúa sobre la línea que se escribe."""
+    img = mesa(59); pw, ph = 1500 * S, 1100 * S; p = papel(pw, ph, (247, 245, 236), 311, 0.02); d = ImageDraw.Draw(p)
+    for k in range(18): d.line([(0, (140 + 56 * k) * S), (pw, (140 + 56 * k) * S)], fill=(150, 175, 210, 120), width=2 * S)
+    d.line([(130 * S, 0), (130 * S, ph)], fill=(210, 80, 80, 150), width=3 * S)
+    for k in range(11): d.ellipse([34 * S, (60 + 96 * k) * S, 70 * S, (96 + 96 * k) * S], fill=(60, 50, 40, 255))
+    d.text((170 * S, 96 * S), 'LO QUE NO SABEMOS', font=F(FA, 72), fill=(25, 25, 28, 255), anchor='lm')
+    qs = ['¿Cómo entró el móvil en la celda?', '¿Qué organizaciones pagaron, si alguna?', '¿Qué puerto era? (la nota no lo dice)', '¿Completaron otras operaciones?']
+    tot = u * len(qs); k_act = min(len(qs) - 1, int(tot)); frac = tot - int(tot)
+    for k, q in enumerate(qs[:k_act + 1]):
+        txt = q if k < k_act else q[:max(1, int(len(q) * min(1, frac * 1.4)))]
+        d.text((180 * S, (260 + 168 * k) * S), txt, font=F(FMB, 52), fill=(30, 40, 110, 255), anchor='lm')
+    pegar_con_sombra(img, p, (W / 2, H * 0.60), 1.0, off=(22, 34), blur=36, opac=0.72)
+    # cámara: encuadre sobre la línea que se está escribiendo
+    ly = H * 0.60 - ph / 2 + (260 + 168 * k_act) * S; z = 1.3; w2, h2 = W / z, H / z
+    cx = W / 2 + 40 * S; cy = min(max(ly + 20 * S - 0 * S, h2 / 2), H - h2 / 2) - 90 * S
+    img = img.crop((int(cx - w2 / 2), int(cy - h2 / 2), int(cx + w2 / 2), int(cy + h2 / 2))).resize((W, H), Image.LANCZOS)
+    return titular(img, 'LO QUE NO SABEMOS')
+
+
+def frustrado(u):
+    """La terminal se ve con claridad, se congela (cursor parado, filas que se apagan, viraje a rojo) y después cae el sello."""
+    p, d, sw, sh = B3.pantalla_vacia(titulo='GESTIÓN DE CONTENEDORES · RECREACIÓN')
+    p = Image.new('RGBA', p.size, (22, 28, 40, 255)); d = ImageDraw.Draw(p)
+    d.rectangle([0, 0, sw, 70 * S], fill=(34, 40, 54, 255)); d.text((30 * S, 35 * S), 'GESTIÓN DE CONTENEDORES · RECREACIÓN', font=F(FIB, 28), fill=(190, 200, 220, 255), anchor='lm')
+    filas = [('XXXU 000001 0', 'Fruta', 'Conductor A'), ('XXXU 000002 0', 'Textil', 'Conductor B'), ('XXXU 000003 0', 'Plátanos', 'Conductor X'), ('XXXU 000004 0', 'Café', 'Conductor D'), ('XXXU 000005 0', 'Maquinaria', 'Conductor E')]
+    for k, (a, b, c) in enumerate(filas):
+        y = (150 + 105 * k) * S; sel = k == 2
+        d.rectangle([20 * S, y - 42 * S, sw - 20 * S, y + 42 * S], fill=(70, 50, 24, 255) if sel else ((30, 36, 50, 255) if k % 2 else (26, 32, 44, 255)))
+        for x, v in ((40, a), (520, b), (900, c)): d.text((x * S, y), v, font=F(B3.MONO, 32), fill=YEL + (255,) if sel and x == 900 else (230, 236, 245, 255), anchor='lm')
+    d.rectangle([1250 * S, (150 + 210 - 26) * S, 1262 * S, (150 + 210 + 26) * S], fill=(255, 255, 255, 255))  # cursor parado
+    fr = ease((u - 0.15) / 0.35)  # congelación: desaturación, líneas de error y viraje a rojo
+    if fr > 0:
+        a = np.asarray(p, np.float32); g = a[..., :3].mean(-1, keepdims=True); a[..., :3] = a[..., :3] * (1 - 0.6 * fr) + g * 0.6 * fr
+        a[..., 0] = np.minimum(255, a[..., 0] + 70 * fr); a[..., 1] *= 1 - 0.25 * fr; a[..., 2] *= 1 - 0.3 * fr
+        p = Image.fromarray(a.clip(0, 255).astype(np.uint8)); d = ImageDraw.Draw(p)
+        r = np.random.default_rng(7)
+        for k in range(int(10 * fr)): yy = r.integers(80, int(sh / S) - 20) * S; d.line([(0, yy), (sw, yy)], fill=(255, 80, 80, 90), width=3 * S)
+        d.rounded_rectangle([sw / 2 - 330 * S, sh - 120 * S, sw / 2 + 330 * S, sh - 50 * S], radius=12 * S, fill=(170, 30, 30, int(230 * fr)))
+        d.text((sw / 2, sh - 85 * S), 'SISTEMA NO RESPONDE', font=F(FIB, 32), fill=(255, 255, 255, int(255 * fr)), anchor='mm')
+    if u > 0.6:
+        st = sello_ejemplo(None, 0, 0, 'FRUSTRADO', -10, col=(230, 30, 30, 245), tam=130); p.alpha_composite(st, (int(sw / 2 - st.width / 2), int(sh / 2 - st.height / 2 - 40 * S)))
+    im = pantalla_real(p); z = 1.25; cx, cy = W * 0.53, H * 0.54; w2, h2 = W / z, H / z
+    im = im.crop((int(cx - w2 / 2), int(cy - h2 / 2), int(cx + w2 / 2), int(cy + h2 / 2))).resize((W, H), Image.LANCZOS)
+    img = titular(im, 'EL PLAN SE FRUSTRÓ ANTES')
+    ImageDraw.Draw(img).text((W / 2, 178 * S), 'según El Independiente (12/12/2026)', font=F(FIB, 30), fill=YEL + (255,), anchor='mm')
+    return img
+
+
 if __name__ == '__main__':
     for nombre, f in [('B4_fila101_dia_clave.png', lambda: dia_clave(0.9)), ('B4_fila97_celda_oficina.png', lambda: celda_oficina(0.95)),
                       ('B4_fila159_droga_puerto_dinero.png', lambda: celda_oficina(0.95, (('DROGA', None), ('PUERTO', 'puerto'), ('DINERO', None)), 'DROGA · PUERTO · DINERO')),
