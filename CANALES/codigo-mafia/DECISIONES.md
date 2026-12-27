@@ -359,3 +359,15 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - D-060: pieza bandera = ALCASEC 2 (WAYRA), 12-15 min, objetivo viernes 01/01 a las 19:00. Vuelve a estar permitido el banco con licencia revisado plano a plano. Redsys v6 (ya montada) pasa a reserva.
 - Largos los viernes a las 19:00. La prueba de Alcasec 2 es el vídeo entero SIN VOZ; la voz se graba cuando Christian lo apruebe.
 - Temas no quemados (`competencia.py`: 4 o más documentales largos de más de 200 K = quemado).
+
+### 27/12/2026 · Alcasec 2: sustituciones de material en el montaje con voz (decisión de CM, reversible)
+- Qué: donde la fase 3 pedía fotos de Wikimedia (Banco de España, Audiencia Nacional, sede de Interior, Estremera) o clips de Pixabay que no se han bajado (enchufe, autoescuela, sala de vistas, portátil, plató, bolsa de dinero, celda cenital), se usan alternativas sin afirmar el lugar:
+  - cámara acorazada de archivo;
+  - estatua de la justicia;
+  - despacho genérico, sin rótulo de sede;
+  - muro de prisión con «RECREACIÓN»;
+  - gráficos propios (línea de tiempo, tres suspensos, tablero);
+  - clips de billetes ya revisados.
+  El plano 177, cuyo clip CONT_CERCA_141044 está excluido por marcas, usa el contenedor genérico propio.
+- Por qué: las fotos de Commons no están en Drive y Wikimedia está bloqueada por IP desde aquí. El encargo es entregar el MP4 con voz.
+- Sustituye a: las fuentes ⬇W/⬇P de esas filas en FASE3_GUION_VISUAL.md. Si Christian sube las fotos, se cambian esos planos y se vuelve a renderizar solo esas filas.
