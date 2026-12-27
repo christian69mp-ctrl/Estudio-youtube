@@ -711,3 +711,9 @@ Reparto asignado:
 ### 27/12/2026 ~01:10 — Explica v3.1 y Stickman
 - Explica, piloto asteroide v3.1 sin voz: 12:25, 70 % de imagen real, −14 LUFS. NO PASA B+ (le faltan el CGI del momento espectáculo, el parallax y los mapas animados). Aprobada la v4 sin coste, con correcciones: el rectángulo naranja del globo, las repeticiones del globo y la ventana, verificar «Arizona», los planos oscuros y el bólido como escena principal. La voz, después y con el OK de Christian.
 - Stickman: escena de prueba de imagen (1:45) entregada a Christian por su chat. Capa de animación nueva; renderiza la prueba 3. El vídeo entero pasará por Operaciones.
+
+### 27/12/2026 03:13 — Wikimedia: sigue el 429
+- La prueba única (en.wikipedia siteinfo) devolvió 429. Pausa total mantenida.
+- Próxima prueba: 06:14 Madrid (trig_01WbZHUwouB658kDK8og2Bx5). Orden: Archivos → HP → CM → Aviación → Explica → Stickman.
+- Plan B: listas en Drive para descarga manual por Christian (Archivos ya la tiene; se la he pedido a HP).
+- HP v3 (35c7c2a) lista y v4 a la espera de Wikimedia. Explica v4 renderizando. Stickman, prueba 4 de animación entregada a Christian.
