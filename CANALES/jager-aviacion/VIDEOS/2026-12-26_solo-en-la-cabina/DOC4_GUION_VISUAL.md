@@ -1,288 +1,352 @@
-# Doc 4 · Guion visual plano a plano — «10 MINUTOS sin piloto despierto rumbo a Sevilla»
-Canal: Jager Aviación | Proyecto: piloto D-059 «Solo en la cabina» | Fase: doc 4 (v1, sobre el guion v1.1) · Estado: **propuesto**
-Tiempos estimados a 150 ppm (≈11:50 de voz + pausas). Se reajustan con la voz o con los subtítulos de la prueba sin voz.
+# Doc 4 v2 · Guion visual plano a plano — «10 MINUTOS sin piloto despierto rumbo a Sevilla»
+Canal: Jager Aviación | Proyecto: piloto D-059 «Solo en la cabina» | Fase: 3 · guion visual (sobre el guion v2 aprobado en fase 2, 27/12/2026) · Estado: **propuesto**
+Generado desde `MONTAJE/plan_v2.py` (fuente única del montaje). Tiempos a 160 ppm: **14:34** con la pantalla final de 20 s (a 150 ppm, ≈ +55 s). Se reajustan con la voz real o con los subtítulos de la prueba sin voz.
 
-## Leyenda
-**Tipos de imagen:**
-- **3D-EXT**: A321 genérico, modelo con licencia CC de Sketchfab, HDRI de Poly Haven, sin librea, rotulado RECREACIÓN.
-- **3D-CAB**: cabina por dentro; siluetas sin cara.
-- **3D-PTA**: puerta blindada y teclado, desde el lado de cabina de pasaje.
-- **3D-PAX**: cabina de pasaje en penumbra.
-- **GLOBO**: globo o mapa del motor propio.
-- **DOC**: informe de la CIAIAC en pantalla. Si no hay licencia, se recrea tipográficamente con su rótulo «Informe CIAIAC IN-001/2024».
-- **RELOJ**: tarjeta de hora UTC con dígitos que cuentan.
-- **GRAF**: gráfico animado (esquema de la puerta, cronología, pedal).
-- **FOTO**: Wikimedia CC; aeropuertos, sin librea de otras aerolíneas.
-- **NEGRO**: fundido o negro.
+## Estilo (el aprobado en la escena v3, 27/12)
+- Imagen real de Pixabay (fotos y vídeos) etalonada azul noche con movimiento 2,5D; ningún plano quieto > 4 s: las filas largas se dividen al montar en subplanos de 3-4 s (reencuadre, punch-in, deriva) y las de > 8 s alternan con un segundo recurso del mismo bloque.
+- Gráfico propio de la puerta (D1-D8): cada uso con encuadre y estado del LED distinto; D4-D8 son nuevos.
+- Páginas reales del informe (ja10_doc: cámara sobre el papel, marcador animado) con el rótulo «Fuente: Informe CIAIAC IN-001/2024». Fig. 1 y 4 solo como página entera (llevan satélite de terceros).
+- Globo propio con geografía real; relojes integrados en la imagen; subtítulos de 3 palabras con la palabra clave en cian.
+- En pantalla solo «RECREACIÓN» en lo recreado y la fuente del informe en los planos de documento. Créditos completos en CREDITOS_IMAGEN.txt y en la tarjeta final de 3-5 s.
+- Sin caras reales, sin nombres de la tripulación y sin libreas ni logos de aerolíneas (descartadas: f2364914, con un 747 con librea; f5155537, una avioneta; v174416, con interfaz incrustada).
 
-**Sonido** (el archivo concreto se asigna cuando esté ESTUDIO/SFX_BANCO): WH = whoosh/succión · IMP = golpe/impacto · RIS = riser · BRM = braam/drone · FOL = foley motivado · AMB = ambiente · **seco** = sin SFX (al menos el 50 %) · SIL = silencio.
+## Recursos
+| Clave | Recurso |
+|---|---|
+| AIS | f2171956 · pasillo delantero hacia la zona de la cabina |
+| ALA | v9761 · ala sobre nubes |
+| ALA2 | v22245 · ala sobre mar de nubes |
+| BAR | f2872910 · Barajas con el skyline de Madrid (RECORTE sin aviones con librea) |
+| BARRA | gráfico · barra 10:31:30 → 10:42:04 (v3 ampliada) |
+| C12 | gráfico NUEVO · 12 s en anillo |
+| CAB | f4936557 · cabina Airbus A3xx nítida (vertical, reencuadre) |
+| CAP | tarjeta de capítulo |
+| CDP | f2576889_noche · cabina de A3xx de noche (parabrisas sustituido por cielo nocturno) |
+| CERT | gráfico · certificado médico genérico + sello |
+| CIFRAS | gráfico NUEVO · 30 en España / 287 en Europa |
+| CK | f5706266 · detalle de cabina (pedestal y mandos) |
+| CUATRO | gráfico NUEVO · 10.000 pilotos → 1 cada 4 años |
+| CV | f1669254 · cabina vacía, asientos |
+| D1 | puerta · dolly del gancho, LED rojo |
+| D2 | puerta · teclado en 3/4, teclas que se encienden |
+| D3 | puerta · contraplano, LED parpadeando |
+| D4 | puerta NUEVO · despiece del blindaje (3 capas) |
+| D5 | puerta NUEVO · LED ámbar + anillo de espera (código de emergencia) |
+| D6 | puerta NUEVO · se entreabre: rendija de luz desde dentro, LED verde |
+| D7 | puerta NUEVO · interruptor ABRIR / BLOQUEAR en 3/4 con volumen |
+| D8 | puerta NUEVO · eco del gancho, mismo encuadre que D1, LED apagado |
+| DES | v26569 · despegue |
+| DOC07 | informe CIAIAC pág. 7 |
+| DOC08 | informe CIAIAC pág. 8 |
+| DOC10 | informe CIAIAC pág. 10 |
+| DOC11 | informe CIAIAC pág. 11 |
+| DOC12 | informe CIAIAC pág. 12 |
+| DOC14 | informe CIAIAC pág. 14 |
+| DOC15 | informe CIAIAC pág. 15 |
+| DOC16 | informe CIAIAC pág. 16 |
+| DOC23 | informe CIAIAC pág. 23 |
+| DOC25 | informe CIAIAC pág. 25 |
+| DOC27 | informe CIAIAC pág. 27 |
+| DOCP | informe CIAIAC · portada sobre mesa oscura |
+| EASA | gráfico NUEVO · cronología 2015 → 2016 → 2026 |
+| FIN | pantalla final + créditos |
+| G46 | gráfico NUEVO · línea de 46 s con 4 eventos sobre la cabina |
+| GAL | f64383 · galera (office) con interfono |
+| G_BOSDEN | globo · EE. UU., BOS → DEN |
+| G_BOSDEN_N | globo · BOS → DEN de noche, otra cámara |
+| G_DESVIO | globo · ruta que gira hacia MAD |
+| G_FRASVQ | globo · Europa, arco FRA → SVQ |
+| G_FRAZ | globo · zoom a FRA |
+| G_GOTOR | globo NUEVO · giro automático en GOTOR (BAN VOR) |
+| G_MADZ | globo · zoom a LEMD |
+| G_VUELO | globo · avión sobre la Península, FL350 |
+| INDIC | gráfico NUEVO · dos indicativos que se cruzan (sin logos) |
+| LOGO | logo 3D del piloto |
+| LUNA | v365284 · avión en silueta delante de la luna (sin librea) |
+| NEGRO | negro |
+| NEWTON | gráfico NUEVO · horquilla 450-500 N y aguja en 488 N |
+| NOC | v255761 · ciudad de noche desde el aire |
+| NUB | v32564 · nubes en crucero |
+| ONDA | gráfico · onda de grabadora dibujada (sin audio real) |
+| OVH | v83156 · panel de mandos con interruptores (ilustrativo, se cubre con gráfico) |
+| P205 | gráfico · 199 + 6 puntos en planta de cabina |
+| P737 | f562590 · cabina de noche con luz de instrumentos |
+| PAS | f3274568 · pasillo de pasaje en penumbra |
+| PAX1 | f2594469 · pasajeros de espaldas, pasillo con luz |
+| PAX2 | f698539 · pasajeros de espaldas, cabina azul |
+| PIL2 | f2671082 · dos pilotos de espaldas en cabina de noche (siluetas, sin caras) |
+| RADIO | gráfico NUEVO · 3 llamadas sin respuesta (ondas que se apagan) |
+| SPLIT | gráfico NUEVO · pantalla partida 2024 / 2026 |
+| T12 | f3482242 · vestíbulo de Barajas en B/N |
+| TRES | gráfico · 3 iconos (sale / puerta / nadie) |
+| TXT | tarjeta tipográfica sobre fondo desenfocado |
+| VEN | v10834 · ventanilla en penumbra |
 
-**Transiciones:** corte (seco, por defecto) · whip · match · zoom-mapa · fundido-negro. Ninguna se repite más de 2 veces seguidas, salvo el corte.
+## Música por bloque (provisional hasta que Christian decida; corte seco + 0,3-0,8 s de silencio + golpe en cada capítulo)
+- **M1**: prólogo: drone grave y pulso lento
+- **M2**: cap. 1 y bloques de vuelo: rutina suave con tensión latente (variación más oscura en «46 s», «¿quién vuela?» y «la radio»)
+- **M3**: cap. 2 (la puerta y el código): ostinato con pulso de reloj suave (sin tic continuo)
+- **M4**: cap. 3 (dentro y la decisión): cuerdas tensas que se resuelven al aterrizar
+- **M5**: cap. 4 (por qué, regla, informe): piano reflexivo con pulso
+- **M6**: cap. 5, clímax y cierre: tema emocional que se abre
 
-**En pantalla:** solo «RECREACIÓN» en los planos 3D y «Informe CIAIAC IN-001/2024» en los DOC (regla de créditos, 27/12). Subtítulos dinámicos de 2-4 palabras, con la palabra clave en cian #3FD0FF; nunca tapan el texto en pantalla.
+## GANCHO Y PRÓLOGO · M1 (0:00)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 0:00 | 2.1 | Llamó a la puerta. | D1 | — | dolly-in al teclado, LED rojo | entrada en negro | propio:teclado (+0.0 s, -3 dB) + propio:timbre (+0.7 s, -4 dB) |
+| 2 | 0:02 | 1.6 | Y nadie abrió. | D1 | — | la mano baja; plano se mantiene | continuo | drone_tenso_03 (+0.4 s, -8 dB) |
+| 3 | 0:03 | 2.2 | Doscientas cinco personas volaban hacia Sevilla. | PAS | 205 | contador 0 → 205, dolly-in 12 % | corte | seco |
+| 4 | 0:05 | 1.4 | — | G_FRASVQ | FRA → SVQ | trazo de ruta magenta | zoom-mapa | whoosh_aire_03 (+0.0 s, -6 dB) |
+| 5 | 0:07 | 6.8 | Al otro lado de esa puerta, el único piloto que quedaba en la cabina no podía oír nada. | CDP | — | 2,5D, foco en el asiento derecho | corte | ambiente_cabina_avion_01 (+0.0 s, -4 dB) |
+| 6 | 0:14 | 3.8 | Ni el timbre, ni el interfono, ni a su comandante. | CK | — | temblor suave en cada sonido | corte | propio:timbre (+0.3 s, -6 dB) + digital_bip_02 (+1.4 s, -10 dB) |
+| 7 | 0:17 | 2.6 | Durante diez minutos, el avión voló solo. | ALA | 10 MIN | dígitos grandes | corte | impacto_cine_02 (+0.0 s, -3 dB) |
+| 8 | 0:20 | 3.7 | No lo digo yo: lo dice el informe oficial. | DOC16 | «about 10 minutes» | marcador animado sobre la frase | corte | foley_papel_hoja_02 (+0.1 s, -6 dB) |
+| 9 | 0:24 | 3.8 | Y lo peor: la puerta que estaba ahí para protegerles… | CAB | — | dolly-in 15 % | corte | seco |
+| 10 | 0:27 | 3.8 | …era la que impedía entrar al único que podía ayudar. | P737 | — | punch-in 115 % | corte | riser_tension_02 (-1.5 s, -8 dB) |
+| 11 | 0:31 | 6.0 | Lo investigó la comisión española de accidentes aéreos, y su informe lo cuenta segundo a segundo. | DOCP | Informe CIAIAC IN-001/2024 | ja10_doc, cámara sobre el papel | whip | whoosh_rapido_02 (+0.0 s, -8 dB) |
+| 12 | 0:37 | 1.6 | — | NOC | 10:31:30 → 10:42:04 | reloj que corre integrado | corte | foley_reloj_01 (+0.0 s, -8 dB) |
+| 13 | 0:39 | 5.2 | Al final vas a saber si en tu próximo vuelo puede pasar lo mismo. | VEN | — | rack focus | corte | seco |
+| 14 | 0:44 | 4.5 | Porque esta última Nochebuena, otro piloto se quedó solo en su cabina. | G_BOSDEN | 24 DIC 2026 | zoom desde satélite | zoom-mapa | whoosh_doppler_02 (+0.0 s, -6 dB) |
+| 15 | 0:49 | 1.2 | — | LOGO | — | animación del logo | corte | propio:logo (+0.0 s, -4 dB) |
 
-**Música por capítulo (6 temas):**
-- M1, prólogo: drone grave y pulso.
-- M2, cap. 1: rutina suave con tensión latente.
-- M3, cap. 2 (la puerta): ostinato con reloj.
-- M4, cap. 3: cuerdas tensas que se rompen.
-- M5, caps. 4-4b: piano reflexivo y pulso.
-- M6, caps. 5 y clímax: tema emocional que se abre.
-En cada cambio de capítulo: corte seco de música, 0,3-0,8 s de silencio, IMP grave y tema nuevo.
+## CAPÍTULO 1 · UN SÁBADO NORMAL · M2 (0:50)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 16 | 0:50 | 2.4 | — | CAP | 1 · UN SÁBADO NORMAL | tipografía que se escribe | fundido-negro | impacto_tambor_02 (+0.0 s, -3 dB) |
+| 17 | 0:52 | 3.4 | Sábado, diecisiete de febrero de 2024. Aeropuerto de Fráncfort. | G_FRAZ | 17 · 02 · 2024 | zoom a FRA | zoom-mapa | seco |
+| 18 | 0:55 | 3.4 | Un Airbus A321 de Lufthansa despega rumbo a Sevilla. | DES | RECREACIÓN | seguimiento | corte | ambiente_viento_02 (+0.0 s, -6 dB) |
+| 19 | 0:59 | 5.6 | Ciento noventa y nueve pasajeros y seis tripulantes: dos pilotos y cuatro tripulantes de cabina. | P205 | 199 + 6 | puntos que se encienden | corte | seco |
+| 20 | 1:04 | 4.5 | Para los pilotos es el último día de una rotación de cuatro. | PIL2 | DÍA 4 DE 4 | parallax lateral | corte | seco |
+| 21 | 1:09 | 4.5 | El copiloto lleva el avión; el comandante se ocupa de la radio. | PIL2 | — | reencuadre al asiento derecho | continuo | seco |
+| 22 | 1:13 | 4.9 | Según el comandante, en esos días su compañero había trabajado de forma impecable. | P737 | — | dolly lento | corte | seco |
+| 23 | 1:18 | 4.5 | Ya en crucero, a treinta y cinco mil pies sobre la Península, | G_VUELO | FL350 | avión sobre la ruta | zoom-mapa | seco |
+| 24 | 1:23 | 6.8 | los dos hablan del tiempo que les espera y de la operación. El copiloto está bien. Alerta. Normal. | OVH | — | deriva lenta | corte | ambiente_cabina_avion_02 (+0.0 s, -4 dB) |
+| 25 | 1:30 | 7.5 | Y entonces el comandante hace algo que cualquier piloto hace en un vuelo así: se levanta para ir al aseo. | CV | — | el asiento izquierdo queda vacío | corte | foley_cerrojo_01 (+3.4 s, -8 dB) |
+| 26 | 1:37 | 7.9 | A las diez, treinta y uno y treinta segundos, hora universal, la puerta de la cabina se cierra detrás de él. | CK | 10:31:30 | reloj integrado | corte | foley_puerta_golpe_01 (+3.2 s, -4 dB) |
+| 27 | 1:45 | 5.2 | Quedan doscientas noventa y tres millas hasta Sevilla. Madrid está a ochenta y ocho. | G_VUELO | SVQ 293 NM · MAD 88 NM | dos etiquetas que se miden | corte | seco |
+| 28 | 1:50 | 2.2 | Piloto automático y gases automáticos conectados. | CAB | AP1 · A/THR | resaltado en el FCU | corte | seco |
+| 29 | 1:53 | 2.2 | Dentro queda el copiloto. Solo. | CV | SOLO | texto con peso | corte | drone_tenso_01 (+0.6 s, -10 dB) |
+| 30 | 1:55 | 0.8 | — | NEGRO | — | — | fundido-negro | seco |
+| 31 | 1:55 | 5.2 | Treinta y seis segundos después, a las diez, treinta y dos y seis segundos, | ALA2 | 10:32:06 | reloj rojo congelado + destello | corte | impacto_seco_03 (+0.0 s, -3 dB) |
+| 32 | 2:01 | 6.0 | la grabadora de la cabina empieza a recoger sonidos compatibles con una incapacitación súbita y grave. | ONDA | — | la onda pica | corte | drone_tenso_06 (+0.0 s, -10 dB) + digital_glitch_04 (+2.6 s, -10 dB) |
+| 33 | 2:07 | 5.6 | El copiloto acaba de perder el conocimiento. De golpe. Sin tiempo para avisar a nadie. | CDP | RECREACIÓN | rampa de velocidad 100 % → 40 %, desenfoque | corte | impacto_cine_07 (+0.0 s, -4 dB) |
+| 34 | 2:12 | 3.3 | Y nadie, en todo el avión, lo sabe. | PAX2 | — | dolly lento hacia atrás | corte | seco |
 
----
+## CUARENTA Y SEIS SEGUNDOS · M2 (variación) (2:16)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 35 | 2:16 | 5.2 | Lo que pasa en los cuarenta y seis segundos siguientes está en la grabadora. | G46 | 46 s | línea de tiempo que se abre | corte | whoosh_succion_reverse_01 (-0.5 s, -8 dB) |
+| 36 | 2:21 | 9.4 | Diez, treinta y dos y quince. Un interruptor del panel del techo pasa a apagado: uno de los ordenadores de mandos de vuelo se desconecta. | OVH + inserto G46 · punto 1 (interruptor a OFF) | 10:32:15 · SEC 3 OFF | gráfico de interruptor que cae a OFF | corte | foley_cerrojo_02 (+1.8 s, -6 dB) |
+| 37 | 2:30 | 4.9 | Se enciende la alarma ámbar. Dos de los spoilers dejan de estar disponibles. | DOC14 | MASTER CAUTION | zoom a la fig. 5, punto 1 | corte | digital_alarma_01 (+0.1 s, -12 dB) |
+| 38 | 2:35 | 8.2 | Diez, treinta y dos y diecinueve. Una fuerza brusca sobre el pedal derecho del timón. Llega a cuatrocientos ochenta y ocho newtons. | DOC27 + inserto CK · sacudida del pedal | 10:32:19 · 488 N | zoom a la gráfica de fuerza del pedal (pico) | corte | impacto_distorsion_02 (+0.9 s, -6 dB) |
+| 39 | 2:43 | 2.6 | Como si alguien lo pisara a fondo. | CK | — | sacudida de 3 fotogramas | corte | seco |
+| 40 | 2:46 | 4.5 | Salta un aviso rojo: STOP RUDDER INPUT. Deja de mover el timón. | TXT | STOP RUDDER INPUT | texto rojo parpadeante (recreación del aviso) | corte | digital_alarma_03 (+0.0 s, -10 dB) |
+| 41 | 2:51 | 4.5 | Diez, treinta y dos y veintinueve. El radar meteorológico cambia de modo. | P737 | 10:32:29 · TURB | reencuadre a la pantalla | corte | seco |
+| 42 | 2:55 | 7.5 | Diez, treinta y dos y cuarenta y nueve. En los auriculares empieza a sonar el código morse de una radioayuda. | G46 | 10:32:49 · VOR BAN | cuarto evento en la línea | corte | digital_morse_01 (+1.8 s, -10 dB) |
+| 43 | 3:03 | 6.4 | Nadie ha decidido nada de eso. Es el cuerpo del copiloto, sin control, golpeando mandos e interruptores. | G46 | 4 EVENTOS · NADIE LOS DECIDE | la línea completa con los 4 eventos | continuo | seco |
+| 44 | 3:09 | 3.0 | No hay nadie para leer los avisos. | TXT | NADIE LOS LEE | avisos borrosos de fondo | corte | seco |
 
-## GANCHO Y PRÓLOGO (0:00-0:45) · M1
-| # | t | voz | imagen | texto | animación | transición | sonido |
-|---|---|---|---|---|---|---|---|
-| 1 | 0:00 | «Llamó a la puerta.» | 3D-PTA: mano con manga de uniforme sobre el teclado; LED rojo | — | punch-in del 112 % en el teclado | entrada en negro | FOL golpes en la puerta (3) |
-| 2 | 0:02 | «Y nadie abrió.» | 3D-PTA: plano frontal de la puerta cerrada; la mano baja | — | dolly-out lento del 4 % | corte | SIL 0,4 s, luego BRM sub |
-| 3 | 0:03 | «Doscientas cinco personas…» | 3D-PAX: filas en penumbra, nucas de pasajeros (sin caras) | **205** | contador de 0 a 205 | corte | seco |
-| 4 | 0:06 | «…volaban hacia Sevilla.» | GLOBO: Europa; arco FRA → SVQ que se dibuja | FRA → SVQ | trazo de ruta en magenta #FF3FD2 | zoom-mapa | WH suave (A) |
-| 5 | 0:08 | «Al otro lado de esa puerta…» | 3D-CAB: desde atrás, asiento izquierdo vacío y silueta a la derecha, inmóvil | RECREACIÓN | parallax 2,5D | match (puerta → cabina) | seco (cama: AMB motor en crucero (cabina)) |
-| 6 | 0:12 | «…no podía oír nada.» | 3D-CAB: plano detalle de la mano inerte junto a la palanca de gases | — | foco que se desplaza | corte | seco |
-| 7 | 0:13 | «Ni el timbre, ni los golpes…» | 3D-PTA desde dentro: la puerta vista desde la cabina; el timbre suena | — | temblor de cámara suave en cada golpe | corte | FOL timbre de acceso + golpes amortiguados |
-| 8 | 0:17 | «Durante diez minutos, el avión voló solo.» | 3D-EXT: A321 sobre nubes, solo, al atardecer | **10 MIN** | dígitos grandes que entran | corte | IMP grave |
-| 9 | 0:20 | «Y lo peor: la puerta…» | GRAF: silueta de la puerta con candado y escudo | — | el escudo se convierte en candado | corte | seco |
-| 10 | 0:24 | «…impedía entrar al único que podía ayudar.» | 3D-PTA: el comandante (silueta de espaldas) ante la puerta | — | punch-in del 115 % | corte | RIS corto |
-| 11 | 0:28 | «Esto no es una película…» | DOC: portada del informe CIAIAC IN-001/2024 sobre mesa oscura | Informe CIAIAC IN-001/2024 | ja10_doc: cámara sobre el papel | whip | FOL papel |
-| 12 | 0:33 | «…segundo a segundo.» | RELOJ: 10:31:30 → 10:42:04 que pasan rápido | — | dígitos que giran | corte | FOL tic de reloj |
-| 13 | 0:36 | «Al final vas a saber si en tu próximo vuelo…» | 3D-PAX: pasajero (de espaldas) con la tarjeta de embarque | — | rack focus | corte | seco |
-| 14 | 0:39 | «…otro piloto se quedó solo en su cabina.» | GLOBO: EE. UU., arco BOS → DEN, nieve y tormenta | 24 DIC 2026 | zoom desde el satélite | zoom-mapa | WH (B) |
-| 15 | 0:42 | — | LOGO 3D del piloto (1,2 s) | — | animación del logo | corte | sting del logo |
+## ¿QUIÉN VUELA EL AVIÓN? · M2 (variación) (3:12)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 45 | 3:12 | 2.2 | ¿Y quién pilota ahora el avión? | NUB | — | deriva | corte | whoosh_grave_02 (+0.0 s, -8 dB) |
+| 46 | 3:14 | 2.2 | Nadie. Lo lleva el piloto automático. | CAB | AP1 | resaltado | corte | seco |
+| 47 | 3:16 | 6.4 | Un A321 en crucero puede mantener solo su altitud, su rumbo y su velocidad. Para eso está. | ALA | — | plano estable | corte | seco |
+| 48 | 3:23 | 7.1 | El golpe en el pedal inclina el avión cinco grados y lo desvía dos. El piloto automático lo corrige. | ALA2 | 5° · 2° | horizonte que se inclina y vuelve | corte | seco |
+| 49 | 3:30 | 4.1 | Pero aquí viene el dato que pone los pelos de punta. | NEGRO | — | — | corte | riser_tonal_02 (-1.0 s, -10 dB) |
+| 50 | 3:34 | 8.2 | Según el informe, para que el pedal desconecte el piloto automático hace falta un esfuerzo de entre cuatrocientos cincuenta y quinientos newtons. | NEWTON | 450 – 500 N | la horquilla se dibuja | corte | seco |
+| 51 | 3:42 | 3.5 | El pedal llegó a cuatrocientos ochenta y ocho. | NEWTON | 488 N | la aguja sube y se para dentro de la horquilla | continuo | impacto_metal_02 (+1.2 s, -5 dB) |
+| 52 | 3:46 | 8.2 | El piloto automático siguió conectado. El informe no dice cuánto faltó, así que yo tampoco lo diré. Pero esa cifra está ahí. | DOC14 + inserto CAB · AP1 sigue encendido | nota 9 | marcador sobre «45 and 50 daN» | corte | seco |
+| 53 | 3:54 | 9.8 | A las diez, treinta y cuatro y once, el avión llega a un punto de la ruta y gira solo, siguiendo la aerovía, como estaba programado. | G_GOTOR | 10:34:11 · GOTOR | el avión gira sobre el globo | zoom-mapa | whoosh_doppler_04 (+1.0 s, -8 dB) |
+| 54 | 4:04 | 4.9 | Un avión con doscientas cinco personas, girando sin que nadie despierto lo decida. | PAX1 | — | deriva lateral | corte | seco |
 
-## CAPÍTULO 1 · UN SÁBADO NORMAL (0:45-1:58) · M2
-| # | t | voz | imagen | texto | animación | transición | sonido |
-|---|---|---|---|---|---|---|---|
-| 16 | 0:45 | — | Tarjeta de capítulo «1 · UN SÁBADO NORMAL» | 1 · UN SÁBADO NORMAL | tipografía que se escribe | fundido-negro | IMP de capítulo (A) + SIL 0,5 |
-| 17 | 0:50 | «Diecisiete de febrero de 2024.» | FOTO: terminal del aeropuerto de Fráncfort (CC) | 17·02·2024 | zoom del 5 % | corte | seco (cama: AMB terminal) |
-| 18 | 0:53 | «Aeropuerto de Fráncfort.» | GLOBO: zoom desde el satélite a FRA | FRA | zoom-mapa | zoom-mapa | seco |
-| 19 | 0:55 | «Un Airbus A321… despega rumbo a Sevilla.» | 3D-EXT: despegue en contrapicado, tren recogiéndose | RECREACIÓN | cámara virtual que sigue al avión | corte | FOL motor a plena potencia |
-| 20 | 0:58 | «Ciento noventa y nueve pasajeros y seis tripulantes.» | GRAF: 199 + 6 puntos que llenan un plano de cabina | 199 + 6 | puntos que se encienden | corte | FOL clics de recuento suaves |
-| 21 | 1:02 | «Un vuelo de unas dos horas y media.» | GLOBO: la ruta completa FRA → SVQ con reloj de vuelo | ≈2 h 30 [PENDIENTE PDF] | avión que avanza por la ruta | corte | seco |
-| 22 | 1:05 | «Rutina.» | 3D-CAB: la cabina en crucero, luz diurna, dos siluetas | — | plano estable con respiración | corte | seco (cama: AMB cabina) |
-| 23 | 1:06 | «En crucero, los dos pilotos charlan…» | 3D-CAB: plano medio lateral; un piloto señala la pantalla del tiempo | — | parallax | corte | seco |
-| 24 | 1:11 | «Y entonces el comandante hace algo…» | 3D-CAB: el comandante se suelta el arnés | — | punch-in al cierre | corte | FOL hebilla del arnés |
-| 25 | 1:17 | «…se levanta para ir al aseo.» | 3D-CAB: el asiento izquierdo queda vacío | — | cámara fija; el vacío pesa | corte | seco |
-| 26 | 1:20 | «Son las diez y treinta y uno, hora universal.» | RELOJ: **10:31 UTC** | 10:31 UTC | dígitos que caen | corte | seco (antes: FOL tic (B); quitado por la regla del 50 %) |
-| 27 | 1:24 | «…la puerta de la cabina se cierra detrás de él.» | 3D-PTA desde dentro: la puerta se cierra; el pestillo baja | 10:31:30 | primer plano del pestillo | corte | FOL cierre metálico de la puerta |
-| 28 | 1:32 | «Dentro queda el copiloto. Solo.» | 3D-CAB: plano cenital; una sola silueta | SOLO | texto que entra con peso | corte | BRM bajo (A) |
-| 29 | 1:34 | «…doscientas cinco personas detrás.» | 3D-PAX: travelling por el pasillo hacia la puerta cerrada | — | travelling hacia delante | corte | seco (cama: AMB pasaje) |
-| 30 | 1:38 | — | NEGRO 0,8 s | — | — | fundido-negro | **SIL 0,8 s** |
-| 31 | 1:39 | «Treinta y seis segundos después…» | RELOJ: **10:32:06** en rojo | 10:32:06 | dígitos que se congelan + destello | corte | IMP seco |
-| 32 | 1:44 | «…la grabadora de la cabina recoge algo…» | GRAF: onda de la grabadora de cabina (dibujada, sin audio real) que se altera | — | la onda pica | corte | BRM tenso |
-| 33 | 1:49 | «El copiloto acaba de quedar incapacitado.» | 3D-CAB: la silueta se desploma hacia un lado (sin cara) | RECREACIÓN | rampa de velocidad: 100 % → 40 % | corte | IMP grave (B) |
-| 34 | 1:52 | «De golpe. Sin aviso.» | 3D-CAB: detalle de una mano que cae del reposabrazos | — | congelado de 0,4 s | corte | seco |
-| 35 | 1:54 | «Y nadie, en todo el avión, lo sabe.» | 3D-EXT: el avión sigue, tranquilo, sobre las nubes | — | dolly lento hacia atrás | corte | seco (cama: AMB viento exterior) |
+## REENGANCHE · LA RADIO · M2 (variación) (4:09)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 55 | 4:09 | 2.2 | Y entonces llama el control aéreo. | RADIO | — | onda de radio que entra | corte | digital_radio_02 (+0.0 s, -8 dB) |
+| 56 | 4:11 | 8.2 | Diez, treinta y cuatro y cincuenta y uno. El controlador del sector de Madrid tiene que pasar el avión al siguiente sector. | DOC11 + inserto RADIO · primera onda | 10:34:51 | zoom a la fig. 3, punto 3 | corte | seco |
+| 57 | 4:19 | 2.5 | Llama una vez. Dos. Tres. | RADIO | 1 · 2 · 3 | tres ondas que se apagan sin respuesta | corte | digital_radio_04 (+0.0 s, -9 dB) + digital_bip_05 (+1.2 s, -12 dB) |
+| 58 | 4:22 | 1.6 | Nadie contesta. | CDP | — | plano fijo | corte | seco |
+| 59 | 4:23 | 3.4 | Cuarenta segundos después ocurre algo que parece de guion. | DOC11 | 10:35:31 | punto 4 | corte | seco |
+| 60 | 4:27 | 6.8 | El controlador avisa al siguiente sector… y justo en ese momento llama otro avión de la misma aerolínea. | INDIC | LH77X · otro avión | dos indicativos que se cruzan | corte | whoosh_rapido_04 (+2.6 s, -8 dB) |
+| 61 | 4:33 | 10.5 | El controlador oye el indicativo y cree que es el que buscaba. El del sector siguiente también se confunde: llama al otro avión con el indicativo del nuestro. | INDIC | ¿LH77X? | las etiquetas se intercambian | continuo | digital_glitch_06 (+2.0 s, -10 dB) |
+| 62 | 4:44 | 5.2 | En tierra, por unos minutos, nadie echa en falta al avión que no contesta. | NOC | — | dolly lento | corte | seco |
+| 63 | 4:49 | 4.9 | Mientras tanto, al otro lado de la puerta, el comandante sale del aseo. | AIS | — | travelling por el pasillo | corte | foley_puerta_chirrido_01 (+0.3 s, -8 dB) |
 
-## 1:58 · ¿QUIÉN VUELA EL AVIÓN? · M2 (variación)
-| # | t | voz | imagen | texto | animación | transición | sonido |
-|---|---|---|---|---|---|---|---|
-| 36 | 1:58 | «Pero el avión sigue volando. ¿Quién lo pilota?» | 3D-CAB: los mandos se mueven solos (piloto automático) | ¿QUIÉN? | punch-in del 110 % | corte | seco |
-| 37 | 2:02 | «Nadie. Lo lleva el piloto automático.» | GRAF: panel del piloto automático con los modos encendidos (genérico) | AP1 | las luces se encienden | corte | FOL clic de interruptor |
-| 38 | 2:05 | «…altitud, su rumbo y su velocidad.» | GRAF: tres indicadores fijos (ALT, HDG, SPD) | ALT · HDG · SPD | cada uno se ilumina con la voz | corte | seco |
-| 39 | 2:11 | «Para eso está.» | 3D-EXT: el avión estable, cámara lateral | — | estable | corte | seco |
-| 40 | 2:13 | «Lo que no puede hacer es tomar decisiones…» | 3D-CAB: la radio parpadea y nadie responde | — | parpadeo de la luz | corte | FOL estática de radio genérica (no ATC real) |
-| 41 | 2:18 | «…darse cuenta de que algo va mal.» | 3D-CAB: plano contra la luz; silueta inmóvil | — | viñeta que se cierra | corte | seco |
-| 42 | 2:22 | «Y algo empieza a ir mal.» | GRAF: el texto «ALGO VA MAL» | ALGO VA MAL | glitch suave | corte | RIS (A) |
-| 43 | 2:25 | «El copiloto, inconsciente, toca sin querer mandos…» | 3D-CAB: detalle de la rodilla contra el pedal y la mano en el panel | RECREACIÓN | sacudida suave | corte | FOL roce de tela + clic |
-| 44 | 2:30 | «…aumento brusco de fuerza en el pedal derecho…» | GRAF: esquema del pedal derecho con la barra de fuerza subiendo | PEDAL DERECHO | barra que sube | corte | seco |
-| 45 | 2:36 | «cuatrocientos ochenta y ocho newtons.» | GRAF: la barra se para en 488 N | **488 N** [PENDIENTE PDF] | contador + punch-in | corte | IMP (C) |
-| 46 | 2:38 | «Como si alguien lo pisara a fondo.» | 3D-CAB: el pedal hundido a fondo | — | rampa lenta | corte | seco |
-| 47 | 2:41 | «En la cabina salta un aviso:» | 3D-CAB: la pantalla se enciende en ámbar #FFB000 | — | destello ámbar | corte | FOL aviso de cabina genérico (sintetizado, no grabado de Airbus) |
-| 48 | 2:44 | «STOP RUDDER INPUT. Deja de mover el timón.» | GRAF: el texto del aviso en mayúsculas, tipo pantalla | STOP RUDDER INPUT | parpadeo | corte | seco |
-| 49 | 2:47 | «No hay nadie para leerlo.» | 3D-CAB: el aviso parpadea delante de una silueta inmóvil | — | foco del aviso a la silueta | corte | seco |
-| 50 | 2:50 | «Los automatismos aguantan…» | GLOBO: el avión mantiene su línea recta en la ruta | — | línea estable | zoom-mapa | seco (antes: WH suave (C); quitado por la regla del 50 %) |
-| 51 | 2:54 | «…un minuto sin nadie despierto a los mandos.» | RELOJ: 10:33 → 10:36 que pasan | — | dígitos a cámara rápida | corte | seco (antes: FOL tic (C); quitado por la regla del 50 %) |
+## CAPÍTULO 2 · LA PUERTA · M3 (4:54)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 64 | 4:54 | 2.4 | — | CAP | 2 · LA PUERTA | tipografía | fundido-negro | impacto_tambor_03 (+0.0 s, -3 dB) |
+| 65 | 4:56 | 4.5 | Para entender lo que viene, tienes que saber cómo funciona esa puerta. | D4 | RECREACIÓN | cámara que orbita | corte | seco |
+| 66 | 5:01 | 6.4 | Después de los atentados del once de septiembre de 2001, las puertas de las cabinas se blindaron. | D4 | 2001 | despiece: 3 capas que se separan | continuo | impacto_metal_05 (+2.4 s, -6 dB) |
+| 67 | 5:07 | 5.6 | En vuelo van cerradas con llave, y en condiciones normales solo se abren desde dentro. | DOC10 | — | marcador «can only be opened from inside» | corte | seco |
+| 68 | 5:13 | 7.9 | Desde fuera, quien quiere entrar marca un código en un teclado junto a la puerta. Suena un timbre en la cabina. | DOC10 | Fig. 2 | zoom al teclado de la fig. 2 | continuo | propio:timbre (+3.6 s, -8 dB) |
+| 69 | 5:21 | 4.5 | Y el piloto de dentro, con un interruptor en la consola, abre. | CK | — | reencuadre al pedestal | corte | seco |
+| 70 | 5:25 | 4.0 | Esa es la clave: alguien de dentro tiene que abrir. | TXT | ALGUIEN DE DENTRO | entrada con escala | corte | impacto_seco_05 (+0.0 s, -6 dB) |
+| 71 | 5:29 | 4.9 | A las diez, treinta y nueve y veintisiete, el comandante marca el código. | D2 | 10:39:27 | teclas que se encienden | corte | propio:teclado (+1.6 s, -4 dB) |
+| 72 | 5:34 | 1.6 | Nada. | D3 | — | LED que parpadea | corte | seco |
+| 73 | 5:36 | 6.8 | Piensa que se ha equivocado de número. O que su compañero está ocupado con algo. Vuelve a marcar. | AIS | — | punch-in lento | corte | propio:teclado (+3.4 s, -6 dB) |
+| 74 | 5:43 | 1.6 | Nada. | D3 | — | mismo encuadre, LED otra vez | corte | seco |
+| 75 | 5:44 | 1.9 | Lo intenta hasta cinco veces. | DOC14 | 5 INTENTOS | marcador «up to five times» | corte | foley_sello_01 (+0.8 s, -8 dB) |
+| 76 | 5:46 | 4.1 | Llevaba fuera unos ocho minutos. Y la puerta no se abría. | BARRA | ≈ 8 MIN FUERA | la barra crece | corte | seco |
+| 77 | 5:50 | 7.1 | A las diez, cuarenta y cuarenta y siete, una tripulante de cabina llama a la cabina por el interfono. | GAL | 10:40:47 | reencuadre al interfono | corte | digital_bip_01 (+2.8 s, -10 dB) |
+| 78 | 5:57 | 1.6 | Silencio. | NEGRO | — | — | corte | seco |
+| 79 | 5:59 | 5.2 | Él sabe que dentro solo hay una persona. Y que esa persona no contesta. | PAS | — | travelling hacia la puerta | corte | foley_latido_02 (+0.0 s, -10 dB) |
+| 80 | 6:04 | 3.8 | Para esto existe una última opción: el código de emergencia. | D5 | CÓDIGO DE EMERGENCIA | LED ámbar se enciende | corte | braam_cine_03 (+2.2 s, -6 dB) |
 
-## 3:00 · REENGANCHE · M3 entra
-| # | t | voz | imagen | texto | animación | transición | sonido |
-|---|---|---|---|---|---|---|---|
-| 52 | 3:00 | «Mientras tanto… el comandante sale del aseo.» | 3D-PAX: la puerta del aseo se abre; la silueta del comandante | — | cámara al hombro suave | whip | FOL pestillo del aseo |
-| 53 | 3:06 | «Son las diez y treinta y nueve.» | RELOJ: **10:39** | 10:39 | dígitos | corte | seco |
-| 54 | 3:09 | «Lleva fuera unos ocho minutos.» | GRAF: barra de tiempo fuera, de 10:31:30 a 10:39 | ≈8 MIN | la barra crece | corte | seco |
-| 55 | 3:11 | «Va hacia la cabina. Marca el código.» | 3D-PTA: el dedo en el teclado, primer plano | — | punch-in del 115 % | corte | FOL pitidos del teclado (A) |
-| 56 | 3:14 | «Y la puerta no se abre.» | 3D-PTA: el LED se queda rojo | NO ABRE | el texto entra con golpe | corte | IMP seco (D) |
+## EL CÓDIGO DE EMERGENCIA · M3 (6:08)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 81 | 6:08 | 3.8 | El código de emergencia no abre la puerta al momento. | D5 | — | anillo de espera aparece | continuo | seco |
+| 82 | 6:12 | 7.9 | Suena una alarma más fuerte dentro de la cabina y empieza una espera. Pasado ese tiempo, la puerta se desbloquea sola. | DOC10 | «specified delay» | marcador | corte | digital_alarma_05 (+0.6 s, -12 dB) |
+| 83 | 6:20 | 4.9 | ¿Por qué no se abre al instante? Porque está pensada contra un secuestro. | P737 | — | dolly | corte | seco |
+| 84 | 6:24 | 9.0 | Desde dentro, el piloto puede poner el interruptor en «bloqueado», y entonces la puerta no se abre aunque fuera marquen el código de emergencia. | D7 + inserto DOC10 · fig. 2, detalle del interruptor | LOCK | el interruptor pasa a LOCK | corte | foley_cerrojo_01 (+3.0 s, -6 dB) |
+| 85 | 6:33 | 3.0 | Pensado para un secuestrador, tiene todo el sentido. | D7 | — | órbita corta | continuo | seco |
+| 86 | 6:36 | 6.8 | Pero ahora imagina ese interruptor a un palmo de un piloto inconsciente, que mueve las manos sin control. | CK | RECREACIÓN | foco que se desplaza al interruptor | corte | drone_agudo_02 (+0.0 s, -12 dB) |
+| 87 | 6:43 | 4.1 | Ya había apagado un ordenador y cambiado el radar sin querer. | G46 | SEC 3 · RADAR | la línea de 46 s reaparece pequeña | corte | seco |
+| 88 | 6:47 | 3.8 | Aquella mañana, el problema era el contrario: había que entrar. | PAS | — | plano fijo | corte | seco |
+| 89 | 6:51 | 6.8 | El informe no publica cuánto dura esa espera en este avión. Solo dice que es «un retardo determinado». | TXT | «UN RETARDO DETERMINADO» | cita sobre la pág. 10 desenfocada | corte | seco |
+| 90 | 6:58 | 6.4 | A las diez, cuarenta y uno y cincuenta y dos, el comandante marca el código de emergencia. | D5 | 10:41:52 | anillo que empieza a correr | corte | propio:teclado (+2.2 s, -4 dB) + digital_alarma_06 (+3.4 s, -12 dB) |
+| 91 | 7:04 | 0.6 | — | C12 | 00:00 → 00:12 | anillo de 12 s (acelerado a 2 s) | corte | riser_tension_04 (-2.0 s, -8 dB) |
+| 92 | 7:05 | 3.0 | Doce segundos después… la puerta se abre. | D6 | 10:42:04 | rendija de luz | corte | impacto_cine_05 (+1.2 s, -3 dB) |
+| 93 | 7:08 | 3.8 | No se abre sola. La cuenta atrás no ha terminado. | DOC07 | «before the timer expired» | marcador | corte | seco |
+| 94 | 7:12 | 2.3 | La abre alguien desde dentro. | D6 | — | la rendija se ensancha | continuo | whoosh_aspiracion_02 (+0.6 s, -8 dB) |
 
-## CAPÍTULO 2 · LA PUERTA (3:17-5:30) · M3
-| # | t | voz | imagen | texto | animación | transición | sonido |
-|---|---|---|---|---|---|---|---|
-| 57 | 3:17 | — | Tarjeta «2 · LA PUERTA» | 2 · LA PUERTA | se escribe | fundido-negro | IMP de capítulo (B) + SIL |
-| 58 | 3:20 | «Para entender lo que viene…» | GRAF: despiece de la puerta blindada (capas) | — | explosión de capas | corte | seco |
-| 59 | 3:23 | «Desde 2001… las puertas son blindadas.» | GRAF: cronología: 2001 → «PUERTA BLINDADA» | 2001 | línea de tiempo | corte | seco |
-| 60 | 3:29 | «Resisten balas y golpes. Y se cierran por dentro.» | 3D-PTA: el cerrojo visto en corte | — | el cerrojo se desliza | corte | FOL cerrojo metálico (B) |
-| 61 | 3:33 | «Desde fuera, un piloto… marca un código…» | GRAF: esquema de dos lados, fuera → teclado → timbre dentro | CÓDIGO NORMAL | flechas animadas | corte | FOL pitidos del teclado (B, otro tono) |
-| 62 | 3:38 | «Dentro, quien está a los mandos ve quién es y abre.» | GRAF: dentro → cámara o mirilla → «ABRIR» | ABRIR | el interruptor gira | corte | seco |
-| 63 | 3:43 | «Esa es la clave: alguien de dentro tiene que abrir.» | 3D-PTA: punch-in a la cerradura | ALGUIEN DE DENTRO | congelado + texto | corte | BRM (B) |
-| 64 | 3:48 | «El comandante vuelve a marcar el código normal.» | 3D-PTA: el dedo marca, plano lateral | 10:39 · PUERTA CERRADA (contador en esquina) | el contador empieza | corte | FOL pitidos del teclado (C) |
-| 65 | 3:51 | «Nada.» | 3D-PTA: LED rojo | — | — | corte | seco |
-| 66 | 3:52 | «Lo intenta otra vez. Y otra.» | Montaje rápido: tres primeros planos del dedo, cada uno con otro ángulo | INTENTOS [PENDIENTE PDF] | cortes en el golpe de la música | corte | seco (cortes con la música) |
-| 67 | 3:55 | «Nadie responde.» | 3D-PTA: el comandante pega la oreja a la puerta (silueta) | — | dolly lento | corte | seco |
-| 68 | 3:56 | «La tripulación de cabina llama… por el interfono.» | 3D-PAX: el auricular del interfono en la galera, la mano de un tripulante | — | rack focus | corte | FOL tono del interfono |
-| 69 | 4:00 | «Silencio.» | 3D-CAB: el interfono parpadea junto a la silueta | — | — | corte | **SIL 0,6** |
-| 70 | 4:01 | «Piensa en lo que se le pasa por la cabeza…» | 3D-PTA: plano subjetivo del comandante mirando la puerta | — | respiración de cámara | corte | seco (cama: AMB pasaje bajo) |
-| 71 | 4:07 | «Él sabe que dentro solo hay una persona…» | GRAF: plano de cabina con un solo punto dentro | 1 | el punto late | corte | seco |
-| 72 | 4:10 | «Y que esa persona no contesta.» | 3D-CAB: la silueta inmóvil, más cerca | — | punch-in | corte | BRM bajo (C) |
-| 73 | 4:13 | «Para esto existe una última opción: el código de emergencia.» | 3D-PTA: el dedo se para sobre otra tecla | CÓDIGO DE EMERGENCIA | el texto se ilumina en ámbar | corte | RIS (B) |
+## CAPÍTULO 3 · DENTRO · M4 (7:14)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 95 | 7:14 | 2.2 | — | CAP | 3 · DENTRO | tipografía | fundido-negro | impacto_tambor_01 (+0.0 s, -3 dB) |
+| 96 | 7:16 | 1.6 | Es el copiloto. | CDP | — | punch-in | corte | seco |
+| 97 | 7:18 | 6.0 | Diez, cuarenta y dos y cuatro segundos. El copiloto abre la puerta a mano, desde dentro. | DOC15 | 10:42:04 | tabla de la fig. 6, punto 3 | corte | seco |
+| 98 | 7:24 | 5.2 | El comandante entra. Su compañero está pálido, sudando, y se mueve de forma extraña. | PIL2 | RECREACIÓN | desenfoque y deriva lenta (sin caras) | corte | drone_tenso_04 (+0.0 s, -12 dB) |
+| 99 | 7:29 | 5.2 | Habían pasado nueve minutos y cincuenta y ocho segundos desde que perdió el conocimiento. | BARRA | 9 MIN 58 S | barra 10:32:06 → 10:42:04 completa | corte | impacto_seco_01 (+3.0 s, -5 dB) |
+| 100 | 7:34 | 6.4 | Y el comandante había pasado dos y medio de esos minutos al otro lado de la puerta. | BARRA | 2 MIN 37 S ANTE LA PUERTA | tramo final resaltado | continuo | seco |
+| 101 | 7:40 | 4.1 | ¿Cómo llegó el copiloto a abrir? El informe no lo explica. | CV | — | plano fijo | corte | seco |
+| 102 | 7:45 | 4.9 | Lo único que cuenta es lo que él recuerda: lo último, sobrevolar Zaragoza. | G_VUELO | ZARAGOZA | marca sobre Zaragoza | zoom-mapa | seco |
+| 103 | 7:49 | 3.8 | Lo siguiente, a la tripulación y a un médico atendiéndole. | GAL | — | desenfoque que se aclara | corte | seco |
+| 104 | 7:53 | 3.4 | Diez minutos que no existen en su memoria. | TXT | 10 MINUTOS EN BLANCO | texto que se borra | corte | whoosh_succion_reverse_02 (-0.6 s, -8 dB) |
+| 105 | 7:57 | 4.9 | Ahora el comandante tiene que hacer el trabajo de dos. Y decidir rápido. | CAB | — | dolly-in | corte | seco |
 
-## 4:17 · EL CÓDIGO DE EMERGENCIA · M3 (variación con reloj)
-| # | t | voz | imagen | texto | animación | transición | sonido |
-|---|---|---|---|---|---|---|---|
-| 74 | 4:17 | «El código de emergencia no abre la puerta al momento.» | GRAF: esquema; código de emergencia → temporizador | — | el temporizador aparece | corte | seco |
-| 75 | 4:22 | «Pone en marcha una cuenta atrás.» | GRAF: un círculo de cuenta atrás que se vacía | [PENDIENTE PDF: segundos] | el círculo gira | corte | FOL tic rápido (D) |
-| 76 | 4:25 | «Si nadie la bloquea desde dentro… se abre sola.» | GRAF: cuenta atrás a 0 → la puerta se abre (esquema) | — | animación de la puerta | corte | seco |
-| 77 | 4:30 | «¿Por qué no se abre al instante? Por seguridad.» | 3D-PTA: plano del teclado con el LED ámbar | ¿POR QUÉ? | punch-in | corte | seco |
-| 78 | 4:34 | «Si un secuestrador obligara a alguien…» | GRAF: silueta amenazante (genérica, sin arma visible) junto a la puerta | — | sombra que entra | corte | BRM (D) |
-| 79 | 4:41 | «…para que nadie entre a la fuerza.» | 3D-PTA: la puerta, sólida, plano frontal | — | estable | corte | seco |
-| 80 | 4:45 | «Y tiene un detalle más:» | GRAF: el panel de la puerta por dentro (genérico, sin marca) | — | zoom del 8 % | match | seco |
-| 81 | 4:48 | «…dos cosas con un interruptor. Abrir.» | GRAF: el interruptor en ABRIR | ABRIR | el interruptor gira | corte | FOL clic de selector (A) |
-| 82 | 4:53 | «O bloquear la puerta…» | GRAF: el interruptor en BLOQUEAR; el temporizador se tacha | BLOQUEAR | tachado en rojo | corte | FOL clic de selector (B) + IMP suave |
-| 83 | 5:00 | «Pensado para un secuestro, tiene sentido.» | 3D-PTA desde dentro: el interruptor junto a la puerta | — | rack focus | corte | seco |
-| 84 | 5:02 | «Pero ahora imagina ese interruptor junto a un piloto inconsciente…» | 3D-CAB: una mano que se mueve sin control cerca del panel | RECREACIÓN | ralentí | corte | BRM tenso (E) |
-| 85 | 5:09 | «Pero aquella mañana… había que entrar.» | 3D-PTA: el comandante, de espaldas, ante la puerta | — | dolly-in | corte | seco |
-| 86 | 5:14 | «El comandante marca el código de emergencia.» | 3D-PTA: el dedo marca; el LED pasa a ámbar | — | punch-in del 118 % | corte | FOL pitidos del teclado (D, secuencia larga) |
-| 87 | 5:17 | «Y empieza a correr el reloj.» | GRAF: el círculo de cuenta atrás a toda pantalla | [PENDIENTE PDF] | cuenta atrás real | corte | FOL tic que se acelera |
-| 88 | 5:19 | — | NEGRO o congelado del círculo | — | congelado | corte | **SIL 0,6** |
-| 89 | 5:20 | «Y entonces, antes de que la cuenta atrás termine…» | GRAF: el círculo a punto de acabar | — | parada | corte | RIS largo (C) |
-| 90 | 5:24 | «…la puerta se abre.» | 3D-PTA: el pestillo cede, se ve una rendija de luz | — | luz que entra | corte | FOL pestillo que se abre + IMP |
-| 91 | 5:26 | «No se abre sola. La abre alguien desde dentro.» | 3D-PTA desde dentro: una mano (sin cara) en la manilla | DESDE DENTRO | congelado + texto | corte | seco |
+## LA DECISIÓN · M4 (8:02)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 106 | 8:02 | 6.4 | A las diez y cuarenta y dos toma los mandos. Pide ayuda a la tripulación de cabina. | CDP | 10:42 | reencuadre al asiento izquierdo | corte | seco |
+| 107 | 8:08 | 6.0 | Entre los pasajeros viaja un médico. Atiende al copiloto en el office, junto a la tripulación. | GAL | — | deriva | corte | seco |
+| 108 | 8:14 | 3.4 | Su primera impresión es un posible problema de corazón. | TXT | ¿CORAZÓN? | fondo latido visual | corte | foley_latido_03 (+0.0 s, -10 dB) |
+| 109 | 8:17 | 3.0 | El copiloto ya no vuelve a la cabina. | PAX1 | — | plano fijo | corte | seco |
+| 110 | 8:20 | 11.6 | A las diez, cuarenta y tres y cincuenta y uno, el comandante habla con control: pide descender, explica que tiene un problema médico a bordo y pide rumbo a Madrid-Barajas. | DOC12 + inserto NUB · descenso | 10:43:51 | marcador sobre el párrafo | corte | digital_radio_05 (+0.0 s, -10 dB) |
+| 111 | 8:32 | 2.6 | Declara emergencia médica y pide una ambulancia. | G_DESVIO | EMERGENCIA MÉDICA | la ruta gira hacia MAD | zoom-mapa | whoosh_grave_04 (+0.0 s, -8 dB) |
+| 112 | 8:35 | 8.6 | En tierra, los controladores lo coordinan con el aeropuerto: le asignan un puesto de estacionamiento cerca de la pista y una ambulancia esperando. | BAR + inserto T12 · vestíbulo | — | dolly lento (recorte sin aviones) | corte | seco |
+| 113 | 8:43 | 6.0 | Unos veinte minutos después, el A321 aterriza en la pista treinta y dos izquierda de Barajas. | G_MADZ | PISTA 32L | zoom a LEMD | zoom-mapa | seco |
+| 114 | 8:49 | 4.5 | Un coche «sígame» lo lleva al puesto diez. Allí espera la ambulancia. | DOC12 | Fig. 4 · PUESTO 10 | página entera, marcador sobre el texto | corte | seco |
+| 115 | 8:54 | 3.0 | El copiloto pasa unas horas en el hospital. | NOC | — | deriva | corte | seco |
+| 116 | 8:57 | 3.4 | Nadie resulta herido. El avión, sin un rasguño. | DOC08 | 205 ILESOS | zoom a la tabla de lesiones | corte | foley_papel_hoja_04 (+0.0 s, -8 dB) |
 
-## CAPÍTULO 3 · DENTRO (5:30-6:58) · M4
-| # | t | voz | imagen | texto | animación | transición | sonido |
-|---|---|---|---|---|---|---|---|
-| 92 | 5:30 | «Es el copiloto.» | Tarjeta «3 · DENTRO» sobre la rendija de luz | 3 · DENTRO | se escribe | fundido-negro | IMP de capítulo (C) + SIL |
-| 93 | 5:32 | «Diez, cuarenta y dos y cuatro segundos.» | RELOJ: **10:42:04** | 10:42:04 | dígitos | corte | seco (antes: FOL tic (E); quitado por la regla del 50 %) |
-| 94 | 5:35 | «El copiloto abre la puerta a mano, desde dentro.» | DOC: la frase del informe, subrayada | Informe CIAIAC IN-001/2024 | ja10_doc con subrayado | whip | seco (antes: FOL papel (B); quitado por la regla del 50 %) |
-| 95 | 5:39 | «El comandante entra.» | 3D-CAB: contraluz; la silueta del comandante en la puerta | — | luz que entra | corte | seco (cama: AMB cabina más alta) |
-| 96 | 5:40 | «…lo que ve…» [PENDIENTE PDF: sin la descripción, esta fila se quita] | 3D-CAB: la silueta en su asiento, de espaldas | RECREACIÓN | dolly-in lento | corte | seco |
-| 97 | 5:48 | «Habían pasado casi diez minutos…» | GRAF: cronología 10:32:06 → 10:42:04 con barra roja | ≈10 MIN | la barra se llena | corte | seco |
-| 98 | 5:53 | «Diez minutos sin ningún piloto consciente…» | 3D-EXT: el avión a lo lejos, pequeño en el cielo | 205 | contador | corte | BRM (F) |
-| 99 | 6:00 | «…tres de esos minutos al otro lado de la puerta.» | GRAF: la misma barra, con el tramo 10:39-10:42 en ámbar | ≈3 MIN | resaltado | corte | seco |
-| 100 | 6:07 | «¿Por qué pudo abrir el copiloto?» | 3D-CAB: la mano en la manilla, desde dentro | ¿POR QUÉ? | punch-in | corte | seco |
-| 101 | 6:10 | «El informe…» [PENDIENTE PDF] | DOC: el párrafo del informe sobre el estado del copiloto | Informe CIAIAC IN-001/2024 | ja10_doc | corte | FOL papel (C) |
-| 102 | 6:17 | «Si no la hubiera abierto…» | GRAF: el círculo de cuenta atrás llegando a 0 (hipótesis) | ¿Y SI…? | tono desaturado | corte | seco |
-| 103 | 6:23 | «¿Y si alguien de dentro la hubiera bloqueado sin querer?» | GRAF: el interruptor en BLOQUEAR | — | el interruptor gira | corte | FOL clic de selector (C) |
-| 104 | 6:26 | «Ahora el comandante tiene que decidir. Y rápido.» | 3D-CAB: el comandante en su asiento, mano a los mandos | — | punch-in | corte | RIS corto (D) |
+## CAPÍTULO 4 · ¿POR QUÉ? · M5 (9:00)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 117 | 9:00 | 2.2 | — | CAP | 4 · ¿POR QUÉ? | tipografía | fundido-negro | impacto_tambor_04 (+0.0 s, -3 dB) |
+| 118 | 9:02 | 7.1 | Lo primero que pregunta todo el mundo es: ¿cómo puede pasarle algo así a un piloto de línea aérea? | T12 | — | dolly simétrico | corte | seco |
+| 119 | 9:09 | 2.2 | Los pilotos pasan reconocimientos médicos exigentes. | CERT | CLASE 1 | certificado genérico que entra | corte | foley_papel_hoja_05 (+0.0 s, -8 dB) |
+| 120 | 9:12 | 5.2 | El copiloto tenía el certificado médico de clase uno en vigor y sin limitaciones. | CERT | EN VIGOR · SIN LIMITACIONES | sello | continuo | foley_sello_03 (+1.8 s, -6 dB) |
+| 121 | 9:17 | 5.6 | Había pasado el último nueve meses antes. Decía encontrarse bien y no tomaba ninguna medicación. | CERT | −9 MESES | fecha que retrocede | continuo | seco |
+| 122 | 9:22 | 9.0 | El informe lo describe así: un trastorno convulsivo, síntoma de una enfermedad neurológica que no habían detectado ni él mismo ni los reconocimientos médicos. | DOC16 + inserto TXT · «TRASTORNO CONVULSIVO» | «seizure disorder» | marcador sobre 1.13 | corte | seco |
+| 123 | 9:31 | 6.8 | Según la autoridad médica española, solo se habría podido detectar si hubiera tenido síntomas antes. No los tenía. | PAS | — | deriva lenta | corte | seco |
+| 124 | 9:38 | 1.6 | — | TXT | NO SE PODÍA SABER | texto sobre negro | corte | seco |
+| 125 | 9:40 | 8.6 | Y un detalle: ese mismo mes, febrero de 2024, el copiloto había hecho su entrenamiento para actuar cuando el otro piloto queda incapacitado. | TXT | FEB 2024 · ENTRENAMIENTO | calendario: febrero se marca | corte | seco |
+| 126 | 9:48 | 1.9 | El comandante, el mes anterior. | TXT | ENE 2024 | el calendario retrocede un mes | continuo | seco |
+| 127 | 9:50 | 9.0 | Ese entrenamiento sirvió: el informe dice que el comandante gestionó una situación compleja, con mucha carga de trabajo, y que la formación resultó eficaz. | DOC23 + inserto CAB · el comandante solo (sin caras) | «proved effective» | marcador | corte | seco |
+| 128 | 9:59 | 10.5 | ¿Es tan raro? El informe hace la cuenta para el primer ataque de este tipo en vuelo: en una población de diez mil pilotos, uno cada cuatro años. | CUATRO | 10.000 PILOTOS → 1 CADA 4 AÑOS | rejilla de puntos, uno se enciende | corte | seco |
+| 129 | 10:10 | 5.6 | Y como el primero no se puede prever, es muy difícil poner una barrera antes. | NUB | — | deriva | corte | seco |
+| 130 | 10:15 | 8.2 | En España, la comisión contó treinta incapacitaciones en diez años. En el repositorio europeo, doscientas ochenta y siete entre 2019 y 2024. | CIFRAS + inserto OVH · mandos tocados sin querer | 30 · 287 | contadores | corte | seco |
+| 131 | 10:24 | 9.0 | Y encontró tres casos en los que un piloto se desplomó y tocó los mandos sin querer. En dos, se desconectó el piloto automático. | CIFRAS | 3 CASOS · 2 SIN AUTOMÁTICO | tres iconos, dos se apagan | continuo | impacto_seco_04 (+3.6 s, -6 dB) |
+| 132 | 10:33 | 6.0 | Pero en los tres había otro piloto en su asiento, que tomó el control al momento. | PIL2 | — | reencuadre a los dos asientos | corte | seco |
+| 133 | 10:39 | 4.5 | Con dos pilotos en la cabina, un desmayo es una emergencia médica. | PIL2 | DOS PILOTOS | texto | continuo | seco |
+| 134 | 10:43 | 4.2 | Con uno solo, y la puerta cerrada, es otra cosa. | CV | UNO | el texto cambia | corte | braam_cine_05 (+0.4 s, -8 dB) |
 
-## 6:30 · LA DECISIÓN · M4 (variación)
-| # | t | voz | imagen | texto | animación | transición | sonido |
-|---|---|---|---|---|---|---|---|
-| 105 | 6:30 | «Tiene a un compañero que necesita un médico…» | 3D-CAB: plano medio; el comandante mira a su derecha | — | parallax | corte | seco |
-| 106 | 6:34 | «Decide desviarse… Madrid-Barajas.» | GLOBO: la ruta FRA → SVQ se corta y gira hacia MAD | MAD | la línea cambia de rumbo | zoom-mapa | WH (D) |
-| 107 | 6:38 | «Con ayuda de la tripulación de cabina…» [PENDIENTE PDF: médico] | 3D-PAX: la galera, un tripulante con el botiquín | — | cámara al hombro | corte | FOL cremallera del botiquín |
-| 108 | 6:49 | «El A321 aterriza en Barajas sin incidencias.» | FOTO: pista de Barajas (CC) + 3D-EXT de aterrizaje | RECREACIÓN | toma de contacto | corte | FOL ruedas en la pista |
-| 109 | 6:52 | «En la pista espera la asistencia médica.» | 3D-EXT: luces azules junto al avión parado | — | luces que giran | corte | seco (cama: AMB pista) |
-| 110 | 6:55 | «El copiloto va al hospital.» | GLOBO: Madrid; un punto del hospital, genérico | — | zoom suave | corte | seco |
+## LA REGLA DE LAS DOS PERSONAS · M5 (10:47)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 135 | 10:47 | 3.4 | Para eso existe la regla de las dos personas. | TXT | LA REGLA DE LAS 2 PERSONAS | entrada | corte | seco |
+| 136 | 10:51 | 5.6 | Cuando un piloto sale, entra otro miembro de la tripulación, normalmente un tripulante de cabina. | AIS | — | travelling hacia delante | corte | seco |
+| 137 | 10:56 | 7.5 | No vuela el avión. Pero puede darse cuenta de que el piloto se ha desmayado, avisar y abrir la puerta. | CDP | — | reencuadre amplio | corte | seco |
+| 138 | 11:04 | 11.2 | En Europa llegó en marzo de 2015, tres días después del accidente de Germanwings: la agencia europea de seguridad aérea, EASA, recomendó que siempre hubiera dos personas en la cabina. | EASA | 27 · 03 · 2015 | cronología: primer hito | corte | seco |
+| 139 | 11:15 | 7.9 | Un año después, en julio de 2016, EASA cambió de criterio: cada aerolínea haría su propia evaluación de riesgos y decidiría. | EASA | 21 · 07 · 2016 | segundo hito | continuo | seco |
+| 140 | 11:23 | 4.0 | Y aquí está lo más incómodo de todo el informe. | NEGRO | — | — | corte | riser_tonal_05 (-1.0 s, -10 dB) |
+| 141 | 11:27 | 9.4 | La aerolínea de este vuelo había tenido esa regla. Y la había quitado: tras su evaluación, concluyó que no aumentaba la seguridad de su operación. | DOC23 + inserto TXT · «Y LA HABÍA QUITADO» | «did not require» | marcador sobre el párrafo del operador | corte | impacto_cine_09 (+1.6 s, -4 dB) |
+| 142 | 11:36 | 5.6 | Era legal. Las normas europeas permiten que un piloto salga en crucero por necesidades fisiológicas. | PAX2 | — | deriva | corte | seco |
+| 143 | 11:42 | 0.6 | — | NEGRO | — | — | corte | seco |
+| 144 | 11:43 | 3.4 | Cuando el comandante salió aquel día, nadie entró. | D8 | — | puerta desde dentro, LED apagado | corte | seco |
 
-## CAPÍTULO 4 · ¿POR QUÉ? (6:58-8:42) · M5
-| # | t | voz | imagen | texto | animación | transición | sonido |
-|---|---|---|---|---|---|---|---|
-| 111 | 6:58 | — | Tarjeta «4 · ¿POR QUÉ?» | 4 · ¿POR QUÉ? | se escribe | fundido-negro | IMP de capítulo (D) + SIL |
-| 112 | 7:01 | «¿cómo puede pasar algo así a un piloto…?» | 3D-CAB vacía, de día | — | dolly lento | corte | seco |
-| 113 | 7:06 | «…reconocimientos médicos muy exigentes.» | GRAF: certificado médico (genérico, sin datos personales) | CLASE 1 | el sello cae | corte | FOL sello sobre papel |
-| 114 | 7:10 | «…renovarlo con regularidad.» | GRAF: calendario con renovaciones | — | las páginas pasan | corte | FOL páginas |
-| 115 | 7:16 | «El copiloto lo tenía. En vigor. Sin limitaciones.» | GRAF: tres casillas que se marcan | ✓ ✓ ✓ | marcas una a una | corte | seco |
-| 116 | 7:20 | «El informe español lo dice así:» | DOC: la frase de la causa en el informe, resaltada | Informe CIAIAC IN-001/2024 | subrayado | whip | seco (antes: FOL papel (D); quitado por la regla del 50 %) |
-| 117 | 7:23 | «…una enfermedad neurológica que no habían detectado…» | DOC: zoom a la frase | — | punch-in al texto | corte | seco |
-| 118 | 7:33 | «No había señales. Nadie podía saberlo.» | NEGRO con texto | NO SE PODÍA SABER | el texto entra despacio | fundido-negro | **SIL 0,8** |
-| 119 | 7:36 | «Ahora, piensa… si el comandante hubiera estado en su asiento.» | 3D-CAB: las dos siluetas en sus asientos | — | parallax | corte | seco (cama: AMB cabina) |
-| 120 | 7:43 | «Para eso se entrenan los pilotos.» | GRAF: simulador de vuelo (genérico) | SIMULADOR | zoom | corte | seco |
-| 121 | 7:45 | «…el otro toma los mandos, avisa a control…» | GRAF: lista de 4 pasos que se marcan | MANDOS · AVISO · EMERGENCIA · AEROPUERTO | cada paso se marca con la voz | corte | seco (antes: FOL clic (D); quitado por la regla del 50 %) |
-| 122 | 7:56 | «La tripulación de cabina atiende al compañero.» | 3D-PAX: la galera, el botiquín abierto | — | rack focus | corte | seco |
-| 123 | 8:03 | «Con dos pilotos… un desmayo es una emergencia médica.» | GRAF: 2 siluetas → ✓ | 2 = ✓ | — | corte | seco |
-| 124 | 8:08 | «Con uno solo, y la puerta cerrada, es otra cosa.» | GRAF: 1 silueta + puerta cerrada → ✗ | 1 + 🔒 = ✗ | el candado se cierra | corte | IMP (E) |
-| 125 | 8:12 | «Y eso nos lleva a la pregunta incómoda…» | 3D-PAX: pasajeros (de espaldas) en sus asientos | — | dolly lento | corte | seco |
-| 126 | 8:19 | «¿cómo se protege a los pasajeros cuando pasa?» | 3D-PTA: la puerta, desde el pasaje | ¿CÓMO? | punch-in | corte | RIS (E) |
+## LO QUE DIJO EL INFORME · M5 (11:46)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 145 | 11:46 | 13.5 | La comisión lo escribe sin rodeos: si hubiera habido otra persona autorizada en la cabina, habría detectado enseguida la incapacitación, habría avisado al resto y habría abierto la puerta para que el comandante tomara el control. | DOC25 + inserto AIS · «otra persona autorizada» + D6 en «abierto la puerta» | — | ja10_doc: la cámara recorre el párrafo | corte | foley_papel_hoja_06 (+0.2 s, -8 dB) |
+| 146 | 12:00 | 12.0 | Su recomendación, la 02/25, va dirigida a EASA: que informe a las aerolíneas de este caso para que vuelvan a evaluar el riesgo de dejar a un piloto solo en la cabina. | DOC25 + inserto PAX1 · pasaje | REC 02/25 → EASA | zoom a la recomendación | continuo | foley_sello_05 (+3.0 s, -6 dB) |
+| 147 | 12:12 | 9.8 | Y en mayo de 2026 EASA revisó su boletín: vuelve a recomendar, como opción preferida, que haya dos personas autorizadas en la cabina en todo momento. | EASA | 18 · 05 · 2026 | tercer hito | corte | seco |
+| 148 | 12:21 | 1.6 | Recomendar. No obligar. | TXT | RECOMIENDA, NO OBLIGA | dos palabras con peso | corte | impacto_seco_06 (+0.6 s, -5 dB) |
+| 149 | 12:23 | 4.2 | Es decir: depende de la aerolínea con la que vueles. | PAX1 | — | dolly lento | corte | seco |
 
-## 8:22 · LA REGLA DE LAS DOS PERSONAS · M5 (variación con pulso)
-| # | t | voz | imagen | texto | animación | transición | sonido |
-|---|---|---|---|---|---|---|---|
-| 127 | 8:22 | «La respuesta existe. Y tiene nombre:» | GRAF: el texto aparece letra a letra | — | tecleo | corte | seco (antes: FOL tecleo suave; quitado por la regla del 50 %) |
-| 128 | 8:25 | «la regla de las dos personas.» | GRAF: dos siluetas en la cabina | REGLA DE LAS 2 PERSONAS | entrada con escala | corte | IMP suave (F) |
-| 129 | 8:28 | «Cuando un piloto sale, entra otro miembro de la tripulación.» | 3D-PTA desde dentro: un piloto sale y entra una silueta de tripulante | RECREACIÓN | intercambio | corte | FOL puerta (otro sonido) |
-| 130 | 8:36 | «No vuela el avión. Pero puede abrir la puerta…» | 3D-CAB: el tripulante en el asiento auxiliar | — | parallax | corte | seco |
-| 131 | 8:40 | «…darse cuenta si el piloto que queda se desmaya.» | 3D-CAB: el tripulante mira al piloto | — | rack focus | corte | seco |
-| 132 | 8:45 | «En Europa… marzo de 2015… Germanwings.» | GRAF: cronología: 27·03·2015, EASA | 2015 · EASA | la línea avanza | corte | seco |
-| 133 | 8:52 | «EASA recomendó… dos personas en la cabina.» | DOC: titular de la nota de EASA (recreado tipográficamente) | EASA · SIB 2015-04 | resaltado | corte | seco (antes: FOL papel (E); quitado por la regla del 50 %) |
-| 134 | 9:00 | «Pero un año después, en julio de 2016…» | GRAF: cronología → 21·07·2016 | 2016 | la línea gira | corte | WH (E) |
-| 135 | 9:05 | «…cada aerolínea… decidiría. Desde entonces, depende de cada aerolínea.» | GRAF: logos genéricos de aerolínea (formas neutras, sin marcas) con ✓ y ✗ | DEPENDE | alternancia | corte | seco |
-| 136 | 9:10 | — | NEGRO | — | — | fundido-negro | **SIL 0,6** |
-| 137 | 9:11 | «El vuelo a Sevilla fue uno de esos vuelos. Cuando el comandante salió, nadie entró.» | 3D-PTA: la puerta cerrada y el pasillo vacío delante | NADIE ENTRÓ | congelado + texto | corte | BRM sub (G) |
+## CAPÍTULO 5 · NOCHEBUENA · M6 (12:27)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 150 | 12:27 | 2.2 | — | CAP | 5 · NOCHEBUENA | tipografía | fundido-negro | impacto_tambor_05 (+0.0 s, -3 dB) |
+| 151 | 12:29 | 4.5 | Y ahora, lo que pasó esta última Nochebuena, según la prensa estadounidense. | LUNA | SEGÚN LA PRENSA DE EE. UU. | deriva | corte | ambiente_tormenta_01 (+0.0 s, -8 dB) |
+| 152 | 12:34 | 5.2 | Veinticuatro de diciembre de 2026. Un vuelo de United Airlines, de Boston a Denver. | G_BOSDEN_N | 24 · 12 · 2026 · BOS → DEN | arco de noche | zoom-mapa | whoosh_doppler_05 (+0.0 s, -8 dB) |
+| 153 | 12:39 | 9.0 | En pleno vuelo, el copiloto queda incapacitado. El comandante avisa a control: está solo en la cabina y no hay otro piloto a bordo. | P737 + inserto RADIO · llamada a control | RECREACIÓN | dolly | corte | digital_radio_06 (+2.2 s, -10 dB) |
+| 154 | 12:48 | 5.6 | Entonces entra alguien. Una azafata, que se queda en la cabina para ayudar al comandante. | CAB | — | reencuadre amplio | corte | foley_puerta_golpe_02 (+0.6 s, -8 dB) |
+| 155 | 12:54 | 7.5 | El copiloto mejora y, antes de aterrizar, vuelve a su puesto. Aterrizan bien en Denver, con un equipo médico esperando. | ALA2 | — | descenso | corte | seco |
+| 156 | 13:01 | 6.0 | Todavía no se sabe qué le pasó. No hay informe, y aquí no vamos a especular. | TXT | SIN INFORME TODAVÍA | texto | corte | seco |
+| 157 | 13:07 | 6.4 | Pero fíjate en la diferencia con el vuelo a Sevilla: esta vez había alguien más dentro. | SPLIT | 2024: NADIE · 2026: ALGUIEN | pantalla partida | corte | whoosh_grave_06 (+0.0 s, -8 dB) |
 
-## 9:18 · LO QUE DIJO EL INFORME · M5
-| # | t | voz | imagen | texto | animación | transición | sonido |
-|---|---|---|---|---|---|---|---|
-| 138 | 9:18 | «La comisión española no se quedó en la causa médica.» | DOC: el apartado de recomendaciones | Informe CIAIAC IN-001/2024 | cámara sobre el papel | corte | FOL papel (F) |
-| 139 | 9:24 | «Su recomendación apunta justo ahí:» [PENDIENTE PDF] | DOC: la recomendación subrayada | — | subrayado | corte | seco |
-| 140 | 9:35 | «Y EASA ha vuelto a recomendar…» [PENDIENTE: fecha de la R1] | GRAF: cronología → SIB 2016-09R1 | 2016-09R1 | la línea vuelve | corte | seco |
-| 141 | 9:42 | «Recomendar. No obligar.» | GRAF: dos palabras; «OBLIGAR» tachada | RECOMENDAR ≠ OBLIGAR | tachado | corte | IMP (G) |
-| 142 | 9:45 | «…depende de la aerolínea con la que vueles.» | 3D-PAX: un pasajero (de espaldas) mirando la puerta de la cabina | — | dolly-in | corte | seco |
+## CLÍMAX · ¿TE PUEDE PASAR A TI? · M6 (13:13)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 158 | 13:13 | 2.6 | Entonces, ¿puede pasar en tu próximo vuelo? | VEN | — | rack focus | corte | seco |
+| 159 | 13:16 | 10.1 | Que un piloto se encuentre mal en pleno vuelo, sí. Es raro, pero pasa. Para eso hay dos pilotos, y cada uno puede volar el avión solo. | PIL2 + inserto ALA · ala en crucero | — | deriva | corte | seco |
+| 160 | 13:26 | 7.1 | Lo que convirtió el vuelo a Sevilla en diez minutos sin nadie a los mandos no fue el desmayo. | NUB | — | plano estable | corte | drone_agudo_04 (+0.0 s, -12 dB) |
+| 161 | 13:33 | 9.0 | Fue la suma de tres cosas: un piloto que sale, una puerta que solo se abre desde dentro y nadie más en la cabina. | TRES | SALE · PUERTA · NADIE | tres iconos uno a uno | corte | foley_obturador_04 (+2.0 s, -10 dB) + foley_obturador_05 (+3.4 s, -10 dB) |
+| 162 | 13:42 | 3.8 | La puerta blindada protege de lo que viene de fuera. | D2 | — | teclado, LED apagado (otro encuadre) | corte | seco |
+| 163 | 13:46 | 2.2 | Aquel día el peligro estaba dentro. | CV | DENTRO | texto | corte | braam_cine_07 (+0.2 s, -6 dB) |
+| 164 | 13:48 | 4.2 | Y la puerta hizo exactamente lo que tenía que hacer. | TXT | LA PUERTA HIZO SU TRABAJO | entrada con escala | corte | impacto_cine_11 (+0.4 s, -4 dB) |
+| 165 | 13:53 | 8.3 | La próxima vez que veas a un tripulante de cabina entrar cuando sale un piloto… ya sabes por qué está ahí. | PAX2 + inserto AIS · pasillo hacia la proa | — | dolly hacia la proa | corte | seco |
 
-## CAPÍTULO 5 · NOCHEBUENA (9:49-10:56) · M6
-| # | t | voz | imagen | texto | animación | transición | sonido |
-|---|---|---|---|---|---|---|---|
-| 143 | 9:49 | — | Tarjeta «5 · NOCHEBUENA» | 5 · NOCHEBUENA | se escribe | fundido-negro | IMP de capítulo (E) + SIL |
-| 144 | 9:52 | «Y ahora, lo que pasó esta última Nochebuena.» | GLOBO: EE. UU. de noche, tormenta (capa de nubes) | 24·12·2026 | zoom desde el satélite | zoom-mapa | seco (cama: AMB viento y tormenta) |
-| 145 | 9:57 | «Un vuelo de United Airlines, de Boston a Denver.» | GLOBO: arco BOS → DEN | BOS → DEN | trazo de ruta | corte | seco (antes: WH (F); quitado por la regla del 50 %) |
-| 146 | 10:02 | «En plena tormenta de Nochebuena.» | 3D-EXT: avión genérico (sin librea) entre nubes de tormenta, nieve | RECREACIÓN | sacudida suave | corte | FOL lluvia y nieve en el fuselaje |
-| 147 | 10:05 | «Poco después de despegar, el copiloto queda incapacitado.» | 3D-CAB de noche: la silueta derecha se desploma | RECREACIÓN | rampa | corte | IMP grave (H) |
-| 148 | 10:09 | «El comandante lo comunica a control:» | GRAF: onda de radio dibujada (sin audio real) | — | la onda vibra | corte | FOL estática de radio (B, otra) |
-| 149 | 10:12 | «está solo en la cabina…» | Texto a toda pantalla (paráfrasis) | «SOLO EN LA CABINA» | tipografía | corte | seco |
-| 150 | 10:17 | «Entonces entra alguien. Una azafata.» | 3D-PTA desde dentro: la puerta se abre y entra una silueta de tripulante | — | luz cálida que entra | corte | FOL puerta (C) |
-| 151 | 10:21 | «Entra en la cabina para ayudar al comandante…» | 3D-CAB: la silueta de la azafata en el asiento auxiliar | RECREACIÓN | parallax | corte | seco |
-| 152 | 10:25 | «El copiloto mejora… vuelve a su puesto.» | 3D-CAB: la silueta derecha se incorpora | — | luz que mejora | corte | seco |
-| 153 | 10:30 | «El avión aterriza bien en Denver.» | 3D-EXT: aterrizaje en una pista nevada, de noche | RECREACIÓN | toma de contacto | corte | FOL ruedas (B) |
-| 154 | 10:33 | «Un equipo médico espera en la pista.» | 3D-EXT: luces de emergencia junto al avión | — | luces | corte | seco (cama: AMB pista nocturna) |
-| 155 | 10:36 | «Todavía no se sabe qué le pasó… no vamos a especular.» | NEGRO con texto | SIN INFORME | — | fundido-negro | seco |
-| 156 | 10:43 | «Pero fíjate en la diferencia con el vuelo a Sevilla:» | Pantalla partida: Sevilla (puerta cerrada) a la izquierda, Denver (alguien dentro) a la derecha | 2024 · 2026 | partición | match | WH suave (G) |
-| 157 | 10:47 | «esta vez, había alguien más dentro.» | Lado derecho a toda pantalla: dos siluetas en la cabina | ALGUIEN DENTRO | expansión | corte | IMP suave (I) |
+## CIERRE · M6 (14:01)
+| # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
+|---|---|---|---|---|---|---|---|---|
+| 166 | 14:01 | 5.2 | Diez minutos. Doscientas cinco personas. Y una puerta que solo se abría desde dentro. | D8 | 10 MIN · 205 | eco del encuadre del gancho | match | propio:timbre (+3.8 s, -10 dB) |
+| 167 | 14:06 | 7.9 | Hubo otro avión en el que nadie despertó en toda la tarde: el vuelo fantasma de Helios. Te lo cuento aquí. | LUNA | VUELO FANTASMA | fundido a frío | fundido-negro | riser_shepard_02 (+0.0 s, -12 dB) |
+| 168 | 14:14 | 20.0 | — | FIN | CRÉDITOS DE IMAGEN | pantalla final 20 s con créditos de 3-5 s | corte | seco |
 
-## 10:50 · CLÍMAX · ¿TE PUEDE PASAR A TI? · M6 (se abre)
-| # | t | voz | imagen | texto | animación | transición | sonido |
-|---|---|---|---|---|---|---|---|
-| 158 | 10:50 | «Entonces, ¿puede pasar en tu próximo vuelo?» | 3D-PAX: plano subjetivo desde un asiento hacia la puerta | ¿Y EN TU VUELO? | dolly-in lento | corte | RIS largo (F) |
-| 159 | 10:53 | «Que un piloto se encuentre mal… sí. Es muy raro, pero pasa.» | 3D-EXT: un avión al amanecer | MUY RARO | — | corte | seco |
-| 160 | 11:00 | «Para eso hay dos pilotos…» | 3D-CAB: dos siluetas en sus asientos | — | parallax | corte | seco |
-| 161 | 11:05 | «Lo que convirtió el vuelo a Sevilla en una historia de diez minutos…» | GLOBO: la ruta FRA → SVQ → MAD de nuevo | — | la línea se redibuja | zoom-mapa | seco |
-| 162 | 11:12 | «Fue la suma de tres cosas:» | GRAF: tres huecos | 1 · 2 · 3 | — | corte | seco |
-| 163 | 11:15 | «un piloto que sale, una puerta…, y nadie más en la cabina.» | GRAF: los tres iconos entran uno a uno (asiento vacío, puerta, cabina vacía) | SALE · PUERTA · NADIE | cada uno con un golpe de música | corte | seco (sobre la música) |
-| 164 | 11:22 | «La puerta blindada protege de lo que viene de fuera.» | 3D-PTA: la puerta desde fuera, sólida | — | estable | corte | seco |
-| 165 | 11:27 | «Pero esa mañana, el peligro estaba dentro.» | 3D-PTA desde dentro: la misma puerta | DENTRO | match del encuadre fuera → dentro | match | BRM (H) |
-| 166 | 11:30 | «Y la puerta funcionó exactamente como se diseñó.» | GRAF: esquema de la puerta con un ✓ | LA PUERTA HIZO SU TRABAJO | entrada con escala | corte | IMP (J) |
-| 167 | 11:33 | «Por eso, la próxima vez que veas a un tripulante entrar…» | 3D-PTA: un tripulante entra en la cabina mientras un piloto sale | RECREACIÓN | intercambio | corte | FOL puerta (D) |
-| 168 | 11:41 | «…ya sabes por qué está ahí.» | 3D-CAB: dos siluetas; la puerta se cierra con alguien dentro | — | cierre suave | corte | seco |
+## Recuento de control
+- Filas: 168; duración: 14:34 a 160 ppm (pantalla final incluida).
+- Filas sin SFX: 85/168 (50.6 %). Detalle y auditoría en DOC5_GUION_SONORO.md.
+- Regla de material: cumple (script).
+- La v1 de este documento (sobre el guion v1.1, con el 3D descartado) queda en el historial de git.
 
-## CIERRE (11:44-12:05) · M6 + fin
-| # | t | voz | imagen | texto | animación | transición | sonido |
-|---|---|---|---|---|---|---|---|
-| 169 | 11:44 | «Diez minutos. Doscientas cinco personas.» | RELOJ 10 MIN + contador 205 | 10 MIN · 205 | dígitos | corte | seco |
-| 170 | 11:47 | «Y una puerta que tenía que abrirse desde dentro.» | 3D-PTA: el primer plano del gancho (bucle) | — | mismo encuadre que el plano 1 | match | FOL golpe en la puerta (1, como eco del gancho) |
-| 171 | 11:50 | «Hubo otro avión… el vuelo fantasma de Helios.» | Avance: 3D-EXT de un avión genérico solo sobre el mar (sin librea) | VUELO FANTASMA | fundido a frío | fundido-negro | BRM (I) |
-| 172 | 11:58 | «Te lo cuento aquí.» | Pantalla final (20 s) con dos vídeos del canal | — | — | corte | M6, cola |
-| 173 | 12:05-12:25 | — | Pantalla final + rótulo de créditos de 3-5 s (fuentes y licencias) | CRÉDITOS | — | — | M6, final |
-
----
-
-## Recuento de control (borrador)
-- **Planos:** 173 filas, más los subplanos de los montajes rápidos. Cambio medio de imagen cada ≈4,2 s; en las filas largas (por ejemplo, la 107, de 11 s) se divide en 2-3 subplanos al montar, para que ningún plano quieto pase de 4 s.
-- **Cortes en seco** (sin SFX en el corte): 88 de 173 filas (50.9 %). Cuento los ambientes como cama continua, no como efecto de corte. Cumple el mínimo del 50 %. Se han quitado 10 SFX poco motivados (tics de reloj repetidos, papel, whoosh y tecleo).
-- **SFX distintos previstos:** ≈46 identificadores; las letras A, B, C… son variantes distintas, no el mismo archivo. Familias: WH, IMP, RIS, BRM, FOL y AMB (6). La auditoría real se hace con `ESTUDIO/scripts/auditoria_sfx.py` cuando estén asignados los archivos.
-- **Repetición de tipo de plano:** no hay más de 3 seguidos del mismo tipo, salvo los tramos 3D-PTA del cap. 2 (filas 64-67), donde varían el ángulo y la escala; en el montaje se intercala un plano de reacción GRAF si hace falta.
-- **Transiciones:** sobre todo cortes; los fundidos a negro solo en los cambios de capítulo y en 3 revelaciones; 4 whip, 5 zoom-mapa y 5 match.
-
-## Revisión de fase (norma de Christian)
-- **¿Es profesional?** A medias:
-  - La estructura de planos, el sonido y los créditos siguen las normas nuevas.
-  - **Riesgo principal: la calidad del 3D.** 3D-CAB, 3D-PTA y 3D-PAX necesitan modelos con licencia buenos (cabina de Airbus o genérica, puerta y pasaje) y HDRI. Si los modelos gratuitos se ven como de bloques, estos planos se sustituyen por GRAF y DOC, o por fotos de cabina CC: **ningún maniquí ni ninguna forma primitiva**.
-  - Lo decide la escena de prueba: filas 1-35 (0:00-1:58) más filas 52-56.
-- **¿Lo harían así los grandes?**
-  - Sí en ritmo: interrupción cada 3-5 s, punch-ins, congelados con texto, silencios antes de las revelaciones, mapas desde el satélite y foley motivado.
-  - A medias en imagen: Mentour tiene un 3D propio de gran nivel, y la escena de prueba dirá si nos acercamos.
+## Revisión de fase 3 (norma de Christian)
+- **¿Es profesional?** Sí:
+  - estilo aprobado en la v3;
+  - cada dato que sale en pantalla lleva su página del informe o su gráfico propio;
+  - la regla de material la comprueba el script: como mucho 2 usos por recurso cada 120 s;
+  - no hay ningún plano quieto de más de 4 s: las filas largas se dividen en subplanos y las de más de 8 s llevan inserto (tabla de arriba).
+- **¿Lo harían así los grandes?** Sí:
+  - el documento es la prueba (páginas reales, con un marcador sobre la cita literal);
+  - los datos técnicos tienen imagen propia: la horquilla de 450-500 N con la aguja en 488 N, los 46 s en una línea de tiempo y las 3 llamadas de radio que se apagan;
+  - la puerta es leitmotiv con 8 encuadres distintos y el cierre repite el encuadre del gancho.
 - **¿Capta, engancha y retiene?**
-  - Capta y engancha: gancho de 2 s, prólogo con el clímax adelantado y el reloj 10:32:06 hacia el 1:39.
-  - Retiene: hay un reenganche cada 60-90 s (no abre, el código de emergencia, desde dentro, el informe, nadie entró, Nochebuena).
-  - **A medias:** las filas 111-126 (médicos) siguen siendo las más planas. Por eso se han metido el sello, las casillas, «NO SE PODÍA SABER» con silencio y la lista de 4 pasos. En la prueba se mide.
-- **Dependencias abiertas:**
-  - el PDF (filas 21, 45, 66, 75, 87, 96, 101, 107, 139 y 140);
-  - el banco de SFX (asignar archivos);
-  - los modelos 3D.
+  - Capta: el gancho de 2 s y la cita de los «10 minutos» con el documento antes de los 0:20.
+  - Engancha: giros con imagen propia cada 45-75 s:
+    - 10:32:06;
+    - 488 N;
+    - las tres llamadas;
+    - la confusión de indicativos;
+    - el código y los 12 s;
+    - «la abre alguien desde dentro».
+  - Retiene: el bloque central (cap. 4) va con gráficos animados, sello y calendario, y cierra con el golpe «la había quitado» sobre la página del informe.
+  - **A medias:** las filas 145-146 (≈25 s sobre la pág. 25 del informe). Llevan insertos obligatorios; si en la prueba sin voz se hacen largas, se recorta la primera frase.
+- **Por hacer antes de montar** (todo con código propio o globo, sin generación de pago):
+  - puerta D4-D8;
+  - G46, NEWTON, RADIO, INDIC, C12, EASA, CIFRAS, CUATRO y SPLIT;
+  - globo G_GOTOR.
+

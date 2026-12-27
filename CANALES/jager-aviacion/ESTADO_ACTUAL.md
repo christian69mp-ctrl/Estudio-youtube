@@ -223,3 +223,8 @@ Actualizado: 2026-10-23
   - fase 2: guion v1.1, que pasará a definitivo con el PDF;
   - fase 3: DOC4_GUION_VISUAL v1, enviado a revisión;
   - fase 4: pendiente de ESTUDIO/SFX_BANCO; la columna de sonido del doc 4 es su borrador.
+
+## 2026-12-27 (tarde) — «Solo en la cabina»: fases 2-4
+- PDF de la CIAIAC leído entero → guion v2 (≈2.140 palabras, 14:34 con la pantalla final a 160 ppm). Todo verificado con la página del informe. **Fase 2 APROBADA por Operaciones.**
+- Fase 3: DOC4 v2 (168 filas) y fase 4: DOC5, guion sonoro. Los dos salen de `MONTAJE/plan_v2.py`, la fuente única del montaje. Auditoría SFX: CUMPLE (79 distintos, 7 familias). Pendientes del OK de Operaciones.
+- Siguiente: con el OK de las fases 3 y 4, construir los gráficos nuevos (puerta D4-D8, G46, NEWTON, RADIO, INDIC, C12, EASA, CIFRAS, CUATRO, SPLIT y globo G_GOTOR). Después, el montaje completo sin voz, que se manda antes de renderizar la versión final. Música provisional hasta que Christian decida.
