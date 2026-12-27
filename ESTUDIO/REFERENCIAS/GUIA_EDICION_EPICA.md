@@ -153,3 +153,10 @@ ffmpeg -i voz.wav -i musica.wav -filter_complex \
    b) un rótulo final de créditos de 3-5 s en el cierre, tras la pantalla final, con letra pequeña y desplazamiento.
 3. Se mantienen en pantalla solo los rótulos que afectan a la veracidad: «RECREACIÓN» (discreto, en la esquina superior) y la fuente de una CITA o DOCUMENTO cuando forma parte de la narración (p. ej., «BOE · Real Decreto 593/2017» sobre la captura del BOE).
 4. La lista de créditos se entrega junto al vídeo (CREDITOS_IMAGEN.txt) para pegarla en la descripción.
+
+## REGLA DE MARCA (Christian, 27/12/2026: «no utiliza el logo del canal ni como transición alguna vez ni cuando sale el nombre del canal»)
+1. Animación de logo después del gancho (~1,5 s), nunca una imagen fija.
+2. Stinger de logo de 0,6-0,8 s en cada tarjeta de capítulo: siempre el mismo diseño y un SFX distinto cada vez.
+3. Tarjeta final con el logo grande animado y el nombre debajo. Nunca el nombre solo en texto.
+4. Marca de agua discreta abajo a la derecha (opacidad 25-30 %, ~80 px), salvo sobre documentos citados.
+5. «Momentos de sorpresa»: al menos 3 por vídeo, planos memorables trabajados a fondo, como haría un canal grande.
