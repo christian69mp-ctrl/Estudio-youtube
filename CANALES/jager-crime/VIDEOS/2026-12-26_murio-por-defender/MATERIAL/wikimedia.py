@@ -93,5 +93,41 @@ def fichas():
     json.dump(list(cands.values()), open(CAND, 'w'), ensure_ascii=False, indent=1)
 
 
+def directo():
+    """Modo SIN API (Operaciones, 27/12): original desde upload.wikimedia.org/wikipedia/commons/{h0}/{h0h1}/{nombre}, h = md5(nombre con «_»).
+    1 petición cada 2 s; se para en el primer 429 o 403. Licencia: la de LISTA_IMAGENES_PARA_CHRISTIAN.txt (las «por confirmar» se bajan pero
+    NO se usan hasta confirmar). Reescala a 2400 px de ancho con ffmpeg."""
+    import hashlib, subprocess, urllib.error
+    d = os.path.join(V, 'commons'); os.makedirs(d, exist_ok=True)
+    cat_f = os.path.join(V, 'catalogo.json'); cat = json.load(open(cat_f)); ya = {x['id'] for x in cat}
+    for l in open(os.path.join(V, 'LISTA_IMAGENES_PARA_CHRISTIAN.txt')):
+        m = re.match(r'^(\d+)\s*\|\s*File:([^|]+?)\s*\|([^|]*)\|(.*)$', l)
+        if not m:
+            continue
+        n = m.group(2).strip().replace(' ', '_'); lic = m.group(4).strip(); uso = m.group(3).strip()
+        fid = 'wm' + re.sub(r'\W+', '_', n.rsplit('.', 1)[0])[:40]
+        if fid in ya or 'NO' in lic.split('→')[-1]:
+            continue
+        h = hashlib.md5(n.encode('utf-8')).hexdigest(); url = f'https://upload.wikimedia.org/wikipedia/commons/{h[0]}/{h[:2]}/{urllib.parse.quote(n)}'
+        espera = 2.0 - (time.time() - _ult[0])
+        if espera > 0:
+            time.sleep(espera)
+        _ult[0] = time.time()
+        try:
+            datos = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=90).read()
+        except urllib.error.HTTPError as e:
+            print('PARO', e.code, n)
+            if e.code in (429, 403):
+                break
+            continue
+        crudo = os.path.join(d, fid + os.path.splitext(n)[1].lower()); open(crudo, 'wb').write(datos)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', crudo, '-vf', "scale='min(2400,iw)':-2", '-q:v', '3', os.path.join(V, 'fotos', fid + '.jpg')], check=True)
+        ok = not lic.startswith('por confirmar')
+        cat.append(dict(id=fid, tipo='foto', temas=['wm_pendiente'] if not ok else ['wm'], busqueda=uso, origen='https://commons.wikimedia.org/wiki/File:' + n,
+                        fuente='Wikimedia Commons', licencia=lic, descartado=not ok, nota='licencia por confirmar: no se usa' if not ok else ''))
+        print('ok', fid, lic, len(datos) // 1024, 'KB')
+    json.dump(cat, open(cat_f, 'w'), ensure_ascii=False, indent=1)
+
+
 if __name__ == '__main__':
-    {'listar': listar, 'bajar': bajar, 'fichas': fichas}[sys.argv[1]]()
+    {'listar': listar, 'bajar': bajar, 'fichas': fichas, 'directo': directo}[sys.argv[1]]()
