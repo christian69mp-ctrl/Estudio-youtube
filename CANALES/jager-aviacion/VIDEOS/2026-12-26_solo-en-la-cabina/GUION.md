@@ -1,7 +1,7 @@
 # Doc 3 · Guion v1 — «10 MINUTOS sin piloto despierto rumbo a Sevilla»
-Canal: Jager Aviación | Proyecto: piloto D-059 «Solo en la cabina» | Fase: doc 3 (guion) · Estado: **en guion** (pendiente de Operaciones)
+Canal: Jager Aviación | Proyecto: piloto D-059 «Solo en la cabina» | Fase: doc 3 (guion) · Estado: **en guion** · v1.1 del 27/12 (pendiente del PDF)
 Duración objetivo: ≈13:30 a 150 ppm (≈2.000 palabras de voz). En la prueba sin voz, el texto va en subtítulos (D-ESTUDIO, 26/12).
-Datos: ver `INVESTIGACION.md`. Lo marcado ⟦cotejar⟧ sale del informe indexado y se comprueba con el PDF antes de montar.
+Datos: ver `INVESTIGACION.md`. Lo marcado [PENDIENTE PDF] sale del informe indexado y se comprueba con el PDF antes de montar.
 Reglas: sin nombres de la tripulación, sin audio de LiveATC, la enfermedad solo como la describe el informe y las recreaciones rotuladas «RECREACIÓN».
 
 ---
@@ -26,8 +26,8 @@ Al final vas a saber si en tu próximo vuelo puede pasar lo mismo. Porque hace d
 ## CAPÍTULO 1 · «UN SÁBADO NORMAL» (0:45)
 VOZ: Diecisiete de febrero de 2024. Aeropuerto de Fráncfort.
 Un Airbus A321 de Lufthansa despega rumbo a Sevilla. Ciento noventa y nueve pasajeros y seis tripulantes.
-Un vuelo de unas dos horas y media ⟦cotejar⟧. Rutina.
-Durante el crucero, en la cabina, los dos pilotos hablan del tiempo y de la operación. Una conversación normal ⟦cotejar⟧.
+Un vuelo de unas dos horas y media [PENDIENTE PDF]. Rutina.
+Durante el crucero, en la cabina, los dos pilotos hablan del tiempo y de la operación. Una conversación normal [PENDIENTE PDF].
 Y entonces el comandante hace algo que cualquier piloto hace en un vuelo así: se levanta para ir al aseo.
 Son las diez y treinta y uno, hora universal.
 A las diez, treinta y uno y treinta segundos, la puerta de la cabina se cierra detrás de él.
@@ -44,7 +44,7 @@ Un A321 en crucero puede mantener sin ayuda su altitud, su rumbo y su velocidad.
 Lo que no puede hacer es tomar decisiones. Ni responder a la radio. Ni darse cuenta de que algo va mal.
 Y algo empieza a ir mal.
 El copiloto, inconsciente, toca sin querer mandos e interruptores de la cabina.
-El sistema registra un aumento brusco de fuerza en el pedal derecho del timón: cuatrocientos ochenta y ocho newtons ⟦cotejar⟧. Como si alguien lo pisara a fondo.
+El sistema registra un aumento brusco de fuerza en el pedal derecho del timón: cuatrocientos ochenta y ocho newtons [PENDIENTE PDF]. Como si alguien lo pisara a fondo.
 En la cabina salta un aviso: STOP RUDDER INPUT. Deja de mover el timón.
 No hay nadie para leerlo.
 Los automatismos aguantan. El avión sigue recto, a su altitud.
@@ -65,7 +65,7 @@ Desde fuera, un piloto que vuelve marca un código y pide permiso. Dentro, quien
 Esa es la clave: alguien de dentro tiene que abrir.
 **[Cuenta atrás en pantalla: «10:39 · PUERTA CERRADA»]**
 El comandante vuelve a marcar el código normal. Nada.
-Lo intenta otra vez. Y otra ⟦cotejar: número de intentos⟧.
+Lo intenta otra vez. Y otra [PENDIENTE PDF: número de intentos].
 Nadie responde.
 La tripulación de cabina llama al copiloto por el interfono. Silencio.
 Piensa en lo que se le pasa por la cabeza en ese momento. Él sabe que dentro solo hay una persona. Y que esa persona no contesta.
@@ -76,8 +76,11 @@ VOZ: El código de emergencia no abre la puerta al momento.
 Pone en marcha una cuenta atrás. Si nadie la bloquea desde dentro, al terminar, la puerta se abre sola.
 ¿Por qué no se abre al instante? Por seguridad. Si un secuestrador obligara a alguien a marcarlo, el piloto de dentro todavía podría impedirlo.
 Es un sistema pensado para que nadie entre a la fuerza.
+Y tiene un detalle más: desde dentro, el piloto puede hacer dos cosas con un interruptor. Abrir. O bloquear la puerta, y entonces ni siquiera el código de emergencia sirve durante un rato [PENDIENTE PDF: funcionamiento y tiempos del sistema de este A321].
+Pensado para un secuestro, tiene sentido.
+Pero ahora imagina ese interruptor junto a un piloto inconsciente, que mueve las manos sin control.
 Pero aquella mañana, el problema era el contrario: había que entrar.
-El comandante marca el código de emergencia. Y empieza a correr el reloj ⟦cotejar: duración del temporizador⟧.
+El comandante marca el código de emergencia. Y empieza a correr el reloj [PENDIENTE PDF: duración del temporizador].
 **[Silencio 0,6 s antes de la revelación]**
 Y entonces, antes de que la cuenta atrás termine… la puerta se abre.
 No se abre sola.
@@ -88,17 +91,17 @@ La abre alguien desde dentro.
 ## CAPÍTULO 3 · «DENTRO» (5:30) · SEGUNDO GANCHO
 VOZ: Es el copiloto.
 Diez, cuarenta y dos y cuatro segundos. El copiloto abre la puerta a mano, desde dentro.
-El comandante entra. Y lo que ve no es lo que esperaba encontrar: su compañero, en su asiento, pálido, sudando, apenas consciente ⟦cotejar: descripción del informe⟧.
+El comandante entra. Y lo que ve no es lo que esperaba encontrar: su compañero, en su asiento, pálido, sudando, apenas consciente [PENDIENTE PDF: descripción del informe].
 Habían pasado casi diez minutos desde que el copiloto perdió el conocimiento. Diez minutos sin ningún piloto consciente en la cabina de un avión con doscientas cinco personas.
 Y el comandante había pasado unos tres de esos minutos al otro lado de la puerta.
-¿Por qué pudo abrir el copiloto? El informe no habla de suerte. Describe una recuperación parcial, lo justo para llegar a la puerta ⟦cotejar⟧.
+¿Por qué pudo abrir el copiloto? El informe no habla de suerte. Describe una recuperación parcial, lo justo para llegar a la puerta [PENDIENTE PDF].
 Si no la hubiera abierto, la cuenta atrás del código de emergencia habría terminado igual. Pero ¿cuánto más habría tardado? ¿Y si alguien de dentro la hubiera bloqueado sin querer?
 **[Microrreenganche]** Ahora el comandante tiene que decidir. Y rápido.
 
 ## 6:45 · LA DECISIÓN
 VOZ: Tiene a un compañero que necesita un médico cuanto antes.
 Decide desviarse al aeropuerto adecuado más cercano: Madrid-Barajas.
-Con ayuda de la tripulación de cabina, y de un médico que viajaba entre los pasajeros ⟦cotejar⟧, atienden al copiloto mientras el comandante vuela solo el resto del trayecto.
+Con ayuda de la tripulación de cabina, y de un médico que viajaba entre los pasajeros [PENDIENTE PDF], atienden al copiloto mientras el comandante vuela solo el resto del trayecto.
 El A321 aterriza en Barajas sin incidencias.
 En la pista espera la asistencia médica. El copiloto va al hospital.
 
@@ -111,6 +114,10 @@ El copiloto lo tenía. En vigor. Sin limitaciones.
 El informe español lo dice así: la incapacitación súbita y grave fue el síntoma de una enfermedad neurológica que no habían detectado ni el propio afectado, ni los reconocimientos médicos anteriores.
 No había señales. Nadie podía saberlo.
 **[Texto: «NO SE PODÍA SABER»]**
+Ahora, piensa en lo que habría pasado si el comandante hubiera estado en su asiento.
+Para eso se entrenan los pilotos. Si uno de los dos se encuentra mal, el otro toma los mandos, avisa a control, declara emergencia y se va al aeropuerto adecuado más cercano. La tripulación de cabina atiende al compañero. Es un procedimiento que se practica en el simulador.
+Con dos pilotos en la cabina, un desmayo es una emergencia médica.
+Con uno solo, y la puerta cerrada, es otra cosa.
 Y eso nos lleva a la pregunta incómoda.
 Si no se puede saber de antemano… ¿cómo se protege a los pasajeros cuando pasa?
 
@@ -124,8 +131,8 @@ Desde entonces, depende de cada aerolínea.
 
 ## 9:50 · LO QUE DIJO EL INFORME
 VOZ: La comisión española no se quedó en la causa médica.
-Su recomendación apunta justo ahí: que las aerolíneas que operan aviones grandes con puerta de seguridad evalúen el riesgo y decidan si necesitan que siempre haya dos personas en la cabina ⟦cotejar: texto y destinatario de la recomendación⟧.
-Y EASA ha vuelto a recomendar la ocupación por dos personas en todo momento como la opción preferida ⟦cotejar: fecha de la revisión del boletín⟧.
+Su recomendación apunta justo ahí: que las aerolíneas que operan aviones grandes con puerta de seguridad evalúen el riesgo y decidan si necesitan que siempre haya dos personas en la cabina [PENDIENTE PDF: texto y destinatario de la recomendación].
+Y EASA ha vuelto a recomendar la ocupación por dos personas en todo momento como la opción preferida [PENDIENTE PDF: fecha de la revisión del boletín].
 Recomendar. No obligar.
 Es decir: depende de la aerolínea con la que vueles.
 
@@ -159,7 +166,7 @@ Hubo otro avión en el que, en lugar de diez minutos, nadie despertó en toda la
 ---
 
 ## Revisión de fase (norma de Christian, 26/12)
-- **¿Es profesional?** Casi. La estructura, las fuentes y la veracidad están en regla. Pero hay 9 marcas ⟦cotejar⟧ que dependen del PDF, y **3 frases que no pueden quedarse sin cotejar**:
+- **¿Es profesional?** Casi. La estructura, las fuentes y la veracidad están en regla. Pero hay 9 marcas [PENDIENTE PDF] que dependen del PDF, y **3 frases que no pueden quedarse sin cotejar**:
   - el estado del copiloto al abrir («pálido, sudando»);
   - el «médico entre los pasajeros»;
   - la «recuperación parcial».
@@ -175,7 +182,7 @@ Hubo otro avión en el que, en lugar de diez minutos, nadie despertó en toda la
   - Retiene: hay un reenganche cada 60-90 s.
   - **A medias:** del 7:45 al 9:50 (médicos y EASA) puede bajar la tensión. → Mejora para la v2: reloj o contador en pantalla y la frase «El vuelo a Sevilla fue uno de esos vuelos» como golpe; si en la prueba sigue bajando, se recorta a 1:30.
 - Puente final: Helios, para un vídeo futuro del canal. Si no hay vídeo de Helios, el puente va a otro vídeo publicado del canal.
-- **Duración: NO cumple todavía.** Hay ≈1.530 palabras de voz, ≈10:10 a 150 ppm, y la norma pide 12-15 min. No relleno con datos sin comprobar.
+- **Duración: NO cumple todavía.** La v1.1 (27/12) tiene ≈1.670 palabras, ≈11:10 a 150 ppm (la v1 tenía ≈1.530). Añadido: el interruptor de la puerta por dentro y qué hace una tripulación con dos pilotos. La norma pide 12-15 min. No relleno con datos sin comprobar.
   - La v2 añade ≈350-450 palabras **del informe completo**: la secuencia de la grabadora de la cabina, qué hizo la tripulación de cabina, cómo funciona el interruptor de la puerta por dentro, el historial médico tal como lo cuenta el informe y los datos de incapacitación que suelen traer los informes de la CIAIAC.
   - Y un bloque genérico verificable: qué hace una tripulación cuando un piloto se incapacita (el otro toma los mandos, declara emergencia y va al aeropuerto adecuado más cercano).
   - La v2 se escribe con el PDF delante.
