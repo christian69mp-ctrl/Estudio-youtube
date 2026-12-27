@@ -203,14 +203,23 @@ def puntos_205():
 
 
 def barra_ocho():
+    """10:31:30 sale el comandante · 10:32:06 copiloto inconsciente · 10:39 vuelve a la puerta (cifras del informe indexado, PENDIENTE PDF)."""
     def dib(dr, im, u, t):
-        texto_c(dr, 'FUERA DE LA CABINA', 300, 50, CY)
-        x0, x1 = 260, W - 260; xe = x0 + (x1 - x0) * ease(u)
-        dr.rectangle([x0, 470, x1, 530], outline=(*CY, 200), width=3)
-        dr.rectangle([x0, 470, xe, 530], fill=(*AMB, 230))
-        dr.text((x0, 560), '10:31:30', font=fuente(FM, 40), fill=(*BL, 255))
-        dr.text((x1 - 190, 560), '10:39', font=fuente(FM, 40), fill=(*BL, 255))
-        texto_c(dr, '≈ 8 MIN', 650, 90, AMB, FM)
+        x0, x1 = 200, W - 200; T0, T1 = 10 * 3600 + 31 * 60 + 30, 10 * 3600 + 42 * 60 + 4
+        X = lambda s_: x0 + (x1 - x0) * (s_ - T0) / (T1 - T0)
+        ahora = T0 + (10 * 3600 + 39 * 60 - T0) * ease(u)
+        dr.rectangle([x0, 470, x1, 530], outline=(*CY, 160), width=3)
+        dr.rectangle([X(T0), 470, X(min(ahora, 10 * 3600 + 32 * 60 + 6)), 530], fill=(*AMB, 220))
+        if ahora > 10 * 3600 + 32 * 60 + 6:
+            dr.rectangle([X(10 * 3600 + 32 * 60 + 6), 470, X(ahora), 530], fill=(*ROJO, 230))
+        for k_, (s_, lab) in enumerate(((T0, '10:31:30'), (10 * 3600 + 32 * 60 + 6, '10:32:06'), (10 * 3600 + 39 * 60, '10:39'), (T1, '10:42:04'))):
+            dr.line([(X(s_), 450), (X(s_), 550 + (40 if k_ == 1 else 0))], fill=(*BL, 160), width=2)
+            dr.text((X(s_) - (130 if k_ == 0 else 0 if k_ == 1 else 50), 565 + (40 if k_ == 1 else 0)), lab, font=fuente(FM, 30), fill=(*BL, 230))
+        dr.text((x0, 380), 'EL COMANDANTE, FUERA', font=fuente(FB, 34), fill=(*AMB, 255))
+        txt = 'EL COPILOTO, INCONSCIENTE'
+        dr.text((x1 - dr.textlength(txt, font=fuente(FB, 34)), 380), txt, font=fuente(FB, 34), fill=(*ROJO, 255))
+        texto_c(dr, 'EL COMANDANTE LLEVA FUERA ≈ 8 MIN', 660, 50, AMB)
+        texto_c(dr, 'SIN NADIE DESPIERTO A LOS MANDOS: ≈ 7 MIN… Y SUMANDO', 730, 38, ROJO)
     return tarjeta(dib)
 
 
@@ -237,7 +246,7 @@ P = [
     (4.2, foto(CDP, (0.76, 0.5, 1.45), (0.75, 0.48, 1.6)), None, None, 'Al otro lado de esa puerta, el único piloto que quedaba en la cabina no podía oír nada.', [('ambiente/ambiente_cabina_avion_01.flac', 0.0, -2)]),
     (4.0, foto(CK, (0.55, 0.5, 1.05), (0.6, 0.5, 1.25), temblor=0.4), None, None, 'Ni el timbre, ni los golpes, ni a su comandante.', [('propio:timbre', 0.3, -3), ('propio:golpes_sordos', 1.6, -4)]),
     (3.1, video(f'{PX}/v9761.mp4', 2.0), ('10 MIN', 'grande'), None, 'Durante diez minutos, el avión voló solo.', [('impacto/impacto_cine_02.flac', 0.0, -2)]),
-    (3.6, foto(CW, (0.5, 0.55, 1.0), (0.5, 0.5, 1.2)), None, None, 'Y lo peor: la puerta que estaba ahí para protegerles…', []),
+    (3.6, video(f'{PX}/v242.mp4', 70.0, (0.5, 0.5, 1.2), (0.5, 0.5, 1.05)), None, None, 'Y lo peor: la puerta que estaba ahí para protegerles…', []),
     (4.2, foto(P737, (0.5, 0.6, 1.0), (0.5, 0.65, 1.25)), None, None, '…era la que impedía entrar al único que podía ayudar.', [('riser/riser_tension_02.flac', -1.5, -6)]),
     (4.6, informe(), None, None, 'Esto no es una película. Lo investigó la comisión española de accidentes aéreos, y su informe lo cuenta segundo a segundo.', [('foley/foley_papel_hoja_02.flac', 0.2, -4)]),
     (2.6, video(f'{PX}/v255761.mp4', 3.0), ((T(10, 31, 30), T(10, 42, 4)), 'reloj_corre'), None, None, [('foley/foley_reloj_01.flac', 0.0, -6)]),
@@ -434,8 +443,9 @@ def componer_audio(dur_tot, inicios):
     t = np.arange(n) / SR
     # cama musical PROVISIONAL (síntesis): prólogo = drone grave; cap. 1 = pulso; tramo del 3:00 = ostinato más tenso
     drone = 0.05 * np.sin(2 * np.pi * 55 * t) + 0.025 * np.sin(2 * np.pi * 82.4 * t) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.2 * t))
-    pulso = 0.04 * np.sin(2 * np.pi * 110 * t) * (np.sin(2 * np.pi * 1.6 * t) > 0.6) + 0.03 * np.sin(2 * np.pi * 55 * t)
-    osti = 0.035 * np.sin(2 * np.pi * 146.8 * t) * (np.sin(2 * np.pi * 3.2 * t) > 0.3) + 0.03 * np.sin(2 * np.pi * 73.4 * t)
+    # sin puertas cuadradas (sonaban a tic de reloj continuo): envolventes suaves y lentas
+    pulso = 0.022 * np.sin(2 * np.pi * 110 * t) * np.sin(np.pi * 0.4 * t) ** 2 + 0.03 * np.sin(2 * np.pi * 55 * t)
+    osti = 0.02 * np.sin(2 * np.pi * 146.8 * t) * np.sin(np.pi * 0.8 * t) ** 2 + 0.03 * np.sin(2 * np.pi * 73.4 * t)
     mus = drone.copy(); filas = ['t_segundos,archivo,familia']
     t_cap = next((t0 for t0, d, l in inicios if any(x[0] == 'impacto/impacto_tambor_02.flac' for x in l)), None)
     t_300 = next((t0 for t0, d, l in inicios if any(x[0] == 'whoosh/whoosh_succion_reverse_03.flac' for x in l)), None)
@@ -453,6 +463,8 @@ def componer_audio(dur_tot, inicios):
                 x = leer_flac(os.path.join(BANCO, nombre)); fam = ''; clave = nombre
                 if nombre.startswith('ambiente/'):
                     m = int(d * SR); x = x[:m]; ft = np.minimum(1, np.minimum(np.arange(len(x)), len(x) - np.arange(len(x))) / (0.6 * SR)); x = x * ft
+            if 'reloj' in nombre:
+                x = x[:int(min(d, 3.5) * SR)] * np.minimum(1, (np.arange(min(len(x), int(min(d, 3.5) * SR)))[::-1]) / (0.3 * SR))
             x = x * 10 ** (gdb / 20)
             s0 = int((t0 + off) * SR)
             if s0 < 0:

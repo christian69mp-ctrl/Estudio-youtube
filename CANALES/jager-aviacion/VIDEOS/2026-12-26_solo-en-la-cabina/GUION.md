@@ -2,6 +2,7 @@
 Canal: Jager Aviación | Proyecto: piloto D-059 «Solo en la cabina» | Fase: doc 3 (guion) · Estado: **en guion** · v1.1 del 27/12 (pendiente del PDF)
 Duración objetivo: ≈13:30 a 150 ppm (≈2.000 palabras de voz). En la prueba sin voz, el texto va en subtítulos (D-ESTUDIO, 26/12).
 Datos: ver `INVESTIGACION.md`. Lo marcado [PENDIENTE PDF] sale del informe indexado y se comprueba con el PDF antes de montar.
+> **Qué son los «10 minutos» (coherencia, Operaciones 27/12):** desde las 10:32:06 (incapacitación del copiloto) hasta las 10:42:04 (el copiloto abre la puerta): ≈ 9 min 58 s **sin ningún piloto despierto a los mandos**. No son el tiempo del comandante fuera (10:31:30-10:42:04, ≈ 10,5 min) ni el tiempo hasta que vuelve a la puerta (10:39, ≈ 7,5 min). El título, el «10 MIN» del gancho y el gráfico dicen lo mismo: «sin nadie despierto a los mandos». [PENDIENTE PDF: cotejar las tres horas]
 Reglas: sin nombres de la tripulación, sin audio de LiveATC, la enfermedad solo como la describe el informe y las recreaciones rotuladas «RECREACIÓN».
 
 ---

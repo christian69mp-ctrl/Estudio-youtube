@@ -21,6 +21,9 @@ _r = np.cross(_f, np.array([0.0, 1.0, 0.0])); _r = _r / np.linalg.norm(_r)
 _u = np.cross(_r, _f)
 
 
+FOCO = (0.35, 1.2, 0)   # punto enfocado (profundidad de campo)
+
+
 def poner_camara(cam, obj, foc):
     """Cambia la cámara (para animar un dolly fotograma a fotograma)."""
     global CAM, OBJ, FOC, _f, _r, _u
@@ -120,6 +123,9 @@ def main(salida, led='rojo', textos=True, grande=False, led_rgb=None, led_gan=1.
     frente = [(x0, y0, pz), (x1, y0, pz), (x1, y1, pz), (x0, y1, pz)]
     lado = [(x1, y0, 0), (x1, y0, pz), (x1, y1, pz), (x1, y1, 0)]
     arriba = [(x0, y1, 0), (x1, y1, 0), (x1, y1, pz), (x0, y1, pz)]
+    lado_i = [(x0, y0, 0), (x0, y0, pz), (x0, y1, pz), (x0, y1, 0)]
+    abajo = [(x0, y0, 0), (x1, y0, 0), (x1, y0, pz), (x0, y0, pz)]
+    poli(dr, lado_i, fill=(30, 34, 40, 255)); poli(dr, abajo, fill=(10, 12, 15, 255))
     poli(dr, lado, fill=(14, 17, 21, 255)); poli(dr, arriba, fill=(60, 66, 74, 255))
     degradado_poli(img, frente, (44, 48, 54), (22, 25, 30)); dr = ImageDraw.Draw(img)
     teclas = capa(); dt = ImageDraw.Draw(teclas)
@@ -147,7 +153,7 @@ def main(salida, led='rojo', textos=True, grande=False, led_rgb=None, led_gan=1.
     # profundidad de campo: lo lejano (izquierda y fondo) desenfocado y la puerta nítida
     a = np.asarray(img.convert('RGB')).astype(np.float32)
     borroso = cv2.GaussianBlur(a, (0, 0), 7 * K)
-    px, _ = proy((0.35, 1.2, 0))
+    px, _ = proy(FOCO)
     mascara = np.clip((np.abs(xx - px) - 520 * K) / (500 * K), 0, 1)[..., None]
     a = a * (1 - mascara) + borroso * mascara
     a = a + cv2.GaussianBlur(a, (0, 0), 10 * K) * 0.18          # bloom suave

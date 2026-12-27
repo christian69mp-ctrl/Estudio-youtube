@@ -56,3 +56,12 @@ Archivo: `solo_cabina_escena_prueba_v2.mp4` (2:04). Hojas de contactos: `v2_hoja
 | Imagen | **Más cerca, pero creo que aún algo por debajo** de su 3D propio. Ya no hay repeticiones ni planos generados. Puntos débiles: la cabina f100624 de día y en pista, para «la puerta que estaba ahí para protegerles», y el teclado, que de frente se ve plano |
 
 **Veredicto propio: casi.** Lo que falta para pasar con seguridad es el PDF de la CIAIAC (páginas reales y horas exactas) y quitar el plano de cabina de día.
+
+---
+# v3 de la escena (27/12) — correcciones de Operaciones sobre la v2
+Archivo: `solo_cabina_escena_prueba_v3.mp4` (2:04) · −14,4 LUFS / −4,8 dBTP · ningún plano quieto de más de 4 s.
+1. **Fuera la cabina de día y en pista** (f100624). En su lugar, las pantallas de cabina de la NASA (vídeo 242, segundo uso).
+2. **Sin tic continuo:** el «tic» de la v2 venía de la cama musical provisional, que tenía puertas cuadradas a 1,6 Hz y 3,2 Hz. Ahora lleva envolventes suaves y lentas. El reloj suena solo en sus planos (como mucho 3,5 s). Hay silencio antes de las 10:32:06. Espectrograma: `v3_espectrograma.png`.
+3. **Qué son los «10 minutos»:** sin ningún piloto despierto a los mandos, de 10:32:06 a 10:42:04 (≈ 9 min 58 s). El gráfico (`v3_grafico_minutos.jpg`) separa «el comandante lleva fuera ≈ 8 min» (lo que dice la voz en ese punto) de «sin nadie despierto: ≈ 7 min… y sumando», con las cuatro horas marcadas. Queda anotado en GUION.md como [PENDIENTE PDF].
+4. **Teclado en 3/4 con focal larga** y caras laterales con volumen. El enfoque está en el teclado (desenfoque de fondo); ya no se ve de frente y plano.
+5. Auditoría: sin cambios respecto a la v2 (27 archivos distintos, 0 repeticiones, 7 familias y 50 % de cortes en seco; el mínimo de 40 es para el largo).
