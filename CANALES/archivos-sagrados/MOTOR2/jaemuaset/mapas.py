@@ -112,6 +112,9 @@ ESCENAS = {
                      [(31.24, 30.05, 'El Cairo', 'hoy', 0.15, 0, -10), (31.255, 29.845, 'Menfis', '', 0.35, 10, 0),
                       (31.216, 29.871, 'Saqqara', '', 0.5, -260, -20), (31.215, 29.83, 'Saqqara Sur', 'zona aproximada', 0.72, -380, 40, True)],
                      [(30.0, 31.75, 'MAR MEDITERRÁNEO', 70), (33.8, 27.0, 'MAR ROJO', 60), (29.6, 26.5, 'DESIERTO OCCIDENTAL', 56)]),
+    'serapeo': ((28.0, 35.5, 24.0, 32.2), [(0, 31.235, 29.87, 0.30), (1, 31.215, 29.868, 0.14)],
+                [(31.2165, 29.8713, 'Djoser', 'pirámide escalonada', 0.1, 10, -10), (31.2078, 29.8752, 'Serapeo', 'galerías de los Apis', 0.35, -330, -20),
+                 (31.2153, 29.8686, 'Unas', '', 0.55, 20, 30), (31.215, 29.855, 'Saqqara Sur', 'zona aproximada', 0.75, 30, 20, True)], []),
     'menfis': ((28.0, 35.5, 24.0, 32.2), [(0, 31.4, 28.6, 5.5), (1, 31.25, 29.85, 1.0)],
                [(31.255, 29.845, 'Menfis', 'la capital antigua', 0.3, 10, 30), (31.216, 29.871, 'Saqqara', 'su necrópolis', 0.55, -300, -20)],
                [(30.0, 31.75, 'MAR MEDITERRÁNEO', 70)]),
@@ -129,6 +132,7 @@ def render(nombre, dur, sal):
     bbox, claves, lugares, etiquetas = ESCENAS[nombre]
     mapas = [(Mapa(bbox, ancho=5200), 99)]
     if min(c[3] for c in claves) < 1.2: mapas.append((Mapa((30.2, 32.3, 29.1, 30.6), ancho=6000), 0.7))
+    if min(c[3] for c in claves) < 0.35: mapas.append((Mapa((31.10, 31.35, 29.78, 29.95), ancho=4600), 0.22))
     n = int(round(dur * FPS))
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', sal], stdin=subprocess.PIPE)

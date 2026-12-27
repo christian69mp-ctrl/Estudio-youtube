@@ -10,6 +10,7 @@ J = '/tmp/claude-0/s/239389360154/scratchpad/jaem'
 
 # qué se ve en cada imagen (descripción real del archivo) y su tipo
 QUE = {
+    'Auguste_Mariette': 'Retrato fotográfico de Auguste Mariette (s. XIX, dominio público)', 'p5767708.jpg': 'El Louvre hoy (Pixabay)',
     PL.MASK: 'Máscara funeraria de oro atribuida a Jaemuaset (Louvre, N 2291), recortada sobre fondo oscuro', PL.MASK2: 'La misma máscara, encuadre recortado (Louvre)',
     PL.TESORO: 'Joyas y objetos del enterramiento «de Jaemuaset» hallados por Mariette en el Serapeo (Louvre)', PL.PECT1: 'Pectoral del Serapeo (Louvre, E 68)',
     PL.PECT2: 'Pectoral de halcón del Serapeo (Louvre, E 2988)', PL.AMUL: 'Amuleto de halcón con cabeza de carnero (Louvre, E 80)',
@@ -81,17 +82,35 @@ def creditos():
     open(f'{V}/CREDITOS_IMAGEN.txt', 'w').write('\n'.join(dict.fromkeys(lin)) + '\n')
 
 
+def disponible(img):
+    if img.startswith(('MAPA', 'ESQ', 'DOC', 'CARD', 'NEGRO', 'LOGO', 'FINAL', 'CREDITOS', 'LINEA')): return 'generado'
+    if img.startswith('EXPLOSION:'): return 'generado sobre ' + disponible(getattr(PL, img[10:].upper(), img[10:]))
+    if img.startswith('ARENA:'): return 'generado sobre ' + disponible(PL.ESFINGE)
+    return 'en disco' if R.resolver(img) is not None else 'DESCARGA MANUAL'
+
+
 def fase3():
-    t = 0.0; L = ['# FASE 3 · Guion visual motivado (D-ESTUDIO-062) · piloto Jaemuaset', '', 'Cada plano: la frase que se lee, QUÉ SE VE (descripción real del archivo), POR QUÉ esa imagen, movimiento y texto en pantalla. Generado desde plan.py, igual que el render.', '',
-                  '| t | frase | qué se ve | por qué | mov. | texto |', '|---|---|---|---|---|---|']
-    for cap in PL.PLAN:
-        L.append(f'| **{cap}** | | | | | |')
-        for p in R.expandir(cap):
-            sub = p['sub'] if p['parte'][0] == 0 else '↳ (mismo plano, 2.º encuadre)'
-            L.append(f"| {int(t // 60)}:{int(t % 60):02d} | {sub} | {que_se_ve(p['img'])} | {motivo(p['sub'], p['img'], p['txt'])} | {p['mov']} | {p['txt'] if p['parte'][0] == 0 else ''} |")
-            t += round(p['d'] * 30) / 30
-    L += ['', f'Duración: {int(t // 60)}:{int(t % 60):02d}']
+    import plan2 as P2
+    t = 0.0; L = ['# FASE 3 · Guion visual motivado · v2 (revisión de Operaciones, 27/12) · piloto Jaemuaset', '',
+                  'Cambios respecto a la v1: intención editorial escrita a mano en cada frase (qué tiene que sentir o entender el espectador y por qué esa imagen); 1-2 planos por frase elegidos a mano con imagen o escala distintas; nunca 3 planos seguidos de la misma imagen (máximo 2 encuadres); Pixabay solo cuando la frase habla del lugar; recursos nuevos: recreación de la explosión (2,5D, polvo, cascotes, destello, temblor), la arena que descubre la esfinge, retrato de Mariette, líneas de tiempo propias y mapa de Saqqara con el Serapeo.', '',
+                  '| t | frase | plano(s): qué se ve | intención editorial | disponible |', '|---|---|---|---|---|']
+    pend = set(); disco = 0; tot = 0
+    for cap in P2.PLAN2:
+        L.append(f'| **{cap}** | | | | |')
+        for e in P2.PLAN2[cap]:
+            ps = [p for p in R.expandir(cap)]
+            planos = ' → '.join(f"{que_se_ve(img)} [{mov}{(' · «' + txt + '»') if txt else ''}]" for img, mov, txt in e['planos'])
+            disp = ' / '.join(disponible(img) for img, _, _ in e['planos'])
+            for img, _, _ in e['planos']:
+                tot += 1; dd = disponible(img)
+                if 'DESCARGA' in dd: pend.add(img)
+                else: disco += 1
+            d = (2.6 if e['planos'][0][0].startswith('CARD') else 1.6 if e['planos'][0][0] == 'LOGO' else 4.5 if e['planos'][0][0] == 'CREDITOS' else 3.2 if e['planos'][0][0] == 'FINAL' else PL.dur(e['sub'], e['sfx']))
+            L.append(f"| {int(t // 60)}:{int(t % 60):02d} | {e['sub']} | {planos} | {e['intencion']} | {disp} |"); t += d
+    L += ['', f'Duración: {int(t // 60)}:{int(t % 60):02d} · planos con imagen ya disponible (en disco o generada): {disco} de {tot}',
+          f'Imágenes que dependen de la descarga manual de Christian ({len(pend)}):'] + [f'- {x}' for x in sorted(pend)]
     open(f'{V}/05_FASE3_GUION_VISUAL.md', 'w').write('\n'.join(L) + '\n')
+    print(L[-len(pend) - 2])
 
 
 def fase4():
@@ -100,7 +119,8 @@ def fase4():
     temas = {'PROLOGO': 'dron frigio + pulso + braam', 'CAP1': 'La menor · pad + arpa', 'CAP2': 'Fa mayor · pad + campanas', 'CAP3': 'Mi frigio · dron + susurro + arpa lenta',
              'CAP4': 'Do menor · cuerdas + ostinato + pulso', 'CAP5': 'Sol suspendido · pad + tic + dron', 'CIERRE': 'Re menor → mayor · pad + campanas'}
     planos = []
-    for cap in PL.PLAN:
+    import plan2 as P2
+    for cap in P2.PLAN2:
         for p in R.expandir(cap): planos.append((cap, t, p)); t += round(p['d'] * 30) / 30
     max_con = int(len(planos) * 0.5)
     for cap, t0, p in planos:

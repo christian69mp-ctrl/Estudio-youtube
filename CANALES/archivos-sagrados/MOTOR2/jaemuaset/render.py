@@ -5,7 +5,7 @@ Reglas: nada fijo más de 4 s (los planos largos se parten en dos encuadres); te
 con la palabra clave en ámbar; «RECREACIÓN» en todo lo que no es material real."""
 import os, sys, json, math, random, subprocess
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageEnhance, ImageOps
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageEnhance, ImageOps, ImageChops
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import plan as PL
 
@@ -162,6 +162,7 @@ def tarjeta(txt, t, dur, fondo=None):
 
 
 DOCS = {   # tarjetas de documento (paráfrasis marcadas; sin citas inventadas)
+    'louvre1850': ('MUSEO DEL LOUVRE · MISIÓN DE 1850', ['Encargo a Auguste Mariette:', 'adquirir manuscritos coptos,', 'siríacos y etíopes en Egipto.'], 'resumen'),
     'estrabon': ('ESTRABÓN · GEOGRAFÍA, LIBRO XVII', ['Un templo de Serapis en un lugar muy arenoso,', 'con esfinges que el viento cubre de arena,', 'unas hasta la cabeza, otras a medias.'], 'paráfrasis'),
     'unas': ('PIRÁMIDE DE UNAS · CARA SUR', ['El nombre del rey ya no se hallaba en su pirámide.', 'El príncipe Jaemuaset lo devolvió.'], 'resumen de la inscripción'),
     'kawab': ('ESTATUA DEL PRÍNCIPE KAWAB · INSCRIPCIÓN DE JAEMUASET', ['«…tanto amaba la antigüedad', 'y a los nobles que vivieron antes…»'], 'traducción, según Wikipedia «Khaemweset»'),
@@ -278,6 +279,83 @@ def creditos_frame(t, dur):
     return im
 
 
+_ARENA = {}
+LINEAS = {   # línea de tiempo propia: (año, rótulo, sub); años negativos = a. C.
+    '1852-2026': [(1852, '1852', 'Mariette · la «momia» del toro'), (2026, '2026', 'el pozo de Saqqara')],
+    '1852': [(2026, '2026', 'hoy'), (1852, '1852', 'volvemos aquí')],
+    '1281': [(-1281, 'h. 1281 a. C.', 'nace Jaemuaset'), (2026, '2026', 'hoy')],
+    'djoser': [(-2650, 'h. 2650 a. C.', 'pirámide de Djoser'), (-1250, 'h. 1250 a. C.', 'Jaemuaset la restaura'), (2026, '2026', 'hoy')],
+    'setne': [(-1225, 'h. 1225 a. C.', 'muere Jaemuaset'), (-250, 'siglos después', 'cuentos de Setne')],
+    'busqueda': [(1852, '1852', 'Serapeo'), (1991, '1991', 'Waseda'), (1995, '1995', 'KV5'), (2026, '2026', 'Saqqara Sur')],
+    '2020-2026': [(2020, '2020', 'empieza la excavación'), (2026, '2026', 'anuncio · 21 dic.')],
+}
+def linea(clave, t, dur):
+    pts = LINEAS[clave]; im = fondo_oscuro().copy(); d = ImageDraw.Draw(im, 'RGBA')
+    ys = [y for y, _, _ in pts]; y0, y1 = min(ys), max(ys); x0, x1 = 260, W - 260; Y = H // 2 + 20
+    orden = sorted(ys); X = lambda y: x0 + (x1 - x0) * (orden.index(y) / max(1, len(orden) - 1))   # espaciado uniforme: legible
+    rev = clave == '1852'
+    k = eout(t / (dur * 0.6))
+    if rev: d.line((x1 - (x1 - x0) * k, Y, x1, Y), fill=AMB + (230,), width=5)
+    else: d.line((x0, Y, x0 + (x1 - x0) * k, Y), fill=AMB + (230,), width=5)
+    for i, (y, rot, sub) in enumerate(pts):
+        ap = (i / max(1, len(pts) - 1)) * 0.6 * dur if not rev else (1 - (X(y) - x0) / (x1 - x0)) * 0.6 * dur
+        a = eout((t - ap) / 0.35)
+        if a <= 0: continue
+        x = X(y); d.ellipse((x - 14, Y - 14, x + 14, Y + 14), fill=(150, 28, 20, int(255 * a)), outline=PERG + (int(255 * a),), width=3)
+        up = i % 2 == 0; d.text((x, Y - 60 if up else Y + 40), rot, font=F(FT, 54), fill=PERG + (int(255 * a),), anchor='ms' if up else 'mt')
+        d.text((x, Y - 120 if up else Y + 110), sub, font=F(FS, 38), fill=AMB + (int(230 * a),), anchor='ms' if up else 'mt')
+    return im
+
+
+def explosion(base_img, t, dur):
+    """RECREACIÓN sin gasto sobre el grabado: dos capas con parallax 2,5D, destello, nube de polvo, cascotes con gravedad y temblor"""
+    base, _ = fuente(base_img)
+    sh = max(0.0, 1 - (t - 0.3) / 1.2) if t > 0.3 else 0.0; r = random.Random(int(t * 60))
+    dx, dy = r.uniform(-1, 1) * 22 * sh, r.uniform(-1, 1) * 16 * sh
+    z = 1.08 + 0.05 * ease(t / dur) + (0.05 * eout((t - 0.3) / 0.15) if t > 0.3 else 0)   # golpe de cámara en la detonación
+    im = encuadre(base, z, 0.5 + dx / 2400, 0.5 + dy / 1800).convert('RGBA')
+    if t > 0.3:   # el polvo «empuja» la imagen: desenfoque creciente de fondo (profundidad)
+        im = Image.blend(im, im.filter(ImageFilter.GaussianBlur(5)), min(0.5, (t - 0.3) / 2.0))
+    cx, cy = W * 0.5, H * 0.55
+    if t > 0.25:   # nube de polvo que se expande
+        u = min(1, (t - 0.25) / 1.6); nube = Image.new('L', (W, H), 0); dn = ImageDraw.Draw(nube); rr = 80 + 900 * eout(u)
+        for j in range(14):
+            a = j * 0.45; ox, oy = math.cos(a) * rr * 0.35, math.sin(a) * rr * 0.22
+            dn.ellipse((cx + ox - rr * 0.5, cy + oy - rr * 0.32, cx + ox + rr * 0.5, cy + oy + rr * 0.32), fill=int(150 * (1 - u * 0.6)))
+        nube = nube.filter(ImageFilter.GaussianBlur(60))
+        if 'grano' not in _ARENA:
+            g = np.random.default_rng(9).random((H // 8, W // 8)); _ARENA['grano'] = Image.fromarray((g * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC)
+        nube = ImageChops.multiply(nube, _ARENA['grano'].point(lambda v: 90 + v * 0.65))
+        im.alpha_composite(Image.merge('RGBA', [Image.new('L', (W, H), v) for v in (196, 170, 130)] + [nube]))
+    if 0.3 < t < 2.2:   # cascotes
+        dd = ImageDraw.Draw(im); rg = random.Random(7); tt = t - 0.3
+        for j in range(120):
+            ang = rg.uniform(-math.pi, 0.2); v = rg.uniform(300, 1300); x = cx + math.cos(ang) * v * tt; y = cy + math.sin(ang) * v * tt + 900 * tt * tt
+            sz = rg.uniform(2, 7); dd.ellipse((x - sz, y - sz, x + sz, y + sz), fill=(50, 38, 26, int(230 * max(0, 1 - tt / 1.9))))
+        for j in range(18):   # cascotes en primer plano (más grandes, desenfocados, más rápidos)
+            ang = rg.uniform(-math.pi, 0.0); v = rg.uniform(1500, 2600); x = cx + math.cos(ang) * v * tt; y = cy + math.sin(ang) * v * tt + 1400 * tt * tt
+            sz = rg.uniform(10, 22); dd.ellipse((x - sz, y - sz, x + sz, y + sz), fill=(30, 22, 14, int(200 * max(0, 1 - tt / 1.2))))
+    fr = im.convert('RGB')
+    k = max(0.0, 1 - abs(t - 0.32) / 0.28) if t < 0.62 else 0
+    if k > 0: fr = Image.blend(fr, Image.new('RGB', fr.size, (255, 238, 205)), 0.9 * k)
+    return rotulo_recreacion(fr)
+
+
+def arena(base_img, t, dur):
+    """la arena se retira y descubre la esfinge (máscara animada con borde irregular y granos que caen)"""
+    base, capa = fuente(base_img); fr = plano_imagen(base_img, 'kb_in', t / dur, t, dur)
+    if 'tex' not in _ARENA:
+        n = np.random.default_rng(3).random((H // 3, W // 3)); n = np.asarray(Image.fromarray((n * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC)).astype(np.float32) / 255
+        _ARENA['tex'] = Image.fromarray(np.stack([214 + 22 * n, 182 + 18 * n, 128 + 14 * n], -1).astype(np.uint8)); _ARENA['n'] = n
+    u = eout(min(1, t / (dur * 0.8))); nivel = -0.1 + 1.25 * u   # la arena baja desde arriba
+    yy = np.linspace(0, 1, H)[:, None]; borde = nivel + 0.06 * (_ARENA['n'] - 0.5) + 0.03 * np.sin(np.linspace(0, 12, W))[None, :]
+    mask = Image.fromarray((np.clip((yy - borde) * 40, 0, 1) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(3))
+    fr = Image.composite(_ARENA['tex'], fr, mask).convert('RGBA'); d = ImageDraw.Draw(fr); rg = random.Random(int(t * 20))
+    for j in range(90):
+        x = rg.uniform(0, W); y = (nivel * H + rg.uniform(-40, 140)) % H; d.ellipse((x, y, x + 3, y + 3), fill=(230, 200, 150, 160))
+    return rotulo_recreacion(fr.convert('RGB'))
+
+
 def texto_pantalla(im, txt, t, dur):
     """texto en pantalla (≤5 palabras): entra con desplazamiento de 10 px en 8 fotogramas, sale con fundido"""
     if not txt: return im
@@ -318,24 +396,28 @@ def rotulo_recreacion(im, fuente_txt=None):
 
 # ------------------------------------------------------------------ capítulo
 def expandir(cap):
-    """planos → subplanos de ≤ 4,8 s (los largos se parten con un encuadre distinto).
-    Fuera del prólogo, solo 1 de cada 2 whooshes (guía épica: 4-10 efectos por minuto)."""
+    """plan2: cada frase → sus planos elegidos a mano (1-2). Un plano único de más de 4,8 s se parte en 2 encuadres de la MISMA
+    imagen (máximo 2 encuadres por imagen). Fuera del prólogo, solo 1 de cada 2 whooshes (guía épica)."""
+    import plan2 as P2
     out = []; nw = 0
-    for sub, img, mov, txt, sfx in PL.PLAN[cap]:
+    for e in P2.PLAN2[cap]:
+        sub, sfx, planos = e['sub'], e['sfx'], e['planos']
         if cap != 'PROLOGO' and 'whoosh' in sfx:
             nw += 1
             if nw % 2 == 0: sfx = sfx.replace('whoosh', 'none')
-        d = PL.dur(sub, sfx)
-        if img.startswith(('CARD', 'LOGO', 'FINAL', 'CREDITOS')): d = 2.6 if img.startswith('CARD') else (1.6 if img == 'LOGO' else (4.5 if img == 'CREDITOS' else 3.2))
-        if d > 4.8 and not img.startswith(('MAPA', '3D', 'DOC')):
-            out.append(dict(sub=sub, img=img, mov=mov, txt=txt, sfx=sfx, d=d / 2, parte=(0, 2)))
-            out.append(dict(sub=sub, img=img, mov=ALTERNA.get(mov, 'kb_in'), txt='', sfx='none', d=d / 2, parte=(1, 2)))
-        else:
-            out.append(dict(sub=sub, img=img, mov=mov, txt=txt, sfx=sfx, d=d, parte=(0, 1)))
+        img0 = planos[0][0]
+        if img0.startswith(('CARD', 'LOGO', 'FINAL', 'CREDITOS')): d = 2.6 if img0.startswith('CARD') else (1.6 if img0 == 'LOGO' else (4.5 if img0 == 'CREDITOS' else 3.2))
+        else: d = PL.dur(sub, sfx)
+        if len(planos) == 1 and d > 4.8 and not img0.startswith(('MAPA', 'DOC', 'ESQ', 'LINEA', 'EXPLOSION', 'ARENA', 'NEGRO')):
+            img, mov, txt = planos[0]
+            planos = [planos[0], (img, ALTERNA.get(mov, 'kb_in'), '')]
+        k = len(planos)
+        for i, (img, mov, txt) in enumerate(planos):
+            out.append(dict(sub=sub, img=img, mov=mov, txt=txt, sfx=sfx if i == 0 else 'none', d=d / k, parte=(i, k), intencion=e.get('intencion', '')))
     return out
 
 
-def es_real(img): return not img.startswith(('3D', 'MAPA', 'DOC', 'CARD', 'NEGRO', 'LOGO', 'FINAL', 'ESQ'))
+def es_real(img): return not img.startswith(('3D', 'MAPA', 'DOC', 'CARD', 'NEGRO', 'LOGO', 'FINAL', 'ESQ', 'LINEA', 'EXPLOSION', 'ARENA', 'CREDITOS'))
 
 
 def render_cap(cap):
@@ -358,6 +440,9 @@ def render_cap(cap):
             elif img.startswith('3D:'): fr = plano_clip(f'{CL}/esc_{img[3:]}.mp4', u, p['d'])
             elif img.startswith('DOC:'): fr = documento(img[4:], t, p['d'])
             elif img.startswith('ESQ:'): fr = esquema(int(img[4:]), t, p['d'])
+            elif img.startswith('LINEA:'): fr = linea(img[6:], t, p['d'])
+            elif img.startswith('EXPLOSION:'): fr = explosion(getattr(PL, img[10:].upper(), img[10:]), t, p['d'])
+            elif img.startswith('ARENA:'): fr = arena(PL.ESFINGE, t, p['d'])
             else: fr = plano_imagen(img, p['mov'], u, t, p['d'])
             fr = fr.convert('RGB')
             if img.startswith(('3D:',)): fr = rotulo_recreacion(fr)
