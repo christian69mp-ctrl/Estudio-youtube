@@ -61,9 +61,9 @@ PLAN = {
     ('Dentro, una momia con la cara cubierta de oro…', MASK2, 'plx', '', 'whoosh'),
     ('…y joyas con un nombre: Jaemuaset, hijo de Ramsés II.', PECT1, 'kb_in', 'JAEMUASET', 'hit'),
     ('El príncipe al que hoy llaman «el primer egiptólogo de la historia».', SHABTI, 'tilt_d', '«EL PRIMER EGIPTÓLOGO»', 'whoosh'),
-    ('Pero bajo la máscara no había un hombre: había resina… y huesos de toro.', TESORO, 'kb_in', '', 'silence+hit'),
+    ('Pero bajo la máscara no había un hombre: había resina… y huesos de toro.', APISMOM, 'kb_in', '', 'silence+hit'),
     ('Ciento setenta y cuatro años después, a pocos kilómetros, un pozo de once metros.', 'MAPA:saqqara_zoom', 'map', '11 METROS', 'whoosh'),
-    ('Sarcófagos de granito rosa. Su nombre grabado en la piedra.', CART, 'kb_in', '', 'hit'),
+    ('Sarcófagos de granito rosa. Su nombre grabado en la piedra.', 'ESQ:2', 'esq', '', 'hit'),
     ('Y una cámara sellada a la que nunca llegaron los ladrones.', 'ESQ:3', 'esq', 'SELLADA', 'drip'),
     ('Egipto lo llama su hallazgo más importante en décadas.', SAQ2, 'pan_l', '21 · 12 · 2026', 'whoosh'),
     ('Pero un egiptólogo ya dice que han leído mal el nombre.', ABY15, 'punch', '¿OTRO NOMBRE?', 'riser'),
@@ -238,6 +238,7 @@ PLAN = {
     ('Él pasó la vida devolviendo los nombres a los muertos.', SAQD, 'kb_out', '', 'none'),
     ('Tres mil años después, alguien intenta devolverle el suyo.', CART, 'kb_in', '', 'hit'),
     ('', 'FINAL', 'end', 'ARCHIVOS SAGRADOS', 'boom'),
+    ('', 'CREDITOS', 'none', '', 'none'),
 ],
 }
 

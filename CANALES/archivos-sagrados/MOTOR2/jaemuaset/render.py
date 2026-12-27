@@ -244,7 +244,7 @@ def esquema(etapa, t, dur):
     z = foco[2] * (1 + 0.04 * ease(t / dur)); cw, ch = W / z, H / z
     x0 = min(max(0, foco[0] - cw / 2), W - cw); y0 = min(max(0, foco[1] - ch / 2), H - ch)
     out = im.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))
-    ImageDraw.Draw(out).text((W - 40, 40), 'ESQUEMA ILUSTRATIVO · proporciones aproximadas', font=F(FS, 30), fill=(90, 60, 30), anchor='ra')
+    ImageDraw.Draw(out).text((W - 40, 40), 'RECREACIÓN', font=F(FS, 28), fill=(90, 60, 30, 180), anchor='ra')   # regla de créditos: solo «RECREACIÓN», discreto
     return out
 
 
@@ -264,6 +264,18 @@ def logo_frame(t, dur, final=False):
         d.text((W / 2, cy + r + 70), 'ARCHIVOS SAGRADOS', font=F(FT, 72), fill=PERG + (int(255 * a),), anchor='mm')
         d.text((W / 2, cy + r + 140), 'lo que dicen de verdad los textos y las piedras', font=F(FS, 40), fill=AMB + (int(255 * a),), anchor='mm')
     return im.convert('RGB')
+
+
+def creditos_frame(t, dur):
+    """rótulo final de créditos de imagen (4,5 s): autores y licencias agrupados; el detalle completo va en la descripción"""
+    im = Image.new('RGB', (W, H), NEG); d = ImageDraw.Draw(im, 'RGBA'); a = min(1, t / 0.4) * min(1, (dur - t) / 0.4)
+    lineas = ['IMÁGENES', 'Musée du Louvre (fotografías CC BY-SA, Wikimedia Commons)', 'Serapeo de Saqqara: grabados de A. Mariette y A. Rhoné (dominio público)',
+              'Fotografías CC de Wikimedia Commons · Pixabay (Saqqara, Menfis, Guiza)', 'Mapas, esquema y música: Archivos Sagrados', '',
+              'Lista completa de autores y licencias en la descripción']
+    y = 300
+    for i, l in enumerate(lineas):
+        f = F(FT, 54) if i == 0 else F(FS, 40); d.text((W / 2, y), l, font=f, fill=(AMB if i == 0 else PERG) + (int(255 * a),), anchor='mm'); y += 80 if i == 0 else 62
+    return im
 
 
 def texto_pantalla(im, txt, t, dur):
@@ -300,7 +312,7 @@ def subtitulo(im, sub, t, dur):
 
 def rotulo_recreacion(im, fuente_txt=None):
     d = ImageDraw.Draw(im, 'RGBA'); txt = fuente_txt or 'RECREACIÓN'
-    d.text((W - 40, 40), txt, font=F(FS, 30), fill=(240, 230, 210, 200), anchor='ra')
+    d.text((W - 40, 40), txt, font=F(FS, 28), fill=(240, 230, 210, 170), anchor='ra')
     return im
 
 
@@ -314,7 +326,7 @@ def expandir(cap):
             nw += 1
             if nw % 2 == 0: sfx = sfx.replace('whoosh', 'none')
         d = PL.dur(sub, sfx)
-        if img.startswith(('CARD', 'LOGO', 'FINAL')): d = 2.6 if img.startswith('CARD') else (1.6 if img == 'LOGO' else 3.2)
+        if img.startswith(('CARD', 'LOGO', 'FINAL', 'CREDITOS')): d = 2.6 if img.startswith('CARD') else (1.6 if img == 'LOGO' else (4.5 if img == 'CREDITOS' else 3.2))
         if d > 4.8 and not img.startswith(('MAPA', '3D', 'DOC')):
             out.append(dict(sub=sub, img=img, mov=mov, txt=txt, sfx=sfx, d=d / 2, parte=(0, 2)))
             out.append(dict(sub=sub, img=img, mov=ALTERNA.get(mov, 'kb_in'), txt='', sfx='none', d=d / 2, parte=(1, 2)))
@@ -341,6 +353,7 @@ def render_cap(cap):
             if img.startswith('CARD'): fr = tarjeta(img.split(':', 1)[1], t, p['d'])
             elif img == 'NEGRO': fr = Image.new('RGB', (W, H), NEG)
             elif img in ('LOGO', 'FINAL'): fr = logo_frame(t, p['d'], final=(img == 'FINAL'))
+            elif img == 'CREDITOS': fr = creditos_frame(t, p['d'])
             elif img.startswith('MAPA:'): fr = plano_clip(f'{CL}/map_{img[5:]}.mp4', u, p['d'])
             elif img.startswith('3D:'): fr = plano_clip(f'{CL}/esc_{img[3:]}.mp4', u, p['d'])
             elif img.startswith('DOC:'): fr = documento(img[4:], t, p['d'])
@@ -348,7 +361,6 @@ def render_cap(cap):
             else: fr = plano_imagen(img, p['mov'], u, t, p['d'])
             fr = fr.convert('RGB')
             if img.startswith(('3D:',)): fr = rotulo_recreacion(fr)
-            elif img.startswith('MAPA:'): fr = rotulo_recreacion(fr, 'MAPA · ilustración propia')
             if p['parte'][0] == 0 and not img.startswith(('DOC:', 'ESQ:4')): fr = texto_pantalla(fr, p['txt'], t, p['d'])   # el documento y el esquema final ya llevan su título
             fr = subtitulo(fr, p['sub'], tsub, dsub)
             ff.stdin.write(np.asarray(fr).tobytes())
