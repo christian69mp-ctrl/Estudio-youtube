@@ -270,11 +270,11 @@ ALT_FALTA = {
     SER18: (SER9, True, 'galería real del Serapeo'),
     SER12: (RHONE, True, 'plano de época de las galerías del Serapeo'),
     SER15: (SER6, True, 'galería real del Serapeo'),
-    SER11: (DIAG_ES, True, 'diagrama de una tumba de Apis (leyenda traducida)'),
-    STONES: (DIAG_ES, True, 'diagrama de una tumba de Apis: el ataúd en su cámara'),
+    SER11: (DIAG_ES, False, 'diagrama de una tumba de Apis (leyenda traducida)'),
+    STONES: (DIAG_ES, False, 'diagrama de una tumba de Apis: el ataúd en su cámara'),
     OVMAP: (RHONE, True, 'plano de época de las galerías del Serapeo'),
     G1856: (SER6, True, 'galería real del Serapeo (base de la recreación)'),
-    PL3: (DIAG_ES, True, 'diagrama de una tumba de Apis (leyenda traducida)'),
+    PL3: (DIAG_ES, False, 'diagrama de una tumba de Apis (leyenda traducida)'),
     PL8: ('p3326900.jpg', True, 'relieve real de una tumba de Saqqara (Pixabay)'),
     STELAE: ('p3325170.jpg', True, 'relieve egipcio de museo (Pixabay), genérico'),
     BEIT: ('p1970631.jpg', False, 'relieve de campaña de Ramsés II en Abu Simbel (Pixabay); no es el de Beit el-Wali: sin rótulo'),
@@ -360,3 +360,27 @@ OVR = {
 }
 for (c, i), pl in OVR.items():
     PLAN2[c][i] = dict(PLAN2[c][i], planos=pl)
+
+# «SIN TUMBA» con imagen detrás (revisión de Operaciones): la galería vacía del Serapeo
+PLAN2['CAP2'][39] = dict(PLAN2['CAP2'][39], planos=_p((SER9, 'kb_out', 'SIN TUMBA')))
+
+# ── Tramo aprobado (27/12): «Cómo se demuestra de quién es una tumba». Locución aparte (voz='PRUEBAS'), con la misma voz.
+# Títulos verificados: hijo del rey; sacerdote sem de Ptah (año 16 de Ramsés II); sumo sacerdote de Ptah en Menfis
+# (hacia el año 45) — Wikipedia «Khaemweset» y sus referencias (khaemweset_en.txt en el proyecto). ──
+CANOP_C, SHAW2, RAM_HEAD, MASC_P, JARRA_MER = 'cma_94076.jpg', 'cma_94023.jpg', 'aic_140821.jpg', 'aic_136740.jpg', 'met_549249.jpg'
+_PR = [
+ dict(sub='¿Y cómo se demuestra, de verdad, de quién es una tumba?', planos=_p(('ESQ:2', 'esq')), sfx='riser', voz='PRUEBAS', intencion='Pagar la promesa del título: cómo se prueba.'),
+ dict(sub='Los egiptólogos piden tres pruebas.', planos=_p(('CARD2:TRES PRUEBAS', 'card')), sfx='hit', voz='PRUEBAS', intencion='Estructura clara.'),
+ dict(sub='La primera: los títulos completos, no solo el nombre.', planos=_p((ESTELA_PTAH, 'kb_in', '1 · LOS TÍTULOS')), sfx='whoosh', voz='PRUEBAS', intencion='Estela de un sumo sacerdote de Ptah: así se escriben los títulos.'),
+ dict(sub='En sus inscripciones, Jaemuaset aparece como hijo del rey, sacerdote sem de Ptah y, al final de su vida, sumo sacerdote de Ptah en Menfis.', planos=_p(('DOC:titulos', 'doc')), sfx='paper', voz='PRUEBAS', intencion='Los títulos reales, con fuente.'),
+ dict(sub='Si el sarcófago repite esa combinación, la identificación se refuerza.', planos=_p(('ESQ:3', 'esq')), sfx='none', voz='PRUEBAS', intencion='Volver al hallazgo.'),
+ dict(sub='Si solo dice «hijo del rey», podría ser cualquiera de sus hermanos.', planos=_p((REL_RAM, 'pan_r')), sfx='none', voz='PRUEBAS', intencion='La duda de Boraik, en abstracto.'),
+ dict(sub='La segunda: los objetos del ajuar con su nombre.', planos=_p((CANOP_C, 'kb_in', '2 · LOS OBJETOS')), sfx='hit', voz='PRUEBAS', intencion='Prueba 2.'),
+ dict(sub='Vasos canopos, figurillas funerarias, amuletos.', planos=_p((SHAW2, 'kb_in'), (RAM_HEAD, 'plx')), sfx='none', voz='PRUEBAS', intencion='Piezas reales de museo de cada tipo.'),
+ dict(sub='Un nombre aislado se puede discutir. Muchos objetos con el mismo nombre, mucho menos.', planos=_p((JARRA_MER, 'kb_in')), sfx='none', voz='PRUEBAS', intencion='Jarra con cartuchos de Merneptah: una de trece vasijas con el mismo nombre (Met).'),
+ dict(sub='La tercera: el cuerpo, si existe.', planos=_p((ATAUD, 'kb_in', '3 · EL CUERPO')), sfx='hit', voz='PRUEBAS', intencion='Prueba 3.'),
+ dict(sub='Un escáner y una datación pueden decir la edad y la época del difunto.', planos=_p((MASC_P, 'kb_in')), sfx='none', voz='PRUEBAS', intencion='Máscara funeraria de museo: lo que hay debajo.'),
+ dict(sub='Jaemuaset murió con casi sesenta años.', planos=_p((ESC_PTAH, 'punch')), sfx='none', voz='PRUEBAS', intencion='Dato que habría que encontrar en el cuerpo.'),
+ dict(sub='Hasta que no se cumplan las tres, nadie puede decir que esta vez sí.', planos=_p(('ESQ:3', 'esq', '¿ESTA VEZ SÍ?')), sfx='silence+hit', voz='PRUEBAS', intencion='Cierre del tramo con el título.'),
+]
+PLAN2['CAP5'][12:12] = _PR

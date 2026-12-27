@@ -7,10 +7,10 @@ N = [('Ramsés II', 'Ramsés segundo'), ('1852', 'mil ochocientos cincuenta y do
 def norm(s):
     for a, b in N: s = s.replace(a, b)
     return s
-def frases(cap):
+def frases(cap, grupo=None):
     out = []
     for i, f in enumerate(plan2.PLAN2[cap]):
-        if not f['sub']: continue
+        if not f['sub'] or f.get('voz') != grupo: continue
         t = norm(f['sub']); pre = '[pause] ' if 'silence' in f['sfx'] and out else ''
         out.append((i, pre + t))
     return out
@@ -38,11 +38,11 @@ def silencios(wav):
 def duracion(wav):
     import wave
     with wave.open(wav) as w: return w.getnframes() / w.getframerate()
-def alinear(cap, wav=None):
+def alinear(cap, wav=None, grupo=None):
     """Inicio (s) de cada frase dentro del audio del capítulo. Programación dinámica sobre los silencios reales: cada frase debe
     tener una velocidad de habla plausible (sílabas/s) y los cortes prefieren silencios largos (fin de oración)."""
     import math
-    wav = wav or f'{VOZ_DIR}/{cap}.wav'; F = frases(cap); D = duracion(wav); S = [s for s in silencios(wav) if 0.05 < s[0] < D - 0.05]
+    wav = wav or f'{VOZ_DIR}/{grupo or cap}.wav'; F = frases(cap, grupo); D = duracion(wav); S = [s for s in silencios(wav) if 0.05 < s[0] < D - 0.05]
     sil = [len(re.findall(r'[aeiouáéíóúü]+', t.replace('[pause]', '').lower())) for _, t in F]
     habla = D - sum(b - a for a, b in S); r0 = sum(sil) / habla
     n, m = len(F), len(S)

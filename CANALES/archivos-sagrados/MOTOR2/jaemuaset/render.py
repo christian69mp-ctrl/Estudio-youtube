@@ -12,6 +12,8 @@ import plan as PL
 S = '/tmp/claude-0/s/239389360154/scratchpad'
 J = f'{S}/jaem'; IMG = f'{J}/img'; CL = f'{J}/clips'; os.makedirs(CL, exist_ok=True)
 FT = f'{S}/fonts/Cinzel.ttf'; FS = f'{S}/fonts/CormorantGaramond.ttf'
+FB = '/home/user/Estudio-youtube/ESTUDIO/herramientas/video/fuentes/BarlowCondensed-Bold.ttf'   # subtítulos: sans robusta
+FG = '/home/user/Estudio-youtube/ESTUDIO/herramientas/video/fuentes/EBGaramond-Bold.ttf'      # fichas: serif robusta
 LOGO = '/home/user/Estudio-youtube/ESTUDIO/MARCA/logos/archivos-sagrados_avatar_800.jpg'
 W, H, FPS = 1920, 1080, 30
 AMB = (242, 196, 109); PERG = (243, 230, 200); NEG = (8, 6, 4)
@@ -189,9 +191,11 @@ def tarjeta(txt, t, dur, fondo=None):
     else: num, tit = '', txt
     a = eout(t / 0.4); y = 430 + (1 - a) * 18
     if num:
-        f = F(FT, 64); d.text((W / 2, y - 90), f'CAPÍTULO {num}', font=f, fill=AMB + (int(255 * a),), anchor='mm')
-    f = F(FT, 96 if len(tit) < 22 else 72); d.text((W / 2, y + 30), tit, font=f, fill=PERG + (int(255 * a),), anchor='mm', stroke_width=3, stroke_fill=(0, 0, 0, int(200 * a)))
-    ln = int(520 * eout((t - 0.2) / 0.5)); d.line((W / 2 - ln, y + 120, W / 2 + ln, y + 120), fill=AMB + (200,), width=3)
+        f = F(FT, 92); sombra(im, (W / 2, y - 120), f'CAPÍTULO {num}', f, a, anchor='mm'); d = ImageDraw.Draw(im, 'RGBA')
+        d.text((W / 2, y - 120), f'CAPÍTULO {num}', font=f, fill=AMB + (int(255 * a),), anchor='mm', stroke_width=3, stroke_fill=(0, 0, 0, int(220 * a)))
+    f = F(FT, 140 if len(tit) < 18 else (112 if len(tit) < 26 else 88)); sombra(im, (W / 2, y + 30), tit, f, a, anchor='mm', off=7, blur=10, stroke=4); d = ImageDraw.Draw(im, 'RGBA')
+    d.text((W / 2, y + 30), tit, font=f, fill=PERG + (int(255 * a),), anchor='mm', stroke_width=4, stroke_fill=(0, 0, 0, int(230 * a)))
+    ln = int(620 * eout((t - 0.2) / 0.5)); d.line((W / 2 - ln, y + 150, W / 2 + ln, y + 150), fill=AMB + (220,), width=4)
     return im
 
 
@@ -203,6 +207,7 @@ DOCS = {   # tarjetas de documento (paráfrasis marcadas; sin citas inventadas)
     'setne': ('CUENTO DE SETNE JAMUÁS · PAPIRO DEMÓTICO', ['Setne baja a la tumba de Naneferkaptah', 'para llevarse el libro del dios Thot.'], 'TRADICIÓN · literatura, siglos después'),
     'kv5': ('KV5 · VALLE DE LOS REYES', ['Tumba de los hijos de Ramsés II.', 'Redescubierta en 1995 por Kent Weeks.', 'Más de 100 pasillos y cámaras.'], 'Theban Mapping Project'),
     'equipo': ('MISIÓN ARQUEOLÓGICA · 2020-2026', ['Consejo Supremo de Antigüedades de Egipto', '+ Universidad Misr de Ciencia y Tecnología', 'Tabbet el-Geish, Saqqara Sur'], 'nota oficial, 21/12/2026'),
+    'titulos': ('TÍTULOS DE JAEMUASET EN SUS INSCRIPCIONES', ['Hijo del rey', 'Sacerdote sem de Ptah (desde el año 16 de Ramsés II)', 'Sumo sacerdote de Ptah en Menfis (hacia el año 45)'], 'datos · fuente: Wikipedia «Khaemweset» y sus referencias'),
     'anuncio': ('21 DE DICIEMBRE DE 2026 · SAQQARA', ['Ministerio de Turismo y Antigüedades:', 'pozo de 11 m, sarcófagos de granito', 'con los nombres de Isetnofret y Jaemuaset.'], 'nota oficial'),
 }
 def documento(clave, t, dur):
@@ -211,18 +216,20 @@ def documento(clave, t, dur):
     pl = pie.lower()
     etiqueta = 'PARÁFRASIS' if 'paráfrasis' in pl else 'RESUMEN' if ('resumen' in pl or 'nota oficial' in pl) else 'TRADUCCIÓN' if 'traducción' in pl else 'TRADICIÓN' if 'tradición' in pl else 'DATOS'
     im = fondo_oscuro().copy().convert('RGBA'); a = eout(t / 0.35)
-    pw, ph = 1560, 680; px, py = (W - pw) // 2, (H - ph) // 2 + int((1 - a) * 14)
+    pw, ph = 1680, 720; px, py = (W - pw) // 2, 110 + int((1 - a) * 14)   # por encima de la banda de subtítulos
     pan = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(pan)
     d.rounded_rectangle((px, py, px + pw, py + ph), 18, fill=(46, 34, 22, int(235 * a)), outline=AMB + (int(230 * a),), width=4)
     ew = d.textlength(etiqueta, font=F(FT, 38)) + 44
     d.rounded_rectangle((px + 40, py - 26, px + 40 + ew, py + 26), 10, fill=AMB + (int(255 * a),))
     d.text((px + 62, py), etiqueta, font=F(FT, 38), fill=(20, 12, 6, int(255 * a)), anchor='lm')
-    d.text((px + pw / 2, py + 84), tit, font=F(FT, 46), fill=AMB + (int(255 * a),), anchor='mm')
-    d.line((px + 160, py + 120, px + pw - 160, py + 120), fill=AMB + (int(120 * a),), width=2)
+    ft = 58
+    while ft > 40 and d.textlength(tit, font=F(FT, ft)) > pw - 120: ft -= 2
+    d.text((px + pw / 2, py + 92), tit, font=F(FT, ft), fill=AMB + (int(255 * a),), anchor='mm')
+    d.line((px + 160, py + 150, px + pw - 160, py + 150), fill=AMB + (int(120 * a),), width=2)
     vis = min(len(lineas), 1 + int(t / 0.9))
     for i, l in enumerate(lineas[:vis]):
-        al = eout((t - i * 0.9) / 0.4); d.text((px + pw / 2, py + 230 + i * 104), l, font=F(FS, 70), fill=(252, 244, 226, int(255 * al * a)), anchor='mm')
-    d.text((px + pw / 2, py + ph - 50), pie, font=F(FS, 38), fill=(225, 205, 170, int(235 * a)), anchor='mm')
+        al = eout((t - i * 0.9) / 0.4); d.text((px + pw / 2, py + 260 + i * 120), l, font=F(FG, 74), fill=(252, 244, 226, int(255 * al * a)), anchor='mm')
+    d.text((px + pw / 2, py + ph - 56), pie, font=F(FS, 44), fill=(225, 205, 170, int(235 * a)), anchor='mm')
     im.alpha_composite(pan)
     return im.convert('RGB')
 
@@ -382,8 +389,9 @@ def linea(clave, t, dur):
         a = eout((t - ap) / 0.3)
         if a <= 0: continue
         x = X(y); d.ellipse((x - 18, Y - 18, x + 18, Y + 18), fill=(150, 28, 20, int(255 * a)), outline=TIN + (int(255 * a),), width=4)
-        d.text((x, Y - 74), rot, font=F(FT, 76), fill=TIN + (int(255 * a),), anchor='ms')
-        d.text((x, Y - 156), sub, font=F(FS, 50), fill=(120, 40, 20, int(235 * a)), anchor='ms')
+        kk = ys.index(y); anc, xx = ('ls', x - 30) if kk == 0 else (('rs', x + 30) if kk == len(ys) - 1 else ('ms', x))   # extremos hacia dentro: nada cortado
+        d.text((xx, Y - 74), rot, font=F(FT, 76), fill=TIN + (int(255 * a),), anchor=anc)
+        d.text((xx, Y - 156), sub, font=F(FS, 50), fill=(120, 40, 20, int(235 * a)), anchor=anc)
     # cámara: arranca cerca del primer punto y viaja abriendo plano hasta que se ven todos
     u = ease(min(1, t / dur_v)); xa = X(pts[orden[0]][0]); xb = X(pts[orden[-1]][0])
     xs = [X(y) for y in ys]; ce = (xs[0] + xs[-1]) / 2; ze = max(W / LW, min(1.2, W / (xs[-1] - xs[0] + 480)))
@@ -448,17 +456,26 @@ def arena(base_img, t, dur):
     return rotulo_recreacion(fr.convert('RGB'))
 
 
+def sombra(im, xy, txt, font, a=1.0, anchor='la', off=5, blur=7, fuerza=0.85, stroke=0):
+    """sombra paralela difuminada bajo un texto (contraste sobre cualquier fondo)"""
+    m = Image.new('L', im.size, 0); ImageDraw.Draw(m).text((xy[0] + off, xy[1] + off), txt, font=font, fill=int(255 * fuerza * a), anchor=anchor, stroke_width=stroke + 2, stroke_fill=int(255 * fuerza * a))
+    m = m.filter(ImageFilter.GaussianBlur(blur)); im.paste((0, 0, 0), (0, 0), m)
+
+
 def texto_pantalla(im, txt, t, dur):
     """texto en pantalla (≤5 palabras): entra con desplazamiento de 10 px en 8 fotogramas, sale con fundido"""
     if not txt: return im
     a = eout(t / 0.27) * min(1, (dur - t) / 0.2); a = max(0, a)
-    d = ImageDraw.Draw(im, 'RGBA'); peq = txt.islower() or txt.startswith(('según', 'HIPÓTESIS'))
-    f = F(FS, 44) if peq else F(FT, 88 if len(txt) < 16 else 64)
-    y = (150 if not peq else 120) + (1 - a) * 10
+    peq = txt.islower() or txt.startswith(('según', 'HIPÓTESIS'))
+    f = F(FG, 62) if peq else F(FT, 128 if len(txt) < 14 else (104 if len(txt) < 20 else 84))
+    y = (110 if not peq else 100) + (1 - a) * 10
     if txt.startswith('HIPÓTESIS') or txt.startswith('TRADICIÓN'):
-        d.rounded_rectangle((60, 60, 60 + d.textlength(txt, font=F(FS, 38)) + 40, 110), 6, fill=(20, 14, 8, int(200 * a)))
-        d.text((80, 66), txt, font=F(FS, 38), fill=AMB + (int(255 * a),)); return im
-    d.text((W / 2, y), txt, font=f, fill=(AMB if not peq else PERG) + (int(255 * a),), anchor='mt', stroke_width=4 if not peq else 2, stroke_fill=(0, 0, 0, int(210 * a)))
+        fh = F(FT, 54); d = ImageDraw.Draw(im, 'RGBA')
+        d.rounded_rectangle((60, 60, 60 + d.textlength(txt, font=fh) + 56, 140), 8, fill=(14, 10, 6, int(225 * a)), outline=AMB + (int(220 * a),), width=3)
+        d.text((88, 100), txt, font=fh, fill=AMB + (int(255 * a),), anchor='lm'); return im
+    sombra(im, (W / 2, y), txt, f, a, anchor='mt', off=6, blur=9, stroke=5)
+    d = ImageDraw.Draw(im, 'RGBA')
+    d.text((W / 2, y), txt, font=f, fill=(AMB if not peq else PERG) + (int(255 * a),), anchor='mt', stroke_width=5 if not peq else 3, stroke_fill=(0, 0, 0, int(235 * a)))
     return im
 
 
@@ -470,12 +487,16 @@ def subtitulo(im, sub, t, dur):
         n = 4 if len(pal) - i > 5 else (len(pal) - i if len(pal) - i <= 4 else 3); trozos.append(pal[i:i + n]); i += n
     k = min(len(trozos) - 1, int(t / dur * len(trozos))); tro = trozos[k]
     t0 = k * dur / len(trozos); a = eout((t - t0) / 0.12)
-    d = ImageDraw.Draw(im, 'RGBA'); f = F(FT, 58)
-    tot = sum(d.textlength(w + ' ', font=f) for w in tro); x = (W - tot) / 2; y = H - 170
+    f = F(FB, 66); d = ImageDraw.Draw(im, 'RGBA')
+    tot = sum(d.textlength(w + ' ', font=f) for w in tro) - d.textlength(' ', font=f); x = (W - tot) / 2; y = H - 178 + (1 - a) * 8
+    # banda oscura semitransparente detrás (se lee sobre cualquier fondo)
+    d.rounded_rectangle((x - 30, y - 12, x + tot + 30, y + 84), 14, fill=(0, 0, 0, int(150 * a)))
+    sombra(im, (x, y), ' '.join(tro), f, a, off=4, blur=6, stroke=3)
+    d = ImageDraw.Draw(im, 'RGBA')
     for w in tro:
         lim = w.lower().strip('.,;:¿?¡!«»…')
-        col = AMB if any(lim.startswith(c) for c in CLAVE) else (250, 244, 230)
-        d.text((x, y + (1 - a) * 8), w, font=f, fill=col + (int(255 * a),), stroke_width=4, stroke_fill=(0, 0, 0, int(230 * a)))
+        col = AMB if any(lim.startswith(c) for c in CLAVE) else (255, 250, 238)
+        d.text((x, y), w, font=f, fill=col + (int(255 * a),), stroke_width=3, stroke_fill=(0, 0, 0, int(245 * a)))
         x += d.textlength(w + ' ', font=f)
     return im
 
@@ -489,18 +510,23 @@ def rotulo_recreacion(im, fuente_txt=None):
 # ------------------------------------------------------------------ capítulo
 _TV = {}
 def tiempos_voz(cap):
-    """{índice de frase: (inicio en el audio del capítulo, duración del plano, fin del segmento)} a partir de la locución; {} si no hay voz"""
+    """{índice de frase: (inicio en su audio, duración del plano, fin del segmento, audio)} a partir de la locución; {} si no hay voz.
+    Las frases con voz='GRUPO' salen de su propio audio (tramos grabados aparte)."""
     if cap in _TV: return _TV[cap]
-    import voz as VZ
+    import voz as VZ, plan2 as P2
     f = f'{CL}/voz_tiempos.json'
     T = json.load(open(f)) if os.path.exists(f) else {}
-    if cap not in T and os.path.exists(f'{VZ.VOZ_DIR}/{cap}.wav'):
-        r, D = VZ.alinear(cap); T[cap] = dict(D=D, frases=[[i, a, b] for i, a, b in r]); json.dump(T, open(f, 'w'))
-    if cap not in T: _TV[cap] = {}; return {}
-    fr = T[cap]['frases']; D = T[cap]['D']; out = {}
-    for k, (i, a, b) in enumerate(fr):
-        sig = fr[k + 1][1] if k + 1 < len(fr) else D + 0.9
-        out[i] = (a, max(1.0, sig - a), sig if k + 1 < len(fr) else D)
+    grupos = [None] + sorted({e.get('voz') for e in P2.PLAN2[cap] if e.get('voz')})
+    out = {}
+    for g in grupos:
+        key = cap if g is None else f'{cap}|{g}'; src = g or cap
+        if key not in T and os.path.exists(f'{VZ.VOZ_DIR}/{src}.wav'):
+            r, D = VZ.alinear(cap, grupo=g); T[key] = dict(D=D, frases=[[i, a, b] for i, a, b in r]); json.dump(T, open(f, 'w'))
+        if key not in T: continue
+        fr = T[key]['frases']; D = T[key]['D']
+        for k, (i, a, b) in enumerate(fr):
+            sig = fr[k + 1][1] if k + 1 < len(fr) else D + 0.9
+            out[i] = (a, max(1.0, sig - a), sig if k + 1 < len(fr) else D, src)
     _TV[cap] = out; return out
 
 

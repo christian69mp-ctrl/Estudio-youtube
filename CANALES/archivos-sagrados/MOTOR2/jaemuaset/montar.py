@@ -169,7 +169,7 @@ def montar():
         e = json.load(open(f'{CL}/{c}_eventos.json')); a0 = t0; tl = t0; V = R.tiempos_voz(c)
         for p in R.expandir(c):
             nfr = int(round(p['d'] * 30)); cortes += 1
-            if p['parte'][0] == 0 and p['idx'] in V: voces.append((tl, c, V[p['idx']][0], V[p['idx']][2]))
+            if p['parte'][0] == 0 and p['idx'] in V: voces.append((tl, V[p['idx']][3], V[p['idx']][0], V[p['idx']][2]))
             if p['img'].startswith('CARD') and p['parte'][0] == 0: stingers.append(tl)
             for k in p['sfx'].split('+'):
                 if k == 'silence': silencios.append(tl)
