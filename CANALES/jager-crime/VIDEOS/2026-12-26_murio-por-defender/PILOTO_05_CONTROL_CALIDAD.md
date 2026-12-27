@@ -75,3 +75,18 @@ B1 ✔ documental, no maqueta | B2 ✔ el fotograma 0 es la noticia real del Ayu
 | Claridad | Tres casos + giro científico, con capítulos y recapitulación | Igual |
 
 **Veredicto B+: sigue sin pasar por un solo punto, el material real DEL CASO.** El montaje no tiene más margen ahí: hace falta material del caso con licencia, sea con las fotos de Commons (lista en Drive) o con archivo de agencia. Lo decide Operaciones o Christian.
+
+---
+## v5 (27/12/2026, 20:05) · fotos de Commons + norma de marca
+- **Archivo:** `MONTAJE/SALIDA/murio_por_defender_PILOTO_v5.mp4`, 11:29, −14,1 LUFS, pico −3,2 dBTP. SFX: 132 distintos, auditor compartido CUMPLE.
+- **Fotos de Commons nuevas:** 5, bajadas por Christian, con licencia comprobada: Cánovas, Policía Local de València, memorial de Southwark, Kew Gardens y Lancaster.
+- **Revisión propia:**
+  - Subtítulos: ya no pisan las etiquetas de abajo (suben a H−300 cuando hay una).
+  - Rótulos: en castellano.
+  - Imágenes: sin nieve y sin lugares equivocados.
+  - Norma de marca: logo de 1,5 s, stinger en cada capítulo y logo grande en la pantalla final, sin marca de agua.
+- **Material real DEL CASO, medido:** documentos y OSM exactos 64,0 s, fotos de Commons 11,8 s → **11,4 %**. No llega al 25 % que pide Operaciones para mandar el enlace.
+- **B+:** sigue POR DEBAJO solo en ese punto.
+- **Pendiente:**
+  - licencias de las flores del London Bridge (n.º 8) y de Majadahonda (n.º 15 o 16);
+  - autor del memorial de Southwark para los créditos.

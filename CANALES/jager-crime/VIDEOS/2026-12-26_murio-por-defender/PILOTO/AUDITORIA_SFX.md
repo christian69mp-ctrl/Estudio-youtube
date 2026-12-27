@@ -3,7 +3,7 @@
 - SFX distintos usados: **132** (mínimo 40) · familias: **7** (mínimo 6: whoosh, impacto, riser, reverse, braam, foley)
 - Incumplimientos de la regla 2 (≥90 s entre usos, ≤3 usos): **0**
 - Eventos que se quedaron en seco por falta de variante libre: 3
-- Cortes de plano: 271; con SFX propio: 63 (23 %) → en seco: 77 % (mínimo 50 %)
+- Cortes de plano: 272; con SFX propio: 63 (23 %) → en seco: 77 % (mínimo 50 %)
 
 | archivo | usos | intervalo mínimo | marcas de tiempo | regla |
 |---|---|---|---|---|
@@ -21,9 +21,9 @@
 | SB:foley_maquina_escribir_04 | 1 | — | 2:03.2 | ✔ |
 | SB:foley_maquina_escribir_05 | 1 | — | 6:01.6 | ✔ |
 | SB:foley_maquina_escribir_06 | 1 | — | 7:40.4 | ✔ |
-| SB:foley_papel_arrugar_01 | 2 | 290 s | 5:40.8, 10:31.1 | ✔ |
+| SB:foley_papel_arrugar_01 | 2 | 163 s | 5:40.8, 8:24.1 | ✔ |
 | SB:foley_papel_arrugar_02 | 2 | 580 s | 0:12.5, 9:52.1 | ✔ |
-| SB:foley_papel_arrugar_03 | 2 | 298 s | 3:26.3, 8:24.1 | ✔ |
+| SB:foley_papel_arrugar_03 | 2 | 283 s | 3:26.3, 8:09.5 | ✔ |
 | SB:foley_papel_arrugar_04 | 2 | 204 s | 3:06.2, 6:30.3 | ✔ |
 | SB:foley_papel_arrugar_05 | 1 | — | 3:13.4 | ✔ |
 | SB:foley_papel_hoja_01 | 1 | — | 1:36.6 | ✔ |
@@ -42,7 +42,6 @@
 | SB:foley_sello_05 | 2 | 400 s | 1:47.1, 8:27.3 | ✔ |
 | SB:foley_sello_06 | 1 | — | 0:53.6 | ✔ |
 | SB:impacto_cine_01 | 1 | — | 8:15.0 | ✔ |
-| SB:impacto_cine_02 | 1 | — | 8:42.7 | ✔ |
 | SB:impacto_cine_03 | 1 | — | 1:41.9 | ✔ |
 | SB:impacto_cine_04 | 1 | — | 0:45.8 | ✔ |
 | SB:impacto_cine_05 | 1 | — | 3:54.9 | ✔ |
@@ -101,7 +100,7 @@
 | hp_foley_papel_02 | 2 | 163 s | 4:16.9, 6:59.6 | ✔ |
 | hp_foley_papel_03 | 1 | — | 0:00.0 | ✔ |
 | hp_foley_papel_04 | 1 | — | 2:17.5 | ✔ |
-| hp_foley_papel_05 | 2 | 292 s | 5:29.7, 10:21.2 | ✔ |
+| hp_foley_papel_05 | 2 | 301 s | 5:29.7, 10:31.1 | ✔ |
 | hp_foley_papel_06 | 2 | 364 s | 4:31.6, 10:35.6 | ✔ |
 | hp_foley_pluma_01 | 3 | 127 s | 2:47.8, 4:55.0, 10:31.8 | ✔ |
 | hp_foley_pluma_02 | 3 | 146 s | 2:18.2, 4:44.3, 8:18.8 | ✔ |
@@ -120,6 +119,7 @@
 | hp_foley_viento_01 | 1 | — | 0:25.0 | ✔ |
 | hp_foley_viento_02 | 2 | 106 s | 0:08.5, 1:54.7 | ✔ |
 | hp_impacto_02 | 1 | — | 3:29.8 | ✔ |
+| hp_impacto_03 | 1 | — | 8:39.9 | ✔ |
 | hp_impacto_04 | 1 | — | 1:49.3 | ✔ |
 | hp_impacto_05 | 1 | — | 2:43.2 | ✔ |
 | hp_impacto_06 | 1 | — | 1:53.3 | ✔ |

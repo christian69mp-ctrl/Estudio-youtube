@@ -421,6 +421,8 @@ class MotorPiloto(M2.MotorHP2):
         k = M.ease_back((t - act[0][1]) / 0.14); ft = S.F(S.GAR, 64 * (0.88 + 0.12 * k))
         ws = [w.strip(',.:;') for (w, s, e) in act]; tot = sum(S.tw(w + ' ', ft) for w in ws) - S.tw(' ', ft)
         x = (S.W - tot) / 2; y = S.H - 175
+        if any(e['t0'] <= t < e['t1'] for e in self.ev if e['tipo'] == 'hp_etiqueta'):   # v5: nunca encima de la etiqueta de abajo
+            y = S.H - 300
         for w in ws:
             col = S.LACRE_V if (M._norm(w) in self.claves or any(c.isdigit() for c in w)) else S.HUESO
             d.text((x + 3, y + 4), w, font=ft, fill=(0, 0, 0))
