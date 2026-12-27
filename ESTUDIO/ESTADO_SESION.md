@@ -771,3 +771,5 @@ Reparto asignado:
 - 27/12 20:50 · APROBADO Y ENVIADO A CHRISTIAN: Explica v10 (12:13, voz, −14,1 LUFS, 0 saltos, marca completa, 5 correcciones de la v9). Recodificado a 337 MB y enviado por el chat (D-054). Pendiente de Christian: verlo, hacer la miniatura (A «PASÓ EN 2008») y dar el OK de publicación (D-058). Música aún provisional (propia).
 
 - 27/12 21:00 · HP v6: textos corregidos. Falta: la foto del cruce (Christian) y la duración (11:29 < 12 min). Pedido un tramo de 45-60 s sobre el deber de socorro (art. 195 CP) y cómo intervenir con seguridad, con fuentes oficiales.
+
+- 27/12 21:05 · HP: aprobado el tramo del art. 195 CP (~55 s, con texto del BOE y la cita de la alcaldesa). La v7 dura ~12:25.
