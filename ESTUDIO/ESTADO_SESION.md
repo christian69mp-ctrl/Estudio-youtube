@@ -735,3 +735,8 @@ Reparto asignado:
 - Queja 1: el mismo SFX en todas las transiciones → «REGLA DE VARIEDAD SONORA» en GUIA_EDICION_EPICA + puerta de audio en control-calidad-video (cb65012). Comunicada a los 6 chats.
 - Queja 2: créditos de imagen en la esquina inferior derecha → «REGLA DE CRÉDITOS DE IMAGEN»: a la descripción y al rótulo final (6e5b51d). Comunicada a los 6 chats.
 - Fallo propio: mi revisión fue solo visual (hojas de contactos); a partir de ahora escucho el audio antes de entregar.
+
+### 27/12/2026 ~13:00 — Banco común de SFX y revisiones de fases (D-062)
+- ESTUDIO/SFX_BANCO (58a3fd8): 225 SFX de síntesis propia en 7 familias, MANIFIESTO, LEEME y scripts/auditoria_sfx.py. Kenney no fue posible (403). Muestra de 2 min enviada a Christian para que la escuche. Comunicado a CM, HP, Archivos, Aviación y Explica; Stickman (otro repo) queda pendiente de que se lo pasemos por Drive.
+- Fases 3 y 4: CM aprobadas, y muestras de gráficos M1 y M2 OK (M3 a rehacer por veracidad). HP aprobadas con 4 ajustes. Stickman aprobadas con 4 correcciones de veracidad, ya aplicadas; escena de prueba renderizando. Archivos fase 3 DEVUELTA (porqué de plantilla, repeticiones). Aviación: escena de prueba aprobada (fotos de Pixabay + gráfico de la puerta v2); el 3D descartado. Explica: v5 renderizada antes de D-062; pendiente de las fases 3 y 4 y de la licencia de los SFX de vidIQ.
+- Wikimedia sigue en 429. Listas de descarga manual para Christian: Archivos, HP y CM (Drive). El PDF de la CIAIAC también lo tiene que bajar Christian (transportes.gob.es da 404 desde el entorno).
