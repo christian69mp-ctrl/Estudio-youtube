@@ -9,6 +9,7 @@ Uso:
 """
 import os, sys, json, math, re, subprocess, zlib, random
 os.environ.setdefault('GRAF_S', '1')
+for _v in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS'): os.environ.setdefault(_v, '1')
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
 from multiprocessing import Pool
@@ -19,6 +20,26 @@ import montar_filas as MF
 import graficos_v2 as G, graficos_b1 as B1, graficos_b2 as B2, graficos_b3 as B3, graficos_b4 as B4, graficos_b5 as B5
 
 W, HH, FPS = MF.W, MF.HH, MF.FPS
+import functools
+_fg = functools.lru_cache(maxsize=64)(G.fotograma)
+G.fotograma = _fg
+_ff0 = B2.fondo_foto
+@functools.lru_cache(maxsize=32)
+def _ff_cache(clip, pos=0.5, osc=0.30, tinte=(0.75, 0.9, 1.15)): return _ff0(clip, pos, osc, tuple(tinte))
+def _ff(clip, pos=0.5, osc=0.30, tinte=(0.75, 0.9, 1.15)): return _ff_cache(clip, pos, osc, tuple(tinte)).copy()
+for _m in (B2, B3, B4, B5): _m.fondo_foto = _ff
+def _cache_np(nombre, mods):
+    f0 = getattr(G, nombre) if hasattr(G, nombre) else getattr(mods[0], nombre)
+    fc = functools.lru_cache(maxsize=40)(f0)
+    def f(*a): return fc(*a)
+    for _m in (G,) + tuple(mods):
+        if hasattr(_m, nombre): setattr(_m, nombre, f)
+for _n in ('ruido', 'luz_flexo', 'textura_corcho2'): _cache_np(_n, (B1, B2, B3, B4, B5))
+_cache_np('hormigon', (B1, B3, B5))
+_mesa0 = B2.mesa; _mesa_c = functools.lru_cache(maxsize=8)(_mesa0)
+for _m in (B2, B3, B4): _m.mesa = lambda seed=41: _mesa_c(seed).copy()
+_cb0 = B4.corcho_base; _cb_c = functools.lru_cache(maxsize=8)(_cb0)
+B4.corcho_base = lambda cx=0.5, cy=0.45: _cb_c(cx, cy).copy()
 R, V = MF.R, MF.V
 FIL = os.path.join(AQUI, 'FILAS10'); os.makedirs(FIL, exist_ok=True)
 SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
@@ -192,18 +213,18 @@ PLAN = {
  37: [Gf(B3.chat)], 38: [Gf(B3.login)], 39: [C('CELDA_202987', rec=1, reverso=1, fx=lambda im, u, us: B5.capa_glitch(im, min(0.6, u)), grande=1)],
  40: [C('HABITACION_181093', rec=1)], 41: [Gf(lambda u: B5.linea_tiempo(u, HITOS, 0, 'HABITACION_181093'))],
  42: [TB(TB_BASE + ('HUERTAS',), ('HUERTAS',), 'JOSÉ LUIS HUERTAS')], 43: [Gf(alias)], 44: [Gf(B2.pnj)], 45: [Gf(lambda u: B2.ficha_ficticia(u))],
- 46: [Gf(lambda u: B2.ficha_ficticia(u, 'fiscal'))], 47: [C('JUSTICIA_198896')], 48: [C('CAMARA_ACOR_192924')], 49: [C('HABITACION_377388', rec=1)],
+ 46: [Gf(lambda u: B2.ficha_ficticia(u, 'fiscal'))], 47: [C('JUSTICIA_198896')], 48: [C('BANCO_F_2049948.jpg'), C('CARTA_100344', pos=0.7, txt=0)], 49: [C('HABITACION_377388', rec=1)],
  50: [C('SILUETA_44424')], 51: [Gf(B2.foro)], 52: [Gf(B2.noventa)], 53: [Gf(lambda u: B1.siluetas(u, 10, 9, '9 DE CADA 10', 'SUS DATOS', 'CIUDADANO'))],
- 54: [C('MOVIL2_169445', pos=0.75, rec=1)], 55: [Gf(rotulo_sobre('DATOS_5364', '¿POR QUÉ VALEN TANTO?'))], 56: [Gf(B2.suplantacion)], 57: [C('DATOS_5364', pos=0.3)],
+ 54: [C('MOVIL2_169445', pos=0.75, rec=1)], 55: [Gf(rotulo_sobre('DATOS_5364', '¿POR QUÉ VALEN TANTO?'))], 56: [Gf(B2.suplantacion)], 57: [C('DATOS_2176', pos=0.3)],
  58: [Gf(B2.mercado)], 59: [C('DATOS_12716')],
  60: [Gf(lambda u: B5.linea_tiempo(u, [('OCT 2022', 'Punto Neutro Judicial'), ('2022', 'ataque a una eléctrica')], 1, 'DATOS_2176', None, 'Holaluz · unos 37.000 clientes, según la prensa'))],
  61: [TB(TB_2, ('DETENCIONES',), 'LAS DETENCIONES')], 62: [Gf(B2.carne)],
  63: [Gf(lambda u: B5.iconos(u, [('1.er INTENTO', 'coche'), ('2.º INTENTO', 'coche'), ('3.er INTENTO', 'coche')], 'EL PRÁCTICO', tachar=(0, 1, 2), cabecera='EXAMEN'))],
  64: [Gf(lambda u: B2.carne(0.55 + 0.45 * u))], 65: [C('PODCAST_112468')], 66: [TB(TB_2, ('PNJ', 'DETENCIONES'), 'LO QUE CONSTA')], 67: [C('ESCALERA_49421')],
  68: [Gf(lambda u: B5.linea_tiempo(u, HITOS, 1, 'PRISION_EXT_12411'))], 69: [C('JUSTICIA_198896', pos=0.75)], 70: [Gf(B2.carpeta)], 71: [Gf(B5.red)],
- 72: [TB(TB_3, ('MARTINEZ',), 'FRANCISCO MARTÍNEZ')], 73: [C('DESPACHO_3953745.jpg')],
- 74: [Gf(lambda u: B5.partida(u, B5.foto('SILUETA_289007', 0.5), B5.foto('DESPACHO_3953745.jpg'), 'EL HACKER', 'EL EX N.º 2 DE INTERIOR', 'EN LA MISMA CAUSA'))],
- 75: [TB(TB_3, ('ALCASEC', 'MARTINEZ'), 'LA MISMA CAUSA')], 76: [TB(TB_3 + ('VALYRIO', 'MOLINA'), ('VALYRIO', 'MOLINA'))], 77: [MAPA('mapa andorra')],
+ 72: [TB(TB_3, ('MARTINEZ',), 'FRANCISCO MARTÍNEZ')], 73: [Gf(rotulo_sobre('MADRID_SKY_2287775.jpg', 'EX NÚMERO DOS DE INTERIOR', 'responsable de la seguridad del Estado'))],
+ 74: [Gf(lambda u: B5.partida(u, B5.foto('SILUETA_289007', 0.5), B5.foto('MADRID_F_2708993.jpg'), 'EL HACKER', 'LA SEGURIDAD DEL ESTADO', 'EN LA MISMA CAUSA'))],
+ 75: [TB(TB_3, ('ALCASEC', 'MARTINEZ'), 'LA MISMA CAUSA')], 76: [TB(TB_3 + ('VALYRIO', 'MOLINA'), ('VALYRIO', 'MOLINA'))], 77: [MAPA('mapa andorra'), C('CELDA2_203363')],
  78: [C('PANTALLA_391370')], 79: [C('DISCO_73328')],
  80: [Gf(lambda u: B5.nota(u, 'SU VERSIÓN', 'Infobae / EFE · 04/12/2026', [], '·  Francisco Martínez: solo le ofreció apoyo y asesoramiento como abogado.', None, 'LO QUE DIJO MARTÍNEZ', 'SEGÚN LO PUBLICADO'))],
  81: [C('CELDA2_187666')], 82: [TB(TB_4, ('NUEVE',), 'LA NOVENA DETENCIÓN')], 83: [C('JUSTICIA_198896', pos=0.4)],
@@ -219,7 +240,7 @@ PLAN = {
  106: [TB(TB_5, ('MADRE', 'NOVIA'), 'SU MADRE · SU NOVIA')], 107: [TB(TB_5, ('TV',), 'UN COLABORADOR DE TV')], 108: [TB(TB_5)],
  109: [Gf(lambda u: B5.nota(min(0.5, u * 0.6), 'LA ÚLTIMA FRASE', NOTA_M3['fuente'], NOTA_M3['filas'], NOTA_M3['clave'], None, scroll=True))],
  110: [Gf(lambda u: B5.nota(0.3 + 0.7 * u, 'LA ÚLTIMA FRASE', NOTA_M3['fuente'], NOTA_M3['filas'], NOTA_M3['clave'], 'un puerto español'))],
- 111: [C('PUERTO_N_380829', pos=0.3)], 112: [C('CELDA_F_553836.jpg', rec=1)], 113: [C('PUERTA_6714', pos=0.8, rec=1)], 114: [C('PUERTO_N_385123', pos=0.2)],
+ 111: [C('PUERTO_N_380829', pos=0.3)], 112: [C('CELDA_F_553836.jpg', rec=1)], 113: [C('PASILLO2_28237', pos=0.6, rec=1)], 114: [C('PUERTO_N_385123', pos=0.2)],
  115: [C('GRUAS_AMANECER_360536')], 116: [C('BARCO_32052')], 117: [C('PUERTO2_216314', txt=0, fx=lambda im, u, us: B5.capa_contador_barra(im, u))], 118: [Gf(B3.rejilla)],
  119: [C('BILLETES_133501')], 120: [C('ESTIBADOR_237249'), C('CAMION_145455')], 121: [C('SOMBRA_387872')],
  122: [Gf(lambda u: B5.iconos(u, [('HABLAN', 'bocadillo'), ('SE ARREPIENTEN', 'cara'), ('COBRAN', 'billete')], 'PERSONAS', cabecera='EL PUNTO DÉBIL'))],
@@ -228,12 +249,12 @@ PLAN = {
  130: [C('PUERTO_NOCHE_F_3541607.jpg')], 131: [C('CAMION_145455', pos=0.1, fx=lambda im, u, us: B5.capa_etiquetas(im, u))], 132: [Gf(B3.arco)], 133: [C('LANCHA_2946')],
  134: [Gf(linea_pantalla)], 135: [C('CAMARA_320453', pos=0.6), C('PRISION2_20466')], 136: [C('PUERTO_N_385123', pos=0.35, fx=lambda im, u, us: fx_red_puntos(im, u))],
  137: [MAPA('¿? varios puertos')], 138: [Gf(lambda u: B5.nota(0.55 + 0.45 * u, '«UN PUERTO ESPAÑOL»', NOTA_M3['fuente'], NOTA_M3['filas'], NOTA_M3['clave'], 'un puerto español'))],
- 139: [MAPA('¿? varios puertos')], 140: [MAPA('mapa barcelona')], 141: [C('BCN_PUERTO_8000071.jpg')],
+ 139: [MAPA('¿? varios puertos')], 140: [MAPA('mapa barcelona')], 141: [C('BCN_PUERTO_8000071_terminal.jpg')],
  142: [Gf(rotulo_sobre('BCN_PUERTO_8000071.jpg', 'FUENTES CITADAS POR EFE', 'no lo dice la nota oficial'))], 143: [C('GRUAS_AMANECER_360823')],
  144: [Gf(lambda u: B3.tabla(u, 'UN DATO VALE MÁS'))], 145: [TB(TB_6, ('PLATANOS',), 'UN CONTENEDOR DE PLÁTANOS')], 146: [RUTA], 147: [C('BARCO_23544')], 148: [RUTA],
  149: [C('BILLETES_3816')], 150: [Gf(lambda u: B5.iconos(u, [('ACCESOS', 'acceso'), ('DINERO', 'billete')], 'NO SOLO ACCESOS', cabecera='SERVICIOS', ok=(0, 1)))],
  151: [C('BILLETES_133501', pos=0.6)], 152: [Gf(B3.flujo_cripto)], 153: [Gf(rotulo_sobre('BILLETES_3816', '¿POR QUÉ IMPORTA?'))], 154: [C('BILLETES_133501', pos=0.3)],
- 155: [C('BILLETES_172891')], 156: [C('BILLETES_174007')], 157: [C('CRIPTO_34616')], 158: [Gf(lambda u: B3.flujo_cripto(0.45 + 0.55 * u))],
+ 155: [C('BILLETES_187588')], 156: [C('BILLETES_174007')], 157: [C('CRIPTO_34616')], 158: [Gf(lambda u: B3.flujo_cripto(0.45 + 0.55 * u))],
  159: [Gf(lambda u: B4.celda_oficina(u, (('DROGA', None), ('PUERTO', 'puerto'), ('DINERO', None)), 'DROGA · PUERTO · DINERO'))], 160: [C('CELDA_F_553836.jpg', rec=1, mov='out')],
  161: [Gf(B3.lista_registros)], 162: [C('SILUETA_201748', anim='tach')], 163: [C('PUERTO_N_380829', pos=0.85, grande=1)],
  164: [C('PANTALLA_27706', fx=lambda im, u, us: B5.capa_glitch(im, u))], 165: [Gf(B4.preguntas)], 166: [Gf(B4.secreto)], 167: [C('CELDA_202987', rec=1, pos=0.65)],
@@ -242,7 +263,7 @@ PLAN = {
  175: [Gf(lambda u: B5.nota(u, 'ACCESO REAL', 'El Independiente · 12/12/2026', [], '·  Un «acceso real» al sistema de gestión de contenedores. El plan se desarticuló «antes de que el sistema manipulado llegara a funcionar».', None, 'SEGÚN EL INDEPENDIENTE', 'CITA'))],
  176: [Gf(B4.frustrado)], 177: [Gf(B1.contenedor)], 178: [RECAP(0.15, 0.25)], 179: [RECAP(0.42, 0.52)], 180: [RECAP(0.75, 1.0)], 181: [Gf(lambda u: B1.siluetas(u))],
  182: [C('CELDA_202987', rec=1, pos=0.9, fx=lambda im, u, us: fx_apagar(im, u))],
- 183: [Gf(lambda u: B5.partida(u, B5.foto('DATOS_5364', 0.5), B5.foto('FOLIOS_143683', 0.5), 'LO DIGITAL', 'LO ANALÓGICO', 'LA PARADOJA', rec=False))],
+ 183: [Gf(lambda u: B5.partida(u, B5.foto('PANTALLA_391370', 0.5), B5.foto('FOLIOS_143683', 0.5), 'LO DIGITAL', 'LO ANALÓGICO', 'LA PARADOJA', rec=False))],
  184: [C('CARTA_8851', pos=0.3), C('CELDA_202987', rec=1, pos=0.1)], 185: [Gf(lambda u: B4.leyenda(u))], 186: [Gf(B5.rastro)], 187: [C('ENFERMERIA_142527')],
  188: [Gf(lambda u: B1.siluetas(u))], 189: [C('GOTA_199596', pos=0.8)], 190: [C('SILUETA_289007', pos=0.3)], 191: [C('PASILLO2_397781')], 192: [Gf(lambda u: B4.leyenda(u, True))],
  193: [TB(TB_6, ('MADRE', 'BORRASKA', 'PUERTO'), 'MADRE · AUDIENCIA · PUERTO')], 194: [Gf(lambda u: B2.carpeta(max(0.05, 1 - 0.9 * u), 'OPERACIÓN WAYRA', 'Audiencia Nacional · causa secreta'))],
@@ -281,7 +302,7 @@ def _render_parte(p, i, k0, n, total_n, enc, tx, big=False):
     gen = None
     if t == 'clip':
         gen = clip_frames(p['f'], n, i * 7 + k0, p.get('mov', 'punch' if i in MF.PUNCH and k0 == 0 else 'push'), p.get('pos'), bool(p.get('reverso')))
-    congel = None
+    congel = None; ult = None
     for k in range(n):
         u = k / max(1, n - 1); us = (k0 + k) / FPS; kk = k0 + k
         if t == 'clip':
@@ -298,8 +319,11 @@ def _render_parte(p, i, k0, n, total_n, enc, tx, big=False):
                 MF.DUR_T[0] = total_n / FPS
                 MF.texto_grande(img, tx, us, y=HH / 2 - 90 if g else 110, size=150 if g else 112, anim=p.get('anim', ''))
         elif t == 'g':
-            img = p['fn'](u).convert('RGBA')
-            if img.size != (W, HH): img = img.resize((W, HH), Image.LANCZOS)
+            if k % 2 == 0 or ult is None:
+                img = p['fn'](u).convert('RGBA')
+                if img.size != (W, HH): img = img.resize((W, HH), Image.LANCZOS)
+                img = B1.grano(img.convert('RGB'), 4).convert('RGBA'); ult = img
+            img = ult.copy()
         elif t == 'mapa':
             img = MF.mapa_frame(k, n, p['row'], tx if 'estremera' not in p['row'] else 'ESTREMERA').convert('RGBA')
             if tx and tx not in ('¿?',) and not any(w in p['row'] for w in ('barcelona', 'andorra', 'estremera')):
@@ -308,7 +332,6 @@ def _render_parte(p, i, k0, n, total_n, enc, tx, big=False):
             img = MF.ruta_frame(k, n).convert('RGBA')
         else:
             img = Image.new('RGBA', (W, HH), (0, 0, 0, 255))
-        if t == 'g': img = B1.grano(img.convert('RGB'), 4).convert('RGBA')
         if i in CAPS: img = MF.tarjeta_capitulo(img, kk / FPS, *CAPS[i])
         if kk < 4 and i in CAPS: img = Image.blend(Image.new('RGBA', (W, HH), (0, 0, 0, 255)), img, kk / 4)
         enc.stdin.write(np.asarray(img.convert('RGB')).tobytes())
