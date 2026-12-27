@@ -210,7 +210,7 @@ Las versiones anteriores elegían el fondo de un «banco» por categoría. Mucha
 | 166 | 11:44 | Causa secreta. | Carpeta con sello «SECRETO» | Por qué hay lagunas | ✎G carpeta |
 | 167 | 11:49 | ¿Cómo entró el móvil? | El móvil con un «?» | Pregunta 1 | A·CELDA_202987 · R |
 | 168 | 11:56 | Un segundo móvil de la celda de al lado. | Dos luces de móvil en dos celdas contiguas | Pregunta 2 | ✎G pantalla partida con A·MOVIL2_169445 · R |
-| 169 | 12:05 | ¿Quién pagó? | Terminal de noche con «?» | Pregunta 3 | A·PUERTO_NOCHE_F_6670684 (revisar marcas) |
+| 169 | 12:05 | ¿Quién pagó? | Terminal de noche con «?» | Pregunta 3 | A·PUERTO_N_385123 (la foto 6670684 se excluye: Hapag-Lloyd y HMM a la vista) |
 | 170 | 12:10 | ¿Qué puerto? | Mapa con «¿?» | Pregunta 4 | ✎G mapa |
 | 171 | 12:14 | ¿Otras operaciones? | Grúas con «?» | Pregunta 5 | A·GRUAS_AMANECER_360536 |
 | 172 | 12:19 | Cómo terminó el plan. | Tablero: una ficha boca abajo | Suspense final | ✎G CORCHO |

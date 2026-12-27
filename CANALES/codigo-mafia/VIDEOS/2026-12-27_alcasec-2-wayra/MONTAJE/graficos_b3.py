@@ -424,6 +424,35 @@ def arco(u):
     return titular(vineta(img, 0.9), 'PASAR SIN LLAMAR LA ATENCIÓN')
 
 
+
+
+def arco(u):
+    """v3 (Operaciones: nada de camión dibujado). Clip REAL de un camión con contenedor que sale de una terminal (CAMION_145455, s. 5-10,
+    sin marcas legibles) con una marca de control superpuesta que lo sigue: «CONTROL · SIN ALERTAS» en verde. La capa es RECREACIÓN."""
+    dur = 11.07; t0 = dur * (0.45 + 0.45 * u)
+    fr = fotograma_t('CAMION_145455', t0).resize((W, H), Image.LANCZOS)
+    kp = [(0.45, (1770, 960)), (0.60, (1560, 900)), (0.75, (1335, 870)), (0.90, (1155, 825))]  # posición del camión (px a 1920)
+    q = 0.45 + 0.45 * u
+    for (a_, pa), (b_, pb) in zip(kp[:-1], kp[1:]):
+        if a_ <= q <= b_ or q > kp[-1][0]:
+            f_ = min(1, (q - a_) / (b_ - a_)); tx = (pa[0] + (pb[0] - pa[0]) * f_) * S; ty = (pa[1] + (pb[1] - pa[1]) * f_) * S
+            if a_ <= q <= b_: break
+    z = 1.18; w2, h2 = W / z, H / z; cx = min(max(tx, w2 / 2), W - w2 / 2); cy = min(max(ty - 120 * S, h2 / 2), H - h2 / 2)
+    img = fr.crop((int(cx - w2 / 2), int(cy - h2 / 2), int(cx + w2 / 2), int(cy + h2 / 2))).resize((W, H), Image.LANCZOS)
+    a = np.asarray(img, np.float32) * np.array([0.82, 0.9, 1.05]) * 0.8; img = Image.fromarray(a.clip(0, 255).astype(np.uint8)).convert('RGBA')
+    px, py = (tx - (cx - w2 / 2)) * z, (ty - (cy - h2 / 2)) * z
+    hud = Image.new('RGBA', img.size, (0, 0, 0, 0)); dh = ImageDraw.Draw(hud); g = (60, 240, 110, 255); bw, bh = 200 * S, 90 * S; L = 40 * S
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            x0, y0 = px + sx * bw, py + sy * bh
+            dh.line([(x0, y0), (x0 - sx * L, y0)], fill=g, width=6 * S); dh.line([(x0, y0), (x0, y0 - sy * L)], fill=g, width=6 * S)
+    dh.rounded_rectangle([px - 230 * S, py - bh - 110 * S, px + 230 * S, py - bh - 30 * S], radius=12 * S, fill=(10, 40, 20, 220), outline=g, width=3 * S)
+    dh.text((px, py - bh - 70 * S), 'CONTROL · SIN ALERTAS', font=F(FIB, 34), fill=g, anchor='mm')
+    img.alpha_composite(brillo(hud, 10, 1.2)); img.alpha_composite(hud)
+    ImageDraw.Draw(img).text((W - 44 * S, 40 * S), 'RECREACIÓN', font=F(FI, 26), fill=(255, 255, 255, 150), anchor='ra')
+    return titular(img, 'PASAR SIN LLAMAR LA ATENCIÓN')
+
+
 if __name__ == '__main__':
     for nombre, f in [('B3_fila37_chat.png', lambda: chat(0.9)), ('B3_fila38_login.png', lambda: login(0.9)), ('B3_fila129_tabla.png', lambda: tabla(0.9)),
                       ('B3_fila126_recogida.png', lambda: ficha_recogida(0.95)), ('B3_fila118_rejilla.png', lambda: rejilla(0.95)), ('B3_fila132_arco.png', lambda: arco(0.5)),

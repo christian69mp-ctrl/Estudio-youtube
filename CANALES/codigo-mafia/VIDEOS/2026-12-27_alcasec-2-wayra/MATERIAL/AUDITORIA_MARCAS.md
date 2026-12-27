@@ -16,6 +16,7 @@ OCR a 1 fotograma por segundo, a 1920×1080 (el tamaño al que lo verá el espec
   - BARCO_23544, CONT_CERCA_23544 y PUERTO_N_23544, s. 14-18 (Yang Ming); son el mismo vídeo descargado tres veces;
   - PUERTO2_56044, s. 7-12;
   - ESTIBADOR_23232, s. 9-17.
+- **Revisión a ojo (27/12, 12:20):** el OCR NO detectó dos logos grandes y estilizados: «Hapag-Lloyd» y «HMM» en PUERTO_NOCHE_F_6670684, y «EVERGREEN» en PUERTO_NOCHE_F_7418239. Las dos se excluyen. Conclusión: el OCR solo sirve de primer filtro; todo plano de puerto se revisa a ojo a resolución completa antes de usarlo.
 - **Lista para el montaje:** `excluir_marcas.json`. El renderizador no puede elegir esos clips ni esos tramos.
 - **Limitación:** el OCR no lo detecta todo; en PUERTO_N_24255, por ejemplo, no leyó «CMA CGM», que sí se ve a ojo. Por eso, antes de entregar, se revisa a ojo la hoja de contactos de todos los planos de puerto del montaje final.
 - **Cambios en la fase 3:**
