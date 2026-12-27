@@ -1,7 +1,7 @@
 # PUBLICACIÓN — «Solo en la cabina» (Jager Aviación)
 
 Estado: **listo para revisar, NO programado** (D-058: no se publica hasta que Christian lo decida). Fecha y hora: las decide Christian.
-Vídeo: v5c aprobada por Operaciones el 27/12/2026 (13:48), **con un aviso pendiente**: la v5c pone «Nochebuena / 24-12-2026» en el cap. 5 y la prensa da el **23/12/2026**. Se ha propuesto corregirlo en una v6. Esta ficha ya usa la fecha correcta y el capítulo con el nombre de la v6. Si se publica la v5c tal cual, hay que cambiar el capítulo de las 11:46 a «Nochebuena» (y la fecha seguiría estando mal).
+Vídeo: **v6** (13:49), que sustituye a la v5c. Operaciones retiró la aprobación de la v5c el 27/12 por un error de fecha: decía «Nochebuena / 24-12» y el United 800 fue el 23/12/2026. Los capítulos son los tiempos reales de la v6.
 
 **Título:** 10 MINUTOS sin piloto despierto rumbo a Sevilla
 
@@ -26,19 +26,19 @@ En este vídeo, minuto a minuto con el informe oficial de la CIAIAC: quién vol�
 ⏱️ Capítulos
 0:00 Llamó a la puerta
 0:48 Un sábado normal
-2:09 Cuarenta y seis segundos
+2:10 Cuarenta y seis segundos
 3:03 ¿Quién vuela el avión?
-3:54 La radio
+3:55 La radio
 4:35 La puerta
 5:44 El código de emergencia
-6:45 Dentro
+6:46 Dentro
 7:31 La decisión
 8:25 ¿Por qué?
 10:10 La regla de las dos personas
 11:07 Lo que dijo el informe
 11:46 Dos años después
-12:32 ¿Te puede pasar a ti?
-13:15 Diez minutos
+12:33 ¿Te puede pasar a ti?
+13:16 Diez minutos
 
 📚 Fuentes
 - CIAIAC, informe técnico IN-001/2024 (aprobado el 27/11/2024): https://www.transportes.gob.es/organos-colegiados/ciaiac/investigacion/2024/in-001-2024
@@ -61,6 +61,6 @@ Una puerta pensada para que nadie entre sin permiso… y un piloto que se queda 
 **Créditos completos:** `CREDITOS_IMAGEN.txt` (y la tarjeta final del vídeo).
 
 ## Revisión de fase
-- **¿Es profesional?** Sí. Los capítulos salen de los tiempos reales del montaje (`plan_v2.py` con la voz alineada; total 13:48). Cada fuente lleva su enlace oficial y lo de prensa va marcado como tal.
+- **¿Es profesional?** Sí. Los capítulos salen de los tiempos reales del montaje (`plan_v2.py` con la voz alineada; total 13:49). Cada fuente lleva su enlace oficial y lo de prensa va marcado como tal.
 - **¿Lo harían así los grandes?** Sí: una promesa por pieza (título = tiempo y destino, miniatura = puerta o soledad), comentario fijado con pregunta de opinión y sin clickbait que el vídeo no cumpla.
-- **Riesgo abierto:** la fecha del cap. 5 de la v5c (ver arriba).
+- Fecha del cap. 5 corregida en la v6 (23/12/2026). Revisado: ninguna frase, rótulo, descripción ni comentario dice «Nochebuena» ni «24».

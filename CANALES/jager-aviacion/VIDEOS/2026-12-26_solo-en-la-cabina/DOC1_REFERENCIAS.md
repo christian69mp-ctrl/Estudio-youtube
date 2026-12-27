@@ -45,7 +45,7 @@ Fecha: 26/12/2026. Datos: API de YouTube Data v3 (visualizaciones, duración, ca
 1. **El miedo en 2-3 palabras en la miniatura** («LOCK OUT», «WE LOST THE PILOT», «GHOST FLIGHT»): una idea, letras enormes.
 2. **Título-pregunta o afirmación imposible** que solo cierra el vídeo.
 3. **Mostrar lo que nadie vio:** la cabina por dentro mientras el avión vuela solo (miniatura C). Para nosotros: recreación rotulada, con silueta y sin cara.
-4. **La persona normal que actúa** (pasajero, azafata): el espectador se pone en su lugar. Nuestro caso del 24/12 lo tiene: una azafata entra en la cabina.
+4. **La persona normal que actúa** (pasajero, azafata): el espectador se pone en su lugar. Nuestro caso del 23/12 lo tiene: una azafata entra en la cabina.
 5. **Explicar el sistema** (reconocimientos médicos, puerta blindada, código de acceso, regla de las dos personas): el espectador sale sabiendo algo que le afecta como pasajero.
 
 ## 3 cosas que NO vamos a copiar (para ser distintos)

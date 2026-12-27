@@ -52,7 +52,7 @@ Al otro lado de esa puerta, el único piloto que quedaba en la cabina no podía 
 Durante diez minutos, el avión voló solo. No lo digo yo: lo dice el informe oficial.
 Y lo peor: la puerta que estaba ahí para protegerles… era la que impedía entrar al único que podía ayudar.
 Lo investigó la comisión española de accidentes aéreos, y su informe lo cuenta segundo a segundo.
-Al final vas a saber si en tu próximo vuelo puede pasar lo mismo. Porque esta última Nochebuena, otro piloto se quedó solo en su cabina.
+Al final vas a saber si en tu próximo vuelo puede pasar lo mismo. Porque hace solo unos días, otro piloto se quedó solo en su cabina.
 
 **[≈0:38 · logo 3D del piloto (D-049)]**
 
@@ -192,9 +192,9 @@ Es decir: depende de la aerolínea con la que vueles.
 
 ---
 
-## CAPÍTULO 5 · «NOCHEBUENA» (12:30)
-VOZ: Y ahora, lo que pasó esta última Nochebuena, según la prensa estadounidense.
-Veinticuatro de diciembre de 2026. Un vuelo de United Airlines, de Boston a Denver.
+## CAPÍTULO 5 · «DOS AÑOS DESPUÉS» (12:30)
+VOZ: Y ahora, lo que pasó el pasado 23 de diciembre, según la prensa estadounidense.
+Veintitrés de diciembre de 2026. Un vuelo de United Airlines, de Boston a Denver.
 En pleno vuelo, el copiloto queda incapacitado. El comandante avisa a control: está solo en la cabina y no hay otro piloto a bordo.
 Entonces entra alguien. Una azafata, que se queda en la cabina para ayudar al comandante.
 El copiloto mejora y, antes de aterrizar, vuelve a su puesto. Aterrizan bien en Denver, con un equipo médico esperando.
@@ -222,7 +222,7 @@ Te dejo aquí otra historia del canal.
 ## Fuentes
 - [HECHO] CIAIAC, Informe técnico IN-001/2024 (EN, sin maquetar), aprobado el 27/11/2024. Páginas citadas en el texto. Ficha oficial: https://www.transportes.gob.es/organos-colegiados/ciaiac/investigacion/2024/in-001-2024
 - [HECHO] EASA SIB 2016-09R1 «Minimum Cockpit Occupancy», emitido el 18/05/2026, solo informativo y no obligatorio: https://ad.easa.europa.eu/ad/2016-09R1. **Limitación:** easa.europa.eu está bloqueado en este entorno; la fecha y el contenido salen del buscador (listado de EASA y del propio PDF) y de Certifico. Conviene comprobarlo con el PDF si Operaciones puede abrirlo.
-- [HECHO de prensa] United, 24/12/2026: Fox Business, Fox LA y WCVB (ver `INVESTIGACION.md`).
+- [HECHO de prensa] United 800, 23/12/2026 (corregido en la v2.3; antes ponía 24/12 y «Nochebuena»): WCVB, Fox Business, AvWeb y Deep Arrival (ver `INVESTIGACION.md`).
 - [HECHO general] Puertas reforzadas tras el 11-S: dato general; el informe confirma el funcionamiento de esta puerta [p. 9-10].
 - Reutilización del PDF: el informe no trae licencia expresa. Su prólogo avisa de que usarlo con otro fin que la prevención puede llevar a conclusiones erróneas. [INTERPRETACIÓN] Como documento del sector público español se puede reutilizar citando la fuente y sin alterar el sentido (Ley 37/2007). En pantalla, siempre «Fuente: Informe CIAIAC IN-001/2024» y páginas sin manipular.
 

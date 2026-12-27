@@ -13,7 +13,7 @@ Título aprobado: «10 MINUTOS sin piloto despierto rumbo a Sevilla» · Miniatu
 | Acto 2 · La puerta | 2:30-5:30 | Por qué existe la puerta blindada (desde 2001) y cómo funciona: código normal, código de emergencia y temporizador. Los intentos del comandante [PENDIENTE: cifras del informe] | Reenganche: «el código de emergencia tenía una cuenta atrás… y dentro alguien se movía» |
 | Acto 3 · Dentro de la cabina | 5:30-8:00 | Lo que grabó la cabina tal como lo describe el informe: el piloto automático, los mandos tocados sin querer, ¿quién abre la puerta? | **Mitad · segundo gancho:** quién abrió la puerta |
 | Acto 4 · Barajas | 8:00-9:30 | Desvío a Madrid, aterrizaje, atención médica. La causa, contada solo como la cuenta el informe | ¿Podía haberse detectado? |
-| Acto 5 · ¿Te puede pasar? | 9:30-12:30 | Reconocimientos médicos; la regla de las dos personas (qué recomienda la CIAIAC); y el United 800 del 24/12/2026: una azafata entra en la cabina | Clímax: la respuesta a «¿hay siempre dos personas en la cabina de MI vuelo?» |
+| Acto 5 · ¿Te puede pasar? | 9:30-12:30 | Reconocimientos médicos; la regla de las dos personas (qué recomienda la CIAIAC); y el United 800 del 23/12/2026: una azafata entra en la cabina | Clímax: la respuesta a «¿hay siempre dos personas en la cabina de MI vuelo?» |
 | Cierre | 12:30-12:50 | Una frase y puente al siguiente vídeo (pantalla final, sin despedida) | — |
 
 Capítulos con cambio de música cada 2-3 min (guía épica); microrreenganche cada 60-90 s.

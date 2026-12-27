@@ -11,12 +11,12 @@ Canal: Jager Aviación | Proyecto: piloto D-059 | Fase: doc 2 (ficha) · Estado:
 
 ## No quemado (eliminatorio)
 - Hay 1 largo de más de 200 K sobre el caso central, y está en inglés. En español, ninguno. Hay menos de 4 parecidos, así que **no está quemado**.
-- Dato nuevo: el United 800 del 24/12/2026 [HECHO, prensa del 25/12: Fox Business y Fox LA, que citan el audio revisado por CBS]: el copiloto queda incapacitado entre Boston y Denver, el comandante dice que va solo y que no hay más pilotos a bordo, y una azafata entra a ayudarle. Ningún largo lo ha contado todavía.
+- Dato nuevo: el United 800 del 23/12/2026 [HECHO, prensa del 25/12: Fox Business y Fox LA, que citan el audio revisado por CBS]: el copiloto queda incapacitado entre Boston y Denver, el comandante dice que va solo y que no hay más pilotos a bordo, y una azafata entra a ayudarle. Ningún largo lo ha contado todavía.
 
 ## Ángulo único
 1. **Contado desde dentro del minuto a minuto**, empezando en la puerta, no 20 minutos de teoría antes (Mentour).
 2. **Conexión con España:** iba a Sevilla, se desvió a Madrid-Barajas y lo investigó un organismo español (CIAIAC, IN-001/2024).
-3. **Puente con hoy:** dos años después, el 24/12, otro avión con un solo piloto consciente. Y la pregunta del espectador: ¿hay siempre dos personas en la cabina de MI vuelo? (recomendación de la CIAIAC sobre la regla de las dos personas).
+3. **Puente con hoy:** dos años después, el 23/12, otro avión con un solo piloto consciente. Y la pregunta del espectador: ¿hay siempre dos personas en la cabina de MI vuelo? (recomendación de la CIAIAC sobre la regla de las dos personas).
 
 ## Promesa (una frase)
 «Vas a ver minuto a minuto cómo un avión voló solo hacia Sevilla, por qué la puerta blindada casi deja fuera a su propio comandante y qué ha cambiado, o no, para tu próximo vuelo.»
@@ -39,7 +39,7 @@ Referencia principal: Mentour Pilot, «Pilot GONE with Captain Locked OUTSIDE!!�
 
 | Punto | Mentour | Nosotros | Resultado previsto |
 |---|---|---|---|
-| Historia | La historia empieza en el minuto 20 | Empieza en el segundo 0 y añade el caso del 24/12 | **Mejor** |
+| Historia | La historia empieza en el minuto 20 | Empieza en el segundo 0 y añade el caso del 23/12 | **Mejor** |
 | Ritmo | 42 min con bloques de 8-11 min | 12-15 min, interrupción cada 3-7 s, capítulos de 1-3 min | **Mejor** |
 | Gancho | Intro de 34 s | Gancho de 0-2 s y prólogo con el clímax adelantado | [HIPÓTESIS] igual o mejor |
 | % real | Simulador y gráficos propios | Documentos de la CIAIAC, mapas y fotos CC | [HIPÓTESIS] igual |
@@ -77,6 +77,6 @@ Con el visto bueno a los docs 1-2 y con el PDF de la CIAIAC en Drive → doc 3 (
 
 ## Revisión de fase (norma de Christian, 26/12)
 - **¿Es profesional?** Sí, con dos reservas: (1) los hechos base están sacados de la prensa y hay que confirmarlos con el PDF de la CIAIAC; (2) la licencia de los documentos está sin confirmar. Ninguna de las dos se da por buena hasta tener el informe.
-- **¿Lo harían así los grandes?** Sí: miedo universal, dato nuevo (24/12), ángulo local (Sevilla y Barajas) y una miniatura de una sola idea («NO ABRE»), al estilo «LOCK OUT» de Mentour pero sin librea.
+- **¿Lo harían así los grandes?** Sí: miedo universal, dato nuevo (23/12), ángulo local (Sevilla y Barajas) y una miniatura de una sola idea («NO ABRE»), al estilo «LOCK OUT» de Mentour pero sin librea.
 - **¿Capta, engancha y retiene?** Capta: la frase de una línea provoca el «¿y eso cómo pasó?». Engancha y retiene: depende del guion y de la imagen. **Riesgo abierto: la imagen frente al 3D de Mentour.** Se decide con la escena de prueba antes de montar.
 - Corregido tras la revisión de Operaciones: título «10 MINUTOS sin piloto despierto rumbo a Sevilla» (45), porque el copiloto estaba a los mandos, pero inconsciente; miniatura A «NO ABRE». La B tendrá otra idea en el doc 3.

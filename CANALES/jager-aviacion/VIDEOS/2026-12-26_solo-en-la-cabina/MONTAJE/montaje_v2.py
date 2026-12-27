@@ -702,7 +702,7 @@ def g_fin():
         if t < 5.0:
             texto_c(d, 'CRÉDITOS', 220, 54, CY)
             lin = ['Imágenes y vídeos: Pixabay (licencia de Pixabay)', 'Documento: Informe técnico CIAIAC IN-001/2024 (Ministerio de Transportes)',
-                   'EASA SIB 2015-04, 2016-09 y 2016-09R1', 'Nochebuena 2026: Fox Business, Fox LA y WCVB',
+                   'EASA SIB 2015-04, 2016-09 y 2016-09R1', 'United 800 (23/12/2026): WCVB, Fox Business y AvWeb',
                    'Puerta, gráficos y globo: Jager Aviación · las recreaciones van rotuladas', 'Música: Jager Aviación (original)']
             for i, l in enumerate(lin):
                 texto_c(d, l, 330 + i * 64, 40, BL)
@@ -812,8 +812,7 @@ def fuente_fila(f, tomas_previas, n_toma_ini, t_en_toma, dur_toma):
         g = {'G_FRASVQ': 'fra_svq', 'G_FRAZ': 'fra_zoom', 'G_DESVIO': 'desvio_mad', 'G_MADZ': 'mad_zoom', 'G_BOSDEN': 'bos_den', 'G_BOSDEN_N': 'bos_den_noche'}.get(k)
         if k == 'G_VUELO':
             g = 'peninsula' if 'NM' in txt else ('zaragoza' if 'ZARAGOZA' in txt else 'fra_svq_vuelo')
-        base = src_frames(GL[g], 30, t_en_toma, (0.5, 0.5, 1.0), (0.5, 0.5, 1.08))
-        return (lambda u, t: np.maximum(base(u, t), fondo_globo())), False      # el espacio negro del globo pasa a azul noche (sin bordes negros)
+        return src_frames(GL[g], 30, t_en_toma, (0.5, 0.5, 1.0), (0.5, 0.5, 1.08)), False   # espacio negro alrededor del globo: diseño aprobado en la v5c (el fondo noche de la v5d queda archivado)
     if k.startswith('D') and not k.startswith('DOC'):
         kp = clave_puerta(f); carpeta, fps = PUERTAS[kp]
         ini = tomas_previas.get(kp, 0.0)

@@ -94,7 +94,7 @@ P = [
 ('', 'Lo investigó la comisión española de accidentes aéreos, y su informe lo cuenta segundo a segundo.', 'DOCP', 'Informe CIAIAC IN-001/2024', 'ja10_doc, cámara sobre el papel', 'whip', [(W+'whoosh_rapido_02.flac', 0.0, -8)], 0),
 ('', '', 'NOC', '10:31:30 → 10:42:04', 'reloj que corre integrado', 'corte', [(F+'foley_reloj_01.flac', 0.0, -8)], 1.6),
 ('', 'Al final vas a saber si en tu próximo vuelo puede pasar lo mismo.', 'VEN', '', 'rack focus', 'corte', [], 0),
-('', 'Porque esta última Nochebuena, otro piloto se quedó solo en su cabina.', 'G_BOSDEN', '24 DIC 2026', 'zoom desde satélite', 'zoom-mapa', [(W+'whoosh_doppler_02.flac', 0.0, -6)], 0),
+('', 'Porque hace solo unos días, otro piloto se quedó solo en su cabina.', 'G_BOSDEN', '23 DIC 2026', 'zoom desde satélite', 'zoom-mapa', [(W+'whoosh_doppler_02.flac', 0.0, -6)], 0),
 ('', '', 'LOGO', '', 'animación del logo', 'corte', [('propio:logo', 0.0, -4)], 1.5),
 # ===== CAP 1 · M2 =====
 ('CAPÍTULO 1 · UN SÁBADO NORMAL · M2', '', 'CAP', '1 · UN SÁBADO NORMAL', 'tipografía que se escribe', 'fundido-negro', [(W+'whoosh_aspiracion_01.flac', 0.0, -6), (I+'impacto_tambor_02.flac', 0.7, -3)], 3.1),
@@ -241,10 +241,10 @@ P = [
 ('', 'Y en mayo de 2026 EASA revisó su boletín: vuelve a recomendar, como opción preferida, que haya dos personas autorizadas en la cabina en todo momento.', 'EASA', '18 · 05 · 2026', 'tercer hito', 'corte', [], 0),
 ('', 'Recomendar. No obligar.', 'TXT', 'RECOMIENDA, NO OBLIGA', 'dos palabras con peso', 'corte', [(I+'impacto_seco_06.flac', 0.6, -5)], 0.4),
 ('', 'Es decir: depende de la aerolínea con la que vueles.', 'PAX1', '', 'dolly lento', 'corte', [], 0.4),
-# ===== CAP 5 · NOCHEBUENA · M6 =====
-('CAPÍTULO 5 · NOCHEBUENA · M6', '', 'CAP', '5 · NOCHEBUENA', 'tipografía', 'fundido-negro', [(W+'whoosh_aspiracion_04.flac', 0.0, -6), (I+'impacto_tambor_05.flac', 0.7, -3)], 2.9),
-('', 'Y ahora, lo que pasó esta última Nochebuena, según la prensa estadounidense.', 'LUNA', 'SEGÚN LA PRENSA DE EE. UU.', 'deriva', 'corte', [(A+'ambiente_tormenta_01.flac', 0.0, -8)], 0),
-('', 'Veinticuatro de diciembre de 2026. Un vuelo de United Airlines, de Boston a Denver.', 'G_BOSDEN_N', '24 · 12 · 2026 · BOS → DEN', 'arco de noche', 'zoom-mapa', [(W+'whoosh_doppler_05.flac', 0.0, -8)], 0),
+# ===== CAP 5 · DOS AÑOS DESPUÉS · M6 =====
+('CAPÍTULO 5 · DOS AÑOS DESPUÉS · M6', '', 'CAP', '5 · DOS AÑOS DESPUÉS', 'tipografía', 'fundido-negro', [(W+'whoosh_aspiracion_04.flac', 0.0, -6), (I+'impacto_tambor_05.flac', 0.7, -3)], 2.9),
+('', 'Y ahora, lo que pasó el pasado 23 de diciembre, según la prensa estadounidense.', 'LUNA', 'SEGÚN LA PRENSA DE EE. UU.', 'deriva', 'corte', [(A+'ambiente_tormenta_01.flac', 0.0, -8)], 0),
+('', 'Veintitrés de diciembre de 2026. Un vuelo de United Airlines, de Boston a Denver.', 'G_BOSDEN_N', '23 · 12 · 2026 · BOS → DEN', 'arco de noche', 'zoom-mapa', [(W+'whoosh_doppler_05.flac', 0.0, -8)], 0),
 ('', 'En pleno vuelo, el copiloto queda incapacitado. El comandante avisa a control: está solo en la cabina y no hay otro piloto a bordo.', 'VEN2', 'RECREACIÓN', 'dolly', 'corte', [(D+'digital_radio_06.flac', 2.2, -10)], 0),
 ('', 'Entonces entra alguien. Una azafata, que se queda en la cabina para ayudar al comandante.', 'CAB', '', 'reencuadre amplio', 'corte', [(F+'foley_puerta_golpe_02.flac', 0.6, -8)], 0),
 ('', 'El copiloto mejora y, antes de aterrizar, vuelve a su puesto. Aterrizan bien en Denver, con un equipo médico esperando.', 'ALA2', '', 'descenso', 'corte', [], 0),
