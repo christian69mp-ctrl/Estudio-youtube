@@ -722,3 +722,8 @@ Reparto asignado:
 - Piloto asteroide v4 sin voz (12:30, commit 520332e) enviado por este chat como CANDIDATA para validar la imagen, no aprobada. B+: a la par en ritmo, gancho y estructura; por encima en veracidad; por debajo de What If en el acabado del CGI del impacto.
 - Pendiente de Christian: opinión sobre la imagen y OK de créditos de voz en el chat de Explica.
 - Notas para la v5: la silueta de 0:45-0:57 dura 12 s; el impacto propio debe abrir el prólogo; el planisferio está repetido; las siluetas de la ventana, máximo 3.
+
+### 27/12/2026 06:15 — Wikimedia: la API sigue en 429; upload.wikimedia.org sí sirve originales
+- La API (en.wikipedia siteinfo) sigue en 429. upload.wikimedia.org da 200 con el ORIGINAL (las miniaturas de ancho no estándar dan 400).
+- Vía alternativa: descarga directa por ruta md5 (/{h0}/{h0h1}/{nombre}) con los nombres exactos de las listas; 1 petición cada 2 s; parar en el primer 429.
+- Turno: Archivos ahora → HP después. Próxima prueba de la API: 09:16 Madrid (trig_01JS8JEQaL6UdgooyRRmk3Qd).
