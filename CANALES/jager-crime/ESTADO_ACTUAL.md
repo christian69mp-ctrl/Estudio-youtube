@@ -71,3 +71,11 @@ Bloqueo: Wikimedia responde 429 desde la red compartida (26/12, 20:55 UTC); rein
 - Revisión por fases: `VIDEOS/2026-12-26_murio-por-defender/PILOTO_06_REVISION_FASES.md`.
 - Puerta B+: mejor en 3 de 5, pero todavía por debajo en material real del caso (12 %).
 - Siguiente paso: turno de Wikimedia (lugares exactos) y decisión de Christian sobre planos de agencia. Después, v3.
+
+## 2026-12-27 (17:55) · Locución real grabada (Carmen)
+- v3/v3b: sonido nuevo con la regla de variedad (81 SFX, 0 incumplimientos). Operaciones aprobó las fases 3 y 4 con ajustes, ya aplicados.
+- Tono: Christian dio el OK directo («Sí») a la prueba de tono de Carmen. La toma 2, con pausas marcadas, está en `AUDIO/prueba_tono_carmen_2_pausas.mp3`.
+- Hecho: locución completa en 6 bloques con eleven_v4 y Carmen. Gasto: 4.794 créditos, menos de los 9.300 previstos. Bloques en `AUDIO/bloques/`, en git.
+- Pausas de revelación impuestas en postproducción: `PILOTO/locucion_montar.py` usa Whisper y mide el silencio real. 23 de 23 revelaciones tienen al menos 0,7 s, o el valor de la marca S del guion. Los tiempos reales por frase están en `AUDIO/voz/tiempos.json`.
+- Voz: 10:46. Con cartelas, logo y pantalla final, el vídeo durará unos 11:30-12:00.
+- Siguiente paso: v4 sobre los tiempos reales (plan visual de fase 3, plan sonoro de fase 4, ducking, −14 LUFS y tarjeta de créditos final). Después, MP4 a Operaciones.

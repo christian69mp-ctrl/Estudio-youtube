@@ -1,0 +1,1128 @@
+{
+ "0_gancho": {
+  "capitulo": "GANCHO",
+  "dur": 53.1,
+  "sr": 44100,
+  "frases": [
+   {
+    "i": 0,
+    "txt": "Se metió a defender a una desconocida.",
+    "ini": 0.0,
+    "fin": 2.24,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 1,
+    "txt": "Y no volvió a casa.",
+    "ini": 2.68,
+    "fin": 4.26,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 2,
+    "txt": "Valencia. Madrugada del 6 de diciembre.",
+    "ini": 5.14,
+    "fin": 7.94,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 3,
+    "txt": "Son casi las tres. Una calle de bares, en la zona de Cánovas.",
+    "ini": 8.34,
+    "fin": 11.64,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 4,
+    "txt": "Según la investigación, una camarera está sufriendo una agresión.",
+    "ini": 12.54,
+    "fin": 16.08,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 5,
+    "txt": "Un hombre de 43 años decide no seguir andando.",
+    "ini": 16.5,
+    "fin": 19.56,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 6,
+    "txt": "Se llama José Vicente.",
+    "ini": 20.3,
+    "fin": 21.52,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 7,
+    "txt": "Interviene. Y lo apuñalan.",
+    "ini": 22.22,
+    "fin": 24.02,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 8,
+    "txt": "No sobrevive.",
+    "ini": 24.78,
+    "fin": 25.54,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 9,
+    "txt": "Y ahora viene lo que casi nadie te ha contado:",
+    "ini": 26.26,
+    "fin": 29.32,
+    "pausa_previa": 0.8
+   },
+   {
+    "i": 10,
+    "txt": "No es el primero.",
+    "ini": 30.04,
+    "fin": 30.96,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 11,
+    "txt": "Hay otros españoles que hicieron exactamente lo mismo.",
+    "ini": 31.42,
+    "fin": 34.38,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 12,
+    "txt": "Uno se enfrentó a tres terroristas en Londres con un monopatín.",
+    "ini": 34.84,
+    "fin": 38.22,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 13,
+    "txt": "Otro, un profesor, acabó en coma en Majadahonda.",
+    "ini": 38.6,
+    "fin": 41.02,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 14,
+    "txt": "Y al final de este expediente vas a ver algo que lo cambia todo:",
+    "ini": 42.08,
+    "fin": 45.38,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 15,
+    "txt": "lo que pasa de verdad cuando alguien pide ayuda en la calle.",
+    "ini": 45.84,
+    "fin": 48.86,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 16,
+    "txt": "Porque casi todo lo que creemos sobre eso está mal contado.",
+    "ini": 49.18,
+    "fin": 52.88,
+    "pausa_previa": 0.0
+   }
+  ],
+  "añadido": 1.66
+ },
+ "1_madrugada": {
+  "capitulo": "I · LA MADRUGADA",
+  "dur": 127.74,
+  "sr": 44100,
+  "frases": [
+   {
+    "i": 0,
+    "txt": "Empecemos por Valencia.",
+    "ini": 0.0,
+    "fin": 1.22,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 1,
+    "txt": "Antes de seguir, una cosa: aquí no vas a ver ni la cara ni el nombre de nadie investigado, ni ningún dato de la mujer agredida.",
+    "ini": 1.74,
+    "fin": 9.22,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 2,
+    "txt": "Por respeto a ella, a la familia de José Vicente y a la justicia.",
+    "ini": 9.58,
+    "fin": 13.26,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 3,
+    "txt": "Lo que sabemos sale de la investigación y de lo que han publicado la policía y la prensa.",
+    "ini": 13.72,
+    "fin": 18.5,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 4,
+    "txt": "Y es un caso abierto. Hay tres personas investigadas, y hasta que haya juicio, son eso: investigadas.",
+    "ini": 18.78,
+    "fin": 29.98,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 5,
+    "txt": "Domingo, 6 de diciembre de 2026. Hacia las tres de la madrugada.",
+    "ini": 29.98,
+    "fin": 31.1,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 6,
+    "txt": "En el cruce de las calles Borriana y Joaquín Costa, en la zona de Cánovas.",
+    "ini": 31.52,
+    "fin": 35.06,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 7,
+    "txt": "Una de las zonas de copas más conocidas de la ciudad.",
+    "ini": 35.94,
+    "fin": 38.46,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 8,
+    "txt": "Según la investigación, una camarera está sufriendo una agresión sexual.",
+    "ini": 39.0,
+    "fin": 42.78,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 9,
+    "txt": "José Vicente tiene 43 años. No la conoce de nada.",
+    "ini": 43.36,
+    "fin": 47.02,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 10,
+    "txt": "La policía lo resume en una frase: intervino para mediar.",
+    "ini": 47.48,
+    "fin": 51.24,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 11,
+    "txt": "Mediar. Ponerse en medio. Decir basta.",
+    "ini": 51.74,
+    "fin": 54.74,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 12,
+    "txt": "Y lo apuñalan.",
+    "ini": 55.54,
+    "fin": 56.24,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 13,
+    "txt": "No sobrevive.",
+    "ini": 56.94,
+    "fin": 57.7,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 14,
+    "txt": "Dos días después, el 8 de diciembre, tres detenidos entran en prisión provisional, sin fianza.",
+    "ini": 58.74,
+    "fin": 64.94,
+    "pausa_previa": 1.0
+   },
+   {
+    "i": 15,
+    "txt": "Están investigados por homicidio, por tentativas de homicidio o lesiones, y por agresión sexual.",
+    "ini": 65.34,
+    "fin": 70.64,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 16,
+    "txt": "Insisto: investigados. Quién hizo qué esa noche lo tiene que decidir un tribunal.",
+    "ini": 71.2,
+    "fin": 76.66,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 17,
+    "txt": "Pero hay algo que ya no depende de ningún juicio.",
+    "ini": 77.04,
+    "fin": 79.44,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 18,
+    "txt": "El 9 de diciembre, el Ayuntamiento de València anuncia que le concederá una distinción extraordinaria de la Policía Local.",
+    "ini": 79.92,
+    "fin": 86.8,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 19,
+    "txt": "A título póstumo. De las que se dan por actos heroicos.",
+    "ini": 87.16,
+    "fin": 90.32,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 20,
+    "txt": "La alcaldesa lo explica así: «su gesto de no pasar de largo, sino de quedarse atendiendo a una persona que estaba sufriendo una agresión».",
+    "ini": 90.86,
+    "fin": 98.76,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 21,
+    "txt": "Y después, «por permanecer para que las personas que habían generado esa agresión fueran detenidas».",
+    "ini": 99.18,
+    "fin": 104.72,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 22,
+    "txt": "Se quedó.",
+    "ini": 105.56,
+    "fin": 106.24,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 23,
+    "txt": "Esa es la palabra que importa. Podía haberse ido.",
+    "ini": 106.64,
+    "fin": 109.46,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 24,
+    "txt": "Y eso es lo que pensamos casi todos: que la mayoría se habría ido.",
+    "ini": 109.86,
+    "fin": 113.86,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 25,
+    "txt": "Guarda esa idea, porque al final del expediente vamos a comprobar si es verdad.",
+    "ini": 114.4,
+    "fin": 118.44,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 26,
+    "txt": "Antes, la pregunta que seguramente te estás haciendo: ¿por qué él sí?",
+    "ini": 118.94,
+    "fin": 123.38,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 27,
+    "txt": "Para entenderlo hay que irse a Londres. Nueve años antes.",
+    "ini": 123.82,
+    "fin": 127.26,
+    "pausa_previa": 0.0
+   }
+  ],
+  "añadido": 0.62
+ },
+ "2_monopatin": {
+  "capitulo": "II · EL MONOPATÍN",
+  "dur": 134.38,
+  "sr": 44100,
+  "frases": [
+   {
+    "i": 0,
+    "txt": "3 de junio de 2017. Sábado por la noche. Londres.",
+    "ini": 0.0,
+    "fin": 4.32,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 1,
+    "txt": "Ignacio Echeverría tiene 39 años. Es de Ferrol.",
+    "ini": 5.06,
+    "fin": 8.44,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 2,
+    "txt": "Es abogado, y trabaja en un banco en Londres, en prevención de blanqueo de capitales.",
+    "ini": 8.96,
+    "fin": 13.48,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 3,
+    "txt": "Esa noche, hacia las diez, vuelve de patinar con unos amigos.",
+    "ini": 14.0,
+    "fin": 17.42,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 4,
+    "txt": "Están cerca de Borough Market, junto al Puente de Londres.",
+    "ini": 17.98,
+    "fin": 20.88,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 5,
+    "txt": "No saben que, a pocos metros, acaba de empezar un atentado terrorista.",
+    "ini": 21.42,
+    "fin": 26.18,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 6,
+    "txt": "Tres hombres atacan con cuchillos a la gente que encuentran a su paso.",
+    "ini": 26.94,
+    "fin": 30.16,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 7,
+    "txt": "Esa noche, en el Puente de Londres y en Borough Market, mueren ocho personas.",
+    "ini": 30.8,
+    "fin": 35.36,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 8,
+    "txt": "Ignacio lo ve. Ve que están atacando a alguien.",
+    "ini": 36.06,
+    "fin": 38.76,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 9,
+    "txt": "Según la mayoría de los relatos, a una mujer.",
+    "ini": 39.22,
+    "fin": 41.72,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 10,
+    "txt": "Y hace algo que nadie espera de un hombre con un monopatín en la mano.",
+    "ini": 42.1,
+    "fin": 45.8,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 11,
+    "txt": "Se lanza contra ellos.",
+    "ini": 46.52,
+    "fin": 47.92,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 12,
+    "txt": "Con el monopatín.",
+    "ini": 48.7,
+    "fin": 49.68,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 13,
+    "txt": "Ignacio no sobrevive.",
+    "ini": 50.82,
+    "fin": 51.9,
+    "pausa_previa": 0.8
+   },
+   {
+    "i": 14,
+    "txt": "Durante días, su familia no sabe nada de él.",
+    "ini": 52.72,
+    "fin": 55.46,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 15,
+    "txt": "Su muerte no se confirma hasta el 7 de junio. Cuatro días después.",
+    "ini": 55.46,
+    "fin": 59.78,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 16,
+    "txt": "El 10 de junio, el Boletín Oficial del Estado publica que se le concede la Gran Cruz de la Orden del Mérito Civil, a título póstumo.",
+    "ini": 60.42,
+    "fin": 68.1,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 17,
+    "txt": "El decreto lo explica con dos frases: «por su heroico comportamiento» y «ejemplo de valor en defensa de vidas humanas».",
+    "ini": 68.6,
+    "fin": 76.32,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 18,
+    "txt": "Un año después, Reino Unido le entrega la George Medal, una de sus más altas condecoraciones civiles al valor.",
+    "ini": 76.76,
+    "fin": 83.24,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 19,
+    "txt": "Y en 2025, Las Rozas, en Madrid, le pone su nombre a una calle.",
+    "ini": 83.24,
+    "fin": 88.08,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 20,
+    "txt": "La prensa lo bautizó como el héroe del monopatín.",
+    "ini": 88.6,
+    "fin": 91.54,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 21,
+    "txt": "Pero fíjate en lo que tienen en común Valencia y Londres.",
+    "ini": 92.3,
+    "fin": 95.08,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 22,
+    "txt": "Dos hombres. Ninguno era policía. Ninguno iba armado.",
+    "ini": 95.64,
+    "fin": 99.6,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 23,
+    "txt": "Ninguno conocía a la persona a la que defendió.",
+    "ini": 100.04,
+    "fin": 102.58,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 24,
+    "txt": "Y los dos decidieron en segundos.",
+    "ini": 102.92,
+    "fin": 105.3,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 25,
+    "txt": "Recapitulemos.",
+    "ini": 106.4,
+    "fin": 107.08,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 26,
+    "txt": "Valencia, 2026: un hombre se mete, y el ayuntamiento lo distingue por actos heroicos.",
+    "ini": 107.64,
+    "fin": 113.52,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 27,
+    "txt": "Londres, 2017: otro hombre se mete, y dos países le dan sus más altas condecoraciones.",
+    "ini": 114.24,
+    "fin": 119.96,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 28,
+    "txt": "Y en los dos casos, la misma decisión tomada en un instante.",
+    "ini": 121.3,
+    "fin": 125.14,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 29,
+    "txt": "Pero no todos los que intervienen mueren.",
+    "ini": 125.64,
+    "fin": 127.78,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 30,
+    "txt": "Algunos sobreviven. Y entonces descubren que lo que viene después también tiene un precio.",
+    "ini": 128.16,
+    "fin": 133.92,
+    "pausa_previa": 0.0
+   }
+  ],
+  "añadido": 0.7
+ },
+ "3_profesor": {
+  "capitulo": "III · EL PROFESOR",
+  "dur": 63.74,
+  "sr": 44100,
+  "frases": [
+   {
+    "i": 0,
+    "txt": "Agosto de 2008. Majadahonda, Madrid.",
+    "ini": 0.0,
+    "fin": 3.16,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 1,
+    "txt": "Jesús Neira es profesor.",
+    "ini": 3.94,
+    "fin": 5.36,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 2,
+    "txt": "Ve a un hombre agrediendo a una mujer. Su pareja.",
+    "ini": 5.7,
+    "fin": 8.54,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 3,
+    "txt": "Y se mete.",
+    "ini": 9.3,
+    "fin": 9.78,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 4,
+    "txt": "Recibe una paliza que lo deja en coma.",
+    "ini": 10.22,
+    "fin": 12.08,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 5,
+    "txt": "España entera sigue el caso.",
+    "ini": 12.82,
+    "fin": 14.52,
+    "pausa_previa": 0.6
+   },
+   {
+    "i": 6,
+    "txt": "El Ministerio de Igualdad llega a personarse como acusación.",
+    "ini": 15.06,
+    "fin": 18.1,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 7,
+    "txt": "El juez envía a prisión al acusado.",
+    "ini": 18.6,
+    "fin": 20.66,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 8,
+    "txt": "Y aquí la historia se tuerce.",
+    "ini": 21.14,
+    "fin": 22.86,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 9,
+    "txt": "Tiempo después, el acusado sale en libertad provisional.",
+    "ini": 23.32,
+    "fin": 26.4,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 10,
+    "txt": "Y el juicio nunca se celebra: muere en 2010, antes de ser juzgado.",
+    "ini": 26.8,
+    "fin": 31.2,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 11,
+    "txt": "Por eso no vas a oír aquí su nombre. Nunca fue juzgado.",
+    "ini": 31.62,
+    "fin": 34.8,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 12,
+    "txt": "Neira sobrevivió.",
+    "ini": 35.64,
+    "fin": 36.6,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 13,
+    "txt": "Murió años después, a los 62, de una hemorragia cerebral.",
+    "ini": 37.04,
+    "fin": 40.64,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 14,
+    "txt": "Nadie ha demostrado que una cosa tenga que ver con la otra, y aquí no lo vamos a afirmar.",
+    "ini": 41.18,
+    "fin": 46.02,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 15,
+    "txt": "Lo que sí sabemos es esto: por meterse, acabó en coma.",
+    "ini": 46.34,
+    "fin": 49.92,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 16,
+    "txt": "Tres casos. Tres hombres que no miraron hacia otro lado.",
+    "ini": 50.52,
+    "fin": 53.9,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 17,
+    "txt": "Y entonces llega la pregunta incómoda.",
+    "ini": 53.9,
+    "fin": 56.38,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 18,
+    "txt": "Si ellos se metieron, ¿qué hacían los demás?",
+    "ini": 56.68,
+    "fin": 59.0,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 19,
+    "txt": "Porque llevamos sesenta años oyendo la misma respuesta: nada.",
+    "ini": 59.46,
+    "fin": 63.36,
+    "pausa_previa": 0.0
+   }
+  ],
+  "añadido": 0.62
+ },
+ "4_mito38": {
+  "capitulo": "IV · EL MITO DE LOS 38",
+  "dur": 198.82,
+  "sr": 44100,
+  "frases": [
+   {
+    "i": 0,
+    "txt": "Nueva York, marzo de 1964.",
+    "ini": 0.0,
+    "fin": 2.82,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 1,
+    "txt": "Una mujer joven, Kitty Genovese, es asesinada de madrugada en el barrio de Queens.",
+    "ini": 3.82,
+    "fin": 8.46,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 2,
+    "txt": "Poco después, el New York Times publica la historia que dará la vuelta al mundo.",
+    "ini": 9.02,
+    "fin": 13.32,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 3,
+    "txt": "Treinta y ocho vecinos lo vieron, o lo oyeron. Y ninguno hizo nada.",
+    "ini": 14.2,
+    "fin": 18.58,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 4,
+    "txt": "Treinta y ocho testigos. La cifra se convierte en un símbolo.",
+    "ini": 20.02,
+    "fin": 23.64,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 5,
+    "txt": "Y de ahí sale una de las ideas más famosas de la psicología.",
+    "ini": 23.7,
+    "fin": 27.14,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 6,
+    "txt": "En 1968, dos investigadores, Darley y Latané, la ponen a prueba en el laboratorio y le dan nombre: el efecto espectador.",
+    "ini": 27.14,
+    "fin": 36.24,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 7,
+    "txt": "En su experimento, los participantes oyen por un intercomunicador que otra persona está sufriendo un ataque.",
+    "ini": 36.68,
+    "fin": 42.38,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 8,
+    "txt": "Cuando creen que son los únicos que lo oyen, casi todos salen a ayudar.",
+    "ini": 42.84,
+    "fin": 46.54,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 9,
+    "txt": "Cuando creen que hay más gente escuchando, muchos menos.",
+    "ini": 46.98,
+    "fin": 49.84,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 10,
+    "txt": "La idea es sencilla. Cuanta más gente hay delante, menos probable es que cada uno ayude.",
+    "ini": 50.36,
+    "fin": 55.54,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 11,
+    "txt": "Todos esperan a que lo haga otro.",
+    "ini": 55.54,
+    "fin": 57.5,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 12,
+    "txt": "Lo has oído mil veces. Lo hemos oído todos.",
+    "ini": 57.94,
+    "fin": 60.66,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 13,
+    "txt": "Pero aquí viene el giro.",
+    "ini": 61.5,
+    "fin": 62.92,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 14,
+    "txt": "La historia de los treinta y ocho testigos no era verdad.",
+    "ini": 63.96,
+    "fin": 67.32,
+    "pausa_previa": 1.0
+   },
+   {
+    "i": 15,
+    "txt": "En 2007, una revisión publicada en la revista American Psychologist concluyó que no hay pruebas de que hubiera treinta y ocho testigos.",
+    "ini": 67.74,
+    "fin": 75.52,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 16,
+    "txt": "Ni de que vieran el crimen. Ni de que se quedaran sin hacer nada.",
+    "ini": 75.82,
+    "fin": 79.2,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 17,
+    "txt": "Y en 2016, el propio New York Times escribió que aquella imagen de testigos impasibles era errónea.",
+    "ini": 79.62,
+    "fin": 86.02,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 18,
+    "txt": "Que el artículo había exagerado enormemente cuántos fueron y lo que vieron.",
+    "ini": 86.44,
+    "fin": 90.46,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 19,
+    "txt": "Según esas revisiones, algunos vecinos solo vieron dos sombras y pensaron que era una pareja discutiendo.",
+    "ini": 90.9,
+    "fin": 96.68,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 20,
+    "txt": "Y uno de ellos le gritó al agresor desde la ventana. Y el agresor huyó la primera vez.",
+    "ini": 97.04,
+    "fin": 102.08,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 21,
+    "txt": "El gran símbolo de que nadie ayuda estaba mal contado.",
+    "ini": 102.5,
+    "fin": 105.74,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 22,
+    "txt": "Pero quedaba la pregunta de verdad. Fuera del laboratorio, en la calle, ¿qué hace la gente?",
+    "ini": 106.04,
+    "fin": 111.68,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 23,
+    "txt": "En 2019, un equipo de investigadores de varios países publica la respuesta.",
+    "ini": 111.68,
+    "fin": 116.68,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 24,
+    "txt": "Y no la sacan de encuestas ni de experimentos. La sacan de cámaras de seguridad.",
+    "ini": 117.16,
+    "fin": 121.98,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 25,
+    "txt": "Analizan doscientos diecinueve conflictos reales grabados en la calle.",
+    "ini": 122.4,
+    "fin": 126.32,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 26,
+    "txt": "En tres ciudades: Lancaster, en Reino Unido. Ámsterdam, en Países Bajos. Y Ciudad del Cabo, en Sudáfrica.",
+    "ini": 126.68,
+    "fin": 133.74,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 27,
+    "txt": "Tres países muy distintos. Y el resultado se repite.",
+    "ini": 134.18,
+    "fin": 137.74,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 28,
+    "txt": "Incluso en Ciudad del Cabo, que se suele ver como la menos segura de las tres, la gente interviene casi igual.",
+    "ini": 138.14,
+    "fin": 144.36,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 29,
+    "txt": "En nueve de cada diez conflictos, al menos una persona interviene.",
+    "ini": 145.38,
+    "fin": 149.3,
+    "pausa_previa": 0.8
+   },
+   {
+    "i": 30,
+    "txt": "Nueve de cada diez.",
+    "ini": 150.42,
+    "fin": 150.92,
+    "pausa_previa": 0.7
+   },
+   {
+    "i": 31,
+    "txt": "Y no hablamos de héroes de película.",
+    "ini": 151.66,
+    "fin": 153.24,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 32,
+    "txt": "Hablamos de gente que se pone en medio, que aparta al agresor, que pide calma con las manos o que consuela a la víctima.",
+    "ini": 153.68,
+    "fin": 160.82,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 33,
+    "txt": "Y hay algo todavía más sorprendente.",
+    "ini": 161.3,
+    "fin": 163.52,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 34,
+    "txt": "Cuantos más testigos hay, más probable es que alguien ayude.",
+    "ini": 163.96,
+    "fin": 167.66,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 35,
+    "txt": "Justo lo contrario de lo que nos habían contado.",
+    "ini": 167.66,
+    "fin": 170.54,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 36,
+    "txt": "Así que José Vicente, Ignacio y Jesús no eran una rareza en un mundo de gente que mira hacia otro lado.",
+    "ini": 170.8,
+    "fin": 177.5,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 37,
+    "txt": "Hicieron lo que, según ese estudio, casi siempre hace alguien.",
+    "ini": 177.86,
+    "fin": 181.54,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 38,
+    "txt": "Pero el estudio mide una cosa, y no otra.",
+    "ini": 181.98,
+    "fin": 184.64,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 39,
+    "txt": "Mide si alguien interviene. No mide qué le pasa al que interviene.",
+    "ini": 185.02,
+    "fin": 189.42,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 40,
+    "txt": "Y sus propios autores advierten de que es un estudio de observación: muestra lo que pasa, no por qué pasa.",
+    "ini": 189.84,
+    "fin": 196.6,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 41,
+    "txt": "Y ahí está la parte que duele.",
+    "ini": 196.6,
+    "fin": 198.56,
+    "pausa_previa": 0.0
+   }
+  ],
+  "añadido": 0.66
+ },
+ "5_precio": {
+  "capitulo": "V · EL PRECIO",
+  "dur": 70.72,
+  "sr": 44100,
+  "frases": [
+   {
+    "i": 0,
+    "txt": "Casi siempre, intervenir acaba bien. Y entonces no sale en ninguna noticia.",
+    "ini": 0.0,
+    "fin": 5.04,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 1,
+    "txt": "Estos tres casos los conocemos precisamente porque acabaron mal.",
+    "ini": 5.66,
+    "fin": 9.28,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 2,
+    "txt": "En Londres, Ignacio se enfrentó a tres terroristas armados con cuchillos.",
+    "ini": 9.8,
+    "fin": 13.7,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 3,
+    "txt": "En Valencia, según la investigación, había tres personas, que hoy siguen investigadas.",
+    "ini": 14.24,
+    "fin": 19.12,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 4,
+    "txt": "Y en los tres casos hay alguien a quien defendieron.",
+    "ini": 19.62,
+    "fin": 22.16,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 5,
+    "txt": "Alguien que, en el peor momento de su vida, no estuvo solo.",
+    "ini": 22.6,
+    "fin": 26.1,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 6,
+    "txt": "Hoy, la causa de Valencia sigue abierta.",
+    "ini": 26.92,
+    "fin": 29.68,
+    "pausa_previa": 1.0
+   },
+   {
+    "i": 7,
+    "txt": "Los tres investigados están en prisión provisional, y un juez tendrá que decidir qué pasó exactamente esa madrugada.",
+    "ini": 30.1,
+    "fin": 36.32,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 8,
+    "txt": "José Vicente recibirá en febrero su distinción de la Policía Local de València.",
+    "ini": 36.78,
+    "fin": 40.86,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 9,
+    "txt": "Ignacio tiene su Gran Cruz, su medalla y su calle.",
+    "ini": 41.34,
+    "fin": 44.68,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 10,
+    "txt": "Y Jesús Neira tuvo a un país entero pendiente de él.",
+    "ini": 45.14,
+    "fin": 48.28,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 11,
+    "txt": "Si alguna vez te toca, recuerda lo que describe ese estudio: casi nunca interviene una sola persona. Intervienen varias.",
+    "ini": 48.76,
+    "fin": 56.04,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 12,
+    "txt": "Llama al 112. Busca a otros. No te quedes solo.",
+    "ini": 56.7,
+    "fin": 60.58,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 13,
+    "txt": "Y ahora te pregunto a ti, con la mano en el corazón.",
+    "ini": 61.1,
+    "fin": 63.62,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 14,
+    "txt": "¿Te habrías metido? Sí o no. Te leo en los comentarios.",
+    "ini": 64.22,
+    "fin": 67.7,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 15,
+    "txt": "El siguiente expediente te está esperando aquí.",
+    "ini": 68.32,
+    "fin": 70.48,
+    "pausa_previa": 0.0
+   }
+  ],
+  "añadido": 0.0
+ }
+}
