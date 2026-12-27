@@ -69,6 +69,9 @@ def src_video(clave, n, dur, k=0):
     dv = dur_video(clave); desde = (h(n, k) % 1000) / 1000 * max(0.0, dv - dur - 0.5)
     a, b = PRESETS[h(n, k + 7) % 3]
     a = (a[0], a[1], max(1.0, a[2] - 0.1)); b = (b[0], b[1], max(1.02, b[2] - 0.1))
+    zmin = {'LUNA': 1.24}.get(clave)              # el vídeo de la luna trae bandas negras laterales de ~150 px
+    if zmin:
+        a = (0.5, a[1], max(zmin, a[2])); b = (0.5, b[1], max(zmin + 0.04, b[2]))
     f = E.video(f'{PX}/{VIDEOS[clave]}.mp4', desde, a, b)
     return lambda u, t: f(u, t) * np.array((0.85, 0.9, 1.0), np.float32)
 
@@ -191,8 +194,9 @@ def src_doc(p, frase=None, region=None, entera=False):
             mesa = np.zeros((ph + 400, pw + 400, 3), np.float32)
             yy, xx = np.mgrid[0:mesa.shape[0], 0:mesa.shape[1]]
             dd = np.sqrt(((xx - mesa.shape[1] / 2) / mesa.shape[1]) ** 2 + ((yy - mesa.shape[0] / 2) / mesa.shape[0]) ** 2)
-            for c, v in enumerate((14, 20, 28)):
-                mesa[..., c] = v * (1.3 - dd)
+            fondo_pg = cv2.GaussianBlur(cv2.resize(pg, (mesa.shape[1], mesa.shape[0])), (0, 0), 25)
+            for c, v in enumerate((0.20, 0.24, 0.32)):
+                mesa[..., c] = fondo_pg[..., c] * v * (1.25 - 0.6 * dd)      # fondo: la propia página, desenfocada y oscura (sin bandas negras)
             sombra = np.zeros(mesa.shape[:2], np.float32); sombra[230:230 + ph, 225:225 + pw] = 1
             sombra = cv2.GaussianBlur(sombra, (0, 0), 30)
             mesa *= (1 - 0.7 * sombra)[..., None]
@@ -222,7 +226,7 @@ def src_doc(p, frase=None, region=None, entera=False):
         x0_ = (MW - tw) / 2 if tw >= MW else min(max(cxx * MW - tw / 2, 0), MW - tw)
         y0_ = (MH - th) / 2 if th >= MH else min(max(cyy * MH - th / 2, 0), MH - th)
         M = np.float32([[W / tw, 0, -x0_ * W / tw], [0, H / th, -y0_ * H / th]])
-        out = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_AREA if z < 2 else cv2.INTER_CUBIC, borderMode=cv2.BORDER_CONSTANT)
+        out = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_AREA if z < 2 else cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
         return out * FRANJA
     return f
 
