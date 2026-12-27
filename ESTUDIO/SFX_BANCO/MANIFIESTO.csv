@@ -1,0 +1,226 @@
+archivo,familia,duracion_s,origen,licencia,descripcion,lufs,pico_dbtp,semilla
+ambiente/ambiente_cabina_avion_01.flac,ambiente,20.0,sintetizado,propio,Cabina de avión en vuelo en bucle: rumor grave y zumbido de motor de 137 Hz,-28.0,-11.7,3087925529
+ambiente/ambiente_cabina_avion_02.flac,ambiente,20.0,sintetizado,propio,Cabina de avión en vuelo en bucle: rumor grave y zumbido de motor de 120 Hz,-28.0,-10.3,822521727
+ambiente/ambiente_campo_noche_01.flac,ambiente,20.0,sintetizado,propio,Campo de noche en bucle: grillos y brisa suave,-28.0,-16.4,3104863709
+ambiente/ambiente_celda_piedra_01.flac,ambiente,20.0,sintetizado,propio,"Celda o cripta de piedra en bucle: tono de sala, gotas de agua con eco y cadenas lejanas",-28.0,-4.2,2350824692
+ambiente/ambiente_celda_piedra_02.flac,ambiente,20.0,sintetizado,propio,"Celda o cripta de piedra en bucle: tono de sala, gotas de agua con eco",-28.0,-6.8,353758110
+ambiente/ambiente_ciudad_noche_01.flac,ambiente,20.0,sintetizado,propio,"Ciudad de noche en bucle: tráfico lejano, coches que pasan y bocina lejana",-28.0,-4.9,1233980955
+ambiente/ambiente_ciudad_noche_02.flac,ambiente,20.0,sintetizado,propio,"Ciudad de noche en bucle: tráfico lejano, coches que pasan y sirena lejana",-28.0,-8.9,3532906101
+ambiente/ambiente_sala_maquinas_01.flac,ambiente,20.0,sintetizado,propio,"Sala de máquinas en bucle: zumbido de 50 Hz, golpeteo rítmico cada 0,66 s",-28.0,-14.3,3998622034
+ambiente/ambiente_sala_maquinas_02.flac,ambiente,20.0,sintetizado,propio,"Sala de máquinas en bucle: zumbido de 60 Hz, golpeteo rítmico cada 0,42 s",-28.0,-15.3,1969147848
+ambiente/ambiente_tormenta_01.flac,ambiente,20.0,sintetizado,propio,"Tormenta en bucle: lluvia intensa, truenos que retumban y viento de fondo",-28.0,-11.8,3737730231
+ambiente/ambiente_tormenta_02.flac,ambiente,20.0,sintetizado,propio,"Tormenta en bucle: lluvia intensa, truenos que retumban y viento de fondo",-28.0,-9.8,1171418209
+ambiente/ambiente_viento_01.flac,ambiente,20.0,sintetizado,propio,"Viento suave en bucle de 20 s, con rachas",-28.0,-12.6,419582234
+ambiente/ambiente_viento_02.flac,ambiente,20.0,sintetizado,propio,"Viento fuerte en bucle de 20 s, con rachas",-28.0,-15.9,2415501184
+ambiente/ambiente_viento_03.flac,ambiente,20.0,sintetizado,propio,"Viento silbante en bucle de 20 s, con rachas",-28.0,-14.4,4210585582
+braam_drone/braam_cine_01.flac,braam_drone,7.8,sintetizado,propio,"Braam cinematográfico de 4,9 s, raíz 59 Hz, intervalo de quinta, filtro que se abre y se cierra",-16.1,-6.0,1930246091
+braam_drone/braam_cine_02.flac,braam_drone,5.53,sintetizado,propio,"Braam cinematográfico de 3,3 s, raíz 56 Hz, intervalo de segunda menor, filtro que se abre y se cierra",-16.0,-4.7,3926296901
+braam_drone/braam_cine_03.flac,braam_drone,6.83,sintetizado,propio,"Braam cinematográfico de 3,2 s, raíz 51 Hz, intervalo de tritono, filtro que se abre y se cierra",-16.0,-4.6,2701891767
+braam_drone/braam_cine_04.flac,braam_drone,6.42,sintetizado,propio,"Braam cinematográfico de 2,8 s, raíz 45 Hz, intervalo de octavas, filtro que se abre y se cierra",-16.0,-7.1,48768090
+braam_drone/braam_cine_05.flac,braam_drone,6.48,sintetizado,propio,"Braam cinematográfico de 2,6 s, raíz 47 Hz, intervalo de menor, filtro que se abre y se cierra",-16.0,-5.4,2011886564
+braam_drone/braam_cine_06.flac,braam_drone,6.92,sintetizado,propio,"Braam cinematográfico de 3,8 s, raíz 54 Hz, intervalo de quinta, filtro que se abre y se cierra",-16.0,-5.5,4042376494
+braam_drone/braam_cine_07.flac,braam_drone,7.18,sintetizado,propio,"Braam cinematográfico de 4,2 s, raíz 37 Hz, intervalo de segunda menor, filtro que se abre y se cierra",-16.0,-4.3,2582697152
+braam_drone/braam_cine_08.flac,braam_drone,8.68,sintetizado,propio,"Braam cinematográfico de 4,3 s, raíz 37 Hz, intervalo de tritono, filtro que se abre y se cierra",-16.0,-4.4,154787887
+braam_drone/braam_cine_09.flac,braam_drone,7.23,sintetizado,propio,"Braam cinematográfico de 3,5 s, raíz 53 Hz, intervalo de octavas, filtro que se abre y se cierra",-16.4,-6.0,2151198653
+braam_drone/braam_cine_10.flac,braam_drone,6.42,sintetizado,propio,"Braam cinematográfico de 3,4 s, raíz 41 Hz, intervalo de menor, filtro que se abre y se cierra",-16.0,-4.8,553204002
+braam_drone/drone_agudo_01.flac,braam_drone,12.64,sintetizado,propio,"Drone agudo disonante de 9,9 s (3 sinusoides en clúster sobre 989 Hz), tensión creciente",-16.0,-3.5,3024667065
+braam_drone/drone_agudo_02.flac,braam_drone,10.82,sintetizado,propio,"Drone agudo disonante de 8,4 s (4 sinusoides en clúster sobre 1156 Hz), tensión creciente",-16.0,-4.9,726659935
+braam_drone/drone_agudo_03.flac,braam_drone,13.95,sintetizado,propio,"Drone agudo disonante de 11,6 s (4 sinusoides en clúster sobre 1747 Hz), tensión creciente",-16.0,-6.7,1582506701
+braam_drone/drone_agudo_04.flac,braam_drone,13.02,sintetizado,propio,"Drone agudo disonante de 10,7 s (4 sinusoides en clúster sobre 1979 Hz), tensión creciente",-16.0,-6.4,3299776044
+braam_drone/drone_agudo_05.flac,braam_drone,12.92,sintetizado,propio,"Drone agudo disonante de 10,5 s (3 sinusoides en clúster sobre 1167 Hz), tensión creciente",-16.0,-6.8,3048441282
+braam_drone/drone_agudo_06.flac,braam_drone,10.61,sintetizado,propio,"Drone agudo disonante de 8,2 s (4 sinusoides en clúster sobre 1345 Hz), tensión creciente",-16.0,-7.5,783038296
+braam_drone/drone_tenso_01.flac,braam_drone,12.82,sintetizado,propio,"Drone tenso grave de 10,5 s (base 80 Hz) con batido lento y banda de ruido que respira",-16.0,-5.5,2889562445
+braam_drone/drone_tenso_02.flac,braam_drone,11.37,sintetizado,propio,"Drone tenso grave de 9,1 s (base 50 Hz) con batido lento y banda de ruido que respira",-16.0,-4.5,860129219
+braam_drone/drone_tenso_03.flac,braam_drone,14.0,sintetizado,propio,"Drone tenso grave de 11,5 s (base 41 Hz) con batido lento y banda de ruido que respira",-16.0,-3.1,1178441785
+braam_drone/drone_tenso_04.flac,braam_drone,12.59,sintetizado,propio,"Drone tenso grave de 10,3 s (base 79 Hz) con batido lento y banda de ruido que respira",-16.2,-6.0,3701613784
+braam_drone/drone_tenso_05.flac,braam_drone,11.05,sintetizado,propio,"Drone tenso grave de 8,6 s (base 73 Hz) con batido lento y banda de ruido que respira",-16.2,-6.0,2913006950
+braam_drone/drone_tenso_06.flac,braam_drone,10.6,sintetizado,propio,"Drone tenso grave de 8,3 s (base 64 Hz) con batido lento y banda de ruido que respira",-16.0,-4.3,915915692
+braam_drone/drone_tenso_07.flac,braam_drone,13.34,sintetizado,propio,"Drone tenso grave de 11,0 s (base 80 Hz) con batido lento y banda de ruido que respira",-16.0,-7.5,1134220354
+braam_drone/drone_tenso_08.flac,braam_drone,10.61,sintetizado,propio,"Drone tenso grave de 8,2 s (base 72 Hz) con batido lento y banda de ruido que respira",-16.0,-4.6,3557810353
+digital/digital_alarma_01.flac,digital,2.47,sintetizado,propio,"Alarma: triple pitido (tri, 1772 Hz), 2,0 s",-16.0,-11.4,2735049239
+digital/digital_alarma_02.flac,digital,2.34,sintetizado,propio,"Alarma: alarma de dos tonos (tri, 1989 Hz), 1,8 s",-16.0,-14.4,974019201
+digital/digital_alarma_03.flac,digital,3.52,sintetizado,propio,"Alarma: aviso de cabina (tri, 1438 Hz), 3,5 s",-16.0,-10.2,1360210667
+digital/digital_alarma_04.flac,digital,3.48,sintetizado,propio,"Alarma: sirena ascendente (tri, 2354 Hz), 3,0 s",-16.0,-10.7,3538926990
+digital/digital_alarma_05.flac,digital,3.48,sintetizado,propio,"Alarma: pitido intermitente (square, 2414 Hz), 3,0 s",-16.0,-13.8,2817707552
+digital/digital_alarma_06.flac,digital,3.05,sintetizado,propio,"Alarma: despertador digital (tri, 2317 Hz), 2,6 s",-16.0,-12.7,1089085050
+digital/digital_bip_01.flac,digital,0.6,sintetizado,propio,Bip de interfaz/datos: 2 notas que suben (square),-16.0,-4.3,284853710
+digital/digital_bip_02.flac,digital,0.66,sintetizado,propio,Bip de interfaz/datos: 3 notas que bajan (sine),-16.0,-5.3,2550216516
+digital/digital_bip_03.flac,digital,0.71,sintetizado,propio,Bip de interfaz/datos: 4 notas que saltan (sine),-16.2,-6.0,3808454330
+digital/digital_bip_04.flac,digital,0.68,sintetizado,propio,Bip de interfaz/datos: 4 notas que suben (tri),-16.0,-8.3,2162479703
+digital/digital_bip_05.flac,digital,0.72,sintetizado,propio,Bip de interfaz/datos: 6 notas que bajan (tri),-16.0,-8.3,165528037
+digital/digital_bip_06.flac,digital,0.65,sintetizado,propio,Bip de interfaz/datos: 4 notas que saltan (tri),-16.0,-6.5,2463560491
+digital/digital_escaneo_01.flac,digital,2.66,sintetizado,propio,"Escaneo / procesamiento de datos (2,7 s): pitidos rápidos y barrido de filtro",-16.0,-1.5,3966310110
+digital/digital_escaneo_02.flac,digital,2.82,sintetizado,propio,"Escaneo / procesamiento de datos (2,8 s): pitidos rápidos y barrido de filtro",-16.0,-3.6,1936713268
+digital/digital_escaneo_03.flac,digital,2.35,sintetizado,propio,"Escaneo / procesamiento de datos (2,3 s): pitidos rápidos y barrido de filtro",-16.0,-4.2,108180938
+digital/digital_escaneo_04.flac,digital,2.19,sintetizado,propio,"Escaneo / procesamiento de datos (2,2 s): pitidos rápidos y barrido de filtro",-16.0,-2.1,2626569063
+digital/digital_glitch_01.flac,digital,0.79,sintetizado,propio,"Glitch digital de 0,79 s (13 fragmentos: tonos, bitcrush, tartamudeo)",-16.0,-9.0,4135153442
+digital/digital_glitch_02.flac,digital,0.86,sintetizado,propio,"Glitch digital de 0,86 s (12 fragmentos: tonos, bitcrush, tartamudeo)",-16.0,-7.8,1837251960
+digital/digital_glitch_03.flac,digital,0.61,sintetizado,propio,"Glitch digital de 0,61 s (9 fragmentos: tonos, bitcrush, tartamudeo)",-16.1,-9.6,478105094
+digital/digital_glitch_04.flac,digital,0.87,sintetizado,propio,"Glitch digital de 0,87 s (11 fragmentos: tonos, bitcrush, tartamudeo)",-16.0,-11.3,2254690979
+digital/digital_glitch_05.flac,digital,0.3,sintetizado,propio,"Glitch digital de 0,30 s (6 fragmentos: tonos, bitcrush, tartamudeo)",no medible,-1.3,4083067673
+digital/digital_glitch_06.flac,digital,1.27,sintetizado,propio,"Glitch digital de 1,27 s (17 fragmentos: tonos, bitcrush, tartamudeo)",-16.0,-10.4,1817573759
+digital/digital_glitch_07.flac,digital,0.65,sintetizado,propio,"Glitch digital de 0,65 s (9 fragmentos: tonos, bitcrush, tartamudeo)",-16.0,-12.1,492636653
+digital/digital_glitch_08.flac,digital,1.23,sintetizado,propio,"Glitch digital de 1,23 s (14 fragmentos: tonos, bitcrush, tartamudeo)",-16.0,-9.5,2379097726
+digital/digital_glitch_09.flac,digital,0.87,sintetizado,propio,"Glitch digital de 0,87 s (12 fragmentos: tonos, bitcrush, tartamudeo)",-16.0,-8.4,4241815280
+digital/digital_glitch_10.flac,digital,1.17,sintetizado,propio,"Glitch digital de 1,17 s (14 fragmentos: tonos, bitcrush, tartamudeo)",-16.0,-11.3,2626514379
+digital/digital_morse_01.flac,digital,2.05,sintetizado,propio,Telégrafo en Morse: «SOS» a 658 Hz,-16.0,-12.2,2954132693
+digital/digital_morse_02.flac,digital,3.0,sintetizado,propio,Telégrafo en Morse: «CQD» a 705 Hz,-16.0,-12.8,957033531
+digital/digital_morse_03.flac,digital,4.19,sintetizado,propio,Telégrafo en Morse: «MAYDAY» a 704 Hz,-16.0,-12.6,1107712945
+digital/digital_radio_01.flac,digital,3.05,sintetizado,propio,"Interferencia de radio: estática, silbido de sintonía y cortes (3,1 s)",-16.4,-5.9,3427708636
+digital/digital_radio_02.flac,digital,3.03,sintetizado,propio,"Interferencia de radio: estática, silbido de sintonía y cortes (3,0 s)",-16.0,-4.6,1397095990
+digital/digital_radio_03.flac,digital,4.83,sintetizado,propio,"Interferencia de radio: estática, silbido de sintonía y cortes (4,8 s)",-16.0,-7.1,642584008
+digital/digital_radio_04.flac,digital,4.65,sintetizado,propio,"Interferencia de radio: estática, silbido de sintonía y cortes (4,6 s)",-16.2,-5.9,3165166441
+digital/digital_radio_05.flac,digital,3.92,sintetizado,propio,"Interferencia de radio: estática, silbido de sintonía y cortes (3,9 s)",-16.0,-5.0,3450432211
+digital/digital_radio_06.flac,digital,4.51,sintetizado,propio,"Interferencia de radio: estática, silbido de sintonía y cortes (4,5 s)",-16.0,-6.5,1454520893
+digital/digital_teletipo_01.flac,digital,4.52,sintetizado,propio,"Teletipo de agencia: 3 líneas en 4,0 s, con zumbido del motor",-16.0,-1.6,2845620849
+digital/digital_teletipo_02.flac,digital,5.28,sintetizado,propio,"Teletipo de agencia: 4 líneas en 4,7 s, con zumbido del motor",-16.1,-1.5,849603111
+digital/digital_teletipo_03.flac,digital,5.25,sintetizado,propio,"Teletipo de agencia: 3 líneas en 4,7 s, con zumbido del motor",-16.1,-1.5,1201609109
+digital/digital_teletipo_04.flac,digital,4.31,sintetizado,propio,"Teletipo de agencia: 3 líneas en 3,8 s, con zumbido del motor",-16.2,-1.5,3645017844
+digital/digital_teletipo_05.flac,digital,2.98,sintetizado,propio,"Teletipo de agencia: 2 líneas en 2,4 s, con zumbido del motor",-16.1,-1.6,2956951178
+foley/foley_cerrojo_01.flac,foley,1.08,sintetizado,propio,Cerrojo metálico: deslizamiento y encaje,-16.2,-1.6,1869394926
+foley/foley_cerrojo_02.flac,foley,1.18,sintetizado,propio,Cerrojo metálico: deslizamiento y encaje,-16.3,-1.6,4168352932
+foley/foley_cristal_01.flac,foley,1.93,sintetizado,propio,"Cristal que se rompe (48 fragmentos en 0,8 s)",-16.0,-4.9,779753664
+foley/foley_cristal_02.flac,foley,2.33,sintetizado,propio,"Cristal que se rompe (45 fragmentos en 1,4 s)",-16.0,-5.2,3045255258
+foley/foley_latido_01.flac,foley,4.42,sintetizado,propio,"Latido de corazón acelerándose de 92 a 147 ppm, 4,4 s",-16.0,-3.1,4110981871
+foley/foley_latido_02.flac,foley,4.36,sintetizado,propio,"Latido de corazón a 87 ppm, 4,4 s",-16.0,-1.6,1812941225
+foley/foley_latido_03.flac,foley,7.89,sintetizado,propio,"Latido de corazón a 94 ppm, 7,9 s",-16.0,-1.6,521288211
+foley/foley_latido_04.flac,foley,4.66,sintetizado,propio,"Latido de corazón a 55 ppm, 4,7 s",-16.0,-1.6,2230234742
+foley/foley_latido_05.flac,foley,4.66,sintetizado,propio,"Latido de corazón a 67 ppm, 4,7 s",-16.0,-1.6,4126400264
+foley/foley_maquina_escribir_01.flac,foley,4.2,sintetizado,propio,"Máquina de escribir: 14 pulsaciones en 2,7 s y campanilla de retorno de carro",-16.0,-3.3,747283186
+foley/foley_maquina_escribir_02.flac,foley,4.35,sintetizado,propio,"Máquina de escribir: 21 pulsaciones en 3,2 s",-16.3,-1.1,3012645288
+foley/foley_maquina_escribir_03.flac,foley,4.45,sintetizado,propio,"Máquina de escribir: 13 pulsaciones en 2,9 s y campanilla de retorno de carro",-16.0,-4.3,3331342870
+foley/foley_maquina_escribir_04.flac,foley,3.32,sintetizado,propio,"Máquina de escribir: 15 pulsaciones en 2,4 s",-16.2,-1.3,1551152755
+foley/foley_maquina_escribir_05.flac,foley,4.08,sintetizado,propio,"Máquina de escribir: 19 pulsaciones en 2,6 s y campanilla de retorno de carro",-16.0,-4.5,762177289
+foley/foley_maquina_escribir_06.flac,foley,4.21,sintetizado,propio,"Máquina de escribir: 23 pulsaciones en 3,1 s",-16.1,-1.4,3060209039
+foley/foley_obturador_01.flac,foley,0.39,sintetizado,propio,Obturador de cámara réflex (1/8 aprox.),no medible,-1.2,3422358093
+foley/foley_obturador_02.flac,foley,0.68,sintetizado,propio,Obturador de cámara réflex (1/19 aprox.) con arrastre motorizado,-16.3,-1.4,1426315971
+foley/foley_obturador_03.flac,foley,0.36,sintetizado,propio,Obturador de cámara réflex (1/9 aprox.),no medible,-1.3,637446969
+foley/foley_obturador_04.flac,foley,0.65,sintetizado,propio,Obturador de cámara réflex (1/9 aprox.) con arrastre motorizado,-16.1,-1.5,3152166360
+foley/foley_obturador_05.flac,foley,0.34,sintetizado,propio,Obturador de cámara réflex (1/12 aprox.),no medible,-1.3,3470741094
+foley/foley_obturador_06.flac,foley,0.71,sintetizado,propio,Obturador de cámara réflex (1/7 aprox.) con arrastre motorizado,-16.1,-1.6,1440259756
+foley/foley_papel_arrugar_01.flac,foley,2.55,sintetizado,propio,"Arrugar papel (262 crujidos en 2,4 s)",-17.2,-1.3,2457766422
+foley/foley_papel_arrugar_02.flac,foley,2.43,sintetizado,propio,"Arrugar papel (95 crujidos en 2,3 s)",-16.6,-1.3,158685820
+foley/foley_papel_arrugar_03.flac,foley,2.67,sintetizado,propio,"Arrugar papel (154 crujidos en 2,5 s)",-16.3,-1.3,2155621106
+foley/foley_papel_arrugar_04.flac,foley,2.29,sintetizado,propio,"Arrugar papel (202 crujidos en 2,1 s)",-16.4,-1.3,3797466511
+foley/foley_papel_arrugar_05.flac,foley,2.35,sintetizado,propio,"Arrugar papel (209 crujidos en 2,2 s)",-17.3,-1.3,2539245085
+foley/foley_papel_hoja_01.flac,foley,0.81,sintetizado,propio,"Pasar una hoja de papel (0,45 s)",-16.0,-2.6,2563952014
+foley/foley_papel_hoja_02.flac,foley,0.98,sintetizado,propio,"Pasar una hoja de papel (0,54 s)",-16.0,-2.6,264904452
+foley/foley_papel_hoja_03.flac,foley,1.02,sintetizado,propio,"Pasar una hoja de papel (0,58 s)",-16.0,-2.7,2059988602
+foley/foley_papel_hoja_04.flac,foley,0.99,sintetizado,propio,"Pasar una hoja de papel (0,55 s)",-16.0,-3.3,3912006167
+foley/foley_papel_hoja_05.flac,foley,0.95,sintetizado,propio,"Pasar una hoja de papel (0,51 s)",-16.0,-4.7,2451933605
+foley/foley_papel_hoja_06.flac,foley,1.02,sintetizado,propio,"Pasar una hoja de papel (0,81 s)",-16.0,-3.8,187587307
+foley/foley_pasos_01.flac,foley,5.71,sintetizado,propio,"Pasos sobre hormigón (11 pasos, 5,3 s)",-16.3,-1.6,2721167772
+foley/foley_pasos_02.flac,foley,4.6,sintetizado,propio,"Pasos sobre grava (8 pasos, 4,2 s)",-17.2,-1.3,992668406
+foley/foley_pasos_03.flac,foley,6.13,sintetizado,propio,"Pasos en pasillo con eco (9 pasos, 4,6 s)",-16.2,-1.6,1344805512
+foley/foley_pasos_04.flac,foley,5.19,sintetizado,propio,"Pasos sobre tarima de madera (9 pasos, 4,7 s)",-16.4,-1.5,3519778345
+foley/foley_puerta_chirrido_01.flac,foley,3.61,sintetizado,propio,"Chirrido de bisagra metálica oxidada (2,7 s)",-16.0,-4.3,2780300386
+foley/foley_puerta_chirrido_02.flac,foley,3.98,sintetizado,propio,"Chirrido de bisagra metálica oxidada (2,9 s)",-16.0,-1.6,1052816568
+foley/foley_puerta_golpe_01.flac,foley,2.66,sintetizado,propio,"Portazo de puerta metálica (celda o mamparo) con traqueteo, eco de 1,1 s",-16.0,-1.6,3894929078
+foley/foley_puerta_golpe_02.flac,foley,3.27,sintetizado,propio,"Portazo de puerta metálica (celda o mamparo) con traqueteo, eco de 1,6 s",-16.1,-1.6,2167477852
+foley/foley_reloj_01.flac,foley,4.4,sintetizado,propio,"Tic-tac de reloj de pared, 4,4 s",-16.4,-1.4,3392947311
+foley/foley_reloj_02.flac,foley,8.55,sintetizado,propio,"Tic-tac de reloj de péndulo en sala grande, 7,1 s",-16.3,-1.5,1363375145
+foley/foley_reloj_03.flac,foley,7.86,sintetizado,propio,"Tic-tac de reloj de bolsillo rápido, 7,5 s",-16.3,-1.3,675193747
+foley/foley_reloj_04.flac,foley,6.9,sintetizado,propio,"Tic-tac de temporizador de cocina, 7,0 s",-16.3,-1.3,3131250934
+foley/foley_reloj_05.flac,foley,5.6,sintetizado,propio,"Tic-tac de reloj antiguo con eco, 4,5 s",-16.2,-1.4,3483371656
+foley/foley_sello_01.flac,foley,0.66,sintetizado,propio,Sello de caucho golpeando papel sobre mesa,-16.1,-1.6,1997060835
+foley/foley_sello_02.flac,foley,1.17,sintetizado,propio,"Sello de caucho golpeando papel sobre mesa, con toque previo en el tampón, doble estampado",-16.3,-1.6,3994020397
+foley/foley_sello_03.flac,foley,0.93,sintetizado,propio,"Sello de caucho golpeando papel sobre mesa, con toque previo en el tampón",-16.1,-1.5,2635274687
+foley/foley_sello_04.flac,foley,1.32,sintetizado,propio,"Sello de caucho golpeando papel sobre mesa, con toque previo en el tampón, doble estampado",-16.2,-1.6,116297570
+foley/foley_sello_05.flac,foley,1.03,sintetizado,propio,"Sello de caucho golpeando papel sobre mesa, doble estampado",-16.2,-1.6,1945337548
+foley/foley_sello_06.flac,foley,1.77,sintetizado,propio,"Sello de caucho golpeando papel sobre mesa, con toque previo en el tampón",-16.3,-1.6,3974901318
+impacto/impacto_cine_01.flac,impacto,4.46,sintetizado,propio,"Impacto cinematográfico grave (sub 155→34 Hz) con cola de reverb de 2,6 s",-16.0,-1.6,3221830392
+impacto/impacto_cine_02.flac,impacto,3.87,sintetizado,propio,"Impacto cinematográfico grave (sub 93→37 Hz) con cola de reverb de 1,7 s",-16.0,-2.4,689072546
+impacto/impacto_cine_03.flac,impacto,4.79,sintetizado,propio,"Impacto cinematográfico grave (sub 111→31 Hz) con cola de reverb de 2,9 s",-16.2,-1.6,1376754188
+impacto/impacto_cine_04.flac,impacto,3.48,sintetizado,propio,"Impacto cinematográfico grave (sub 94→32 Hz) con cola de reverb de 1,7 s",-16.2,-1.6,3488878189
+impacto/impacto_cine_05.flac,impacto,4.33,sintetizado,propio,"Impacto cinematográfico grave (sub 123→35 Hz) con cola de reverb de 2,4 s",-16.3,-1.6,3136225023
+impacto/impacto_cine_06.flac,impacto,4.18,sintetizado,propio,"Impacto cinematográfico grave (sub 118→44 Hz) con cola de reverb de 2,3 s",-16.2,-1.6,568700313
+impacto/impacto_cine_07.flac,impacto,5.76,sintetizado,propio,"Impacto cinematográfico grave (sub 135→38 Hz) con cola de reverb de 3,9 s",-16.0,-2.9,1491918371
+impacto/impacto_cine_08.flac,impacto,4.08,sintetizado,propio,"Impacto cinematográfico grave (sub 118→46 Hz) con cola de reverb de 2,6 s",-16.3,-3.5,3359494804
+impacto/impacto_cine_09.flac,impacto,5.37,sintetizado,propio,"Impacto cinematográfico grave (sub 129→38 Hz) con cola de reverb de 3,3 s",-16.1,-2.5,2974073642
+impacto/impacto_cine_10.flac,impacto,3.98,sintetizado,propio,"Impacto cinematográfico grave (sub 109→31 Hz) con cola de reverb de 2,0 s",-16.1,-1.6,3523033541
+impacto/impacto_cine_11.flac,impacto,4.83,sintetizado,propio,"Impacto cinematográfico grave (sub 118→39 Hz) con cola de reverb de 3,1 s",-16.0,-3.1,2835630647
+impacto/impacto_cine_12.flac,impacto,4.55,sintetizado,propio,"Impacto cinematográfico grave (sub 119→47 Hz) con cola de reverb de 3,6 s",-16.0,-4.7,1073453793
+impacto/impacto_distorsion_01.flac,impacto,3.64,sintetizado,propio,Impacto distorsionado y sucio (124 Hz) con chisporroteo en la cola,-16.0,-3.2,1779935700
+impacto/impacto_distorsion_02.flac,impacto,2.86,sintetizado,propio,Impacto distorsionado y sucio (104 Hz) con chisporroteo en la cola,-16.0,-2.7,4079024958
+impacto/impacto_distorsion_03.flac,impacto,4.48,sintetizado,propio,Impacto distorsionado y sucio (127 Hz) con chisporroteo en la cola,-16.0,-3.9,2283932336
+impacto/impacto_distorsion_04.flac,impacto,3.0,sintetizado,propio,Impacto distorsionado y sucio (78 Hz) con chisporroteo en la cola,-16.0,-3.9,431857233
+impacto/impacto_distorsion_05.flac,impacto,4.29,sintetizado,propio,Impacto distorsionado y sucio (86 Hz) con chisporroteo en la cola,-16.0,-3.1,1891921371
+impacto/impacto_distorsion_06.flac,impacto,3.73,sintetizado,propio,Impacto distorsionado y sucio (125 Hz) con chisporroteo en la cola,-16.0,-2.4,4156243765
+impacto/impacto_metal_01.flac,impacto,5.15,sintetizado,propio,"Golpe metálico resonante (fundamental 351 Hz, 6 modos) con reverb de sala de 3,9 s",-16.1,-1.6,783809214
+impacto/impacto_metal_02.flac,impacto,4.32,sintetizado,propio,"Golpe metálico resonante (fundamental 420 Hz, 8 modos) con reverb de sala de 2,3 s",-16.2,-2.1,3049302612
+impacto/impacto_metal_03.flac,impacto,5.91,sintetizado,propio,"Golpe metálico resonante (fundamental 407 Hz, 6 modos) con reverb de sala de 3,7 s",-16.0,-1.6,3301038570
+impacto/impacto_metal_04.flac,impacto,4.54,sintetizado,propio,"Golpe metálico resonante (fundamental 228 Hz, 8 modos) con reverb de sala de 2,7 s",-16.0,-1.8,1595756359
+impacto/impacto_metal_05.flac,impacto,5.36,sintetizado,propio,"Golpe metálico resonante (fundamental 387 Hz, 9 modos) con reverb de sala de 3,0 s",-16.0,-4.6,740572853
+impacto/impacto_metal_06.flac,impacto,4.88,sintetizado,propio,"Golpe metálico resonante (fundamental 350 Hz, 10 modos) con reverb de sala de 3,1 s",-16.3,-1.6,3038473819
+impacto/impacto_metal_07.flac,impacto,4.78,sintetizado,propio,"Golpe metálico resonante (fundamental 233 Hz, 8 modos) con reverb de sala de 2,7 s",-16.2,-1.9,3323370961
+impacto/impacto_seco_01.flac,impacto,1.29,sintetizado,propio,"Golpe seco y sordo (mesa o madera, 59 Hz), sala pequeña",-16.1,-1.6,991597400
+impacto/impacto_seco_02.flac,impacto,1.12,sintetizado,propio,"Golpe seco y sordo (mesa o madera, 74 Hz), sala pequeña",-16.0,-2.9,2720096706
+impacto/impacto_seco_03.flac,impacto,1.2,sintetizado,propio,"Golpe seco y sordo (mesa o madera, 60 Hz), sala pequeña",-16.0,-2.3,3642765868
+impacto/impacto_seco_04.flac,impacto,1.32,sintetizado,propio,"Golpe seco y sordo (mesa o madera, 109 Hz), sala pequeña",-16.0,-2.8,1254409933
+impacto/impacto_seco_05.flac,impacto,1.15,sintetizado,propio,"Golpe seco y sordo (mesa o madera, 73 Hz), sala pequeña",-16.0,-1.6,1069406047
+impacto/impacto_seco_06.flac,impacto,1.27,sintetizado,propio,"Golpe seco y sordo (mesa o madera, 96 Hz), sala pequeña",-16.0,-3.3,2830575033
+impacto/impacto_tambor_01.flac,impacto,4.83,sintetizado,propio,"Tambor grande tipo taiko (85 Hz) con doble golpe, reverb de 2,6 s",-16.0,-4.3,3476403599
+impacto/impacto_tambor_02.flac,impacto,3.57,sintetizado,propio,"Tambor grande tipo taiko (117 Hz) con doble golpe, reverb de 2,4 s",-16.1,-6.0,1480525577
+impacto/impacto_tambor_03.flac,impacto,4.55,sintetizado,propio,"Tambor grande tipo taiko (107 Hz) con doble golpe, reverb de 2,3 s",-16.1,-1.6,558110323
+impacto/impacto_tambor_04.flac,impacto,3.33,sintetizado,propio,"Tambor grande tipo taiko (107 Hz) con doble golpe, reverb de 2,8 s",-16.1,-1.6,3214909974
+impacto/impacto_tambor_05.flac,impacto,4.43,sintetizado,propio,"Tambor grande tipo taiko (67 Hz) con doble golpe, reverb de 2,2 s",-16.0,-1.6,3399643560
+riser/riser_ruido_01.flac,riser,6.44,sintetizado,propio,"Riser de ruido de 6,0 s (rosado), filtro que sube hasta 11 kHz, final con caída breve",-16.0,-3.0,3905051637
+riser/riser_ruido_02.flac,riser,2.26,sintetizado,propio,"Riser de ruido de 2,3 s (blanco), filtro que sube hasta 10 kHz, final en seco",-16.3,-1.3,2142866587
+riser/riser_ruido_03.flac,riser,3.28,sintetizado,propio,"Riser de ruido de 3,3 s (blanco), filtro que sube hasta 11 kHz, final en seco",-16.0,-2.3,179862801
+riser/riser_ruido_04.flac,riser,7.74,sintetizado,propio,"Riser de ruido de 7,4 s (blanco), filtro que sube hasta 11 kHz, final con caída breve",-16.0,-4.6,2568810352
+riser/riser_ruido_05.flac,riser,4.48,sintetizado,propio,"Riser de ruido de 4,1 s (blanco), filtro que sube hasta 11 kHz, final con caída breve",-16.0,-3.7,3793100798
+riser/riser_ruido_06.flac,riser,3.28,sintetizado,propio,"Riser de ruido de 2,9 s (rosado), filtro que sube hasta 8 kHz, final con caída breve",-16.0,-3.9,2065617044
+riser/riser_ruido_07.flac,riser,7.69,sintetizado,propio,"Riser de ruido de 7,3 s (blanco), filtro que sube hasta 6 kHz, final con caída breve",-16.0,-2.8,270778666
+riser/riser_shepard_01.flac,riser,6.53,sintetizado,propio,"Riser de escala de Shepard de 5,1 s (sensación de subida infinita, 0,30 oct/s)",-16.0,-3.9,3072958165
+riser/riser_shepard_02.flac,riser,6.0,sintetizado,propio,"Riser de escala de Shepard de 4,5 s (sensación de subida infinita, 0,79 oct/s)",-16.0,-3.4,775048763
+riser/riser_shepard_03.flac,riser,5.03,sintetizado,propio,"Riser de escala de Shepard de 3,6 s (sensación de subida infinita, 0,45 oct/s)",-16.0,-4.1,1563377073
+riser/riser_shepard_04.flac,riser,8.13,sintetizado,propio,"Riser de escala de Shepard de 6,7 s (sensación de subida infinita, 0,75 oct/s)",-16.0,-3.8,3335760720
+riser/riser_tension_01.flac,riser,5.18,sintetizado,propio,"Riser de tensión tipo cuerdas (6 voces en clúster, sube 3,4 semitonos) de 3,5 s con platillo invertido final",-16.0,-1.6,3534809120
+riser/riser_tension_02.flac,riser,9.69,sintetizado,propio,"Riser de tensión tipo cuerdas (6 voces en clúster, sube 2,4 semitonos) de 8,0 s con platillo invertido final",-16.0,-2.3,1235753082
+riser/riser_tension_03.flac,riser,9.26,sintetizado,propio,"Riser de tensión tipo cuerdas (6 voces en clúster, sube 2,4 semitonos) de 7,5 s con platillo invertido final",-16.0,-1.3,1084950788
+riser/riser_tension_04.flac,riser,5.25,sintetizado,propio,"Riser de tensión tipo cuerdas (4 voces en clúster, sube 2,0 semitonos) de 3,5 s con platillo invertido final",-16.0,-1.8,2722526117
+riser/riser_tension_05.flac,riser,7.89,sintetizado,propio,"Riser de tensión tipo cuerdas (6 voces en clúster, sube 2,6 semitonos) de 6,2 s con platillo invertido final",-16.0,-1.3,3612058647
+riser/riser_tension_06.flac,riser,7.88,sintetizado,propio,"Riser de tensión tipo cuerdas (6 voces en clúster, sube 2,5 semitonos) de 6,1 s con platillo invertido final",-16.0,-2.5,1347703937
+riser/riser_tonal_01.flac,riser,7.49,sintetizado,propio,"Riser tonal de 7,5 s: 6 osciladores desafinados que suben 2,5 octavas, trémolo que se acelera",-16.0,-4.8,642912790
+riser/riser_tonal_02.flac,riser,4.74,sintetizado,propio,"Riser tonal de 4,7 s: 6 osciladores desafinados que suben 1,8 octavas, trémolo que se acelera",-16.0,-2.8,3175801468
+riser/riser_tonal_03.flac,riser,2.86,sintetizado,propio,"Riser tonal de 2,9 s: 3 osciladores desafinados que suben 1,1 octavas, trémolo que se acelera",-15.9,-6.4,3427250930
+riser/riser_tonal_04.flac,riser,7.54,sintetizado,propio,"Riser tonal de 7,5 s: 6 osciladores desafinados que suben 1,0 octavas",-16.0,-4.6,1454065039
+riser/riser_tonal_05.flac,riser,4.04,sintetizado,propio,"Riser tonal de 4,0 s: 5 osciladores desafinados que suben 1,5 octavas, trémolo que se acelera",-16.0,-4.1,598103581
+riser/riser_tonal_06.flac,riser,6.83,sintetizado,propio,"Riser tonal de 6,8 s: 3 osciladores desafinados que suben 1,1 octavas, trémolo que se acelera",-16.0,-4.1,3165496947
+riser/riser_tonal_07.flac,riser,7.36,sintetizado,propio,"Riser tonal de 7,4 s: 5 osciladores desafinados que suben 1,9 octavas, trémolo que se acelera",-16.0,-4.5,3451156233
+whoosh/whoosh_aire_01.flac,whoosh,2.35,sintetizado,propio,"Whoosh de aire de 1,8 s, barrido derecha → izquierda, pico al 63 %, brillante",-16.0,-1.9,2191400973
+whoosh/whoosh_aire_02.flac,whoosh,1.29,sintetizado,propio,"Whoosh de aire de 0,8 s, barrido derecha → izquierda, pico al 60 %, brillante",-16.0,-2.0,429314179
+whoosh/whoosh_aire_03.flac,whoosh,2.12,sintetizado,propio,"Whoosh de aire de 1,9 s, barrido derecha → izquierda, pico al 60 %, cálido",-16.0,-3.0,1889255673
+whoosh/whoosh_aire_04.flac,whoosh,1.54,sintetizado,propio,"Whoosh de aire de 1,3 s, barrido derecha → izquierda, pico al 55 %, cálido",-16.0,-4.1,4063701912
+whoosh/whoosh_aire_05.flac,whoosh,2.04,sintetizado,propio,"Whoosh de aire de 1,8 s, barrido izquierda → derecha, pico al 68 %, cálido",-16.0,-2.6,2268748838
+whoosh/whoosh_aire_06.flac,whoosh,2.09,sintetizado,propio,"Whoosh de aire de 1,6 s, barrido derecha → izquierda, pico al 44 %, cálido",-16.0,-4.3,541166700
+whoosh/whoosh_aire_07.flac,whoosh,1.43,sintetizado,propio,"Whoosh de aire de 0,7 s, barrido izquierda → derecha, pico al 69 %, brillante",-16.0,-2.1,1765833986
+whoosh/whoosh_aire_08.flac,whoosh,1.47,sintetizado,propio,"Whoosh de aire de 1,3 s, barrido izquierda → derecha, pico al 64 %, cálido",-16.0,-3.9,4192827249
+whoosh/whoosh_aire_09.flac,whoosh,1.33,sintetizado,propio,"Whoosh de aire de 0,9 s, barrido derecha → izquierda, pico al 37 %, cálido",-16.0,-3.2,2431166459
+whoosh/whoosh_aire_10.flac,whoosh,1.56,sintetizado,propio,"Whoosh de aire de 1,1 s, barrido izquierda → derecha, pico al 36 %, brillante",-16.0,-2.8,4037681376
+whoosh/whoosh_aspiracion_01.flac,whoosh,1.52,sintetizado,propio,"Aspiración ascendente de 1,5 s que corta en seco (transición a revelación)",-16.0,-1.8,3243078373
+whoosh/whoosh_aspiracion_02.flac,whoosh,1.15,sintetizado,propio,"Aspiración ascendente de 1,1 s que corta en seco (transición a revelación)",-16.0,-1.1,1514553899
+whoosh/whoosh_aspiracion_03.flac,whoosh,0.87,sintetizado,propio,"Aspiración ascendente de 0,9 s que corta en seco (transición a revelación)",-16.7,-1.3,793465281
+whoosh/whoosh_aspiracion_04.flac,whoosh,2.46,sintetizado,propio,"Aspiración ascendente de 2,5 s que corta en seco (transición a revelación)",-16.4,-1.3,2980570976
+whoosh/whoosh_doppler_01.flac,whoosh,2.07,sintetizado,propio,"Paso con efecto Doppler (saw, 736 Hz) de 1,3 s, derecha → izquierda",-16.0,-3.8,3577449892
+whoosh/whoosh_doppler_02.flac,whoosh,2.27,sintetizado,propio,"Paso con efecto Doppler (square, 760 Hz) de 1,2 s, derecha → izquierda",-16.0,-4.0,1313103598
+whoosh/whoosh_doppler_03.flac,whoosh,2.54,sintetizado,propio,"Paso con efecto Doppler (tri, 331 Hz) de 1,9 s, derecha → izquierda",-16.0,-3.9,993865344
+whoosh/whoosh_doppler_04.flac,whoosh,2.5,sintetizado,propio,"Paso con efecto Doppler (square, 312 Hz) de 1,7 s, izquierda → derecha",-16.0,-4.1,2778839585
+whoosh/whoosh_doppler_05.flac,whoosh,2.51,sintetizado,propio,"Paso con efecto Doppler (saw, 883 Hz) de 2,1 s, derecha → izquierda",-16.0,-4.7,3567307147
+whoosh/whoosh_grave_01.flac,whoosh,4.62,sintetizado,propio,"Whoosh grave y pesado de 2,3 s con sub descendente 166→59 Hz",-16.4,-6.0,2154620467
+whoosh/whoosh_grave_02.flac,whoosh,4.5,sintetizado,propio,"Whoosh grave y pesado de 2,5 s con sub descendente 195→46 Hz",-16.0,-4.0,3883144925
+whoosh/whoosh_grave_03.flac,whoosh,4.5,sintetizado,propio,"Whoosh grave y pesado de 2,3 s con sub descendente 191→50 Hz",-16.1,-3.0,2456749903
+whoosh/whoosh_grave_04.flac,whoosh,3.8,sintetizado,propio,"Whoosh grave y pesado de 2,0 s con sub descendente 149→43 Hz",-16.0,-3.3,278032818
+whoosh/whoosh_grave_05.flac,whoosh,2.52,sintetizado,propio,"Whoosh grave y pesado de 1,4 s con sub descendente 173→53 Hz",-16.4,-1.6,2039456316
+whoosh/whoosh_grave_06.flac,whoosh,2.82,sintetizado,propio,"Whoosh grave y pesado de 1,4 s con sub descendente 175→42 Hz",-16.0,-3.4,3800584918
+whoosh/whoosh_rapido_01.flac,whoosh,0.55,sintetizado,propio,"Swish rápido y agudo de 0,43 s, izquierda → derecha",-16.0,-1.2,2814579057
+whoosh/whoosh_rapido_02.flac,whoosh,0.64,sintetizado,propio,"Swish rápido y agudo de 0,35 s, derecha → izquierda",-16.0,-2.2,1085924135
+whoosh/whoosh_rapido_03.flac,whoosh,0.75,sintetizado,propio,"Swish rápido y agudo de 0,38 s, izquierda → derecha",-16.0,-2.5,1236841109
+whoosh/whoosh_rapido_04.flac,whoosh,0.67,sintetizado,propio,"Swish rápido y agudo de 0,37 s, izquierda → derecha",-16.0,-1.7,3625731572
+whoosh/whoosh_rapido_05.flac,whoosh,0.69,sintetizado,propio,"Swish rápido y agudo de 0,39 s, izquierda → derecha",-16.7,-1.3,2736084362
+whoosh/whoosh_rapido_06.flac,whoosh,0.87,sintetizado,propio,"Swish rápido y agudo de 0,46 s, izquierda → derecha",-16.0,-3.4,975087376
+whoosh/whoosh_succion_reverse_01.flac,whoosh,1.3,sintetizado,propio,"Succión inversa (reverb invertida de un ráfaga de ruido) de 1,3 s, acaba en seco",-16.0,-1.9,4160256470
+whoosh/whoosh_succion_reverse_02.flac,whoosh,2.19,sintetizado,propio,"Succión inversa (reverb invertida de un acorde) de 2,2 s, acaba en seco",-16.0,-4.0,1895770940
+whoosh/whoosh_succion_reverse_03.flac,whoosh,3.1,sintetizado,propio,"Succión inversa (reverb invertida de un ráfaga de ruido) de 3,1 s, acaba en seco",-16.0,-1.5,436361906
+whoosh/whoosh_succion_reverse_04.flac,whoosh,2.66,sintetizado,propio,"Succión inversa (reverb invertida de un acorde) de 2,7 s, acaba en seco",-16.0,-2.1,2279525967
+whoosh/whoosh_succion_reverse_05.flac,whoosh,2.65,sintetizado,propio,"Succión inversa (reverb invertida de un ráfaga de ruido) de 2,6 s, acaba en seco",-16.0,-1.5,4075011549
