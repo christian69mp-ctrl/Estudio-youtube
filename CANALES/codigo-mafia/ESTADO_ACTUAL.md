@@ -66,3 +66,8 @@ Actualizado: 2026-10-26
   Enviada (vidIQ 024427a0-…). Revisión diaria de Drive del 27/12: sin novedades de Jager para Código Mafia.
 - 27/12 22:40: Alcasec 2 **v13** (la «v11.1» de Operaciones, que aprobaba la v11 salvo los mapas). Encuadre de mapas recalculado: todos los pines y rótulos dentro y ≥60 px bajo el título; Cantabria entera; BARCELONA de la ruta sin cortar. Sigue con 0 cruces título/subtítulo. Enviada (vidIQ bfe8c225-…). Pendiente: aprobación de Operaciones, título y miniatura, B+ y OK de Christian.
 - 27/12 23:50: Alcasec 2 **v14** (la «v12.1» de Operaciones, que la aprobaba con el arreglo de los mapas). Nuevo control `MONTAJE/margenes_mapas.py` (pin/rótulo a <40 px del borde o <60 px del título) = 0. Mapa base más amplio y real (Natural Earth, sin relleno artificial); cruces título/subtítulo = 0. Enviada (vidIQ 16ee890e-…). Pendiente: OK de Operaciones, título y miniatura, B+ y OK de Christian.
+- 27/12 23:55: Alcasec 2 **v14 = FINAL**: Operaciones la aprueba y se la envía a Christian (la v13 también estaba aprobada). No hacer más versiones salvo que lo pida Operaciones. Ficha `VIDEOS/2026-12-27_alcasec-2-wayra/PUBLICACION.md` lista:
+  - título y miniaturas A/B de Operaciones;
+  - descripción de 3.411 caracteres, con 13 capítulos reales de la v14, aviso de presunción de inocencia, 6 fuentes enlazadas y créditos;
+  - etiquetas y comentario fijado.
+  Estado: **listo**. Pendiente: OK de Christian para publicar o programar (él sube y programa) y miniaturas (las genera Christian).

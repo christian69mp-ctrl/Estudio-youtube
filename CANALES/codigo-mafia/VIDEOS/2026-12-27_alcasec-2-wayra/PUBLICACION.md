@@ -1,0 +1,57 @@
+# Alcasec 2 (WAYRA) · Ficha de publicación · v14 FINAL
+Estado: **listo** (v14 aprobada por Operaciones el 27/12/2026 y enviada a Christian). **No publicar ni programar sin el OK de Christian (D-051, D-058).**
+Archivo: `MONTAJE/SALIDA/alcasec2_CON_VOZ_v14.mp4` · 13:21 · 1080p30 · −14,8 LUFS · vidIQ 16ee890e-ac2b-48fb-8529-dd9147390c41.
+
+## Título (Operaciones, D-053)
+Acusan a ALCASEC de entrar en un puerto desde prisión
+
+## Miniaturas (Operaciones, D-053)
+- A: «DESDE LA CELDA»
+- B: «PARA EL NARCO»
+Las genera Christian (no se han generado aquí).
+
+## Descripción (pegar tal cual)
+La Policía Nacional acusa a Alcasec, el hacker más famoso de España, de acceder desde la cárcel de Estremera a la intranet de un puerto español y de ofrecer ese acceso al narcotráfico. Te contamos, paso a paso, cómo se descubrió (28 intoxicados, folios con droga y un móvil escondido) y por qué el plan no llegó a funcionar.
+
+⚖️ Presunción de inocencia: la causa es secreta y nadie ha sido juzgado. Todo lo que se cuenta son acusaciones policiales o informaciones publicadas por los medios citados, hasta que haya sentencia. El puerto de Barcelona lo señalan fuentes citadas por EFE; la nota oficial solo habla de «un puerto español».
+
+⏱️ Capítulos
+0:00 Desde una celda, dentro de un puerto
+0:34 Capítulo 1 · Veintiocho
+1:39 El giro: lo que había en el móvil
+2:01 Capítulo 2 · El chaval que entró en todo
+3:46 Operación Borraska
+5:23 Capítulo 3 · La oficina en la celda
+6:25 La frase que hizo saltar las alarmas
+6:43 Capítulo 4 · El puerto
+8:09 ¿Qué puerto?
+9:04 El dinero
+10:13 Lo que todavía no sabemos
+10:54 Capítulo 5 · Por qué falló
+12:08 Del mito al caso judicial
+
+📰 Fuentes
+- Ministerio del Interior · Policía Nacional, nota de la Operación Wayra: https://www.interior.gob.es/opencms/es/detalle/articulo/La-Policia-Nacional-desarticula-una-organizacion-criminal-dedicada-al-ciberhacking-en-favor-del-crimen-organizado-narcotrafico-y-falsedad-documental/
+- Infobae / EFE, 04/12/2026: https://www.infobae.com/espana/agencias/2026/12/04/detenido-en-prision-el-hacker-alcasec-por-delitos-de-trafico-de-drogas-en-la-carcel/
+- Infobae, 05/12/2026 (con información de EFE): https://www.infobae.com/espana/2026/12/05/de-los-folios-con-droga-al-puerto-de-barcelona-que-investiga-la-audiencia-nacional-sobre-alcasec-y-anas-andaloussi/
+- El Independiente, 05/12/2026: https://www.elindependiente.com/espana/2026/12/05/alcasec-hackeo-puerto-barcelona-carcel-estremera-droga/
+- El Independiente, 12/12/2026: https://www.elindependiente.com/espana/2026/12/12/alcasec-planeaba-dar-el-salto-al-trafico-internacional-de-drogas-mediante-el-hackeo-al-puerto-de-barcelona/
+- El Independiente, 31/10/2023: https://www.elindependiente.com/espana/tribunales/2023/10/31/alcasec-registro-decenas-de-carnes-de-conducir-falsos-como-el-del-pequeno-nicolas-con-credenciales-reales-del-cni/
+
+🎬 Recreaciones: las imágenes marcadas como RECREACIÓN son ilustrativas. Ninguna imagen muestra a las personas del caso.
+
+🖼️ Créditos de imagen: vídeo y fotografía de archivo de Pixabay (licencia de Pixabay), de 19168820, AJS1, Alexas_Fotos, Amorn_mimi, AttilaPergel, bellergy, blackmarketmusic, Ceos_Stock, cesargabrielchh, ChristianBodhi, ClickingLoop, conte_public, doktorkleinmusic, egemen_izmirli, Engin_Akyurt, Felix-Mittermeier, harambewashere2016, Ichigo121212, Jacques_Barrette, jeanvdmeulen, Joe_hackney, juanrendonprod, Kmeel_com, koksharovalara3, krzys16, langerik, lazarosv, Loopuniverse, MagarAmirAM, magicmore, MarandaP, Masruri123, MASTERSYSTEM60, Matias_Luge, Matthias_Groeneveld, MilanWulf, Mollyroselee, Monoar_CGI_Artist, NakNakNak, Natures_Embrace, NewHumanDesigns, Radds, Roque_dg, RPXStudio, Solarselle77, TBIT, thenickmurphy, tommyvideo, TRAPHITHO, Turning_Pages, tv84, u_tiyz2lv3t1, un-perfekt, Valentin_Aleksandrov, whittmeypayne. Mapas: Natural Earth (dominio público). Gráficos y recreaciones: Código Mafia.
+Voz generada con ElevenLabs. Música y efectos: banco propio del canal.
+
+#Alcasec #CódigoMafia #Narcotráfico
+
+## Etiquetas (YouTube)
+alcasec, alcasec hacker, operación wayra, hacker cárcel, estremera, puerto de barcelona narcotráfico, hackeo puerto, josé luis huertas, operación borraska, francisco martínez, narcotráfico españa, cibercrimen españa, código mafia
+
+## Comentario fijado (propuesta)
+¿Cambiarías cómo se protegen los puertos, o crees que fue un caso aislado? Te leo. Y recuerda: la causa es secreta y nadie ha sido juzgado.
+
+## Notas para Christian / Jager
+- Pantalla final (12 s desde 13:07): huecos para «vídeo siguiente» a la izquierda (el Alcasec del 06/12) y «suscribirse» a la derecha.
+- Sin marca de agua en el vídeo: la pone Christian desde Studio.
+- El enlace de Infobae del 05/12 lleva en la dirección el nombre del colaborador de televisión, que el vídeo no nombra. Si se prefiere no mostrarlo, se puede quitar ese enlace: los datos que aporta también salen en EFE (04/12) y El Independiente (05/12).
