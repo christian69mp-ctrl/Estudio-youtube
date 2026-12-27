@@ -200,3 +200,22 @@ Además:
 - **No la llamaría «a la altura de Kurzgesagt»:** ellos tienen ilustración original en cada plano y nosotros, imagen real con grafismo encima. Es otro estilo, más cercano a What If con material real.
 - Sin voz no se puede cerrar el juicio de retención.
 - Lo siguiente que más subiría el nivel es **la voz**, que necesita el OK de créditos de Christian.
+
+## v5 (27/12) · regla de variedad sonora + 4 arreglos de prólogo
+- **Por qué:** Christian, tras ver la v4: «escucho en la transición todo el rato el mismo sonido». Era cierto. Todas las transiciones usaban el mismo whoosh sintético (~127 veces), más un golpe y un rumor siempre iguales. Fallo mío, y la revisión de fase solo había mirado la imagen. **Aprendizaje:** la puerta B+ revisa también el sonido, con auditoría.
+- **Sonido nuevo** (`MONTAJE/sonido_v5.py`):
+  - Banco de 72 efectos reales de la biblioteca de vidIQ.
+  - 68 archivos usados en 7 familias.
+  - Regla de 90 s y 3 usos impuesta por el motor.
+  - 59 % de los cortes en seco.
+  - Foley ligado a la imagen.
+  - Clímax con «la luz llega antes que el sonido».
+  - Música con cambio de progresión cada 40 s.
+  - Auditoría en `SALIDA/AUDITORIA_SFX.md`: **CUMPLE**.
+- **Imagen:**
+  - Apertura con nuestro impacto sobre Madrid.
+  - La silueta del prólogo pasa de 12 s a 2,7 s.
+  - Un solo planisferio en «NINGUNO CONOCIDO».
+  - 3 siluetas en la ventana en total.
+- **Técnico:** 753,4 s, −13,9 LUFS, pico de −3,0 dBTP, 0 tramos quietos.
+- **[PENDIENTE]** Confirmar las condiciones de uso de la biblioteca de vidIQ en YouTube.
