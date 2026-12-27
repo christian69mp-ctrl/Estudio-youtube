@@ -146,6 +146,97 @@ RESERVA = {'whoosh': ['succion'], 'impacto': ['braam'], 'riser': ['succion'], 'b
            'papel': ['obturador'], 'obturador': ['papel'], 'sello': ['impacto'], 'clic': ['pop'], 'pop': ['clic'],
            'tecleo': ['bips'], 'bips': ['tecleo'], 'glitch': ['bips'], 'agua': ['viento'], 'motor': ['viento'], 'viento': ['agua']}
 
+
+def _vibracion(dur, seed):
+    _rg(seed); n = int(dur * SR); t = np.arange(n) / SR
+    pulso = ((t % 0.5) < 0.32).astype(float)
+    return np.sin(2 * np.pi * (150 + 10 * (seed % 3)) * t) * pulso * (0.6 + 0.4 * np.sin(2 * np.pi * 37 * t)) * 0.5
+
+
+def _puerta_metal(f0, seed):
+    _rg(seed); n = int(1.6 * SR); t = np.arange(n) / SR
+    clang = sum(np.sin(2 * np.pi * f0 * k * 1.37 * t) * np.exp(-t * (3 + k)) / k for k in range(1, 6))
+    return A.suma(A.bombo(0.6, 90, 40, 0.15), clang * 0.5, A.ruido(0.08, 300, 6000, 0.02) * 0.6)
+
+
+def _chispa(seed):
+    _rg(seed); y = A.ruido(0.06, 2000, 10000, 0.01)
+    fl = A.filtro(A.RNG.normal(0, 1, int(0.9 * SR)), 200, 2000) * np.exp(-np.arange(int(0.9 * SR)) / SR * 2.5) * 0.3
+    return A.suma(y, np.concatenate([np.zeros(int(0.04 * SR)), fl]))
+
+
+def _billetes(dur, seed):
+    _rg(seed); n = int(dur * SR); y = np.zeros(n); t = 0.02
+    while t < dur - 0.08:
+        c = A.ruido(0.05, 1500, 9000, 0.015) * A.RNG.uniform(0.5, 1); i = int(t * SR); y[i:i + len(c)] += c[:n - i]; t += A.RNG.uniform(0.09, 0.16)
+    return y * 0.7
+
+
+def _pasos(dur, seed):
+    _rg(seed); n = int(dur * SR); y = np.zeros(n); t = 0.05
+    while t < dur - 0.2:
+        c = A.suma(A.bombo(0.12, 120, 60, 0.03) * 0.6, A.ruido(0.05, 300, 3000, 0.02) * 0.4); i = int(t * SR); y[i:i + len(c)] += c[:n - i]; t += 0.55
+    return y
+
+
+def _arena(dur, seed):
+    _rg(seed); n = int(dur * SR); t = np.arange(n) / SR
+    return A.filtro(A.RNG.normal(0, 1, n), 2500, 9000) * 0.12 * np.minimum(1, t / 0.3) * np.minimum(1, (dur - t) / 0.3)
+
+
+def _chincheta(seed):
+    _rg(seed); return A.suma(A.ruido(0.012, 2500, 9000, 0.003) * 1.0, A.bombo(0.08, 400, 200, 0.02) * 0.3)
+
+
+FAMILIAS.update({
+    'vibracion': [(f'vibracion_{k}', (lambda d=d, k=k: _vibracion(d, 1700 + k))) for k, d in enumerate([1.0, 1.5])],
+    'puerta_metal': [(f'puerta_metal_{k}', (lambda f=f, k=k: _puerta_metal(f, 1800 + k))) for k, f in enumerate([180, 140, 220])],
+    'chispa': [(f'chispa_{k}', (lambda k=k: _chispa(1900 + k))) for k in range(2)],
+    'billetes': [(f'billetes_{k}', (lambda d=d, k=k: _billetes(d, 2000 + k))) for k, d in enumerate([1.2, 1.6, 1.0])],
+    'pasos': [(f'pasos_{k}', (lambda d=d, k=k: _pasos(d, 2100 + k))) for k, d in enumerate([2.5, 3.0])],
+    'arena': [('arena_0', (lambda: _arena(2.0, 2200)))],
+    'chincheta': [(f'chincheta_{k}', (lambda k=k: _chincheta(2300 + k))) for k in range(3)],
+})
+RESERVA.update({'vibracion': ['bips'], 'puerta_metal': ['impacto'], 'chispa': ['clic'], 'billetes': ['papel'], 'pasos': ['viento'], 'arena': ['viento'], 'chincheta': ['clic']})
+
+
+def _cremallera(dur, seed):
+    _rg(seed); n = int(dur * SR); y = np.zeros(n); t = 0.0; k = 0
+    while t < dur - 0.01:
+        c = A.ruido(0.006, 2500, 9000, 0.002) * (0.6 + 0.4 * (k % 2)); i = int(t * SR); y[i:i + len(c)] += c[:n - i]; t += 0.012 + 0.006 * np.sin(k / 6) ** 2; k += 1
+    return y * 0.8
+
+
+def _tapa(seed):
+    _rg(seed); return A.suma(A.bombo(0.25, 160, 80, 0.05) * 0.7, A.ruido(0.05, 400, 3000, 0.02) * 0.5)
+
+
+def _candado(seed):
+    _rg(seed); y = np.zeros(int(0.4 * SR))
+    for p, g in ((0.0, 0.7), (0.09, 1.0)):
+        c = A.suma(A.ruido(0.02, 1500, 8000, 0.006), A.tono(2400 + 300 * (seed % 2), 0.08, (1, .5), tau=0.02) * 0.4) * g; i = int(p * SR); y[i:i + len(c)] += c
+    return y
+
+
+FAMILIAS['motor'] += [(f'motor_{k}', (lambda f=f, d=d, k=k: _motor(f, d, 1450 + k))) for k, (f, d) in enumerate([(48, 2.2), (30, 3.2)], start=3)]
+FAMILIAS['bips'] += [(f'bips_{k}', (lambda d=d, k=k: _bips(d, 1650 + k))) for k, d in enumerate([0.9, 1.5], start=2)]
+FAMILIAS['pop'] += [(f'pop_{k}', (lambda f=f, k=k: _pop(f, 1250 + k))) for k, f in enumerate([990, 740], start=3)]
+FAMILIAS['papel'] += [(f'papel_{k}', (lambda d=d, lo=lo, hi=hi, k=k: _papel(d, lo, hi, 750 + k))) for k, (d, lo, hi) in enumerate([(0.42, 900, 6500), (0.3, 700, 5500)], start=4)]
+FAMILIAS['agua'] += [('agua_3', (lambda: _agua(2.8, 1555)))]
+FAMILIAS.update({
+    'cremallera': [(f'cremallera_{k}', (lambda d=d, k=k: _cremallera(d, 2400 + k))) for k, d in enumerate([0.6, 0.8])],
+    'tapa': [(f'tapa_{k}', (lambda k=k: _tapa(2500 + k))) for k in range(2)],
+    'candado': [(f'candado_{k}', (lambda k=k: _candado(2600 + k))) for k in range(2)],
+})
+# el foley nunca cae en otra familia: si se agota, el plano va en seco
+for f in ['papel', 'obturador', 'sello', 'clic', 'pop', 'tecleo', 'bips', 'agua', 'motor', 'viento', 'vibracion', 'puerta_metal', 'chispa', 'billetes', 'pasos', 'arena', 'chincheta', 'cremallera', 'tapa', 'candado']:
+    RESERVA.pop(f, None)
+
+FAMILIAS['chincheta'] += [(f'chincheta_{k}', (lambda k=k: _chincheta(2350 + k))) for k in range(3, 9)]
+FAMILIAS['clic'] += [(f'clic_{k}', (lambda h=h, k=k: _clic(h, 1150 + k))) for k, h in enumerate([7500, 8500, 5000, 9500, 6500], start=2)]
+FAMILIAS['glitch'] += [(f'glitch_{k}', (lambda d=d, k=k: _glitch(d, 1050 + k))) for k, d in enumerate([0.18, 0.26, 0.12], start=3)]
+RESERVA.pop('glitch', None)
+
 _CACHE = {}
 
 

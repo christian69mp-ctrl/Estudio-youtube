@@ -115,5 +115,26 @@ Preguntas: ¿es profesional? · ¿lo harían así los grandes? · ¿capta, engan
   - después, sustituir gráficos de texto por foto real o mapa donde el dato lo permita, empezando por el tramo central.
 - **Veredicto:** NO se entrega todavía. El montaje queda limpio como base; lo que falta es material.
 
+### Parada por D-ESTUDIO-062 (27/12)
+Operaciones paró los renders completos hasta aprobar las fases 3 y 4. Se cortó la v10 a medias. La v9 queda como última versión renderizada.
+
+## Fase 3 · Guion visual plano a plano → `FASE3_GUION_VISUAL.md` (propuesto, pendiente de OK)
+- **¿Profesional?** Sí. Cada una de las 204 frases tiene un plano con «qué enseña y por qué» y su fuente, y se acaba el relleno por banco de categorías.
+- **¿Como los grandes?** Se acerca: más archivo real, como la Audiencia, Interior, el Banco de España, Estremera y el puerto de Barcelona (Wikimedia), y gráficos explicativos propios en lugar de tarjetas de texto, que bajan a ≤ 15 %.
+- **Pendiente honesto:**
+  - 5 fotos de Wikimedia;
+  - unos 8 clips de Pixabay por revisar;
+  - unos 20 gráficos nuevos por construir, que son varios días de trabajo.
+
+## Fase 4 · Guion sonoro plano a plano → `FASE4_GUION_SONORO.md` (propuesto, pendiente de OK)
+- **Música:** un tema por capítulo, 12 tramos y 11 temas distintos, con variación en el capítulo 4 y silencios antes de las revelaciones.
+- **SFX:** cada sonido está motivado por lo que se ve: sello, papel, chincheta del tablero, motor, agua, vibración del móvil, puerta metálica, mechero, arena, candado, cremallera… El foley nunca cae en otra familia: si se agota una, el plano va en seco.
+- **Auditoría:**
+  - 85 SFX distintos en 26 familias;
+  - 0 incumplimientos de «90 s y 3 usos»;
+  - 92 % de cortes sin SFX de transición;
+  - 89 de 204 planos totalmente secos.
+- **Banco:** propio, en `MONTAJE/SFX`. Se cambiará por `ESTUDIO/SFX_BANCO` cuando exista, familia por familia.
+
 ## 5. Sonido · 6. Título y miniatura · 7. Short
 - Pendiente.
