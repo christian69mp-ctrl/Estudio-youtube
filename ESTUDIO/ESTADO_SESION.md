@@ -789,3 +789,5 @@ Reparto asignado:
 - 27/12 22:25 · APROBADO Y ENVIADO A CHRISTIAN: Aviación v5c (13:48, voz Pepe García, cifras 30/287 verificadas en las págs. 20 y 34, sin bandas negras). 362 MB. CM: pedida la v12.1 (CANTABRIA y «¿?» cortados).
 
 - 27/12 22:40 · ⚠ Aviación v5c RETIRADA por veracidad: el United 800 (BOS-DEN) fue el 23/12/2026, no en Nochebuena (lo detectó Aviación y lo comprobé en Fox Business, AvWeb y Aerocorner). Pedida la v6 (3 frases de voz y ~6 filas). Avisado Christian: que no use la v5c.
+
+- 27/12 22:45 · Archivos v3 (11:31): marca, sorpresas y audio OK. Falta: subtítulos más grandes (≥46 px), el tramo de 50 s aprobado (repetido: mi mensaje anterior se cruzó) y la estereoscopia de baja resolución. Pedida la v4.
