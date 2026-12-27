@@ -753,3 +753,5 @@ Reparto asignado:
 - 18:20: más hosts abiertos (artic, clevelandart, NARA, BNE [403], Moncloa, eldiario, policia, guardiacivil, poderjudicial, avherald, simpleflying). Refusados por la herramienta: rtve, europapress, 20minutos. Guía: ESTUDIO/REFERENCIAS/FUENTES_LIBRES_Y_NOTICIAS.md.
 
 - 27/12 19:40 · Explica v9 (12:10) revisada: NO PASA. El audio está limpio (0 saltos) y hay logo tras el gancho. Falla en: diagrama de órbitas de la NASA con rótulos en inglés y borroso; «1.491 HERIDOS» sobre la foto de la Península; cartela «3,1 % A 0 %» → «DESCARTADO»; faltan el stinger de capítulo y el logo grande en la pantalla final; persiana y chico repetidos. Notas enviadas a Explica para la v10 sin regenerar la voz.
+
+- 27/12 19:50 · CM v10 (13:21) revisada: CASI, no pasa. Audio limpio, buen ritmo, logo tras el gancho. Falla en: títulos que pisan el subtítulo al entrar; falta el logo grande en la pantalla final; confirmar los stingers de capítulo. Notas enviadas para la v11 sin regenerar la voz. Explica está renderizando la v10 con la norma de marca.
