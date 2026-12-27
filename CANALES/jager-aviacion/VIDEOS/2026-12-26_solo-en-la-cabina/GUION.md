@@ -138,7 +138,7 @@ Es decir: depende de la aerolínea con la que vueles.
 ---
 
 ## CAPÍTULO 5 · «NOCHEBUENA» (10:40)
-VOZ: Y ahora, lo que pasó esta última Nochebuena.
+VOZ: Y ahora, lo que pasó esta última Nochebuena, según la prensa estadounidense.
 Veinticuatro de diciembre de 2026. Un vuelo de United Airlines, de Boston a Denver. En plena tormenta de Nochebuena.
 Poco después de despegar, el copiloto queda incapacitado.
 El comandante lo comunica a control: está solo en la cabina, y a bordo no hay ningún otro piloto.
