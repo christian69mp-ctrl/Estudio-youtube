@@ -92,5 +92,10 @@ Preguntas: ¿es profesional? · ¿lo harían así los grandes? · ¿capta, engan
 - **Arreglo (v7):** fuera esos tres clips; solo se vuelven a renderizar las 27 filas cuyo fondo cambia.
 - **¿Como los grandes?** Más cerca, pero falta archivo real del caso, y la Audiencia Nacional sale con vista genérica de Madrid mientras no lleguen las fotos de Wikimedia.
 
+### v7 (27/12) · 15:07 · audio −14,5 LUFS / −1,2 dBTP
+- **Resuelto:** «UN MÓVIL» (1:44) y «O ESO PARECÍA» (6:12) se leen bien.
+- **Fallos:** quedan tres planos casi negros. Son «SIN SALIR» (7:32) y los dos del cierre (14:44-14:48), porque en ese tramo el clip elegido es oscuro.
+- **Arreglo (v8):** se aclaran solo los fotogramas de fondo con luminancia media por debajo de 38, con una ganancia máxima de ×2,2, y se vuelven a renderizar las 9 filas afectadas.
+
 ## 5. Sonido · 6. Título y miniatura · 7. Short
 - Pendiente.

@@ -102,6 +102,13 @@ def segmentos():
 
 
 # ------------------------------------------------------------------ fondos
+def _aclara(fr):
+    m = float(fr[::8, ::8].mean())
+    if m >= 38: return fr
+    g = min(2.2, 50 / max(m, 8))
+    return np.clip(fr.astype(np.float32) * g, 0, 255).astype(np.uint8)
+
+
 def frames_fondo(src, n, seed, mov):
     """Devuelve generador de n frames RGB (np) del clip o foto con movimiento."""
     rng = random.Random(seed)
@@ -127,7 +134,7 @@ def frames_fondo(src, n, seed, mov):
         b = pr.stdout.read(W * HH * 3)
         if len(b) < W * HH * 3:
             b = last if last is not None else bytes(W * HH * 3)
-        last = b; yield np.frombuffer(b, np.uint8).reshape(HH, W, 3)
+        last = b; yield _aclara(np.frombuffer(b, np.uint8).reshape(HH, W, 3))
     pr.stdout.close(); pr.wait()
 
 
