@@ -1,13 +1,40 @@
 {
- "madrid_noche": [
+ "madrid_dia": [
   {
-   "id": 29431,
-   "tags": "Madrid, Spain, Plaza de Cibeles, night, city, traffic, taxi, car, bus, motorcycle, fountain, Christmas lights, illuminat",
-   "dur": 37,
+   "id": 217381,
+   "tags": "Spanish flag, Spain, Madrid, cityscape, flagpole, waving, wind, aerial view, urban, architecture, rooftop, plaza, skylin",
+   "dur": 19,
+   "w": 2560,
+   "url": "https://cdn.pixabay.com/video/2024/06/19/217381_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2024/06/19/217381_medium.jpg",
+   "autor": "u_bjyc1i1rm9"
+  },
+  {
+   "id": 138613,
+   "tags": "Madrid, Spain, city, cityscape, urban, skyline, building, apartment building, residential, architecture, tree, park, clo",
+   "dur": 56,
    "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2019/11/24/29431-375445458_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/11/24/29431-375445458_medium.jpg",
-   "autor": "Carlos_Bonilla_Miranda"
+   "url": "https://cdn.pixabay.com/video/2022/11/11/138613-770315543_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2022/11/11/138613-770315543_medium.jpg",
+   "autor": "BreakDownPictures"
+  },
+  {
+   "id": 198064,
+   "tags": "Madrid, Spain, skyline, cityscape, city, urban, architecture, skyscraper, rooftop, residential building, business distri",
+   "dur": 40,
+   "w": 3840,
+   "url": "https://cdn.pixabay.com/video/2024/01/25/198064-906522419_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2024/01/25/198064-906522419_medium.jpg",
+   "autor": "LaDoncella"
+  },
+  {
+   "id": 31956,
+   "tags": "dubai, skyline, architecture, skyscraper, sunset, cityscape, downtown, emirates, clouds, urban, landscape, modern, metro",
+   "dur": 16,
+   "w": 3840,
+   "url": "https://cdn.pixabay.com/video/2020/02/05/31956-389724705_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2020/02/05/31956-389724705_medium.jpg",
+   "autor": "RicardoVallejos"
   },
   {
    "id": 21985,
@@ -19,1541 +46,61 @@
    "autor": "SAHN_VIT"
   },
   {
-   "id": 21116,
-   "tags": "Seoul, street, night, neon, traffic, lights, road, cars, vehicles, people, movement, urban, cityscape, buildings, crossw",
-   "dur": 7,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2019/02/01/21116-315137080_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/02/01/21116-315137080_medium.jpg",
-   "autor": "RafterJr72"
+   "id": 46637,
+   "tags": "silhouette, bridge, guitar, music, night, cityscape, twilight, lights, reflection, outdoor, serenity, evening, performan",
+   "dur": 24,
+   "w": 1920,
+   "url": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2020/08/07/46637-448480646_medium.jpg",
+   "autor": "thuanvo"
   },
   {
-   "id": 19627,
-   "tags": "street, traffic, cars, city, night, view, vehicle, skyscrapers, fast, dynamics, transportation, modern, luxury, lit, roa",
+   "id": 91744,
+   "tags": "skyscrapers, cityscape, urban, aerial, architecture, buildings, modern, city, skyline, glassy, tall, metropolitan, busin",
    "dur": 17,
    "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2018/11/29/19627-304735769_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2018/11/29/19627-304735769_medium.jpg",
-   "autor": "JoteF"
+   "url": "https://cdn.pixabay.com/video/2021/10/12/91744-636709154_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2021/10/12/91744-636709154_medium.jpg",
+   "autor": "KM007_"
   },
   {
-   "id": 28860,
-   "tags": "night, city, city-lights, blurry, blur, background, colorful, traffic, cars, red, macro, detail, bokeh, circles, road, m",
-   "dur": 14,
+   "id": 221180,
+   "tags": "sky, clouds, sunrays, cloudy, atmospheric, light, rays, weather, dark, blue, dramatic, skyline, nature, outdoors, overca",
+   "dur": 15,
    "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2019/11/08/28860-372055467_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/11/08/28860-372055467_medium.jpg",
-   "autor": "FreeCreativeStuff"
-  },
+   "url": "https://cdn.pixabay.com/video/2024/07/14/221180_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2024/07/14/221180_medium.jpg",
+   "autor": "KreativPixel"
+  }
+ ],
+ "tejados": [
   {
-   "id": 180386,
-   "tags": "intersection, traffic, cars, night, urban, cityscape, pedestrian, lights, movement, streets, osaka, japan, busy, aerial,",
-   "dur": 31,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2023/09/13/180386-864121573_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/09/13/180386-864121573_medium.jpg",
-   "autor": "Kanenori"
-  },
-  {
-   "id": 3134,
-   "tags": "city, night, lights, urban, cityscape, skyline, architecture, skyscraper, downtown, business, metropolitan, evening, dar",
-   "dur": 54,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_medium.jpg",
-   "autor": "Life-Of-Vids"
-  },
-  {
-   "id": 21118,
-   "tags": "Seoul, traffic, cars, city, lights, South Korea, night, street, urban, buildings, aerial, cityscape, road, movement, bus",
-   "dur": 6,
+   "id": 217381,
+   "tags": "Spanish flag, Spain, Madrid, cityscape, flagpole, waving, wind, aerial view, urban, architecture, rooftop, plaza, skylin",
+   "dur": 19,
    "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2019/02/01/21118-315137091_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/02/01/21118-315137091_medium.jpg",
-   "autor": "RafterJr72"
-  }
- ],
- "guadarrama": [
-  {
-   "id": 35419,
-   "tags": "star, night, sky, mountain, dark, space, astronomy, celestial, silhouette, landscape, horizon, rock, bright-star, Guadar",
-   "dur": 8,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2020/04/08/35419-407130859_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/04/08/35419-407130859_medium.jpg",
-   "autor": "vjgalaxy"
+   "url": "https://cdn.pixabay.com/video/2024/06/19/217381_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2024/06/19/217381_medium.jpg",
+   "autor": "u_bjyc1i1rm9"
   },
   {
-   "id": 285663,
-   "tags": "starry, night, sky, milky-way, clouds, log-cabin, forest, nature, astronomy, galaxy, stars, trees, wooden-house, night-s",
-   "dur": 27,
-   "w": 2160,
-   "url": "https://cdn.pixabay.com/video/2025/06/13/285663_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/06/13/285663_medium.jpg",
-   "autor": "Kanenori"
-  },
-  {
-   "id": 90877,
-   "tags": "aurora, borealis, northern, lights, sky, night, stars, celestial, nature, glow, green, atmospheric, phenomenon, earth, c",
-   "dur": 30,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2021/10/05/90877-629483574_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/10/05/90877-629483574_medium.jpg",
-   "autor": "6696758"
-  },
-  {
-   "id": 183279,
-   "tags": "stars, night, sky, glowing, loop, sparkle, background, blue, dark, twinkling, universe, cosmic, shimmer, midnight, space",
-   "dur": 10,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2023/10/02/183279-870457579_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/10/02/183279-870457579_medium.jpg",
-   "autor": "TIMETORELAXSCREENSAVER"
-  },
-  {
-   "id": 137664,
-   "tags": "wise-men, camels, star, night-sky, nativity, journey, biblical-scene, christian-theme, star-of-bethlehem, blue, silhouet",
-   "dur": 15,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2022/11/04/137664-767484509_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2022/11/04/137664-767484509_medium.jpg",
-   "autor": "jeffjacobs1990"
-  },
-  {
-   "id": 7093,
-   "tags": "moon, moonlight, night, full-moon, sky, darkness, night-shot, mystical, eerie, ghostly, clouds, creepy, gloomy, spooky, ",
-   "dur": 30,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2017/01/07/7093-198553482_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2017/01/07/7093-198553482_medium.jpg",
-   "autor": "Hans"
-  },
-  {
-   "id": 73478,
-   "tags": "star, night sky, space, astronomy, universe, cosmos, celestial, star trail, long exposure, time-lapse, meteor, shooting ",
-   "dur": 21,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2021/05/08/73478-548608753_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/05/08/73478-548608753_medium.jpg",
-   "autor": "11514282"
-  },
-  {
-   "id": 202877,
-   "tags": "mountain, landscape, night, snow, stars, silhouette, japan, serene, majestic, sky, scenery, tranquil, beautiful, clouds,",
-   "dur": 12,
+   "id": 198064,
+   "tags": "Madrid, Spain, skyline, cityscape, city, urban, architecture, skyscraper, rooftop, residential building, business distri",
+   "dur": 40,
    "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2024/03/04/202877-919288692_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2024/03/04/202877-919288692_medium.jpg",
-   "autor": "Kanenori"
-  }
- ],
- "ventana_mujer": [
-  {
-   "id": 131567,
-   "tags": "woman, sadness, melancholy, rain, raindrop, window, night, candle, moon, portrait, reflection, grief, mourning, solitude",
-   "dur": 36,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2022/09/16/131567-750721076_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2022/09/16/131567-750721076_medium.jpg",
-   "autor": "Eartvideos"
+   "url": "https://cdn.pixabay.com/video/2024/01/25/198064-906522419_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2024/01/25/198064-906522419_medium.jpg",
+   "autor": "LaDoncella"
   },
   {
-   "id": 315095,
-   "tags": "studies, reading, studying, home, window, nature, panorama, bedroom, study, books, drinking coffee, coffee, woman studyi",
-   "dur": 6,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2025/11/11/315095_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/11/11/315095_medium.jpg",
-   "autor": "camilatpb"
-  },
-  {
-   "id": 379303,
-   "tags": "woman, night, wake-up, sleeping, bed, dark-room, disturbance, emotion, lighting, bedroom, curtains, window, nightgown, d",
-   "dur": 10,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2026/09/27/379303_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2026/09/27/379303_medium.jpg",
-   "autor": "stephansigg"
-  },
-  {
-   "id": 388359,
-   "tags": "night, couple, love, romantic, relationship, man, woman, nature, stars, window, silhouette, intimate, emotional, gaze, s",
-   "dur": 10,
-   "w": 1440,
-   "url": "https://cdn.pixabay.com/video/2026/11/11/388359_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2026/11/11/388359_medium.jpg",
-   "autor": "SMitra"
-  },
-  {
-   "id": 381882,
-   "tags": "moonlit, night, woman, serene, peaceful, portrait, stargazing, moonlight, indoor, reflection, traditional, earrings, sar",
-   "dur": 9,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2026/10/10/381882_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2026/10/10/381882_medium.jpg",
-   "autor": "SMitra"
-  },
-  {
-   "id": 11722,
-   "tags": "rain, window, drops, dripping, night, light, wet, raindrops, reflection, storm, mood, dark, atmosphere, glass, blurred, ",
-   "dur": 33,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_medium.jpg",
-   "autor": "Iconikmg"
-  },
-  {
-   "id": 159306,
-   "tags": "moon, window, water, night, reflection, nature, calm, landscape, evening, quiet, serene, tranquil, night-sky, moonlight,",
-   "dur": 7,
-   "w": 1080,
-   "url": "https://cdn.pixabay.com/video/2023/04/17/159306-818469320_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/04/17/159306-818469320_medium.jpg",
-   "autor": "Drjhony"
-  },
-  {
-   "id": 40797,
-   "tags": "silhouette, cityscape, night, urban, thinking, reflection, window, light, traffic, buildings, contemplation, darkness, l",
-   "dur": 16,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2020/06/01/40797-426939500_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/06/01/40797-426939500_medium.jpg",
-   "autor": "yogobunny"
-  }
- ],
- "persiana": [
-  {
-   "id": 94093,
-   "tags": "cat, domestic-cat, tabby, feline, pet, animal, face, close-up, profile, whisker, eye, green-eye, fur, curious, alert, wi",
-   "dur": 28,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/10/31/94093-641767815_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/10/31/94093-641767815_medium.jpg",
-   "autor": "moshehar"
-  },
-  {
-   "id": 173507,
-   "tags": "cat, animal, tabby, domestic cat, feline, close-up, profile, window, window blind, gaze, looking, curious, pet, whisker,",
-   "dur": 27,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2023/07/27/173507-849651799_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/07/27/173507-849651799_medium.jpg",
-   "autor": "shaqib95"
-  },
-  {
-   "id": 180216,
-   "tags": "venetian blind, window blind, window, slat, horizontal, sunlight, daylight, shadow, stripe, pattern, interior, home, pri",
-   "dur": 15,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2023/09/12/180216-863744478_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/09/12/180216-863744478_medium.jpg",
-   "autor": "TonyDias7"
-  },
-  {
-   "id": 96050,
-   "tags": "window blind, venetian blind, slat, horizontal, stripe, line, window covering, shade, texture, pattern, surface, backgro",
-   "dur": 15,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2021/11/13/96050-646236715_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/11/13/96050-646236715_medium.jpg",
-   "autor": "tommyvideo"
-  },
-  {
-   "id": 96151,
-   "tags": "venetian blind, window, slat, horizontal, stripe, shadow, sunlight, light, texture, pattern, close-up, interior, window ",
-   "dur": 15,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2021/11/13/96151-651410517_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/11/13/96151-651410517_medium.jpg",
-   "autor": "tommyvideo"
-  },
-  {
-   "id": 96150,
-   "tags": "venetian blind, window blind, slat, horizontal, stripe, shadow, sunlight, backlight, window, interior, privacy, shade, t",
-   "dur": 15,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2021/11/13/96150-651410514_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/11/13/96150-651410514_medium.jpg",
-   "autor": "tommyvideo"
-  },
-  {
-   "id": 11722,
-   "tags": "rain, window, drops, dripping, night, light, wet, raindrops, reflection, storm, mood, dark, atmosphere, glass, blurred, ",
-   "dur": 33,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_medium.jpg",
-   "autor": "Iconikmg"
-  },
-  {
-   "id": 28236,
-   "tags": "rain, raindrop, wet, water, window, drop, weather, droplets, blue, rainy, dark, gloomy, city, glass, stormy, urban, back",
-   "dur": 15,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2019/10/24/28236-368501609_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/10/24/28236-368501609_medium.jpg",
-   "autor": "lawlaw91"
-  }
- ],
- "pasillo": [
-  {
-   "id": 55528,
-   "tags": "modern architecture, apartment building, corridor, balcony, hallway, white wall, sliding door, glass door, railing, sunl",
-   "dur": 13,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2020/11/07/55528-501275361_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/11/07/55528-501275361_medium.jpg",
-   "autor": "tommyvideo"
-  },
-  {
-   "id": 114253,
-   "tags": "elevator, elevator door, sliding door, door opening, metal, interior, building, modern, technology, transport, vertical ",
-   "dur": 7,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2022/04/17/114253-700585820_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2022/04/17/114253-700585820_medium.jpg",
-   "autor": "Kmeel_com"
-  },
-  {
-   "id": 143158,
-   "tags": "man, adult, sneaker, shoe, shoelace, tying-shoes, dressing, hallway, apartment, doorway, home, departure, walking, stair",
-   "dur": 21,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2022/12/16/143158-781991192_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2022/12/16/143158-781991192_medium.jpg",
-   "autor": "muhammedguv"
-  },
-  {
-   "id": 36510,
-   "tags": "airport, people, crowd, busy, hallway, commuters, indoors, movement, walking, tiled-floor, airport-terminal, casual-clot",
+   "id": 22226,
+   "tags": "sierra, guadarrama, madrid, darling, mountain, point of view, landscape, valley, clouds, time-lapse, field, timelapse",
    "dur": 11,
    "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2020/04/18/36510-411342239_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/04/18/36510-411342239_medium.jpg",
-   "autor": "Joker911"
+   "url": "https://cdn.pixabay.com/video/2019/03/22/22226-326032545_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2019/03/22/22226-326032545_medium.jpg",
+   "autor": "vjgalaxy"
   },
-  {
-   "id": 28237,
-   "tags": "house, door, open, dark, shadowy, creepy, haunted, fear, mysterious, horror, hallway, eerie, interior, windows, floor, s",
-   "dur": 68,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2019/10/24/28237-368501613_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/10/24/28237-368501613_medium.jpg",
-   "autor": "Jacques_Barrette"
-  },
-  {
-   "id": 5165,
-   "tags": "hole, fire, smoke, explosion, tunnel, animation, 3d, game, hallway",
-   "dur": 10,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2016/09/13/5165-183709910_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2016/09/13/5165-183709910_medium.jpg",
-   "autor": "tommyvideo"
-  },
-  {
-   "id": 20837,
-   "tags": "hallway, dark, corridor, dim, mystery, scary, path, hall, old, walls, building, decay, broken, lights, flickering, aband",
-   "dur": 7,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2019/01/19/20837-312432073_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/01/19/20837-312432073_medium.jpg",
-   "autor": "harambewashere2016"
-  },
-  {
-   "id": 39890,
-   "tags": "office, teamwork, collaboration, corridor, conversation, business, walking, planning, project, indoors, corporate, casua",
-   "dur": 12,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2020/05/23/39890-423345734_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/05/23/39890-423345734_medium.jpg",
-   "autor": "AlexKopeykin"
-  }
- ],
- "movil": [
-  {
-   "id": 1110,
-   "tags": "smartphone, touchscreen, scrolling, hands, navigation, device, electronics, technology, interaction, user, mobiledevice,",
-   "dur": 7,
-   "w": 1280,
-   "url": "https://cdn.pixabay.com/video/2015/10/19/1110-142930245_medium.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2015/10/19/1110-142930245_medium.jpg",
-   "autor": "DistillVideos"
-  },
-  {
-   "id": 47743,
-   "tags": "phone, smartphone, hand, touchscreen, typing, texting, mobile, communication, technology, device, close-up, screen, mess",
-   "dur": 7,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2020/08/21/47743-452143732_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/08/21/47743-452143732_medium.jpg",
-   "autor": "crew_jak"
-  },
-  {
-   "id": 29684,
-   "tags": "green screen, bell icon, subscribe button, hand holding phone, smartphone interface, social media, like icon, dislike ic",
-   "dur": 13,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2019/11/30/29684-377510615_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/11/30/29684-377510615_medium.jpg",
-   "autor": "technicpariksha"
-  },
-  {
-   "id": 36705,
-   "tags": "phone, smartphone, wallet, cash, coin, banknote, incoming call, ringing, hand, picking up, bedside table, wood, personal",
-   "dur": 19,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2020/04/20/36705-412858370_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/04/20/36705-412858370_medium.jpg",
-   "autor": "Lolo_btl"
-  },
-  {
-   "id": 381480,
-   "tags": "hand, smartphone, notification, email, digital, message, communication, technology, smart device, icon, screen, alert, m",
-   "dur": 10,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2026/10/08/381480_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2026/10/08/381480_medium.jpg",
-   "autor": "Fahimniazi"
-  },
-  {
-   "id": 38084,
-   "tags": "woman, phone, smartphone, technology, mobile, telephone, cellphone, person, female, wireless, device, media, communicati",
-   "dur": 8,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_medium.jpg",
-   "autor": "mephala1980"
-  },
-  {
-   "id": 202987,
-   "tags": "phone, smartphone, mobile, hands, typing, texting, digital, screen, communication, portable, device, touchscreen, techno",
-   "dur": 15,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2024/03/04/202987-919379330_medium.jpg",
-   "autor": "Natures_Embrace"
-  },
-  {
-   "id": 1360,
-   "tags": "social, media, smartphone, internet, technology, business, communication, network, mobile, connection, screen, wireless,",
-   "dur": 20,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2015/11/25/1360-147055409_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2015/11/25/1360-147055409_medium.jpg",
-   "autor": "Activedia"
-  }
- ],
- "agua": [
-  {
-   "id": 81241,
-   "tags": "production, factory, bottles, liquid, conveyor, automated, industrial, filling, equipment, manufacturing, technology, pr",
-   "dur": 9,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/07/12/81241-576082910_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/07/12/81241-576082910_medium.jpg",
-   "autor": "PrakashChavda"
-  },
-  {
-   "id": 81172,
-   "tags": "water, glass, pouring, bubble, splash, filling, clear, transparent, hydration, refreshment, beverage, liquid, close-up, ",
-   "dur": 30,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2021/07/12/81172-576222169_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/07/12/81172-576222169_medium.jpg",
-   "autor": "TPMotion"
-  },
-  {
-   "id": 3708,
-   "tags": "wine, red wine, pouring, wine glass, glass, demijohn, bottle, hand, beverage, alcoholic beverage, liquid, filling, servi",
-   "dur": 23,
-   "w": 1280,
-   "url": "https://cdn.pixabay.com/video/2016/07/05/3708-173505143_medium.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2016/07/05/3708-173505143_medium.jpg",
-   "autor": "Luiz-Jorge-Artista"
-  },
-  {
-   "id": 71900,
-   "tags": "water, plastic cup, pouring, water stream, overflow, splash, bubble, clear, transparent, liquid, drink, refreshment, hyd",
-   "dur": 66,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2021/04/22/71900-540475446_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/04/22/71900-540475446_medium.jpg",
-   "autor": "AlfLucio"
-  },
-  {
-   "id": 4315,
-   "tags": "milk, bottle, pouring, organic milk, almond milk, drink, white, glass, dairy, calcium, product, fresh, liquid, natural, ",
-   "dur": 27,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2016/08/08/4315-178218581_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2016/08/08/4315-178218581_medium.jpg",
-   "autor": "bottlein"
-  },
-  {
-   "id": 8253,
-   "tags": "water, pouring, glass, drinking-glass, liquid, clear, transparent, bubble, flow, filling, close-up, hydration, refreshme",
-   "dur": 14,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2017/03/08/8253-207598596_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2017/03/08/8253-207598596_medium.jpg",
-   "autor": "Coverr-Free-Footage"
-  },
-  {
-   "id": 218339,
-   "tags": "plastic bottle, plastic waste, litter, pollution, water pollution, riverbank, river, water, debris, branch, twig, driftw",
-   "dur": 17,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2024/06/26/218339_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2024/06/26/218339_medium.jpg",
-   "autor": "NickyPe"
-  },
-  {
-   "id": 8281,
-   "tags": "water, bottle, drinking, hydration, health, plastic, nature, refreshing, thirst, person, close-up, outdoor, clear, dayli",
-   "dur": 7,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2017/03/10/8281-208046155_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2017/03/10/8281-208046155_medium.jpg",
-   "autor": "Lademenorca"
-  }
- ],
- "linterna": [
-  {
-   "id": 200941,
-   "tags": "flashlight, person, hood, search, exploration, darkness, night, beam, light, handheld, illumination, silhouette, suspens",
-   "dur": 28,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2024/02/17/200941-914521062_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2024/02/17/200941-914521062_medium.jpg",
-   "autor": "conte_public"
-  },
-  {
-   "id": 130878,
-   "tags": "room, desk, vintage, candle, window, snow, winter, clock, dark, quiet, office, antique, meditation, soothing, peaceful, ",
-   "dur": 60,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2022/09/11/130878-748595919_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2022/09/11/130878-748595919_medium.jpg",
-   "autor": "Joe_hackney"
-  },
-  {
-   "id": 136334,
-   "tags": "background, room, dark, fireplace, fire, light, shadows, wall, dresser, old, vintage, ambience, relaxing, screensaver, l",
-   "dur": 66,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2022/10/24/136334-764387851_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2022/10/24/136334-764387851_medium.jpg",
-   "autor": "Joe_hackney"
-  },
-  {
-   "id": 106622,
-   "tags": "piano, grand piano, candle, candlelight, armchair, window, bare tree, forest, night, darkness, gothic, haunted, spooky, ",
-   "dur": 60,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2022/02/03/106622-673570439_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2022/02/03/106622-673570439_medium.jpg",
-   "autor": "Joe_hackney"
-  },
-  {
-   "id": 172144,
-   "tags": "bedroom, bed, interior, room, city, night, window, skyline, skyscraper, apartment, modern, luxury, lamp, blue, purple, d",
-   "dur": 30,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2023/07/19/172144-846731218_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/07/19/172144-846731218_medium.jpg",
-   "autor": "briroseee"
-  },
-  {
-   "id": 156473,
-   "tags": "living room, fireplace, fire, sofa, armchair, window, lamp, coffee table, rug, cozy, interior, evening, night, warm ligh",
-   "dur": 60,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2023/03/28/156473-812592018_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/03/28/156473-812592018_medium.jpg",
-   "autor": "Shayea_Kim"
-  },
-  {
-   "id": 46679,
-   "tags": "blue smoke, smoke, smoke plume, billowing, swirling, vapor, fog, mist, haze, cloud, abstract, dark, black background, at",
-   "dur": 15,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2020/08/08/46679-448489453_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/08/08/46679-448489453_medium.jpg",
-   "autor": "Gam-Ol"
-  },
-  {
-   "id": 293085,
-   "tags": "woman, cardio, workout, hiit, home fitness, intense, training, high intensity, living room, fitness, active, strength tr",
-   "dur": 23,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2025/07/23/293085_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/07/23/293085_medium.jpg",
-   "autor": "RainMeditateHub"
-  }
- ],
- "tele": [
-  {
-   "id": 264755,
-   "tags": "child, television, green screen, chroma key, watching, living room, sofa, back view, home, entertainment, screen, group,",
-   "dur": 10,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2025/03/14/264755_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/03/14/264755_medium.jpg",
-   "autor": "izhar-ahamed"
-  },
-  {
-   "id": 21723,
-   "tags": "robin, bird, forest, nature, spring, flying, feathers, animal, wildlife, perched, moss, woodland, brown, green, songbird",
-   "dur": 21,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2019/02/28/21723-320725678_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/02/28/21723-320725678_medium.jpg",
-   "autor": "federicomaderno"
-  },
-  {
-   "id": 345244,
-   "tags": "kingfisher, bird, wildlife, river, branch, waterside, colorful, beak, plumage, nature, perched, watching, hunting, still",
-   "dur": 10,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2026/04/08/345244_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2026/04/08/345244_medium.jpg",
-   "autor": "danydory"
-  },
-  {
-   "id": 92653,
-   "tags": "deer, red deer, stag, antler, hind, calf, herd, animal family, nuzzling, resting, forest, meadow, grass, woodland, wildl",
-   "dur": 32,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/10/20/92653-637274968_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/10/20/92653-637274968_medium.jpg",
-   "autor": "NickyPe"
-  },
-  {
-   "id": 61699,
-   "tags": "woman, watching television, television, blanket, sofa, home, indoors, relaxation, portrait, tattoo, brunette, screen, ev",
-   "dur": 21,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/01/11/61699-500316062_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/01/11/61699-500316062_medium.jpg",
-   "autor": "Engin_Akyurt"
-  },
-  {
-   "id": 61702,
-   "tags": "woman, television, indoor, home, relax, health, night, watching, alone, calm, comfortable, sitting, quarantine, pensive,",
-   "dur": 22,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/01/11/61702-500316065_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/01/11/61702-500316065_medium.jpg",
-   "autor": "Engin_Akyurt"
-  },
-  {
-   "id": 61705,
-   "tags": "woman, chocolate-hazelnut-spread, hazelnut, chocolate, spoon, jar, eating, tasting, snack, dessert, sweet, indulgence, c",
-   "dur": 24,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/01/11/61705-500316058_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/01/11/61705-500316058_medium.jpg",
-   "autor": "Engin_Akyurt"
-  },
-  {
-   "id": 27228,
-   "tags": "tv static, glitch, digital noise, interference, signal distortion, retro, screen error, tech effect, chaos, horizontal l",
-   "dur": 50,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2019/09/25/27228-362518551_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/09/25/27228-362518551_medium.jpg",
-   "autor": "RAHADstudio"
-  }
- ],
- "atasco": [
-  {
-   "id": 2347,
-   "tags": "sidewalk, traffic jam, cars, traffic, road, jam, city, street, urban, busy, rush hour, parking, rainy",
-   "dur": 43,
-   "w": 1280,
-   "url": "https://cdn.pixabay.com/video/2016/02/29/2347-157269979_medium.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2016/02/29/2347-157269979_medium.jpg",
-   "autor": "Life-Of-Vids"
-  },
-  {
-   "id": 84970,
-   "tags": "road, traffic, sunset, sun, moscow, horizon, sky, city, rays, skyscrapers, cars, evening, summer, jam, moscow-city, land",
-   "dur": 43,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/08/13/84970-587646749_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/08/13/84970-587646749_medium.jpg",
-   "autor": "alexborodai"
-  },
-  {
-   "id": 216369,
-   "tags": "Taipei, Taiwan, city, night, traffic, highway, light trail, skyscraper, high-rise, architecture, metropolis, cityscape, ",
-   "dur": 24,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2024/06/12/216369_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2024/06/12/216369_medium.jpg",
-   "autor": "MagicTV"
-  },
-  {
-   "id": 23712,
-   "tags": "asia, thailand, bangkok, traffic, busy, crowded, car, traffic-jam, road, urban, cityscape, transportation, commute, high",
-   "dur": 21,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2019/05/15/23712-337108764_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/05/15/23712-337108764_medium.jpg",
-   "autor": "wcw6900"
-  },
-  {
-   "id": 171238,
-   "tags": "Seoul, South Korea, aerial view, drone, intersection, road, traffic, car, taxi, bus, crosswalk, traffic jam, downtown, c",
-   "dur": 20,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2023/07/12/171238-845081816_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/07/12/171238-845081816_medium.jpg",
-   "autor": "SAHN_VIT"
-  },
-  {
-   "id": 10881,
-   "tags": "traffic, snow, winter, cars, traffic-jam, traffic-light, busy, road, cold, ice, street, frost, transportation, season, v",
-   "dur": 20,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2017/07/23/10881-226635366_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2017/07/23/10881-226635366_medium.jpg",
-   "autor": "Life-Of-Vids"
-  },
-  {
-   "id": 140078,
-   "tags": "traffic jam, car, bus, taxi, road, intersection, city, night, Taipei, Taiwan, Asia, city gate, historic architecture, he",
-   "dur": 23,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2022/11/22/140078-774032962_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2022/11/22/140078-774032962_medium.jpg",
-   "autor": "MagicTV"
-  },
-  {
-   "id": 215305,
-   "tags": "Brisbane, Australia, bridge, freeway, traffic, traffic jam, aerial view, drone, car, bus, river, city skyline, skyscrape",
-   "dur": 18,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2024/06/04/215305_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2024/06/04/215305_medium.jpg",
-   "autor": "JamesBarley1985"
-  }
- ],
- "miran_cielo": [
-  {
-   "id": 185947,
-   "tags": "tree, trunk, branch, canopy, leaf, foliage, autumn, orange, nature, forest, woodland, low-angle, upward, sky, deciduous,",
-   "dur": 35,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2023/10/21/185947-876963225_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/10/21/185947-876963225_medium.jpg",
-   "autor": "CarolAnneChapman"
-  },
-  {
-   "id": 84973,
-   "tags": "people, sunset, stroll, moscow, sky, park, evening, walk, sunset-glow, urban, cityscape, leisure, outdoors, tourism, war",
-   "dur": 10,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/08/13/84973-587646755_medium.jpg",
-   "autor": "alexborodai"
-  },
-  {
-   "id": 253997,
-   "tags": "kiss, love, together, father, family, baby, parent, child, dad, man, people, happy, play, girl, cold, winter, snow, look",
-   "dur": 8,
-   "w": 2160,
-   "url": "https://cdn.pixabay.com/video/2025/01/22/253997_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/01/22/253997_medium.jpg",
-   "autor": "iddea_photo"
-  },
-  {
-   "id": 20454,
-   "tags": "walk, couple, romantic, sky, romance, lovers, retirement, lifestyle, happiness, stroll, silhouettes, peaceful, love, tru",
-   "dur": 28,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2019/01/04/20454-309694522_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/01/04/20454-309694522_medium.jpg",
-   "autor": "ChristianBodhi"
-  },
-  {
-   "id": 44702,
-   "tags": "path, people, helicopter, mountains, hiking, summer, alpine, transport, nature, landscape, clouds, forest, valley, scene",
-   "dur": 45,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2020/07/14/44702-439940419_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/07/14/44702-439940419_medium.jpg",
-   "autor": "adege"
-  },
-  {
-   "id": 397,
-   "tags": "woodhouse's toad, animal, frog, amphibian, toad, water, slimy, eyes, looking, nostrils",
-   "dur": 7,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2015/08/12/397-136134968_medium.jpg",
-   "autor": "FlickrVideos"
-  },
-  {
-   "id": 3627,
-   "tags": "shoes, walking, feet, legs, crowd, people, city, urban, movement, footwear, street, busy, activity, fashion, sidewalk, s",
-   "dur": 16,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_medium.jpg",
-   "autor": "Coverr-Free-Footage"
-  },
-  {
-   "id": 21116,
-   "tags": "Seoul, street, night, neon, traffic, lights, road, cars, vehicles, people, movement, urban, cityscape, buildings, crossw",
-   "dur": 7,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2019/02/01/21116-315137080_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/02/01/21116-315137080_medium.jpg",
-   "autor": "RafterJr72"
-  }
- ],
- "colegio": [
-  {
-   "id": 46624,
-   "tags": "student, school, school hallway, face mask, protective mask, walking, green uniform, education, corridor, health, infect",
-   "dur": 10,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2020/08/07/46624-448480607_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/08/07/46624-448480607_medium.jpg",
-   "autor": "tomalauphi"
-  },
-  {
-   "id": 372550,
-   "tags": "boy, hallway, architecture, interior, walking, blue, lighting, school, building, corridor, youth, casual, perspective, d",
-   "dur": 5,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2026/08/25/372550_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2026/08/25/372550_medium.jpg",
-   "autor": "u_9527拾叁"
-  },
-  {
-   "id": 43730,
-   "tags": "gymnasium, school, interior, basketball, basketball-hoop, sports-hall, court, bleacher, divider-net, wooden-beam, ceilin",
-   "dur": 27,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2020/07/03/43730-436797195_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/07/03/43730-436797195_medium.jpg",
-   "autor": "LadislavBur"
-  },
-  {
-   "id": 147913,
-   "tags": "student, school, education, learning, book, textbook, notebook, hijab, headscarf, uniform, school uniform, female studen",
-   "dur": 10,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2023/01/25/147913-792824124_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/01/25/147913-792824124_medium.jpg",
-   "autor": "u_vqum2987vh"
-  },
-  {
-   "id": 147910,
-   "tags": "school, classroom, education, student, woman, hijab, headscarf, walking, entrance, doorway, interior, school-corridor, o",
-   "dur": 12,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2023/01/25/147910-792824112_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/01/25/147910-792824112_medium.jpg",
-   "autor": "u_vqum2987vh"
-  },
-  {
-   "id": 9953,
-   "tags": "corridor, hallway, school, interior, empty, perspective, vanishing-point, fluorescent-light, bulletin-board, carpet, tra",
-   "dur": 6,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2017/06/14/9953-222013838_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2017/06/14/9953-222013838_medium.jpg",
-   "autor": "chrispzdenek"
-  },
-  {
-   "id": 846,
-   "tags": "library, books, corridor, windows, shelves, culture, reading, classic, modern, literature, interior, academic, knowledge",
-   "dur": 13,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2015/09/27/846-140823862_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2015/09/27/846-140823862_medium.jpg",
-   "autor": "klimkin"
-  },
-  {
-   "id": 3593,
-   "tags": "escalator, airport, terminal, moving, transport, technology, modern, walkway, perspective, architecture, indoors, glass,",
-   "dur": 20,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2016/06/27/3593-172488287_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2016/06/27/3593-172488287_medium.jpg",
-   "autor": "Life-Of-Vids"
-  }
- ],
- "telescopio": [
-  {
-   "id": 313000,
-   "tags": "moon, heaven, clouds, telescope, zoom, space, evening sky",
-   "dur": 15,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2025/10/30/313000_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/10/30/313000_medium.jpg",
-   "autor": "19168820"
-  },
-  {
-   "id": 324681,
-   "tags": "telescope, space, astronomy, science, nature, observatory, cartoon, research, ai generated",
-   "dur": 5,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2025/12/28/324681_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/12/28/324681_medium.jpg",
-   "autor": "ghasoub"
-  },
-  {
-   "id": 286798,
-   "tags": "galaxy, spiral-galaxy, universe, outer-space, star, starfield, cosmos, astronomy, deep-space, galactic-core, galaxy-disk",
-   "dur": 10,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2025/06/19/286798_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/06/19/286798_medium.jpg",
-   "autor": "JustinVinicius"
-  },
-  {
-   "id": 14,
-   "tags": "james webb space telescope, nasa, telescope, space, spacecraft, technology, science, satellite, orbit, observatory, spac",
-   "dur": 18,
-   "w": 1280,
-   "url": "https://cdn.pixabay.com/video/2015/08/07/14-135703617_medium.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2015/08/07/14-135703617_medium.jpg",
-   "autor": "NASA-Imagery"
-  },
-  {
-   "id": 29342,
-   "tags": "observatory, telescope, astronomy, La Palma, Canary Islands, mountain, cloud, cloudscape, sky, twilight, dusk, nightfall",
-   "dur": 8,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2019/11/22/29342-375445325_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/11/22/29342-375445325_medium.jpg",
-   "autor": "Pentapfel"
-  },
-  {
-   "id": 40040,
-   "tags": "radio telescope, dish antenna, observatory, astronomy, radio astronomy, science, research, technology, antenna, telescop",
-   "dur": 22,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2020/05/24/40040-424371537_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/05/24/40040-424371537_medium.jpg",
-   "autor": "Matthias_Groeneveld"
-  },
-  {
-   "id": 179780,
-   "tags": "radio telescope, radio telescope array, radio astronomy, antenna, dish antenna, observatory, astronomy, science, technol",
-   "dur": 30,
-   "w": 1080,
-   "url": "https://cdn.pixabay.com/video/2023/09/09/179780-862771702_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/09/09/179780-862771702_medium.jpg",
-   "autor": "Matthias_Groeneveld"
-  },
-  {
-   "id": 179775,
-   "tags": "radio telescope, radio astronomy, antenna, dish antenna, observatory, astronomy, science, technology, telecommunication,",
-   "dur": 46,
-   "w": 4096,
-   "url": "https://cdn.pixabay.com/video/2023/09/09/179775-862771690_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/09/09/179775-862771690_medium.jpg",
-   "autor": "Matthias_Groeneveld"
-  }
- ],
- "meteoro": [
-  {
-   "id": 10871,
-   "tags": "meteorites, galaxy, space, universe, falling stars, cosmos, shooting stars, night sky, astronomy, milky way, celestial, ",
-   "dur": 38,
-   "w": 3696,
-   "url": "https://cdn.pixabay.com/video/2017/07/23/10871-226635341_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2017/07/23/10871-226635341_medium.jpg",
-   "autor": "Vimeo-Free-Videos"
-  },
-  {
-   "id": 380036,
-   "tags": "meteorite, space, cosmos, universe, galaxy, impact, burning, flame, fire, explosion, fireball, night sky, astronomy, sta",
-   "dur": 9,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2026/09/30/380036_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2026/09/30/380036_medium.jpg",
-   "autor": "flutie8211"
-  },
-  {
-   "id": 297646,
-   "tags": "meteor, asteroid, ocean, impact, fire, smoke, splash, explosion, sky, water, cloud, collision, destruction, glow, storm,",
-   "dur": 10,
-   "w": 2160,
-   "url": "https://cdn.pixabay.com/video/2025/08/15/297646_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/08/15/297646_medium.jpg",
-   "autor": "doktorkleinmusic"
-  },
-  {
-   "id": 65781,
-   "tags": "stars, meteor shower, night, sky, space, meteorite, animated, overlay",
-   "dur": 8,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2021/02/20/65781-515412168_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/02/20/65781-515412168_medium.jpg",
-   "autor": "Visual_Laurence"
-  },
-  {
-   "id": 284044,
-   "tags": "ai generated, meteor, shower, atmosphere, entry, fire, space, earth, impact, sky, explosion, smoke, trails, cosmic, aste",
-   "dur": 8,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2025/06/06/284044_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/06/06/284044_medium.jpg",
-   "autor": "doktorkleinmusic"
-  },
-  {
-   "id": 12633,
-   "tags": "meteor, meteor-shower, space, night-sky, window, office, desk, person, relaxation, astronomy, galaxy, nebula, shooting-s",
-   "dur": 30,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2017/10/27/12633-241236687_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2017/10/27/12633-241236687_medium.jpg",
-   "autor": "Videomedia127cm"
-  },
-  {
-   "id": 374898,
-   "tags": "meteor, meteor-shower, starry-sky, night-sky, stars, night, shooting-star, celestial, space, astronomy, meteorite, starl",
-   "dur": 5,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2026/09/07/374898_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2026/09/07/374898_medium.jpg",
-   "autor": "Yocchi09"
-  },
-  {
-   "id": 694,
-   "tags": "fireworks, sparkles, night, pyrotechnics, explosion, celebration, event, colorful, bright, sky, festival, holiday, parti",
-   "dur": 20,
-   "w": 1280,
-   "url": "https://cdn.pixabay.com/video/2015/09/05/694-138408488_medium.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2015/09/05/694-138408488_medium.jpg",
-   "autor": "Vimeo-Free-Videos"
-  }
- ],
- "desierto": [
-  {
-   "id": 284566,
-   "tags": "namibia, nature, africa, drone, desert, sand, dunes, landscape, adventure, exploration, travel, aerial, vast, sandy, dry",
-   "dur": 20,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2025/06/09/284566_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/06/09/284566_medium.jpg",
-   "autor": "antonlukin"
-  },
-  {
-   "id": 189392,
-   "tags": "desert, sand dune, aerial view, drone, Vietnam, landscape, nature, travel, tourism, panoramic, sunlight, beige, sand, ri",
-   "dur": 13,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2023/11/17/189392-885804315_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/11/17/189392-885804315_medium.jpg",
-   "autor": "HieuNghiaMini"
-  },
-  {
-   "id": 25633,
-   "tags": "nature, sand dune, lagoon, turquoise water, white sand, aerial view, drone, landscape, shoreline, person, car, swimming,",
-   "dur": 19,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2019/07/30/25633-351374248_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/07/30/25633-351374248_medium.jpg",
-   "autor": "ninosouza"
-  },
-  {
-   "id": 70876,
-   "tags": "desert, sand, road, car, vehicle, aerial, drone, landscape, dune, arid, horizon, sky, blue, orange, travel, journey, tra",
-   "dur": 17,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/04/12/70876-536317036_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/04/12/70876-536317036_medium.jpg",
-   "autor": "Amirirani"
-  },
-  {
-   "id": 70966,
-   "tags": "desert, sand, road, aerial, drone, dune, landscape, Iran, orange, arid, wilderness, remote, travel, asphalt, straight, o",
-   "dur": 30,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/04/13/70966-536644245_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/04/13/70966-536644245_medium.jpg",
-   "autor": "Amirirani"
-  },
-  {
-   "id": 284557,
-   "tags": "namibia, nature, africa, drone, desert, sand, dunes, sea, ocean, beach, shore, arid, landscape, wilderness, coastal, sun",
-   "dur": 21,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2025/06/09/284557_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/06/09/284557_medium.jpg",
-   "autor": "antonlukin"
-  },
-  {
-   "id": 284560,
-   "tags": "coast, Namibia, Namib Desert, Atlantic Ocean, desert, sand dune, beach, shoreline, aerial view, drone, ocean, wave, road",
-   "dur": 16,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2025/06/09/284560_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/06/09/284560_medium.jpg",
-   "autor": "antonlukin"
-  },
-  {
-   "id": 284561,
-   "tags": "Namibia, nature, Africa, drone, desert, sand, dunes, sea, road, landscape, aerial, sunset, golden, horizon, wilderness, ",
-   "dur": 21,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2025/06/09/284561_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/06/09/284561_medium.jpg",
-   "autor": "antonlukin"
-  }
- ],
- "taiga": [
-  {
-   "id": 43528,
-   "tags": "forest, road, nature, landscape, view, Russia, sky, scenic, green, sunset, Siberia, field, sun, aspen, beautiful, autumn",
-   "dur": 17,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2020/07/01/43528-436237417_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/07/01/43528-436237417_medium.jpg",
-   "autor": "gorokhovyura"
-  },
-  {
-   "id": 43348,
-   "tags": "aerial, taiga, forest, winter, snow, river, valley, hill, landscape, drone, railway, wilderness, Siberia, Russia, conife",
-   "dur": 30,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2020/06/28/43348-436041507_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/06/28/43348-436041507_medium.jpg",
-   "autor": "gorokhov_yura"
-  },
-  {
-   "id": 43346,
-   "tags": "forest, road, taiga, Siberia, Russia, aerial, drone, landscape, countryside, field, farmland, agriculture, woodland, gre",
-   "dur": 19,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2020/06/28/43346-436041523_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/06/28/43346-436041523_medium.jpg",
-   "autor": "gorokhov_yura"
-  },
-  {
-   "id": 4231,
-   "tags": "Russia, Siberia, Omsk, Western Siberia, Irtysh River, sunset, evening, golden hour, river, forest, island, cityscape, sk",
-   "dur": 10,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2016/08/05/4231-177819796_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2016/08/05/4231-177819796_medium.jpg",
-   "autor": "MixailMixail"
-  },
-  {
-   "id": 43347,
-   "tags": "nature, Siberia, landscape, forest, sky, taiga, winter, Russia, aerial, drone, snow, valley, hill, river, wilderness, co",
-   "dur": 30,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2020/06/28/43347-436041510_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/06/28/43347-436041510_medium.jpg",
-   "autor": "gorokhov_yura"
-  },
-  {
-   "id": 92748,
-   "tags": "river, Katun River, Altai Mountains, Siberia, Russia, mountain, forest, conifer, valley, turquoise water, riverbank, riv",
-   "dur": 10,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/10/21/92748-637690629_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/10/21/92748-637690629_medium.jpg",
-   "autor": "nicetasiia"
-  },
-  {
-   "id": 330842,
-   "tags": "Siberia, Ergaki, Krasnoyarsk Krai, Russia, Mountain, Aerial, Drone, Rocky outcrop, Alpine meadow, Mountain lake, Conifer",
-   "dur": 27,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2026/01/28/330842_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2026/01/28/330842_medium.jpg",
-   "autor": "u_lboawwtb8r"
-  },
-  {
-   "id": 92747,
-   "tags": "bridge, suspension bridge, river, Katun River, mountain, mountain range, gorge, turquoise water, rocky landscape, drone,",
-   "dur": 40,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2021/10/21/92747-637690622_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/10/21/92747-637690622_medium.jpg",
-   "autor": "nicetasiia"
-  }
- ],
- "cristal": [
-  {
-   "id": 283533,
-   "tags": "wave, breaking, sea, ocean, water, coast, surf, tide, blue, foamy, nature, marine, power, aquatic, ripples, motion, dyna",
-   "dur": 40,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2025/06/03/283533_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/06/03/283533_medium.jpg",
-   "autor": "BlenderTimer"
-  },
-  {
-   "id": 45358,
-   "tags": "coffee, beans, caffeine, coffee-shop, aroma, pleasure, roasted, scent, luxury, slow-motion, coffee-enjoyment, drink, mot",
-   "dur": 17,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2020/07/23/45358-443057031_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/07/23/45358-443057031_medium.jpg",
-   "autor": "NickyPe"
-  },
-  {
-   "id": 168572,
-   "tags": "snowball, flower, white, spherical, shrub, bush, nature, blossom, blooming, slow-motion, viburnum, garden, foliage, land",
-   "dur": 50,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2023/06/24/168572-839370257_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/06/24/168572-839370257_medium.jpg",
-   "autor": "NickyPe"
-  },
-  {
-   "id": 181916,
-   "tags": "raindrops, rain, water, lake, rainy, droplets, wet, splashes, slow-motion, nature, peaceful, reflection, surface, serene",
-   "dur": 45,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2023/09/23/181916-867576005_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/09/23/181916-867576005_medium.jpg",
-   "autor": "NickyPe"
-  },
-  {
-   "id": 27803,
-   "tags": "yellow, liquid, paint, space, motion, macro, abstract, slow, ink, ink in water, fluid, flow, water, arts, acrylic, water",
-   "dur": 24,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/10/11/27803-365891137_medium.jpg",
-   "autor": "FreeCreativeStuff"
-  },
-  {
-   "id": 178826,
-   "tags": "flower, bee, anemone, pink, insect, nectar, honeybee, blossom, nature, slow-motion, pollination, wildlife, petal, bloom,",
-   "dur": 35,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2023/09/02/178826-860734645_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/09/02/178826-860734645_medium.jpg",
-   "autor": "NickyPe"
-  },
-  {
-   "id": 165065,
-   "tags": "flower, peony, bee, insect, pollination, nectar, honeybee, nature, slow-motion, garden, red, bloom, petals, vibrant, sum",
-   "dur": 40,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2023/05/30/165065-831695780_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/05/30/165065-831695780_medium.jpg",
-   "autor": "NickyPe"
-  },
-  {
-   "id": 161178,
-   "tags": "flower, leopard's bane, yellow, bloom, nature, flora, garden, caucasian leopard's bane, slow motion, petal, spring, natu",
-   "dur": 40,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2023/05/01/161178-822846940_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/05/01/161178-822846940_medium.jpg",
-   "autor": "NickyPe"
-  }
- ],
- "amanecer": [
-  {
-   "id": 13441,
-   "tags": "snowy, landscape, night, timelapse, dawn, movement, vehicles, city, view, winter, nightscape, lights, bluehour, traffic,",
-   "dur": 27,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2017/12/17/13441-247710869_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2017/12/17/13441-247710869_medium.jpg",
-   "autor": "adege"
-  },
-  {
-   "id": 212404,
-   "tags": "Shanghai, skyline, skyscraper, cityscape, night, dusk, twilight, river, Huangpu River, reflection, waterfront, illuminat",
-   "dur": 12,
-   "w": 2160,
-   "url": "https://cdn.pixabay.com/video/2024/05/18/212404_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2024/05/18/212404_medium.jpg",
-   "autor": "素君"
-  },
-  {
-   "id": 58151,
-   "tags": "Beijing, China, city, cityscape, city-skyline, skyscraper, tower, architecture, landmark, urban, sunrise, dawn, morning,",
-   "dur": 28,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2020/12/03/58151-488224526_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/12/03/58151-488224526_medium.jpg",
-   "autor": "jeremy888"
-  },
-  {
-   "id": 12866,
-   "tags": "Dubrovnik, sunset, sea, city, timelapse, summer, Croatia, Europe, waterfront, lighting, artificial-light, harbor, landsc",
-   "dur": 7,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2017/11/09/12866-242215707_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2017/11/09/12866-242215707_medium.jpg",
-   "autor": "lukasbieri"
-  },
-  {
-   "id": 18082,
-   "tags": "highway, motorway, road, traffic, car, vehicle, transportation, travel, aerial-view, interchange, overpass, light-trail,",
-   "dur": 7,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2018/09/04/18082-288452962_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2018/09/04/18082-288452962_medium.jpg",
-   "autor": "paulmaunders"
-  },
-  {
-   "id": 182237,
-   "tags": "Taipei, Taiwan, Taipei 101, city skyline, skyscraper, sunset, twilight, cloud, mountain, forest, cityscape, metropolis, ",
-   "dur": 12,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2023/09/25/182237-868066892_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/09/25/182237-868066892_medium.jpg",
-   "autor": "MagicTV"
-  },
-  {
-   "id": 12864,
-   "tags": "sunset, Dubrovnik, city, harbor, Adriatic Sea, Croatia, coast, hill, island, boat, sailboat, marina, city light, twiligh",
-   "dur": 10,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2017/11/09/12864-242215704_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2017/11/09/12864-242215704_medium.jpg",
-   "autor": "lukasbieri"
-  },
-  {
-   "id": 31579,
-   "tags": "sunset, city, skyline, silhouette, skyscraper, building, cloud, sky, twilight, dusk, sunlight, sun, horizon, urban, land",
-   "dur": 14,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2020/01/26/31579-387688449_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/01/26/31579-387688449_medium.jpg",
-   "autor": "erickizarra"
-  }
- ],
- "etretat": [
-  {
-   "id": 88507,
-   "tags": "Etretat, Normandy, France, coastline, chalk-cliff, rock-arch, sea-stack, sea, wave, turquoise-water, aerial-view, cliff,",
-   "dur": 22,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2021/09/13/88507-607824427_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/09/13/88507-607824427_medium.jpg",
-   "autor": "WestNL"
-  },
-  {
-   "id": 88511,
-   "tags": "Étretat, Normandy, France, coastline, chalk cliff, natural arch, sea, wave, beach, shore, sea foam, turquoise water, roc",
-   "dur": 40,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2021/09/13/88511-607824404_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/09/13/88511-607824404_medium.jpg",
-   "autor": "WestNL"
-  },
-  {
-   "id": 88510,
-   "tags": "Étretat, Normandy, France, chalk cliff, natural arch, coastline, sea, turquoise water, beach, shoreline, aerial view, dr",
-   "dur": 24,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2021/09/13/88510-607824433_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/09/13/88510-607824433_medium.jpg",
-   "autor": "WestNL"
-  },
-  {
-   "id": 88506,
-   "tags": "aerial, drone, coast, Étretat, Normandy, France, English Channel, sea, wave, cliff, chalk cliff, beach, shoreline, surf,",
-   "dur": 21,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2021/09/13/88506-607824412_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/09/13/88506-607824412_medium.jpg",
-   "autor": "WestNL"
-  },
-  {
-   "id": 88508,
-   "tags": "aerial view, drone, Étretat, Normandy, France, chalk cliff, coast, beach, pebble, wave, sea, English Channel, turquoise ",
-   "dur": 19,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2021/09/13/88508-607824408_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/09/13/88508-607824408_medium.jpg",
-   "autor": "WestNL"
-  },
-  {
-   "id": 26603,
-   "tags": "Étretat, France, Normandy, pebble beach, chalk cliff, wave, shoreline, coast, sea, ocean, rock, seascape, coastal landsc",
-   "dur": 38,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2019/09/05/26603-359160175_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/09/05/26603-359160175_medium.jpg",
-   "autor": "WestNL"
-  },
-  {
-   "id": 88509,
-   "tags": "Étretat, Normandy, France, chalk cliff, sea arch, sea stack, coastline, coast, sea, ocean, turquoise water, wave, aerial",
-   "dur": 32,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2021/09/13/88509-607824437_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/09/13/88509-607824437_medium.jpg",
-   "autor": "WestNL"
-  },
-  {
-   "id": 88504,
-   "tags": "Étretat, Normandy, France, chalk cliff, sea arch, rock needle, coastline, aerial view, drone, turquoise sea, wave, ocean",
-   "dur": 13,
-   "w": 2560,
-   "url": "https://cdn.pixabay.com/video/2021/09/13/88504-607824418_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/09/13/88504-607824418_medium.jpg",
-   "autor": "WestNL"
-  }
- ],
- "sala_control": [
-  {
-   "id": 173104,
-   "tags": "robot, android, humanoid, artificial intelligence, robotics, science fiction, futuristic, technology, 3D animation, digi",
-   "dur": 18,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2023/07/24/173104-848555587_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/07/24/173104-848555587_medium.jpg",
-   "autor": "spacetrip"
-  },
-  {
-   "id": 171185,
-   "tags": "artificial intelligence, android, cyborg, futuristic, technology, control room, computer screen, digital interface, data",
-   "dur": 21,
-   "w": 1080,
-   "url": "https://cdn.pixabay.com/video/2023/07/12/171185-844787983_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/07/12/171185-844787983_medium.jpg",
-   "autor": "MozoMozo"
-  },
-  {
-   "id": 264756,
-   "tags": "control room, surveillance, security, monitoring, operator, dashboard, data, analytics, screen, green screen, chroma key",
-   "dur": 10,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2025/03/14/264756_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/03/14/264756_medium.jpg",
-   "autor": "izhar-ahamed"
-  },
-  {
-   "id": 113115,
-   "tags": "science fiction, spaceship, control room, spaceship bridge, galaxy, starfield, cosmos, space travel, panoramic screen, c",
-   "dur": 25,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2022/04/06/113115-697208041_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2022/04/06/113115-697208041_medium.jpg",
-   "autor": "jodywhiteley"
-  },
-  {
-   "id": 118393,
-   "tags": "science fiction, futuristic, control room, woman, seated, console, technology, panoramic-window, cityscape, skyscraper, ",
-   "dur": 55,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2022/05/27/118393-714645783_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2022/05/27/118393-714645783_medium.jpg",
-   "autor": "Placidplace"
-  },
-  {
-   "id": 103690,
-   "tags": "astronaut, spacesuit, mission control, flight controller, control room, computer, monitor, space exploration, space stat",
-   "dur": 33,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2022/01/07/103690-664328022_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2022/01/07/103690-664328022_medium.jpg",
-   "autor": "spacetrip"
-  },
-  {
-   "id": 181726,
-   "tags": "astronaut, spacesuit, spacecraft, control room, monitor, console, science fiction, futuristic, space station, mission co",
-   "dur": 15,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2023/09/21/181726-867371570_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/09/21/181726-867371570_medium.jpg",
-   "autor": "spacetrip"
-  },
-  {
-   "id": 109143,
-   "tags": "man, audio engineer, sound mixing, music production, recording studio, computer, monitor, audio interface, digital audio",
-   "dur": 8,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2022/02/28/109143-683077292_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2022/02/28/109143-683077292_medium.jpg",
-   "autor": "AlexKopeykin"
-  }
- ],
- "cena": [
-  {
-   "id": 388453,
-   "tags": "christmas, jesus, family, prayer, anime, christian, holiday, dinner, table, gratitude, tree, fireplace, faith, togethern",
-   "dur": 10,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2026/11/11/388453_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2026/11/11/388453_medium.jpg",
-   "autor": "Suraajm20"
-  },
-  {
-   "id": 177733,
-   "tags": "dinner table, candle, candlelight, rose, flower arrangement, wine glass, table setting, dinnerware, cutlery, dessert, ro",
-   "dur": 27,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2023/08/25/177733-858853072_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/08/25/177733-858853072_medium.jpg",
-   "autor": "Eartvideos"
-  },
-  {
-   "id": 3152,
-   "tags": "restaurant, wine glasses, wine, glass, drink, celebration, alcohol, dinner, table, romance, wineglass, beverage, luxury,",
-   "dur": 30,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2016/05/12/3152-166336023_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2016/05/12/3152-166336023_medium.jpg",
-   "autor": "Life-Of-Vids"
-  },
-  {
-   "id": 1623,
-   "tags": "restaurant, cafe, dining, conversation, person, wine, red wine, wineglass, wooden table, cutlery, fork, knife, utensil h",
-   "dur": 19,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2015/12/11/1623-148613540_medium.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2015/12/11/1623-148613540_medium.jpg",
-   "autor": "Life-Of-Vids"
-  },
-  {
-   "id": 33244,
-   "tags": "candles, romantic, love, wedding, decoration, vintage, celebration, flowers, table, elegant, restaurant, light, bride, s",
-   "dur": 15,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2020/03/04/33244-396487914_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2020/03/04/33244-396487914_medium.jpg",
-   "autor": "fabriciosena2020"
-  },
-  {
-   "id": 172667,
-   "tags": "breakfast, family, happiness, joy, mother, father, kids, garden, table, meal, conversation, outdoor, summer, laughter, g",
-   "dur": 23,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2023/07/21/172667-849651709_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/07/21/172667-849651709_medium.jpg",
-   "autor": "Eaktas06"
-  },
-  {
-   "id": 363828,
-   "tags": "family, generations, home, conversation, kitchen, grandfather, cup, child, cookies, table, discussion, indoors, warm, co",
-   "dur": 7,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2026/07/13/363828_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2026/07/13/363828_medium.jpg",
-   "autor": "jellymarketing"
-  },
-  {
-   "id": 11670,
-   "tags": "flatbread, wrap, chicken, bell pepper, tomato, vegetable, stuffed, grilled, toasted, savory, food, meal, lunch, cuisine,",
-   "dur": 35,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2017/08/30/11670-231758819_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2017/08/30/11670-231758819_medium.jpg",
-   "autor": "XiaosKitchen"
-  }
- ],
- "ciudad_dia": [
   {
    "id": 3517,
    "tags": "traffic, car, vehicle, street, city, urban, road, transportation, driving, motion-blur, out-of-focus, busy-street, van, ",
@@ -1573,291 +120,253 @@
    "autor": "josemdelaa"
   },
   {
-   "id": 71122,
-   "tags": "waves, ocean, water, nature, sea, tide, horizon, storm, dark, 4k, background, texture, wallpaper, loop, ambient, live wa",
-   "dur": 19,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/04/15/71122-537102350_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/04/15/71122-537102350_medium.jpg",
-   "autor": "RostislavUzunov"
-  },
-  {
-   "id": 25816,
-   "tags": "city, day, traffic, architecture, street, urban, buildings, pavement, landscape, cars, highway, asphalt",
-   "dur": 15,
+   "id": 22225,
+   "tags": "sierra, guadarrama, madrid, darling, mountain, point of view, landscape, valley, clouds, time-lapse, rainbow, field, tim",
+   "dur": 10,
    "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2019/08/06/25816-352978422_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2019/08/06/25816-352978422_medium.jpg",
-   "autor": "Irving_Agui"
+   "url": "https://cdn.pixabay.com/video/2019/03/22/22225-326032542_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2019/03/22/22225-326032542_medium.jpg",
+   "autor": "vjgalaxy"
   },
   {
-   "id": 4753,
-   "tags": "clouds, sky, sun, atmosphere, heaven, wind, cloudy, sunny, weather, blue, nature, outdoors, clear, sunshine, bright, lig",
-   "dur": 50,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2016/08/22/4753-179739298_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2016/08/22/4753-179739298_medium.jpg",
-   "autor": "Life-Of-Vids"
+   "id": 35419,
+   "tags": "star, night, sky, mountain, dark, space, astronomy, celestial, silhouette, landscape, horizon, rock, bright-star, Guadar",
+   "dur": 8,
+   "w": 2560,
+   "url": "https://cdn.pixabay.com/video/2020/04/08/35419-407130859_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2020/04/08/35419-407130859_medium.jpg",
+   "autor": "vjgalaxy"
   },
   {
-   "id": 4788,
-   "tags": "earth, animation, rotation, planet, world, globe, space, day, rendering, 3d, model, atmosphere, clouds, ocean, continent",
-   "dur": 20,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2016/08/24/4788-180289892_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2016/08/24/4788-180289892_medium.jpg",
-   "autor": "PIRO4D"
-  },
+   "id": 25733,
+   "tags": "mountain, cloud, landscape, sky, valley, nature, horizon, cow, mountain-range, countryside, Spain, Guadarrama, Lozoya, M",
+   "dur": 18,
+   "w": 2560,
+   "url": "https://cdn.pixabay.com/video/2019/08/03/25733-352026527_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2019/08/03/25733-352026527_medium.jpg",
+   "autor": "vjgalaxy"
+  }
+ ],
+ "cielo_ciudad": [
   {
-   "id": 17723,
-   "tags": "cloud, sky, landscape, nature, blue, light, weather, atmosphere, meteorology, white, sunny, day, cloudy, cloudscape, sum",
-   "dur": 19,
+   "id": 244236,
+   "tags": "basilica, Zaragoza, Spain, church, architecture, landmark, cityscape, river, Ebro, reflection, twilight, dusk, illuminat",
+   "dur": 5,
    "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2018/08/10/17723-284467863_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2018/08/10/17723-284467863_medium.jpg",
-   "autor": "nosolomarcas"
+   "url": "https://cdn.pixabay.com/video/2024/12/01/244236_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2024/12/01/244236_medium.jpg",
+   "autor": "IsraelDe"
   },
   {
-   "id": 260397,
-   "tags": "fog, sun, sunlight, mist, frost, hoarfrost, winter-day, winter-morning, sunrise, sunrays, fog-line, sea-of-fog, nature, ",
-   "dur": 40,
+   "id": 40960,
+   "tags": "sunset, twilight, cityscape, rooftop, mountain, horizon, sky, evening, nightfall, timelapse, Spain, Jávea, palm-tree, re",
+   "dur": 8,
+   "w": 1920,
+   "url": "https://cdn.pixabay.com/video/2020/06/02/40960-427729485_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2020/06/02/40960-427729485_medium.jpg",
+   "autor": "Javier_RTG"
+  },
+  {
+   "id": 48419,
+   "tags": "sunset, dusk, timelapse, coast, sea, beach, bay, horizon, sailboat, wave, Spain, Costa Blanca, coastline, coastal-town, ",
+   "dur": 30,
+   "w": 1920,
+   "url": "https://cdn.pixabay.com/video/2020/08/27/48419-454346727_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2020/08/27/48419-454346727_medium.jpg",
+   "autor": "Javier_RTG"
+  },
+  {
+   "id": 21758,
+   "tags": "valley, landscape, viewpoint, sky, clouds, mountains, timelapse, sierra, guadarrama, winter, snow, scenic, panoramic, na",
+   "dur": 14,
+   "w": 1920,
+   "url": "https://cdn.pixabay.com/video/2019/03/03/21758-321309738_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2019/03/03/21758-321309738_medium.jpg",
+   "autor": "vjgalaxy"
+  },
+  {
+   "id": 21985,
+   "tags": "seoul, city, streets, night, traffic, cars, transport, buildings, light, skyline, urban, timelapse, congestion, busy, ro",
+   "dur": 14,
+   "w": 1920,
+   "url": "https://cdn.pixabay.com/video/2019/03/13/21985-323496013_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2019/03/13/21985-323496013_medium.jpg",
+   "autor": "SAHN_VIT"
+  },
+  {
+   "id": 13441,
+   "tags": "snowy, landscape, night, timelapse, dawn, movement, vehicles, city, view, winter, nightscape, lights, bluehour, traffic,",
+   "dur": 27,
    "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2025/02/23/260397_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/02/23/260397_medium.jpg",
+   "url": "https://cdn.pixabay.com/video/2017/12/17/13441-247710869_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2017/12/17/13441-247710869_medium.jpg",
+   "autor": "adege"
+  },
+  {
+   "id": 6962,
+   "tags": "stars, long-exposure, starry-sky, evening-sky, landscape, mountains, evening-atmosphere, universe, nature, alps, switzer",
+   "dur": 6,
+   "w": 1920,
+   "url": "https://cdn.pixabay.com/video/2016/12/31/6962-197634410_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2016/12/31/6962-197634410_medium.jpg",
+   "autor": "TeeFarm"
+  },
+  {
+   "id": 343300,
+   "tags": "cherry, blossom, spring, nature, bloom, bud, petal, flower, timelapse, branch, white, timelapse, botany, flora, seasonal",
+   "dur": 27,
+   "w": 3840,
+   "url": "https://cdn.pixabay.com/video/2026/03/30/343300_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2026/03/30/343300_medium.jpg",
    "autor": "adege"
   }
  ],
- "calle_vacia": [
+ "cristal_roto": [
   {
-   "id": 63970,
-   "tags": "snowfall, winter, night, city-street, pedestrian-street, shop, storefront, streetlight, decorative-light, tree, cobblest",
-   "dur": 31,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/02/03/63970-509068415_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/02/03/63970-509068415_medium.jpg",
-   "autor": "Matthias_Groeneveld"
-  },
-  {
-   "id": 126845,
-   "tags": "street, Funchal, Madeira, Portugal, city, old-town, pedestrian-street, cobblestone, pavement, mosaic, wave-pattern, arch",
-   "dur": 53,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2022/08/05/126845-737020193_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2022/08/05/126845-737020193_medium.jpg",
-   "autor": "Matthias_Groeneveld"
-  },
-  {
-   "id": 172355,
-   "tags": "city, Xiong'an, China, drone, aerial view, urban, architecture, building, office building, street, road, empty street, m",
-   "dur": 57,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2023/07/20/172355-847194940_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/07/20/172355-847194940_medium.jpg",
-   "autor": "D-GM"
-  },
-  {
-   "id": 63967,
-   "tags": "snowfall, winter, night, city, street, pedestrian-zone, shop, storefront, illuminated-tree, festive-light, snow-cover, s",
-   "dur": 21,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/02/03/63967-509068413_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/02/03/63967-509068413_medium.jpg",
-   "autor": "Matthias_Groeneveld"
-  },
-  {
-   "id": 63974,
-   "tags": "snow, cold, winter, dark, night, 4k, evening, snowing, city, urban, shops, street, empty, quiet, peaceful, stores, festi",
+   "id": 63747,
+   "tags": "shattered glass, broken window, frosted glass, windowpane, crack, opening, abandoned building, decay, ruin, derelict, ar",
    "dur": 28,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/02/03/63974-509068420_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/02/03/63974-509068420_medium.jpg",
+   "w": 1920,
+   "url": "https://cdn.pixabay.com/video/2021/02/01/63747-507811831_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2021/02/01/63747-507811831_medium.jpg",
    "autor": "Matthias_Groeneveld"
   },
   {
-   "id": 63973,
-   "tags": "snowfall, winter, nighttime, cityscape, urban, streetlights, holiday, seasonal, tranquil, storefronts, festive, lit tree",
-   "dur": 23,
-   "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2021/02/03/63973-509068417_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/02/03/63973-509068417_medium.jpg",
-   "autor": "Matthias_Groeneveld"
-  },
-  {
-   "id": 149927,
-   "tags": "rain, street, night, city, intersection, asphalt, wet, reflection, traffic-light, red, building, glass, urban, road, pav",
+   "id": 178854,
+   "tags": "military vehicle, vehicle interior, wreckage, dashboard, steering wheel, burn damage, fire damage, shattered glass, brok",
    "dur": 9,
-   "w": 1080,
-   "url": "https://cdn.pixabay.com/video/2023/02/09/149927-797491624_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/02/09/149927-797491624_medium.jpg",
-   "autor": "Danishsiddiqui"
-  },
-  {
-   "id": 172612,
-   "tags": "aerial view, drone, hotel, architecture, cityscape, night, lighting, building, road, street, urban, China, Xiong'an, new",
-   "dur": 58,
    "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2023/07/21/172612-847659365_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2023/07/21/172612-847659365_medium.jpg",
-   "autor": "D-GM"
-  }
- ],
- "bolido_cielo": [
-  {
-   "id": 2172,
-   "tags": "sun, hot, sunspots, science, sunlight, astronomy, fire, gas, solar-flare, glow, sky, prominence, fireball, research, hea",
-   "dur": 30,
-   "w": 1280,
-   "url": "https://cdn.pixabay.com/video/2016/02/15/2172-155441324_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2016/02/15/2172-155441324_medium.jpg",
-   "autor": "eikira"
+   "url": "https://cdn.pixabay.com/video/2023/09/02/178854-861022010_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2023/09/02/178854-861022010_medium.jpg",
+   "autor": "blackmarketmusic"
   },
   {
-   "id": 2163,
-   "tags": "asteroid, comet, space, fireball, cosmic, celestial, sky, galaxy, universe, meteor, interstellar, astronomy, light, glow",
-   "dur": 3,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2016/02/14/2163-155327592_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2016/02/14/2163-155327592_medium.jpg",
-   "autor": "carl_watermark"
-  },
-  {
-   "id": 380036,
-   "tags": "meteorite, space, cosmos, universe, galaxy, impact, burning, flame, fire, explosion, fireball, night sky, astronomy, sta",
-   "dur": 9,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2026/09/30/380036_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2026/09/30/380036_medium.jpg",
-   "autor": "flutie8211"
-  },
-  {
-   "id": 14209,
-   "tags": "sunrise, sun, orange, morning sky, dawn, fireball",
-   "dur": 36,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2018/02/09/14209-255658040_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2018/02/09/14209-255658040_medium.jpg",
-   "autor": "DerNaut"
-  },
-  {
-   "id": 291404,
-   "tags": "ai generated, meteorite, meteor, shower, asteroid, comet, dinosaur, apocalypse, impact, armageddon, cosmic, universe, fi",
-   "dur": 10,
-   "w": 2160,
-   "url": "https://cdn.pixabay.com/video/2025/07/14/291404_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/07/14/291404_medium.jpg",
-   "autor": "doktorkleinmusic"
-  },
-  {
-   "id": 292107,
-   "tags": "asteroid, meteor, impact, extinction, event, meteorite, comet, cosmos, apocalypse, armageddon, universe, explosion, spac",
-   "dur": 10,
-   "w": 2160,
-   "url": "https://cdn.pixabay.com/video/2025/07/18/292107_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/07/18/292107_medium.jpg",
-   "autor": "doktorkleinmusic"
-  },
-  {
-   "id": 284360,
-   "tags": "meteor, meteorite, asteroid, fireball, atmosphere, Earth, cloud, explosion, impact, outer-space, celestial-body, flame, ",
-   "dur": 10,
+   "id": 178851,
+   "tags": "armored vehicle, military vehicle, shattered glass, cracked windshield, vehicle interior, military equipment, damage, wr",
+   "dur": 7,
    "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2025/06/08/284360_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/06/08/284360_medium.jpg",
-   "autor": "doktorkleinmusic"
+   "url": "https://cdn.pixabay.com/video/2023/09/02/178851-861022006_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2023/09/02/178851-861022006_medium.jpg",
+   "autor": "blackmarketmusic"
   },
   {
-   "id": 237385,
-   "tags": "atomic bomb, nuclear explosion, mushroom cloud, fireball, smoke, blast, desert, mountain, night sky, orange glow, CGI, s",
-   "dur": 11,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2024/10/21/237385_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2024/10/21/237385_medium.jpg",
-   "autor": "Luis_Humanoide"
-  }
- ],
- "fuego_cielo": [
-  {
-   "id": 1346,
-   "tags": "firework, night, sky, burst, sparkle, smoke, celebration, festival, holiday, light, bright, white, gold, green, outdoor,",
-   "dur": 17,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2015/11/18/1346-146176436_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2015/11/18/1346-146176436_medium.jpg",
-   "autor": "InspiredImages"
-  },
-  {
-   "id": 334218,
-   "tags": "thunderstorm, lightning, storm, electricity, weather, sky, clouds, nature, night, dramatic, atmosphere, energy, bright, ",
-   "dur": 9,
-   "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2026/02/12/334218_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2026/02/12/334218_medium.jpg",
-   "autor": "flutie8211"
-  },
-  {
-   "id": 266321,
-   "tags": "lightning, thunderstorm, lightning-bolt, dark-cloud, night-sky, storm, flash, electricity, weather, atmosphere, forked-l",
-   "dur": 5,
+   "id": 181602,
+   "tags": "military vehicle, damaged equipment, armored vehicle, hatch, metal, broken glass, wreckage, debris, destruction, abandon",
+   "dur": 8,
    "w": 3840,
-   "url": "https://cdn.pixabay.com/video/2025/03/20/266321_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/03/20/266321_medium.jpg",
-   "autor": "iwsky"
+   "url": "https://cdn.pixabay.com/video/2023/09/21/181602-866999938_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2023/09/21/181602-866999938_medium.jpg",
+   "autor": "blackmarketmusic"
   },
   {
-   "id": 320485,
-   "tags": "cloud, lightning, thunderstorm, storm, sky, lightning bolt, flash, thunder, electricity, glow, spark, particle, purple, ",
-   "dur": 5,
-   "w": 2160,
-   "url": "https://cdn.pixabay.com/video/2025/12/07/320485_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/12/07/320485_medium.jpg",
-   "autor": "Aksenija"
-  },
-  {
-   "id": 365939,
-   "tags": "lightning, storm, darkness, night, weather, nature, sky, electricity, flash, clouds, intense, danger, bright, climate, p",
-   "dur": 69,
+   "id": 11722,
+   "tags": "rain, window, drops, dripping, night, light, wet, raindrops, reflection, storm, mood, dark, atmosphere, glass, blurred, ",
+   "dur": 33,
    "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2026/07/24/365939_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2026/07/24/365939_medium.jpg",
-   "autor": "Ahmad_Brilian_92"
+   "url": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_medium.jpg",
+   "autor": "Iconikmg"
   },
   {
-   "id": 100911,
-   "tags": "firework, burst, explosion, spark, starburst, light, glow, white, silver, black-background, night-sky, celebration, fest",
+   "id": 28236,
+   "tags": "rain, raindrop, wet, water, window, drop, weather, droplets, blue, rainy, dark, gloomy, city, glass, stormy, urban, back",
    "dur": 15,
    "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2021/12/15/100911-657759537_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/12/15/100911-657759537_medium.jpg",
-   "autor": "tommyvideo"
+   "url": "https://cdn.pixabay.com/video/2019/10/24/28236-368501609_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2019/10/24/28236-368501609_medium.jpg",
+   "autor": "lawlaw91"
   },
   {
-   "id": 312918,
-   "tags": "bolt, bright, burst, climate, danger, danger time, dangerous, dazzle, disaster, discharge, effect, electric charge, elec",
-   "dur": 5,
+   "id": 42420,
+   "tags": "nature, rain, plant, water, jar, greenery, window, raindrops, glass, indoors, home, soothing, calm, botany, natural-ligh",
+   "dur": 26,
    "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2025/10/30/312918_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/10/30/312918_medium.jpg",
-   "autor": "ashraf6475ali"
+   "url": "https://cdn.pixabay.com/video/2020/06/17/42420-431511648_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2020/06/17/42420-431511648_medium.jpg",
+   "autor": "wonderlandwoo"
   },
   {
-   "id": 100272,
-   "tags": "lightning, thunder, storm, bolt, flash, electricity, electric, blue, night, darkness, sky, weather, nature, meteorology,",
-   "dur": 9,
+   "id": 7954,
+   "tags": "window, glass, hand, cloth, cleaning, wiping, polishing, smudge, dust, streak, black, dark, surface, close-up, household",
+   "dur": 30,
    "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2021/12/11/100272-655565060_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2021/12/11/100272-655565060_medium.jpg",
-   "autor": "ThinTractor"
+   "url": "https://cdn.pixabay.com/video/2017/02/26/7954-205810619_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2017/02/26/7954-205810619_medium.jpg",
+   "autor": "MilanWulf"
   }
  ],
- "ventana2": [
+ "calle_dia": [
   {
-   "id": 315095,
-   "tags": "studies, reading, studying, home, window, nature, panorama, bedroom, study, books, drinking coffee, coffee, woman studyi",
-   "dur": 6,
+   "id": 316129,
+   "tags": "people, diversity, umbrellas, rain, street, city, madrid, el retiro, park, europe, reflection, colors, walk, unity, harm",
+   "dur": 11,
+   "w": 3840,
+   "url": "https://cdn.pixabay.com/video/2025/11/15/316129_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2025/11/15/316129_medium.jpg",
+   "autor": "doktorkleinmusic"
+  },
+  {
+   "id": 3627,
+   "tags": "shoes, walking, feet, legs, crowd, people, city, urban, movement, footwear, street, busy, activity, fashion, sidewalk, s",
+   "dur": 16,
    "w": 1920,
-   "url": "https://cdn.pixabay.com/video/2025/11/11/315095_large.mp4",
-   "thumb": "https://cdn.pixabay.com/video/2025/11/11/315095_medium.jpg",
-   "autor": "camilatpb"
+   "url": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_medium.jpg",
+   "autor": "Coverr-Free-Footage"
+  },
+  {
+   "id": 21782,
+   "tags": "walking, busy, people, bicycle, street, crowd, shoes, pavement, movement, urban, city, commute, footsteps, sidewalk, act",
+   "dur": 44,
+   "w": 1920,
+   "url": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_medium.jpg",
+   "autor": "SAHN_VIT"
+  },
+  {
+   "id": 6387,
+   "tags": "people, commerce, shopping, busy, mall, walking, large, crowd, bustling, modern, indoors, lifestyle, movement, public, s",
+   "dur": 14,
+   "w": 1920,
+   "url": "https://cdn.pixabay.com/video/2016/11/15/6387-191695740_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2016/11/15/6387-191695740_medium.jpg",
+   "autor": "Coverr-Free-Footage"
+  },
+  {
+   "id": 389491,
+   "tags": "tree, autumn, leaves, umbrella, pathway, park, walking, couple, sidewalk, nature, fall, people, benches, outdoors, rainy",
+   "dur": 15,
+   "w": 2160,
+   "url": "https://cdn.pixabay.com/video/2026/11/16/389491_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2026/11/16/389491_medium.jpg",
+   "autor": "Jangmose"
+  },
+  {
+   "id": 188778,
+   "tags": "winter, snow, people, walking, strolling, landscape, winterlandscape, snowcovered, trees, snowing, nature, forest, path,",
+   "dur": 23,
+   "w": 3840,
+   "url": "https://cdn.pixabay.com/video/2023/11/12/188778-883818276_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2023/11/12/188778-883818276_medium.jpg",
+   "autor": "NickyPe"
+  },
+  {
+   "id": 1383,
+   "tags": "airport, silhouette, passengers, plane, gate, waiting, sitting, glass, reflection, walking, people, journey, trip, vacat",
+   "dur": 7,
+   "w": 1920,
+   "url": "https://cdn.pixabay.com/video/2015/11/26/1383-147055496_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2015/11/26/1383-147055496_medium.jpg",
+   "autor": "Activedia"
+  },
+  {
+   "id": 36510,
+   "tags": "airport, people, crowd, busy, hallway, commuters, indoors, movement, walking, tiled-floor, airport-terminal, casual-clot",
+   "dur": 11,
+   "w": 1920,
+   "url": "https://cdn.pixabay.com/video/2020/04/18/36510-411342239_large.mp4",
+   "thumb": "https://cdn.pixabay.com/video/2020/04/18/36510-411342239_medium.jpg",
+   "autor": "Joker911"
   }
  ]
 }
