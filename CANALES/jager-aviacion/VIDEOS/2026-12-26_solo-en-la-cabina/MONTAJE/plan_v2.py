@@ -259,7 +259,7 @@ P = [
 ('', 'La próxima vez que veas a un tripulante de cabina entrar cuando sale un piloto… ya sabes por qué está ahí.', 'PAX2', '', 'dolly hacia la proa', 'corte', [], 0.4),
 # ===== CIERRE · M6 =====
 ('CIERRE · M6', 'Diez minutos. Doscientas cinco personas. Y una puerta que solo se abría desde dentro.', 'D8', '10 MIN · 205', 'eco del encuadre del gancho', 'match', [('propio:timbre', 3.8, -10)], 0),
-('', 'Hubo otro avión en el que nadie despertó en toda la tarde: el vuelo fantasma de Helios. Te lo cuento aquí.', 'LUNA', 'VUELO FANTASMA', 'fundido a frío', 'fundido-negro', [(R+'riser_shepard_02.flac', 0.0, -12)], 0),
+('', 'Te dejo aquí otra historia del canal.', 'LUNA', '', 'deriva lenta', 'fundido-negro', [(R+'riser_shepard_02.flac', 0.0, -14)], 1.5),
 ('', '', 'FIN', 'CRÉDITOS DE IMAGEN', 'pantalla final 20 s con créditos de 3-5 s', 'corte', [], 20.0),
 ]
 

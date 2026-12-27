@@ -212,7 +212,8 @@ La próxima vez que veas a un tripulante de cabina entrar cuando sale un piloto�
 
 ## 13:45 · CIERRE (≤20 s, sin despedida)
 VOZ: Diez minutos. Doscientas cinco personas. Y una puerta que solo se abría desde dentro.
-Hubo otro avión en el que nadie despertó en toda la tarde: el vuelo fantasma de Helios. Te lo cuento aquí.
+Te dejo aquí otra historia del canal.
+> v2.1 (27/12, Operaciones): sustituye a «Hubo otro avión… el vuelo fantasma de Helios. Te lo cuento aquí», porque el vídeo de Helios no existe todavía. No se promete lo que no existe; la pantalla final apunta a un vídeo publicado.
 **[Pantalla final + créditos de imagen 3-5 s]**
 
 ---

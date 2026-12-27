@@ -268,19 +268,19 @@ def g46(estado):
         d = ImageDraw.Draw(im)
         if estado == 'chico':
             panel(im, (120, 330, W - 120, 760), 150)
-        k = ease(min(1, u * 1.4)) if estado == 'abre' else 1.0
+        k = ease(min(1, t / 0.45)) if estado == 'abre' else 1.0
         d = ImageDraw.Draw(im)
         d.line([(x0, y), (x0 + (x1 - x0) * k, y)], fill=(*CY, 255), width=6)
         glow_texto(im, (x0, y + 40), '10:32:06', 34, ROJO, FM, centro=False, blur=6)
         glow_texto(im, (x1 + 20, y - 18), '+46 s', 34, BL, FM, centro=False, blur=6)
         glow_texto(im, (W / 2, 180), 'LOS PRIMEROS 46 SEGUNDOS', 56, BL, blur=8)
-        enc = {'abre': 0, 'todos': 4, 'chico': 4}[estado]
+        enc = {'abre': 4, 'todos': 4, 'chico': 4}[estado]
         if estado == 'todos':
             enc = min(4, 3 + int(u > 0.15))
         for i, (s, a1, a2) in enumerate(ev):
             x = X(s); on = i < enc
             hl = estado == 'chico' and i in (0, 2)
-            col = (AMB if hl else ROJO) if on else (70, 90, 110)
+            col = ((AMB if hl else ROJO) if on else (70, 90, 110)) if estado != 'abre' else (120, 150, 175)
             d = ImageDraw.Draw(im)
             d.ellipse([x - 16, y - 16, x + 16, y + 16], fill=(*col, 255))
             if on:
@@ -484,13 +484,13 @@ def g_cuatro():
         d = ImageDraw.Draw(im)
         # 10.000 pilotos = rejilla de 200 x 50 puntos
         x0, y0, paso = 260, 230, 7
-        k = ease(min(1, u * 2)); nvis = int(10000 * k)
+        k = ease(min(1, t / 0.4)); nvis = int(10000 * k)
         for q in range(nvis):
             j, i = divmod(q, 200)
             d.rectangle([x0 + i * paso, y0 + j * paso, x0 + i * paso + 3, y0 + j * paso + 3], fill=(90, 160, 205, 255))
-        if u > 0.5:
+        if t > 0.9:
             px_, py_ = x0 + 137 * paso + 2, y0 + 31 * paso + 2
-            al = int(255 * ease((u - 0.5) / 0.15))
+            al = int(255 * ease((t - 0.9) / 0.3))
             d.ellipse([px_ - 10, py_ - 10, px_ + 10, py_ + 10], fill=(*ROJO, al))
             glow_texto(im, (W / 2, 640), '10.000 PILOTOS → ≈ 0,25 AL AÑO', 46, BL, a=al, blur=6)
             glow_texto(im, (W / 2, 710), '1 CADA 4 AÑOS', 80, ROJO, FM, a=al, blur=12)
@@ -624,9 +624,9 @@ def g_fin():
             for i, l in enumerate(lin):
                 texto_c(d, l, 340 + i * 62, 34, BL)
         else:
-            for x in (380, 1060):
-                d.rounded_rectangle([x, 330, x + 480, 600], 18, outline=(*CY, 140), width=3)
-            texto_c(d, 'Hubo otro avión en el que nadie despertó…', 740, 44, BL)
+            texto_c(d, 'JAGER AVIACIÓN', 220, 64, CY)
+            texto_c(d, 'Otra historia del canal', 330, 44, BL)
+            texto_c(d, 'Gracias por ver el vídeo hasta el final', 800, 34, (190, 204, 218))
         return np.asarray(im.convert('RGB')).astype(np.float32)
     return f
 
@@ -862,7 +862,14 @@ def componer_audio(total, F):
                     ft = np.minimum(1, np.minimum(np.arange(len(x)), len(x) - np.arange(len(x))) / (0.8 * SR)); x = x * ft
                 if 'reloj' in nombre:
                     L = int(min(f['dur'], 3.5) * SR); x = x[:L] * np.minimum(1, np.arange(min(len(x), L))[::-1] / (0.3 * SR))
-            x = x * 10 ** (gdb / 20); s0 = int((f['t'] + off) * SR)
+            extra = 0.0
+            if nombre.startswith('ambiente/'):
+                extra = -10.0                     # cama ≈ −28/−36 LUFS
+            elif 'digital_radio' in nombre or nombre.startswith('riser/'):
+                extra = -7.0; x = x[:int(2.5 * SR)] * np.minimum(1, np.arange(min(len(x), int(2.5 * SR)))[::-1] / (0.4 * SR))
+            elif 'digital_alarma' in nombre or 'digital_glitch' in nombre:
+                extra = -4.0
+            x = x * 10 ** ((gdb + extra) / 20); s0 = int((f['t'] + off) * SR)
             if s0 < 0:
                 x = x[-s0:]; s0 = 0
             e = min(n, s0 + len(x)); a[s0:e] += x[:e - s0]
@@ -888,7 +895,7 @@ def componer_audio(total, F):
             return (c[hi] - c[lo]) / np.maximum(1, hi - lo)
         env = media(np.abs(voz), int(0.25 * SR))
         act = media(np.clip(env / 0.02, 0, 1), int(0.3 * SR))
-        out = voz + a * (1 - 0.37 * act) * 0.8 + mus * (1 - 0.75 * act) * 1.6
+        out = voz + a * (1 - 0.55 * act) * 0.8 + mus * (1 - 0.75 * act) * 1.6
         out = out / max(1.0, np.abs(out).max() / 0.95)
     else:
         out = a + mus
