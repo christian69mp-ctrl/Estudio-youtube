@@ -137,7 +137,7 @@ def escribir():
          '- **Música:** un tema distinto por capítulo, sin bucles audibles; el tema de más de 2 min (capítulo 4) lleva variación a mitad. Los silencios antes de las revelaciones son parte de la música.',
          '- **SFX motivado:** cada efecto sale de lo que se ve (sello, papel, chincheta del tablero, motor del camión, agua del barco, vibración del móvil, puerta metálica, mechero, arena del reloj…). Los de transición (braam, golpe, whoosh, succión) se reservan para aperturas de capítulo, revelaciones y movimientos de mapa.',
          '- **Seco:** lo humano (enfermería, las 28 personas) y lo solemne («nadie ha sido juzgado») van sin efectos, solo música o silencio.',
-         f'- **Banco:** `MONTAJE/SFX/*.wav`, {sum(len(v) for v in SB.FAMILIAS.values())} sonidos sintetizados propios en {len(SB.FAMILIAS)} familias. Cuando esté listo `ESTUDIO/SFX_BANCO`, se sustituye cada archivo por el equivalente de su familia sin cambiar la planificación.', '',
+         f'- **Banco:** el compartido del estudio, `ESTUDIO/SFX_BANCO` (FLAC, síntesis propia, licencia propia), combinado con el propio de este vídeo, `MONTAJE/SFX` (foley específico: vibración del móvil, chincheta, cremallera, tapa de portátil, arena, billetes, motor, agua…). En total hay {sum(len(v) for v in SB.FAMILIAS.values())} sonidos en {len(SB.FAMILIAS)} familias. El planificador prefiere el banco compartido y alterna descriptores.', '',
          '## Auditoría (regla de variedad sonora)',
          f'- SFX distintos usados: **{len(us)}** (mínimo 40) · familias usadas: **{len(fams)}** (mínimo 6)',
          f'- Cortes: {cortes} · cortes con SFX de transición: {cortes_con} · **cortes en seco: {1 - cortes_con / cortes:.0%}** (mínimo 50 %)',
@@ -150,7 +150,7 @@ def escribir():
             cap = f['cap']; L += ['', f'## {cap}', '', '| # | t | Plano (de la fase 3) | Música | Sonido | Motivo |', '|---|---|---|---|---|---|']
         te = tema_de(i); mus = te[1].replace('_var', ' (variación)') if te[0] == i else '↳'
         if i in SILENCIOS: mus = f'{mus} · **{SILENCIOS[i]}**'
-        snd = ' + '.join(f"`{n}`" + (' (en el corte)' if an == 'corte' else '') for n, an, _ in res[i]) or '**SECO**'
+        snd = ' + '.join(f"`{os.path.basename(n)}`" + (' (en el corte)' if an == 'corte' else '') for n, an, _ in res[i]) or '**SECO**'
         mot = '; '.join(m for _, _, m in res[i]) or ('lo humano o solemne, sin efecto' if i in SECO_FORZADO else 'corte en seco sobre la música')
         L.append(f"| {i} | {mmss(f['t'])} | {f['plano'][:90]} | {mus} | {snd} | {mot} |")
     L += ['', '## Temas por capítulo', '', '| Desde el plano | Tema | Descripción |', '|---|---|---|']
@@ -158,8 +158,21 @@ def escribir():
     L += ['', '## Usos por archivo', '', '| Archivo | Familia | Usos | Marcas | Intervalo mínimo |', '|---|---|---|---|---|']
     for n in sorted(us, key=lambda z: (SB.familia_de(z), z)):
         ts = sorted(us[n]); mi = f"{min(np.diff(ts)):.0f} s" if len(ts) > 1 else '—'
-        L.append(f"| SFX/{n}.wav | {SB.familia_de(n)} | {len(ts)} | {' · '.join(mmss(t) for t in ts)} | {mi} |")
+        L.append(f"| {n[6:] if n.startswith('BANCO/') else 'MONTAJE/SFX/' + n + '.wav'} | {SB.familia_de(n)} | {len(ts)} | {' · '.join(mmss(t) for t in ts)} | {mi} |")
+    # hoja de eventos y auditoría oficial del estudio (ESTUDIO/scripts/auditoria_sfx.py)
+    import csv, subprocess
+    ev_csv = os.path.join(AQUI, 'eventos_sfx.csv')
+    with open(ev_csv, 'w', newline='') as fh:
+        w = csv.writer(fh); w.writerow(['t_segundos', 'archivo', 'familia'])
+        for t, n, an in sorted(usados):
+            w.writerow([f'{t:.2f}', n[6:] if n.startswith('BANCO/') else f'MONTAJE/SFX/{n}.wav', '' if n.startswith('BANCO/') else SB.familia_de(n)])
+    aud = subprocess.run([sys.executable, os.path.abspath(os.path.join(VID, '../../../../ESTUDIO/scripts/auditoria_sfx.py')), ev_csv], capture_output=True, text=True)
+    L[L.index('## Auditoría (regla de variedad sonora)') + 1:L.index('## Auditoría (regla de variedad sonora)') + 1] = [
+        f'- **Auditoría oficial** (`ESTUDIO/scripts/auditoria_sfx.py MONTAJE/eventos_sfx.csv`): código {aud.returncode} → **{"CUMPLE" if aud.returncode == 0 else "NO CUMPLE"}**',
+        f'- Banco compartido `ESTUDIO/SFX_BANCO`: {sum(1 for n in us if n.startswith("BANCO/"))} archivos usados; banco propio `MONTAJE/SFX`: {sum(1 for n in us if not n.startswith("BANCO/"))}. Las parejas parecidas del banco (whoosh_grave 02/03, whoosh_aire 05/06, impacto_cine 01/05, latido 01/02 y 04/05) se bloquean juntas durante 90 s.']
+    L += ['', '## Salida de la auditoría oficial', '', '```', aud.stdout.strip()[-3000:], '```']
     open(os.path.join(VID, 'FASE4_GUION_SONORO.md'), 'w').write('\n'.join(L) + '\n')
+    print('auditoria', aud.returncode)
     print('SFX', len(us), 'familias', len(fams), 'seco', f'{1 - cortes_con / cortes:.0%}', 'planos secos', secos, 'incumplen', mal)
 
 

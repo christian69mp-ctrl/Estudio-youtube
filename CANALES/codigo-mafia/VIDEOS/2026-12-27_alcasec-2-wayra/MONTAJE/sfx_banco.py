@@ -237,6 +237,51 @@ FAMILIAS['clic'] += [(f'clic_{k}', (lambda h=h, k=k: _clic(h, 1150 + k))) for k,
 FAMILIAS['glitch'] += [(f'glitch_{k}', (lambda d=d, k=k: _glitch(d, 1050 + k))) for k, d in enumerate([0.18, 0.26, 0.12], start=3)]
 RESERVA.pop('glitch', None)
 
+
+# ------------------------------------------------------------------ banco compartido del estudio (ESTUDIO/SFX_BANCO, 225 FLAC propios)
+BANCO = os.path.abspath(os.path.join(AQUI, '../../../../../ESTUDIO/SFX_BANCO'))
+
+
+def _banco(rel, max_s=3.5):
+    import subprocess
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.join(BANCO, rel), '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True)
+    x = np.frombuffer(r.stdout, np.float32).astype(np.float64)
+    if len(x) > max_s * SR:
+        x = x[:int(max_s * SR)].copy(); f = int(0.6 * SR); x[-f:] *= np.linspace(1, 0, f)
+    return x
+
+
+def _del_banco(desc):
+    out = []
+    if os.path.isdir(BANCO):
+        import csv
+        for row in csv.DictReader(open(os.path.join(BANCO, 'MANIFIESTO.csv'))):
+            if os.path.basename(row['archivo']).rsplit('_', 1)[0] == desc:
+                rel = row['archivo']; out.append(('BANCO/' + rel, (lambda rel=rel: _banco(rel))))
+    return out
+
+
+MAPA_BANCO = {
+    'whoosh': ['whoosh_aire', 'whoosh_rapido', 'whoosh_doppler', 'whoosh_grave'], 'succion': ['whoosh_succion_reverse', 'whoosh_aspiracion'],
+    'impacto': ['impacto_cine', 'impacto_seco', 'impacto_tambor', 'impacto_distorsion'], 'braam': ['braam_cine'], 'riser': ['riser_ruido', 'riser_tonal', 'riser_tension'],
+    'papel': ['foley_papel_hoja', 'foley_papel_arrugar'], 'sello': ['foley_sello'], 'obturador': ['foley_obturador'], 'bips': ['digital_bip', 'digital_escaneo'],
+    'glitch': ['digital_glitch'], 'puerta_metal': ['foley_puerta_golpe'], 'candado': ['foley_cerrojo'], 'pasos': ['foley_pasos'], 'viento': ['ambiente_viento'],
+    'motor': ['ambiente_sala_maquinas'], 'tecleo': ['digital_teletipo'],
+}
+for fam, descs in MAPA_BANCO.items():
+    for dsc in descs:
+        FAMILIAS.setdefault(fam, []).extend(_del_banco(dsc))
+# parejas parecidas del banco: no seguidas (se bloquean juntas durante 90 s)
+GEMELOS = [('whoosh_grave_02', 'whoosh_grave_03'), ('whoosh_aire_05', 'whoosh_aire_06'), ('impacto_cine_01', 'impacto_cine_05'), ('foley_latido_01', 'foley_latido_02'), ('foley_latido_04', 'foley_latido_05')]
+
+
+def _gemelo(n):
+    b = os.path.basename(n).rsplit('.', 1)[0]
+    for a, c in GEMELOS:
+        if b == a: return c
+        if b == c: return a
+    return None
+
 _CACHE = {}
 
 
@@ -244,7 +289,8 @@ def sonido(nombre):
     if nombre not in _CACHE:
         gen = dict(x for f in FAMILIAS.values() for x in f)[nombre]
         s = _norm(gen().astype(np.float64)); _CACHE[nombre] = s
-        A.guardar(os.path.join(DIR, nombre + '.wav'), np.stack([s, s], 1) * 0.9)
+        if not nombre.startswith('BANCO/'):
+            A.guardar(os.path.join(DIR, nombre + '.wav'), np.stack([s, s], 1) * 0.9)
     return _CACHE[nombre]
 
 
@@ -254,9 +300,13 @@ class Planificador:
 
     def elige(self, familia, t):
         for fam in [familia] + RESERVA.get(familia, []):
-            libres = [n for n, _ in FAMILIAS[fam] if len(self.usos.get(n, [])) < MAX_USOS and all(abs(t - u) >= MIN_INTERVALO for u in self.usos.get(n, []))]
+            libres = [n for n, _ in FAMILIAS[fam] if len(self.usos.get(n, [])) < MAX_USOS and all(abs(t - u) >= MIN_INTERVALO for u in self.usos.get(n, []))
+                      and all(abs(t - u) >= MIN_INTERVALO for g in [_gemelo(n)] if g for k, v in self.usos.items() if os.path.basename(k).startswith(g) for u in v)]
             if libres:
-                n = min(libres, key=lambda z: (len(self.usos.get(z, [])), z))
+                # preferir el banco compartido y alternar descriptores (aire → rápido → doppler…)
+                ult = getattr(self, '_ult', {}).get(fam)
+                n = min(libres, key=lambda z: (len(self.usos.get(z, [])), os.path.basename(z).rsplit('_', 1)[0] == ult, not z.startswith('BANCO/'), z))
+                self._ult = getattr(self, '_ult', {}); self._ult[fam] = os.path.basename(n).rsplit('_', 1)[0]
                 self.usos.setdefault(n, []).append(t); return n
         return None
 
