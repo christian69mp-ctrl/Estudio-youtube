@@ -76,7 +76,7 @@ def frame(mapas, u, lugares, cam, etiquetas=()):
     lon, lat, ancho = cam(u)
     g = mapas[0][0]; out, vg, (x0, y0, sc) = g.crop(lon, lat, ancho)
     for fino, umbral in mapas[1:]:
-        if ancho < umbral * 1.6:
+        if ancho < umbral * 1.6 and ancho < (fino.lo1 - fino.lo0) * 0.9:
             k = max(0.0, min(1.0, (umbral * 1.6 - ancho) / (umbral * 0.8)))
             o2, _, _ = fino.crop(lon, lat, ancho); out = Image.blend(out, o2, k)
     out = Image.composite(out, Image.new('RGB', (W, H), (40, 26, 14)), vg.point(lambda v: int(90 + v * 0.65))).convert('RGBA')

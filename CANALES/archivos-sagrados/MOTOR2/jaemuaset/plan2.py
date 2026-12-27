@@ -119,7 +119,7 @@ PLAN2 = {
       intencion='Rigor: el plano de época del Serapeo sitúa el entierro entre los demás Apis.'),
  dict(sub='Quizá por eso llevaba sus joyas: el propio Jaemuaset presidió entierros de toros sagrados.', planos=[P(STELAE, 'pan_l', 'HIPÓTESIS')], sfx='paper',
       intencion='Hipótesis marcada: estelas del Serapeo; la etiqueta HIPÓTESIS en pantalla.'),
- dict(sub='La máscara y las joyas acabaron en el Louvre.', planos=[P(PECT2 if False else 'p5767708.jpg', 'kb_in', 'MUSEO DEL LOUVRE')], sfx='whoosh',
+ dict(sub='La máscara y las joyas acabaron en el Louvre.', planos=[P('p5767708.jpg', 'kb_in', 'MUSEO DEL LOUVRE')], sfx='whoosh',
       intencion='Destino de las piezas: el Louvre hoy, el único plano de lugar justificado en este tramo.'),
  dict(sub='Los huesos se perdieron.', planos=[P('NEGRO', 'none')], sfx='silence',
       intencion='Pérdida: silencio y negro.'),

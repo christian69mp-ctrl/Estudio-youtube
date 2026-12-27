@@ -271,7 +271,7 @@ if __name__ == '__main__':
 SUST = {
     SAQ1: 'p237873.jpg', SAQ2: 'p484.jpg', SAQ3: 'p4770056.jpg', SAQPD: 'p1958632.jpg', ROBERTS: 'p3327428.jpg',
     R2BM: 'p582002.jpg', R2LUX: 'p1955768.jpg', R2HEAD: 'p4283326.jpg', R2TUYA: 'p4283322.jpg',
-    KARNAK: 'p4283327.jpg', 'All_Gizah_Pyramids.jpg': 'p2371501.jpg', PECT2: 'p5767708.jpg', JEROG: 'p3326900.jpg',
+    KARNAK: 'p4283327.jpg', 'All_Gizah_Pyramids.jpg': 'p2371501.jpg', JEROG: 'p3326900.jpg',
     SERGATE: 'p1886387.jpg',
 }
 # Planos extra de Saqqara para variar cuando se repite el mismo lugar

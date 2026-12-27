@@ -162,33 +162,35 @@ def tarjeta(txt, t, dur, fondo=None):
 
 
 DOCS = {   # tarjetas de documento (paráfrasis marcadas; sin citas inventadas)
-    'louvre1850': ('MUSEO DEL LOUVRE · MISIÓN DE 1850', ['Encargo a Auguste Mariette:', 'adquirir manuscritos coptos,', 'siríacos y etíopes en Egipto.'], 'resumen'),
-    'estrabon': ('ESTRABÓN · GEOGRAFÍA, LIBRO XVII', ['Un templo de Serapis en un lugar muy arenoso,', 'con esfinges que el viento cubre de arena,', 'unas hasta la cabeza, otras a medias.'], 'paráfrasis'),
-    'unas': ('PIRÁMIDE DE UNAS · CARA SUR', ['El nombre del rey ya no se hallaba en su pirámide.', 'El príncipe Jaemuaset lo devolvió.'], 'resumen de la inscripción'),
-    'kawab': ('ESTATUA DEL PRÍNCIPE KAWAB · INSCRIPCIÓN DE JAEMUASET', ['«…tanto amaba la antigüedad', 'y a los nobles que vivieron antes…»'], 'traducción, según Wikipedia «Khaemweset»'),
+    'louvre1850': ('MUSEO DEL LOUVRE · MISIÓN DE 1850', ['Encargo a Auguste Mariette:', 'adquirir manuscritos coptos,', 'siríacos y etíopes en Egipto.'], 'resumen (no es el documento original)'),
+    'estrabon': ('ESTRABÓN · GEOGRAFÍA, XVII, 1, 32', ['Un templo de Serapis en un lugar muy arenoso,', 'con esfinges que el viento cubre de arena,', 'unas hasta la cabeza, otras a medias.'], 'paráfrasis (no es la traducción literal)'),
+    'unas': ('PIRÁMIDE DE UNAS · CARA SUR', ['El nombre del rey ya no se hallaba en su pirámide.', 'El príncipe Jaemuaset lo devolvió.'], 'resumen de la inscripción (no es el texto literal)'),
+    'kawab': ('ESTATUA DEL PRÍNCIPE KAWAB · INSCRIPCIÓN DE JAEMUASET', ['«…tanto amaba la antigüedad', 'y a los nobles que vivieron antes…»'], 'traducción al español de la versión inglesa citada en Wikipedia «Khaemweset»'),
     'setne': ('CUENTO DE SETNE JAMUÁS · PAPIRO DEMÓTICO', ['Setne baja a la tumba de Naneferkaptah', 'para llevarse el libro del dios Thot.'], 'TRADICIÓN · literatura, siglos después'),
     'kv5': ('KV5 · VALLE DE LOS REYES', ['Tumba de los hijos de Ramsés II.', 'Redescubierta en 1995 por Kent Weeks.', 'Más de 100 pasillos y cámaras.'], 'Theban Mapping Project'),
     'equipo': ('MISIÓN ARQUEOLÓGICA · 2020-2026', ['Consejo Supremo de Antigüedades de Egipto', '+ Universidad Misr de Ciencia y Tecnología', 'Tabbet el-Geish, Saqqara Sur'], 'nota oficial, 21/12/2026'),
     'anuncio': ('21 DE DICIEMBRE DE 2026 · SAQQARA', ['Ministerio de Turismo y Antigüedades:', 'pozo de 11 m, sarcófagos de granito', 'con los nombres de Isetnofret y Jaemuaset.'], 'nota oficial'),
 }
 def documento(clave, t, dur):
+    """ficha del canal (NO imita un documento de archivo): panel oscuro con filo ámbar y etiqueta visible PARÁFRASIS / RESUMEN / TRADUCCIÓN / DATOS"""
     tit, lineas, pie = DOCS[clave]
-    im = fondo_oscuro().copy().convert('RGBA')
-    papel = Image.new('RGBA', (1320, 620), (228, 210, 170, 255)); n = Image.effect_noise((1320, 620), 30).convert('L')
-    papel = Image.composite(papel, Image.new('RGBA', papel.size, (200, 178, 132, 255)), n.point(lambda v: 150 + v // 3))
-    dp = ImageDraw.Draw(papel); dp.text((660, 80), tit, font=F(FT, 40), fill=(70, 40, 18), anchor='mm')
-    dp.line((180, 125, 1140, 125), fill=(120, 80, 40), width=2)
+    pl = pie.lower()
+    etiqueta = 'PARÁFRASIS' if 'paráfrasis' in pl else 'RESUMEN' if ('resumen' in pl or 'nota oficial' in pl) else 'TRADUCCIÓN' if 'traducción' in pl else 'TRADICIÓN' if 'tradición' in pl else 'DATOS'
+    im = fondo_oscuro().copy().convert('RGBA'); a = eout(t / 0.35)
+    pw, ph = 1360, 600; px, py = (W - pw) // 2, (H - ph) // 2 + int((1 - a) * 14)
+    pan = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(pan)
+    d.rounded_rectangle((px, py, px + pw, py + ph), 18, fill=(14, 10, 6, int(225 * a)), outline=AMB + (int(220 * a),), width=3)
+    ew = d.textlength(etiqueta, font=F(FT, 34)) + 44
+    d.rounded_rectangle((px + 40, py - 26, px + 40 + ew, py + 26), 10, fill=AMB + (int(255 * a),))
+    d.text((px + 62, py), etiqueta, font=F(FT, 34), fill=(20, 12, 6, int(255 * a)), anchor='lm')
+    d.text((px + pw / 2, py + 80), tit, font=F(FT, 40), fill=AMB + (int(255 * a),), anchor='mm')
+    d.line((px + 160, py + 120, px + pw - 160, py + 120), fill=AMB + (int(120 * a),), width=2)
     vis = min(len(lineas), 1 + int(t / 0.9))
     for i, l in enumerate(lineas[:vis]):
-        a = eout((t - i * 0.9) / 0.4); dp.text((660, 210 + i * 82), l, font=F(FS, 52), fill=(40, 24, 10, int(255 * a)), anchor='mm')
-    dp.text((660, 560), pie, font=F(FS, 32), fill=(110, 70, 40), anchor='mm')
-    ang = -2.5 + 1.2 * ease(t / dur); papel = papel.rotate(ang, expand=True, resample=Image.BICUBIC)
-    sc = 1.0 + 0.05 * ease(t / dur); papel = papel.resize((int(papel.width * sc), int(papel.height * sc)), Image.LANCZOS)
-    sh = papel.getchannel('A').filter(ImageFilter.GaussianBlur(20))
-    im.alpha_composite(Image.merge('RGBA', [sh.point(lambda v: 0)] * 3 + [sh.point(lambda v: int(v * 0.6))]), ((W - papel.width) // 2 + 20, (H - papel.height) // 2 + 30))
-    im.alpha_composite(papel, ((W - papel.width) // 2, (H - papel.height) // 2))
+        al = eout((t - i * 0.9) / 0.4); d.text((px + pw / 2, py + 210 + i * 82), l, font=F(FS, 54), fill=PERG + (int(255 * al * a),), anchor='mm')
+    d.text((px + pw / 2, py + ph - 46), pie, font=F(FS, 32), fill=(200, 180, 150, int(220 * a)), anchor='mm')
+    im.alpha_composite(pan)
     return im.convert('RGB')
-
 
 _ESQ = {}
 def esquema(etapa, t, dur):
