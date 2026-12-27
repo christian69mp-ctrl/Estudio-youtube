@@ -791,3 +791,5 @@ Reparto asignado:
 - 27/12 22:40 · ⚠ Aviación v5c RETIRADA por veracidad: el United 800 (BOS-DEN) fue el 23/12/2026, no en Nochebuena (lo detectó Aviación y lo comprobé en Fox Business, AvWeb y Aerocorner). Pedida la v6 (3 frases de voz y ~6 filas). Avisado Christian: que no use la v5c.
 
 - 27/12 22:45 · Archivos v3 (11:31): marca, sorpresas y audio OK. Falta: subtítulos más grandes (≥46 px), el tramo de 50 s aprobado (repetido: mi mensaje anterior se cruzó) y la estereoscopia de baja resolución. Pedida la v4.
+
+- 27/12 22:55 · APROBADO: CM v13 (13:21, voz Santiago, 0 cruces título/subtítulo, mapas limpios, marca completa). Se envía a Christian tras recodificar.
