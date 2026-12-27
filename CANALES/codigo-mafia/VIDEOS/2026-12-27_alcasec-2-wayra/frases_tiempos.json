@@ -1,1226 +1,1226 @@
 [
 {
 "b": "0:00 · GANCHO (0-2 s)",
-"t": 0.0,
-"d": 1.6,
+"t": 0.04,
+"d": 1.24,
 "voz": "Desde una celda."
 },
 {
 "b": "0:00 · GANCHO (0-2 s)",
-"t": 1.8,
-"d": 1.6,
+"t": 1.6,
+"d": 1.34,
 "voz": "Con un móvil escondido."
 },
 {
 "b": "0:00 · GANCHO (0-2 s)",
-"t": 3.5,
-"d": 1.6,
+"t": 3.32,
+"d": 1.18,
 "voz": "Dentro de un puerto."
 },
 {
 "b": "0:02 · APUESTA Y PROMESA (2-30 s)",
-"t": 5.3,
-"d": 3.2,
+"t": 4.96,
+"d": 2.06,
 "voz": "Eso es lo que dice la Policía Nacional."
 },
 {
 "b": "0:02 · APUESTA Y PROMESA (2-30 s)",
-"t": 8.7,
-"d": 7.7,
+"t": 7.48,
+"d": 5.58,
 "voz": "Un preso de la cárcel de Estremera, en Madrid, se metía en el sistema informático de un puerto español."
 },
 {
 "b": "0:02 · APUESTA Y PROMESA (2-30 s)",
-"t": 16.5,
-"d": 3.2,
+"t": 13.0,
+"d": 3.82,
 "voz": "Y ofrecía ese acceso a organizaciones de narcotráfico."
 },
 {
 "b": "0:02 · APUESTA Y PROMESA (2-30 s)",
-"t": 19.9,
-"d": 2.0,
+"t": 17.04,
+"d": 1.48,
 "voz": "No es un preso cualquiera."
 },
 {
 "b": "0:02 · APUESTA Y PROMESA (2-30 s)",
-"t": 22.1,
-"d": 1.6,
+"t": 18.8,
+"d": 1.14,
 "voz": "Es Alcasec."
 },
 {
 "b": "0:02 · APUESTA Y PROMESA (2-30 s)",
-"t": 23.9,
-"d": 2.4,
+"t": 20.16,
+"d": 1.88,
 "voz": "El hacker más famoso de España."
 },
 {
 "b": "0:02 · APUESTA Y PROMESA (2-30 s)",
-"t": 26.4,
-"d": 2.8,
+"t": 22.5,
+"d": 1.9,
 "voz": "Hoy vas a entender cómo pudo pasar."
 },
 {
 "b": "0:02 · APUESTA Y PROMESA (2-30 s)",
-"t": 29.4,
-"d": 1.6,
+"t": 24.74,
+"d": 0.8,
 "voz": "Paso a paso."
 },
 {
 "b": "0:02 · APUESTA Y PROMESA (2-30 s)",
-"t": 31.2,
-"d": 2.4,
+"t": 25.82,
+"d": 2.18,
 "voz": "Desde el móvil… hasta el puerto."
 },
 {
 "b": "0:02 · APUESTA Y PROMESA (2-30 s)",
-"t": 33.8,
-"d": 3.6,
+"t": 27.94,
+"d": 3.3,
 "voz": "Y por qué, al final, el plan no funcionó."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 40.0,
-"d": 2.0,
+"t": 34.3,
+"d": 1.56,
 "voz": "Todo empieza con un número."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 42.1,
-"d": 1.6,
+"t": 35.9,
+"d": 2.04,
 "voz": "Veintiocho."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 43.9,
-"d": 2.8,
+"t": 37.98,
+"d": 2.1,
 "voz": "Veintiocho presos con intoxicación aguda y sobredosis."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 46.9,
-"d": 1.6,
+"t": 40.94,
+"d": 1.42,
 "voz": "Entre febrero y marzo."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 48.6,
-"d": 4.5,
+"t": 42.76,
+"d": 2.44,
 "voz": "En los módulos cinco y seis de la misma prisión: Estremera."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 53.3,
-"d": 3.6,
+"t": 46.5,
+"d": 3.94,
 "voz": "La sustancia, según la investigación, era un cannabinoide sintético."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 57.1,
-"d": 1.6,
+"t": 50.84,
+"d": 0.8,
 "voz": "Muy tóxico."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 58.8,
-"d": 2.0,
+"t": 51.54,
+"d": 2.08,
 "voz": "Y muy difícil de detectar."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 61.0,
-"d": 3.6,
+"t": 54.0,
+"d": 2.46,
 "voz": "En una cárcel, todo lo que entra se revisa."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 64.8,
-"d": 1.6,
+"t": 56.78,
+"d": 0.8,
 "voz": "Las visitas."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 66.5,
-"d": 1.6,
+"t": 57.74,
+"d": 0.86,
 "voz": "Los paquetes."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 68.3,
-"d": 1.6,
+"t": 58.7,
+"d": 0.8,
 "voz": "Las cartas."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 70.0,
-"d": 2.8,
+"t": 59.34,
+"d": 2.9,
 "voz": "Y aun así, alguien estaba metiendo droga."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 73.0,
-"d": 2.8,
+"t": 62.62,
+"d": 2.84,
 "voz": "Según los investigadores, entraba en papel impregnado."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 76.0,
-"d": 3.2,
+"t": 65.78,
+"d": 3.14,
 "voz": "Folios enviados por correo que parecían cartas normales."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 79.4,
-"d": 5.7,
+"t": 69.12,
+"d": 3.42,
 "voz": "Y no vamos a explicar cómo se hace, porque esto no es un manual."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 85.2,
-"d": 2.0,
+"t": 73.0,
+"d": 1.86,
 "voz": "Aquí contamos cómo los pillan."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 87.4,
-"d": 7.7,
+"t": 75.24,
+"d": 6.58,
 "voz": "En septiembre, los agentes interceptan un envío: cincuenta folios dirigidos a uno de los presuntos miembros de la trama."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 95.3,
-"d": 2.0,
+"t": 82.26,
+"d": 1.42,
 "voz": "La policía tira del hilo."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 97.4,
-"d": 2.8,
+"t": 83.62,
+"d": 2.2,
 "voz": "Y el hilo lleva a una celda."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 100.4,
-"d": 5.3,
+"t": 86.24,
+"d": 4.36,
 "voz": "Allí, los funcionarios de la prisión encuentran algo que no debería estar ahí."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 105.8,
-"d": 1.6,
+"t": 90.98,
+"d": 1.22,
 "voz": "Un teléfono móvil."
 },
 {
 "b": "0:30 · BLOQUE 1 · VEINTIOCHO (0:30-1:30)",
-"t": 107.6,
-"d": 8.9,
+"t": 92.52,
+"d": 5.96,
 "voz": "Encerrar a un hacker y que tenga un móvil es como encerrar a un pirómano… y dejarle un mechero en la mesilla."
 },
 {
 "b": "1:35 · GIRO (el mayor de la primera parte; con el logo en el 0:37)",
-"t": 117.5,
-"d": 3.2,
+"t": 99.7,
+"d": 1.84,
 "voz": "Pero la droga no era lo más grave."
 },
 {
 "b": "1:35 · GIRO (el mayor de la primera parte; con el logo en el 0:37)",
-"t": 120.9,
+"t": 101.7,
 "d": 8.9,
 "voz": "Porque cuando los agentes miraron qué se hacía desde ese móvil, según la investigación, encontraron conversaciones con gente de redes de narcotráfico."
 },
 {
 "b": "1:35 · GIRO (el mayor de la primera parte; con el logo en el 0:37)",
-"t": 129.9,
-"d": 3.2,
+"t": 110.54,
+"d": 2.1,
 "voz": "Y acceso a la intranet de un puerto."
 },
 {
 "b": "1:35 · GIRO (el mayor de la primera parte; con el logo en el 0:37)",
-"t": 133.3,
-"d": 4.9,
+"t": 113.14,
+"d": 3.2,
 "voz": "Para entender cómo se llega hasta ahí, hay que volver al principio."
 },
 {
 "b": "1:35 · GIRO (el mayor de la primera parte; con el logo en el 0:37)",
-"t": 138.3,
-"d": 5.7,
+"t": 116.8,
+"d": 3.46,
 "voz": "Al día en que un chaval de dieciocho años se coló en el Estado."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 144.2,
-"d": 1.6,
+"t": 121.0,
+"d": 1.54,
 "voz": "Octubre de 2022."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 145.9,
-"d": 2.4,
+"t": 123.06,
+"d": 2.32,
 "voz": "José Luis Huertas tiene dieciocho años."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 148.5,
+"t": 125.78,
 "d": 2.4,
 "voz": "En internet le conocen como Alcasec."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 151.1,
-"d": 9.7,
+"t": 128.54,
+"d": 8.18,
 "voz": "Según lo publicado, ese mes entra en el Punto Neutro Judicial: el sistema que conecta a los juzgados con los datos de otras administraciones."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 161.0,
-"d": 1.6,
+"t": 137.1,
+"d": 1.46,
 "voz": "Datos de ciudadanos."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 162.7,
-"d": 1.6,
+"t": 138.84,
+"d": 1.0,
 "voz": "Datos fiscales."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 164.5,
-"d": 3.6,
+"t": 140.32,
+"d": 3.08,
 "voz": "Datos que, en teoría, solo puede ver la justicia."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 168.2,
-"d": 9.7,
+"t": 143.9,
+"d": 7.28,
 "voz": "Imagínatelo así: es como si alguien se colara en la cámara acorazada del Banco de España… y encima dejara su firma en la pared."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 178.1,
-"d": 1.6,
+"t": 151.54,
+"d": 1.24,
 "voz": "Con dieciocho años."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 179.9,
-"d": 1.6,
+"t": 153.08,
+"d": 0.96,
 "voz": "Desde su casa."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 181.6,
-"d": 1.6,
+"t": 153.98,
+"d": 1.1,
 "voz": "Y presume."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 183.4,
-"d": 6.5,
+"t": 155.68,
+"d": 5.2,
 "voz": "Según los titulares de la época, decía tener datos del noventa por ciento de los españoles."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 190.0,
-"d": 1.6,
+"t": 161.6,
+"d": 0.8,
 "voz": "Nueve de cada diez."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 191.8,
-"d": 1.6,
+"t": 162.76,
+"d": 2.06,
 "voz": "Probablemente, también los tuyos."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 193.6,
-"d": 2.8,
+"t": 165.2,
+"d": 1.74,
 "voz": "¿Y por qué valen tanto unos datos?"
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 196.5,
-"d": 11.4,
+"t": 167.5,
+"d": 9.02,
 "voz": "Con tu nombre, tu DNI, tu dirección y tu teléfono se puede pedir un préstamo a tu nombre, suplantarte o mandarte un mensaje que parezca de tu banco."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 208.0,
-"d": 3.6,
+"t": 176.46,
+"d": 3.28,
 "voz": "En el cibercrimen, los datos son la materia prima."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 211.8,
-"d": 3.2,
+"t": 180.12,
+"d": 2.68,
 "voz": "Se compran y se venden como cualquier mercancía."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 215.2,
-"d": 5.3,
+"t": 183.1,
+"d": 4.26,
 "voz": "Y una base de datos con millones de personas puede valer una fortuna."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 220.7,
-"d": 8.9,
+"t": 187.76,
+"d": 6.84,
 "voz": "Ese mismo año, la prensa le relaciona con el ataque a la eléctrica Holaluz: datos de unos treinta y siete mil clientes."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 229.7,
-"d": 2.4,
+"t": 194.96,
+"d": 2.26,
 "voz": "Y las detenciones empiezan a acumularse."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 232.3,
-"d": 6.9,
-"voz": "Una de ellas, según la prensa, por conducir con un carné que se habría fabricado él mismo."
+"t": 197.56,
+"d": 9.16,
+"voz": "Y con ellas, los carnés. Según El Independiente, la policía le atribuye haber registrado decenas de carnés de conducir falsos con credenciales reales."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 239.4,
-"d": 3.2,
+"t": 207.06,
+"d": 2.38,
 "voz": "Hay gente que suspende el práctico tres veces."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 242.7,
-"d": 5.3,
+"t": 209.9,
+"d": 4.44,
 "voz": "Y hay gente que, según la policía, decide que el examen es opcional."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 248.2,
-"d": 4.9,
+"t": 214.88,
+"d": 3.64,
 "voz": "Él mismo ha contado en pódcasts otras historias que le dieron fama."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 253.2,
-"d": 6.5,
+"t": 218.82,
+"d": 3.58,
 "voz": "Pero lo que importa aquí es lo que consta en la prensa y en los juzgados."
 },
 {
 "b": "1:50 · BLOQUE 2 · EL CHAVAL QUE ENTRÓ EN TODO (1:50-3:20)",
-"t": 259.8,
-"d": 3.6,
+"t": 222.86,
+"d": 2.54,
 "voz": "Y eso estaba a punto de subir de nivel."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 263.6,
-"d": 1.6,
+"t": 226.14,
+"d": 1.2,
 "voz": "Mayo de 2025."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 265.4,
-"d": 1.6,
+"t": 228.04,
+"d": 1.04,
 "voz": "Audiencia Nacional."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 267.1,
-"d": 1.6,
+"t": 229.52,
+"d": 0.8,
 "voz": "Operación Borraska."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 268.9,
-"d": 6.5,
+"t": 231.26,
+"d": 5.06,
 "voz": "Según la acusación, una red que robaba y vendía datos de organismos públicos y de empresas."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 275.5,
-"d": 5.7,
+"t": 236.9,
+"d": 5.98,
 "voz": "Y entre los detenidos, junto a Alcasec, un nombre que nadie esperaba: Francisco Martínez."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 281.3,
-"d": 3.2,
+"t": 243.42,
+"d": 2.32,
 "voz": "El antiguo número dos del Ministerio del Interior."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 284.7,
-"d": 8.9,
+"t": 246.4,
+"d": 6.0,
 "voz": "El hacker que se coló en los sistemas del Estado… y el que fue responsable de la seguridad de ese mismo Estado."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 293.8,
-"d": 1.6,
+"t": 252.82,
+"d": 1.02,
 "voz": "En la misma causa."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 295.6,
-"d": 1.6,
+"t": 254.62,
+"d": 1.18,
 "voz": "No eran los únicos."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 297.3,
-"d": 9.3,
+"t": 256.2,
+"d": 8.48,
 "voz": "Según lo publicado, también cayeron un youtuber conocido como Valyrio, detenido en Andorra, y otro joven, Adrián Molina, que acabó en prisión provisional."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 306.8,
-"d": 6.5,
+"t": 265.34,
+"d": 3.94,
 "voz": "Y lo que preocupaba a los investigadores no era solo lo que la trama había hecho."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 313.4,
-"d": 2.8,
+"t": 269.66,
+"d": 2.34,
 "voz": "Era lo que todavía podía tener guardado."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 316.4,
-"d": 8.1,
+"t": 272.54,
+"d": 7.68,
 "voz": "Martínez lo negó: dijo que solo dio asesoramiento legal y que creía que Alcasec desarrollaba un buscador con inteligencia artificial."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 324.7,
-"d": 2.4,
+"t": 280.82,
+"d": 1.72,
 "voz": "Con el tiempo salió en libertad."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 327.3,
-"d": 4.5,
+"t": 282.94,
+"d": 3.98,
 "voz": "Según El Independiente, aquella era ya la novena detención de Alcasec."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 331.9,
-"d": 3.6,
+"t": 287.4,
+"d": 2.84,
 "voz": "La jueza María Tardón le envió a prisión provisional."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 335.7,
-"d": 2.0,
+"t": 290.78,
+"d": 1.56,
 "voz": "¿El motivo, según lo publicado?"
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 337.9,
-"d": 4.9,
+"t": 293.24,
+"d": 3.12,
 "voz": "Asegurar las bases de datos de la trama antes de que desaparecieran."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 342.9,
-"d": 2.4,
+"t": 296.82,
+"d": 2.28,
 "voz": "Prisión provisional no es una condena."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 345.5,
-"d": 2.4,
+"t": 299.34,
+"d": 1.94,
 "voz": "Es una medida mientras se investiga."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 348.0,
-"d": 4.9,
+"t": 301.5,
+"d": 3.02,
 "voz": "Y una de sus razones es evitar que el delito se repita."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 353.1,
-"d": 2.4,
+"t": 305.06,
+"d": 1.9,
 "voz": "Así que Alcasec entra en Estremera."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 355.6,
-"d": 1.6,
+"t": 307.36,
+"d": 1.24,
 "voz": "Sin ordenador."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 357.4,
-"d": 1.6,
+"t": 308.9,
+"d": 0.8,
 "voz": "Vigilado."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 359.1,
-"d": 1.6,
+"t": 310.06,
+"d": 0.8,
 "voz": "Fuera de juego."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 360.9,
-"d": 4.9,
+"t": 311.4,
+"d": 3.22,
 "voz": "Para cualquier otro, la cárcel habría sido el final de la historia."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 365.9,
-"d": 4.1,
+"t": 315.1,
+"d": 3.3,
 "voz": "Un sitio donde no hay redes, ni portátiles, ni conexiones."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 370.1,
-"d": 3.6,
+"t": 318.76,
+"d": 2.38,
 "voz": "Donde todo lo que entra se mira dos veces."
 },
 {
 "b": "3:20 · BLOQUE 3 · BORRASKA (3:20-4:50)",
-"t": 373.9,
-"d": 1.6,
+"t": 321.76,
+"d": 0.98,
 "voz": "O eso parecía."
 },
 {
 "b": "4:50 · BLOQUE 4 · LA OFICINA EN LA CELDA (4:50-6:20)",
-"t": 375.7,
-"d": 5.7,
+"t": 323.44,
+"d": 5.24,
 "voz": "Lo que la policía describe después es, básicamente, una oficina dentro de una celda."
 },
 {
 "b": "4:50 · BLOQUE 4 · LA OFICINA EN LA CELDA (4:50-6:20)",
-"t": 381.5,
-"d": 1.6,
+"t": 329.04,
+"d": 0.8,
 "voz": "Un móvil."
 },
 {
 "b": "4:50 · BLOQUE 4 · LA OFICINA EN LA CELDA (4:50-6:20)",
-"t": 383.2,
-"d": 6.5,
+"t": 329.98,
+"d": 4.8,
 "voz": "Y desde ese móvil, según los investigadores, la red que metía la droga en la prisión."
 },
 {
 "b": "4:50 · BLOQUE 4 · LA OFICINA EN LA CELDA (4:50-6:20)",
-"t": 389.9,
-"d": 5.3,
+"t": 335.18,
+"d": 5.34,
 "voz": "La misma droga que, según la investigación, está detrás de esas veintiocho intoxicaciones."
 },
 {
 "b": "4:50 · BLOQUE 4 · LA OFICINA EN LA CELDA (4:50-6:20)",
-"t": 395.3,
-"d": 2.0,
+"t": 341.44,
+"d": 1.94,
 "voz": "Cuatro de diciembre de 2026."
 },
 {
 "b": "4:50 · BLOQUE 4 · LA OFICINA EN LA CELDA (4:50-6:20)",
-"t": 397.5,
-"d": 1.6,
+"t": 343.8,
+"d": 0.8,
 "voz": "Operación Wayra."
 },
 {
 "b": "4:50 · BLOQUE 4 · LA OFICINA EN LA CELDA (4:50-6:20)",
-"t": 399.2,
-"d": 6.9,
+"t": 345.18,
+"d": 5.96,
 "voz": "La Policía Nacional, con el propio centro penitenciario, entra a detener a alguien que ya estaba preso."
 },
 {
 "b": "4:50 · BLOQUE 4 · LA OFICINA EN LA CELDA (4:50-6:20)",
-"t": 406.3,
-"d": 2.8,
+"t": 351.7,
+"d": 2.04,
 "voz": "Siete detenidos en Madrid y en Cantabria."
 },
 {
 "b": "4:50 · BLOQUE 4 · LA OFICINA EN LA CELDA (4:50-6:20)",
-"t": 409.2,
-"d": 10.9,
+"t": 354.06,
+"d": 12.48,
 "voz": "Según lo publicado, cuatro pasan a disposición judicial como presuntos autores de organización criminal, delitos contra la salud pública, blanqueo de capitales, daños informáticos y falsedad documental."
 },
 {
 "b": "4:50 · BLOQUE 4 · LA OFICINA EN LA CELDA (4:50-6:20)",
-"t": 420.3,
-"d": 4.9,
+"t": 366.74,
+"d": 3.9,
 "voz": "Según la prensa, entre los detenidos están su madre y su novia."
 },
 {
 "b": "4:50 · BLOQUE 4 · LA OFICINA EN LA CELDA (4:50-6:20)",
-"t": 425.4,
-"d": 6.5,
+"t": 370.9,
+"d": 5.64,
 "voz": "Y un colaborador de un programa de televisión, detenido por falsedad documental y puesto en libertad."
 },
 {
 "b": "4:50 · BLOQUE 4 · LA OFICINA EN LA CELDA (4:50-6:20)",
-"t": 432.0,
-"d": 3.6,
+"t": 377.0,
+"d": 2.7,
 "voz": "Hasta aquí, droga y una red en la cárcel."
 },
 {
 "b": "4:50 · BLOQUE 4 · LA OFICINA EN LA CELDA (4:50-6:20)",
-"t": 435.8,
-"d": 6.1,
+"t": 379.64,
+"d": 4.64,
 "voz": "Pero la frase que hizo saltar todas las alarmas venía al final de la nota."
 },
 {
 "b": "6:20 · SEGUNDO GANCHO · MITAD DEL VÍDEO",
-"t": 442.8,
-"d": 4.5,
+"t": 385.56,
+"d": 3.44,
 "voz": "Según la policía, accedía a la intranet de un puerto español."
 },
 {
 "b": "6:20 · SEGUNDO GANCHO · MITAD DEL VÍDEO",
-"t": 447.4,
-"d": 3.2,
+"t": 388.94,
+"d": 3.86,
 "voz": "Y ofrecía sus servicios a organizaciones de narcotráfico."
 },
 {
 "b": "6:20 · SEGUNDO GANCHO · MITAD DEL VÍDEO",
-"t": 450.8,
-"d": 1.6,
+"t": 392.84,
+"d": 0.84,
 "voz": "Un preso."
 },
 {
 "b": "6:20 · SEGUNDO GANCHO · MITAD DEL VÍDEO",
-"t": 452.6,
-"d": 2.0,
+"t": 393.72,
+"d": 1.56,
 "voz": "Sin salir de su celda."
 },
 {
 "b": "6:20 · SEGUNDO GANCHO · MITAD DEL VÍDEO",
-"t": 454.7,
-"d": 2.4,
+"t": 395.52,
+"d": 1.64,
 "voz": "Dentro del sistema de un puerto."
 },
 {
 "b": "6:20 · SEGUNDO GANCHO · MITAD DEL VÍDEO",
-"t": 457.3,
-"d": 7.3,
+"t": 397.52,
+"d": 5.32,
 "voz": "Y para entender por qué eso da tanto miedo, tienes que saber cómo entra la cocaína en Europa."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 464.8,
-"d": 5.3,
+"t": 403.66,
+"d": 4.18,
 "voz": "Gran parte de la cocaína que llega a Europa viaja escondida en contenedores."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 470.2,
-"d": 4.9,
+"t": 408.26,
+"d": 3.92,
 "voz": "Millones de contenedores al año, y solo se puede revisar una parte."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 475.2,
-"d": 7.7,
+"t": 412.76,
+"d": 6.62,
 "voz": "Para una organización, la pregunta del millón es siempre la misma: ¿qué contenedor van a mirar… y cuál no?"
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 483.1,
-"d": 2.4,
+"t": 420.14,
+"d": 2.66,
 "voz": "Durante décadas, la respuesta costaba dinero."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 485.6,
-"d": 5.3,
+"t": 423.18,
+"d": 4.96,
 "voz": "Había que comprar a alguien de dentro: un estibador, un transportista, un funcionario."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 491.1,
-"d": 1.6,
+"t": 428.58,
+"d": 0.8,
 "voz": "Personas."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 492.8,
-"d": 2.8,
+"t": 429.7,
+"d": 2.76,
 "voz": "Que hablan, que se arrepienten, que cobran."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 495.8,
-"d": 3.2,
+"t": 432.98,
+"d": 2.34,
 "voz": "Lo que plantea este caso es otra cosa."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 499.2,
-"d": 2.8,
+"t": 435.66,
+"d": 1.84,
 "voz": "Que no haga falta comprar a nadie."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 502.2,
-"d": 2.8,
+"t": 437.84,
+"d": 1.94,
 "voz": "Que baste con entrar en el sistema."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 505.2,
-"d": 9.3,
+"t": 440.42,
+"d": 8.24,
 "voz": "Según la investigación citada por EFE, la idea era esta: cambiar los datos del conductor encargado de retirar un contenedor con mercancía legal."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 514.7,
-"d": 6.5,
+"t": 449.14,
+"d": 5.22,
 "voz": "Así, alguien de la red podía recogerlo… y sacar la droga antes de la entrega final."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 521.3,
-"d": 3.2,
+"t": 454.9,
+"d": 2.9,
 "voz": "Dicho de otra forma: no movía los contenedores."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 524.7,
-"d": 2.4,
+"t": 458.1,
+"d": 2.62,
 "voz": "Movía la información sobre los contenedores."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 527.3,
-"d": 3.6,
+"t": 460.66,
+"d": 3.08,
 "voz": "Y en un puerto, la información lo es todo."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 531.1,
-"d": 4.9,
+"t": 464.2,
+"d": 4.0,
 "voz": "Quién transporta qué, a qué hora, por qué puerta sale cada camión."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 536.1,
-"d": 6.9,
+"t": 468.66,
+"d": 5.7,
 "voz": "Si alguien puede tocar esos datos, puede intentar que un contenedor concreto pase sin llamar la atención."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 543.1,
-"d": 3.2,
+"t": 474.94,
+"d": 1.94,
 "voz": "No hace falta un túnel ni una lancha."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 546.5,
-"d": 2.8,
+"t": 477.22,
+"d": 1.9,
 "voz": "Basta con una línea en una pantalla."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 549.5,
-"d": 8.9,
+"t": 479.8,
+"d": 6.86,
 "voz": "Por eso este caso preocupa tanto a los que protegen los puertos: el punto débil ya no es solo una persona sobornable."
 },
 {
 "b": "6:40 · BLOQUE 5 · POR QUÉ UN PUERTO (6:40-8:10)",
-"t": 558.6,
-"d": 1.6,
+"t": 487.04,
+"d": 1.64,
 "voz": "Es un sistema conectado."
 },
 {
 "b": "8:10 · BLOQUE 6 · ¿QUÉ PUERTO? (8:10-9:20)",
-"t": 560.3,
-"d": 3.2,
+"t": 489.36,
+"d": 3.14,
 "voz": "Y entonces llega la pregunta obvia: ¿qué puerto?"
 },
 {
 "b": "8:10 · BLOQUE 6 · ¿QUÉ PUERTO? (8:10-9:20)",
-"t": 563.7,
-"d": 2.4,
+"t": 493.0,
+"d": 1.74,
 "voz": "La nota oficial no lo dice."
 },
 {
 "b": "8:10 · BLOQUE 6 · ¿QUÉ PUERTO? (8:10-9:20)",
-"t": 566.3,
-"d": 2.4,
+"t": 495.0,
+"d": 2.12,
 "voz": "Solo habla de «un puerto español»."
 },
 {
 "b": "8:10 · BLOQUE 6 · ¿QUÉ PUERTO? (8:10-9:20)",
-"t": 568.9,
-"d": 5.7,
+"t": 497.54,
+"d": 4.68,
 "voz": "Pero fuentes de la investigación citadas por la agencia EFE apuntan al de Barcelona."
 },
 {
 "b": "8:10 · BLOQUE 6 · ¿QUÉ PUERTO? (8:10-9:20)",
-"t": 574.7,
-"d": 2.4,
+"t": 502.6,
+"d": 1.96,
 "voz": "Uno de los mayores del Mediterráneo."
 },
 {
 "b": "8:10 · BLOQUE 6 · ¿QUÉ PUERTO? (8:10-9:20)",
-"t": 577.3,
-"d": 6.9,
+"t": 504.92,
+"d": 5.66,
 "voz": "Que quede claro: eso no lo dice la nota oficial, lo dicen fuentes citadas por la prensa."
 },
 {
 "b": "8:10 · BLOQUE 6 · ¿QUÉ PUERTO? (8:10-9:20)",
-"t": 584.3,
-"d": 7.7,
+"t": 510.76,
+"d": 5.68,
 "voz": "Y si se confirmara, hablaríamos de una de las grandes puertas de entrada de mercancías del sur de Europa."
 },
 {
 "b": "8:10 · BLOQUE 6 · ¿QUÉ PUERTO? (8:10-9:20)",
-"t": 592.2,
-"d": 6.9,
+"t": 516.78,
+"d": 6.06,
 "voz": "Un lugar donde un solo dato cambiado, en el sitio adecuado, puede valer más que cualquier soborno."
 },
 {
 "b": "8:10 · BLOQUE 6 · ¿QUÉ PUERTO? (8:10-9:20)",
-"t": 599.2,
-"d": 3.6,
+"t": 523.14,
+"d": 2.94,
 "voz": "Y hay un episodio que los investigadores están analizando."
 },
 {
 "b": "8:10 · BLOQUE 6 · ¿QUÉ PUERTO? (8:10-9:20)",
-"t": 603.0,
-"d": 10.1,
+"t": 526.46,
+"d": 8.56,
 "voz": "Un contenedor de plátanos que salió de Ecuador y que, según la investigación, habría sido contaminado con cocaína en Jamaica antes de llegar a Barcelona."
 },
 {
 "b": "8:10 · BLOQUE 6 · ¿QUÉ PUERTO? (8:10-9:20)",
-"t": 613.3,
-"d": 4.1,
+"t": 535.56,
+"d": 3.12,
 "voz": "Si se confirma, el puerto ya no sería una sospecha."
 },
 {
 "b": "8:10 · BLOQUE 6 · ¿QUÉ PUERTO? (8:10-9:20)",
-"t": 617.5,
-"d": 1.6,
+"t": 538.9,
+"d": 1.34,
 "voz": "Sería una ruta."
 },
 {
 "b": "8:10 · BLOQUE 6 · ¿QUÉ PUERTO? (8:10-9:20)",
-"t": 619.3,
-"d": 4.1,
+"t": 540.62,
+"d": 2.94,
 "voz": "Y aquí aparece la parte que casi nadie ha contado."
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 623.5,
-"d": 3.6,
+"t": 544.26,
+"d": 3.36,
 "voz": "Según lo publicado, la red no solo vendía accesos."
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 627.3,
-"d": 1.6,
+"t": 547.9,
+"d": 1.42,
 "voz": "También cambiaba dinero."
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 629.0,
-"d": 4.5,
+"t": 549.78,
+"d": 4.8,
 "voz": "Efectivo de actividades delictivas a cambio de criptomonedas, cobrando una comisión."
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 633.6,
-"d": 1.6,
+"t": 555.16,
+"d": 0.94,
 "voz": "¿Por qué eso importa?"
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 635.4,
-"d": 4.9,
+"t": 556.7,
+"d": 3.76,
 "voz": "Porque el gran problema de cualquier negocio ilegal no es ganar dinero."
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 640.4,
-"d": 1.6,
+"t": 560.8,
+"d": 1.24,
 "voz": "Es poder usarlo."
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 642.2,
-"d": 2.8,
+"t": 562.46,
+"d": 1.9,
 "voz": "Una bolsa de billetes llama la atención."
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 645.2,
-"d": 2.0,
+"t": 564.86,
+"d": 1.88,
 "voz": "Una cartera digital, mucho menos."
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 647.3,
-"d": 7.7,
+"t": 567.32,
+"d": 6.3,
 "voz": "Quien convierte el efectivo en algo que se puede mover sin preguntas tiene algo que todas las organizaciones necesitan."
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 655.2,
-"d": 8.1,
+"t": 574.08,
+"d": 6.78,
 "voz": "Piénsalo un segundo: droga dentro de la prisión, acceso a un puerto fuera y un servicio de blanqueo en medio."
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 663.5,
-"d": 5.3,
+"t": 581.28,
+"d": 4.82,
 "voz": "Según la acusación, todo gestionado desde una celda de unos pocos metros cuadrados."
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 668.9,
-"d": 15.8,
+"t": 586.56,
+"d": 14.3,
 "voz": "Y lo que apareció en los registros no parece cosa de un chaval con un portátil: más de tres kilos y medio de hachís, MDMA, máquinas de envasado, criptoactivos, un coche de alta gama… y placas con emblemas policiales."
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 684.8,
-"d": 6.5,
+"t": 600.8,
+"d": 5.48,
 "voz": "Si la policía tiene razón, Alcasec no era el hacker del encapuchado y la pantalla verde."
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 691.5,
-"d": 3.6,
+"t": 606.56,
+"d": 3.2,
 "voz": "Era un proveedor de servicios para el crimen organizado."
 },
 {
 "b": "9:20 · BLOQUE 7 · EL DINERO (9:20-10:30)",
-"t": 695.3,
-"d": 2.4,
+"t": 610.26,
+"d": 2.22,
 "voz": "Y aun así… algo salió mal."
 },
 {
 "b": "10:20 · BLOQUE 8 · LO QUE TODAVÍA NO SABEMOS (antes del clímax)",
-"t": 697.9,
-"d": 6.1,
+"t": 613.24,
+"d": 3.74,
 "voz": "Antes de llegar al final, hay que ser honestos con lo que no se sabe."
 },
 {
 "b": "10:20 · BLOQUE 8 · LO QUE TODAVÍA NO SABEMOS (antes del clímax)",
-"t": 704.1,
-"d": 4.5,
+"t": 617.5,
+"d": 3.82,
 "voz": "Porque esta causa es secreta y hay preguntas sin respuesta pública."
 },
 {
 "b": "10:20 · BLOQUE 8 · LO QUE TODAVÍA NO SABEMOS (antes del clímax)",
-"t": 708.7,
-"d": 7.3,
+"t": 621.78,
+"d": 5.12,
 "voz": "No sabemos cómo llegó ese móvil a la celda de uno de los presos más vigilados de España."
 },
 {
 "b": "10:20 · BLOQUE 8 · LO QUE TODAVÍA NO SABEMOS (antes del clímax)",
-"t": 716.1,
-"d": 8.9,
+"t": 627.26,
+"d": 6.9,
 "voz": "Y, según El Independiente, ni siquiera era el único: también usaba el teléfono de otro recluso de la celda de al lado."
 },
 {
 "b": "10:20 · BLOQUE 8 · LO QUE TODAVÍA NO SABEMOS (antes del clímax)",
-"t": 725.2,
-"d": 4.9,
+"t": 634.52,
+"d": 4.52,
 "voz": "No sabemos qué organizaciones, si alguna, llegaron a pagar por ese acceso."
 },
 {
 "b": "10:20 · BLOQUE 8 · LO QUE TODAVÍA NO SABEMOS (antes del clímax)",
-"t": 730.2,
-"d": 3.6,
+"t": 639.38,
+"d": 3.02,
 "voz": "Y la nota oficial tampoco confirma qué puerto era."
 },
 {
 "b": "10:20 · BLOQUE 8 · LO QUE TODAVÍA NO SABEMOS (antes del clímax)",
-"t": 734.0,
-"d": 4.9,
+"t": 642.76,
+"d": 4.3,
 "voz": "Ni la investigación ha determinado aún si la trama completó otras operaciones."
 },
 {
 "b": "10:20 · BLOQUE 8 · LO QUE TODAVÍA NO SABEMOS (antes del clímax)",
-"t": 739.0,
-"d": 4.5,
+"t": 647.46,
+"d": 3.02,
 "voz": "Lo que sí se ha publicado es cómo terminó el plan."
 },
 {
 "b": "10:20 · BLOQUE 8 · LO QUE TODAVÍA NO SABEMOS (antes del clímax)",
-"t": 743.6,
-"d": 3.2,
+"t": 650.86,
+"d": 2.36,
 "voz": "Y eso es lo más sorprendente de todo."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 747.8,
-"d": 3.6,
+"t": 654.48,
+"d": 2.34,
 "voz": "Porque aquí viene el dato que cambia la historia."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 751.6,
-"d": 5.3,
+"t": 657.28,
+"d": 5.18,
 "voz": "Según El Independiente, los agentes consideran real el acceso al sistema de contenedores."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 757.1,
-"d": 5.7,
+"t": 662.8,
+"d": 4.58,
 "voz": "Pero el plan se frustró antes de que el sistema manipulado llegara a funcionar."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 762.9,
-"d": 6.5,
+"t": 667.76,
+"d": 5.16,
 "voz": "Por eso, todavía se desconoce de dónde procedía la droga que pretendían introducir por el puerto."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 769.5,
-"d": 1.6,
+"t": 673.54,
+"d": 1.2,
 "voz": "El acceso existía."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 771.3,
-"d": 1.6,
+"t": 675.1,
+"d": 1.2,
 "voz": "El plan existía."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 773.0,
-"d": 1.6,
+"t": 676.6,
+"d": 1.2,
 "voz": "Pero lo pararon antes."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 774.8,
-"d": 3.2,
+"t": 678.24,
+"d": 3.74,
 "voz": "Primero, por veintiocho intoxicaciones que nadie podía esconder."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 778.2,
-"d": 4.9,
+"t": 682.42,
+"d": 4.32,
 "voz": "Después, por un móvil que los funcionarios encontraron donde no debía estar."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 783.2,
-"d": 2.8,
+"t": 687.3,
+"d": 2.1,
 "voz": "Es la paradoja de toda esta historia."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 786.2,
-"d": 9.7,
+"t": 689.82,
+"d": 7.7,
 "voz": "El hacker que según la policía se metió en un puerto… cayó por lo más analógico del mundo: unos folios y un teléfono escondido."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 796.1,
-"d": 8.5,
+"t": 698.14,
+"d": 6.56,
 "voz": "Durante años, su leyenda fue la del chaval imposible de pillar: el que entraba donde quería y se reía del sistema."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 804.7,
-"d": 6.5,
+"t": 705.26,
+"d": 4.86,
 "voz": "Y al final, según la investigación, lo que le delata no es un rastro digital perfecto."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 811.4,
-"d": 4.1,
+"t": 710.06,
+"d": 4.38,
 "voz": "Son veintiocho personas intoxicadas en la enfermería de una cárcel."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 815.6,
-"d": 4.5,
+"t": 715.34,
+"d": 3.54,
 "voz": "Veintiocho internos que tomaron algo sin saber qué llevaba ni cuánto."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 820.2,
-"d": 3.6,
+"t": 719.22,
+"d": 2.42,
 "voz": "Con la droga en papel nadie conoce la dosis."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 824.0,
-"d": 3.6,
+"t": 722.08,
+"d": 2.9,
 "voz": "Por eso esta investigación nunca empezó por un hacker."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 827.8,
-"d": 2.4,
+"t": 725.38,
+"d": 2.24,
 "voz": "Empezó porque había gente en peligro."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 830.4,
-"d": 4.9,
+"t": 728.28,
+"d": 4.0,
 "voz": "Las leyendas tienen un problema: con el tiempo dejan de hacer gracia."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 835.4,
-"d": 10.1,
+"t": 732.68,
+"d": 8.12,
 "voz": "Y cuando aparecen una madre detenida, una causa secreta en la Audiencia Nacional y un puerto en el expediente, ya no queda nada de leyenda."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 845.7,
-"d": 1.6,
+"t": 741.12,
+"d": 1.42,
 "voz": "Queda un caso judicial."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 847.4,
-"d": 6.1,
+"t": 743.32,
+"d": 5.98,
 "voz": "Hoy la jueza María Tardón ha abierto una nueva investigación por narcotráfico y falsedad documental."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 853.7,
-"d": 2.0,
+"t": 749.78,
+"d": 2.04,
 "voz": "Alcasec sigue en prisión provisional."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 855.8,
-"d": 1.6,
+"t": 752.2,
+"d": 1.38,
 "voz": "La causa es secreta."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 857.6,
-"d": 5.3,
+"t": 753.96,
+"d": 4.46,
 "voz": "Y nadie ha sido juzgado: todo esto son acusaciones hasta que haya sentencia."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 863.0,
-"d": 6.5,
+"t": 758.96,
+"d": 4.08,
 "voz": "Pero hay una pregunta que esta historia deja en el aire, y no es sobre él."
 },
 {
 "b": "11:10 · CLÍMAX · POR QUÉ FALLÓ (11:10-13:10)",
-"t": 869.7,
-"d": 6.9,
+"t": 763.48,
+"d": 5.92,
 "voz": "Si alguien pudo llegar a un puerto desde una celda, ¿cuántos sistemas más están igual de abiertos?"
 },
 {
 "b": "13:10 · CIERRE (≤20 s)",
-"t": 876.7,
-"d": 5.7,
+"t": 770.1,
+"d": 4.54,
 "voz": "¿Cambiarías cómo se protegen los puertos, o crees que esto fue un caso aislado?"
 },
 {
 "b": "13:10 · CIERRE (≤20 s)",
-"t": 882.5,
-"d": 2.0,
+"t": 775.14,
+"d": 0.98,
 "voz": "Te leo en los comentarios."
 },
 {
 "b": "13:10 · CIERRE (≤20 s)",
-"t": 884.7,
-"d": 10.5,
+"t": 776.66,
+"d": 7.8,
 "voz": "Y si quieres ver cómo empezó todo, la droga en folios y la detención dentro de la cárcel, tienes nuestro primer vídeo de Alcasec aquí mismo."
 }
 ]

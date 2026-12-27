@@ -12,7 +12,7 @@ FA = os.path.abspath(os.path.join(AQUI, '../../../../../ESTUDIO/herramientas/vid
 FI = '/usr/share/fonts/opentype/inter/Inter-Medium.otf'; FIB = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'; FIK = '/usr/share/fonts/opentype/inter/Inter-Black.otf'
 FM = '/usr/share/fonts/X11/Type1/c0419bt_.pfb'  # Courier 10 Pitch (máquina de escribir)
 FMB = '/usr/share/fonts/X11/Type1/c0583bt_.pfb'
-S = 2; W, H = 1920 * S, 1080 * S
+S = int(os.environ.get("GRAF_S", "2")); W, H = 1920 * S, 1080 * S
 SAL = os.path.join(AQUI, 'MUESTRAS'); os.makedirs(SAL, exist_ok=True)
 YEL = (255, 204, 0); RED = (214, 32, 32)
 RNG = np.random.default_rng(7)
