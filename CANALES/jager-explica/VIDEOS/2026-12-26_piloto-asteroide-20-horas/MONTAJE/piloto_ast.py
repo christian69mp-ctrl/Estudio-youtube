@@ -26,7 +26,8 @@ APOLLO = '/tmp/claude-0/s/559610332127/scratchpad/real/t.jpg'   # The Earth seen
 # mov: in / out / izq / der / sube · opciones: g=golpe, s=silencio previo (s), rot=rótulo grande, cr=círculo (x,y,r)
 S = [
  # ---- PRÓLOGO (0-~50 s): imágenes «de tráiler» de lo mejor del vídeo ----
- ("Esto pasó de verdad.", ('clip', 'meteoro', 0), dict(g=1, acto=0)),
+ ("", ('bol', 'abre', 'tejados', 8), dict(rec=1, dur=2.8, acto=0)),
+ ("Esto pasó de verdad.", ('clip', 'meteoro', 0), dict(g=1)),
  ("Tenían 20 horas.", ('multi', [('par', 'n:perseidas_3'), ('foto', 'n:espana_noche_3', 'in')]), dict(rot='20 HORAS', tic=1)),
  ("El 6 de octubre de 2008, un astrónomo de Arizona", ('foto', 'Mountlemmonobservatory', 'in'), dict(rot='06·10·2008')),
  ("vio un punto de luz que no estaba en ningún mapa.", ('foto', 'n:observatorio_0', 'in'), dict(cr=(0.5, 0.5, 0.06))),
@@ -34,10 +35,10 @@ S = [
  ("Cayó 20 horas después.", ('foto', '323213main Petersmeteorites', 'in'), dict(s=0.7, g=1)),
  ("Hoy vamos a hacer un experimento:", ('clip', 'madrid_noche', 2), dict(rot='EXPERIMENTO', rec=1)),
  ("vamos a contar lo que pasaría si esas 20 horas empezaran ahora… y el punto de impacto fuera España.", ('multi', [('foto', 'n:iberia_0', 'in'), ('bol', 'previo', 'madrid_dia', 4), ('pen', 'impacto', 0.35, 1.0)]), dict(rot='ESPAÑA', riser=1, rec=1)),
- ("Que quede claro desde el principio: no hay ningún asteroide conocido que vaya a chocar contra nosotros.", ('multi', [('foto', 'The Earth seen from Apollo 17', 'out'), ('foto', 'n:pdco_0', 'in')]), dict(rot='NINGUNO CONOCIDO', calma=1)),
+ ("Que quede claro desde el principio: no hay ningún asteroide conocido que vaya a chocar contra nosotros.", ('foto', 'n:pdco_0', 'in'), dict(rot='NINGUNO CONOCIDO', calma=1)),
  ("Esto es un ejercicio basado en casos reales.", ('foto', 'n:control_1', 'in'), dict(rot='CASOS REALES')),
  ("Pero lo que vas a ver es exactamente lo que harían los científicos, hora a hora.", ('cont', 'H−20:00'), dict(tic=1)),
- ("Y al final sabrás la única cosa que tendrías que hacer tú para salvarte.", ('clip', 'ventana_mujer', 0), dict(rec=1)),
+ ("Y al final sabrás la única cosa que tendrías que hacer tú para salvarte.", ('pen', 'estrecha', 0.4, 1.0), dict(rec=1)),
  ("Te adelanto que no es huir.", ('clip', 'ventana_mujer', 7), dict(s=0.5, rot='NO ES HUIR', g=1, rec=1)),
  ("LOGO", ('logo',), dict()),
  # ---- CAPÍTULO 1 ----
@@ -129,7 +130,7 @@ S = [
  ("Lucía hace lo que haría cualquiera con un poco de cabeza. Baja las persianas.", ('clip', 'persiana', 9), dict(rec=1)),
  ("Llena un par de botellas de agua, por si se va la luz. Busca la linterna.", ('multi', [('clip', 'agua', 5), ('clip', 'linterna', 2)]), dict(rec=1)),
  ("Y elige el sitio de la casa sin ventanas: el pasillo.", ('clip', 'pasillo', 0), dict(rec=1)),
- ("Su hijo pregunta si puede verlo. Ella le dice que sí… por la tele.", ('clip', 'ventana2', 0), dict(rec=1)),
+ ("Su hijo pregunta si puede verlo. Ella le dice que sí… por la tele.", ('clip', 'linterna', 6), dict(rec=1)),
  ("En la calle, el tráfico se para. Los colegios mandan a los niños a los pasillos.", ('multi', [('clip', 'atasco', 8), ('clip', 'colegio', 0)]), dict(rec=1)),
  ("Y millones de personas, por primera vez en su vida, miran el cielo a la vez esperando algo.", ('clip', 'miran_cielo', 0), dict(rec=1, riser=1)),
  # ---- CAPÍTULO 6 ----
@@ -148,7 +149,7 @@ S = [
  ("Cambió su órbita 32 minutos. El objetivo era cambiarla poco más de un minuto.", ('foto', 'n:dartimp_3', 'in'), dict(rot='−32 MINUTOS', g=1)),
  ("Para eso hacen falta años de aviso, no horas. Por eso los que llegan con 20 horas son siempre pequeños.", ('multi', [('foto', 'n:dartimp_5', 'in'), ('foto', 'n:dartimp_4', 'out')]), dict()),
  ("Las tres y cuarto de la tarde. Lucía está en el pasillo de casa, lejos de las ventanas, con su hijo.", ('multi', [('clip', 'pasillo', 0), ('clip', 'tejados', 2)]), dict(cont='H−0:00', rec=1, acto=8)),
- ("Fuera, media España mira al cielo por la tele.", ('clip', 'ventana2', 0), dict(rec=1)),
+ ("Fuera, media España mira al cielo por la tele.", ('clip', 'madrid_dia', 20), dict(rec=1)),
  ("Un destello cruza la península de oeste a este.", ('multi', [('pen', 'impacto', 0, 0.62), ('bol', 'iss', 'n:iberia_2', 0)]), dict(rec=1, dur=7.5)),
  ("Durante un segundo, en Madrid hay dos soles.", ('bol', 'soles', 'tejados', 8), dict(rec=1, dur=4.2)),
  ("Silencio.", ('bol', 'calma', 'tejados', 12), dict(s=1.0, rec=1, dur=2.4)),
@@ -157,7 +158,7 @@ S = [
  ("En 2008, en Sudán, lo hicieron 45 estudiantes y profesores de la Universidad de Jartum, con un científico del Instituto SETI:", ('foto', '323213main Petersmeteorites', 'in2'), dict()),
  ("en tres días encontraron los primeros quince. Aquí, a lo mejor, alguno cae en tu pueblo.", ('clip', 'calle_vacia', 10), dict(rot='15 EN 3 DÍAS')),
  # ---- CIERRE ----
- ("La lección de 2008 y de 2013 es la misma: si algún día te avisan, no mires por la ventana. Aléjate de ella.", ('multi', [('clip', 'ventana_mujer', 4, (1.32, 0.62, 0.4)), ('clip', 'ventana2', 3)]), dict(acto=9, g=1, rot='ALÉJATE DE LA VENTANA', rec=1)),
+ ("La lección de 2008 y de 2013 es la misma: si algún día te avisan, no mires por la ventana. Aléjate de ella.", ('clip', 'ventana_mujer', 4, (1.32, 0.62, 0.4)), dict(acto=9, g=1, rot='ALÉJATE DE LA VENTANA', rec=1)),
  ("¿Y tú qué harías con 20 horas de aviso? Te leo en los comentarios.", ('texto', '¿QUÉ HARÍAS EN 20 HORAS?', 'n:iberia_3'), dict()),
  ("Y si te ha gustado mirar hacia arriba, suscríbete: el próximo experimento ya está en marcha.", ('clip', 'tejados', 20), dict()),
 ]
@@ -331,7 +332,7 @@ def pen(esc, u):
     return Image.open(f).convert('RGB'), 'Globo: NASA Blue Marble (CC BY-SA 3.0) · límites: Natural Earth (dominio público)' + (' · bólido: recreación' if esc == 'impacto' else '')
 
 
-MAPU = {'soles': ('suelo', 0.53, 1.0), 'calma': ('suelo', 0.88, 1.0), 'entrada': ('previo', 0.0, 0.72)}
+MAPU = {'abre': ('suelo', 0.30, 0.85), 'soles': ('suelo', 0.53, 1.0), 'calma': ('suelo', 0.88, 1.0), 'entrada': ('previo', 0.0, 0.72)}
 
 
 def bol(vis, u, dt):
@@ -493,11 +494,15 @@ def video():
 
 def musica(dur, semilla, bpm, trans, suave=False):
     out = np.zeros(int(dur * SR)); rng = np.random.default_rng(semilla); beat = 60 / bpm
-    esc = [m + trans for m in [57, 60, 62, 64, 67, 69, 72]]; acs = [[x + trans for x in ac] for ac in [[45, 52, 57], [41, 48, 53], [43, 50, 55], [40, 47, 52]]]; tt, j = 0.0, 0
+    esc = [m + trans for m in [57, 60, 62, 64, 67, 69, 72]]
+    PROG = [[[45, 52, 57], [41, 48, 53], [43, 50, 55], [40, 47, 52]], [[45, 52, 57], [43, 50, 55], [41, 48, 53], [43, 50, 55]], [[41, 48, 53], [43, 50, 55], [45, 52, 57], [45, 52, 57]],
+            [[38, 45, 50], [41, 48, 53], [45, 52, 57], [40, 47, 52]], [[45, 52, 57], [40, 47, 52], [41, 48, 53], [38, 45, 50]]]
+    tt, j = 0.0, 0
     while tt < dur - 0.2:
+        sec = int(tt // 40); acs = [[x + trans for x in ac] for ac in PROG[(semilla + sec) % len(PROG)]]   # cada ~40 s cambia la progresión: variación en temas largos
         ac = acs[(j // 8) % 4]
         notas = [(ac[0] - 12, 2.4, 0.22, 0)] if j % 4 == 0 else []
-        if not suave and j % 2 == 1: notas.append((esc[rng.integers(0, 7)] + 12, 0.5, 0.08, 0))
+        if not suave and j % (2 if sec % 2 == 0 else 3) == 1: notas.append((esc[rng.integers(0, 7)] + (12 if sec % 2 == 0 else 24), 0.5, 0.08 if sec % 2 == 0 else 0.05, 0))
         for m, dd, amp, dt in notas:
             f = 440 * 2 ** ((m - 69) / 12); i0 = int((tt + dt) * SR); L = min(int(dd * SR), len(out) - i0)
             if L > 0:
@@ -525,31 +530,10 @@ def audio():
         s = S[k][2].get('s', 0)
         if s: a, b = int((t0 - s) * SR), int(t0 * SR); env[max(0, a):b] = 0.05
     k = int(0.15 * SR); c = np.cumsum(np.insert(env, 0, 0.0)); sm_ = (c[k:] - c[:-k]) / k; env = np.pad(sm_, (k // 2, n - len(sm_) - k // 2), mode='edge'); mus *= env * 0.55
-    ev = []
-    for t0, _, k in SEG:
-        op = S[k][2]; ev.append((max(0, t0 - 0.2), 'whoosh'))
-        if op.get('g'): ev.append((t0, 'golpe'))
-        if op.get('g') == 2: ev.append((t0 + 0.05, 'golpe'))
-        if op.get('tic'):
-            for q in range(6): ev.append((t0 + q * 0.5, 'tic'))
-        if op.get('riser'): ev.append((t0, 'rumor', min(3.0, SEG[k][1] - t0 if k < len(SEG) else 3.0)))
-        if S[k][0] == 'LOGO': ev += [(t0, 'whoosh'), (t0 + 0.8, 'golpe')]
-        if S[k][1][0] == 'cap': ev += [(t0 + 0.05, 'golpe'), (t0 + 0.06, 'golpe')]
-        # bólidos (v4): rumor de aproximación y doble golpe sincronizado con el destello
-        t1s = SEG[k][1]; vs = S[k][1][1] if S[k][1][0] == 'multi' else [S[k][1]]
-        for j, v in enumerate(vs):
-            a_, b_ = t0 + (t1s - t0) * j / len(vs), t0 + (t1s - t0) * (j + 1) / len(vs); ub = None
-            if v[0] == 'bol':
-                e_ = v[1]; ra = MAPU.get(e_, (e_, 0, 1)); ubs = v4fx.ESC[ra[0]]['ub']
-                if ra[1] <= ubs <= ra[2]: ub = (ubs - ra[1]) / (ra[2] - ra[1])
-                if ra[1] < ubs: ev.append((a_, 'rumor', min(3.0, (b_ - a_) * (ub if ub is not None else 1))))
-            if v[0] == 'pen' and v[1] == 'impacto':
-                ra = (v[2], v[3]) if len(v) > 2 else (0, 1)
-                if ra[0] <= 0.55 <= ra[1]: ub = (0.55 - ra[0]) / (ra[1] - ra[0])
-                if ra[0] < 0.55: ev.append((a_, 'rumor', min(3.0, (b_ - a_) * (ub if ub is not None else 1))))
-            if ub is not None: tb = a_ + (b_ - a_) * ub; ev += [(tb, 'golpe'), (tb + 0.04, 'golpe'), (tb + 0.5, 'rumor', 2.0)]
-    s48 = A.sfx(TOTAL, ev); s = np.pad(s48, (0, max(0, n - len(s48))))[:n]
-    mez = mus + s * 0.45; mez[-int(2 * SR):] *= np.linspace(1, 0, int(2 * SR)); mez = np.clip(mez / max(1.0, np.abs(mez).max() / 0.95), -1, 1)
+    import sonido_v5 as SV
+    b, cortes, secos = SV.disenar(SEG, S, TOTAL, MAPU, v4fx.ESC); s = SV.mezcla(b, n)
+    SV.auditoria(b, cortes, secos, os.path.join(SAL, 'AUDITORIA_SFX.md')); print('sfx', len(b.usos), 'archivos ·', secos, 'de', cortes, 'cortes en seco')
+    mez = mus + s * 0.6; mez[-int(2 * SR):] *= np.linspace(1, 0, int(2 * SR)); mez = np.clip(mez / max(1.0, np.abs(mez).max() / 0.95), -1, 1)
     A.escribir_wav(os.path.join(SAL, 'piloto_ast_mezcla.wav'), mez); print('audio listo')
 
 
