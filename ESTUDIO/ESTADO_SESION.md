@@ -783,3 +783,5 @@ Reparto asignado:
 - 27/12 21:40 · Aviación v5: casi aprobada (citas traducidas, tipografía, sorpresas, marca, audio perfecto). Falta: franja negra en el plano de la prensa de EE. UU. (~11:50) y confirmar la cifra 25/41 frente a 26/56 con la frase literal del informe.
 
 - 27/12 21:45 · APROBADO Y ENVIADO A CHRISTIAN: Stickman piloto M (8:37, voz Manu Arias, 0 saltos, n.º 7 corregido). 363 MB por el chat.
+
+- 27/12 22:05 · HP v7 (12:14) revisada: el tramo del 195 está bien, audio limpio, duración OK. Lista a falta de la foto del cruce (Christian) más 2 retoques menores (legibilidad del rojo sobre la foto y caras). La v8 se aprueba cuando llegue la foto.
