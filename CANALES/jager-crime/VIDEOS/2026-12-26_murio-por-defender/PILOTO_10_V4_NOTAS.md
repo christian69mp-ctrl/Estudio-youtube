@@ -48,3 +48,11 @@ Canal: Historias Prohibidas | 27/12/2026 | Para Operaciones
   - Crédito: «Gottscho-Schleisner Collection, Library of Congress, Prints and Photographs Division».
   - Es Kew Gardens propiamente dicho, no el lugar exacto del crimen (Austin Street). Se rotula solo «KEW GARDENS · QUEENS», sin decir que sea el sitio.
   - OJO: los resultados «Kew Gardens Hills» son OTRO barrio, así que se descartan.
+
+## Norma de marca de Christian (vía Operaciones, 27/12 19:31) · implementada para la v5 (sin renderizar)
+1. **Logo tras el gancho:** el sello 3D con el avatar pasa de 1,4 s a 1,5 s.
+2. **Stinger de logo de 0,7 s al entrar cada cartela:** el mismo diseño en todas (avatar en círculo con aro de lacre, aparece con rebote). Cada capítulo lleva un SFX distinto: sello propio, impacto, braam, whoosh de succión y whoosh rápido (5 de 5 distintos). La pestaña del capítulo entra después del stinger.
+3. **Tarjeta final:** logo grande, de 392 px, dentro del círculo de suscripción.
+4. **Marca de agua:** avatar en círculo de 80 px al 28 %, abajo a la derecha. No sale sobre los documentos (BOE, valencia.es) ni sobre el logo, el stinger, la pantalla final o los créditos.
+- Auditor compartido tras el cambio: CUMPLE (132 SFX distintos).
+- Pendiente, no tocado: el fondo de la pantalla final (px63973) es una calle con nieve oscurecida. No va ligado a València, pero se puede cambiar si Operaciones lo prefiere.

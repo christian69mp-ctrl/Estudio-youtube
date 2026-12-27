@@ -304,3 +304,37 @@ def creditos(img, u, D, p):
 
 M.ANIM.update(hp_creditos=creditos)
 M.CENTRALES |= {'hp_creditos'}
+
+
+# ------------------------------------------------------------------ v5: norma de marca (logo visible como marca)
+LOGO_PLANO = os.path.join(os.path.dirname(os.path.abspath(S.__file__)), 'hp3d', 'logo_hp.jpg')
+_LC = {}
+
+
+def logo_circ(px, aro=True):
+    """Avatar del canal recortado en círculo con aro de lacre (mismo diseño en stinger, pantalla final y marca de agua)."""
+    k = (px, aro)
+    if k not in _LC:
+        s = px * 4; im = Image.open(LOGO_PLANO).convert('RGB').resize((s, s), Image.LANCZOS)
+        m = Image.new('L', (s, s), 0); ImageDraw.Draw(m).ellipse([0, 0, s - 1, s - 1], fill=255)
+        out = Image.new('RGBA', (s, s), (0, 0, 0, 0)); out.paste(im, (0, 0), m)
+        if aro:
+            ImageDraw.Draw(out).ellipse([2, 2, s - 3, s - 3], outline=S.LACRE_V + (255,), width=max(6, s // 28))
+        _LC[k] = out.resize((px, px), Image.LANCZOS)
+    return _LC[k]
+
+
+def stinger(img, u, D, p):
+    """Stinger de logo (0,6-0,8 s) al entrar cada cartela: el sello aparece con rebote y se desvanece."""
+    out = img.convert('RGB').copy()
+    k = M.ease_back(S.cl(u / 0.28)); a = S.fade(u, D, 0.06, 0.22)
+    px = int(420 * (0.75 + 0.25 * k)); lg = logo_circ(420).resize((px, px), Image.LANCZOS)
+    fondo = Image.blend(out, Image.new('RGB', (W, H), S.CARBON), 0.75 * a)
+    capa = Image.new('RGBA', (W, H), (0, 0, 0, 0)); capa.paste(lg, ((W - px) // 2, (H - px) // 2), lg)
+    al = capa.split()[3].point(lambda v: int(v * a)); capa.putalpha(al)
+    fondo.paste(capa, (0, 0), capa)
+    return fondo
+
+
+M.ANIM.update(hp_stinger=stinger)
+M.CENTRALES |= {'hp_stinger'}

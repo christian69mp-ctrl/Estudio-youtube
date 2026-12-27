@@ -20,8 +20,8 @@ import guion as GU
 import anim_mpd  # noqa: F401  (hp_mapa, hp_siluetas, hp_curva, hp_negro)
 
 SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
-NOMBRE = 'murio_por_defender_PILOTO_v4'
-CART, FINAL, LOGO_D, CRED = 3.0, 20.0, 1.4, 4.0
+NOMBRE = 'murio_por_defender_PILOTO_v5'
+CART, FINAL, LOGO_D, CRED, STING = 3.0, 20.0, 1.5, 4.0, 0.7   # v5: norma de marca (logo ~1,5 s · stinger 0,7 s)
 BLO = ['0_gancho', '1_madrugada', '2_monopatin', '3_profesor', '4_mito38', '5_precio']
 TJ = json.load(open(os.path.join(VID, 'AUDIO', 'voz', 'tiempos.json')))
 H_, R_ = S.HUESO, S.LACRE_V
@@ -228,7 +228,8 @@ def eventos(L):
     # CARTELAS
     for (k, t0, d, n) in L.marcas:
         if k == 'C':
-            ev.append(dict(tipo='hp_pestana', t=t0, dur=d, p=dict(parte=f'CAPÍTULO {n}', titulo={'I': 'LA MADRUGADA', 'II': 'EL MONOPATÍN', 'III': 'EL PROFESOR', 'IV': 'EL MITO DE LOS 38', 'V': 'EL PRECIO'}[n])))
+            ev.append(dict(tipo='hp_pestana', t=t0 + STING, dur=d - STING, p=dict(parte=f'CAPÍTULO {n}', titulo={'I': 'LA MADRUGADA', 'II': 'EL MONOPATÍN', 'III': 'EL PROFESOR', 'IV': 'EL MITO DE LOS 38', 'V': 'EL PRECIO'}[n])))
+            ev.append(dict(tipo='hp_stinger', t=t0, dur=STING, p=dict(cap=n)))     # v5: stinger de logo, mismo diseño en cada capítulo
     # ---- I · LA MADRUGADA
     ME('hp_consta', 'Antes de seguir, una cosa', 'mesa_b', hasta='Lo que sabemos sale', consta=['Sin caras ni nombres de los investigados', 'Ningún dato de la mujer agredida', 'Solo hechos con fuente'], no=[])
     ETQ('Y es un caso abierto', 'CAUSA ABIERTA · TRES INVESTIGADOS · PRESUNCIÓN DE INOCENCIA', dur=5.6)
@@ -370,13 +371,23 @@ class MotorPiloto(M2.MotorHP2):
         return 'corte'
 
     """MotorHP2 + subtítulos HP (Garamond hueso, palabra clave en lacre, 2-4 palabras, abajo) + silencios sin música."""
-    SIN = {'hp_pestana', 'hp_video', 'hp_final3d', 'hp_negro', 'hp_cifra', 'hp_creditos'}
+    SIN = {'hp_pestana', 'hp_video', 'hp_final3d', 'hp_negro', 'hp_cifra', 'hp_creditos', 'hp_stinger'}
+    SIN_MARCA = {'hp_documento', 'hp_video', 'hp_final3d', 'hp_creditos', 'hp_stinger'}   # v5: marca de agua salvo sobre documentos y pantallas de logo/final
 
     def frame(self, t):
         a = super().frame(t)
         if any(p <= t < p + 1.3 for p in self.PUNCH):        # punch-in del 12 % en la palabra clave
             im = Image.fromarray(a); z = 1.12; cw, ch = S.W / z, S.H / z
             a = np.asarray(im.resize((S.W, S.H), Image.BICUBIC, box=((S.W - cw) / 2, (S.H - ch) / 2, (S.W + cw) / 2, (S.H + ch) / 2)))
+        fin = next((e for e in self.ev if e['tipo'] == 'hp_final3d' and e['t0'] <= t < e['t1']), None)
+        if fin:                                                     # v5: logo grande en la tarjeta final (círculo de suscripción)
+            k = M.ease(min(max((t - fin['t0'] - 0.3) / 0.6, 0.0), 1.0))
+            if k > 0:
+                im = Image.fromarray(a); lg = anim_mpd.logo_circ(392).copy(); lg.putalpha(lg.split()[3].point(lambda v: int(v * k)))
+                im.paste(lg, (1334, 404), lg); a = np.asarray(im)
+        if not any(e['t0'] <= t < e['t1'] for e in self.ev if e['tipo'] in self.SIN_MARCA):      # v5: marca de agua 80 px al 28 %
+            im = Image.fromarray(a); lg = anim_mpd.logo_circ(80); al = lg.split()[3].point(lambda v: int(v * 0.28))
+            lg = lg.copy(); lg.putalpha(al); im.paste(lg, (S.W - 80 - 44, S.H - 80 - 40), lg); a = np.asarray(im)
         if any(e['t0'] <= t < e['t1'] for e in self.ev if e['tipo'] in self.SIN):
             return a
         act = None
@@ -512,7 +523,9 @@ if __name__ == '__main__':
                     P('riser', t0 - 1.1, 0.35, 'antes de revelación')
                     P('braam' if p.get('texto') in ('EL GIRO', 'LA PARTE QUE DUELE', 'LO DEJÓ EN COMA') else 'impacto', t0 + 0.15, 0.9, p['texto'])
             elif tp == 'hp_pestana':
-                P('reverse', t0 - 0.9, 0.5, 'entrada de capítulo'); P('impacto', t0 + 0.6, 1.0, 'cartela'); P('foley:papel', t0 + 0.2, 0.7, 'pestaña')
+                P('foley:papel', t0 + 0.15, 0.7, 'pestaña')          # v5: el golpe de entrada lo da el stinger de logo
+            elif tp == 'hp_stinger':
+                P(['foley:sello', 'impacto', 'braam', 'reverse', 'whoosh'][('I', 'II', 'III', 'IV', 'V').index(p['cap'])], t0 + 0.05, 0.7, f'stinger de logo {p["cap"]}')   # SFX distinto por capítulo
             elif tp == 'hp_video':
                 P('reverse', t0 - 0.6, 0.45, 'logo'); P('foley:sello', t0 + 0.55, 1.1, 'sello del logo')
             elif tp == 'hp_palabra':
