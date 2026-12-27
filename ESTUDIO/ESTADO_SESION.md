@@ -767,3 +767,5 @@ Reparto asignado:
 - 27/12 20:30 · CM v10.1: marca OK, pero NO PASA: los títulos siguen pisando los subtítulos (0:03, 5:52) y el logo final es pequeño. Pedida la v10.2 con detección por script.
 
 - 27/12 20:35 · HP v5 (11:29) revisada: NO PASA. Las dos líneas de algunos títulos se solapan, hay textos cortados (MAJADAHONDA, 38 TESTIGOS) y los subtítulos son pequeños. Material real del caso: 11,4 %. PEDIR A CHRISTIAN: Commons «Carrer Joaquin Costa - Carrer de Borriana, València 02.jpg» (Dorieo, CC BY-SA 4.0) + 2-3 fotos de la categoría «Carrer Joaquín Costa (València)».
+
+- 27/12 20:50 · APROBADO Y ENVIADO A CHRISTIAN: Explica v10 (12:13, voz, −14,1 LUFS, 0 saltos, marca completa, 5 correcciones de la v9). Recodificado a 337 MB y enviado por el chat (D-054). Pendiente de Christian: verlo, hacer la miniatura (A «PASÓ EN 2008») y dar el OK de publicación (D-058). Música aún provisional (propia).
