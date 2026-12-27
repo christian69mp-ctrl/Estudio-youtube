@@ -97,7 +97,7 @@ def segmentos():
         if i == LOGO_I:
             b12 = x['t'] + x['d'] + 0.15; seg.append(dict(i=i, a=a, b=b12)); seg.append(dict(i='L', a=b12, b=b)); continue
         seg.append(dict(i=i, a=a, b=b))
-    fin = seg[-1]['b']; seg.append(dict(i='E', a=fin, b=fin + 12.0))
+    fin = seg[-1]['b']; seg.append(dict(i='E', a=fin, b=fin + 12.0)); seg.append(dict(i='C', a=fin + 12.0, b=fin + 16.5))
     return seg
 
 
@@ -208,6 +208,10 @@ def vineta(img, fuerza=0.55):
         vineta.m = Image.fromarray(np.uint8(np.clip((r - 0.55) / 0.8, 0, 1) * 255))
     blk = Image.new('RGBA', (W, HH), (0, 0, 0, 0)); blk.putalpha(vineta.m.point(lambda v: int(v * fuerza)))
     img.alpha_composite(blk)
+
+
+def recreacion(img):
+    d = ImageDraw.Draw(img, 'RGBA'); d.text((W - 44, 40), 'RECREACIÓN', font=font(FI, 26), fill=(255, 255, 255, 150), anchor='ra')
 
 
 def rotulo_fuente(img, txt):
@@ -437,11 +441,62 @@ _ba = np.zeros((HH, W, 4), np.uint8); _ba[..., 3] = (np.clip(1 - np.arange(HH) /
 BANDA = Image.fromarray(_ba, 'RGBA')
 
 
+def usados():
+    """Archivos de material que aparecen en el montaje."""
+    us = set()
+    for i, (T, s1, s2, sg1) in FUENTES.items():
+        for x in (s1, s2):
+            if x: us.add(os.path.basename(x))
+    us.add('CELDA_F_553836.jpg'); us.add('SILUETA_201748.mp4')
+    return us
+
+
+def creditos():
+    cat = []
+    for f in ('catalogo.json', 'catalogo2.json', 'catalogo_fotos.json'):
+        pth = os.path.join(M, f)
+        if os.path.exists(pth): cat += json.load(open(pth))
+    us = usados(); out = {}
+    for x in cat:
+        b = os.path.basename(x['file'])
+        if b in us and b not in out: out[b] = x
+    return out
+
+
+def creditos_lineas():
+    cr = creditos(); autores = sorted({x['autor'] for x in cr.values()}, key=str.lower)
+    lin = ['Vídeo y fotografía de archivo: Pixabay · licencia de contenido de Pixabay', '']
+    for k in range(0, len(autores), 4): lin.append('  ·  '.join(autores[k:k + 4]))
+    lin += ['', 'Mapas: Natural Earth (dominio público)', 'Recreaciones con imagen de archivo. Ninguna imagen muestra a las personas del caso.']
+    return lin
+
+
+def escribir_creditos():
+    cr = creditos(); p_ = os.path.join(VID, 'CREDITOS_IMAGEN.txt')
+    with open(p_, 'w') as fh:
+        fh.write('Créditos de imagen · Alcasec 2 (pegar en la descripción)\n\n')
+        fh.write('Vídeo y fotografía de archivo de Pixabay (licencia de contenido de Pixabay: uso libre, atribución no obligatoria):\n')
+        for b, x in sorted(cr.items()): fh.write(f"- {x['autor']} · {x['pagina']}\n")
+        fh.write('\nMapas: Natural Earth (naturalearthdata.com), dominio público.\n')
+    return p_
+
+
 def render_seg(sg):
     i = sg['i']; n = max(1, round((sg['b'] - sg['a']) * FPS)); out = os.path.join(FIL, f'f_{i}.mp4')
     if os.path.exists(out) and not os.environ.get('REHACER'): return out
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{HH}', '-r', str(FPS), '-i', '-',
                             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+    if i == 'C':
+        lin = creditos_lineas(); f1, f2 = font(FIB, 34), font(FI, 24); alto = 60 + 34 * len(lin)
+        for k in range(n):
+            u = k / max(1, n - 1); img = Image.new('RGBA', (W, HH), (0, 0, 0, 255)); d = ImageDraw.Draw(img)
+            y0 = HH * 0.75 - u * (alto - HH * 0.35)
+            d.text((W / 2, y0), 'CRÉDITOS DE IMAGEN', font=f1, fill=(255, 210, 0, 255), anchor='mm')
+            for j, t_ in enumerate(lin):
+                yy = y0 + 60 + 34 * j
+                if -40 < yy < HH + 40: d.text((W / 2, yy), t_, font=f2, fill=(200, 200, 200, 255), anchor='mm')
+            enc.stdin.write(np.asarray(img.convert('RGB')).tobytes())
+        enc.stdin.close(); enc.wait(); return out
     if i in ('L', 'E'):
         import motor as MO
         bg = Image.open(P('CELDA_F_553836.jpg')).convert('RGB'); bg = ImageOps.fit(bg, (W, HH)).filter(ImageFilter.GaussianBlur(3))
@@ -480,9 +535,7 @@ def render_seg(sg):
         # capas
         if T == 'CORCHO' and tx and tx != '—':
             img.alpha_composite(BANDA)
-        if T in ('BCN',): rotulo_fuente(img, 'Puerto de Barcelona · imagen de archivo')
-        if T == 'MADRID': rotulo_fuente(img, 'Madrid · imagen de archivo')
-        if T in ('CELDA', 'MOVIL') and i > 0: rotulo_fuente(img, 'Imagen de archivo · recreación')
+        if T in ('CELDA', 'MOVIL') and i > 0: recreacion(img)
         if 'círculo rojo' in ca or 'círculo rojo' in al: circulo(img, u)
         if 'sello' in al and tx and tx != '—': sello(img, tx.split('·')[0].strip()[:14], u)
         elif tx and tx != '—' and T != 'NOTA' and not (T == 'MAPA' and 'ruta' in low) and not (T == 'GRAF' and img.info.get('num')):
@@ -533,35 +586,131 @@ def ass():
 
 
 # ------------------------------------------------------------------ audio
-MODOS = {IDX('Todo empieza con un número'): 'tension', IDX('Octubre de 2022'): 'relato', IDX('Mayo de 2025'): 'carcel', IDX('una oficina dentro'): 'tension', IDX('Según la policía, accedía'): 'revelacion',
-         IDX('Gran parte de la cocaína'): 'gancho_suave', IDX('no solo vendía accesos'): 'tension', IDX('Antes de llegar al final'): 'suave', IDX('Porque aquí viene el dato'): 'revelacion', IDX('Las leyendas tienen'): 'final'}
+MODOS = {IDX('Todo empieza con un número'): 'tension', IDX('Octubre de 2022'): 'relato', IDX('Mayo de 2025'): 'carcel', IDX('una oficina dentro'): 'tension_b', IDX('Según la policía, accedía'): 'revelacion',
+         IDX('Gran parte de la cocaína'): 'gancho_suave', IDX('no solo vendía accesos'): 'tension_c', IDX('Antes de llegar al final'): 'suave', IDX('Porque aquí viene el dato'): 'revelacion_b', IDX('Las leyendas tienen'): 'final'}
+
+
+def _seccion_ext(A, orig):
+    def sec(m, n, t0):
+        if m == 'tension_b':
+            return A.dron(n, t0, 0.9) + A.pad(n, t0, 0.7, oct=-1) + A.pulsos(n, t0, 96, 0.9, oct=0) + A.ticks(n, t0, 96, 0.6, 4) + A.pizz(n, t0, 96, 0.5)
+        if m == 'tension_c':
+            return A.dron(n, t0) + A.piano(n, t0, 0.8) + A.latido(n, t0, 88, 0.7) + A.ostinato(n, t0, 88, 0.7, patron=(0, 3, 5, 3, 0, 7, 5, 3))
+        if m == 'revelacion_b':
+            y = A.dron(n, t0, 1.2) + A.metal(n, t0, 8.0, 1.0) + A.ostinato(n, t0, 100, 1.0, patron=(0, 0, 7, 5, 3, 5, 7, 10)) + A.latido(n, t0, 100, 0.8) + A.pad(n, t0, 1.1, oct=1)
+            A.poner(y, 0, A.bombo(2.0, 62, 26, 0.9), 1.0); return y
+        if m.endswith('_var'):
+            return sec(m[:-4], n, t0) * 0.85 + A.ticks(n, t0, 90, 0.5, 2) + A.pizz(n, t0, 90, 0.35)
+        return orig(m, n, t0)
+    return sec
+
+
+def _cortes():
+    c = []
+    for sg in segmentos():
+        c.append(sg['a'])
+        i = sg['i']
+        if i in FUENTES and FUENTES[i][2]:
+            n = max(1, round((sg['b'] - sg['a']) * FPS)); c.append(sg['a'] + (n // 2) / FPS)
+    return sorted(c)
+
+
+def _eventos():
+    """(t_ancla, familia, ganancia, prioridad, en_corte, alinear_final)"""
+    ev = []; mod_rev = {j for j, m in MODOS.items() if m.startswith('revelacion')}
+    for i, x in enumerate(R):
+        so = V[i][4].lower(); tr = V[i][3].lower(); al = V[i][2].lower(); t = x['t']; T = FUENTES.get(i, (tipo_de(V[i][0]),))[0]
+        if i in CAPS: ev += [(t, 'braam', 0.8, 10, True, False), (t, 'succion', 0.5, 9, True, True)]
+        if i in mod_rev: ev.append((t, 'impacto', 0.9, 9, True, False))
+        if 'golpe' in so: ev.append((t, 'impacto', 0.8, 8, True, False))
+        if 'riser' in so: ev.append((t, 'riser', 0.6, 7, True, True))
+        if 'sello' in so or 'sello' in al: ev.append((t + 0.12, 'sello', 0.9, 7, True, False))
+        if 'whoosh' in so or 'whip' in tr: ev.append((t - 0.25, 'whoosh', 0.6, 5, True, False))
+        elif 'zoom' in tr: ev.append((t - 0.25, 'whoosh', 0.45, 2, True, False))
+        if 'glitch' in so: ev.append((t, 'glitch', 0.7, 5, True, False))
+        fo = len(ev)
+        if 'clic' in so: ev.append((t + 0.05, 'clic', 0.8, 4, True, False))
+        if 'teclas' in so: ev.append((t + 0.35, 'tecleo', 0.5, 4, False, False))
+        if 'papel' in so: ev.append((t + 0.35, 'papel', 0.6, 5, False, False))
+        if 'pulsos' in so or 'pop' in so: ev.append((t + 0.1, 'pop', 0.5, 3, True, False))
+        if 'alarma' in so or 'sirena' in so: ev.append((t + 0.4, 'sirena', 0.25, 4, False, False))
+        if 'viento' in so: ev.append((t + 0.4, 'viento', 0.4, 4, False, False))
+        if len(ev) == fo:  # foley ligado a la imagen si la fila no pide otro
+            fam = {'NOTA': 'papel' if i % 2 else 'obturador', 'BARCO': 'agua', 'LANCHA': 'agua', 'CAMION': 'motor', 'PANTALLA': 'bips', 'FOLIOS': 'papel', 'CAMARA': 'obturador', 'PRISION': 'viento'}.get(T)
+            if fam: ev.append((t + 0.4, fam, 0.45, 3, False, False))
+    ev.append((R[LOGO_I]['t'] + R[LOGO_I]['d'] + 0.15, 'impacto', 1.0, 10, True, False))
+    return sorted(ev)
 
 
 def audio():
-    import audio as A
+    import audio as A, sfx_banco as SB
+    A.seccion = _seccion_ext(A, A.seccion)
     seg = segmentos(); dur = seg[-1]['b']
     cues = [(0.0, 'gancho')] + [(R[i]['t'] - 0.2, m) for i, m in MODOS.items()]
     for i, x in enumerate(R):
         if 'silencio' in V[i][4]: cues.append((x['t'] - 0.7, 'silencio_corto')); cues.append((x['t'] + 0.05, _modo_en(i)))
+    cues.append((seg[-1]['a'], 'silencio_corto'))
+    # regla 5: un tema que dure más de 2 min lleva variación a mitad
+    base = sorted([(0.0, 'gancho')] + [(R[i]['t'] - 0.2, m) for i, m in MODOS.items()] + [(seg[-1]['a'], None)])
+    for (a, m), (b, _) in zip(base[:-1], base[1:]):
+        if b - a > 120: cues.append(((a + b) / 2, m + '_var'))
+    cues = sorted(cues)
     mus = A.componer_musica(dur, sorted(cues)) * 0.55
     N = int(dur * A.SR); fx = np.zeros((N, 2))
-    for i, x in enumerate(R):
-        so = V[i][4].lower(); tr = V[i][3].lower(); t = x['t']
-        if 'golpe' in so: A.poner(fx, t, A.golpe(0.8))
-        if 'whoosh' in so or 'whip' in tr or 'zoom' in tr: A.poner(fx, max(0, t - 0.25), A.whoosh(0.5), 0.6)
-        if 'riser' in so: A.poner(fx, max(0, t - 1.2), A.riser(1.2), 0.6)
-        if 'clic' in so: A.poner(fx, t + 0.05, A.clic(), 0.8)
-        if 'sello' in so: A.poner(fx, t + 0.12, A.sello_sfx(), 0.9)
-        if 'teclas' in so: A.poner(fx, t, A.tecleo(min(1.5, x['d'])), 0.5)
-        if 'glitch' in so: A.poner(fx, t, A.glitch(), 0.7)
-        if 'papel' in so: A.poner(fx, t, A.ruido(0.25, 800, 6000, 0.08), 0.35)
-        if 'pulsos' in so or 'pop' in so: A.poner(fx, t + 0.1, A.pop(), 0.5)
-        if 'alarma' in so or 'sirena' in so: A.poner(fx, t, A.sirena(min(2.0, x['d'])), 0.25)
-        if 'viento' in so: A.poner(fx, t, A.viento(min(2.5, x['d'])), 0.4)
-        if 'tic-tac' in so: A.poner(fx, t, A.ticks(int(min(2, x['d']) * A.SR), t, 120, 0.8), 0.6)
-    A.poner(fx, R[LOGO_I]['t'] + R[LOGO_I]['d'] + 0.15, A.golpe(1.0))
+    cortes = np.array(_cortes()); ev = _eventos()
+    def corte_de(t): k = int(np.argmin(np.abs(cortes - t))); return k if abs(cortes[k] - t) < 0.45 else None
+    # regla 3: al menos el 50 % de los cortes en seco
+    por_corte = {}
+    for e in ev:
+        if e[4]:
+            k = corte_de(e[0]); por_corte.setdefault(k, []).append(e)
+    lim = int(len(cortes) * 0.48); quitar = set()
+    if len(por_corte) > lim:
+        orden = sorted(por_corte, key=lambda k: max(e[3] for e in por_corte[k]))
+        for k in orden[:len(por_corte) - lim]: quitar |= {id(e) for e in por_corte[k]}
+    ev = [e for e in ev if id(e) not in quitar]
+    pl = SB.Planificador(); log = []
+    for t, fam, g, pr, enc, fin in ev:
+        nom = pl.elige(fam, t)
+        if not nom: continue
+        snd = SB.sonido(nom); pos = t - len(snd) / A.SR if fin else t
+        gj = g * 10 ** (((_h(nom + str(round(t))) % 7) - 3) / 20 * 0.5)
+        A.poner(fx, max(0, pos), snd * 0.5, gj, pan=((_h(nom) % 5) - 2) * 0.08); log.append((max(0, pos), nom, fam, enc))
     mix = mus + fx; mix = mix / max(1e-6, np.abs(mix).max()) * 0.7
     A.guardar(os.path.join(SAL, 'mezcla.wav'), mix)
+    auditoria(log, cortes, sorted(cues), SB); escribir_creditos()
+
+
+def _h(x):
+    import zlib; return zlib.crc32(x.encode())
+
+
+def _mmss(t): return f"{int(t // 60)}:{t % 60:04.1f}"
+
+
+def auditoria(log, cortes, cues, SB):
+    from collections import defaultdict
+    us = defaultdict(list)
+    for t, n, f, enc in log: us[n].append(t)
+    con = {int(np.argmin(np.abs(cortes - t))) for t, n, f, enc in log if enc and np.min(np.abs(cortes - t)) < 0.45}
+    seco = 1 - len(con) / len(cortes); fams = {SB.familia_de(n) for n in us}
+    mal = [n for n, ts in us.items() if len(ts) > SB.MAX_USOS or (len(ts) > 1 and min(np.diff(sorted(ts))) < SB.MIN_INTERVALO)]
+    L = ['# Auditoría de SFX · Alcasec 2 (REGLA DE VARIEDAD SONORA)', '',
+         f'- SFX distintos usados: **{len(us)}** (mínimo 40) · familias: **{len(fams)}** (mínimo 6): {", ".join(sorted(fams))}',
+         f'- Eventos de SFX: {len(log)} · cortes: {len(cortes)} · cortes en seco: **{seco:.0%}** (mínimo 50 %)',
+         f'- Archivos que incumplen la regla 2 (más de 3 usos o separación menor de 90 s): **{len(mal)}** {mal if mal else ""}', '',
+         '| Archivo | Familia | Usos | Marcas de tiempo | Intervalo mínimo |', '|---|---|---|---|---|']
+    for n in sorted(us, key=lambda z: (SB.familia_de(z), z)):
+        ts = sorted(us[n]); mi = f"{min(np.diff(ts)):.0f} s" if len(ts) > 1 else '—'
+        L.append(f"| SFX/{n}.wav | {SB.familia_de(n)} | {len(ts)} | {' · '.join(_mmss(t) for t in ts)} | {mi} |")
+    L += ['', '## Música: un tema por capítulo', '', '| Inicio | Tema |', '|---|---|']
+    prev = None
+    for t, m in cues:
+        if m == 'silencio_corto' or m == prev: continue
+        L.append(f'| {_mmss(max(0, t))} | {m.replace("_var", " (variación)")} |'); prev = m
+    L += ['', 'Los ticks de reloj del tema y los silencios antes de las revelaciones forman parte de la música, no del banco de SFX.']
+    open(os.path.join(AQUI, 'AUDITORIA_SFX.md'), 'w').write('\n'.join(L) + '\n')
+    print('SFX', len(us), 'familias', len(fams), 'seco', f'{seco:.0%}', 'incumplen', mal)
 
 
 def _modo_en(i):
@@ -597,7 +746,7 @@ def _fuentes():
     out = {}
     for sg in segmentos():
         i = sg['i']
-        if i in ('L', 'E'): continue
+        if i in ('L', 'E', 'C'): continue
         n = max(1, round((sg['b'] - sg['a']) * FPS))
         im_s = V[i][0]; low = im_s.lower(); T = tipo_de(im_s); s1 = s2 = None; sg1 = 0
         if T in POOL:
