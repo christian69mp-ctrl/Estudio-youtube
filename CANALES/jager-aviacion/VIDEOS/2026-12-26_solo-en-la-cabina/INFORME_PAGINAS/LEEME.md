@@ -4,6 +4,8 @@ Rótulo en pantalla obligatorio: «Fuente: Informe CIAIAC IN-001/2024». Se pued
 
 | Pág. | Contenido | Uso en el guion v2 |
 |---|---|---|
+| 1 | Portada (Technical report IN-001/2024) | prólogo |
+| 9 | 1.6.1: la puerta «can only be opened from inside the flight deck» | cap. 2 |
 | 7 | Historia del vuelo: 5 intentos, interfono, «pale, sweating», médico, ≈20 min | cap. 2-3 |
 | 8 | Fig. 1, trayectoria completa, y tabla de lesiones (205 ilesos) | cap. 1 / decisión ⚠ |
 | 10 | Fig. 2, puerta blindada (teclado, interruptor) y texto del código de emergencia y del «LOCK» | cap. 2, código de emergencia |

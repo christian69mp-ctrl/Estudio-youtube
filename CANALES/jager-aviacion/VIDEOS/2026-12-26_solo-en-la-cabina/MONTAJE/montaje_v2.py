@@ -1,0 +1,905 @@
+"""«Solo en la cabina» · MONTAJE COMPLETO SIN VOZ (subtítulos con el guion v2), a partir de plan_v2.py (fases 2-4 aprobadas).
+Estilo de la escena v3 aprobada: Pixabay etalonado con 2,5D, puerta propia, páginas reales del informe con marcador,
+globo propio, relojes integrados y gráficos propios. Música PROVISIONAL (síntesis) hasta que Christian decida.
+Uso: python3 montaje_v2.py [--desde N --hasta M]  → SALIDA_V2/solo_en_la_cabina_v2_sin_voz.mp4
+"""
+import os, sys, json, math, re, subprocess, wave, hashlib
+from multiprocessing import Pool
+import numpy as np, cv2
+cv2.setNumThreads(1)
+from PIL import Image, ImageDraw
+
+AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
+import escena_prueba as E          # utilidades de la escena v3 aprobada (encuadre, foto, vídeo, capas, acabado, audio)
+import plan_v2 as PL
+from escena_prueba import W, H, FPS, FB, FM, CY, AMB, ROJO, BL, fuente, ease, encuadre, texto_c
+
+S = E.S; PX = E.PX; ES = E.ES
+PAG = os.path.join(os.path.dirname(AQUI), 'INFORME_PAGINAS')
+SAL = os.path.join(AQUI, 'SALIDA_V2'); os.makedirs(SAL, exist_ok=True)
+DA = f'{ES}/puerta_anim'
+VERDE = (80, 230, 140)
+GL = {**json.load(open(f'{ES}/globos.json')), **json.load(open(f'{ES}/globos2.json')), **json.load(open(f'{ES}/globos3.json'))}
+BBOX = json.load(open(f'{S}/ciaiac_pdf/bbox.json'))
+FUENTE_DOC = 'Fuente: Informe CIAIAC IN-001/2024'
+
+FOTOS = {'CDP': 'f2576889_noche', 'CV': 'f1669254', 'PAS': 'f3274568', 'CK': 'f5706266', 'P737': 'f562590', 'AIS': 'f2171956',
+         'CAB': 'f4936557', 'GAL': 'f64383', 'BAR': 'f2872910', 'T12': 'f3482242', 'PIL2': 'f2671082', 'PAX1': 'f2594469', 'PAX2': 'f698539'}
+VIDEOS = {'ALA': 'v9761', 'NUB': 'v32564', 'NOC': 'v255761', 'DES': 'v26569', 'ALA2': 'v22245', 'OVH': 'v83156', 'VEN': 'v10834', 'LUNA': 'v365284'}
+# encuadres fijos para fotos que lo necesitan (BAR: recorte sin aviones con librea; CAB: vertical)
+ENC_FIJO = {'BAR': ((0.5, 0.28, 1.6), (0.55, 0.27, 1.75)), 'CAB': ((0.5, 0.62, 1.0), (0.5, 0.6, 1.15)),
+            'CDP': ((0.76, 0.5, 1.45), (0.75, 0.48, 1.6))}      # CDP: solo el asiento derecho (un piloto)
+CDP_IZQ = ((0.26, 0.5, 1.45), (0.27, 0.48, 1.6))                 # el comandante en su asiento (fila de «toma los mandos»)
+PRESETS = [((0.5, 0.5, 1.05), (0.5, 0.5, 1.22)), ((0.38, 0.5, 1.25), (0.62, 0.5, 1.25)), ((0.62, 0.5, 1.25), (0.4, 0.52, 1.3)),
+           ((0.5, 0.42, 1.35), (0.5, 0.55, 1.15)), ((0.5, 0.55, 1.3), (0.5, 0.5, 1.05)), ((0.45, 0.6, 1.2), (0.55, 0.4, 1.35))]
+
+
+def h(n, k=0):
+    return int(hashlib.md5(f'{n}-{k}'.encode()).hexdigest(), 16)
+
+
+# ------------------------------------------------------------------ fuentes base
+_dur_vid = {}
+
+
+def dur_video(clave):
+    if clave not in _dur_vid:
+        c = cv2.VideoCapture(f'{PX}/{VIDEOS[clave]}.mp4'); _dur_vid[clave] = c.get(7) / (c.get(5) or 30); c.release()
+    return _dur_vid[clave]
+
+
+def src_foto(clave, n, k=0):
+    a, b = ENC_FIJO.get(clave, PRESETS[h(n, k) % len(PRESETS)])
+    if clave == 'CDP' and PL.P[n - 1][1].startswith('A las diez y cuarenta y dos toma'):
+        a, b = CDP_IZQ
+    if clave == 'CDP' and k == 3:
+        a, b = (a[0], a[1], a[2] + 0.25), (b[0], b[1] + 0.03, b[2] + 0.3)
+    tono = (0.55, 0.65, 0.95) if clave == 'CAB' else (0.8, 0.85, 0.95)
+    return E.foto(f'{PX}/{FOTOS[clave]}.jpg', a, b, tono=tono)
+
+
+def src_video(clave, n, dur, k=0):
+    dv = dur_video(clave); desde = (h(n, k) % 1000) / 1000 * max(0.0, dv - dur - 0.5)
+    a, b = PRESETS[h(n, k + 7) % 3]
+    a = (a[0], a[1], max(1.0, a[2] - 0.1)); b = (b[0], b[1], max(1.02, b[2] - 0.1))
+    f = E.video(f'{PX}/{VIDEOS[clave]}.mp4', desde, a, b)
+    return lambda u, t: f(u, t) * np.array((0.85, 0.9, 1.0), np.float32)
+
+
+def src_frames(carpeta, fps, inicio=0.0, a=(0.5, 0.5, 1.0), b=(0.5, 0.5, 1.06)):
+    fs = sorted(x for x in os.listdir(carpeta) if x.startswith('f_'))
+    cache = {}
+
+    def f(u, t):
+        i = min(len(fs) - 1, int((inicio + t) * fps))
+        if i not in cache:
+            cache.clear(); cache[i] = cv2.cvtColor(cv2.imread(os.path.join(carpeta, fs[i])), cv2.COLOR_BGR2RGB).astype(np.float32)
+        k = ease(u); cx, cy, z = [a[j] + (b[j] - a[j]) * k for j in range(3)]
+        return encuadre(cache[i], cx, cy, z)
+    return f
+
+
+# ------------------------------------------------------------------ fondos y placas para gráficos
+_placas = {}
+
+
+def placa(clave='CDP'):
+    if clave not in _placas:
+        im = E.img_alta(f'{PX}/{FOTOS[clave]}.jpg'); im = encuadre(im, 0.5, 0.5, 1.0)
+        im = cv2.GaussianBlur(im, (0, 0), 28) * np.array((0.32, 0.38, 0.5), np.float32)
+        _placas[clave] = im
+    return _placas[clave]
+
+
+def lienzo(u, clave='CDP'):
+    a = encuadre(placa(clave), 0.5, 0.5, 1.0 + 0.06 * ease(u))
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert('RGBA')
+
+
+def panel(im, caja, alfa=170, borde=CY):
+    c = Image.new('RGBA', im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(c)
+    d.rounded_rectangle(caja, 18, fill=(6, 14, 24, alfa), outline=(*borde, 110), width=2)
+    im.alpha_composite(c)
+
+
+def glow_texto(im, xy, txt, size, col, fnt=FB, a=255, centro=True, blur=10):
+    """Texto con halo; el desenfoque se hace solo en la caja del texto (rápido)."""
+    fo = fuente(fnt, size); x, y = xy
+    l, t_, r, b_ = fo.getbbox(txt)
+    if centro:
+        x -= (r - l) / 2 + l
+    pad = int(blur * 3) + 4
+    cw, ch = int(r - l) + 2 * pad, int(b_ - t_) + 2 * pad
+    c = Image.new('RGBA', (max(1, cw), max(1, ch)), (0, 0, 0, 0))
+    ImageDraw.Draw(c).text((pad - l, pad - t_), txt, font=fo, fill=(*col, a))
+    g = Image.fromarray(cv2.GaussianBlur(np.asarray(c), (0, 0), blur))
+    ox, oy = int(round(x + l - pad)), int(round(y + t_ - pad))
+    sx, sy = max(0, -ox), max(0, -oy)
+    if ox >= im.width or oy >= im.height or ox + c.width <= 0 or oy + c.height <= 0:
+        return
+    for capa_ in (g, c):
+        cr = capa_.crop((sx, sy, min(capa_.width, im.width - ox), min(capa_.height, im.height - oy)))
+        if cr.width > 0 and cr.height > 0:
+            im.alpha_composite(cr, dest=(ox + sx, oy + sy))
+
+
+def a_float(im, u, empuje=0.05):
+    a = np.asarray(im.convert('RGB')).astype(np.float32)
+    return encuadre(a, 0.5, 0.5, 1.0 + empuje * ease(u))
+
+
+def pie_fuente(im, txt, a=230):
+    d = ImageDraw.Draw(im); fo = fuente(FB, 26); w = d.textlength(txt, font=fo)
+    c = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(c).rectangle([50, 46, 60 + w + 30, 90], fill=(6, 14, 24, 200)); im.alpha_composite(c)
+    ImageDraw.Draw(im).text((65, 52), txt, font=fo, fill=(*BL, a))
+
+
+# ------------------------------------------------------------------ documento (páginas reales con marcador)
+_pag = {}
+
+
+def pagina(p):
+    if p not in _pag:
+        im = cv2.cvtColor(cv2.imread(f'{PAG}/ciaiac_in001_p{p:02d}.jpg'), cv2.COLOR_BGR2RGB).astype(np.float32)
+        _pag[p] = im
+    return _pag[p]
+
+
+def buscar(p, frase):
+    """Rectángulos (en píxeles de la página a 200 ppp) de las palabras de la frase, por renglón."""
+    d = BBOX[str(p)]; ws = d['words']; esc = 200 / 72
+    tok = [re.sub(r'\W', '', x).lower() for x in frase.split()]
+    lim = [re.sub(r'\W', '', w[4]).lower() for w in ws]
+    for i in range(len(ws) - len(tok) + 1):
+        if all(lim[i + j] == tok[j] for j in range(len(tok))):
+            sel = ws[i:i + len(tok)]; filas = {}
+            for x0, y0, x1, y1, _ in sel:
+                k = round(y0)
+                filas.setdefault(k, [x0, y0, x1, y1]); r = filas[k]
+                r[0], r[1], r[2], r[3] = min(r[0], x0), min(r[1], y0), max(r[2], x1), max(r[3], y1)
+            return [[v * esc for v in r] for r in filas.values()]
+    raise ValueError(f'frase no encontrada en pág. {p}: {frase}')
+
+
+def src_doc(p, frase=None, region=None, entera=False):
+    """Página sobre mesa oscura; la cámara va de la página entera al detalle (frase o región) y el marcador barre la frase."""
+    pg = pagina(p); ph, pw = pg.shape[:2]
+    rects = buscar(p, frase) if frase else []
+    if rects:
+        x0 = min(r[0] for r in rects); y0 = min(r[1] for r in rects); x1 = max(r[2] for r in rects); y1 = max(r[3] for r in rects)
+        cx, cy = (x0 + x1) / 2 / pw, (y0 + y1) / 2 / ph; ancho = max(0.55, (x1 - x0) / pw + 0.25)
+    elif region:
+        cx, cy, ancho = region
+    else:
+        cx, cy, ancho = 0.5, 0.45, 1.0
+    # lienzo grande: la página a escala de 2 px por píxel de salida en el detalle
+    mesa = None
+
+    def f(u, t):
+        nonlocal mesa
+        if mesa is None:
+            mesa = np.zeros((ph + 400, pw + 400, 3), np.float32)
+            yy, xx = np.mgrid[0:mesa.shape[0], 0:mesa.shape[1]]
+            dd = np.sqrt(((xx - mesa.shape[1] / 2) / mesa.shape[1]) ** 2 + ((yy - mesa.shape[0] / 2) / mesa.shape[0]) ** 2)
+            for c, v in enumerate((14, 20, 28)):
+                mesa[..., c] = v * (1.3 - dd)
+            sombra = np.zeros(mesa.shape[:2], np.float32); sombra[230:230 + ph, 225:225 + pw] = 1
+            sombra = cv2.GaussianBlur(sombra, (0, 0), 30)
+            mesa *= (1 - 0.7 * sombra)[..., None]
+            mesa[200:200 + ph, 200:200 + pw] = pg * np.array((0.93, 0.92, 0.88), np.float32)
+        img = mesa.copy()
+        # marcador: barre cada renglón entre el 25 % y el 60 % del plano
+        if rects:
+            k = ease((u - 0.25) / 0.35)
+            if k > 0:
+                capa_ = img.copy()
+                for r in rects:
+                    xa, ya, xb, yb = r; xe = xa + (xb - xa) * k
+                    cv2.rectangle(capa_, (int(200 + xa - 6), int(200 + ya - 6)), (int(200 + xe + 6), int(200 + yb + 6)), (255, 200, 40), -1)
+                img = img * 0.6 + capa_ * 0.4
+                img = np.minimum(img, np.maximum(capa_ * 0.4 + img * 0.6, img))
+        MH, MW = img.shape[:2]
+        if entera:
+            z0, z1, c0, c1 = 1.0, 1.12, (0.5, 0.5), (0.5, 0.48)
+        else:
+            z0 = 1.0; z1 = max(1.4, (pw / MW) / ancho * 1.25)
+            c0 = (0.5, 0.5); c1 = ((200 + cx * pw) / MW, (200 + cy * ph) / MH)
+        k = ease(min(1, u * 1.5))
+        z = z0 + (z1 - z0) * k
+        cxx = c0[0] + (c1[0] - c0[0]) * k; cyy = c0[1] + (c1[1] - c0[1]) * k
+        # encuadre: la página es vertical; el ancho visible = alto * 16/9 / z
+        th = MH / z * 0.62; tw = th * 16 / 9
+        x0_ = (MW - tw) / 2 if tw >= MW else min(max(cxx * MW - tw / 2, 0), MW - tw)
+        y0_ = (MH - th) / 2 if th >= MH else min(max(cyy * MH - th / 2, 0), MH - th)
+        M = np.float32([[W / tw, 0, -x0_ * W / tw], [0, H / th, -y0_ * H / th]])
+        out = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_AREA if z < 2 else cv2.INTER_CUBIC, borderMode=cv2.BORDER_CONSTANT)
+        return out * FRANJA
+    return f
+
+
+_g = np.clip((np.arange(H) - (H - 330)) / 200.0, 0, 1)
+FRANJA = (1 - 0.72 * _g)[:, None, None].astype(np.float32)
+
+DOC_FILAS = {   # fila: (página, frase | None, región (cx, cy, ancho) | None, página entera)
+    8: (16, 'flew for about 10 minutes', None, False),
+    11: (1, None, None, True),
+    37: (14, None, (0.66, 0.15, 0.5), False),
+    38: (27, None, (0.36, 0.62, 0.55), False),
+    52: (14, 'between 45 and 50 daN', None, False),
+    53: (15, None, (0.42, 0.43, 0.4), False),
+    56: (11, 'made three attempts to contact the crew', None, False),
+    59: (11, None, (0.6, 0.66, 0.38), False),
+    67: (9, 'can only be opened from inside the flight deck', None, False),
+    68: (10, None, (0.4, 0.55, 0.45), False),
+    75: (14, 'up to five times without success', None, False),
+    82: (10, 'after a specified delay', None, False),
+    93: (7, 'Before the emergency access code timer expired', None, False),
+    97: (15, 'gaining entry to the flight deck at 10:42:04', None, False),
+    110: (12, '10:43:51 UTC', None, False),
+    114: (12, 'parking stand nº. 10', None, True),
+    116: (8, 'Unharmed', None, False),
+    122: (16, 'due to a seizure disorder', None, False),
+    127: (23, 'The training provided by the operator in this regard proved effective', None, False),
+    141: (23, 'did not require the presence of two authorised persons', None, False),
+    145: (25, 'If another authorised person had been present on the flight deck', None, False),
+    146: (25, 'REC 02/25: It is recommended that EASA inform operators about this event', None, False),
+}
+
+
+# ------------------------------------------------------------------ gráficos propios
+def T_(hh, mm, ss=0): return hh * 3600 + mm * 60 + ss
+
+
+def g_tarjeta(dib, clave='CDP', empuje=0.05):
+    def f(u, t):
+        im = lienzo(u, clave); dib(im, u, t); return a_float(im, u, empuje * 0.4)
+    return f
+
+
+def g46(estado):
+    ev = [(T_(10, 32, 15), 'SEC 3 OFF', 'alarma ámbar'), (T_(10, 32, 19), 'PEDAL 488 N', 'STOP RUDDER INPUT'),
+          (T_(10, 32, 29), 'RADAR → TURB', 'cambio de modo'), (T_(10, 32, 49), 'MORSE VOR BAN', 'en los auriculares')]
+    t0, t1 = T_(10, 32, 6), T_(10, 32, 52)
+
+    def dib(im, u, t):
+        x0, x1, y = 180, W - 180, 520
+        X = lambda s: x0 + (x1 - x0) * (s - t0) / (t1 - t0)
+        d = ImageDraw.Draw(im)
+        if estado == 'chico':
+            panel(im, (120, 330, W - 120, 760), 150)
+        k = ease(min(1, u * 1.4)) if estado == 'abre' else 1.0
+        d = ImageDraw.Draw(im)
+        d.line([(x0, y), (x0 + (x1 - x0) * k, y)], fill=(*CY, 255), width=6)
+        glow_texto(im, (x0, y + 40), '10:32:06', 34, ROJO, FM, centro=False, blur=6)
+        glow_texto(im, (x1 + 20, y - 18), '+46 s', 34, BL, FM, centro=False, blur=6)
+        glow_texto(im, (W / 2, 180), 'LOS PRIMEROS 46 SEGUNDOS', 56, BL, blur=8)
+        enc = {'abre': 0, 'todos': 4, 'chico': 4}[estado]
+        if estado == 'todos':
+            enc = min(4, 3 + int(u > 0.15))
+        for i, (s, a1, a2) in enumerate(ev):
+            x = X(s); on = i < enc
+            hl = estado == 'chico' and i in (0, 2)
+            col = (AMB if hl else ROJO) if on else (70, 90, 110)
+            d = ImageDraw.Draw(im)
+            d.ellipse([x - 16, y - 16, x + 16, y + 16], fill=(*col, 255))
+            if on:
+                arr = i % 2 == 0
+                yy = y - 170 if arr else y + 110
+                d.line([(x, y - 18 if arr else y + 18), (x, yy + (60 if arr else 0))], fill=(*col, 200), width=2)
+                hh = int(s % 3600 // 60); ss_ = int(s % 60)
+                glow_texto(im, (x, yy - 40), f'10:{hh:02d}:{ss_:02d}', 30, BL, FM, blur=4)
+                glow_texto(im, (x, yy), a1, 34, col, blur=6)
+                glow_texto(im, (x, yy + 40), a2, 24, (200, 214, 228), blur=3)
+        if estado == 'todos' and u > 0.55:
+            glow_texto(im, (W / 2, 780), 'NADIE LOS DECIDE', 60, AMB, a=int(255 * ease((u - 0.55) / 0.2)))
+    return g_tarjeta(dib, 'P737')
+
+
+def g_newton(fase):
+    def dib(im, u, t):
+        x0, x1, y = 200, W - 200, 600
+        X = lambda n: x0 + (x1 - x0) * n / 600
+        d = ImageDraw.Draw(im)
+        glow_texto(im, (W / 2, 160), 'FUERZA EN EL PEDAL DERECHO', 54, BL, blur=8)
+        d.rounded_rectangle([x0, y - 30, x1, y + 30], 14, fill=(20, 34, 48, 230), outline=(*CY, 120), width=2)
+        kb = ease(min(1, u * 1.6)) if fase == 'banda' else 1.0
+        d.rounded_rectangle([X(450), y - 30, X(450) + (X(500) - X(450)) * kb, y + 30], 6, fill=(*AMB, 230))
+        for n in range(0, 601, 100):
+            d.line([(X(n), y + 36), (X(n), y + 56)], fill=(*BL, 160), width=2)
+            glow_texto(im, (X(n), y + 64), str(n), 26, (190, 204, 218), FM, blur=2)
+        glow_texto(im, (X(475), y - 150), 'DESCONEXIÓN DEL PILOTO AUTOMÁTICO', 30, AMB, blur=5)
+        glow_texto(im, (X(475), y - 108), 'CON EL PEDAL: 450-500 N', 34, AMB, FM, blur=5)
+        if fase == 'aguja':
+            n = 488 * ease(min(1, u * 1.3)); xa = X(n)
+            d = ImageDraw.Draw(im)
+            d.polygon([(xa, y - 44), (xa - 16, y - 76), (xa + 16, y - 76)], fill=(*ROJO, 255))
+            d.line([(xa, y - 44), (xa, y + 44)], fill=(*ROJO, 255), width=6)
+            glow_texto(im, (xa, y + 120), f'{int(round(n))} N', 80, ROJO, FM, blur=12)
+            if u > 0.8:
+                glow_texto(im, (W / 2, 800), 'EL PILOTO AUTOMÁTICO SIGUIÓ CONECTADO', 38, BL, a=int(255 * ease((u - 0.8) / 0.15)))
+        pie_fuente(im, f'{FUENTE_DOC} · pág. 14, nota 9')
+    return g_tarjeta(dib, 'CK')
+
+
+def g_radio(fase):
+    def dib(im, u, t):
+        ax, ay, px_ = 330, 560, W - 360
+        d = ImageDraw.Draw(im)
+        d.polygon([(ax - 40, ay + 120), (ax + 40, ay + 120), (ax, ay - 10)], outline=(*CY, 255), width=4)
+        d.line([(ax, ay - 10), (ax, ay - 60)], fill=(*CY, 255), width=4)
+        glow_texto(im, (ax, ay + 140), 'CONTROL · SECTOR DE MADRID', 28, CY, blur=4)
+        # avión (silueta simple vista en planta) y etiqueta
+        d.polygon([(px_ - 70, ay), (px_ + 70, ay), (px_ + 10, ay - 14), (px_ + 10, ay - 60), (px_ - 10, ay - 60), (px_ - 10, ay - 14)], fill=(200, 210, 220, 255))
+        d.polygon([(px_ - 10, ay + 10), (px_ + 10, ay + 10), (px_ + 4, ay + 70), (px_ - 4, ay + 70)], fill=(200, 210, 220, 255))
+        glow_texto(im, (px_, ay + 120), 'LH77X · FL350', 30, BL, FM, blur=4)
+        n = 1 if fase == 'una' else 3
+        for k in range(n):
+            t0 = 0.05 + k * (0.85 / n); uk = (u - t0) / (0.85 / n)
+            if 0 < uk < 1.3:
+                for r_ in range(3):
+                    rr = 60 + (px_ - ax - 140) * min(1, uk) + r_ * 40
+                    al = int(220 * max(0, 1 - uk) * (1 - r_ * 0.3))
+                    d = ImageDraw.Draw(im)
+                    d.arc([ax - rr, ay - 20 - rr * 0.6, ax + rr, ay - 20 + rr * 0.6], -35, 35, fill=(*CY, max(0, al)), width=5)
+            if fase == 'tres' and u > t0 + 0.1:
+                glow_texto(im, (W / 2 - 220 + k * 220, 220), str(k + 1), 110, BL if u < t0 + 0.28 else (120, 140, 160), FM, blur=10)
+        if fase == 'tres' and u > 0.85:
+            glow_texto(im, (W / 2, 790), 'SIN RESPUESTA', 64, ROJO, a=int(255 * ease((u - 0.85) / 0.1)))
+    return g_tarjeta(dib, 'NOC' if False else 'PAS')
+
+
+def g_indic(fase):
+    def ficha(im, x, y, txt, sub, col, a=255):
+        panel(im, (x, y, x + 620, y + 150), 200, col)
+        d = ImageDraw.Draw(im)
+        d.rectangle([x, y, x + 18, y + 150], fill=(*col, a))
+        glow_texto(im, (x + 50, y + 22), txt, 64, col, FM, centro=False, blur=6)
+        glow_texto(im, (x + 52, y + 100), sub, 26, (200, 214, 228), centro=False, blur=2)
+
+    def dib(im, u, t):
+        glow_texto(im, (W / 2, 150), '10:35:31 · DOS AVIONES, UN INDICATIVO', 48, BL, blur=8)
+        if fase == 'cruce':
+            k = ease(min(1, u * 1.5))
+            ficha(im, int(-700 + 900 * k), 360, 'LH77X', 'nuestro avión · no contesta', CY)
+            ficha(im, int(W + 80 - 900 * k), 600, 'MISMA AEROLÍNEA', 'otro avión · llama al sector siguiente', AMB)
+        else:
+            k = ease(min(1, u * 1.2))
+            x1 = int(200 + 900 * k); x2 = int(1100 - 900 * k)
+            ficha(im, x1, 360, '¿LH77X?', 'el controlador cree que es este', AMB)
+            ficha(im, x2, 600, 'LH77X', 'el avión que no contesta', CY)
+            if u > 0.6:
+                glow_texto(im, (W / 2, 800), 'NADIE ECHA EN FALTA AL AVIÓN', 50, ROJO, a=int(255 * ease((u - 0.6) / 0.2)))
+        pie_fuente(im, f'{FUENTE_DOC} · pág. 11')
+    return g_tarjeta(dib, 'PAS')
+
+
+def g_c12():
+    def dib(im, u, t):
+        cx, cy, r = W / 2, H / 2 - 30, 260
+        d = ImageDraw.Draw(im)
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(*AMB, 60), width=14)
+        d.arc([cx - r, cy - r, cx + r, cy + r], -90, -90 + 360 * u, fill=(*AMB, 255), width=18)
+        glow_texto(im, (cx, cy - 90), f'{int(12 * u):02d} s', 150, BL, FM, blur=14)
+        glow_texto(im, (cx, cy + r + 50), '10:41:52 → 10:42:04', 40, AMB, FM, blur=6)
+    return g_tarjeta(dib, 'AIS')
+
+
+def g_barra(modo):
+    T0, T1 = T_(10, 31, 30), T_(10, 42, 4); TI, TV = T_(10, 32, 6), T_(10, 39, 27)
+
+    def dib(im, u, t):
+        x0, x1 = 200, W - 200
+        X = lambda s_: x0 + (x1 - x0) * (s_ - T0) / (T1 - T0)
+        d = ImageDraw.Draw(im)
+        ahora = T0 + (TV - T0) * ease(u) if modo == 'ocho' else (T0 + (T1 - T0) * ease(min(1, u * 1.3)) if modo == 'total' else T1)
+        d.rectangle([x0, 470, x1, 530], outline=(*CY, 160), width=3)
+        d.rectangle([X(T0), 470, X(min(ahora, TI)), 530], fill=(*AMB, 220))
+        if ahora > TI:
+            d.rectangle([X(TI), 470, X(ahora), 530], fill=(*ROJO, 230))
+        if modo == 'puerta':
+            k = ease(min(1, u * 1.5))
+            d.rectangle([X(TV), 455, X(TV) + (X(T1) - X(TV)) * k, 545], outline=(*BL, 255), width=5)
+        marcas = [(T0, '10:31:30'), (TI, '10:32:06'), (TV, '10:39:27'), (T1, '10:42:04')]
+        for k_, (s_, lab) in enumerate(marcas):
+            if modo == 'ocho' and s_ > ahora + 1:
+                continue
+            d.line([(X(s_), 450), (X(s_), 550 + (40 if k_ == 1 else 0))], fill=(*BL, 160), width=2)
+            d.text((X(s_) - (130 if k_ == 0 else 0 if k_ == 1 else 80 if k_ == 2 else 150), 565 + (40 if k_ == 1 else 0)), lab, font=fuente(FM, 30), fill=(*BL, 230))
+        d.text((x0, 380), 'COMANDANTE FUERA DESDE 10:31:30', font=fuente(FB, 32), fill=(*AMB, 255))
+        txt = 'COPILOTO INCONSCIENTE DESDE 10:32:06'
+        d.text((x1 - d.textlength(txt, font=fuente(FB, 32)), 380), txt, font=fuente(FB, 32), fill=(*ROJO, 255))
+        if modo == 'ocho':
+            glow_texto(im, (W / 2, 700), 'EL COMANDANTE LLEVA FUERA ≈ 8 MIN', 54, AMB)
+        elif modo == 'total':
+            glow_texto(im, (W / 2, 700), '9 MIN 58 S SIN NADIE DESPIERTO A LOS MANDOS', 50, ROJO)
+        else:
+            glow_texto(im, (W / 2, 700), '2 MIN 37 S DELANTE DE LA PUERTA', 54, BL)
+        pie_fuente(im, f'{FUENTE_DOC} · págs. 13-15')
+    return g_tarjeta(dib, 'AIS')
+
+
+def g_easa(paso):
+    hitos = [('27 · 03 · 2015', 'EASA recomienda', 'siempre 2 personas en cabina'),
+             ('21 · 07 · 2016', 'EASA cambia de criterio', 'cada aerolínea evalúa y decide'),
+             ('18 · 05 · 2026', 'EASA rectifica', 'vuelve a preferir 2 personas · recomienda, no obliga')]
+
+    def dib(im, u, t):
+        x0, x1, y = 260, W - 260, 520
+        d = ImageDraw.Draw(im)
+        glow_texto(im, (W / 2, 150), 'LA REGLA DE LAS DOS PERSONAS EN EUROPA', 50, BL, blur=8)
+        prog = (paso - 1 + ease(min(1, u * 1.5))) / 2 if paso > 1 else 0.0
+        d.line([(x0, y), (x1, y)], fill=(60, 80, 100, 255), width=6)
+        d.line([(x0, y), (x0 + (x1 - x0) * prog, y)], fill=(*CY, 255), width=6)
+        for i, (fe, t1, t2) in enumerate(hitos):
+            x = x0 + (x1 - x0) * i / 2; on = i < paso
+            col = (CY if i != 1 else AMB) if on else (70, 90, 110)
+            d = ImageDraw.Draw(im); d.ellipse([x - 20, y - 20, x + 20, y + 20], fill=(*col, 255))
+            if on:
+                al = 255 if i < paso - 1 else int(255 * ease(min(1, u * 2.5)))
+                glow_texto(im, (x, y - 140), fe, 38, BL, FM, a=al, blur=5)
+                glow_texto(im, (x, y + 60), t1, 32, col, a=al, blur=5)
+                for j, linea in enumerate(re.findall(r'.{1,30}(?:\s|$)', t2)):
+                    glow_texto(im, (x, y + 108 + j * 36), linea.strip(), 26, (205, 218, 230), a=al, blur=2)
+        pie_fuente(im, 'Fuentes: EASA SIB 2015-04, 2016-09 y 2016-09R1 · Informe CIAIAC IN-001/2024, pág. 17')
+    return g_tarjeta(dib, 'PAX1')
+
+
+def g_cifras(fase):
+    def dib(im, u, t):
+        d = ImageDraw.Draw(im)
+        if fase == 'num':
+            for i, (n, a1, a2) in enumerate(((30, 'INCAPACITACIONES EN ESPAÑA', 'en 10 años'), (287, 'EN EL REPOSITORIO EUROPEO', '2019 - octubre de 2024'))):
+                x = W / 2 + (-420 if i == 0 else 420)
+                k = ease(min(1, (u - i * 0.25) * 2))
+                if k > 0:
+                    glow_texto(im, (x, 300), str(int(round(n * k))), 200, CY if i == 0 else BL, FM, blur=16)
+                    glow_texto(im, (x, 560), a1, 34, CY if i == 0 else BL, blur=5)
+                    glow_texto(im, (x, 610), a2, 28, (200, 214, 228), blur=2)
+            pie_fuente(im, f'{FUENTE_DOC} · págs. 20 y 34')
+        else:
+            glow_texto(im, (W / 2, 170), 'PILOTO QUE SE DESPLOMA Y TOCA LOS MANDOS', 46, BL, blur=8)
+            for i in range(3):
+                x = W / 2 + (i - 1) * 420; k = ease(min(1, (u - i * 0.12) * 3))
+                if k <= 0:
+                    continue
+                off = i < 2 and u > 0.45
+                col = ROJO if off else CY
+                d = ImageDraw.Draw(im)
+                d.rounded_rectangle([x - 150, 340, x + 150, 640], 24, outline=(*col, int(255 * k)), width=5)
+                glow_texto(im, (x, 400), f'CASO {i + 1}', 40, BL, a=int(255 * k), blur=4)
+                glow_texto(im, (x, 480), 'AP OFF' if off else 'AP ON', 56, col, FM, a=int(255 * k), blur=8)
+                if u > 0.75:
+                    glow_texto(im, (x, 680), '2 PILOTOS EN CABINA', 26, AMB, a=int(255 * ease((u - 0.75) / 0.15)), blur=3)
+            pie_fuente(im, f'{FUENTE_DOC} · pág. 21')
+    return g_tarjeta(dib, 'T12')
+
+
+def g_cuatro():
+    rej = None
+
+    def dib(im, u, t):
+        nonlocal rej
+        glow_texto(im, (W / 2, 120), 'PRIMERA CRISIS EN VUELO', 50, BL, blur=8)
+        d = ImageDraw.Draw(im)
+        # 10.000 pilotos = rejilla de 200 x 50 puntos
+        x0, y0, paso = 260, 230, 7
+        k = ease(min(1, u * 2)); nvis = int(10000 * k)
+        for q in range(nvis):
+            j, i = divmod(q, 200)
+            d.rectangle([x0 + i * paso, y0 + j * paso, x0 + i * paso + 3, y0 + j * paso + 3], fill=(90, 160, 205, 255))
+        if u > 0.5:
+            px_, py_ = x0 + 137 * paso + 2, y0 + 31 * paso + 2
+            al = int(255 * ease((u - 0.5) / 0.15))
+            d.ellipse([px_ - 10, py_ - 10, px_ + 10, py_ + 10], fill=(*ROJO, al))
+            glow_texto(im, (W / 2, 640), '10.000 PILOTOS → ≈ 0,25 AL AÑO', 46, BL, a=al, blur=6)
+            glow_texto(im, (W / 2, 710), '1 CADA 4 AÑOS', 80, ROJO, FM, a=al, blur=12)
+        pie_fuente(im, f'{FUENTE_DOC} · pág. 22 (estudio para EASA, 2019)')
+    return g_tarjeta(dib, 'CV')
+
+
+def asiento(d, x, y, lleno, col):
+    d.rounded_rectangle([x - 70, y - 90, x + 70, y + 90], 26, outline=(*col, 255), width=5, fill=(*col, 90) if lleno else None)
+
+
+def g_split():
+    def dib(im, u, t):
+        d = ImageDraw.Draw(im)
+        d.line([(W / 2, 140), (W / 2, H - 140)], fill=(*BL, 120), width=3)
+        for lado, (anio, txt, col, otro) in enumerate((('2024', 'NADIE MÁS DENTRO', ROJO, False), ('2026', 'ALGUIEN MÁS DENTRO', VERDE, True))):
+            cx = W / 4 + lado * W / 2; k = ease(min(1, (u - lado * 0.3) * 2.2))
+            if k <= 0:
+                continue
+            glow_texto(im, (cx, 170), anio, 90, BL, FM, a=int(255 * k), blur=10)
+            d = ImageDraw.Draw(im)
+            asiento(d, cx - 110, 520, False, (150, 160, 170)); asiento(d, cx + 110, 520, True, (150, 160, 170))
+            if otro:
+                d.ellipse([cx - 40, 660, cx + 40, 740], outline=(*VERDE, 255), width=5, fill=(*VERDE, 120))
+            glow_texto(im, (cx, 800), txt, 44, col, a=int(255 * k), blur=6)
+    return g_tarjeta(dib, 'CDP')
+
+
+def g_tres():
+    items = [('UN PILOTO SALE', 0.12), ('UNA PUERTA QUE SOLO SE ABRE DESDE DENTRO', 0.38), ('NADIE MÁS EN LA CABINA', 0.62)]
+
+    def dib(im, u, t):
+        for i, (txt, t0) in enumerate(items):
+            k = ease((u - t0) / 0.12)
+            if k <= 0:
+                continue
+            y = 300 + i * 190
+            d = ImageDraw.Draw(im)
+            d.ellipse([300, y - 10, 380, y + 70], outline=(*AMB, int(255 * k)), width=5)
+            glow_texto(im, (340, y + 2), str(i + 1), 54, AMB, FM, a=int(255 * k), blur=6)
+            glow_texto(im, (440 - 60 * (1 - k), y + 6), txt, 46, BL, centro=False, a=int(255 * k), blur=6)
+    return g_tarjeta(dib, 'PAS')
+
+
+def g_cert(fase):
+    def dib(im, u, t):
+        x0, y0, x1, y1 = 600, 110, 1320, 780
+        c = Image.new('RGBA', im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(c)
+        d.rectangle([x0 + 16, y0 + 16, x1 + 16, y1 + 16], fill=(0, 0, 0, 120)); d.rectangle([x0, y0, x1, y1], fill=(226, 224, 216, 255))
+        im.alpha_composite(c); d = ImageDraw.Draw(im)
+        d.text((x0 + 60, y0 + 60), 'CERTIFICADO MÉDICO', font=fuente(FB, 44), fill=(30, 34, 40))
+        d.text((x0 + 60, y0 + 120), 'Recreación genérica · no es el documento real', font=fuente(FB, 22), fill=(110, 110, 116))
+        d.text((x0 + 60, y0 + 200), 'CLASE 1', font=fuente(FM, 110), fill=(20, 60, 110))
+        for j in range(5):
+            d.rectangle([x0 + 60, y0 + 360 + j * 44, x1 - 60 - (j % 2) * 160, y0 + 378 + j * 44], fill=(190, 188, 180))
+        if fase in ('vigor', 'meses'):
+            k = 1.0 if fase == 'meses' else ease((u - 0.3) / 0.08)
+            if k > 0:
+                sz = 1 + 0.5 * (1 - k)
+                c = Image.new('RGBA', im.size, (0, 0, 0, 0)); dc = ImageDraw.Draw(c)
+                fo = fuente(FB, int(46 * sz)); txt = 'EN VIGOR · SIN LIMITACIONES'; w = dc.textlength(txt, font=fo)
+                cx, cy = (x0 + x1) / 2, y0 + 590
+                dc.rounded_rectangle([cx - w / 2 - 24, cy - 40 * sz, cx + w / 2 + 24, cy + 40 * sz], 12, outline=(200, 30, 30, int(230 * k)), width=6)
+                dc.text((cx - w / 2, cy - 28 * sz), txt, font=fo, fill=(200, 30, 30, int(230 * k)))
+                c = c.rotate(-6, center=(cx, cy)); im.alpha_composite(c)
+        if fase == 'meses':
+            m = int(9 * ease(min(1, u * 1.3)))
+            glow_texto(im, (W / 2, 805), f'ÚLTIMO RECONOCIMIENTO: HACE {m} MESES', 44, BL, blur=6)
+    return g_tarjeta(dib, 'GAL')
+
+
+def g_txt(txt, n):
+    def dib(im, u, t):
+        a = int(255 * ease(min(1, u * 4)))
+        if txt == 'STOP RUDDER INPUT':
+            c = Image.new('RGBA', im.size, (0, 0, 0, 230)); im.alpha_composite(c)
+            on = (t % 0.6) < 0.4
+            glow_texto(im, (W / 2, H / 2 - 70), 'STOP RUDDER INPUT', 110, ROJO if on else (90, 20, 20), FM, blur=14)
+            glow_texto(im, (W / 2, H / 2 + 90), 'Recreación del aviso · deja de mover el timón', 30, BL, blur=3)
+            return
+        if txt.startswith('FEB 2024') or txt == 'ENE 2024':
+            mes = 'FEBRERO 2024' if txt.startswith('FEB') else 'ENERO 2024'
+            quien = 'EL COPILOTO: ENTRENAMIENTO DE INCAPACITACIÓN' if txt.startswith('FEB') else 'EL COMANDANTE: UN MES ANTES'
+            panel(im, (560, 200, 1360, 820), 200)
+            glow_texto(im, (W / 2, 240), mes, 60, AMB, FM, blur=8)
+            d = ImageDraw.Draw(im)
+            for i in range(29 if mes.startswith('F') else 31):
+                x = 620 + (i % 7) * 100; y = 360 + (i // 7) * 85
+                d.rounded_rectangle([x, y, x + 80, y + 66], 10, outline=(*CY, 120), width=2)
+            if mes.startswith('F'):
+                d.rounded_rectangle([600, 345, 1320, 790], 20, outline=(*AMB, int(255 * ease((u - 0.2) / 0.2))), width=6)
+            glow_texto(im, (W / 2, 805), quien, 40, BL, blur=6)
+            pie_fuente(im, f'{FUENTE_DOC} · pág. 9')
+            return
+        if txt == '10 MINUTOS EN BLANCO':
+            c = Image.new('RGBA', im.size, (0, 0, 0, 160)); im.alpha_composite(c)
+            k = 1 - ease((u - 0.45) / 0.4); vis = txt[:max(0, int(len(txt) * k))]
+            glow_texto(im, (W / 2, H / 2 - 60), vis, 96, BL, blur=12)
+            return
+        if txt == '¿CORAZÓN?':
+            d = ImageDraw.Draw(im); pts = []
+            for x in range(100, W - 100, 4):
+                ph_ = ((x / 600 + t * 0.8) % 1)
+                y = H / 2 + 160 - (120 * math.exp(-((ph_ - 0.5) / 0.02) ** 2) - 40 * math.exp(-((ph_ - 0.56) / 0.02) ** 2))
+                pts.append((x, y))
+            d.line(pts, fill=(*ROJO, 200), width=4)
+            glow_texto(im, (W / 2, H / 2 - 160), '¿CORAZÓN?', 120, BL, blur=14)
+            glow_texto(im, (W / 2, H / 2 - 20), 'primera impresión del médico a bordo', 34, (205, 218, 230), blur=3)
+            return
+        col = ROJO if txt in ('NO SE PODÍA SABER',) else (AMB if 'NO OBLIGA' in txt or 'QUITADO' in txt else BL)
+        if txt == 'NO SE PODÍA SABER':
+            im.alpha_composite(Image.new('RGBA', im.size, (0, 0, 0, 235)))
+        tam = 120 if len(txt) <= 18 else (90 if len(txt) <= 26 else 72)
+        sc = 1 + 0.06 * (1 - ease(min(1, u * 3)))
+        glow_texto(im, (W / 2, H / 2 - tam * 0.7 * sc), txt, int(tam * sc), col, a=a, blur=14)
+        if txt == '«UN RETARDO DETERMINADO»':
+            glow_texto(im, (W / 2, H / 2 + 110), 'el informe no da la duración', 36, (205, 218, 230), a=a, blur=3)
+            pie_fuente(im, f'{FUENTE_DOC} · pág. 10')
+    clave = ['CDP', 'PAS', 'CV', 'AIS', 'P737', 'PAX1'][h(n) % 6]
+    return g_tarjeta(dib, clave)
+
+
+def g_fin():
+    def f(u, t):
+        im = Image.fromarray(np.clip(E.fondo_noche(), 0, 255).astype(np.uint8)).convert('RGBA'); d = ImageDraw.Draw(im)
+        if t < 5.0:
+            texto_c(d, 'CRÉDITOS', 220, 54, CY)
+            lin = ['Imágenes y vídeos: Pixabay (licencia de Pixabay)', 'Documento: Informe técnico CIAIAC IN-001/2024 (Ministerio de Transportes)',
+                   'EASA SIB 2015-04, 2016-09 y 2016-09R1', 'Nochebuena 2026: Fox Business, Fox LA y WCVB',
+                   'Puerta, gráficos y globo: Jager Aviación · las recreaciones van rotuladas', 'Música: provisional']
+            for i, l in enumerate(lin):
+                texto_c(d, l, 340 + i * 62, 34, BL)
+        else:
+            for x in (380, 1060):
+                d.rounded_rectangle([x, 330, x + 480, 600], 18, outline=(*CY, 140), width=3)
+            texto_c(d, 'Hubo otro avión en el que nadie despertó…', 740, 44, BL)
+        return np.asarray(im.convert('RGB')).astype(np.float32)
+    return f
+
+
+# ------------------------------------------------------------------ fuente de cada fila
+PUERTAS = {'D1': ('D1', 30), 'D2': ('D2', 15), 'D2b': ('D2b', 15), 'D3': ('D3', 30), 'D4': ('D4', 15), 'D5': ('D5', 15), 'D5c': ('D5c', 15),
+           'D6': ('D6', 15), 'D7': ('D7', 15), 'D8a': ('D8a', 15), 'D8b': ('D8b', 15)}
+CAPS = {}
+
+
+def clave_puerta(f):
+    k = f['img']
+    if k == 'D2' and f['n'] > 150: return 'D2b'
+    if k == 'D8': return 'D8a' if f['n'] < 160 else 'D8b'
+    if k == 'D5' and f['n'] > 85: return 'D5c'
+    return k
+
+
+def fuente_fila(f, tomas_previas, n_toma_ini, t_en_toma, dur_toma):
+    """Devuelve (fuente(u, t), sin_texto) para la fila f. t_en_toma: segundo de inicio de la fila dentro de su toma continua."""
+    k, n, txt = f['img'], f['n'], f['txt']
+    if k in FOTOS:
+        return src_foto(k, n_toma_ini), False
+    if k in VIDEOS:
+        return src_video(k, n_toma_ini, dur_toma), False
+    if k.startswith('G_'):
+        g = {'G_FRASVQ': 'fra_svq', 'G_FRAZ': 'fra_zoom', 'G_DESVIO': 'desvio_mad', 'G_MADZ': 'mad_zoom', 'G_BOSDEN': 'bos_den', 'G_BOSDEN_N': 'bos_den_noche'}.get(k)
+        if k == 'G_VUELO':
+            g = 'peninsula' if 'NM' in txt else ('zaragoza' if 'ZARAGOZA' in txt else 'fra_svq_vuelo')
+        return src_frames(GL[g], 30, t_en_toma, (0.5, 0.5, 1.0), (0.5, 0.5, 1.08)), False
+    if k.startswith('D') and not k.startswith('DOC'):
+        kp = clave_puerta(f); carpeta, fps = PUERTAS[kp]
+        ini = tomas_previas.get(kp, 0.0)
+        return src_frames(f'{DA}/{carpeta}', fps, ini, (0.5, 0.5, 1.0), (0.5, 0.5, 1.04)), False
+    if k.startswith('DOC'):
+        p, fr, reg, ent = DOC_FILAS[n] if n in DOC_FILAS else DOC_FILAS[n_toma_ini]
+        return src_doc(p, fr, reg, ent), True
+    if k == 'G46':
+        return g46('abre' if txt == '46 s' else ('chico' if 'RADAR' in txt else 'todos')), True
+    if k == 'NEWTON':
+        return g_newton('banda' if '450' in txt else 'aguja'), True
+    if k == 'RADIO':
+        return g_radio('tres' if '1 · 2 · 3' in txt else 'una'), True
+    if k == 'INDIC':
+        return g_indic('cruce' if 'otro' in txt else 'cambio'), True
+    if k == 'C12':
+        return g_c12(), True
+    if k == 'BARRA':
+        return g_barra('ocho' if '8 MIN' in txt else ('total' if '58' in txt else 'puerta')), True
+    if k == 'EASA':
+        return g_easa(1 if '2015' in txt else (2 if '2016' in txt else 3)), True
+    if k == 'CIFRAS':
+        return g_cifras('num' if '287' in txt else 'casos'), True
+    if k == 'CUATRO':
+        return g_cuatro(), True
+    if k == 'SPLIT':
+        return g_split(), True
+    if k == 'TRES':
+        return g_tres(), True
+    if k == 'CERT':
+        return g_cert('clase' if txt == 'CLASE 1' else ('vigor' if 'VIGOR' in txt else 'meses')), True
+    if k == 'TXT':
+        return g_txt(txt, n), True
+    if k == 'CAP':
+        num, tit = txt.split(' · ', 1)
+        return E.capitulo(num, tit), True
+    if k == 'P205':
+        return E.puntos_205(), True
+    if k == 'ONDA':
+        return E.onda(), True
+    if k == 'LOGO':
+        return E.logo(), True
+    if k == 'NEGRO':
+        return E.negro(), True
+    if k == 'FIN':
+        return g_fin(), True
+    raise KeyError(k)
+
+
+INSERTOS = {}   # fila: clave del recurso del inserto (primera palabra de PL.SUB)
+for n_, txt_ in PL.SUB.items():
+    INSERTOS[n_] = txt_.split(' ')[0]
+
+
+def texto_capa(f):
+    """Texto en pantalla de la fila → (txt para pintar_capas, rótulo)."""
+    k, txt = f['img'], f['txt']
+    rot = None
+    if k.startswith('DOC'):
+        return None, FUENTE_DOC
+    if not txt:
+        return None, ('RECREACIÓN' if (k.startswith('D') and not k.startswith('DOC')) else None)
+    if txt == 'RECREACIÓN':
+        return None, 'RECREACIÓN'
+    if re.fullmatch(r'\d\d:\d\d:\d\d', txt) and k in FOTOS | VIDEOS.keys():
+        hh, mm, *ss = [int(x) for x in txt.split(':')]; sv = hh * 3600 + mm * 60 + (ss[0] if ss else 0)
+        return ((sv, sv), 'reloj_rojo' if txt == '10:32:06' else 'reloj'), None
+    if k.startswith('D') and not k.startswith('DOC') or k.startswith('G_'):
+        return (txt, 'arriba'), ('RECREACIÓN' if k.startswith('D') else None)
+    if len(txt) <= 12 and k in FOTOS | VIDEOS.keys():
+        return (txt, 'grande'), None
+    return (txt, 'arriba'), None
+
+
+# ------------------------------------------------------------------ tomas (filas continuas) y planos
+def construir():
+    F, total = PL.filas()
+    planos = []          # (t0, dur, fuente, txt_capa, rot, subtítulo, n)
+    usado_hasta = {}     # puertas: segundo por el que va cada secuencia
+    i = 0
+    while i < len(F):
+        j = i
+        while j + 1 < len(F) and F[j + 1]['trans'] == 'continuo' and F[j + 1]['img'] == F[i]['img']:
+            j += 1
+        toma = F[i:j + 1]; dur_toma = sum(x['dur'] for x in toma); t_ini = toma[0]['t']
+        for x in toma:
+            planos.append(dict(f=x, toma_ini=toma[0]['n'], t_en_toma=x['t'] - t_ini, dur_toma=dur_toma))
+        if F[i]['img'].startswith('D') and not F[i]['img'].startswith('DOC'):
+            kp = clave_puerta(F[i]); usado_hasta[kp] = usado_hasta.get(kp, 0.0)
+        i = j + 1
+    return F, total, planos
+
+
+def render_plano(arg):
+    idx, pl, prev_puerta = arg
+    f = pl['f']; d = f['dur']; n = f['n']
+    out = os.path.join(SAL, f'p{n:03d}.mp4')
+    if os.path.exists(out) and os.path.getsize(out) > 1000:
+        return out
+    tomas_prev = dict(prev_puerta)
+    fuente_, sin_txt = fuente_fila(f, tomas_prev, pl['toma_ini'], pl['t_en_toma'], pl['dur_toma'])
+    # inserto en las filas > 8 s: los últimos 2,8 s con el segundo recurso
+    ins = None
+    if n in INSERTOS and d > 8:
+        kk = INSERTOS[n]
+        if kk in FOTOS:
+            ins = src_foto(kk, n, 9)
+        elif kk in VIDEOS:
+            ins = src_video(kk, n, 3.0, 9)
+        elif kk == 'TXT':
+            ins = g_txt(PL.SUB[n].split('«')[1].split('»')[0], n + 1)
+        elif kk == 'G46':
+            ins = g46('chico')
+        elif kk == 'RADIO':
+            ins = g_radio('una')
+        elif kk == 'D6':
+            ins = src_frames(f'{DA}/D6', 15, 1.5)
+    t_ins = d - 2.8 if ins else 99
+    # subplano: las fotos de más de 6 s cambian de encuadre a mitad (corte en la misma foto)
+    f2 = src_foto(f['img'], n, 3) if (f['img'] in FOTOS and d > 6 and not ins) else None
+    txt, rot = texto_capa(f)
+    if sin_txt:
+        txt = None
+    subs = E.subtitulos(f['voz'], d)
+    nfr = int(round(d * FPS))
+    pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                           '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+    t_base = pl['t_en_toma']; dt = pl['dur_toma']
+    for k in range(nfr):
+        t = k / FPS
+        if t >= t_ins:
+            ui = (t - t_ins) / 2.8; img = ins(ui, t - t_ins); tx, rt = None, ('RECREACIÓN' if INSERTOS[n] in ('D6',) else None)
+        else:
+            if f2 is not None and t >= d / 2:
+                ul = (t - d / 2) / (d / 2); img = f2(ul, t - d / 2)
+            else:
+                ug = (t_base + t) / max(dt, 1e-3); img = fuente_(min(1, ug), t_base + t)
+            tx, rt = txt, rot
+        img = E.pintar_capas(img, k / max(1, nfr - 1), t, d, tx, rt, subs)
+        pr.stdin.write(E.acabado(img, n * 1000 + k).tobytes())
+    pr.stdin.close(); pr.wait()
+    return out
+
+
+# ------------------------------------------------------------------ audio (banco + foley propio + música provisional por bloque)
+SR = E.SR
+
+
+def musica(total, F):
+    n = int(SR * (total + 1)); t = np.arange(n) / SR; m = np.zeros(n)
+    # inicio de cada bloque musical
+    bloques = []
+    for f in F:
+        if f['nuevo']:
+            mm = re.search(r'M(\d)', f['bloque']); bloques.append((f['t'], int(mm.group(1)) if mm else 2, f['bloque']))
+    bloques.append((total + 1, 0, ''))
+    rng = np.random.default_rng(3)
+    for (t0, tema, nom), (t1, _, _) in zip(bloques, bloques[1:]):
+        i0, i1 = int(t0 * SR), min(n, int(t1 * SR)); tt = t[i0:i1] - t0
+        if tema == 1:
+            x = 0.05 * np.sin(2 * np.pi * 55 * tt) + 0.025 * np.sin(2 * np.pi * 82.4 * tt) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.2 * tt))
+        elif tema == 2:
+            x = 0.022 * np.sin(2 * np.pi * 110 * tt) * np.sin(np.pi * 0.4 * tt) ** 2 + 0.03 * np.sin(2 * np.pi * 55 * tt)
+            if 'VARIACI' in nom.upper() or 'variaci' in nom:
+                x += 0.012 * np.sin(2 * np.pi * 116.5 * tt) * np.sin(np.pi * 0.25 * tt) ** 2
+        elif tema == 3:
+            x = 0.02 * np.sin(2 * np.pi * 146.8 * tt) * np.sin(np.pi * 0.8 * tt) ** 2 + 0.03 * np.sin(2 * np.pi * 73.4 * tt)
+        elif tema == 4:
+            x = sum(0.012 * np.sin(2 * np.pi * f0 * (1 + 0.003 * k) * tt) for k, f0 in enumerate((98, 98.6, 146.8, 155.6))) * (0.6 + 0.4 * np.sin(np.pi * 0.15 * tt) ** 2)
+        elif tema == 5:
+            x = np.zeros_like(tt)
+            notas = (220, 261.6, 329.6, 293.7, 246.9, 196)
+            for k in range(int(len(tt) / SR / 1.8) + 1):
+                s0 = int(k * 1.8 * SR); f0 = notas[k % len(notas)]; L = min(len(tt) - s0, int(SR * 1.8))
+                if L <= 0:
+                    break
+                tk = np.arange(L) / SR
+                x[s0:s0 + L] += 0.03 * (np.sin(2 * np.pi * f0 * tk) + 0.3 * np.sin(2 * np.pi * 2 * f0 * tk)) * np.exp(-tk / 0.7)
+            x += 0.02 * np.sin(2 * np.pi * 55 * tt)
+        else:
+            x = sum(0.014 * np.sin(2 * np.pi * f0 * tt) for f0 in (130.8, 164.8, 196, 261.6)) * (0.5 + 0.5 * np.sin(np.pi * 0.1 * tt) ** 2)
+        fade = np.minimum(1, np.minimum(tt / 1.2, (tt[-1] - tt) / 0.15 + 1e-9))
+        m[i0:i1] = x * fade
+        # silencio de 0,5 s al empezar cada bloque (corte seco)
+        m[i0:min(i1, i0 + int(0.5 * SR))] = 0
+    # el negro y los silencios dramáticos: la música baja
+    for f in F:
+        if f['img'] == 'NEGRO' or f['voz'] in ('Silencio.', 'Nada.'):
+            i0, i1 = int(f['t'] * SR), int((f['t'] + f['dur']) * SR); m[i0:i1] *= 0.15
+    return m
+
+
+def componer_audio(total, F):
+    rng = np.random.default_rng(7); n = int(SR * (total + 1)); a = np.zeros(n)
+    for f in F:
+        for nombre, off, gdb in f['sfx']:
+            if nombre.startswith('propio:'):
+                x = E.sfx(nombre.split(':')[1], rng)
+            else:
+                x = E.leer_flac(os.path.join(E.BANCO, nombre))
+                if nombre.startswith('ambiente/'):
+                    m_ = int(min(len(x) / SR, f['dur'] + 4) * SR); x = x[:m_]
+                    ft = np.minimum(1, np.minimum(np.arange(len(x)), len(x) - np.arange(len(x))) / (0.8 * SR)); x = x * ft
+                if 'reloj' in nombre:
+                    L = int(min(f['dur'], 3.5) * SR); x = x[:L] * np.minimum(1, np.arange(min(len(x), L))[::-1] / (0.3 * SR))
+            x = x * 10 ** (gdb / 20); s0 = int((f['t'] + off) * SR)
+            if s0 < 0:
+                x = x[-s0:]; s0 = 0
+            e = min(n, s0 + len(x)); a[s0:e] += x[:e - s0]
+    out = a + musica(total, F)
+    out = out / (np.abs(out).max() + 1e-9)
+    out = np.tanh(out * 2.2) / np.tanh(2.2) * 0.89
+    ruta = os.path.join(SAL, 'audio_v2.wav')
+    with wave.open(ruta, 'w') as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out * 32767).astype(np.int16).tobytes())
+    return ruta
+
+
+if __name__ == '__main__':
+    F, total, planos = construir()
+    desde = int(sys.argv[sys.argv.index('--desde') + 1]) if '--desde' in sys.argv else 1
+    hasta = int(sys.argv[sys.argv.index('--hasta') + 1]) if '--hasta' in sys.argv else len(F)
+    # punto de arranque de cada uso de una secuencia de puerta (continúa donde lo dejó el uso anterior)
+    pos = {}; args = []
+    for idx, pl in enumerate(planos):
+        f = pl['f']; prev = {}
+        if f['img'].startswith('D') and not f['img'].startswith('DOC'):
+            kp = clave_puerta(f)
+            if pl['t_en_toma'] == 0:
+                prev[kp] = pos.get(kp, 0.0)
+                if kp in ('D3', 'D6'):
+                    pos[kp] = pos.get(kp, 0.0) + pl['dur_toma']
+            else:
+                prev[kp] = pos.get(kp, 0.0) - pl['dur_toma'] if kp in ('D3', 'D6') else 0.0
+        if desde <= f['n'] <= hasta:
+            args.append((idx, pl, prev))
+    with Pool(4) as pool:
+        fs = pool.map(render_plano, args, chunksize=1)
+    if '--solo-video' in sys.argv or desde != 1 or hasta != len(F):
+        print('planos', len(fs)); sys.exit()
+    lst = os.path.join(SAL, 'lista.txt'); open(lst, 'w').write(''.join(f"file '{x}'\n" for x in fs))
+    mudo = os.path.join(SAL, 'mudo.mp4')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', mudo], check=True)
+    au = componer_audio(total, F)
+    final = os.path.join(SAL, 'v2_sin_norm.mp4')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mudo, '-i', au, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ac', '2', '-shortest', final], check=True)
+    print('duración', round(total, 1), final)

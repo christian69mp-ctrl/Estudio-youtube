@@ -64,7 +64,8 @@ def degradado_poli(img, pts3, c0, c1, eje=1):
     img.paste(gi, (0, 0), m)
 
 
-def main(salida, led='rojo', textos=True, grande=False, led_rgb=None, led_gan=1.0, tecla=None):
+def main(salida, led='rojo', textos=True, grande=False, led_rgb=None, led_gan=1.0, tecla=None, apertura=0.0, anillo=None):
+    """apertura 0-1: rendija de luz desde dentro (la puerta se entreabre). anillo 0-1: espera del código de emergencia alrededor del teclado."""
     base = np.zeros((HH, WW, 3), np.float32)
     yy, xx = np.mgrid[0:HH, 0:WW]
     d = np.sqrt(((xx - WW * 0.55) / WW) ** 2 + ((yy - HH * 0.5) / HH) ** 2)
@@ -118,6 +119,19 @@ def main(salida, led='rojo', textos=True, grande=False, led_rgb=None, led_gan=1.
     for yv in np.arange(0.18, 0.34, 0.03):
         linea(dr, [(0.25, yv, r), (0.6, yv, r)], (18, 22, 28, 255), 4 * K)
 
+    if apertura > 0:
+        # la hoja gira hacia dentro: aparece una rendija de luz cálida en el canto derecho y una cuña de luz en el suelo
+        wr = 0.03 + 0.16 * apertura
+        luzc = capa(); dl = ImageDraw.Draw(luzc)
+        poli(dl, [(0.86 - wr, 0.0, 0.002), (0.86, 0.0, 0.002), (0.86, 2.0, 0.002), (0.86 - wr, 2.0, 0.002)], fill=(255, 236, 200, 255))
+        poli(dl, [(0.86 - wr, 0, 0.003), (0.86, 0, 0.003), (1.2 + 0.6 * apertura, 0, 1.6), (0.5 - 0.2 * apertura, 0, 1.6)], fill=(255, 226, 180, int(90 + 60 * apertura)))
+        la = np.asarray(luzc).astype(np.float32)
+        glow = cv2.GaussianBlur(la, (0, 0), 40 * K)
+        base_ = np.asarray(img).astype(np.float32)
+        al = la[..., 3:4] / 255.0
+        rgb = base_[..., :3] * (1 - al) + la[..., :3] * al + glow[..., :3] * (glow[..., 3:4] / 255.0) * 0.9
+        img = Image.fromarray(np.dstack([np.clip(rgb, 0, 255), base_[..., 3:4]]).astype(np.uint8), 'RGBA'); dr = ImageDraw.Draw(img)
+
     # panel del teclado con volumen (caja de 4 cm) a la derecha del hueco
     x0, x1, y0, y1, pz = -0.34, -0.19, 1.05, 1.3, 0.045
     frente = [(x0, y0, pz), (x1, y0, pz), (x1, y1, pz), (x0, y1, pz)]
@@ -149,6 +163,11 @@ def main(salida, led='rojo', textos=True, grande=False, led_rgb=None, led_gan=1.
     dr2 = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert('RGBA')
     ImageDraw.Draw(dr2).ellipse([lx - 9 * K, ly - 9 * K, lx + 9 * K, ly + 9 * K], fill=(*[min(255, c + 60) for c in col], 255))
     img = dr2
+    if anillo is not None:
+        # anillo de espera del código de emergencia: arco que se completa (sin cifra: el informe no da la duración)
+        dra = ImageDraw.Draw(img); cx_, cy_ = proy(((x0 + x1) / 2, (y0 + y1) / 2, pz)); rad = 150 * K
+        dra.ellipse([cx_ - rad, cy_ - rad, cx_ + rad, cy_ + rad], outline=(*AMB, 70), width=6 * K)
+        dra.arc([cx_ - rad, cy_ - rad, cx_ + rad, cy_ + rad], -90, -90 + 360 * min(1, anillo), fill=(*AMB, 255), width=10 * K)
 
     # profundidad de campo: lo lejano (izquierda y fondo) desenfocado y la puerta nítida
     a = np.asarray(img.convert('RGB')).astype(np.float32)

@@ -1,0 +1,27 @@
+CRÉDITOS DE IMAGEN Y SONIDO — «10 MINUTOS sin piloto despierto rumbo a Sevilla» (Jager Aviación)
+Montaje v2 sin voz, 27/12/2026. En pantalla solo van «RECREACIÓN» y «Fuente: Informe CIAIAC IN-001/2024»; el detalle está aquí y en la tarjeta final de créditos (3-5 s).
+
+DOCUMENTO OFICIAL
+- Informe técnico IN-001/2024 de la Comisión de Investigación de Accidentes e Incidentes de Aviación Civil (CIAIAC), Ministerio de Transportes y Movilidad Sostenible de España. Versión inglesa sin maquetar, aprobada el 27/11/2024. Se muestran páginas reales sin retocar: 1, 7, 8, 9, 10, 11, 12, 14, 15, 16, 23, 25 y 27.
+  Ficha: https://www.transportes.gob.es/organos-colegiados/ciaiac/investigacion/2024/in-001-2024
+  Las figuras 1 y 4 llevan imagen de satélite de terceros dentro del informe; solo se enseñan como página entera del documento citado.
+
+OTRAS FUENTES CITADAS EN PANTALLA
+- EASA, Safety Information Bulletins 2015-04 (27/03/2015), 2016-09 (21/07/2016) y 2016-09R1 (18/05/2026).
+- Nochebuena de 2026 (United, Boston → Denver): Fox Business, Fox LA y WCVB. Sin informe oficial.
+
+FOTOS Y VÍDEOS DE STOCK (licencia de Pixabay; uso comercial sin atribución obligatoria; se citan igualmente)
+Fotos: Pixabay ID 2576889 (con el parabrisas sustituido por un cielo nocturno; rotulada RECREACIÓN cuando representa el suceso), 1669254, 3274568, 5706266, 562590, 2171956, 4936557, 64383, 2872910 (recortada, sin aviones con librea), 3482242, 2671082, 2594469, 698539.
+Vídeos: Pixabay ID 9761, 32564, 255761, 26569, 22245, 83156, 10834, 365284.
+Son imágenes ilustrativas: no son del vuelo del suceso ni de su tripulación.
+
+GRÁFICOS PROPIOS (Jager Aviación)
+- Puerta blindada de cabina, despiece del blindaje, teclado, anillo de espera e interruptor COCKPIT DOOR: recreaciones por código, rotuladas «RECREACIÓN». Esquemas ilustrativos, no a escala.
+- Globo terráqueo y rutas: motor propio (three.js), con geografía real; trayectorias aproximadas.
+- Líneas de tiempo, gráficas y tarjetas con datos del informe CIAIAC (página indicada en cada gráfico).
+- Certificado médico: recreación genérica, no es el documento real.
+
+SONIDO
+- Efectos: banco propio ESTUDIO/SFX_BANCO (síntesis procedural propia, licencia propia), más foley propio sintetizado (teclado, timbre, logo).
+- Música: PROVISIONAL (síntesis propia) hasta que Christian decida la definitiva.
+- Sin audio real de la grabadora de cabina ni de LiveATC.

@@ -1,6 +1,6 @@
 # Doc 5 · Guion sonoro — «10 MINUTOS sin piloto despierto rumbo a Sevilla»
 Canal: Jager Aviación | Proyecto: piloto D-059 «Solo en la cabina» | Fase: 4 · guion sonoro con el banco y auditoría · Estado: **propuesto**
-Generado desde `MONTAJE/plan_v2.py`; la lista de eventos está en `MONTAJE/eventos_sfx_v2.csv`. Duración: 14:34 a 160 ppm.
+Generado desde `MONTAJE/plan_v2.py`; la lista de eventos está en `MONTAJE/eventos_sfx_v2.csv`. Duración: 14:35 a 160 ppm.
 
 ## Capas y niveles
 - **Voz** (después de la aprobación de Christian; en la prueba, subtítulos): referencia 0 dB.
@@ -75,39 +75,39 @@ Generado desde `MONTAJE/plan_v2.py`; la lista de eventos está en `MONTAJE/event
 | 7:00 (420.5) | propio:teclado | -4 | 90 |
 | 7:01 (421.7) | digital/digital_alarma_06.flac | -12 | 90 |
 | 7:02 (422.7) | riser/riser_tension_04.flac | -8 | 91 |
-| 7:06 (426.5) | impacto/impacto_cine_05.flac | -3 | 92 |
-| 7:12 (432.6) | whoosh/whoosh_aspiracion_02.flac | -8 | 94 |
-| 7:14 (434.3) | impacto/impacto_tambor_01.flac | -3 | 95 |
-| 7:24 (444.1) | braam_drone/drone_tenso_04.flac | -12 | 98 |
-| 7:32 (452.3) | impacto/impacto_seco_01.flac | -5 | 99 |
-| 7:53 (473.1) | whoosh/whoosh_succion_reverse_02.flac | -8 | 104 |
-| 8:14 (494.4) | foley/foley_latido_03.flac | -10 | 108 |
-| 8:20 (500.8) | digital/digital_radio_05.flac | -10 | 110 |
-| 8:32 (512.4) | whoosh/whoosh_grave_04.flac | -8 | 111 |
-| 8:57 (537.1) | foley/foley_papel_hoja_04.flac | -8 | 116 |
-| 9:00 (540.5) | impacto/impacto_tambor_04.flac | -3 | 117 |
-| 9:09 (549.8) | foley/foley_papel_hoja_05.flac | -8 | 119 |
-| 9:13 (553.9) | foley/foley_sello_03.flac | -6 | 120 |
-| 10:27 (627.8) | impacto/impacto_seco_04.flac | -6 | 131 |
-| 10:44 (644.1) | braam_drone/braam_cine_05.flac | -8 | 134 |
-| 11:22 (682.5) | riser/riser_tonal_05.flac | -10 | 140 |
-| 11:29 (689.1) | impacto/impacto_cine_09.flac | -4 | 141 |
-| 11:46 (706.7) | foley/foley_papel_hoja_06.flac | -8 | 145 |
-| 12:03 (723.0) | foley/foley_sello_05.flac | -6 | 146 |
-| 12:22 (742.4) | impacto/impacto_seco_06.flac | -5 | 148 |
-| 12:27 (747.5) | impacto/impacto_tambor_05.flac | -3 | 150 |
-| 12:29 (749.7) | ambiente/ambiente_tormenta_01.flac | -8 | 151 |
-| 12:34 (754.2) | whoosh/whoosh_doppler_05.flac | -8 | 152 |
-| 12:41 (761.7) | digital/digital_radio_06.flac | -10 | 153 |
-| 12:49 (769.1) | foley/foley_puerta_golpe_02.flac | -8 | 154 |
-| 13:07 (787.6) | whoosh/whoosh_grave_06.flac | -8 | 157 |
-| 13:26 (806.7) | braam_drone/drone_agudo_04.flac | -12 | 160 |
-| 13:35 (815.8) | foley/foley_obturador_04.flac | -10 | 161 |
-| 13:37 (817.2) | foley/foley_obturador_05.flac | -10 | 161 |
-| 13:46 (826.8) | braam_drone/braam_cine_07.flac | -6 | 163 |
-| 13:49 (829.2) | impacto/impacto_cine_11.flac | -4 | 164 |
-| 14:05 (845.2) | propio:timbre | -10 | 166 |
-| 14:06 (846.6) | riser/riser_shepard_02.flac | -12 | 167 |
+| 7:07 (427.9) | impacto/impacto_cine_05.flac | -3 | 92 |
+| 7:14 (434.0) | whoosh/whoosh_aspiracion_02.flac | -8 | 94 |
+| 7:15 (435.7) | impacto/impacto_tambor_01.flac | -3 | 95 |
+| 7:25 (445.5) | braam_drone/drone_tenso_04.flac | -12 | 98 |
+| 7:33 (453.7) | impacto/impacto_seco_01.flac | -5 | 99 |
+| 7:54 (474.5) | whoosh/whoosh_succion_reverse_02.flac | -8 | 104 |
+| 8:15 (495.8) | foley/foley_latido_03.flac | -10 | 108 |
+| 8:22 (502.2) | digital/digital_radio_05.flac | -10 | 110 |
+| 8:33 (513.8) | whoosh/whoosh_grave_04.flac | -8 | 111 |
+| 8:58 (538.5) | foley/foley_papel_hoja_04.flac | -8 | 116 |
+| 9:01 (541.9) | impacto/impacto_tambor_04.flac | -3 | 117 |
+| 9:11 (551.2) | foley/foley_papel_hoja_05.flac | -8 | 119 |
+| 9:15 (555.3) | foley/foley_sello_03.flac | -6 | 120 |
+| 10:29 (629.2) | impacto/impacto_seco_04.flac | -6 | 131 |
+| 10:45 (645.5) | braam_drone/braam_cine_05.flac | -8 | 134 |
+| 11:23 (683.9) | riser/riser_tonal_05.flac | -10 | 140 |
+| 11:30 (690.5) | impacto/impacto_cine_09.flac | -4 | 141 |
+| 11:48 (708.1) | foley/foley_papel_hoja_06.flac | -8 | 145 |
+| 12:04 (724.4) | foley/foley_sello_05.flac | -6 | 146 |
+| 12:23 (743.8) | impacto/impacto_seco_06.flac | -5 | 148 |
+| 12:28 (748.9) | impacto/impacto_tambor_05.flac | -3 | 150 |
+| 12:31 (751.1) | ambiente/ambiente_tormenta_01.flac | -8 | 151 |
+| 12:35 (755.6) | whoosh/whoosh_doppler_05.flac | -8 | 152 |
+| 12:43 (763.1) | digital/digital_radio_06.flac | -10 | 153 |
+| 12:50 (770.5) | foley/foley_puerta_golpe_02.flac | -8 | 154 |
+| 13:08 (789.0) | whoosh/whoosh_grave_06.flac | -8 | 157 |
+| 13:28 (808.1) | braam_drone/drone_agudo_04.flac | -12 | 160 |
+| 13:37 (817.2) | foley/foley_obturador_04.flac | -10 | 161 |
+| 13:38 (818.6) | foley/foley_obturador_05.flac | -10 | 161 |
+| 13:48 (828.2) | braam_drone/braam_cine_07.flac | -6 | 163 |
+| 13:50 (830.6) | impacto/impacto_cine_11.flac | -4 | 164 |
+| 14:06 (846.6) | propio:timbre | -10 | 166 |
+| 14:08 (848.0) | riser/riser_shepard_02.flac | -12 | 167 |
 
 ## Auditoría (`ESTUDIO/scripts/auditoria_sfx.py MONTAJE/eventos_sfx_v2.csv`)
 ```

@@ -46,7 +46,7 @@ RECURSOS = {
     'LUNA': 'v365284 · avión en silueta delante de la luna (sin librea)',
     # globo propio (three.js, geografía real)
     'G_FRASVQ': 'globo · Europa, arco FRA → SVQ', 'G_FRAZ': 'globo · zoom a FRA',
-    'G_VUELO': 'globo · avión sobre la Península, FL350', 'G_GOTOR': 'globo NUEVO · giro automático en GOTOR (BAN VOR)',
+    'G_VUELO': 'globo · avión sobre la Península, FL350', 
     'G_DESVIO': 'globo · ruta que gira hacia MAD', 'G_MADZ': 'globo · zoom a LEMD',
     'G_BOSDEN': 'globo · EE. UU., BOS → DEN', 'G_BOSDEN_N': 'globo · BOS → DEN de noche, otra cámara',
     # gráfico propio de la puerta (grafico_puerta.py / puerta_anim.py): cada uno, encuadre y LED distintos
@@ -57,8 +57,8 @@ RECURSOS = {
     'D7': 'puerta NUEVO · interruptor ABRIR / BLOQUEAR en 3/4 con volumen',
     'D8': 'puerta NUEVO · eco del gancho, mismo encuadre que D1, LED apagado',
     # documento oficial (páginas reales, ja10_doc, «Fuente: Informe CIAIAC IN-001/2024»)
-    **{f'DOC{p:02d}': f'informe CIAIAC pág. {p}' for p in (7, 8, 10, 11, 12, 14, 15, 16, 23, 25, 27)},
-    'DOCP': 'informe CIAIAC · portada sobre mesa oscura',
+    **{f'DOC{p:02d}': f'informe CIAIAC pág. {p}' for p in (7, 8, 9, 10, 11, 12, 14, 15, 16, 23, 25, 27)},
+    'DOCP': 'informe CIAIAC · portada real (pág. 1) sobre mesa oscura',
     # gráficos propios
     'CAP': 'tarjeta de capítulo', 'LOGO': 'logo 3D del piloto', 'NEGRO': 'negro', 'FIN': 'pantalla final + créditos',
     'P205': 'gráfico · 199 + 6 puntos en planta de cabina', 'ONDA': 'gráfico · onda de grabadora dibujada (sin audio real)',
@@ -134,7 +134,7 @@ P = [
 ('', 'Según el informe, para que el pedal desconecte el piloto automático hace falta un esfuerzo de entre cuatrocientos cincuenta y quinientos newtons.', 'NEWTON', '450 – 500 N', 'la horquilla se dibuja', 'corte', [], 0),
 ('', 'El pedal llegó a cuatrocientos ochenta y ocho.', 'NEWTON', '488 N', 'la aguja sube y se para dentro de la horquilla', 'continuo', [(I+'impacto_metal_02.flac', 1.2, -5)], 0.5),
 ('', 'El piloto automático siguió conectado. El informe no dice cuánto faltó, así que yo tampoco lo diré. Pero esa cifra está ahí.', 'DOC14', 'nota 9', 'marcador sobre «45 and 50 daN»', 'corte', [], 0),
-('', 'A las diez, treinta y cuatro y once, el avión llega a un punto de la ruta y gira solo, siguiendo la aerovía, como estaba programado.', 'G_GOTOR', '10:34:11 · GOTOR', 'el avión gira sobre el globo', 'zoom-mapa', [(W+'whoosh_doppler_04.flac', 1.0, -8)], 0),
+('', 'A las diez, treinta y cuatro y once, el avión llega a un punto de la ruta y gira solo, siguiendo la aerovía, como estaba programado.', 'DOC15', '10:34:11 · GOTOR', 'zoom a la fig. 6: el giro hacia GOTOR', 'corte', [(W+'whoosh_doppler_04.flac', 1.0, -8)], 0),
 ('', 'Un avión con doscientas cinco personas, girando sin que nadie despierto lo decida.', 'PAX1', '', 'deriva lateral', 'corte', [], 0),
 # ===== LA RADIO =====
 ('REENGANCHE · LA RADIO · M2 (variación)', 'Y entonces llama el control aéreo.', 'RADIO', '', 'onda de radio que entra', 'corte', [(D+'digital_radio_02.flac', 0.0, -8)], 0),
@@ -150,8 +150,8 @@ P = [
 ('CAPÍTULO 2 · LA PUERTA · M3', '', 'CAP', '2 · LA PUERTA', 'tipografía', 'fundido-negro', [(I+'impacto_tambor_03.flac', 0.0, -3)], 2.4),
 ('', 'Para entender lo que viene, tienes que saber cómo funciona esa puerta.', 'D4', 'RECREACIÓN', 'cámara que orbita', 'corte', [], 0),
 ('', 'Después de los atentados del once de septiembre de 2001, las puertas de las cabinas se blindaron.', 'D4', '2001', 'despiece: 3 capas que se separan', 'continuo', [(I+'impacto_metal_05.flac', 2.4, -6)], 0),
-('', 'En vuelo van cerradas con llave, y en condiciones normales solo se abren desde dentro.', 'DOC10', '', 'marcador «can only be opened from inside»', 'corte', [], 0),
-('', 'Desde fuera, quien quiere entrar marca un código en un teclado junto a la puerta. Suena un timbre en la cabina.', 'DOC10', 'Fig. 2', 'zoom al teclado de la fig. 2', 'continuo', [('propio:timbre', 3.6, -8)], 0),
+('', 'En vuelo van cerradas con llave, y en condiciones normales solo se abren desde dentro.', 'DOC09', '', 'marcador «can only be opened from inside»', 'corte', [], 0),
+('', 'Desde fuera, quien quiere entrar marca un código en un teclado junto a la puerta. Suena un timbre en la cabina.', 'DOC10', 'Fig. 2', 'zoom al teclado de la fig. 2', 'corte', [('propio:timbre', 3.6, -8)], 0),
 ('', 'Y el piloto de dentro, con un interruptor en la consola, abre.', 'CK', '', 'reencuadre al pedestal', 'corte', [], 0),
 ('', 'Esa es la clave: alguien de dentro tiene que abrir.', 'TXT', 'ALGUIEN DE DENTRO', 'entrada con escala', 'corte', [(I+'impacto_seco_05.flac', 0.0, -6)], 0.3),
 ('', 'A las diez, treinta y nueve y veintisiete, el comandante marca el código.', 'D2', '10:39:27', 'teclas que se encienden', 'corte', [('propio:teclado', 1.6, -4)], 0),
@@ -175,7 +175,7 @@ P = [
 ('', 'Aquella mañana, el problema era el contrario: había que entrar.', 'PAS', '', 'plano fijo', 'corte', [], 0),
 ('', 'El informe no publica cuánto dura esa espera en este avión. Solo dice que es «un retardo determinado».', 'TXT', '«UN RETARDO DETERMINADO»', 'cita sobre la pág. 10 desenfocada', 'corte', [], 0),
 ('', 'A las diez, cuarenta y uno y cincuenta y dos, el comandante marca el código de emergencia.', 'D5', '10:41:52', 'anillo que empieza a correr', 'corte', [('propio:teclado', 2.2, -4), (D+'digital_alarma_06.flac', 3.4, -12)], 0),
-('', '', 'C12', '00:00 → 00:12', 'anillo de 12 s (acelerado a 2 s)', 'corte', [(R+'riser_tension_04.flac', -2.0, -8)], 0.6),
+('', '', 'C12', '00:00 → 00:12', 'anillo de 12 s (acelerado a 2 s)', 'corte', [(R+'riser_tension_04.flac', -2.0, -8)], 2.0),
 ('', 'Doce segundos después… la puerta se abre.', 'D6', '10:42:04', 'rendija de luz', 'corte', [(I+'impacto_cine_05.flac', 1.2, -3)], 0.4),
 ('', 'No se abre sola. La cuenta atrás no ha terminado.', 'DOC07', '«before the timer expired»', 'marcador', 'corte', [], 0),
 ('', 'La abre alguien desde dentro.', 'D6', '', 'la rendija se ensancha', 'continuo', [(W+'whoosh_aspiracion_02.flac', 0.6, -8)], 0.4),
@@ -215,10 +215,10 @@ P = [
 ('', 'Y un detalle: ese mismo mes, febrero de 2024, el copiloto había hecho su entrenamiento para actuar cuando el otro piloto queda incapacitado.', 'TXT', 'FEB 2024 · ENTRENAMIENTO', 'calendario: febrero se marca', 'corte', [], 0),
 ('', 'El comandante, el mes anterior.', 'TXT', 'ENE 2024', 'el calendario retrocede un mes', 'continuo', [], 0),
 ('', 'Ese entrenamiento sirvió: el informe dice que el comandante gestionó una situación compleja, con mucha carga de trabajo, y que la formación resultó eficaz.', 'DOC23', '«proved effective»', 'marcador', 'corte', [], 0),
-('', '¿Es tan raro? El informe hace la cuenta para el primer ataque de este tipo en vuelo: en una población de diez mil pilotos, uno cada cuatro años.', 'CUATRO', '10.000 PILOTOS → 1 CADA 4 AÑOS', 'rejilla de puntos, uno se enciende', 'corte', [], 0),
+('', '¿Es tan raro? El informe hace la cuenta para el primer ataque de este tipo en vuelo: en una población de diez mil pilotos, uno cada cuatro años.', 'CUATRO', '10.000 PILOTOS → 1 CADA 4 AÑOS · Informe CIAIAC, pág. 22 (estudio para EASA, 2019)', 'rejilla de puntos, uno se enciende', 'corte', [], 0),
 ('', 'Y como el primero no se puede prever, es muy difícil poner una barrera antes.', 'NUB', '', 'deriva', 'corte', [], 0),
-('', 'En España, la comisión contó treinta incapacitaciones en diez años. En el repositorio europeo, doscientas ochenta y siete entre 2019 y 2024.', 'CIFRAS', '30 · 287', 'contadores', 'corte', [], 0),
-('', 'Y encontró tres casos en los que un piloto se desplomó y tocó los mandos sin querer. En dos, se desconectó el piloto automático.', 'CIFRAS', '3 CASOS · 2 SIN AUTOMÁTICO', 'tres iconos, dos se apagan', 'continuo', [(I+'impacto_seco_04.flac', 3.6, -6)], 0),
+('', 'En España, la comisión contó treinta incapacitaciones en diez años. En el repositorio europeo, doscientas ochenta y siete entre 2019 y 2024.', 'CIFRAS', '30 · 287 · Informe CIAIAC, págs. 20 y 34', 'contadores', 'corte', [], 0),
+('', 'Y encontró tres casos en los que un piloto se desplomó y tocó los mandos sin querer. En dos, se desconectó el piloto automático.', 'CIFRAS', '3 CASOS · 2 SIN AUTOMÁTICO · Informe CIAIAC, pág. 21', 'tres iconos, dos se apagan', 'continuo', [(I+'impacto_seco_04.flac', 3.6, -6)], 0),
 ('', 'Pero en los tres había otro piloto en su asiento, que tomó el control al momento.', 'PIL2', '', 'reencuadre a los dos asientos', 'corte', [], 0),
 ('', 'Con dos pilotos en la cabina, un desmayo es una emergencia médica.', 'PIL2', 'DOS PILOTOS', 'texto', 'continuo', [], 0),
 ('', 'Con uno solo, y la puerta cerrada, es otra cosa.', 'CV', 'UNO', 'el texto cambia', 'corte', [(B+'braam_cine_05.flac', 0.4, -8)], 0.4),
@@ -332,9 +332,9 @@ if __name__ == '__main__':
 
 # subplanos obligatorios en filas > 8 s (inserto de 2-3 s con un segundo recurso; los gráficos animados no lo necesitan)
 SUB = {36: 'G46 · punto 1 (interruptor a OFF)', 38: 'CK · sacudida del pedal', 52: 'CAB · AP1 sigue encendido', 56: 'RADIO · primera onda',
-       84: 'DOC10 · fig. 2, detalle del interruptor', 110: 'NUB · descenso', 112: 'T12 · vestíbulo', 122: 'TXT · «TRASTORNO CONVULSIVO»',
+       84: 'CAB · pedestal de la cabina', 110: 'NUB · descenso', 112: 'T12 · vestíbulo', 122: 'TXT · «TRASTORNO CONVULSIVO»',
        127: 'CAB · el comandante solo (sin caras)', 130: 'OVH · mandos tocados sin querer', 141: 'TXT · «Y LA HABÍA QUITADO»',
-       145: 'AIS · «otra persona autorizada» + D6 en «abierto la puerta»', 146: 'PAX1 · pasaje', 153: 'RADIO · llamada a control',
+       145: 'AIS · «otra persona autorizada» + D6 en «abierto la puerta»', 146: 'PAX1 · pasaje', 153: 'VEN · ventanilla de noche',
        159: 'ALA · ala en crucero', 165: 'AIS · pasillo hacia la proa'}
 
 REV4 = """## Revisión de fase 3 (norma de Christian)
