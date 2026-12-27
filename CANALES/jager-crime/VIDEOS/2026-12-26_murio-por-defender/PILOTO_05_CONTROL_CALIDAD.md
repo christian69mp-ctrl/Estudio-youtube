@@ -46,3 +46,32 @@ El límite no está en el montaje: no tenemos material real del caso con licenci
 3. Si no se hace ni 1 ni 2, este caso no puede superar a una referencia hecha con archivo propio. El piloto sirve para validar el formato (ritmo, gancho, estilo) antes de grabar la voz, no para publicarse tal cual.
 
 Riesgo: sin voz, el ritmo de los subtítulos es estimado. Con la locución real, la línea de tiempo se recalcula y se vuelve a revisar todo.
+
+---
+## v4 CON VOZ REAL (27/12/2026, 18:00)
+- **Archivo:** `MONTAJE/SALIDA/murio_por_defender_PILOTO_v4.mp4`, 11:29, 1080p. Subtítulos aparte en `murio_por_defender_PILOTO_v4.srt`.
+- **Medidas:**
+  - Mezcla: −14,2 LUFS, pico −3,1 dBTP. Voz unos 11 dB por encima del fondo mientras habla.
+  - Ritmo: 273 planos, un cambio cada 2,4 s.
+  - SFX: 138 distintos. Auditor compartido: CUMPLE.
+- **Revisión con hoja de contactos (un fotograma cada 3 s):**
+  - Se corrigieron antes de entregar: nieve en tomas de València, Gran Vía o Metrópolis bajo «Majadahonda», cartel de Sunnyside bajo «Kitty Genovese» y «LLAMA AL 112» ilegible.
+  - Detalle en `PILOTO_10_V4_NOTAS.md`.
+
+```
+CONTROL · Historias Prohibidas · Piloto «Murió por defender» v4 (con voz)
+A0-A6 ✔ (fases 1-4 aprobadas por Operaciones)
+B1 ✔ documental, no maqueta | B2 ✔ el fotograma 0 es la noticia real del Ayuntamiento | B3 ✔ 11:29, cambio cada 2,4 s, nada quieto > 4 s salvo documentos con subrayado en movimiento | B4 ✔ voz clara con pausas en cada revelación, −14,2 LUFS, música con ducking | B5 — título y miniatura: Operaciones (D-053)
+¿Lo vería hasta el final?: sí. La voz real resuelve lo que faltaba en la v3b: el gancho con pausas funciona, y cada capítulo cierra con un enganche hacia el siguiente.
+```
+
+### Puerta B+ (misma referencia: Historias Innecesarias, Puerto Hurraco, 1,24 M)
+| Punto | v4 | Resultado |
+|---|---|---|
+| Calidad de imagen | 1080p, etalonaje uniforme, documentos reales y mapas exactos | Igual |
+| % de material real | Real visible en torno al 46 %. DEL CASO solo un 9,6 % (BOE, valencia.es y mapas OSM de los lugares exactos). Las fotos de Commons no han llegado. | **POR DEBAJO** |
+| Ritmo visual | Cambio cada 2,4 s, 4 negros, 13 fichas en 4 formas | Mejor |
+| Gancho 0-10 s | Noticia real + voz con pausa antes de «Y no volvió a casa» | Mejor |
+| Claridad | Tres casos + giro científico, con capítulos y recapitulación | Igual |
+
+**Veredicto B+: sigue sin pasar por un solo punto, el material real DEL CASO.** El montaje no tiene más margen ahí: hace falta material del caso con licencia, sea con las fotos de Commons (lista en Drive) o con archivo de agencia. Lo decide Operaciones o Christian.

@@ -24,12 +24,15 @@ Canal: Historias Prohibidas | 27/12/2026 | Para Operaciones
 - **Loudness:** −14 LUFS y pico ≤ −1 dBTP, medidos sobre el AAC final.
 
 ## Desviaciones (y por qué)
-1. **Clips con nieve fuera.** px63970, px63974 y px90453 tienen nieve, y en València en diciembre inducen a error. Se sustituyen:
+1. **Clips y fotos con nieve fuera.** px63970, px63974, px90453 y la foto pf6895856 tienen nieve, y en València en diciembre inducen a error. La foto salía en las frases 1, 40 y 117 del plan. Se retiran también del relleno de tema. Se sustituyen:
    - frase 7 → pf3265966 (València de noche);
    - frase 8 → pf2590544 (farola en calle vacía);
    - P2 de la frase 40 → pf4684995 (gente de espaldas).
    - px63973 solo queda bajo la pantalla final.
-2. **Frase 1, «NO VOLVIÓ A CASA».** Va sobre foto de calle (pf6895856), no sobre la noticia oscurecida: el motor no compone texto encima del documento. La noticia real sigue abriendo el vídeo (frase 0).
+2. **Frase 1, «NO VOLVIÓ A CASA».** Va sobre foto de farola o calle (tema), no sobre la noticia oscurecida: el motor no compone texto encima del documento. La noticia real sigue abriendo el vídeo (frase 0).
 3. **Frase 112.** La cita «EXAGERÓ ENORMEMENTE» (NYT, 2016) va en texto sobre el periódico (pf4565916), no en ficha de mesa. Así se cumple el plan («cita superpuesta»).
 4. **Banco SFX propio renombrado con prefijo `hp_`.** Los nombres chocaban con el banco compartido y el auditor compartido los contaba como el mismo archivo. Son los mismos sonidos, regenerados con la misma semilla.
 5. **Créditos tras la pantalla final.** La tarjeta de créditos va al final (los 4 últimos segundos), después de los 20 s de pantalla final, para no cortar la llamada al siguiente vídeo.
+6. **Kitty Genovese (frase 96).** El plan tenía como alternativa pf5226680, con el cartel «SUNNYSIDE». El caso fue en Kew Gardens, así que el cartel señala un barrio equivocado. Va pf4754135 (calle de Queens sin rótulo) y pf5226680 queda fuera del montaje.
+7. **Capítulo III (Majadahonda).** El relleno por tema «madrid» metía la Gran Vía y el edificio Metrópolis mientras la voz hablaba de Majadahonda. Ahora el relleno es neutro (calle de noche, archivo). La frase 12 del gancho («acabó en coma en Majadahonda») lleva el mapa OSM real de Majadahonda, que era la alternativa del plan. Se mantiene pf3952068 (Madrid de día) en «Neira sobrevivió», como en el plan.
+8. **«LLAMA AL 112».** Pasa a color hueso: el lacre sobre la madera del teléfono no se leía en la hoja de contactos.

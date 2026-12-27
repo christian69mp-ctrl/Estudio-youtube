@@ -79,3 +79,10 @@ Bloqueo: Wikimedia responde 429 desde la red compartida (26/12, 20:55 UTC); rein
 - Pausas de revelación impuestas en postproducción: `PILOTO/locucion_montar.py` usa Whisper y mide el silencio real. 23 de 23 revelaciones tienen al menos 0,7 s, o el valor de la marca S del guion. Los tiempos reales por frase están en `AUDIO/voz/tiempos.json`.
 - Voz: 10:46. Con cartelas, logo y pantalla final, el vídeo durará unos 11:30-12:00.
 - Siguiente paso: v4 sobre los tiempos reales (plan visual de fase 3, plan sonoro de fase 4, ducking, −14 LUFS y tarjeta de créditos final). Después, MP4 a Operaciones.
+
+## 2026-12-27 (18:00) · Piloto v4 con voz montado
+- Hecho: `MONTAJE/SALIDA/murio_por_defender_PILOTO_v4.mp4`, 11:29, −14,2 LUFS. Fase 3 aplicada (V/P2), 4 negros y créditos finales. SFX: el auditor compartido da CUMPLE.
+- Desviaciones del plan (fuera nieve, barrio de Queens, Majadahonda real): `PILOTO_10_V4_NOTAS.md`.
+- Enlace de vidIQ enviado a Operaciones por mensaje (no se guarda en git).
+- Puerta B+: sigue POR DEBAJO solo en material real del caso (9,6 %). Las fotos de Commons no han llegado a Drive.
+- Siguiente paso: escucha y visionado completos de Operaciones. Si llegan las fotos de Commons, se cambian y se renderiza la v5.

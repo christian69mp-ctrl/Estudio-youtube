@@ -58,12 +58,12 @@ def linea():
 
 # ------------------------------------------------------------------ temas de fondo por frase (guion visual §4)
 REGLAS = [
- (r'Se metió a defender', ['terraza'], ['pf2314410']), (r'no volvió a casa', ['farola'], ['pf6895856']),
+ (r'Se metió a defender', ['terraza'], ['pf2314410']), (r'no volvió a casa', ['farola'], None),
  (r'Valencia\. Madrugada', ['valencia'], ['pf973511']), (r'casi las tres', [], ['pf973511', 'pf3265968']),
  (r'camarera', ['bar', 'terraza'], None), (r'decide no seguir', ['sombra'], ['pf2754908']),
  (r'Interviene\. Y lo', ['calle_noche'], None), (r'No sobrevive|no sobrevive', ['farola'], None),
  (r'no es el primero|otros españoles', ['archivo'], None), (r'monopatín en la mano|Londres con un monopatín', ['monopatin'], ['px31215']),
- (r'Majadahonda', ['madrid'], None), (r'lo cambia todo|pide ayuda', ['camara'], None), (r'mal contado', ['prensa', 'archivo'], None),
+ (r'Majadahonda', ['calle_noche'], None), (r'lo cambia todo|pide ayuda', ['camara'], None), (r'mal contado', ['prensa', 'archivo'], None),
  (r'Empecemos por Valencia', ['valencia'], ['pf973501']), (r'cara ni el nombre|Por respeto', ['archivo'], None),
  (r'policía y la prensa', ['prensa'], None), (r'caso abierto', ['justicia'], None),
  (r'Domingo, 6 de diciembre', ['valencia', 'calle_noche'], None), (r'Joaquín Costa', ['valencia'], ['pf973511']),
@@ -84,7 +84,7 @@ REGLAS = [
  (r'Valencia y Londres|Recapitulemos', ['archivo'], None), (r'Valencia, 2026', ['valencia'], None), (r'Londres, 2017', ['borough'], None),
  (r'misma decisión|en segundos', ['reloj'], None), (r'Ninguno', ['policia'], None),
  (r'no todos los que intervienen|también tiene un precio', ['hospital'], None),
- (r'Agosto de 2008', ['madrid'], ['pf2605885']), (r'profesor\.$', ['aula'], None), (r'agrediendo a una mujer|Y se mete', [], ['pf89197', 'pf4316208']),
+ (r'Agosto de 2008', ['calle_noche'], None), (r'profesor\.$', ['aula'], None), (r'agrediendo a una mujer|Y se mete', [], ['pf89197', 'pf4316208']),
  (r'coma', ['hospital'], None), (r'España entera|país entero', ['tv'], None), (r'Ministerio de Igualdad', ['prensa'], None),
  (r'envía a prisión|libertad provisional', ['prision', 'justicia'], None), (r'se tuerce', ['archivo'], None),
  (r'juicio nunca|Nunca fue juzgado', ['justicia'], None), (r'Neira sobrevivió|hemorragia', ['hospital'], None),
@@ -110,7 +110,7 @@ REGLAS = [
  (r'te pregunto a ti|Te habrías metido', ['terraza'], None), (r'siguiente expediente', ['calle_noche'], None),
 ]
 DEF = {'GANCHO': ['calle_noche'], 'I · LA MADRUGADA': ['valencia', 'calle_noche'], 'II · EL MONOPATÍN': ['londres', 'borough'],
-       'III · EL PROFESOR': ['madrid'], 'IV · EL MITO DE LOS 38': ['nyc', 'gente'], 'V · EL PRECIO': ['calle_noche']}
+       'III · EL PROFESOR': ['calle_noche', 'archivo'], 'IV · EL MITO DE LOS 38': ['nyc', 'gente'], 'V · EL PRECIO': ['calle_noche']}
 AFINES = {'terraza': ['bar', 'calle_noche'], 'bar': ['terraza'], 'farola': ['calle_noche'], 'calle_noche': ['farola'],
           'valencia': ['valencia_dia', 'calle_noche'], 'valencia_dia': ['valencia'], 'sombra': ['calle_noche'], 'monopatin': ['calle_noche', 'londres_calle'],
           'londres': ['borough', 'city'], 'borough': ['londres_calle'], 'londres_calle': ['borough'], 'city': ['londres'],
@@ -125,7 +125,7 @@ COMODIN = ['calle_noche', 'archivo', 'farola']
 def pool():
     import re  # noqa
     cat = json.load(open(os.path.join(VID, 'MATERIAL', 'catalogo.json'))); rv = json.load(open(os.path.join(VID, 'MATERIAL', 'revision.json')))
-    return [dict(id=x['id'], temas=rv['retemas'].get(x['id'], x['temas']), rec=None) for x in cat if x['id'] not in set(rv['descartes']) | NIEVE]
+    return [dict(id=x['id'], temas=rv['retemas'].get(x['id'], x['temas']), rec=None) for x in cat if x['id'] not in set(rv['descartes']) | FUERA]
 
 
 def _plan_f3():
@@ -143,8 +143,10 @@ def _ids(txt):
     return [m.group(1)] if m else re.findall(r'\b((?:pf|px)\d+)', txt)
 
 
-NIEVE = {'px63970', 'px63974', 'px90453'}     # v4: clips con nieve; en València en diciembre inducen a error → fuera (px63973 solo bajo la pantalla final)
-OVR = {7: ['pf3265966'], 8: ['pf2590544']}    # sustituyen a px63970 (nieve) en el gancho
+NIEVE = {'px63970', 'px63974', 'px90453', 'pf6895856'}   # v4: nieve; en València en diciembre induce a error → fuera (px63973 solo bajo la pantalla final)
+FUERA = NIEVE | {'pf5226680'}                  # + cartel «SUNNYSIDE»: el caso Genovese fue en Kew Gardens (barrio equivocado)
+OVR = {7: ['pf3265966'], 8: ['pf2590544'], 96: ['pf4754135']}   # 7-8: sin nieve · 96: Queens sin rótulo de barrio
+P2SKIP = {96}
 P2OVR = {40: ['pf4684995']}                     # sustituye a px63974 (nieve)
 
 
@@ -156,7 +158,7 @@ def escenas(L):
     for fr in L.fs:
         i = fr['p']; r = next(((tm, im) for pat, tm, im in REGLAS if re.search(pat, fr['texto'])), (DEF[fr['acto']], None))
         e = dict(t=fr['ini'] if i else 0.0, plano=3.2)
-        ids = OVR.get(i) or _ids(V[i][0])
+        ids = [x for x in (OVR.get(i) or _ids(V[i][0])) if x not in FUERA]
         if len(ids) > 1:
             e['img'] = ids
         elif ids:
@@ -167,8 +169,8 @@ def escenas(L):
             if r[1]:
                 e['img'] = r[1]
         esc.append(e)
-        if i in P2 and fr['fin'] - fr['ini'] > 4.6:
-            ids2 = P2OVR.get(i) or _ids(P2[i])
+        if i in P2 and i not in P2SKIP and fr['fin'] - fr['ini'] > 4.6:
+            ids2 = [x for x in (P2OVR.get(i) or _ids(P2[i])) if x not in FUERA]
             if ids2:
                 esc.append(dict(t=round((fr['ini'] + fr['fin']) / 2, 3), plano=3.2, img=ids2[:1], tema=r[0] or DEF[fr['acto']]))
     return esc
@@ -217,7 +219,7 @@ def eventos(L):
     E('hp_mapa', 'Hay otros españoles', dur=3.4, vistas=[(-14, 34, 6, 52), (-20, 35.5, 20, 52.5)],
       pins=[(-0.3625, 39.4645, 'VALÈNCIA'), (-0.0877, 51.5055, 'LONDRES'), (-3.872, 40.473, 'MAJADAHONDA')], titulo='TRES ESPAÑOLES')
     PAL('Uno se enfrentó a tres terroristas', [('TRES TERRORISTAS', H_), ('UN MONOPATÍN', R_)], dur=2.8, size=130, fondo=False)
-    ETQ('Otro, un profesor', 'UN PROFESOR · 2008', dur=3.6)
+    E('hp_calle', 'Otro, un profesor', dur=3.6, base='majadahonda', zooms=[11, 12, 13], zs=[11.4, 13.2], pin='MAJADAHONDA', titulo='UN PROFESOR · 2008')   # v4: el lugar real (no Gran Vía)
     PAL('lo que pasa de verdad', [('¿QUÉ PASA DE VERDAD', H_), ('CUANDO ALGUIEN PIDE AYUDA?', R_)], dur=3.4, size=110)
     PAL('Porque casi todo', [('ESTÁ MAL CONTADO', R_)], dur=2.4, size=170)
     # LOGO (D-049) — 1,4 s en el hueco entre el gancho y la cartela I
@@ -322,7 +324,7 @@ def eventos(L):
     DOC('José Vicente recibirá en febrero', 'val2', ['ha ratificado este viernes el reconocimiento institucional a título póstumo'], 'VALENCIA.ES · NOTA DEL AYUNTAMIENTO · 11/12/2026', hasta='Ignacio tiene su Gran Cruz')
     DOC('Ignacio tiene su Gran Cruz', 'boe', ['titulo'], 'BOE NÚM. 138 · 10/06/2017 · BOE-A-2017-6597', hasta='Y Jesús Neira tuvo', ancho=1500)
     E('hp_siluetas', 'Si alguna vez te toca', hasta='Llama al 112', n=10, k=4, grupo=True, pie='CASI NUNCA INTERVIENE UNA SOLA PERSONA')
-    PAL('Llama al 112', [('LLAMA AL 112', R_), ('BUSCA A OTROS · NO TE QUEDES SOLO', H_)], dur=3.4, size=120)
+    PAL('Llama al 112', [('LLAMA AL 112', H_), ('BUSCA A OTROS · NO TE QUEDES SOLO', H_)], dur=3.4, size=120)   # v4: lacre sobre madera no se leía
     E('hp_pregunta', 'Y ahora te pregunto a ti', hasta='El siguiente expediente', lineas=['¿TE HABRÍAS', 'METIDO?'], pie='SÍ O NO · EN LOS COMENTARIOS')
     for e in ev:          # las hojas «consta» van en 2D a pantalla completa (en la mesa se leen pequeñas)
         if e['tipo'] == 'hp_mesa' and e['p']['tipo'] == 'hp_consta':
