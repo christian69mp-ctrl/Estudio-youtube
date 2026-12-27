@@ -59,7 +59,7 @@ Fuentes y estado de cada dato (CLAUDE.md §6).
 ## Reutilización de las páginas del informe
 - El PDF no trae licencia expresa. El prólogo advierte de que usarlo con otro fin que la prevención puede llevar a conclusiones erróneas [ii]. [INTERPRETACIÓN] Como información del sector público, es reutilizable citando la fuente y sin desnaturalizarla (Ley 37/2007). En pantalla: «Fuente: Informe CIAIAC IN-001/2024», páginas sin retocar. Las figuras de la trayectoria (fig. 1, 3, 4 y 6) y las gráficas del FDR (págs. 26-28) son las más útiles.
 
-## United 800, 24/12/2026 (dato nuevo)
+## United 800, 23/12/2026 (dato nuevo; CORREGIDO el 27/12 22:50: antes ponía 24/12. Deep Arrival, AvWeb, Fox Business y View from the Wing, vistos en el buscador, dan el 23/12, miércoles; las notas son del 24-25/12)
 - Boston → Denver. El copiloto queda incapacitado en vuelo; el comandante comunica a control que está solo en la cabina y que no hay otros pilotos a bordo; una azafata entra en la cabina para ayudar; el copiloto mejora y vuelve a la cabina antes de aterrizar; un equipo médico espera en pista. Fuentes: Fox Business y Fox LA (25/12/2026), que citan el audio revisado por CBS, y WCVB, que cita a United. Nivel: **HECHO de prensa, sin informe oficial**. Causa: desconocida (no se especula).
 
 ## Contexto general
