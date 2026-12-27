@@ -18,12 +18,12 @@ t_segundos,archivo
 29.55,whoosh/whoosh_rapido_02.flac
 38.55,foley/foley_reloj_03.flac
 43.33,whoosh/whoosh_aire_01.flac
+48.43,ambiente/ambiente_ciudad_noche_02.flac
 50.28,whoosh/whoosh_aire_05.flac
 51.13,whoosh/whoosh_aspiracion_02.flac
 51.18,impacto/impacto_metal_02.flac
 52.28,whoosh/whoosh_grave_01.flac
 52.88,impacto/impacto_seco_02.flac
-55.28,ambiente/ambiente_ciudad_noche_02.flac
 60.34,ambiente/ambiente_campo_noche_01.flac
 64.53,whoosh/whoosh_aire_08.flac
 64.65,foley/foley_latido_05.flac
@@ -110,6 +110,7 @@ t_segundos,archivo
 475.53,foley/foley_cristal_02.flac
 475.68,impacto/impacto_distorsion_05.flac
 476.78,foley/foley_cristal_01.flac
+478.09,ambiente/ambiente_viento_02.flac
 488.82,digital/digital_glitch_08.flac
 492.95,whoosh/whoosh_grave_02.flac
 496.23,ambiente/ambiente_ciudad_noche_02.flac
@@ -130,11 +131,10 @@ t_segundos,archivo
 563.58,whoosh/whoosh_aire_07.flac
 564.18,impacto/impacto_seco_04.flac
 566.58,braam_drone/drone_tenso_04.flac
-572.36,ambiente/ambiente_viento_02.flac
+572.36,ambiente/ambiente_viento_03.flac
 580.85,whoosh/whoosh_aire_10.flac
 593.10,digital/digital_glitch_10.flac
 593.25,digital/digital_escaneo_01.flac
-596.49,ambiente/ambiente_viento_03.flac
 599.01,whoosh/whoosh_rapido_01.flac
 599.28,digital/digital_bip_01.flac
 606.26,foley/foley_sello_01.flac

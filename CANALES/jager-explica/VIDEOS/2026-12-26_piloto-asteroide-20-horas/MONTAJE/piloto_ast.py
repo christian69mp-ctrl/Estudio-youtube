@@ -38,8 +38,8 @@ S = [
  ("Que quede claro desde el principio: no hay ningún asteroide conocido que vaya a chocar contra nosotros.", ('foto', 'n:pdco_0', 'in'), dict(rot='NINGUNO CONOCIDO', calma=1)),
  ("Esto es un ejercicio basado en casos reales.", ('foto', 'n:bolido_0', 'in'), dict(rot='CASOS REALES')),
  ("Pero lo que vas a ver es exactamente lo que harían los científicos, hora a hora.", ('cont', 'H−20:00'), dict(tic=1)),
- ("Y al final sabrás la única cosa que tendrías que hacer tú para salvarte.", ('clip', 'persiana', 9), dict(rec=1)),
- ("Te adelanto que no es huir.", ('clip', 'ventana_mujer', 7), dict(s=0.5, rot='NO ES HUIR', g=1, rec=1)),
+ ("Y al final sabrás la única cosa que tendrías que hacer tú para salvarte.", ('clip', 'miran_cielo', 9), dict(rec=1)),
+ ("Te adelanto que no es huir.", ('clip', 'calle_vacia', 4), dict(s=0.5, rot='NO ES HUIR', g=1, rec=1)),
  ("LOGO", ('logo',), dict()),
  # ---- CAPÍTULO 1 ----
  ("", ('cap', 1, 'El punto de luz'), dict(s=0.4)),
@@ -94,7 +94,7 @@ S = [
  ("Los organismos de defensa planetaria avisan a los gobiernos", ('foto', 'n:pdco_1', 'in'), dict()),
  ("y Protección Civil recibe un mensaje que nadie había recibido nunca.", ('texto', 'AVISO A PROTECCIÓN CIVIL', 'n:espana_noche_1'), dict(rec=1)),
  ("Imagina que Lucía duerme. Su móvil, en la mesilla, todavía no ha sonado.", ('clip', 'madrid_noche', 26), dict(rec=1)),
- ("Mañana le toca llevar al niño al colegio.", ('clip', 'colegio', 6), dict(rec=1)),
+ ("Mañana le toca llevar al niño al colegio.", ('clip', 'ventana2', 1), dict(rec=1)),
  ("Con cada nueva medida, los ordenadores dibujan sobre el mapa una franja: los sitios donde podría caer.", ('pen', 'estrecha2', 0, 0.45), dict(cont='H−15:00')),
  ("Al principio cruza medio planeta. Hora a hora se va estrechando, como cuando haces zoom en el móvil.", ('pen', 'estrecha2', 0.45, 1), dict(riser=1)),
  ("En 2008, la NASA llegó a calcular la zona de caída con tanta precisión", ('med', 'n:perseidas_1'), dict()),
@@ -103,7 +103,7 @@ S = [
  ("Primero de Portugal a Cataluña. Luego, más estrecha. Y empieza a pasar por encima de ciudades.", ('multi', [('foto', 'n:iberia_2', 'in2'), ('foto', 'n:madrid_1', 'in')]), dict(rec=1, g=1)),
  ("Mientras tanto, cerca de Roma, se encienden las luces de la oficina de defensa planetaria de Europa.", ('foto', 'n:espana_noche_0', 'izq'), dict(cont='H−14:00', rot='ESA · DEFENSA PLANETARIA')),
  ("Allí, y en su equivalente de la NASA en California, cruzan las medidas de todos los telescopios.", ('foto', 'n:goldstone_1', 'in'), dict(rot='NASA · JPL')),
- ("Y hacen dos cálculos: la órbita exacta y el riesgo.", ('foto', 'n:didymos_0', 'in'), dict()),
+ ("Y hacen dos cálculos: la órbita exacta y el riesgo.", ('orb', 0), dict()),
  ("Dos equipos, a nueve horas de diferencia, comprobando el trabajo del otro.", ('texto', '9 HORAS', 'n:goldstone_2'), dict(tic=1)),
  ("Porque, en un caso así, equivocarse en un decimal significa equivocarse de país.", ('foto', 'n:espana_noche_1', 'in'), dict(s=0.5, g=1)),
  # ---- CAPÍTULO 4 ----
@@ -129,8 +129,8 @@ S = [
  ("Explotó en el cielo con un destello más brillante que el Sol.", ('bol', 'suelo', 'taiga', 10), dict(rec=1)),
  ("Y la gente hizo lo que haríamos todos: correr a la ventana a mirar.", ('clip', 'ventana_mujer', 3, (1.22, 0.38, 0.45)), dict(rec=1)),
  ("Minutos después llegó la onda expansiva.", ('clip', 'cristal_roto', 0), dict(s=1.0, g=2, rec=1, tiembla=1)),
- ("Rompió los cristales de unos 7.200 edificios. Hubo casi 1.500 heridos.", ('texto', '1.491 HERIDOS', 'n:espana_noche_3'), dict(g=1)),
- ("Y aquí está el dato que tienes que recordar: ninguno fue por la roca.", ('texto', 'NINGUNO POR LA ROCA', 'n:espana_noche_2'), dict(s=0.5)),
+ ("Rompió los cristales de unos 7.200 edificios. Hubo casi 1.500 heridos.", ('clip', 'taiga', 12), dict(g=1, rot='1.491 HERIDOS · CHELIÁBINSK 2013')),
+ ("Y aquí está el dato que tienes que recordar: ninguno fue por la roca.", ('texto', 'NINGUNO POR LA ROCA', 'n:perseidas_1'), dict(s=0.5)),
  ("Casi todos fueron por los cristales de las ventanas a las que se habían asomado.", ('clip', 'cristal_roto', 12), dict(rot='LOS CRISTALES', g=1, rec=1)),
  ("Ahora imagina eso sobre Madrid, Sevilla o Valencia. Con aviso, la historia cambia por completo.", ('multi', [('foto', 'n:madrid_1', 'in'), ('clip', 'madrid_noche', 20)]), dict(rec=1)),
  # ---- CAPÍTULO 5 ----
@@ -141,7 +141,7 @@ S = [
  ("Aléjese de las ventanas. No se asome. Quédese en el interior.", ('clip', 'persiana', 0), dict(rot='ALÉJESE DE LAS VENTANAS', g=1, rec=1)),
  ("¿Evacuar una ciudad entera en tres horas? Imposible, y peligroso.", ('clip', 'atasco', 0), dict(rec=1)),
  ("Para una roca de este tamaño, lo que salva vidas es mucho más simple:", ('clip', 'cristal_roto', 20), dict(rec=1)),
- ("no estar detrás de un cristal cuando llegue la onda.", ('clip', 'persiana', 6), dict(rec=1)),
+ ("no estar detrás de un cristal cuando llegue la onda.", ('clip', 'tele', 2), dict(rec=1)),
  ("Lucía hace lo que haría cualquiera con un poco de cabeza. Baja las persianas.", ('clip', 'persiana', 9), dict(rec=1)),
  ("Llena un par de botellas de agua, por si se va la luz. Busca la linterna.", ('multi', [('clip', 'agua', 5), ('clip', 'linterna', 2)]), dict(rec=1)),
  ("Y elige el sitio de la casa sin ventanas: el pasillo.", ('clip', 'pasillo', 0), dict(rec=1)),
@@ -158,8 +158,8 @@ S = [
  ("Por suerte, allí no vivía casi nadie.", ('clip', 'taiga', 18), dict()),
  ("Aquí viene la buena noticia: los grandes son los más fáciles de ver. Los vigilamos con años de antelación.", ('multi', [('foto', 'n:goldstone_0', 'out'), ('foto', 'n:neosurveyor_0', 'in')]), dict(calma=1)),
  ("En 2024 se descubrió uno de unos 60 metros, 2024 YR4.", ('ficha', 'n:asteroide_0', '2024 YR4', 'UNOS 60 METROS'), dict(g=1)),
- ("Durante unas semanas, la probabilidad de que chocara en 2032 llegó al 3,1 %. El mundo se asustó.", ('foto', 'n:didymos_0', 'in'), dict(rot='3,1 %')),
- ("Siguieron observándolo… y en menos de un mes quedó descartado.", ('texto', 'DE 3,1 % A 0 %', 'n:asteroide_0'), dict(g=1)),
+ ("Durante unas semanas, la probabilidad de que chocara en 2032 llegó al 3,1 %. El mundo se asustó.", ('orb', 1), dict(rot='3,1 %')),
+ ("Siguieron observándolo… y en menos de un mes quedó descartado.", ('texto', 'DE 3,1 % A DESCARTADO', 'n:asteroide_0'), dict(g=1)),
  ("Y si alguno viniera de verdad, ya sabemos qué hacer.", ('foto', 'n:dartsc_2', 'in'), dict()),
  ("En 2022, la NASA estrelló a propósito una nave contra un asteroide para ver si podía desviarlo.", ('multi', [('foto', 'n:dartimp_0', 'in'), ('foto', 'n:dartimp_2', 'in')]), dict(rot='DART · 2022')),
  ("Cambió su órbita 32 minutos. El objetivo era cambiarla poco más de un minuto.", ('foto', 'n:dartimp_3', 'in'), dict(rot='−32 MINUTOS', g=1)),
@@ -348,6 +348,7 @@ def plano(vis, u, dt):
         b, cr = kb(vis[1], u, 'in2'); return v4fx.medidas(b, u), cr
     if vis[0] == 'tung': return tung(u)
     if vis[0] == 'nube': return nube(vis[1], u)
+    if vis[0] == 'orb': return orb(u, vis[1] if len(vis) > 1 else 0), None
     if vis[0] in ('ret', 'med3', 'elip'):
         b, cr = kb('n:observatorio_0', u, 'in'); return graf(vis[0], b, u), cr
     if vis[0] == 'comp': return comp(vis[1], vis[2] + (vis[3] - vis[2]) * u)
@@ -406,6 +407,32 @@ def graf(tipo, base, u):
         if tipo == 'elip' and u > 0.6:
             d.text((0.5 * W - 330, 0.16 * H), 'MARGEN DE ERROR', font=FB(64), fill=(255, 120, 100, 255), stroke_width=5, stroke_fill=NEGRO)
     im.alpha_composite(ov.filter(ImageFilter.GaussianBlur(3))); im.alpha_composite(ov); return im.convert('RGB')
+
+
+_ORB = {}
+def orb(u, var=0):
+    """Esquema propio (v10) en lugar del diagrama de la NASA con rótulos en inglés: órbitas de los planetas interiores con rótulos
+    en castellano y una maraña de órbitas de asteroides cercanos (perihelio < 1,3 UA, definición de NEO). Nítido a 1920 px."""
+    Z = 1.12; LW, LH = int(W * Z), int(H * Z); UA = 250 * Z; cx, cy = LW / 2, LH / 2
+    if var not in _ORB:
+        rng = np.random.default_rng(11 + var); capa = Image.new('RGBA', (LW, LH), (4, 14, 30, 255)); d = ImageDraw.Draw(capa, 'RGBA'); th = np.linspace(0, 2 * np.pi, 200)
+        for _ in range(900):
+            q = rng.uniform(0.35, 1.3); a = q + rng.uniform(0.05, 2.6); e = 1 - q / a; w = rng.uniform(0, 2 * np.pi)
+            r = a * (1 - e * e) / (1 + e * np.cos(th)); x, y = r * np.cos(th + w), r * np.sin(th + w) * 0.93
+            d.line(list(zip(cx + x * UA, cy + y * UA)), fill=(80, 160, 215, 17), width=1)
+        _ORB[var] = capa
+    z = 1 + 0.06 * u; cw, ch = LW / z, LH / z; x0, y0 = (LW - cw) / 2, (LH - ch) / 2   # capa a 1,12× → siempre se reduce, nunca se amplía
+    im = _ORB[var].resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch)).convert('RGBA')
+    k = W / cw; ua = UA * k; ox, oy = W / 2, H / 2; d = ImageDraw.Draw(im, 'RGBA')
+    PL = [('Mercurio', 0.387, 4.15), ('Venus', 0.723, 1.62), ('Tierra', 1.0, 1.0), ('Marte', 1.524, 0.53)]
+    for n_, a, f in PL:
+        r = a * ua; d.ellipse((ox - r, oy - r * 0.93, ox + r, oy + r * 0.93), outline=(255, 255, 255, 230 if n_ == 'Tierra' else 150), width=5 if n_ == 'Tierra' else 3)
+        ang = 0.9 + var * 2.1 + f * u * 0.5 + a * 1.7; px, py = ox + r * math.cos(ang), oy + r * 0.93 * math.sin(ang)
+        d.ellipse((px - 9, py - 9, px + 9, py + 9), fill=(255, 255, 255, 255))
+        d.text((px + 16, py - 22), n_, font=FB(40), fill=(255, 255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0, 255))
+    for rr, al in ((34, 40), (24, 90), (15, 255)): d.ellipse((ox - rr, oy - rr, ox + rr, oy + rr), fill=(255, 220, 60, al))
+    d.text((ox + 30, oy + 18), 'Sol', font=FB(36), fill=(255, 220, 60, 255), stroke_width=4, stroke_fill=(0, 0, 0, 255))
+    return im.convert('RGB')
 
 
 MAPU = {'abre': ('suelo', 0.30, 0.85), 'soles': ('suelo', 0.53, 1.0), 'calma': ('suelo', 0.88, 1.0), 'entrada': ('previo', 0.0, 0.72)}
@@ -506,7 +533,7 @@ def frame(i):
     if vis[0] == 'multi':
         n_ = len(vis[1]); j_ = min(n_ - 1, int(u * n_)); uu = u * n_ - j_; t0j = t0 + (t1 - t0) * j_ / n_
         base, cr = plano(vis[1][j_], uu, t - t0j); vis_eff = vis[1][j_]
-    elif vis[0] in ('foto', 'globo', 'clip', 'bennu', 'pen', 'bol', 'med', 'tung', 'par', 'comp', 'nube', 'ret', 'med3', 'elip'): base, cr = plano(vis, u, t - t0)
+    elif vis[0] in ('foto', 'globo', 'clip', 'bennu', 'pen', 'bol', 'med', 'tung', 'par', 'comp', 'nube', 'ret', 'med3', 'elip', 'orb'): base, cr = plano(vis, u, t - t0)
     elif vis[0] == 'cap': base = Image.new('RGB', (W, H), (6, 8, 14))
     elif vis[0] in ('texto', 'cont', 'ficha') and t1 - t0 > 4.2 and t - t0 > 2.8:
         fondo = vis[2] if vis[0] == 'texto' else (vis[1] if vis[0] == 'ficha' else FONDO_CONT.get(vis[1] if len(vis) > 1 else '', 'n:perseidas_0'))

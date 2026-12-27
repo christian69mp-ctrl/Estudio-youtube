@@ -26,12 +26,12 @@
 | whoosh_rapido_02 | whoosh | 2 | 29.6, 530.1 | 501 s |
 | foley_reloj_03 | foley | 1 | 38.6 | — |
 | whoosh_aire_01 | whoosh | 2 | 43.3, 542.9 | 500 s |
+| ambiente_ciudad_noche_02 | ambiente | 3 | 48.4, 496.2, 649.7 | 153 s |
 | whoosh_aire_05 | whoosh | 2 | 50.3, 415.2 | 365 s |
 | whoosh_aspiracion_02 | whoosh | 1 | 51.1 | — |
 | impacto_metal_02 | impacto | 1 | 51.2 | — |
 | whoosh_grave_01 | whoosh | 2 | 52.3, 415.5 | 363 s |
 | impacto_seco_02 | impacto | 1 | 52.9 | — |
-| ambiente_ciudad_noche_02 | ambiente | 3 | 55.3, 496.2, 649.7 | 153 s |
 | ambiente_campo_noche_01 | ambiente | 2 | 60.3, 192.1 | 132 s |
 | whoosh_aire_08 | whoosh | 2 | 64.5, 557.1 | 493 s |
 | foley_latido_05 | foley | 1 | 64.6 | — |
@@ -45,10 +45,10 @@
 | impacto_metal_03 | impacto | 1 | 101.3 | — |
 | digital_glitch_06 | digital | 1 | 103.7 | — |
 | foley_papel_hoja_04 | foley | 1 | 103.8 | — |
-| ambiente_viento_02 | ambiente | 3 | 108.5, 330.1, 572.4 | 222 s |
+| ambiente_viento_02 | ambiente | 3 | 108.5, 330.1, 478.1 | 148 s |
 | foley_papel_hoja_05 | foley | 1 | 111.6 | — |
 | whoosh_doppler_03 | whoosh | 2 | 116.5, 627.1 | 511 s |
-| ambiente_viento_03 | ambiente | 3 | 116.7, 333.1, 596.5 | 216 s |
+| ambiente_viento_03 | ambiente | 3 | 116.7, 333.1, 572.4 | 216 s |
 | impacto_metal_05 | impacto | 1 | 126.0 | — |
 | foley_reloj_04 | foley | 1 | 126.0 | — |
 | whoosh_grave_04 | whoosh | 2 | 136.5, 652.9 | 516 s |
@@ -160,12 +160,12 @@
 | 29.6 | whoosh_rapido_02 | transición |
 | 38.6 | foley_reloj_03 | cuenta atrás: reloj |
 | 43.3 | whoosh_aire_01 | transición |
+| 48.4 | ambiente_ciudad_noche_02 | foley: calle_vacia |
 | 50.3 | whoosh_aire_05 | logo |
 | 51.1 | whoosh_aspiracion_02 | tarjeta de capítulo (succión) |
 | 51.2 | impacto_metal_02 | logo |
 | 52.3 | whoosh_grave_01 | stinger de logo 1: giro |
 | 52.9 | impacto_seco_02 | stinger de logo 1: asiento |
-| 55.3 | ambiente_ciudad_noche_02 | foley: madrid_noche |
 | 60.3 | ambiente_campo_noche_01 | foley: telescopio |
 | 64.5 | whoosh_aire_08 | transición |
 | 64.6 | foley_latido_05 | cuenta atrás: reloj |
@@ -252,6 +252,7 @@
 | 475.5 | foley_cristal_02 | foley: cristal_roto |
 | 475.7 | impacto_distorsion_05 | onda expansiva (retumbe) |
 | 476.8 | foley_cristal_01 | onda: cristales que vibran |
+| 478.1 | ambiente_viento_02 | foley: taiga |
 | 488.8 | digital_glitch_08 | golpe |
 | 493.0 | whoosh_grave_02 | transición |
 | 496.2 | ambiente_ciudad_noche_02 | foley: madrid_noche |
@@ -272,11 +273,10 @@
 | 563.6 | whoosh_aire_07 | stinger de logo 6: giro |
 | 564.2 | impacto_seco_04 | stinger de logo 6: asiento |
 | 566.6 | drone_tenso_04 | inicio de tramo tenso (drone) |
-| 572.4 | ambiente_viento_02 | foley: taiga |
+| 572.4 | ambiente_viento_03 | foley: taiga |
 | 580.8 | whoosh_aire_10 | transición |
 | 593.1 | digital_glitch_10 | golpe |
 | 593.3 | digital_escaneo_01 | foley: tung |
-| 596.5 | ambiente_viento_03 | foley: taiga |
 | 599.0 | whoosh_rapido_01 | transición |
 | 599.3 | digital_bip_01 | foley: n:goldstone_0 |
 | 606.3 | foley_sello_01 | foley: ficha |
