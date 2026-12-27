@@ -69,17 +69,61 @@ def motivo(sub, img, txt):
     return 'Ilustra la frase con material del mismo lugar o época'
 
 
+def archivo_usado(nombre):
+    """('commons', nombre saneado) o ('pix', archivo) de la imagen que de verdad sale en pantalla"""
+    import plan2 as P2
+    sa = re.sub(r'[^A-Za-z0-9._-]', '_', nombre)[:90]
+    if R.resolver(nombre, _sin_alt=True) is not None:
+        if nombre.startswith('p') and os.path.exists(f'{J}/pix/{nombre}'): return ('pix', nombre)
+        if os.path.exists(f'{R.IMG}/{sa}') or any(f.startswith(sa[:40]) for f in os.listdir(R.IMG)): return ('commons', sa)
+        return ('pix', PL.SUST.get(nombre))
+    alt = P2.ALT_FALTA.get(nombre)
+    return archivo_usado(alt[0]) if alt else None
+
+
 def creditos():
+    import plan2 as P2
     d = json.load(open(f'{J}/imagenes.json')); san = lambda t: re.sub(r'[^A-Za-z0-9._-]', '_', t.split(':', 1)[1])[:90]
-    usadas = set(p[1] for v in PL.PLAN.values() for p in v); lin = ['CRÉDITOS DE IMAGEN · Creyeron encontrar al hijo de RAMSÉS II… y era un toro', '']
+    usados = set()
+    for cap in P2.PLAN2:
+        for p in R.expandir(cap):
+            img = p['img']
+            if img.startswith('EXPLOSION:'): img = P2.G1856
+            elif img.startswith('ARENA:'): img = P2.ESFINGE
+            if not R.es_real(img): continue
+            u = archivo_usado(img)
+            if u: usados.add(u)
+    com = {f for k, f in usados if k == 'commons'}; pix = {f for k, f in usados if k == 'pix'}
+    if 'DIAG_ES.png' in com: com.discard('DIAG_ES.png'); com.add(re.sub(r'[^A-Za-z0-9._-]', '_', PL.DIAG)[:90])
+    lin = ['CRÉDITOS DE IMAGEN · Creyeron encontrar al hijo de RAMSÉS II… y era un toro', '', 'Wikimedia Commons:']
     for k, v in d.items():
-        if any(san(k).startswith(re.sub(r'[^A-Za-z0-9._-]', '_', u)[:40]) for u in usadas):
-            lin.append(f"· {k.split(':', 1)[1]} — {re.sub('<[^>]+>', '', v['artist']).split('<')[0].strip() or 'ver Wikimedia Commons'} — {v['lic']} — Wikimedia Commons")
-    pm = json.load(open(f'{J}/pix/pix_meta.json')); usados_p = set(PL.SUST.values()) | {x for x in usadas if x.startswith('p')}
-    for x in pm:
-        if x['f'] in usados_p: lin.append(f"· {x['tags'][:60]} — {x['user']} — Licencia de Pixabay — {x['page']}")
-    lin += ['', 'Mapas, esquema del pozo, tipografía animada, música y diseño sonoro: Archivos Sagrados (elaboración propia).']
+        if any(san(k).startswith(f[:40]) for f in com):
+            extra = ' (leyenda traducida al español por Archivos Sagrados)' if 'Diagram_of_Isolated_Tomb' in k else ''
+            lin.append(f"· {k.split(':', 1)[1]} — {re.sub('<[^>]+>', '', v['artist']).split('<')[0].strip() or 'ver Wikimedia Commons'} — {v['lic']}{extra}")
+    lin += ['', 'Pixabay (Licencia de Pixabay):']
+    for x in json.load(open(f'{J}/pix/pix_meta.json')):
+        if x['f'] in pix: lin.append(f"· {x['tags'][:60]} — {x['user']} — {x['page']}")
+    lin += ['', 'Locución: voz sintética (ElevenLabs).', 'Mapas, esquema del pozo, líneas de tiempo, tipografía animada, música y diseño sonoro: Archivos Sagrados (elaboración propia).']
     open(f'{V}/CREDITOS_IMAGEN.txt', 'w').write('\n'.join(dict.fromkeys(lin)) + '\n')
+    return len(com), len(pix)
+
+
+def sustitutos_md():
+    import plan2 as P2
+    L = ['# Planos con imagen sustituta · piloto Jaemuaset (con voz)', '',
+         'Wikimedia Commons volvió a bloquear las descargas (429, política de robots) tras bajar 8 de las 31 imágenes pedidas. En lugar de esperar, cada imagen que falta usa la mejor alternativa real disponible; nunca relleno genérico sin relación. Lista para Operaciones:', '',
+         '| imagen prevista | sustituto en pantalla | rótulo | motivo | planos |', '|---|---|---|---|---|']
+    from collections import Counter
+    n = Counter()
+    for cap in P2.PLAN2:
+        for p in R.expandir(cap):
+            img = P2.G1856 if p['img'].startswith('EXPLOSION:') else (P2.ESFINGE if p['img'].startswith('ARENA:') else p['img'])
+            if R.es_real(img) and R.sustituido(img): n[img] += 1
+    for img, k in n.most_common():
+        alt, rot, mot = P2.ALT_FALTA[img]
+        L.append(f'| {img[:60]} | {alt} | {"se mantiene" if rot else "se quita"} | {mot} | {k} |')
+    L += ['', f'Total: {sum(n.values())} planos con sustituto, {len(n)} imágenes distintas. Si Christian sube las originales a Drive, se cambian sin tocar nada más.']
+    open(f'{V}/SUSTITUTOS_IMAGEN.md', 'w').write('\n'.join(L) + '\n'); return sum(n.values()), len(n)
 
 
 def disponible(img):

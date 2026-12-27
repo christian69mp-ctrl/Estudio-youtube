@@ -254,3 +254,35 @@ PLAN2 = {
  dict(sub='', planos=[P('CREDITOS', 'none')], sfx='none', intencion='Créditos de imagen (regla de créditos).'),
 ],
 }
+
+
+# ── Sustitutos para las imágenes de Commons que no se han podido descargar (bloqueo 429 de Wikimedia) ──
+# (imagen que falta) → (alternativa real disponible, ¿se mantiene el rótulo?, motivo). Se listan a Operaciones.
+DIAG_ES = 'DIAG_ES.png'   # el diagrama de la tumba aislada con la leyenda traducida al español
+ALT_FALTA = {
+    MASK: (MASK2, True, 'misma máscara de Jaemuaset (Louvre), otro encuadre'),
+    PECT1: (TESORO, True, 'ajuar real de la «tumba del príncipe» (Serapeo)'),
+    PECT2: (AMUL, True, 'amuleto real del mismo ajuar (Louvre)'),
+    TOMBG: (TESORO, True, 'ajuar real de la tumba aislada'),
+    CART: ('p3343461.jpg', True, 'cartuchos ramésidas en relieve (Pixabay), genérico'),
+    SER19: (SER9, True, 'galería real del Serapeo'),
+    SERSARC: (SER6, True, 'galería real del Serapeo'),
+    SER18: (SER9, True, 'galería real del Serapeo'),
+    SER12: (RHONE, True, 'plano de época de las galerías del Serapeo'),
+    SER15: (SER6, True, 'galería real del Serapeo'),
+    SER11: (DIAG_ES, True, 'diagrama de una tumba de Apis (leyenda traducida)'),
+    STONES: (DIAG_ES, True, 'diagrama de una tumba de Apis: el ataúd en su cámara'),
+    OVMAP: (RHONE, True, 'plano de época de las galerías del Serapeo'),
+    G1856: (SER6, True, 'galería real del Serapeo (base de la recreación)'),
+    PL3: (DIAG_ES, True, 'diagrama de una tumba de Apis (leyenda traducida)'),
+    PL8: ('p3326900.jpg', True, 'relieve real de una tumba de Saqqara (Pixabay)'),
+    STELAE: ('p3325170.jpg', True, 'relieve egipcio de museo (Pixabay), genérico'),
+    BEIT: ('p1970631.jpg', False, 'relieve de campaña de Ramsés II en Abu Simbel (Pixabay); no es el de Beit el-Wali: sin rótulo'),
+    ABY15: ('p1886350.jpg', True, 'relieve de prisioneros de Ramsés II en Abu Simbel (Pixabay)'),
+    ABY16: ('p4283322.jpg', False, 'coloso de Ramsés II en Menfis (Pixabay): el trono que pasa al hijo; sin rótulo MERNEPTAH'),
+    RETRATO: ('p1868203.jpg', True, 'el Louvre hoy (Pixabay): no hay retrato de Mariette descargado'),
+    ESFINGE: ('p3326902.jpg', True, 'esfinge de alabastro de Menfis, junto a Saqqara (Pixabay)'),
+    ESFINGES: ('p4283328.jpg', True, 'esfinge de Menfis (Pixabay)'),
+    SENET_IMG: ('p4300251.jpg', True, 'pasillo de una tumba real egipcia (Pixabay): no hay foto de senet'),
+    CANOPOS: ('p3210912.jpg', True, 'vasos canopos de alabastro de museo (Pixabay), no los del hallazgo'),
+}

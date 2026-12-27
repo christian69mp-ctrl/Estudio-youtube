@@ -55,7 +55,7 @@ def es_fondo_blanco(im):
     return borde.mean() > 235
 
 
-def resolver(nombre):
+def resolver(nombre, _sin_alt=False):
     """mismo saneado que dl.py (acentos → «_», 90 caracteres) y, si no, coincidencia por prefijo; None si falta o no es imagen"""
     import re
     s = re.sub(r'[^A-Za-z0-9._-]', '_', nombre)[:90]
@@ -69,6 +69,17 @@ def resolver(nombre):
     sus = getattr(PL, 'SUST', {}).get(nombre)
     if sus and os.path.exists(f'{J}/pix/{sus}'):
         im = Image.open(f'{J}/pix/{sus}'); im.load(); return im
+    if not _sin_alt:
+        import plan2 as P2
+        alt = P2.ALT_FALTA.get(nombre)
+        if alt: return resolver(alt[0], _sin_alt=True)
+    return None
+
+
+def sustituido(nombre):
+    """(alternativa, mantiene_rotulo, motivo) si la imagen original falta y se usa su sustituto; None si está"""
+    import plan2 as P2
+    if nombre in P2.ALT_FALTA and resolver(nombre, _sin_alt=True) is None: return P2.ALT_FALTA[nombre]
     return None
 
 
@@ -435,25 +446,44 @@ def rotulo_recreacion(im, fuente_txt=None):
 
 
 # ------------------------------------------------------------------ capítulo
+_TV = {}
+def tiempos_voz(cap):
+    """{índice de frase: (inicio en el audio del capítulo, duración del plano, fin del segmento)} a partir de la locución; {} si no hay voz"""
+    if cap in _TV: return _TV[cap]
+    import voz as VZ
+    f = f'{CL}/voz_tiempos.json'
+    T = json.load(open(f)) if os.path.exists(f) else {}
+    if cap not in T and os.path.exists(f'{VZ.VOZ_DIR}/{cap}.wav'):
+        r, D = VZ.alinear(cap); T[cap] = dict(D=D, frases=[[i, a, b] for i, a, b in r]); json.dump(T, open(f, 'w'))
+    if cap not in T: _TV[cap] = {}; return {}
+    fr = T[cap]['frases']; D = T[cap]['D']; out = {}
+    for k, (i, a, b) in enumerate(fr):
+        sig = fr[k + 1][1] if k + 1 < len(fr) else D + 0.9
+        out[i] = (a, max(1.0, sig - a), sig if k + 1 < len(fr) else D)
+    _TV[cap] = out; return out
+
+
 def expandir(cap):
     """plan2: cada frase → sus planos elegidos a mano (1-2). Un plano único de más de 4,8 s se parte en 2 encuadres de la MISMA
     imagen (máximo 2 encuadres por imagen). Fuera del prólogo, solo 1 de cada 2 whooshes (guía épica)."""
     import plan2 as P2
-    out = []; nw = 0
-    for e in P2.PLAN2[cap]:
+    out = []; nw = 0; V = tiempos_voz(cap)
+    for idx, e in enumerate(P2.PLAN2[cap]):
         sub, sfx, planos = e['sub'], e['sfx'], e['planos']
         if cap != 'PROLOGO' and 'whoosh' in sfx:
             nw += 1
             if nw % 2 == 0: sfx = sfx.replace('whoosh', 'none')
         img0 = planos[0][0]
         if img0.startswith(('CARD', 'LOGO', 'FINAL', 'CREDITOS')): d = 2.6 if img0.startswith('CARD') else (1.6 if img0 == 'LOGO' else (4.5 if img0 == 'CREDITOS' else 3.2))
+        elif V and idx in V: d = V[idx][1]
         else: d = PL.dur(sub, sfx)
+        planos = [(img, mov, txt if not (sustituido(img) and not sustituido(img)[1]) else '') for img, mov, txt in planos]
         if len(planos) == 1 and d > 4.8 and not img0.startswith(('MAPA', 'DOC', 'ESQ', 'LINEA', 'EXPLOSION', 'ARENA', 'NEGRO')):
             img, mov, txt = planos[0]
             planos = [planos[0], (img, ALTERNA.get(mov, 'kb_in'), '')]
         k = len(planos)
         for i, (img, mov, txt) in enumerate(planos):
-            out.append(dict(sub=sub, img=img, mov=mov, txt=txt, sfx=sfx if i == 0 else 'none', d=d / k, parte=(i, k), intencion=e.get('intencion', '')))
+            out.append(dict(sub=sub, img=img, mov=mov, txt=txt, sfx=sfx if i == 0 else 'none', d=d / k, parte=(i, k), intencion=e.get('intencion', ''), idx=idx))
     return out
 
 

@@ -7,7 +7,7 @@ S = '/tmp/claude-0/s/239389360154/scratchpad'; J = f'{S}/jaem'; CL = f'{J}/clips
 CAPS = ['PROLOGO', 'CAP1', 'CAP2', 'CAP3', 'CAP4', 'CAP5', 'CIERRE']
 SR = 48000
 LUT = f'{S}/m3d/archivos_dorado.cube'
-SAL = f'{J}/piloto_jaemuaset_SIN_VOZ.mp4'
+SAL = f'{J}/piloto_jaemuaset_CON_VOZ.mp4'
 
 
 def env(n, a=0.01, r=0.3):
@@ -153,11 +153,12 @@ def montar():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', crudo], check=True)
     # 2) línea de tiempo desde el plan (misma partición y redondeo que render.py)
     import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import render as R
-    t0 = 0.0; ev = []; silencios = []; bloques = []; cortes = 0
+    t0 = 0.0; ev = []; silencios = []; bloques = []; cortes = 0; voces = []
     for c in CAPS:
-        e = json.load(open(f'{CL}/{c}_eventos.json')); a0 = t0; tl = t0
+        e = json.load(open(f'{CL}/{c}_eventos.json')); a0 = t0; tl = t0; V = R.tiempos_voz(c)
         for p in R.expandir(c):
             nfr = int(round(p['d'] * 30)); cortes += 1
+            if p['parte'][0] == 0 and p['idx'] in V: voces.append((tl, c, V[p['idx']][0], V[p['idx']][2]))
             for k in p['sfx'].split('+'):
                 if k == 'silence': silencios.append(tl)
                 elif k == 'logo': ev.append((tl, 'logo', p['img']))
@@ -191,7 +192,21 @@ def montar():
         filas.append(f"| {k} | {len(v)} | {', '.join(f'{int(x // 60)}:{int(x % 60):02d}' for x in v)} | {'—' if mi is None else f'{mi:.0f} s'} |")
     filas.append(f"\nRegla 2 (≥ 90 s, ≤ 3 usos): {'CUMPLE' if ok else 'NO CUMPLE'} · Regla 3 (≥ 50 % en seco): {'CUMPLE' if len(auditoria) <= cortes * 0.5 else 'NO CUMPLE'}")
     open(f'{J}/AUDITORIA_SFX.md', 'w').write('\n'.join(filas) + '\n'); print('\n'.join(filas[:5]))
-    mezcla = 0.55 * mus / (np.abs(mus).max() + 1e-9) + 0.75 * fx
+    # 5) locución: cada frase colocada al inicio de su plano; la música y los SFX se apartan (ducking) cuando habla
+    import voz as VZ
+    vz = np.zeros(len(mus)); cache = {}
+    for t, c, a, b in voces:
+        if c not in cache: cache[c] = leer_wav(f'{VZ.VOZ_DIR}/{c}.wav')
+        seg = cache[c][int(a * SR):int(b * SR)]; i = int(t * SR); seg = seg[:max(0, len(vz) - i)]
+        fade = min(len(seg), int(0.01 * SR)); seg = seg.copy()
+        if fade: seg[:fade] *= np.linspace(0, 1, fade); seg[-fade:] *= np.linspace(1, 0, fade)
+        vz[i:i + len(seg)] += seg
+    rms = np.sqrt(np.mean(vz[np.abs(vz) > 0.01] ** 2) + 1e-12); vz *= 0.1 / rms          # voz a ~ −20 dBFS RMS
+    env = np.convolve(np.abs(vz), np.ones(int(0.25 * SR)) / int(0.25 * SR), mode='same')
+    thr = np.percentile(env[env > 0.005], 50) if np.any(env > 0.005) else 1.0
+    duck = 1 - 0.72 * np.clip(env / thr, 0, 1)
+    duck = np.convolve(duck, np.ones(int(0.12 * SR)) / int(0.12 * SR), mode='same')
+    mezcla = 0.42 * duck * mus / (np.abs(mus).max() + 1e-9) + 0.6 * (0.55 + 0.45 * duck) * fx + vz
     mezcla = np.stack([mezcla, mezcla], 1)
     pre = f'{CL}/mezcla_pre.wav'
     with wave.open(pre, 'w') as w:
