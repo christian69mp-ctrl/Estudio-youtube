@@ -764,5 +764,31 @@
     "Diez minutos. Doscientas cinco personas. Y una puerta que, desde fuera, no se abría al momento."
    ]
   ]
+ },
+ {
+  "id": "B19",
+  "nombre": "GANCHO v2.3 (fecha United 800: 23/12)",
+  "filas": [
+   [
+    14,
+    "Porque hace solo unos días, otro piloto se quedó solo en su cabina."
+   ]
+  ],
+  "nota": "tramo fijado a mano en tiempos_voz.json (clip entero)"
+ },
+ {
+  "id": "B20",
+  "nombre": "CAP 5 v2.3 (fecha United 800: 23/12)",
+  "filas": [
+   [
+    151,
+    "Y ahora, lo que pasó el pasado veintitrés de diciembre, según la prensa estadounidense."
+   ],
+   [
+    152,
+    "Veintitrés de diciembre de 2026. Un vuelo de United Airlines, de Boston a Denver."
+   ]
+  ],
+  "nota": "corte entre filas fijado a mano en tiempos_voz.json (5,89 s)"
  }
 ]
