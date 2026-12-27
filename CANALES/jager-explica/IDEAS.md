@@ -51,3 +51,20 @@ Demanda medida con la YouTube Data API (22/12, ES, castellano, top 10 por releva
 - B · COCINA: «Lo que de verdad pasa en tu COCINA (y nadie te cuenta) 🍿». Palomitas, picante, cebolla, hielo que flota, sal en el hielo, pan duro, burbujas del cava [demanda sin medir]. Miniaturas: palomita gigante explotando «¿POR QUÉ EXPLOTA?» / guindilla con llama «NO QUEMA» [verificar].
 - C · MUNDO: «Por qué el MAR es salado (y otras 6 cosas que ves cada día) 🌊». Mar salado, cielo azul, trueno después del rayo, estelas de avión, Luna grande en el horizonte, nubes que flotan, atardecer rojo. Miniaturas: ola gigante «¿Y LOS RÍOS?» / rayo «¿POR QUÉ DESPUÉS?».
 - Veredicto: en largo gana «¿Qué pasaría si…?» (la Luna suma 10,9 M en su top 10; cada «porqué» suelto, 0,1–8,7 M, casi todo Shorts). Los recopilatorios largos sí funcionan («1 HORA de DATOS CURIOSOS», 33 M). Se mantiene la Luna (10/01) y se prueba UN recopilatorio, el de COCINA.
+
+## 27/12/2026 · RESERVA: «¿Qué pasaría si un tsunami como el de 2004 golpeara España?» · estado: evaluada (reserva, sin producción)
+- Propuesto por Operaciones (detalle completo con fuentes en `ESTUDIO/NOTICIAS/2026-12-27.md` §4). Titular de trabajo: «Si un tsunami golpeara Cádiz: ya pasó en 1755 (y España tiene un plan desde 2021)».
+- Base real:
+  - Maremoto de 1755 en Cádiz y Ayamonte, provocado por el terremoto de Lisboa del 1/11/1755.
+  - Plan Estatal de Maremotos, BOE-A-2021-8361 [HECHO].
+  - Disparador: aniversario del tsunami del océano Índico (26/12/2004).
+- Demanda [vidIQ, 27/12]:
+  - Shorts de 6,9 a 31,9 M.
+  - Un largo de física (Sabin, «La cruel física de los tsunamis») con 6,9 M y outlier de 37,6.
+  - 0 largos de «tsunami en España» con más de 200 K entre los 10 primeros. Es una sola búsqueda, así que es un indicio, no una prueba.
+- **Condiciones:**
+  1. Repite el molde del piloto del asteroide («suceso trasladado a España»). Solo va detrás del piloto, y solo si el piloto funciona.
+  2. **[PENDIENTE]** Fijar las cifras de 1755 con el CSIC o el IGN.
+  3. **[PENDIENTE]** Comprobar en la página en vivo las licencias del grabado de 1755 (Commons, Kozak KZ128) y del mapa de la NOAA de 2004. Necesita turno de Wikimedia.
+  4. Prohibido usar vídeos de televisión o de turistas de 2004 y caras de víctimas.
+  5. Recomprobar la saturación con `competencia.py` antes de abrir el proyecto.
