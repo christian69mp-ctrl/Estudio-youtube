@@ -192,36 +192,34 @@ def stinger(img, t):
     img = img.copy(); img.alpha_composite(L); return img
 
 
-def mapa_v(k, n, row, txt):
+CAJAS_MAPA = []   # (k, caja) en coordenadas del gráfico, para el control de márgenes
+
+
+def mapa_v(k, n, row, txt, registro=None):
     """Mapa de España con pines: el encuadre contiene TODOS los pines con sus rótulos (margen superior para el título)."""
-    bb = (-10.5, 4.8, 35.5, 44.3); b0 = MF.mapa_png(bb, [], os.path.join(MF.FIL, 'mapa_esp.png')).convert('RGBA')
-    PAD = 700; mar = (13, 24, 39, 255); base = Image.new('RGBA', (b0.width, b0.height + PAD), mar); base.paste(b0, (0, PAD))
-    fade = Image.new('RGBA', (b0.width, 160), mar); fm = Image.linear_gradient('L').resize((b0.width, 160)).point(lambda v: 255 - v)
-    fade.putalpha(fm); base.alpha_composite(fade, (0, PAD))
-    gd = ImageDraw.Draw(base)
-    for gx in range(0, base.width, 120): gd.line([(gx, 0), (gx, PAD)], fill=(120, 160, 200, 18))
-    for gy in range(PAD % 120, PAD, 120): gd.line([(0, gy), (base.width, gy)], fill=(120, 160, 200, 18))
+    bb = (-18.0, 13.3, 31.0, 49.0); b0 = MF.mapa_png(bb, [], os.path.join(MF.FIL, 'mapa_esp_ancho2.png')).convert('RGBA')
+    PAD = 0; PX = 0; base = b0
     S_ = (row or '').upper() + ' ' + (txt or '').upper()
     pins = [p for p in MF.SITIOS if p in S_]
     if 'MADRID Y CANTABRIA' in S_ or 'MADRID Y EN CANTABRIA' in S_: pins = ['MADRID', 'CANTABRIA']
     if not pins: pins = ['MADRID']
     if '¿?' in S_: pins = ['BARCELONA', 'VALENCIA', 'ALGECIRAS', 'BILBAO', 'VIGO']
-    X = lambda lo: (lo - bb[0]) / (bb[1] - bb[0]) * base.width; Y = lambda la: PAD + (bb[3] - la) / (bb[3] - bb[2]) * b0.height
+    X = lambda lo: PX + (lo - bb[0]) / (bb[1] - bb[0]) * b0.width; Y = lambda la: PAD + (bb[3] - la) / (bb[3] - bb[2]) * b0.height
     P = [(X(MF.SITIOS[p][0]), Y(MF.SITIOS[p][1])) for p in pins]
     u = k / max(1, n - 1)
     lab = lambda p: '¿?' if len(pins) > 3 else p
     f = MF.font(MF.FA, 84); dd = ImageDraw.Draw(base)
     # caja que debe verse: pines + rótulos (rótulo a la derecha, o a la izquierda si no cabe)
     x0 = min(x for x, y in P) - 60; x1 = max(x + 40 + dd.textlength(lab(p), font=f) for (x, y), p in zip(P, pins)) + 60
-    y0 = min(y for x, y in P) - 120; y1 = max(y for x, y in P) + 80
+    y0 = min(y for x, y in P) - 120; y1 = max(y for x, y in P) + 150
     aspect = W / HH; bw, bh = x1 - x0, y1 - y0
     # zona libre: arriba se reserva el 30 % del cuadro para el título; resto con margen
-    bh_tot = bh / 0.70; bw_tot = max(bw * 1.15, bh_tot * aspect); bh_tot = bw_tot / aspect
-    cx = (x0 + x1) / 2; cy = y0 - 0.30 * bh_tot + bh_tot / 2
+    bh_tot = bh / 0.69; bw_tot = max(bw * 1.15, bh_tot * aspect); bh_tot = bw_tot / aspect
+    cx = (x0 + x1) / 2; cy = y0 - 0.31 * bh_tot + bh_tot / 2
     if len(pins) == 1:   # un pin: acercamiento progresivo, sin cortar el rótulo
         bw_end = max(bw_tot, b0.width / 2.3); bw_tot = b0.width - (b0.width - bw_end) * B1.ease(u * 1.1); bh_tot = bw_tot / aspect
         kk = min(1, (b0.width - bw_tot) / max(1, b0.width - bw_end))
-        cx = b0.width / 2 + ((x0 + x1) / 2 - b0.width / 2) * kk
+        cx = PX + b0.width / 2 + ((x0 + x1) / 2 - PX - b0.width / 2) * kk
         cy = PAD + b0.height / 2 + ((y0 + y1) / 2 - 0.10 * bh_tot - PAD - b0.height / 2) * kk
     bw_tot = min(bw_tot, base.width); bh_tot = min(bw_tot / aspect, base.height); bw_tot = bh_tot * aspect
     cx = min(max(cx, bw_tot / 2), base.width - bw_tot / 2); cy = min(max(cy, bh_tot / 2), base.height - bh_tot / 2)
@@ -237,10 +235,13 @@ def mapa_v(k, n, row, txt):
         t_ = lab(p); tw = d.textlength(t_, font=f)
         tx_ = qx + 26 if qx + 26 + tw < W - 30 else qx - 26 - tw
         d.text((tx_, qy - 44), t_, font=f, fill=MF.WHT + (int(255 * a),), stroke_width=7, stroke_fill=(0, 0, 0, 220))
+        if registro is not None:
+            bx = d.textbbox((tx_, qy - 44), t_, font=f, stroke_width=7)
+            registro.append((min(bx[0], qx - 20), min(bx[1], qy - 20), max(bx[2], qx + 20), max(bx[3], qy + 20), p))
     return im
 
 
-def ruta_v(k, n):
+def ruta_v(k, n, registro=None):
     """Ruta Ecuador → Jamaica → Barcelona con los tres rótulos dentro del cuadro y lejos del borde superior."""
     bb = (-90, 10, -8, 50); base = MF.mapa_png(bb, [], os.path.join(MF.FIL, 'mapa_atl.png')).convert('RGBA')
     X = lambda lo: (lo - bb[0]) / (bb[1] - bb[0]) * base.width; Y = lambda la: (bb[3] - la) / (bb[3] - bb[2]) * base.height
@@ -255,7 +256,12 @@ def ruta_v(k, n):
             d.ellipse([x - 14, y - 14, x + 14, y + 14], fill=MF.RED + (255,))
             tw = d.textlength(nom, font=f); tx_ = x + 24 if x + 24 + tw < base.width - 40 else x - 24 - tw
             d.text((tx_, y - 40 if nom != 'BARCELONA' else y + 20), nom, font=f, fill=MF.WHT + (255,), stroke_width=6, stroke_fill=(0, 0, 0, 220))
+            if registro is not None:
+                bx = d.textbbox((tx_, y - 40 if nom != 'BARCELONA' else y + 20), nom, font=f, stroke_width=6); registro.append((min(bx[0], x - 14), min(bx[1], y - 14), max(bx[2], x + 14), max(bx[3], y + 14), nom))
     z = 1.0 + 0.03 * u; cw, ch = base.width / z, base.height / z
+    if registro is not None:
+        ox, oy, sc = (base.width - cw) / 2, (base.height - ch) / 2, W / cw
+        registro[:] = [((a - ox) * sc, (b - oy) * sc, (c - ox) * sc, (e - oy) * sc, nm) for a, b, c, e, nm in registro]
     return base.crop((int((base.width - cw) / 2), int((base.height - ch) / 2), int((base.width + cw) / 2), int((base.height + ch) / 2))).resize((W, HH), Image.BILINEAR)
 
 
@@ -592,7 +598,7 @@ def final():
     js = json.loads(m[m.rindex('{'):m.rindex('}') + 1])
     af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,"
           "alimiter=limit=0.70:level=false:attack=0.5:release=50")
-    sal = os.path.join(SAL, 'alcasec2_CON_VOZ_v13.mp4')
+    sal = os.path.join(SAL, 'alcasec2_CON_VOZ_v14.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', pre, '-map', '0:v', '-map', '0:a', '-c:v', 'copy', '-af', af, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', sal], check=True)
     m2 = subprocess.run(['ffmpeg', '-hide_banner', '-i', sal, '-vn', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
     j2 = json.loads(m2[m2.rindex('{'):m2.rindex('}') + 1]); print(sal, 'LUFS', j2['input_i'], 'TP', j2['input_tp'])
