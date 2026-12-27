@@ -29,7 +29,7 @@ Las versiones anteriores elegían el fondo de un «banco» por categoría. Mucha
 | 2 | 0:04 | Dentro de un puerto. | Corte duro: la Tierra (NASA) → zoom a España → terminal de contenedores de noche | Salto de escala de la celda al puerto: el contraste es el gancho | ✎G mapa + A·PUERTO_N_380829 |
 | 3 | 0:05 | Eso dice la Policía Nacional. | Documento: la nota, con su frase clave subrayada (cabecera recortada, sin escudo) | Veracidad: no lo decimos nosotros | ✎G NOTA |
 | 4 | 0:09 | Un preso de Estremera… sistema de un puerto. | Plano 1: muro de prisión con alambre de noche. Plano 2: pantalla del sistema de una terminal (tabla de contenedores) | Las dos piezas de la historia, prisión y sistema, en dos cortes | A·PRISION_EXT_218979 → ✎G tabla «TERMINAL · CONTENEDORES» |
-| 5 | 0:16 | Y ofrecía ese acceso al narcotráfico. | Contenedor cerrado en primer plano, linterna que lo barre | El narco se mide en contenedores | A·CONT_CERCA_23544 (revisar marcas) o A·PUERTO_N_24255 |
+| 5 | 0:16 | Y ofrecía ese acceso al narcotráfico. | Puerta de contenedor genérica (sin marcas, con número inventado y sello de precinto) que barre una linterna | El narco se mide en contenedores | ✎G contenedor propio: los clips revisados tienen logos de navieras legibles |
 | 6 | 0:20 | No es un preso cualquiera. | Silueta de espaldas ante pantallas, sin cara | Identidad anunciada sin enseñarla | A·SILUETA_289001 · R |
 | 7 | 0:22 | Es Alcasec. | Tarjeta-nombre «ALCASEC» que entra sobre la misma silueta (continuidad) | Nombre del protagonista | ✎G ficha sobre A·SILUETA_289001 |
 | 8 | 0:24 | El hacker más famoso de España. | Tablero: ficha «ALCASEC · apodo» con círculo rojo | Arranca el tablero que vuelve en todo el vídeo | ✎G CORCHO |
@@ -261,5 +261,10 @@ Las versiones anteriores elegían el fondo de un «banco» por categoría. Mucha
 - **⬇W, 5 fotos:** Audiencia Nacional (69), sede de Interior (73-74), Banco de España (48), Estremera (89) y puerto de Barcelona (141). Dependen del turno de Wikimedia.
 - **⬇P, unos 8 clips:** enchufe con chispa (60), coche de autoescuela (63), sala de vistas sin mazo (83), portátil que se cierra (90), plató vacío sin croma (107), bolsa de dinero (155-156) y habitación cenital (160). Si un clip no pasa la revisión, la frase usa el gráfico propio indicado.
 - **✎G, gráficos nuevos por construir:** calendario, escáner, iconos de control, chat y foro recreados, pantalla de login, tabla de terminal, diagrama del PNJ, maquetas ficticias de préstamo, DNI y SMS, mercado de datos, carné ficticio, carpeta de expediente, red de nodos, rejilla de contenedores, arco de control, ficha de recogida, flujo efectivo → cripto, lista de lo intervenido, recortes y encuesta. Es el grueso del trabajo: varios días.
+- **Revisión de marcas hecha el 27/12 (fila 5):**
+  - en CONT_CERCA_141044 se leen logos de navieras;
+  - en el tramo final de PUERTO_N_24255 se leen «CMA CGM» y «APL» en los contenedores del barco;
+  - CONT_CERCA_23544 es un plano aéreo lejano, sin logos legibles, pero no sirve para un primer plano.
+  Decisión: la fila 5 pasa a gráfico propio. Antes del montaje se revisarán a resolución completa TODOS los clips de puerto, y los tramos con marca legible se excluyen o se recortan.
 - **Revisar marcas** en PUERTO_NOCHE_F_6849995, PUERTO_NOCHE_F_6670684, CONT_CERCA_141044 y CONT_CERCA_23544 (navieras visibles), y en LUCES_AZULES_7315 (insignias). Lo que tenga marca se descarta.
 - **Proporción resultante (estimada):** ≈ 45 % archivo real o de stock motivado, ≈ 40 % gráfico explicativo con contenido propio (mapa, tablero, documento, diagrama) y ≤ 15 % rótulo de texto.
