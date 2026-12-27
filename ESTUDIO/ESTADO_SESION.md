@@ -781,3 +781,5 @@ Reparto asignado:
 - 27/12 21:25 · Revisión automática: Drive sin novedades. Datos reales (vistas_canales.py): HP 193 subs; Archivos 5; Aviación 1.140. Nada nuevo público en YouTube, como corresponde (D-058). No se reenvían cifras a los chats: los 6 están en los pilotos y su contenido antiguo no cambia.
 
 - 27/12 21:40 · Aviación v5: casi aprobada (citas traducidas, tipografía, sorpresas, marca, audio perfecto). Falta: franja negra en el plano de la prensa de EE. UU. (~11:50) y confirmar la cifra 25/41 frente a 26/56 con la frase literal del informe.
+
+- 27/12 21:45 · APROBADO Y ENVIADO A CHRISTIAN: Stickman piloto M (8:37, voz Manu Arias, 0 saltos, n.º 7 corregido). 363 MB por el chat.
