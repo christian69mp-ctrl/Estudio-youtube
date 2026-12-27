@@ -1007,20 +1007,20 @@
  },
  "5_precio": {
   "capitulo": "V · EL PRECIO",
-  "dur": 70.72,
+  "dur": 115.7,
   "sr": 44100,
   "frases": [
    {
     "i": 0,
     "txt": "Casi siempre, intervenir acaba bien. Y entonces no sale en ninguna noticia.",
     "ini": 0.0,
-    "fin": 5.04,
+    "fin": 5.06,
     "pausa_previa": 0.0
    },
    {
     "i": 1,
     "txt": "Estos tres casos los conocemos precisamente porque acabaron mal.",
-    "ini": 5.66,
+    "ini": 5.64,
     "fin": 9.28,
     "pausa_previa": 0.0
    },
@@ -1056,7 +1056,7 @@
     "i": 6,
     "txt": "Hoy, la causa de Valencia sigue abierta.",
     "ini": 26.92,
-    "fin": 29.68,
+    "fin": 29.7,
     "pausa_previa": 1.0
    },
    {
@@ -1077,49 +1077,112 @@
     "i": 9,
     "txt": "Ignacio tiene su Gran Cruz, su medalla y su calle.",
     "ini": 41.34,
-    "fin": 44.68,
+    "fin": 44.66,
     "pausa_previa": 0.0
    },
    {
     "i": 10,
     "txt": "Y Jesús Neira tuvo a un país entero pendiente de él.",
-    "ini": 45.14,
+    "ini": 45.12,
     "fin": 48.28,
     "pausa_previa": 0.0
    },
    {
     "i": 11,
-    "txt": "Si alguna vez te toca, recuerda lo que describe ese estudio: casi nunca interviene una sola persona. Intervienen varias.",
-    "ini": 48.76,
-    "fin": 56.04,
+    "txt": "Y hay algo que casi nadie sabe.",
+    "ini": 48.9,
+    "fin": 50.78,
     "pausa_previa": 0.0
    },
    {
     "i": 12,
-    "txt": "Llama al 112. Busca a otros. No te quedes solo.",
-    "ini": 56.7,
-    "fin": 60.58,
+    "txt": "En España, ayudar no es solo un gesto. También es una obligación.",
+    "ini": 51.36,
+    "fin": 56.1,
     "pausa_previa": 0.0
    },
    {
     "i": 13,
-    "txt": "Y ahora te pregunto a ti, con la mano en el corazón.",
-    "ini": 61.1,
-    "fin": 63.62,
+    "txt": "El artículo 195 del Código Penal castiga, con multa de tres a doce meses, a quien no socorre a una persona desamparada y en peligro manifiesto y grave, cuando puede hacerlo sin riesgo propio ni de terceros.",
+    "ini": 56.56,
+    "fin": 69.64,
     "pausa_previa": 0.0
    },
    {
     "i": 14,
-    "txt": "¿Te habrías metido? Sí o no. Te leo en los comentarios.",
-    "ini": 64.22,
-    "fin": 67.7,
+    "txt": "Y añade una segunda parte: quien no pueda socorrer tiene que pedir auxilio a otros, con urgencia.",
+    "ini": 70.0,
+    "fin": 75.86,
     "pausa_previa": 0.0
    },
    {
     "i": 15,
+    "txt": "Fíjate en lo que dice. Y en lo que no dice.",
+    "ini": 76.38,
+    "fin": 79.06,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 16,
+    "txt": "La ley no te pide que seas un héroe.",
+    "ini": 79.58,
+    "fin": 81.6,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 17,
+    "txt": "No te pide que te enfrentes a nadie, ni que arriesgues tu vida.",
+    "ini": 81.6,
+    "fin": 84.76,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 18,
+    "txt": "Te pide lo que la alcaldesa destacó de José Vicente: no pasar de largo.",
+    "ini": 85.12,
+    "fin": 89.42,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 19,
+    "txt": "Y a veces, para eso, basta con una llamada.",
+    "ini": 89.84,
+    "fin": 92.68,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 20,
+    "txt": "Si alguna vez te toca, recuerda lo que describe ese estudio: casi nunca interviene una sola persona. Intervienen varias.",
+    "ini": 93.66,
+    "fin": 101.02,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 21,
+    "txt": "Llama al 112. Busca a otros. No te quedes solo.",
+    "ini": 101.72,
+    "fin": 105.56,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 22,
+    "txt": "Y ahora te pregunto a ti, con la mano en el corazón.",
+    "ini": 106.12,
+    "fin": 108.6,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 23,
+    "txt": "¿Te habrías metido? Sí o no. Te leo en los comentarios.",
+    "ini": 109.22,
+    "fin": 112.7,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 24,
     "txt": "El siguiente expediente te está esperando aquí.",
-    "ini": 68.32,
-    "fin": 70.48,
+    "ini": 113.26,
+    "fin": 115.46,
     "pausa_previa": 0.0
    }
   ],

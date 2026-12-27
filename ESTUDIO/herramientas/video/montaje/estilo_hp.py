@@ -258,9 +258,10 @@ def consta(img, u, D, p):
     hoja = textura_papel(w, h, PAPEL, 21).convert('RGBA'); L.paste(hoja, (int(x0), int(y0)), hoja)
     d.text((x0 + 60, y0 + 40), p.get('titulo', 'EXPEDIENTE · HOJA DE RESUMEN'), font=F(CPB, 34), fill=TINTA + (255,))
     d.line([(x0 + 60, y0 + 92), (x0 + w - 60, y0 + 92)], fill=TINTA + (200,), width=2)
-    cols = [('LO QUE CONSTA', p.get('consta', []), TINTA)]
+    cab = p.get('cabeceras', ('LO QUE CONSTA', 'LO QUE NO CONSTA'))      # opcional (v7 HP: «LO QUE PIDE / LO QUE NO PIDE»)
+    cols = [(cab[0], p.get('consta', []), TINTA)]
     if p.get('no'):
-        cols.append(('LO QUE NO CONSTA', p['no'], LACRE))
+        cols.append((cab[1], p['no'], LACRE))
     cw = (w - 120) / len(cols); t = u - 0.4
     for ci, (cab, items, col) in enumerate(cols):
         cx = x0 + 60 + ci * cw

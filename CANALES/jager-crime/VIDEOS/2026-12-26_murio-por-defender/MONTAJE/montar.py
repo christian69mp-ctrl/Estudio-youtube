@@ -20,10 +20,22 @@ import guion as GU
 import anim_mpd  # noqa: F401  (hp_mapa, hp_siluetas, hp_curva, hp_negro)
 
 SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
-NOMBRE = 'murio_por_defender_PILOTO_v6'
+NOMBRE = 'murio_por_defender_PILOTO_v7'
 CART, FINAL, LOGO_D, CRED, STING = 3.0, 20.0, 1.5, 4.0, 0.7   # v5: norma de marca (logo ~1,5 s · stinger 0,7 s)
 BLO = ['0_gancho', '1_madrugada', '2_monopatin', '3_profesor', '4_mito38', '5_precio']
 TJ = json.load(open(os.path.join(VID, 'AUDIO', 'voz', 'tiempos.json')))
+# v7 · tramo «deber de socorro» (art. 195 CP): plano de cada frase nueva (tema, imagen fija o None)
+TRAMO195 = {
+    "Y hay algo que casi nadie sabe.": (['archivo'], None),
+    "En España, ayudar no es solo un gesto. También es una obligación.": (['justicia'], None),
+    "El artículo 195 del Código Penal castiga, con multa de tres a doce meses, a quien no socorre a una persona desamparada y en peligro manifiesto y grave, cuando puede hacerlo sin riesgo propio ni de terceros.": (['justicia'], None),
+    "Y añade una segunda parte: quien no pueda socorrer tiene que pedir auxilio a otros, con urgencia.": (['telefono'], None),
+    "Fíjate en lo que dice. Y en lo que no dice.": (['archivo'], None),
+    "La ley no te pide que seas un héroe.": (['gente'], None),
+    "No te pide que te enfrentes a nadie, ni que arriesgues tu vida.": (['gente'], None),
+    "Te pide lo que la alcaldesa destacó de José Vicente: no pasar de largo.": (None, ['pf6843880']),     # farolillo (leitmotiv «se quedó»)
+    "Y a veces, para eso, basta con una llamada.": (None, ['pf7418800']),       # el teléfono, puente con «LLAMA AL 112»
+}
 H_, R_ = S.HUESO, S.LACRE_V
 LOGO = os.path.join(AQUI, '3d', 'logo_raw')
 FONDO_FINAL = os.path.join(AQUI, '3d', 'final_valencia')      # v5: calle de València de noche (pf973511), sin nieve (Operaciones, 27/12)
@@ -63,7 +75,8 @@ def linea():
                 pal += LT._palabras({'texto': t2}, off + g['ini'], off + g['fin']); txt = txt + ' ' + t2; fin = off + g['fin']; k += 1
             if f['pausa_previa'] not in (0, 0.0, 0.7) and fs:
                 marcas.append(('S', prev_fin, ini - prev_fin, f['pausa_previa']))
-            fs.append({'p': len(fs), 'texto': txt, 'ini': round(ini, 3), 'fin': round(fin, 3), 'acto': acto, 'palabras': pal})
+            vi = None if txt in TRAMO195 else sum(1 for x in fs if x['vi'] is not None)     # índice del plan visual de la fase 3 (las frases nuevas no cuentan)
+            fs.append({'p': len(fs), 'vi': vi, 'texto': txt, 'ini': round(ini, 3), 'fin': round(fin, 3), 'acto': acto, 'palabras': pal})
             prev_fin = fin; k += 1
         t = off + d['dur']
         if any(isinstance(f, tuple) and f[0] == 'L' for f in frs):
@@ -183,7 +196,12 @@ def escenas(L):
     import re
     V, P2 = _plan_f3(); esc = []
     for fr in L.fs:
-        i = fr['p']; r = next(((tm, im) for pat, tm, im in REGLAS if re.search(pat, fr['texto'])), (DEF[fr['acto']], None))
+        if fr['vi'] is None:                                   # v7: frases del tramo del art. 195
+            tm, im = TRAMO195[fr['texto']]; e = dict(t=fr['ini'], plano=3.2)
+            if tm: e['tema'] = tm
+            if im: e['img'] = im
+            esc.append(e); continue
+        i = fr['vi']; r = next(((tm, im) for pat, tm, im in REGLAS if re.search(pat, fr['texto'])), (DEF[fr['acto']], None))
         e = dict(t=fr['ini'] if i else 0.0, plano=3.2)
         if i in CRUCE and _hay(CRUCE[i]):
             esc.append(dict(t=fr['ini'] if i else 0.0, plano=CRUCE_D + 1, img=[CRUCE[i]], mov='in', hasta=fr['ini'] + CRUCE_D))
@@ -365,6 +383,13 @@ def eventos(L):
     ETQ('Hoy, la causa de Valencia', 'CAUSA ABIERTA · TRES INVESTIGADOS EN PRISIÓN PROVISIONAL', dur=5.0)
     DOC('José Vicente recibirá en febrero', 'val2', ['ha ratificado este viernes el reconocimiento institucional a título póstumo'], 'VALENCIA.ES · NOTA DEL AYUNTAMIENTO · 11/12/2026', hasta='Ignacio tiene su Gran Cruz')
     DOC('Ignacio tiene su Gran Cruz', 'boe', ['titulo'], 'BOE NÚM. 138 · 10/06/2017 · BOE-A-2017-6597', hasta='Y Jesús Neira tuvo', ancho=1500)
+    # ---- v7 · tramo del art. 195 (cita literal del BOE en ficha, con la fuente a la vista)
+    ME('hp_expediente', 'El artículo 195 del Código Penal', 'mesa_c', hasta='Fíjate en lo que dice', rotulo='CÓDIGO PENAL · ARTÍCULO 195',
+       lineas_previas=['BOE · TEXTO CONSOLIDADO', 'BOE-A-1995-25444'], frase='«SIN RIESGO PROPIO NI DE TERCEROS»', t_frase=1.2, t_subraya=2.6,
+       atribucion='Art. 195.2: «demande con urgencia auxilio ajeno»', lacre='195', t_lacre=4.0)
+    ME('hp_consta', 'La ley no te pide que seas', 'mesa_b', hasta='Te pide lo que la alcaldesa', titulo='CÓDIGO PENAL · ART. 195',
+       consta=['Socorrer, si puedes hacerlo sin riesgo', 'Si no puedes, pedir auxilio con urgencia'], no=['Ser un héroe', 'Enfrentarte a nadie', 'Arriesgar tu vida'], cabeceras=('LO QUE PIDE', 'LO QUE NO PIDE'))
+    PAL('Te pide lo que la alcaldesa', [('NO PASAR DE LARGO', H_)], dur=2.6, size=150, fondo=False)
     E('hp_siluetas', 'Si alguna vez te toca', hasta='Llama al 112', n=10, k=4, grupo=True, pie='CASI NUNCA INTERVIENE UNA SOLA PERSONA')
     PAL('Llama al 112', [('LLAMA AL 112', H_), ('BUSCA A OTROS · NO TE QUEDES SOLO', H_)], dur=3.4, size=120)   # v4: lacre sobre madera no se leía
     E('hp_pregunta', 'Y ahora te pregunto a ti', hasta='El siguiente expediente', lineas=['¿TE HABRÍAS', 'METIDO?'], pie='SÍ O NO · EN LOS COMENTARIOS')
