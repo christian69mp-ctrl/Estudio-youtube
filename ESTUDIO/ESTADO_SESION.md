@@ -797,3 +797,5 @@ Reparto asignado:
 - 27/12 23:20 · ENVIADOS A CHRISTIAN: Aviación v6 (sustituye a la v5c) y CM v13. Aprobados: Explica, Stickman, Aviación y CM. Pendientes: HP (falta la foto del cruce) y Archivos v4 (en render).
 
 - 27/12 23:50 · CM v14 enviada a Christian como FINAL (sustituye a la v13: mapas con todos los puntos dentro). Ficha cerrada (commit 9e14f53).
+
+- 28/12 00:25 · Archivos v4 (12:29): casi aprobada (subtítulos legibles, tramo de las tres pruebas, audio OK). Falta: el rótulo «1850 · MARIETTE» va sobre el Louvre moderno con la pirámide → foto antigua de la LoC o rótulo «HOY». Pedida la v4.1.
