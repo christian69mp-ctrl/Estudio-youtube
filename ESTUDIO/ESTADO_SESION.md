@@ -727,3 +727,4 @@ Reparto asignado:
 - La API (en.wikipedia siteinfo) sigue en 429. upload.wikimedia.org da 200 con el ORIGINAL (las miniaturas de ancho no estándar dan 400).
 - Vía alternativa: descarga directa por ruta md5 (/{h0}/{h0h1}/{nombre}) con los nombres exactos de las listas; 1 petición cada 2 s; parar en el primer 429.
 - Turno: Archivos ahora → HP después. Próxima prueba de la API: 09:16 Madrid (trig_01JS8JEQaL6UdgooyRRmk3Qd).
+- 06:16 CORRECCIÓN: el 200 de upload era un acierto de caché (Example.jpg). Los archivos reales dan 429 por IP (comprobado aquí y en Archivos, 1 petición cada uno). Pausa total también para upload. Plan B: Christian descarga las listas de Archivos (Drive) y de HP (Drive, pendiente del enlace).
