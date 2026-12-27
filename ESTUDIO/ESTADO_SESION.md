@@ -779,3 +779,5 @@ Reparto asignado:
 - 27/12 21:25 · CM v11: solapes resueltos y marca bien. Queda «CANTABRIA» cortado y pegado al título «7 DETENIDOS» (5:52). Pedida la v11.1; después se aprueba.
 
 - 27/12 21:25 · Revisión automática: Drive sin novedades. Datos reales (vistas_canales.py): HP 193 subs; Archivos 5; Aviación 1.140. Nada nuevo público en YouTube, como corresponde (D-058). No se reenvían cifras a los chats: los 6 están en los pilotos y su contenido antiguo no cambia.
+
+- 27/12 21:40 · Aviación v5: casi aprobada (citas traducidas, tipografía, sorpresas, marca, audio perfecto). Falta: franja negra en el plano de la prensa de EE. UU. (~11:50) y confirmar la cifra 25/41 frente a 26/56 con la frase literal del informe.
