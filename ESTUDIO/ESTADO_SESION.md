@@ -728,3 +728,4 @@ Reparto asignado:
 - Vía alternativa: descarga directa por ruta md5 (/{h0}/{h0h1}/{nombre}) con los nombres exactos de las listas; 1 petición cada 2 s; parar en el primer 429.
 - Turno: Archivos ahora → HP después. Próxima prueba de la API: 09:16 Madrid (trig_01JS8JEQaL6UdgooyRRmk3Qd).
 - 06:16 CORRECCIÓN: el 200 de upload era un acierto de caché (Example.jpg). Los archivos reales dan 429 por IP (comprobado aquí y en Archivos, 1 petición cada uno). Pausa total también para upload. Plan B: Christian descarga las listas de Archivos (Drive) y de HP (Drive, pendiente del enlace).
+- 09:16 Madrid: la API de Wikimedia sigue en 429 (3.er intento). Modo upload descartado (también 429). Próxima y última prueba automática: 15:16 Madrid. Plan B manual vigente.
