@@ -97,5 +97,23 @@ Preguntas: ¿es profesional? · ¿lo harían así los grandes? · ¿capta, engan
 - **Fallos:** quedan tres planos casi negros. Son «SIN SALIR» (7:32) y los dos del cierre (14:44-14:48), porque en ese tramo el clip elegido es oscuro.
 - **Arreglo (v8):** se aclaran solo los fotogramas de fondo con luminancia media por debajo de 38, con una ganancia máxima de ×2,2, y se vuelven a renderizar las 9 filas afectadas.
 
+### v8 → v9 (27/12) · 15:07 · audio −14,5 LUFS / −1,2 dBTP · 206 clips completos
+- **v8:** el aclarado automático no basta, porque el clip de barrotes es casi negro en casi toda su duración.
+- **v9:** fuera ese clip y se vuelven a renderizar las 16 filas que cambian.
+- **Hoja de contactos v9:**
+  - ningún plano negro o ilegible;
+  - ningún clip pasa de 7 usos;
+  - ya no hay planos fuera de contexto: neón, billetes flotando o el encapuchado verde fuera de su frase;
+  - el tablero tiene banda y los mapas se leen.
+- **¿Profesional?** Sí en lo técnico: ritmo de 2-4 s, sonido en norma, subtítulos dinámicos, capítulos y color uniforme.
+- **¿Como los grandes?** Todavía no. Siguen pendientes:
+  - falta archivo real del caso, y la Audiencia Nacional y la sede de Interior salen con vista genérica de Madrid;
+  - la proporción de tarjetas de texto (gráficos, notas, tablero) ronda la mitad del vídeo.
+- **¿Capta, engancha, retiene?** El gancho y el ritmo sí; el tramo central (4:00-7:30) depende mucho de texto.
+- **Siguiente paso:**
+  - las fotos de Wikimedia (6) en el turno que asigne Operaciones;
+  - después, sustituir gráficos de texto por foto real o mapa donde el dato lo permita, empezando por el tramo central.
+- **Veredicto:** NO se entrega todavía. El montaje queda limpio como base; lo que falta es material.
+
 ## 5. Sonido · 6. Título y miniatura · 7. Short
 - Pendiente.
