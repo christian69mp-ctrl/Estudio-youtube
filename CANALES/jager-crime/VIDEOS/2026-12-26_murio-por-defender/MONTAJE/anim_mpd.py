@@ -78,7 +78,6 @@ def mapa(img, u, D, p):
     if p.get('titulo'):
         dl.text((110, 80), p['titulo'], font=S.F(S.CPB, 46), fill=S.TINTA + (255,))
         dl.line([(110, 140), (110 + S.tw(p['titulo'], S.F(S.CPB, 46)) * S.cl(u / 0.6), 140)], fill=S.LACRE_V + (255,), width=5)
-    dl.text((W - 60, H - 40), 'MAPA: NATURAL EARTH (DOMINIO PÚBLICO)', font=S.F(S.CPB, 22), fill=S.TINTA + (200,), anchor='rs')
     out = S.pegar(hoja, L)
     a = S.fade(u, D, 0.01, 0.3)
     return out if a >= 1 else Image.blend(img.convert('RGB'), out, a)
@@ -115,7 +114,6 @@ def siluetas(img, u, D, p):
     if p.get('pie'):
         kp = S.cl((u - 1.6) / 0.5); ft = S.ajustar(p['pie'], S.CPB, 50, W - 200)
         d.text((W / 2, 740), p['pie'], font=ft, fill=tuple(int(c * kp + 232 * (1 - kp)) for c in S.TINTA), anchor='ma')
-    d.text((W - 60, H - 40), 'DATOS: PHILPOT Y OTROS, AMERICAN PSYCHOLOGIST (2019/2020)', font=S.F(S.CPB, 22), fill=S.TINTA, anchor='rs')
     a = S.fade(u, D, 0.01, 0.3)
     return out if a >= 1 else Image.blend(img.convert('RGB'), out, a)
 
@@ -134,7 +132,6 @@ def curva(img, u, D, p):
     if len(pts) > 1:
         d.line(pts, fill=S.LACRE_V, width=10)
     d.text((W / 2, 110), p.get('titulo', ''), font=S.ajustar(p.get('titulo', ''), S.GAR, 90, W - 200), fill=S.TINTA, anchor='ma')
-    d.text((W - 60, H - 40), 'ESQUEMA SIN ESCALA · SIN CIFRAS', font=S.F(S.CPB, 22), fill=S.TINTA, anchor='rs')
     a = S.fade(u, D, 0.01, 0.3)
     return out if a >= 1 else Image.blend(img.convert('RGB'), out, a)
 
