@@ -20,7 +20,7 @@ import guion as GU
 import anim_mpd  # noqa: F401  (hp_mapa, hp_siluetas, hp_curva, hp_negro)
 
 SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
-NOMBRE = 'murio_por_defender_PILOTO_SIN_VOZ_v2'
+NOMBRE = 'murio_por_defender_PILOTO_SIN_VOZ_v3'
 WPS, PAUSA, CART, FINAL = 2.45, 0.3, 3.0, 20.0          # mismos tiempos que PILOTO_04 (147 ppm)
 H_, R_ = S.HUESO, S.LACRE_V
 LOGO = os.path.join(AQUI, '3d', 'logo_raw')
@@ -58,7 +58,7 @@ REGLAS = [
  (r'Ponerse en medio', ['calle_noche'], None), (r'Y lo apuñalan', ['calle_noche'], None),
  (r'prisión provisional, sin fianza', ['prision'], None), (r'investigados por homicidio|tribunal', ['justicia'], None),
  (r'ningún juicio', ['archivo'], None), (r'Ayuntamiento de València anuncia', ['valencia_dia'], ['pf973501']),
- (r'título póstumo\. De las', ['homenaje'], None), (r'no pasar de largo|por permanecer', ['calle_noche'], None),
+ (r'título póstumo\. De las', [], ['pf973501', 'pf3265966']), (r'no pasar de largo|por permanecer', ['calle_noche'], None),
  (r'^Se quedó', ['farola'], None), (r'Podía haberse ido|se habría ido', ['gente'], None), (r'Guarda esa idea', ['archivo'], None),
  (r'por qué él sí', ['ventanas'], None), (r'irse a Londres', ['londres'], ['pf2715']),
  (r'3 de junio de 2017', ['londres'], ['pf5762070']), (r'Ferrol', ['ferrol'], ['pf3178800']), (r'blanqueo', ['city'], None),
@@ -88,8 +88,8 @@ REGLAS = [
  (r'héroes de película', ['gente'], None), (r'aparta al agresor', ['calle_noche'], None),
  (r'más testigos hay|Justo lo contrario', ['gente'], None), (r'no eran una rareza|casi siempre hace alguien', ['valencia', 'borough'], None),
  (r'mide una cosa|No mide qué|observación', ['camara'], None), (r'parte que duele', ['silla'], None),
- (r'acaba bien|acabaron mal', ['prensa'], None), (r'tres terroristas armados', ['borough'], None),
- (r'siguen investigadas', ['valencia'], None), (r'a quien defendieron|no estuvo solo', ['terraza', 'farola'], None),
+ (r'acaba bien|acabaron mal', ['prensa'], None), (r'tres terroristas armados', [], ['pf678706', 'pf3822975']),
+ (r'siguen investigadas', ['valencia'], None), (r'a quien defendieron|no estuvo solo', [], ['pf973511', 'pf2590544']),
  (r'sigue abierta|qué pasó exactamente', ['justicia'], None), (r'recibirá en febrero', ['valencia_dia'], None),
  (r'su medalla y su calle', ['madrid', 'ferrol'], None), (r'Jesús Neira tuvo', ['tv'], None),
  (r'intervienen varias|Intervienen varias', ['gente'], None), (r'112', ['telefono'], None),
@@ -103,7 +103,7 @@ AFINES = {'terraza': ['bar', 'calle_noche'], 'bar': ['terraza'], 'farola': ['cal
           'policia_uk': ['londres_calle'], 'policia': ['calle_noche'], 'homenaje': ['farola'], 'ferrol': ['madrid'], 'madrid': ['calle_noche'],
           'hospital': ['silla'], 'prision': ['justicia'], 'justicia': ['archivo', 'prision'], 'archivo': ['prensa'], 'prensa': ['archivo', 'tv'],
           'tv': ['prensa'], 'aula': ['archivo'], 'nyc': ['ventanas'], 'ventanas': ['nyc', 'calle_noche'], 'intercom': ['telefono'], 'telefono': ['intercom'],
-          'gente': ['calle_noche', 'camara'], 'camara': ['gente', 'calle_noche'], 'amsterdam': ['ciudad_cabo', 'gente'], 'ciudad_cabo': ['amsterdam'],
+          'gente': ['calle_noche', 'camara'], 'camara': ['gente', 'calle_noche'], 'amsterdam': [], 'ciudad_cabo': [],
           'reloj': ['calle_noche'], 'silla': ['archivo']}
 COMODIN = ['calle_noche', 'archivo', 'farola']
 
@@ -159,10 +159,9 @@ def eventos(L):
         E('hp_documento', frag, dur=dur, hasta=hasta, ruta=ruta, rects=rs, fuente=fuente, ancho=ancho)
     NEG = lambda frag, texto, dur=2.0, desde=0.0, col=H_: E('hp_negro', frag, dur=dur, desde=desde, texto=texto, color=col)
     # ---- GANCHO
-    PAL('Se metió a defender', [('SE METIÓ A DEFENDER', H_), ('A UNA DESCONOCIDA', R_)], dur=3.0, size=140, fondo=False)
+    DOC('Se metió a defender', 'val1', ['h1'], 'VALENCIA.ES · NOTA DEL AYUNTAMIENTO · 09/12/2026', dur=3.2, ancho=2400)
     NEG('Y no volvió a casa', 'NO VOLVIÓ A CASA', dur=2.2)
-    E('hp_mapa', 'Valencia. Madrugada', dur=2.8, vistas=[(-10, 35, 5, 45), (-0.6, 39.3, -0.2, 39.6)],
-      pins=[(-0.3625, 39.4645, 'VALÈNCIA')], titulo='06 · 12 · 2026')
+    E('hp_calle', 'Valencia. Madrugada', dur=2.9, base='valencia', zooms=[12, 13, 14, 15, 16, 17], zs=[12, 16.6], pin='VALÈNCIA', titulo='06 · 12 · 2026')
     TEC('casi las tres', ['03:00 · ZONA DE CÁNOVAS', 'VALÈNCIA'], dur=4.0)
     ETQ('camarera', 'SEGÚN LA INVESTIGACIÓN', dur=3.4)
     ME('hp_expediente', 'Se llama José Vicente', 'mesa_c', dur=2.6, rotulo='EXPEDIENTE · VALÈNCIA', lineas_previas=['NOMBRE: JOSÉ VICENTE', 'EDAD: 43 AÑOS', 'FOTO: SIN IMAGEN (POR RESPETO)'],
@@ -188,7 +187,7 @@ def eventos(L):
     ME('hp_consta', 'Antes de seguir, una cosa', 'mesa_b', hasta='Lo que sabemos sale', consta=['Sin caras ni nombres de los investigados', 'Ningún dato de la mujer agredida', 'Solo hechos con fuente'], no=[])
     ETQ('Y es un caso abierto', 'CAUSA ABIERTA · TRES INVESTIGADOS · PRESUNCIÓN DE INOCENCIA', dur=5.6)
     TEC('Domingo, 6 de diciembre de 2026', ['DOMINGO, 6 DE DICIEMBRE DE 2026', 'HACIA LAS 03:00'], dur=4.6)
-    E('hp_calle', 'En el cruce de las calles Borriana', dur=4.6, base='valencia', zooms=[12, 13, 14, 15, 16, 17], zs=[12, 17.2],
+    E('hp_calle', 'En el cruce de las calles Borriana', dur=4.6, base='valencia', zooms=[12, 13, 14, 15, 16, 17], zs=[15.2, 17.4],
       pin='BORRIANA × JOAQUÍN COSTA', titulo='VALÈNCIA · 06·12·2026 · 03:00')
     ETQ('Según la investigación, una camarera está sufriendo una agresión sexual', 'SEGÚN LA INVESTIGACIÓN', dur=3.6)
     E('hp_cifra', 'José Vicente tiene 43 años', dur=3.0, n=43, pie='AÑOS · NO LA CONOCÍA')
@@ -201,11 +200,14 @@ def eventos(L):
     ME('hp_consta', 'Están investigados por homicidio', 'mesa_d', hasta='Insisto: investigados', consta=['Homicidio', 'Tentativas de homicidio o lesiones', 'Agresión sexual'], no=[], titulo='INVESTIGADOS POR')
     PAL('Insisto: investigados', [('INVESTIGADOS', H_), ('LO DECIDE UN TRIBUNAL', R_)], dur=3.6, size=120)
     DOC('El 9 de diciembre, el Ayuntamiento', 'val1', ['h1'], 'VALENCIA.ES · NOTA DEL AYUNTAMIENTO · 09/12/2026 · CAPTURA', hasta='A título póstumo. De las que', ancho=2400)
-    DOC('A título póstumo. De las que', 'val1', ['“por su gesto heroico que le costó la vida y que nos apena a todos”'], 'VALENCIA.ES · 09/12/2026 · «DISTINCIONES EXTRAORDINARIAS» DE LA POLICÍA LOCAL', hasta='La alcaldesa lo explica así')
+    ETQ('A título póstumo. De las que', 'DISTINCIÓN EXTRAORDINARIA DE LA POLICÍA LOCAL · A TÍTULO PÓSTUMO', dur=4.0)
     DOC('La alcaldesa lo explica así', 'val1', ['su gesto de no pasar de largo', 'sino de quedarse atendiendo a una persona que estaba sufriendo una agresión'], 'VALENCIA.ES · PALABRAS DE LA ALCALDESA · 09/12/2026', hasta='Se quedó.')
     NEG('Se quedó.', 'SE QUEDÓ', dur=1.4)
-    E('hp_margen', 'Y eso es lo que pensamos casi todos', dur=T('En nueve de cada diez')[0] - T('Y eso es lo que pensamos casi todos')[0] + 5.0, texto='¿La mayoría se habría ido?', respuesta='No: en 9 de cada 10 conflictos alguien interviene.',
-      resolver=T('En nueve de cada diez')[0] - T('Y eso es lo que pensamos casi todos')[0])
+    MG = lambda frag, dur, res=None: E('hp_margen', frag, dur=dur, texto='¿La mayoría se habría ido?', respuesta='No: en 9 de cada 10 conflictos alguien interviene.', **({'resolver': res} if res is not None else {}))
+    MG('Y eso es lo que pensamos casi todos', 7.0)                 # aparece solo cuando se hace la pregunta (4 veces)
+    MG('Si ellos se metieron', 5.0)
+    MG('Fuera del laboratorio', 5.0)
+    MG('En nueve de cada diez conflictos', 7.5, res=0.9)
     PAL('Antes, la pregunta', [('¿POR QUÉ', H_), ('ÉL SÍ?', R_)], dur=3.0, size=170)
     E('hp_mapa', 'Para entenderlo hay que irse a Londres', dur=3.8, vistas=[(-2, 38, 1, 41), (-11, 36, 4, 54)],
       pins=[(-0.3625, 39.4645, 'VALÈNCIA'), (-0.0877, 51.5055, 'LONDRES')], linea=True, titulo='NUEVE AÑOS ANTES')
