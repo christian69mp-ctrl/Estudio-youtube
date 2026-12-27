@@ -748,3 +748,4 @@ Reparto asignado:
 - 15:17 Madrid: 4.º intento, la API de Wikimedia sigue en 429. Sin más pruebas automáticas. Plan B manual: Christian descarga las listas de Drive (Archivos 31, HP 20, CM 4).
 - 15:20 Madrid: Christian subió el PDF de la CIAIAC a Drive («Guardado desde Chrome», id 198_QKUXMwiOwFs0D9yNIpo4NjW93YpdN, 12:20). Pasado a Aviación para cerrar la v2 del guion. En Drive no hay más novedades.
 - 15:40 Madrid: D-063, voz autorizada por Christian. Avisados los 6 chats (Explica primero). El conector de ElevenLabs de esta sesión pide reconectarse (no puedo ver el saldo desde aquí).
+- 17:30 Madrid: Christian: «Ya hay créditos pero no me envíes nada si no pasa las pruebas ni supera a la competencia». El conector de ElevenLabs sigue pidiendo reconexión (lo he comprobado). Los chats necesitan su OK directo en cada chat.
