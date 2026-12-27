@@ -37,16 +37,16 @@ def font(p, s):
 
 M = os.path.join(VID, 'MATERIAL'); C = lambda f: os.path.join(M, 'clips', f); P = lambda f: os.path.join(M, 'fotos', f)
 POOL = {
- 'CELDA': [P('CELDA_F_553836.jpg'), C('CELDA_202987.mp4'), C('PASILLO_5175.mp4')],
+ 'CELDA': [P('CELDA_F_553836.jpg'), C('CELDA_202987.mp4')],
  'MOVIL': [C('CELDA_202987.mp4')],
  'ENFERMERIA': [C('ENFERMERIA_142527.mp4'), C('ENFERMERIA_356489.mp4'), C('ENFERMERIA_142506.mp4')],
- 'PASILLO': [C('PASILLO_20837.mp4'), C('PASILLO_144319.mp4'), C('PASILLO_5175.mp4')],
+ 'PASILLO': [C('PASILLO_20837.mp4'), C('PASILLO_144319.mp4')],
  'PRISION': [C('PRISION_EXT_218979.mp4'), C('PRISION_EXT_12411.mp4'), P('CELDA_F_553836.jpg')],
  'BCN': [P('BCN_PUERTO_2197678.jpg'), P('BCN_PUERTO_8000071.jpg'), P('BCN_PUERTO_2251323.jpg'), P('BCN_PUERTO_3596502.jpg')],
  'PUERTO': [C('PUERTO_N_24255.mp4'), C('PUERTO_N_23759.mp4'), C('PUERTO_N_380829.mp4'), C('PUERTO_N_385123.mp4'), P('BCN_PUERTO_2197678.jpg'), C('GRUAS_AMANECER_360536.mp4')],
  'BARCO': [C('BARCO_32052.mp4'), C('BARCO_23544.mp4')], 'CAMION': [C('CAMION_145455.mp4'), C('CAMION_98445.mp4')], 'LANCHA': [C('LANCHA_2946.mp4')],
  'GRUAS': [C('GRUAS_AMANECER_129250.mp4'), C('GRUAS_AMANECER_360823.mp4'), C('GRUAS_AMANECER_360536.mp4')],
- 'BILLETES': [C('BILLETES_133501.mp4'), C('BILLETES_3816.mp4'), C('BILLETES_187588.mp4')], 'CRIPTO': [C('CRIPTO_34616.mp4')],
+ 'BILLETES': [C('BILLETES_133501.mp4'), C('BILLETES_3816.mp4')], 'CRIPTO': [C('CRIPTO_34616.mp4')],
  'SILUETA': [C('SILUETA_289001.mp4'), C('SILUETA_289007.mp4'), C('SILUETA_201748.mp4'), C('SILUETA_44424.mp4')],
  'PANTALLA': [C('PANTALLA_27706.mp4'), C('PANTALLA_380334.mp4'), C('PANTALLA_391370.mp4'), C('PANTALLA_380332.mp4')],
  'FOLIOS': [C('FOLIOS_143683.mp4')], 'GOTA': [C('GOTA_199596.mp4')], 'HABITACION': [C('HABITACION_181093.mp4'), C('HABITACION_377388.mp4')],
@@ -384,7 +384,7 @@ def nota_frame(k, n, row, txt, voz, i=None):
     return im
 
 
-CTX = ['PASILLO', 'PANTALLA', 'PUERTO', 'SILUETA', 'PRISION', 'BILLETES']
+CTX = ['PASILLO', 'PANTALLA', 'PUERTO', 'SILUETA', 'PRISION']
 
 
 def graf_frame(k, n, row, txt, seed, fr=None):
@@ -577,7 +577,7 @@ def final():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', crudo, '-i', os.path.join(SAL, 'mezcla.wav'),
                     '-vf', f"lut3d={LUT},eq=gamma=1.06:saturation=0.95:contrast=1.04,vignette=PI/5,noise=alls=6:allf=t+u,crop=iw-16:ih-16:x='8+3*sin(t*1.3)':y='8+3*cos(t*1.1)',scale=1920:1080,ass={os.path.join(SAL, 'subs.ass')}",
                     '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k',
-                    '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:linear=false,alimiter=limit=0.84:level=false', '-ar', '48000', '-shortest', '-movflags', '+faststart', sal], check=True)
+                    '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:linear=false,alimiter=limit=0.80:level=false', '-ar', '48000', '-shortest', '-movflags', '+faststart', sal], check=True)
     print(sal)
 
 
