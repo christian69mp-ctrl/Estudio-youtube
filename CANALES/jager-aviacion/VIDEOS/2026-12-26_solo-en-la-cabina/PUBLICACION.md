@@ -1,6 +1,6 @@
 # PUBLICACIÓN — «Solo en la cabina» (Jager Aviación)
 
-Estado: **listo para revisar, NO programado** (D-058: no se publica hasta que Christian lo decida). Fecha y hora: las decide Christian.
+Estado: **listo (v6 aprobada por Operaciones el 27/12), NO programado** (D-058: no se publica hasta que Christian lo decida). Fecha y hora: las decide Christian.
 Vídeo: **v6** (13:49), que sustituye a la v5c. Operaciones retiró la aprobación de la v5c el 27/12 por un error de fecha: decía «Nochebuena / 24-12» y el United 800 fue el 23/12/2026. Los capítulos son los tiempos reales de la v6.
 
 **Título:** 10 MINUTOS sin piloto despierto rumbo a Sevilla
