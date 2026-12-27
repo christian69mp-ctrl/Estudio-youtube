@@ -52,7 +52,7 @@ def degradado_poli(img, pts3, c0, c1, eje=1):
     img.paste(gi, (0, 0), m)
 
 
-def main(salida, led='rojo', textos=True):
+def main(salida, led='rojo', textos=True, grande=False):
     base = np.zeros((HH, WW, 3), np.float32)
     yy, xx = np.mgrid[0:HH, 0:WW]
     d = np.sqrt(((xx - WW * 0.55) / WW) ** 2 + ((yy - HH * 0.5) / HH) ** 2)
@@ -71,6 +71,12 @@ def main(salida, led='rojo', textos=True):
     # pared (mamparo) con material: degradado y ruido fino
     pared = [(-1.6, 0, 0), (2.6, 0, 0), (2.6, 2.35, 0), (-1.6, 2.35, 0)]
     degradado_poli(img, pared, (52, 62, 74), (24, 30, 38))
+    # sombra de contacto en el suelo, delante de la puerta y del mamparo (que no flote)
+    som = capa(); ds_ = ImageDraw.Draw(som)
+    poli(ds_, [(-1.6, 0, 0), (2.6, 0, 0), (2.6, 0, 0.35), (-1.6, 0, 0.35)], fill=(0, 0, 0, 150))
+    poli(ds_, [(-0.05, 0, 0), (0.91, 0, 0), (0.95, 0, 0.18), (-0.09, 0, 0.18)], fill=(0, 0, 0, 230))
+    som = Image.fromarray(cv2.GaussianBlur(np.asarray(som), (0, 0), 14 * K))
+    img = Image.alpha_composite(img, som)
     hueco = [(0, 0, 0), (0.86, 0, 0), (0.86, 2.0, 0), (0, 2.0, 0)]
     poli(ImageDraw.Draw(img), hueco, fill=(8, 12, 18, 255))
     # hoja de la puerta (retranqueada 3 cm) con grosor visible en el canto izquierdo
@@ -154,14 +160,15 @@ def main(salida, led='rojo', textos=True):
         nota((0.74, 1.02, r), 1290 * K, 420 * K, 'DESDE DENTRO', 'Se puede abrir o bloquear', CY)
         nota((0.03, 0.6, r - 0.035), 1290 * K, 820 * K, 'BLINDAJE EN CORTE', 'Capas de acero y núcleo (no a escala)', (180, 190, 200))
 
-    im = img.convert('RGB').resize((W, H), Image.LANCZOS)
+    w_, h_ = (WW, HH) if grande else (W, H)       # grande: 3840x2160 para planos con zoom
+    im = img.convert('RGB') if grande else img.convert('RGB').resize((W, H), Image.LANCZOS)
     a = np.asarray(im).astype(np.float32)
-    dd = np.sqrt(((np.mgrid[0:H, 0:W][1] - W / 2) / (W / 2)) ** 2 + ((np.mgrid[0:H, 0:W][0] - H / 2) / (H / 2)) ** 2)
+    dd = np.sqrt(((np.mgrid[0:h_, 0:w_][1] - w_ / 2) / (w_ / 2)) ** 2 + ((np.mgrid[0:h_, 0:w_][0] - h_ / 2) / (h_ / 2)) ** 2)
     a *= (1 - 0.5 * np.clip(dd - 0.4, 0, 1) ** 1.5)[..., None]
-    a += np.random.default_rng(4).normal(0, 4.5, (H, W, 1))
+    a += np.random.default_rng(4).normal(0, 4.5, (h_, w_, 1))
     Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).save(salida, quality=92)
 
 
 if __name__ == '__main__':
     a = sys.argv
-    main(a[1], led=a[a.index('--led') + 1] if '--led' in a else 'rojo', textos='--sin-textos' not in a)
+    main(a[1], led=a[a.index('--led') + 1] if '--led' in a else 'rojo', textos='--sin-textos' not in a, grande='--grande' in a)
