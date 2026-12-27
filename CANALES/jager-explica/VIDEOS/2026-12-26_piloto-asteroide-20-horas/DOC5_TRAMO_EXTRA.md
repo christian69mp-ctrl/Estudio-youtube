@@ -47,3 +47,33 @@ En el cap. 3 «La franja roja», justo después de «Luego, en qué mitad. Luego
 **Assets nuevos:** el gráfico de retícula y el de las elipses (extensión de `v4fx.medidas`), más la escena 3D «nube de asteroides virtuales» (`ast_nube.html`, sobre el mismo globo con el contorno real). Calculo un día de trabajo.
 
 **Resultado:** 10:49 + ≈ 1:25 = **≈ 12:15**, dentro de los 12-15 min.
+
+## Verificación con fuente primaria (27/12, tras abrir cneos.jpl.nasa.gov) y guion DEFINITIVO
+Fuentes:
+- **NASA/JPL CNEOS, «Sentry: Earth Impact Monitoring — Introduction»** (https://cneos.jpl.nasa.gov/sentry/intro.html):
+  - «seis elementos orbitales»;
+  - «a swarm of thousands or tens of thousands of virtual asteroids … all fitting the observations acceptably well»;
+  - generar asteroides virtuales con Monte Carlo es «the conceptually easiest way to sample the orbital uncertainty». Desde 2021, Sentry-II usa un método más refinado (impact pseudo-observation con muestreo por importancia).
+- **NASA/JPL CNEOS, «Asteroid 2008 TC3 Strikes Earth: Predictions and Observations Agree»** (Chesley, Chodas y Yeomans, 4/11/2008, https://cneos.jpl.nasa.gov/news/2008tc3.html):
+  - «Within an hour of receiving the initial data set, JPL predicted that the object would enter the Earth's atmosphere above northern Sudan around 02:46 UT on October 7»;
+  - entrada observada a las 02:45:40 UT y predicha a las 02:45:38 UT;
+  - «the impact location and time were for the first time predicted in advance».
+
+Cambios respecto a la propuesta:
+- Frase 7: ahora dice «en su versión más sencilla», porque el método actual de la NASA es más refinado que contar.
+- Frase 11: precisa la predicción real, menos de una hora después y a las 2:46.
+- Los [PENDIENTE] quedan resueltos.
+
+**Guion definitivo:**
+1. Pero, ¿cómo pueden saber dónde va a caer algo que casi ni se ve?
+2. Cada vez que un telescopio ve el punto, apunta dos datos: dónde está en el cielo y a qué hora exacta.
+3. Para describir una órbita hacen falta seis números. Cada observación da dos.
+4. Con tres observaciones ya se puede calcular una órbita. Con cientos, se afina muchísimo.
+5. Pero ninguna medida es perfecta. Siempre queda un pequeño margen de error.
+6. Y aquí está el truco: en lugar de calcular una sola órbita, los ordenadores calculan miles. Asteroides virtuales, todos compatibles con las medidas.
+7. En su versión más sencilla, los hacen avanzar en el tiempo y cuentan cuántos chocan. Si de cada cien chocan tres, la probabilidad de impacto es del tres por ciento.
+8. Eso es lo que pasó con 2024 YR4: durante unas semanas, una parte de esos asteroides virtuales caía sobre la Tierra.
+9. Y donde caen, dibujan la franja.
+10. Cada nueva medida elimina los que ya no encajan. La nube se encoge… y la franja se estrecha.
+11. Con 2008 TC3, menos de una hora después de recibir los primeros datos, la NASA predijo que entraría sobre el norte de Sudán hacia las 2:46 de la madrugada. Entró a las 2:45 y 40 segundos.
+12. Ya no era una probabilidad. Era una cita.
