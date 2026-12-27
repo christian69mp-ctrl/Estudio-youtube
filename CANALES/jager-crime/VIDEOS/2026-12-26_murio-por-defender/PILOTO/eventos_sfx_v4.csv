@@ -149,7 +149,7 @@ t_segundos,archivo,familia
 589.06,impacto/impacto_metal_02.flac,impacto
 591.33,whoosh/whoosh_rapido_06.flac,whoosh
 592.13,foley/foley_papel_arrugar_02.flac,foley
-599.94,impacto/impacto_cine_09.flac,impacto
+599.92,impacto/impacto_cine_09.flac,impacto
 606.14,whoosh/whoosh_aire_04.flac,whoosh
 616.88,impacto/impacto_seco_06.flac,impacto
 624.58,hp_foley_puerta_02.wav,foley
@@ -157,7 +157,13 @@ t_segundos,archivo,familia
 631.76,hp_foley_pluma_01.wav,foley
 635.62,hp_foley_papel_06.wav,foley
 636.32,hp_foley_pluma_05.wav,foley
-643.94,foley/foley_cristal_01.flac,foley
-650.98,hp_impacto_12.wav,impacto
-655.38,braam_drone/braam_cine_07.flac,braam
-662.60,foley/foley_papel_hoja_04.flac,foley
+647.35,whoosh/whoosh_aspiracion_02.flac,whoosh
+650.84,hp_foley_papel_03.wav,foley
+654.84,hp_foley_sello_02.wav,foley
+674.11,hp_foley_maquina_04.wav,foley
+679.40,hp_impacto_12.wav,impacto
+685.46,whoosh/whoosh_grave_06.flac,whoosh
+688.84,foley/foley_cristal_01.flac,foley
+696.00,impacto/impacto_cine_02.flac,impacto
+700.40,hp_braam_03.wav,braam
+707.54,foley/foley_papel_hoja_06.flac,foley

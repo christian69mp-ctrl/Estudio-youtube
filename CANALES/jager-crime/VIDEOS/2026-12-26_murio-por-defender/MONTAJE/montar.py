@@ -28,8 +28,8 @@ TJ = json.load(open(os.path.join(VID, 'AUDIO', 'voz', 'tiempos.json')))
 TRAMO195 = {
     "Y hay algo que casi nadie sabe.": (['archivo'], None),
     "En España, ayudar no es solo un gesto. También es una obligación.": (['justicia'], None),
-    "El artículo 195 del Código Penal castiga, con multa de tres a doce meses, a quien no socorre a una persona desamparada y en peligro manifiesto y grave, cuando puede hacerlo sin riesgo propio ni de terceros.": (['justicia'], None),
-    "Y añade una segunda parte: quien no pueda socorrer tiene que pedir auxilio a otros, con urgencia.": (['telefono'], None),
+    "El artículo 195 del Código Penal castiga, con multa de tres a doce meses, a quien no socorre a una persona desamparada y en peligro manifiesto y grave, cuando puede hacerlo sin riesgo propio ni de terceros.": (['archivo'], None),
+    "Y añade una segunda parte: quien no pueda socorrer tiene que pedir auxilio a otros, con urgencia.": (['gente'], None),
     "Fíjate en lo que dice. Y en lo que no dice.": (['archivo'], None),
     "La ley no te pide que seas un héroe.": (['gente'], None),
     "No te pide que te enfrentes a nadie, ni que arriesgues tu vida.": (['gente'], None),
@@ -133,7 +133,7 @@ REGLAS = [
  (r'mide una cosa|No mide qué|observación', ['camara'], None), (r'parte que duele', ['silla'], None),
  (r'acaba bien|acabaron mal', ['prensa'], None), (r'tres terroristas armados', [], ['pf678706', 'pf3822975']),
  (r'siguen investigadas', ['valencia'], None), (r'a quien defendieron|no estuvo solo', [], ['pf973511', 'pf2590544']),
- (r'sigue abierta|qué pasó exactamente', ['justicia'], None), (r'recibirá en febrero', ['valencia_dia'], None),
+ (r'sigue abierta|qué pasó exactamente', ['archivo'], None), (r'recibirá en febrero', ['valencia_dia'], None),
  (r'su medalla y su calle', ['madrid', 'ferrol'], None), (r'Jesús Neira tuvo', ['tv'], None),
  (r'intervienen varias|Intervienen varias', ['gente'], None), (r'112', ['telefono'], None),
  (r'te pregunto a ti|Te habrías metido', ['terraza'], None), (r'siguiente expediente', ['calle_noche'], None),
@@ -178,7 +178,7 @@ OVR = {7: ['pf3265966'], 8: ['pf2590544'], 96: ['cc18_kew_gardens'],   # 7-8: si
        23: ['cc03_canovas'], 35: ['cc06_policia_local_valencia'], 59: ['cc13_memorial_southwark']}   # v5: fotos de Commons que bajó Christian
 CIUDADES = [(1.3, 'cc21_lancaster'), (3.3, 'pf1150319'), (5.35, 'pf800681')]   # frase 121: cada ciudad entra con su nombre (marcas de Whisper)
 MAPA121 = 1.3
-P2SKIP = {96}
+P2SKIP = {96, 144}        # 144: sin 2.º mazo seguido (v7)
 # v6: HUECOS del cruce exacto Borriana × Joaquín Costa (Commons, CC BY-SA 4.0, Dorieo). Entran solos cuando el archivo está en MATERIAL/commons.
 CRUCE = {4: 'cc_cruce_borriana_1', 23: 'cc_cruce_borriana_1', 143: 'cc_cruce_borriana_2'}
 CRUCE_ALT = {4: ['pf789626']}            # mientras no llegue: calle nocturna (fuera la persiana con letrero LED, parecía un rótulo roto)
@@ -384,11 +384,12 @@ def eventos(L):
     DOC('José Vicente recibirá en febrero', 'val2', ['ha ratificado este viernes el reconocimiento institucional a título póstumo'], 'VALENCIA.ES · NOTA DEL AYUNTAMIENTO · 11/12/2026', hasta='Ignacio tiene su Gran Cruz')
     DOC('Ignacio tiene su Gran Cruz', 'boe', ['titulo'], 'BOE NÚM. 138 · 10/06/2017 · BOE-A-2017-6597', hasta='Y Jesús Neira tuvo', ancho=1500)
     # ---- v7 · tramo del art. 195 (cita literal del BOE en ficha, con la fuente a la vista)
-    ME('hp_expediente', 'El artículo 195 del Código Penal', 'mesa_c', hasta='Fíjate en lo que dice', rotulo='CÓDIGO PENAL · ARTÍCULO 195',
+    ME('hp_expediente', 'El artículo 195 del Código Penal', 'mesa_c', dur=7.5, rotulo='CÓDIGO PENAL · ARTÍCULO 195',
        lineas_previas=['BOE · TEXTO CONSOLIDADO', 'BOE-A-1995-25444'], frase='«SIN RIESGO PROPIO NI DE TERCEROS»', t_frase=1.2, t_subraya=2.6,
        atribucion='Art. 195.2: «demande con urgencia auxilio ajeno»', lacre='195', t_lacre=4.0)
     ME('hp_consta', 'La ley no te pide que seas', 'mesa_b', hasta='Te pide lo que la alcaldesa', titulo='CÓDIGO PENAL · ART. 195',
        consta=['Socorrer, si puedes hacerlo sin riesgo', 'Si no puedes, pedir auxilio con urgencia'], no=['Ser un héroe', 'Enfrentarte a nadie', 'Arriesgar tu vida'], cabeceras=('LO QUE PIDE', 'LO QUE NO PIDE'))
+    PAL('Y añade una segunda parte', [('SI NO PUEDES SOCORRER,', H_), ('PIDE AUXILIO CON URGENCIA', R_)], dur=4.2, size=100, fondo=False)   # art. 195.2
     PAL('Te pide lo que la alcaldesa', [('NO PASAR DE LARGO', H_)], dur=2.6, size=150, fondo=False)
     E('hp_siluetas', 'Si alguna vez te toca', hasta='Llama al 112', n=10, k=4, grupo=True, pie='CASI NUNCA INTERVIENE UNA SOLA PERSONA')
     PAL('Llama al 112', [('LLAMA AL 112', H_), ('BUSCA A OTROS · NO TE QUEDES SOLO', H_)], dur=3.4, size=120)   # v4: lacre sobre madera no se leía

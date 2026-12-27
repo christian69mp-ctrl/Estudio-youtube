@@ -1,19 +1,18 @@
 # Auditoría de SFX (regla de variedad sonora)
 
-- SFX distintos usados: **132** (mínimo 40) · familias: **7** (mínimo 6: whoosh, impacto, riser, reverse, braam, foley)
+- SFX distintos usados: **135** (mínimo 40) · familias: **7** (mínimo 6: whoosh, impacto, riser, reverse, braam, foley)
 - Incumplimientos de la regla 2 (≥90 s entre usos, ≤3 usos): **0**
 - Eventos que se quedaron en seco por falta de variante libre: 3
-- Cortes de plano: 272; con SFX propio: 63 (23 %) → en seco: 77 % (mínimo 50 %)
+- Cortes de plano: 288; con SFX propio: 65 (23 %) → en seco: 77 % (mínimo 50 %)
 
 | archivo | usos | intervalo mínimo | marcas de tiempo | regla |
 |---|---|---|---|---|
 | SB:braam_cine_03 | 1 | — | 7:34.1 | ✔ |
 | SB:braam_cine_05 | 1 | — | 5:22.8 | ✔ |
-| SB:braam_cine_07 | 1 | — | 10:55.4 | ✔ |
 | SB:digital_teletipo_01 | 1 | — | 1:41.1 | ✔ |
 | SB:digital_teletipo_02 | 1 | — | 8:35.0 | ✔ |
 | SB:digital_teletipo_04 | 1 | — | 3:39.2 | ✔ |
-| SB:foley_cristal_01 | 1 | — | 10:43.9 | ✔ |
+| SB:foley_cristal_01 | 1 | — | 11:28.8 | ✔ |
 | SB:foley_cristal_02 | 1 | — | 8:58.7 | ✔ |
 | SB:foley_maquina_escribir_01 | 2 | 515 s | 0:59.6, 9:34.7 | ✔ |
 | SB:foley_maquina_escribir_02 | 1 | — | 0:08.6 | ✔ |
@@ -29,9 +28,9 @@
 | SB:foley_papel_hoja_01 | 1 | — | 1:36.6 | ✔ |
 | SB:foley_papel_hoja_02 | 1 | — | 2:28.5 | ✔ |
 | SB:foley_papel_hoja_03 | 2 | 526 s | 0:20.3, 9:06.3 | ✔ |
-| SB:foley_papel_hoja_04 | 2 | 414 s | 4:08.8, 11:02.6 | ✔ |
+| SB:foley_papel_hoja_04 | 1 | — | 4:08.8 | ✔ |
 | SB:foley_papel_hoja_05 | 1 | — | 0:55.5 | ✔ |
-| SB:foley_papel_hoja_06 | 1 | — | 5:23.6 | ✔ |
+| SB:foley_papel_hoja_06 | 2 | 384 s | 5:23.6, 11:47.5 | ✔ |
 | SB:foley_puerta_chirrido_02 | 1 | — | 1:56.5 | ✔ |
 | SB:foley_puerta_golpe_02 | 1 | — | 5:44.5 | ✔ |
 | SB:foley_reloj_04 | 1 | — | 4:51.5 | ✔ |
@@ -42,6 +41,7 @@
 | SB:foley_sello_05 | 2 | 400 s | 1:47.1, 8:27.3 | ✔ |
 | SB:foley_sello_06 | 1 | — | 0:53.6 | ✔ |
 | SB:impacto_cine_01 | 1 | — | 8:15.0 | ✔ |
+| SB:impacto_cine_02 | 1 | — | 11:36.0 | ✔ |
 | SB:impacto_cine_03 | 1 | — | 1:41.9 | ✔ |
 | SB:impacto_cine_04 | 1 | — | 0:45.8 | ✔ |
 | SB:impacto_cine_05 | 1 | — | 3:54.9 | ✔ |
@@ -73,22 +73,25 @@
 | SB:whoosh_aire_04 | 1 | — | 10:06.1 | ✔ |
 | SB:whoosh_aire_05 | 1 | — | 5:25.7 | ✔ |
 | SB:whoosh_aire_07 | 1 | — | 1:20.8 | ✔ |
+| SB:whoosh_aspiracion_02 | 1 | — | 10:47.4 | ✔ |
 | SB:whoosh_doppler_01 | 1 | — | 0:05.1 | ✔ |
 | SB:whoosh_doppler_02 | 1 | — | 7:57.9 | ✔ |
 | SB:whoosh_doppler_03 | 1 | — | 2:55.6 | ✔ |
 | SB:whoosh_grave_02 | 1 | — | 6:52.4 | ✔ |
 | SB:whoosh_grave_03 | 1 | — | 0:31.4 | ✔ |
 | SB:whoosh_grave_04 | 1 | — | 9:03.2 | ✔ |
+| SB:whoosh_grave_06 | 1 | — | 11:25.5 | ✔ |
 | SB:whoosh_rapido_02 | 1 | — | 0:52.0 | ✔ |
 | SB:whoosh_rapido_05 | 1 | — | 3:23.5 | ✔ |
 | SB:whoosh_rapido_06 | 1 | — | 9:51.3 | ✔ |
 | SB:whoosh_succion_reverse_02 | 1 | — | 0:52.5 | ✔ |
 | SB:whoosh_succion_reverse_05 | 1 | — | 6:29.5 | ✔ |
 | hp_braam_01 | 1 | — | 6:12.2 | ✔ |
+| hp_braam_03 | 1 | — | 11:40.4 | ✔ |
 | hp_foley_maquina_01 | 1 | — | 4:04.1 | ✔ |
 | hp_foley_maquina_02 | 1 | — | 4:25.4 | ✔ |
 | hp_foley_maquina_03 | 1 | — | 5:44.6 | ✔ |
-| hp_foley_maquina_04 | 1 | — | 6:32.7 | ✔ |
+| hp_foley_maquina_04 | 2 | 281 s | 6:32.7, 11:14.1 | ✔ |
 | hp_foley_maquina_05 | 1 | — | 1:56.6 | ✔ |
 | hp_foley_maquina_06 | 1 | — | 5:49.3 | ✔ |
 | hp_foley_maquina_07 | 1 | — | 3:08.6 | ✔ |
@@ -98,7 +101,7 @@
 | hp_foley_obturador_03 | 1 | — | 7:09.3 | ✔ |
 | hp_foley_papel_01 | 1 | — | 1:45.1 | ✔ |
 | hp_foley_papel_02 | 2 | 163 s | 4:16.9, 6:59.6 | ✔ |
-| hp_foley_papel_03 | 1 | — | 0:00.0 | ✔ |
+| hp_foley_papel_03 | 2 | 651 s | 0:00.0, 10:50.8 | ✔ |
 | hp_foley_papel_04 | 1 | — | 2:17.5 | ✔ |
 | hp_foley_papel_05 | 2 | 301 s | 5:29.7, 10:31.1 | ✔ |
 | hp_foley_papel_06 | 2 | 364 s | 4:31.6, 10:35.6 | ✔ |
@@ -110,7 +113,7 @@
 | hp_foley_puerta_02 | 1 | — | 10:24.6 | ✔ |
 | hp_foley_rueda_01 | 2 | 196 s | 0:35.0, 3:50.6 | ✔ |
 | hp_foley_sello_01 | 2 | 350 s | 0:26.9, 6:16.8 | ✔ |
-| hp_foley_sello_02 | 1 | — | 0:27.8 | ✔ |
+| hp_foley_sello_02 | 2 | 627 s | 0:27.8, 10:54.8 | ✔ |
 | hp_foley_sello_03 | 2 | 350 s | 0:27.3, 6:17.7 | ✔ |
 | hp_foley_sello_04 | 2 | 401 s | 0:21.9, 7:02.6 | ✔ |
 | hp_foley_sello_05 | 2 | 273 s | 0:54.6, 5:27.7 | ✔ |
@@ -127,7 +130,7 @@
 | hp_impacto_08 | 1 | — | 6:22.4 | ✔ |
 | hp_impacto_09 | 1 | — | 0:33.3 | ✔ |
 | hp_impacto_10 | 1 | — | 2:08.8 | ✔ |
-| hp_impacto_12 | 1 | — | 10:51.0 | ✔ |
+| hp_impacto_12 | 1 | — | 11:19.4 | ✔ |
 | hp_impacto_13 | 1 | — | 7:52.1 | ✔ |
 | hp_riser_06 | 1 | — | 6:11.0 | ✔ |
 | hp_riser_07 | 1 | — | 1:52.0 | ✔ |
