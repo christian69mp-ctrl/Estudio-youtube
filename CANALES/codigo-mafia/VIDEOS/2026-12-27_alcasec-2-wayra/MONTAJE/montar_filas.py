@@ -37,17 +37,17 @@ def font(p, s):
 
 M = os.path.join(VID, 'MATERIAL'); C = lambda f: os.path.join(M, 'clips', f); P = lambda f: os.path.join(M, 'fotos', f)
 POOL = {
- 'CELDA': [P('CELDA_F_553836.jpg'), C('CELDA_202987.mp4')],
+ 'CELDA': [P('CELDA_F_553836.jpg'), C('PASILLO_144319.mp4'), C('CELDA_202987.mp4')],
  'MOVIL': [C('CELDA_202987.mp4')],
  'ENFERMERIA': [C('ENFERMERIA_142527.mp4'), C('ENFERMERIA_356489.mp4'), C('ENFERMERIA_142506.mp4')],
  'PASILLO': [C('PASILLO_20837.mp4'), C('PASILLO_144319.mp4')],
- 'PRISION': [C('PRISION_EXT_218979.mp4'), C('PRISION_EXT_12411.mp4'), P('CELDA_F_553836.jpg')],
+ 'PRISION': [C('PRISION_EXT_218979.mp4'), C('PRISION_EXT_12411.mp4'), C('PASILLO_20837.mp4')],
  'BCN': [P('BCN_PUERTO_2197678.jpg'), P('BCN_PUERTO_8000071.jpg'), P('BCN_PUERTO_2251323.jpg'), P('BCN_PUERTO_3596502.jpg')],
  'PUERTO': [C('PUERTO_N_24255.mp4'), C('PUERTO_N_23759.mp4'), C('PUERTO_N_380829.mp4'), C('PUERTO_N_385123.mp4'), P('BCN_PUERTO_2197678.jpg'), C('GRUAS_AMANECER_360536.mp4')],
  'BARCO': [C('BARCO_32052.mp4'), C('BARCO_23544.mp4')], 'CAMION': [C('CAMION_145455.mp4'), C('CAMION_98445.mp4')], 'LANCHA': [C('LANCHA_2946.mp4')],
  'GRUAS': [C('GRUAS_AMANECER_129250.mp4'), C('GRUAS_AMANECER_360823.mp4'), C('GRUAS_AMANECER_360536.mp4')],
  'BILLETES': [C('BILLETES_133501.mp4'), C('BILLETES_3816.mp4')], 'CRIPTO': [C('CRIPTO_34616.mp4')],
- 'SILUETA': [C('SILUETA_289001.mp4'), C('SILUETA_289007.mp4'), C('SILUETA_201748.mp4'), C('SILUETA_44424.mp4')],
+ 'SILUETA': [C('SILUETA_289001.mp4'), C('SILUETA_289007.mp4'), C('SILUETA_31806.mp4'), C('SILUETA_44424.mp4')],
  'PANTALLA': [C('PANTALLA_27706.mp4'), C('PANTALLA_380334.mp4'), C('PANTALLA_391370.mp4'), C('PANTALLA_380332.mp4')],
  'FOLIOS': [C('FOLIOS_143683.mp4')], 'GOTA': [C('GOTA_199596.mp4')], 'HABITACION': [C('HABITACION_181093.mp4'), C('HABITACION_377388.mp4')],
  'CAMARA': [C('CAMARA_320453.mp4')], 'MECHERO': [C('MECHERO_34413.mp4'), C('MECHERO_38618.mp4')], 'RELOJ': [C('RELOJ_26452.mp4'), C('RELOJ_113733.mp4')],
@@ -391,7 +391,7 @@ def graf_frame(k, n, row, txt, seed, fr=None):
     u = k / max(1, n - 1); low = (row or '').lower()
     if fr is not None:
         b = Image.fromarray(fr).resize((240, 135), Image.BILINEAR).filter(ImageFilter.GaussianBlur(4)).resize((W, HH), Image.BILINEAR)
-        im = Image.blend(b, Image.new('RGB', (W, HH), (6, 8, 12)), 0.62).convert('RGBA'); vineta(im, 0.7)
+        im = Image.blend(b, Image.new('RGB', (W, HH), (6, 8, 12)), 0.50).convert('RGBA'); vineta(im, 0.6)
     else:
         im = fondo_oscuro(k, n, seed).convert('RGBA')
     m = re.search(r'(\d+)', txt or '')
@@ -425,6 +425,11 @@ def tarjeta_capitulo(img, u, num, tit):
     img.alpha_composite(L); return img
 
 
+TX_OVR = {}
+_ba = np.zeros((HH, W, 4), np.uint8); _ba[..., 3] = (np.clip(1 - np.arange(HH) / 230, 0, 1) ** 1.5 * 200).astype(np.uint8)[:, None]
+BANDA = Image.fromarray(_ba, 'RGBA')
+
+
 def render_seg(sg):
     i = sg['i']; n = max(1, round((sg['b'] - sg['a']) * FPS)); out = os.path.join(FIL, f'f_{i}.mp4')
     if os.path.exists(out) and not os.environ.get('REHACER'): return out
@@ -439,16 +444,17 @@ def render_seg(sg):
             img = MO.logo(img, u, n / FPS, dict(ruta=LOGO)) if i == 'L' else MO.pantalla_final(img, u, n / FPS, {})
             enc.stdin.write(np.asarray(img.convert('RGB')).tobytes())
         enc.stdin.close(); enc.wait(); return out
-    im_s, tx, an, tr, so, inte, ca = V[i]; voz = R[i]['voz']; T = tipo_de(im_s); low = im_s.lower(); al = an.lower()
+    im_s, tx, an, tr, so, inte, ca = V[i]; voz = R[i]['voz']; tx = TX_OVR.get(i, tx); T = tipo_de(im_s); low = im_s.lower(); al = an.lower()
     mov = 'punch' if i in PUNCH else ('out' if 'zoom out' in al else 'push')
     DUR_T[0] = n / FPS
     fondo = None
     if T in POOL:
-        pool = POOL[T]; fondo = frames_fondo(pool[(i * 7 + 3) % len(pool)], n, i, mov)
+        pool = POOL[T]; src1 = C('SILUETA_201748.mp4') if 'pantalla verde' in low else pool[(i * 7 + 3) % len(pool)]
+        fondo = frames_fondo(src1, n, i, mov)
     elif T not in ('GRAF', 'MAPA', 'CORCHO', 'NOTA'):
-        T = 'CELDA'; fondo = frames_fondo(POOL['CELDA'][0], n, i, 'push')
-    elif T == 'GRAF' and 'negro' not in low:
-        ctx = 'PRISION' if any(w in low for w in ('carta', 'paquete', 'visita', 'cárcel', 'prisión')) else ('PUERTO' if any(w in low for w in ('puerto', 'contenedor')) else ('BILLETES' if any(w in low for w in ('euro', 'efectivo', 'dinero', 'cartera')) else CTX[i % len(CTX)]))
+        T = 'CELDA'; fondo = frames_fondo(POOL['CELDA'][i % 2], n, i, 'push')
+    elif T == 'GRAF':
+        ctx = 'PRISION' if i in CAPS or any(w in low for w in ('carta', 'paquete', 'visita', 'cárcel', 'prisión')) else ('PUERTO' if any(w in low for w in ('puerto', 'contenedor')) else ('BILLETES' if any(w in low for w in ('euro', 'efectivo', 'dinero', 'cartera')) else CTX[i % len(CTX)]))
         pool = POOL[ctx]; fondo = frames_fondo(pool[(i * 5 + 1) % len(pool)], n, i + 100, 'push')
     congel = None; t_cong = 0.45 * n if ('congel' in al or inte == 'congelado') else None
     corte = None; fondo2 = None
@@ -476,6 +482,8 @@ def render_seg(sg):
             if T in ('PASILLO', 'PRISION', 'CELDA', 'ENFERMERIA', 'SILUETA', 'PUERTO'):
                 vineta(img, 0.6)
         # capas
+        if T == 'CORCHO' and tx and tx != '—':
+            img.alpha_composite(BANDA)
         if T in ('BCN',): rotulo_fuente(img, 'Puerto de Barcelona · imagen de archivo')
         if T == 'MADRID': rotulo_fuente(img, 'Madrid · imagen de archivo')
         if T in ('CELDA', 'MOVIL') and i > 0: rotulo_fuente(img, 'Imagen de archivo · recreación')

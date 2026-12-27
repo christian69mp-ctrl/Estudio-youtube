@@ -40,5 +40,33 @@ Preguntas: ¿es profesional? · ¿lo harían así los grandes? · ¿capta, engan
   - audio con loudnorm y limitador a −14 LUFS / −1,5 dBTP.
 - **Veredicto:** NO se entrega; sigue la iteración.
 
+### v3 (26/12) · 15:07
+- **¿Profesional?** Mejor: los planos largos se parten, los años ya no se cuentan como cifras, los mapas se leen y la flecha «›» se ve.
+- **Fallos:**
+  - el pasillo de neón verde aparecía repetido;
+  - el clip de billetes flotando salía en frases ajenas al dinero;
+  - en una sola pasada de loudnorm el audio quedaba a −16 LUFS.
+- **Veredicto:** no se entrega.
+
+### v4 (27/12) · 15:07 · 206 clips completos · audio −14,5 LUFS / −1,2 dBTP (dos pasadas)
+- **¿Profesional?** A medias, más cerca:
+  - ya no hay billetes ni neón fuera de contexto;
+  - el ritmo es de un cambio cada 2-4 s;
+  - el tablero, los documentos y los mapas tienen identidad propia.
+- **Fallos vistos en la hoja de contactos:**
+  - fotogramas casi negros, uno de ellos dentro del primer minuto (0:40, 2:12, 7:56, 10:16, 10:56): eran gráficos con fondo negro sin contexto;
+  - el clip de encapuchado con pantalla verde, pensado solo para el estereotipo «NO ERA ESTE», se repetía en 3:44 y 4:48;
+  - la foto de los barrotes de la celda salía en exceso (más de 10 veces);
+  - el título se pisaba con las fichas del tablero (4:52, 13:52, 13:56).
+- **¿Como los grandes?** Todavía no: sigue faltando archivo real del caso y hay mucha tarjeta.
+- **¿Capta, engancha, retiene?** El gancho sí; un negro en 0:40 es un punto de fuga antes de 1:30.
+- **Arreglos (v5):**
+  - los gráficos siempre llevan fondo de contexto (las aperturas de capítulo, la prisión) y menos oscurecido;
+  - el encapuchado verde solo sale en su frase;
+  - entra un teclado azul en el banco de siluetas;
+  - la celda alterna con el pasillo y la prisión ya no usa la foto de los barrotes;
+  - se añade una banda oscura superior detrás del título en el tablero.
+- **Veredicto:** NO se entrega; sigue la iteración.
+
 ## 5. Sonido · 6. Título y miniatura · 7. Short
 - Pendiente.
