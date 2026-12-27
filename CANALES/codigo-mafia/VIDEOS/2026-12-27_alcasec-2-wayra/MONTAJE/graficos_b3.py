@@ -212,8 +212,213 @@ def lista_registros(u):
     return titular(vineta(img, 1.0), 'NO PARECE COSA DE UN CHAVAL CON UN PORTÁTIL', size=80)
 
 
+
+
+# ================================================================== v2 tras revisión (rejilla con clip aéreo real, escáner de rayos X en falso color)
+def fotograma_t(clip, t):
+    import subprocess, io
+    f = os.path.join(G.CLIPS, clip + '.mp4')
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{t:.2f}', '-i', f, '-frames:v', '1', '-f', 'image2pipe', '-vcodec', 'png', '-'], capture_output=True)
+    return Image.open(io.BytesIO(r.stdout)).convert('RGB')
+
+
+def rejilla(u):
+    """Plano aéreo REAL de una terminal (CONT_CERCA_23544, tramo de 6 a 12 s, sin marcas legibles): la cámara baja hacia un contenedor
+    mientras el resto se apaga y el elegido queda con halo amarillo."""
+    fr = fotograma_t('CONT_CERCA_23544', 6 + 5 * ease(u)).resize((W, H), Image.LANCZOS)
+    tx, ty = W * 0.25, H * 0.70  # contenedor elegido, en el patio
+    z = 1 + 0.55 * ease(u / 0.9)
+    w2, h2 = W / z, H / z; cx = W / 2 + (tx - W / 2) * min(1, ease(u / 0.9) * 1.2); cy = H / 2 + (ty - H / 2) * min(1, ease(u / 0.9) * 1.2)
+    cx = min(max(cx, w2 / 2), W - w2 / 2); cy = min(max(cy, h2 / 2), H - h2 / 2)
+    img = fr.crop((int(cx - w2 / 2), int(cy - h2 / 2), int(cx + w2 / 2), int(cy + h2 / 2))).resize((W, H), Image.LANCZOS).convert('RGBA')
+    px, py = (tx - (cx - w2 / 2)) * z, (ty - (cy - h2 / 2)) * z
+    t = ease((u - 0.45) / 0.45)
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32); d2 = ((x - px) / (140 * S)) ** 2 + ((y - py) / (110 * S)) ** 2
+    a = np.asarray(img.convert('RGB'), np.float32) * (1 - 0.72 * t * (1 - np.exp(-d2)))[..., None]
+    a = a * np.array([0.85, 0.92, 1.08]); img = Image.fromarray(a.clip(0, 255).astype(np.uint8)).convert('RGBA')
+    if t > 0:
+        hw, hh = 46 * S * z / 1.5, 22 * S * z / 1.5
+        halo = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(halo).rectangle([px - hw, py - hh, px + hw, py + hh], outline=(255, 204, 0, int(255 * t)), width=6 * S)
+        img.alpha_composite(brillo(halo, 16, 2.2)); img.alpha_composite(halo)
+    return titular(img, '¿CUÁL VAN A MIRAR?')
+
+
+def _rx_objeto(d, tipo, x, y, s_):
+    if tipo == 'botella':
+        d.rounded_rectangle([x, y + 40 * s_, x + 70 * s_, y + 220 * s_], radius=20 * s_, fill=(40, 140, 255, 200)); d.rectangle([x + 22 * s_, y, x + 48 * s_, y + 46 * s_], fill=(40, 140, 255, 200))
+    if tipo == 'libro':
+        d.rectangle([x, y, x + 220 * s_, y + 150 * s_], fill=(255, 150, 40, 180))
+        for k in range(6): d.line([(x + 10 * s_, y + (20 + 22 * k) * s_), (x + 210 * s_, y + (20 + 22 * k) * s_)], fill=(255, 190, 90, 220), width=int(3 * s_))
+    if tipo == 'cable':
+        pts = [(x + 30 * s_ * k, y + 40 * s_ * math.sin(k * 0.9)) for k in range(9)]; d.line(pts, fill=(60, 220, 120, 230), width=int(7 * s_), joint='curve')
+    if tipo == 'ropa':
+        d.polygon([(x, y), (x + 260 * s_, y + 20 * s_), (x + 240 * s_, y + 140 * s_), (x + 20 * s_, y + 120 * s_)], fill=(255, 170, 60, 90))
+    if tipo == 'folios':
+        for k in range(5): d.rectangle([x + 6 * k * s_, y + 6 * k * s_, x + (300 + 6 * k) * s_, y + (210 + 6 * k) * s_], outline=(255, 160, 60, 160), width=int(3 * s_), fill=(255, 150, 40, 30))
+
+
+def escaner(u, objeto='hoja'):
+    """Monitor de un escáner de rayos X de paquetería (recreación): imagen en falso color con siluetas dentro del bulto,
+    barrido de la cinta y «SIN ALERTAS»."""
+    p, d, sw, sh = pantalla_vacia(titulo='ESCÁNER DE RAYOS X · RECREACIÓN')
+    d.rectangle([30 * S, 90 * S, sw - 30 * S, sh - 30 * S], fill=(6, 14, 30, 255))
+    capa = Image.new('RGBA', (sw, sh), (0, 0, 0, 0)); dc = ImageDraw.Draw(capa)
+    for k in range(int(sw / (90 * S)) + 2):  # rodillos de la cinta
+        xr = ((k * 90 * S - u * 600 * S) % (sw + 90 * S)) - 45 * S; dc.line([(xr, sh - 120 * S), (xr + 40 * S, sh - 120 * S)], fill=(60, 90, 130, 160), width=6 * S)
+    ox = 60 * S + (sw - 1180 * S) * ease(u); k_ = 1.65 * S
+    if objeto == 'hoja':
+        dc.rectangle([ox, 130 * S, ox + 1060 * S, 600 * S], outline=(120, 200, 255, 150), width=3 * S, fill=(40, 90, 160, 45))
+        _rx_objeto(dc, 'folios', ox + 180 * S, 170 * S, k_)
+    else:
+        dc.rounded_rectangle([ox, 120 * S, ox + 1100 * S, 610 * S], radius=14 * S, outline=(120, 200, 255, 170), width=4 * S, fill=(30, 70, 140, 55))
+        _rx_objeto(dc, 'ropa', ox + 40 * S, 150 * S, k_); _rx_objeto(dc, 'libro', ox + 470 * S, 330 * S, k_ * 0.9)
+        _rx_objeto(dc, 'botella', ox + 900 * S, 180 * S, k_); _rx_objeto(dc, 'cable', ox + 60 * S, 470 * S, k_)
+    # textura de detector: grano fino
+    gr = (np.random.default_rng(3).random((sh, sw)) * 26).astype(np.uint8)
+    capa.alpha_composite(Image.fromarray(np.dstack([gr, gr, gr, (gr * 0.6).astype(np.uint8)]), 'RGBA'))
+    capa = capa.filter(ImageFilter.GaussianBlur(1.4 * S)); p.alpha_composite(brillo(capa, 6, 0.7)); p.alpha_composite(capa)
+    d = ImageDraw.Draw(p); bx = 30 * S + (sw - 60 * S) * ((u * 1.6) % 1)
+    d.line([(bx, 90 * S), (bx, sh - 30 * S)], fill=(120, 255, 200, 150), width=3 * S)  # barrido
+    d.rounded_rectangle([sw - 420 * S, 110 * S, sw - 60 * S, 180 * S], radius=10 * S, fill=(30, 140, 70, 255)); d.text((sw - 240 * S, 145 * S), 'SIN ALERTAS', font=F(FIB, 30), fill=(255, 255, 255, 255), anchor='mm')
+    d.text((60 * S, sh - 60 * S), 'ORGÁNICO', font=F(FIB, 22), fill=(255, 160, 60, 255), anchor='lm'); d.text((240 * S, sh - 60 * S), 'INORGÁNICO', font=F(FIB, 22), fill=(60, 220, 120, 255), anchor='lm')
+    d.text((450 * S, sh - 60 * S), 'METAL', font=F(FIB, 22), fill=(60, 150, 255, 255), anchor='lm')
+    return titular(pantalla_real(p), 'MUY DIFÍCIL DE DETECTAR' if objeto == 'hoja' else 'TODO SE MIRA DOS VECES')
+
+
+
+
+def camion(cw):
+    """Camión con chasis y contenedor genérico, de perfil (sin marcas). Devuelve RGBA."""
+    L, Hh = int(cw), int(cw * 0.36); im = Image.new('RGBA', (L, Hh), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    cab_w = int(L * 0.20); cont_x0 = int(L * 0.24); cont_y0 = int(Hh * 0.08); cont_y1 = int(Hh * 0.70)
+    # contenedor con nervaduras
+    d.rectangle([cont_x0, cont_y0, L - 6, cont_y1], fill=(150, 48, 38, 255))
+    for k in range(1, 30):
+        xx = cont_x0 + (L - 6 - cont_x0) * k / 30; d.line([(xx, cont_y0), (xx, cont_y1)], fill=(112, 36, 28, 255) if k % 2 else (170, 58, 46, 255), width=max(2, int(L / 260)))
+    d.rectangle([cont_x0, cont_y0, L - 6, cont_y0 + int(Hh * 0.025)], fill=(195, 86, 70, 255)); d.rectangle([cont_x0, cont_y1 - int(Hh * 0.03), L - 6, cont_y1], fill=(80, 24, 20, 255))
+    for cx_ in (cont_x0, L - 6):
+        d.rectangle([cx_ - 8, cont_y0, cx_ + 8, cont_y0 + 16], fill=(70, 70, 74, 255)); d.rectangle([cx_ - 8, cont_y1 - 16, cx_ + 8, cont_y1], fill=(70, 70, 74, 255))
+    d.text((cont_x0 + 30, cont_y0 + int(Hh * 0.12)), 'XXXU 000003 0', font=F(FIB, int(L / 40 / S) + 1), fill=(240, 236, 226, 230), anchor='lm')
+    # chasis
+    d.rectangle([int(L * 0.16), cont_y1, L - 20, cont_y1 + int(Hh * 0.06)], fill=(40, 40, 44, 255))
+    # cabina
+    cy0 = int(Hh * 0.22); d.rounded_rectangle([10, cy0, cab_w, int(Hh * 0.80)], radius=int(L * 0.015), fill=(210, 212, 216, 255))
+    d.polygon([(28, cy0 + 20), (cab_w - 40, cy0 + 20), (cab_w - 40, int(Hh * 0.46)), (20, int(Hh * 0.46))], fill=(60, 80, 100, 255))  # ventanilla
+    d.rectangle([4, int(Hh * 0.62), 30, int(Hh * 0.68)], fill=(255, 220, 140, 255))  # faro
+    # ruedas
+    r = int(Hh * 0.13); yW = int(Hh * 0.82)
+    for xw in (int(L * 0.10), int(L * 0.30), int(L * 0.75), int(L * 0.84), int(L * 0.93)):
+        d.ellipse([xw - r, yW - r, xw + r, yW + r], fill=(18, 18, 20, 255)); d.ellipse([xw - r * 0.45, yW - r * 0.45, xw + r * 0.45, yW + r * 0.45], fill=(120, 122, 128, 255))
+    return im
+
+
+def arco(u):
+    """Control de salida de una terminal de noche (recreación por código): asfalto con marcas, farolas, garita, pórtico con luz verde
+    y el camión con el contenedor ENTERO que lo cruza sin que salte nada."""
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32); hz = H * 0.46
+    cielo = np.stack([8 + 10 * (y / H), 11 + 12 * (y / H), 20 + 18 * (y / H)], -1)
+    asf = hormigon(H, W, 181, (46, 47, 50)) * (0.35 + 0.65 * ((y - hz) / (H - hz)).clip(0, 1))[..., None]
+    img = Image.fromarray(np.where((y > hz)[..., None], asf, cielo).clip(0, 255).astype(np.uint8)).convert('RGBA'); d = ImageDraw.Draw(img)
+    # skyline de grúas y luces lejanas
+    for k in range(9):
+        gx_ = W * (0.05 + 0.11 * k); d.line([(gx_, hz), (gx_, hz - 150 * S)], fill=(40, 44, 52, 255), width=6 * S); d.line([(gx_ - 70 * S, hz - 150 * S), (gx_ + 110 * S, hz - 150 * S)], fill=(40, 44, 52, 255), width=6 * S)
+        d.ellipse([gx_ + 100 * S, hz - 158 * S, gx_ + 112 * S, hz - 146 * S], fill=(255, 80, 60, 255))
+    # marcas viales en perspectiva
+    for k in range(-1, 12):
+        t0, t1 = k / 11, (k + 0.45) / 11
+        if t1 <= 0: continue
+        ya, yb = hz + (H - hz) * max(t0, 0) ** 1.6, hz + (H - hz) * t1 ** 1.6
+        d.polygon([(W * 0.5 - 4 * S - 30 * S * max(t0, 0), ya), (W * 0.5 + 4 * S + 30 * S * max(t0, 0), ya), (W * 0.5 + 4 * S + 30 * S * t1, yb), (W * 0.5 - 4 * S - 30 * S * t1, yb)], fill=(220, 210, 150, 150))
+    d.line([(0, H * 0.80), (W, H * 0.80)], fill=(230, 230, 230, 120), width=6 * S)  # línea de stop
+    # farolas con charco de luz
+    luzc = Image.new('RGBA', img.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(luzc)
+    for fx in (W * 0.12, W * 0.88):
+        d.line([(fx, H * 0.86), (fx, H * 0.30)], fill=(70, 72, 78, 255), width=10 * S); d.line([(fx, H * 0.30), (fx + (60 if fx < W / 2 else -60) * S, H * 0.30)], fill=(70, 72, 78, 255), width=10 * S)
+        lx = fx + (60 if fx < W / 2 else -60) * S; dl.ellipse([lx - 16 * S, H * 0.30 - 4 * S, lx + 16 * S, H * 0.30 + 20 * S], fill=(255, 210, 150, 255))
+        dl.ellipse([lx - 260 * S, H * 0.80, lx + 260 * S, H * 0.95], fill=(255, 200, 130, 60))
+    img.alpha_composite(luzc.filter(ImageFilter.GaussianBlur(26 * S))); img.alpha_composite(luzc)
+    # garita
+    d = ImageDraw.Draw(img); gx0 = W * 0.70
+    d.rectangle([gx0, H * 0.48, gx0 + 230 * S, H * 0.72], fill=(170, 172, 176, 255)); d.rectangle([gx0 - 10 * S, H * 0.46, gx0 + 240 * S, H * 0.49], fill=(120, 122, 126, 255))
+    d.rectangle([gx0 + 30 * S, H * 0.52, gx0 + 200 * S, H * 0.62], fill=(255, 220, 160, 255))
+    # pórtico de control
+    gx = W * 0.50; pw_ = int(54 * S); top = H * 0.30; base = H * 0.80
+    post = tubo(pw_, int(base - top)); viga = tubo(int(980 * S), int(64 * S), True)
+    pegar_con_sombra(img, post, (gx - 470 * S, (top + base) / 2), 0, off=(10, 0), blur=14, opac=0.6, contacto=False)
+    # camión que cruza (entero)
+    cw = int(1200 * S); tr = camion(cw); cx = -cw / 2 + (W + cw) * ease(u); cyb = base - tr.height / 2 + 10 * S
+    pegar_con_sombra(img, tr, (cx, cyb), 0, off=(0, 10), blur=16, opac=0.8, contacto=False)
+    refl = tr.transpose(Image.FLIP_TOP_BOTTOM); ra = np.asarray(refl, np.float32); ra[..., 3] *= np.linspace(0.25, 0, refl.height)[:, None]; ra[..., :3] *= 0.5
+    img.alpha_composite(Image.fromarray(ra.astype(np.uint8)).filter(ImageFilter.GaussianBlur(5 * S)), (int(cx - cw / 2), int(cyb + tr.height / 2 - 10 * S)))
+    pegar_con_sombra(img, post, (gx + 470 * S, (top + base) / 2), 0, off=(10, 0), blur=14, opac=0.6, contacto=False)
+    pegar_con_sombra(img, viga, (gx, top), 0, off=(0, 10), blur=14, opac=0.6, contacto=False)
+    luz = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(luz).ellipse([gx - 28 * S, top + 34 * S, gx + 28 * S, top + 90 * S], fill=(40, 235, 95, 255))
+    cono = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(cono).polygon([(gx - 26 * S, top + 70 * S), (gx + 26 * S, top + 70 * S), (gx + 330 * S, base), (gx - 330 * S, base)], fill=(40, 230, 90, 30))
+    img.alpha_composite(cono.filter(ImageFilter.GaussianBlur(18 * S))); img.alpha_composite(brillo(luz, 22, 1.8)); img.alpha_composite(luz)
+    return titular(vineta(img, 0.9), 'PASAR SIN LLAMAR LA ATENCIÓN')
+
+
+
+
+def camion_frente(w):
+    """Camión con contenedor visto de frente (se acerca a cámara). Sin marcas."""
+    h = int(w * 1.05); im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rectangle([int(w * 0.04), 0, int(w * 0.96), int(h * 0.42)], fill=(150, 48, 38, 255))  # frontal del contenedor asomando por encima
+    for k in range(1, 9): d.line([(w * 0.04 + w * 0.92 * k / 9, 0), (w * 0.04 + w * 0.92 * k / 9, h * 0.42)], fill=(115, 36, 28, 255), width=max(2, w // 120))
+    d.rounded_rectangle([int(w * 0.10), int(h * 0.30), int(w * 0.90), int(h * 0.90)], radius=w // 20, fill=(205, 208, 212, 255))  # cabina
+    d.polygon([(w * 0.16, h * 0.36), (w * 0.84, h * 0.36), (w * 0.80, h * 0.56), (w * 0.20, h * 0.56)], fill=(40, 56, 74, 255))  # parabrisas
+    for k in range(5): d.line([(w * 0.30, h * (0.64 + 0.035 * k)), (w * 0.70, h * (0.64 + 0.035 * k))], fill=(90, 92, 98, 255), width=max(2, w // 90))  # rejilla
+    for xx in (0.17, 0.83): d.ellipse([w * xx - w * 0.06, h * 0.70, w * xx + w * 0.06, h * 0.78], fill=(255, 240, 200, 255))
+    d.rectangle([int(w * 0.12), int(h * 0.88), int(w * 0.88), int(h * 0.94)], fill=(40, 40, 44, 255))
+    for xx in (0.16, 0.84): d.rounded_rectangle([w * xx - w * 0.06, h * 0.86, w * xx + w * 0.06, h], radius=w // 60, fill=(18, 18, 20, 255))
+    return im
+
+
+def arco(u):
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32); hz = H * 0.46
+    cielo = np.stack([8 + 10 * (y / H), 11 + 12 * (y / H), 20 + 18 * (y / H)], -1)
+    asf = hormigon(H, W, 181, (46, 47, 50)) * (0.35 + 0.65 * ((y - hz) / (H - hz)).clip(0, 1))[..., None]
+    img = Image.fromarray(np.where((y > hz)[..., None], asf, cielo).clip(0, 255).astype(np.uint8)).convert('RGBA'); d = ImageDraw.Draw(img)
+    for k in range(9):
+        gx_ = W * (0.05 + 0.11 * k); d.line([(gx_, hz), (gx_, hz - 150 * S)], fill=(40, 44, 52, 255), width=6 * S); d.line([(gx_ - 70 * S, hz - 150 * S), (gx_ + 110 * S, hz - 150 * S)], fill=(40, 44, 52, 255), width=6 * S)
+        d.ellipse([gx_ + 100 * S, hz - 158 * S, gx_ + 112 * S, hz - 146 * S], fill=(255, 80, 60, 255))
+    d.polygon([(W * 0.44, hz), (W * 0.56, hz), (W * 0.98, H), (W * 0.02, H)], fill=(38, 39, 42, 255))  # calzada
+    for k in range(12):
+        t0, t1 = k / 12, (k + 0.45) / 12; ya, yb = hz + (H - hz) * t0 ** 1.6, hz + (H - hz) * t1 ** 1.6
+        d.polygon([(W * 0.5 - (2 + 26 * t0) * S, ya), (W * 0.5 + (2 + 26 * t0) * S, ya), (W * 0.5 + (2 + 26 * t1) * S, yb), (W * 0.5 - (2 + 26 * t1) * S, yb)], fill=(220, 210, 150, 160))
+    for sgn in (-1, 1): d.line([(W * 0.5 + sgn * W * 0.06, hz), (W * 0.5 + sgn * W * 0.48, H)], fill=(230, 230, 230, 140), width=5 * S)
+    luzc = Image.new('RGBA', img.size, (0, 0, 0, 0)); dl = ImageDraw.Draw(luzc)
+    for fx in (W * 0.14, W * 0.86):
+        d.line([(fx, H * 0.88), (fx, H * 0.30)], fill=(70, 72, 78, 255), width=10 * S); lx = fx + (70 if fx < W / 2 else -70) * S
+        d.line([(fx, H * 0.30), (lx, H * 0.30)], fill=(70, 72, 78, 255), width=10 * S); dl.ellipse([lx - 16 * S, H * 0.30 - 4 * S, lx + 16 * S, H * 0.30 + 20 * S], fill=(255, 210, 150, 255))
+        dl.ellipse([lx - 280 * S, H * 0.82, lx + 280 * S, H * 0.97], fill=(255, 200, 130, 60))
+    img.alpha_composite(luzc.filter(ImageFilter.GaussianBlur(26 * S))); img.alpha_composite(luzc)
+    d = ImageDraw.Draw(img); gx0 = W * 0.70
+    d.rectangle([gx0, H * 0.47, gx0 + 200 * S, H * 0.64], fill=(160, 162, 166, 255)); d.rectangle([gx0 - 10 * S, H * 0.455, gx0 + 210 * S, H * 0.475], fill=(110, 112, 116, 255))
+    d.rectangle([gx0 + 26 * S, H * 0.50, gx0 + 174 * S, H * 0.58], fill=(255, 220, 160, 255))
+    gx = W * 0.50; top = H * 0.30; base = H * 0.78; pw_ = int(54 * S)
+    post = tubo(pw_, int(base - top)); viga = tubo(int(900 * S), int(60 * S), True)
+    t = ease(u); esc = 0.28 + 0.95 * t; tw = int(560 * S * esc); tr = camion_frente(tw)
+    ty = hz + (base - hz + 120 * S) * (t ** 1.4) - tr.height * 0.98 + 40 * S
+    detras = t < 0.62
+    def puerta():
+        pegar_con_sombra(img, post, (gx - 430 * S, (top + base) / 2), 0, off=(10, 0), blur=14, opac=0.6, contacto=False)
+        pegar_con_sombra(img, post, (gx + 430 * S, (top + base) / 2), 0, off=(10, 0), blur=14, opac=0.6, contacto=False)
+        pegar_con_sombra(img, viga, (gx, top), 0, off=(0, 10), blur=14, opac=0.6, contacto=False)
+    def truck():
+        hl = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(hl).ellipse([gx - tw * 0.6, ty + tr.height * 0.6, gx + tw * 0.6, ty + tr.height * 1.4], fill=(255, 235, 190, 70))
+        img.alpha_composite(hl.filter(ImageFilter.GaussianBlur(30 * S)))
+        pegar_con_sombra(img, tr, (gx, ty + tr.height / 2), 0, off=(0, 8), blur=12, opac=0.8, contacto=False)
+    if detras: truck(); puerta()
+    else: puerta(); truck()
+    luz = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(luz).ellipse([gx - 28 * S, top + 30 * S, gx + 28 * S, top + 86 * S], fill=(40, 235, 95, 255))
+    cono = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(cono).polygon([(gx - 26 * S, top + 66 * S), (gx + 26 * S, top + 66 * S), (gx + 300 * S, base), (gx - 300 * S, base)], fill=(40, 230, 90, 30))
+    img.alpha_composite(cono.filter(ImageFilter.GaussianBlur(18 * S))); img.alpha_composite(brillo(luz, 22, 1.8)); img.alpha_composite(luz)
+    return titular(vineta(img, 0.9), 'PASAR SIN LLAMAR LA ATENCIÓN')
+
+
 if __name__ == '__main__':
     for nombre, f in [('B3_fila37_chat.png', lambda: chat(0.9)), ('B3_fila38_login.png', lambda: login(0.9)), ('B3_fila129_tabla.png', lambda: tabla(0.9)),
-                      ('B3_fila126_recogida.png', lambda: ficha_recogida(0.95)), ('B3_fila118_rejilla.png', lambda: rejilla(0.95)), ('B3_fila132_arco.png', lambda: arco(0.55)),
-                      ('B3_fila20_escaner.png', lambda: escaner(0.6)), ('B3_fila152_cripto.png', lambda: flujo_cripto(0.6)), ('B3_fila161_registros.png', lambda: lista_registros(0.95))]:
+                      ('B3_fila126_recogida.png', lambda: ficha_recogida(0.95)), ('B3_fila118_rejilla.png', lambda: rejilla(0.95)), ('B3_fila132_arco.png', lambda: arco(0.5)),
+                      ('B3_fila20_escaner.png', lambda: escaner(0.6)), ('B3_fila95_escaner_paquete.png', lambda: escaner(0.55, 'paquete')), ('B3_fila152_cripto.png', lambda: flujo_cripto(0.6)), ('B3_fila161_registros.png', lambda: lista_registros(0.95))]:
         salida(f(), nombre); print(nombre)
