@@ -793,3 +793,5 @@ Reparto asignado:
 - 27/12 22:45 · Archivos v3 (11:31): marca, sorpresas y audio OK. Falta: subtítulos más grandes (≥46 px), el tramo de 50 s aprobado (repetido: mi mensaje anterior se cruzó) y la estereoscopia de baja resolución. Pedida la v4.
 
 - 27/12 22:55 · APROBADO: CM v13 (13:21, voz Santiago, 0 cruces título/subtítulo, mapas limpios, marca completa). Se envía a Christian tras recodificar.
+
+- 27/12 23:20 · ENVIADOS A CHRISTIAN: Aviación v6 (sustituye a la v5c) y CM v13. Aprobados: Explica, Stickman, Aviación y CM. Pendientes: HP (falta la foto del cruce) y Archivos v4 (en render).
