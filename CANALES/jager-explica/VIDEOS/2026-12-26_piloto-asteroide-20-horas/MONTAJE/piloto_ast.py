@@ -382,13 +382,23 @@ def texto_c(d, s, y, tam, col=BLANCO, sombra=True):
     d.text(((W - w) / 2, y), s, font=f, fill=col, stroke_width=max(4, tam // 14), stroke_fill=NEGRO); return w
 
 
+CRED = set()
+CREDITOS_FINAL = ['Imágenes: NASA (dominio público) · globo con NASA Blue Marble (CC BY-SA 3.0) · límites: Natural Earth (dominio público)',
+                  'Wikimedia Commons: Mount Lemmon Observatory y expedición de Kulik a Tunguska (dominio público) · 2023 CX1, Sar2667 (CC BY-SA 4.0)',
+                  'Modelo 3D de Bennu (NASA) · iluminación Poly Haven (CC0) · vídeo: Pixabay (Pixabay Content License)',
+                  'Bólido y escenas de impacto: recreación propia · Sonido y música: propios']
 FONDO_CONT = {'H−19:00': 'n:cupula_2', 'H−12:00': 'n:iberia_3', 'H−6:00': 'n:madrid_1'}
 
 def frame(i):
     t = i / FPS
     if t >= TOTAL - 18:
         u = (t - (TOTAL - 18)) / 18; base, _ = clip('madrid_noche', 4, t - (TOTAL - 18), u); im = ImageEnhance.Brightness(base).enhance(0.6).convert('RGBA')
-        d = ImageDraw.Draw(im); texto_c(d, 'PRÓXIMO EXPERIMENTO', 120, 70, AMA); texto_c(d, 'Muy pronto en Jager Explica', 210, 54)
+        d = ImageDraw.Draw(im)
+        if t >= TOTAL - 4.5:                                   # rótulo de créditos (norma 27/12: créditos al final, no por plano)
+            im.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, 170))); d = ImageDraw.Draw(im); texto_c(d, 'CRÉDITOS', 300, 56, AMA)
+            for q, l in enumerate(CREDITOS_FINAL): texto_c(d, l, 420 + q * 62, 30)
+            texto_c(d, 'Lista completa en la descripción', 700, 28, (200, 200, 200))
+        else: texto_c(d, 'PRÓXIMO EXPERIMENTO', 120, 70, AMA); texto_c(d, 'Muy pronto en Jager Explica', 210, 54)
         return vineta(im.convert('RGB'))
     cur = None
     for t0, t1, k in SEG:
@@ -474,9 +484,8 @@ def frame(i):
         for n, p in enumerate(grupo):
             pal_ = p[0] + ' '; col = AMA if (g0 + n == j) else BLANCO
             d.text((x, H - 230), pal_, font=f, fill=col, stroke_width=7, stroke_fill=NEGRO); x += d.textlength(pal_, font=f)
-    if cr and vis[0] in ('foto', 'globo', 'clip', 'multi', 'bennu', 'pen', 'bol', 'med', 'tung', 'par'):
-        f = FB(24); w = d.textlength(cr, font=f); d.text((W - w - 30, H - 48), cr, font=f, fill=(255, 255, 255, 215), stroke_width=2, stroke_fill=NEGRO)
-    if op.get('rec'): d.text((W - 260, 40), 'RECREACIÓN', font=FB(34), fill=(255, 255, 255, 220), stroke_width=3, stroke_fill=NEGRO)
+    if cr: CRED.add(cr)                                     # sin pie de fuente en pantalla: va a CREDITOS_IMAGEN.txt y al rótulo final
+    if op.get('rec'): d.text((W - 220, 40), 'RECREACIÓN', font=FB(26), fill=(255, 255, 255, 170), stroke_width=2, stroke_fill=NEGRO)
     out = im.convert('RGB')
     # transición: whip/zoom en el cambio de plano (0,15 s)
     return vineta(out)
@@ -532,7 +541,7 @@ def audio():
     k = int(0.15 * SR); c = np.cumsum(np.insert(env, 0, 0.0)); sm_ = (c[k:] - c[:-k]) / k; env = np.pad(sm_, (k // 2, n - len(sm_) - k // 2), mode='edge'); mus *= env * 0.55
     import sonido_v5 as SV
     b, cortes, secos = SV.disenar(SEG, S, TOTAL, MAPU, v4fx.ESC); s = SV.mezcla(b, n)
-    SV.auditoria(b, cortes, secos, os.path.join(SAL, 'AUDITORIA_SFX.md')); print('sfx', len(b.usos), 'archivos ·', secos, 'de', cortes, 'cortes en seco')
+    SV.auditoria(b, cortes, secos, os.path.join(SAL, 'AUDITORIA_SFX.md')); SV.eventos_csv(b, os.path.join(SAL, 'eventos_sfx.csv')); print('sfx', len(b.usos), 'archivos ·', secos, 'de', cortes, 'cortes en seco')
     mez = mus + s * 0.6; mez[-int(2 * SR):] *= np.linspace(1, 0, int(2 * SR)); mez = np.clip(mez / max(1.0, np.abs(mez).max() / 0.95), -1, 1)
     A.escribir_wav(os.path.join(SAL, 'piloto_ast_mezcla.wav'), mez); print('audio listo')
 
@@ -552,6 +561,13 @@ if __name__ == '__main__':
             txt = S[k][0]
             if txt and txt != 'LOGO': out.append(f'{n_}\n{ts(t0)} --> {ts(t1 - 0.05)}\n{txt}\n'); n_ += 1
         open(os.path.join(SAL, 'PILOTO_ASTEROIDE.srt'), 'w').write('\n'.join(out)); print('srt', n_ - 1)
+    elif m == 'creditos':
+        for t0, t1, k in SEG:
+            n_ = len(S[k][1][1]) if S[k][1][0] == 'multi' else 1
+            for j in range(n_): frame(int((t0 + (t1 - t0) * (j + 0.5) / n_) * FPS))
+        FIX = {'dominio público': 'Mount Lemmon Observatory, Arizona (Wikimedia Commons) · dominio público', '[PENDIENTE: autor según Commons] · CC BY-SA 4.0': '2023 CX1 entrando en la atmósfera sobre el norte de Francia, «Sar2667» (Wikimedia Commons) · CC BY-SA 4.0 · autor [PENDIENTE: confirmar en Commons]',
+               'Expedición de Leonid Kulik (1927-1930) · dominio público': 'Tunguska, árboles derribados: expedición de Leonid Kulik (1927-1930), Wikimedia Commons · dominio público'}
+        L = sorted({FIX.get(c, c) for c in CRED if 'recreación' not in c}); open(os.path.join(SAL, 'CREDITOS_IMAGEN.txt'), 'w').write('CRÉDITOS DE IMAGEN · Te avisan: un asteroide caerá en España dentro de 20 horas\n\n' + '\n'.join('- ' + c for c in L) + '\n\nSonido: banco propio del estudio (síntesis propia). Música: propia.\nEscenas del bólido e impacto: recreación propia (3D y composición sobre imagen real).\n'); print(len(L), 'créditos')
     elif m == 'plan':
         print('duración total', round(TOTAL, 1), 's ·', len(SEG), 'planos'); faltan = sorted({v[1] for _, v, _ in S if v[0] in ('foto', 'ficha') and not busca(v[1])[0]} | {v[2] for _, v, _ in S if v[0] == 'texto' and not busca(v[2])[0]})
         print('imágenes que faltan:', faltan)
