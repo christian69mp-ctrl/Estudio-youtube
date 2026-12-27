@@ -2,6 +2,10 @@
 
 ## ⛔ ALTO (D-ESTUDIO-058, 26/12 ~22:35; Oficina y Ruleta siguen, confirmado por Christian): NO SALE NADA de los 6 canales de YouTube (ni largos ni Shorts) hasta que una pieza esté a nivel de canal grande, comparada con una referencia de más de 1 M, y Christian la apruebe. El calendario de abajo queda en suspenso: es solo el ritmo que se usará cuando haya piezas que pasen.
 
+## ✅ PILOTOS APROBADOS POR OPERACIONES (pendientes del OK de Christian, D-058)
+- 27/12 · **Explica · «Tienes 20 HORAS: un asteroide cae en España»** (v10, 12:13). Enviado por el chat. Miniatura A «PASÓ EN 2008» / B «ALÉJATE» (ESTUDIO/PROMPTS_GEMINI_MINIATURAS_PILOTOS.md). Ficha: CANALES/jager-explica/VIDEOS/2026-12-26_piloto-asteroide-20-horas/PUBLICACION.md. Propuesta: viernes 01/01 a las 19:00. ☐
+- En revisión: CM Alcasec v11.1 · Stickman piloto M (retoque del n.º 7) · Aviación v5 · HP v7 (falta la foto del cruce) · Archivos v3.
+
 ## ⭐ RITMO NUEVO (D-ESTUDIO-056 + enmienda, 26/12): 1 LARGO POR SEMANA Y POR CANAL, TODOS EL MISMO DÍA
 - Día común: **VIERNES a las 19:00** (Christian, 26/12).
 - Shorts: 2-3 por largo, sacados del propio largo: el primero el viernes a las 19:30 y los demás a las 13:00 de los días siguientes.

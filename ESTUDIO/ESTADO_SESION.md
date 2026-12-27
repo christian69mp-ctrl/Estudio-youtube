@@ -777,3 +777,5 @@ Reparto asignado:
 - 27/12 21:15 · Stickman piloto M (8:37) revisado: muy bien; solo falta arreglar la pantalla partida vacía y los textos pegados en el bloque n.º 7 (≈3:03). Pedido rerender de ese bloque; después se aprueba.
 
 - 27/12 21:25 · CM v11: solapes resueltos y marca bien. Queda «CANTABRIA» cortado y pegado al título «7 DETENIDOS» (5:52). Pedida la v11.1; después se aprueba.
+
+- 27/12 21:25 · Revisión automática: Drive sin novedades. Datos reales (vistas_canales.py): HP 193 subs; Archivos 5; Aviación 1.140. Nada nuevo público en YouTube, como corresponde (D-058). No se reenvían cifras a los chats: los 6 están en los pilotos y su contenido antiguo no cambia.
