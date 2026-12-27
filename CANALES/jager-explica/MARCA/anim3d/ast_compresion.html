@@ -1,0 +1,57 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head><body>
+<script type="module">
+// Piloto asteroide · v6 · POR QUÉ ESTALLAN EN EL AIRE (gráfico propio).
+// La roca (modelo real de Bennu, NASA, usado como forma genérica de roca) avanza a gran velocidad; el aire que tiene delante no se aparta a tiempo:
+// se COMPRIME en una onda de choque con forma de cúpula y se calienta por compresión (no por rozamiento). Al final la presión la rompe.
+// ESCENA 'cono' (la velocidad y el calor suben) · 'detalle' (primer plano de la zona comprimida) · 'rompe' (la roca se fragmenta y estalla).
+import * as THREE from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const W=window.W||1920,H=window.H||1080,E=window.ESCENA||'cono',DUR=window.DUR||10;
+const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setPixelRatio(1);R.toneMapping=THREE.ACESFilmicToneMapping;R.outputColorSpace=THREE.SRGBColorSpace;document.body.appendChild(R.domElement);
+const S=new THREE.Scene();const cam=new THREE.PerspectiveCamera(32,W/H,0.01,500);
+const sm=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);},lp=(a,b,u)=>a+(b-a)*u,cl=x=>Math.max(0,Math.min(1,x));let sd=7;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647;};
+// cielo de la alta atmósfera: degradado azul oscuro → negro
+{const g=new THREE.PlaneGeometry(400,240);const m=new THREE.ShaderMaterial({depthWrite:false,vertexShader:'varying vec2 v;void main(){v=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+ fragmentShader:'varying vec2 v;void main(){vec3 a=vec3(0.005,0.01,0.03),b=vec3(0.03,0.08,0.18);gl_FragColor=vec4(mix(b,a,smoothstep(0.2,0.8,v.y)),1.);}'});const p=new THREE.Mesh(g,m);p.position.z=-60;S.add(p);}
+const sol=new THREE.DirectionalLight(0xfff0e0,2.2);sol.position.set(2,3,4);S.add(sol);S.add(new THREE.AmbientLight(0x334466,0.25));
+const caliente=new THREE.PointLight(0xff7a30,0,8,1.5);caliente.position.set(-1.3,0,0.3);S.add(caliente);
+// partículas de aire: llegan desde la izquierda (la roca avanza hacia la izquierda)
+const N=4500,pos=new Float32Array(N*6),col=new Float32Array(N*6),P0=[];for(let i=0;i<N;i++){const r=Math.sqrt(rnd())*2.0,a=rnd()*Math.PI*2;P0.push({r,a,x0:rnd()*14,j:rnd()});}
+const gA=new THREE.BufferGeometry();gA.setAttribute('position',new THREE.BufferAttribute(pos,3));gA.setAttribute('color',new THREE.BufferAttribute(col,3));
+const aire=new THREE.LineSegments(gA,new THREE.LineBasicMaterial({vertexColors:true,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));S.add(aire);
+// cúpula de la onda de choque (paraboloide) con brillo de borde
+const perfil=[];for(let i=0;i<=40;i++){const r=i/40*1.25;perfil.push(new THREE.Vector2(r,-(0.78-0.55*r*r)));}
+const cup=new THREE.Mesh(new THREE.LatheGeometry(perfil,96),new THREE.ShaderMaterial({transparent:true,depthWrite:false,side:THREE.DoubleSide,blending:THREE.AdditiveBlending,uniforms:{k:{value:0}},
+ vertexShader:'varying vec3 n,vv;varying float y;void main(){n=normalize(normalMatrix*normal);vec4 mv=modelViewMatrix*vec4(position,1.);vv=normalize(-mv.xyz);y=position.y;gl_Position=projectionMatrix*mv;}',
+ fragmentShader:'uniform float k;varying vec3 n,vv;varying float y;void main(){float f=pow(1.-abs(dot(n,vv)),2.2);float nose=smoothstep(0.1,-0.78,y);float edge=smoothstep(0.08,-0.4,y);vec3 c=mix(vec3(1.,.35,.08),vec3(1.,.92,.75),nose*k);gl_FragColor=vec4(c*(f*0.7+nose*0.3)*k*edge*0.55,1.);}'}));
+cup.rotation.z=-Math.PI/2;S.add(cup);   // eje del paraboloide a lo largo de x, con la nariz hacia la izquierda
+// estela caliente detrás
+const spr=(()=>{const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');const g=x.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.3,'rgba(255,170,80,.6)');g.addColorStop(1,'rgba(255,80,20,0)');x.fillStyle=g;x.fillRect(0,0,128,128);return new THREE.CanvasTexture(c);})();
+const estela=[];for(let i=0;i<60;i++){const s=new THREE.Sprite(new THREE.SpriteMaterial({map:spr,color:0xff9a50,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,opacity:0}));S.add(s);estela.push(s);}
+const fl=new THREE.Sprite(new THREE.SpriteMaterial({map:spr,color:0xfff2dd,transparent:true,depthWrite:false,depthTest:false,blending:THREE.AdditiveBlending,opacity:0}));S.add(fl);
+let roca=null,frag=[];new GLTFLoader().load('modelos/bennu.glb',g=>{const m=g.scene;const b=new THREE.Box3().setFromObject(m);const s=b.getSize(new THREE.Vector3()).length();m.position.sub(b.getCenter(new THREE.Vector3()));
+ const piv=new THREE.Group();piv.add(m);piv.scale.setScalar(1.5/s);S.add(piv);roca=piv;roca.traverse(o=>{if(o.isMesh){o.material=new THREE.MeshStandardMaterial({color:0x7a726a,roughness:.95,metalness:0,emissive:0xff5a10,emissiveIntensity:0});}});
+ for(let i=0;i<9;i++){const f=piv.clone(true);f.scale.setScalar(1.5/s*(0.22+rnd()*0.18));f.traverse(o=>{if(o.isMesh)o.material=o.material.clone();});f.visible=false;f.userData={d:new THREE.Vector3(rnd()*0.6+0.2,rnd()*2-1,rnd()*2-1).normalize(),w:new THREE.Vector3(rnd(),rnd(),rnd())};S.add(f);frag.push(f);}
+ window.ready=true;});
+function xs(r){return -(0.78-0.55*r*r);}   // superficie de la onda de choque
+window.renderAt=function(t){t=+t;const u=t/DUR;if(!roca)return;
+ let vel,calor,camP,camL,rompe=0;
+ if(E==='cono'){vel=lp(0.6,3.2,sm(u));calor=sm(u*1.2);camP=[lp(1.8,0.6,u),lp(1.2,0.7,u),lp(6.5,5.2,sm(u))];camL=[-0.5,0,0];}
+ else if(E==='detalle'){vel=3.2;calor=1;camP=[-0.6,0.9,lp(3.0,2.5,u)];camL=[-1.3,0,0];}
+ else{vel=3.4;calor=1;rompe=cl((u-0.25)/0.2);camP=[lp(0.6,0.2,u),0.6,lp(5.4,6.2,u)];camL=[-0.3,0,0];}
+ cam.position.set(...camP);cam.lookAt(...camL);
+ roca.visible=rompe<0.05;roca.rotation.set(0.3,t*0.5,0.15);
+ roca.traverse(o=>{if(o.isMesh)o.material.emissiveIntensity=calor*0.18;});caliente.intensity=calor*3;
+ cup.material.uniforms.k.value=calor*(1-rompe);
+ for(let i=0;i<N;i++){const p=P0[i];let x=-7+((p.x0+t*vel*2.2)%14),r=p.r,y,z;let c=[0.45,0.6,0.9],a=0.55;
+  const s=xs(r);if(r<1.25&&x>s){const d=x-s;const comp=Math.exp(-d*1.4);x=s+d*lp(1,0.3,calor);r=r+d*0.55*calor;      // tras la onda: el aire se frena, se apelotona y se desvía
+   const h=calor*Math.max(comp,0.35);c=[lp(0.45,1.0,h),lp(0.6,0.5+0.45*h*h,h),lp(0.9,0.12,h)];a=0.55+1.8*h;if(x>-0.6&&x<0.7)r=Math.max(r,0.55+0.25*(1-Math.abs(x)));}   // se calienta y rodea la roca
+  if(rompe>0){r*=1+rompe*0.8;}
+  y=Math.cos(p.a)*r;z=Math.sin(p.a)*r;const L=(x>s&&p.r<1.25)?0.05:0.06+0.09*vel;   // raya: más larga cuanto más rápido; corta en la zona comprimida
+  pos.set([x-L,y,z,x,y,z],i*6);col.set([c[0]*a*0.2,c[1]*a*0.2,c[2]*a*0.2,c[0]*a,c[1]*a,c[2]*a],i*6);}
+ gA.attributes.position.needsUpdate=true;gA.attributes.color.needsUpdate=true;
+ estela.forEach((s,i)=>{const q=i/estela.length;s.position.set(0.4+q*6*(1+rompe),Math.sin(i*1.7+t*3)*0.08*q,0);s.scale.setScalar(lp(0.8,1.8,q)*(0.5+calor*0.6)*(1+rompe*1.2));s.material.opacity=calor*(1-q)*(1-q)*0.22*(1-rompe*0.5);});
+ frag.forEach((f,i)=>{f.visible=rompe>0.05;const k=rompe*2.2;f.position.copy(f.userData.d).multiplyScalar(k);f.rotation.set(t*f.userData.w.x*3,t*f.userData.w.y*3,t*f.userData.w.z*3);f.traverse(o=>{if(o.isMesh)o.material.emissiveIntensity=1.2;});});
+ const uf=(u-0.25)/0.12;if(E==='rompe'&&uf>-0.2){const a=Math.exp(-Math.max(0,uf)*1.1)*cl((uf+0.2)/0.2);fl.material.opacity=a;fl.scale.setScalar(2+14*a);fl.position.set(-0.3,0,0.5);R.toneMappingExposure=1+1.5*a;}else{fl.material.opacity=0;R.toneMappingExposure=1;}
+ R.render(S,cam);return true;};
+</script></body></html>

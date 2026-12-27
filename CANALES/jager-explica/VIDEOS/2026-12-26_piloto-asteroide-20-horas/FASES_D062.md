@@ -102,3 +102,42 @@
   - Rótulo final de créditos de 4,5 s.
   - `SALIDA/CREDITOS_IMAGEN.txt` para la descripción.
   - **[PENDIENTE]** El autor de Sar2667 (CC BY-SA 4.0 exige nombrarlo): necesito turno de Wikimedia para leerlo en Commons. Si no lo consigo, sustituyo esa foto.
+
+---
+
+## v6 · cambios aplicados tras el OK de Operaciones (27/12)
+**Fase 1, texto definitivo (antes de grabar la voz):**
+- **Frases largas:** ninguna pasa ya de 20 palabras. Partidas 8:
+  - mapa del tesoro;
+  - los dos cálculos;
+  - la compresión;
+  - la alerta de Lucía;
+  - el cristal;
+  - Tunguska;
+  - los estudiantes de Jartum;
+  - el científico del SETI.
+- **Frascati, recortado:**
+  - «Mientras tanto, cerca de Roma, se encienden las luces de la oficina de defensa planetaria de Europa.»
+  - «Allí, y en su equivalente de la NASA en California, cruzan las medidas de todos los telescopios.»
+  - «Y hacen dos cálculos: la órbita exacta y el riesgo.»
+- **Minutos 4-6:** se quita la frase redundante «de madrugada la franja… cruza España», que repetía la de «a las tres de la mañana».
+- **Micro-escena de Lucía, hipotética explícita:**
+  - «Imagina que Lucía duerme. Su móvil, en la mesilla, todavía no ha sonado.»
+  - «Mañana le toca llevar al niño al colegio.» Va con RECREACIÓN.
+- **Normandía:** se quita «y hay fotos», porque la foto de Sar2667 se retira.
+- **Resultado:** 132 frases, 12:19 (739,3 s) con la pantalla final. `FASE2_GUION_CRONOMETRADO.md` y `FASE4_GUION_SONORO.md` están regenerados.
+
+**Fase 3, P1-P7 aplicados:**
+
+| # | Cambio |
+|---|---|
+| P1 | «¿SOLO 20 HORAS?» va sobre perseidas y H−19 sobre perseidas; fuera el astronauta |
+| P2 | «CASOS REALES» va sobre el bólido real del mar de Bering (NASA Terra) |
+| P3 | **Gráfico 3D propio de la compresión** (`MARCA/anim3d/ast_compresion.html`), en tres partes de 24 s en total: la roca avanza y el aire llega en rayas de velocidad; delante se forma la cúpula de la onda de choque y se calienta; la roca pasa de gris a rojo; al final se fragmenta con un destello. Cubre 6:31-7:05. |
+| P4 | «Protección Civil recibe un mensaje»: sala de control genérica, sin rótulo ni pie |
+| P5 | Lucía: Madrid de noche (Cibeles) + «Imagina…» + RECREACIÓN; «alguno cae en tu pueblo»: España de noche desde la ISS (fuera la calle nevada) |
+| P6 | El pasillo del cap. 3 usa un encuadre nuevo (desde el noreste, más alto), distinto del prólogo |
+| P7 | Tejados de Madrid: solo 2 usos en los últimos 2 min. H−0 va con pasillo + otro clip de Madrid; el cierre, con la península desde la ISS |
+| Sar2667 | Retirada. La ficha de 2023 CX1 muestra el lugar real del caso: un fotograma del clip de Étretat, en Normandía (Pixabay) |
+
+**Fase 4:** `auditoria_sfx.py` CUMPLE: 119 archivos, 7 familias, 60 % de cortes en seco. El gráfico de compresión tiene su propio sonido: whoosh grave al entrar y drone agudo en el primer plano.

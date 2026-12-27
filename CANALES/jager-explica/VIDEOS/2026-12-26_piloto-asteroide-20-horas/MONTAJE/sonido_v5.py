@@ -55,6 +55,7 @@ FOLEY = {   # clave del plano → (archivos, modo, ganancia). Sin equivalente en
     'n:goldstone_0': (grupo('digital_escaneo', 'digital_bip'), 'golpe', 0.7), 'n:goldstone_1': (grupo('digital_escaneo', 'digital_bip'), 'golpe', 0.7), 'n:goldstone_2': (grupo('digital_bip', 'digital_escaneo'), 'golpe', 0.7),
     'n:observatorio_0': (grupo('foley_obturador'), 'golpe', 0.8), 'med': (grupo('digital_bip'), 'golpe', 0.7), 'movil': (grupo('digital_alarma'), 'golpe', 0.8),
     'ficha': (grupo('foley_papel_hoja', 'foley_sello'), 'golpe', 0.8), 'tung': (grupo('digital_escaneo'), 'golpe', 0.7),
+    'comp:cono': (grupo('whoosh_grave', 'whoosh_doppler'), 'golpe', 0.7), 'comp:detalle': (grupo('drone_agudo'), 'cama', 0.5),
 }
 
 
@@ -107,7 +108,7 @@ def disenar(SEG, S, TOTAL, MAPU, ESC):
             for j, v in enumerate(vs):
                 a, c = t0 + dur * j / len(vs), t0 + dur * (j + 1) / len(vs)
                 if fase == 2:
-                    clave = 'ficha' if v[0] == 'ficha' else (v[0] if v[0] in ('med', 'tung') else (v[1] if len(v) > 1 and isinstance(v[1], str) else None))
+                    clave = 'ficha' if v[0] == 'ficha' else (v[0] + ':' + v[1] if v[0] == 'comp' else v[0] if v[0] in ('med', 'tung') else (v[1] if len(v) > 1 and isinstance(v[1], str) else None))
                     if clave in FOLEY:
                         cands, modo, gan = FOLEY[clave]
                         if modo == 'cama': b.pon(cands, a, gan, dur=c - a, fade=0.4, motivo='foley: ' + clave)

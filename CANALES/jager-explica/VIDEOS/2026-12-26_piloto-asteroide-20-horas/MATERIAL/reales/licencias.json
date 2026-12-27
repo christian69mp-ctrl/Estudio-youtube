@@ -28,5 +28,10 @@
   "autor": "NASA / Apollo 17",
   "archivo": "apollo17.jpg",
   "commons": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg"
+ },
+ "Etretat Normandia fotograma.jpg": {
+  "archivo": "etretat_fotograma.jpg",
+  "autor": "WestNL (Pixabay, fotograma del vídeo id 88507)",
+  "licencia": "Pixabay Content License"
  }
 }

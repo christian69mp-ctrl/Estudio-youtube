@@ -53,6 +53,8 @@ window.renderAt=function(t){t=+t;const u=t/DUR;R.toneMappingExposure=1;
   mira(40.0,-3.6,lp(3.6,1.62,sm(u*0.95)),lp(14,3,sm(u)),lp(-16,2,sm(u)));}
  else if(E==='estrecha'){trazo(ES,1);trazo(PT,1);pas.material.uniforms.op.value=cl(u*5);pas.material.uniforms.w.value=lp(0.17,0.022,sm(u*1.1));relleno.material.opacity=0.06;
   mira(40.0,-3.5,lp(2.0,1.7,sm(u)),lp(-9,-6,u),lp(-14,-9,u));pulso(0.8);}
+ else if(E==='estrecha2'){trazo(ES,1);trazo(PT,1);pas.material.uniforms.op.value=cl(u*5);pas.material.uniforms.w.value=lp(0.17,0.022,sm(u*1.1));relleno.material.opacity=0.06;   // v6: otro encuadre (desde el noreste, más alto)
+  mira(40.0,-3.5,lp(2.3,1.75,sm(u)),lp(16,9,u),lp(20,11,u));pulso(0.8);}
  else if(E==='impacto'){trazo(ES,1);trazo(PT,1);relleno.material.opacity=0.05;const ub=cl(u/0.55);
   mira(40.2,-4.5,lp(1.95,1.7,sm(u)),lp(-3,-2,u),lp(-22,-17,u));
   if(ub<1){cab.visible=true;const p=tray.getPointAt(sm(ub)*0.999);cab.position.copy(p);cab.scale.setScalar(lp(2.2,4.5,ub));

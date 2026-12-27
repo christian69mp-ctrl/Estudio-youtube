@@ -15,6 +15,7 @@ def plano(v):
     if v[0] == 'cap': return 'tarjeta de capítulo %s · %s' % (v[1], v[2])
     if v[0] == 'med': return 'gráfico: 5 medidas → línea'
     if v[0] == 'tung': return 'mapa Tunguska sobre Comunidad de Madrid'
+    if v[0] == 'comp': return 'gráfico 3D propio: compresión del aire · ' + v[1]
     return v[0]
 TEMA = {0: 'Prólogo · 66 ppm, suave, la menor −2', 1: 'Cap. 1 · 84 ppm, pulso', 2: 'Cap. 2 · 92 ppm', 3: 'Cap. 3 · 76 ppm, suave, −3', 4: 'Cap. 4 · 96 ppm', 5: 'H−6 Cheliábinsk · 100 ppm, +2',
         6: 'Cap. 5 · 88 ppm, −1', 7: 'Cap. 6 · 80 ppm, suave, −2', 8: 'H−0 · 104 ppm, +3', 9: 'Cierre · 110 ppm, +1', 99: 'Pantalla final · 72 ppm, suave'}
