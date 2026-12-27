@@ -190,17 +190,17 @@ def palabra(img, u, D, p):
     if p.get('fondo', True):
         d.rectangle([0, 0, W, H], fill=CARBON + (int(170 * fade(u, D, 0.1, 0.3)),))
     size = p.get('size', 170); lineas = p['lineas']
-    y = H / 2 - len(lineas) * size * 0.55 + p.get('dy', 0)
+    y = H / 2 - len(lineas) * size * 0.64 + p.get('dy', 0)          # interlineado ≥ 1,1 real (v6 HP: los títulos de dos líneas se montaban)
     for i, ln in enumerate(lineas):
         s, col = (ln, HUESO) if isinstance(ln, str) else ln
         ki = ease(cl((u - i * p.get('stagger', 0.25)) / 0.35))
         if ki <= 0:
             continue
         ft = ajustar(s, GAR, size, W - 240)
-        sombra_txt(d, (W / 2, y + i * size * 1.08 + 24 * (1 - ki)), s, ft, col, 255 * ki, anchor='ma')
+        sombra_txt(d, (W / 2, y + i * size * 1.28 + 24 * (1 - ki)), s, ft, col, 255 * ki, anchor='ma')
     if p.get('subrayar', True):
         kk = ease(cl((u - 0.3) / 0.5))
-        yy = y + len(lineas) * size * 1.08 + 34
+        yy = y + len(lineas) * size * 1.28 + 30
         d.line([(W / 2 - 260 * kk, yy), (W / 2 + 260 * kk, yy)], fill=LACRE_V + (255,), width=6)
     return pegar(img, L, a)
 
@@ -213,7 +213,7 @@ def cifra(img, u, D, p):
     s = f"{v}{p.get('sufijo', '')}"
     sombra_txt(d, (W / 2, 250), s, F(GAR, p.get('size', 300)), p.get('color', HUESO), anchor='ma')
     if p.get('pie'):
-        d.text((W / 2, 690), escribir(p['pie'], u - 0.4, 30), font=F(ELI, 50), fill=HUESO + (255,), anchor='ma')
+        d.text((W / 2, 690), escribir(p['pie'], u - 0.3, 70), font=ajustar(p['pie'], ELI, 50, W - 200), fill=HUESO + (255,), anchor='ma')
     return pegar(img, L, a)
 
 

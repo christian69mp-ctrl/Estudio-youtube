@@ -63,3 +63,16 @@ Canal: Historias Prohibidas | 27/12/2026 | Para Operaciones
   - Mejor hallazgo: «Carrer Joaquin Costa - Carrer de Borriana, València 02.jpg», el cruce exacto (CC BY-SA 4.0).
 - Sala de prensa de valencia.es: sin licencia abierta para las fotos (el CC BY 4.0 de datos abiertos es para conjuntos de datos). Hace falta permiso del gabinete.
 - Placa u homenaje: no consta ninguno (búsqueda del 27/12).
+
+## v6 (27/12, tras el visionado de la v5 por Operaciones)
+1. **Títulos de dos líneas:** el interlineado de `palabra` (estilo_hp, compartido por HP) pasa de 1,08 a 1,28 del cuerpo. Ya no se montan «TRES TERRORISTAS / UN MONOPATÍN», «INVESTIGADOS / LO DECIDE UN TRIBUNAL» ni «¿QUÉ PASA DE VERDAD…?».
+2. **«SEGÚN LA INVESTIGACIÓN» sobre la persiana:** el texto rojo ilegible era un letrero LED de la propia foto (pf2592741). Se quita la foto: ese plano es ahora el hueco del cruce y, mientras no llegue, va una calle nocturna (pf789626).
+3. **Textos cortados:**
+   - «MAJADAHONDA» en la carpeta: el tamaño se ajusta al ancho.
+   - Pie del «38»: se escribe más rápido y se ajusta al ancho.
+   - Cronología «RECAPITULEMOS»: textos en dos líneas.
+4. **Subtítulos:** 70 px, contorno oscuro de 4 px y sombra; la palabra clave sigue en lacre.
+5. **Huecos del cruce exacto** (Commons «Carrer Joaquin Costa - Carrer de Borriana, València 02.jpg», CC BY-SA 4.0, Dorieo):
+   - frase 4 del gancho, frase 23 del capítulo I (justo después del mapa OSM del cruce) y frase 143 del cierre;
+   - 5 s cada uno, con empuje lento en dos encuadres;
+   - entran solos al guardar `MATERIAL/commons/cc_cruce_borriana_1.jpg` (y `_2`).

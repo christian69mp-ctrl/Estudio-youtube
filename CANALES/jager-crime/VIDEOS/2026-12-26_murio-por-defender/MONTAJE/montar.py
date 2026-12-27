@@ -20,7 +20,7 @@ import guion as GU
 import anim_mpd  # noqa: F401  (hp_mapa, hp_siluetas, hp_curva, hp_negro)
 
 SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
-NOMBRE = 'murio_por_defender_PILOTO_v5'
+NOMBRE = 'murio_por_defender_PILOTO_v6'
 CART, FINAL, LOGO_D, CRED, STING = 3.0, 20.0, 1.5, 4.0, 0.7   # v5: norma de marca (logo ~1,5 s · stinger 0,7 s)
 BLO = ['0_gancho', '1_madrugada', '2_monopatin', '3_profesor', '4_mito38', '5_precio']
 TJ = json.load(open(os.path.join(VID, 'AUDIO', 'voz', 'tiempos.json')))
@@ -166,6 +166,14 @@ OVR = {7: ['pf3265966'], 8: ['pf2590544'], 96: ['cc18_kew_gardens'],   # 7-8: si
 CIUDADES = [(1.3, 'cc21_lancaster'), (3.3, 'pf1150319'), (5.35, 'pf800681')]   # frase 121: cada ciudad entra con su nombre (marcas de Whisper)
 MAPA121 = 1.3
 P2SKIP = {96}
+# v6: HUECOS del cruce exacto Borriana × Joaquín Costa (Commons, CC BY-SA 4.0, Dorieo). Entran solos cuando el archivo está en MATERIAL/commons.
+CRUCE = {4: 'cc_cruce_borriana_1', 23: 'cc_cruce_borriana_1', 143: 'cc_cruce_borriana_2'}
+CRUCE_ALT = {4: ['pf789626']}            # mientras no llegue: calle nocturna (fuera la persiana con letrero LED, parecía un rótulo roto)
+CRUCE_D = 5.0                              # 4-6 s con empuje lento
+
+
+def _hay(nombre):
+    return os.path.exists(os.path.join(VID, 'MATERIAL', 'commons', nombre + '.jpg'))
 P2OVR = {40: ['pf4684995']}                     # sustituye a px63974 (nieve)
 
 
@@ -177,7 +185,10 @@ def escenas(L):
     for fr in L.fs:
         i = fr['p']; r = next(((tm, im) for pat, tm, im in REGLAS if re.search(pat, fr['texto'])), (DEF[fr['acto']], None))
         e = dict(t=fr['ini'] if i else 0.0, plano=3.2)
-        ids = [x for x in (OVR.get(i) or _ids(V[i][0])) if x not in FUERA]
+        if i in CRUCE and _hay(CRUCE[i]):
+            esc.append(dict(t=fr['ini'] if i else 0.0, plano=CRUCE_D + 1, img=[CRUCE[i]], mov='in', hasta=fr['ini'] + CRUCE_D))
+            continue
+        ids = [x for x in (CRUCE_ALT.get(i) or OVR.get(i) or _ids(V[i][0])) if x not in FUERA]
         if len(ids) > 1:
             e['img'] = ids
         elif ids:
@@ -195,7 +206,14 @@ def escenas(L):
             ids2 = [x for x in (P2OVR.get(i) or _ids(P2[i])) if x not in FUERA]
             if ids2:
                 esc.append(dict(t=round((fr['ini'] + fr['fin']) / 2, 3), plano=3.2, img=ids2[:1], tema=r[0] or DEF[fr['acto']]))
-    return esc
+    # huecos del cruce: la foto aguanta CRUCE_D s; lo que caía dentro se aparta y se retoma al acabar
+    for c in [e for e in esc if e.get('hasta')]:
+        dentro = [e for e in esc if c['t'] < e['t'] < c['hasta']]
+        if dentro:
+            esc = [e for e in esc if e not in dentro]
+            esc.append(dict(dentro[-1], t=round(c['hasta'], 3)))
+        c.pop('hasta')
+    return sorted(esc, key=lambda e: e['t'])
 
 
 # ------------------------------------------------------------------ rótulos (guion visual §4b)
@@ -297,8 +315,8 @@ def eventos(L):
     ETQ('Y en 2025, Las Rozas', 'CALLE IGNACIO ECHEVERRÍA · LAS ROZAS (MADRID) · 2025', dur=4.0)
     ETQ('La prensa lo bautizó', '«EL HÉROE DEL MONOPATÍN»', dur=3.4)
     E('hp_cronologia', 'Recapitulemos', hasta='Pero no todos los que intervienen', titulo='RECAPITULEMOS', hitos=[
-        dict(t=0.2, fecha='LONDRES · 2017', texto='Se mete. Gran Cruz y George Medal'),
-        dict(t=2.4, fecha='VALÈNCIA · 2026', texto='Se mete. Distinción por actos heroicos')], cuenta=['NUEVE AÑOS'])
+        dict(t=0.2, fecha='LONDRES · 2017', texto='Se mete. Gran Cruz\ny George Medal'),
+        dict(t=2.4, fecha='VALÈNCIA · 2026', texto='Se mete. Distinción\npor actos heroicos')], cuenta=['NUEVE AÑOS'])
     E('hp_tachas', 'Dos hombres. Ninguno era policía', hasta='Y los dos decidieron', items=['POLICÍA', 'ARMA', 'CONOCÍA A LA VÍCTIMA'])
     PAL('Y los dos decidieron en segundos', [('EN SEGUNDOS', R_)], dur=2.2, size=170)
     PAL('Algunos sobreviven', [('LO QUE VIENE DESPUÉS', H_), ('TAMBIÉN TIENE UN PRECIO', R_)], dur=4.0, size=110)
@@ -418,15 +436,15 @@ class MotorPiloto(M2.MotorHP2):
         if not act:
             return a
         img = Image.fromarray(a); d = ImageDraw.Draw(img)
-        k = M.ease_back((t - act[0][1]) / 0.14); ft = S.F(S.GAR, 64 * (0.88 + 0.12 * k))
+        k = M.ease_back((t - act[0][1]) / 0.14); ft = S.F(S.GAR, 70 * (0.88 + 0.12 * k))   # v6: 70 px
         ws = [w.strip(',.:;') for (w, s, e) in act]; tot = sum(S.tw(w + ' ', ft) for w in ws) - S.tw(' ', ft)
         x = (S.W - tot) / 2; y = S.H - 175
         if any(e['t0'] <= t < e['t1'] for e in self.ev if e['tipo'] == 'hp_etiqueta'):   # v5: nunca encima de la etiqueta de abajo
             y = S.H - 300
         for w in ws:
             col = S.LACRE_V if (M._norm(w) in self.claves or any(c.isdigit() for c in w)) else S.HUESO
-            d.text((x + 3, y + 4), w, font=ft, fill=(0, 0, 0))
-            d.text((x, y), w, font=ft, fill=col, stroke_width=5, stroke_fill=(16, 12, 10))
+            d.text((x + 3, y + 4), w, font=ft, fill=(0, 0, 0), stroke_width=3, stroke_fill=(0, 0, 0))     # v6: sombra fuerte
+            d.text((x, y), w, font=ft, fill=col, stroke_width=4, stroke_fill=(12, 9, 8))
             x += S.tw(w + ' ', ft)
         return np.asarray(img)
 

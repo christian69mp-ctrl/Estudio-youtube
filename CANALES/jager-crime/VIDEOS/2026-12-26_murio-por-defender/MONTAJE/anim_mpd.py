@@ -180,7 +180,7 @@ def carpetas(img, u, D, p):
         x = W / 2 + (i - (n - 1) / 2) * 560; y = 560 - 120 * (1 - ki)
         car = S.textura_papel(480, 620, (196, 170, 120), 30 + i).convert('RGBA')
         dc = ImageDraw.Draw(car); dc.rectangle([0, 0, 479, 619], outline=S.TINTA, width=4)
-        dc.text((240, 140), s.split(' · ')[0], font=S.F(S.GAR, 66), fill=S.TINTA, anchor='mm')
+        dc.text((240, 140), s.split(' · ')[0], font=S.ajustar(s.split(' · ')[0], S.GAR, 66, 420), fill=S.TINTA, anchor='mm')   # v6: «MAJADAHONDA» entero
         dc.text((240, 220), s.split(' · ')[-1], font=S.F(S.CPB, 54), fill=S.TINTA, anchor='mm')
         car = car.rotate((i - 1) * 3, expand=True, resample=Image.BICUBIC)
         out.paste(car, (int(x - car.width / 2), int(y - car.height / 2)), car)
