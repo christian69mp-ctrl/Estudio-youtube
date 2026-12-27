@@ -246,6 +246,7 @@ def rejilla(u):
 def _rx_objeto(d, tipo, x, y, s_):
     if tipo == 'botella':
         d.rounded_rectangle([x, y + 40 * s_, x + 70 * s_, y + 220 * s_], radius=20 * s_, fill=(40, 140, 255, 200)); d.rectangle([x + 22 * s_, y, x + 48 * s_, y + 46 * s_], fill=(40, 140, 255, 200))
+        d.rounded_rectangle([x + 12 * s_, y + 90 * s_, x + 58 * s_, y + 210 * s_], radius=14 * s_, fill=(120, 200, 255, 160))  # líquido (más denso)
     if tipo == 'libro':
         d.rectangle([x, y, x + 220 * s_, y + 150 * s_], fill=(255, 150, 40, 180))
         for k in range(6): d.line([(x + 10 * s_, y + (20 + 22 * k) * s_), (x + 210 * s_, y + (20 + 22 * k) * s_)], fill=(255, 190, 90, 220), width=int(3 * s_))
@@ -254,7 +255,10 @@ def _rx_objeto(d, tipo, x, y, s_):
     if tipo == 'ropa':
         d.polygon([(x, y), (x + 260 * s_, y + 20 * s_), (x + 240 * s_, y + 140 * s_), (x + 20 * s_, y + 120 * s_)], fill=(255, 170, 60, 90))
     if tipo == 'folios':
-        for k in range(5): d.rectangle([x + 6 * k * s_, y + 6 * k * s_, x + (300 + 6 * k) * s_, y + (210 + 6 * k) * s_], outline=(255, 160, 60, 160), width=int(3 * s_), fill=(255, 150, 40, 30))
+        for k in range(9):
+            d.rectangle([x + 9 * k * s_, y + 7 * k * s_, x + (320 + 9 * k) * s_, y + (220 + 7 * k) * s_], outline=(255, 170, 70, 170), width=int(3 * s_), fill=(255, 150, 40, 22))
+        for k in range(10): d.line([(x + 110 * s_, y + (90 + 14 * k) * s_), (x + 380 * s_, y + (90 + 14 * k) * s_)], fill=(255, 190, 110, 90), width=int(2 * s_))
+        d.rectangle([x + 300 * s_, y + 40 * s_, x + 330 * s_, y + 70 * s_], fill=(60, 150, 255, 200))  # grapa metálica
 
 
 def escaner(u, objeto='hoja'):
@@ -282,7 +286,10 @@ def escaner(u, objeto='hoja'):
     d.rounded_rectangle([sw - 420 * S, 110 * S, sw - 60 * S, 180 * S], radius=10 * S, fill=(30, 140, 70, 255)); d.text((sw - 240 * S, 145 * S), 'SIN ALERTAS', font=F(FIB, 30), fill=(255, 255, 255, 255), anchor='mm')
     d.text((60 * S, sh - 60 * S), 'ORGÁNICO', font=F(FIB, 22), fill=(255, 160, 60, 255), anchor='lm'); d.text((240 * S, sh - 60 * S), 'INORGÁNICO', font=F(FIB, 22), fill=(60, 220, 120, 255), anchor='lm')
     d.text((450 * S, sh - 60 * S), 'METAL', font=F(FIB, 22), fill=(60, 150, 255, 255), anchor='lm')
-    return titular(pantalla_real(p), 'MUY DIFÍCIL DE DETECTAR' if objeto == 'hoja' else 'TODO SE MIRA DOS VECES')
+    im = pantalla_real(p)
+    z = 1.32; cx, cy = W * 0.53, H * 0.54; w2, h2 = W / z, H / z  # cámara más cerca del monitor
+    im = im.crop((int(cx - w2 / 2), int(cy - h2 / 2), int(cx + w2 / 2), int(cy + h2 / 2))).resize((W, H), Image.LANCZOS)
+    return titular(im, 'MUY DIFÍCIL DE DETECTAR' if objeto == 'hoja' else 'TODO SE MIRA DOS VECES')
 
 
 
