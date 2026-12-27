@@ -15,7 +15,7 @@ G = [
   "Y ahora viene lo que casi nadie te ha contado: no es el primero.",
   "Hay otros españoles que hicieron exactamente lo mismo.",
   "Uno se enfrentó a tres terroristas en Londres con un monopatín.",
-  "Otro, un profesor, casi pierde la vida en Majadahonda.",
+  "Otro, un profesor, acabó en coma en Majadahonda.",
   "Y al final de este expediente vas a ver algo que lo cambia todo:",
   "lo que pasa de verdad cuando alguien pide ayuda en la calle.",
   "Porque casi todo lo que creemos sobre eso está mal contado.",
