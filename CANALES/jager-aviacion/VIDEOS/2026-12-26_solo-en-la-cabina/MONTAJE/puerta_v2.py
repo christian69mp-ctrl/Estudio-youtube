@@ -15,7 +15,7 @@ G.K = 1; G.WW, G.HH = G.W, G.H   # render directo a 1920x1080 (4 veces más ráp
 OUT = '/tmp/claude-0/s/681878284490/scratchpad/escena/puerta_anim'
 FPS = 15
 AMB, CY, VERDE = (255, 176, 0), (63, 208, 255), (60, 255, 120)
-FB = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+FB = '/home/user/Estudio-youtube/ESTUDIO/herramientas/video/fuentes/BarlowCondensed-Bold.ttf'
 
 
 def lerp(a, b, k): return [a[i] + (b[i] - a[i]) * k for i in range(len(a))]
@@ -96,14 +96,14 @@ def frame_d4(i, n=int(round(11.0 * FPS))):
     img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert('RGBA'); dr = ImageDraw.Draw(img)
     al = int(255 * ease(max(0, (i / max(1, n - 1) - 0.45) / 0.2)))
     if al > 0:
-        fo = ImageFont.truetype(FB, 30 * K)
+        fo = ImageFont.truetype(FB, 46 * K)
         for nom, p3, k_ in etiquetas:
             ax, ay = G.proy(p3)
             wt = dr.textlength(nom, font=fo); tx, ty = ax - 90 * K - wt, ay - 20 * K
             dr.ellipse([ax - 6 * K, ay - 6 * K, ax + 6 * K, ay + 6 * K], fill=(*CY, al))
             dr.line([(ax, ay), (tx + wt + 12 * K, ty + 20 * K)], fill=(*CY, al), width=2 * K)
             dr.text((tx, ty), nom, font=fo, fill=(236, 244, 255, al))
-        fo2 = ImageFont.truetype(FB, 24 * K)
+        fo2 = ImageFont.truetype(FB, 38 * K)
         dr.text((90 * K, HH - 120 * K), 'Esquema ilustrativo · no a escala', font=fo2, fill=(200, 210, 220, int(al * 0.8)))
     im = img.convert('RGB').resize((G.W, G.H), Image.LANCZOS)
     im.save(os.path.join(OUT, 'D4', f'f_{i:05d}.jpg'), quality=92)
@@ -131,7 +131,7 @@ def frame_d7(i, n=int(round(12.0 * FPS))):
     for sx in (-pw + 0.02, pw - 0.02):
         for sz in (-pd_ + 0.02, pd_ - 0.02):
             cx_, cy_ = G.proy((sx, ph, sz)); dr.ellipse([cx_ - 6 * K, cy_ - 6 * K, cx_ + 6 * K, cy_ + 6 * K], fill=(90, 96, 104, 255))
-    fo = ImageFont.truetype(FB, 26 * K); fo2 = ImageFont.truetype(FB, 22 * K)
+    fo = ImageFont.truetype(FB, 42 * K); fo2 = ImageFont.truetype(FB, 38 * K)
     cx_, cy_ = G.proy((0, ph, -pd_ + 0.035)); t_ = 'COCKPIT DOOR'; w_ = dr.textlength(t_, font=fo); dr.text((cx_ - w_ / 2, cy_ - 14 * K), t_, font=fo, fill=(230, 235, 240, 255))
     pos = {'UNLOCK': -0.09, 'NORM': 0.0, 'LOCK': 0.09}
     k_lock = ease(max(0, (i / max(1, n - 1) - 0.3) / 0.15))   # la palanca pasa de NORM a LOCK

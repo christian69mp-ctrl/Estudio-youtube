@@ -177,7 +177,7 @@ def informe():
 
 def onda():
     def dib(dr, im, u, t):
-        texto_c(dr, 'GRABADORA DE CABINA · GRÁFICO, NO AUDIO REAL', 140, 34, CY)
+        texto_c(dr, 'GRABADORA DE CABINA · GRÁFICO, NO AUDIO REAL', 140, 40, CY)
         pts = []
         for x in range(120, W - 120, 4):
             k = (x - 120) / (W - 240); amp = 26 + (240 if k > 0.55 and k < 0.75 and u > 0.35 else 0) * math.exp(-((k - 0.65) / 0.05) ** 2)
@@ -322,9 +322,9 @@ def pintar_capas(img, u, t, d, txt, rot, subs):
         fo2 = fuente(FB, 40); w2 = dr.textlength('UTC', font=fo2); dr.text(((W - w2) / 2, H / 2 + 70), 'UTC', font=fo2, fill=(*CY, al))
         txt = None
     if rot:
-        fo = fuente(FB, 24); caja = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(caja).rectangle([50, 46, 60 + dr.textlength(rot, font=fo) + 20, 88], fill=(6, 14, 24, 190))
+        fo = fuente(FB, 36); caja = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(caja).rectangle([50, 40, 60 + dr.textlength(rot, font=fo) + 20, 92], fill=(6, 14, 24, 190))
         im.alpha_composite(caja); dr = ImageDraw.Draw(im)
-        dr.text((65, 52), rot, font=fo, fill=(*BL, 230))
+        dr.text((65, 46), rot, font=fo, fill=(*BL, 230))
     for t0, t1, s in subs:
         if t0 <= t < t1:
             fo = fuente(FB, 58); w = dr.textlength(s, font=fo); y = H - 190

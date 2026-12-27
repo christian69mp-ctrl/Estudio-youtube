@@ -12,7 +12,13 @@ from PIL import Image, ImageDraw
 AQUI = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQUI)
 import escena_prueba as E          # utilidades de la escena v3 aprobada (encuadre, foto, vídeo, capas, acabado, audio)
 import plan_v2 as PL
-from escena_prueba import W, H, FPS, FB, FM, CY, AMB, ROJO, BL, fuente, ease, encuadre, texto_c
+from escena_prueba import W, H, FPS, CY, AMB, ROJO, BL, fuente, ease, encuadre
+# tipografía del canal (ESTILO.md): Barlow Condensed para títulos y subtítulos, B612 para datos y horas
+FUENTES = '/home/user/Estudio-youtube/ESTUDIO/herramientas/video/fuentes'
+FB = f'{FUENTES}/BarlowCondensed-Bold.ttf'; FM = f'{FUENTES}/B612-Bold.ttf'
+E.FB, E.FM = FB, FM
+E.texto_c.__defaults__ = (FB, 255)
+texto_c = E.texto_c
 
 S = E.S; PX = E.PX; ES = E.ES
 PAG = os.path.join(os.path.dirname(AQUI), 'INFORME_PAGINAS')
@@ -25,7 +31,7 @@ BBOX = json.load(open(f'{S}/ciaiac_pdf/bbox.json'))
 FUENTE_DOC = 'Fuente: Informe CIAIAC IN-001/2024'
 
 FOTOS = {'CDP': 'f2576889_noche', 'CV': 'f1669254', 'PAS': 'f3274568', 'CK': 'f5706266', 'P737': 'f562590', 'AIS': 'f2171956',
-         'CAB': 'f4936557', 'GAL': 'f64383', 'BAR': 'f2872910', 'T12': 'f3482242', 'PIL2': 'f2671082', 'PAX1': 'f2594469', 'PAX2': 'f698539'}
+         'CAB': 'f4936557', 'GAL': 'f64383', 'BAR': 'f2872910', 'T12': 'f3482242', 'PIL2': 'f2671082', 'PAX1': 'f2594469', 'PAX2': 'f698539', 'PAX3': 'f612508', 'VEN2': 'f4252410'}
 VIDEOS = {'ALA': 'v9761', 'NUB': 'v32564', 'NOC': 'v255761', 'DES': 'v26569', 'ALA2': 'v22245', 'OVH': 'v83156', 'VEN': 'v10834', 'LUNA': 'v365284'}
 # encuadres fijos para fotos que lo necesitan (BAR: recorte sin aviones con librea; CAB: vertical)
 ENC_FIJO = {'BAR': ((0.5, 0.28, 1.6), (0.55, 0.27, 1.75)), 'CAB': ((0.5, 0.62, 1.0), (0.5, 0.6, 1.15)),
@@ -105,6 +111,9 @@ def panel(im, caja, alfa=170, borde=CY):
 
 def glow_texto(im, xy, txt, size, col, fnt=FB, a=255, centro=True, blur=10):
     """Texto con halo; el desenfoque se hace solo en la caja del texto (rápido)."""
+    size = max(36, size)
+    if fnt == FB:
+        txt = txt.replace('→', '›')
     fo = fuente(fnt, size); x, y = xy
     l, t_, r, b_ = fo.getbbox(txt)
     if centro:
@@ -130,9 +139,9 @@ def a_float(im, u, empuje=0.05):
 
 
 def pie_fuente(im, txt, a=230):
-    d = ImageDraw.Draw(im); fo = fuente(FB, 26); w = d.textlength(txt, font=fo)
-    c = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(c).rectangle([50, 46, 60 + w + 30, 90], fill=(6, 14, 24, 200)); im.alpha_composite(c)
-    ImageDraw.Draw(im).text((65, 52), txt, font=fo, fill=(*BL, a))
+    d = ImageDraw.Draw(im); fo = fuente(FB, 36); w = d.textlength(txt, font=fo)
+    c = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(c).rectangle([50, 40, 60 + w + 30, 92], fill=(6, 14, 24, 200)); im.alpha_composite(c)
+    ImageDraw.Draw(im).text((65, 46), txt, font=fo, fill=(*BL, a))
 
 
 # ------------------------------------------------------------------ documento (páginas reales con marcador)
@@ -196,7 +205,7 @@ def src_doc(p, frase=None, region=None, entera=False):
                 capa_ = img.copy()
                 for r in rects:
                     xa, ya, xb, yb = r; xe = xa + (xb - xa) * k
-                    cv2.rectangle(capa_, (int(200 + xa - 6), int(200 + ya - 6)), (int(200 + xe + 6), int(200 + yb + 6)), (255, 200, 40), -1)
+                    cv2.rectangle(capa_, (int(200 + xa - 6), int(200 + ya - 6)), (int(200 + xe + 6), int(200 + yb + 6)), (63, 208, 255), -1)
                 img = img * 0.6 + capa_ * 0.4
                 img = np.minimum(img, np.maximum(capa_ * 0.4 + img * 0.6, img))
         MH, MW = img.shape[:2]
@@ -247,6 +256,72 @@ DOC_FILAS = {   # fila: (página, frase | None, región (cx, cy, ancho) | None, 
 }
 
 
+
+# ------------------------------------------------------------------ documento traducido: la página al fondo, la cita en castellano encima
+DOC_REALES = {11, 38, 53, 114}        # como mucho 4 planos con la página real a la vista (portada, gráfica del pedal, mapa de GOTOR, pista y puesto)
+DOC_ES = {   # fila: (página, cita traducida fielmente, palabras subrayadas)
+    8: (16, 'El avión voló unos 10 minutos en crucero, con el piloto automático y sin la supervisión de ninguno de los dos pilotos', 'unos 10 minutos'),
+    37: (14, 'Durante los primeros 46 segundos, el copiloto accionó sin querer mandos e interruptores de la cabina', 'sin querer'),
+    52: (14, 'Para desconectar el piloto automático con el pedal hace falta un esfuerzo de entre 45 y 50 daN', 'entre 45 y 50 daN'),
+    56: (11, 'El controlador hizo tres intentos de contactar con la tripulación. No hubo respuesta', 'tres intentos'),
+    59: (11, 'El controlador del sector TLU llamó por error al otro avión con el indicativo LH77X', 'por error'),
+    67: (9, 'En condiciones normales, la puerta permanece cerrada con llave todo el vuelo y solo se puede abrir desde dentro', 'solo se puede abrir desde dentro'),
+    68: (10, 'Fuera, un teclado junto a la puerta. Dentro, un interruptor en el pedestal para desbloquearla', 'un interruptor'),
+    75: (14, 'Desde las 10:39:27, el comandante intentó entrar con el procedimiento normal hasta cinco veces, sin éxito', 'hasta cinco veces'),
+    82: (10, 'Con el código de emergencia, la puerta se desbloquea sola tras un retardo determinado', 'un retardo determinado'),
+    93: (7, 'Antes de que venciera el temporizador, el copiloto abrió la puerta a mano desde dentro', 'a mano desde dentro'),
+    97: (15, 'El comandante entra en la cabina a las 10:42:04', '10:42:04'),
+    110: (12, '10:43:51 · el comandante pide descender: «tenemos un problema médico a bordo»', 'problema médico'),
+    116: (8, 'Lesiones: ninguna. Las 205 personas a bordo, ilesas', 'ilesas'),
+    122: (16, 'Incapacitación súbita y grave debida a un trastorno convulsivo', 'trastorno convulsivo'),
+    127: (23, 'La formación que dio el operador para estas situaciones resultó eficaz', 'resultó eficaz'),
+    141: (23, 'El operador no exigía la presencia de dos personas autorizadas en la cabina en todo momento', 'no exigía'),
+    145: (25, 'Si hubiera habido otra persona autorizada en la cabina, habría detectado enseguida la incapacitación y habría abierto la puerta', 'otra persona autorizada'),
+    146: (25, 'REC 02/25: que EASA informe a los operadores para que vuelvan a evaluar el riesgo de que un piloto se quede solo en la cabina', 'vuelvan a evaluar el riesgo'),
+}
+
+
+def envolver(txt, fo, ancho, dr):
+    lineas = []; act = ''
+    for w in txt.split():
+        p = (act + ' ' + w).strip()
+        if dr.textlength(p, font=fo) <= ancho:
+            act = p
+        else:
+            lineas.append(act); act = w
+    if act:
+        lineas.append(act)
+    return lineas
+
+
+def src_doc_es(p, cita, clave):
+    pg = pagina(p); fondo = None
+
+    def f(u, t):
+        nonlocal fondo
+        if fondo is None:
+            a = encuadre(pg, 0.5, 0.42, 1.25)
+            fondo = cv2.GaussianBlur(a, (0, 0), 7) * np.array((0.30, 0.33, 0.40), np.float32)
+        im = Image.fromarray(np.clip(encuadre(fondo, 0.5, 0.5, 1.0 + 0.06 * ease(u)), 0, 255).astype(np.uint8)).convert('RGBA')
+        d = ImageDraw.Draw(im); fo = fuente(FB, 70)
+        lineas = envolver('«' + cita + '»', fo, 1500, d)[:4]
+        y0 = H / 2 - len(lineas) * 46 - 60
+        a = int(255 * ease(min(1, t / 0.35)))
+        k = ease(min(1, max(0, (t - 0.35) / 0.8)))       # subrayado en cian de las palabras clave
+        for i, ln in enumerate(lineas):
+            y = y0 + i * 92; x = (W - d.textlength(ln, font=fo)) / 2
+            if clave and clave.split()[0] in ln:
+                j = ln.find(clave.split()[0]); x1 = x + d.textlength(ln[:j], font=fo)
+                frag = clave if clave in ln else ln[j:]
+                x2 = x1 + d.textlength(frag, font=fo)
+                d.rectangle([x1, y + 78, x1 + (x2 - x1) * k, y + 86], fill=(*CY, 255))
+            d.text((x + 3, y + 4), ln, font=fo, fill=(0, 0, 0, int(a * 0.6))); d.text((x, y), ln, font=fo, fill=(*BL, a))
+        fs = fuente(FM, 36); s_ = f'Informe CIAIAC IN-001/2024 · pág. {p} (traducción propia)'
+        d.text(((W - d.textlength(s_, font=fs)) / 2, y0 + len(lineas) * 92 + 40), s_, font=fs, fill=(*CY, a))
+        return np.asarray(im.convert('RGB')).astype(np.float32)
+    return f
+
+
 # ------------------------------------------------------------------ gráficos propios
 def T_(hh, mm, ss=0): return hh * 3600 + mm * 60 + ss
 
@@ -259,7 +334,7 @@ def g_tarjeta(dib, clave='CDP', empuje=0.05):
 
 def g46(estado):
     ev = [(T_(10, 32, 15), 'SEC 3 OFF', 'alarma ámbar'), (T_(10, 32, 19), 'PEDAL 488 N', 'STOP RUDDER INPUT'),
-          (T_(10, 32, 29), 'RADAR → TURB', 'cambio de modo'), (T_(10, 32, 49), 'MORSE VOR BAN', 'en los auriculares')]
+          (T_(10, 32, 29), 'RADAR › TURB', 'cambio de modo'), (T_(10, 32, 49), 'MORSE VOR BAN', 'en los auriculares')]
     t0, t1 = T_(10, 32, 6), T_(10, 32, 52)
 
     def dib(im, u, t):
@@ -405,10 +480,10 @@ def g_barra(modo):
             if modo == 'ocho' and s_ > ahora + 1:
                 continue
             d.line([(X(s_), 450), (X(s_), 550 + (40 if k_ == 1 else 0))], fill=(*BL, 160), width=2)
-            d.text((X(s_) - (130 if k_ == 0 else 0 if k_ == 1 else 80 if k_ == 2 else 150), 565 + (40 if k_ == 1 else 0)), lab, font=fuente(FM, 30), fill=(*BL, 230))
-        d.text((x0, 380), 'COMANDANTE FUERA DESDE 10:31:30', font=fuente(FB, 32), fill=(*AMB, 255))
+            d.text((X(s_) - (130 if k_ == 0 else 0 if k_ == 1 else 80 if k_ == 2 else 150), 565 + (40 if k_ == 1 else 0)), lab, font=fuente(FM, 36), fill=(*BL, 230))
+        d.text((x0, 380), 'COMANDANTE FUERA DESDE 10:31:30', font=fuente(FB, 40), fill=(*AMB, 255))
         txt = 'COPILOTO INCONSCIENTE DESDE 10:32:06'
-        d.text((x1 - d.textlength(txt, font=fuente(FB, 32)), 380), txt, font=fuente(FB, 32), fill=(*ROJO, 255))
+        d.text((x1 - d.textlength(txt, font=fuente(FB, 40)), 380), txt, font=fuente(FB, 40), fill=(*ROJO, 255))
         if modo == 'ocho':
             glow_texto(im, (W / 2, 700), 'EL COMANDANTE LLEVA FUERA ≈ 8 MIN', 54, AMB)
         elif modo == 'total':
@@ -439,8 +514,8 @@ def g_easa(paso):
                 al = 255 if i < paso - 1 else int(255 * ease(min(1, u * 2.5)))
                 glow_texto(im, (x, y - 140), fe, 38, BL, FM, a=al, blur=5)
                 glow_texto(im, (x, y + 60), t1, 32, col, a=al, blur=5)
-                for j, linea in enumerate(re.findall(r'.{1,30}(?:\s|$)', t2)):
-                    glow_texto(im, (x, y + 108 + j * 36), linea.strip(), 26, (205, 218, 230), a=al, blur=2)
+                for j, linea in enumerate(re.findall(r'.{1,26}(?:\s|$)', t2)):
+                    glow_texto(im, (x, y + 112 + j * 44), linea.strip(), 36, (205, 218, 230), a=al, blur=2)
         pie_fuente(im, 'Fuentes: EASA SIB 2015-04, 2016-09 y 2016-09R1 · Informe CIAIAC IN-001/2024, pág. 17')
     return g_tarjeta(dib, 'PAX1')
 
@@ -546,7 +621,7 @@ def g_cert(fase):
         d.rectangle([x0 + 16, y0 + 16, x1 + 16, y1 + 16], fill=(0, 0, 0, 120)); d.rectangle([x0, y0, x1, y1], fill=(226, 224, 216, 255))
         im.alpha_composite(c); d = ImageDraw.Draw(im)
         d.text((x0 + 60, y0 + 60), 'CERTIFICADO MÉDICO', font=fuente(FB, 44), fill=(30, 34, 40))
-        d.text((x0 + 60, y0 + 120), 'Recreación genérica · no es el documento real', font=fuente(FB, 22), fill=(110, 110, 116))
+        d.text((x0 + 60, y0 + 120), 'Recreación genérica', font=fuente(FB, 38), fill=(110, 110, 116))
         d.text((x0 + 60, y0 + 200), 'CLASE 1', font=fuente(FM, 110), fill=(20, 60, 110))
         for j in range(5):
             d.rectangle([x0 + 60, y0 + 360 + j * 44, x1 - 60 - (j % 2) * 160, y0 + 378 + j * 44], fill=(190, 188, 180))
@@ -626,7 +701,7 @@ def g_fin():
                    'EASA SIB 2015-04, 2016-09 y 2016-09R1', 'Nochebuena 2026: Fox Business, Fox LA y WCVB',
                    'Puerta, gráficos y globo: Jager Aviación · las recreaciones van rotuladas', 'Música: Jager Aviación (original)']
             for i, l in enumerate(lin):
-                texto_c(d, l, 340 + i * 62, 34, BL)
+                texto_c(d, l, 330 + i * 64, 40, BL)
         else:
             tt = t - 5.0; esc = 0.7 + 0.3 * ease(min(1, tt / 0.6)) + 0.02 * math.sin(tt * 2)
             pegar_logo(im, W / 2, 400, 420 * esc, 1.0, 0.8 + 0.4 * math.sin(tt * 2.5) ** 2)
@@ -687,6 +762,11 @@ def efecto(n, img, t, d):
         if t0 <= t < t0 + 0.3:
             k = 1 - (t - t0) / 0.3; dx, dy = 14 * k * math.sin(t * 90), 9 * k * math.cos(t * 70)
             img = cv2.warpAffine(img, np.float32([[1, 0, dx], [0, 1, dy]]), (W, H), borderMode=cv2.BORDER_REFLECT)
+    if n == 92:                                   # la cámara avanza hacia la rendija
+        img = encuadre(img, 0.56, 0.5, 1.0 + 0.6 * ease(t / d))
+    if n == 94:                                   # entra por la puerta: zoom a la luz y fundido por blanco
+        k = ease(t / d); img = encuadre(img, 0.56, 0.5, 1.6 + 1.2 * k)
+        img = img * (1 - 0.85 * k ** 3) + 255 * 0.85 * k ** 3
     if n == 92 and 1.15 <= t < 1.5:               # la puerta se abre: destello de luz
         k = 1 - (t - 1.15) / 0.35
         img = img + np.array((255, 236, 200), np.float32) * 0.85 * k
@@ -724,6 +804,8 @@ def fuente_fila(f, tomas_previas, n_toma_ini, t_en_toma, dur_toma):
         ini = tomas_previas.get(kp, 0.0)
         return src_frames(f'{DA}/{carpeta}', fps, ini, (0.5, 0.5, 1.0), (0.5, 0.5, 1.04)), False
     if k.startswith('DOC'):
+        if n in DOC_ES and n not in DOC_REALES:
+            return src_doc_es(*DOC_ES[n]), True
         p, fr, reg, ent = DOC_FILAS[n] if n in DOC_FILAS else DOC_FILAS[n_toma_ini]
         return src_doc(p, fr, reg, ent), True
     if k == 'G46':
@@ -774,11 +856,18 @@ for n_, txt_ in PL.SUB.items():
 
 
 def texto_capa(f):
+    r = _texto_capa(f)
+    if r[0] and isinstance(r[0][0], str):
+        r = ((r[0][0].replace('→', '›'), r[0][1]), r[1])
+    return r
+
+
+def _texto_capa(f):
     """Texto en pantalla de la fila → (txt para pintar_capas, rótulo)."""
     k, txt = f['img'], f['txt']
     rot = None
     if k.startswith('DOC'):
-        return None, FUENTE_DOC
+        return None, (FUENTE_DOC if f['n'] in DOC_REALES or f['n'] not in DOC_ES else None)
     if not txt:
         return None, ('RECREACIÓN' if (k.startswith('D') and not k.startswith('DOC')) else None)
     if txt == 'RECREACIÓN':
@@ -908,7 +997,7 @@ def musica(total, F):
     # el negro y los silencios dramáticos: la música baja
     for f in F:
         if f['img'] == 'NEGRO' or f['voz'] in ('Silencio.', 'Nada.'):
-            i0, i1 = int(f['t'] * SR), int((f['t'] + f['dur']) * SR); m[i0:i1] *= 0.15
+            i0, i1 = int(f['t'] * SR), int((f['t'] + f['dur']) * SR); m[i0:i1] *= (0.0 if f['img'] == 'NEGRO' else 0.15)
     return m
 
 
