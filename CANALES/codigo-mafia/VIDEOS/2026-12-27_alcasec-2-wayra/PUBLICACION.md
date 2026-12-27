@@ -33,7 +33,6 @@ La Policía Nacional acusa a Alcasec, el hacker más famoso de España, de acced
 📰 Fuentes
 - Ministerio del Interior · Policía Nacional, nota de la Operación Wayra: https://www.interior.gob.es/opencms/es/detalle/articulo/La-Policia-Nacional-desarticula-una-organizacion-criminal-dedicada-al-ciberhacking-en-favor-del-crimen-organizado-narcotrafico-y-falsedad-documental/
 - Infobae / EFE, 04/12/2026: https://www.infobae.com/espana/agencias/2026/12/04/detenido-en-prision-el-hacker-alcasec-por-delitos-de-trafico-de-drogas-en-la-carcel/
-- Infobae, 05/12/2026 (con información de EFE): https://www.infobae.com/espana/2026/12/05/de-los-folios-con-droga-al-puerto-de-barcelona-que-investiga-la-audiencia-nacional-sobre-alcasec-y-anas-andaloussi/
 - El Independiente, 05/12/2026: https://www.elindependiente.com/espana/2026/12/05/alcasec-hackeo-puerto-barcelona-carcel-estremera-droga/
 - El Independiente, 12/12/2026: https://www.elindependiente.com/espana/2026/12/12/alcasec-planeaba-dar-el-salto-al-trafico-internacional-de-drogas-mediante-el-hackeo-al-puerto-de-barcelona/
 - El Independiente, 31/10/2023: https://www.elindependiente.com/espana/tribunales/2023/10/31/alcasec-registro-decenas-de-carnes-de-conducir-falsos-como-el-del-pequeno-nicolas-con-credenciales-reales-del-cni/
@@ -54,4 +53,4 @@ alcasec, alcasec hacker, operación wayra, hacker cárcel, estremera, puerto de 
 ## Notas para Christian / Jager
 - Pantalla final (12 s desde 13:07): huecos para «vídeo siguiente» a la izquierda (el Alcasec del 06/12) y «suscribirse» a la derecha.
 - Sin marca de agua en el vídeo: la pone Christian desde Studio.
-- El enlace de Infobae del 05/12 lleva en la dirección el nombre del colaborador de televisión, que el vídeo no nombra. Si se prefiere no mostrarlo, se puede quitar ese enlace: los datos que aporta también salen en EFE (04/12) y El Independiente (05/12).
+- Quitado de la descripción el enlace de Infobae del 05/12 (su URL nombra al colaborador de televisión, que el vídeo no nombra); decisión de Operaciones, 27/12.
