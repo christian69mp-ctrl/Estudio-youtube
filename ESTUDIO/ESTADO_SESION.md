@@ -787,3 +787,5 @@ Reparto asignado:
 - 27/12 22:05 · HP v7 (12:14) revisada: el tramo del 195 está bien, audio limpio, duración OK. Lista a falta de la foto del cruce (Christian) más 2 retoques menores (legibilidad del rojo sobre la foto y caras). La v8 se aprueba cuando llegue la foto.
 
 - 27/12 22:25 · APROBADO Y ENVIADO A CHRISTIAN: Aviación v5c (13:48, voz Pepe García, cifras 30/287 verificadas en las págs. 20 y 34, sin bandas negras). 362 MB. CM: pedida la v12.1 (CANTABRIA y «¿?» cortados).
+
+- 27/12 22:40 · ⚠ Aviación v5c RETIRADA por veracidad: el United 800 (BOS-DEN) fue el 23/12/2026, no en Nochebuena (lo detectó Aviación y lo comprobé en Fox Business, AvWeb y Aerocorner). Pedida la v6 (3 frases de voz y ~6 filas). Avisado Christian: que no use la v5c.

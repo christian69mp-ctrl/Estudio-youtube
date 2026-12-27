@@ -5,7 +5,7 @@
 ## ✅ PILOTOS APROBADOS POR OPERACIONES (pendientes del OK de Christian, D-058)
 - 27/12 · **Explica · «Tienes 20 HORAS: un asteroide cae en España»** (v10, 12:13). Enviado por el chat. Miniatura A «PASÓ EN 2008» / B «ALÉJATE» (ESTUDIO/PROMPTS_GEMINI_MINIATURAS_PILOTOS.md). Ficha: CANALES/jager-explica/VIDEOS/2026-12-26_piloto-asteroide-20-horas/PUBLICACION.md. Propuesta: viernes 01/01 a las 19:00. ☐
 - 27/12 · **Stickman · «Los tratamientos médicos más ASQUEROSOS»** (piloto M, 8:37). Enviado por el chat. Miniatura A «TE LO COMÍAS» / B «1924». Propuesta: viernes 01/01 a las 19:00. ☐
-- 27/12 · **Aviación · «10 MINUTOS sin piloto despierto rumbo a Sevilla»** (v5c, 13:48). Enviado por el chat. Miniatura A «NO ABRE» / B «SOLO». Propuesta: viernes 01/01 a las 19:00. ☐
+- 27/12 · **Aviación · «10 MINUTOS sin piloto despierto rumbo a Sevilla»** — ⚠ LA v5c NO VALE (error de fecha: dice «Nochebuena / 24-12» y el United 800 fue el 23/12/2026). Va la v6 corregida, pendiente de revisión. Miniatura A «NO ABRE» / B «SOLO». Propuesta: viernes 01/01 a las 19:00. ☐
 - En revisión: CM Alcasec v12.1 · Aviación v5 · HP v7 (falta la foto del cruce) · Archivos v3.
 
 ## ⭐ RITMO NUEVO (D-ESTUDIO-056 + enmienda, 26/12): 1 LARGO POR SEMANA Y POR CANAL, TODOS EL MISMO DÍA
