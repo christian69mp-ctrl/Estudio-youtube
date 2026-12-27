@@ -250,7 +250,7 @@ PLAN2 = {
 'CIERRE': [
  dict(sub='Él pasó la vida devolviendo los nombres a los muertos.', planos=[P(SAQD, 'kb_out')], sfx='none', intencion='Epílogo: la pirámide que restauró, al aire libre.'),
  dict(sub='Tres mil años después, alguien intenta devolverle el suyo.', planos=[P(CART, 'kb_in')], sfx='hit', intencion='La última imagen es un nombre en piedra.'),
- dict(sub='', planos=[P('FINAL', 'end', 'ARCHIVOS SAGRADOS')], sfx='boom', intencion='Marca.'),
+ dict(sub='', planos=[P('FINAL', 'end')], sfx='boom', intencion='Marca.'),
  dict(sub='', planos=[P('CREDITOS', 'none')], sfx='none', intencion='Créditos de imagen (regla de créditos).'),
 ],
 }
@@ -299,7 +299,7 @@ RITOS1, RITOS2, LIBRO = 'cma_128297.jpg', 'cma_128298.jpg', 'cma_94344.jpg'
 ESCARAB, AMUL_AMON, RAM_AM = 'cma_94392.jpg', 'aic_140848.jpg', 'aic_64165.jpg'
 ANILLO_R2, ESC_PTAH, OSTR_R2, REL_RAM = 'aic_141219.jpg', 'aic_134203.jpg', 'cma_153630.jpg', 'cma_138686.jpg'
 USERKAF, REL_SAQ1, REL_SAQ2, REL_NYANKH = 'cma_149594.jpg', 'aic_120368.jpg', 'aic_120365.jpg', 'cma_112312.jpg'
-ATAUD, LOC_TY, LOC_STEP = 'cma_93984.jpg', 'loc_2004666762.jpg', 'loc_2019637353.jpg'
+ATAUD, LOC_TY, LOC_STEP = 'cma_93984.jpg', 'loc_ty_c.jpg', 'loc_step_c.jpg'
 
 ALT_FALTA[G1856] = (LOC_TY, True, 'foto de 1867 del interior de una tumba de Saqqara (Library of Congress), base de la recreación')
 ALT_FALTA[SENET_IMG] = (SENET_M, True, 'caja de juego de senet real (Met, CC0)')
@@ -347,7 +347,7 @@ OVR = {
     ('CAP3', 5): _p(('cma_94018.jpg', 'kb_in')),
     ('CAP3', 19): _p((SER6, 'kb_out')),
     ('CAP4', 4): _p((LOC_TY, 'kb_in')),
-    ('CAP4', 13): _p(('ESQ:2', 'esq', 'REINA ISETNOFRET')),
+    ('CAP4', 13): _p(('ESQ:2', 'esq')),
     ('CAP4', 15): _p((TESORO, 'punch', 'JAEMUASET')),
     ('CAP4', 20): _p((CANOP_A, 'pan_r', 'VASOS CANOPOS'), (CANOP_B, 'kb_in')),
     ('CAP4', 21): _p((ESCARAB, 'kb_in'), (AMUL_AMON, 'plx')),

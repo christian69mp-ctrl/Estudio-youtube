@@ -214,9 +214,9 @@ def documento(clave, t, dur):
     pw, ph = 1560, 680; px, py = (W - pw) // 2, (H - ph) // 2 + int((1 - a) * 14)
     pan = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(pan)
     d.rounded_rectangle((px, py, px + pw, py + ph), 18, fill=(46, 34, 22, int(235 * a)), outline=AMB + (int(230 * a),), width=4)
-    ew = d.textlength(etiqueta, font=F(FT, 34)) + 44
+    ew = d.textlength(etiqueta, font=F(FT, 38)) + 44
     d.rounded_rectangle((px + 40, py - 26, px + 40 + ew, py + 26), 10, fill=AMB + (int(255 * a),))
-    d.text((px + 62, py), etiqueta, font=F(FT, 34), fill=(20, 12, 6, int(255 * a)), anchor='lm')
+    d.text((px + 62, py), etiqueta, font=F(FT, 38), fill=(20, 12, 6, int(255 * a)), anchor='lm')
     d.text((px + pw / 2, py + 84), tit, font=F(FT, 46), fill=AMB + (int(255 * a),), anchor='mm')
     d.line((px + 160, py + 120, px + pw - 160, py + 120), fill=AMB + (int(120 * a),), width=2)
     vis = min(len(lineas), 1 + int(t / 0.9))
@@ -235,7 +235,7 @@ def esquema(etapa, t, dur):
         for i, y in enumerate(range(300, H, 34)):   # estratos de roca rayados
             d.line((0, y + 6 * math.sin(i), W, y - 6 * math.cos(i)), fill=(184, 156, 112), width=2)
         d.rectangle((0, 0, W, 296), fill=(236, 220, 184)); d.line((0, 298, W, 298), fill=(90, 60, 30), width=5)
-        d.text((60, 250), 'SUPERFICIE · TABBET EL-GEISH (SAQQARA SUR)', font=F(FS, 34), fill=(90, 60, 30))
+        d.text((60, 250), 'SUPERFICIE · TABBET EL-GEISH (SAQQARA SUR)', font=F(FS, 38), fill=(90, 60, 30))
         _ESQ['base'] = b
     im = _ESQ['base'].copy(); d = ImageDraw.Draw(im, 'RGBA'); TIN = (70, 40, 16); ROJ = (150, 28, 20)
     X0, X1, Y0, M = 560, 680, 298, 52            # pozo: 11 m × 52 px/m
@@ -248,18 +248,18 @@ def esquema(etapa, t, dur):
         for m in range(0, 12):   # regla de profundidad
             y = Y0 + m * M
             if y <= Y0 + prof * k + 1:
-                d.line((X0 - 40, y, X0 - 12, y), fill=TIN, width=3); d.text((X0 - 52, y), f'{m} m', font=F(FS, 28), fill=TIN, anchor='rm')
+                d.line((X0 - 40, y, X0 - 12, y), fill=TIN, width=3); d.text((X0 - 52, y), f'{m} m', font=F(FS, 36), fill=TIN, anchor='rm')
         if etapa == 1: d.text((X1 + 40, Y0 + prof * k), f'{11 * k:.0f} METROS', font=F(FT, 64), fill=ROJ, anchor='lm')
     def sarco(x, y, w, h, nombre, a=1.0, roj=False):
         d.rounded_rectangle((x, y, x + w, y + h), 10, fill=(190, 120, 110, int(255 * a)) if not roj else (150, 98, 90, int(255 * a)), outline=TIN + (int(255 * a),), width=4)
         d.line((x + 12, y + 14, x + w - 12, y + 14), fill=TIN + (int(200 * a),), width=2)
-        if nombre: d.text((x + w / 2, y - 14), nombre, font=F(FT, 34), fill=PERG + (int(255 * a),), anchor='mb')
+        if nombre: d.text((x + w / 2, y - 14), nombre, font=F(FT, 38), fill=PERG + (int(255 * a),), anchor='mb')
     if etapa >= 2:   # cámara 1 con dos sarcófagos de granito rosa
         a = eout(t / 0.5) if etapa == 2 else 1
         cx0, cy0, cx1, cy1 = X1, Y0 + prof - 150, X1 + 620, Y0 + prof + 30
         d.rectangle((cx0, cy0, cx1, cy1), fill=(44, 28, 14, int(255 * a)))
         sarco(cx0 + 50, cy1 - 86, 230, 70, 'Isetnofret', a); sarco(cx0 + 330, cy1 - 86, 230, 70, 'Jaemuaset', a)
-        d.text((cx0 + 310, cy0 - 18), 'CÁMARA 1 · GRANITO ROSA', font=F(FS, 32), fill=TIN + (int(255 * a),), anchor='mb')
+        d.text((cx0 + 310, cy0 - 18), 'CÁMARA 1 · GRANITO ROSA', font=F(FS, 36), fill=TIN + (int(255 * a),), anchor='mb')
     if etapa >= 3:   # cámara 2 sellada
         a = eout(t / 0.5) if etapa == 3 else 1
         sx0, sy0, sx1, sy1 = X0 - 520, Y0 + prof - 140, X0, Y0 + prof + 30
@@ -269,8 +269,8 @@ def esquema(etapa, t, dur):
         sarco(sx0 + 70, sy1 - 80, 220, 64, 'Jaemuaset', a, roj=True)
         for i in range(4):
             x = sx0 + 330 + i * 34; d.rounded_rectangle((x, sy1 - 60, x + 24, sy1 - 8), 8, fill=(232, 222, 200, int(255 * a)), outline=TIN + (int(255 * a),), width=2)
-        d.text((sx0 + 260, sy0 - 18), 'CÁMARA 2 · SELLADA', font=F(FS, 32), fill=ROJ + (int(255 * a),), anchor='mb')
-        d.text((sx0 + 400, sy1 + 40), 'vasos canopos · amuletos', font=F(FS, 28), fill=TIN + (int(255 * a),), anchor='mm')
+        d.text((sx0 + 190, sy0 - 18), 'CÁMARA 2 · SELLADA', font=F(FS, 36), fill=ROJ + (int(255 * a),), anchor='mb')
+        d.text((sx0 + 400, sy1 + 40), 'vasos canopos · amuletos', font=F(FS, 36), fill=TIN + (int(255 * a),), anchor='mm')
     if etapa >= 4:   # los dos con su nombre
         a = eout(t / 0.4)
         for (x, y, w, h) in ((X1 + 330, Y0 + prof - 56, 230, 70), (X0 - 450, Y0 + prof - 50, 220, 64)):
@@ -281,11 +281,28 @@ def esquema(etapa, t, dur):
     z = foco[2] * (1 + 0.04 * ease(t / dur)); cw, ch = W / z, H / z
     x0 = min(max(0, foco[0] - cw / 2), W - cw); y0 = min(max(0, foco[1] - ch / 2), H - ch)
     out = im.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))
-    ImageDraw.Draw(out).text((W - 40, 40), 'RECREACIÓN', font=F(FS, 28), fill=(90, 60, 30, 180), anchor='ra')   # regla de créditos: solo «RECREACIÓN», discreto
+    ImageDraw.Draw(out).text((W - 40, 40), 'RECREACIÓN', font=F(FS, 36), fill=(90, 60, 30, 180), anchor='ra')   # regla de créditos: solo «RECREACIÓN», discreto
     return out
 
 
 _LG = {}
+ST = 0.7   # stinger de marca al principio de cada tarjeta de capítulo (siempre el mismo diseño)
+def stinger_frame(t, dur):
+    """logo pequeño que entra con giro del aro y destello y sale hacia la tarjeta: 0,7 s"""
+    if 'av' not in _LG: logo_frame(0.5, 1.0)
+    im = fondo_oscuro().copy().convert('RGBA'); u = t / dur
+    sc = 0.6 + 0.4 * eout(u / 0.45) + 0.25 * max(0, (u - 0.75) / 0.25) ** 2; sz = int(300 * sc)
+    a = min(1, u / 0.15) * (1 - max(0, (u - 0.8) / 0.2))
+    l = _LG['av'].resize((sz, sz), Image.LANCZOS); l.putalpha(l.getchannel('A').point(lambda v: int(v * a)))
+    im.alpha_composite(l, ((W - sz) // 2, (H - sz) // 2)); d = ImageDraw.Draw(im); r = sz // 2 + 12
+    d.arc((W // 2 - r, H // 2 - r, W // 2 + r, H // 2 + r), -90, -90 + 360 * min(1, u / 0.55), fill=AMB + (int(255 * a),), width=5)
+    if 0.35 < u < 0.6:
+        g = Image.new('L', (W, H), 0); k = 1 - abs(u - 0.47) / 0.13
+        ImageDraw.Draw(g).ellipse((W // 2 - r - 60, H // 2 - r - 60, W // 2 + r + 60, H // 2 + r + 60), fill=int(120 * k)); g = g.filter(ImageFilter.GaussianBlur(50))
+        im = Image.composite(Image.new('RGBA', (W, H), (255, 230, 170, 255)), im, g)
+    return im.convert('RGB')
+
+
 def logo_frame(t, dur, final=False):
     """logo original (avatar) en círculo con aro dorado: entra con escala y gira el aro; en el final, con el nombre del canal"""
     if 'av' not in _LG:
@@ -357,7 +374,7 @@ def linea(clave, t, dur):
         for k, (yr, txt) in enumerate(extra):
             xm = X(ys[0]) + (X(ys[1]) - X(ys[0])) * (yr - ys[0]) / (ys[1] - ys[0]); d.line((xm, Y - 22, xm, Y + 22), fill=TIN + (255,), width=4)
             al = 'rt' if k == 0 else 'lt'; xo = -10 if k == 0 else 10
-            d.text((xm + xo, Y + 36), f'{yr}', font=F(FT, 40), fill=TIN + (235,), anchor=al); d.text((xm + xo, Y + 84), txt, font=F(FS, 32), fill=(110, 60, 30, 235), anchor=al)
+            d.text((xm + xo, Y + 36), f'{yr}', font=F(FT, 40), fill=TIN + (235,), anchor=al); d.text((xm + xo, Y + 84), txt, font=F(FS, 36), fill=(110, 60, 30, 235), anchor=al)
     orden = list(range(len(pts))) if not rev else list(range(len(pts)))[::-1]
     dur_v = dur * 0.75
     for j, i in enumerate(orden):
@@ -439,8 +456,8 @@ def texto_pantalla(im, txt, t, dur):
     f = F(FS, 44) if peq else F(FT, 88 if len(txt) < 16 else 64)
     y = (150 if not peq else 120) + (1 - a) * 10
     if txt.startswith('HIPÓTESIS') or txt.startswith('TRADICIÓN'):
-        d.rounded_rectangle((60, 60, 60 + d.textlength(txt, font=F(FS, 34)) + 40, 110), 6, fill=(20, 14, 8, int(200 * a)))
-        d.text((80, 66), txt, font=F(FS, 34), fill=AMB + (int(255 * a),)); return im
+        d.rounded_rectangle((60, 60, 60 + d.textlength(txt, font=F(FS, 38)) + 40, 110), 6, fill=(20, 14, 8, int(200 * a)))
+        d.text((80, 66), txt, font=F(FS, 38), fill=AMB + (int(255 * a),)); return im
     d.text((W / 2, y), txt, font=f, fill=(AMB if not peq else PERG) + (int(255 * a),), anchor='mt', stroke_width=4 if not peq else 2, stroke_fill=(0, 0, 0, int(210 * a)))
     return im
 
@@ -465,7 +482,7 @@ def subtitulo(im, sub, t, dur):
 
 def rotulo_recreacion(im, fuente_txt=None):
     d = ImageDraw.Draw(im, 'RGBA'); txt = fuente_txt or 'RECREACIÓN'
-    d.text((W - 40, 40), txt, font=F(FS, 28), fill=(240, 230, 210, 170), anchor='ra')
+    d.text((W - 40, 40), txt, font=F(FS, 36), fill=(240, 230, 210, 170), anchor='ra')
     return im
 
 
@@ -498,7 +515,7 @@ def expandir(cap):
             nw += 1
             if nw % 2 == 0: sfx = sfx.replace('whoosh', 'none')
         img0 = planos[0][0]
-        if img0.startswith(('CARD', 'LOGO', 'FINAL', 'CREDITOS')): d = 2.6 if img0.startswith('CARD') else (1.6 if img0 == 'LOGO' else (4.5 if img0 == 'CREDITOS' else 3.2))
+        if img0.startswith(('CARD', 'LOGO', 'FINAL', 'CREDITOS')): d = 3.3 if img0.startswith('CARD') else (1.6 if img0 == 'LOGO' else (4.5 if img0 == 'CREDITOS' else 3.2))
         elif V and idx in V: d = V[idx][1]
         else: d = PL.dur(sub, sfx)
         planos = [(img, mov, txt if not (sustituido(img) and not sustituido(img)[1]) else '') for img, mov, txt in planos]
@@ -526,7 +543,7 @@ def render_cap(cap):
         for i in range(n):
             t = i / FPS; u = (i / max(1, n - 1)) if p['parte'][1] == 1 else (p['parte'][0] + i / max(1, n - 1)) / 2
             tsub = t + (p['parte'][0] * p['d']); dsub = p['d'] * p['parte'][1]
-            if img.startswith('CARD'): fr = tarjeta(img.split(':', 1)[1], t, p['d'])
+            if img.startswith('CARD'): fr = stinger_frame(t, ST) if t < ST else tarjeta(img.split(':', 1)[1], t - ST, p['d'] - ST)
             elif img == 'NEGRO': fr = Image.new('RGB', (W, H), NEG)
             elif img in ('LOGO', 'FINAL'): fr = logo_frame(t, p['d'], final=(img == 'FINAL'))
             elif img == 'CREDITOS': fr = creditos_frame(t, p['d'])

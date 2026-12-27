@@ -103,6 +103,17 @@ def logo_sting():
     return 0.5 * np.sin(2 * np.pi * 55 * t) * np.exp(-6 * t) + 0.22 * np.sin(2 * np.pi * 880 * t) * np.exp(-9 * t) + 0.16 * np.sin(2 * np.pi * 1320 * t) * np.exp(-12 * t)
 
 
+def sting_capitulo(j):
+    """5 variantes del sonido del stinger (tono, timbre y ataque distintos) para que no se repita"""
+    n = int(1.0 * SR); t = np.arange(n) / SR; rng = np.random.default_rng(100 + j)
+    f0 = [49, 55, 41, 62, 46, 52][j % 6]; arm = [(2, 3), (3, 5), (2, 5), (4, 6), (3, 4), (2, 6)][j % 6]
+    sub = np.sin(2 * np.pi * (f0 + 30 * np.exp(-t * 18)) * t) * np.exp(-t * 5)
+    bri = sum(np.sin(2 * np.pi * f0 * 8 * h * t + h) for h in arm) * np.exp(-t * (8 + 2 * j)) * 0.12
+    sw = np.convolve(rng.standard_normal(n), np.ones(40) / 40, mode='same') * np.clip(t / 0.25, 0, 1) * np.exp(-np.maximum(0, t - 0.25) * 14) * 0.25
+    x = np.roll(0.55 * sub + bri, int(0.3 * SR)) * (np.arange(n) > 0.3 * SR) + sw
+    return 0.6 * x / (np.abs(x).max() + 1e-9)
+
+
 def familia(tipo, img):
     """sonido de la hoja de plan → familia; el foley sale de lo que se ve (regla 4)"""
     galeria = any(k in img for k in ('Serapeum', 'Sacrophag', 'Stones', 'G1856', 'ovedc', 'Pl._', 'Diagram', 'ESQ'))
@@ -153,14 +164,16 @@ def montar():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', crudo], check=True)
     # 2) línea de tiempo desde el plan (misma partición y redondeo que render.py)
     import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import render as R
-    t0 = 0.0; ev = []; silencios = []; bloques = []; cortes = 0; voces = []
+    t0 = 0.0; ev = []; silencios = []; bloques = []; cortes = 0; voces = []; stingers = []
     for c in CAPS:
         e = json.load(open(f'{CL}/{c}_eventos.json')); a0 = t0; tl = t0; V = R.tiempos_voz(c)
         for p in R.expandir(c):
             nfr = int(round(p['d'] * 30)); cortes += 1
             if p['parte'][0] == 0 and p['idx'] in V: voces.append((tl, c, V[p['idx']][0], V[p['idx']][2]))
+            if p['img'].startswith('CARD') and p['parte'][0] == 0: stingers.append(tl)
             for k in p['sfx'].split('+'):
                 if k == 'silence': silencios.append(tl)
+                elif p['img'].startswith('CARD') and k not in ('none', ''): ev.append((tl + 0.7, k, p['img']))
                 elif k == 'logo': ev.append((tl, 'logo', p['img']))
                 elif k and k != 'none': ev.append((tl, k, p['img']))
             tl += nfr / 30
@@ -180,6 +193,8 @@ def montar():
     for t, n, k, img, _ in asign:
         if n is None: continue
         x = logo_sting() if n == 'logo_sintonia' else B[n][1]; i = int(t * SR); fx[i:i + len(x)] += x; auditoria.append((t, n))
+    for j, t in enumerate(stingers):   # stinger de marca: mismo diseño visual, sonido distinto en cada capítulo
+        x = sting_capitulo(j); i = int(t * SR); fx[i:i + len(x)] += x
     fx = fx[:len(mus)]
     # auditoría (se adjunta a la puerta B+)
     filas = ['# Auditoría de SFX · piloto Jaemuaset', '', f'Cortes: {cortes} · con SFX: {len(auditoria)} ({100 * len(auditoria) / cortes:.0f} %) · en seco: {cortes - len(auditoria)}',
@@ -204,9 +219,14 @@ def montar():
     rms = np.sqrt(np.mean(vz[np.abs(vz) > 0.01] ** 2) + 1e-12); vz *= 0.1 / rms          # voz a ~ −20 dBFS RMS
     env = np.convolve(np.abs(vz), np.ones(int(0.25 * SR)) / int(0.25 * SR), mode='same')
     thr = np.percentile(env[env > 0.005], 50) if np.any(env > 0.005) else 1.0
-    duck = 1 - 0.72 * np.clip(env / thr, 0, 1)
-    duck = np.convolve(duck, np.ones(int(0.12 * SR)) / int(0.12 * SR), mode='same')
-    mezcla = 0.42 * duck * mus / (np.abs(mus).max() + 1e-9) + 0.6 * (0.55 + 0.45 * duck) * fx + vz
+    act = np.clip(env / thr, 0, 1)
+    # mantener el ducking 0,9 s tras cada frase (sin bombeo entre frases) y suavizar entrada y salida
+    ds = act[::48]; k = int(0.9 * SR / 48); pad = np.concatenate([np.zeros(k), ds])
+    win = np.lib.stride_tricks.sliding_window_view(pad, k + 1).max(1)      # máximo de los últimos 0,9 s (release)
+    act = np.repeat(win, 48)[:len(act)]; act = np.pad(act, (0, max(0, len(env) - len(act))))
+    act = np.convolve(act, np.ones(int(0.35 * SR)) / int(0.35 * SR), mode='same')
+    duck = 1 - 0.62 * act                                           # ≈ −8 dB bajo la voz
+    mezcla = 0.30 * duck * mus / (np.abs(mus).max() + 1e-9) + 0.55 * (0.6 + 0.4 * duck) * fx + vz
     mezcla = np.stack([mezcla, mezcla], 1)
     pre = f'{CL}/mezcla_pre.wav'
     with wave.open(pre, 'w') as w:
