@@ -1,2 +1,2 @@
-Alcasec 2 (WAYRA) · v11 · 13:21 · 1080p30 · −14,8 LUFS / −2,6 dBTP
-vidIQ uploadId: 0a438b3b-2295-4fa8-83d3-624c1ab3730a (sustituye a v10 e732d61f-… y v10.1 b4670992-…). Se refresca con vidiq_video_upload uploadId.
+Alcasec 2 (WAYRA) · v12 · 13:21 · 1080p30 · −14,8 LUFS / −2,6 dBTP
+vidIQ uploadId: 024427a0-fd1d-4430-a4a6-a58260b63fdc (sustituye a v10, v10.1 y v11). Se refresca con vidiq_video_upload uploadId.

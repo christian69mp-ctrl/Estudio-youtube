@@ -192,7 +192,7 @@ def stinger(img, t):
     img = img.copy(); img.alpha_composite(L); return img
 
 
-ESC = 0.84
+ESC = 0.82
 def encuadre(img):
     """Reduce el gráfico y lo sube para dejar libre la franja de subtítulos (los títulos nunca pisan el subtítulo)."""
     w2, h2 = int(W * ESC), int(HH * ESC)
@@ -373,22 +373,30 @@ def _render_parte(p, i, k0, n, total_n, enc, tx, big=False):
 
 def _final_frames(enc, n, u0, D):
     import motor as MO
-    bg = Image.open(os.path.join(M, 'fotos', 'CELDA_F_553836.jpg')).convert('RGB'); bg = ImageOps.fit(bg, (W, HH)).filter(ImageFilter.GaussianBlur(3))
-    bg = Image.blend(bg, Image.new('RGB', (W, HH), (0, 0, 0)), 0.45)
+    bg = Image.open(os.path.join(M, 'fotos', 'PUERTO_NOCHE_F_3541607.jpg')).convert('RGB'); bg = ImageOps.fit(bg, (W, HH)).filter(ImageFilter.GaussianBlur(6))
+    bg = Image.blend(bg, Image.new('RGB', (W, HH), (0, 0, 0)), 0.25)
     big = bg.resize((int(W * 1.15), int(HH * 1.15)), Image.BILINEAR); lg0 = _logo()
+    fK = MF.font(MF.FA, 64); fS = MF.font(MF.FA, 56)
     for k in range(n):
         t = u0 + k / FPS; z = 1.0 + 0.12 * (t / D)
-        cw, ch = big.width / z / 1.15 * 1.0, big.height / z / 1.15
+        cw, ch = big.width / z / 1.15, big.height / z / 1.15
         cx = big.width / 2 + 40 * math.sin(t * 0.25); cy = big.height / 2
-        fr = big.crop((int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))).resize((W, HH), Image.BILINEAR)
-        img = MO.pantalla_final(fr.convert('RGBA'), t, D, {})
-        a = B1.ease(t / 0.8); sc = (1.25 - 0.25 * B1.ease(t / 0.6)) * (1 + 0.025 * math.sin(t * 2.2)); sz = int(250 * sc)
+        img = big.crop((int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))).resize((W, HH), Image.BILINEAR).convert('RGB')
+        a = B1.ease(t / 0.8); d = ImageDraw.Draw(img, 'RGBA')
+        d.rectangle([0, 0, W, HH], fill=(0, 0, 0, int(60 * a)))
+        # huecos de la pantalla final de YouTube (vídeo a la izquierda, suscribirse a la derecha)
+        d.rounded_rectangle([170, 420, 1070, 926], radius=18, outline=(255, 255, 255, int(150 * a)), width=4)
+        d.ellipse([1300, 470, 1700, 870], outline=(255, 255, 255, int(150 * a)), width=4)
+        d.text((620, 380), 'SIGUIENTE CASO', font=fK, fill=(255, 205, 0, int(255 * a)), anchor='mm')
+        d.text((1500, 920), 'SUSCRÍBETE', font=fS, fill=(255, 255, 255, int(255 * a)), anchor='mm')
+        # logo GRANDE centrado encima de los huecos, con entrada, latido y aros
+        sc = (1.3 - 0.3 * B1.ease(t / 0.6)) * (1 + 0.025 * math.sin(t * 2.2)); sz = int(300 * sc)
         lg = lg0.resize((sz, sz), Image.BILINEAR); lg.putalpha(lg.getchannel('A').point(lambda v: int(v * a)))
-        cxl, cyl = 1500, 175; d = ImageDraw.Draw(img, 'RGBA')
+        cxl, cyl = W // 2, 185
         for j in range(2):
-            r = 150 + j * 18; a0 = (t * 90 * (1 if j else -1) + j * 90) % 360
-            d.arc([cxl - r, cyl - r, cxl + r, cyl + r], a0, a0 + 230, fill=((226, 38, 46) if j else (255, 205, 0)) + (int(210 * a),), width=6)
-        img.alpha_composite(lg, (cxl - sz // 2, cyl - sz // 2))
+            r = 172 + j * 20; a0 = (t * 90 * (1 if j else -1) + j * 90) % 360
+            d.arc([cxl - r, cyl - r, cxl + r, cyl + r], a0, a0 + 230, fill=((226, 38, 46) if j else (255, 205, 0)) + (int(210 * a),), width=7)
+        img = img.convert('RGBA'); img.alpha_composite(lg, (cxl - sz // 2, cyl - sz // 2))
         enc.stdin.write(np.asarray(img.convert('RGB')).tobytes())
 
 
@@ -517,7 +525,7 @@ def final():
     js = json.loads(m[m.rindex('{'):m.rindex('}') + 1])
     af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,"
           "alimiter=limit=0.70:level=false:attack=0.5:release=50")
-    sal = os.path.join(SAL, 'alcasec2_CON_VOZ_v11.mp4')
+    sal = os.path.join(SAL, 'alcasec2_CON_VOZ_v12.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', pre, '-map', '0:v', '-map', '0:a', '-c:v', 'copy', '-af', af, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', sal], check=True)
     m2 = subprocess.run(['ffmpeg', '-hide_banner', '-i', sal, '-vn', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
     j2 = json.loads(m2[m2.rindex('{'):m2.rindex('}') + 1]); print(sal, 'LUFS', j2['input_i'], 'TP', j2['input_tp'])

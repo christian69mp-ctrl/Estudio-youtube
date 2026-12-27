@@ -60,3 +60,7 @@ Actualizado: 2026-10-26
   - pantalla final con logo animado y fondo en movimiento;
   - stingers confirmados.
   Enviada a Operaciones (vidIQ 0a438b3b-…). Pendiente: veredicto de Operaciones, título y miniatura, B+ y OK de Christian.
+- 27/12 21:20: Alcasec 2 **v12** (la «v10.2» de Operaciones):
+  - cruces título/subtítulo contados con `MONTAJE/cruces_titulo_subtitulo.py`: v10 = 273 fotogramas en 4 planos → v12 = 0 (gráficos encuadrados al 82 %, borde inferior en 900 px; subtítulo en 940-1010 px);
+  - tarjeta final con el logo grande centrado y animado, y fondo en movimiento.
+  Enviada (vidIQ 024427a0-…). Revisión diaria de Drive del 27/12: sin novedades de Jager para Código Mafia.
