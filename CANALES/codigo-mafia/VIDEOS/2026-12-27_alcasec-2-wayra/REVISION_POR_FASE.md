@@ -84,5 +84,13 @@ Preguntas: ¿es profesional? · ¿lo harían así los grandes? · ¿capta, engan
   - el fondo se elige equilibrando el uso: cada fila toma el clip menos usado de su banco, y el máximo de repeticiones pasa de unas 17 a 7, en tramos distintos del clip.
 - **Veredicto:** NO se entrega; sigue la iteración.
 
+### v6 (27/12) · 15:07 · audio −14,5 LUFS / −1,2 dBTP · 206 clips completos
+- **¿Profesional?** Sí en ritmo y variedad: ya casi no se repiten planos, entran la escritura a mano en «cartas», la enfermería real en «28 personas» y la valla en la parte de la prisión.
+- **Fallos:**
+  - tres clips nuevos son demasiado oscuros o confusos: un móvil casi negro, un pasillo negro y un móvil que parece un papel;
+  - esos clips dejan negros en 6:12, 6:16 y 7:32, y un «UN MÓVIL» que no se entiende en 1:44.
+- **Arreglo (v7):** fuera esos tres clips; solo se vuelven a renderizar las 27 filas cuyo fondo cambia.
+- **¿Como los grandes?** Más cerca, pero falta archivo real del caso, y la Audiencia Nacional sale con vista genérica de Madrid mientras no lleguen las fotos de Wikimedia.
+
 ## 5. Sonido · 6. Título y miniatura · 7. Short
 - Pendiente.
