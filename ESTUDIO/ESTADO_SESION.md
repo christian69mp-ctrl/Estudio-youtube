@@ -765,3 +765,5 @@ Reparto asignado:
 - 27/12 20:25 · Archivos v2 (11:26) revisada: NO PASA. Subtítulos y títulos ilegibles (serif pequeña sin contorno); falta el logo tras el gancho y los stingers; plano «SIN TUMBA» vacío. Aprobado el tramo extra de ~50 s «Cómo se demuestra de quién es una tumba» (~350 créditos de voz, verificando antes los títulos de Jaemuaset).
 
 - 27/12 20:30 · CM v10.1: marca OK, pero NO PASA: los títulos siguen pisando los subtítulos (0:03, 5:52) y el logo final es pequeño. Pedida la v10.2 con detección por script.
+
+- 27/12 20:35 · HP v5 (11:29) revisada: NO PASA. Las dos líneas de algunos títulos se solapan, hay textos cortados (MAJADAHONDA, 38 TESTIGOS) y los subtítulos son pequeños. Material real del caso: 11,4 %. PEDIR A CHRISTIAN: Commons «Carrer Joaquin Costa - Carrer de Borriana, València 02.jpg» (Dorieo, CC BY-SA 4.0) + 2-3 fotos de la categoría «Carrer Joaquín Costa (València)».
