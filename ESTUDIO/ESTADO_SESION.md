@@ -785,3 +785,5 @@ Reparto asignado:
 - 27/12 21:45 · APROBADO Y ENVIADO A CHRISTIAN: Stickman piloto M (8:37, voz Manu Arias, 0 saltos, n.º 7 corregido). 363 MB por el chat.
 
 - 27/12 22:05 · HP v7 (12:14) revisada: el tramo del 195 está bien, audio limpio, duración OK. Lista a falta de la foto del cruce (Christian) más 2 retoques menores (legibilidad del rojo sobre la foto y caras). La v8 se aprueba cuando llegue la foto.
+
+- 27/12 22:25 · APROBADO Y ENVIADO A CHRISTIAN: Aviación v5c (13:48, voz Pepe García, cifras 30/287 verificadas en las págs. 20 y 34, sin bandas negras). 362 MB. CM: pedida la v12.1 (CANTABRIA y «¿?» cortados).
