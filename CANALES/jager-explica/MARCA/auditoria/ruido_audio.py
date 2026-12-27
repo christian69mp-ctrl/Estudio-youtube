@@ -11,4 +11,5 @@ r = np.array([t[1] for t in tabla]); f = np.array([t[2] for t in tabla])
 print(f'ventanas: {len(tabla)} · RMS medio {r.mean():.1f} dB · máx {r.max():.1f} dB · planitud media {f.mean():.3f} · máx {f.max():.2f}')
 print('tramos de ruido fuerte (RMS > −15 dB y planitud > 0,25):', malos if malos else 'NINGUNO')
 for a, b in [(26, 52), (655, 682)]:
+    if b > len(r): continue
     print(f'{a}-{b} s: RMS máx {r[a:b].max():.1f} dB · planitud máx {f[a:b].max():.2f}')
