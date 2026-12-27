@@ -729,3 +729,9 @@ Reparto asignado:
 - Turno: Archivos ahora → HP después. Próxima prueba de la API: 09:16 Madrid (trig_01JS8JEQaL6UdgooyRRmk3Qd).
 - 06:16 CORRECCIÓN: el 200 de upload era un acierto de caché (Example.jpg). Los archivos reales dan 429 por IP (comprobado aquí y en Archivos, 1 petición cada uno). Pausa total también para upload. Plan B: Christian descarga las listas de Archivos (Drive) y de HP (Drive, pendiente del enlace).
 - 09:16 Madrid: la API de Wikimedia sigue en 429 (3.er intento). Modo upload descartado (también 429). Próxima y última prueba automática: 15:16 Madrid. Plan B manual vigente.
+
+### 27/12/2026 ~12:10 — Christian ve los pilotos: dos normas nuevas
+- Enviados de nuevo a Christian (los pidió): HP v3 (reencodado a 374 MB) y Explica v4. Ninguno está aprobado.
+- Queja 1: el mismo SFX en todas las transiciones → «REGLA DE VARIEDAD SONORA» en GUIA_EDICION_EPICA + puerta de audio en control-calidad-video (cb65012). Comunicada a los 6 chats.
+- Queja 2: créditos de imagen en la esquina inferior derecha → «REGLA DE CRÉDITOS DE IMAGEN»: a la descripción y al rótulo final (6e5b51d). Comunicada a los 6 chats.
+- Fallo propio: mi revisión fue solo visual (hojas de contactos); a partir de ahora escucho el audio antes de entregar.
