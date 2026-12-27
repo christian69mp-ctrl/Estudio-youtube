@@ -175,321 +175,369 @@ Cada medida afina la línea. Primero sabes que choca con la Tierra.
 Luego, en qué mitad. Luego, en qué país.
 
 45
-00:03:29,776 --> 00:03:34,547
-En nuestro experimento, a las tres de la mañana, la línea cruza la península.
+00:03:29,776 --> 00:03:33,609
+Pero, ¿cómo pueden saber dónde va a caer algo que casi ni se ve?
 
 46
-00:03:34,597 --> 00:03:38,007
-Los organismos de defensa planetaria avisan a los gobiernos
+00:03:33,659 --> 00:03:40,473
+Cada vez que un telescopio ve el punto, apunta dos datos: dónde está en el cielo y a qué hora exacta.
 
 47
-00:03:38,057 --> 00:03:42,328
-y Protección Civil recibe un mensaje que nadie había recibido nunca.
+00:03:40,523 --> 00:03:45,682
+Para describir una órbita hacen falta seis números. Cada observación da dos.
 
 48
-00:03:42,378 --> 00:03:47,225
-Imagina que Lucía duerme. Su móvil, en la mesilla, todavía no ha sonado.
+00:03:45,732 --> 00:03:51,559
+Con tres observaciones ya se puede calcular una órbita. Con cientos, se afina muchísimo.
 
 49
-00:03:47,275 --> 00:03:49,690
-Mañana le toca llevar al niño al colegio.
+00:03:51,609 --> 00:03:56,082
+Pero ninguna medida es perfecta. Siempre queda un pequeño margen de error.
 
 50
-00:03:49,740 --> 00:03:56,499
-Con cada nueva medida, los ordenadores dibujan sobre el mapa una franja: los sitios donde podría caer.
+00:03:56,132 --> 00:04:03,770
+Y aquí está el truco: en lugar de calcular una sola órbita, los ordenadores calculan miles. Asteroides virtuales, todos compatibles con las medidas.
 
 51
-00:03:56,549 --> 00:04:02,722
-Al principio cruza medio planeta. Hora a hora se va estrechando, como cuando haces zoom en el móvil.
+00:04:03,820 --> 00:04:15,525
+En su versión más sencilla, los hacen avanzar en el tiempo y cuentan cuántos chocan. Si de cada cien chocan tres, la probabilidad de impacto es del tres por ciento.
 
 52
-00:04:02,772 --> 00:04:07,745
-En 2008, la NASA llegó a calcular la zona de caída con tanta precisión
+00:04:15,575 --> 00:04:22,643
+Eso es lo que pasó con 2024 YR4: durante unas semanas, una parte de esos asteroides virtuales caía sobre la Tierra.
 
 53
-00:04:07,795 --> 00:04:10,769
-que meses después la usaron como mapa del tesoro.
+00:04:22,693 --> 00:04:26,398
+Y donde caen, dibujan la franja.
 
 54
-00:04:10,819 --> 00:04:15,906
-Una búsqueda guiada por esos cálculos encontró los primeros meteoritos en el desierto.
+00:04:26,448 --> 00:04:33,017
+Cada nueva medida elimina los que ya no encajan. La nube se encoge… y la franja se estrecha.
 
 55
-00:04:15,956 --> 00:04:22,900
-Primero de Portugal a Cataluña. Luego, más estrecha. Y empieza a pasar por encima de ciudades.
+00:04:33,067 --> 00:04:46,864
+Con 2008 TC3, menos de una hora después de recibir los primeros datos, la NASA predijo que entraría sobre el norte de Sudán hacia las 2:46 de la madrugada. Entró a las 2:45 y 40 segundos.
 
 56
-00:04:22,950 --> 00:04:28,649
-Mientras tanto, cerca de Roma, se encienden las luces de la oficina de defensa planetaria de Europa.
+00:04:47,514 --> 00:04:50,609
+Ya no era una probabilidad. Era una cita.
 
 57
-00:04:28,699 --> 00:04:35,931
-Allí, y en su equivalente de la NASA en California, cruzan las medidas de todos los telescopios.
+00:04:50,659 --> 00:04:55,430
+En nuestro experimento, a las tres de la mañana, la línea cruza la península.
 
 58
-00:04:35,981 --> 00:04:38,430
-Y hacen dos cálculos: la órbita exacta y el riesgo.
+00:04:55,480 --> 00:04:58,890
+Los organismos de defensa planetaria avisan a los gobiernos
 
 59
-00:04:38,480 --> 00:04:42,986
-Dos equipos, a nueve horas de diferencia, comprobando el trabajo del otro.
+00:04:58,940 --> 00:05:03,211
+y Protección Civil recibe un mensaje que nadie había recibido nunca.
 
 60
-00:04:43,536 --> 00:04:49,123
-Porque, en un caso así, equivocarse en un decimal significa equivocarse de país.
+00:05:03,261 --> 00:05:08,108
+Imagina que Lucía duerme. Su móvil, en la mesilla, todavía no ha sonado.
 
 61
-00:04:52,173 --> 00:04:56,774
-A estas alturas, todo el mundo hace la misma pregunta: ¿dónde va a caer?
+00:05:08,158 --> 00:05:10,573
+Mañana le toca llevar al niño al colegio.
 
 62
-00:04:57,424 --> 00:05:02,212
-Pero los científicos están obsesionados con otra: ¿cómo de grande es?
+00:05:10,623 --> 00:05:17,382
+Con cada nueva medida, los ordenadores dibujan sobre el mapa una franja: los sitios donde podría caer.
 
 63
-00:05:02,263 --> 00:05:04,539
-Porque ese dato lo cambia todo. Y es justo el más difícil de saber.
+00:05:17,432 --> 00:05:23,605
+Al principio cruza medio planeta. Hora a hora se va estrechando, como cuando haces zoom en el móvil.
 
 64
-00:05:04,590 --> 00:05:14,898
-Desde tan lejos, un asteroide es solo un punto de luz. Uno pequeño y brillante se parece mucho a uno grande y oscuro.
+00:05:23,655 --> 00:05:28,628
+En 2008, la NASA llegó a calcular la zona de caída con tanta precisión
 
 65
-00:05:14,948 --> 00:05:19,520
-2008 TC3 medía unos cuatro metros: como una furgoneta.
+00:05:28,679 --> 00:05:31,652
+que meses después la usaron como mapa del tesoro.
 
 66
-00:05:19,570 --> 00:05:25,451
-¿Y qué le pasó? Que nunca tocó el suelo: explotó a 37 kilómetros de altura,
+00:05:31,703 --> 00:05:36,789
+Una búsqueda guiada por esos cálculos encontró los primeros meteoritos en el desierto.
 
 67
-00:05:25,501 --> 00:05:32,606
-con la energía de una bomba pequeña, sobre un desierto vacío. Después se recogieron unos seiscientos meteoritos.
+00:05:36,840 --> 00:05:43,783
+Primero de Portugal a Cataluña. Luego, más estrecha. Y empieza a pasar por encima de ciudades.
 
 68
-00:05:32,656 --> 00:05:36,747
-¿Y por qué explotan en el aire en vez de chocar? Por la velocidad.
+00:05:43,833 --> 00:05:49,532
+Mientras tanto, cerca de Roma, se encienden las luces de la oficina de defensa planetaria de Europa.
 
 69
-00:05:36,797 --> 00:05:42,691
-Una roca así entra a decenas de miles de kilómetros por hora y aplasta el aire que tiene delante.
+00:05:49,582 --> 00:05:56,814
+Allí, y en su equivalente de la NASA en California, cruzan las medidas de todos los telescopios.
 
 70
-00:05:42,741 --> 00:05:45,595
-Ese aire comprimido se calienta muchísimo.
+00:05:56,864 --> 00:05:59,313
+Y hacen dos cálculos: la órbita exacta y el riesgo.
 
 71
-00:05:45,645 --> 00:05:50,502
-Y no por el roce: por la compresión, como se calienta una bomba de bici al inflarla.
+00:05:59,364 --> 00:06:03,869
+Dos equipos, a nueve horas de diferencia, comprobando el trabajo del otro.
 
 72
-00:05:50,552 --> 00:05:56,629
-La presión acaba rompiendo la roca en pedazos, y toda su energía se libera de golpe, en el cielo.
+00:06:04,419 --> 00:06:10,006
+Porque, en un caso así, equivocarse en un decimal significa equivocarse de país.
 
 73
-00:05:56,679 --> 00:06:03,414
-Si nuestra roca fuera así, España tendría el amanecer más espectacular de su historia… y poco más.
+00:06:13,056 --> 00:06:17,657
+A estas alturas, todo el mundo hace la misma pregunta: ¿dónde va a caer?
 
 74
-00:06:04,065 --> 00:06:06,186
-Pero, ¿y si fuera más grande?
+00:06:18,308 --> 00:06:23,096
+Pero los científicos están obsesionados con otra: ¿cómo de grande es?
 
 75
-00:06:06,236 --> 00:06:09,950
-Vamos con el caso que da miedo de verdad, porque también pasó.
+00:06:23,146 --> 00:06:25,423
+Porque ese dato lo cambia todo. Y es justo el más difícil de saber.
 
 76
-00:06:10,000 --> 00:06:14,015
-15 de febrero de 2013. Cheliábinsk, Rusia.
+00:06:25,473 --> 00:06:35,782
+Desde tan lejos, un asteroide es solo un punto de luz. Uno pequeño y brillante se parece mucho a uno grande y oscuro.
 
 77
-00:06:14,066 --> 00:06:19,768
-Una roca de unos 17 a 20 metros entra en la atmósfera. Nadie la había visto venir.
+00:06:35,832 --> 00:06:40,404
+2008 TC3 medía unos cuatro metros: como una furgoneta.
 
 78
-00:06:19,818 --> 00:06:23,910
-¿Te acuerdas del punto ciego? Llegaba justo desde la dirección del Sol.
+00:06:40,454 --> 00:06:46,335
+¿Y qué le pasó? Que nunca tocó el suelo: explotó a 37 kilómetros de altura,
 
 79
-00:06:23,960 --> 00:06:27,632
-Explotó en el cielo con un destello más brillante que el Sol.
+00:06:46,385 --> 00:06:53,489
+con la energía de una bomba pequeña, sobre un desierto vacío. Después se recogieron unos seiscientos meteoritos.
 
 80
-00:06:27,682 --> 00:06:31,648
-Y la gente hizo lo que haríamos todos: correr a la ventana a mirar.
+00:06:53,539 --> 00:06:57,631
+¿Y por qué explotan en el aire en vez de chocar? Por la velocidad.
 
 81
-00:06:32,698 --> 00:06:35,359
-Minutos después llegó la onda expansiva.
+00:06:57,681 --> 00:07:03,575
+Una roca así entra a decenas de miles de kilómetros por hora y aplasta el aire que tiene delante.
 
 82
-00:06:35,409 --> 00:06:41,242
-Rompió los cristales de unos 7.200 edificios. Hubo casi 1.500 heridos.
+00:07:03,625 --> 00:07:06,479
+Ese aire comprimido se calienta muchísimo.
 
 83
-00:06:41,792 --> 00:06:46,083
-Y aquí está el dato que tienes que recordar: ninguno fue por la roca.
+00:07:06,529 --> 00:07:11,385
+Y no por el roce: por la compresión, como se calienta una bomba de bici al inflarla.
 
 84
-00:06:46,133 --> 00:06:50,337
-Casi todos fueron por los cristales de las ventanas a las que se habían asomado.
+00:07:11,436 --> 00:07:17,513
+La presión acaba rompiendo la roca en pedazos, y toda su energía se libera de golpe, en el cielo.
 
 85
-00:06:50,388 --> 00:06:56,658
-Ahora imagina eso sobre Madrid, Sevilla o Valencia. Con aviso, la historia cambia por completo.
+00:07:17,563 --> 00:07:24,298
+Si nuestra roca fuera así, España tendría el amanecer más espectacular de su historia… y poco más.
 
 86
-00:06:59,708 --> 00:07:04,875
-A las nueve de la mañana, el móvil de Lucía suena con un pitido que no ha oído nunca.
+00:07:24,948 --> 00:07:27,069
+Pero, ¿y si fuera más grande?
 
 87
-00:07:04,925 --> 00:07:07,402
-Es una alerta de Protección Civil.
+00:07:27,119 --> 00:07:30,833
+Vamos con el caso que da miedo de verdad, porque también pasó.
 
 88
-00:07:07,452 --> 00:07:13,052
-El mensaje es corto: posible caída de un objeto en el cielo a primera hora de la tarde.
+00:07:30,883 --> 00:07:34,899
+15 de febrero de 2013. Cheliábinsk, Rusia.
 
 89
-00:07:13,102 --> 00:07:17,800
-Aléjese de las ventanas. No se asome. Quédese en el interior.
+00:07:34,949 --> 00:07:40,652
+Una roca de unos 17 a 20 metros entra en la atmósfera. Nadie la había visto venir.
 
 90
-00:07:17,850 --> 00:07:22,831
-¿Evacuar una ciudad entera en tres horas? Imposible, y peligroso.
+00:07:40,702 --> 00:07:44,794
+¿Te acuerdas del punto ciego? Llegaba justo desde la dirección del Sol.
 
 91
-00:07:22,881 --> 00:07:27,112
-Para una roca de este tamaño, lo que salva vidas es mucho más simple:
+00:07:44,844 --> 00:07:48,515
+Explotó en el cielo con un destello más brillante que el Sol.
 
 92
-00:07:27,162 --> 00:07:30,554
-no estar detrás de un cristal cuando llegue la onda.
+00:07:48,566 --> 00:07:52,532
+Y la gente hizo lo que haríamos todos: correr a la ventana a mirar.
 
 93
-00:07:30,604 --> 00:07:35,596
-Lucía hace lo que haría cualquiera con un poco de cabeza. Baja las persianas.
+00:07:53,582 --> 00:07:56,243
+Minutos después llegó la onda expansiva.
 
 94
-00:07:35,646 --> 00:07:39,884
-Llena un par de botellas de agua, por si se va la luz. Busca la linterna.
+00:07:56,293 --> 00:08:02,126
+Rompió los cristales de unos 7.200 edificios. Hubo casi 1.500 heridos.
 
 95
-00:07:39,934 --> 00:07:43,709
-Y elige el sitio de la casa sin ventanas: el pasillo.
+00:08:02,676 --> 00:08:06,967
+Y aquí está el dato que tienes que recordar: ninguno fue por la roca.
 
 96
-00:07:43,759 --> 00:07:48,530
-Su hijo pregunta si puede verlo. Ella le dice que sí… por la tele.
+00:08:07,017 --> 00:08:11,221
+Casi todos fueron por los cristales de las ventanas a las que se habían asomado.
 
 97
-00:07:48,580 --> 00:07:54,125
-En la calle, el tráfico se para. Los colegios mandan a los niños a los pasillos.
+00:08:11,271 --> 00:08:17,542
+Ahora imagina eso sobre Madrid, Sevilla o Valencia. Con aviso, la historia cambia por completo.
 
 98
-00:07:54,175 --> 00:08:00,050
-Y millones de personas, por primera vez en su vida, miran el cielo a la vez esperando algo.
+00:08:20,592 --> 00:08:25,758
+A las nueve de la mañana, el móvil de Lucía suena con un pitido que no ha oído nunca.
 
 99
-00:08:03,100 --> 00:08:08,831
-Pero falta la pregunta que todos tenemos en la cabeza: ¿y si fuera de los que destruyen ciudades?
+00:08:25,808 --> 00:08:28,285
+Es una alerta de Protección Civil.
 
 100
-00:08:08,881 --> 00:08:17,433
-Hay un caso así en la historia moderna. En 1908, en Tunguska, en plena Siberia, algo explotó en el aire sobre un bosque.
+00:08:28,335 --> 00:08:33,936
+El mensaje es corto: posible caída de un objeto en el cielo a primera hora de la tarde.
 
 101
-00:08:17,483 --> 00:08:23,889
-La roca medía unos 50 o 60 metros y estalló a entre 5 y 10 kilómetros de altura.
+00:08:33,986 --> 00:08:38,684
+Aléjese de las ventanas. No se asome. Quédese en el interior.
 
 102
-00:08:23,939 --> 00:08:29,567
-Derribó unos 30 millones de árboles en 2.150 kilómetros cuadrados.
+00:08:38,734 --> 00:08:43,715
+¿Evacuar una ciudad entera en tres horas? Imposible, y peligroso.
 
 103
-00:08:29,617 --> 00:08:32,960
-Más de tres veces la superficie del municipio de Madrid.
+00:08:43,765 --> 00:08:47,996
+Para una roca de este tamaño, lo que salva vidas es mucho más simple:
 
 104
-00:08:33,010 --> 00:08:35,592
-Por suerte, allí no vivía casi nadie.
+00:08:48,045 --> 00:08:51,438
+no estar detrás de un cristal cuando llegue la onda.
 
 105
-00:08:35,642 --> 00:08:42,572
-Aquí viene la buena noticia: los grandes son los más fáciles de ver. Los vigilamos con años de antelación.
+00:08:51,488 --> 00:08:56,480
+Lucía hace lo que haría cualquiera con un poco de cabeza. Baja las persianas.
 
 106
-00:08:42,622 --> 00:08:48,935
-En 2024 se descubrió uno de unos 60 metros, 2024 YR4.
+00:08:56,530 --> 00:09:00,768
+Llena un par de botellas de agua, por si se va la luz. Busca la linterna.
 
 107
-00:08:48,985 --> 00:08:56,562
-Durante unas semanas, la probabilidad de que chocara en 2032 llegó al 3,1 %. El mundo se asustó.
+00:09:00,818 --> 00:09:04,593
+Y elige el sitio de la casa sin ventanas: el pasillo.
 
 108
-00:08:56,612 --> 00:09:00,634
-Siguieron observándolo… y en menos de un mes quedó descartado.
+00:09:04,643 --> 00:09:09,414
+Su hijo pregunta si puede verlo. Ella le dice que sí… por la tele.
 
 109
-00:09:00,684 --> 00:09:03,664
-Y si alguno viniera de verdad, ya sabemos qué hacer.
+00:09:09,464 --> 00:09:15,009
+En la calle, el tráfico se para. Los colegios mandan a los niños a los pasillos.
 
 110
-00:09:03,714 --> 00:09:12,389
-En 2022, la NASA estrelló a propósito una nave contra un asteroide para ver si podía desviarlo.
+00:09:15,059 --> 00:09:20,934
+Y millones de personas, por primera vez en su vida, miran el cielo a la vez esperando algo.
 
 111
-00:09:12,439 --> 00:09:16,738
-Cambió su órbita 32 minutos. El objetivo era cambiarla poco más de un minuto.
+00:09:23,984 --> 00:09:29,715
+Pero falta la pregunta que todos tenemos en la cabeza: ¿y si fuera de los que destruyen ciudades?
 
 112
-00:09:16,788 --> 00:09:22,825
-Para eso hacen falta años de aviso, no horas. Por eso los que llegan con 20 horas son siempre pequeños.
+00:09:29,765 --> 00:09:38,317
+Hay un caso así en la historia moderna. En 1908, en Tunguska, en plena Siberia, algo explotó en el aire sobre un bosque.
 
 113
-00:09:22,875 --> 00:09:29,449
-Las tres y cuarto de la tarde. Lucía está en el pasillo de casa, lejos de las ventanas, con su hijo.
+00:09:38,367 --> 00:09:44,773
+La roca medía unos 50 o 60 metros y estalló a entre 5 y 10 kilómetros de altura.
 
 114
-00:09:29,499 --> 00:09:32,743
-Fuera, media España mira al cielo por la tele.
+00:09:44,823 --> 00:09:50,451
+Derribó unos 30 millones de árboles en 2.150 kilómetros cuadrados.
 
 115
-00:09:32,793 --> 00:09:40,243
-Un destello cruza la península de oeste a este.
+00:09:50,501 --> 00:09:53,844
+Más de tres veces la superficie del municipio de Madrid.
 
 116
-00:09:40,293 --> 00:09:44,443
-Durante un segundo, en Madrid hay dos soles.
+00:09:53,894 --> 00:09:56,476
+Por suerte, allí no vivía casi nadie.
 
 117
-00:09:45,493 --> 00:09:47,106
-Silencio.
+00:09:56,526 --> 00:10:03,456
+Aquí viene la buena noticia: los grandes son los más fáciles de ver. Los vigilamos con años de antelación.
 
 118
-00:09:47,156 --> 00:09:55,685
-Y entonces, el estruendo: la onda llega, las ventanas vibran… y aguantan. O se rompen, pero no hay nadie detrás.
+00:10:03,506 --> 00:10:09,819
+En 2024 se descubrió uno de unos 60 metros, 2024 YR4.
 
 119
-00:09:55,735 --> 00:10:00,097
-Esa noche, cientos de personas saldrían al campo a buscar meteoritos.
+00:10:09,868 --> 00:10:17,445
+Durante unas semanas, la probabilidad de que chocara en 2032 llegó al 3,1 %. El mundo se asustó.
 
 120
-00:10:00,147 --> 00:10:06,198
-En 2008, en Sudán, lo hicieron 45 estudiantes y profesores de la Universidad de Jartum.
+00:10:17,495 --> 00:10:21,517
+Siguieron observándolo… y en menos de un mes quedó descartado.
 
 121
-00:10:06,248 --> 00:10:14,064
-Con un científico del Instituto SETI, en tres días encontraron los primeros quince. Aquí, a lo mejor, alguno cae en tu pueblo.
+00:10:21,567 --> 00:10:24,547
+Y si alguno viniera de verdad, ya sabemos qué hacer.
 
 122
-00:10:14,114 --> 00:10:21,978
-La lección de 2008 y de 2013 es la misma: si algún día te avisan, no mires por la ventana. Aléjate de ella.
+00:10:24,597 --> 00:10:33,272
+En 2022, la NASA estrelló a propósito una nave contra un asteroide para ver si podía desviarlo.
 
 123
-00:10:22,028 --> 00:10:24,577
-¿Y tú qué harías con 20 horas de aviso? Te leo en los comentarios.
+00:10:33,322 --> 00:10:37,622
+Cambió su órbita 32 minutos. El objetivo era cambiarla poco más de un minuto.
 
 124
-00:10:24,627 --> 00:10:31,101
+00:10:37,671 --> 00:10:43,709
+Para eso hacen falta años de aviso, no horas. Por eso los que llegan con 20 horas son siempre pequeños.
+
+125
+00:10:43,758 --> 00:10:50,333
+Las tres y cuarto de la tarde. Lucía está en el pasillo de casa, lejos de las ventanas, con su hijo.
+
+126
+00:10:50,382 --> 00:10:53,627
+Fuera, media España mira al cielo por la tele.
+
+127
+00:10:53,676 --> 00:11:01,127
+Un destello cruza la península de oeste a este.
+
+128
+00:11:01,176 --> 00:11:05,327
+Durante un segundo, en Madrid hay dos soles.
+
+129
+00:11:06,377 --> 00:11:07,990
+Silencio.
+
+130
+00:11:08,040 --> 00:11:16,569
+Y entonces, el estruendo: la onda llega, las ventanas vibran… y aguantan. O se rompen, pero no hay nadie detrás.
+
+131
+00:11:16,618 --> 00:11:20,981
+Esa noche, cientos de personas saldrían al campo a buscar meteoritos.
+
+132
+00:11:21,031 --> 00:11:27,082
+En 2008, en Sudán, lo hicieron 45 estudiantes y profesores de la Universidad de Jartum.
+
+133
+00:11:27,132 --> 00:11:34,948
+Con un científico del Instituto SETI, en tres días encontraron los primeros quince. Aquí, a lo mejor, alguno cae en tu pueblo.
+
+134
+00:11:34,997 --> 00:11:42,862
+La lección de 2008 y de 2013 es la misma: si algún día te avisan, no mires por la ventana. Aléjate de ella.
+
+135
+00:11:42,911 --> 00:11:45,461
+¿Y tú qué harías con 20 horas de aviso? Te leo en los comentarios.
+
+136
+00:11:45,511 --> 00:11:51,985
 Y si te ha gustado mirar hacia arriba, suscríbete: el próximo experimento ya está en marcha.
