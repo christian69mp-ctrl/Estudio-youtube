@@ -1,12 +1,12 @@
 CRÉDITOS DE IMAGEN · Te avisan: un asteroide caerá en España dentro de 20 horas
 
-- 2023 CX1 entrando en la atmósfera sobre el norte de Francia, «Sar2667» (Wikimedia Commons) · CC BY-SA 4.0 · autor [PENDIENTE: confirmar en Commons]
 - Antena de Goldstone (NASA/JPL), California · NASA · dominio público
 - Asteroide 2012 DA14 visto desde Australia (2013) · NASA · dominio público
 - Bólido real sobre el mar de Bering (2018), satélite Terra · NASA · dominio público
 - Control de misión de la NASA (archivo) · NASA · dominio público
 - Equipo de DART (NASA/APL), 2022 · NASA · dominio público
 - Globo: NASA Blue Marble (CC BY-SA 3.0) · límites: Natural Earth (dominio público)
+- Gráfico propio: compresión del aire ante una roca (forma: modelo 3D de Bennu, NASA)
 - Ilustración de asteroides (NASA) · NASA · dominio público
 - La península desde la ISS · NASA · dominio público
 - Límites: Natural Earth (dominio público) · círculo de superficie equivalente
@@ -23,13 +23,11 @@ CRÉDITOS DE IMAGEN · Te avisan: un asteroide caerá en España dentro de 20 ho
 - NASA · dominio público
 - Oficina de Defensa Planetaria de la NASA · NASA · dominio público
 - Perseidas · NASA · dominio público
-- Pixabay · AlexKopeykin
 - Pixabay · AlfLucio
 - Pixabay · BreakDownPictures
 - Pixabay · Carlos_Bonilla_Miranda
 - Pixabay · ChristianBodhi
 - Pixabay · Kanenori
-- Pixabay · LaDoncella
 - Pixabay · Life-Of-Vids
 - Pixabay · Matthias_Groeneveld
 - Pixabay · Natures_Embrace
@@ -40,12 +38,12 @@ CRÉDITOS DE IMAGEN · Te avisan: un asteroide caerá en España dentro de 20 ho
 - Pixabay · antonlukin
 - Pixabay · conte_public
 - Pixabay · erickizarra
-- Pixabay · flutie8211
 - Pixabay · gorokhov_yura
 - Pixabay · harambewashere2016
 - Pixabay · u_9527拾叁
 - Pixabay · yogobunny
 - Tunguska, árboles derribados: expedición de Leonid Kulik (1927-1930), Wikimedia Commons · dominio público
+- WestNL (Pixabay, fotograma del vídeo id 88507) · Pixabay Content License
 - Órbita del asteroide Didymos (NASA) · NASA · dominio público
 
 Sonido: banco propio del estudio (síntesis propia). Música: propia.
