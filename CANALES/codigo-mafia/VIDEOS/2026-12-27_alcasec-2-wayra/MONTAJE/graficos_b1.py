@@ -37,31 +37,51 @@ def salida(img, nombre=None):
 
 # ------------------------------------------------------------------ fila 5 · puerta de contenedor genérica con linterna
 def contenedor(u):
-    """Puerta trasera de un contenedor genérico (sin naviera), de noche, barrida por una linterna."""
-    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
-    fondo = np.stack([14 + 0 * x, 16 + 0 * x, 22 + 0 * x], -1)
-    img = Image.fromarray(fondo.astype(np.uint8)).convert('RGBA')
-    dw, dh = 1500 * S, 1000 * S; x0, y0 = (W - dw) / 2, H * 0.10
-    yy, xx = np.mgrid[0:dh, 0:dw].astype(np.float32)
-    onda = (np.sin(xx / (dw / 34) * math.pi * 2) * 0.5 + 0.5) ** 0.7
-    base = np.array([150, 46, 36], np.float32) * (0.62 + 0.38 * onda[..., None]) * (0.85 + 0.3 * ruido(dh, dw, 50, 3, 71)[..., None])
-    ox = ruido(dh, dw, 20, 4, 72); m = (ox > 0.64)[..., None]; base = base * (1 - 0.4 * m) + np.array([110, 62, 30]) * 0.4 * m
-    puerta = Image.fromarray(np.dstack([base.clip(0, 255), np.full((dh, dw), 255)]).astype(np.uint8), 'RGBA'); d = ImageDraw.Draw(puerta)
-    d.rectangle([0, 0, dw - 1, dh - 1], outline=(70, 22, 18, 255), width=26 * S); d.line([(dw / 2, 0), (dw / 2, dh)], fill=(40, 12, 10, 255), width=10 * S)
-    for bx in (dw * 0.20, dw * 0.38, dw * 0.62, dw * 0.80):
-        d.rectangle([bx - 11 * S, 20 * S, bx + 11 * S, dh - 20 * S], fill=(92, 92, 96, 255)); d.rectangle([bx - 11 * S, 20 * S, bx - 4 * S, dh - 20 * S], fill=(140, 140, 145, 255))
-        d.rounded_rectangle([bx - 28 * S, dh * 0.50, bx + 28 * S, dh * 0.62], radius=8 * S, fill=(110, 110, 116, 255))
-        d.rectangle([bx + 10 * S, dh * 0.555, bx + 70 * S, dh * 0.575], fill=(120, 120, 126, 255))
-    d.text((dw * 0.06, dh * 0.10), 'XXXU 000000 0', font=F(FIB, 54), fill=(240, 236, 226, 235), anchor='lm')
-    d.text((dw * 0.06, dh * 0.17), '45G1', font=F(FIB, 44), fill=(240, 236, 226, 210), anchor='lm')
-    d.text((dw * 0.56, dh * 0.10), 'MAX. GROSS  30.480 KG', font=F(FI, 30), fill=(240, 236, 226, 190), anchor='lm')
-    d.rounded_rectangle([dw * 0.62 + 30 * S, dh * 0.60, dw * 0.62 + 62 * S, dh * 0.70], radius=6 * S, fill=(235, 196, 20, 255))
-    img.alpha_composite(puerta, (int(x0), int(y0)))
-    cx = W * (0.18 + 0.64 * ease(u)); cy = H * 0.52
-    haz = np.exp(-(((x - cx) / (W * 0.20)) ** 2 + ((y - cy) / (H * 0.34)) ** 2))
-    luz = 0.22 + 1.05 * haz
-    a = np.asarray(img.convert('RGB'), np.float32) * luz[..., None]
-    a += np.array([255, 240, 210]) * 0.10 * haz[..., None] ** 3
+    """Contenedor genérico (sin naviera) en tres cuartos, sobre el muelle de noche; una linterna barre la puerta."""
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32); hz = H * 0.70
+    cielo = np.stack([10 + 8 * (y / H), 13 + 10 * (y / H), 20 + 14 * (y / H)], -1)
+    suelo = hormigon(H, W, 131, (70, 72, 76)) * (0.25 + 0.75 * ((y - hz) / (H - hz)).clip(0, 1)[..., None] * 0.5)
+    base = np.where((y > hz)[..., None], suelo, cielo)
+    img = Image.fromarray(base.clip(0, 255).astype(np.uint8)).convert('RGBA'); d = ImageDraw.Draw(img)
+    # luces lejanas de la terminal
+    for k in range(18):
+        lx = W * (0.02 + 0.055 * k); d.ellipse([lx - 4 * S, hz - 120 * S - 30 * S * (k % 3), lx + 4 * S, hz - 112 * S - 30 * S * (k % 3)], fill=(255, 190, 110, 200))
+    # geometría: puerta (frente) a la izquierda, costado que se aleja a la derecha
+    fx0, fx1, fy0, fy1 = W * 0.18, W * 0.50, H * 0.22, hz + 40 * S
+    sx1, sy0, sy1 = W * 0.92, H * 0.30, hz - 10 * S
+    rojo = (150, 48, 38)
+    costado = [(fx1, fy0), (sx1, sy0), (sx1, sy1), (fx1, fy1)]
+    d.polygon(costado, fill=(110, 36, 30, 255))
+    for k in range(1, 34):  # nervaduras del costado, con perspectiva
+        t = k / 34; xx = fx1 + (sx1 - fx1) * t; ya = fy0 + (sy0 - fy0) * t; yb = fy1 + (sy1 - fy1) * t
+        d.line([(xx, ya), (xx, yb)], fill=(135, 44, 36, 255) if k % 2 else (82, 26, 22, 255), width=max(2, int(10 * S * (1 - t * 0.6))))
+    d.rectangle([fx0, fy0, fx1, fy1], fill=rojo + (255,))
+    for k in range(1, 12): d.line([(fx0 + (fx1 - fx0) * k / 12, fy0), (fx0 + (fx1 - fx0) * k / 12, fy1)], fill=(128, 40, 32, 255), width=4 * S)
+    d.rectangle([fx0, fy0, fx1, fy1], outline=(60, 20, 16, 255), width=18 * S); d.line([((fx0 + fx1) / 2, fy0), ((fx0 + fx1) / 2, fy1)], fill=(40, 12, 10, 255), width=7 * S)
+    for cxp, cyp in ((fx0, fy0), (fx1, fy0), (fx0, fy1), (fx1, fy1), (sx1, sy0), (sx1, sy1)):  # cantoneras
+        d.rectangle([cxp - 18 * S, cyp - 16 * S, cxp + 18 * S, cyp + 16 * S], fill=(70, 70, 74, 255))
+    for bx in [fx0 + (fx1 - fx0) * t for t in (0.16, 0.36, 0.64, 0.84)]:  # barras de cierre y manillas
+        d.rectangle([bx - 8 * S, fy0 + 20 * S, bx + 8 * S, fy1 - 20 * S], fill=(150, 150, 156, 255))
+        d.rounded_rectangle([bx - 20 * S, fy0 + (fy1 - fy0) * 0.52, bx + 20 * S, fy0 + (fy1 - fy0) * 0.60], radius=6 * S, fill=(120, 120, 126, 255))
+        d.rectangle([bx + 8 * S, fy0 + (fy1 - fy0) * 0.555, bx + 52 * S, fy0 + (fy1 - fy0) * 0.575], fill=(130, 130, 136, 255))
+    d.text((fx0 + 40 * S, fy0 + 60 * S), 'XXXU 000000 0', font=F(FIB, 40), fill=(238, 234, 224, 235), anchor='lm')
+    d.text((fx0 + 40 * S, fy0 + 110 * S), '45G1', font=F(FIB, 34), fill=(238, 234, 224, 210), anchor='lm')
+    bx3 = fx0 + (fx1 - fx0) * 0.64; d.rounded_rectangle([bx3 + 16 * S, fy0 + (fy1 - fy0) * 0.60, bx3 + 40 * S, fy0 + (fy1 - fy0) * 0.68], radius=5 * S, fill=(235, 196, 20, 255))
+    # sombra de contacto en el suelo
+    sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).polygon([(fx0 - 20 * S, fy1), (fx1, fy1 + 10 * S), (sx1 + 30 * S, sy1 + 10 * S), (sx1, sy1)], fill=(0, 0, 0, 200))
+    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(14 * S)))
+    # linterna: cono volumétrico desde abajo a la izquierda + mancha definida en la puerta
+    cx = fx0 + (fx1 - fx0) * (0.15 + 0.7 * ease(u)); cy = fy0 + (fy1 - fy0) * 0.50
+    a = np.asarray(img.convert('RGB'), np.float32)
+    amb = 0.42
+    spot = np.exp(-(((x - cx) / (175 * S)) ** 2 + ((y - cy) / (150 * S)) ** 2) ** 2)
+    borde = np.exp(-(((x - cx) / (300 * S)) ** 2 + ((y - cy) / (260 * S)) ** 2))
+    luz = amb + 1.25 * spot + 0.35 * borde
+    a = a * luz[..., None]
+    ox, oy = -60 * S, H + 40 * S  # origen de la linterna (fuera de cuadro)
+    ang = np.arctan2(y - oy, x - ox) - np.arctan2(cy - oy, cx - ox); dist = np.hypot(x - ox, y - oy) / np.hypot(cx - ox, cy - oy)
+    cono = np.exp(-(ang / 0.07) ** 2) * (dist < 1.0) * dist * 0.18
+    a += np.array([255, 244, 220]) * cono[..., None] * 60 / 255 * 255 / 60
     return Image.fromarray(a.clip(0, 255).astype(np.uint8))
 
 
@@ -80,8 +100,8 @@ def calendario(u, meses=(('FEBRERO', 28, 6), ('MARZO', 31, 6))):
             idx = n + sum(m[1] for m in meses[:k])
             if idx < tachados:
                 r = np.random.default_rng(idx); j1, j2 = r.normal(0, 4 * S, 2)
-                d.line([(cx - 34 * S, cy - 30 * S + j1), (cx + 34 * S, cy + 30 * S + j2)], fill=(200, 20, 20, 230), width=7 * S)
-                d.line([(cx + 34 * S, cy - 30 * S + j2), (cx - 34 * S, cy + 30 * S + j1)], fill=(200, 20, 20, 230), width=7 * S)
+                d.line([(cx - 26 * S, cy - 24 * S + j1), (cx + 26 * S, cy + 24 * S + j2)], fill=(200, 30, 30, 150), width=4 * S)
+                d.line([(cx + 26 * S, cy - 24 * S + j2), (cx - 26 * S, cy + 24 * S + j1)], fill=(200, 30, 30, 150), width=4 * S)
         pegar_con_sombra(img, p, (W * (0.29 + 0.42 * k), H * 0.57), (-3, 2.5)[k], off=(20, 30), blur=30, opac=0.7)
     return titular(img, 'FEBRERO · MARZO')
 
@@ -106,19 +126,35 @@ def figura(h, col):
     return im
 
 
-def siluetas(u, total=28, encendidas=28, titulo='28 INTERNOS'):
-    fondo = hormigon(H, W, 101, (54, 56, 62)) * luz_flexo(H, W, W * 0.5, H * 0.5, W * 0.6, 0.3, 1.1)[..., None]
-    img = Image.fromarray(fondo.clip(0, 255).astype(np.uint8)).convert('RGBA')
-    cols = 14 if total > 14 else total; filas = math.ceil(total / cols); hf = int((300 if filas == 1 else 230) * S)
+def ficha_interno(n, marcado, seed, etiqueta='INTOXICADO', quien='INTERNO'):
+    w, h = 190 * S, 240 * S; p = papel(w, h, (244, 241, 232), seed, 0.02); d = ImageDraw.Draw(p)
+    d.rectangle([12 * S, 12 * S, w - 12 * S, 168 * S], fill=(64, 66, 72, 255))
+    cx = w / 2; d.ellipse([cx - 30 * S, 40 * S, cx + 30 * S, 100 * S], fill=(26, 27, 30, 255)); d.pieslice([cx - 62 * S, 100 * S, cx + 62 * S, 230 * S], 180, 360, fill=(26, 27, 30, 255))
+    d.rectangle([12 * S, 12 * S, w - 12 * S, 168 * S], outline=(0, 0, 0, 70), width=2 * S)
+    d.text((w / 2, 200 * S), f'{quien} {n:02d}', font=F(FMB, 22), fill=(40, 38, 34, 255), anchor='mm')
+    if marcado:  # marco rojo y cinta con la etiqueta (no una X: no se insinúa nada que no sea el dato)
+        d.rectangle([12 * S, 12 * S, w - 12 * S, 168 * S], outline=(205, 25, 25, 255), width=7 * S)
+        d.rectangle([12 * S, 128 * S, w - 12 * S, 166 * S], fill=(205, 25, 25, 235))
+        d.text((w / 2, 147 * S), etiqueta, font=F(FIB, 19), fill=(255, 255, 255, 255), anchor='mm')
+    return p
+
+
+def siluetas(u, total=28, encendidas=28, titulo='28 INTERNOS', etiqueta='INTOXICADO', quien='INTERNO'):
+    base = G.textura_corcho2(H, W) * luz_flexo(H, W, W * 0.5, H * 0.5, W * 0.6, 0.30, 1.2)[..., None] * np.array([1.0, 0.95, 0.86])
+    img = Image.fromarray(base.clip(0, 255).astype(np.uint8)).convert('RGBA')
+    cols = 7 if total > 10 else 5; filas = math.ceil(total / cols); r = np.random.default_rng(3)
     on = int(round(encendidas * ease(u / 0.85)))
+    esc = 1.0 if total > 10 else 1.35
+    dx, dy = 232 * S * esc, (196 if total > 10 else 300) * S * esc
     for k in range(total):
         c, f = k % cols, k // cols
-        x = W / 2 + (c - (cols - 1) / 2) * hf * 0.52; y = H * 0.55 + (f - (filas - 1) / 2) * hf * 1.12
-        col = (215, 35, 35, 255) if k < on else (150, 150, 155, 255)
-        fg = figura(hf, col)
-        if k < on: img.alpha_composite(brillo(fg, 10, 0.6), (int(x - fg.width / 2), int(y - fg.height / 2)))
-        pegar_con_sombra(img, fg, (x, y), 0, off=(6, 10), blur=10, opac=0.6, contacto=False)
-    return titular(img, titulo)
+        x = W / 2 + (c - (cols - 1) / 2) * dx + r.normal(0, 8 * S); y = H * 0.57 + (f - (filas - 1) / 2) * dy + r.normal(0, 6 * S)
+        fi = ficha_interno(k + 1, k < on, 300 + k, etiqueta, quien)
+        if esc != 1.0: fi = fi.resize((int(fi.width * esc), int(fi.height * esc)), Image.LANCZOS)
+        if total > 10: fi = fi.resize((int(fi.width * 0.80), int(fi.height * 0.80)), Image.LANCZOS)
+        pegar_con_sombra(img, fi, (x, y), r.normal(0, 3), off=(10, 16), blur=16, opac=0.65)
+        pegar_con_sombra(img, G.chincheta((200, 30, 30) if k < on else (60, 90, 190)).resize((int(30 * S), int(30 * S)), Image.LANCZOS), (x, y - fi.height / 2 + 14 * S), 0, off=(4, 6), blur=4, opac=0.7, contacto=False)
+    return titular(vineta(img, 0.9), titulo)
 
 
 # ------------------------------------------------------------------ filas 22-25 · controles de la cárcel (✔ y luego ✖)
@@ -140,10 +176,10 @@ def tarjeta_control(nombre, icono, estado, seed):
 
 
 def sello(txt, col, ang):
-    s = 210 * S; im = Image.new('RGBA', (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    d.ellipse([8 * S, 8 * S, s - 8 * S, s - 8 * S], outline=col, width=10 * S); d.text((s / 2, s / 2), txt, font=F(FA, 110), fill=col, anchor='mm')
+    s = 180 * S; im = Image.new('RGBA', (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.ellipse([8 * S, 8 * S, s - 8 * S, s - 8 * S], outline=col, width=9 * S); d.text((s / 2, s / 2 + 4 * S), txt, font=F(FA, 96), fill=col, anchor='mm')
     a = np.asarray(im, np.float32); a[..., 3] *= (0.75 + 0.25 * ruido(s, s, 6, 2, 5)); im = Image.fromarray(a.clip(0, 255).astype(np.uint8))
-    return im.rotate(ang, resample=Image.BICUBIC)
+    return im.rotate(ang, resample=Image.BICUBIC, expand=True)
 
 
 def controles(u, fallan=False):
@@ -158,13 +194,13 @@ def controles(u, fallan=False):
             st = sello('✓' if False else 'OK', (30, 150, 60, int(230 * ok_u)), -12 + 8 * k)
             if fallan and u > 0.5 + 0.15 * k:
                 st = sello('X', (205, 25, 25, 240), -8 + 6 * k)
-            img.alpha_composite(st, (int(x + 80 * S), int(y - 250 * S)))
+            img.alpha_composite(st, (int(x + 108 * S - st.width / 2), int(y - 66 * S - st.height / 2)))
     return titular(img, 'TODO LO QUE ENTRA SE REVISA' if not fallan else 'Y AUN ASÍ, ENTRABA')
 
 
 if __name__ == '__main__':
     for nombre, f in [('B1_fila05_contenedor.png', lambda: contenedor(0.55)), ('B1_fila16_calendario.png', lambda: calendario(0.85)),
                       ('B1_fila14_contador.png', lambda: contador(0.85)), ('B1_fila100_siluetas28.png', lambda: siluetas(0.85)),
-                      ('B1_fila53_siluetas10.png', lambda: siluetas(0.95, 10, 9, '9 DE CADA 10')), ('B1_fila24_controles.png', lambda: controles(0.95)),
+                      ('B1_fila53_siluetas10.png', lambda: siluetas(0.95, 10, 9, '9 DE CADA 10', 'SUS DATOS', 'CIUDADANO')), ('B1_fila24_controles.png', lambda: controles(0.95)),
                       ('B1_fila25_controles_fallan.png', lambda: controles(0.98, True))]:
         salida(f(), nombre); print(nombre)
