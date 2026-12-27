@@ -504,3 +504,14 @@
 - Christian (26/12 ~23:20): «Que tarden lo que sea, no hay prisa; quiero un resultado perfecto y profesional. Un contenido viral no se hace en un momento». Sin plazos para los pilotos: prima la calidad. Se anulan las horas de entrega dadas antes («antes del 31/12 a las 13:00», «mañana a las 14:00»).
 - Autorizado por Christian (26/12 ~23:30): para cumplir la política de robots de Wikimedia, cada chat usa como contacto del User-Agent la URL pública de su canal de YouTube (p. ej., «EstudioDocBot/1.0 (https://www.youtube.com/@Archivosagrados69)»). Solo para las peticiones a Wikimedia; ningún email ni dato personal.
 - Añadido a D-059 (26/12 ~23:35, Christian): REVISIÓN EN CADA FASE. Al terminar cada fase (investigación, ficha, guion, guion visual, material, montaje, sonido, título y miniatura, Short), antes de pasar a la siguiente: ¿es profesional?, ¿lo harían así los grandes?, ¿capta, engancha y retiene? Si no, se mejora esa fase. Nada a granel; sin límite de tiempo por vídeo.
+
+## D-ESTUDIO-062 · 27/12/2026 · Ritmo de producción de los pilotos: de horas a días, por fases revisadas
+- **Qué:** se acaban las versiones nuevas cada hora. Cada piloto pasa por 5 fases, cada una entregada y revisada por Operaciones antes de seguir:
+  1. Investigación y sentido: cada afirmación con su fuente y cada bloque con su porqué; qué aprende el espectador en cada minuto.
+  2. Guion definitivo, leído en voz alta y cronometrado.
+  3. Guion visual plano a plano, en el que CADA imagen está motivada por la frase que la acompaña («qué enseña y por qué») y nunca es relleno genérico.
+  4. Guion SONORO plano a plano: música por capítulo, SFX concreto del banco o «seco», silencios. Con auditoría.
+  5. Montaje, y revisión de Operaciones VIENDO Y ESCUCHANDO el vídeo entero (no solo la hoja de contactos).
+- **Plazo:** ni mínimo ni prisa; se espera que un piloto tarde varios días. Ningún render completo antes de tener aprobadas las fases 3 y 4.
+- **Por qué:** Christian, 27/12: «No puedes tardar tan poco en hacer un vídeo bien hecho como un canal grande… llevan tiempo detrás, investigación, sentido en lo que dice y enseña, y está bien currado y editado para que no sea todo el rato lo mismo». Las v3, v4 y v5 en pocas horas repetían efectos y planos.
+- **Sustituye a:** nada; desarrolla D-055/059.
