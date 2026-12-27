@@ -395,9 +395,9 @@ def mezclar(mo):
         r = subprocess.run(['ffmpeg', '-hide_banner', '-i', f, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
         I = float(r[r.rindex('I:'):].split()[1]); P = float(r[r.rindex('Peak:'):].split()[1]); return I, P
     g = 0.0
-    for _ in range(3):
+    for _ in range(5):
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', os.path.join(SAL, 'video_mudo.mp4'), '-i', ruta,
-                        '-af', f'volume={g:.2f}dB,alimiter=limit=0.70:attack=2:release=60:level=false,aresample=48000',
+                        '-af', f'volume={g:.2f}dB,alimiter=limit=0.62:attack=2:release=60:level=false,aresample=48000',
                         '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], check=True)
         I, P = medir(out); print(f'ganancia {g:+.2f} dB → {I} LUFS, pico {P} dBTP')
         if abs(I + 14) <= 0.3 and P <= -1.0:
