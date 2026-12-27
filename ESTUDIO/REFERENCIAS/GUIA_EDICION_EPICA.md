@@ -137,3 +137,11 @@ ffmpeg -i voz.wav -i musica.wav -filter_complex \
 - Paralaje y efecto Ken Burns: https://en.wikipedia.org/wiki/Ken_Burns_effect · https://motionarray.com/learn/premiere-pro/edit-documentary-in-premiere-pro/
 - Duraciones, capítulos y visualizaciones: API de YouTube Data v3 (consulta del 26/12/2026), vídeos `C-nALYF73hU`, `CbUjuwhQPKs`, `ELu8y6eK-0g`, `2r5eKpptixo`, `S7TUe5w6RHo`, `2d9B9RN5quA`.
 - Pendiente: no se encontraron fuentes verificables sobre el proceso de edición de Mentour Pilot, Memorias de Pez, Historias Innecesarias, The Wild Project ni 1of10. Lo que se dice de ellos sale de la estructura de capítulos o es [HIPÓTESIS].
+
+## REGLA DE VARIEDAD SONORA (Christian, 27/12/2026: «escucho en la transición todo el rato el mismo sonido… no vale usar todo el rato los mismos efectos o sonidos»)
+1. Banco mínimo por vídeo largo: 40 SFX distintos y al menos 6 familias (whoosh, golpe o impacto, riser, reverse o succión, braam o drone, foley ligado a la imagen: papel, cámara, viento, motor, cristal…).
+2. El mismo archivo de SFX no se repite antes de 90 s y no sale más de 3 veces en todo el vídeo. Prohibido usar el mismo sonido para todas las transiciones.
+3. No todos los cortes llevan SFX: al menos el 50 % van en seco o sobre un golpe de la música. El silencio también es un recurso (antes de una revelación).
+4. Foley motivado: el sonido sale de lo que se ve (un sello que golpea, el obturador de una cámara, un teletipo), no de un whoosh genérico.
+5. Música: un tema distinto por capítulo, sin bucles audibles; si un tema dura más de 2 min, lleva variación.
+6. AUDITORÍA OBLIGATORIA antes de entregar: listado de SFX con su marca de tiempo (archivo → nº de usos → intervalo mínimo entre usos). Si algún archivo incumple la regla 2, no se entrega. La auditoría se adjunta a la puerta B+.

@@ -51,3 +51,6 @@ Vídeo + «POR QUÉ PUEDE FUNCIONAR» en 5 líneas, con datos y no con adjetivos
 4. Retención: gancho de 0-2 s, giro al 1:30 y a mitad, ritmo medido (cambios por minuto).
 5. Paquete: título, miniatura A/B y Short de apoyo.
 Y una línea de riesgos. Sin promesas de viralidad: la puerta sube el suelo, no garantiza millones.
+
+## Puerta de AUDIO (añadida el 27/12/2026, tras la queja de Christian por SFX repetidos)
+Antes de entregar, escuchar (no solo ver una hoja de contactos) el minuto 0-2, una transición de capítulo y el cierre, y adjuntar la auditoría de SFX de ESTUDIO/REFERENCIAS/GUIA_EDICION_EPICA.md («REGLA DE VARIEDAD SONORA»). El mismo SFX en todas las transiciones = NO PASA.
