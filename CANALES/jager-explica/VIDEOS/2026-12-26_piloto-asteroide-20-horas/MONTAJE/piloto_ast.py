@@ -178,12 +178,24 @@ def plan():
             seg.append((t, t + 1.3, i)); t += 1.3; continue
         if vis[0] == 'cap':
             seg.append((t, t + 2.6, i)); t += 2.6; continue
-        ws = txt.split(); d = max(1.6, len(ws) * 60 / WPM)
+        ws = txt.split()
+        if str(i) in VOZT:                                            # v8: tiempos de la LOCUCIÓN REAL (AUDIO/tiempos.json, alinear.py)
+            bq, a_, b_ = VOZT[str(i)]; vd = b_ - a_; VOZ.append((t, bq, a_, b_))
+            d = max(vd + 0.1, op.get('dur', 0), 1.0)
+            if txt == 'Silencio.': d = max(vd + 0.6, 1.6)
+            pesos = [max(2, len(w)) for w in ws]; acc = 0
+            for w, q in zip(ws, pesos): pal.append((w, t + vd * acc / sum(pesos), i)); acc += q
+            seg.append((t, t + d, i)); t += d; continue
+        d = max(1.6, len(ws) * 60 / WPM)
         if txt == 'Silencio.': d = 1.6
         d = max(d, op.get('dur', 0))
         for k, w in enumerate(ws): pal.append((w, t + k * d / len(ws), i))
         seg.append((t, t + d + 0.25, i)); t += d + 0.25
     return seg, pal, t + 18.0                                         # + pantalla final
+
+
+AUD = os.path.join(VID, 'AUDIO'); VOZ = []
+VOZT = json.load(open(os.path.join(AUD, 'tiempos.json'))) if os.path.exists(os.path.join(AUD, 'tiempos.json')) and os.environ.get('SIN_VOZ') != '1' else {}
 
 
 SEG, PAL, TOTAL = plan()
@@ -556,7 +568,27 @@ def audio():
     import sonido_v5 as SV
     b, cortes, secos = SV.disenar(SEG, S, TOTAL, MAPU, v4fx.ESC); s = SV.mezcla(b, n)
     SV.auditoria(b, cortes, secos, os.path.join(SAL, 'AUDITORIA_SFX.md')); SV.eventos_csv(b, os.path.join(SAL, 'eventos_sfx.csv')); print('sfx', len(b.usos), 'archivos ·', secos, 'de', cortes, 'cortes en seco')
-    mez = mus + s * 0.6; mez[-int(2 * SR):] *= np.linspace(1, 0, int(2 * SR)); mez = np.clip(mez / max(1.0, np.abs(mez).max() / 0.95), -1, 1)
+    voz = np.zeros(n)
+    if VOZ:                                                           # v8: pista de voz (cada frase bajo su plano) y ducking de música y SFX
+        bloques = {}
+        for t0v, bq, a_, b_ in VOZ:
+            if bq not in bloques:
+                raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.join(AUD, f'bloque_{bq}.mp3'), '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+                bloques[bq] = np.frombuffer(raw, np.float32).astype(np.float64)
+            x = bloques[bq][int(a_ * SR):int(b_ * SR)]; f_ = int(0.015 * SR)
+            if len(x) > 2 * f_: x = x.copy(); x[:f_] *= np.linspace(0, 1, f_); x[-f_:] *= np.linspace(1, 0, f_)
+            i0 = int(t0v * SR); e_ = min(n, i0 + len(x)); voz[i0:e_] += x[:e_ - i0]
+        rv = np.sqrt(np.mean(voz[np.abs(voz) > 1e-4] ** 2)); voz *= 0.16 / max(rv, 1e-6)      # voz a nivel de referencia
+        k2 = int(0.35 * SR); c2 = np.cumsum(np.insert(np.abs(voz) > 0.01, 0, 0).astype(float)); act = (c2[k2:] - c2[:-k2]) / k2
+        act = np.pad(act, (k2 // 2, n - len(act) - k2 // 2), mode='edge'); act = np.clip(act * 4, 0, 1)
+        k3 = int(0.25 * SR); c3 = np.cumsum(np.insert(act, 0, 0)); act = np.pad((c3[k3:] - c3[:-k3]) / k3, (k3 // 2, 0), mode='edge')[:n]
+        act = np.pad(act, (0, n - len(act)), mode='edge')
+        mus *= (1 - 0.62 * act); s = s * (1 - 0.45 * act); print('voz colocada:', len(VOZ), 'frases')
+    if VOZ:
+        m_ = act > 0.6; fondo = mus * 0.75 + s * 0.6
+        r_v = 20 * np.log10(np.sqrt(np.mean(voz[m_] ** 2)) + 1e-9); r_f = 20 * np.log10(np.sqrt(np.mean(fondo[m_] ** 2)) + 1e-9); r_l = 20 * np.log10(np.sqrt(np.mean(fondo[~m_] ** 2)) + 1e-9)
+        print(f'bajo la voz: voz {r_v:.1f} dB · fondo {r_f:.1f} dB (relación {r_v - r_f:.1f} dB) · fondo sin voz {r_l:.1f} dB')
+    mez = voz + mus * 0.75 + s * 0.6; mez[-int(2 * SR):] *= np.linspace(1, 0, int(2 * SR)); mez = np.clip(mez / max(1.0, np.abs(mez).max() / 0.95), -1, 1)
     A.escribir_wav(os.path.join(SAL, 'piloto_ast_mezcla.wav'), mez); print('audio listo')
 
 
