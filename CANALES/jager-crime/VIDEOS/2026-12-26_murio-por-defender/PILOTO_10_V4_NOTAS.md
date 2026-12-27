@@ -1,0 +1,35 @@
+# PILOTO · v4 con voz real · Notas de montaje y desviaciones respecto a las fases 3 y 4 aprobadas
+Canal: Historias Prohibidas | 27/12/2026 | Para Operaciones
+
+## Qué es la v4
+- **Locución real:** Carmen (ElevenLabs eleven_v4), 6 bloques, 4.794 créditos. Christian dio el OK directo al tono.
+- **Pausas:** pausas de revelación impuestas en postproducción (`PILOTO/locucion_montar.py`). Las 23 revelaciones tienen al menos 0,7 s, o el valor S del guion.
+- **Línea de tiempo:** tiempos REALES por frase (`AUDIO/voz/tiempos.json`). Duración: 11:29 (voz 10:46, cartelas, logo, pantalla final de 20 s y créditos de 4 s).
+- **Fase 3:**
+  - Cada frase abre con SU plano del plan V, y las de más de 4,6 s llevan su 2.º plano P2.
+  - Donde el plan es DOC/OSM/FICHA/GRAF/NE/NEGRO, manda el rótulo o documento.
+  - Las fotos de Commons NO han llegado a Drive, así que entran las alternativas «si no llega» del propio plan.
+- **4 negros exactos:**
+  - «Y LO APUÑALAN · NO SOBREVIVE» (hasta el silencio de 1 s).
+  - «IGNACIO NO SOBREVIVE».
+  - «LO DEJÓ EN COMA».
+  - «EL GIRO».
+  - El resto de golpes («NO VOLVIÓ A CASA», «NO SOBREVIVE» del gancho, «SE QUEDÓ», «EN COMA», «LA PARTE QUE DUELE») van en texto sobre imagen.
+- **Cierre:** documento real val2 («ha ratificado este viernes el reconocimiento institucional a título póstumo») y título del BOE, como pedía el plan para las frases 145-146.
+- **Fase 4:**
+  - Música por capítulo y foley motivado.
+  - Ducking de la música bajo la voz: voz unos 11 dB por encima del fondo.
+  - SFX: 137 distintos, 0 incumplimientos. Auditor compartido: **CUMPLE** (`PILOTO/eventos_sfx_v4.csv`, `PILOTO/AUDITORIA_SFX.md`).
+- **Créditos:** tarjeta final de 4 s, tras la pantalla final. En pantalla durante el vídeo solo van la fuente de los documentos y «© OpenStreetMap contributors».
+- **Loudness:** −14 LUFS y pico ≤ −1 dBTP, medidos sobre el AAC final.
+
+## Desviaciones (y por qué)
+1. **Clips con nieve fuera.** px63970, px63974 y px90453 tienen nieve, y en València en diciembre inducen a error. Se sustituyen:
+   - frase 7 → pf3265966 (València de noche);
+   - frase 8 → pf2590544 (farola en calle vacía);
+   - P2 de la frase 40 → pf4684995 (gente de espaldas).
+   - px63973 solo queda bajo la pantalla final.
+2. **Frase 1, «NO VOLVIÓ A CASA».** Va sobre foto de calle (pf6895856), no sobre la noticia oscurecida: el motor no compone texto encima del documento. La noticia real sigue abriendo el vídeo (frase 0).
+3. **Frase 112.** La cita «EXAGERÓ ENORMEMENTE» (NYT, 2016) va en texto sobre el periódico (pf4565916), no en ficha de mesa. Así se cumple el plan («cita superpuesta»).
+4. **Banco SFX propio renombrado con prefijo `hp_`.** Los nombres chocaban con el banco compartido y el auditor compartido los contaba como el mismo archivo. Son los mismos sonidos, regenerados con la misma semilla.
+5. **Créditos tras la pantalla final.** La tarjeta de créditos va al final (los 4 últimos segundos), después de los 20 s de pantalla final, para no cortar la llamada al siguiente vídeo.

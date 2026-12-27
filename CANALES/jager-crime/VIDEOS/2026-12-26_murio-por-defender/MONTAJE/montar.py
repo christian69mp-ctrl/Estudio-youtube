@@ -1,4 +1,4 @@
-"""«Murió por defender a una desconocida» · PILOTO entero SIN VOZ (orden de Christian vía Operaciones, 26/12/2026).
+"""«Murió por defender a una desconocida» · PILOTO v4 CON VOZ REAL (Carmen; tiempos reales por frase). Antes: SIN VOZ (orden de Christian vía Operaciones, 26/12/2026).
 Montaje completo con el guion visual (PILOTO_04), música, diseño sonoro, textos, subtítulos HP (guion en pantalla a
 147 ppm) y logo del canal tras el gancho. Cuando Christian apruebe, se graba la voz y la línea de tiempo se recalcula.
 
@@ -20,31 +20,45 @@ import guion as GU
 import anim_mpd  # noqa: F401  (hp_mapa, hp_siluetas, hp_curva, hp_negro)
 
 SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
-NOMBRE = 'murio_por_defender_PILOTO_SIN_VOZ_v3b'
-WPS, PAUSA, CART, FINAL = 2.45, 0.3, 3.0, 20.0          # mismos tiempos que PILOTO_04 (147 ppm)
+NOMBRE = 'murio_por_defender_PILOTO_v4'
+CART, FINAL, LOGO_D, CRED = 3.0, 20.0, 1.4, 4.0
+BLO = ['0_gancho', '1_madrugada', '2_monopatin', '3_profesor', '4_mito38', '5_precio']
+TJ = json.load(open(os.path.join(VID, 'AUDIO', 'voz', 'tiempos.json')))
 H_, R_ = S.HUESO, S.LACRE_V
 LOGO = os.path.join(AQUI, '3d', 'logo_raw')
 FONDO_FINAL = os.path.join(VID, 'MATERIAL', 'clips', 'px63973')
 
 
-# ------------------------------------------------------------------ línea de tiempo (estimada; con voz real se recalcula)
+# ------------------------------------------------------------------ línea de tiempo REAL (locución de Carmen, AUDIO/voz/tiempos.json)
 def linea():
-    fs = []; t = 0.0; marcas = []
-    for acto, nota, frs in GU.G:
-        for f in frs:
-            if isinstance(f, tuple):
-                d = CART if f[0] == 'C' else f[1]
-                marcas.append((f[0], t, d, f[1])); t += d; continue
-            d = len(f.split()) / WPS
-            fr = {'p': len(fs), 'texto': f, 'ini': round(t, 3), 'fin': round(t + d, 3), 'acto': acto}
-            fr['palabras'] = LT._palabras(fr, t, t + d); fs.append(fr); t += d + PAUSA
-    L = LT.Linea(fs); L.marcas = marcas; L.total = t + FINAL
+    """Cartela → bloque de voz (tiempos reales por frase) → … ; logo tras el gancho; las marcas S quedan en el hueco real de la voz."""
+    fs = []; t = 0.0; marcas = []; voz = []
+    for bi, (acto, nota, frs) in enumerate(GU.G):
+        c = next((f for f in frs if isinstance(f, tuple) and f[0] == 'C'), None)
+        if c:
+            marcas.append(('C', t, CART, c[1])); t += CART
+        off = t; d = TJ[BLO[bi]]; voz.append((BLO[bi], off))
+        F = d['frases']; k = 0; prev_fin = off
+        while k < len(F):
+            f = F[k]; txt = f['txt']; ini, fin = off + f['ini'], off + f['fin']
+            pal = LT._palabras({'texto': txt}, ini, fin)
+            if txt.endswith(':') and k + 1 < len(F) and F[k + 1]['txt'].startswith('No es el primero'):
+                g = F[k + 1]; t2 = g['txt'][0].lower() + g['txt'][1:]
+                pal += LT._palabras({'texto': t2}, off + g['ini'], off + g['fin']); txt = txt + ' ' + t2; fin = off + g['fin']; k += 1
+            if f['pausa_previa'] not in (0, 0.0, 0.7) and fs:
+                marcas.append(('S', prev_fin, ini - prev_fin, f['pausa_previa']))
+            fs.append({'p': len(fs), 'texto': txt, 'ini': round(ini, 3), 'fin': round(fin, 3), 'acto': acto, 'palabras': pal})
+            prev_fin = fin; k += 1
+        t = off + d['dur']
+        if any(isinstance(f, tuple) and f[0] == 'L' for f in frs):
+            marcas.append(('L', t, LOGO_D, LOGO_D)); t += LOGO_D
+    L = LT.Linea(fs); L.marcas = marcas; L.voz = voz; L.total = t + FINAL + CRED
     return L
 
 
 # ------------------------------------------------------------------ temas de fondo por frase (guion visual §4)
 REGLAS = [
- (r'Se metió a defender', ['terraza'], ['pf2314410']), (r'no volvió a casa', ['farola'], ['pf2590544']),
+ (r'Se metió a defender', ['terraza'], ['pf2314410']), (r'no volvió a casa', ['farola'], ['pf6895856']),
  (r'Valencia\. Madrugada', ['valencia'], ['pf973511']), (r'casi las tres', [], ['pf973511', 'pf3265968']),
  (r'camarera', ['bar', 'terraza'], None), (r'decide no seguir', ['sombra'], ['pf2754908']),
  (r'Interviene\. Y lo', ['calle_noche'], None), (r'No sobrevive|no sobrevive', ['farola'], None),
@@ -111,20 +125,52 @@ COMODIN = ['calle_noche', 'archivo', 'farola']
 def pool():
     import re  # noqa
     cat = json.load(open(os.path.join(VID, 'MATERIAL', 'catalogo.json'))); rv = json.load(open(os.path.join(VID, 'MATERIAL', 'revision.json')))
-    return [dict(id=x['id'], temas=rv['retemas'].get(x['id'], x['temas']), rec=None) for x in cat if x['id'] not in set(rv['descartes'])]
+    return [dict(id=x['id'], temas=rv['retemas'].get(x['id'], x['temas']), rec=None) for x in cat if x['id'] not in set(rv['descartes']) | NIEVE]
+
+
+def _plan_f3():
+    """V y P2 del guion visual aprobado (PILOTO/fase3_4.py), leídos del fuente para no importar el montaje en bucle."""
+    src = open(os.path.join(VID, 'PILOTO', 'fase3_4.py')).read()
+    V = eval(src[src.index('V = {') + 4:src.index('\n}\n# ---- segundo') + 2])
+    P2 = eval(src[src.index('P2 = {') + 5:src.index('\nLEITMOTIV')])
+    return V, P2
+
+
+def _ids(txt):
+    """Imagen del plan: si es CC★ y no ha llegado de Drive, la alternativa «si no llega»; si no, los PX que nombra."""
+    import re
+    m = re.search(r'si no llega: (?:PX )?((?:pf|px)\d+)', txt)
+    return [m.group(1)] if m else re.findall(r'\b((?:pf|px)\d+)', txt)
+
+
+NIEVE = {'px63970', 'px63974', 'px90453'}     # v4: clips con nieve; en València en diciembre inducen a error → fuera (px63973 solo bajo la pantalla final)
+OVR = {7: ['pf3265966'], 8: ['pf2590544']}    # sustituyen a px63970 (nieve) en el gancho
+P2OVR = {40: ['pf4684995']}                     # sustituye a px63974 (nieve)
 
 
 def escenas(L):
+    """Fase 3 (aprobada): cada frase abre con SU plano (V); las de más de 4,6 s llevan su 2.º plano (P2) a mitad de frase.
+    Donde el plan es DOC/OSM/FICHA/GRAF/NE/NEGRO manda el evento y el fondo sale del tema de la frase (reglas v3)."""
     import re
-    esc = []
+    V, P2 = _plan_f3(); esc = []
     for fr in L.fs:
-        r = next(((tm, im) for pat, tm, im in REGLAS if re.search(pat, fr['texto'])), (DEF[fr['acto']], None))
-        e = dict(t=fr['ini'] if fr['p'] else 0.0, plano=3.2)
-        if r[0]:
-            e['tema'] = r[0]
-        if r[1]:
-            e['img'] = r[1]
+        i = fr['p']; r = next(((tm, im) for pat, tm, im in REGLAS if re.search(pat, fr['texto'])), (DEF[fr['acto']], None))
+        e = dict(t=fr['ini'] if i else 0.0, plano=3.2)
+        ids = OVR.get(i) or _ids(V[i][0])
+        if len(ids) > 1:
+            e['img'] = ids
+        elif ids:
+            e['img'] = ids; e['tema'] = r[0] or DEF[fr['acto']]
+        else:
+            if r[0]:
+                e['tema'] = r[0]
+            if r[1]:
+                e['img'] = r[1]
         esc.append(e)
+        if i in P2 and fr['fin'] - fr['ini'] > 4.6:
+            ids2 = P2OVR.get(i) or _ids(P2[i])
+            if ids2:
+                esc.append(dict(t=round((fr['ini'] + fr['fin']) / 2, 3), plano=3.2, img=ids2[:1], tema=r[0] or DEF[fr['acto']]))
     return esc
 
 
@@ -159,16 +205,14 @@ def eventos(L):
         E('hp_documento', frag, dur=dur, hasta=hasta, ruta=ruta, rects=rs, fuente=fuente, ancho=ancho)
     NEG = lambda frag, texto, dur=2.0, desde=0.0, col=H_: E('hp_negro', frag, dur=dur, desde=desde, texto=texto, color=col)
     # ---- GANCHO
-    DOC('Se metió a defender', 'val1', ['h1'], 'VALENCIA.ES · NOTA DEL AYUNTAMIENTO · 09/12/2026', dur=3.2, ancho=2400)
-    NEG('Y no volvió a casa', 'NO VOLVIÓ A CASA', dur=2.2)
+    DOC('Se metió a defender', 'val1', ['h1'], 'VALENCIA.ES · NOTA DEL AYUNTAMIENTO · 09/12/2026', hasta='Valencia. Madrugada', ancho=2400)
+    PAL('Y no volvió a casa', [('NO VOLVIÓ A CASA', H_)], dur=2.2, size=150, fondo=False)      # v4: sobre la noticia real (no negro)
     E('hp_calle', 'Valencia. Madrugada', dur=2.9, base='valencia', zooms=[12, 13, 14, 15, 16, 17], zs=[12, 16.6], pin='VALÈNCIA', titulo='06 · 12 · 2026')
     TEC('casi las tres', ['03:00 · ZONA DE CÁNOVAS', 'VALÈNCIA'], dur=4.0)
     ETQ('camarera', 'SEGÚN LA INVESTIGACIÓN', dur=3.4)
     ME('hp_expediente', 'Se llama José Vicente', 'mesa_c', dur=2.6, rotulo='EXPEDIENTE · VALÈNCIA', lineas_previas=['NOMBRE: JOSÉ VICENTE', 'EDAD: 43 AÑOS', 'FOTO: SIN IMAGEN (POR RESPETO)'],
        frase='NO LA CONOCÍA', t_frase=0.4, t_subraya=1.0, atribucion='', lacre='06·12', t_lacre=1.6)
-    NEG('Interviene. Y lo apuñalan', '', dur=0.0)  # (se queda la calle; el negro va en «No sobrevive»)
-    ev.pop()
-    NEG('No sobrevive', 'NO SOBREVIVE', dur=1.9)
+    PAL('No sobrevive', [('NO SOBREVIVE', H_)], dur=1.9, size=160, fondo=False)                 # v4: sobre la calle vacía (no negro)
     E('hp_mesa_carpetas', 'Y ahora viene lo que casi nadie', dur=5.6, carpetas=['VALÈNCIA · 2026', 'LONDRES · 2017', 'MAJADAHONDA · 2008'], titulo='NO ES EL PRIMERO')
     E('hp_mapa', 'Hay otros españoles', dur=3.4, vistas=[(-14, 34, 6, 52), (-20, 35.5, 20, 52.5)],
       pins=[(-0.3625, 39.4645, 'VALÈNCIA'), (-0.0877, 51.5055, 'LONDRES'), (-3.872, 40.473, 'MAJADAHONDA')], titulo='TRES ESPAÑOLES')
@@ -194,15 +238,14 @@ def eventos(L):
     ME('hp_expediente', 'La policía lo resume', 'mesa_c', hasta='Mediar. Ponerse', rotulo='FUENTE POLICIAL · SEGÚN LA PRENSA',
        lineas_previas=['VALÈNCIA · 06·12·2026'], frase='«INTERVINO PARA MEDIAR»', t_frase=0.3, t_subraya=1.1, atribucion='Policía, según Telecinco y El Español', lacre='MEDIAR', t_lacre=2.0)
     PAL('Mediar. Ponerse en medio', [('PONERSE EN MEDIO.', H_), ('DECIR BASTA.', R_)], dur=3.2, size=130, fondo=False)
-    NEG('Y lo apuñalan.', 'Y LO APUÑALAN', dur=1.6, desde=T('Mediar.')[0])
-    NEG('No sobrevive.', 'NO SOBREVIVE', dur=1.6, desde=T('Mediar.')[0])
+    E('hp_negro', 'Y lo apuñalan.', hasta='Dos días después', desde=T('Mediar.')[0], texto='Y LO APUÑALAN · NO SOBREVIVE', color=H_)   # negro 1 de 4
     TEC('Dos días después', ['08·12·2026', 'PRISIÓN PROVISIONAL SIN FIANZA'], dur=5.0)
     ME('hp_consta', 'Están investigados por homicidio', 'mesa_d', hasta='Insisto: investigados', consta=['Homicidio', 'Tentativas de homicidio o lesiones', 'Agresión sexual'], no=[], titulo='INVESTIGADOS POR')
     PAL('Insisto: investigados', [('INVESTIGADOS', H_), ('LO DECIDE UN TRIBUNAL', R_)], dur=3.6, size=120)
     DOC('El 9 de diciembre, el Ayuntamiento', 'val1', ['h1'], 'VALENCIA.ES · NOTA DEL AYUNTAMIENTO · 09/12/2026 · CAPTURA', hasta='A título póstumo. De las que', ancho=2400)
     ETQ('A título póstumo. De las que', 'DISTINCIÓN EXTRAORDINARIA DE LA POLICÍA LOCAL · A TÍTULO PÓSTUMO', dur=4.0)
     DOC('La alcaldesa lo explica así', 'val1', ['su gesto de no pasar de largo', 'sino de quedarse atendiendo a una persona que estaba sufriendo una agresión'], 'VALENCIA.ES · PALABRAS DE LA ALCALDESA · 09/12/2026', hasta='Se quedó.')
-    NEG('Se quedó.', 'SE QUEDÓ', dur=1.4)
+    PAL('Se quedó.', [('SE QUEDÓ', H_)], dur=1.6, size=170, fondo=False)               # v4: sobre el farolillo
     MG = lambda frag, dur, res=None: E('hp_margen', frag, dur=dur, texto='¿La mayoría se habría ido?', respuesta='No: en 9 de cada 10 conflictos alguien interviene.', **({'resolver': res} if res is not None else {}))
     MG('Y eso es lo que pensamos casi todos', 7.0)                 # aparece solo cuando se hace la pregunta (4 veces)
     MG('Si ellos se metieron', 5.0)
@@ -238,7 +281,7 @@ def eventos(L):
     E('hp_calle', 'Agosto de 2008', dur=3.6, base='majadahonda', zooms=[11, 12, 13], zs=[11, 13.4], pin='MAJADAHONDA', titulo='AGOSTO DE 2008')
     ME('hp_expediente', 'Jesús Neira es profesor', 'mesa_c', dur=4.6, rotulo='EXPEDIENTE · MAJADAHONDA', lineas_previas=['NOMBRE: JESÚS NEIRA', 'PROFESIÓN: PROFESOR'],
        frase='DEFIENDE A UNA MUJER DE SU PAREJA', t_frase=1.4, t_subraya=2.4, atribucion='Legaltoday, agosto de 2008', lacre='2008', t_lacre=3.4)
-    NEG('Recibe una paliza', 'EN COMA', dur=2.4)
+    PAL('Recibe una paliza', [('EN COMA', H_)], dur=2.4, size=170, fondo=False)       # v4: sobre el estetoscopio
     ETQ('El Ministerio de Igualdad', 'EL MINISTERIO DE IGUALDAD SE PERSONA COMO ACUSACIÓN · LEGALTODAY, 12·08·2008', dur=4.0)
     TEC('El juez envía a prisión', ['14·08·2008', 'PRISIÓN PARA EL ACUSADO'], dur=3.8)
     PAL('Y aquí la historia se tuerce', [('Y AQUÍ', H_), ('SE TUERCE', R_)], dur=2.2, size=160, fondo=False)
@@ -258,8 +301,7 @@ def eventos(L):
     NEG('Pero aquí viene el giro', 'EL GIRO', dur=3.2, col=R_)
     PAL('La historia de los treinta y ocho testigos', [('LOS 38 TESTIGOS', H_), ('NO ERA VERDAD', R_)], dur=3.4, size=140)
     ME('hp_consta', 'En 2007, una revisión', 'mesa_c', hasta='Y en 2016, el propio', titulo='AMERICAN PSYCHOLOGIST · 2007', consta=[], no=['38 testigos', 'Que vieran el crimen', 'Que no hicieran nada'])
-    ME('hp_expediente', 'Y en 2016, el propio', 'mesa_d', hasta='Según esas revisiones', rotulo='THE NEW YORK TIMES · 2016', lineas_previas=['SOBRE SU PROPIO ARTÍCULO DE 1964:'],
-       frase='«EXAGERÓ ENORMEMENTE»', t_frase=0.6, t_subraya=1.6, atribucion='El número de testigos y lo que percibieron', lacre='2016', t_lacre=2.6)
+    PAL('Y en 2016, el propio', [('«EXAGERÓ ENORMEMENTE»', H_), ('THE NEW YORK TIMES · 2016', R_)], dur=4.0, size=110, fondo=False)   # v4: sobre el periódico
     ETQ('Y uno de ellos le gritó', 'UN VECINO GRITÓ · EL AGRESOR HUYÓ LA PRIMERA VEZ', dur=4.0)
     PAL('El gran símbolo', [('«NADIE AYUDA»', H_), ('ESTABA MAL CONTADO', R_)], dur=3.2, size=130)
     ME('hp_expediente', 'En 2019, un equipo', 'mesa_c', hasta='Analizan doscientos', rotulo='PHILPOT Y OTROS · AMERICAN PSYCHOLOGIST', lineas_previas=['EN LÍNEA: 03·06·2019', 'VOL. 75(1) · 2020'],
@@ -272,12 +314,13 @@ def eventos(L):
     E('hp_curva', 'Cuantos más testigos hay', dur=4.2, sube=True, titulo='MÁS TESTIGOS = MÁS AYUDA', eje_x='TESTIGOS', eje_y='ALGUIEN INTERVIENE')
     PAL('Hicieron lo que, según ese estudio', [('HICIERON LO QUE', H_), ('CASI SIEMPRE HACE ALGUIEN', R_)], dur=3.6, size=110)
     ME('hp_consta', 'Pero el estudio mide una cosa', 'mesa_b', hasta='Y ahí está la parte que duele', titulo='QUÉ MIDE EL ESTUDIO', consta=['Si alguien interviene'], no=['Qué le pasa al que interviene', 'Por qué pasa (es observacional)'])
-    NEG('Y ahí está la parte que duele', 'LA PARTE QUE DUELE', dur=2.2)
+    PAL('Y ahí está la parte que duele', [('LA PARTE QUE DUELE', H_)], dur=2.2, size=140, fondo=False)   # v4: sobre la cámara
     # ---- V · EL PRECIO
     PAL('Estos tres casos los conocemos', [('LOS CONOCEMOS', H_), ('PORQUE ACABARON MAL', R_)], dur=3.6, size=120)
     PAL('Alguien que, en el peor momento', [('NO ESTUVO SOLO', R_)], dur=3.0, size=170)
     ETQ('Hoy, la causa de Valencia', 'CAUSA ABIERTA · TRES INVESTIGADOS EN PRISIÓN PROVISIONAL', dur=5.0)
-    ME('hp_consta', 'José Vicente recibirá en febrero', 'mesa_c', hasta='Y Jesús Neira tuvo', titulo='LO QUE QUEDA', consta=['José Vicente: distinción de la Policía Local de València', 'Ignacio: Gran Cruz, George Medal y una calle', 'Jesús Neira: un país pendiente de él'], no=[])
+    DOC('José Vicente recibirá en febrero', 'val2', ['ha ratificado este viernes el reconocimiento institucional a título póstumo'], 'VALENCIA.ES · NOTA DEL AYUNTAMIENTO · 11/12/2026', hasta='Ignacio tiene su Gran Cruz')
+    DOC('Ignacio tiene su Gran Cruz', 'boe', ['titulo'], 'BOE NÚM. 138 · 10/06/2017 · BOE-A-2017-6597', hasta='Y Jesús Neira tuvo', ancho=1500)
     E('hp_siluetas', 'Si alguna vez te toca', hasta='Llama al 112', n=10, k=4, grupo=True, pie='CASI NUNCA INTERVIENE UNA SOLA PERSONA')
     PAL('Llama al 112', [('LLAMA AL 112', R_), ('BUSCA A OTROS · NO TE QUEDES SOLO', H_)], dur=3.4, size=120)
     E('hp_pregunta', 'Y ahora te pregunto a ti', hasta='El siguiente expediente', lineas=['¿TE HABRÍAS', 'METIDO?'], pie='SÍ O NO · EN LOS COMENTARIOS')
@@ -285,7 +328,13 @@ def eventos(L):
         if e['tipo'] == 'hp_mesa' and e['p']['tipo'] == 'hp_consta':
             e['tipo'] = 'hp_consta'; e['p'] = e['p']['p']
     a, _ = T('El siguiente expediente')
-    ev.append(dict(tipo='hp_final3d', t=a, dur=L.total - a + 1.0, p=dict(carpeta=FONDO_FINAL, fps=15, sub='LA ESPAÑA MALDITA', luz=1.1)))
+    ev.append(dict(tipo='hp_final3d', t=a, dur=L.total - CRED - a, p=dict(carpeta=FONDO_FINAL, fps=15, sub='LA ESPAÑA MALDITA', luz=1.1)))
+    ev.append(dict(tipo='hp_creditos', t=L.total - CRED, dur=CRED + 1.0, p=dict(lineas=[          # regla de créditos: tarjeta final de 4 s
+        ('DOCUMENTOS', 'BOE-A-2017-6597 · Ayuntamiento de València (09/12 y 11/12/2026)'),
+        ('MAPAS', '© OpenStreetMap contributors (ODbL) · Natural Earth'),
+        ('FOTOGRAFÍAS Y CLIPS', 'Pixabay · autores y enlaces en la descripción'),
+        ('MÚSICA Y SONIDO', 'Originales del canal'),
+        ('FUENTES DEL GUION', 'En la descripción del vídeo')])))
     return ev
 
 
@@ -319,7 +368,7 @@ class MotorPiloto(M2.MotorHP2):
         return 'corte'
 
     """MotorHP2 + subtítulos HP (Garamond hueso, palabra clave en lacre, 2-4 palabras, abajo) + silencios sin música."""
-    SIN = {'hp_pestana', 'hp_video', 'hp_final3d', 'hp_negro', 'hp_cifra'}
+    SIN = {'hp_pestana', 'hp_video', 'hp_final3d', 'hp_negro', 'hp_cifra', 'hp_creditos'}
 
     def frame(self, t):
         a = super().frame(t)
@@ -354,7 +403,9 @@ def motor():
                      max_plano=3.6, hueco=45.0, max_usos=5, afines=AFINES, comodin=COMODIN)
     for e in mo.ev:
         if e['tipo'] == 'hp_final3d':
-            e['t1'] = max(e['t1'], mo.dur + 1.0)
+            e['t1'] = min(e['t1'], mo.dur - CRED)
+        if e['tipo'] == 'hp_creditos':
+            e['t1'] = mo.dur + 1.0
     # punch-ins: palabra clave cada 20-40 s, nunca encima de un rótulo central
     cen = [(e['t0'] - 0.3, e['t1'] + 0.3) for e in mo.ev if e['tipo'] in M.CENTRALES]
     ult = -99; pun = []
@@ -377,13 +428,25 @@ def _trozo(args):
     mo, _ = motor(); return mo.render(os.path.join(SAL, f'parte_{i:02d}.mp4'), t0, t1, crf=21)
 
 
+def pista_voz(mo, N):
+    """Locución real: cada bloque (AUDIO/voz/<bloque>.wav, pausas de revelación ya impuestas) en su sitio de la línea."""
+    import audio as A0
+    v = np.zeros((N, 2), np.float32)
+    for b, off in mo.L.voz:
+        x = A0.leer(os.path.join(VID, 'AUDIO', 'voz', b + '.wav')); i = int(off * A0.SR); j = min(N, i + len(x))
+        v[i:j] += x[:j - i]
+    return v
+
+
 def mezclar(mo):
     import audio_hp as AU, audio as A0
     mus = A0.leer(os.path.join(SAL, 'musica.wav')); fx = A0.leer(os.path.join(SAL, 'efectos.wav'))
-    N = max(len(mus), len(fx)); env_ = A0.suavizar(A0.vad_linea(mo, N))[:, None]
-    # SIN VOZ: la música se agacha poco donde irá la voz (preestreno); con la voz real se usa la mezcla normal
-    mix = mus[:N] * (0.46 - 0.12 * env_) + fx[:N] * 0.85
-    ruta = os.path.join(SAL, 'mezcla_sin_voz.wav'); A0.guardar(ruta, mix * 0.8)
+    N = max(len(mus), len(fx)); mus = np.pad(mus, ((0, N - len(mus)), (0, 0))); fx = np.pad(fx, ((0, N - len(fx)), (0, 0)))
+    voz = pista_voz(mo, N)
+    env_ = A0.suavizar(A0.vad_linea(mo, N))[:, None]
+    # v4: voz real delante (bloques a −22 LUFS → +4 dB); ducking de la música bajo la voz (−10 dB) y de los SFX (−3 dB)
+    mix = voz * 1.58 + mus * (0.34 - 0.23 * env_) + fx * (0.72 - 0.22 * env_)
+    ruta = os.path.join(SAL, 'mezcla_v4.wav'); A0.guardar(ruta, mix * 0.8)
     out = os.path.join(SAL, NOMBRE + '.mp4')
     # guía épica: −14 LUFS y pico ≤ −1 dBTP, loudnorm en dos pasadas (medida + corrección lineal)
     # −14 LUFS y pico ≤ −1 dBTP: ganancia medida + limitador (dos iteraciones, medido con ebur128 sobre el AAC final)
@@ -496,6 +559,7 @@ if __name__ == '__main__':
         cortes = [p['t0'] for p in mo.planos[1:]]
         con = sum(1 for c in cortes if (lambda k: any(abs(tiempos[q] - c) < 0.15 for q in (k - 1, k) if 0 <= q < len(tiempos)))(bisect.bisect_left(tiempos, c)))
         mal = ag.auditoria(os.path.join(VID, 'PILOTO', 'AUDITORIA_SFX.md'), cortes=(len(cortes), con))
+        ag.eventos_csv(os.path.join(VID, 'PILOTO', 'eventos_sfx_v4.csv'))
         print('SFX distintos', len(ag.usos), '· incumplimientos', mal, '· en seco por falta de variante', len(ag.saltados))
     elif cmd == 'final':
         mo, _ = motor(); mezclar(mo)

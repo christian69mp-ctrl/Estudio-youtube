@@ -285,3 +285,22 @@ def calle(img, u, D, p):
 
 M.ANIM.update(hp_documento=documento, hp_calle=calle)
 M.CENTRALES |= {'hp_documento', 'hp_calle'}
+
+
+# ------------------------------------------------------------------ v4: tarjeta final de créditos (regla de créditos, 3-5 s)
+def creditos(img, u, D, p):
+    out = Image.new('RGB', (W, H), S.CARBON); d = ImageDraw.Draw(out)
+    k = M.ease(S.cl(u / 0.5))
+    col = lambda c: tuple(int(x * k) for x in c)
+    d.text((W / 2, 250), 'CRÉDITOS', font=S.F(S.GAR, 84), fill=col(S.HUESO), anchor='mm')
+    d.line([(W / 2 - 160, 312), (W / 2 + 160, 312)], fill=col(S.LACRE_V), width=3)
+    y = 400
+    for tit, txt in p['lineas']:
+        d.text((W / 2, y), tit, font=S.F(S.GARB, 34), fill=col(S.LACRE_V), anchor='mm')
+        d.text((W / 2, y + 46), txt, font=S.F(S.GARB, 40), fill=col(S.HUESO), anchor='mm'); y += 128
+    a = S.fade(u, D, 0.3, 0.4)
+    return out if a >= 1 else Image.blend(img.convert('RGB'), out, a)
+
+
+M.ANIM.update(hp_creditos=creditos)
+M.CENTRALES |= {'hp_creditos'}

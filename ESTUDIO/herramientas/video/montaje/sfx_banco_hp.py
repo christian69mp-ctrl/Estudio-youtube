@@ -207,7 +207,7 @@ class Banco:
         self.d = carpeta; os.makedirs(carpeta, exist_ok=True); self.sfx = {}; self.rutas = {}
         for k, (fam, (gen, n)) in enumerate(sorted(FAMILIAS.items())):
             for v in range(n):
-                nombre = f"{fam.replace(':', '_')}_{v + 1:02d}"; ruta = os.path.join(carpeta, nombre + '.wav')
+                nombre = f"hp_{fam.replace(':', '_')}_{v + 1:02d}"; ruta = os.path.join(carpeta, nombre + '.wav')   # prefijo hp_: sin choque con el banco compartido
                 if not os.path.exists(ruta):
                     rng = np.random.default_rng(semilla + 1000 * k + v); x = gen(rng)
                     x = x / max(1e-6, np.abs(x).max()) * 0.7          # mismo pico para todos; la ganancia la pone la agenda
