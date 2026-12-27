@@ -26,7 +26,23 @@ BLO = ['0_gancho', '1_madrugada', '2_monopatin', '3_profesor', '4_mito38', '5_pr
 TJ = json.load(open(os.path.join(VID, 'AUDIO', 'voz', 'tiempos.json')))
 H_, R_ = S.HUESO, S.LACRE_V
 LOGO = os.path.join(AQUI, '3d', 'logo_raw')
-FONDO_FINAL = os.path.join(VID, 'MATERIAL', 'clips', 'px63973')
+FONDO_FINAL = os.path.join(AQUI, '3d', 'final_valencia')      # v5: calle de València de noche (pf973511), sin nieve (Operaciones, 27/12)
+
+
+def _fondo_final(n=40):
+    """Fotogramas de empuje lento sobre pf973511 para la pantalla final (se generan si faltan; no van a git)."""
+    if os.path.isdir(FONDO_FINAL) and len(os.listdir(FONDO_FINAL)) >= n:
+        return
+    import glob
+    os.makedirs(FONDO_FINAL, exist_ok=True)
+    src = Image.open(glob.glob(os.path.join(VID, 'MATERIAL', 'fotos', 'pf973511.*'))[0]).convert('RGB')
+    sw, sh = src.size; base = min(sw / 16, sh / 9)
+    for i in range(n):
+        z = 1.0 + 0.06 * i / (n - 1); cw, ch = 16 * base / z, 9 * base / z; x0, y0 = (sw - cw) / 2, (sh - ch) / 2
+        src.resize((1920, 1080), Image.BICUBIC, box=(x0, y0, x0 + cw, y0 + ch)).save(os.path.join(FONDO_FINAL, f'f_{i:05d}.jpg'), quality=90)
+
+
+_fondo_final()
 
 
 # ------------------------------------------------------------------ línea de tiempo REAL (locución de Carmen, AUDIO/voz/tiempos.json)

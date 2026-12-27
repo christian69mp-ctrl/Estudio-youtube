@@ -55,4 +55,4 @@ Canal: Historias Prohibidas | 27/12/2026 | Para Operaciones
 3. **Tarjeta final:** logo grande, de 392 px, dentro del círculo de suscripción.
 4. ~~**Marca de agua:** avatar en círculo de 80 px al 28 %, abajo a la derecha. No sale sobre los documentos (BOE, valencia.es) ni sobre el logo, el stinger, la pantalla final o los créditos.~~ **SUSTITUIDO (27/12, corrección de Christian vía Operaciones):** sin marca de agua en el vídeo; la pone él desde YouTube Studio. Quitada del montaje.
 - Auditor compartido tras el cambio: CUMPLE (132 SFX distintos).
-- Pendiente, no tocado: el fondo de la pantalla final (px63973) es una calle con nieve oscurecida. No va ligado a València, pero se puede cambiar si Operaciones lo prefiere.
+- Fondo de la pantalla final: px63973 tenía nieve. Cambiado, a petición de Operaciones (27/12), por pf973511: calle del centro de València de noche, con empuje lento.
