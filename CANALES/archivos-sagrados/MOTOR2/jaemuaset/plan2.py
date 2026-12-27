@@ -286,3 +286,77 @@ ALT_FALTA = {
     SENET_IMG: ('p4300251.jpg', True, 'pasillo de una tumba real egipcia (Pixabay): no hay foto de senet'),
     CANOPOS: ('p3210912.jpg', True, 'vasos canopos de alabastro de museo (Pixabay), no los del hallazgo'),
 }
+
+
+# ── v2 (27/12, revisión de Operaciones): piezas reales de museos con licencia CC0 (Met, Art Institute of Chicago,
+# Cleveland) y fotos del siglo XIX de la Library of Congress, para que ningún recurso salga más de 2 veces en 2 min
+# y cada rótulo diga solo lo que la pieza es de verdad. ──
+APIS_N, APIS_IV, APIS_AM, APIS_F, APIS_PIE = 'cma_144280.jpg', 'met_545261.jpg', 'aic_140996.jpg', 'met_552603.jpg', 'met_553243.jpg'
+SHAB_MER, COL_MER, SENET_M = 'met_548352.jpg', 'met_544480.jpg', 'met_553268.jpg'
+CANOP_A, CANOP_B, CANOP_D = 'met_550886.jpg', 'met_550885.jpg', 'aic_120265.jpg'
+PTAH, ESTELA_PTAH = 'cma_94133.jpg', 'cma_94122.jpg'
+RITOS1, RITOS2, LIBRO = 'cma_128297.jpg', 'cma_128298.jpg', 'cma_94344.jpg'
+ESCARAB, AMUL_AMON, RAM_AM = 'cma_94392.jpg', 'aic_140848.jpg', 'aic_64165.jpg'
+ANILLO_R2, ESC_PTAH, OSTR_R2, REL_RAM = 'aic_141219.jpg', 'aic_134203.jpg', 'cma_153630.jpg', 'cma_138686.jpg'
+USERKAF, REL_SAQ1, REL_SAQ2, REL_NYANKH = 'cma_149594.jpg', 'aic_120368.jpg', 'aic_120365.jpg', 'cma_112312.jpg'
+ATAUD, LOC_TY, LOC_STEP = 'cma_93984.jpg', 'loc_2004666762.jpg', 'loc_2019637353.jpg'
+
+ALT_FALTA[G1856] = (LOC_TY, True, 'foto de 1867 del interior de una tumba de Saqqara (Library of Congress), base de la recreación')
+ALT_FALTA[SENET_IMG] = (SENET_M, True, 'caja de juego de senet real (Met, CC0)')
+ALT_FALTA[CANOPOS] = (CANOP_A, True, 'vaso canopo de alabastro real (Met, CC0), no los del hallazgo')
+
+def _p(*planos): return [P(*x) for x in planos]
+OVR = {
+    ('PROLOGO', 14): _p(('ESQ:2', 'esq', '¿ESTA VEZ SÍ?')),
+    ('CAP1', 2): _p((RETRATO, 'kb_in', '1850 · MARIETTE, 29 AÑOS')),
+    ('CAP1', 7): _p((ESFINGES, 'kb_in'), ('p5413054.jpg', 'pan_l')),
+    ('CAP1', 8): _p((LOC_STEP, 'pan_r')),
+    ('CAP1', 12): _p((SER15, 'tilt_d')),
+    ('CAP1', 13): _p((RHONE, 'kb_in'), (SER9, 'plx')),
+    ('CAP1', 14): _p((APIS_N, 'punch')),
+    ('CAP1', 15): _p((PTAH, 'kb_in', 'PTAH'), (APIS_AM, 'plx')),
+    ('CAP1', 16): _p((PROC, 'pan_r', 'según Heródoto'), (APIS_IV, 'punch')),
+    ('CAP1', 18): _p((SER6, 'tilt_d')),
+    ('CAP1', 20): _p((SER9, 'kb_out')),
+    ('CAP1', 21): _p(('MAPA:serapeo', 'map'), (LOC_TY, 'punch')),
+    ('CAP1', 22): _p((SER15, 'freeze')),
+    ('CAP1', 28): _p((ANILLO_R2, 'kb_in', 'HIJO DE RAMSÉS II'), (DIAG_ES, 'kb_out')),
+    ('CAP1', 30): _p((APIS_PIE, 'punch')),
+    ('CAP1', 31): _p((RITOS1, 'kb_in', 'RESINA')),
+    ('CAP1', 33): _p((APISMOM, 'plx', 'APIS XIV · según A. Dodson'), (RITOS2, 'kb_out')),
+    ('CAP1', 38): _p((APIS_F, 'kb_out')),
+    ('CAP1', 39): _p((ATAUD, 'kb_out')),
+    ('CAP2', 2): _p((OSTR_R2, 'kb_in')),
+    ('CAP2', 5): _p((REL_RAM, 'kb_in')),
+    ('CAP2', 10): _p((ANILLO_R2, 'kb_out')),
+    ('CAP2', 13): _p((PTAH, 'tilt_d', 'SACERDOTE DE PTAH')),
+    ('CAP2', 21): _p((JEROG, 'kb_in'), (REL_NYANKH, 'punch')),
+    ('CAP2', 22): _p((SAQB, 'pan_r', 'DJOSER · SAHURE · USERKAF'), (USERKAF, 'kb_in', 'USERKAF')),
+    ('CAP2', 24): _p((REL_SAQ2, 'kb_in')),
+    ('CAP2', 27): _p((LOC_STEP, 'freeze', '3.200 AÑOS')),
+    ('CAP2', 31): _p((ESTELA_PTAH, 'kb_out', 'SUMO SACERDOTE')),
+    ('CAP2', 32): _p((ESC_PTAH, 'punch', 'HEREDERO')),
+    ('CAP2', 33): _p((COL_MER, 'kb_in')),
+    ('CAP2', 36): _p((SHAB_MER, 'kb_in', 'MERNEPTAH')),
+    ('CAP3', 4): _p((SER6, 'tilt_d', 'EL LIBRO DE THOT'), (LIBRO, 'kb_in')),
+    ('CAP3', 6): _p((SENET_M, 'plx')),
+    ('CAP3', 7): _p((SENET_M, 'punch'), ('p4300251.jpg', 'tilt_d')),
+    ('CAP3', 8): _p((SER15, 'kb_out'), (SERGATE, 'kb_in')),
+    ('CAP3', 14): _p((ATAUD, 'kb_out')),
+    ('CAP3', 17): _p((REL_SAQ1, 'kb_in', '2009')),
+    ('CAP3', 5): _p(('cma_94018.jpg', 'kb_in')),
+    ('CAP3', 19): _p((SER6, 'kb_out')),
+    ('CAP4', 4): _p((LOC_TY, 'kb_in')),
+    ('CAP4', 13): _p(('ESQ:2', 'esq', 'REINA ISETNOFRET')),
+    ('CAP4', 15): _p((TESORO, 'punch', 'JAEMUASET')),
+    ('CAP4', 20): _p((CANOP_A, 'pan_r', 'VASOS CANOPOS'), (CANOP_B, 'kb_in')),
+    ('CAP4', 21): _p((ESCARAB, 'kb_in'), (AMUL_AMON, 'plx')),
+    ('CAP4', 22): _p((SER15, 'kb_out'), (LOC_TY, 'kb_in')),
+    ('CAP4', 28): _p((AMUL, 'kb_in')),
+    ('CAP5', 4): _p((RAM_AM, 'kb_in')),
+    ('CAP5', 7): _p((REL_RAM, 'pan_l')),
+    ('CAP5', 11): _p((CANOP_D, 'kb_in')),
+    ('CAP5', 16): _p((ATAUD, 'kb_out'), (SER9, 'kb_in')),
+}
+for (c, i), pl in OVR.items():
+    PLAN2[c][i] = dict(PLAN2[c][i], planos=pl)

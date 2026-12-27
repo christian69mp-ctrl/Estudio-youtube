@@ -49,6 +49,26 @@ def recorte_blanco(im):
     rgba = im.convert('RGBA'); rgba.putalpha(m); return rgba
 
 
+def pieza_museo(im):
+    """fotos de estudio de museos CC0 (Met, AIC, Cleveland): la pieza entera sobre fondo oscuro, sin recortarla.
+    Fondo liso → se recorta por color; fondo con degradado → la foto entera con bordes difuminados sobre su propio desenfoque."""
+    a = np.asarray(im.convert('RGB')).astype(np.int16); h, w = a.shape[:2]
+    b = np.concatenate([a[:4].reshape(-1, 3), a[-4:].reshape(-1, 3), a[:, :4].reshape(-1, 3), a[:, -4:].reshape(-1, 3)])
+    lados = np.concatenate([a[:, :8], a[:, -8:]], 1)            # fondo de estudio: degradado vertical → modelo por filas
+    fila = np.median(lados, 1)                                     # (h, 3)
+    res = np.abs(lados - fila[:, None]).sum(-1).mean() + np.abs(a[:3] - fila[:3, None]).sum(-1).mean() * 0.5
+    if res < 20:
+        dist = np.abs(a - fila[:, None]).sum(-1)
+        m = Image.fromarray(np.clip((dist - 34) * 4, 0, 255).astype(np.uint8)).filter(ImageFilter.MedianFilter(5)).filter(ImageFilter.GaussianBlur(1.5))
+        rgba = im.convert('RGBA'); rgba.putalpha(m); bb = m.point(lambda v: 255 if v > 40 else 0).getbbox()
+        return (rgba.crop(bb) if bb else rgba), None
+    m = Image.new('L', (w, h), 0); d = ImageDraw.Draw(m); k = int(min(w, h) * 0.06); d.rectangle((k, k, w - k, h - k), fill=255)
+    m = m.filter(ImageFilter.GaussianBlur(k * 0.7)); rgba = im.convert('RGBA'); rgba.putalpha(m)
+    BW, BH = int(W * 1.3), int(H * 1.3)
+    fondo = ImageEnhance.Brightness(ImageOps.fit(im.convert('RGB'), (BW, BH)).filter(ImageFilter.GaussianBlur(40))).enhance(0.35)
+    return rgba, fondo
+
+
 def es_fondo_blanco(im):
     a = np.asarray(im.convert('L').resize((64, 64)))
     borde = np.concatenate([a[0], a[-1], a[:, 0], a[:, -1]])
@@ -90,6 +110,9 @@ def fuente(nombre):
     if im is None:
         print('FALTA', nombre, flush=True); _CACHE[nombre] = (fondo_oscuro().resize((int(W * 1.3), int(H * 1.3))), None); return _CACHE[nombre]
     BW, BH = int(W * 1.3), int(H * 1.3)
+    if os.path.basename(nombre).startswith(('met_', 'aic_', 'cma_')) or (PL.SUST.get(nombre) is None and str(getattr(im, 'filename', '')).split('/')[-1].startswith(('met_', 'aic_', 'cma_'))):
+        capa, fondo = pieza_museo(im); capa.thumbnail((int(BW * 0.56), int(BH * 0.66)), Image.LANCZOS)
+        _CACHE[nombre] = ((fondo if fondo is not None else fondo_oscuro().resize((BW, BH))), capa); return _CACHE[nombre]
     if es_fondo_blanco(im):
         capa = recorte_blanco(im); capa.thumbnail((int(BW * 0.62), int(BH * 0.86)), Image.LANCZOS)
         _CACHE[nombre] = (fondo_oscuro().resize((BW, BH)), capa); return _CACHE[nombre]
@@ -283,8 +306,9 @@ def logo_frame(t, dur, final=False):
 def creditos_frame(t, dur):
     """rótulo final de créditos de imagen (4,5 s): autores y licencias agrupados; el detalle completo va en la descripción"""
     im = Image.new('RGB', (W, H), NEG); d = ImageDraw.Draw(im, 'RGBA'); a = min(1, t / 0.4) * min(1, (dur - t) / 0.4)
-    lineas = ['IMÁGENES', 'Musée du Louvre (fotografías CC BY-SA, Wikimedia Commons)', 'Serapeo de Saqqara: grabados de A. Mariette y A. Rhoné (dominio público)',
-              'Fotografías CC de Wikimedia Commons · Pixabay (Saqqara, Menfis, Guiza)', 'Mapas, esquema y música: Archivos Sagrados', '',
+    lineas = ['IMÁGENES', 'Piezas del Louvre y del Serapeo: fotografías CC de Wikimedia Commons · plano de A. Rhoné (dominio público)',
+              'The Met · Art Institute of Chicago · Cleveland Museum of Art (Open Access, CC0) · Library of Congress',
+              'Pixabay (Saqqara, Menfis, Guiza) · Voz sintética (ElevenLabs)', 'Mapas, esquema y música: Archivos Sagrados', '',
               'Lista completa de autores y licencias en la descripción']
     y = 300
     for i, l in enumerate(lineas):

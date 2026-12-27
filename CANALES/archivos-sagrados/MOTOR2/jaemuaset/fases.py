@@ -74,6 +74,7 @@ def archivo_usado(nombre):
     import plan2 as P2
     sa = re.sub(r'[^A-Za-z0-9._-]', '_', nombre)[:90]
     if R.resolver(nombre, _sin_alt=True) is not None:
+        if nombre.startswith(('met_', 'aic_', 'cma_', 'loc_')): return ('cc0', nombre)
         if nombre.startswith('p') and os.path.exists(f'{J}/pix/{nombre}'): return ('pix', nombre)
         if os.path.exists(f'{R.IMG}/{sa}') or any(f.startswith(sa[:40]) for f in os.listdir(R.IMG)): return ('commons', sa)
         return ('pix', PL.SUST.get(nombre))
@@ -100,12 +101,16 @@ def creditos():
         if any(san(k).startswith(f[:40]) for f in com):
             extra = ' (leyenda traducida al español por Archivos Sagrados)' if 'Diagram_of_Isolated_Tomb' in k else ''
             lin.append(f"· {k.split(':', 1)[1]} — {re.sub('<[^>]+>', '', v['artist']).split('<')[0].strip() or 'ver Wikimedia Commons'} — {v['lic']}{extra}")
+    cc = json.load(open(f'{J}/cc0/meta.json')); cc0 = sorted(f for k, f in usados if k == 'cc0')
+    lin += ['', 'Museos y archivos en dominio público / CC0:']
+    for f in cc0:
+        m = cc.get(f, {}); lin.append(f"· {m.get('titulo', f)}{(' (' + m['fecha'] + ')') if m.get('fecha') else ''} — {m.get('credito', '')} — {m.get('url', '')}")
     lin += ['', 'Pixabay (Licencia de Pixabay):']
     for x in json.load(open(f'{J}/pix/pix_meta.json')):
         if x['f'] in pix: lin.append(f"· {x['tags'][:60]} — {x['user']} — {x['page']}")
     lin += ['', 'Locución: voz sintética (ElevenLabs).', 'Mapas, esquema del pozo, líneas de tiempo, tipografía animada, música y diseño sonoro: Archivos Sagrados (elaboración propia).']
     open(f'{V}/CREDITOS_IMAGEN.txt', 'w').write('\n'.join(dict.fromkeys(lin)) + '\n')
-    return len(com), len(pix)
+    return len(com), len(cc0), len(pix)
 
 
 def sustitutos_md():
