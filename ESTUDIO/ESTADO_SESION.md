@@ -795,3 +795,5 @@ Reparto asignado:
 - 27/12 22:55 · APROBADO: CM v13 (13:21, voz Santiago, 0 cruces título/subtítulo, mapas limpios, marca completa). Se envía a Christian tras recodificar.
 
 - 27/12 23:20 · ENVIADOS A CHRISTIAN: Aviación v6 (sustituye a la v5c) y CM v13. Aprobados: Explica, Stickman, Aviación y CM. Pendientes: HP (falta la foto del cruce) y Archivos v4 (en render).
+
+- 27/12 23:50 · CM v14 enviada a Christian como FINAL (sustituye a la v13: mapas con todos los puntos dentro). Ficha cerrada (commit 9e14f53).
