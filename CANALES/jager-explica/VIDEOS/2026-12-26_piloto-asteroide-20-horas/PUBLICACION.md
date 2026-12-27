@@ -7,7 +7,7 @@ Estado: **listo para revisión, NO publicar ni programar**. Operaciones aprobó 
 - Créditos completos: `SALIDA/CREDITOS_IMAGEN.txt`. Un resumen va en la descripción, y la tarjeta final de 4,5 s los muestra.
 
 ## [PENDIENTE] antes de cerrar la ficha
-- **Título definitivo y miniaturas A/B:** los decide Operaciones (D-053). Título de trabajo: «Te avisan: un asteroide caerá en España dentro de 20 horas».
+- **Título y miniaturas (Operaciones, 27/12/2026):** TÍTULO «Tienes 20 HORAS: un asteroide cae en España» (43 caracteres) · MINIATURA A «PASÓ EN 2008» (bola de fuego sobre Madrid; principal) · MINIATURA B «ALÉJATE» (silueta en el ventanal con un destello). Prompts en ESTUDIO/PROMPTS_GEMINI_MINIATURAS_PILOTOS.md. Las imágenes las hace Christian.
 - **Fecha y hora de publicación:** las decide Christian.
 - **Lista de reproducción y vídeo de la pantalla final:** por confirmar. La tarjeta final dice «Próximo experimento: muy pronto».
 - **Dos fuentes que no he podido abrir desde aquí:** la red del entorno no permite neo.ssa.esa.int ni www.esa.int. El enlace de la ESA NEOCC es su portal oficial, pero no lo he vuelto a comprobar hoy. Las páginas de Wikipedia son las que se usaron en la tabla de veracidad del guion (DOC3), consultadas el 26/12/2026.
