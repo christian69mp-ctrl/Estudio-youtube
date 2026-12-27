@@ -717,3 +717,8 @@ Reparto asignado:
 - Próxima prueba: 06:14 Madrid (trig_01WbZHUwouB658kDK8og2Bx5). Orden: Archivos → HP → CM → Aviación → Explica → Stickman.
 - Plan B: listas en Drive para descarga manual por Christian (Archivos ya la tiene; se la he pedido a HP).
 - HP v3 (35c7c2a) lista y v4 a la espera de Wikimedia. Explica v4 renderizando. Stickman, prueba 4 de animación entregada a Christian.
+
+### 27/12/2026 03:25 — Explica v4 enviada a Christian (validación de imagen)
+- Piloto asteroide v4 sin voz (12:30, commit 520332e) enviado por este chat como CANDIDATA para validar la imagen, no aprobada. B+: a la par en ritmo, gancho y estructura; por encima en veracidad; por debajo de What If en el acabado del CGI del impacto.
+- Pendiente de Christian: opinión sobre la imagen y OK de créditos de voz en el chat de Explica.
+- Notas para la v5: la silueta de 0:45-0:57 dura 12 s; el impacto propio debe abrir el prólogo; el planisferio está repetido; las siluetas de la ventana, máximo 3.
