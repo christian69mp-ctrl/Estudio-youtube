@@ -86,3 +86,10 @@ Bloqueo: Wikimedia responde 429 desde la red compartida (26/12, 20:55 UTC); rein
 - Enlace de vidIQ enviado a Operaciones por mensaje (no se guarda en git).
 - Puerta B+: sigue POR DEBAJO solo en material real del caso (9,6 %). Las fotos de Commons no han llegado a Drive.
 - Siguiente paso: escucha y visionado completos de Operaciones. Si llegan las fotos de Commons, se cambian y se renderiza la v5.
+
+## 2026-12-27 (21:00) · Piloto v6 enviado a Operaciones
+- v5: 5 fotos de Commons bajadas por Christian (Cánovas, Policía Local de València, memorial de Southwark, Kew Gardens, Lancaster) y norma de marca sin marca de agua. Operaciones la revisó y no la pasó por defectos de texto.
+- v6: corregidos los títulos de dos líneas, los textos cortados y los subtítulos (70 px con contorno). Fuera la persiana con letrero LED. Enlace enviado a Operaciones por mensaje.
+- Material real del caso: 11,4 %. El objetivo de Operaciones es al menos un 20 %.
+- Siguiente paso: Christian baja el cruce exacto de Commons («Carrer Joaquin Costa - Carrer de Borriana, València 02.jpg», CC BY-SA 4.0). Guardarlo como `VIDEOS/2026-12-26_murio-por-defender/MATERIAL/commons/cc_cruce_borriana_1.jpg` y renderizar: los huecos ya están preparados.
+- Pendiente: licencias de las flores del London Bridge (n.º 8) y de Majadahonda (n.º 15 o 16); autor del memorial de Southwark para los créditos.
