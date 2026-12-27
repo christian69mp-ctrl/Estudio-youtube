@@ -56,3 +56,10 @@ Canal: Historias Prohibidas | 27/12/2026 | Para Operaciones
 4. ~~**Marca de agua:** avatar en círculo de 80 px al 28 %, abajo a la derecha. No sale sobre los documentos (BOE, valencia.es) ni sobre el logo, el stinger, la pantalla final o los créditos.~~ **SUSTITUIDO (27/12, corrección de Christian vía Operaciones):** sin marca de agua en el vídeo; la pone él desde YouTube Studio. Quitada del montaje.
 - Auditor compartido tras el cambio: CUMPLE (132 SFX distintos).
 - Fondo de la pantalla final: px63973 tenía nieve. Cambiado, a petición de Operaciones (27/12), por pf973511: calle del centro de València de noche, con empuje lento.
+
+## v5 enviada a Operaciones (27/12 20:25) y lista corta de material real de València
+- Enlace de la v5 enviado por mensaje; no se guarda en git.
+- Lista corta: ver `MATERIAL/LISTA_IMAGENES_PARA_CHRISTIAN.txt`, entradas A y B.
+  - Mejor hallazgo: «Carrer Joaquin Costa - Carrer de Borriana, València 02.jpg», el cruce exacto (CC BY-SA 4.0).
+- Sala de prensa de valencia.es: sin licencia abierta para las fotos (el CC BY 4.0 de datos abiertos es para conjuntos de datos). Hace falta permiso del gabinete.
+- Placa u homenaje: no consta ninguno (búsqueda del 27/12).
