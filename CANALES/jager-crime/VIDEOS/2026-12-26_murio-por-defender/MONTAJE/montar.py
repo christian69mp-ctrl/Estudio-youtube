@@ -20,7 +20,7 @@ import guion as GU
 import anim_mpd  # noqa: F401  (hp_mapa, hp_siluetas, hp_curva, hp_negro)
 
 SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
-NOMBRE = 'murio_por_defender_PILOTO_SIN_VOZ_v3'
+NOMBRE = 'murio_por_defender_PILOTO_SIN_VOZ_v3b'
 WPS, PAUSA, CART, FINAL = 2.45, 0.3, 3.0, 20.0          # mismos tiempos que PILOTO_04 (147 ppm)
 H_, R_ = S.HUESO, S.LACRE_V
 LOGO = os.path.join(AQUI, '3d', 'logo_raw')
@@ -289,10 +289,7 @@ def eventos(L):
     return ev
 
 
-CUES = [('Se metió a defender', 'gancho'), ('Empecemos por Valencia', 'tension'), ('Dos días después', 'juicio'), ('Pero hay algo que ya no depende', 'relato'),
-        ('3 de junio de 2017', 'tension'), ('Ignacio no sobrevive', 'duelo'), ('El 10 de junio', 'relato'), ('Agosto de 2008', 'tension'), ('Neira sobrevivió', 'duelo'),
-        ('Nueva York, marzo de 1964', 'misterio'), ('La historia de los treinta y ocho testigos', 'revelacion'), ('En 2019, un equipo', 'relato'),
-        ('En nueve de cada diez conflictos', 'revelacion'), ('Casi siempre, intervenir', 'duelo'), ('Y ahora te pregunto a ti', 'final')]
+CUES = [('Se metió a defender', 'gancho'), ('La historia de los treinta y ocho testigos', 'revelacion'), ('Y ahora te pregunto a ti', 'final')]
 CLAVES = ['desconocida', 'apuñalan', 'sobrevive', 'primero', 'mal', 'investigadas', 'investigados', 'mediar', 'basta', 'quedó', 'póstumo', 'heroicos', 'monopatín',
           'terroristas', 'ocho', 'coma', 'nunca', 'vida', 'nada', 'treinta', 'ocho', 'verdad', 'errónea', 'enormemente', 'nueve', 'diez', 'diecinueve', 'contrario',
           'duele', 'solo', '112', 'metido', 'juzgado', 'abierta', 'giro']
@@ -366,11 +363,10 @@ def motor():
             pun.append(s0); ult = s0
     mo.PUNCH = pun
     cues = [(L.fs[0]['ini'] if c == 'Se metió a defender' else next(f['ini'] for f in L.fs if c in f['texto']), m) for c, m in CUES]
-    TEMA = {'I': 'tension', 'II': 'relato', 'III': 'tension', 'IV': 'misterio', 'V': 'duelo'}
+    TEMA = {'I': 'tension', 'II': 'relato', 'III': 'juicio', 'IV': 'misterio', 'V': 'duelo'}   # un tema distinto por capítulo
     cues = [c for c in cues if not any(m[0] == 'C' and m[1] - 0.05 <= c[0] <= m[1] + m[2] + 0.05 for m in L.marcas)]
     cues += [(m[1], 'nada') for m in L.marcas if m[0] in ('C', 'L')]            # corte seco de música en cada capítulo…
     cues += [(m[1] + 0.6, TEMA[m[3]]) for m in L.marcas if m[0] == 'C']        # …0,6 s de silencio, golpe y tema nuevo
-    cues += [(m[1] + m[2], 'tension') for m in L.marcas if m[0] == 'L']
     cues += [(m[1], 'nada') for m in L.marcas if m[0] == 'S']           # la música cae en cada silencio…
     cues += [(m[1] + m[2], next(mm for tt, mm in sorted(cues) if tt <= m[1])) for m in L.marcas if m[0] == 'S']   # …y vuelve
     return mo, sorted(cues)
@@ -437,38 +433,69 @@ if __name__ == '__main__':
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', os.path.join(SAL, 'video_mudo.mp4')], check=True)
         [os.remove(f) for f in fs]; print('ok', t0, t1)
     elif cmd == 'audio':
-        import audio_hp as AU
-        import audio as A0
-        mo, cues = motor(); AU.componer(mo, cues, SAL)
-        fx = A0.leer(os.path.join(SAL, 'efectos.wav'))
-        for e in mo.ev:          # sonido de los rótulos propios del piloto
-            t0, tp, D = e['t0'], e['tipo'], e['t1'] - e['t0']
+        import audio_hp as AU, audio as A0, re as _re
+        import sfx_banco_hp as SB
+        mo, cues = motor()
+        A0.guardar(os.path.join(SAL, 'musica.wav'), AU.componer_musica(mo.dur, cues) * 0.9)
+        ag = SB.Agenda(SB.Banco(os.path.join(AQUI, 'sfx')))
+        P = ag.poner
+        etq = 0
+        for e in sorted(mo.ev, key=lambda e: e['t0']):            # foley motivado por lo que se ve
+            t0, tp, D, p = e['t0'], e['tipo'], e['t1'] - e['t0'], e.get('p', {})
             if tp == 'hp_negro':
-                A0.poner(fx, t0, AU.golpe_sordo(1.0))
-            elif tp == 'hp_mapa':
-                A0.poner(fx, t0, AU.pagina(0.9)); [A0.poner(fx, t0 + D * 0.45 + j * 0.35, AU.golpe_sordo(0.35)) for j in range(len(e['p'].get('pins', [])))]
-            elif tp == 'hp_mesa_carpetas':
-                [A0.poner(fx, t0 + 0.6 + j * 0.45, AU.golpe_sordo(0.6)) for j in range(len(e['p']['carpetas']))]
-            elif tp in ('hp_siluetas', 'hp_iconos', 'hp_tachas'):
-                n = e['p'].get('k', len(e['p'].get('items', [])) or 3)
-                [A0.poner(fx, t0 + 0.5 + j * (0.12 if tp == 'hp_siluetas' else 0.5), AU.pluma(0.3, 0.6)) for j in range(n)]
-            elif tp == 'hp_curva':
-                A0.poner(fx, t0 + 0.3, AU.pluma(1.6, 0.8))
-            elif tp == 'hp_mesa':
-                A0.poner(fx, t0, AU.pagina(0.9))
-            elif tp == 'hp_video':
-                A0.poner(fx, t0 + 0.55, AU.golpe_sordo(1.2))
+                if p.get('texto'):
+                    P('riser', t0 - 1.1, 0.35, 'antes de revelación')
+                    P('braam' if p.get('texto') in ('EL GIRO', 'LA PARTE QUE DUELE', 'CASI LE CUESTA LA VIDA') else 'impacto', t0 + 0.15, 0.9, p['texto'])
             elif tp == 'hp_pestana':
-                A0.poner(fx, t0 + 0.6, AU.golpe_sordo(1.1))
+                P('reverse', t0 - 0.9, 0.5, 'entrada de capítulo'); P('impacto', t0 + 0.6, 1.0, 'cartela'); P('foley:papel', t0 + 0.2, 0.7, 'pestaña')
+            elif tp == 'hp_video':
+                P('reverse', t0 - 0.6, 0.45, 'logo'); P('foley:sello', t0 + 0.55, 1.1, 'sello del logo')
+            elif tp == 'hp_palabra':
+                P('impacto', t0, 0.6, 'texto grande')
+            elif tp == 'hp_cifra':
+                P('foley:teletipo', t0 + 0.1, 0.5, 'contador'); P('impacto', t0 + 0.9, 0.5, 'cifra')
+            elif tp in ('hp_tecleado', 'hp_consta'):
+                P('foley:maquina', t0 + 0.25, 0.8, 'tecleado')
+            elif tp == 'hp_etiqueta':
+                etq += 1
+                if etq % 2:
+                    P('foley:papel', t0, 0.6, 'ficha')
+            elif tp == 'hp_mesa':
+                P('foley:papel', t0, 0.8, 'expediente'); P('foley:sello', t0 + p.get('p', {}).get('t_lacre', 2.0), 0.9, 'lacre')
             elif tp == 'hp_documento':
-                A0.poner(fx, t0, AU.pagina(1.0)); A0.poner(fx, t0 + 0.7, AU.pluma(0.6, 0.9))
-            elif tp == 'hp_calle':
-                A0.poner(fx, t0, A0.whoosh(1.2, True), 0.5); A0.poner(fx, t0 + D * 0.55, AU.golpe_sordo(0.5))
-        for p in mo.PUNCH:
-            A0.poner(fx, p - 0.05, A0.whoosh(0.35, True), 0.35)
-        for e in mo.ev:          # riser antes de las revelaciones (negros con texto)
-            if e['tipo'] == 'hp_negro' and e['p'].get('texto'):
-                A0.poner(fx, max(0, e['t0'] - 1.2), A0.riser(1.2), 0.35)
-        A0.guardar(os.path.join(SAL, 'efectos.wav'), fx); print('efectos del piloto añadidos')
+                P('foley:papel', t0, 0.9, 'documento'); P('foley:pluma', t0 + 0.7, 0.9, 'subrayado')
+            elif tp == 'hp_recorte':
+                P('foley:papel', t0, 0.9, 'recorte')
+            elif tp in ('hp_mapa', 'hp_calle'):
+                P('whoosh', t0, 0.5, 'mapa'); P('foley:sello' if tp == 'hp_calle' else 'impacto', t0 + D * 0.55, 0.5, 'pin')
+            elif tp == 'hp_mesa_carpetas':
+                for j in range(len(p['carpetas'])):
+                    P('foley:sello', t0 + 0.6 + j * 0.45, 0.6, 'carpeta')
+            elif tp in ('hp_tachas', 'hp_curva', 'hp_cronologia', 'hp_margen'):
+                P('foley:pluma', t0 + 0.3, 0.7, tp)
+            elif tp == 'hp_iconos':
+                P('foley:papel', t0 + 0.2, 0.6, 'tarjetas')
+            elif tp == 'hp_siluetas':
+                P('foley:cristal', t0 + 0.9, 0.5, 'siluetas')
+            elif tp == 'hp_pregunta':
+                P('braam', t0, 0.6, 'pregunta final')
+            elif tp == 'hp_final3d':
+                P('foley:papel', t0, 0.8, 'pantalla final')
+        for x in mo.PUNCH:
+            P('whoosh', x - 0.05, 0.3, 'punch-in')
+        TEMAS = [(r'monopatín', 'foley:rueda'), (r'atentado terrorista', 'foley:sirena'), (r'\bcoma\b|hospital', 'foley:monitor'),
+                 (r'prisión provisional|envía a prisión', 'foley:puerta'), (r'cámaras de seguridad', 'foley:obturador'), (r'en segundos', 'foley:reloj'),
+                 (r'casi las tres|No sobrevive', 'foley:viento'), (r'intercomunicador', 'foley:obturador')]
+        for fr in mo.L.fs:                                          # foley de la frase (lo que se nombra y se ve)
+            for pat, fam in TEMAS:
+                if _re.search(pat, fr['texto']):
+                    P(fam, fr['ini'] + 0.2, 0.45, fr['texto'][:30])
+        A0.guardar(os.path.join(SAL, 'efectos.wav'), ag.mezcla(mo.dur))
+        tiempos = sorted(u[0] for us in ag.usos.values() for u in us)
+        import bisect
+        cortes = [p['t0'] for p in mo.planos[1:]]
+        con = sum(1 for c in cortes if (lambda k: any(abs(tiempos[q] - c) < 0.15 for q in (k - 1, k) if 0 <= q < len(tiempos)))(bisect.bisect_left(tiempos, c)))
+        mal = ag.auditoria(os.path.join(VID, 'PILOTO', 'AUDITORIA_SFX.md'), cortes=(len(cortes), con))
+        print('SFX distintos', len(ag.usos), '· incumplimientos', mal, '· en seco por falta de variante', len(ag.saltados))
     elif cmd == 'final':
         mo, _ = motor(); mezclar(mo)
