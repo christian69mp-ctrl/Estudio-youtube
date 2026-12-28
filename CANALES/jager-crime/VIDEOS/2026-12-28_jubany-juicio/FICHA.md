@@ -132,3 +132,8 @@ Tiempos estimados (2,45 palabras/s); se recalculan con la voz real. Regla: ning�
 - **Suscripción (una sola):** 4:50 (40 %), después del dato de X.J. y ligada a la promesa: «Si quieres saber cómo termina este expediente cuando hable el jurado, suscríbete. Aquí lo cerraremos.» + pantalla final.
 - **Comentarios:** pregunta final de sí/no («¿te bastaría el ADN del jersey?»), fijada como comentario.
 - **Antes de entregar:** hoja de contactos con el segundo exacto de cada posible caída y su arreglo (D-076 §6).
+
+## 9. Criterio de aprobación del paquete (D-ESTUDIO-077, 28/12)
+- **Objetivos medidos en Studio:** CTR ≥ 8 % en las primeras 24 h · retención ≥ 70 % a los 30 s · duración media ≥ 40 % (≈ 4:50 de ~12:04). Se anotan en RESULTADOS.md a las 24 h y 48 h; si no se alcanzan, se aplica el plan de las 48 h (T2 y miniatura B) y se registra el aprendizaje.
+- **Miniatura frente a la competencia:** todos los vídeos competidores usan la cara de Helena; nosotros no podemos. La miniatura A (jersey en bolsa de pruebas + círculo lacre + «¿QUÉ DICE?») tiene que **ganar por claridad y misterio** en la comparación en móvil (168 px de ancho) junto al tablero `ESTUDIO/REFERENCIAS_TANDA2/HP_Jubany.jpg`: que se lea el objeto y la pregunta en 1 segundo y que sea la única sin cara. **Si no gana, se rehace** antes de enviarla a Christian (alternativas en reserva: el jersey con un hisopo encima; la nota y la horchata de la B).
+- [HIPÓTESIS] Ninguna miniatura ni título garantiza esas cifras; la comparación sube el suelo, no asegura el resultado.
