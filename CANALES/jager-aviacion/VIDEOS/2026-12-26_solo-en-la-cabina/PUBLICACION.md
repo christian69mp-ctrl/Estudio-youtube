@@ -3,21 +3,13 @@
 Estado: **listo; sale el viernes 01/01/2027 a las 19:00 (Europe/Madrid)**. OK de Christian (D-ESTUDIO-065, 28/12). **Lo sube y lo programa Christian**: aquí no se publica nada.
 Vídeo para programar: **v6s** (`solo_cabina_final_con_voz_v6s.mp4`, 13:49): la v6 aprobada **sin subtítulos grabados** (decisión de Christian, 28/12). Los subtítulos van aparte en `SUBTITULOS_v6.es.srt`. La v6 sustituyó a la v5c: Operaciones le retiró la aprobación el 27/12 porque decía «Nochebuena / 24-12» y el United 800 fue el 23/12/2026. Capítulos: tiempos reales de la v6/v6s (idénticos).
 
-**Título (definitivo, Christian):** 205 pasajeros y NADIE a los mandos durante 10 minutos
+**Título (definitivo, Operaciones, D-053; corregido el 28/12):** 205 personas y NADIE a los mandos durante 10 minutos
+(Sustituye a «205 pasajeros…», que no era exacto: 199 pasajeros + 6 tripulantes = 205 personas, informe CIAIAC, pág. 7.)
 
-> **AVISO DE VERACIDAD (pendiente de que Christian lo confirme):** a bordo iban **205 personas**: 199 pasajeros y 6 tripulantes (informe CIAIAC, pág. 7; el vídeo dice «Doscientas cinco personas»). «205 pasajeros» no es exacto. La corrección mínima es: **«205 personas y NADIE a los mandos durante 10 minutos»** (47 caracteres). «NADIE a los mandos» se sostiene: el copiloto seguía en su asiento, pero inconsciente; el avión lo llevaba el piloto automático y el vídeo lo explica.
+**Miniaturas finales (Probar y comparar en YouTube Studio):**
+- **A · «NADIE ABRE»** (puerta, render de la puerta del vídeo): `ESTUDIO/MINIATURAS_PILOTOS/03_Aviacion_A_NADIE_ABRE.jpg`
+- **B · «SE DESMAYÓ»** (cabina): `ESTUDIO/MINIATURAS_PILOTOS/04_Aviacion_B_SE_DESMAYO.jpg`
 
-**Miniaturas (Probar y comparar):**
-- **A · texto «NADIE ABRE»** (puerta): prompt B de `FICHA.md` (puerta blindada cerrada, teclado en rojo, mano con manga de uniforme golpeando, sin cara).
-- **B · texto «SE DESMAYÓ»** (cabina): prompt abajo.
-```
-Fotografía cinematográfica horizontal 16:9, 1280x720.
-Sujeto único: cabina de un avión comercial moderno de noche en crucero, vista desde atrás; el asiento izquierdo vacío y en el derecho una silueta de piloto desplomada contra el lateral, sin cara visible.
-Encuadre: plano medio desde detrás de los asientos; el asiento vacío en el centro-izquierda, la silueta en el tercio derecho; espacio libre arriba a la izquierda para texto.
-Luz: pantallas de instrumentos en cian (#3FD0FF), un aviso ámbar (#FFB000) encendido, el resto en azul noche (#0B1B2B), contraste alto.
-Fondo: parabrisas con cielo nocturno y estrellas desenfocadas.
-Estilo: foto real con cámara réflex, grano fino, sin aspecto de IA, sin texto, sin logotipos, sin marcas, sin librea, sin caras reconocibles.
-```
 Título y miniaturas reparten la promesa: el título dice cuánta gente y cuánto tiempo sin nadie a los mandos; la A, por qué no se podía entrar («NADIE ABRE»); la B, qué pasó dentro («SE DESMAYÓ»). «Se desmayó» es la forma coloquial de lo que dice el informe: pérdida de conocimiento por una incapacitación súbita.
 
 **Descripción (copiar tal cual):**
@@ -67,4 +59,4 @@ Diez minutos sin nadie consciente a los mandos… y el comandante al otro lado d
 - **¿Es profesional?** Sí. Los capítulos salen de los tiempos reales del montaje (`plan_v2.py` con la voz alineada; total 13:49). Cada fuente lleva su enlace oficial y lo de prensa va marcado como tal.
 - **¿Lo harían así los grandes?** Sí: una promesa por pieza (título = cuántos y cuánto tiempo sin nadie a los mandos; miniatura A = la puerta, B = el desmayo), comentario fijado con pregunta de opinión y sin clickbait que el vídeo no cumpla.
 - Fecha del cap. 5 corregida en la v6 (23/12/2026). Revisado: ninguna frase, rótulo, descripción ni comentario dice «Nochebuena» ni «24».
-- Encaje título-descripción-comentario revisado el 28/12: las tres piezas hablan de los 10 minutos sin nadie consciente a los mandos; la descripción da el desglose 199 + 6 para que «205» no se lea mal. Queda abierto el aviso «pasajeros» → «personas» del título.
+- Encaje título-descripción-comentario revisado el 28/12: las tres piezas hablan de los 10 minutos sin nadie consciente a los mandos; la descripción da el desglose 199 + 6 para que «205» no se lea mal. Aviso «pasajeros» → «personas» resuelto: título corregido por Operaciones el 28/12.
