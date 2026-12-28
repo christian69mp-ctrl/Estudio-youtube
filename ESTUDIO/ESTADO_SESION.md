@@ -866,3 +866,4 @@ Reparto asignado:
 - **CONTROL_SUBIDAS:** las filas de los 5 pilotos se actualizan con los títulos y las miniaturas definitivos (iguales que en PLAN_PUBLICACION).
 - **Aviación · propuestas D-066** (c0bea6b): Haneda JAL 516 (recomendado), Ryanair desviado a Minsk y Air Canada 759. El cuasi-choque de Canarias queda aparcado hasta el informe final. La API de YouTube está en 429 (cuota agotada), así que la competencia queda a medias.
 - **Aviación · Haneda:** la JTSB no tiene informe final. Hay dos provisionales (12/2024 y 12/2025) y, según la prensa, un borrador de hechos de 327 páginas [PENDIENTE: confirmarlo]. Si Christian elige Haneda, harán falta los documentos en Drive.
+- **28/12 · D-068:** encargo a CM, tema 1 = asalto a la clínica en Bolivia (PCC) para el 01/01 si pasa la puerta B+; tema 2 = Félix Gallardo para la segunda tanda.

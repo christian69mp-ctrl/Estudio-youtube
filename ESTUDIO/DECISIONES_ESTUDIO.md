@@ -546,3 +546,13 @@
 - **Qué:** Christian: «Quita Alcasec, salen solo los otros 5». El 01/01/2027 a las 19:00 salen Explica, Aviación, HP, Archivos y Stickman. Alcasec 2 (v15) y la versión WAYRA de 3:21 (carpeta 17) **no se suben**.
 - **Por qué:** de 0:30 a 6:20 repite la Operación Wayra del vídeo publicado el 06/12, y la miniatura casi copia la de aquel.
 - **Sustituye a:** la parte de CM de D-ESTUDIO-065. Código Mafia propone 3 temas nuevos (D-066).
+
+## D-ESTUDIO-068 · 28/12/2026 · Código Mafia: tema nuevo para el 01/01 y otro para la segunda tanda
+- **Qué:** por orden de Christian («investigar un tema viral nuevo… para ponerlo junto a los otros 5 este viernes y pensar otro segundo para la segunda tanda»), Operaciones elige:
+  - **Tema 1 (01/01):** el asalto a la clínica de Santa Cruz (Bolivia, 07/12/2026) para liberar a un capo vinculado al PCC.
+  - **Tema 2 (segunda tanda):** la muerte de Félix Gallardo (15/11/2026), «el hombre que repartió México».
+  Encargo completo: `CANALES/codigo-mafia/ENCARGO_OPERACIONES_2026-12-28.md`.
+- **Por qué:**
+  - Tema 1: es el más reciente, tiene más de 1,5 M de visualizaciones en piezas cortas en 3 semanas, no hay ningún documental largo en español, encaja con la promesa del canal y el canal no lo tiene hecho.
+  - Tema 2: el personaje tiene una demanda enorme y el ángulo de estructura (el reparto en plazas) no está hecho.
+- **Condición:** si el tema 1 no pasa la puerta B+ antes del 31/12 a las 14:00, no sale el viernes.
