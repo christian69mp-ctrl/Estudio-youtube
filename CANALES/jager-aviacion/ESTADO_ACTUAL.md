@@ -243,3 +243,13 @@ Actualizado: 2026-10-23
 - 27/12 22:56 · Solo en la cabina: v6 APROBADA por Operaciones como versión final (enviada a Christian). Estado: listo (no programado). Pendiente de Christian: aprobación, música definitiva, tarjeta, fecha de publicación.
 - 28/12 12:54 · Solo en la cabina v6s (v6 SIN subtítulos grabados, decisión de Christian del 28/12) entregada a Operaciones + SUBTITULOS_v6.es.srt (253 bloques) + PUBLICACION.md al día. Es la versión para programar.
 - 28/12 13:51 · Solo en la cabina: OK de Christian (D-ESTUDIO-065). Sale el vie 01/01/2027 a las 19:00; lo sube él (v6s + .srt). PUBLICACION.md actualizada: título «205 pasajeros y NADIE a los mandos durante 10 minutos» con AVISO (son 205 personas: 199 pax + 6 trip.), miniaturas A «NADIE ABRE» / B «SE DESMAYÓ». Siguiente: fase 1 del casi choque sobre Canarias (falta el PDF IN-017/2026).
+
+## Haneda JAL 516 · 28/12/2026, 21:40 (Madrid) · en producción, v1.9 montada
+- Vídeo: `VIDEOS/2026-12-28_haneda-jal516/MONTAJE/SALIDA/haneda_jal516_v1.mp4`. Dura 11:33 y está a −14,5 LUFS. No está en git (533 MB); se rehace con `bash MONTAJE/SALIDA/final.sh`. El material de Pixabay está en el scratchpad de la sesión.
+- Hechos: gancho y legibilidad aprobados por Operaciones; correcciones de hechos frente a la JTSB; suscripción en el 50 %; etalonado (LUT + noche); whiteout; silencio antes del choque; .srt `SUBTITULOS_v1.es.srt`.
+- Pendiente:
+  - primer fotograma y miniatura A con fotos de Commons (Operaciones, 29/12 08:00);
+  - licencia de las figuras de la JTSB;
+  - repetir el B+ con WSJ (hoy 2/5; `CONTROL_BPLUS.md`);
+  - panel de ≥ 100 espectadores (D-082).
+- Fecha: ya no es el 01/01 (D-083). Sale cuando pase todas las pruebas. No está listo.
