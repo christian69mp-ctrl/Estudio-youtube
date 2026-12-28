@@ -107,7 +107,7 @@ PLANOS = {
  ix('Es gratis y'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), dict()),
  ix('Y ahora sí: ¿por qué'): (('mp4', C('mapa_antiguo_africa'), 14, 27), dict(s=0.6, rot='1569')),
  ix('El culpable tiene'): (('img', P('mercator_1569.png'), 'in'), dict(cap=(6, 'El culpable: un mapa de 1569'))),
- ix('Ese año presentó'): (('img', P('mercator_1569.png'), 'izq'), dict()),
+ ix('Ese año presentó'): (('img', P('mapa_1569.png'), 'in'), dict(rot='1569')),
  ix('Su título dice'): (('img', P('mercator_1569.png'), 'out'), dict(rot='PARA NAVEGANTES')),
  ix('Porque en el siglo XVI'): (('mp4', C('mapa_antiguo_africa'), 0, 27), dict()),
  ix('Y la herramienta era la brújula'): (('mp4', C('brujula'), 2, 19), dict()),
@@ -149,6 +149,7 @@ PLANOS = {
  ix('No es un rodeo'): (('seq', [('mp4', C('ala_nubes'), 30, 60), ('3d', 'gancho', 3, 8)]), dict()),
  ix('Te pregunto'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), dict(rot='¿Y TÚ?')),
  ix('Te leo en los comentarios'): (('mp4', C('despegue_atardecer'), 20, 41), dict()),
+ ix('Él mismo lo escribió'): (('img', P('mapa_1569.png'), ('foco', 0.5, 0.3, 1.0, 1.3)), dict()),
 }
 SILENCIOS_TRAS = {ix('El que se equivoca'): 0.5, ix('Son 1.801'): 0.6, ix('En este mapa, Groenlandia ocupa'): 0.8, ix('Porque no existe'): 1.0}
 LOGO_TRAS = ix('y por qué')
@@ -279,7 +280,7 @@ def frame(t):
         if t >= TOTAL - 4.5:
             im.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, 190))); d = ImageDraw.Draw(im); texto_c(d, 'CRÉDITOS', 260, 56, AMA)
             for q, l in enumerate(['Fotos: NASA (dominio público) · globo: NASA Blue Marble', 'Mapas: Natural Earth (dominio público) · cálculos propios con pyproj (WGS 84)',
-                                   'Manual de proyecciones: J. P. Snyder, USGS (1987), dominio público', 'Animación 3D, música y sonido: propios', 'Lista completa en la descripción']):
+                                   'Manual de proyecciones: J. P. Snyder, USGS (1987), dominio público', 'Mapa de Mercator de 1569: dominio público, Wikimedia Commons · vídeos: Pixabay', 'Animación 3D, música y sonido: propios', 'Lista completa en la descripción']):
                 texto_c(d, l, 380 + q * 70, 34)
         return im.convert('RGB')
     for tipo, a, b, dato in EXTRAS:
@@ -365,7 +366,7 @@ def real_pct():
     for t0, t1, i, (v, op) in TRAMOS:
         partes = v[1] if v[0] == 'seq' else [v]; d = (t1 - t0) / len(partes)
         for p_ in partes:
-            real = p_[0] == 'nasa' or (p_[0] == 'mp4' and '/MATERIAL/clips/' in p_[1]) or (p_[0] == 'img' and os.path.basename(p_[1]).startswith(('snyder', 'mercator_1569')))
+            real = p_[0] == 'nasa' or (p_[0] == 'mp4' and '/MATERIAL/clips/' in p_[1]) or (p_[0] == 'img' and os.path.basename(p_[1]).startswith(('snyder', 'mercator_1569', 'mapa_1569')))
             globo = p_[0] == '3d' and p_[1] in ('gancho', 'despliegue', 'regla', 'viaje', 'excepciones', 'antipoda', 'rutas', 'tissot', 'tubo', 'elipsoide')
             est += d * real; amp += d * (real or globo)
     tot = TOTAL - 18 - sum(b - a for _, a, b, _ in EXTRAS); return 100 * est / tot, 100 * amp / tot
