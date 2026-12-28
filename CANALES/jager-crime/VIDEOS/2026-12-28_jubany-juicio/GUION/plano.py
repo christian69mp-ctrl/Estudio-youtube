@@ -79,7 +79,7 @@ P = [
 ('ANIM', 'Reloj y mano de tinta sobre el jersey con interrogantes: ¿CUÁNDO? ¿CÓMO?', '¿CUÁNDO? ¿CÓMO?', 'dos interrogantes que aparecen', 'silencio'),
 ('BANCO', 'laboratorio forense, pipetas y tubos, sin caras (banco) · CAPA propia: Rótulo: «Ningún investigado dijo haber tenido contacto»', 'SIN CONTACTO DECLARADO', 'tecleado', 'máquina'),
 ('BANCO', 'laboratorio forense, pipetas y tubos, sin caras (banco) · CAPA propia: Cita «permite situarle en el lugar de los hechos»', '«EN EL LUGAR»', 'subrayado', 'máquina'),
-('BANCO', 'laboratorio forense, pipetas y tubos, sin caras (banco) · CAPA propia: Ficha «S.L. · ÚNICO ACUSADO» que se coloca sola en el centro de la mesa vacía', 'ÚNICO ACUSADO', 'las otras fichas salen del plano', 'golpe grave'),
+('BANCO', 'laboratorio forense, pipetas y tubos, sin caras (banco) · CAPA propia: Ficha «S.L. · ÚNICO ACUSADO» que se coloca sola en el centro de la mesa vacía + rótulo fijo «PRESUNCIÓN DE INOCENCIA · SIN SENTENCIA»', 'ÚNICO ACUSADO · SIN SENTENCIA', 'las otras fichas salen del plano', 'golpe grave'),
 ('REC', 'Jersey en bolsa, luz que se apaga y se enciende', '', 'parpadeo de fluorescente', 'fluorescente'),
 ('ANIM', 'Dos perfiles femeninos (iconos neutros) que se comparan con tres fichas tachadas: Helena, M.C., laboratorio', '2 PERFILES DE MUJER', 'tachados sucesivos', 'pluma ×3'),
 ('CC', 'Jutjats de Sabadell, otro encuadre (Commons) · CAPA propia: Ficha «A.E.» SIN IMAGEN con sello «MUESTRA»', 'A.E.', 'sello', 'golpe de sello'),

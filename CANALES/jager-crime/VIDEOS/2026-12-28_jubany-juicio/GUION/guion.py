@@ -96,7 +96,7 @@ G = [
   'Para la defensa, ese ADN no dice cuándo llegó a esa tela, ni cómo.',
   'Para la jueza, ninguno de los investigados dijo haber tenido contacto con Helena en los días anteriores.',
   'Por eso, escribe, el hallazgo «permite situarle en el lugar de los hechos y en el momento de producirse».',
-  'Y es una de las pruebas clave que llevarán al banquillo a una sola persona: S.L.',
+  'Y es una de las pruebas clave que llevarán al banquillo a una sola persona: S.L. Que sigue siendo inocente mientras no haya sentencia.',
  ]),
  ('V · LAS GRIETAS', '2025-2026: lo que no encaja, en las dos direcciones', [
   ('C', 'V'),

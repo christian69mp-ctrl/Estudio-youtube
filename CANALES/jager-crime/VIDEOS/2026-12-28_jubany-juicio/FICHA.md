@@ -163,7 +163,9 @@ Tiempos estimados (2,45 palabras/s); se recalculan con la voz real. Regla: ning�
 
 ## 14. Verificación frase a frase de Operaciones (28/12) aplicada
 Cambios obligatorios (presunta responsabilidad de M.C., autoría atribuida y «parte de» las notas para X.J.), de equilibrio (comparaciones negativas hasta 2023, cita completa del auto, «una de las pruebas clave», tesis de la defensa atribuida, «una o varias personas» + «participó activamente» según la jueza, cita exacta de la Fiscalía) y menores (septiembre de 2001, sin «madrugada», «queda en prisión», «todo el país confinado»). El punto del ADN en el jersey no se marca como exacto en la miniatura ni en la animación («ZONA DEL FROTIS (APROX.)»). Primera aparición en pantalla: «JERSEY (SUÉTER)».
-- No incorporado: «doble capítulo de Crims emitido el 23/03/2020»: no consta en nuestras fuentes (F17 dice «marzo de 2020»); se mantiene «en marzo de 2020» hasta verificarlo.
+- Crims: se queda «en marzo de 2020» (Operaciones 28/12: sin fuente no se concreta más).
+- Tras «una sola persona: S.L.» se repite la presunción en voz («Que sigue siendo inocente mientras no haya sentencia») y en pantalla.
+- D-ESTUDIO-083: el 01/01 ya no es obligatorio; sale cuando pase todas las pruebas, incluido el panel de ≥100 espectadores (>90 %, D-082). No se recorta calidad por plazo.
 
 ## 15. El padre (verificado, 28/12)
 - [HECHO] **Joan Jubany Itxart, padre de Helena, murió a los 81 años** (un lunes; la pieza es del miércoles 10/06/2026). ARA, «Mor als 81 anys Joan Jubany Itxart, el pare d'Helena Jubany, que des del 2001 buscava la veritat sobre el crim», 10/06/2026 (texto en `FUENTES/22.txt`): impulsor de la reapertura, profesor de lengua y literatura; murió «quan l'assassinat de la seva filla encara està pendent de judici, i ni tan sols té encara data». El pie de foto de ARA confirma que padre e hijo se llaman los dos Joan Jubany.

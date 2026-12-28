@@ -119,49 +119,49 @@ Duración estimada: **~11:00** (pista guía calibrada con la voz real del piloto
 - `6:49.7` Para la defensa, ese ADN no dice cuándo llegó a esa tela, ni cómo.
 - `6:55.6` Para la jueza, ninguno de los investigados dijo haber tenido contacto con Helena en los días anteriores.
 - `7:02.8` Por eso, escribe, el hallazgo «permite situarle en el lugar de los hechos y en el momento de producirse».
-- `7:10.8` Y es una de las pruebas clave que llevarán al banquillo a una sola persona: S.L.
+- `7:10.8` Y es una de las pruebas clave que llevarán al banquillo a una sola persona: S.L. Que sigue siendo inocente mientras no haya sentencia.
 
 ### V · LAS GRIETAS — 2025-2026: lo que no encaja, en las dos direcciones
-- `7:17.6` *[cartela V]*
-- `7:19.6` El jersey aún guardaba más.
-- `7:21.9` En septiembre de 2025 aparecen dos perfiles de mujer. No son de Helena. Ni de Montserrat. Ni del personal de los laboratorios.
-- `7:31.1` La jueza reabre la causa contra la otra mujer investigada en su día, A.E., y le pide una muestra.
-- `7:39.1` En noviembre llega el resultado: no es ella. A.E. no está acusada.
-- `7:44.3` El 28 de noviembre, S.L. se sienta ante la jueza. Se acoge a su derecho a no declarar.
-- `7:51.9` Queda en prisión provisional, sin fianza.
-- `7:54.6` La Fiscalía alega riesgo de fuga y de destrucción de pruebas: «la mayoría de los testigos» forman parte de «un núcleo muy reducido de personas».
-- `8:05.0` En diciembre declaran varios testigos. Dos dicen que S.L. vivía de forma habitual en un piso de ese edificio.
-- `8:13.0` Su defensa responde que el contacto dentro del grupo explicaría el ADN. Y que otros restos de la ropa no son suyos.
-- `8:22.2` Pero no durará. Seis semanas después de entrar en prisión, todo da la vuelta.
-- `8:28.2` El 8 de enero de 2026, la Audiencia de Barcelona lo deja en libertad: sin pasaporte, sin salir de España, firmando una vez al mes.
-- `8:38.7` Eso sí, deja escrito que el informe de ADN es incriminatorio. Su peso real se decidirá en el juicio.
-- `8:46.7` En marzo, otra grieta. La pericial caligráfica descarta que S.L. escribiera parte de los anónimos.
-- `8:53.0` El resto no se ha podido atribuir.
+- `7:20.9` *[cartela V]*
+- `7:22.9` El jersey aún guardaba más.
+- `7:25.1` En septiembre de 2025 aparecen dos perfiles de mujer. No son de Helena. Ni de Montserrat. Ni del personal de los laboratorios.
+- `7:34.4` La jueza reabre la causa contra la otra mujer investigada en su día, A.E., y le pide una muestra.
+- `7:42.4` En noviembre llega el resultado: no es ella. A.E. no está acusada.
+- `7:47.5` El 28 de noviembre, S.L. se sienta ante la jueza. Se acoge a su derecho a no declarar.
+- `7:55.1` Queda en prisión provisional, sin fianza.
+- `7:57.8` La Fiscalía alega riesgo de fuga y de destrucción de pruebas: «la mayoría de los testigos» forman parte de «un núcleo muy reducido de personas».
+- `8:08.3` En diciembre declaran varios testigos. Dos dicen que S.L. vivía de forma habitual en un piso de ese edificio.
+- `8:16.3` Su defensa responde que el contacto dentro del grupo explicaría el ADN. Y que otros restos de la ropa no son suyos.
+- `8:25.5` Pero no durará. Seis semanas después de entrar en prisión, todo da la vuelta.
+- `8:31.5` El 8 de enero de 2026, la Audiencia de Barcelona lo deja en libertad: sin pasaporte, sin salir de España, firmando una vez al mes.
+- `8:41.9` Eso sí, deja escrito que el informe de ADN es incriminatorio. Su peso real se decidirá en el juicio.
+- `8:49.9` En marzo, otra grieta. La pericial caligráfica descarta que S.L. escribiera parte de los anónimos.
+- `8:56.3` El resto no se ha podido atribuir.
 
 ### VI · EL JUICIO QUE VIENE — auto, defensa al mismo peso, fechas, preguntas abiertas
-- `8:56.2` *[cartela VI]*
-- `8:58.2` 16 de octubre de 2026. Juzgado de Sabadell.
-- `9:01.7` La defensa pide archivar. Y plantea dos cosas.
-- `9:05.2` Una: que la cadena de custodia del jersey se rompió, porque no se precintó bien tras los análisis de 2001.
-- `9:13.6` Dos: que el ADN pudo llegar por transferencia indirecta; según la defensa, recogido por elDiario.es, a través de su anterior abogado, que habría tocado la prenda.
-- `9:24.5` Su abogado pide además que un organismo oficial de acreditación revise el informe de la policía. La jueza lo rechaza.
-- `9:32.9` El abogado de la familia, Benet Salellas, lo llama «un planteamiento muy creativo».
-- `9:38.4` ¿Puede llegar ADN a una prenda sin que nadie la toque directamente? Esa es la pregunta que tendrá que pesar el jurado.
-- `9:47.7` La jueza no archiva. Abre juicio oral.
-- `9:50.8` Según el auto, «una o varias personas» drogaron a Helena con benzodiacepinas, la subieron a una azotea y la arrojaron al vacío.
-- `9:60.0` Y, según la jueza, hay indicios de que S.L. «participó activamente».
-- `10:04.7` La Fiscalía y la familia piden veintiséis años de prisión, por asesinato y detención ilegal.
-- `10:11.1` La hermana de Montserrat Careta quiso personarse en la causa. La Audiencia se lo negó.
-- `10:17.5` El 15 de diciembre se fijan las fechas: del 20 de septiembre al 15 de octubre de 2027, en la Audiencia de Barcelona.
-- `10:27.1` *[silencio 0.8 s]*
-- `10:27.9` Allí, un jurado tendrá que responder a la pregunta del principio.
-- `10:32.7` No si había ADN en el jersey. Eso ya lo sabemos.
-- `10:37.4` Sino cómo llegó. Y cuándo.
-- `10:39.7` Y lo que nadie ha explicado en veinticinco años: quién escribió el resto de las notas. Y por qué.
-- `10:47.7` Hay otra cosa que el juicio tampoco podrá juzgar: lo que pasó con Montserrat. Su «presunta responsabilidad criminal», dice la Audiencia, se extinguió con su muerte.
-- `10:58.6` Su padre, Joan Jubany Itxart, no llegará a verlo. Murió en junio de 2026, a los 81 años, cuando el juicio ni siquiera tenía fecha.  ·  _F22 (ARA, 10/06/2026)_
-- `11:09.0` Su hermano pidió una sola cosa a la salida del juzgado: saber la verdad. Sin más dilaciones.
+- `8:59.4` *[cartela VI]*
+- `9:01.4` 16 de octubre de 2026. Juzgado de Sabadell.
+- `9:04.9` La defensa pide archivar. Y plantea dos cosas.
+- `9:08.4` Una: que la cadena de custodia del jersey se rompió, porque no se precintó bien tras los análisis de 2001.
+- `9:16.9` Dos: que el ADN pudo llegar por transferencia indirecta; según la defensa, recogido por elDiario.es, a través de su anterior abogado, que habría tocado la prenda.
+- `9:27.7` Su abogado pide además que un organismo oficial de acreditación revise el informe de la policía. La jueza lo rechaza.
+- `9:36.1` El abogado de la familia, Benet Salellas, lo llama «un planteamiento muy creativo».
+- `9:41.7` ¿Puede llegar ADN a una prenda sin que nadie la toque directamente? Esa es la pregunta que tendrá que pesar el jurado.
+- `9:50.9` La jueza no archiva. Abre juicio oral.
+- `9:54.0` Según el auto, «una o varias personas» drogaron a Helena con benzodiacepinas, la subieron a una azotea y la arrojaron al vacío.
+- `10:03.3` Y, según la jueza, hay indicios de que S.L. «participó activamente».
+- `10:08.0` La Fiscalía y la familia piden veintiséis años de prisión, por asesinato y detención ilegal.
+- `10:14.4` La hermana de Montserrat Careta quiso personarse en la causa. La Audiencia se lo negó.
+- `10:20.7` El 15 de diciembre se fijan las fechas: del 20 de septiembre al 15 de octubre de 2027, en la Audiencia de Barcelona.
+- `10:30.4` *[silencio 0.8 s]*
+- `10:31.2` Allí, un jurado tendrá que responder a la pregunta del principio.
+- `10:35.9` No si había ADN en el jersey. Eso ya lo sabemos.
+- `10:40.7` Sino cómo llegó. Y cuándo.
+- `10:43.0` Y lo que nadie ha explicado en veinticinco años: quién escribió el resto de las notas. Y por qué.
+- `10:51.0` Hay otra cosa que el juicio tampoco podrá juzgar: lo que pasó con Montserrat. Su «presunta responsabilidad criminal», dice la Audiencia, se extinguió con su muerte.
+- `11:01.8` Su padre, Joan Jubany Itxart, no llegará a verlo. Murió en junio de 2026, a los 81 años, cuando el juicio ni siquiera tenía fecha.  ·  _F22 (ARA, 10/06/2026)_
+- `11:12.3` Su hermano pidió una sola cosa a la salida del juzgado: saber la verdad. Sin más dilaciones.
 
 ### CIERRE — pregunta de dos opciones; caso abierto
-- `11:16.2` Si estuvieras en ese jurado, ¿te bastaría el ADN del jersey? Sí o no. Te leo en los comentarios.
-- `11:24.2` Este caso sigue abierto. Lo cerraremos cuando hable el jurado.
+- `11:19.5` Si estuvieras en ese jurado, ¿te bastaría el ADN del jersey? Sí o no. Te leo en los comentarios.
+- `11:27.5` Este caso sigue abierto. Lo cerraremos cuando hable el jurado.
