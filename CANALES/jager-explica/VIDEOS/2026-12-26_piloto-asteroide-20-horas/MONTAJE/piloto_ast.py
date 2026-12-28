@@ -47,7 +47,7 @@ S = [
  ("Al otro lado del mundo, un telescopio que vigila el cielo cada noche", ('multi', [('clip', 'telescopio', 0), ('foto', 'Mountlemmonobservatory', 'izq')]), dict()),
  ("encuentra un punto que se mueve deprisa. El programa lo marca. Un astrónomo lo mira dos veces.", ('foto', 'n:observatorio_0', 'in2'), dict(cr=(0.5, 0.5, 0.06), tic=1)),
  ("Lo primero que hace no es avisar a nadie. Es pedir ayuda:", ('foto', 'n:perseidas_2', 'izq'), dict()),
- ("manda los datos a un centro que recoge las observaciones de todo el planeta, el Centro de Planetas Menores.", ('texto', 'MINOR PLANET CENTER', 'n:goldstone_2'), dict()),
+ ("manda los datos a un centro que recoge las observaciones de todo el planeta, el Centro de Planetas Menores.", ('texto', 'MINOR PLANET CENTER', 'n:perseidas_2'), dict()),   # 28/12: no sobre la antena de Goldstone (el MPC no está allí)
  ("Con cuatro o cinco medidas ya se puede trazar una línea.", ('med', 'n:observatorio_0'), dict(rot='4-5 MEDIDAS')),
  ("Y esa línea dice algo que no gusta: el punto no pasa cerca de la Tierra. Choca con ella.", ('foto', 'The Earth seen from Apollo 17', 'in'), dict(s=0.6, rot='CHOCA', g=1)),
  ("Y aquí viene lo que casi nadie sabe: esto no es una película.", ('foto', 'n:amanecer_2', 'in'), dict(riser=1)),
@@ -101,7 +101,7 @@ S = [
  ("que meses después la usaron como mapa del tesoro.", ('foto', '323213main Petersmeteorites', 'izq'), dict(g=1)),
  ("Una búsqueda guiada por esos cálculos encontró los primeros meteoritos en el desierto.", ('clip', 'desierto', 12), dict()),
  ("Primero de Portugal a Cataluña. Luego, más estrecha. Y empieza a pasar por encima de ciudades.", ('multi', [('foto', 'n:iberia_2', 'in2'), ('foto', 'n:madrid_1', 'in')]), dict(rec=1, g=1)),
- ("Mientras tanto, cerca de Roma, se encienden las luces de la oficina de defensa planetaria de Europa.", ('foto', 'n:espana_noche_0', 'izq'), dict(cont='H−14:00', rot='ESA · DEFENSA PLANETARIA')),
+ ("Mientras tanto, cerca de Roma, se encienden las luces de la oficina de defensa planetaria de Europa.", ('texto', 'ESA · DEFENSA PLANETARIA', 'n:perseidas_0'), dict(cont='H−14:00')),   # 28/12: no sobre España (la oficina está cerca de Roma)
  ("Allí, y en su equivalente de la NASA en California, cruzan las medidas de todos los telescopios.", ('foto', 'n:goldstone_1', 'in'), dict(rot='NASA · JPL')),
  ("Y hacen dos cálculos: la órbita exacta y el riesgo.", ('orb', 0), dict()),
  ("Dos equipos, a nueve horas de diferencia, comprobando el trabajo del otro.", ('texto', '9 HORAS', 'n:goldstone_2'), dict(tic=1)),
