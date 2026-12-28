@@ -221,7 +221,7 @@ def foto(ruta, esc=1.18):
 def kb(ruta, u, mov):
     pieza = ruta.startswith(PZ) and not isinstance(mov, tuple); im = foto(ruta, 1.0 if ruta.startswith(PZ) else 1.18); bw, bh = im.size; e = lambda x: x * x * (3 - 2 * x); u = e(min(max(u, 0), 1))
     z = {'in': 1 + 0.15 * u, 'in2': 1.05 + 0.14 * u, 'out': 1.16 - 0.15 * u}.get(mov, 1.08)
-    if pieza: z = 1 + (z - 1) * 0.2                                  # piezas propias: movimiento suave, sin cortar sus títulos
+    if pieza: z = 1 + (z - 1) * 0.45                                 # piezas propias: movimiento suave, sin cortar sus títulos (v10: 0,2 → 0,45, para no quedar quietas)
     cw, ch = W * (bw / W) / z, H * (bh / H) / z
     cx, cy = bw / 2, bh / 2
     if mov == 'izq': cx = bw / 2 + (bw - cw) / 2 * (1 - 2 * u)
@@ -288,7 +288,13 @@ def visual(v, tt, dur):
     if v[0] in ('3d', 'mp4'):
         a, b = (v[2], v[3]); L = b - a
         ts = a + (tt if dur >= L else tt * L / dur)                     # velocidad real y se congela al final; si el plano es más corto, se acelera
+        quieto = max(0.0, (a + tt) - b) if dur >= L else 0.0             # v10: segundos que el plano lleva congelado en su último fotograma
         ts = min(ts, b)
+        if len(v) <= 4 and (quieto > 0 or (dur > 2.5 and (v[0] == '3d' or '/MATERIAL/clips/' in v[1]))):   # v10: «respiración» — empuje lento continuo (1,6 %/s, máx. 30 %) para que ningún plano quede quieto > 2,5 s
+            src = tres_d(v[1], ts) if v[0] == '3d' else VID_.fot(v[1], ts)
+            if v[0] == 'mp4' and '/MATERIAL/clips/' in v[1]: src = acabado(src)
+            z = 1 + min(0.3, 0.016 * tt); cw, ch = W / z, H / z
+            return src.transform((W, H), Image.EXTENT, ((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2), Image.BILINEAR)
         if v[0] == '3d':
             im3 = tres_d(v[1], ts)
             if len(v) > 4 and v[4][0] == 'foco':                         # ('3d', esc, t0, t1, ('foco', fx, fy, z0, z1)): acercamiento sobre un fotograma fijo

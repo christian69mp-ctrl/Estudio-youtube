@@ -249,3 +249,9 @@ Pipeline: `bloques_v1_aprobado` → `tono_alegre.py` → `revision_final.py` →
 3. **0:26-0:30:** el mapa de 1569 va en dos planos de unos 1,6 s (entero y un detalle).
 4. **3:13-3:19:** EE. UU./China/India ocupan 1,5 s sobre la foto de África. Después entra la foto de la península con «+ UNAS 15 ESPAÑAS», que sigue en la frase siguiente. La voz no cambia.
 5. **Pósits:** ya no salen sobre los clips de stock (ventanilla nocturna incluida).
+
+## v10 de la animática (28/12) · remates finales de Operaciones, sin otro panel · ANIMÁTICA CERRADA
+- **Ningún plano quieto de más de 2,5 s.** El motor aplica una «respiración», un empuje lento y continuo del 1,6 %/s (máximo 30 %), a todo plano 3D o de stock de más de 2,5 s y a cualquier plano que se congele en su último fotograma. Las piezas propias pasan de 0,2 a 0,45 de Ken Burns.
+- freezedetect (n=0,002, ≥2,5 s, sin la banda GUÍA) sobre toda la v10: **un único tramo quieto, los créditos finales (10:40,9, 2,8 s)**, que se dejan así porque hay que poder leerlos. Las dos pausas buscadas (0:02,7 y 0:20,3) ya no salen: el empuje también las mueve un poco.
+- Archivos: `SALIDA/ANIMATICA_GUIA_v10_540p.mp4`, `HOJA_v10_0-75s_1fps.jpg` y `HOJA_v10_cada10s.jpg`.
+- Queda pendiente de Christian: el OK a la voz (en persona, en este chat) y el OK al paquete (P1 + miniatura polar). Con la voz se rehacen los tiempos (AUDIO/tiempos.json), el render final, el SRT y PUBLICACION.md.
