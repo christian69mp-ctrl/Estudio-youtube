@@ -1,0 +1,96 @@
+{
+ "europa_noche": {
+  "nasa_id": "iss028e024360",
+  "titulo": "Earth Observations Taken by the Expedition 28 Crew",
+  "centro": "JSC",
+  "fecha": "2011-08-10",
+  "url": "https://images-assets.nasa.gov/image/iss028e024360/iss028e024360~large.jpg",
+  "licencia": "NASA · dominio público",
+  "descripcion": "ISS028-E-024360 (10 Aug. 2011) --- This night time view of northwestern Europe is featured in this image photographed by an Expedition 28 crew member on the International Space Station. Several of the oldest cities of northwestern Europe are highlighted in this photograph taken at 00:25:26 Greenwich"
+ },
+ "escandinavia_aurora": {
+  "nasa_id": "s116e07663",
+  "titulo": "Earth Observation taken by STS-116 Crewmember",
+  "centro": "JSC",
+  "fecha": "2006-12-20",
+  "url": "https://images-assets.nasa.gov/image/s116e07663/s116e07663~large.jpg",
+  "licencia": "NASA · dominio público",
+  "descripcion": "S116-E-07663 (20 Dec. 2006) --- One of the STS-116 crewmembers onboard the Space Shuttle Discovery captured this picture of Aurora Borealis over Norway, Poland and Sweden, as the crew made preparations for a Dec. 22 landing. European Space Agency astronaut Christer Fuglesang onboard the shuttle note"
+ },
+ "escandinavia_iss": {
+  "nasa_id": "iss030e048067",
+  "titulo": "Earth Observations taken by Expedition 30 crewmember",
+  "centro": "JSC",
+  "fecha": "2012-01-22",
+  "url": "https://images-assets.nasa.gov/image/iss030e048067/iss030e048067~large.jpg",
+  "licencia": "NASA · dominio público",
+  "descripcion": "ISS030-E-048067 (22 Jan. 2012) --- With hardware from the Earth-orbiting International Space Station appearing in the near foreground, a night time European panorama reveals city lights from Belgium and the Netherlands at bottom center, the British Isles partially obscured by solar array panels at l"
+ },
+ "mar_blanco_arcangel": {
+  "nasa_id": "PIA13824",
+  "titulo": "Arkhangelsk, Russia",
+  "centro": "JPL",
+  "fecha": "2011-01-26",
+  "url": "https://images-assets.nasa.gov/image/PIA13824/PIA13824~large.jpg",
+  "licencia": "NASA · dominio público",
+  "descripcion": "NASA Terra spacecraft captured this image of the city of Arkhangelsk or Archangel in English and administrative capital of Archangelsk Oblast, Russia. It is situated on both banks of the Dvina River near where it flows into the White Sea."
+ },
+ "siberia": {
+  "nasa_id": "iss074e0044122",
+  "titulo": "The city lights of Barnaul in Siberia, Russia, contrast with the extreme winter landscape",
+  "centro": "JSC",
+  "fecha": "2026-01-03",
+  "url": "https://images-assets.nasa.gov/image/iss074e0044122/iss074e0044122~large.jpg",
+  "licencia": "NASA · dominio público",
+  "descripcion": "iss074e0044122 (Jan. 3, 2026) --- The city lights of Barnaul in Siberia, Russia, contrast with the extreme winter landscape. The darkened strip of land jutting out from the center of the city is part of the Ob River floodplain and terrace system, which is ideal for farming crops like wheat, barley, "
+ },
+ "groenlandia_sur": {
+  "nasa_id": "s45-152-105",
+  "titulo": "South Greenland, North Atlantic Ocean",
+  "centro": "JSC",
+  "fecha": "1992-04-02",
+  "url": "https://images-assets.nasa.gov/image/s45-152-105/s45-152-105~large.jpg",
+  "licencia": "NASA · dominio público",
+  "descripcion": "This spectacular north looking view of south Greenland (62.0N, 46.0W) shows numerous indentations along the coastline, many of which contain small settlements. These indentations are fiords carved by glaciers of the last ice age. Even today, ice in the center of Greenland is as much as 10,000 ft. th"
+ },
+ "nueva_zelanda": {
+  "nasa_id": "53724091225_a897db05fa_o",
+  "titulo": "Lake Tekapo in New Zealand",
+  "centro": "JSC",
+  "fecha": "2024-05-05",
+  "url": "https://images-assets.nasa.gov/image/53724091225_a897db05fa_o/53724091225_a897db05fa_o~large.jpg",
+  "licencia": "NASA · dominio público",
+  "descripcion": "iss071e051532 (May 5, 2024) -- Lake Tekapo's turquoise color contrasts against the surrounding mountains as the International Space Station orbited 266 miles above New Zealand's South Island. Fed by the Godley River, it's one of three nearly parallel lakes in the Mackenzie Basin. Next to it lies Lak"
+ },
+ "peninsula": {
+  "nasa_id": "iss075e0225788",
+  "titulo": "The Iberian Peninsula, comprised mainly of Spain and Portugal, is pictured from the International Space Station",
+  "centro": "JSC",
+  "fecha": "2026-10-14",
+  "url": "https://images-assets.nasa.gov/image/iss075e0225788/iss075e0225788~large.jpg",
+  "licencia": "NASA · dominio público",
+  "descripcion": "iss075e0225788 (Oct. 14, 2026) --- The Iberian Peninsula, comprised mainly of Spain and Portugal and bounded by the Pyrenees to the northeast (top) and the Strait of Gibraltar to the south (bottom left), is pictured from the International Space Station while orbiting above northern Africa. The micro"
+ },
+ "tokio": {
+  "nasa_id": "iss073e0918643",
+  "titulo": "Tokyo, Japan, the world’s most populated urban center with over 39 million people",
+  "fecha": "2025-10-18",
+  "url": "https://images-assets.nasa.gov/image/iss073e0918643/iss073e0918643~large.jpg",
+  "licencia": "NASA · dominio público",
+  "descripcion": "iss073e0918643 (Oct. 18, 2025) --- Tokyo, Japan, and its surrounding suburbs along Tokyo Bay light up the night, with stops along major rail lines glittering like pearls. The Greater Tokyo Area—the world’s most populated urban center with over 39 million people—is pictured at approximately 4 a.m. lo"
+ },
+ "tokio_2": {
+  "nasa_id": "iss073e0548147",
+  "titulo": "Tokyo, Japan, the world’s most populous metropolitan area with about 39.1 million people",
+  "fecha": "2025-08-26",
+  "url": "https://images-assets.nasa.gov/image/iss073e0548147/iss073e0548147~large.jpg",
+  "licencia": "NASA · dominio público",
+  "descripcion": "iss073e0548147 (Aug. 26, 2025) --- Tokyo, Japan, and its surrounding suburbs—the world’s most populous metropolitan area with about 39.1 million people—are pictured at approximately 1 a.m. local time from the International Space Station as it orbited 262 miles above. Visible landmarks include Haneda"
+ },
+ "africa_apollo17": {
+  "nasa_id": "AS17-148-22727 (copia del piloto)",
+  "titulo": "Apollo 17, «The Blue Marble»",
+  "licencia": "NASA · dominio público",
+  "descripcion": "La Tierra entera desde el Apolo 17 (1972), con África completa"
+ }
+}
