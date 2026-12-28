@@ -79,7 +79,7 @@ PLANOS = {
  ix('Mira Groenlandia'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 1), dict(cap=(3, 'Lo que tu mapa esconde'))),
  ix('En la realidad, Groenlandia'): (('nasa', 'groenlandia_sur', 'in'), dict(rot='2,2 M km²')),
  ix('África, unos 30'): (('nasa', 'africa_apollo17', 'out'), dict(rot='30 M km²')),
- ix('Unas 14 veces'): (('mp4', P('tamano_real_groenlandia.mp4'), 1, 7.5), dict(rot='×14', g=1)),
+ ix('Unas 14 veces'): (('mp4', P('tamano_real_groenlandia.mp4'), 1, 7.5), dict(rot='ÁFRICA = 13,8 × GROENLANDIA', g=1, fuente='29,9 y 2,17 millones de km² · áreas sobre el elipsoide WGS 84 · Natural Earth (cálculo propio, C7)')),
  ix('Con Rusia pasa'): (('seq', [('img', P('proyeccion_mercator.png'), 'der'), ('img', P('proyeccion_mercator.png'), 'in2')]), dict(rot='RUSIA ×2,5')),
  ix('En la realidad, Rusia'): (('img', P('proyeccion_peters.png'), 'izq'), dict(rot='RUSIA ×0,57')),
  ix('Si coges Groenlandia'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), dict()),
@@ -285,6 +285,7 @@ def frame(t):
     if op.get('etq'):
         s, tr, x, y = op['etq']
         if tr <= tt <= tr + 2.0: chip(d, s, int(W * x) - 200, int(H * y), 72, ROJO, BL)
+    if op.get('fuente'): d.text((72, 190), 'Fuente: ' + op['fuente'], font=FB(30), fill=(255, 255, 255, 235), stroke_width=4, stroke_fill=NEG)
     if op.get('rec'): d.text((W - 260, 40), 'RECREACIÓN', font=FB(30), fill=(255, 255, 255, 200), stroke_width=3, stroke_fill=NEG)
     if op.get('exag'):
         chip(d, 'EXAGERADO', 70, 70, 72, ROJO, BL); d.text((80, H - 200), 'Real: 6.378 km al ecuador · 6.357 km al polo', font=FB(48), fill=BL, stroke_width=5, stroke_fill=NEG)
