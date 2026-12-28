@@ -344,3 +344,12 @@ Huecos > 60 s: se rellenan con rótulo de dato o cambio de imagen motivado; est�
   - frase nueva N4, la pregunta final «¿fueron a rescatarlo… o a callarlo?», que va también como comentario fijado;
   - fuera la frase 222, para que haya una sola petición.
 - **Comentario fijado propuesto:** «¿Fueron a rescatarlo… o a callarlo? Te leo 👇»
+
+## Propuestas de título y miniatura del informe de empaquetado (28/12, vía Operaciones) · PROPUESTA, sin aprobar (D-053: decide Operaciones)
+- **Título candidato:** «¿Quién envía 30 hombres armados a por UN solo detenido?» (55 caracteres).
+- **Alternativa:** «No buscaban dinero: asaltaron una clínica por UN hombre».
+- **Miniaturas v3:**
+  - `MINIATURAS/BOLIVIA_A4_30_contra_7.jpg`: pasillo de hospital a contraluz (Pixabay, con licencia), «30» mucho más grande que «7». No lleva figuras armadas dibujadas: con siluetas hechas por código parecería una plantilla, y no hay foto con licencia de hombres armados dentro de un hospital.
+  - `MINIATURAS/BOLIVIA_B3_rescate.jpg`: el monitor de la B2 con los rótulos en noruego y el «63» difuminados y oscurecidos.
+- **Veracidad (EL DEBER: el plan se detectó antes del asalto):** la voz no dice «nadie lo vio venir». Dice «llegaron los primeros indicios de que se preparaba algo grande» (fila 30), con la etiqueta «AVISO PREVIO» y la custodia que pasa de 2 a 7 policías. Encaja. EL DEBER [PENDIENTE de leer por mí]: no se cita en pantalla hasta verificarlo.
+- **Hora:** el monitor del gancho dice «madrugada · ≈02:30 según Latin Times», bajo el título «HORA (LAS FUENTES NO COINCIDEN)».

@@ -89,3 +89,23 @@ for (x0,y0,x1,y1),k in [((0.10,0.76,0.19,0.88),0.25),((0.33,0.78,0.43,0.92),0.25
 a.save('BOLIVIA_A3_sin_texto.jpg',quality=95)
 a=texto(a,['7','CONTRA 30'],W-35,30,[330,150],[AM,AM])
 a.save('BOLIVIA_A3_7_contra_30.jpg',quality=92)
+
+# ---- v3 (informe de empaquetado, 28/12)
+# B3 · el mismo monitor sin rótulos en noruego ni el «63» (difuminados)
+b=base('fotos/B_3089883.jpg',0.35,0.45,1.6,(0.10,0.245))
+b=difuminar(b,[(0.42,0.0,0.64,0.19),(0.31,0.04,0.43,0.21),(0.66,0.0,0.83,0.15),(0.31,0.53,0.83,0.63),(0.70,0.44,0.83,0.54),(0.22,0.06,0.31,0.60),(0.88,0.24,1.0,0.60)])
+for (x0,y0,x1,y1) in [(0.40,0.0,0.66,0.21),(0.31,0.52,0.84,0.64),(0.30,0.03,0.44,0.22),(0.65,0.0,0.84,0.16)]:
+    bx=(int(x0*W),int(y0*H),int(x1*W),int(y1*H)); pz=b.crop(bx).filter(ImageFilter.GaussianBlur(28)); b.paste(ImageEnhance.Brightness(pz).enhance(0.35),bx[:2])
+b=b.filter(ImageFilter.GaussianBlur(0)) 
+b=grade(b,(1.15,0.7,0.65),0.75,(0.40,0.35),0.55); b=ImageEnhance.Contrast(b).enhance(1.2)
+f=ImageFont.truetype(F,300); d=ImageDraw.Draw(b); bb=d.textbbox((0,0),'¿RESCATE?',font=f); s=int(300*(W-80)/(bb[2]-bb[0]))
+b=texto(b,['¿RESCATE?'],40,H-int(s*1.12),[s],[AM])
+b.save('BOLIVIA_B3_rescate.jpg',quality=92)
+# A4 · pasillo de hospital a contraluz (Pixabay, con licencia), destello rojo y azul; el «30» mucho más grande que el «7». Sin figuras dibujadas.
+a=base('fotos/PASILLO_20837.jpg',0.5,0.5)
+a=grade(a,(0.75,0.85,1.25),0.75,(0.5,0.45),0.65)
+a=luz(a,int(W*0.52),int(H*0.40),(255,50,40),170,0.8); a=luz(a,int(W*0.05),int(H*0.2),(50,100,255),260,0.7)
+a=ImageEnhance.Contrast(a).enhance(1.2)
+a=texto(a,['30'],40,10,[560],[(255,60,50)])
+a=texto(a,['CONTRA','7'],W-50,150,[130,300],[(240,240,240),(120,170,255)])
+a.save('BOLIVIA_A4_30_contra_7.jpg',quality=92)

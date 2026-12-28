@@ -226,7 +226,7 @@ def monitor(u):
     pw, ph, gx, y0 = 900, 430, 40, 150; xs = [(W - 2 * pw - gx) // 2, (W - 2 * pw - gx) // 2 + pw + gx]; ys = [y0, y0 + ph + gx]
     d.rectangle((0, 0, W, 104), fill=(0, 0, 0)); d.rectangle((0, 100, W, 104), fill=G.ROJO)
     d.text((60, 26), 'RECONSTRUCCIÓN CON DATOS · 07/12/2026', font=G.font(G.FA, 52), fill=G.BL)
-    rot = ['LUGAR', 'HORA (SEGÚN LAS CÁMARAS)', 'ATACANTES (SEGÚN EL MINISTRO)', 'CUSTODIA']
+    rot = ['LUGAR', 'HORA (LAS FUENTES NO COINCIDEN)', 'ATACANTES (SEGÚN EL MINISTRO)', 'CUSTODIA']
     for j in range(4):
         x, y = xs[j % 2], ys[j // 2]; a = G.ease(G.seg(u, j * 0.12, j * 0.12 + 0.2))
         if a <= 0: d.rectangle((x, y, x + pw, y + ph), outline=(50, 60, 80), width=2); continue
@@ -235,7 +235,7 @@ def monitor(u):
             ImageDraw.Draw(img).text((x + 30, y + ph - 70), 'Clínica Las Américas · Santa Cruz', font=G.font(G.FI, 34), fill=G.BL)
         elif j == 1:
             mm = 28 + int(4 * u); d.text((x + pw // 2, y + ph // 2 - 10), f'≈ 02:{mm:02d}', font=G.font(G.FMONO, 150), fill=G.AM, anchor='mm')
-            d.text((x + pw // 2, y + ph - 60), 'de la madrugada · Latin Times', font=G.font(G.FI, 30), fill=G.GR, anchor='mm')
+            d.text((x + pw // 2, y + ph - 60), 'madrugada · ≈02:30 según Latin Times', font=G.font(G.FI, 30), fill=G.GR, anchor='mm')
         elif j == 2:
             n = int(32 * G.ease(G.seg(u, 0.36, 0.75))); d.text((x + pw // 2, y + ph // 2 - 10), f'{n}', font=G.font(G.FA, 220), fill=G.ROJO, anchor='mm')
             d.text((x + pw // 2, y + ph - 60), 'hombres armados · Marco Antonio Oviedo (AFP)', font=G.font(G.FI, 30), fill=G.GR, anchor='mm')
@@ -272,7 +272,7 @@ PLAN = {
     6: [Gx(lambda u: G.mapa(u, MAPA_SA, MAPA_BO, pins=[('SANTA CRUZ', G.ROJO)], etiquetas=[('BOLIVIA', -64.5, -13.5, G.BL), ('BRASIL', -53, -12, G.GR)]))],
     7: [Gx(lambda u: G.mapa(u, MAPA_BO, (-63.2, -17.8, 12), pins=[('CLÍNICA', G.ROJO)]), ov=[chip(None, 'Clínica Las Américas · Santa Cruz de la Sierra')])],
     8: [Gx(monitor)], 9: [C('TACTICO', R=True, mov='punch')], 10: [C('ARMAS', R=True)], 11: [C('HABITACION_HOSP', R=True)],
-    12: [C('ESPOSAS', R=True)], 13: [C('POLICIA_N')], 14: [C('LINTERNA', R=True, mov='punch')],
+    12: [C('ESPOSAS', R=True)], 13: [C('POLICIA_N', ov=[chip('7', 'policías custodiaban al detenido', 'Ministro Oviedo (La Razón, Unitel)')])], 14: [C('LINTERNA', R=True, mov='punch')],
     15: [Gx(lambda u: G.red(u, ['CLÍNICA', '¿PARA QUIÉN?'], [], tapada=['¿PARA QUIÉN?'], nueva='¿PARA QUIÉN?'))],
     16: [Gx(lambda u: G.red(u, ['CLÍNICA', 'ENGRI'], [('CLÍNICA', 'ENGRI')], tapada=['ENGRI'], nueva='ENGRI'))],
     17: [C('PRISION', g='e', ov=[tit('NACIÓ DENTRO DE UNA CÁRCEL', size=110, y=420)])],
@@ -604,6 +604,11 @@ def audio():
     for fam, o in zip(('glitch', 'impacto', 'succion', 'whoosh', 'braam', 'obturador', 'riser'), sorted(CAPS, key=lambda z: t3[z])):
         n_ = pl.elige(fam, t3[o])
         if n_: A.poner(fx, t3[o], SB.sonido(n_) * 0.5, 1.0); ev.append((t3[o], n_))
+    # golpe seco en cada paso del tablero de la red (Operaciones, 28/12)
+    for o in sorted((o for o in FOCO_RED if o in t3), key=lambda z: t3[z]):
+        if any(abs(t3[o] - t) < 0.3 for t, _ in ev): continue
+        n_ = pl.elige('impacto', t3[o])
+        if n_: A.poner(fx, t3[o], SB.sonido(n_) * 0.55, 1.0); ev.append((t3[o], n_))
     fams0 = ['whoosh', 'impacto', 'glitch', 'succion', 'obturador', 'riser', 'clic', 'papel']
     for j, x in enumerate([x for x in R3 if x['t'] < 30][1:]):
         if any(abs(x['t'] - t) < 0.3 for t, _ in ev): continue
