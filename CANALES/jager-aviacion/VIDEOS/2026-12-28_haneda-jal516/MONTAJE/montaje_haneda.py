@@ -35,7 +35,8 @@ FOTOS = {'CDP': 'f2576889_noche', 'CV': 'f1669254', 'PAS': 'f3274568', 'CK': 'f5
 VIDEOS = {'RWY': 'v396019', 'RWY2': 'v131432', 'APT': 'v255761', 'TOK': 'v213815', 'TOKT': 'v211067', 'VENT': 'v10834', 'FUEGO': 'v21531', 'FUEGO2': 'v200715', 'HUMO': 'v3068', 'HUMO2': 'v36098', 'CKN': 'v242', 'SKY': 'v256109', 'LUNA': 'v365284', 'OVH': 'v83156'}
 VID_ENC = {'RWY': ((0.5, 0.78, 1.9), (0.5, 0.74, 2.1)), 'RWY2': ((0.78, 0.62, 1.9), (0.74, 0.6, 2.05)), 'TOKT': ((0.5, 0.5, 1.0), (0.5, 0.45, 1.08))}
 # encuadres fijos para fotos que lo necesitan (BAR: recorte sin aviones con librea; CAB: vertical)
-ENC_FIJO = {'BAR': ((0.5, 0.28, 1.6), (0.55, 0.27, 1.75)), 'CAB': ((0.5, 0.62, 1.0), (0.5, 0.6, 1.15)),
+ENC_FIJO = {'PAX3': ((0.3, 0.15, 2.0), (0.36, 0.17, 2.1)),   # solo los compartimentos: fuera la pegatina «A320-200» y la cara del tripulante
+            'BAR': ((0.5, 0.28, 1.6), (0.55, 0.27, 1.75)), 'CAB': ((0.5, 0.62, 1.0), (0.5, 0.6, 1.15)),
             'CDP': ((0.76, 0.5, 1.45), (0.75, 0.48, 1.6))}      # CDP: solo el asiento derecho (un piloto)
 CDP_IZQ = ((0.26, 0.5, 1.45), (0.27, 0.48, 1.6))                 # el comandante en su asiento (fila de «toma los mandos»)
 PRESETS = [((0.5, 0.5, 1.05), (0.5, 0.5, 1.22)), ((0.38, 0.5, 1.25), (0.62, 0.5, 1.25)), ((0.62, 0.5, 1.25), (0.4, 0.52, 1.3)),
@@ -792,18 +793,19 @@ def pasajeros():
     return _pas
 
 
-def puerta(d, lado, num, estado, t):
+def puerta(d, lado, num, estado, t, pop=1.0):
     x = PUERTAS_X[num]; y = PY1 if lado == 'L' else PY0
     col = {'blanco': BL, 'rojo': ROJO, 'verde': VERDE2, 'gris': GRIS}[estado]
     if estado == 'verde':
         k = 0.6 + 0.4 * math.sin(t * 6) ** 2; col = tuple(int(c * k + 40 * (1 - k)) for c in col)
-    d.rectangle([x - 22, y - 9, x + 22, y + 9], fill=(*col, 255))
-    fo = fuente(FB, 36); s = f'{lado}{num}'; w = d.textlength(s, font=fo)
-    yy_ = y + 22 if lado == 'L' else y - 62
+    d.rectangle([x - 30, y - 14, x + 30, y + 14], fill=(*col, 255))
+    fo = fuente(FB, 56); s = f'{lado}{num}'; w = d.textlength(s, font=fo)
+    yy_ = y + 30 if lado == 'L' else y - 92
     d.text((x - w / 2, yy_), s, font=fo, fill=(*col, 255))
     if estado == 'rojo':
-        d.line([(x - 16, y - 16), (x + 16, y + 16)], fill=(255, 255, 255, 230), width=5)
-        d.line([(x - 16, y + 16), (x + 16, y - 16)], fill=(255, 255, 255, 230), width=5)
+        r_ = 30 * pop
+        d.line([(x - r_, y - r_), (x + r_, y + r_)], fill=(255, 255, 255, 240), width=10)
+        d.line([(x - r_, y + r_), (x + r_, y - r_)], fill=(255, 255, 255, 240), width=10)
 
 
 def avion(d):
@@ -816,8 +818,12 @@ def avion(d):
         d.rounded_rectangle([ex - 60, ey - 24, ex + 60, ey + 24], 12, fill=(20, 40, 60, 255), outline=(*CY, 120))
 
 
-def g_plano(clave, txt):
+ORDEN5 = [('L', '2'), ('R', '2'), ('L', '3'), ('R', '3'), ('R', '4')]
+
+
+def g_plano(clave, txt, camara=True):
     rojo5 = {('L', '2'), ('R', '2'), ('L', '3'), ('R', '3'), ('R', '4')}
+    gancho = camara and clave == 'PL1' and txt.startswith('5')
 
     def f(u, t):
         im = Image.fromarray(np.clip(E.fondo_noche(), 0, 255).astype(np.uint8)).convert('RGBA'); d = ImageDraw.Draw(im)
@@ -830,6 +836,8 @@ def g_plano(clave, txt):
             if 'L4' in txt:
                 ks = list(rojo5) + [('L', '4')]
             nvis = len(ks) if clave == 'PL1' and not txt.startswith('5') else int(len(ks) * min(1, u * 1.6) + 0.999)
+            if gancho:
+                ks = ORDEN5; nvis = min(5, int(u / 0.8 * 5) + 1)
             for k_ in ks[:nvis]:
                 est[k_] = 'rojo'
         if clave in ('PL3', 'PL4', 'PL5', 'PL6', 'PL7'):
@@ -841,7 +849,11 @@ def g_plano(clave, txt):
         if clave == 'PL2':
             for k_ in est: est[k_] = 'gris'
         for (l, n_), e in est.items():
-            puerta(d, l, n_, e, t)
+            pop = 1.0
+            if gancho and (l, n_) in ORDEN5:
+                i_ = ORDEN5.index((l, n_)); fr = u / 0.8 * 5 - i_
+                pop = 1.0 + 0.8 * max(0.0, 1 - fr / 0.35) if 0 <= fr < 0.35 else 1.0
+            puerta(d, l, n_, e, t, pop)
         pts = pasajeros().copy()
         delante = pts[:, 0] < 1150
         if clave == 'PL3' and ('340' in txt):
@@ -864,7 +876,7 @@ def g_plano(clave, txt):
             velo = Image.new('RGBA', im.size, (0, 0, 0, 120)); im.alpha_composite(velo); d = ImageDraw.Draw(im)
             for i, (lab, x) in enumerate((('MEGAFONÍA', 560), ('INTERFONO', 960), ('ORDEN DE EVACUAR', 1360))):
                 d.rounded_rectangle([x - 170, 760, x + 170, 860], 16, fill=(10, 20, 34, 230), outline=(*BL, 160), width=2)
-                fo = fuente(FB, 40); w = d.textlength(lab, font=fo); d.text((x - w / 2, 785), lab, font=fo, fill=(*BL, 255))
+                fo = fuente(FB, 50); w = d.textlength(lab, font=fo); d.text((x - w / 2, 782), lab, font=fo, fill=(*BL, 255))
                 if 'NINGUNA' in txt or 'SIN' in txt or u > 0.5:
                     k_ = ease(min(1, (u - (0.15 + 0.12 * i)) * 4)) if 'SIN' in txt or 'NINGUNA' in txt else ease(min(1, (u - 0.5) * 3))
                     d.line([(x - 150, 850), (x - 150 + 300 * k_, 770)], fill=(*ROJO, 255), width=8)
@@ -888,12 +900,23 @@ def g_plano(clave, txt):
         etiqueta = {'PL0': '379 A BORDO', 'PL3': 'SALEN POR L1 Y R1', 'PL4': 'ATRÁS: ESPERAN', 'PL5': 'LA SOBRECARGO VA HACIA ATRÁS',
                     'PL6': 'L4 ABIERTA', 'PL7': 'NO QUEDA NADIE'}.get(clave)
         if etiqueta:
-            fo = fuente(FB, 40); w = d.textlength(etiqueta, font=fo); d.text(((W - w) / 2, 975), etiqueta, font=fo, fill=(*CY, 230))
-        fo = fuente(FB, 36); d.text((1560, 1000), 'RECREACIÓN · datos JTSB', font=fo, fill=(*BL, 170))
+            fo = fuente(FB, 56); w = d.textlength(etiqueta, font=fo); d.text(((W - w) / 2, 955), etiqueta, font=fo, fill=(*AMB, 240))
         if txt and not re.fullmatch(r'\d\d:\d\d', txt) and clave not in ('PL2',):
             glow_texto(im, (W / 2, 70), txt, 64, AMB if 'DECIDE' in txt else BL, a=int(255 * ease(min(1, u * 4))), blur=6)
         a = np.asarray(im.convert('RGB')).astype(np.float32)
-        return encuadre(a, 0.5, 0.5, 1.0 + 0.05 * ease(u))
+        if gancho:                                   # cámara: zoom a cada puerta inutilizada y, al final, plano entero
+            s_ = u / 0.8 * 5
+            if s_ < 5:
+                i_ = int(s_); l_, n_ = ORDEN5[i_]
+                cx = PUERTAS_X[n_] / W; cy = (PY1 if l_ == 'L' else PY0) / H
+                if i_ > 0:                           # barrido rápido desde la puerta anterior
+                    lp, np_ = ORDEN5[i_ - 1]; k_ = ease(min(1, (s_ - i_) / 0.25))
+                    cx = PUERTAS_X[np_] / W + (cx - PUERTAS_X[np_] / W) * k_
+                    cy = (PY1 if lp == 'L' else PY0) / H + (cy - (PY1 if lp == 'L' else PY0) / H) * k_
+                return pie_tras(encuadre(a, cx, cy, 2.3 - 0.15 * (s_ - i_)), 'RECREACIÓN · datos JTSB', -1)
+            k_ = ease(min(1, (u - 0.8) / 0.12))
+            return pie_tras(encuadre(a, 0.5, 0.5, 2.0 - 0.85 * k_), 'RECREACIÓN · datos JTSB', -1)
+        return pie_tras(encuadre(a, 0.5, 0.52, 1.12 + 0.05 * ease(u)), 'RECREACIÓN · datos JTSB', -1)
     return f
 
 
@@ -901,7 +924,7 @@ def g_reloj(txt):
     def f(u, t):
         im = Image.fromarray(np.clip(E.fondo_noche(), 0, 255).astype(np.uint8)).convert('RGBA'); d = ImageDraw.Draw(im)
         if txt == '≈ 10 MIN':
-            s = 600 * ease(min(1, u * 1.3)); lab = 'DESDE QUE EL AVIÓN SE PARA'
+            s = 600 * ease(min(1, t / 2.6)); lab = 'DESDE QUE EL AVIÓN SE PARA'
         elif txt == '17:48:14':
             s = None; lab = 'HORA DE TOKIO'
         elif txt == 'FF':                                   # flash-forward: el reloj de evacuación espera en 00:00
@@ -956,20 +979,19 @@ def g_taps(txt):
         amarillo = (255, 220, 40)
         encendida = ('68' in txt) or u > 0.35
         col = amarillo if encendida else (150, 170, 190)
-        d.rectangle([360, 500, 1600, 560], fill=(*col, 255 if encendida else 160))
-        d.text((1610, 505), '34R', font=fuente(FM, 40), fill=(*col, 255))
-        d.polygon([(900, 520), (940, 505), (940, 545)], fill=(*BL, 255))
-        d.text((860, 430), 'JA722A', font=fuente(FM, 40), fill=(*(amarillo if encendida else BL), 255))
+        d.rectangle([360, 480, 1600, 580], fill=(*col, 255 if encendida else 160))
+        d.text((1615, 495), '34R', font=fuente(FM, 64), fill=(*col, 255))
+        d.polygon([(890, 530), (950, 505), (950, 555)], fill=(255, 255, 255, 255), outline=(0, 0, 0, 255))
+        d.text((820, 395), 'JA722A', font=fuente(FM, 64), fill=(*BL, 255))
         x = 1550 - 300 * ease(u)
-        d.polygon([(x, 530), (x + 40, 515), (x + 40, 545)], fill=(*BL, 255))
-        d.text((x - 20, 580), 'JAL516', font=fuente(FM, 40), fill=(*(amarillo if encendida else BL), 255))
+        d.polygon([(x, 530), (x + 60, 505), (x + 60, 555)], fill=(255, 255, 255, 255), outline=(0, 0, 0, 255))
+        d.text((x - 40, 595), 'JAL516', font=fuente(FM, 64), fill=(*BL, 255))
         if '68' in txt:
             glow_texto(im, (W / 2, 720), f'{int(68 * ease(min(1, u * 1.2)))} s', 120, amarillo, FM, blur=10)
         else:
-            glow_texto(im, (W / 2, 720), 'SIN SONIDO · SOLO COLOR', 48, BL, blur=4)
-        d.text((60, 990), 'RECREACIÓN de la pantalla TAPS (datos JTSB)', font=fuente(FB, 36), fill=(*BL, 170))
+            glow_texto(im, (W / 2, 760), 'SIN SONIDO · SOLO COLOR', 72, amarillo, blur=6)
         a = np.asarray(im.convert('RGB')).astype(np.float32)
-        return encuadre(a, 0.5, 0.5, 1.0 + 0.06 * ease(u))
+        return pie_tras(encuadre(a, 0.55, 0.55, 1.3 + 0.06 * ease(u)), 'RECREACIÓN de la pantalla TAPS (datos JTSB)')
     return f
 
 
@@ -985,25 +1007,39 @@ def g_luzc():
     return g_tarjeta(dib, 'PAS')
 
 
-def esquema(dib_extra, txt):
+ENC_MAPA = {'MAPA': (0.55, 0.55, 1.2), 'MAPA2': (0.6, 0.58, 1.75), 'MAPA3': (0.5, 0.55, 1.15), 'MAPA5': (0.68, 0.52, 1.6), 'MAPA4': (0.5, 0.5, 1.05)}
+
+
+def pie_tras(a, texto, x=60, y=1000):
+    im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert('RGBA'); dd = ImageDraw.Draw(im); fo = fuente(FB, 36)
+    w = dd.textlength(texto, font=fo)
+    if x < 0:
+        x = W - w - 60
+    c = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(c).rectangle([x - 12, y - 6, x + w + 12, y + 46], fill=(6, 14, 24, 170))
+    im.alpha_composite(c); ImageDraw.Draw(im).text((x, y), texto, font=fo, fill=(*BL, 220))
+    return np.asarray(im.convert('RGB')).astype(np.float32)
+
+
+def esquema(dib_extra, txt, clave=''):
+    cx_, cy_, z_ = ENC_MAPA.get(clave, (0.5, 0.5, 1.0))
+
     def f(u, t):
         im = Image.fromarray(np.clip(E.fondo_noche(), 0, 255).astype(np.uint8)).convert('RGBA'); d = ImageDraw.Draw(im)
         dib_extra(im, d, u, t)
-        d.text((60, 990), 'Esquema propio con datos de la JTSB · no a escala', font=fuente(FB, 36), fill=(*BL, 160))
         a = np.asarray(im.convert('RGB')).astype(np.float32)
-        return encuadre(a, 0.5, 0.5, 1.0 + 0.07 * ease(u))
+        return pie_tras(encuadre(a, cx_, cy_, z_ + 0.07 * ease(u)), 'RECREACIÓN · esquema propio con datos de la JTSB · no a escala')
     return f
 
 
 def pista(d, y=520):
     d.rectangle([200, y - 45, 1720, y + 45], fill=(40, 46, 54, 255))
-    for x in range(240, 1700, 70):
-        d.line([(x, y), (x + 34, y)], fill=(230, 230, 230, 255), width=4)
-    d.text((1730, y - 25), '34R', font=fuente(FM, 40), fill=(*BL, 255)); d.text((110, y - 25), '16L', font=fuente(FM, 40), fill=(*BL, 255))
-    d.line([(200, y + 190), (1720, y + 190)], fill=(80, 90, 100, 255), width=26)
-    d.text((1730, y + 165), 'C', font=fuente(FM, 40), fill=(*BL, 220))
-    d.line([(1180, y + 45), (1180, y + 190)], fill=(80, 90, 100, 255), width=26)
-    d.text((1205, y + 100), 'C5', font=fuente(FM, 44), fill=(*AMB, 255))
+    for x in range(240, 1700, 80):
+        d.line([(x, y), (x + 44, y)], fill=(235, 235, 235, 255), width=8)
+    d.text((1730, y - 34), '34R', font=fuente(FM, 60), fill=(*BL, 255)); d.text((80, y - 34), '16L', font=fuente(FM, 60), fill=(*BL, 255))
+    d.line([(200, y + 190), (1720, y + 190)], fill=(90, 100, 110, 255), width=40)
+    d.text((1730, y + 158), 'C', font=fuente(FM, 60), fill=(*BL, 220))
+    d.line([(1180, y + 45), (1180, y + 190)], fill=(90, 100, 110, 255), width=40)
+    d.text((1215, y + 92), 'C5', font=fuente(FM, 64), fill=(*AMB, 255))
 
 
 def g_mapa(clave, txt):
@@ -1019,32 +1055,32 @@ def g_mapa(clave, txt):
         pista(d)
         if clave in ('MAPA', 'MAPA2'):
             k_ = (t * 2) % 1
-            d.line([(1150, 600), (1210, 600)], fill=(*ROJO, 255 if (k_ < 0.6 or clave == 'MAPA2') else 90), width=10)
-            glow_texto(im, (1180, 830), 'PUNTO DE ESPERA', 44, ROJO, blur=3)
+            d.line([(1140, 600), (1220, 600)], fill=(*AMB, 255 if (k_ < 0.6 or clave == 'MAPA2') else 90), width=10)
+            glow_texto(im, (1180, 830), 'PUNTO DE ESPERA', 60, AMB, blur=5)
             if '1)' in txt or 'ATERRIZA' in txt:
-                d.line([(1700, 470), (1700 - 900 * ease(u), 470)], fill=(*CY, 255), width=8)
-                glow_texto(im, (1400, 380), '1) A350 ATERRIZA', 44, CY, blur=3)
+                d.line([(1700, 470), (1700 - 900 * ease(u), 470)], fill=(*BL, 255), width=12)
+                glow_texto(im, (1400, 380), '1) A350 ATERRIZA', 60, BL, blur=5)
                 if u > 0.5:
-                    glow_texto(im, (700, 380), '2) DASH 8 DESPEGA', 44, AMB, blur=3)
+                    glow_texto(im, (700, 380), '2) DASH 8 DESPEGA', 60, AMB, blur=5)
         if clave == 'MAPA3':
             d.polygon([(1150, 505), (1190, 520), (1150, 535)], fill=(*AMB, 255))
-            glow_texto(im, (1170, 360), 'CHOQUE', 48, ROJO, blur=4)
+            glow_texto(im, (1170, 360), 'CHOQUE', 60, ROJO, blur=5)
             k_ = ease(u); x = 1690 - k_ * 1100; y = 520 + max(0, (k_ - 0.75) / 0.25) * 150
-            d.line([(1690, 520), (min(1690, 1170), 520), (x, y)], fill=(255, 120, 40, 255), width=8)
-            glow_texto(im, (W / 2, 820), '≈ 1.740 m HASTA LA HIERBA', 48, BL, blur=3)
+            d.line([(1690, 520), (min(1690, 1170), 520), (x, y)], fill=(255, 120, 40, 255), width=14)
+            glow_texto(im, (W / 2, 820), '≈ 1.740 m HASTA LA HIERBA', 60, BL, blur=5)
         if clave == 'MAPA5':
             d.polygon([(1150, 505), (1190, 520), (1150, 535)], fill=(*AMB, 255))
-            glow_texto(im, (1170, 380), 'DASH 8 PARADO EN EL EJE', 44, AMB, blur=3)
+            glow_texto(im, (1170, 380), 'DASH 8 PARADO EN EL EJE', 60, AMB, blur=5)
             d.ellipse([1490 - 12, 520 - 12, 1490 + 12, 520 + 12], outline=(*CY, 255), width=5)
-            glow_texto(im, (1490, 600), 'TOMA DEL A350', 40, CY, blur=3)
+            glow_texto(im, (1490, 600), 'TOMA DEL A350', 60, BL, blur=5)
         if clave == 'MAPA4':
-            d.ellipse([330, 230, 450, 330], outline=(*CY, 255), width=6); glow_texto(im, (390, 160), 'PUNTO DE REUNIÓN (505)', 44, CY, blur=3)
+            d.ellipse([330, 230, 450, 330], outline=(*CY, 255), width=6); glow_texto(im, (390, 160), 'PUNTO DE REUNIÓN (505)', 60, BL, blur=5)
             for i in range(3):
                 k_ = ease(min(1, u * 1.3 - 0.15 * i)); x0, y0 = 1150 + 60 * i, 620
                 d.line([(x0, y0), (x0 + (390 - x0) * k_, y0 + (280 - y0) * k_)], fill=(*BL, 200), width=5)
             if '18' in txt:
-                d.ellipse([1560, 650, 1640, 730], outline=(*AMB, 255), width=6); glow_texto(im, (1600, 760), '18 AISLADOS', 44, AMB, blur=3)
-    return esquema(dib, txt)
+                d.ellipse([1560, 650, 1640, 730], outline=(*AMB, 255), width=6); glow_texto(im, (1600, 760), '18 AISLADOS', 60, AMB, blur=5)
+    return esquema(dib, txt, '' if 'NIIGATA' in txt else clave)
 
 
 def g_linea(txt):
@@ -1054,14 +1090,16 @@ def g_linea(txt):
 
     def dib(im, u, t):
         d = ImageDraw.Draw(im); y = 560
-        d.line([(160, y), (1760, y)], fill=(*GRIS, 255), width=4)
+        d.line([(160, y), (1760, y)], fill=(*GRIS, 255), width=8)
         for i, (hh, lab) in enumerate(marcas):
-            x = 160 + i * (1600 / (len(marcas) - 1)); on = i <= hasta
-            a = 255 if i < hasta else (int(255 * ease(min(1, u * 3))) if i == hasta else 60)
-            d.ellipse([x - 14, y - 14, x + 14, y + 14], fill=(*(AMB if i == hasta else CY), a))
-            if on:
-                glow_texto(im, (x, y - 110), hh, 40, BL, FM, a=a, blur=3)
-                fo = fuente(FB, 36); w = d.textlength(lab, font=fo); d.text((x - w / 2, y + 40 if i % 2 == 0 else y + 90), lab, font=fo, fill=(*BL, a))
+            x = 160 + i * (1600 / (len(marcas) - 1))
+            a = 255 if i < hasta else (int(255 * ease(min(1, u * 3))) if i == hasta else 70)
+            r_ = 24 if i == hasta else 14
+            d.ellipse([x - r_, y - r_, x + r_, y + r_], fill=(*(AMB if i == hasta else BL), a))
+        x = 160 + hasta * (1600 / (len(marcas) - 1)); a = int(255 * ease(min(1, u * 3)))
+        xc = min(max(x, 330), W - 330)
+        glow_texto(im, (xc, y - 190), marcas[hasta][0], 96, BL, FM, a=a, blur=8)
+        glow_texto(im, (xc, y + 110), marcas[hasta][1], 64, AMB, a=a, blur=5)
     return g_tarjeta(dib, 'PAX2')
 
 
@@ -1098,7 +1136,7 @@ def g_cifras2(txt):
             n = int(379 * ease(min(1, u * 1.4))); glow_texto(im, (W / 2, 330), str(n), 300, BL, FM, blur=16)
             glow_texto(im, (W / 2, 700), 'FUERA · 1 HERIDO GRAVE · 4 LEVES', 52, CY, blur=5); return
         for i, (v, lab) in enumerate(((379, 'PERSONAS'), (42, 'NIÑOS'), (8, 'BEBÉS'))):
-            x = 420 + i * 540; k_ = ease(min(1, max(0, u * 1.8 - i * 0.35)))
+            x = 420 + i * 540; k_ = ease(min(1, max(0, t / 2.2 - i * 0.12)))
             glow_texto(im, (x, 380), str(int(v * k_)), 200, BL if i == 0 else CY, FM, blur=12)
             glow_texto(im, (x, 640), lab, 52, CY if i == 0 else BL, blur=4)
     return g_tarjeta(dib, 'PAX1')
@@ -1262,7 +1300,7 @@ def fuente_fila(f, tomas_previas, n_toma_ini, t_en_toma, dur_toma):
     if k.startswith('J_'):
         return src_jtsb(k, n_toma_ini), False
     if k == 'PLR':
-        return g_plano('PL1', '5 INUTILIZABLES POR EL FUEGO'), True
+        return g_plano('PL1', '5 INUTILIZABLES POR EL FUEGO', camara=False), True
     if k.startswith('PL'):
         return g_plano(k, txt), True
     if k == 'RELOJ':
