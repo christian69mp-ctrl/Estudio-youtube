@@ -19,7 +19,7 @@ PPS = 160 / 60
 # ---------------------------------------------------------------- recursos
 RECURSOS = {
     # --- figuras y esquemas de la JTSB (borrador del informe de hechos, 17/12/2026). Solo figuras/esquemas: NADA de fotos de pasajeros ni de terceros.
-    'MAPA3': 'mapa propio (OSM) · punto del choque y trayectoria del A350 hasta la hierba (≈1.740 m) — sustituye a la fig. 2-3-1, que lleva satélite de Google Earth',
+    'MAPA3': 'mapa propio (esquema dibujado, sin datos de OSM) · punto del choque y trayectoria del A350 hasta la hierba (≈1.740 m) — sustituye a la fig. 2-3-1, que lleva satélite de Google Earth',
     'J_RUTA': 'JTSB fig. 2-12-2 (p. 82) · recorrido de rodaje del Dash 8 hasta C5 y la pista',
     'J_TRAF': 'JTSB fig. 2-12-13 (p. 94) · los 5 aviones de la controladora hacia las 17:46',
     'MAPA5': 'esquema propio · el Dash 8 parado en el eje de la 34R, toma del A350 y punto previsto (datos de la fig. 2-12-10; la figura lleva foto aérea)',
@@ -34,7 +34,7 @@ RECURSOS = {
     'J_TABLA': 'JTSB tabla 2-15-1 (p. 109) · cronología minuto a minuto de fuego, bomberos y evacuación',
     'J_MEGA': 'JTSB fig. 2-22-4 (p. 197) · alcance del megáfono en cabina',
     'J_TORRE': 'JTSB fig. 2-22-6 (p. 202) · vista nocturna desde la torre (foto de la propia JTSB)',
-    'MAPA4': 'mapa propio (OSM) · rutas hasta el punto de reunión (spot 505) — sustituye a la fig. 2-16-20 (fondo de foto aérea)',
+    'MAPA4': 'mapa propio (esquema dibujado, sin datos de OSM) · rutas hasta el punto de reunión (spot 505) — sustituye a la fig. 2-16-20 (fondo de foto aérea)',
     'J_RES': 'JTSB resumen (gaiyouban) p. 3 · infografía de la secuencia ①-⑧',
     'J_PORT': 'JTSB borrador · prólogo (PDF p. 2) con «本事案の責任を問うために行うものではない»',
     # --- stock con licencia (Pixabay), etalonado noche, movimiento 2,5D, sin libreas
@@ -71,7 +71,7 @@ RECURSOS = {
     'RADIO': 'gráfico propio · transcripción tipográfica de la frase de la torre, palabra a palabra, con onda',
     'TAPS': 'recreación propia · pantalla de la torre: la pista 34R se pone amarilla, sin sonido (RECREACIÓN)',
     'LUZC': 'gráfico propio · comparativa 9,7 cd frente a 400 cd (barras)',
-    'MAPA': 'mapa propio (OSM) · Haneda: pista 34R, calle C5, punto de espera y las dos trayectorias',
+    'MAPA': 'mapa propio (esquema dibujado, sin datos de OSM) · Haneda: pista 34R, calle C5, punto de espera y las dos trayectorias',
     'MAPA2': 'mapa propio · detalle de C5: línea del punto de espera y borde de la pista 34R (esquema rotulado)',
     'LINEA': 'gráfico propio · línea de tiempo 17:44:56 → 17:47:27 con 6 marcas',
     'APROX': 'recreación propia · vista desde la final de noche: fila de luces de eje y un punto blanco que se funde (RECREACIÓN)',

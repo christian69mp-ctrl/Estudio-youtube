@@ -1,0 +1,1015 @@
+1
+00:00:00,000 --> 00:00:02,580
+El avión acaba de pararse.
+
+2
+00:00:03,660 --> 00:00:06,220
+Por varias ventanillas se ve fuego.
+
+3
+00:00:06,300 --> 00:00:08,805
+Dentro hay trescientas
+setenta y nueve personas.
+
+4
+00:00:08,885 --> 00:00:11,700
+Cuarenta y dos son niños.
+
+5
+00:00:11,780 --> 00:00:14,160
+Ocho son bebés que van en brazos.
+
+6
+00:00:14,240 --> 00:00:15,240
+Hay ocho puertas.
+
+7
+00:00:15,320 --> 00:00:18,480
+Y cinco de ellas no se pueden abrir.
+
+8
+00:00:19,560 --> 00:00:21,780
+Dentro no funciona la megafonía.
+
+9
+00:00:21,860 --> 00:00:23,400
+Tampoco el interfono.
+
+10
+00:00:23,480 --> 00:00:26,440
+La tripulación de atrás no
+puede hablar con los pilotos.
+
+11
+00:00:26,520 --> 00:00:32,080
+Y aun así, unos diez minutos
+después, no quedaba nadie dentro.
+
+12
+00:00:33,160 --> 00:00:36,680
+Esta es la evacuación del
+vuelo 516 de Japan Airlines,
+
+13
+00:00:36,760 --> 00:00:39,240
+en Tokio, segundo a segundo.
+
+14
+00:00:39,320 --> 00:00:42,100
+La cuento con el borrador del
+informe oficial que la comisión
+
+15
+00:00:42,180 --> 00:00:46,500
+japonesa de investigación de accidentes
+publicó hace solo dos semanas.
+
+16
+00:00:46,580 --> 00:00:50,320
+Y para entender esos diez minutos
+hay que empezar un poco antes.
+
+17
+00:00:50,400 --> 00:00:52,006
+Con una frase por radio.
+
+18
+00:00:58,410 --> 00:01:00,890
+Dos de enero de 2024.
+
+19
+00:01:00,970 --> 00:01:03,130
+Aeropuerto de Haneda, Tokio.
+
+20
+00:01:03,210 --> 00:01:06,450
+Son casi las seis de la
+tarde y ya es de noche.
+
+21
+00:01:06,530 --> 00:01:08,910
+El día anterior,
+un terremoto ha sacudido la
+
+22
+00:01:08,990 --> 00:01:12,090
+península de Noto,
+en la costa oeste de Japón.
+
+23
+00:01:12,170 --> 00:01:14,810
+En una plataforma de Haneda
+espera un avión pequeño
+
+24
+00:01:14,890 --> 00:01:18,890
+de la Guardia Costera japonesa,
+un turbohélice Dash 8.
+
+25
+00:01:18,970 --> 00:01:20,310
+Seis tripulantes.
+
+26
+00:01:20,390 --> 00:01:22,790
+Su misión: llevar ayuda
+para los damnificados
+
+27
+00:01:22,870 --> 00:01:25,510
+del terremoto al aeropuerto de Niigata.
+
+28
+00:01:25,590 --> 00:01:27,090
+Va con retraso.
+
+29
+00:01:27,170 --> 00:01:31,130
+Una avería en el generador auxiliar
+lo ha retrasado cuarenta minutos.
+
+30
+00:01:31,810 --> 00:01:37,150
+Mientras tanto, desde el norte, se
+acerca un Airbus A350 de Japan Airlines.
+
+31
+00:01:37,230 --> 00:01:38,530
+Viene de Sapporo.
+
+32
+00:01:38,610 --> 00:01:42,790
+A bordo, trescientos sesenta y
+siete pasajeros y doce tripulantes.
+
+33
+00:01:42,870 --> 00:01:45,690
+En la cabina van tres
+pilotos: el comandante,
+
+34
+00:01:45,770 --> 00:01:48,310
+que es instructor;
+un copiloto en formación,
+
+35
+00:01:48,390 --> 00:01:50,290
+que es quien vuela el avión esa tarde;
+
+36
+00:01:50,370 --> 00:01:53,810
+y un tercer piloto de seguridad
+en el asiento de observador.
+
+37
+00:01:53,890 --> 00:01:57,950
+En la torre, una controladora lleva
+cinco aviones a la vez en esa pista.
+
+38
+00:01:58,030 --> 00:02:02,090
+Tiene un plan: primero aterriza el Airbus
+y, en el hueco antes del siguiente,
+
+39
+00:02:02,170 --> 00:02:04,110
+despega el avión de Guardacostas
+
+40
+00:02:04,190 --> 00:02:07,710
+desde una calle de rodaje
+intermedia que se llama C5.
+
+41
+00:02:07,790 --> 00:02:11,510
+Para que el plan funcione,
+el Dash 8 tiene que esperar en C5,
+
+42
+00:02:11,590 --> 00:02:14,354
+antes de la pista,
+hasta que pase el Airbus.
+
+43
+00:02:20,150 --> 00:02:23,490
+A las cinco, cuarenta y cuatro
+y cincuenta y seis segundos,
+
+44
+00:02:23,570 --> 00:02:27,850
+la torre autoriza al Airbus a aterrizar
+en la pista treinta y cuatro derecha.
+
+45
+00:02:27,930 --> 00:02:32,270
+Catorce segundos después, el Dash
+8 llama por primera vez a la torre.
+
+46
+00:02:32,350 --> 00:02:36,830
+Y a las cinco, cuarenta y cinco y
+catorce segundos, la torre le contesta:
+
+47
+00:02:37,910 --> 00:02:39,570
+«Buenas noches. Número uno.
+
+48
+00:02:39,650 --> 00:02:42,530
+Ruede hasta el punto de espera de C5.»
+
+49
+00:02:43,610 --> 00:02:47,650
+«Número uno» quiere decir que es el
+primero de la cola para despegar.
+
+50
+00:02:47,730 --> 00:02:50,810
+«Punto de espera» quiere decir
+que se pare antes de la pista.
+
+51
+00:02:50,890 --> 00:02:55,390
+Cuatro segundos después,
+el copiloto del Dash 8 lo repite bien:
+
+52
+00:02:55,470 --> 00:02:58,650
+«Hasta el punto de espera
+de C5, número uno».
+
+53
+00:02:58,730 --> 00:03:03,630
+Pero en esa cabina, según el borrador,
+la instrucción se entendió de otra manera.
+
+54
+00:03:03,710 --> 00:03:05,630
+Los dos pilotos de Guardacostas la tomaron
+
+55
+00:03:05,710 --> 00:03:08,350
+como una autorización
+para entrar en la pista.
+
+56
+00:03:08,430 --> 00:03:10,810
+Lo da por probado:
+es uno de los tres hechos
+
+57
+00:03:10,890 --> 00:03:13,270
+que el informe considera establecidos.
+
+58
+00:03:13,350 --> 00:03:15,570
+Su comandante declaró
+después que había oído
+
+59
+00:03:15,650 --> 00:03:19,450
+«alinee y espere» e incluso
+«autorizado a despegar».
+
+60
+00:03:19,530 --> 00:03:22,590
+Ninguna de esas dos frases
+aparece ni en la grabadora
+
+61
+00:03:22,670 --> 00:03:25,650
+de cabina ni en la
+grabación del control aéreo.
+
+62
+00:03:26,730 --> 00:03:29,050
+A las cinco, cuarenta y seis y trece,
+
+63
+00:03:29,130 --> 00:03:32,810
+el Dash 8 pasa el punto de
+espera de C5 sin detenerse.
+
+64
+00:03:32,890 --> 00:03:37,030
+El Airbus está a dos millas y media,
+a unos ochocientos pies de altura.
+
+65
+00:03:37,110 --> 00:03:39,270
+Siete segundos después, en la pantalla de
+
+66
+00:03:39,350 --> 00:03:42,050
+la controladora,
+la pista se pone amarilla.
+
+67
+00:03:42,130 --> 00:03:46,230
+Es un aviso automático: hay un avión
+dentro y otro a punto de aterrizar.
+
+68
+00:03:46,310 --> 00:03:49,750
+No suena ninguna alarma;
+solo cambia el color.
+
+69
+00:03:49,830 --> 00:03:51,550
+Funciona perfectamente.
+
+70
+00:03:51,630 --> 00:03:54,790
+Y se queda encendido durante
+sesenta y ocho segundos.
+
+71
+00:03:54,870 --> 00:03:56,490
+La controladora no lo ve.
+
+72
+00:03:56,570 --> 00:03:58,390
+Había mirado esa pantalla justo antes,
+
+73
+00:03:58,470 --> 00:04:03,040
+para contestar a otro controlador,
+y luego estaba pendiente de otros aviones.
+
+74
+00:04:03,120 --> 00:04:08,460
+Había visto al Dash 8 girar
+hacia C5 y no volvió a seguirlo.
+
+75
+00:04:08,540 --> 00:04:13,140
+Ese aviso, en Haneda, se activa
+muchas veces al día sin que pase nada:
+
+76
+00:04:13,220 --> 00:04:18,420
+un solo día de septiembre de 2024
+se encendió ciento siete veces.
+
+77
+00:04:18,500 --> 00:04:22,240
+A las cinco, cuarenta y seis y
+cuarenta y seis, el Dash 8 se
+
+78
+00:04:22,320 --> 00:04:26,200
+detiene justo en el centro de la
+pista, alineado para despegar.
+
+79
+00:04:26,280 --> 00:04:29,620
+Esperando una autorización
+que nadie le iba a dar.
+
+80
+00:04:30,700 --> 00:04:34,060
+Desde el Airbus, los tres
+pilotos miran la pista.
+
+81
+00:04:34,140 --> 00:04:36,180
+Y no ven nada.
+
+82
+00:04:36,260 --> 00:04:39,400
+De noche, la luz anticolisión
+del Dash 8 se confunde
+
+83
+00:04:39,480 --> 00:04:42,020
+con la fila de luces
+del centro de la pista.
+
+84
+00:04:42,100 --> 00:04:44,840
+En una prueba que hizo la
+comisión con un avión igual,
+
+85
+00:04:44,920 --> 00:04:50,000
+esa luz parecía «fundida» con las luces
+de la pista y el avión no se distinguía.
+
+86
+00:04:50,080 --> 00:04:54,580
+La comisión midió además la lámpara de
+otro Dash 8 de Guardacostas, con menos uso
+
+87
+00:04:54,660 --> 00:04:58,080
+que la del avión accidentado:
+daba nueve coma siete candelas,
+
+88
+00:04:58,160 --> 00:05:01,480
+cuando el mínimo de
+referencia es cuatrocientas.
+
+89
+00:05:01,560 --> 00:05:05,160
+A las cinco, cuarenta y
+siete y doce, en otra sala,
+
+90
+00:05:05,240 --> 00:05:09,600
+un controlador del área terminal ve
+en su pantalla algo que no le cuadra.
+
+91
+00:05:09,680 --> 00:05:12,840
+Hay un avión dentro de la
+pista y otro en la final.
+
+92
+00:05:12,920 --> 00:05:16,320
+Por la línea interna, pregunta a la torre:
+
+93
+00:05:16,400 --> 00:05:18,380
+«¿JAL 516, qué pasa?»
+
+94
+00:05:19,260 --> 00:05:20,700
+Nadie contesta.
+
+95
+00:05:20,780 --> 00:05:22,980
+En la torre no entienden a qué se refiere:
+
+96
+00:05:23,060 --> 00:05:25,260
+el Airbus parece
+aproximarse con normalidad.
+
+97
+00:05:25,340 --> 00:05:29,687
+El Dash 8 lleva cuarenta y un
+segundos parado en la pista.
+
+98
+00:05:32,890 --> 00:05:36,630
+A las cinco, cuarenta y
+siete y veintisiete segundos,
+
+99
+00:05:36,710 --> 00:05:38,630
+el Airbus toca la pista.
+
+100
+00:05:38,710 --> 00:05:41,250
+Un segundo después choca con el Dash 8,
+
+101
+00:05:41,330 --> 00:05:44,290
+a unos doscientos veinte
+kilómetros por hora.
+
+102
+00:05:44,370 --> 00:05:48,130
+En la cabina del Airbus, los pilotos
+solo vieron aparecer de golpe,
+
+103
+00:05:48,210 --> 00:05:52,290
+delante, un avión pequeño
+iluminado por sus propias luces.
+
+104
+00:05:52,370 --> 00:05:55,710
+En el Dash 8 mueren cinco
+de los seis tripulantes.
+
+105
+00:05:55,790 --> 00:05:59,110
+El comandante sale por la escotilla
+superior, con quemaduras graves.
+
+106
+00:06:00,190 --> 00:06:05,870
+El Airbus sigue rodando, envuelto en
+llamas, casi kilómetro y medio más.
+
+107
+00:06:05,950 --> 00:06:08,410
+Se sale de la pista y
+se para en la hierba.
+
+108
+00:06:08,490 --> 00:06:11,490
+Son las cinco, cuarenta y ocho y catorce.
+
+109
+00:06:12,570 --> 00:06:14,857
+Y aquí empieza el reloj.
+
+110
+00:06:15,860 --> 00:06:19,840
+Si te está gustando cómo lo
+reconstruimos con el informe oficial,
+
+111
+00:06:19,920 --> 00:06:24,640
+suscríbete: el próximo caso también
+lo contamos segundo a segundo.
+
+112
+00:06:28,640 --> 00:06:31,540
+Cero minutos. El avión se ha parado.
+
+113
+00:06:31,620 --> 00:06:33,700
+En la cabina de pilotos no hay luz.
+
+114
+00:06:33,780 --> 00:06:35,660
+Las pantallas no responden.
+
+115
+00:06:35,740 --> 00:06:40,280
+El comandante tiene que leer la lista de
+emergencia en papel, con una linterna.
+
+116
+00:06:40,360 --> 00:06:42,440
+Intenta apagar los dos motores.
+
+117
+00:06:42,520 --> 00:06:43,820
+El izquierdo se para.
+
+118
+00:06:43,900 --> 00:06:47,520
+El derecho, no: sigue en
+marcha, soltando chispas.
+
+119
+00:06:47,600 --> 00:06:50,540
+El informe dice que no
+se sabe cuándo se detuvo.
+
+120
+00:06:50,620 --> 00:06:54,840
+En la cabina de pasajeros, desde el suelo,
+por delante de las puertas del medio,
+
+121
+00:06:54,920 --> 00:06:58,760
+sube una columna de humo blanco
+con un olor que irrita la garganta.
+
+122
+00:06:58,840 --> 00:07:01,180
+Empieza justo al pararse el avión.
+
+123
+00:07:01,260 --> 00:07:04,800
+La comisión ha comprobado que la resina
+de la fibra de carbono del fuselaje
+
+124
+00:07:04,880 --> 00:07:09,700
+y el líquido hidráulico desprenden ese
+humo blanco y ese olor al calentarse.
+
+125
+00:07:09,780 --> 00:07:12,560
+Y ahora, el problema que lo cambia todo.
+
+126
+00:07:12,640 --> 00:07:15,740
+En un avión, la orden de
+evacuar llega por megafonía o
+
+127
+00:07:15,820 --> 00:07:18,680
+con una alarma especial que
+suena en toda la cabina.
+
+128
+00:07:18,760 --> 00:07:20,880
+Y la tripulación se
+coordina por interfono.
+
+129
+00:07:20,960 --> 00:07:24,500
+Esa noche no funcionaba
+ninguna de las tres cosas.
+
+130
+00:07:25,580 --> 00:07:29,840
+Nueve tripulantes de cabina,
+repartidos en ocho puertas, a oscuras,
+
+131
+00:07:29,920 --> 00:07:32,680
+sin poder hablar entre
+ellos ni con los pilotos.
+
+132
+00:07:32,760 --> 00:07:36,840
+Delante, dos tripulantes van hasta la
+cabina de pilotos a pedir la orden.
+
+133
+00:07:36,920 --> 00:07:39,380
+Su puerta ha quedado
+arrancada en el choque.
+
+134
+00:07:39,460 --> 00:07:41,740
+El comandante grita: «¡Evacuación!
+
+135
+00:07:41,820 --> 00:07:42,840
+¡Evacuación!».
+
+136
+00:07:43,920 --> 00:07:47,900
+Mientras tanto, cada tripulante mira
+por su ventanilla antes de abrir.
+
+137
+00:07:47,980 --> 00:07:50,280
+Una puerta solo se abre
+si fuera no hay fuego:
+
+138
+00:07:50,360 --> 00:07:54,160
+si hay llamas, el tobogán
+se convierte en una trampa.
+
+139
+00:07:54,240 --> 00:07:58,660
+Puertas dos, delante del ala:
+fuego en los motores. Cerradas.
+
+140
+00:07:58,740 --> 00:08:01,100
+Puertas tres y cuatro, detrás del ala:
+
+141
+00:08:01,180 --> 00:08:05,000
+un incendio enorme y chispas
+en el lado derecho. Cerradas.
+
+142
+00:08:05,080 --> 00:08:06,820
+Quedan las dos de delante.
+
+143
+00:08:07,900 --> 00:08:10,060
+Tres minutos y dieciséis segundos.
+
+144
+00:08:10,140 --> 00:08:13,340
+Se abre la puerta delantera
+izquierda y se infla el tobogán.
+
+145
+00:08:13,420 --> 00:08:14,720
+Luego la derecha.
+
+146
+00:08:14,800 --> 00:08:17,180
+Normalmente esto lleva unos dos minutos.
+
+147
+00:08:17,260 --> 00:08:21,220
+Como el morro se ha hundido en el suelo,
+los toboganes quedan casi planos.
+
+148
+00:08:21,300 --> 00:08:25,350
+Mucha gente se queda parada a mitad
+y tiene que arrastrarse para bajar.
+
+149
+00:08:25,430 --> 00:08:29,150
+Por esas dos puertas salen unas
+trescientas cuarenta personas.
+
+150
+00:08:29,230 --> 00:08:33,650
+La mayoría, según el informe, con
+calma, siguiendo las instrucciones.
+
+151
+00:08:33,730 --> 00:08:35,810
+Algunos se levantan a
+abrir los compartimentos
+
+152
+00:08:35,890 --> 00:08:38,930
+de equipaje y la tripulación
+los vuelve a cerrar.
+
+153
+00:08:39,010 --> 00:08:41,070
+Casi nadie se lleva la maleta.
+
+154
+00:08:41,150 --> 00:08:45,230
+Pero al fondo del avión nadie sabe
+que delante ya se está evacuando.
+
+155
+00:08:45,310 --> 00:08:48,270
+La tripulación de atrás
+intenta usar los megáfonos.
+
+156
+00:08:48,350 --> 00:08:51,830
+No llegan: la voz de una puerta
+no se oye en la siguiente.
+
+157
+00:08:51,910 --> 00:08:55,170
+Los pasajeros de atrás esperan
+agachados entre los asientos,
+
+158
+00:08:55,250 --> 00:08:58,850
+con la cara cerca del suelo,
+porque les han dicho que esperen.
+
+159
+00:08:58,930 --> 00:09:02,090
+Algunos extranjeros no
+entienden las instrucciones.
+
+160
+00:09:02,170 --> 00:09:03,490
+Seis minutos.
+
+161
+00:09:03,570 --> 00:09:06,090
+La sobrecargo jefe ha
+cruzado la cabina hacia atrás
+
+162
+00:09:06,170 --> 00:09:08,210
+con un megáfono y una linterna.
+
+163
+00:09:08,290 --> 00:09:12,030
+Llega a las puertas del medio
+y avisa: delante hay salida.
+
+164
+00:09:12,110 --> 00:09:13,917
+Empiezan a moverse hacia delante unos
+
+165
+00:09:13,997 --> 00:09:16,630
+ciento cuarenta pasajeros
+que estaban atrás.
+
+166
+00:09:16,710 --> 00:09:17,910
+Siete minutos y medio.
+
+167
+00:09:17,990 --> 00:09:20,310
+En la última puerta de la izquierda,
+
+168
+00:09:20,390 --> 00:09:22,910
+la tripulante vuelve a
+mirar por la ventanilla.
+
+169
+00:09:22,990 --> 00:09:25,390
+Los bomberos han bajado
+el fuego de ese lado.
+
+170
+00:09:25,470 --> 00:09:27,730
+No hay llamas donde caería el tobogán.
+
+171
+00:09:28,810 --> 00:09:31,510
+Nadie se lo ordena. Lo decide ella.
+
+172
+00:09:31,590 --> 00:09:32,690
+Abre la puerta.
+
+173
+00:09:33,770 --> 00:09:37,610
+El tobogán queda muy empinado y
+mucha gente se cae al llegar abajo.
+
+174
+00:09:37,690 --> 00:09:40,690
+Ahí se produce el único
+herido grave de la evacuación:
+
+175
+00:09:40,770 --> 00:09:42,990
+un pasajero que se rompe una costilla.
+
+176
+00:09:43,070 --> 00:09:45,730
+Por esa puerta salen
+unas treinta personas.
+
+177
+00:09:45,810 --> 00:09:48,270
+Diez minutos y dieciséis segundos.
+
+178
+00:09:48,350 --> 00:09:51,030
+El comandante recorre
+el avión hasta el fondo.
+
+179
+00:09:51,110 --> 00:09:54,210
+Ya hay fuego en el suelo,
+cerca de las puertas del medio.
+
+180
+00:09:54,290 --> 00:09:55,530
+No queda nadie.
+
+181
+00:09:55,610 --> 00:09:58,110
+Sale el último, por la puerta de atrás.
+
+182
+00:09:59,110 --> 00:10:01,810
+Trescientas setenta y
+nueve personas fuera.
+
+183
+00:10:01,890 --> 00:10:04,143
+Un herido grave y cuatro leves.
+
+184
+00:10:09,540 --> 00:10:12,420
+Los bomberos del aeropuerto
+empezaron a echar agua entre
+
+185
+00:10:12,500 --> 00:10:15,760
+cuatro y cinco minutos
+después de recibir la orden.
+
+186
+00:10:15,840 --> 00:10:20,460
+Cuando llegaron por el lado oeste,
+ya había más de cien pasajeros fuera.
+
+187
+00:10:20,540 --> 00:10:23,200
+El fuego entra en la
+cabina pasadas las seis.
+
+188
+00:10:23,280 --> 00:10:25,820
+A las seis y diez sale por el techo.
+
+189
+00:10:25,900 --> 00:10:28,920
+Unos cincuenta minutos después
+de pararse, la cola se rompe.
+
+190
+00:10:29,000 --> 00:10:33,100
+Del A350 no queda casi nada.
+
+191
+00:10:34,180 --> 00:10:37,880
+Fuera, el problema es otro:
+saber quién ha salido.
+
+192
+00:10:37,960 --> 00:10:39,480
+El punto de reunión no se fija
+
+193
+00:10:39,560 --> 00:10:42,720
+hasta unos treinta y cinco
+minutos después del choque.
+
+194
+00:10:42,800 --> 00:10:45,280
+Un grupo de dieciocho
+personas que había salido por
+
+195
+00:10:45,360 --> 00:10:48,600
+la puerta de atrás se queda
+aislado detrás del avión.
+
+196
+00:10:48,680 --> 00:10:52,560
+Lo guían dos empleados de la
+aerolínea que viajaban como pasajeros.
+
+197
+00:10:52,640 --> 00:10:55,780
+Y la confirmación de que las
+trescientas setenta y nueve personas
+
+198
+00:10:55,860 --> 00:11:00,440
+están vivas y localizadas llega a
+las nueve menos cuarto de la noche.
+
+199
+00:11:00,520 --> 00:11:02,027
+Tres horas después.
+
+200
+00:11:03,030 --> 00:11:05,630
+Lo que he contado sale de un borrador.
+
+201
+00:11:05,710 --> 00:11:08,370
+La comisión japonesa no busca culpables:
+
+202
+00:11:08,450 --> 00:11:11,730
+su trabajo es entender qué
+pasó para que no se repita.
+
+203
+00:11:11,810 --> 00:11:13,890
+Este borrador recoge los hechos.
+
+204
+00:11:13,970 --> 00:11:16,890
+El análisis y las causas
+llegarán en el informe final,
+
+205
+00:11:16,970 --> 00:11:19,850
+después de una audiencia
+pública el veinte de enero.
+
+206
+00:11:19,930 --> 00:11:22,070
+Pero hay algo que ya ha cambiado.
+
+207
+00:11:22,150 --> 00:11:26,170
+En abril de 2026, la comisión
+avisó a la autoridad de aviación de
+
+208
+00:11:26,250 --> 00:11:28,750
+que esos megáfonos no
+tenían alcance suficiente.
+
+209
+00:11:28,830 --> 00:11:32,650
+Ese mismo día, la autoridad
+pidió a las aerolíneas megáfonos
+
+210
+00:11:32,730 --> 00:11:36,630
+más potentes y otras formas de
+comunicarse dentro del avión.
+
+211
+00:11:36,710 --> 00:11:39,130
+Ocho puertas. Tres abiertas.
+
+212
+00:11:39,210 --> 00:11:41,370
+Una de ellas, abierta
+porque una tripulante
+
+213
+00:11:41,450 --> 00:11:44,030
+decidió por su cuenta que ya se podía.
+
+214
+00:11:45,110 --> 00:11:49,890
+Y trescientas setenta y nueve personas
+que salieron sin poder escuchar a nadie.
+
+215
+00:11:50,950 --> 00:11:56,130
+¿Y tú? ¿Habrías esperado a la orden de
+evacuar o habrías ido directo a la puerta?
+
+216
+00:11:56,210 --> 00:11:57,914
+Te leo en los comentarios.
+
+217
+00:11:58,590 --> 00:12:01,190
+Si quieres ver otra noche en
+la que la información no llegó
+
+218
+00:12:01,270 --> 00:12:04,843
+a quien la necesitaba, te dejo
+aquí otra historia del canal.
+
