@@ -879,3 +879,4 @@ Reparto asignado:
 - **Redsys:** Christian pide «el que ya teníamos terminado». Se le envía la v5 PELÍCULA + LOGO ORIGINAL (la de la hoja «USAR ESTE» en Drive, con gancho 3D), recodificada a 188 MB. El audio es idéntico al de la v6, así que vale SUBTITULOS_v6.srt.
 - **Aviación · Solo en la cabina:** Christian sube SOLO la miniatura «¿Y EL COMANDANTE?» («la otra es muy mala»). Sin prueba A/B. [APRENDIZAJE] Las miniaturas de render 3D propio de la puerta no le convencen; para las próximas, más imagen de cabina o persona y menos objeto.
 - **28/12 · D-072:** segunda tanda con el doble de calidad, aspecto profesional humano, experimentos de título y miniatura y puerta B+ de ≥ 3 de 5. Enviado a los 6 chats.
+- **28/12 · D-073:** el payoff principal, nunca antes de la mitad del vídeo, en ningún canal.

@@ -588,3 +588,11 @@
   5. **Duración:** unos 12 min (Stickman, 9-10), sin relleno.
   6. **Puerta B+ endurecida:** superar a la referencia en ≥ 3 de 5 puntos y no ser peor en ninguno.
 - **Sustituye a:** la puerta B+ de «≥ 2 de 5» para la segunda tanda.
+
+## D-ESTUDIO-073 · 28/12/2026 · El dato más esperado no se revela antes de la mitad del vídeo
+- **Qué:** Christian: «no revelar en ningún canal y en ningún vídeo el dato que más se quiere escuchar hasta pasar la mitad del vídeo, para que no se vaya la gente antes». Además: «todo bien explicado y todo lo que interesa».
+- **Regla para todos los canales:**
+  - La respuesta a la promesa del título y la miniatura (el «payoff» principal) no puede aparecer antes del 50 % de la duración.
+  - Antes de la mitad solo hay pistas, avances y re-ganchos.
+  - Cada guion marca en la ficha el minuto exacto del payoff, y Operaciones lo comprueba en la fase 2.
+- **También (Christian):** HP sube el piloto con el título «Asesinado en Valencia por defender a una desconocida». Operaciones le avisa del matiz de «asesinado» con la causa abierta: la decisión es suya.
