@@ -902,3 +902,4 @@ Reparto asignado:
 - 28/12 16:55 · D-080: solo créditos de Claude; NADA de ElevenLabs/vidIQ/Gemini/dinero. Voces paradas hasta OK presencial de Christian por chat.
 - 28/12 16:52 · Aviación informa: a las 16:50 (1 min antes de recibir D-080) grabó con ElevenLabs la frase de suscripción y la pregunta final de Haneda (15,8 s, 132 créditos, voz Pepe García). Pendiente contárselo a Christian. Sin más gastos desde entonces. Turno de Wikimedia dado a Aviación (fotos CC del JAL516).
 - 28/12 ~17:00 · Revisión independiente de 5 guiones recibida (notas 7-8/10) y repartida a cada chat. Archivo: ESTUDIO/REVISIONES/2026-12-28_revision_independiente_guiones_tanda2.md
+- 28/12 17:00 · HP aplicó la revisión entera (51b4010): ~11:00, revelación al 52 %. «Expediente»: se mantienen las cartelas visuales de HP (aprobadas por Christian el 18/12); sale de la voz de HP. En Archivos queda como metáfora (frase ya grabada). Solapamiento menor a vigilar.
