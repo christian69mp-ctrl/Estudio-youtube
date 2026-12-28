@@ -77,7 +77,7 @@ Calculo que **no pasa del 30-35 %** de los ~12 min.
 - **Alternativa para A/B:** «Esta curva es MÁS CORTA que la línea recta» (42).
 
 **Miniaturas para la prueba A/B.** El gráfico es el mismo en las dos; solo cambia el texto, así se mide únicamente eso:
-- **A:** `MINIATURAS/A_mas1831km.jpg`, con «+1.831 KM» debajo de la recta roja (el archivo `A_mas1801km.jpg` queda OBSOLETO desde la corrección WGS 84; vale `A_mas1831km.jpg`) y en rojo, que es la línea a la que se refiere la cifra (C1: 12.595 − 10.794 km).
+- **A:** `MINIATURAS/A_mas1831km.jpg`, con «+1.831 KM» debajo de la recta roja (el archivo `A_mas1801km.jpg` queda OBSOLETO desde la corrección WGS 84; vale `A_mas1831km.jpg`) y en rojo, que es la línea a la que se refiere la cifra (C1 corregido: 12.625 − 10.794 km, WGS 84).
 - **B:** `MINIATURAS/A_recto_grafico.jpg`, con «¿RECTO?». Es la de antes, idéntica byte a byte.
 
 Las dos salen del mismo script: `TEXTO='…' python3 MONTAJE/miniatura_A.py`.
