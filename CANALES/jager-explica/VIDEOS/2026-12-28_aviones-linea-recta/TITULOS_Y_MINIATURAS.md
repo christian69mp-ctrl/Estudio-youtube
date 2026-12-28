@@ -58,3 +58,13 @@ Calculo que **no pasa del 30-35 %** de los ~12 min.
 | Ritmo visual | 2-3 s por plano en los tramos de lista, el globo siempre en movimiento, 7 capítulos de 1-2 min | Probable **ganamos** (él dura 16 min) |
 | Calidad de imagen | 3D propio a 1920 px con textura NASA y fotos de la ISS | Empate o ganamos (sin verlo) |
 | % de material real | Sin las grabaciones de Christian, 30-35 %. Con ellas, 45-50 % | **Riesgo:** si él sale a cámara, puede ganarnos aquí. **Las grabaciones de §3 lo resuelven** |
+
+## 5. Decisiones de Operaciones (28/12/2026) y estado
+- **Título:** sale con **T1**. **T2** queda de reserva para las 48 h (se cambia si el CTR va por debajo del 4 % con más de 500 impresiones).
+- **Prueba A/B de formato** (excepción a D-072 en este tema: en el tablero REFERENCIAS_TANDA2 ganan los gráficos limpios, con 28 M y 11,7 M):
+  - **A, gráfico limpio:** `MINIATURAS/A_recto_grafico.jpg`, generada por `MONTAJE/miniatura_A.py`. Mapa de Mercator liso; la línea más corta Madrid→Tokio **real** (geodésica de calculos.py) en amarillo; la «recta» del mapa (loxodrómica) roja y discontinua; chinchetas; icono de avión blanco; «¿RECTO?» enorme en Fredoka. **Lista.**
+  - **B, foto real:** `MINIATURAS/B_recto_globo_real_PROVISIONAL.jpg`, generada por `MONTAJE/miniatura_B.py`. **Provisional y floja:** sobre Pixabay 9872747, recortada para quitar el barco de papel y con el hilo dibujado. **Necesita la foto de Christian** (globo real con hilo amarillo tenso de España a Japón por el norte, de frente y bien iluminado; §3, plano 8). Con su foto se vuelve a generar con el mismo script.
+  - **Mismo texto en A y en B («¿RECTO?»)**, para que la prueba mida solo el formato (gráfico contra foto real).
+- **Comparación a tamaño móvil** con los 3 primeros del tablero: `MINIATURAS/COMPARATIVA_movil.jpg`. A se lee de un vistazo (la curva y «¿RECTO?»).
+- **Grabaciones de Christian:** fecha límite el 30/12 a las 14:00. Si no llegan, se sigue con un 30-35 % de material real y se declara en B+.
+- **Puerta B+ frente a Eze Martínez:** con lo público (16:16, presentador a cámara, miniatura «RECTO ✕ CURVO»). Operaciones la cierra con el montaje terminado.
