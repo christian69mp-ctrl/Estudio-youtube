@@ -882,3 +882,4 @@ Reparto asignado:
 - **28/12 · D-073:** el payoff principal, nunca antes de la mitad del vídeo, en ningún canal.
 - **28/12 · D-074:** la primera tanda está PROGRAMADA por Christian (hoy a las 19:00). Segunda tanda con calidad doble o triple, personalidad por canal, 3D o animación y fotos reales con licencia.
 - **28/12 · D-075:** prueba del clic (más del 90 %) y de retención en cada fase. Skills actualizadas y orden enviada a los 6 chats.
+- **28/12 ~16:45 · Christian:** «no sé por qué me dices de generar la voz ya». ALTO a la voz de Explica, Stickman y HP hasta revisar los guiones como espectador y compararlos con los ganchos de la competencia. Revisión hecha: Explica NO pasa (lista de países y tono de clase) y HP pasa con un arreglo (20 s de aviso legal tras el gancho). Stickman, pendiente de su guion completo. Ganchos de la competencia con vidIQ a las 01:05 (aviso programado).
