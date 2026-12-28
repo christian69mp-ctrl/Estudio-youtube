@@ -70,8 +70,7 @@ PLANOS = {
  ix('Un mapa de 1569'): (('img', P('mapa_1569.png'), ('foco', 0.5, 0.45, 1.0, 1.25)), dict(rot='1569', g=1)),
  ix('Al final sabrás'): (('seq', [('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), ('3d', 'rutas', 0, 6)]), dict()),
  ix('Sale hacia el noreste'): (('seq', [('3d', 'viaje', 0, 5), ('nasa', 'escandinavia_aurora', 'in')]), dict(rot='5 km de Estocolmo', cap=(1, 'De Madrid a Tokio'))),
- ix('Cruza el círculo polar'): (('seq', [('3d', 'viaje', 5, 10), ('nasa', 'mar_blanco_arcangel', 'in')]), dict(rot='68,6° N')),
- ix('Y sí: va camino'): (('mp4', C('ala_atardecer'), 4, 30), dict()),
+ ix('Sí: para ir a Japón'): (('seq', [('3d', 'viaje', 5, 10), ('nasa', 'escandinavia_iss', 'in')]), dict(rot='POR SUECIA')),
  ix('Desde ahí, la línea'): (('seq', [('3d', 'viaje', 10, 14), ('mp4', C('tokio_skyline'), 18, 30)]), dict()),
  ix('En total, 10.794'): (('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.3, 1.0, 1.5)), dict(cont=(0, 10794, '{} km'))),
  ix('Ahora haz lo que'): (('seq', [('mp4', C('mapa_asia'), 2, 22), ('3d', 'regla', 0, 8)], [1, 3]), dict()),
@@ -86,12 +85,11 @@ PLANOS = {
  ix('Ese hilo es la línea recta'): (('3d', 'despliegue', 0, 10), dict()),
  ix('Prueba ahora otra cosa'): (('3d', 'excepciones', 0, 8), dict()),
  ix('Guárdate ese detalle'): (('3d', 'excepciones', 8, 8), dict(rot='GUÁRDATELO', g=1)),
- ix('Y el mapa de 1569'): (('img', P('mapa_1569.png'), 'in'), dict(rot='1569')),
+ ix('Es la pista que delata'): (('img', P('mapa_1569.png'), 'in'), dict(rot='1569')),
  ix('Y hay un sitio'): (('seq', [('mp4', C('tierra_nasa'), 2, 31), ('3d', 'antipoda', 0, 8)]), dict(rot='ANTÍPODA')),
- ix('El de Madrid está'): (('nasa', 'nueva_zelanda', 'in'), dict()),
- ix('Desde ahí, salgas'): (('seq', [('nasa', 'nueva_zelanda', 'out'), ('3d', 'antipoda', 3, 8)]), dict()),
+ ix('Salgas hacia donde salgas'): (('seq', [('nasa', 'nueva_zelanda', 'out'), ('3d', 'antipoda', 3, 8)]), dict()),
  ix('Pero si el hilo'): (('img', P('primer_fotograma.jpg'), ('foco', 0.28, 0.4, 1.2, 1.8)), dict(rot='¿?')),
- ix('Antes de responder'): (('img', P('proyeccion_mercator.png'), 'in'), dict()),
+ ix('Porque ese mapa no solo'): (('img', P('proyeccion_mercator.png'), 'in'), dict()),
  ix('Mira Groenlandia'): (('seq', [('mp4', C('groenlandia_icebergs'), 5, 20), ('mp4', P('tamano_real_groenlandia.mp4'), 0, 1)]), dict(cap=(3, 'Lo que tu mapa esconde'))),
  ix('Mira África'): (('nasa', 'africa_apollo17', 'out'), dict()),
  ix('En este mapa, Groenlandia ocupa'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 1), dict(g=1)),
@@ -128,14 +126,10 @@ PLANOS = {
  ix('En el mapa de Mercator, si sigues'): (('3d', 'regla', 0, 8), dict(rot='RUMBO FIJO')),
  ix('Así que el marino'): (('mp4', C('brujula'), 10, 19), dict()),
  ix('Pero esa línea de rumbo'): (('3d', 'despliegue', 0, 10), dict()),
- ix('El manual de proyecciones'): (('seq', [('img', P('snyder_rumbo.png'), 'in'), ('img', P('snyder_rumbo.png'), 'in2')]), dict()),
+ ix('Lo dice el manual'): (('seq', [('img', P('snyder_rumbo.png'), 'in'), ('img', P('snyder_rumbo.png'), 'in2')]), dict()),
  ix('¿Y cómo consiguió'): (('3d', 'tissot', 0, 4), dict()),
  ix('Cuanto más al norte, más'): (('3d', 'tissot', 4, 10), dict()),
  ix('Imagina el globo envuelto'): (('3d', 'tubo', 0, 10), dict(rec=1)),
- ix('Y no es una simple'): (('3d', 'tubo', 10, 10), dict(rot='ES UN CÁLCULO')),
- ix('Y ese estiramiento'): (('seq', [('nasa', 'groenlandia_sur', 'in'), ('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5)]), dict()),
- ix('A la latitud de Madrid'): (('nasa', 'peninsula', 'in'), dict(rot='×1,7')),
- ix('A la de Groenlandia, más'): (('mp4', C('groenlandia_fiordo'), 0, 15), dict(rot='×10')),
  ix('Un francés, Nicolas'): (('3d', 'tissot', 0, 10), dict()),
  ix('En el ecuador, el círculo'): (('3d', 'tissot', 10, 10), dict(chip=[('ecuador ×1,00', BL), ('Madrid ×1,31', AMA), ('Groenlandia ×3,24', (255, 166, 77)), ('cerca del polo ×5,76', ROJO)])),
  ix('Y los polos ni siquiera'): (('img', P('proyeccion_web.png'), 'out'), dict(rot='∞')),
@@ -153,9 +147,7 @@ PLANOS = {
  ix('En él, África'): (('img', P('proyeccion_peters.png'), 'in2'), dict(rot='TAMAÑO REAL')),
  ix('Pero los continentes'): (('img', P('proyeccion_peters.png'), 'sube'), dict(rot='COMO CHICLE')),
  ix('Y hay uno, el gnomónico'): (('img', P('proyeccion_gnomonica.png'), 'in'), dict(g=1)),
- ix('Es muy antiguo'): (('seq', [('img', P('proyeccion_gnomonica.png'), 'izq'), ('img', P('proyeccion_gnomonica.png'), 'in2')]), dict(rot='+2.500 AÑOS')),
- ix('Pero tiene un problema'): (('img', P('proyeccion_gnomonica.png'), 'out'), dict(rot='NI MEDIO MUNDO')),
- ix('Y deforma tanto'): (('img', P('proyeccion_gnomonica.png'), 'der'), dict()),
+ ix('Pero no puede enseñar'): (('img', P('proyeccion_gnomonica.png'), 'out'), dict(rot='NI MEDIO MUNDO')),
  ix('La única forma de ver'): (('nasa', 'africa_apollo17', 'in'), dict()),
  ix('Bueno, casi'): (('3d', 'elipsoide', 0, 8), dict(exag=1)),
  ix('Pero para entender'): (('3d', 'naranja', 5.5, 9), dict()),
@@ -164,6 +156,15 @@ PLANOS = {
  ix('Te pregunto'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), dict(rot='¿Y TÚ?')),
  ix('Te leo en los comentarios'): (('mp4', C('despegue_atardecer'), 20, 41), dict()),
  ix('Él mismo lo escribió'): (('img', P('mapa_1569.png'), ('foco', 0.5, 0.3, 1.0, 1.3)), dict()),
+ ix('Mercator estiró cada latitud'): (('3d', 'tubo', 10, 10), dict()),
+ ix('A la altura de Helsinki'): (('3d', 'paralelos', 0, 4), dict(rot='≈ 20.000 km', fuente='Paralelo de Helsinki (60,17° N): 19.985 km · ecuador: 40.075 km · WGS 84 (cálculo propio, C18)')),
+ ix('En el mapa, las dos rayas'): (('3d', 'paralelos', 4, 9), dict(rot='= MISMA RAYA')),
+ ix('Por eso la línea más corta sube'): (('3d', 'gancho', 3, 8), dict(rot='UN ATAJO', g=1)),
+ ix('El mapa lo dibuja igual de ancho'): (('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.3, 1.0, 1.4)), dict()),
+ ix('Y por eso Groenlandia se infla'): (('seq', [('mp4', C('groenlandia_fiordo'), 0, 15), ('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5)]), dict(rot='×10')),
+ ix('¿Y el 1,72 de España?'): (('nasa', 'peninsula', 'in'), dict(rot='×1,72')),
+ ix('Más largo de lo que mides tú'): (('img', P('mapa_1569.png'), ('foco', 0.3, 0.5, 1.05, 1.3)), dict(rot='≈ 2 METROS')),
+ ix('Lo mismo que hiciste tú'): (('3d', 'regla', 0, 8), dict()),
 }
 SILENCIOS_TRAS = {ix('El que se equivoca'): 0.5, ix('Son 1.831'): 0.6, ix('En este mapa, Groenlandia ocupa'): 0.8, ix('Porque no existe'): 1.0}
 LOGO_TRAS = ix('Al final sabrás')
@@ -306,7 +307,7 @@ def regla(im, t):
     for k in range(0, 101): xx = x0 + (x1 - x0) * k / 100; d.line([(xx, y0), (xx, y0 + (12 if k % 10 == 0 else 6))], fill=(31, 75, 255, 180), width=2)
     for a_, dato in caps:
         xx = x0 + (x1 - x0) * (a_ - t0) / (t1 - t0); d.line([(xx, y0), (xx, y0 + 26)], fill=(255, 90, 78, 255), width=3)
-POSTITS = [(ix('Un mapa de 1569'), ix('El culpable tiene'), '¿Por qué\nen 1569?'), (ix('Guárdate ese detalle'), ix('¿Te acuerdas del detalle'), 'Ecuador y\nmeridiano')]
+POSTITS = [(ix('Apuesta antes de verlo'), ix('La sorpresa'), '¿Cuál engaña\nmenos?'), (ix('Un mapa de 1569'), ix('El culpable tiene'), '¿Por qué\nen 1569?'), (ix('Guárdate ese detalle'), ix('¿Te acuerdas del detalle'), 'Ecuador y\nmeridiano')]
 def postits(im, t):
     d = ImageDraw.Draw(im)
     for q, (a_, b_, txt) in enumerate(POSTITS):

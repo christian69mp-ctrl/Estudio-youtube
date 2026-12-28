@@ -180,3 +180,28 @@ Lo generan `MONTAJE/tono_alegre.py` y `MONTAJE/revision_final.py` a partir de `A
   - «Mercator calculó» pasa a «estiró… lo justo».
   - Miniatura A: «+1.831 KM».
   - Texto: 8.324 caracteres. La explicación empieza en el 5:35, el 53,3 %. Material real: 30,2 %.
+
+## GUION v-final 2 (28/12) · las 10 mejoras del «script doctor» (nota 7,5 → 8,8) · `MONTAJE/revision_final_v2.py`
+Pipeline: `bloques_v1_aprobado` → `tono_alegre.py` → `revision_final.py` → `revision_final_v2.py` → `AUDIO/bloques.json` (8.357 caracteres).
+- **E1 · la respuesta que faltaba a «¿por qué vamos tan al norte?».** A la altura de Helsinki, una vuelta al mundo mide unos 20.000 km, la mitad que en el ecuador. En el mapa, las dos rayas miden lo mismo; por eso la línea más corta sube: arriba, el mundo es más estrecho.
+  - Dato C18 (calculos.py, WGS 84): Helsinki 19.985 km; ecuador 40.075 km; 60° N, 20.088 km.
+  - Imagen: escena 3D nueva `paralelos`.
+- **E2:** «tampoco se curva» pasa a «el hilo y la regla coinciden… Es la pista que delata al mapa de 1569».
+- **E3:**
+  - sin la risa antes del 0:30;
+  - «te lo habrás preguntado»;
+  - «Y cuántos kilómetros te esconde en tus propios viajes».
+- **E4:** «para ir a Japón, el camino más corto pasa por Suecia». Fuera la repetición del círculo polar y el 68,6°.
+- **E5:**
+  - se paga el reto de la regla: «Lo mismo que hiciste tú al principio con Madrid y Tokio»;
+  - cita del USGS abreviada;
+  - fuera «Mismos círculos…», Tales y la frase de los atlas.
+- **E6:** apuesta: «de los viajes largos, ¿cuál engaña menos?», con un pósit que cae en «La sorpresa».
+- **E7:** fuera «Antes de responder…». Ahora: «Porque ese mapa no solo te tuerce las rutas».
+- **E8:** antípoda bien dicha, más «Eso sí: pilla lejos».
+- **E9:** «Más largo de lo que mides tú».
+- **E10:**
+  - «no le caben los polos»;
+  - pregunta final de dos opciones, también como comentario fijado: «¿Qué te ha sorprendido más, Groenlandia o que el camino a Japón pase por Suecia?».
+
+**Pista guía:** 10:51 en total. La explicación empieza en el **5:33,7, el 52,7 %**: pasa. Hay que volver a medirlo con la voz real; si queda por debajo del 52 %, se corta «Pero era casi igual que otros mapas de 1855 y de 1910».

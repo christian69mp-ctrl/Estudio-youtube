@@ -86,3 +86,9 @@ for i in range(601):
     n = next((c for c, s in paises if s.contains(Point(lo_, la_))), None)
     if n and (not seq or seq[-1] != n): seq.append(n)
 print(f'C17 loxodrómica MAD-NRT: rumbo {az:.1f}° · ' + ' → '.join(dict.fromkeys(seq)))
+
+# C18 (28/12, script doctor E1): perímetro de un paralelo sobre WGS 84 = 2π·N(φ)·cos φ, con N el radio de curvatura del primer vertical
+def paralelo_km(lat):
+    a = 6378137.0; f = 1 / 298.257223563; e2 = f * (2 - f); p = math.radians(lat)
+    return 2 * math.pi * a / math.sqrt(1 - e2 * math.sin(p) ** 2) * math.cos(p) / 1000
+print(f"C18 vuelta al mundo: ecuador {paralelo_km(0):,.0f} km · paralelo 60° N {paralelo_km(60):,.0f} km · Helsinki (60,17° N) {paralelo_km(60.17):,.0f} km · Madrid (40,42° N) {paralelo_km(40.42):,.0f} km")
