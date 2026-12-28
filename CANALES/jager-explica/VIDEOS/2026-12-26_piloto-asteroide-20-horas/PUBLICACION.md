@@ -1,6 +1,6 @@
 # PUBLICACIÓN — «Un asteroide va a caer en España. Tienes 20 horas» (piloto Jager Explica)
 
-Estado: **aprobado por Christian (D-ESTUDIO-065, 28/12/2026)**. Sale **HOY, domingo 28/12/2026, a las 19:00 (Europe/Madrid)** (D-ESTUDIO-069 adelanta la fecha; antes era el viernes 01/01/2027) y **lo sube Christian**. Se mide el 29/12 a las 21:00 (24 h) y el 30/12 (48 h). Desde este chat no se publica ni se programa nada.
+Estado: **aprobado por Christian (D-ESTUDIO-065, 28/12/2026)**. Sale **HOY, lunes 28/12/2026, a las 19:00 (Europe/Madrid)** (D-ESTUDIO-069 adelanta la fecha; antes era el viernes 01/01/2027) y **lo sube Christian**. Se mide el 29/12 a las 21:00 (24 h) y el 30/12 (48 h). Desde este chat no se publica ni se programa nada.
 
 - **Título definitivo:** Un asteroide va a caer en España. Tienes 20 horas (49 caracteres)
 - **Miniatura A:** «¿DÓNDE CAE?», el globo con la franja roja sobre la península: `ESTUDIO/MINIATURAS_PILOTOS/01_Explica_A_DONDE_CAE.jpg`
