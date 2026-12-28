@@ -65,3 +65,17 @@ Apúntalo en `ESTUDIO/CONTROL_SUBIDAS.md`, en su fecha.
 
 ## 6. Después de publicar
 A las 24 h y a las 48 h, apunta el CTR y el % de los primeros 30 s en `APRENDIZAJES.md` del canal (nivel: hipótesis, indicio o patrón). Si a las 48 h el CTR es menor del 3 % con más de 500 impresiones, propón cambiar el título o la miniatura.
+
+## 7. Lo que ha decidido Christian (28/12/2026, D-ESTUDIO-072 y 073). MANDA sobre lo anterior
+- **APROBADO como modelo:** Redsys «¿LA TUYA?». Es una foto realista con un único foco (la mano con la tarjeta y el CVV en rojo), luz de pantalla en la oscuridad y texto enorme en 2 líneas (blanco y amarillo, Anton, contorno negro) que ocupa la mitad derecha.
+- **RECHAZADO («basura», «muy mala»):**
+  - render 3D de un objeto aislado (la puerta de Aviación);
+  - grabado o retrato pequeño sin contexto (Washington);
+  - fotograma del personaje que no se entiende en el móvil (Jager);
+  - imágenes con aspecto de IA.
+- **Antes de enseñar una miniatura:** generar el tablero de los 12 más vistos del tema (`ESTUDIO/REFERENCIAS_TANDA2/`, script en el scratchpad de Operaciones: búsqueda pública de YouTube más miniaturas de i.ytimg) y copiar el PATRÓN del tema, no el genérico:
+  - si ganan los gráficos planos (Explica, mapas), se hace un gráfico;
+  - si gana la escena real (sucesos), se hace una escena realista o una recreación.
+- **Siempre 2 miniaturas de ideas distintas** para «Probar y comparar» y **2-3 títulos candidatos** con su hipótesis. El título se cambia a las 48 h si el CTR va por debajo del 4 % con más de 500 impresiones.
+- **El payoff** (lo que promete el título o la miniatura) se resuelve DESPUÉS de la mitad del vídeo (D-073).
+- **Caras:** nunca víctimas ni investigados. Si en el tema gana la cara de la víctima (HP), se compensa con el objeto clave (carta, prenda, prueba) con un círculo y un dato temporal («25 AÑOS DESPUÉS»).
