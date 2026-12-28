@@ -94,3 +94,21 @@
 
 **Hueco máximo entre re-ganchos: 51 s** (del 5:48 al 6:39). Ninguno pasa de 60 s.
 **Del minuto 1 al 3:** sin listas ni lección; solo el reto de la regla, el hilo y el experimento.
+
+## Criterio de aprobación (D-ESTUDIO-077, 28/12)
+**Objetivos tras publicar, medidos en YouTube Studio:**
+- CTR ≥ 8 % a las 24 h;
+- retención ≥ 70 % a los 30 s;
+- duración media vista ≥ 40 %.
+
+Son objetivos que nos ponemos, no algo que se pueda prometer (CLAUDE.md §1). Si no se alcanzan, se anota en RESULTADOS.md la causa probable y qué se cambia. El plan B de la miniatura y el título (T2 a las 48 h) ya está en TITULOS_Y_MINIATURAS.md.
+
+**Qué tiene que demostrar el montaje antes de entregarlo:**
+- **Miniatura:** la A tiene que ser la que antes se ve en la comparativa de móvil frente a Bright Side, ¿Y si? y Eze. Ya está hecha (COMPARATIVA_movil.jpg) y se repite con la versión final.
+- **De 0 a 30 s:**
+  - la imagen del avión y la «pantallita» desde el primer fotograma, sin logo ni presentación;
+  - la línea que sube hacia el Polo antes del segundo 6;
+  - «El que se equivoca es tu mapa» antes del segundo 15;
+  - el logo, después del gancho;
+  - ningún plano estático de más de 3 s antes del segundo 30.
+- **Duración media ≥ 40 %:** el mapa de retención de arriba, con un re-gancho como mucho cada 60 s, y la explicación después del 50 %.
