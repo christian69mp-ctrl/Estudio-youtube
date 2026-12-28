@@ -150,6 +150,6 @@ El Plan Estatal de Maremotos (BOE-A-2021-8361) publica, costa por costa, **cuán
 1. Operaciones da el OK a la fase 1 (§1 y §4 cerrados).
 2. Christian baja el grabado de 1755 (lista del §3).
 3. Situar las fallas (P8) se resuelve en la fase 3, la del guion visual.
-3. Fase 2: guion cronometrado.
+4. Fase 2: guion cronometrado.
 
 Nada de esto gasta créditos.
