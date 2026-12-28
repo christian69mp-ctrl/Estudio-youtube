@@ -592,7 +592,7 @@ def render_cap(cap):
             fr = fr.convert('RGB')
             if img.startswith(('3D:',)): fr = rotulo_recreacion(fr)
             if p['parte'][0] == 0 and not img.startswith(('DOC:', 'ESQ:4')): fr = texto_pantalla(fr, p['txt'], t, p['d'])   # el documento y el esquema final ya llevan su título
-            fr = subtitulo(fr, p['sub'], tsub, dsub)
+            if not os.environ.get('SIN_SUBS'): fr = subtitulo(fr, p['sub'], tsub, dsub)   # 28/12: los subtítulos van en .srt
             ff.stdin.write(np.asarray(fr).tobytes())
         t_abs += n / FPS
     ff.stdin.close(); ff.wait()

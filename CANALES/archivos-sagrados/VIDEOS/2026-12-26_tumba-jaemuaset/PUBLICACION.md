@@ -2,10 +2,11 @@
 
 Estado: **listo** (v4.1 aprobada por Operaciones el 28/12/2026). **No programado ni publicado** (D-058/059: no sale nada hasta nivel de canal grande; publicar o programar solo con orden expresa de Christian).
 
-## Archivo final
-- Vídeo: v4.1 con voz · 12:29 · 1920×1080, 30 fps · −14,0 LUFS, pico real −1,0 dBTP.
-- vidIQ, uploadId `8f2314c6-ae57-4a4a-a4af-fb71cdc06c21` (enlace firmado enviado a Operaciones).
-- Código del montaje: `MOTOR2/jaemuaset/` (commit de9920d).
+## Archivo final (para programar)
+- Vídeo: **v4.2** = v4.1 aprobada **sin subtítulos grabados** (decisión de Christian, 28/12/2026). Misma voz, mismo audio y mismos planos, títulos y fichas · 12:29 · 1920×1080, 30 fps · −14,0 LUFS, pico real −1,0 dBTP.
+- vidIQ, uploadId de la v4.2: `027f974d-1677-4c87-a22a-9026c0896864` (enlace firmado enviado a Operaciones el 28/12). La v4.1 con subtítulos grabados (`8f2314c6-ae57-4a4a-a4af-fb71cdc06c21`) queda solo como referencia.
+- **Subtítulos:** `SUBTITULOS_es.srt` (en esta carpeta), en castellano. Hay que subirlo en YouTube Studio como «Subtítulos > Subir archivo > Con tiempos». Se genera desde los tiempos reales de la locución final (`MOTOR2/jaemuaset/srt.py`): 210 bloques, 2 líneas como máximo, 42 caracteres por línea como máximo, sin solapes.
+- Código del montaje: `MOTOR2/jaemuaset/`.
 
 ## Título (aprobado)
 Creyeron encontrar al hijo de RAMSÉS II… y era un toro
