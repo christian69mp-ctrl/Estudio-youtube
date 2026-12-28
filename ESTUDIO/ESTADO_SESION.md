@@ -803,3 +803,5 @@ Reparto asignado:
 - 28/12 01:00 · APROBADO Y ENVIADO: Archivos v4.1 (12:29; Louvre de Baldus 1851-1870, LoC). Aprobados 5/6: Explica, Stickman, Aviación v6, CM v14, Archivos v4.1. Falta HP (foto del cruce).
 
 - 28/12 08:40 · PEDIR A CHRISTIAN: PDF del preliminar de la CIAIAC IN-017/2026 (casi choque IB140/UX57) a Drive; desde aquí da 404. Matrícula corregida a EC-ODH.
+
+- 28/12 · Christian: «Termina el de historias prohibidas sin la foto». Pedida la v8 final de HP sin la foto del cruce (huecos con el mapa OSM y una calle genérica sin rótulo).
