@@ -6,7 +6,7 @@ def L(n,f):
 g=L('g','guion.py');p=L('p','plano.py')
 R=2.45;t=0;H=[];m={};dur={};k=0;w=c=0
 f=lambda x:f"{int(round(x)//60)}:{int(round(x))%60:02d}"
-HK=r'derecho a no declarar|participó activamente|Ese ADN señala|^Al final sabrás|alguien quiso que pareciera|^Aun así|revisará su coartada|^El jersey aún|^Eso sí|¿|^Pero|^Y aquí|^Y esto|^Para entender|^Porque hay algo|suscríbete|^Y ese ADN prueba|^Al final|^No lo era|Tenía somníferos|^En esa mezcla|^Allí|otra grieta|pudo no ser el único|^Escribir una nota'
+HK=r'cambió el caso|derecho a no declarar|participó activamente|Ese ADN señala|^Al final sabrás|alguien quiso que pareciera|^Aun así|revisará su coartada|^El jersey aún|^Eso sí|¿|^Pero|^Y aquí|^Y esto|^Para entender|^Porque hay algo|suscríbete|^Y ese ADN prueba|^Al final|^No lo era|Tenía somníferos|^En esa mezcla|^Allí|otra grieta|pudo no ser el único|^Escribir una nota'
 for n,d,its in g.G:
     m.setdefault(n,t)
     for it in its:
