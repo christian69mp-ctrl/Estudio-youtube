@@ -490,6 +490,7 @@ CREDITOS_FINAL = ['Imágenes: NASA (dominio público) · globo con NASA Blue Mar
                   'Wikimedia Commons: Mount Lemmon Observatory y expedición de Kulik a Tunguska (dominio público)',
                   'Modelo 3D de Bennu (NASA) · iluminación Poly Haven (CC0) · vídeo: Pixabay (Pixabay Content License)',
                   'Bólido y escenas de impacto: recreación propia · Sonido y música: propios']
+SUBS_GRABADOS = os.environ.get('SUBS_GRABADOS') == '1'
 _LC = {}
 def logo_fr(kk, esc=1.0):
     """Fotograma kk (0-29) de la moneda 3D del logo (MARCA/anim3d/logo3d.html), escalado; centro de la moneda = centro del lienzo."""
@@ -600,8 +601,8 @@ def frame(i):
         if S[kk][1][0] == 'cont': cont = S[kk][1][1]
     if cont and vis[0] != 'cont':
         cs = cont if len(cont) <= 7 else cont[:7]; fw = d.textlength(cs, font=FB(48)); d.rounded_rectangle((40, 36, 80 + fw, 106), 14, fill=(10, 12, 24, 200)); d.text((60, 44), cs, font=FB(48), fill=AMA)
-    # subtítulos dinámicos: 2-4 palabras, la clave en amarillo
-    ws = [p for p in PAL if p[2] == k] if vis[0] != 'cap' else []
+    # subtítulos grabados: DESACTIVADOS por decisión de Christian (28/12/2026): van como .srt que se sube a YouTube
+    ws = [p for p in PAL if p[2] == k] if (SUBS_GRABADOS and vis[0] != 'cap') else []
     if ws:
         j = max([n for n, p in enumerate(ws) if p[1] <= t + 0.02] or [0]); g0 = j - j % 3; grupo = ws[g0:g0 + 3]
         s = ' '.join(p[0] for p in grupo); f = FB(64); w = d.textlength(s, font=f); x = (W - w) / 2
