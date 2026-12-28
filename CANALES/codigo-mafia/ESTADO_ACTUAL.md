@@ -81,3 +81,8 @@ Actualizado: 2026-10-26
   - `SUBTITULOS_v6.srt`, nuevo: 143 bloques, texto del guion alineado con el audio del vídeo.
   Avisos: dura 6:54, no 12-15 min (D-059), y no ha pasado la puerta B+. La sube y programa Christian.
 - 28/12 15:20: D-ESTUDIO-070 (2.ª tanda aprobada: Bolivia, VIE 01/01 19:00; definitivo SIN subtítulos y con .srt antes del 31/12 a las 12:00) · D-ESTUDIO-071 (misma voz Santiago y mismos ajustes en todo).
+- 28/12 16:30: Bolivia:
+  - guion v3 APROBADO (D-ESTUDIO-073): payoff 1 a las 9:16, payoff 2 a las 11:23, pista abierta a las 3:15;
+  - miniaturas A3 «7 CONTRA 30» y B2 «¿RESCATE?» APROBADAS para la prueba A/B (la A4 de Pexels las sustituirá si sale mejor);
+  - títulos: principal «Un COMANDO asalta una clínica para liberar a un narco» y prueba «30 hombres armados contra 7 policías: el asalto a la clínica».
+  BLOQUEO: disco al 99 % (192 clips vacíos, lista en MATERIAL/CLIPS_PENDIENTES_DE_BAJAR.txt). Falta el permiso de Christian en el chat de CM para borrar los renders viejos de Alcasec 2, y falta la key de Pexels. Plazo: definitivo el 31/12 a las 12:00.
