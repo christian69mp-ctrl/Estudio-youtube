@@ -867,3 +867,8 @@ Reparto asignado:
 - **Aviación · propuestas D-066** (c0bea6b): Haneda JAL 516 (recomendado), Ryanair desviado a Minsk y Air Canada 759. El cuasi-choque de Canarias queda aparcado hasta el informe final. La API de YouTube está en 429 (cuota agotada), así que la competencia queda a medias.
 - **Aviación · Haneda:** la JTSB no tiene informe final. Hay dos provisionales (12/2024 y 12/2025) y, según la prensa, un borrador de hechos de 327 páginas [PENDIENTE: confirmarlo]. Si Christian elige Haneda, harán falta los documentos en Drive.
 - **28/12 · D-068:** encargo a CM, tema 1 = asalto a la clínica en Bolivia (PCC) para el 01/01 si pasa la puerta B+; tema 2 = Félix Gallardo para la segunda tanda.
+- **CM · asalto a la clínica (Bolivia):** fases 1 y 2 (6b5ca6e) con OK CONDICIONADO.
+  - Verificado por Operaciones: Marset capturado el 13/03 y llevado a EE. UU. (DEA y DOJ); ataque hacia las 2:30; hipótesis del Gobierno de que buscaban «abatir» a Júnior (Correo del Sur, 09/12).
+  - Fuera la polémica con Lara. Se amplía el bloque de São Paulo 2006.
+  - Paquete: título «Un COMANDO asalta una clínica para liberar a un narco»; A «7 POLICÍAS» / B «¿RESCATE… O ALGO PEOR?».
+  - Espera el guion v2.
