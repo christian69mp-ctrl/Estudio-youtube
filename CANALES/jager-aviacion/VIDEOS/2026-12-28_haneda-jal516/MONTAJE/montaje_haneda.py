@@ -1239,7 +1239,7 @@ def efecto(n, img, t, d):
 FILA_IMG = {i: r[2] for i, r in enumerate(PL.P, 1)}
 IMPACTO = {i for i, r in enumerate(PL.P, 1) if r[1].startswith('Un segundo después choca')}
 CONGELA = {i for i, r in enumerate(PL.P, 1) if r[1].startswith('Nadie se lo ordena')}
-CAPA_HUMO = {i for i, r in enumerate(PL.P, 1) if r[1].startswith(('Empieza justo al pararse', 'Los pasajeros de atrás esperan'))} | \
+CAPA_HUMO = {i for i, r in enumerate(PL.P, 1) if r[1].startswith(('Empieza justo al pararse', 'Los pasajeros de atrás esperan', 'En la cabina de pasajeros, desde el suelo'))} | \
             {i for i, r in enumerate(PL.P, 1) if r[2] == 'RELOJ' and r[3] == 'FF'}
 # cada hora dicha en voz: reloj grande a pantalla completa durante 1,4 s, con corte seco (Operaciones, 28/12)
 RELOJ_GRANDE = {i: re.search(r'\d\d:\d\d:\d\d', r[3]).group(0) for i, r in enumerate(PL.P, 1)

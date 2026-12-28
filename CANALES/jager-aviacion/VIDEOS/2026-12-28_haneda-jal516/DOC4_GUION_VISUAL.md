@@ -25,8 +25,6 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 | FIN | pantalla final + créditos |
 | FUEGO | Pixabay v21531 · llamas (textura, por las ventanillas de la recreación) |
 | FUEGO2 | Pixabay v200715 · fuego intenso (textura) |
-| HUMO | Pixabay v3068 · humo que sube en la oscuridad |
-| HUMO2 | Pixabay v36098 · capa de humo (superpuesta al pasillo) |
 | J_ASIEN | JTSB fig. 2-12-7 (p. 84) · mapa de asientos del A350 (pasaje y tripulación) |
 | J_EV1 | JTSB fig. 2-16-2 (p. 135) · esquema de evacuación 1 (17:51:30) |
 | J_EV4 | JTSB fig. 2-16-8 (p. 139) · esquema de evacuación (≈17:54:30) |
@@ -172,10 +170,10 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 | 66 | 6:12 | 4.1 | En la cabina de pilotos no hay luz. Las pantallas no responden. | CKN | — | imagen a casi negro; solo un haz de linterna | corte | digital_glitch_06 (+0.4 s, -10 dB) |
 | 67 | 6:16 | 4.6 | El comandante tiene que leer la lista de emergencia en papel, con una linterna. | CK | LISTA EN PAPEL | haz de linterna sobre los mandos | corte | foley_papel_hoja_04 (+0.6 s, -9 dB) |
 | 68 | 6:20 | 7.2 | Intenta apagar los dos motores. El izquierdo se para. El derecho, no: sigue en marcha, soltando chispas. | FUEGO | MOTOR DERECHO: EN MARCHA | chispas, desenfoque | corte | ambiente_sala_maquinas_01 (+0.0 s, -10 dB) |
-| 69 | 6:28 | 3.0 | El informe dice que no se sabe cuándo se detuvo. | HUMO2 | NO SE SABE CUÁNDO SE PARÓ | cita traducida | corte | seco |
-| 70 | 6:31 | 8.2 | En la cabina de pasajeros, desde el suelo, por delante de las puertas del medio, sube una columna de humo blanco con un olor que irrita la garganta. | HUMO | — | humo que sube en la oscuridad; capa sobre el pasillo | corte | ambiente_viento_03 (+0.0 s, -12 dB) |
+| 69 | 6:28 | 3.0 | El informe dice que no se sabe cuándo se detuvo. | FUEGO | NO SE SABE CUÁNDO SE PARÓ | cita traducida | continuo | seco |
+| 70 | 6:31 | 8.2 | En la cabina de pasajeros, desde el suelo, por delante de las puertas del medio, sube una columna de humo blanco con un olor que irrita la garganta. | PAX3 | — | humo que sube en la oscuridad; capa sobre el pasillo | corte | ambiente_viento_03 (+0.0 s, -12 dB) |
 | 71 | 6:39 | 2.4 | Empieza justo al pararse el avión. | PAS | — | pasillo con capa HUMO2 | corte | seco |
-| 72 | 6:41 | 8.5 | La comisión ha comprobado que la resina de la fibra de carbono del fuselaje y el líquido hidráulico desprenden ese humo blanco y ese olor al calentarse. | HUMO2 | FIBRA DE CARBONO + HIDRÁULICO | dos iconos que se funden en humo | corte | seco |
+| 72 | 6:41 | 8.5 | La comisión ha comprobado que la resina de la fibra de carbono del fuselaje y el líquido hidráulico desprenden ese humo blanco y ese olor al calentarse. | FUEGO2 | FIBRA DE CARBONO + HIDRÁULICO | dos iconos que se funden en humo | corte | seco |
 | 73 | 6:50 | 11.2 | Y ahora, el problema que lo cambia todo. En un avión, la orden de evacuar llega por megafonía o con una alarma especial que suena en toda la cabina. Y la tripulación se coordina por interfono. | PL2 | MEGAFONÍA · ALARMA · INTERFONO | los tres iconos se encienden | corte | digital_alarma_02 (+3.0 s, -12 dB) |
 | 74 | 7:01 | 4.6 | Esa noche no funcionaba ninguna de las tres cosas. | PL2 | NINGUNA FUNCIONA | los tres iconos se tachan | continuo | impacto_metal_04 (+0.6 s, -5 dB) |
 | 75 | 7:05 | 7.2 | Nueve tripulantes de cabina, repartidos en ocho puertas, a oscuras, sin poder hablar entre ellos ni con los pilotos. | J_PUERT | 9 TRIPULANTES · 8 PUERTAS | puestos de la figura oficial se iluminan | corte | seco |
@@ -202,8 +200,8 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 | 96 | 8:57 | 6.2 | Siete minutos y medio. En la última puerta de la izquierda, la tripulante vuelve a mirar por la ventanilla. | VENT | 07:31 | ventanilla; el resplandor ha bajado | corte | seco |
 | 97 | 9:03 | 5.8 | Los bomberos han bajado el fuego de ese lado. No hay llamas donde caería el tobogán. | J_EV7 | — | esquema oficial con L4 | corte | seco |
 | 98 | 9:09 | 5.0 | Nadie se lo ordena. Lo decide ella. Abre la puerta. | PL6 | LO DECIDE ELLA | L4 pasa a verde de golpe; congelado 0,5 s | corte | braam_cine_08 (+2.4 s, -5 dB) |
-| 99 | 9:14 | 3.9 | El tobogán queda muy empinado y mucha gente se cae al llegar abajo. | HUMO2 | TOBOGÁN MUY EMPINADO | esquema lateral: cola alta (RECREACIÓN) | corte | seco |
-| 100 | 9:18 | 5.4 | Ahí se produce el único herido grave de la evacuación: un pasajero que se rompe una costilla. | PAS | 1 HERIDO GRAVE | cifra sobria | corte | seco |
+| 99 | 9:14 | 3.9 | El tobogán queda muy empinado y mucha gente se cae al llegar abajo. | PAS | TOBOGÁN MUY EMPINADO | esquema lateral: cola alta (RECREACIÓN) | corte | seco |
+| 100 | 9:18 | 5.4 | Ahí se produce el único herido grave de la evacuación: un pasajero que se rompe una costilla. | PAS | 1 HERIDO GRAVE | cifra sobria | continuo | seco |
 | 101 | 9:23 | 2.8 | Por esa puerta salen unas treinta personas. | J_EV7 | ≈ 30 | esquema oficial con L4 abierta; marcador sobre la puerta | corte | seco |
 | 102 | 9:26 | 9.7 | Diez minutos y dieciséis segundos. El comandante recorre el avión hasta el fondo. Ya hay fuego en el suelo, cerca de las puertas del medio. No queda nadie. | PL7 | 10:16 | un único punto recorre el pasillo vacío | corte | drone_agudo_05 (+0.0 s, -12 dB) |
 | 103 | 9:36 | 3.6 | Sale el último, por la puerta de atrás. | J_EV8 | 17:58:30 | esquema oficial final | corte | impacto_cine_12 (+1.2 s, -4 dB) |
