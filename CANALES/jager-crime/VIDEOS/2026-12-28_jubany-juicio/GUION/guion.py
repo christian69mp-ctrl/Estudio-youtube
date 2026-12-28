@@ -1,25 +1,22 @@
 """Guion «Helena Jubany: lo que prueba su jersey (y lo que no)» (fase 3). Cada frase sale de INVESTIGACION.md [Fnn].
 Marcas: ('S', s) = silencio de s segundos · ('C', 'I') = cartela de capítulo · ('L', s) = logo tras el gancho."""
 G = [
- ('GANCHO', 'objeto + pregunta abierta; sin revelar el payoff', [
+ ('GANCHO', 'D-078: 1.er fotograma = miniatura A; voz desde el fotograma 1; dato + pregunta antes del 0:30; logo después', [
   "Este jersey se guardó en diciembre de 2001.",                                   # F03 muestras conservadas
   "Veinticinco años después, puede decidir un juicio por asesinato.",              # F14
   "Lo llevaba Helena Jubany la noche en que la mataron.",                          # F01
-  "Tenía veintisiete años. Era bibliotecaria, en Sabadell.",                       # F14 F20
   "Su caso se archivó. Y estuvo a punto de prescribir.",                           # F14
-  "Ahora, en septiembre de 2027, un jurado popular tendrá que decidir algo muy concreto:",  # F14
-  "qué dice de verdad este jersey.",
-  ('S', 0.8),
-  "Porque en él apareció un ADN.",
+  ('S', 0.7),
+  "Pero en este jersey apareció un ADN.",                                          # F02
   "Y ese ADN prueba una cosa. Pero hay otra que no prueba.",
-  "Al final de este expediente vas a saber exactamente cuál es cada una.",
-  "Y por qué todo el juicio depende de esa diferencia.",
+  "En septiembre de 2027, un jurado tendrá que decidir cuál pesa más.",            # F14
+  "Al final de este expediente vas a saber exactamente qué es cada cosa.",
   ('L', 1.4),
  ]),
  ('I · LAS NOTAS', '2001, contexto mínimo; las notas como hilo', [
   ('C', 'I'),
   "Hay un acusado, S.L., y no hay sentencia: es inocente mientras no se demuestre lo contrario.",  # F14 (rótulo fijo en cap. I: «Sin caras de la víctima ni de investigados»)
-  "Otoño de 2001. Helena lleva pocos meses viviendo en Sabadell.",                 # F20
+  "Otoño de 2001. Helena tiene veintisiete años, es bibliotecaria y lleva pocos meses viviendo en Sabadell.",  # F14 F20
   "Le gusta la montaña. Se ha apuntado a la Unió Excursionista de Sabadell.",      # F17
   "El 17 de septiembre recibe una botella de horchata. Le encantaba, y en Sabadell casi nadie lo sabía.",  # F20
   "Y una nota sin firma: «¿Quiénes somos? Te llamaremos.»",                                              # F20 literal
