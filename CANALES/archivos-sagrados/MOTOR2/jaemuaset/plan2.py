@@ -280,7 +280,7 @@ ALT_FALTA = {
     BEIT: ('p1970631.jpg', False, 'relieve de campaña de Ramsés II en Abu Simbel (Pixabay); no es el de Beit el-Wali: sin rótulo'),
     ABY15: ('p1886350.jpg', True, 'relieve de prisioneros de Ramsés II en Abu Simbel (Pixabay)'),
     ABY16: ('p4283322.jpg', False, 'coloso de Ramsés II en Menfis (Pixabay): el trono que pasa al hijo; sin rótulo MERNEPTAH'),
-    RETRATO: ('p1868203.jpg', True, 'el Louvre hoy (Pixabay): no hay retrato de Mariette descargado'),
+    RETRATO: ('loc_louvre_c.jpg', True, 'el Louvre fotografiado por É. Baldus entre 1851 y 1870 (Library of Congress): no hay retrato de Mariette en dominio público accesible'),
     ESFINGE: ('p3326902.jpg', True, 'esfinge de alabastro de Menfis, junto a Saqqara (Pixabay)'),
     ESFINGES: ('p4283328.jpg', True, 'esfinge de Menfis (Pixabay)'),
     SENET_IMG: ('p4300251.jpg', True, 'pasillo de una tumba real egipcia (Pixabay): no hay foto de senet'),

@@ -112,8 +112,8 @@ def fuente(nombre):
     if im is None:
         print('FALTA', nombre, flush=True); _CACHE[nombre] = (fondo_oscuro().resize((int(W * 1.3), int(H * 1.3))), None); return _CACHE[nombre]
     BW, BH = int(W * 1.3), int(H * 1.3)
-    if nombre == 'loc_step_c.jpg':   # foto de 1896 de poca resolución: pequeña, en un marco de foto antigua sobre papel (sin ampliarla)
-        fondo = papiro().resize((BW, BH)); ph = im.convert('RGB'); ph = ph.resize((int(ph.width * 1.35), int(ph.height * 1.35)), Image.LANCZOS)
+    if nombre in ('loc_step_c.jpg', 'loc_louvre_c.jpg'):   # fotos del XIX de poca resolución de poca resolución: pequeña, en un marco de foto antigua sobre papel (sin ampliarla)
+        fondo = papiro().resize((BW, BH)); ph = im.convert('RGB'); k = min(1.35, 1000 / ph.width); ph = ph.resize((int(ph.width * k), int(ph.height * k)), Image.LANCZOS)
         mar = Image.new('RGB', (ph.width + 36, ph.height + 36), (236, 226, 204)); mar.paste(ph, (18, 18))
         capa = mar.convert('RGBA').rotate(-2.5, expand=True, resample=Image.BICUBIC)
         sh = Image.new('L', (BW, BH), 0); x0, y0 = (BW - capa.width) // 2, (BH - capa.height) // 2

@@ -22,6 +22,8 @@ Museos y archivos en dominio público / CC0:
 · Relief Fragment Depicting Merettetiiyet with Offerings (First Intermediate Period, Dynasty 10, about 2050 BCE) — Art Institute of Chicago (CC0) — https://www.artic.edu/artworks/120365
 · Tomb Wall Fragment Depicting Offering Bearers and Butchers (Old Kingdom, mid–Dynasty 5–early Dynasty 6 (about 2445–2287 BCE)) — Art Institute of Chicago (CC0) — https://www.artic.edu/artworks/120368
 · Scarab: The God Ptah with Name of Usermaatra Setepenra (Ramesses II) (New Kingdom, Dynasty 19, Reign of Ramesses II (about 1279–1213 BCE)) — Art Institute of Chicago (CC0) — https://www.artic.edu/artworks/134203
+· Funerary Mask (Late Ptolemaic Period-early Roman Period, 1st century BCE) — Art Institute of Chicago (CC0) — https://www.artic.edu/artworks/136740
+· Amulet of a Ram's Head (New Kingdom–Later Period? (about 1500–664 BCE)) — Art Institute of Chicago (CC0) — https://www.artic.edu/artworks/140821
 · Amulet of the Ram-Headed God Amun (Late New Kingdom–Third Intermediate Period (about 1295–664 BCE)) — Art Institute of Chicago (CC0) — https://www.artic.edu/artworks/140848
 · Amulet of the Apis Bull (Late Period, Dynasties 26–31 (664–332 BCE)) — Art Institute of Chicago (CC0) — https://www.artic.edu/artworks/140996
 · Ring: Usermaatre-Setepenre (Ramesses II) (New Kingdom, Dynasty 19, reign of Ramesses II (about 1279–1213 BCE)) — Art Institute of Chicago (CC0) — https://www.artic.edu/artworks/141219
@@ -35,15 +37,19 @@ Museos y archivos en dominio público / CC0:
 · Ostracon: Ramesses II Suckled by a Goddess (c. 1279–1213 BCE) — The Cleveland Museum of Art, Open Access (CC0) — https://clevelandart.org/art/1987.156
 · Coffin of Bakenmut (c. 1000–900 BCE) — The Cleveland Museum of Art, Open Access (CC0) — https://clevelandart.org/art/1914.561
 · Shawabty of Djehutymose (1279–1213 BCE) — The Cleveland Museum of Art, Open Access (CC0) — https://clevelandart.org/art/1914.589
+· Shawabty (1250–1213 BCE) — The Cleveland Museum of Art, Open Access (CC0) — https://clevelandart.org/art/1914.593
+· Canopic Jar with Lid (1540–1296 BCE) — The Cleveland Museum of Art, Open Access (CC0) — https://clevelandart.org/art/1914.630
 · Stele of the High Priest of Ptah, Shedsunefertem (945–924 BCE) — The Cleveland Museum of Art, Open Access (CC0) — https://clevelandart.org/art/1914.669
 · Statuette of Ptah (664–525 BCE) — The Cleveland Museum of Art, Open Access (CC0) — https://clevelandart.org/art/1914.678
 · Vignette of the Book of the Dead of Bakenmut (1000–900 BCE) — The Cleveland Museum of Art, Open Access (CC0) — https://clevelandart.org/art/1914.724
 · Winged Pectoral Scarab (664–525 BCE) — The Cleveland Museum of Art, Open Access (CC0) — https://clevelandart.org/art/1914.766
-· Interieur du tombeau de Ty à Saqqara (Bonfils, 1867) — Library of Congress, Prints & Photographs Division (sin restricciones conocidas) — https://www.loc.gov/item/2004666762/
+· Paris. Louvre / E. Baldus. (1851-01-01) — Library of Congress, Prints & Photographs Division (sin restricciones conocidas) — https://www.loc.gov/item/94504027/
 · The Step Pyramid from the oasis of Sakkarah, Egypt (1896) — Library of Congress, Prints & Photographs Division (sin restricciones conocidas) — https://www.loc.gov/item/2019637353/
+· Interieur du tombeau de Ty à Saqqara (Bonfils, 1867) — Library of Congress, Prints & Photographs Division (sin restricciones conocidas) — https://www.loc.gov/item/2004666762/
 · Colossal Seated Statue of Amenhotep III, reworked, reinscribed by Merneptah (ca. 1386–1347 BCE) — The Metropolitan Museum of Art, Open Access (CC0) — https://www.metmuseum.org/art/collection/search/544480
 · Apis Bull Statuette (664–343 BCE) — The Metropolitan Museum of Art, Open Access (CC0) — https://www.metmuseum.org/art/collection/search/545261
 · Shabti of Merneptah (ca. 1224–1214 BCE) — The Metropolitan Museum of Art, Open Access (CC0) — https://www.metmuseum.org/art/collection/search/548352
+· Jar with Cartouches of Merneptah (ca. 1224–1214 BCE) — The Metropolitan Museum of Art, Open Access (CC0) — https://www.metmuseum.org/art/collection/search/549249
 · Canopic jar with a jackal-headed lid (664–525 BCE) — The Metropolitan Museum of Art, Open Access (CC0) — https://www.metmuseum.org/art/collection/search/550885
 · Canopic jar with a human-headed lid (664–525 BCE) — The Metropolitan Museum of Art, Open Access (CC0) — https://www.metmuseum.org/art/collection/search/550886
 · Apis Bull Figure (664–332 BCE) — The Metropolitan Museum of Art, Open Access (CC0) — https://www.metmuseum.org/art/collection/search/552603
@@ -62,7 +68,6 @@ Pixabay (Licencia de Pixabay):
 · saqqara, step-pyramid, pyramid, djoser, egypt, necropolis, a — auntmasako — https://pixabay.com/photos/saqqara-stepped-pyramid-ancient-1344249/
 · egypt, saqqara, snake, cobra, serpent, carving, relief, ston — Trapuzarra — https://pixabay.com/photos/egypt-travel-saqqara-1886387/
 · louvre, louvre-museum, louvre-pyramid, pyramid, glass, archi — matt_86 — https://pixabay.com/photos/louvre-architecture-buildings-5767708/
-· louvre, paris, france, museum, glass-pyramid, pyramid, archi — Pexels — https://pixabay.com/photos/louvre-paris-france-architecture-1868203/
 · pyramid, giza, egypt, desert, sand, dune, ancient, historic, — TheDigitalArtist — https://pixabay.com/photos/pyramids-egypt-egyptian-ancient-2371501/
 · ramses ii, ramses, egypt, travel, statue, pharaoh, antique,  — NadineDoerle — https://pixabay.com/photos/ramses-ii-ramses-egypt-travel-4283322/
 · ramses-ii, pharaoh, statue, colossus, sculpture, ancient-egy — LorettaLynn — https://pixabay.com/photos/memphis-egypt-ramses-ii-pharaoh-582002/
