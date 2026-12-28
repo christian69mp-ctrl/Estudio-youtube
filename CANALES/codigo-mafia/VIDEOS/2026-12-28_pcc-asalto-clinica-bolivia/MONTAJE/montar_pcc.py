@@ -236,7 +236,7 @@ def ficha_unica(u, nombre, sub, sello_txt):
 def G_ilus(img, u): return G.ilustrativo(img)
 
 
-FOCO_RED = {15: '¿PARA QUIÉN?', 16: 'ENGRI', 46: 'MARSET', 'N1': '¿PARA QUIÉN?', 'N2': 'ADE', 67: 'ADE', 68: 'PCC', 69: 'MARSET', 70: 'MARSET',
+FOCO_RED = {15: '¿PARA QUIÉN?', 16: 'ENGRI', 46: 'MARSET', 'N2': 'ADE', 67: 'ADE', 68: 'PCC', 69: 'MARSET', 70: 'MARSET',
             93: 'ENGRI', 181: 'ADE', 182: 'ENGRI', 183: 'ENGRI', 208: 'ENGRI', 209: 'ENGRI', 210: 'ENGRI'}
 
 
@@ -322,7 +322,7 @@ PLAN = {
     29: [C('POLICIA_N', ov=[sel('AVISO PREVIO', G.AM)])],
     30: [C('ESPOSAS', R=True), C('DOCUMENTOS', g='e', ov=[sel('INDICIOS', G.AM)])],
     31: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, policias=2 + int(5 * G.ease(G.seg(u, 0.3, 0.8)))), ov=[chip(None, 'La custodia pasó de 2 a 7 policías', 'Ministro Oviedo (La Razón, Unitel)', y=880)])],
-    32: [C('POLICIA_N')], 33: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1), ov=[tit('7 CONTRA 30', y=90, size=110, color=G.AM)])],
+    32: [C('POLICIA_N')], 33: [C('PASILLO_HOSP', R=True, ov=[tit('7 CONTRA 30', size=130, color=G.AM)])],
     34: [C('PASILLO_HOSP', R=True, ov=[chip(None, 'Usaron a trabajadores de la clínica como escudo', 'Según la Fiscalía, citada por la prensa')])],
     35: [C('PASILLO_HOSP', R=True, ov=[sel('NO LLEGAN')])],
     36: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, retenidos=3), ov=[chip('3', 'policías retenidos en la huida, según la Fiscalía', 'Fiscalía departamental (Infobae) · el ministro lo negó', y=880)])],
@@ -331,7 +331,7 @@ PLAN = {
     40: [C('HABITACION_HOSP', ov=[chip(None, 'Ningún muerto', 'Gobierno y clínica (AFP)')])],
     41: [C('POLICIA_N'), C('ARMAS', R=True)],
     42: [C('POLICIA_N', ov=[cita('Debo decir que esto ha ingresado a otro nivel.', 'Marco Antonio Oviedo, ministro de Gobierno')])],
-    43: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, fade=u))], 44: [C('PASILLO_HOSP', R=True, mov='push')],
+    43: [C('PASILLO_HOSP', R=True, mov='out')], 44: [C('PASILLO_HOSP', R=True, mov='push')],
     45: [Gx(lambda u: G.mapa(u, MAPA_BO, MAPA_BO, rutas=[(['GOIÁS', 'SANTA CRUZ'], G.ROJO, 0.1, 0.8)], etiquetas=[('BRASIL', -53, -12, G.GR), ('BOLIVIA', -64.5, -13.5, G.GR)]))],
     46: [Gx(lambda u: G.red(u, ['CLÍNICA', 'ENGRI', 'MARSET'], [('CLÍNICA', 'ENGRI')], tapada=['ENGRI', 'MARSET'], nueva='MARSET'), ov=[chip(None, 'Engri: prófugo desde 2017 · Marset: «de los narcos más notorios de Sudamérica»', 'Policía Federal de Brasil · DEA', y=880)])],
     47: [Gx(lambda u: ficha_unica(u, 'ENGRI', 'Engri Junior de Almeida Maia · 38 años · brasileño', 'ACUSADO'))], 48: [Gx(lambda u: ficha_unica(1, 'ENGRI', 'Engri Junior de Almeida Maia · 38 años · brasileño', 'ACUSADO'))],
@@ -348,7 +348,7 @@ PLAN = {
     62: [Gx(lambda u: G.mapa(u, MAPA_BO, (-63.2, -17.8, 8), pins=[('SANTA CRUZ', G.ROJO)], etiquetas=[('BAJO CUSTODIA', -63.2, -19.5, G.AM)]))],
     63: [Gx(lambda u: G.contador(G.fondo_expediente().copy(), u, 0, 40, 'ASESINATOS QUE LE ATRIBUYE EL MINISTRO', 'Marco Antonio Oviedo (AFP) · son acusaciones'))],
     64: [Gx(lambda u: G.sello(G.contador(G.fondo_expediente().copy(), 1, 0, 40, 'ASESINATOS QUE LE ATRIBUYE EL MINISTRO'), u, 'ACUSACIÓN'))],
-    65: [C('POLICIA_N')],
+    65: [C('POLICIA_N', file='POLICIA_N_340967.mp4')],
     'N1': [Gx(lambda u: G.red(u, ['ENGRI', '¿PARA QUIÉN?'], [('ENGRI', '¿PARA QUIÉN?')], tapada=['¿PARA QUIÉN?'], nueva='¿PARA QUIÉN?', titulo='PREGUNTA ABIERTA'))],
     72: [C('TACTICO', R=True, ov=[lambda i, u: G.capitulo(i, u, 2, 'EL ENSAYO')])], 73: [C('ESPOSAS', R=True)], 74: [C('MOVIL', R=True)],
     75: [Gx(galeria)], 76: [C('TACTICO', R=True)], 77: [C('TACTICO', R=True, ilus=True)],
@@ -412,7 +412,7 @@ PLAN = {
     170: [Gx(lambda u: G.mapa(u, MAPA_SA, MAPA_BO, etiquetas=[('BOLIVIA', -64.5, -16.5, G.AM)]))],
     171: [C('PUERTO')],
     172: [C('PUERTO', ov=[cita('Ningún grupo, ni la Ndrangheta ni los clanes balcánicos, puede sacar cocaína de Brasil sin el PCC', 'Portavoz de Europol, citado por The Conversation')])],
-    173: [C('PUERTO', ov=[chip(None, 'Ni la mafia calabresa')])], 174: [C('PUERTO')], 175: [C('PUERTO', ov=[sel('LA PUERTA DE SALIDA', G.AM)])],
+    173: [C('PUERTO', ov=[chip(None, 'Ni la mafia calabresa')])], 174: [C('PUERTO')], 175: [C('PUERTO', ov=[sel('LA PUERTA DE SALIDA', G.AM), chip(None, 'Más de la mitad de la cocaína que sale de Brasil hacia Europa', 'Según The Economist (2023)', y=860)])],
     176: [Gx(lambda u: G.mapa(u, MAPA_SA, MAPA_BO), ov=[lambda i, u: G.capitulo(i, u, 6, 'POR QUÉ BOLIVIA')])],
     177: [Gx(lambda u: G.mapa(u, MAPA_BO, MAPA_BO, etiquetas=[('BOLIVIA', -64.5, -16.5, G.AM)]))],
     178: [Gx(lambda u: G.mapa(u, MAPA_BO, MAPA_BO, frontera=([(-69.5, -11), (-65.4, -9.8), (-61.5, -13.5), (-60.2, -15.1), (-58.2, -16.3), (-57.7, -19.0)], 0.1, 0.8), etiquetas=[('+3.000 KM DE FRONTERA', -60.5, -14.2, G.AM)])), C('SELVA')],
@@ -439,10 +439,10 @@ PLAN = {
     191: [Gx(lambda u: G.mapa(u, (-45, -15, 40), (-20, 15, 80)), ov=[lambda i, u: G.capitulo(i, u, 7, 'DESTINO: EUROPA')])],
     192: [Gx(lambda u: G.mapa(u, (-20, 15, 80), (-20, 15, 80), pins=[('SANTOS', G.AM)], etiquetas=[('BRASIL', -52, -10, G.GR), ('EUROPA', 12, 50, G.GR), ('OCÉANO ATLÁNTICO', -32, 12, G.GR), ('ÁFRICA', 18, 8, G.GR)]))],
     193: [C('PUERTO', ov=[chip(None, 'Puerto de Santos (São Paulo)')])],
-    194: [Gx(lambda u: G.mapa(u, (-20, 15, 80), (-20, 15, 80), rutas=[(['SANTOS', 'AMBERES'], G.AM, 0.05, 0.7)], pins=[('SANTOS', G.AM)]), ov=[chip(None, 'Uno de los principales puntos de salida hacia la UE', 'Europol')])],
-    195: [Gx(lambda u: G.mapa(u, (-20, 15, 80), (0, 45, 28), rutas=[(['SANTOS', 'AMBERES'], G.AM, 0, 0)], pins=[('AMBERES', G.AM)]))],
+    194: [Gx(lambda u: G.mapa(u, (-20, 15, 80), (-20, 15, 80), rutas=[(['SANTOS', 'AMBERES'], G.AM, 0.05, 0.7)], pins=[('SANTOS', G.AM), ('AMBERES', G.AM)], etiquetas=[('PUERTO DE SANTOS', -44.5, -27.5, G.AM), ('OCÉANO ATLÁNTICO', -32, 12, G.GR), ('EUROPA', 12, 50, G.GR)]), ov=[chip(None, 'Uno de los principales puntos de salida hacia la UE', 'Europol')])],
+    195: [Gx(lambda u: G.mapa(u, (-20, 15, 80), (0, 45, 28), rutas=[(['SANTOS', 'AMBERES'], G.AM, 0, 0)], pins=[('AMBERES', G.AM)], etiquetas=[('PUERTO DE AMBERES (BÉLGICA)', 4.4, 49.6, G.AM)]))],
     196: [Gx(lambda u: G.mapa(u, (0, 45, 28), (-20, 15, 80), rutas=[(['SANTOS', 'AMBERES'], (120, 120, 120), 0, 0)], etiquetas=[('BRASIL', -52, -10, G.GR), ('EUROPA', 12, 50, G.GR), ('OCÉANO ATLÁNTICO', -32, 12, G.GR), ('ÁFRICA', 18, 8, G.GR)]))],
-    197: [Gx(lambda u: G.mapa(u, (-20, 15, 80), (-15, 30, 50), rutas=[(['SANTOS', 'LISBOA'], G.ROJO, 0.05, 0.5), (['SANTOS', 'ESPAÑA'], G.ROJO, 0.4, 0.9)], pins=[('LISBOA', G.ROJO), ('ESPAÑA', G.ROJO)]), ov=[chip(None, 'Rutas desplazadas hacia Portugal y España', 'InSight Crime')])],
+    197: [Gx(lambda u: G.mapa(u, (-20, 15, 80), (-15, 30, 50), rutas=[(['SANTOS', 'LISBOA'], G.ROJO, 0.05, 0.5), (['SANTOS', 'ESPAÑA'], G.ROJO, 0.4, 0.9)], pins=[('LISBOA', G.ROJO), ('ESPAÑA', G.ROJO), ('SANTOS', G.AM)], etiquetas=[('OCÉANO ATLÁNTICO', -32, 22, G.GR), ('PORTUGAL', -8.2, 37.0, G.BL)]), ov=[chip(None, 'Rutas desplazadas hacia Portugal y España', 'InSight Crime')])],
     198: [C('LISBOA', ov=[chip(None, 'Decenas de miembros del PCC identificados en Portugal', 'Fiscales brasileños (prensa portuguesa)')])],
     199: [Gx(lambda u: G.balanza(G.fondo_expediente().copy(), u, 'TRÁFICO ✖', 'DINERO ✔', 'Policía antidroga portuguesa, según la prensa'))], 200: [Gx(lambda u: G.balanza(G.fondo_expediente().copy(), 1, 'TRÁFICO ✖', 'DINERO ✔', 'Policía antidroga portuguesa, según la prensa'))],
     201: [Gx(lambda u: G.mapa(u, (0, 45, 28), (0, 45, 28), ola=[(-8 + j * 3.1 % 30, 38 + (j * 7) % 15) for j in range(9)]), ov=[chip(None, 'Intenta montar células en varios países europeos', 'Europol, informe 2026 (Observador) · ubicaciones ilustrativas')])],
@@ -460,7 +460,7 @@ PLAN = {
     207: [Gx(lambda u: G.mapa(u, MAPA_SA, (-56, -16.5, 26), pins=[('GOIÂNIA', G.AM), ('SANTA CRUZ', G.ROJO)], etiquetas=[('GOIÁS (BRASIL)', -49.6, -13.6, G.AM), ('BOLIVIA', -64.5, -13.5, G.GR)]), ov=[chip(None, 'Amigos do Estado: facción de Goiás (Brasil)', 'Aliada del PCC y de la red de Marset, según las autoridades')])],
     208: [C('PUERTO', ov=[sel('RUTAS · CONTACTOS · SEGURIDAD', G.AM)])],
     209: [Gx(lambda u: G.sello(G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI']), u, 'RECUPERAR', G.AM))],
-    210: [Gx(lambda u: G.sello(G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI']), u, '¿O CALLAR? · HIPÓTESIS', G.ROJO))],
+    210: [Gx(lambda u: G.sello(G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI']), u, '¿O CALLAR? · HIPÓTESIS', G.ROJO)), C('HABITACION_HOSP', R=True)],
     211: [Gx(lambda u: G.linea_tiempo(G.fondo_expediente().copy(), u, [('1993', 'Nace en una celda'), ('2006', 'Para São Paulo'), ('2026', 'Asalto en Bolivia')], foco=2))],
     212: [C('MOVIL', R=True, ov=[tit('LA CÁRCEL COMO OFICINA', size=110)])],
     213: [C('PRISION', g='e', ov=[sel('PRESO EN BRASIL', G.AM)])],
@@ -671,7 +671,7 @@ def audio():
     print('mezcla', round(dur, 1), 's · SFX', len(ev), '· auditoría', au.returncode, au.stdout.strip().splitlines()[-1:])
 
 
-def final(nombre='pcc_bolivia_v9.mp4'):
+def final(nombre='pcc_bolivia_v10.mp4'):
     lst = os.path.join(FIL, 'lista.txt')
     open(lst, 'w').write(''.join(f"file '{os.path.join(FIL, f'r_{k:03d}.mp4')}'\n" for k in range(len(R3))) + f"file '{os.path.join(FIL, 'r_final.mp4')}'\n")
     crudo = os.path.join(FIL, 'crudo.mp4')
