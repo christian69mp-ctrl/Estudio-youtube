@@ -1,5 +1,5 @@
 """Montaje del vídeo PCC / Clínica Las Américas (guion v3, D-ESTUDIO-072/073/074).
-Sigue la FASE 3 (plano a plano, por número de frase de origen) sobre los tiempos de la voz v5 (frases_tiempos_v5.json, AUDIO/voz_v5.wav).
+Sigue la FASE 3 (plano a plano, por número de frase de origen) sobre los tiempos de la voz v6 (frases_tiempos_v6.json, AUDIO/voz_v6.wav).
 Uso:
   python3 montar_pcc.py curar            # hojas de contacto por categoría (para la curación de marcas)
   python3 montar_pcc.py filas [k0 k1]    # renderiza los planos (FILAS/r_XXX.mp4) en paralelo
@@ -18,7 +18,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__)); VID = os.path.dirname(AQUI)
 sys.path.insert(0, AQUI)
 import pcc_graf as G
 W, H, FPS = 1920, 1080, 30
-R3 = json.load(open(os.path.join(VID, 'frases_tiempos_v5.json')))
+R3 = json.load(open(os.path.join(VID, 'frases_tiempos_v6.json')))
 M = os.path.join(VID, 'MATERIAL'); CL = os.path.join(M, 'clips')
 FIL = os.path.join(AQUI, 'FILAS'); os.makedirs(FIL, exist_ok=True)
 SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
@@ -266,8 +266,8 @@ MAPA_SA = (-60, -18, 42); MAPA_BO = (-62, -18, 20); MAPA_SP = (-48.5, -22.5, 10)
 PLAN = {
     0: [C('CLINICA_N', R=True, ov=[lambda i, u: G.ultima_hora(i, u, 'Asalto armado a una clínica de Santa Cruz (Bolivia)')])],
     1: [C('TACTICO', g='x', R=True, mov='push', file='TACTICO_FCA3.jpg'), Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), u, policias=0))],
-    2: [C('PASILLO_HOSP', R=True)], 3: [C('HABITACION_HOSP', R=True)],
-    4: [Gx(lambda u: G.calendario(G.fondo_noche().copy(), u, '07', 'DICIEMBRE', '2026', 'LUNES'))],
+    2: [C('PASILLO_HOSP', R=True)], 3: [C('HABITACION_HOSP', R=True, ov=[lambda i, u: G.chip_dato(i, u, None, '«EL PABLO ESCOBAR DE GOIÁS»', 'Apodo que le da la prensa (Infobae, 11/12/2026)', y=860)])],
+    4: [Gx(lambda u: G.calendario(G.fondo_noche().copy(), u, '07', 'DICIEMBRE', '2026', 'LUNES'), ov=[lambda i, u: G.chip_dato(i, 1, None, '«EL PABLO ESCOBAR DE GOIÁS»', 'Apodo que le da la prensa (Infobae, 11/12/2026)', y=860) if u < 0.55 else i])],
     5: [C('PASILLO_HOSP', R=True, ov=[chip('02:30', 'de la madrugada', 'Hora según las cámaras de la clínica (Latin Times)')])],
     6: [Gx(lambda u: G.mapa(u, MAPA_SA, MAPA_BO, pins=[('SANTA CRUZ', G.ROJO)], etiquetas=[('BOLIVIA', -64.5, -13.5, G.BL), ('BRASIL', -53, -12, G.GR)]))],
     7: [Gx(lambda u: G.mapa(u, MAPA_BO, (-63.2, -17.8, 12), pins=[('CLÍNICA', G.ROJO)]), ov=[chip(None, 'Clínica Las Américas · Santa Cruz de la Sierra')])],
@@ -289,7 +289,7 @@ PLAN = {
     32: [C('POLICIA_N')], 33: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1), ov=[tit('7 CONTRA 30', y=90, size=110, color=G.AM)])],
     34: [C('PASILLO_HOSP', R=True, ov=[chip(None, 'Usaron a trabajadores de la clínica como escudo', 'Según la Fiscalía, citada por la prensa')])],
     35: [C('PASILLO_HOSP', R=True, ov=[sel('NO LLEGAN')])],
-    36: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, retenidos=3), ov=[chip('3', 'policías retenidos en la huida', 'Fiscalía departamental de Santa Cruz', y=880)])],
+    36: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, retenidos=3), ov=[chip('3', 'policías retenidos en la huida, según la Fiscalía', 'Fiscalía departamental (Infobae) · el ministro lo negó', y=880)])],
     37: [C('TACTICO', R=True)],
     38: [C('PASILLO_HOSP', R=True, ov=[chip('2', 'heridos: personal de seguridad', 'Según la clínica (AFP)')])], 39: [C('PASILLO_HOSP', R=True)],
     40: [C('HABITACION_HOSP', ov=[chip(None, 'Ningún muerto', 'Gobierno y clínica (AFP)')])],
@@ -297,7 +297,7 @@ PLAN = {
     42: [C('POLICIA_N', ov=[cita('Debo decir que esto ha ingresado a otro nivel.', 'Marco Antonio Oviedo, ministro de Gobierno')])],
     43: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, fade=u))], 44: [C('PASILLO_HOSP', R=True, mov='push')],
     45: [Gx(lambda u: G.mapa(u, MAPA_BO, MAPA_BO, rutas=[(['GOIÁS', 'SANTA CRUZ'], G.ROJO, 0.1, 0.8)], etiquetas=[('BRASIL', -53, -12, G.GR), ('BOLIVIA', -64.5, -13.5, G.GR)]))],
-    46: [Gx(lambda u: G.red(u, ['CLÍNICA', 'ENGRI', 'MARSET'], [('CLÍNICA', 'ENGRI')], tapada=['ENGRI', 'MARSET'], nueva='MARSET'))],
+    46: [Gx(lambda u: G.red(u, ['CLÍNICA', 'ENGRI', 'MARSET'], [('CLÍNICA', 'ENGRI')], tapada=['ENGRI', 'MARSET'], nueva='MARSET'), ov=[chip(None, 'Engri: prófugo desde 2017 · Marset: «de los narcos más notorios de Sudamérica»', 'Policía Federal de Brasil · DEA', y=880)])],
     47: [Gx(lambda u: ficha_unica(u, 'ENGRI', 'Engri Junior de Almeida Maia · 38 años · brasileño', 'ACUSADO'))], 48: [Gx(lambda u: ficha_unica(1, 'ENGRI', 'Engri Junior de Almeida Maia · 38 años · brasileño', 'ACUSADO'))],
     49: [Gx(lambda u: ficha_unica(1, 'ENGRI', 'Engri Junior de Almeida Maia · 38 años · brasileño', 'ACUSADO'))],
     50: [C('DOCUMENTOS', g='e', ov=[tit('«EL PABLO ESCOBAR DE GOIÁS»', size=110)])], 51: [C('MOVIL', R=True, ov=[sel('APODO DE PRENSA', G.AM)])],
@@ -355,7 +355,7 @@ PLAN = {
     142: [Gx(lambda u: G.mapa(1, MAPA_SP, MAPA_SP), ov=[chip('+50 %', 'de los presos del estado estaban en esas cárceles', 'Prensa brasileña')])],
     143: [C('POLICIA_N')], 144: [C('POLICIA_N', ov=[chip(None, 'Comisarías')])], 145: [C('POLICIA_N', ov=[chip(None, 'Bases de policía')])], 146: [C('POLICIA_N', ov=[chip(None, 'Agentes fuera de servicio')])],
     147: [C('AUTOBUS', R=True, ov=[chip(None, 'Decenas de autobuses quemados')])],
-    148: [C('SAOPAULO')], 149: [C('CALLE_VACIA'), C('ATASCO')], 150: [dict(C('ATASCO'), ns=True, ov=[tit('11 MILLONES DE PERSONAS', 'paralizadas por una orden que salió de una cárcel', size=120), lambda i, u: G.chip_dato(i, max(0.0, (u - 0.25) / 0.75), '564', 'muertos en 10 días · mayo de 2006', 'Recuento del LAV-Uerj, 12-21/05/2006 (Exame, Agência Brasil)', y=860)])],
+    148: [C('SAOPAULO')], 149: [C('CALLE_VACIA'), C('ATASCO')], 150: [dict(C('ATASCO'), ns=True, ov=[tit('11 MILLONES DE PERSONAS', 'paralizadas por una orden que salió de una cárcel', size=120), lambda i, u: G.chip_dato(i, max(0.0, (u - 0.25) / 0.75), '564', 'muertos (civiles y agentes) en 10 días · mayo de 2006', 'Recuento del LAV-Uerj, 12-21/05/2006 (Exame, Agência Brasil)', y=860)])],
     151: [Gx(fondo_negro)],
     152: [Gx(lambda u: G.barra_division(Image.new('RGB', (W, H), (0, 0, 0)), u, 564, 59, 'agentes del Estado', 505, 'civiles', 'Recuento del LAV-Uerj, 12-21/05/2006 (Exame, Agência Brasil)'))],
     153: [Gx(lambda u: G.barra_division(Image.new('RGB', (W, H), (0, 0, 0)), 1, 564, 59, 'agentes del Estado', 505, 'civiles', 'Recuento del LAV-Uerj, 12-21/05/2006 (Exame, Agência Brasil)'))],
@@ -384,7 +384,7 @@ PLAN = {
     180: [C('PISTA')],
     'N3': [Gx(lambda u: G.oscurecer(G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], tapada=['ENGRI', 'ADE', 'MARSET']), 0.65), ov=[lambda i, u: G.con_logo(i, min(1, u * 3), 300), chip(None, 'Suscríbete: aquí contamos el mecanismo')])],
     'N4': [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, mirar='cama'), ov=[tit('¿RESCATARLO O CALLARLO?', 'Te leo en los comentarios', y=820, size=90, color=G.AM)])],
-    'N2': [Gx(lambda u: G.red(u, ['ENGRI', 'PCC', 'ADE'], [('ENGRI', 'ADE')], nueva='ADE', titulo='LA PIEZA QUE FALTABA'))],
+    'N2': [Gx(lambda u: G.red(u, ['ENGRI', 'PCC', 'ADE'], [('ENGRI', 'ADE')], nueva='ADE', titulo='LA PIEZA QUE FALTABA'), ov=[chip(None, 'Según el MP de Goiás: fundador de Amigos do Estado, aliada del PCC', 'Ministerio Público de Goiás (O Hoje, Mais Goiás)', y=880)])],
     67: [Gx(lambda u: G.red(u, ['ENGRI', 'ADE', 'PCC'], [('ENGRI', 'ADE'), ('ADE', 'PCC')], foco=['ADE'], titulo='MINISTERIO PÚBLICO DE GOIÁS'))],
     68: [Gx(lambda u: G.red(1, ['ENGRI', 'ADE', 'PCC'], [('ENGRI', 'ADE'), ('ADE', 'PCC')], foco=['PCC']))],
     69: [Gx(lambda u: G.red(u, ['ENGRI', 'ADE', 'PCC', 'MARSET'], [('ENGRI', 'ADE'), ('ADE', 'PCC'), ('ADE', 'MARSET')], nueva='MARSET', titulo='SEGÚN LA POLICÍA BOLIVIANA'))],
@@ -413,14 +413,14 @@ PLAN = {
     89: [Gx(lambda u: G.calendario(G.fondo_noche().copy(), u, '09', 'DICIEMBRE', '2026', 'DOS DÍAS DESPUÉS'))],
     90: [Gx(sobre_noche(lambda i, u: G.sello(G.titular(i, 1, '¿RESCATE?', None, 300, G.BL, 200), G.seg(u, 0.35, 1), '¿ELIMINARLE?', G.ROJO, W // 2, 640)), ov=[chip(None, 'Hipótesis del Gobierno boliviano', 'Ministro Oviedo, 09/12/2026 (La Razón, Unitel)')])],
     91: [C('HABITACION_HOSP', R=True)], 92: [C('HABITACION_HOSP', R=True)],
-    93: [Gx(lambda u: G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI'], titulo='NOMBRES · RUTAS · QUIÉN PAGA'))],
+    93: [Gx(lambda u: G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI'], titulo='NOMBRES · RUTAS · QUIÉN PAGA'), ov=[chip(None, 'Según la policía boliviana: su grupo daba seguridad a cargamentos', 'Comandante de la Policía (Infobae, 21/12/2026)', y=880)])],
     94: [C('DOCUMENTOS', g='e', R=True)],
     95: [C('HABITACION_HOSP', R=True, ov=[sel('HIPÓTESIS', G.AM)])], 96: [C('HABITACION_HOSP', R=True, ov=[sel('NO PROBADA')])],
-    97: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, mirar='cama'))],
+    97: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, mirar='cama'), ov=[chip('10/12', 'La Policía halla una silla de ruedas en una vagoneta: el plan era sacarlo en ella', 'Cmdte. Álvarez (Correo del Sur)', y=880)])],
     203: [C('PASILLO_HOSP', R=True)], 204: [C('PASILLO_HOSP', R=True, ov=[tit('¿QUIÉN MANDA A 30 HOMBRES?', size=110)])],
     205: [Gx(lambda u: G.red(u, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4]))],
     206: [Gx(lambda u: G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], titulo='LA LÓGICA DE UNA RED'))],
-    207: [C('SANTACRUZ', ov=[chip(None, 'Amigos do Estado · PCC · red de Marset', 'Según las autoridades')])],
+    207: [C('SANTACRUZ', ov=[chip(None, 'Amigos do Estado: facción de Goiás (Brasil)', 'Aliada del PCC y de la red de Marset, según las autoridades')])],
     208: [Gx(lambda u: G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI']))],
     209: [Gx(lambda u: G.sello(G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI']), u, 'RECUPERAR', G.AM))],
     210: [Gx(lambda u: G.sello(G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI']), u, '¿O CALLAR? · HIPÓTESIS', G.ROJO))],
@@ -556,7 +556,7 @@ def srt():
         for c in trozos:
             if not c: continue
             d = x['d'] * len(' '.join(c)) / max(1, tot); bloques.append((t, t + d, partir(' '.join(c)))); t += d
-    out = os.path.join(VID, 'SUBTITULOS_v5.srt')
+    out = os.path.join(VID, 'SUBTITULOS_v6.srt')
     with open(out, 'w') as fh:
         for i, (a, b, tx) in enumerate(bloques):
             fh.write(f"{i + 1}\n{ts(a)} --> {ts(b + 0.15)}\n{tx}\n\n")
@@ -617,7 +617,7 @@ def audio():
     with open(os.path.join(AQUI, 'eventos_sfx_v3.csv'), 'w', newline='') as fh:
         w_ = csv.writer(fh); w_.writerow(['t_segundos', 'archivo', 'familia'])
         for t, n_ in sorted(ev): w_.writerow([f'{t:.2f}', n_[6:] if n_.startswith('BANCO/') else f'MONTAJE/SFX/{n_}.wav', '' if n_.startswith('BANCO/') else SB.familia_de(n_)])
-    with wave.open(os.path.join(VID, 'AUDIO', 'voz_v5.wav')) as wf:
+    with wave.open(os.path.join(VID, 'AUDIO', 'voz_v6.wav')) as wf:
         vz = np.frombuffer(wf.readframes(wf.getnframes()), np.int16).astype(np.float32) / 32768; vsr = wf.getframerate()
     if vsr != SR: vz = np.interp(np.arange(int(len(vz) * SR / vsr)) * vsr / SR, np.arange(len(vz)), vz)
     voz = np.zeros(N); voz[:min(N, len(vz))] = vz[:N]
@@ -634,7 +634,7 @@ def audio():
     print('mezcla', round(dur, 1), 's · SFX', len(ev), '· auditoría', au.returncode, au.stdout.strip().splitlines()[-1:])
 
 
-def final(nombre='pcc_bolivia_v7.mp4'):
+def final(nombre='pcc_bolivia_v8.mp4'):
     lst = os.path.join(FIL, 'lista.txt')
     open(lst, 'w').write(''.join(f"file '{os.path.join(FIL, f'r_{k:03d}.mp4')}'\n" for k in range(len(R3))) + f"file '{os.path.join(FIL, 'r_final.mp4')}'\n")
     crudo = os.path.join(FIL, 'crudo.mp4')
