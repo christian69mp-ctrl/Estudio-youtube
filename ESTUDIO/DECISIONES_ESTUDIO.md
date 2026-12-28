@@ -687,3 +687,8 @@
 - **Qué (Christian):** «Simúlalo con mucha más audiencia. Y debe dar más del 90 % de resultados, si no, no pasa.»
 - **Aplicación:** cada vídeo se prueba con un panel simulado de ≥ 100 perfiles (segmentado). Solo pasa si clic, permanencia a los 30 s y permanencia al minuto superan el 90 % en su público objetivo. Es una simulación [HIPÓTESIS], no un dato de YouTube: complementa, no sustituye, las métricas reales.
 - **También (Christian):** apoyarse en Gemini (API del entorno) para investigar títulos y miniaturas virales en YouTube. Estado a las 21:10: la búsqueda con Google da 429 (sin cuota en la clave gratuita); se prueba el análisis de vídeos de YouTube por URL.
+
+## D-ESTUDIO-083 · 28/12/2026 · Sin fecha límite: se publica cuando esté listo
+- **Qué (Christian):** «No importa cuando estén listos, si no llegan a tiempo se publicarán cuando estén, no hay más.»
+- **Aplicación:** el 01/01/2027 deja de ser una fecha obligatoria. Cada vídeo se publica cuando pase todas las pruebas (D-075, D-078, D-082, veracidad y B+). Nadie recorta la calidad por llegar a tiempo. Se mantiene «uno por canal a la vez y a la misma hora» (D-078) en el sentido de que cada vídeo sale a la hora acordada el día que esté listo; [PENDIENTE] confirmar con Christian si quiere que esperen y salgan todos juntos.
+- **Sustituye a:** la fecha objetivo del 01/01 de D-069/D-070.
