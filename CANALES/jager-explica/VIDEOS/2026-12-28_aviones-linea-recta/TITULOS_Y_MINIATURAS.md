@@ -94,3 +94,7 @@ Las dos salen del mismo script: `TEXTO='…' python3 MONTAJE/miniatura_A.py`.
 ## Tras el panel v6 (Operaciones, 28/12) · PROPUESTA, PENDIENTE DEL OK DE CHRISTIAN
 - **Miniatura A con el círculo polar:** `MINIATURAS/A_mas1831km_polar.jpg` (`POLAR=1 TEXTO='+1.831 KM' python3 MONTAJE/miniatura_A.py …`). El círculo polar ártico (66,56° N) va en blanco, fino y discontinuo, con el rótulo pequeño «CÍRCULO POLAR». Así se ve que la curva amarilla lo cruza (C16: lo cruza dos veces y llega a 68,6° N) [CÁLCULO PROPIO]. `A_mas1831km.jpg` se conserva.
 - **Título alternativo:** «Lo más corto hasta Japón pasa por el círculo polar» (50 caracteres, ≤ 60). Ya no repite «Madrid» ni «Tokio», que ya salen en la miniatura. Es cierto con la geodésica MAD-NRT (C1, C16).
+
+## Tras el panel v7 (Operaciones, 28/12) · PROPUESTA, PENDIENTE DEL OK DE CHRISTIAN
+- Operaciones elige **P1, «De Madrid a Tokio, lo más corto es por el círculo polar»**, con la miniatura **`A_mas1831km_polar.jpg`**. Descarta P2 («Lo más corto hasta Japón…») por dos motivos: no es cierta si se lee saliendo desde América y retiene menos.
+- Lo ha comprobado Operaciones con WGS 84: latitud máxima de 68,2° N (centros de ciudad) y 68,6° N (MAD-NRT), las dos por encima de 66,56°. Coincide con C16.

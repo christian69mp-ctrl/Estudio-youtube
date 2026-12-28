@@ -74,7 +74,7 @@ PLANOS = {
  ix('Desde ahí, la línea'): (('seq', [('3d', 'viaje', 10, 14), ('nasa', 'mar_blanco_arcangel', 'in'), ('mp4', C('tokio_skyline'), 18, 30)]), dict()),
  ix('En total, 10.794'): (('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.3, 1.0, 1.5)), dict(cont=(0, 10794, '{} km'))),
  ix('Ahora haz lo que'): (('mp4', P('regla_madrid_tokio.mp4'), 0, 6), dict()),          # v6 (d): la regla traza la recta (pieza_regla.py); fuera el mapa sepia
- ix('Esa línea recta del mapa'): (('seq', [('img', P('regla_fin.png'), ('foco', 0.17, 0.69, 1.0, 2.0)), ('3d', 'regla', 4, 8), ('img', P('regla_fin.png'), ('foco', 0.5, 0.72, 1.1, 1.5))]), dict(rot='RUMBO FIJO')),
+ ix('Esa línea recta del mapa'): (('seq', [('img', P('regla_fin.png'), ('foco', 0.10, 0.66, 1.0, 2.0)), ('3d', 'regla', 4, 8), ('img', P('regla_fin.png'), ('foco', 0.5, 0.72, 1.1, 1.5))]), dict(rot='RUMBO FIJO')),
  ix('Esa línea se queda'): (('3d', 'despliegue', 1.6, 2.1), dict(rot='MÁS AL SUR')),              # v7 (panel v6, 2): fuera del mapa plano, al globo con las dos líneas
  ix('Parece más corta'): (('3d', 'despliegue', 2.1, 2.4), dict(rot='¿MÁS CORTA?')),
  ix('Pero mide 12.625'): (('3d', 'despliegue', 9.5, 10), dict(cont=(10794, 12625, '{} km'), g=1)),   # «12.625 km» solo lo que dura su frase (≈1,5 s)
@@ -84,12 +84,15 @@ PLANOS = {
  ix('Los vuelos reales'): (('mp4', C('despegue_atardecer'), 4, 41), dict(aviso='HOY, ESTOS VUELOS RODEAN RUSIA (DESDE 2022)')),   # Operaciones 28/12: sin voz nueva, solo en pantalla
  ix('¿Cómo puede ser'): (('seq', [('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.68, 1.3, 2.0)), ('3d', 'despliegue', 10, 10)]), dict(rot='¿?')),
  ix('Puedes comprobarlo en casa'): (('mp4', C('globo_giro'), 0, 33), dict(cap=(2, 'El truco del hilo'))),
- ix('Pon un extremo en Madrid'): (('3d', 'despliegue', 0, 1), dict(rec=1)),
- ix('Mira por dónde pasa'): (('3d', 'gancho', 4.5, 8), dict()),
+ ix('Pon un extremo en Madrid'): (('3d', 'circulo', 0, 5), dict(rec=1)),                 # v8 (panel v7, 2): el globo gira con el hilo tenso
+ ix('Mira por dónde pasa'): (('3d', 'viaje', 0, 4), dict()),                             # v8: el hilo recorre su camino (sin fotogramas a medio desenrollar)
+ ix('No va hacia el este'): (('3d', 'viaje', 4, 7), dict()),
+ ix('Sube hacia el norte'): (('3d', 'viaje', 7, 14), dict()),
  ix('El hilo tenso'): (('3d', 'circulo', 0, 12), dict(rot='CÍRCULO MÁXIMO', rot_t=6.3)),        # v7 (panel v6, 3): se dibuja el círculo máximo entero y luego el ecuador
- ix('Ese hilo es la línea recta'): (('3d', 'despliegue', 0, 10), dict()),
- ix('Prueba ahora otra cosa'): (('3d', 'excepciones', 0, 6), dict()),
- ix('O ponlo sobre'): (('3d', 'excepciones', 6, 8), dict()),
+ ix('Ese hilo es la línea recta'): (('3d', 'despliegue', 1.2, 1.8), dict()),            # v8 (panel v7, 3): globo → corte seco → mapa
+ ix('Y en un mapa plano sale'): (('3d', 'despliegue', 9.5, 10), dict(g=1)),
+ ix('Prueba ahora otra cosa'): (('3d', 'excepciones', 0, 3.1), dict()),
+ ix('O ponlo sobre'): (('3d', 'excepciones', 8, 8, ('foco', 0.52, 0.5, 1.0, 1.45)), dict(g=1)),
  ix('Y en esos dos casos'): (('mp4', P('regla_excepciones.mp4'), 0, 6), dict()),          # v7 (panel v6, 4): la regla se posa en el meridiano y en el ecuador
  ix('Guárdate ese detalle'): (('3d', 'excepciones', 8, 8), dict(rot='GUÁRDATELO', g=1)),
  ix('Es la pista que delata'): (('img', P('mapa_1569.png'), 'in'), dict(rot='1569')),
@@ -117,7 +120,7 @@ PLANOS = {
  ix('Las calles salen'): (('mp4', C('tokio_puente'), 4, 31), dict()),
  ix('Para mirar el mundo entero'): (('seq', [('nasa', 'europa_noche', 'in'), ('3d', 'despliegue', 8, 10)]), dict()),
  ix('Por eso, cuando ves'): (('seq', [('mp4', C('aeropuerto_siluetas'), 0, 7), ('img', P('pantallita.png'), ('foco', 0.515, 0.4, 1.0, 1.6))]), dict()),
- ix('Y es justo al revés'): (('3d', 'gancho', 4.5, 8), dict(g=1)),
+ ix('Y es justo al revés'): (('3d', 'gancho', 7.5, 8), dict(g=1)),
  ix('La parte que de verdad'): (('seq', [('mp4', C('ventanilla_noche'), 2, 5), ('3d', 'rutas', 0, 12)], [1, 4]), dict(cap=(5, 'Depende de adónde vayas'))),   # v8: la ventanilla nocturna, 3 s
  ix('Madrid-Nueva York'): (('3d', 'rutas', 4, 12), dict(chip=[('Nueva York +170 km', (127, 212, 255))])),
  ix('Madrid-Los Ángeles'): (('3d', 'rutas', 6, 12), dict(chip=[('Los Ángeles +801 km', (255, 166, 77))])),
@@ -134,7 +137,7 @@ PLANOS = {
  ix('Y la herramienta era la brújula'): (('mp4', C('brujula'), 2, 19), dict()),
  ix('En el mapa de Mercator, si sigues'): (('3d', 'regla', 0, 8), dict(rot='RUMBO FIJO')),
  ix('Así que el marino'): (('mp4', C('brujula'), 10, 19), dict()),
- ix('Pero esa línea de rumbo'): (('3d', 'despliegue', 0, 10), dict()),
+ ix('Pero esa línea de rumbo'): (('seq', [('3d', 'despliegue', 9.5, 10), ('3d', 'despliegue', 1.6, 2.2)]), dict()),
  ix('Lo dice el manual'): (('seq', [('img', P('snyder_rumbo.png'), 'in'), ('img', P('snyder_rumbo.png'), 'in2')]), dict()),
  ix('¿Y cómo consiguió'): (('3d', 'tissot', 0, 4), dict()),
  ix('Cuanto más al norte, más'): (('3d', 'tissot', 4, 10), dict()),
@@ -145,7 +148,7 @@ PLANOS = {
  ix('Un francés, Nicolas'): (('3d', 'tissot', 0, 10), dict()),
  ix('En el ecuador, el círculo'): (('3d', 'tissot', 10, 10), dict(chip=[('ecuador ×1,00', BL), ('Madrid ×1,31', AMA), ('Groenlandia ×3,24', (255, 166, 77)), ('cerca del polo ×5,76', ROJO)])),
  ix('Y los polos ni siquiera'): (('img', P('proyeccion_web.png'), 'out'), dict(rot='EN EL INFINITO')),
- ix('¿Te acuerdas del detalle'): (('3d', 'excepciones', 0, 8), dict(rot='EL DETALLE', g=1)),
+ ix('¿Te acuerdas del detalle'): (('seq', [('3d', 'excepciones', 0, 3.1), ('3d', 'excepciones', 8, 8, ('foco', 0.52, 0.5, 1.0, 1.45))]), dict(rot='EL DETALLE', g=1)),
  ix('Por eso el viaje a Buenos'): (('3d', 'rutas', 12, 12), dict(chip=[('Buenos Aires +13 km', VERDE)])),
  ix('Cuanto más te alejas'): (('seq', [('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.25, 1.1, 1.7)), ('3d', 'rutas', 12, 12)]), dict()),
  ix('Entonces, ¿por qué no'): (('3d', 'naranja', 0, 1), dict(cap=(7, '¿Existe un mapa perfecto?'))),
@@ -164,14 +167,14 @@ PLANOS = {
  ix('Bueno, casi'): (('3d', 'elipsoide', 0, 8), dict(exag=1)),
  ix('Pero para entender'): (('3d', 'naranja', 5.5, 9), dict()),
  ix('Así que la próxima vez'): (('seq', [('mp4', C('ventanilla'), 6, 16), ('img', P('pantallita.png'), 'in')]), dict()),
- ix('No es un rodeo'): (('seq', [('mp4', C('ala_nubes'), 30, 60), ('3d', 'gancho', 3, 8)]), dict()),
+ ix('No es un rodeo'): (('seq', [('mp4', C('ala_nubes'), 30, 60), ('3d', 'gancho', 7.5, 8)]), dict()),
  ix('Te pregunto'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), dict(rot='¿Y TÚ?')),
  ix('Te leo en los comentarios'): (('mp4', C('despegue_atardecer'), 20, 41), dict()),
  ix('Él mismo lo escribió'): (('img', P('mapa_1569.png'), ('foco', 0.5, 0.3, 1.0, 1.3)), dict()),
  ix('Mercator estiró cada latitud'): (('img', P('proyeccion_mercator.png'), 'sube'), dict()),
  ix('A la altura de Helsinki'): (('3d', 'paralelos', 0, 4), dict(rot='UNOS 20.000 KM', fuente='Paralelo de Helsinki (60,17° N): 19.985 km · ecuador: 40.075 km · WGS 84 (cálculo propio, C18)')),
  ix('En el mapa, las dos rayas'): (('3d', 'paralelos', 4, 9), dict(rot='= MISMA RAYA')),
- ix('Por eso la línea más corta sube'): (('3d', 'gancho', 3, 8), dict(rot='UN ATAJO', g=1)),
+ ix('Por eso la línea más corta sube'): (('seq', [('3d', 'gancho', 0.5, 2.6), ('3d', 'circulo', 0, 4)]), dict(rot='UN ATAJO', g=1)),
  ix('El mapa lo dibuja igual de ancho'): (('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.3, 1.0, 1.4)), dict()),
  ix('Y por eso Groenlandia se infla'): (('seq', [('mp4', C('groenlandia_fiordo'), 0, 15), ('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5)]), dict(rot='×10')),
  ix('¿Y el 1,72 de España?'): (('nasa', 'peninsula', 'in'), dict(rot='×1,72')),
@@ -286,7 +289,13 @@ def visual(v, tt, dur):
         a, b = (v[2], v[3]); L = b - a
         ts = a + (tt if dur >= L else tt * L / dur)                     # velocidad real y se congela al final; si el plano es más corto, se acelera
         ts = min(ts, b)
-        if v[0] == '3d': return tres_d(v[1], ts)
+        if v[0] == '3d':
+            im3 = tres_d(v[1], ts)
+            if len(v) > 4 and v[4][0] == 'foco':                         # ('3d', esc, t0, t1, ('foco', fx, fy, z0, z1)): acercamiento sobre un fotograma fijo
+                _, fx, fy, z0, z1 = v[4]; e_ = min(1, u); z = z0 + (z1 - z0) * e_ * e_ * (3 - 2 * e_); cw, ch = W / z, H / z
+                cx = min(max(fx * W, cw / 2), W - cw / 2); cy = min(max(fy * H, ch / 2), H - ch / 2)
+                im3 = im3.transform((W, H), Image.EXTENT, (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2), Image.BILINEAR)
+            return im3
         f_ = VID_.fot(v[1], ts)
         return acabado(f_) if '/MATERIAL/clips/' in v[1] else f_        # solo stock real; las piezas propias (mp4 de PIEZAS) no
     if v[0] == 'color': return Image.new('RGB', (W, H), v[1])

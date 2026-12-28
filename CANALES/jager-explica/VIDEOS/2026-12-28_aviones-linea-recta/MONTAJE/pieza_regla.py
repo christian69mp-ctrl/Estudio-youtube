@@ -29,7 +29,7 @@ ease = lambda x: (lambda t: t * t * (3 - 2 * t))(min(max(x, 0), 1))
 for i in range(int(DUR * FPS)):
     t = i / FPS; im = base.copy().convert('RGBA'); dd = ImageDraw.Draw(im)
     llega = ease(t / 1.0)                                   # 0-1 s: la regla baja y se apoya
-    traza = ease((t - 1.2) / 3.0)                           # 1,2-4,2 s: el rotulador traza la recta
+    traza = ease((t - 1.2) / 3.9)                           # 1,2-5,1 s: el rotulador traza la recta (v8: quieta ≤1 s al final)
     off = nrm * (1 - llega) * -300 * S
     L = np.linalg.norm(B - A) * 1.08; c0 = A - v * L * 0.04 + nrm * 26 * S + off
     esq = [c0, c0 + v * L, c0 + v * L + nrm * 70 * S, c0 + nrm * 70 * S]
@@ -42,5 +42,7 @@ for i in range(int(DUR * FPS)):
         if traza < 1: dd.ellipse((P[0] - 14 * S, P[1] - 14 * S, P[0] + 14 * S, P[1] + 14 * S), fill=(230, 40, 40, 255), outline=(20, 20, 20, 255), width=4)
     chincheta(dd, *A); chincheta(dd, *B)
     for q, n in ((A, 'MADRID'), (B, 'TOKIO')): dd.text((q[0], q[1] - 50 * S), n, font=F, fill=(255, 255, 255), anchor='md', stroke_width=6 * S, stroke_fill=(10, 10, 10))
-    pr.stdin.write(im.convert('RGB').resize((W, H), Image.LANCZOS).tobytes())
+    z = 1 + 0.12 * ease(t / DUR); cx, cy = (A + B) / 2; cw, ch = W * S / z, H * S / z   # v8: empuje lento de cámara todo el plano
+    cx = min(max(cx, cw / 2), W * S - cw / 2); cy = min(max(cy, ch / 2), H * S - ch / 2)
+    pr.stdin.write(im.convert('RGB').crop((int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))).resize((W, H), Image.LANCZOS).tobytes())
 pr.stdin.close(); pr.wait(); print('ok', sys.argv[2])

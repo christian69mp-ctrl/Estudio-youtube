@@ -236,3 +236,9 @@ Pipeline: `bloques_v1_aprobado` → `tono_alegre.py` → `revision_final.py` →
 - **6:49 tubo:** va frase a frase. «Imagina…» con el globo y el tubo; «desenrolla»; «En el ecuador, todo encaja» («ENCAJA»); «arriba y abajo hay que estirar» («ESTIRA»); «Mercator estiró…» sobre la pieza de la proyección de Mercator. Ya no hay plano quieto.
 - **Pósits:** ya no salen sobre las fotos NASA (tapaban el minimapa). Los chips sobre las fotos NASA bajan para no tapar la etiqueta.
 - Material real: 27,6 % estricto.
+
+## v8 de la animática (28/12) · panel v7 (NO PASA: clic 65 %, 30 s 92 %, 60 s 85 %, hasta 5:28 69 %) + lo preparado
+1. **Regla (0:54,8-0:58,2):** el rotulador traza la recta hasta el 5,1 s de la pieza (antes, el 4,2) y la cámara empuja despacio todo el plano. freezedetect sobre la pieza ya no encuentra ningún tramo quieto de 1 s o más.
+2. **1:37-1:50:** «Pon un extremo en Madrid… tensa el hilo» va con el globo dibujado girando con el hilo (escena `circulo`). «Mira por dónde pasa», «No va hacia el este» y «Sube hacia el norte…» van con el hilo recorriendo su camino (escena `viaje`), en tres cortes.
+3. **Fotogramas a medio desenrollar:** eliminados todos los usos del globo a medio desenrollar (gancho, despliegue y excepciones). Ahora hay corte seco globo ↔ mapa en «Ese hilo es la línea recta / Y en un mapa plano sale curvado», en las excepciones (2:08 y 8:04, el mapa final con acercamiento a la L), en «Pero esa línea de rumbo fijo», en «Y es justo al revés», en «Por eso la línea más corta sube» y en «No es un rodeo». El motor admite ahora `('3d', escena, t0, t1, ('foco', fx, fy, z0, z1))`.
+- Y lo preparado antes: antípoda con luz, Groenlandia partida, ventanilla nocturna de 3 s, tubo frase a frase y pósits fuera de las fotos NASA.
