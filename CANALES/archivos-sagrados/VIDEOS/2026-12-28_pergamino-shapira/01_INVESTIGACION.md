@@ -13,6 +13,9 @@ Fase 1 de 5. Etiquetas: [HECHO] con fuente · [VERSIÓN] lo que dijo alguien y q
 - **F8.** Fuentes de 1883 (primarias): transcripciones y facsímiles publicados por Christian D. Ginsburg; *The Athenaeum*, 8/09/1883 (calco de las tiras); viñeta de *Punch*, «Mr. Sharp-Eye-Ra», septiembre de 1883; carta de Shapira a Strack (9/05/1883) y a la PEF (20/07/1883), según F1. [PENDIENTE] Localizar copias en dominio público (Commons, Internet Archive, hemeroteca) para usarlas en pantalla.
 - **F9.** Bibliografía de contexto: C. Tigay, *The Lost Book of Moses* (2016); R. K. Nichols, *The Moses Scroll* (2021); J. Allegro, *The Shapira Affair* (1965); S. Guil, «The Shapira Scroll was an Authentic Dead Sea Scroll», *PEQ* 149 (1), 2017, pp. 6-27.
 
+- **F10.** Wikipedia (en), «Mesha Stele»: <https://en.wikipedia.org/wiki/Mesha_Stele> (añadida en el guion v2). La halla F. A. Klein, misionero anglicano, en Dibón, en agosto de 1868. Fecha: «c. 840 BCE». Un enviado consigue el calco para Clermont-Ganneau. Al año siguiente los Bani Hamida la rompen, «as an act of defiance against the Ottoman authorities». Clermont-Ganneau reconstruye el texto con el calco. Hoy está en el Louvre, AO 5066. [PENDIENTE] Contrastar con la ficha del Louvre (desde aquí no resuelve).
+- **F11.** Wikipedia (en), «Dead Sea Scrolls», tabla «Biblical books found»: <https://en.wikipedia.org/wiki/Dead_Sea_Scrolls>. Copias: Salmos 39, Deuteronomio 33, Isaías 22. [DISCREPANCIA] Los textos bíblicos son 235 en el cuerpo del artículo, «c. 200» y «some 215 … from Qumran» en sus citas. [PENDIENTE] Contrastar con la Leon Levy Digital Library (IAA) y el Museo de Israel (desde aquí no resuelven).
+
 ## Cronología verificada
 | Fecha | Hecho | Fuente |
 |---|---|---|

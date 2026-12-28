@@ -1,4 +1,6 @@
-# 03 · Guion · El pergamino de Moisés de Shapira (fase 2)
+# 03 · Guion v2 · El pergamino de Moisés de Shapira (fase 2)
+
+v2 (28/12): los 4 añadidos de Operaciones (estela de Mesha, el Deuteronomio en Qumrán, re-gancho y qué es el Deuteronomio) y la muerte de Shapira fuera del gancho.
 
 Etiquetas (no se leen en voz alta): [H] hecho con fuente (F1-F9, ver `01_INVESTIGACION.md`) · [V] versión de alguien · [D] discrepancia · [POS] postura de un autor, con su nombre.
 Cifras escritas como se pronuncian, para la locución. Unas 1.750 palabras, unos 12 minutos a 145 palabras por minuto.
@@ -13,10 +15,22 @@ La gente viene a ver dos tiras de cuero oscuras, arrugadas, que huelen a asfalto
 Su dueño dice que son el libro del Deuteronomio… escrito siglos antes que cualquier Biblia conocida. [V, F1]
 Y pide por ellas un millón de libras. [H, F1, F2]
 Seis semanas después, los expertos dicen que son falsas. [H, F1]
-Seis meses después, su dueño está muerto. [H, F1, F2]
 Y las tiras… desaparecen. [H, F1, F2]
 Ciento treinta y ocho años más tarde, en dos mil veintiuno, un profesor de la Universidad de Potsdam dice que quizá se equivocaron. [H, F3, F4]
+Hoy hay expertos que dicen que podrían ser auténticas. Y otros, que son una falsificación. [POS, F4, F5]
 Hoy reabrimos el expediente. [pausa]
+
+## ANTECEDENTE · LA PIEDRA DE MOAB  (nuevo en v2, unos 65 s)
+Para entender este caso hay que empezar quince años antes. Con una piedra.
+Agosto de mil ochocientos sesenta y ocho. En Dibón, al este del mar Muerto, un misionero anglicano, Frederick Klein, ve una gran piedra cubierta de letras. [H, F10]
+Es la estela de Mesha: un rey de Moab cuenta sus guerras contra Israel. Tiene unos dos mil ochocientos cincuenta años. [H, F10: «c. 840 BCE»]
+Francia, Gran Bretaña y Alemania se la disputan. [H, F10]
+Un arqueólogo del consulado francés en Jerusalén, Charles Clermont-Ganneau, consigue que le saquen un calco: un papel húmedo apretado contra las letras. [H, F10]
+Al año siguiente, los beduinos de la zona calientan la piedra al fuego, le echan agua fría… y la rompen en pedazos. [H, F10]
+Según las fuentes, para desafiar a las autoridades otomanas, que les presionaban para entregarla. [H, F10]
+Clermont-Ganneau recupera los trozos. Y con su calco, reconstruye el texto. Hoy está en el Louvre. [H, F10]
+Desde entonces, en Jerusalén, todo lo que parece moabita vale oro. [INTERPRETACIÓN a partir de F10 y F2]
+Y aquí entra nuestro vendedor. [pausa]
 
 ## EXPEDIENTE · EL VENDEDOR
 Se llama Moses Wilhelm Shapira. [H, F2]
@@ -26,7 +40,7 @@ En Jerusalén abre una tienda de antigüedades. Vende a viajeros, a coleccionist
 Y aquí aparece el primer problema del expediente.
 En mil ochocientos setenta y tres, el museo de Berlín le compra mil setecientas piezas de cerámica «moabita»: figuras, vasijas, inscripciones. [H, F2]
 Paga por ellas veintidós mil táleros. Una fortuna. [H, F2]
-Un joven arqueólogo francés, Charles Clermont-Ganneau, las examina. [H, F2]
+Y el mismo Clermont-Ganneau, el del calco de la estela, las examina. [H, F2]
 Y publica que son falsas. Todas. [H, F2]
 Señala a un artesano de Jerusalén, Salim al-Kari. [H, F2]
 Shapira dice que él también fue engañado. [V]
@@ -47,7 +61,8 @@ Sello del expediente: sin resolver. [pausa]
 
 ## PRUEBA 2 · EL TEXTO
 ¿Y qué dicen las tiras?
-Están escritas en hebreo antiguo, con unas letras parecidas a las de la estela de Mesha, una inscripción moabita de hace casi tres mil años. [H, F1]
+Primero, situémonos: el Deuteronomio es el quinto libro de la Biblia, el último de la Torá. En él, Moisés, antes de morir, repite la ley a su pueblo.
+Están escritas en hebreo antiguo, con unas letras parecidas a las de la estela de Mesha: la piedra del principio. [H, F1]
 Pero hay un detalle extraño: en mil novecientos noventa y siete, el epigrafista francés André Lemaire señaló que esas letras no coinciden exactamente con ninguna escritura conocida. [H, F1]
 Es un Deuteronomio… pero distinto.
 Moisés habla en primera persona. [H, F1]
@@ -87,10 +102,13 @@ Y las tiras… se subastan en mil ochocientos ochenta y cinco por unas diez libr
 Del millón… a diez libras. [pausa]
 
 ## PRUEBA 4 · LAS CUEVAS
-Pasan sesenta y tres años.
+Y aquí el caso parecía cerrado. Hasta que, sesenta y tres años después…
 Mil novecientos cuarenta y siete. [H, F2]
 Junto al mar Muerto, unos beduinos entran en una cueva… y encuentran rollos antiguos con textos de la Biblia. [H, F2]
 Son los manuscritos de Qumrán: el mayor hallazgo bíblico del siglo veinte. [H, F2]
+Entre ellos hay unos doscientos textos de la Biblia. [H, F11; D: las cifras van de unos 200 a 235 según el recuento]
+Y uno de los libros más copiados es, precisamente, el Deuteronomio: treinta y tres copias. Solo los Salmos tienen más. [H, F11: Salmos 39, Deuteronomio 33, Isaías 22]
+Copias del Deuteronomio, en cuero, guardadas durante siglos en cuevas junto al mar Muerto. [H, F11]
 Cuevas, beduinos, el desierto junto al mar Muerto, cuero antiguo… [H, F2]
 Es exactamente la historia que nadie quiso creer a Shapira. [H, F2: el parecido llevó a pedir que se revisara el caso]
 De pronto, la pregunta vuelve: ¿y si sí era posible?
@@ -154,4 +172,6 @@ Tú tienes las pruebas. ¿Falso o auténtico? Déjalo en los comentarios.
 - El suicidio: una sola frase con la fórmula de las fuentes, sin método ni recreación.
 - Religión: el Deuteronomio se trata como texto sagrado; la pregunta es sobre un objeto, no sobre la fe.
 - Las dos posturas tienen nombre, fecha y lugar de publicación, y ninguna se da como ganadora.
+- Fuentes nuevas de la v2: **F10** Wikipedia (en), «Mesha Stele» <https://en.wikipedia.org/wiki/Mesha_Stele> (descubrimiento por F. A. Klein en Dibón, agosto de 1868; c. 840 a. C.; calco para Clermont-Ganneau; rotura por los Bani Hamida al año siguiente, como desafío a las autoridades otomanas; reconstrucción con el calco; Louvre, AO 5066). **F11** Wikipedia (en), «Dead Sea Scrolls», tabla «Biblical books found» <https://en.wikipedia.org/wiki/Dead_Sea_Scrolls> (Salmos 39, Deuteronomio 33, Isaías 22; textos bíblicos: 235 en el cuerpo del artículo, «c. 200» y «some 215 … from Qumran» en sus citas).
+- [PENDIENTE] Contrastar F10 con la ficha del Louvre y F11 con la Leon Levy Digital Library (IAA) o el Museo de Israel. Desde aquí, collections.louvre.fr, deadseascrolls.org.il e imj.org.il no resuelven (DNS). Las cifras se dicen como «unos doscientos» y «treinta y tres» tal como las da F11.
 - [PENDIENTE antes de grabar] Confirmar con F5 completo los tres argumentos de Hendel y Richelle tal como se formulan aquí. Y si en F1 o F2 sale la cita literal del mandamiento en hebreo, ponerla en la ficha de pantalla junto a la traducción.

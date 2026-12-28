@@ -1,6 +1,6 @@
 """Texto de locución por capítulo (números en letra) y reparto de tiempos de la voz por frase."""
 import json, re, plan2
-N = [('1830', 'mil ochocientos treinta'), ('1873', 'mil ochocientos setenta y tres'), ('1878', 'mil ochocientos setenta y ocho'),
+N = [('1868', 'mil ochocientos sesenta y ocho'), ('1830', 'mil ochocientos treinta'), ('1873', 'mil ochocientos setenta y tres'), ('1878', 'mil ochocientos setenta y ocho'),
      ('1865', 'mil ochocientos sesenta y cinco'), ('1883', 'mil ochocientos ochenta y tres'), ('1884', 'mil ochocientos ochenta y cuatro'),
      ('1885', 'mil ochocientos ochenta y cinco'), ('1887', 'mil ochocientos ochenta y siete'), ('1889', 'mil ochocientos ochenta y nueve'),
      ('1947', 'mil novecientos cuarenta y siete'), ('1965', 'mil novecientos sesenta y cinco'), ('1997', 'mil novecientos noventa y siete'),

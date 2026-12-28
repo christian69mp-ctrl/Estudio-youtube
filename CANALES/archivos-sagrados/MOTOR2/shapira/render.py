@@ -228,6 +228,10 @@ DOCS = {   # fichas del canal (resúmenes y datos marcados; sin citas inventadas
     'dershowitz': ('BIBLIOTECA ESTATAL DE BERLÍN · 2021', ['Idan Dershowitz (Universidad de Potsdam)', 'revisa el inventario de la colección', 'de manuscritos hebreos de Shapira.'], 'resumen · fuente: Universidad de Potsdam, 18/03/2021'),
     'valediction': ('IDAN DERSHOWITZ · 2021', ['Artículo en la revista ZAW', 'y libro «La despedida de Moisés»', '(Mohr Siebeck, Tubinga)'], 'datos · fuente: las propias publicaciones'),
     'hendel': ('BIBLICAL ARCHAEOLOGY REVIEW · 2021', ['Ronald Hendel y Matthieu Richelle:', '«Las tiras de Shapira:', 'el caso de la falsificación»'], 'traducción del título del artículo'),
+    'mesha': ('ESTELA DE MESHA · HACIA 840 A. C.', ['Mesha, rey de Moab,', 'cuenta sus guerras contra Israel.', 'Hallada en Dibón en 1868 · hoy en el Louvre'], 'datos · fuente: Wikipedia «Mesha Stele»'),
+    'otomanos': ('¿POR QUÉ LA ROMPIERON?', ['Según las fuentes, para desafiar', 'a las autoridades otomanas, que presionaban', 'a los beduinos para entregarla.'], 'resumen · fuente: Wikipedia «Mesha Stele»'),
+    'deuteronomio': ('EL DEUTERONOMIO', ['Quinto libro de la Biblia', 'y último de la Torá.', 'Moisés repite la ley antes de morir.'], 'datos'),
+    'qumran33': ('LOS LIBROS MÁS COPIADOS EN LOS MANUSCRITOS DEL MAR MUERTO', ['Salmos: 39 copias', 'Deuteronomio: 33 copias', 'Isaías: 22 copias'], 'datos · fuente: Wikipedia «Dead Sea Scrolls»'),
     'rollston': ('CHRISTOPHER ROLLSTON · EPIGRAFISTA · 2021', ['También sostiene', 'que las tiras son falsas.'], 'resumen · fuente: su blog, 2021'),
 }
 CARTAS = ('version1', 'version2', 'version3', 'subasta', 'reabrir', 'moabitica')   # fichas sobre papel (variedad visual); siguen rotuladas RESUMEN / DATOS
@@ -619,6 +623,9 @@ def render_cap(cap):
             elif img == 'ESQ_TIRA': fr = EX.esq_tira(t, p['d'])
             elif img == 'ESQ_MARGEN': fr = EX.esq_margen(t, p['d'], modo=2 if p['txt'] == '2022' else 1)
             elif img == 'ESQ_TIRAS15': fr = EX.esq_tiras15(t, p['d'], sem=p['idx'] + len(cap))
+            elif img == 'ESQ_ESTELA': fr = EX.esq_estela(t, p['d'], 'calco')
+            elif img == 'ESQ_ESTELA_ROTA': fr = EX.esq_estela(t, p['d'], 'rota')
+            elif img == 'ESQ_ESTELA_REC': fr = EX.esq_estela(t, p['d'], 'rec')
             elif img == 'ESQ_CUERO': fr = EX.esq_cuero(t, p['d'])
             elif img == 'ESQ_ROLLO': fr = EX.esq_rollo(t, p['d'], sem=p['idx'] + len(cap))
             elif img == 'ESQ_NOTAS': fr = EX.esq_notas(t, p['d'], sem=p['idx'] + len(cap))

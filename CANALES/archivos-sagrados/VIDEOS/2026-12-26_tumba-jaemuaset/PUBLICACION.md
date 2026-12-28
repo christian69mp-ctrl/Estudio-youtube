@@ -1,6 +1,6 @@
 # PUBLICACIÓN · Buscaban al hijo de Ramsés II… y encontraron un TORO
 
-Estado: **listo · salida aprobada por Christian (D-ESTUDIO-065, 28/12/2026): viernes 01/01/2027 a las 19:00 (Europe/Madrid).** La subida y la programación las hace **Christian**; desde aquí no se publica ni se programa nada.
+Estado: **listo · salida: HOY, domingo 28/12/2026, a las 19:00 (Europe/Madrid), adelantada por Christian (D-ESTUDIO-069, que sustituye a la fecha del 01/01 de D-ESTUDIO-065).** La subida y la programación las hace **Christian**; desde aquí no se publica ni se programa nada.
 
 ## Archivo final (para programar)
 - Vídeo: **v4.2** = v4.1 aprobada **sin subtítulos grabados** (decisión de Christian, 28/12/2026). Misma voz, mismo audio y mismos planos, títulos y fichas · 12:29 · 1920×1080, 30 fps · −14,0 LUFS, pico real −1,0 dBTP.
@@ -56,7 +56,7 @@ Jaemuaset, Khaemwaset, Khaemweset, Ramsés II, Ramesses II, Saqqara, Serapeo, to
 ## Antes de publicar (decide Christian)
 - **Contenido alterado o sintético (YouTube Studio):** la voz es sintética y las recreaciones (explosión, arena, esquema del pozo) son animaciones rotuladas «RECREACIÓN». No hay personas reales ni sucesos falsos presentados como reales. [PENDIENTE] Decidir si se marca la casilla; la voz ya va declarada en la descripción.
 - **Créditos completos:** en la descripción (`CREDITOS_IMAGEN.txt`, 75 entradas) y en la tarjeta final de 4,5 s.
-- **Datos que pueden cambiar:** el Consejo Supremo de Antigüedades está revisando las inscripciones. Comprobación de novedades sobre la lectura del nombre (Boraik) y sobre si hay momias: el 31/12/2026 por la mañana (aviso programado); el resultado se anota aquí.
+- **Datos que pueden cambiar:** el Consejo Supremo de Antigüedades está revisando las inscripciones. La comprobación del 31/12 se ha cancelado al adelantarse la salida: la del 28/12 es la última antes de publicar. Si después aparece algo que contradiga el vídeo, se propone un comentario fijado o una tarjeta (lo decide Christian).
   - Comprobación del 28/12/2026: sin desmentidos. La prensa (Ahram Online, Dawn/Reuters y Archaeology, 22-24/12) repite lo del vídeo: tres sarcófagos de granito rosa, uno de Isetnofret y dos con el nombre de Jaemuaset, y estudio científico en curso. Dato nuevo [HECHO, según la prensa]: las inscripciones le llaman «sumo sacerdote» y no «hijo del rey». No contradice el tramo de las tres pruebas, que es condicional; de hecho, encaja con la primera prueba.
 - **Marca de agua:** la pone Christian desde YouTube Studio (no va en el vídeo).
-- **Fecha y hora:** viernes 01/01/2027, 19:00 (Europe/Madrid), decisión de Christian (D-ESTUDIO-065). La subida la hace él.
+- **Fecha y hora:** domingo 28/12/2026, 19:00 (Europe/Madrid), D-ESTUDIO-069 (sustituye al 01/01 de D-ESTUDIO-065). La subida la hace él.

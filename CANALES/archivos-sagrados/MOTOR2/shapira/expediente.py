@@ -3,7 +3,7 @@ Todo dibujado por el canal: carpetas, papel, sellos, fundido suave y tres esquem
 Ningún esquema imita un documento real: las «letras» son trazos abstractos, no escritura hebrea ni la letra de Shapira."""
 import math, random
 import numpy as np
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageChops
 
 W, H = 1920, 1080
 S = '/tmp/claude-0/s/239389360154/scratchpad'
@@ -321,4 +321,50 @@ def ficha_papel(tit, lineas, pie, etiqueta, t, sem=0):
     for i, l in enumerate(lineas[:vis]):
         al = eout((t - i * 0.9) / 0.4); d.text((150, 420 + i * 120), l, font=F(FG, 82), fill=TINTA + (int(255 * al * a),), anchor='lm')
     d.text((150, H - 110), pie, font=F(FS, 44), fill=(92, 60, 28, int(235 * a)), anchor='lm')
+    return im.convert('RGB')
+
+
+# ------------------------------------------------------------------ estela de Mesha (dibujo propio, sin copiar el texto real)
+_PIEZAS = [[(0, 0), (.45, 0), (.38, .3), (0, .26)], [(.45, 0), (1, 0), (1, .22), (.62, .34), (.38, .3)], [(0, .26), (.38, .3), (.33, .58), (0, .62)],
+           [(.38, .3), (.62, .34), (.7, .6), (.33, .58)], [(.62, .34), (1, .22), (1, .64), (.7, .6)], [(0, .62), (.33, .58), (.42, 1), (0, 1)],
+           [(.33, .58), (.7, .6), (.74, 1), (.42, 1)], [(.7, .6), (1, .64), (1, 1), (.74, 1)]]
+def _estela(w, h):
+    if ('est', w) in _C: return _C[('est', w)]
+    n = _ruido(h, w, 61, 3); a = np.stack([52 + 26 * n, 50 + 24 * n, 54 + 24 * n, np.full_like(n, 255)], -1)
+    im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), 'RGBA'); m = Image.new('L', (w, h), 0); dm = ImageDraw.Draw(m)
+    dm.rectangle((0, w // 2, w, h), fill=255); dm.ellipse((0, 0, w, w), fill=255); im.putalpha(m)
+    d = ImageDraw.Draw(im); r = random.Random(62)
+    for i in range(int((h - w * 0.35) // 24)):   # renglones de trazos abstractos (no reproducen la inscripción)
+        y = int(w * 0.3) + i * 24; x = 26
+        while x < w - 40:
+            lw = r.randint(8, 22); d.line((x, y, x + lw, y + r.randint(-6, 6)), fill=(150, 146, 140, 255), width=3); x += lw + r.randint(6, 12)
+    _C[('est', w)] = im; return im
+
+
+def esq_estela(t, dur, modo='calco'):
+    """modo calco: un papel húmedo cubre la piedra; rota: la piedra se parte en pedazos; rec: pedazos recolocados con el hueco rellenado"""
+    im = papel(70).convert('RGBA'); w, h = 520, 860; x0, y0 = (W - w) // 2, 120; est = _estela(w, h); u = ease(t / max(0.5, dur * 0.8))
+    if modo == 'calco':
+        im.alpha_composite(est, (x0, y0)); k = eout(t / 1.2); hh = int(h * k)
+        if hh > 2:
+            pap = Image.new('RGBA', (w + 60, hh), (236, 228, 208, 235)); im.alpha_composite(pap, (x0 - 30, y0 - 10))
+            rel = est.crop((0, 0, w, min(h, hh))).getchannel('R').point(lambda v: 255 if v > 120 else 0)   # las letras quedan marcadas en el papel
+            im.paste((120, 110, 96), (x0, y0), rel)
+        d = ImageDraw.Draw(im); d.text((W / 2, y0 + h + 40), 'calco: papel húmedo apretado contra las letras', font=F(FS, 46), fill=(92, 60, 28, 255), anchor='mt')
+    else:
+        rota = modo == 'rota'; rng = random.Random(63)
+        if not rota:   # yeso del hueco: la silueta entera en tono claro debajo de los pedazos
+            sil = Image.new('RGBA', (w, h), (214, 202, 178, 255)); sil.putalpha(est.getchannel('A')); im.alpha_composite(sil, (x0, y0))
+        for i, pg in enumerate(_PIEZAS):
+            if not rota and i in (1, 4, 6): continue   # dos pedazos que faltan: el texto se completa con el calco
+            mk = Image.new('L', (w, h), 0); ImageDraw.Draw(mk).polygon([(px * w, py * h) for px, py in pg], fill=255)
+            pz = est.copy(); pz.putalpha(ImageChops.multiply(est.getchannel('A'), mk))
+            cx = sum(px for px, _ in pg) / len(pg) - 0.5; cy = sum(py for _, py in pg) / len(pg) - 0.5
+            k = u if rota else 0.0; dx, dy = int(cx * 260 * k), int(cy * 110 * k - 30 * k)
+            ang = rng.uniform(-14, 14) * k
+            if abs(ang) > 0.1: pz = pz.rotate(ang, resample=Image.BICUBIC)
+            im.alpha_composite(pz, (x0 + dx, y0 + dy))
+        d = ImageDraw.Draw(im)
+        if not rota: d.text((W / 2, y0 + h + 40), 'pedazos recuperados + el calco completan el texto', font=F(FS, 46), fill=(92, 60, 28, 255), anchor='mt')
+    _rotulo(ImageDraw.Draw(im, 'RGBA'))
     return im.convert('RGB')

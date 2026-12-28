@@ -9,6 +9,7 @@ def f(m): return 440 * 2 ** ((m - 69) / 12)
 # tema: raíz MIDI, acordes (en semitonos sobre la raíz), capas y tempo del pulso (s)
 TEMAS = {
     'PROLOGO': dict(raiz=50, acordes=[[0, 1, 7], [0, 3, 7], [0, 1, 5], [-2, 3, 7]], capas=['dron', 'pulso', 'braam'], pulso=0.85),   # Re frigio
+    'ANTE':    dict(raiz=40, acordes=[[0, 3, 7], [0, 1, 5], [-2, 3, 7], [0, 3, 8]], capas=['dron', 'arpa_lenta'], pulso=0.0),          # Mi menor, antigüedad (la piedra)
     'CAP1':    dict(raiz=45, acordes=[[0, 3, 7], [-4, 0, 3], [-2, 2, 5], [-5, -1, 2]], capas=['pad', 'arpa'], pulso=0.0),           # La menor
     'CAP2':    dict(raiz=41, acordes=[[0, 4, 7], [2, 5, 9], [-3, 0, 4], [5, 9, 12]], capas=['pad', 'campana'], pulso=0.0),           # Fa mayor, noble
     'CAP3':    dict(raiz=52, acordes=[[0, 1, 7], [0, 3, 8], [-1, 3, 6], [0, 1, 5]], capas=['dron', 'susurro', 'arpa_lenta'], pulso=0.0),  # Mi frigio, misterio

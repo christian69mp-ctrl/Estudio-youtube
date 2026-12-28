@@ -4,12 +4,16 @@
 - Formato: **expediente reabierto**, distinto del piloto de Jaemuaset (que era cronológico, por capítulos y con noticia del día). Aquí el vídeo se ordena por **PRUEBAS**. Cada una tiene su carpeta de expediente, su documento de 1883 o de 2021 y su sello: «A FAVOR DE FALSO», «A FAVOR DE AUTÉNTICO» o «SIN RESOLVER». Al final no se da un veredicto cerrado: se plantea la pregunta y el espectador vota en comentarios.
 - Duración objetivo: 12-13 min; locución de unas 1.700-1.800 palabras a ~145 palabras por minuto.
 - Entrega: definitivo SIN subtítulos grabados, con su `.srt`, antes del **31/12 a las 12:00**.
-- Salida: [PENDIENTE de Christian] coincide con Jaemuaset (01/01, 19:00); se ha propuesto separarlos.
+- Salida: **viernes 01/01/2027 a las 19:00 (Europe/Madrid)**. No choca con Jaemuaset, que sale el 28/12 (D-ESTUDIO-069). La sube Christian.
+- Voz (D-ESTUDIO-071, «las mismas que en los anteriores»): la del piloto de Jaemuaset según Operaciones. Es **Rodrigo**: ElevenLabs, voice_id `v2UIb6nJm38uahTHNpTv`, modelo `eleven_v4`, ajustes por defecto, una toma por bloque y etiquetas `[pause]`. [PENDIENTE] Se ha pedido a Operaciones que Christian confirme, porque los vídeos anteriores del canal llevan «José Bionada» (`8HZqgqbee8zgakPIPwm5`, ESTILO.md).
 
 ## Promesa del vídeo (una sola)
 Por qué un pergamino que podría ser la versión más antigua de un libro de la Biblia acabó tachado de falso, y por qué hoy hay especialistas que creen que se equivocaron.
 
-## Título (propuesta, a confirmar en fase 2 con la skill titulos-miniaturas)
+## Título
+**Aprobado por Operaciones (28/12): «Lo llamaron FALSO en 1883… ¿y si era auténtico?»** (47 caracteres). Miniatura A: «¿FALSO?» sobre la tira, con «1883». Miniatura B: «1.000.000 £», con la cifra citada en el guion (F1/F2).
+
+Propuestas anteriores (sustituidas):
 1. **«Lo llamaron FALSO en 1883… ¿y si era el Deuteronomio más antiguo?»** (recomendado)
 2. «Pidió un MILLÓN de libras por un pergamino de Moisés… y nadie le creyó»
 3. «El pergamino de Moisés que el British Museum tachó de falso»
@@ -25,7 +29,7 @@ Por qué un pergamino que podría ser la versión más antigua de un libro de la
 - **Hueco:** un documental riguroso en castellano, con las dos posturas y sus fuentes, documentos de 1883 en pantalla y un final abierto honesto.
 
 ## Estructura (a desarrollar en el guion, fase 2)
-0. **Gancho (0-30 s):** Londres, 1883. Colas para ver dos tiras de cuero que podrían ser el libro más antiguo de la Biblia, y un precio de un millón de libras. Seis meses después, su dueño está muerto y las tiras desaparecen. 2021: un profesor de Potsdam dice que quizá eran auténticas.
+0. **Gancho (0-30 s):** Londres, 1883. Colas para ver dos tiras de cuero que podrían ser el libro más antiguo de la Biblia, y un precio de un millón de libras. Las tiras desaparecen (la muerte de Shapira NO va en el gancho, por indicación de Operaciones). 2021: un profesor de Potsdam dice que quizá eran auténticas.
 1. **Expediente abierto · el vendedor:** Shapira, Jerusalén, la tienda y el precedente de las piezas moabitas de 1873.
 2. **Prueba 1 · el hallazgo:** beduinos y el Wadi Mujib, con las versiones contradictorias (1865 / 1878) en pantalla. Sello: SIN RESOLVER.
 3. **Prueba 2 · el texto:** el mandamiento que no está en la Biblia. Ficha con la TRADUCCIÓN y la escritura parecida a la estela de Mesha.

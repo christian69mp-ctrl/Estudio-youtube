@@ -4,7 +4,7 @@
 - Acabado: LUT dorada del canal, grano fino, viñeta y deriva de cámara de ±3 px; −14 LUFS y pico ≤ −1,5 dBTP."""
 import os, re, json, subprocess, numpy as np, wave
 S = '/tmp/claude-0/s/239389360154/scratchpad'; J = f'{S}/shap'; CL = f'{J}/clips'
-CAPS = ['PROLOGO'] + [f'CAP{i}' for i in range(1, 10)] + ['CIERRE']
+CAPS = ['PROLOGO', 'ANTE'] + [f'CAP{i}' for i in range(1, 10)] + ['CIERRE']
 SR = 48000
 LUT = f'{S}/m3d/archivos_dorado.cube'
 SAL = f'{J}/shapira_CON_VOZ.mp4'
