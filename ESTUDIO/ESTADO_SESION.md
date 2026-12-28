@@ -876,3 +876,4 @@ Reparto asignado:
 - **28/12 · D-070:** segunda tanda APROBADA por Christian (6 temas). Arranque enviado a los 6 chats.
 - **28/12 · D-071:** misma voz que en el piloto de cada canal. Avisados los 6 chats.
 - **Redsys v6 (6:54, sin subtítulos grabados) enviado a Christian** para hoy a las 19:00, con el .srt y las miniaturas A «¿LA TUYA?» / B «CVV INCLUIDO». Descripción en su PUBLICACION.md.
+- **Redsys:** Christian pide «el que ya teníamos terminado». Se le envía la v5 PELÍCULA + LOGO ORIGINAL (la de la hoja «USAR ESTE» en Drive, con gancho 3D), recodificada a 188 MB. El audio es idéntico al de la v6, así que vale SUBTITULOS_v6.srt.
