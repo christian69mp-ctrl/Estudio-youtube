@@ -263,3 +263,24 @@ Tiempos reales de la voz grabada (`frases_tiempos.json`, 223 frases; voz 12:45).
    - Santa Cruz → Virginia.
 4. **Sin sustituciones engañosas:** si no hay clips de calidad de Santa Cruz o Bolivia, la ciudad sale solo en el mapa. **Nunca se usa otra ciudad presentándola como Santa Cruz.** Lo mismo con São Paulo y Lisboa: solo se usan si el clip es de verdad de esa ciudad, según las etiquetas y la página de Pixabay.
 5. **Disco:** el entorno está al 99 %, con 1,2 GB libres. Para renderizar el 30/12 hace falta borrar las versiones viejas de Alcasec en `SALIDA` (v10-v13, la v9 sin voz y las mezclas, unos 3 GB) y las filas intermedias de Alcasec, que son unos 1,1 GB y se pueden regenerar. El modo automático lo bloqueó, así que **lo tiene que autorizar Christian u Operaciones**.
+
+---
+## Ajustes por D-ESTUDIO-072 (28/12, segunda tanda «tipo película»)
+- **Material real ≥ 45 %:**
+  - las filas que hoy son gráfico sin cifra (fichas, sellos, tarjetas de capítulo) pasan a imagen real con texto sobreimpreso breve;
+  - el tablero se hace con foto real de corcho y papel más parallax, no como gráfico plano.
+- **Tarjetas de capítulo:** sustituidas por títulos sobreimpresos de 1,5 s sobre imagen real.
+- **Ritmo:** planos de 2-3 s en el asalto (0:00-2:02) y en São Paulo 2006 (7:09-7:50).
+- **Etalonado:** LUT común con dos variantes, «noche» (azul y cian) y «expediente» (ámbar), más grano fino y viñeta suave.
+- **Miniaturas** (patrón Redsys «¿LA TUYA?», foto real + Anton):
+  - A: pasillo de hospital de noche con silueta armada a contraluz + «7 POLICÍAS»;
+  - B: puerta de habitación con monitor y luz roja + «¿RESCATE?».
+- **Títulos candidatos:**
+  1. «Un COMANDO asalta una clínica para liberar a un narco»
+  2. «30 hombres armados contra 7 policías: el asalto a la clínica»
+  3. «¿Fueron a RESCATARLO… o a MATARLO?»
+  Las hipótesis están en el mensaje a Operaciones del 28/12.
+- **Necesidades pedidas a Operaciones:**
+  - permiso de disco de Christian en esta sesión;
+  - API key de Pexels como secreto del entorno;
+  - 3-4 fotos de Wikimedia, si Operaciones puede abrirlo.
