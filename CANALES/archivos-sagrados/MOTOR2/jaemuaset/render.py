@@ -112,6 +112,14 @@ def fuente(nombre):
     if im is None:
         print('FALTA', nombre, flush=True); _CACHE[nombre] = (fondo_oscuro().resize((int(W * 1.3), int(H * 1.3))), None); return _CACHE[nombre]
     BW, BH = int(W * 1.3), int(H * 1.3)
+    if nombre == 'loc_step_c.jpg':   # foto de 1896 de poca resolución: pequeña, en un marco de foto antigua sobre papel (sin ampliarla)
+        fondo = papiro().resize((BW, BH)); ph = im.convert('RGB'); ph = ph.resize((int(ph.width * 1.35), int(ph.height * 1.35)), Image.LANCZOS)
+        mar = Image.new('RGB', (ph.width + 36, ph.height + 36), (236, 226, 204)); mar.paste(ph, (18, 18))
+        capa = mar.convert('RGBA').rotate(-2.5, expand=True, resample=Image.BICUBIC)
+        sh = Image.new('L', (BW, BH), 0); x0, y0 = (BW - capa.width) // 2, (BH - capa.height) // 2
+        sh.paste(capa.getchannel('A').point(lambda v: int(v * 0.6)), (x0 + 14, y0 + 16)); sh = sh.filter(ImageFilter.GaussianBlur(14))
+        fondo.paste((40, 25, 10), (0, 0), sh); fondo.alpha_composite if False else None
+        f2 = fondo.convert('RGBA'); f2.alpha_composite(capa, (x0, y0)); _CACHE[nombre] = (f2.convert('RGB'), None); return _CACHE[nombre]
     if os.path.basename(nombre).startswith(('met_', 'aic_', 'cma_')) or (PL.SUST.get(nombre) is None and str(getattr(im, 'filename', '')).split('/')[-1].startswith(('met_', 'aic_', 'cma_'))):
         capa, fondo = pieza_museo(im); capa.thumbnail((int(BW * 0.56), int(BH * 0.66)), Image.LANCZOS)
         _CACHE[nombre] = ((fondo if fondo is not None else fondo_oscuro().resize((BW, BH))), capa); return _CACHE[nombre]
