@@ -840,3 +840,8 @@ Reparto asignado:
   - El ítem 6 no se ha localizado.
   - El ángulo España queda FUERA: la hemeroteca de la BNE bloquea las consultas automáticas aunque el host ya está permitido.
 - **Entorno:** añadido hemerotecadigital.bne.es (aprobado por Christian en la tarjeta). No sirve para consultas automáticas.
+- **Explica · tsunami:** fase 2 (32f7c19) con OK CONDICIONADO a 3 cambios:
+  - re-ganchos a ~2:50, ~4:50 y ~6:00, porque la promesa se paga a los 7:12;
+  - la rissaga, como «meteotsunami» o fuera;
+  - «el aviso sería el propio temblor», solo con cita literal de la guía.
+  Sin voz ni render hasta el 03/01. **[PENDIENTE] Christian:** bajar «1755 Lisbon earthquake.jpg» de Commons.
