@@ -533,3 +533,11 @@
 - **Qué:** Christian aprueba publicar los 6 pilotos el viernes 01/01/2027 a las 19:00, con estrategia (plan en ESTUDIO/PLAN_PUBLICACION_01-01-2027.md). Títulos y miniaturas v2 (con caras reales donde hay licencia: Washington y Mariette).
 - **Por qué:** los 6 pasaron la revisión completa (D-062) y no llevan subtítulos grabados (D-064).
 - **Sustituye a:** levanta el ALTO de D-058 solo para estos 6 vídeos.
+
+## D-ESTUDIO-066 · 28/12/2026 · Siguientes vídeos: solo temas nuevos y distintos de los pilotos
+- **Qué:** Christian: «Hay que hacer temas que no los tengamos hechos ya… los siguientes no pueden ser iguales que los anteriores, no sabemos si aún funcionan… más currados». Cada propuesta se cruza antes con `CANALES/[id]/VIDEOS` y con lo publicado. Lleva la misma investigación que los pilotos (competencia, hueco y fuentes primarias) y un formato distinto del piloto del canal.
+- **Consecuencias:**
+  - CM: se descartan Kinahan, Malaya y Mocro (ya tienen proyecto).
+  - Alcasec 2: queda en ALTO a la espera de Christian, porque de 0:30 a 6:20 repite la Operación Wayra del vídeo del 06/12.
+  - Tsunami (Explica) y Farmacia (Stickman): en pausa sin coste hasta que Christian decida, porque repiten la fórmula del piloto de su canal.
+- **Sustituye a:** la propuesta de temas de CM del 28/12.
