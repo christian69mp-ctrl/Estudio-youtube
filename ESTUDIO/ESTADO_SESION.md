@@ -807,3 +807,5 @@ Reparto asignado:
 - 28/12 · Christian: «Termina el de historias prohibidas sin la foto». Pedida la v8 final de HP sin la foto del cruce (huecos con el mapa OSM y una calle genérica sin rótulo).
 
 - 28/12 · D-ESTUDIO-064: fuera los subtítulos grabados de los largos (.srt aparte). Pedidas las versiones finales sin subtítulos más el .srt a los 6 chats. Entregué a Christian el definitivo 1/5 (Explica v10, con subtítulos), que queda sustituido por la versión sin subtítulos.
+
+- 28/12 12:50 · DEFINITIVOS SIN SUBTÍTULOS enviados a Christian: HP v8, CM v15 y Archivos v4.2, cada uno con su .srt. Faltan Explica, Aviación (v6s) y Stickman.
