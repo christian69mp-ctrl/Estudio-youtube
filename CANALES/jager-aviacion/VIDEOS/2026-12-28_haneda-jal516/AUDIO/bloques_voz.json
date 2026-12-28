@@ -1,0 +1,508 @@
+[
+ {
+  "id": "H00",
+  "filas": [
+   [
+    1,
+    "El avión acaba de pararse."
+   ],
+   [
+    2,
+    "Por varias ventanillas se ve fuego."
+   ],
+   [
+    3,
+    "Dentro hay trescientas setenta y nueve personas. Cuarenta y dos son niños. Ocho son bebés que van en brazos."
+   ],
+   [
+    4,
+    "Hay ocho puertas."
+   ],
+   [
+    5,
+    "Y cinco de ellas no se pueden abrir."
+   ],
+   [
+    6,
+    "Dentro no funciona la megafonía. Tampoco el interfono. La tripulación de atrás no puede hablar con los pilotos."
+   ],
+   [
+    7,
+    "Y aun así, unos diez minutos después, no quedaba nadie dentro."
+   ],
+   [
+    8,
+    "Esta es la evacuación del vuelo quinientos dieciséis de Japan Airlines, en Tokio, segundo a segundo."
+   ],
+   [
+    9,
+    "La cuento con el borrador del informe oficial que la comisión japonesa de investigación de accidentes publicó hace solo dos semanas."
+   ],
+   [
+    10,
+    "Y para entender esos diez minutos hay que empezar un poco antes. Con una frase por radio."
+   ]
+  ],
+  "prompt": "[slow, grave] El avión acaba de pararse. Por varias ventanillas se ve fuego. Dentro hay trescientas setenta y nueve personas. Cuarenta y dos son niños. Ocho son bebés que van en brazos. Hay ocho puertas. Y cinco de ellas no se pueden abrir. Dentro no funciona la megafonía. Tampoco el interfono. La tripulación de atrás no puede hablar con los pilotos. Y aun así, unos diez minutos después, no quedaba nadie dentro. Esta es la evacuación del vuelo quinientos dieciséis de Japan Airlines, en Tokio, segundo a segundo. La cuento con el borrador del informe oficial que la comisión japonesa de investigación de accidentes publicó hace solo dos semanas. Y para entender esos diez minutos hay que empezar un poco antes. Con una frase por radio."
+ },
+ {
+  "id": "H01",
+  "filas": [
+   [
+    13,
+    "Dos de enero de dos mil veinticuatro. Aeropuerto de Haneda, Tokio. Son casi las seis de la tarde y ya es de noche."
+   ],
+   [
+    14,
+    "El día anterior, un terremoto ha sacudido la península de Noto, en la costa oeste de Japón."
+   ],
+   [
+    15,
+    "En una plataforma de Haneda espera un avión pequeño de la Guardia Costera japonesa, un turbohélice Dash ocho. Seis tripulantes."
+   ],
+   [
+    16,
+    "Su misión: llevar ayuda para los damnificados del terremoto al aeropuerto de Niigata."
+   ],
+   [
+    17,
+    "Va con retraso. Una avería en el generador auxiliar lo ha retrasado cuarenta minutos."
+   ],
+   [
+    18,
+    "Tenía la salida prevista a las cuatro y cuarenta y cinco; ahora será a las cinco y veinticinco."
+   ],
+   [
+    19,
+    "Mientras tanto, desde el norte, se acerca un Airbus A trescientos cincuenta de Japan Airlines. Viene de Sapporo."
+   ],
+   [
+    20,
+    "A bordo, trescientos sesenta y siete pasajeros y doce tripulantes."
+   ],
+   [
+    21,
+    "En la cabina van tres pilotos: el comandante, que es instructor; un copiloto en formación, que es quien vuela el avión esa tarde; y un tercer piloto de seguridad en el asiento de observador."
+   ],
+   [
+    22,
+    "En la torre, una controladora lleva cinco aviones a la vez en esa pista."
+   ],
+   [
+    23,
+    "Tiene un plan: primero aterriza el Airbus y, en el hueco antes del siguiente, despega el avión de Guardacostas desde una calle de rodaje intermedia que se llama C cinco."
+   ],
+   [
+    24,
+    "Para que el plan funcione, el Dash ocho tiene que esperar en C cinco, antes de la pista, hasta que pase el Airbus."
+   ]
+  ],
+  "prompt": "[measured, documentary tone] Dos de enero de dos mil veinticuatro. Aeropuerto de Haneda, Tokio. Son casi las seis de la tarde y ya es de noche. El día anterior, un terremoto ha sacudido la península de Noto, en la costa oeste de Japón. En una plataforma de Haneda espera un avión pequeño de la Guardia Costera japonesa, un turbohélice Dash ocho. Seis tripulantes. Su misión: llevar ayuda para los damnificados del terremoto al aeropuerto de Niigata. Va con retraso. Una avería en el generador auxiliar lo ha retrasado cuarenta minutos. Tenía la salida prevista a las cuatro y cuarenta y cinco; ahora será a las cinco y veinticinco. Mientras tanto, desde el norte, se acerca un Airbus A trescientos cincuenta de Japan Airlines. Viene de Sapporo. A bordo, trescientos sesenta y siete pasajeros y doce tripulantes. En la cabina van tres pilotos: el comandante, que es instructor; un copiloto en formación, que es quien vuela el avión esa tarde; y un tercer piloto de seguridad en el asiento de observador. En la torre, una controladora lleva cinco aviones a la vez en esa pista. Tiene un plan: primero aterriza el Airbus y, en el hueco antes del siguiente, despega el avión de Guardacostas desde una calle de rodaje intermedia que se llama C cinco. Para que el plan funcione, el Dash ocho tiene que esperar en C cinco, antes de la pista, hasta que pase el Airbus."
+ },
+ {
+  "id": "H02a",
+  "filas": [
+   [
+    26,
+    "A las cinco, cuarenta y cuatro y cincuenta y seis segundos, la torre autoriza al Airbus a aterrizar en la pista treinta y cuatro derecha."
+   ],
+   [
+    27,
+    "Catorce segundos después, el Dash ocho llama por primera vez a la torre."
+   ],
+   [
+    28,
+    "Y a las cinco, cuarenta y cinco y catorce segundos, la torre le contesta:"
+   ],
+   [
+    29,
+    "«Buenas noches. Número uno. Ruede hasta el punto de espera de C cinco.»"
+   ],
+   [
+    30,
+    "«Número uno» quiere decir que es el primero de la cola para despegar. «Punto de espera» quiere decir que se pare antes de la pista."
+   ],
+   [
+    31,
+    "Cuatro segundos después, el copiloto del Dash ocho lo repite bien: «Hasta el punto de espera de C cinco, número uno»."
+   ],
+   [
+    32,
+    "Pero en esa cabina, según el borrador, la instrucción se entendió de otra manera."
+   ],
+   [
+    33,
+    "Los dos pilotos de Guardacostas la tomaron como una autorización para entrar en la pista."
+   ],
+   [
+    34,
+    "Lo da por probado: es uno de los tres hechos que el informe considera establecidos."
+   ],
+   [
+    35,
+    "Su comandante declaró después que había oído «alinee y espere» e incluso «autorizado a despegar»."
+   ],
+   [
+    36,
+    "Ninguna de esas dos frases aparece ni en la grabadora de cabina ni en la grabación del control aéreo."
+   ],
+   [
+    37,
+    "A las cinco, cuarenta y seis y trece, el Dash ocho pasa el punto de espera de C cinco sin detenerse."
+   ],
+   [
+    38,
+    "El Airbus está a dos millas y media, a unos ochocientos pies de altura."
+   ],
+   [
+    39,
+    "Siete segundos después, en la pantalla de la controladora, la pista se pone amarilla."
+   ],
+   [
+    40,
+    "Es un aviso automático: hay un avión dentro y otro a punto de aterrizar. No suena ninguna alarma; solo cambia el color."
+   ],
+   [
+    41,
+    "Funciona perfectamente. Y se queda encendido durante sesenta y ocho segundos."
+   ],
+   [
+    42,
+    "La controladora no lo ve. Había mirado esa pantalla justo antes, para contestar a otro controlador, y luego estaba pendiente de otros aviones."
+   ]
+  ],
+  "prompt": "[measured, documentary tone] A las cinco, cuarenta y cuatro y cincuenta y seis segundos, la torre autoriza al Airbus a aterrizar en la pista treinta y cuatro derecha. Catorce segundos después, el Dash ocho llama por primera vez a la torre. Y a las cinco, cuarenta y cinco y catorce segundos, la torre le contesta: «Buenas noches. Número uno. Ruede hasta el punto de espera de C cinco.» «Número uno» quiere decir que es el primero de la cola para despegar. «Punto de espera» quiere decir que se pare antes de la pista. Cuatro segundos después, el copiloto del Dash ocho lo repite bien: «Hasta el punto de espera de C cinco, número uno». Pero en esa cabina, según el borrador, la instrucción se entendió de otra manera. Los dos pilotos de Guardacostas la tomaron como una autorización para entrar en la pista. Lo da por probado: es uno de los tres hechos que el informe considera establecidos. Su comandante declaró después que había oído «alinee y espere» e incluso «autorizado a despegar». Ninguna de esas dos frases aparece ni en la grabadora de cabina ni en la grabación del control aéreo. A las cinco, cuarenta y seis y trece, el Dash ocho pasa el punto de espera de C cinco sin detenerse. El Airbus está a dos millas y media, a unos ochocientos pies de altura. Siete segundos después, en la pantalla de la controladora, la pista se pone amarilla. Es un aviso automático: hay un avión dentro y otro a punto de aterrizar. No suena ninguna alarma; solo cambia el color. Funciona perfectamente. Y se queda encendido durante sesenta y ocho segundos. La controladora no lo ve. Había mirado esa pantalla justo antes, para contestar a otro controlador, y luego estaba pendiente de otros aviones."
+ },
+ {
+  "id": "H02b",
+  "filas": [
+   [
+    43,
+    "Había visto al Dash ocho girar hacia C cinco y no volvió a seguirlo."
+   ],
+   [
+    44,
+    "Ese aviso, en Haneda, se activa muchas veces al día sin que pase nada: un solo día de septiembre de dos mil veinticuatro se encendió ciento siete veces."
+   ],
+   [
+    45,
+    "A las cinco, cuarenta y seis y cuarenta y seis, el Dash ocho se detiene justo en el centro de la pista, alineado para despegar."
+   ],
+   [
+    46,
+    "Esperando una autorización que nadie le iba a dar."
+   ],
+   [
+    47,
+    "Desde el Airbus, los tres pilotos miran la pista. Y no ven nada."
+   ],
+   [
+    48,
+    "De noche, la luz anticolisión del Dash ocho se confunde con la fila de luces del centro de la pista."
+   ],
+   [
+    49,
+    "En una prueba que hizo la comisión con un avión igual, esa luz parecía «fundida» con las luces de la pista y el avión no se distinguía."
+   ],
+   [
+    50,
+    "La comisión midió además la lámpara de otro Dash ocho de Guardacostas, con menos uso que la del avión accidentado: daba nueve coma siete candelas, cuando el mínimo de referencia es cuatrocientas."
+   ],
+   [
+    51,
+    "A las cinco, cuarenta y siete y doce, en otra sala, un controlador del área terminal ve en su pantalla algo que no le cuadra."
+   ],
+   [
+    52,
+    "Hay un avión dentro de la pista y otro en la final. Por la línea interna, pregunta a la torre:"
+   ],
+   [
+    53,
+    "«¿JAL quinientos dieciséis, qué pasa?»"
+   ],
+   [
+    54,
+    "Nadie contesta. En la torre no entienden a qué se refiere: el Airbus parece aproximarse con normalidad."
+   ],
+   [
+    55,
+    "El Dash ocho lleva cuarenta y un segundos parado en la pista."
+   ]
+  ],
+  "prompt": "[measured, documentary tone] Había visto al Dash ocho girar hacia C cinco y no volvió a seguirlo. Ese aviso, en Haneda, se activa muchas veces al día sin que pase nada: un solo día de septiembre de dos mil veinticuatro se encendió ciento siete veces. A las cinco, cuarenta y seis y cuarenta y seis, el Dash ocho se detiene justo en el centro de la pista, alineado para despegar. Esperando una autorización que nadie le iba a dar. Desde el Airbus, los tres pilotos miran la pista. Y no ven nada. De noche, la luz anticolisión del Dash ocho se confunde con la fila de luces del centro de la pista. En una prueba que hizo la comisión con un avión igual, esa luz parecía «fundida» con las luces de la pista y el avión no se distinguía. La comisión midió además la lámpara de otro Dash ocho de Guardacostas, con menos uso que la del avión accidentado: daba nueve coma siete candelas, cuando el mínimo de referencia es cuatrocientas. A las cinco, cuarenta y siete y doce, en otra sala, un controlador del área terminal ve en su pantalla algo que no le cuadra. Hay un avión dentro de la pista y otro en la final. Por la línea interna, pregunta a la torre: «¿JAL quinientos dieciséis, qué pasa?» Nadie contesta. En la torre no entienden a qué se refiere: el Airbus parece aproximarse con normalidad. El Dash ocho lleva cuarenta y un segundos parado en la pista."
+ },
+ {
+  "id": "H03",
+  "filas": [
+   [
+    56,
+    "A las cinco, cuarenta y siete y veintisiete segundos, el Airbus toca la pista."
+   ],
+   [
+    57,
+    "Un segundo después choca con el Dash ocho, a unos doscientos veinte kilómetros por hora."
+   ],
+   [
+    58,
+    "En la cabina del Airbus, los pilotos solo vieron aparecer de golpe, delante, un avión pequeño iluminado por sus propias luces."
+   ],
+   [
+    59,
+    "En el Dash ocho mueren cinco de los seis tripulantes. El comandante sale por la escotilla superior, con quemaduras graves."
+   ],
+   [
+    60,
+    "El Airbus sigue rodando, envuelto en llamas, casi kilómetro y medio más. Se sale de la pista y se para en la hierba."
+   ],
+   [
+    61,
+    "Son las cinco, cuarenta y ocho y catorce."
+   ],
+   [
+    62,
+    "Y aquí empieza el reloj."
+   ]
+  ],
+  "prompt": "[slow, grave] A las cinco, cuarenta y siete y veintisiete segundos, el Airbus toca la pista. Un segundo después choca con el Dash ocho, a unos doscientos veinte kilómetros por hora. En la cabina del Airbus, los pilotos solo vieron aparecer de golpe, delante, un avión pequeño iluminado por sus propias luces. En el Dash ocho mueren cinco de los seis tripulantes. El comandante sale por la escotilla superior, con quemaduras graves. El Airbus sigue rodando, envuelto en llamas, casi kilómetro y medio más. Se sale de la pista y se para en la hierba. Son las cinco, cuarenta y ocho y catorce. Y aquí empieza el reloj."
+ },
+ {
+  "id": "H04a",
+  "filas": [
+   [
+    64,
+    "Cero minutos. El avión se ha parado."
+   ],
+   [
+    65,
+    "En la cabina de pilotos no hay luz. Las pantallas no responden."
+   ],
+   [
+    66,
+    "El comandante tiene que leer la lista de emergencia en papel, con una linterna."
+   ],
+   [
+    67,
+    "Intenta apagar los dos motores. El izquierdo se para. El derecho, no: sigue en marcha, soltando chispas."
+   ],
+   [
+    68,
+    "El informe dice que no se sabe cuándo se detuvo."
+   ],
+   [
+    69,
+    "En la cabina de pasajeros, desde el suelo, por delante de las puertas del medio, sube una columna de humo blanco con un olor que irrita la garganta."
+   ],
+   [
+    70,
+    "Empieza justo al pararse el avión."
+   ],
+   [
+    71,
+    "La comisión ha comprobado que la resina de la fibra de carbono del fuselaje y el líquido hidráulico desprenden ese humo blanco y ese olor al calentarse."
+   ],
+   [
+    72,
+    "Y ahora, el problema que lo cambia todo. En un avión, la orden de evacuar llega por megafonía o con una alarma especial que suena en toda la cabina. Y la tripulación se coordina por interfono."
+   ],
+   [
+    73,
+    "Esa noche no funcionaba ninguna de las tres cosas."
+   ],
+   [
+    74,
+    "Nueve tripulantes de cabina, repartidos en ocho puertas, a oscuras, sin poder hablar entre ellos ni con los pilotos."
+   ],
+   [
+    75,
+    "Delante, dos tripulantes van hasta la cabina de pilotos a pedir la orden. Su puerta ha quedado arrancada en el choque."
+   ],
+   [
+    76,
+    "El comandante grita: «¡Evacuación! ¡Evacuación!»."
+   ],
+   [
+    77,
+    "Mientras tanto, cada tripulante mira por su ventanilla antes de abrir."
+   ],
+   [
+    78,
+    "Una puerta solo se abre si fuera no hay fuego: si hay llamas, el tobogán se convierte en una trampa."
+   ],
+   [
+    79,
+    "Puertas dos, delante del ala: fuego en los motores. Cerradas."
+   ],
+   [
+    80,
+    "Puertas tres y cuatro, detrás del ala: un incendio enorme y chispas en el lado derecho. Cerradas."
+   ],
+   [
+    81,
+    "Quedan las dos de delante."
+   ],
+   [
+    82,
+    "Tres minutos y dieciséis segundos. Se abre la puerta delantera izquierda y se infla el tobogán."
+   ],
+   [
+    83,
+    "Luego la derecha. Normalmente esto lleva unos dos minutos."
+   ],
+   [
+    84,
+    "Como el morro se ha hundido en el suelo, los toboganes quedan casi planos. Mucha gente se queda parada a mitad y tiene que arrastrarse para bajar."
+   ]
+  ],
+  "prompt": "[measured, documentary tone] Cero minutos. El avión se ha parado. En la cabina de pilotos no hay luz. Las pantallas no responden. El comandante tiene que leer la lista de emergencia en papel, con una linterna. Intenta apagar los dos motores. El izquierdo se para. El derecho, no: sigue en marcha, soltando chispas. El informe dice que no se sabe cuándo se detuvo. En la cabina de pasajeros, desde el suelo, por delante de las puertas del medio, sube una columna de humo blanco con un olor que irrita la garganta. Empieza justo al pararse el avión. La comisión ha comprobado que la resina de la fibra de carbono del fuselaje y el líquido hidráulico desprenden ese humo blanco y ese olor al calentarse. Y ahora, el problema que lo cambia todo. En un avión, la orden de evacuar llega por megafonía o con una alarma especial que suena en toda la cabina. Y la tripulación se coordina por interfono. Esa noche no funcionaba ninguna de las tres cosas. Nueve tripulantes de cabina, repartidos en ocho puertas, a oscuras, sin poder hablar entre ellos ni con los pilotos. Delante, dos tripulantes van hasta la cabina de pilotos a pedir la orden. Su puerta ha quedado arrancada en el choque. El comandante grita: «¡Evacuación! ¡Evacuación!». Mientras tanto, cada tripulante mira por su ventanilla antes de abrir. Una puerta solo se abre si fuera no hay fuego: si hay llamas, el tobogán se convierte en una trampa. Puertas dos, delante del ala: fuego en los motores. Cerradas. Puertas tres y cuatro, detrás del ala: un incendio enorme y chispas en el lado derecho. Cerradas. Quedan las dos de delante. Tres minutos y dieciséis segundos. Se abre la puerta delantera izquierda y se infla el tobogán. Luego la derecha. Normalmente esto lleva unos dos minutos. Como el morro se ha hundido en el suelo, los toboganes quedan casi planos. Mucha gente se queda parada a mitad y tiene que arrastrarse para bajar."
+ },
+ {
+  "id": "H04b",
+  "filas": [
+   [
+    85,
+    "Por esas dos puertas salen unas trescientas cuarenta personas."
+   ],
+   [
+    86,
+    "La mayoría, según el informe, con calma, siguiendo las instrucciones."
+   ],
+   [
+    87,
+    "Algunos se levantan a abrir los compartimentos de equipaje y la tripulación los vuelve a cerrar. Casi nadie se lleva la maleta."
+   ],
+   [
+    88,
+    "Pero al fondo del avión nadie sabe que delante ya se está evacuando."
+   ],
+   [
+    89,
+    "La tripulación de atrás intenta usar los megáfonos. No llegan: la voz de una puerta no se oye en la siguiente."
+   ],
+   [
+    90,
+    "Los pasajeros de atrás esperan agachados entre los asientos, con la cara cerca del suelo, porque les han dicho que esperen."
+   ],
+   [
+    91,
+    "Algunos extranjeros no entienden las instrucciones."
+   ],
+   [
+    92,
+    "Seis minutos. La sobrecargo jefe ha cruzado la cabina hacia atrás con un megáfono y una linterna."
+   ],
+   [
+    93,
+    "Llega a las puertas del medio y avisa: delante hay salida."
+   ],
+   [
+    94,
+    "Empiezan a moverse hacia delante unos ciento cuarenta pasajeros que estaban atrás."
+   ],
+   [
+    95,
+    "Siete minutos y medio. En la última puerta de la izquierda, la tripulante vuelve a mirar por la ventanilla."
+   ],
+   [
+    96,
+    "Los bomberos han bajado el fuego de ese lado. No hay llamas donde caería el tobogán."
+   ],
+   [
+    97,
+    "Nadie se lo ordena. Lo decide ella. Abre la puerta."
+   ],
+   [
+    98,
+    "El tobogán queda muy empinado y mucha gente se cae al llegar abajo."
+   ],
+   [
+    99,
+    "Ahí se produce el único herido grave de la evacuación: un pasajero que se rompe una costilla."
+   ],
+   [
+    100,
+    "Por esa puerta salen unas treinta personas."
+   ],
+   [
+    101,
+    "Diez minutos y dieciséis segundos. El comandante recorre el avión hasta el fondo. Ya hay fuego en el suelo, cerca de las puertas del medio. No queda nadie."
+   ],
+   [
+    102,
+    "Sale el último, por la puerta de atrás."
+   ],
+   [
+    103,
+    "Trescientas setenta y nueve personas fuera. Un herido grave y cuatro leves."
+   ]
+  ],
+  "prompt": "[measured, documentary tone] Por esas dos puertas salen unas trescientas cuarenta personas. La mayoría, según el informe, con calma, siguiendo las instrucciones. Algunos se levantan a abrir los compartimentos de equipaje y la tripulación los vuelve a cerrar. Casi nadie se lleva la maleta. Pero al fondo del avión nadie sabe que delante ya se está evacuando. La tripulación de atrás intenta usar los megáfonos. No llegan: la voz de una puerta no se oye en la siguiente. Los pasajeros de atrás esperan agachados entre los asientos, con la cara cerca del suelo, porque les han dicho que esperen. Algunos extranjeros no entienden las instrucciones. Seis minutos. La sobrecargo jefe ha cruzado la cabina hacia atrás con un megáfono y una linterna. Llega a las puertas del medio y avisa: delante hay salida. Empiezan a moverse hacia delante unos ciento cuarenta pasajeros que estaban atrás. Siete minutos y medio. En la última puerta de la izquierda, la tripulante vuelve a mirar por la ventanilla. Los bomberos han bajado el fuego de ese lado. No hay llamas donde caería el tobogán. Nadie se lo ordena. Lo decide ella. Abre la puerta. El tobogán queda muy empinado y mucha gente se cae al llegar abajo. Ahí se produce el único herido grave de la evacuación: un pasajero que se rompe una costilla. Por esa puerta salen unas treinta personas. Diez minutos y dieciséis segundos. El comandante recorre el avión hasta el fondo. Ya hay fuego en el suelo, cerca de las puertas del medio. No queda nadie. Sale el último, por la puerta de atrás. Trescientas setenta y nueve personas fuera. Un herido grave y cuatro leves."
+ },
+ {
+  "id": "H05",
+  "filas": [
+   [
+    105,
+    "Los bomberos del aeropuerto empezaron a echar agua entre cuatro y cinco minutos después de recibir la orden."
+   ],
+   [
+    106,
+    "Cuando llegaron por el lado oeste, ya había más de cien pasajeros fuera."
+   ],
+   [
+    107,
+    "El fuego entra en la cabina pasadas las seis. A las seis y diez sale por el techo. Unos cincuenta minutos después de pararse, la cola se rompe."
+   ],
+   [
+    108,
+    "Del A trescientos cincuenta no queda casi nada."
+   ],
+   [
+    109,
+    "Fuera, el problema es otro: saber quién ha salido. El punto de reunión no se fija hasta unos treinta y cinco minutos después del choque."
+   ],
+   [
+    110,
+    "Un grupo de dieciocho personas que había salido por la puerta de atrás se queda aislado detrás del avión. Lo guían dos empleados de la aerolínea que viajaban como pasajeros."
+   ],
+   [
+    111,
+    "Y la confirmación de que las trescientas setenta y nueve personas están vivas y localizadas llega a las nueve menos cuarto de la noche. Tres horas después."
+   ]
+  ],
+  "prompt": "[measured, documentary tone] Los bomberos del aeropuerto empezaron a echar agua entre cuatro y cinco minutos después de recibir la orden. Cuando llegaron por el lado oeste, ya había más de cien pasajeros fuera. El fuego entra en la cabina pasadas las seis. A las seis y diez sale por el techo. Unos cincuenta minutos después de pararse, la cola se rompe. Del A trescientos cincuenta no queda casi nada. Fuera, el problema es otro: saber quién ha salido. El punto de reunión no se fija hasta unos treinta y cinco minutos después del choque. Un grupo de dieciocho personas que había salido por la puerta de atrás se queda aislado detrás del avión. Lo guían dos empleados de la aerolínea que viajaban como pasajeros. Y la confirmación de que las trescientas setenta y nueve personas están vivas y localizadas llega a las nueve menos cuarto de la noche. Tres horas después."
+ },
+ {
+  "id": "H06",
+  "filas": [
+   [
+    112,
+    "Lo que he contado sale de un borrador. La comisión japonesa no busca culpables: su trabajo es entender qué pasó para que no se repita."
+   ],
+   [
+    113,
+    "Este borrador recoge los hechos. El análisis y las causas llegarán en el informe final, después de una audiencia pública el veinte de enero."
+   ],
+   [
+    114,
+    "Pero hay algo que ya ha cambiado. En abril de dos mil veintiséis, la comisión avisó a la autoridad de aviación de que esos megáfonos no tenían alcance suficiente."
+   ],
+   [
+    115,
+    "Ese mismo día, la autoridad pidió a las aerolíneas megáfonos más potentes y otras formas de comunicarse dentro del avión."
+   ],
+   [
+    116,
+    "Ocho puertas. Tres abiertas. Una de ellas, abierta porque una tripulante decidió por su cuenta que ya se podía."
+   ],
+   [
+    117,
+    "Y trescientas setenta y nueve personas que salieron sin poder escuchar a nadie."
+   ],
+   [
+    118,
+    "Si quieres ver otra noche en la que la información no llegó a quien la necesitaba, te dejo aquí otra historia del canal."
+   ]
+  ],
+  "prompt": "[measured, documentary tone] Lo que he contado sale de un borrador. La comisión japonesa no busca culpables: su trabajo es entender qué pasó para que no se repita. Este borrador recoge los hechos. El análisis y las causas llegarán en el informe final, después de una audiencia pública el veinte de enero. Pero hay algo que ya ha cambiado. En abril de dos mil veintiséis, la comisión avisó a la autoridad de aviación de que esos megáfonos no tenían alcance suficiente. Ese mismo día, la autoridad pidió a las aerolíneas megáfonos más potentes y otras formas de comunicarse dentro del avión. Ocho puertas. Tres abiertas. Una de ellas, abierta porque una tripulante decidió por su cuenta que ya se podía. Y trescientas setenta y nueve personas que salieron sin poder escuchar a nadie. Si quieres ver otra noche en la que la información no llegó a quien la necesitaba, te dejo aquí otra historia del canal."
+ }
+]
