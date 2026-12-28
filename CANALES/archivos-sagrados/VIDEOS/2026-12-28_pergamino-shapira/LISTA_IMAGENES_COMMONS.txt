@@ -1,0 +1,40 @@
+LISTA DE IMÁGENES DE WIKIMEDIA COMMONS · SHAPIRA (para Christian)
+=================================================================
+Desde aquí Commons responde 429 (bloqueado), así que no he podido comprobar los
+nombres exactos de los archivos. Por eso doy lo que hay que buscar y la licencia
+que tiene que tener. Ninguna es imprescindible: si una no llega, el vídeo usa su
+sustituto (columna «SI NO LLEGA»).
+
+Cómo pasármelas: descarga el archivo original, renómbralo con el nombre de la
+columna «GUARDAR COMO» (la extensión da igual) y súbelo a la carpeta del proyecto
+en Drive. Copia también el enlace a su página de Commons, porque lo necesito para
+los créditos.
+
+Licencias válidas: dominio público, CC0, CC BY o CC BY-SA. NO valen las «fair use»,
+las de agencia ni las que no indiquen licencia.
+
+ #  GUARDAR COMO        BUSCAR EN COMMONS                          LICENCIA           SI NO LLEGA
+ 1  Shapira_retrato     "Moses Wilhelm Shapira" (foto de él)        DP (s. XIX)        carpeta con su ficha, sin cara
+ 2  Shapira_facsimil    "Shapira scroll" / "Shapira strips";        DP (1883)          ficha con la traducción del
+                        el facsímil o los dibujos de Ginsburg                          mandamiento
+ 3  Clermont_Ganneau    "Charles Clermont-Ganneau" (retrato)        DP                 ficha con su veredicto
+ 4  Ginsburg_retrato    "Christian David Ginsburg" (retrato)        DP                 ficha con su veredicto
+ 5  Moabitica_dibujos   "Moabitica" / "Moabite pottery" (láminas    DP                 foto del museo de Berlín
+                        de la cerámica falsa, años 1870)                               (LoC, ya la tengo)
+ 6  Mesha_Louvre        "Mesha Stele" Louvre (foto actual)          CC BY / CC BY-SA   réplica de la estela (Matson,
+                                                                                       LoC, ya la tengo)
+ 7  Punch_1883          "Punch 1883 Shapira" (la viñeta del 8 de    DP                 ficha con la cita y su contexto
+                        septiembre de 1883). Solo se verá la
+                        cabecera o un detalle, como contexto.
+ 8  Wadi_Mujib          "Wadi Mujib" (foto del cañón)               CC BY / CC BY-SA   litografía del mar Muerto
+                                                                                       hacia Moab, 1839 (CMA, CC0,
+                                                                                       ya la tengo)
+
+PRIORIDAD: 2 (facsímil) > 1 (retrato) > 3 y 4 > el resto.
+Plazo útil: antes del 30/12 a las 20:00. Después monto con los sustitutos.
+
+Notas:
+- Si en la página del archivo pone un autor (CC BY / CC BY-SA), lo citaré tal cual
+  en CREDITOS_IMAGEN.txt y en la descripción.
+- No hacen falta fotos de Dershowitz, Hendel, Richelle ni Rollston. Por norma no
+  saldrán fotos de personas vivas: irán en fichas.
