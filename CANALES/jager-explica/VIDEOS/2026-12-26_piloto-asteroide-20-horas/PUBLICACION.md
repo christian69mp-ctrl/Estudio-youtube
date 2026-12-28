@@ -1,6 +1,14 @@
-# PUBLICACIÓN — Piloto «Te avisan: un asteroide caerá en España dentro de 20 horas» (v10)
+# PUBLICACIÓN — «Un asteroide va a caer en España. Tienes 20 horas» (piloto Jager Explica)
 
-Estado: **listo para revisión, NO publicar ni programar**. Operaciones aprobó la v10 el 27/12/2026 y se la ha enviado a Christian. Falta su «APROBADO» (D-058). Título y miniaturas los decide Operaciones (D-053).
+Estado: **aprobado por Christian (D-ESTUDIO-065, 28/12/2026)**. Sale el **viernes 01/01/2027 a las 19:00 (Europe/Madrid)** y **lo sube Christian**. Desde este chat no se publica ni se programa nada.
+
+- **Título definitivo:** Un asteroide va a caer en España. Tienes 20 horas (49 caracteres)
+- **Miniatura A:** «¿DÓNDE CAE?», el globo con la franja roja sobre la península: `ESTUDIO/MINIATURAS_PILOTOS/01_Explica_A_DONDE_CAE.jpg`
+- **Miniatura B:** «PASÓ EN 2008», la bola de fuego sobre Madrid al atardecer: `ESTUDIO/MINIATURAS_PILOTOS/02_Explica_B_PASO_EN_2008.jpg`
+- Las dos van en «Probar y comparar» de YouTube Studio.
+- **Observaciones de Explica sobre las miniaturas** (avisadas a Operaciones; la decisión no es de este chat):
+  - La A es un fotograma del vídeo y conserva el contador «H−15:00» arriba a la izquierda. Es pequeño, pero se puede recortar.
+  - La B junta «PASÓ EN 2008» con una bola de fuego sobre Madrid, cuando lo de 2008 (2008 TC3) cayó en Sudán. Puede leerse como «pasó en Madrid en 2008». Además, la imagen es sintética (D-ESTUDIO §6: no se presenta como foto real del suceso). Propuesta: «YA PASÓ» o «PASÓ EN SUDÁN», o una escena del desierto.
 
 - Vídeo para programar: `SALIDA/PILOTO_ASTEROIDE_FINAL_SIN_SUBS.mp4` (v10 final **sin subtítulos grabados**, decisión de Christian del 28/12/2026; 12:13, −14,1 LUFS; mismo audio y voz que la v10). Subido a vidIQ el 28/12/2026 con uploadId `80f8f8a4-6a90-4ca2-b384-bea51c4121fe`. El enlace directo firmado se envió a Muse por mensaje y no se guarda en el repo (D-054). Comprobado: 0 planos quietos de más de 4 s, sin ruido, −14,1 LUFS, franja inferior limpia (ningún rótulo depende de ella).
 - Cambios desde la v10 aprobada, además de quitar los subtítulos: más movimiento en 5 planos que se quedaban quietos sin la capa de subtítulos; y los rótulos «MINOR PLANET CENTER» y «ESA · DEFENSA PLANETARIA» pasan a cartela sobre cielo neutro. Antes iban sobre la antena de Goldstone y sobre una foto de España, y daban a entender un lugar falso.
@@ -9,15 +17,15 @@ Estado: **listo para revisión, NO publicar ni programar**. Operaciones aprobó 
 - Créditos completos: `SALIDA/CREDITOS_IMAGEN.txt`. Un resumen va en la descripción, y la tarjeta final de 4,5 s los muestra.
 
 ## [PENDIENTE] antes de cerrar la ficha
-- **Título y miniaturas (Operaciones, 27/12/2026):** TÍTULO «Tienes 20 HORAS: un asteroide cae en España» (43 caracteres) · MINIATURA A «PASÓ EN 2008» (bola de fuego sobre Madrid; principal) · MINIATURA B «ALÉJATE» (silueta en el ventanal con un destello). Prompts en ESTUDIO/PROMPTS_GEMINI_MINIATURAS_PILOTOS.md. Las imágenes las hace Christian.
-- **Fecha y hora de publicación:** las decide Christian.
+- ~~Título y miniaturas del 27/12/2026 («Tienes 20 HORAS: un asteroide cae en España» · A «PASÓ EN 2008» · B «ALÉJATE»)~~: **sustituidos** el 28/12/2026 por los de D-ESTUDIO-065 (arriba).
+- ~~Fecha y hora~~: viernes 01/01/2027 a las 19:00, la sube Christian (D-ESTUDIO-065).
 - **Lista de reproducción y vídeo de la pantalla final:** por confirmar. La tarjeta final dice «Próximo experimento: muy pronto».
 - **Dos fuentes que no he podido abrir desde aquí:** la red del entorno no permite neo.ssa.esa.int ni www.esa.int. El enlace de la ESA NEOCC es su portal oficial, pero no lo he vuelto a comprobar hoy. Las páginas de Wikipedia son las que se usaron en la tabla de veracidad del guion (DOC3), consultadas el 26/12/2026.
 
 ## Capítulos (marcas reales de la v10, sacadas del plan de montaje)
 Cumplen los requisitos de YouTube: el primero en 0:00, 10 capítulos, todos de más de 10 s.
 ```
-0:00 Te avisan: 20 horas
+0:00 Tienes 20 horas
 0:52 El punto de luz
 1:40 Ya ha pasado
 3:04 La franja roja
@@ -36,7 +44,7 @@ Son las tres de la mañana y una alerta dice que un asteroide va a caer en Espa�
 Es un experimento mental: el aviso, Lucía y la cuenta atrás son ficción. Todo lo demás es real. Ya ha pasado con avisos de horas (2008 TC3 en Sudán, 2023 CX1 en Normandía, 2024 XA1 en Siberia), y ya ha pasado sin aviso (Cheliábinsk, 2013). Lo que se imagina va en condicional, y cada cifra tiene fuente abajo.
 
 Capítulos:
-0:00 Te avisan: 20 horas
+0:00 Tienes 20 horas
 0:52 El punto de luz
 1:40 Ya ha pasado
 3:04 La franja roja
@@ -79,7 +87,7 @@ asteroide, asteroide España, defensa planetaria, 2008 TC3, Cheliábinsk, que pa
 - Idioma: español (España).
 - Marca de agua: **no va en el vídeo**. Christian la pone desde YouTube Studio.
 - Comentario fijado (propuesta):
-  > Si mañana a las 3 de la mañana te llega esa alerta, ¿qué es lo primero que harías? 👇 (La respuesta correcta está en el minuto 11:37.)
+  > Te avisan: un asteroide va a caer en España y tienes 20 horas. ¿Qué es lo primero que harías? 👇 (La respuesta correcta está en el minuto 11:37.)
 
 ## Comprobación de los datos de la descripción
 - 2008 TC3, Sentry: página de CNEOS abierta y citada en DOC5_TRAMO_EXTRA.md. Enlaces comprobados hoy (HTTP 200).
