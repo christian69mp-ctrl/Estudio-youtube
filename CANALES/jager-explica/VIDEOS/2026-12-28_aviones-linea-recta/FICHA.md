@@ -112,3 +112,28 @@ Son objetivos que nos ponemos, no algo que se pueda prometer (CLAUDE.md §1). Si
   - el logo, después del gancho;
   - ningún plano estático de más de 3 s antes del segundo 30.
 - **Duración media ≥ 40 %:** el mapa de retención de arriba, con un re-gancho como mucho cada 60 s, y la explicación después del 50 %.
+
+## D-ESTUDIO-078 (28/12) · sustituye a los objetivos de D-077
+**Objetivos:** CTR ≥ 10 % a las 24 h · ≥ 80 % a los 30 s · duración media ≥ 50 %. Son metas, no promesas.
+**Este vídeo solo se publica si pasa TODAS las pruebas:** D-075, D-076, D-077 y D-078.
+
+**Gancho nuevo** (aplicado en `AUDIO/bloques.json`; tiempos de voz estimados a 160 ppm):
+| t | Voz | Imagen |
+|---|---|---|
+| 0,0 | «Este avión no vuela en línea recta. Y aun así, va por el camino más corto.» (la promesa del título, más fuerte) | **Fotograma 1 = miniatura A** (mapa, curva amarilla al Polo, recta roja, avión) sin el texto «¿RECTO?». Pasa a la pantallita del avión |
+| 6,0 | «Si alguna vez has mirado la pantallita en un vuelo largo… ¿por qué vamos tan al norte?» (**pregunta abierta**) | Pantallita con la ruta curva |
+| 13,5 | «Mira: de Madrid a Tokio, la línea sube hasta el círculo polar.» | 3D: el globo y el punto que sube |
+| 19,5 | «El que se equivoca es tu mapa.» | Mapa plano, pop |
+| 22,1 | «Su "recta" sería 1.801 kilómetros más larga.» (**dato que asombra**) | Recta roja y contador +1.801 km |
+| 24,8 | «Y ese mapa, el de tu móvil, te engaña con algo más.» | Groenlandia «inflándose», de un vistazo |
+| 29,2 | «Al final sabrás cuánto te engaña desde España… y por qué.» (**qué gana el espectador**) | Rutas desde Madrid en abanico |
+| ~33 | **Logo** (1,5 s), justo después del gancho | |
+
+**Reglas del montaje (de 0 a 30 s):**
+- voz y sonido desde el fotograma 1, sin fundido de entrada;
+- un cambio visual cada 2-3 s, con «pop» en cada corte;
+- nada de «Hola», «Bienvenidos», «Hoy vamos a ver» ni el nombre del canal antes del 0:30 (comprobado en el texto).
+
+**Corrección a la lista de D-077:** «El que se equivoca es tu mapa» queda en el segundo ~20, no antes del 15. El dato que asombra llega en el 22.
+
+**Cifras:** texto de 9.439 caracteres (unos 4.720 créditos). Voz estimada en 10:42; la explicación empieza en el 5:38, el 53 %.
