@@ -877,3 +877,4 @@ Reparto asignado:
 - **28/12 · D-071:** misma voz que en el piloto de cada canal. Avisados los 6 chats.
 - **Redsys v6 (6:54, sin subtítulos grabados) enviado a Christian** para hoy a las 19:00, con el .srt y las miniaturas A «¿LA TUYA?» / B «CVV INCLUIDO». Descripción en su PUBLICACION.md.
 - **Redsys:** Christian pide «el que ya teníamos terminado». Se le envía la v5 PELÍCULA + LOGO ORIGINAL (la de la hoja «USAR ESTE» en Drive, con gancho 3D), recodificada a 188 MB. El audio es idéntico al de la v6, así que vale SUBTITULOS_v6.srt.
+- **Aviación · Solo en la cabina:** Christian sube SOLO la miniatura «¿Y EL COMANDANTE?» («la otra es muy mala»). Sin prueba A/B. [APRENDIZAJE] Las miniaturas de render 3D propio de la puerta no le convencen; para las próximas, más imagen de cabina o persona y menos objeto.
