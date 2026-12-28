@@ -623,3 +623,13 @@
   3. **Retención:** ¿lo vería yo entero sin salirme? Se marca el segundo exacto en que alguien se iría y qué lo retiene: gancho, pista abierta, payoff después del 50 %.
   4. **Competencia:** qué hace el ganador del tema que nosotros no, y qué hacemos mejor. Copiar el patrón, no las palabras.
 - Si alguna respuesta no es un SÍ claro, **la fase no pasa** y se rehace. Operaciones lo comprueba antes de aprobar.
+
+## D-ESTUDIO-076 · 28/12/2026 · Sin caídas de retención después del minuto 1; diseñado para suscripción y comentarios
+- **Qué (Christian):** «Asegúrate de que a partir del minuto tampoco haya una caída grande de retención… Debe incitar a querer ver el vídeo, debe gustar, deben suscribirse, deben comentar.»
+- **Reglas de guion y montaje, en todos los canales:**
+  1. **Mapa de retención en la ficha:** cada 45-60 s hay un re-gancho (pregunta abierta, avance de lo que viene o giro). No puede haber más de 60 s seguidos sin una nueva promesa.
+  2. **Bucles abiertos apilados:** antes de cerrar uno, se abre el siguiente. Nunca se cierran todos a la vez antes del final.
+  3. **Del minuto 1 al 3** (la caída típica): nada de contexto largo, biografía, listas ni aviso legal. El contexto entra como respuesta a una pregunta que el espectador ya tiene.
+  4. **Suscripción:** una sola petición, natural y ligada a la promesa del canal, después de entregar un dato fuerte (hacia el 40-60 %, nunca en el primer minuto) y en la pantalla final.
+  5. **Comentarios:** una pregunta de opinión concreta y fácil de contestar (dos opciones, o «¿tú qué harías?»), dicha en voz al final y fijada como comentario. Opcional: una pregunta intermedia que haga «votar».
+  6. **Antes de entregar:** prueba del espectador sobre el montaje (D-075) marcando en la hoja de contactos el segundo exacto de cada posible caída y cómo se ha arreglado.
