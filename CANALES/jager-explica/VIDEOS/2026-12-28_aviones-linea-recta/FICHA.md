@@ -120,7 +120,7 @@ Son objetivos que nos ponemos, no algo que se pueda prometer (CLAUDE.md §1). Si
 **Gancho nuevo** (aplicado en `AUDIO/bloques.json`; tiempos de voz estimados a 160 ppm):
 | t | Voz | Imagen |
 |---|---|---|
-| 0,0 | «Este avión no vuela en línea recta. Y aun así, va por el camino más corto.» (la promesa del título, más fuerte) | **Fotograma 1 = miniatura A** (mapa, curva amarilla al Polo, recta roja, avión) sin el texto «¿RECTO?». Pasa a la pantallita del avión |
+| 0,0 | «Esta línea no es recta. Y aun así, es el camino más corto.» (la promesa del título, más fuerte; cambiada por veracidad: los vuelos reales no siguen la línea más corta, Operaciones 28/12) | **Fotograma 1 = miniatura A** (mapa, curva amarilla al Polo, recta roja, avión) sin el texto «¿RECTO?». Pasa a la pantallita del avión |
 | 6,0 | «Si alguna vez has mirado la pantallita en un vuelo largo… ¿por qué vamos tan al norte?» (**pregunta abierta**) | Pantallita con la ruta curva |
 | 13,5 | «Mira: de Madrid a Tokio, la línea sube hasta el círculo polar.» | 3D: el globo y el punto que sube |
 | 19,5 | «El que se equivoca es tu mapa.» | Mapa plano, pop |
@@ -137,3 +137,4 @@ Son objetivos que nos ponemos, no algo que se pueda prometer (CLAUDE.md §1). Si
 **Corrección a la lista de D-077:** «El que se equivoca es tu mapa» queda en el segundo ~20, no antes del 15. El dato que asombra llega en el 22.
 
 **Cifras:** texto de 9.439 caracteres (unos 4.720 créditos). Voz estimada en 10:42; la explicación empieza en el 5:38, el 53 %.
+- **28/12 · Guion CERRADO por Operaciones** (pasa la prueba del espectador). Solo falta contrastarlo esta noche con los ganchos de la competencia.
