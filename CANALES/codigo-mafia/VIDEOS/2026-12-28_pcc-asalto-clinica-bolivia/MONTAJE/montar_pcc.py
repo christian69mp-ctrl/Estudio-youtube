@@ -138,9 +138,24 @@ def tabla_lut():
     return np.clip(c * 255, 0, 255).astype(np.uint8).reshape(-1, 3)
 
 
-def aplicar_lut(a):
-    q = (np.clip(a, 0, 255).astype(np.uint8) >> 2).astype(np.int32)
-    return tabla_lut()[(q[..., 2] << 12) | (q[..., 1] << 6) | q[..., 0]]
+def aplicar_lut(a, k=0.90, hal=0.22):
+    a8 = np.clip(a, 0, 255).astype(np.uint8); q = (a8 >> 2).astype(np.int32)
+    out = tabla_lut()[(q[..., 2] << 12) | (q[..., 1] << 6) | q[..., 0]].astype(np.float32) * k + a8.astype(np.float32) * (1 - k)
+    # halation: altas luces a 1/4 -> tinte cálido -> desenfoque -> «screen»
+    pe = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).resize((W // 4, H // 4), Image.BILINEAR)
+    b = np.asarray(pe).astype(np.float32) / 255; L = b.mean(axis=2, keepdims=True)
+    gl = np.clip((L - 0.72) / 0.28, 0, 1) * b * np.array([1.0, 0.55, 0.30])
+    gl = np.asarray(Image.fromarray((gl * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(6)).resize((W, H), Image.BILINEAR)).astype(np.float32) / 255
+    o = out / 255; o = 1 - (1 - o) * (1 - gl * hal)
+    return np.clip(o * 255, 0, 255).astype(np.uint8)
+
+
+@functools.lru_cache(maxsize=1)
+def mascara_vineta(fuerza=0.30):
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32)
+    r = np.sqrt(((x + 0.5) / W * 2 - 1) ** 2 + ((y + 0.5) / H * 2 - 1) ** 2) / np.sqrt(2)
+    t = np.clip((r - 0.30) / 0.70, 0, 1)
+    return (1 - fuerza * (t * t * (3 - 2 * t)))[..., None]
 
 
 def grade(fr, g):
@@ -293,7 +308,7 @@ PLAN = {
     6: [Gx(lambda u: G.mapa(u, MAPA_SA, MAPA_BO, pins=[('SANTA CRUZ', G.ROJO)], etiquetas=[('BOLIVIA', -64.5, -13.5, G.BL), ('BRASIL', -53, -12, G.GR)]))],
     7: [Gx(lambda u: G.mapa(u, MAPA_BO, (-63.2, -17.8, 12), pins=[('CLÍNICA', G.ROJO)]), ov=[chip(None, 'Clínica Las Américas · Santa Cruz de la Sierra')])],
     8: [Gx(monitor)], 9: [C('TACTICO', R=True, mov='punch')], 10: [C('ARMAS', R=True)], 11: [C('HABITACION_HOSP', R=True)],
-    12: [C('ESPOSAS', R=True)], 13: [C('POLICIA_N', ov=[chip('7', 'policías custodiaban al detenido', 'Ministro Oviedo (La Razón, Unitel)')])], 14: [C('LINTERNA', R=True, mov='punch')],
+    12: [C('ESPOSAS', R=True)], 13: [C('POLICIA_N', file='POLICIA_N_340967.mp4', ov=[chip('7', 'policías custodiaban al detenido', 'Ministro Oviedo (La Razón, Unitel)')])], 14: [C('LINTERNA', R=True, mov='punch')],
     15: [Gx(lambda u: G.red(u, ['CLÍNICA', '¿PARA QUIÉN?'], [], tapada=['¿PARA QUIÉN?'], nueva='¿PARA QUIÉN?'))],
     16: [Gx(lambda u: G.red(u, ['CLÍNICA', 'ENGRI'], [('CLÍNICA', 'ENGRI')], tapada=['ENGRI'], nueva='ENGRI'))],
     17: [C('PRISION', g='e', ov=[tit('NACIÓ DENTRO DE UNA CÁRCEL', size=110, y=420)])],
@@ -422,11 +437,11 @@ PLAN = {
     189: [C('AVION'), Gx(lambda u: G.mapa(u, (-65, 8, 70), (-65, 8, 70), rutas=[(['SANTA CRUZ', 'VIRGINIA'], G.AM, 0.05, 0.6)], pins=[('VIRGINIA', G.AM)]), ov=[chip(None, 'Llevado a EE. UU., acusado de blanqueo', 'DEA y Fiscalía federal (EDVA)')])],
     190: [Gx(lambda u: G.calendario(G.fondo_noche().copy(), u, '07', 'DICIEMBRE', '2026', 'EL ASALTO')), C('PASILLO_HOSP', R=True)],
     191: [Gx(lambda u: G.mapa(u, (-45, -15, 40), (-20, 15, 80)), ov=[lambda i, u: G.capitulo(i, u, 7, 'DESTINO: EUROPA')])],
-    192: [Gx(lambda u: G.mapa(u, (-20, 15, 80), (-20, 15, 80), pins=[('SANTOS', G.AM)]))],
+    192: [Gx(lambda u: G.mapa(u, (-20, 15, 80), (-20, 15, 80), pins=[('SANTOS', G.AM)], etiquetas=[('BRASIL', -52, -10, G.GR), ('EUROPA', 12, 50, G.GR), ('OCÉANO ATLÁNTICO', -32, 12, G.GR), ('ÁFRICA', 18, 8, G.GR)]))],
     193: [C('PUERTO', ov=[chip(None, 'Puerto de Santos (São Paulo)')])],
     194: [Gx(lambda u: G.mapa(u, (-20, 15, 80), (-20, 15, 80), rutas=[(['SANTOS', 'AMBERES'], G.AM, 0.05, 0.7)], pins=[('SANTOS', G.AM)]), ov=[chip(None, 'Uno de los principales puntos de salida hacia la UE', 'Europol')])],
     195: [Gx(lambda u: G.mapa(u, (-20, 15, 80), (0, 45, 28), rutas=[(['SANTOS', 'AMBERES'], G.AM, 0, 0)], pins=[('AMBERES', G.AM)]))],
-    196: [Gx(lambda u: G.mapa(u, (0, 45, 28), (-20, 15, 80), rutas=[(['SANTOS', 'AMBERES'], (120, 120, 120), 0, 0)]))],
+    196: [Gx(lambda u: G.mapa(u, (0, 45, 28), (-20, 15, 80), rutas=[(['SANTOS', 'AMBERES'], (120, 120, 120), 0, 0)], etiquetas=[('BRASIL', -52, -10, G.GR), ('EUROPA', 12, 50, G.GR), ('OCÉANO ATLÁNTICO', -32, 12, G.GR), ('ÁFRICA', 18, 8, G.GR)]))],
     197: [Gx(lambda u: G.mapa(u, (-20, 15, 80), (-15, 30, 50), rutas=[(['SANTOS', 'LISBOA'], G.ROJO, 0.05, 0.5), (['SANTOS', 'ESPAÑA'], G.ROJO, 0.4, 0.9)], pins=[('LISBOA', G.ROJO), ('ESPAÑA', G.ROJO)]), ov=[chip(None, 'Rutas desplazadas hacia Portugal y España', 'InSight Crime')])],
     198: [C('LISBOA', ov=[chip(None, 'Decenas de miembros del PCC identificados en Portugal', 'Fiscales brasileños (prensa portuguesa)')])],
     199: [Gx(lambda u: G.balanza(G.fondo_expediente().copy(), u, 'TRÁFICO ✖', 'DINERO ✔', 'Policía antidroga portuguesa, según la prensa'))], 200: [Gx(lambda u: G.balanza(G.fondo_expediente().copy(), 1, 'TRÁFICO ✖', 'DINERO ✔', 'Policía antidroga portuguesa, según la prensa'))],
@@ -442,8 +457,8 @@ PLAN = {
     203: [C('PASILLO_HOSP', R=True)], 204: [C('PASILLO_HOSP', R=True, ov=[tit('¿QUIÉN MANDA A 30 HOMBRES?', size=110)])],
     205: [Gx(lambda u: G.red(u, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4]))],
     206: [Gx(lambda u: G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], titulo='LA LÓGICA DE UNA RED'))],
-    207: [C('SANTACRUZ', ov=[chip(None, 'Amigos do Estado: facción de Goiás (Brasil)', 'Aliada del PCC y de la red de Marset, según las autoridades')])],
-    208: [Gx(lambda u: G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI']))],
+    207: [Gx(lambda u: G.mapa(u, MAPA_SA, (-56, -16.5, 26), pins=[('GOIÂNIA', G.AM), ('SANTA CRUZ', G.ROJO)], etiquetas=[('GOIÁS (BRASIL)', -49.6, -13.6, G.AM), ('BOLIVIA', -64.5, -13.5, G.GR)]), ov=[chip(None, 'Amigos do Estado: facción de Goiás (Brasil)', 'Aliada del PCC y de la red de Marset, según las autoridades')])],
+    208: [C('PUERTO', ov=[sel('RUTAS · CONTACTOS · SEGURIDAD', G.AM)])],
     209: [Gx(lambda u: G.sello(G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI']), u, 'RECUPERAR', G.AM))],
     210: [Gx(lambda u: G.sello(G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI']), u, '¿O CALLAR? · HIPÓTESIS', G.ROJO))],
     211: [Gx(lambda u: G.linea_tiempo(G.fondo_expediente().copy(), u, [('1993', 'Nace en una celda'), ('2006', 'Para São Paulo'), ('2026', 'Asalto en Bolivia')], foco=2))],
@@ -504,7 +519,7 @@ def render_fila(k):
             if stg: img = G.con_logo(img, min(1, k_frame / 6), 360)
             if logo_n and k_frame >= n - logo_n: img = G.con_logo(img, min(1, (k_frame - (n - logo_n)) / 8), 520)
             if o == 60 and j == 0 and q < 2: img = Image.new('RGB', (W, H), (255, 245, 230))   # fogonazo de 2 fotogramas, sin sangre
-            enc.stdin.write(img.convert('RGB').tobytes()); k_frame += 1
+            enc.stdin.write((np.asarray(img.convert('RGB'), np.float32) * mascara_vineta()).astype(np.uint8).tobytes()); k_frame += 1
     enc.stdin.close(); enc.wait(); os.replace(out + '.tmp.mp4', out)
     return out
 
@@ -656,14 +671,14 @@ def audio():
     print('mezcla', round(dur, 1), 's · SFX', len(ev), '· auditoría', au.returncode, au.stdout.strip().splitlines()[-1:])
 
 
-def final(nombre='pcc_bolivia_v8.mp4'):
+def final(nombre='pcc_bolivia_v9.mp4'):
     lst = os.path.join(FIL, 'lista.txt')
     open(lst, 'w').write(''.join(f"file '{os.path.join(FIL, f'r_{k:03d}.mp4')}'\n" for k in range(len(R3))) + f"file '{os.path.join(FIL, 'r_final.mp4')}'\n")
     crudo = os.path.join(FIL, 'crudo.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', crudo], check=True)
     pre = os.path.join(FIL, 'pre.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', crudo, '-i', os.path.join(SAL, 'mezcla.wav'),
-                    '-vf', "vignette=PI/5,noise=alls=5:allf=t+u",
+                    '-vf', "noise=alls=6:allf=t+u",
                     '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', '-ar', '48000', '-shortest', pre], check=True)
     m = subprocess.run(['ffmpeg', '-hide_banner', '-i', pre, '-vn', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
     js = json.loads(m[m.rindex('{'):m.rindex('}') + 1])
