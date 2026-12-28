@@ -107,7 +107,7 @@ P = [
 ('GRAF', 'Cifra «26 AÑOS» tecleada en lacre', '26 AÑOS', 'tecleado', 'máquina'),
 ('BANCO', 'sala de vistas vacía (banco) · CAPA propia: Ficha «M.C.» con sello «NO PUEDE ACUSAR»', '', 'sello', 'golpe'),
 ('ANIM', 'Línea temporal completa 2001→2005→2020→2023→2025→2027; se detiene en 20·09–15·10·2027', '20·09 → 15·10·2027', 'la línea entera se recorre', 'reloj que se detiene'),
-('BANCO', 'Sala de vistas vacía (como el gancho), ahora con 9 sillas del jurado en foco', 'EL JURADO', 'rack focus a las sillas', 'silencio'),
+('BANCO', 'Sala de vistas vacía (como el gancho), ahora con la bancada del jurado en foco (sin número de sillas)', 'EL JURADO', 'rack focus a las sillas', 'silencio'),
 ('REC', 'Jersey en bolsa, macro', 'ADN: SÍ', 'push-in', 'golpe suave'),
 ('ANIM', 'Interrogantes ¿CÓMO? ¿CUÁNDO? sobre el jersey', '¿CÓMO? ¿CUÁNDO?', 'aparecen', 'piano'),
 ('BANCO', 'sala de vistas vacía (banco) · CAPA propia: La nota del margen «¿quién lo escribió?» + «¿por qué?» vuelven al centro', '¿Y POR QUÉ?', 'la nota crece', 'pluma'),

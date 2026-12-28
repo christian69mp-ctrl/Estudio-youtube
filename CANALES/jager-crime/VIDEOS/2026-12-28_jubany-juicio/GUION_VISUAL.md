@@ -204,7 +204,7 @@ patio de luces de noche · azotea de edificio de viviendas de noche · sala de v
 | 9:53.6 | La hermana de Montserrat Careta quiso personarse en la causa. La Audiencia se lo negó. | **BANCO** | sala de vistas vacía (banco) · CAPA propia: Ficha «M.C.» con sello «NO PUEDE ACUSAR» |  | sello | golpe |
 | 9:59.9 | El 15 de diciembre se fijan las fechas: del 20 de septiembre al 15 de octubre de 2027, en la Audiencia de Barcelona. | **ANIM** | Línea temporal completa 2001→2005→2020→2023→2025→2027; se detiene en 20·09–15·10·2027 | 20·09 → 15·10·2027 | la línea entera se recorre | reloj que se detiene |
 | 10:09.6 | *[silencio 0.8 s (música fuera)]* | NEGRO | | | | |
-| 10:10.4 | Allí, un jurado tendrá que responder a la pregunta del principio. | **BANCO** | Sala de vistas vacía (como el gancho), ahora con 9 sillas del jurado en foco | EL JURADO | rack focus a las sillas | silencio |
+| 10:10.4 | Allí, un jurado tendrá que responder a la pregunta del principio. | **BANCO** | Sala de vistas vacía (como el gancho), ahora con la bancada del jurado en foco (sin número de sillas) | EL JURADO | rack focus a las sillas | silencio |
 | 10:15.1 | No si había ADN en el jersey. Eso ya lo sabemos. | **REC** | Jersey en bolsa, macro | ADN: SÍ | push-in | golpe suave |
 | 10:19.8 | Sino cómo llegó. Y cuándo. | **ANIM** | Interrogantes ¿CÓMO? ¿CUÁNDO? sobre el jersey | ¿CÓMO? ¿CUÁNDO? | aparecen | piano |
 | 10:22.1 | Y lo que nadie ha explicado en veinticinco años: quién escribió el resto de las notas. Y por qué. | **BANCO** | sala de vistas vacía (banco) · CAPA propia: La nota del margen «¿quién lo escribió?» + «¿por qué?» vuelven al centro | ¿Y POR QUÉ? | la nota crece | pluma |
