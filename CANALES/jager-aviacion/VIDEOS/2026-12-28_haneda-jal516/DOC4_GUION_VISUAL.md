@@ -1,6 +1,6 @@
 # Doc 4 · Guion visual plano a plano — Haneda, JAL 516
 Canal: Jager Aviación | Proyecto: Haneda JAL 516 | Fase: 3 · guion visual (sobre el guion v1 aprobado, 28/12/2026) · Estado: **propuesto**
-Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 160 ppm: **12:12** con la pantalla final de 20 s. Se reajustan con la voz real (Pepe García).
+Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 160 ppm: **12:26** con la pantalla final de 20 s. Se reajustan con la voz real (Pepe García).
 
 ## Estilo (heredado del piloto aprobado, con dos recursos nuevos propios de este vídeo)
 - **Plano cenital del A350 (PL0-PL7)**: 8 puertas y 379 puntos que se mueven según las horas del borrador (p. 131-145). Es el hilo visual del vídeo. 2D limpio con la paleta del canal, no 3D de maqueta (AP-JA-005).
@@ -61,6 +61,7 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 | PL5 | plano propio · la sobrecargo (punto con haz de linterna) recorre el pasillo hacia atrás |
 | PL6 | plano propio · L4 en verde; ~30 puntos salen por atrás |
 | PL7 | plano propio · el último punto (comandante) recorre el pasillo y sale por L4; cabina vacía |
+| PLR | plano propio · inserto silencioso de 1-2 s: las 8 puertas, 5 en rojo (recordatorio de la promesa) |
 | RADIO | gráfico propio · transcripción tipográfica de la frase de la torre, palabra a palabra, con onda |
 | RELOJ | gráfico propio · reloj de evacuación 00:00 → 10:16 (se integra sobre otros planos) |
 | RWY | Pixabay v396019 · aproximación al atardecer: encuadre cerrado sobre luces de pista y tren (sin librea visible) |
@@ -104,136 +105,140 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 | 15 | 1:12 | 8.2 | En una plataforma de Haneda espera un avión pequeño de la Guardia Costera japonesa, un turbohélice Dash 8. Seis tripulantes. | J_LUZ | DASH 8 · 6 A BORDO | cámara recorre el esquema del DHC-8 de la JTSB | corte | seco |
 | 16 | 1:20 | 5.2 | Su misión: llevar ayuda para los damnificados del terremoto al aeropuerto de Niigata. | MAPA | HANEDA → NIIGATA | arco de ruta prevista | zoom-mapa | whoosh_aire_02 (+0.0 s, -8 dB) |
 | 17 | 1:25 | 5.6 | Va con retraso. Una avería en el generador auxiliar lo ha retrasado cuarenta minutos. | CK | +40 MIN | punch-in 112 % | corte | impacto_seco_02 (+0.9 s, -8 dB) |
-| 18 | 1:31 | 5.7 | Tenía la salida prevista a las cuatro y cuarenta y cinco; ahora será a las cinco y veinticinco. | RWY | 16:45 → 17:25 | texto sobre el plano: la hora se tacha y cambia | corte | seco |
-| 19 | 1:36 | 6.8 | Mientras tanto, desde el norte, se acerca un Airbus A350 de Japan Airlines. Viene de Sapporo. | RWY2 | A350 · SAPPORO → TOKIO | luces de aterrizaje que se acercan (sin librea legible) | whip | whoosh_doppler_01 (+0.0 s, -8 dB) |
-| 20 | 1:43 | 4.3 | A bordo, trescientos sesenta y siete pasajeros y doce tripulantes. | J_ASIEN | 367 + 12 | barrido sobre el mapa de asientos de la JTSB | corte | seco |
-| 21 | 1:47 | 11.0 | En la cabina van tres pilotos: el comandante, que es instructor; un copiloto en formación, que es quien vuela el avión esa tarde; y un tercer piloto de seguridad en el asiento de observador. | PIL2 | 3 PILOTOS | siluetas de espaldas; tres etiquetas que entran | corte | foley_obturador_01 (+2.0 s, -12 dB) |
-| 22 | 1:58 | 4.1 | En la torre, una controladora lleva cinco aviones a la vez en esa pista. | J_TRAF | 5 AVIONES | los 5 aviones de la figura se iluminan uno a uno | corte | digital_bip_01 (+0.8 s, -12 dB) |
-| 23 | 2:03 | 9.8 | Tiene un plan: primero aterriza el Airbus y, en el hueco antes del siguiente, despega el avión de Guardacostas desde una calle de rodaje intermedia que se llama C5. | MAPA | 1) A350 ATERRIZA · 2) DASH 8 DESPEGA | dos flechas numeradas sobre el mapa; C5 se ilumina | continuo | seco |
-| 24 | 2:12 | 7.6 | Para que el plan funcione, el Dash 8 tiene que esperar en C5, antes de la pista, hasta que pase el Airbus. | MAPA | ESPERAR AQUÍ | línea de punto de espera en C5 parpadea | continuo | riser_tonal_01 (+2.5 s, -12 dB) |
+| 18 | 1:31 | 0.6 | — | CK | — | continuación | continuo | seco |
+| 19 | 1:31 | 6.8 | Mientras tanto, desde el norte, se acerca un Airbus A350 de Japan Airlines. Viene de Sapporo. | RWY2 | A350 · SAPPORO → TOKIO | luces de aterrizaje que se acercan (sin librea legible) | whip | whoosh_doppler_01 (+0.0 s, -8 dB) |
+| 20 | 1:38 | 4.3 | A bordo, trescientos sesenta y siete pasajeros y doce tripulantes. | J_ASIEN | 367 + 12 | barrido sobre el mapa de asientos de la JTSB | corte | seco |
+| 21 | 1:42 | 11.0 | En la cabina van tres pilotos: el comandante, que es instructor; un copiloto en formación, que es quien vuela el avión esa tarde; y un tercer piloto de seguridad en el asiento de observador. | PIL2 | 3 PILOTOS | siluetas de espaldas; tres etiquetas que entran | corte | foley_obturador_01 (+2.0 s, -12 dB) |
+| 22 | 1:53 | 4.1 | En la torre, una controladora lleva cinco aviones a la vez en esa pista. | J_TRAF | 5 AVIONES | los 5 aviones de la figura se iluminan uno a uno | corte | digital_bip_01 (+0.8 s, -12 dB) |
+| 23 | 1:57 | 9.8 | Tiene un plan: primero aterriza el Airbus y, en el hueco antes del siguiente, despega el avión de Guardacostas desde una calle de rodaje intermedia que se llama C5. | MAPA | 1) A350 ATERRIZA · 2) DASH 8 DESPEGA | dos flechas numeradas sobre el mapa; C5 se ilumina | continuo | seco |
+| 24 | 2:07 | 7.6 | Para que el plan funcione, el Dash 8 tiene que esperar en C5, antes de la pista, hasta que pase el Airbus. | MAPA | ESPERAR AQUÍ | línea de punto de espera en C5 parpadea | continuo | riser_tonal_01 (+2.5 s, -12 dB) |
+| 25 | 2:15 | 1.4 | — | PLR | — | inserto silencioso: las 8 puertas, 5 en rojo (recuerda lo que viene) | corte | seco |
 
-## CAPÍTULO 2 · UNA FRASE POR RADIO · M3 (2:20)
+## CAPÍTULO 2 · UNA FRASE POR RADIO · M3 (2:16)
 | # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
 |---|---|---|---|---|---|---|---|---|
-| 25 | 2:20 | 3.4 | — | CAP | 2 · UNA FRASE POR RADIO | tipografía + stinger del logo | fundido-negro | whoosh_grave_01 (+0.0 s, -6 dB) + impacto_tambor_02 (+0.7 s, -3 dB) |
-| 26 | 2:23 | 7.8 | A las cinco, cuarenta y cuatro y cincuenta y seis segundos, la torre autoriza al Airbus a aterrizar en la pista treinta y cuatro derecha. | LINEA | 17:44:56 · CLEARED TO LAND | primera marca de la línea de tiempo | corte | digital_radio_02 (+0.3 s, -10 dB) |
-| 27 | 2:31 | 4.3 | Catorce segundos después, el Dash 8 llama por primera vez a la torre. | TOKT | 17:45:10 | deriva; hora integrada | corte | digital_bip_03 (+0.5 s, -12 dB) |
-| 28 | 2:36 | 5.6 | Y a las cinco, cuarenta y cinco y catorce segundos, la torre le contesta: | J_TORRE | 17:45:14 | dolly-in a la vista nocturna desde la torre | corte | seco |
-| 29 | 2:41 | 5.7 | «Buenas noches. Número uno. Ruede hasta el punto de espera de C5.» | RADIO | NO.1 · TAXI TO HOLDING POINT C5 | la frase se escribe palabra a palabra; debajo, la traducción | corte | digital_radio_03 (+0.0 s, -8 dB) |
-| 30 | 2:47 | 7.3 | «Número uno» quiere decir que es el primero de la cola para despegar. «Punto de espera» quiere decir que se pare antes de la pista. | MAPA2 | Nº 1 = PRIMERO · PUNTO DE ESPERA = PARAR | zoom a C5; línea de espera en rojo | zoom-mapa | seco |
-| 31 | 2:54 | 7.8 | Cuatro segundos después, el copiloto del Dash 8 lo repite bien: «Hasta el punto de espera de C5, número uno». | RADIO | «TO HOLDING POINT C5» ✓ | la colación aparece y se marca correcta | corte | digital_radio_04 (+0.2 s, -10 dB) |
-| 32 | 3:02 | 5.0 | Pero en esa cabina, según el borrador, la instrucción se entendió de otra manera. | CK | — | rack focus a los mandos, viñeta | corte | drone_tenso_04 (+0.0 s, -12 dB) |
-| 33 | 3:07 | 4.7 | Los dos pilotos de Guardacostas la tomaron como una autorización para entrar en la pista. | TXT | LO TOMARON COMO «ENTRE EN PISTA» | texto que se subraya en cian | corte | impacto_cine_05 (+0.3 s, -5 dB) |
-| 34 | 3:12 | 4.9 | Lo da por probado: es uno de los tres hechos que el informe considera establecidos. | J_RES | «誤認した» | marcador sobre la frase del resumen oficial | corte | foley_papel_hoja_03 (+0.1 s, -9 dB) |
-| 35 | 3:17 | 6.2 | Su comandante declaró después que había oído «alinee y espere» e incluso «autorizado a despegar». | TXT | «LINE UP AND WAIT» · «CLEARED FOR TAKE-OFF» | dos frases que entran entrecomilladas | corte | seco |
-| 36 | 3:23 | 7.2 | Ninguna de esas dos frases aparece ni en la grabadora de cabina ni en la grabación del control aéreo. | TXT | NO CONSTAN | las dos frases se tachan | continuo | digital_glitch_04 (+0.6 s, -10 dB) |
-| 37 | 3:30 | 6.2 | A las cinco, cuarenta y seis y trece, el Dash 8 pasa el punto de espera de C5 sin detenerse. | J_RUTA | 17:46:13 | el recorrido de la figura se dibuja hasta cruzar la línea | corte | whoosh_aire_04 (+0.4 s, -10 dB) |
-| 38 | 3:36 | 4.2 | El Airbus está a dos millas y media, a unos ochocientos pies de altura. | RWY | 2,5 MILLAS · 800 PIES | luces que se acercan | corte | seco |
-| 39 | 3:40 | 5.0 | Siete segundos después, en la pantalla de la controladora, la pista se pone amarilla. | TAPS | 17:46:20 | la 34R pasa a amarillo; etiquetas en amarillo | corte | seco |
-| 40 | 3:45 | 7.7 | Es un aviso automático: hay un avión dentro y otro a punto de aterrizar. No suena ninguna alarma; solo cambia el color. | J_TAPS | SIN SONIDO | cámara sobre la figura oficial de la pantalla | corte | seco |
-| 41 | 3:53 | 5.0 | Funciona perfectamente. Y se queda encendido durante sesenta y ocho segundos. | TAPS | 68 s | contador 0 → 68 en la recreación | corte | foley_reloj_02 (+0.0 s, -12 dB) |
-| 42 | 3:58 | 8.3 | La controladora no lo ve. Había mirado esa pantalla justo antes, para contestar a otro controlador, y luego estaba pendiente de otros aviones. | J_TRAF | NO LO VE | foco sobre los otros 4 aviones; el Dash 8 se desenfoca | corte | drone_agudo_02 (+0.0 s, -12 dB) |
-| 43 | 4:06 | 5.3 | Había visto al Dash 8 girar hacia C5 y no volvió a seguirlo. | J_TORRE | — | deriva; viñeta | corte | seco |
-| 44 | 4:12 | 10.0 | Ese aviso, en Haneda, se activa muchas veces al día sin que pase nada: un solo día de septiembre de 2024 se encendió ciento siete veces. | TXT | 107 VECES EN UN DÍA | contador 0 → 107 | corte | impacto_seco_04 (+3.6 s, -8 dB) |
-| 45 | 4:22 | 7.8 | A las cinco, cuarenta y seis y cuarenta y seis, el Dash 8 se detiene justo en el centro de la pista, alineado para despegar. | MAPA5 | 17:46:46 | el punto del Dash 8 se fija sobre el eje | corte | foley_cerrojo_01 (+2.8 s, -10 dB) |
-| 46 | 4:29 | 4.4 | Esperando una autorización que nadie le iba a dar. | RWY2 | — | plano casi quieto, sonido que baja | corte | seco |
-| 47 | 4:34 | 5.6 | Desde el Airbus, los tres pilotos miran la pista. Y no ven nada. | APROX | — | vista desde la final: luces de eje; nada más (RECREACIÓN) | corte | ambiente_cabina_avion_01 (+0.0 s, -8 dB) |
-| 48 | 4:39 | 5.8 | De noche, la luz anticolisión del Dash 8 se confunde con la fila de luces del centro de la pista. | APROX | — | zoom lento: un punto blanco entre las luces de eje que se funde | continuo | seco |
-| 49 | 4:45 | 8.0 | En una prueba que hizo la comisión con un avión igual, esa luz parecía «fundida» con las luces de la pista y el avión no se distinguía. | TXT | «FUNDIDA» CON LAS LUCES DE PISTA | cita traducida del borrador sobre la página desenfocada | corte | seco |
-| 50 | 4:53 | 11.5 | La comisión midió además la lámpara de otro Dash 8 de Guardacostas, con menos uso que la del avión accidentado: daba nueve coma siete candelas, cuando el mínimo de referencia es cuatrocientas. | LUZC | 9,7 cd · MÍNIMO 400 cd | dos barras: 400 sube, 9,7 casi no se ve | corte | impacto_cine_07 (+5.6 s, -5 dB) |
-| 51 | 5:05 | 8.1 | A las cinco, cuarenta y siete y doce, en otra sala, un controlador del área terminal ve en su pantalla algo que no le cuadra. | LINEA | 17:47:12 | marca nueva en la línea de tiempo | corte | digital_bip_04 (+0.4 s, -12 dB) |
-| 52 | 5:13 | 6.8 | Hay un avión dentro de la pista y otro en la final. Por la línea interna, pregunta a la torre: | RWY | — | dos puntos en la figura parpadean a la vez | corte | seco |
-| 53 | 5:20 | 2.8 | «¿JAL 516, qué pasa?» | RADIO | «JAL516どうなってますか？» | la pregunta en japonés y su traducción | corte | digital_radio_05 (+0.0 s, -8 dB) |
-| 54 | 5:22 | 6.1 | Nadie contesta. En la torre no entienden a qué se refiere: el Airbus parece aproximarse con normalidad. | TXT | SIN RESPUESTA | texto que se queda solo en pantalla | corte | seco |
-| 55 | 5:28 | 6.4 | El Dash 8 lleva cuarenta y un segundos parado en la pista. | APROX | 41 s | el punto blanco, casi invisible; respiración contenida | corte | riser_tension_03 (+0.0 s, -8 dB) |
+| 26 | 2:16 | 3.4 | — | CAP | 2 · UNA FRASE POR RADIO | tipografía + stinger del logo | fundido-negro | whoosh_grave_01 (+0.0 s, -6 dB) + impacto_tambor_02 (+0.7 s, -3 dB) |
+| 27 | 2:20 | 7.8 | A las cinco, cuarenta y cuatro y cincuenta y seis segundos, la torre autoriza al Airbus a aterrizar en la pista treinta y cuatro derecha. | LINEA | 17:44:56 · CLEARED TO LAND | primera marca de la línea de tiempo | corte | digital_radio_02 (+0.3 s, -10 dB) |
+| 28 | 2:27 | 4.3 | Catorce segundos después, el Dash 8 llama por primera vez a la torre. | TOKT | 17:45:10 | deriva; hora integrada | corte | digital_bip_03 (+0.5 s, -12 dB) |
+| 29 | 2:32 | 5.6 | Y a las cinco, cuarenta y cinco y catorce segundos, la torre le contesta: | J_TORRE | 17:45:14 | dolly-in a la vista nocturna desde la torre | corte | seco |
+| 30 | 2:37 | 5.7 | «Buenas noches. Número uno. Ruede hasta el punto de espera de C5.» | RADIO | NO.1 · TAXI TO HOLDING POINT C5 | la frase se escribe palabra a palabra; debajo, la traducción | corte | digital_radio_03 (+0.0 s, -8 dB) |
+| 31 | 2:43 | 7.3 | «Número uno» quiere decir que es el primero de la cola para despegar. «Punto de espera» quiere decir que se pare antes de la pista. | MAPA2 | Nº 1 = PRIMERO · PUNTO DE ESPERA = PARAR | zoom a C5; línea de espera en rojo | zoom-mapa | seco |
+| 32 | 2:50 | 7.8 | Cuatro segundos después, el copiloto del Dash 8 lo repite bien: «Hasta el punto de espera de C5, número uno». | RADIO | «TO HOLDING POINT C5» ✓ | la colación aparece y se marca correcta | corte | digital_radio_04 (+0.2 s, -10 dB) |
+| 33 | 2:58 | 5.0 | Pero en esa cabina, según el borrador, la instrucción se entendió de otra manera. | CK | — | rack focus a los mandos, viñeta | corte | drone_tenso_04 (+0.0 s, -12 dB) |
+| 34 | 3:03 | 4.7 | Los dos pilotos de Guardacostas la tomaron como una autorización para entrar en la pista. | TXT | LO TOMARON COMO «ENTRE EN PISTA» | texto que se subraya en cian | corte | impacto_cine_05 (+0.3 s, -5 dB) |
+| 35 | 3:08 | 4.9 | Lo da por probado: es uno de los tres hechos que el informe considera establecidos. | J_RES | «誤認した» | marcador sobre la frase del resumen oficial | corte | foley_papel_hoja_03 (+0.1 s, -9 dB) |
+| 36 | 3:13 | 6.2 | Su comandante declaró después que había oído «alinee y espere» e incluso «autorizado a despegar». | TXT | «LINE UP AND WAIT» · «CLEARED FOR TAKE-OFF» | dos frases que entran entrecomilladas | corte | seco |
+| 37 | 3:19 | 7.2 | Ninguna de esas dos frases aparece ni en la grabadora de cabina ni en la grabación del control aéreo. | TXT | NO CONSTAN | las dos frases se tachan | continuo | digital_glitch_04 (+0.6 s, -10 dB) |
+| 38 | 3:26 | 6.2 | A las cinco, cuarenta y seis y trece, el Dash 8 pasa el punto de espera de C5 sin detenerse. | J_RUTA | 17:46:13 | el recorrido de la figura se dibuja hasta cruzar la línea | corte | whoosh_aire_04 (+0.4 s, -10 dB) |
+| 39 | 3:32 | 4.2 | El Airbus está a dos millas y media, a unos ochocientos pies de altura. | RWY | 2,5 MILLAS · 800 PIES | luces que se acercan | corte | seco |
+| 40 | 3:37 | 5.0 | Siete segundos después, en la pantalla de la controladora, la pista se pone amarilla. | TAPS | 17:46:20 | la 34R pasa a amarillo; etiquetas en amarillo | corte | seco |
+| 41 | 3:42 | 7.7 | Es un aviso automático: hay un avión dentro y otro a punto de aterrizar. No suena ninguna alarma; solo cambia el color. | J_TAPS | SIN SONIDO | cámara sobre la figura oficial de la pantalla | corte | seco |
+| 42 | 3:49 | 5.0 | Funciona perfectamente. Y se queda encendido durante sesenta y ocho segundos. | TAPS | 68 s | contador 0 → 68 en la recreación | corte | foley_reloj_02 (+0.0 s, -12 dB) |
+| 43 | 3:54 | 8.3 | La controladora no lo ve. Había mirado esa pantalla justo antes, para contestar a otro controlador, y luego estaba pendiente de otros aviones. | J_TRAF | NO LO VE | foco sobre los otros 4 aviones; el Dash 8 se desenfoca | corte | drone_agudo_02 (+0.0 s, -12 dB) |
+| 44 | 4:03 | 5.3 | Había visto al Dash 8 girar hacia C5 y no volvió a seguirlo. | J_TORRE | — | deriva; viñeta | corte | seco |
+| 45 | 4:08 | 10.0 | Ese aviso, en Haneda, se activa muchas veces al día sin que pase nada: un solo día de septiembre de 2024 se encendió ciento siete veces. | TXT | 107 VECES EN UN DÍA | contador 0 → 107 | corte | impacto_seco_04 (+3.6 s, -8 dB) |
+| 46 | 4:18 | 7.8 | A las cinco, cuarenta y seis y cuarenta y seis, el Dash 8 se detiene justo en el centro de la pista, alineado para despegar. | MAPA5 | 17:46:46 | el punto del Dash 8 se fija sobre el eje | corte | foley_cerrojo_01 (+2.8 s, -10 dB) |
+| 47 | 4:26 | 4.4 | Esperando una autorización que nadie le iba a dar. | RWY2 | — | plano casi quieto, sonido que baja | corte | seco |
+| 48 | 4:30 | 5.6 | Desde el Airbus, los tres pilotos miran la pista. Y no ven nada. | APROX | — | vista desde la final: luces de eje; nada más (RECREACIÓN) | corte | ambiente_cabina_avion_01 (+0.0 s, -8 dB) |
+| 49 | 4:36 | 5.8 | De noche, la luz anticolisión del Dash 8 se confunde con la fila de luces del centro de la pista. | APROX | — | zoom lento: un punto blanco entre las luces de eje que se funde | continuo | seco |
+| 50 | 4:42 | 8.0 | En una prueba que hizo la comisión con un avión igual, esa luz parecía «fundida» con las luces de la pista y el avión no se distinguía. | TXT | «FUNDIDA» CON LAS LUCES DE PISTA | cita traducida del borrador sobre la página desenfocada | corte | seco |
+| 51 | 4:49 | 11.5 | La comisión midió además la lámpara de otro Dash 8 de Guardacostas, con menos uso que la del avión accidentado: daba nueve coma siete candelas, cuando el mínimo de referencia es cuatrocientas. | LUZC | 9,7 cd · MÍNIMO 400 cd | dos barras: 400 sube, 9,7 casi no se ve | corte | impacto_cine_07 (+5.6 s, -5 dB) |
+| 52 | 5:01 | 8.1 | A las cinco, cuarenta y siete y doce, en otra sala, un controlador del área terminal ve en su pantalla algo que no le cuadra. | LINEA | 17:47:12 | marca nueva en la línea de tiempo | corte | digital_bip_04 (+0.4 s, -12 dB) |
+| 53 | 5:09 | 6.8 | Hay un avión dentro de la pista y otro en la final. Por la línea interna, pregunta a la torre: | RWY | — | dos puntos en la figura parpadean a la vez | corte | seco |
+| 54 | 5:16 | 2.8 | «¿JAL 516, qué pasa?» | RADIO | «JAL516どうなってますか？» | la pregunta en japonés y su traducción | corte | digital_radio_05 (+0.0 s, -8 dB) |
+| 55 | 5:19 | 6.1 | Nadie contesta. En la torre no entienden a qué se refiere: el Airbus parece aproximarse con normalidad. | TXT | SIN RESPUESTA | texto que se queda solo en pantalla | corte | seco |
+| 56 | 5:25 | 6.4 | El Dash 8 lleva cuarenta y un segundos parado en la pista. | APROX | 41 s | el punto blanco, casi invisible; respiración contenida | corte | riser_tension_03 (+0.0 s, -8 dB) |
+| 57 | 5:31 | 1.2 | — | PLR | — | inserto silencioso: las 8 puertas, 5 en rojo | corte | seco |
 
-## CAPÍTULO 3 · EL IMPACTO · M3 (variación) (5:35)
+## CAPÍTULO 3 · EL IMPACTO · M3 (variación) (5:32)
 | # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
 |---|---|---|---|---|---|---|---|---|
-| 56 | 5:35 | 5.7 | A las cinco, cuarenta y siete y veintisiete segundos, el Airbus toca la pista. | NEGRO | 17:47:27 | negro con la hora en blanco | corte | seco |
-| 57 | 5:41 | 5.7 | Un segundo después choca con el Dash 8, a unos doscientos veinte kilómetros por hora. | FUEGO2 | ≈ 220 KM/H | destello blanco → fuego; temblor de cámara | corte | impacto_distorsion_02 (+0.4 s, -2 dB) + braam_cine_05 (+0.6 s, -6 dB) |
-| 58 | 5:46 | 8.0 | En la cabina del Airbus, los pilotos solo vieron aparecer de golpe, delante, un avión pequeño iluminado por sus propias luces. | TXT | «DE GOLPE, DELANTE» | cita traducida del borrador | corte | seco |
-| 59 | 5:54 | 7.8 | En el Dash 8 mueren cinco de los seis tripulantes. El comandante sale por la escotilla superior, con quemaduras graves. | MAPA3 | 5 † · 1 HERIDO GRAVE | cámara sobre la vista aérea oficial, punto del choque | corte | seco |
-| 60 | 6:02 | 8.3 | El Airbus sigue rodando, envuelto en llamas, casi kilómetro y medio más. Se sale de la pista y se para en la hierba. | MAPA3 | ≈ 1.740 m | trayectoria del A350 dibujada sobre la figura | continuo | whoosh_grave_02 (+0.2 s, -8 dB) |
-| 61 | 6:10 | 4.1 | Son las cinco, cuarenta y ocho y catorce. | RELOJ | 17:48:14 | la hora se convierte en 00:00 | corte | impacto_tambor_03 (+1.4 s, -4 dB) |
-| 62 | 6:15 | 3.4 | Y aquí empieza el reloj. | RELOJ | 00:00 | el reloj arranca y se queda en la esquina el resto del bloque | continuo | foley_reloj_03 (+0.2 s, -10 dB) |
+| 58 | 5:32 | 5.7 | A las cinco, cuarenta y siete y veintisiete segundos, el Airbus toca la pista. | NEGRO | 17:47:27 | negro con la hora en blanco | corte | seco |
+| 59 | 5:38 | 5.7 | Un segundo después choca con el Dash 8, a unos doscientos veinte kilómetros por hora. | FUEGO2 | ≈ 220 KM/H | destello blanco → fuego; temblor de cámara | corte | impacto_distorsion_02 (+0.4 s, -2 dB) + braam_cine_05 (+0.6 s, -6 dB) |
+| 60 | 5:44 | 8.0 | En la cabina del Airbus, los pilotos solo vieron aparecer de golpe, delante, un avión pequeño iluminado por sus propias luces. | TXT | «DE GOLPE, DELANTE» | cita traducida del borrador | corte | seco |
+| 61 | 5:52 | 7.8 | En el Dash 8 mueren cinco de los seis tripulantes. El comandante sale por la escotilla superior, con quemaduras graves. | MAPA3 | 5 † · 1 HERIDO GRAVE | cámara sobre la vista aérea oficial, punto del choque | corte | seco |
+| 62 | 6:00 | 8.3 | El Airbus sigue rodando, envuelto en llamas, casi kilómetro y medio más. Se sale de la pista y se para en la hierba. | MAPA3 | ≈ 1.740 m | trayectoria del A350 dibujada sobre la figura | continuo | whoosh_grave_02 (+0.2 s, -8 dB) |
+| 63 | 6:08 | 4.1 | Son las cinco, cuarenta y ocho y catorce. | RELOJ | 17:48:14 | la hora se convierte en 00:00 | corte | impacto_tambor_03 (+1.4 s, -4 dB) |
+| 64 | 6:12 | 3.4 | Y aquí empieza el reloj. | RELOJ | 00:00 | el reloj arranca y se queda en la esquina el resto del bloque | continuo | foley_reloj_03 (+0.2 s, -10 dB) |
+| 65 | 6:15 | 9.4 | Si te está gustando cómo lo reconstruimos con el informe oficial, suscríbete: el próximo caso también lo contamos segundo a segundo. | TOKT | SUSCRÍBETE | deriva; botón discreto | corte | seco |
 
-## CAPÍTULO 4 · DIEZ MINUTOS · M4 (6:18)
+## CAPÍTULO 4 · DIEZ MINUTOS · M4 (6:25)
 | # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
 |---|---|---|---|---|---|---|---|---|
-| 63 | 6:18 | 3.4 | — | CAP | 4 · DIEZ MINUTOS | tipografía + stinger del logo | fundido-negro | whoosh_succion_reverse_01 (+0.0 s, -6 dB) + impacto_tambor_04 (+0.7 s, -3 dB) |
-| 64 | 6:21 | 2.9 | Cero minutos. El avión se ha parado. | PL0 | 00:00 | el plano entra con los 379 puntos quietos | corte | seco |
-| 65 | 6:24 | 4.1 | En la cabina de pilotos no hay luz. Las pantallas no responden. | CKN | — | imagen a casi negro; solo un haz de linterna | corte | digital_glitch_06 (+0.4 s, -10 dB) |
-| 66 | 6:28 | 4.6 | El comandante tiene que leer la lista de emergencia en papel, con una linterna. | CK | LISTA EN PAPEL | haz de linterna sobre los mandos | corte | foley_papel_hoja_04 (+0.6 s, -9 dB) |
-| 67 | 6:33 | 7.2 | Intenta apagar los dos motores. El izquierdo se para. El derecho, no: sigue en marcha, soltando chispas. | FUEGO | MOTOR DERECHO: EN MARCHA | chispas, desenfoque | corte | ambiente_sala_maquinas_01 (+0.0 s, -10 dB) |
-| 68 | 6:40 | 3.0 | El informe dice que no se sabe cuándo se detuvo. | HUMO2 | NO SE SABE CUÁNDO SE PARÓ | cita traducida | corte | seco |
-| 69 | 6:43 | 8.2 | En la cabina de pasajeros, desde el suelo, por delante de las puertas del medio, sube una columna de humo blanco con un olor que irrita la garganta. | HUMO | — | humo que sube en la oscuridad; capa sobre el pasillo | corte | ambiente_viento_03 (+0.0 s, -12 dB) |
-| 70 | 6:51 | 2.4 | Empieza justo al pararse el avión. | PAS | — | pasillo con capa HUMO2 | corte | seco |
-| 71 | 6:54 | 8.5 | La comisión ha comprobado que la resina de la fibra de carbono del fuselaje y el líquido hidráulico desprenden ese humo blanco y ese olor al calentarse. | HUMO2 | FIBRA DE CARBONO + HIDRÁULICO | dos iconos que se funden en humo | corte | seco |
-| 72 | 7:02 | 11.2 | Y ahora, el problema que lo cambia todo. En un avión, la orden de evacuar llega por megafonía o con una alarma especial que suena en toda la cabina. Y la tripulación se coordina por interfono. | PL2 | MEGAFONÍA · ALARMA · INTERFONO | los tres iconos se encienden | corte | digital_alarma_02 (+3.0 s, -12 dB) |
-| 73 | 7:14 | 4.6 | Esa noche no funcionaba ninguna de las tres cosas. | PL2 | NINGUNA FUNCIONA | los tres iconos se tachan | continuo | impacto_metal_04 (+0.6 s, -5 dB) |
-| 74 | 7:18 | 7.2 | Nueve tripulantes de cabina, repartidos en ocho puertas, a oscuras, sin poder hablar entre ellos ni con los pilotos. | J_PUERT | 9 TRIPULANTES · 8 PUERTAS | puestos de la figura oficial se iluminan | corte | seco |
-| 75 | 7:25 | 6.7 | Delante, dos tripulantes van hasta la cabina de pilotos a pedir la orden. Su puerta ha quedado arrancada en el choque. | AIS | — | dolly por el pasillo hacia la proa | corte | seco |
-| 76 | 7:32 | 4.5 | El comandante grita: «¡Evacuación! ¡Evacuación!». | TXT | «緊急脱出!» | texto que golpea; punch-in | corte | impacto_cine_09 (+0.2 s, -4 dB) |
-| 77 | 7:36 | 4.1 | Mientras tanto, cada tripulante mira por su ventanilla antes de abrir. | VEN2 | — | ventanilla con resplandor | corte | seco |
-| 78 | 7:41 | 6.3 | Una puerta solo se abre si fuera no hay fuego: si hay llamas, el tobogán se convierte en una trampa. | FUEGO | — | llamas desenfocadas | corte | seco |
-| 79 | 7:47 | 4.5 | Puertas dos, delante del ala: fuego en los motores. Cerradas. | PL1 | L2 · R2: CERRADAS | L2 y R2 en rojo | corte | impacto_seco_05 (+2.6 s, -8 dB) |
-| 80 | 7:51 | 6.3 | Puertas tres y cuatro, detrás del ala: un incendio enorme y chispas en el lado derecho. Cerradas. | PL1 | L3 · R3 · L4 · R4: CERRADAS | cuatro puertas más en rojo | continuo | impacto_seco_06 (+3.4 s, -8 dB) |
-| 81 | 7:58 | 2.8 | Quedan las dos de delante. | PL3 | L1 · R1 | L1 y R1 parpadean | continuo | seco |
-| 82 | 8:00 | 5.5 | Tres minutos y dieciséis segundos. Se abre la puerta delantera izquierda y se infla el tobogán. | PL3 | 03:16 | L1 a verde; reloj marca 03:16 | continuo | whoosh_aire_06 (+1.6 s, -6 dB) |
-| 83 | 8:06 | 3.8 | Luego la derecha. Normalmente esto lleva unos dos minutos. | TXT | NORMAL: ≈ 2 MIN | comparativa 2:00 frente a 3:16 | corte | seco |
-| 84 | 8:10 | 8.2 | Como el morro se ha hundido en el suelo, los toboganes quedan casi planos. Mucha gente se queda parada a mitad y tiene que arrastrarse para bajar. | TXT | TOBOGANES CASI PLANOS | esquema lateral: morro hundido, tobogán horizontal (RECREACIÓN) | corte | seco |
-| 85 | 8:18 | 3.7 | Por esas dos puertas salen unas trescientas cuarenta personas. | PL3 | ≈ 340 | los puntos de delante fluyen por L1 y R1 | corte | foley_pasos_01 (+0.0 s, -12 dB) |
-| 86 | 8:22 | 4.5 | La mayoría, según el informe, con calma, siguiendo las instrucciones. | PAX1 | — | deriva sobre pasaje de espaldas | corte | seco |
-| 87 | 8:26 | 7.4 | Algunos se levantan a abrir los compartimentos de equipaje y la tripulación los vuelve a cerrar. Casi nadie se lleva la maleta. | PAX3 | SIN MALETAS | punch-in a los compartimentos | corte | foley_cerrojo_02 (+1.8 s, -10 dB) |
-| 88 | 8:34 | 4.2 | Pero al fondo del avión nadie sabe que delante ya se está evacuando. | PL4 | — | los puntos de atrás, quietos; los de delante, saliendo | corte | drone_tenso_06 (+0.0 s, -12 dB) |
-| 89 | 8:38 | 6.6 | La tripulación de atrás intenta usar los megáfonos. No llegan: la voz de una puerta no se oye en la siguiente. | J_MEGA | NO LLEGA A LA PUERTA DE AL LADO | cámara sobre la figura oficial del alcance | corte | seco |
-| 90 | 8:44 | 7.0 | Los pasajeros de atrás esperan agachados entre los asientos, con la cara cerca del suelo, porque les han dicho que esperen. | PAX2 | — | plano bajo, oscuro, capa HUMO2 | corte | seco |
-| 91 | 8:52 | 3.3 | Algunos extranjeros no entienden las instrucciones. | PAX1 | — | puntos que no se mueven | corte | seco |
-| 92 | 8:55 | 6.0 | Seis minutos. La sobrecargo jefe ha cruzado la cabina hacia atrás con un megáfono y una linterna. | PL5 | 06:16 | un punto con haz de linterna recorre el pasillo | corte | riser_tonal_03 (+0.0 s, -12 dB) |
-| 93 | 9:01 | 3.8 | Llega a las puertas del medio y avisa: delante hay salida. | J_EV4 | — | cámara sobre el esquema oficial de ese momento | corte | seco |
-| 94 | 9:05 | 4.7 | Empiezan a moverse hacia delante unos ciento cuarenta pasajeros que estaban atrás. | PL5 | ≈ 140 | los puntos de atrás empiezan a fluir hacia delante | continuo | foley_pasos_02 (+0.0 s, -12 dB) |
-| 95 | 9:09 | 6.2 | Siete minutos y medio. En la última puerta de la izquierda, la tripulante vuelve a mirar por la ventanilla. | VENT | 07:31 | ventanilla; el resplandor ha bajado | corte | seco |
-| 96 | 9:16 | 5.8 | Los bomberos han bajado el fuego de ese lado. No hay llamas donde caería el tobogán. | J_EV7 | — | esquema oficial con L4 | corte | seco |
-| 97 | 9:21 | 5.0 | Nadie se lo ordena. Lo decide ella. Abre la puerta. | PL6 | LO DECIDE ELLA | L4 pasa a verde de golpe; congelado 0,5 s | corte | braam_cine_08 (+2.4 s, -5 dB) |
-| 98 | 9:26 | 3.9 | El tobogán queda muy empinado y mucha gente se cae al llegar abajo. | TXT | TOBOGÁN MUY EMPINADO | esquema lateral: cola alta (RECREACIÓN) | corte | seco |
-| 99 | 9:30 | 5.4 | Ahí se produce el único herido grave de la evacuación: un pasajero que se rompe una costilla. | TXT | 1 HERIDO GRAVE | cifra sobria | corte | seco |
-| 100 | 9:36 | 2.8 | Por esa puerta salen unas treinta personas. | PL6 | ≈ 30 | puntos que salen por L4 | corte | seco |
-| 101 | 9:38 | 9.7 | Diez minutos y dieciséis segundos. El comandante recorre el avión hasta el fondo. Ya hay fuego en el suelo, cerca de las puertas del medio. No queda nadie. | PL7 | 10:16 | un único punto recorre el pasillo vacío | corte | drone_agudo_05 (+0.0 s, -12 dB) |
-| 102 | 9:48 | 3.6 | Sale el último, por la puerta de atrás. | J_EV8 | 17:58:30 | esquema oficial final | corte | impacto_cine_12 (+1.2 s, -4 dB) |
-| 103 | 9:52 | 7.0 | Trescientas setenta y nueve personas fuera. Un herido grave y cuatro leves. | CIFRAS | 379 FUERA | el contador termina en 379; el reloj se para | corte | seco |
+| 66 | 6:25 | 3.4 | — | CAP | 4 · DIEZ MINUTOS | tipografía + stinger del logo | fundido-negro | whoosh_succion_reverse_01 (+0.0 s, -6 dB) + impacto_tambor_04 (+0.7 s, -3 dB) |
+| 67 | 6:28 | 2.9 | Cero minutos. El avión se ha parado. | PL0 | 00:00 | el plano entra con los 379 puntos quietos | corte | seco |
+| 68 | 6:31 | 4.1 | En la cabina de pilotos no hay luz. Las pantallas no responden. | CKN | — | imagen a casi negro; solo un haz de linterna | corte | digital_glitch_06 (+0.4 s, -10 dB) |
+| 69 | 6:35 | 4.6 | El comandante tiene que leer la lista de emergencia en papel, con una linterna. | CK | LISTA EN PAPEL | haz de linterna sobre los mandos | corte | foley_papel_hoja_04 (+0.6 s, -9 dB) |
+| 70 | 6:40 | 7.2 | Intenta apagar los dos motores. El izquierdo se para. El derecho, no: sigue en marcha, soltando chispas. | FUEGO | MOTOR DERECHO: EN MARCHA | chispas, desenfoque | corte | ambiente_sala_maquinas_01 (+0.0 s, -10 dB) |
+| 71 | 6:47 | 3.0 | El informe dice que no se sabe cuándo se detuvo. | HUMO2 | NO SE SABE CUÁNDO SE PARÓ | cita traducida | corte | seco |
+| 72 | 6:50 | 8.2 | En la cabina de pasajeros, desde el suelo, por delante de las puertas del medio, sube una columna de humo blanco con un olor que irrita la garganta. | HUMO | — | humo que sube en la oscuridad; capa sobre el pasillo | corte | ambiente_viento_03 (+0.0 s, -12 dB) |
+| 73 | 6:58 | 2.4 | Empieza justo al pararse el avión. | PAS | — | pasillo con capa HUMO2 | corte | seco |
+| 74 | 7:01 | 8.5 | La comisión ha comprobado que la resina de la fibra de carbono del fuselaje y el líquido hidráulico desprenden ese humo blanco y ese olor al calentarse. | HUMO2 | FIBRA DE CARBONO + HIDRÁULICO | dos iconos que se funden en humo | corte | seco |
+| 75 | 7:09 | 11.2 | Y ahora, el problema que lo cambia todo. En un avión, la orden de evacuar llega por megafonía o con una alarma especial que suena en toda la cabina. Y la tripulación se coordina por interfono. | PL2 | MEGAFONÍA · ALARMA · INTERFONO | los tres iconos se encienden | corte | digital_alarma_02 (+3.0 s, -12 dB) |
+| 76 | 7:20 | 4.6 | Esa noche no funcionaba ninguna de las tres cosas. | PL2 | NINGUNA FUNCIONA | los tres iconos se tachan | continuo | impacto_metal_04 (+0.6 s, -5 dB) |
+| 77 | 7:25 | 7.2 | Nueve tripulantes de cabina, repartidos en ocho puertas, a oscuras, sin poder hablar entre ellos ni con los pilotos. | J_PUERT | 9 TRIPULANTES · 8 PUERTAS | puestos de la figura oficial se iluminan | corte | seco |
+| 78 | 7:32 | 6.7 | Delante, dos tripulantes van hasta la cabina de pilotos a pedir la orden. Su puerta ha quedado arrancada en el choque. | AIS | — | dolly por el pasillo hacia la proa | corte | seco |
+| 79 | 7:39 | 4.5 | El comandante grita: «¡Evacuación! ¡Evacuación!». | TXT | «緊急脱出!» | texto que golpea; punch-in | corte | impacto_cine_09 (+0.2 s, -4 dB) |
+| 80 | 7:43 | 4.1 | Mientras tanto, cada tripulante mira por su ventanilla antes de abrir. | VEN2 | — | ventanilla con resplandor | corte | seco |
+| 81 | 7:47 | 6.3 | Una puerta solo se abre si fuera no hay fuego: si hay llamas, el tobogán se convierte en una trampa. | FUEGO | — | llamas desenfocadas | corte | seco |
+| 82 | 7:54 | 4.5 | Puertas dos, delante del ala: fuego en los motores. Cerradas. | PL1 | L2 · R2: CERRADAS | L2 y R2 en rojo | corte | impacto_seco_05 (+2.6 s, -8 dB) |
+| 83 | 7:58 | 6.3 | Puertas tres y cuatro, detrás del ala: un incendio enorme y chispas en el lado derecho. Cerradas. | PL1 | L3 · R3 · L4 · R4: CERRADAS | cuatro puertas más en rojo | continuo | impacto_seco_06 (+3.4 s, -8 dB) |
+| 84 | 8:04 | 2.8 | Quedan las dos de delante. | PL3 | L1 · R1 | L1 y R1 parpadean | continuo | seco |
+| 85 | 8:07 | 5.5 | Tres minutos y dieciséis segundos. Se abre la puerta delantera izquierda y se infla el tobogán. | PL3 | 03:16 | L1 a verde; reloj marca 03:16 | continuo | whoosh_aire_06 (+1.6 s, -6 dB) |
+| 86 | 8:13 | 3.8 | Luego la derecha. Normalmente esto lleva unos dos minutos. | TXT | NORMAL: ≈ 2 MIN | comparativa 2:00 frente a 3:16 | corte | seco |
+| 87 | 8:17 | 8.2 | Como el morro se ha hundido en el suelo, los toboganes quedan casi planos. Mucha gente se queda parada a mitad y tiene que arrastrarse para bajar. | TXT | TOBOGANES CASI PLANOS | esquema lateral: morro hundido, tobogán horizontal (RECREACIÓN) | corte | seco |
+| 88 | 8:25 | 3.7 | Por esas dos puertas salen unas trescientas cuarenta personas. | PL3 | ≈ 340 | los puntos de delante fluyen por L1 y R1 | corte | foley_pasos_01 (+0.0 s, -12 dB) |
+| 89 | 8:29 | 4.5 | La mayoría, según el informe, con calma, siguiendo las instrucciones. | PAX1 | — | deriva sobre pasaje de espaldas | corte | seco |
+| 90 | 8:33 | 7.4 | Algunos se levantan a abrir los compartimentos de equipaje y la tripulación los vuelve a cerrar. Casi nadie se lleva la maleta. | PAX3 | SIN MALETAS | punch-in a los compartimentos | corte | foley_cerrojo_02 (+1.8 s, -10 dB) |
+| 91 | 8:41 | 4.2 | Pero al fondo del avión nadie sabe que delante ya se está evacuando. | PL4 | — | los puntos de atrás, quietos; los de delante, saliendo | corte | drone_tenso_06 (+0.0 s, -12 dB) |
+| 92 | 8:45 | 6.6 | La tripulación de atrás intenta usar los megáfonos. No llegan: la voz de una puerta no se oye en la siguiente. | J_MEGA | NO LLEGA A LA PUERTA DE AL LADO | cámara sobre la figura oficial del alcance | corte | seco |
+| 93 | 8:51 | 7.0 | Los pasajeros de atrás esperan agachados entre los asientos, con la cara cerca del suelo, porque les han dicho que esperen. | PAX2 | — | plano bajo, oscuro, capa HUMO2 | corte | seco |
+| 94 | 8:58 | 3.3 | Algunos extranjeros no entienden las instrucciones. | PAX1 | — | puntos que no se mueven | corte | seco |
+| 95 | 9:02 | 6.0 | Seis minutos. La sobrecargo jefe ha cruzado la cabina hacia atrás con un megáfono y una linterna. | PL5 | 06:16 | un punto con haz de linterna recorre el pasillo | corte | riser_tonal_03 (+0.0 s, -12 dB) |
+| 96 | 9:08 | 3.8 | Llega a las puertas del medio y avisa: delante hay salida. | J_EV4 | — | cámara sobre el esquema oficial de ese momento | corte | seco |
+| 97 | 9:12 | 4.7 | Empiezan a moverse hacia delante unos ciento cuarenta pasajeros que estaban atrás. | PL5 | ≈ 140 | los puntos de atrás empiezan a fluir hacia delante | continuo | foley_pasos_02 (+0.0 s, -12 dB) |
+| 98 | 9:16 | 6.2 | Siete minutos y medio. En la última puerta de la izquierda, la tripulante vuelve a mirar por la ventanilla. | VENT | 07:31 | ventanilla; el resplandor ha bajado | corte | seco |
+| 99 | 9:22 | 5.8 | Los bomberos han bajado el fuego de ese lado. No hay llamas donde caería el tobogán. | J_EV7 | — | esquema oficial con L4 | corte | seco |
+| 100 | 9:28 | 5.0 | Nadie se lo ordena. Lo decide ella. Abre la puerta. | PL6 | LO DECIDE ELLA | L4 pasa a verde de golpe; congelado 0,5 s | corte | braam_cine_08 (+2.4 s, -5 dB) |
+| 101 | 9:33 | 3.9 | El tobogán queda muy empinado y mucha gente se cae al llegar abajo. | TXT | TOBOGÁN MUY EMPINADO | esquema lateral: cola alta (RECREACIÓN) | corte | seco |
+| 102 | 9:37 | 5.4 | Ahí se produce el único herido grave de la evacuación: un pasajero que se rompe una costilla. | TXT | 1 HERIDO GRAVE | cifra sobria | corte | seco |
+| 103 | 9:42 | 2.8 | Por esa puerta salen unas treinta personas. | PL6 | ≈ 30 | puntos que salen por L4 | corte | seco |
+| 104 | 9:45 | 9.7 | Diez minutos y dieciséis segundos. El comandante recorre el avión hasta el fondo. Ya hay fuego en el suelo, cerca de las puertas del medio. No queda nadie. | PL7 | 10:16 | un único punto recorre el pasillo vacío | corte | drone_agudo_05 (+0.0 s, -12 dB) |
+| 105 | 9:55 | 3.6 | Sale el último, por la puerta de atrás. | J_EV8 | 17:58:30 | esquema oficial final | corte | impacto_cine_12 (+1.2 s, -4 dB) |
+| 106 | 9:59 | 7.0 | Trescientas setenta y nueve personas fuera. Un herido grave y cuatro leves. | CIFRAS | 379 FUERA | el contador termina en 379; el reloj se para | corte | seco |
 
-## CAPÍTULO 5 · FUERA · M5 (9:59)
+## CAPÍTULO 5 · FUERA · M5 (10:06)
 | # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
 |---|---|---|---|---|---|---|---|---|
-| 104 | 9:59 | 3.4 | — | CAP | 5 · FUERA | tipografía + stinger del logo | fundido-negro | whoosh_aspiracion_03 (+0.0 s, -6 dB) + impacto_tambor_05 (+0.7 s, -3 dB) |
-| 105 | 10:02 | 6.2 | Los bomberos del aeropuerto empezaron a echar agua entre cuatro y cinco minutos después de recibir la orden. | J_TABLA | 4-5 MIN | cámara recorre la tabla oficial minuto a minuto | corte | seco |
-| 106 | 10:08 | 4.7 | Cuando llegaron por el lado oeste, ya había más de cien pasajeros fuera. | J_TABLA | > 100 FUERA | marcador sobre la fila | continuo | seco |
-| 107 | 10:13 | 8.5 | El fuego entra en la cabina pasadas las seis. A las seis y diez sale por el techo. Unos cincuenta minutos después de pararse, la cola se rompe. | FUEGO2 | 18:02 · 18:10 · ≈ 18:38 | tres horas que aparecen sobre el fuego | corte | ambiente_tormenta_02 (+0.0 s, -12 dB) |
-| 108 | 10:22 | 5.1 | Del A350 no queda casi nada. | NEGRO | — | fundido a negro corto | corte | seco |
-| 109 | 10:27 | 8.6 | Fuera, el problema es otro: saber quién ha salido. El punto de reunión no se fija hasta unos treinta y cinco minutos después del choque. | MAPA4 | +35 MIN | rutas de la figura oficial hasta el spot 505 | corte | seco |
-| 110 | 10:35 | 9.8 | Un grupo de dieciocho personas que había salido por la puerta de atrás se queda aislado detrás del avión. Lo guían dos empleados de la aerolínea que viajaban como pasajeros. | MAPA4 | 18 | el grupo de atrás se marca | continuo | seco |
-| 111 | 10:45 | 10.5 | Y la confirmación de que las trescientas setenta y nueve personas están vivas y localizadas llega a las nueve menos cuarto de la noche. Tres horas después. | TOKT | 20:45 · ≈ 3 H | deriva sobre Tokio de noche | corte | foley_reloj_04 (+0.0 s, -12 dB) |
+| 107 | 10:06 | 3.4 | — | CAP | 5 · FUERA | tipografía + stinger del logo | fundido-negro | whoosh_aspiracion_03 (+0.0 s, -6 dB) + impacto_tambor_05 (+0.7 s, -3 dB) |
+| 108 | 10:09 | 6.2 | Los bomberos del aeropuerto empezaron a echar agua entre cuatro y cinco minutos después de recibir la orden. | J_TABLA | 4-5 MIN | cámara recorre la tabla oficial minuto a minuto | corte | seco |
+| 109 | 10:15 | 4.7 | Cuando llegaron por el lado oeste, ya había más de cien pasajeros fuera. | J_TABLA | > 100 FUERA | marcador sobre la fila | continuo | seco |
+| 110 | 10:20 | 8.5 | El fuego entra en la cabina pasadas las seis. A las seis y diez sale por el techo. Unos cincuenta minutos después de pararse, la cola se rompe. | FUEGO2 | 18:02 · 18:10 · ≈ 18:38 | tres horas que aparecen sobre el fuego | corte | ambiente_tormenta_02 (+0.0 s, -12 dB) |
+| 111 | 10:29 | 5.1 | Del A350 no queda casi nada. | NEGRO | — | fundido a negro corto | corte | seco |
+| 112 | 10:34 | 8.6 | Fuera, el problema es otro: saber quién ha salido. El punto de reunión no se fija hasta unos treinta y cinco minutos después del choque. | MAPA4 | +35 MIN | rutas de la figura oficial hasta el spot 505 | corte | seco |
+| 113 | 10:42 | 9.8 | Un grupo de dieciocho personas que había salido por la puerta de atrás se queda aislado detrás del avión. Lo guían dos empleados de la aerolínea que viajaban como pasajeros. | MAPA4 | 18 | el grupo de atrás se marca | continuo | seco |
+| 114 | 10:52 | 10.5 | Y la confirmación de que las trescientas setenta y nueve personas están vivas y localizadas llega a las nueve menos cuarto de la noche. Tres horas después. | TOKT | 20:45 · ≈ 3 H | deriva sobre Tokio de noche | corte | foley_reloj_04 (+0.0 s, -12 dB) |
 
-## CAPÍTULO 6 · LO QUE FALTA · M6 (10:56)
+## CAPÍTULO 6 · LO QUE FALTA · M6 (11:03)
 | # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
 |---|---|---|---|---|---|---|---|---|
-| 112 | 10:56 | 8.7 | Lo que he contado sale de un borrador. La comisión japonesa no busca culpables: su trabajo es entender qué pasó para que no se repita. | J_PORT | «NO ES PARA BUSCAR RESPONSABLES» | marcador sobre la frase del prólogo | fundido-negro | foley_papel_hoja_05 (+0.2 s, -9 dB) |
-| 113 | 11:04 | 8.1 | Este borrador recoge los hechos. El análisis y las causas llegarán en el informe final, después de una audiencia pública el veinte de enero. | TXT | AUDIENCIA · 20/01/2027 | fecha que entra | corte | seco |
-| 114 | 11:13 | 8.9 | Pero hay algo que ya ha cambiado. En abril de 2026, la comisión avisó a la autoridad de aviación de que esos megáfonos no tenían alcance suficiente. | J_MEGA | 17/04/2026 | cámara sobre la figura del alcance | corte | seco |
-| 115 | 11:21 | 7.9 | Ese mismo día, la autoridad pidió a las aerolíneas megáfonos más potentes y otras formas de comunicarse dentro del avión. | TXT | MEGÁFONOS MÁS POTENTES | texto con subrayado | corte | impacto_seco_03 (+0.4 s, -10 dB) |
+| 115 | 11:03 | 8.7 | Lo que he contado sale de un borrador. La comisión japonesa no busca culpables: su trabajo es entender qué pasó para que no se repita. | J_PORT | «NO ES PARA BUSCAR RESPONSABLES» | marcador sobre la frase del prólogo | fundido-negro | foley_papel_hoja_05 (+0.2 s, -9 dB) |
+| 116 | 11:11 | 8.1 | Este borrador recoge los hechos. El análisis y las causas llegarán en el informe final, después de una audiencia pública el veinte de enero. | TXT | AUDIENCIA · 20/01/2027 | fecha que entra | corte | seco |
+| 117 | 11:19 | 8.9 | Pero hay algo que ya ha cambiado. En abril de 2026, la comisión avisó a la autoridad de aviación de que esos megáfonos no tenían alcance suficiente. | J_MEGA | 17/04/2026 | cámara sobre la figura del alcance | corte | seco |
+| 118 | 11:28 | 7.9 | Ese mismo día, la autoridad pidió a las aerolíneas megáfonos más potentes y otras formas de comunicarse dentro del avión. | TXT | MEGÁFONOS MÁS POTENTES | texto con subrayado | corte | impacto_seco_03 (+0.4 s, -10 dB) |
 
-## CIERRE · M6 (11:29)
+## CIERRE · M6 (11:36)
 | # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
 |---|---|---|---|---|---|---|---|---|
-| 116 | 11:29 | 8.4 | Ocho puertas. Tres abiertas. Una de ellas, abierta porque una tripulante decidió por su cuenta que ya se podía. | PL6 | 8 · 3 · 1 | eco del plano del gancho; L4 brilla | match | seco |
-| 117 | 11:38 | 5.9 | Y trescientas setenta y nueve personas que salieron sin poder escuchar a nadie. | PL7 | 379 | cabina vacía; los puntos ya fuera | corte | drone_tenso_08 (+0.0 s, -14 dB) |
-| 118 | 11:44 | 8.3 | Si quieres ver otra noche en la que la información no llegó a quien la necesitaba, te dejo aquí otra historia del canal. | APT | — | deriva lenta | fundido-negro | riser_shepard_01 (+0.0 s, -14 dB) |
-| 119 | 11:52 | 20.0 | — | FIN | CRÉDITOS | pantalla final 20 s con logo animado y créditos de 3-5 s | corte | seco |
+| 119 | 11:36 | 8.4 | Ocho puertas. Tres abiertas. Una de ellas, abierta porque una tripulante decidió por su cuenta que ya se podía. | PL6 | 8 · 3 · 1 | eco del plano del gancho; L4 brilla | match | seco |
+| 120 | 11:45 | 5.9 | Y trescientas setenta y nueve personas que salieron sin poder escuchar a nadie. | PL7 | 379 | cabina vacía; los puntos ya fuera | corte | drone_tenso_08 (+0.0 s, -14 dB) |
+| 121 | 11:50 | 7.6 | ¿Y tú? ¿Habrías esperado a la orden de evacuar o habrías ido directo a la puerta? Te leo en los comentarios. | PAX2 | ¿ESPERAR O IR A LA PUERTA? | texto con subrayado | corte | seco |
+| 122 | 11:58 | 8.3 | Si quieres ver otra noche en la que la información no llegó a quien la necesitaba, te dejo aquí otra historia del canal. | APT | — | deriva lenta | fundido-negro | riser_shepard_01 (+0.0 s, -14 dB) |
+| 123 | 12:06 | 20.0 | — | FIN | CRÉDITOS | pantalla final 20 s con logo animado y créditos de 3-5 s | corte | seco |
 
 ## Recuento de control
-- Filas: 119; duración: 12:12 a 160 ppm (pantalla final incluida).
-- Filas sin SFX: 51/119 (42.9 %). Detalle y auditoría en DOC5_GUION_SONORO.md.
+- Filas: 123; duración: 12:26 a 160 ppm (pantalla final incluida).
+- Filas sin SFX: 55/123 (44.7 %). Detalle y auditoría en DOC5_GUION_SONORO.md.
 - Regla de material: cumple (script).
 
 ## Revisión de fase 3 (norma de Christian)

@@ -1160,7 +1160,43 @@ def reloj_historia(n, t):
     return float(min(ss[i] + (tv - ts[i]), lim))
 
 
+_CA = None
+
+
+def cuenta_atras(n, t):
+    """«IMPACTO EN mm:ss» desde el cap. 1 hasta el choque; anclas = horas del borrador (17:47:27 − hora)."""
+    global _CA
+    if _CA is None:
+        F_, _ = PL.filas(); ff = {f['n']: f for f in F_}
+        v = {'A las cinco, cuarenta y cuatro y cincuenta y seis': 151, 'Catorce segundos después': 137, 'Y a las cinco, cuarenta y cinco y catorce': 133,
+             'Cuatro segundos después': 129, 'A las cinco, cuarenta y seis y trece': 74, 'Siete segundos después': 67,
+             'A las cinco, cuarenta y seis y cuarenta y seis': 41, 'A las cinco, cuarenta y siete y doce': 15, 'El Dash 8 lleva cuarenta y un': 3}
+        anc = sorted((f['t'], sv) for f in F_ for k_, sv in v.items() if f['voz'].startswith(k_))
+        ini = [f for f in F_ if f['bloque'].startswith('CAPÍTULO 1')][0]['t']
+        fin = [f for f in F_ if f['voz'].startswith('A las cinco, cuarenta y siete y veintisiete')][0]['t']
+        _CA = (ff, anc, ini, fin)
+    ff, anc, ini, fin = _CA
+    tv = ff[n]['t'] + t
+    if not (ini <= tv < fin) or ff[n]['img'] in ('CAP', 'PLR', 'NEGRO'):
+        return None
+    if tv < anc[0][0]:
+        return 'fija'
+    i = max(j for j in range(len(anc)) if anc[j][0] <= tv)
+    lim = anc[i + 1][1] + 1 if i + 1 < len(anc) else 1
+    return max(lim, anc[i][1] - (tv - anc[i][0]))
+
+
 def efecto(n, img, t, d):
+    ca = cuenta_atras(n, t)
+    if ca is not None:
+        im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA')
+        c = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(c).rounded_rectangle([1500, 40, 1880, 150], 16, fill=(20, 6, 6, 205), outline=(*ROJO, 200), width=3)
+        im.alpha_composite(c); dd = ImageDraw.Draw(im)
+        if ca == 'fija':
+            dd.text((1525, 48), '17:47:27', font=fuente(FM, 60), fill=(*BL, 255)); dd.text((1528, 116), 'HORA DEL CHOQUE', font=fuente(FB, 36), fill=(*ROJO, 235))
+        else:
+            dd.text((1525, 48), f'-{int(ca // 60):02d}:{int(ca % 60):02d}', font=fuente(FM, 60), fill=(*BL, 255)); dd.text((1528, 116), 'PARA EL CHOQUE', font=fuente(FB, 36), fill=(*ROJO, 235))
+        img = np.asarray(im.convert('RGB')).astype(np.float32)
     sv = reloj_historia(n, t)
     if sv is not None and FILA_IMG.get(n) != 'CAP':
         im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA')
@@ -1202,6 +1238,8 @@ def fuente_fila(f, tomas_previas, n_toma_ini, t_en_toma, dur_toma):
         return src_video(k, n_toma_ini, dur_toma), False
     if k.startswith('J_'):
         return src_jtsb(k, n_toma_ini), False
+    if k == 'PLR':
+        return g_plano('PL1', '5'), True
     if k.startswith('PL'):
         return g_plano(k, txt), True
     if k == 'RELOJ':

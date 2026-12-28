@@ -1,0 +1,112 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}</style></head>
+<body><script src="node_modules/three/build/three.min.js"></script><script>
+// Jager Aviación · Haneda, pista C (34R) DE NOCHE. Unidades: metros. Eje de pista = eje Z: umbral de la 34R en z = 0,
+// el A350 llega desde +z (aproximación) y aterriza hacia -z. Calle de rodaje C paralela al oeste (x = -190), conexión C5 en z = -560.
+// Recreación esquemática con datos del borrador de la JTSB: Dash 8 parado en el eje a ~560 m del umbral; toma del A350 a ~380 m.
+// P: toma ('final' | 'torre' | 'cenital' | 'lateral'), dur, fps. Sin libreas: los aviones son siluetas con sus luces.
+const P = window.P; const W = 1920, H = 1080;
+const R = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true, logarithmicDepthBuffer: true}); R.setSize(W, H); R.setPixelRatio(1);
+R.outputColorSpace = THREE.SRGBColorSpace; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.35;
+document.body.appendChild(R.domElement);
+const S = new THREE.Scene();
+let sd = 11; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+{ const cv = document.createElement('canvas'); cv.width = 16; cv.height = 512; const x = cv.getContext('2d');
+  const g = x.createLinearGradient(0, 0, 0, 512); g.addColorStop(0, '#02050b'); g.addColorStop(0.45, '#0a1730'); g.addColorStop(0.58, '#3a3440'); g.addColorStop(0.6, '#4a3a36'); g.addColorStop(1, '#05070b');
+  x.fillStyle = g; x.fillRect(0, 0, 16, 512); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; S.background = t; }
+S.fog = new THREE.FogExp2(0x0a1220, 0.00016);
+const C = new THREE.PerspectiveCamera(P.fov || 38, W / H, 2, 60000);
+// textura de destello (luz puntual con halo)
+function texHalo() { const cv = document.createElement('canvas'); cv.width = cv.height = 128; const x = cv.getContext('2d');
+  const g = x.createRadialGradient(64, 64, 0, 64, 64, 64); g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(0.12, 'rgba(255,255,255,0.85)'); g.addColorStop(0.35, 'rgba(255,255,255,0.18)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+  x.fillStyle = g; x.fillRect(0, 0, 128, 128); const t = new THREE.CanvasTexture(cv); return t; }
+const HALO = texHalo();
+const luces = [];
+function luz(x, y, z, col, tam, grupo) { const m = new THREE.SpriteMaterial({map: HALO, color: col, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, depthTest: !!grupo});
+  const s = new THREE.Sprite(m); s.position.set(x, y, z); s.scale.set(tam, tam, 1); (grupo || S).add(s); luces.push(s); return s; }
+// suelo oscuro con hierba y asfalto
+const suelo = new THREE.Mesh(new THREE.PlaneGeometry(40000, 40000), new THREE.MeshStandardMaterial({color: 0x0b1210, roughness: 1})); suelo.rotation.x = -Math.PI / 2; S.add(suelo);
+// bahía de Tokio: agua al este y al sur, con reflejos
+const agua = new THREE.Mesh(new THREE.PlaneGeometry(40000, 20000), new THREE.MeshStandardMaterial({color: 0x050a14, roughness: 0.25, metalness: 0.6})); agua.rotation.x = -Math.PI / 2; agua.position.set(11000, 0.05, 0); S.add(agua);
+// pista 34R: 3.000 m x 60 m
+function texPista() { const cv = document.createElement('canvas'); cv.width = 256; cv.height = 4096; const x = cv.getContext('2d');
+  x.fillStyle = '#1a1c1f'; x.fillRect(0, 0, 256, 4096); for (let i = 0; i < 5000; i++) { x.fillStyle = 'rgba(0,0,0,' + rnd() * 0.2 + ')'; x.fillRect(rnd() * 256, rnd() * 4096, 2, 8); }
+  x.fillStyle = '#7d8084'; x.fillRect(8, 0, 4, 4096); x.fillRect(244, 0, 4, 4096); for (let y = 300; y < 3900; y += 90) x.fillRect(126, y, 4, 45);
+  for (let i = 0; i < 8; i++) { x.fillRect(22 + i * 13, 3920, 7, 120); x.fillRect(234 - (i + 1) * 13, 3920, 7, 120); }
+  x.save(); x.translate(128, 3850); x.font = 'bold 64px sans-serif'; x.textAlign = 'center'; x.fillText('34R', 0, 0); x.restore();
+  const t = new THREE.CanvasTexture(cv); t.anisotropy = 16; t.colorSpace = THREE.SRGBColorSpace; return t; }
+const pis = new THREE.Mesh(new THREE.PlaneGeometry(60, 3000), new THREE.MeshStandardMaterial({map: texPista(), roughness: 0.85, color: 0x3a3a3a})); pis.rotation.x = -Math.PI / 2; pis.position.set(0, 0.1, -1500); S.add(pis);
+// luces de pista: borde blanco cada 60 m, eje cada 30 m (rojo/blanco al final), umbral verde, fin rojo
+for (let z = 0; z >= -3000; z -= 30) { luz(-31, 0.6, z, 0xfff3d6, 3.2); luz(31, 0.6, z, 0xfff3d6, 3.2); }
+for (let z = -15; z >= -3000; z -= 30) { const fin = z < -2100; luz(0, 0.3, z, fin && (Math.round(z / 30) % 2) ? 0xff3a2a : 0xfffaf0, 2.2); }
+for (let x = -30; x <= 30; x += 4) { luz(x, 0.4, 2, 0x39ff7a, 3.6); luz(x, 0.4, -3002, 0xff2a2a, 3.6); }
+// luces de aproximación (ALS) 900 m antes del umbral
+for (let z = 60; z <= 900; z += 30) { for (let k = -2; k <= 2; k++) luz(k * 1.2, 1 + z * 0.002, z, 0xfffbe8, 4.2); if (z % 150 === 0) for (let k = -7; k <= 7; k++) luz(k * 2.2, 1.2, z, 0xfffbe8, 3.4); }
+// calle de rodaje C (x = -190) y C5 (z = -560): borde azul, eje verde
+const tw = new THREE.MeshStandardMaterial({color: 0x15171a, roughness: 0.9});
+const cC = new THREE.Mesh(new THREE.PlaneGeometry(23, 3000), tw); cC.rotation.x = -Math.PI / 2; cC.position.set(-190, 0.08, -1500); S.add(cC);
+const c5 = new THREE.Mesh(new THREE.PlaneGeometry(160, 23), tw); c5.rotation.x = -Math.PI / 2; c5.position.set(-110, 0.09, -560); S.add(c5);
+for (let z = 0; z >= -3000; z -= 50) { luz(-202, 0.4, z, 0x2a63ff, 3); luz(-178, 0.4, z, 0x2a63ff, 3); luz(-190, 0.2, z + 25, 0x2bff6a, 2.2); }
+for (let x = -178; x <= -32; x += 15) { luz(x, 0.4, -572, 0x2a63ff, 3); luz(x, 0.4, -548, 0x2a63ff, 3); luz(x, 0.2, -560, 0x2bff6a, 2.2); }
+// barra de punto de espera en C5 (pintura; las barras de parada no estaban encendidas)
+const hp = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 22), new THREE.MeshBasicMaterial({color: 0xb08a20})); hp.rotation.x = -Math.PI / 2; hp.position.set(-75, 0.12, -560); S.add(hp);
+// plataforma y terminal (luces de sodio) al oeste, ciudad al norte y oeste
+for (let i = 0; i < 700; i++) { const x = -700 - rnd() * 2500, z = 500 - rnd() * 4500; { const l = luz(x, 4 + rnd() * 20, z, rnd() < 0.7 ? 0xffb35a : 0xe8f0ff, 5 + rnd() * 6); l.userData.kmax = 4; l.material.opacity = 0.7; } }
+for (let i = 0; i < 3500; i++) { const a = rnd() * Math.PI * 1.1 + Math.PI * 0.45, d = 5000 + rnd() * 14000; { const l = luz(Math.cos(a) * d - 3000, 5 + rnd() * 120, -Math.sin(a) * d - 2000, rnd() < 0.6 ? 0xffc27a : 0xdfe8ff, 6 + rnd() * 8); l.userData.kmax = 3; l.material.opacity = 0.55; } }
+// torre de control (sin detalle; solo su luz)
+luz(-760, 110, -900, 0xff2a2a, 12);
+// ---- aviones: siluetas oscuras con sus luces
+const mOsc = new THREE.MeshStandardMaterial({color: 0x9aa3ad, roughness: 0.7, metalness: 0.2});
+function a350() { const g = new THREE.Group(); const r = 3;
+  const f = new THREE.Mesh(new THREE.CylinderGeometry(r, r, 58, 24), mOsc); f.rotation.x = Math.PI / 2; f.position.y = 5; g.add(f);
+  const mo = new THREE.Mesh(new THREE.SphereGeometry(r, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), mOsc); mo.scale.set(1, 2.2, 1); mo.rotation.x = -Math.PI / 2; mo.position.set(0, 5, -29); g.add(mo);
+  const co = new THREE.Mesh(new THREE.ConeGeometry(r, 9, 20), mOsc); co.rotation.x = Math.PI / 2; co.position.set(0, 5.5, 33.5); g.add(co);
+  const ala = new THREE.Mesh(new THREE.BoxGeometry(64, 0.6, 7), mOsc); ala.position.set(0, 3.6, 2); g.add(ala);
+  const est = new THREE.Mesh(new THREE.BoxGeometry(20, 0.4, 4), mOsc); est.position.set(0, 6, 30); g.add(est);
+  const der = new THREE.Mesh(new THREE.BoxGeometry(0.5, 11, 6), mOsc); der.position.set(0, 11, 31); g.add(der);
+  for (const s of [-1, 1]) { const m = new THREE.Mesh(new THREE.CylinderGeometry(1.7, 1.5, 6, 16), mOsc); m.rotation.x = Math.PI / 2; m.position.set(10 * s, 2.2, -2); g.add(m); }
+  // faros de aterrizaje y de rodaje (muy brillantes), luces de navegación, anticolisión roja y estroboscópicas
+  { const sp = new THREE.SpotLight(0xfff4e0, 9, 1800, 0.28, 0.6, 1.0); sp.position.set(0, 3, -20); sp.target.position.set(0, -40, -400); g.add(sp); g.add(sp.target); }
+  const fl = []; for (const s of [-1, 1]) fl.push(luz(4.5 * s, 3.4, -6, 0xffffff, 26, g)); fl.push(luz(0, 1.5, -25, 0xffffff, 18, g));
+  luz(-32, 3.8, 3, 0xff2020, 4, g); luz(32, 3.8, 3, 0x20ff40, 4, g); g.userData.estrobo = [luz(-32, 3.8, 4, 0xffffff, 9, g), luz(32, 3.8, 4, 0xffffff, 9, g)];
+  g.userData.beacon = luz(0, 8.3, 0, 0xff2020, 6, g); g.userData.faros = fl; S.add(g); return g; }
+function dash8() { const g = new THREE.Group(); const r = 1.35;
+  const f = new THREE.Mesh(new THREE.CylinderGeometry(r, r, 22, 16), mOsc); f.rotation.x = Math.PI / 2; f.position.y = 2.4; g.add(f);
+  const ala = new THREE.Mesh(new THREE.BoxGeometry(27, 0.4, 2.6), mOsc); ala.position.set(0, 3.9, -1); g.add(ala);
+  const der = new THREE.Mesh(new THREE.BoxGeometry(0.4, 5.5, 3.5), mOsc); der.position.set(0, 5.5, 10); g.add(der);
+  const est = new THREE.Mesh(new THREE.BoxGeometry(8, 0.3, 2), mOsc); est.position.set(0, 8.1, 10.5); g.add(est);
+  // la anticolisión (blanca en el paso de la checklist) es débil: 9,7 cd frente a 400 (borrador JTSB)
+  g.userData.anti = luz(0, 8.3, 11, 0xffffff, 2.6, g); g.userData.nav = [luz(-13.5, 3.9, -1, 0xff2020, 1.6, g), luz(13.5, 3.9, -1, 0x20ff40, 1.6, g)];
+  const pl = new THREE.PointLight(0x8899aa, 0.8, 120, 1.5); pl.position.set(0, 25, 0); g.add(pl);
+  S.add(g); return g; }
+const AV = a350(), DH = dash8();
+const sol = new THREE.HemisphereLight(0x3a5577, 0x0a0a0a, 0.9); S.add(sol);
+const plat = new THREE.PointLight(0xffb060, 2.0, 2200, 1.2); plat.position.set(-600, 60, -900); S.add(plat);
+function kf(keys, t) { if (t <= keys[0][0]) return keys[0].slice(1);
+  for (let i = 0; i < keys.length - 1; i++) { const a = keys[i], b = keys[i + 1]; if (t <= b[0]) { let q = (t - a[0]) / Math.max(b[0] - a[0], 1e-6); if (!P.lineal) q = q * q * (3 - 2 * q); return a.slice(1).map((x, j) => x + (b[j + 1] - x) * q); } }
+  return keys[keys.length - 1].slice(1); }
+const G = Math.tan(3 * Math.PI / 180);
+function posA350(d) { // d = distancia al umbral en metros (positiva antes del umbral, negativa ya en pista)
+  const alt = d > -380 ? Math.max(0, (d + 380) * G) : 0; return [0, alt, d]; }
+window.frame = function (t0) {
+  const toma = P.toma; const t = t0;
+  // dash 8
+  const dk = P.dash || [[0, -110, -560, 90], [1, -40, -560, 90]];
+  const [dx, dz, dyaw] = kf(dk, t); DH.position.set(dx, 0, dz); DH.rotation.set(0, dyaw * Math.PI / 180, 0);
+  DH.userData.anti.material.opacity = ((t0 * 1.0) % 1) < 0.08 ? 1 : 0.0;
+  // a350
+  const d = kf(P.a350 || [[0, 4600], [1, 4600]], t)[0]; const [ax, ay, az] = posA350(d);
+  AV.position.set(ax, ay, az); AV.rotation.set(d > -380 ? -3.5 * Math.PI / 180 * Math.min(1, ay / 20 + 0.3) : 0, 0, 0);
+  AV.userData.beacon.material.opacity = ((t0 * 1.1) % 1) < 0.15 ? 1 : 0.15;
+  for (const s of AV.userData.estrobo) s.material.opacity = ((t0 * 0.8) % 1) < 0.06 ? 1 : 0;
+  AV.visible = !(P.sin_a350); DH.visible = !(P.sin_dash);
+  // cámara
+  if (toma === 'final') {          // desde la cabina del A350, mirando a la pista
+    C.position.set(ax + 0.6, ay + 6.0, az - 40); C.lookAt(0, 0, -500);
+  } else { const [cx, cy, cz, mx, my, mz] = kf(P.cam, t); C.position.set(cx, cy, cz); C.lookAt(mx, my, mz); }
+  if (P.fov_keys) { C.fov = kf(P.fov_keys, t)[0]; C.updateProjectionMatrix(); }
+  // tamaño de las luces según la distancia (que no se encojan a 1 px)
+  for (const s of luces) { const wp = s.getWorldPosition(new THREE.Vector3()); const dd = wp.distanceTo(C.position);
+    const base = s.userData.base || (s.userData.base = s.scale.x); const k = Math.min(s.userData.kmax || 5, Math.max(1, dd / 500)) * (P.luz || 1.2); s.scale.set(base * k, base * k, 1); }
+  R.render(S, C); return true; };
+window.listo = () => true;
+</script></body></html>
