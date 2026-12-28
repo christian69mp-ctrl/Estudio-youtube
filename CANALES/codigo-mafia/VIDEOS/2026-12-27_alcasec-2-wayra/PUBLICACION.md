@@ -1,5 +1,5 @@
 # Alcasec 2 (WAYRA) · Ficha de publicación · v15 FINAL (sin subtítulos grabados)
-Estado: **EN ALTO (orden de Christian vía Operaciones, 28/12 13:31).** No pasa a «programado». Christian decide si sale o no, después de ver el solape con el vídeo del 06/12: del 0:30 al 6:20 repite WAYRA, y solo el bloque del puerto (6:20–13:20) es nuevo. Sustituye al OK del 01/01 19:00 (D-ESTUDIO-065). El material (v15 + .srt) sigue listo. **No publicar ni programar sin el OK de Christian (D-051, D-058).**
+Estado: **EN PAUSA · NO PUBLICAR. RETIRADO por decisión de Christian (D-ESTUDIO-067, 28/12).** No se sube el 01/01: ni la v15 ni la WAYRA de 3:21 de la carpeta 17. Sustituye al «en alto» de las 13:31 y al OK del 01/01 19:00 (D-ESTUDIO-065). No se borra nada: el material se conserva.
 Archivo: `MONTAJE/SALIDA/alcasec2_CON_VOZ_v15_SIN_SUBS.mp4` · 13:21 · 1080p30 · −14,8 LUFS / −2,6 dBTP · vidIQ b26e199a-f439-4e5f-bb37-373f499f521c.
 Subtítulos: **`SUBTITULOS_v15.srt`** (castellano; para subirlo en YouTube Studio › Subtítulos › Subir archivo «con tiempos»). Generado con `srt_desde_voz.py`: texto del guion v2.1 (ortografía del guion, «Estremera») y tiempos reales de la voz palabra a palabra; 230 bloques, ≤ 42 caracteres por línea, ≤ 2 líneas, sin solapes. Los tiempos de capítulo no cambian respecto a la v14.
 

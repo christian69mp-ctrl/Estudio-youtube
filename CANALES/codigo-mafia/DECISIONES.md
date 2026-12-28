@@ -381,3 +381,7 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - **Qué:** Alcasec 2 NO pasa a «programado»; Christian decidirá si sale. Kinahan, Mocro y Malaya descartados como propuesta. A partir de ahora, todo candidato se cruza con `VIDEOS/` y con lo publicado antes de proponerlo.
 - **Por qué:** «Hay que hacer temas que no tengamos hechos ya.» Alcasec 2 repite WAYRA (vídeo del 06/12) entre el 0:30 y el 6:20.
 - **Sustituye a:** el OK del 01/01 19:00 (D-ESTUDIO-065) y a `PROPUESTA_TEMAS_2026-12-28.md`.
+
+## 2026-12-28 — D-ESTUDIO-067: Alcasec 2 retirado (Christian, vía Operaciones)
+- **Qué:** en pausa / no publicar. No se sube el 01/01 ni la v15 ni la WAYRA de 3:21 (carpeta 17). No se borra nada.
+- **Sustituye a:** el «en alto» de las 13:31 y D-ESTUDIO-065.
