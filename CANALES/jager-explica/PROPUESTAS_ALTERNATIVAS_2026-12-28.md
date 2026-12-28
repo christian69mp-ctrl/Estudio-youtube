@@ -103,6 +103,12 @@ Tampoco son un recopilatorio. Cada una es **una sola pregunta, explicada a fondo
 4. Lo que además cambia la ruta en la vida real: viento, espacios aéreos y combustible. [Todo PENDIENTE de fuente.]
 5. Cierre: «la próxima vez que mires la pantalla del avión…», y un puente al siguiente vídeo.
 
+**Separación de canales** (nota de Operaciones, 28/12/2026). B roza el terreno de Jager Aviación. Si sale, el vídeo va de **mapas y geometría** (Mercator contra la esfera). **No** es un vídeo de aviación:
+- nada de cabinas, aerolíneas ni incidentes;
+- el avión es solo el punto que recorre la ruta;
+- el bloque 4 («lo que además cambia la ruta») se queda en una mención breve de los vientos y los espacios aéreos, o se quita.
+- El título y la miniatura evitan el vocabulario de aviación.
+
 **Por qué encaja en Jager Explica:**
 - explica algo que todo el mundo ha visto en la pantalla del avión;
 - es 100 % visual;
