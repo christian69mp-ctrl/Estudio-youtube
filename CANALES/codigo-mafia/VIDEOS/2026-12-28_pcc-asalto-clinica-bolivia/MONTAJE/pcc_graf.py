@@ -98,12 +98,12 @@ def titular(img, u, texto, sub=None, y=380, color=BL, size=150):
     a = ease(seg(u, 0.0, 0.15)); f = font(FA, size)
     if a <= 0: return img
     ov = Image.new('RGBA', img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
-    d.rectangle((0, y - 40, W, y + size + (90 if sub else 30)), fill=(0, 0, 0, int(120 * a)))
+    d.rectangle((0, y - 40, W, y + int(size * 1.02) * len(texto.split('\n')) + (int(size * 0.22) + 70 if sub else 30)), fill=(0, 0, 0, int(120 * a)))
     img.paste(ov, (0, 0), ov)
     lines = texto.split('\n'); yy = y
     for ln in lines:
         txt_sombra(img, (W // 2, yy + int((1 - a) * 30)), ln, f, color, 10, 'ma'); yy += int(size * 1.02)
-    if sub: txt_sombra(img, (W // 2, yy + 6), sub, font(FI, 40), AM, 6, 'ma')
+    if sub: txt_sombra(img, (W // 2, yy + int(size * 0.22)), sub, font(FI, 40), AM, 6, 'ma')
     return img
 
 
@@ -213,7 +213,7 @@ def siete_contra_30(img, u, policias=7, atacantes=30, mirar='puerta', retenidos=
 
 
 # ------------------------------------------------------------------ mapas (Natural Earth, equirectangular)
-MAPA_BB = (-95.0, -45.0, 30.0, 62.0)     # lon0, lat0, lon1, lat1 del lienzo grande
+MAPA_BB = (-112.0, -45.0, 30.0, 62.0)     # lon0, lat0, lon1, lat1 del lienzo grande
 MAPA_PX = 26                              # px por grado
 SITIOS = {'SANTA CRUZ': (-63.18, -17.78), 'GOIÂNIA': (-49.25, -16.68), 'SÃO PAULO': (-46.63, -23.55), 'TAUBATÉ': (-45.56, -23.03),
           'P. VENCESLAU': (-51.85, -21.87), 'SANTOS': (-46.33, -23.96), 'AMBERES': (4.40, 51.22), 'LISBOA': (-9.14, 38.72),

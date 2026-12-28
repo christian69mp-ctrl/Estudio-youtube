@@ -210,11 +210,11 @@ def fondo_negro(u): return Image.new('RGB', (W, H), (0, 0, 0))
 # ------------------------------------------------------------------ plan plano a plano (clave = frase de origen)
 def C(cat, g='n', mov='push', R=False, ov=None, ilus=False, file=None): return dict(t='c', cat=cat, g=g, mov=mov, R=R, ov=ov or [], ilus=ilus, file=file)
 def Gx(fn, ov=None, R=False): return dict(t='g', fn=fn, ov=ov or [], R=R)
-def chip(cifra, texto, fuente=None): return lambda img, u: G.chip_dato(img, u, cifra, texto, fuente)
+def chip(cifra, texto, fuente=None, y=690): return lambda img, u: G.chip_dato(img, u, cifra, texto, fuente, y=y)
 def sel(t, col=G.ROJO): return lambda img, u: G.sello(img, u, t, col)
 def tit(t, sub=None, y=380, size=150, color=G.BL): return lambda img, u: G.titular(img, u, t, sub, y, color, size)
 def cita(t, a): return lambda img, u: G.cita(img, u, t, a)
-MAPA_SA = (-60, -18, 42); MAPA_BO = (-62, -18, 20); MAPA_SP = (-48, -22.5, 9)
+MAPA_SA = (-60, -18, 42); MAPA_BO = (-62, -18, 20); MAPA_SP = (-48.5, -22.5, 10)
 
 PLAN = {
     0: [C('CLINICA_N', R=True, ov=[lambda i, u: G.ultima_hora(i, u, 'Asalto armado a una clínica de Santa Cruz (Bolivia)')])],
@@ -235,15 +235,15 @@ PLAN = {
     22: [Gx(lambda u: tres_cifras(u, 1), ov=[chip(None, 'Marco Antonio Oviedo, ministro de Gobierno', 'AFP (France 24, Unitel), 08/12/2026')])],
     23: [C('POLICIA_N', ov=[cita('Un comando narcoterrorista', 'Marco Antonio Oviedo, ministro de Gobierno de Bolivia')])],
     24: [Gx(lambda u: tres_cifras(u, 2))], 25: [Gx(lambda u: tres_cifras(u, 3))], 26: [Gx(lambda u: tres_cifras(1, 3), ov=[tit('¿CUÁNTOS ERAN?', y=70, size=90, color=G.AM), chip(None, 'Ministro: 32 · Fiscalía: ≈26 · Policía: +30', 'Declaraciones recogidas por AFP, Infobae y Correo del Sur')])],
-    27: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, policias=0), ov=[lambda i, u: G.capitulo(i, u, 1, 'LA NOCHE DEL ASALTO')])], 28: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), u))],
+    27: [C('CLINICA_N', R=True, ov=[lambda i, u: G.capitulo(i, u, 1, 'LA NOCHE DEL ASALTO')])], 28: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), u))],
     29: [C('POLICIA_N', ov=[sel('AVISO PREVIO', G.AM)])],
     30: [C('ESPOSAS', R=True), C('DOCUMENTOS', g='e', ov=[sel('INDICIOS', G.AM)])],
-    31: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, policias=2 + int(5 * G.ease(G.seg(u, 0.3, 0.8)))), ov=[chip(None, 'La custodia pasó de 2 a 7 policías', 'Ministro Oviedo (La Razón, Unitel)')])],
+    31: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, policias=2 + int(5 * G.ease(G.seg(u, 0.3, 0.8)))), ov=[chip(None, 'La custodia pasó de 2 a 7 policías', 'Ministro Oviedo (La Razón, Unitel)', y=880)])],
     32: [C('POLICIA_N')], 33: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1), ov=[tit('7 CONTRA 30', y=90, size=110, color=G.AM)])],
-    34: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1), ov=[chip(None, 'Usaron a trabajadores de la clínica como escudo', 'Según la Fiscalía, citada por la prensa')])],
+    34: [C('PASILLO_HOSP', R=True, ov=[chip(None, 'Usaron a trabajadores de la clínica como escudo', 'Según la Fiscalía, citada por la prensa')])],
     35: [C('PASILLO_HOSP', R=True, ov=[sel('NO LLEGAN')])],
-    36: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, retenidos=3), ov=[chip('3', 'policías retenidos en la huida', 'Fiscalía departamental de Santa Cruz')])],
-    37: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, retenidos=0))],
+    36: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, retenidos=3), ov=[chip('3', 'policías retenidos en la huida', 'Fiscalía departamental de Santa Cruz', y=880)])],
+    37: [C('TACTICO', R=True)],
     38: [C('PASILLO_HOSP', R=True, ov=[chip('2', 'heridos: personal de seguridad', 'Según la clínica (AFP)')])], 39: [C('PASILLO_HOSP', R=True)],
     40: [C('HABITACION_HOSP', ov=[chip(None, 'Ningún muerto', 'Gobierno y clínica (AFP)')])],
     41: [C('POLICIA_N'), C('ARMAS', R=True)],
@@ -253,7 +253,7 @@ PLAN = {
     46: [Gx(lambda u: G.red(u, ['CLÍNICA', 'ENGRI', 'MARSET'], [('CLÍNICA', 'ENGRI')], tapada=['ENGRI', 'MARSET'], nueva='MARSET'))],
     47: [Gx(lambda u: ficha_unica(u, 'ENGRI', 'Engri Junior de Almeida Maia · 38 años · brasileño', 'ACUSADO'))], 48: [Gx(lambda u: ficha_unica(1, 'ENGRI', 'Engri Junior de Almeida Maia · 38 años · brasileño', 'ACUSADO'))],
     49: [Gx(lambda u: ficha_unica(1, 'ENGRI', 'Engri Junior de Almeida Maia · 38 años · brasileño', 'ACUSADO'))],
-    50: [C('DOCUMENTOS', g='e', ov=[tit('«EL PABLO ESCOBAR DE GOIÁS»', size=110)])], 51: [C('DOCUMENTOS', g='e', ov=[sel('APODO DE PRENSA', G.AM)])],
+    50: [C('DOCUMENTOS', g='e', ov=[tit('«EL PABLO ESCOBAR DE GOIÁS»', size=110)])], 51: [C('MOVIL', R=True, ov=[sel('APODO DE PRENSA', G.AM)])],
     52: [Gx(lambda u: G.mapa(u, MAPA_SA, (-50, -16, 14), pins=[('GOIÂNIA', G.AM)], etiquetas=[('BRASIL', -53, -10, G.GR)]))],
     53: [C('DOCUMENTOS', g='e', ov=[chip('2', 'órdenes de captura por tráfico internacional de drogas', 'Policía Federal de Brasil')])],
     54: [Gx(lambda u: G.linea_tiempo(G.fondo_expediente().copy(), u, [('2017', 'Fuga de la cárcel de\nAparecida de Goiânia'), ('2021', 'Entra en Bolivia'), ('OCT 2026', 'Capturado'), ('07 DIC', 'El asalto')], foco=0)), C('PRISION', g='e')],
@@ -290,21 +290,21 @@ PLAN = {
     110: [Gx(sobre_exp(lambda i, u: G.titular(i, u, 'PCC', None, 330, G.AM, 300)))],
     111: [Gx(sobre_exp(lambda i, u: G.titular(i, u, 'PAZ, JUSTICIA\nY LIBERTAD', 'Su lema', 300, G.BL, 140)))],
     112: [Gx(sobre_exp(G.abecedario))], 113: [Gx(sobre_exp(G.abecedario))], 114: [Gx(sobre_exp(lambda i, u: G.abecedario(i, 1)))],
-    115: [C('DOCUMENTOS', g='e', ov=[tit('FUNCIONA COMO UNA EMPRESA', size=110)])], 116: [C('DOCUMENTOS', g='e')],
-    117: [C('BILLETES', g='e', ov=[chip(None, 'Cuota mensual de los miembros')])], 118: [C('BILLETES', g='e', ov=[chip(None, 'Abogados · familias de presos · envíos a las celdas')])],
+    115: [C('DOCUMENTOS', g='e', ov=[tit('FUNCIONA COMO UNA EMPRESA', size=110)])], 116: [C('SAOPAULO')],
+    117: [C('DOCUMENTOS', g='e', ov=[chip(None, 'Cuota mensual de los miembros')])], 118: [C('PRISION', g='e', ov=[chip(None, 'Abogados · familias de presos · envíos a las celdas')])],
     119: [Gx(sintonias)], 120: [Gx(sintonias)], 121: [Gx(sintonias)], 122: [Gx(sintonias)], 123: [Gx(lambda u: sintonias(1))],
-    124: [C('DOCUMENTOS', g='e', ov=[sel('ESTATUTO', G.AM)])], 125: [C('DOCUMENTOS', g='e')], 126: [C('DOCUMENTOS', g='e')],
-    127: [C('BILLETES', g='e')], 128: [C('PRISION', g='e')],
-    130: [Gx(lambda u: G.mapa(u, MAPA_SP, MAPA_SP, ola=[(-46.6 + 2.2 * math.cos(j * 2.4) * (j % 7) / 7, -22.3 + 1.6 * math.sin(j * 2.4) * (j % 5) / 5) for j in range(29)], titulo='2001 · 29 CÁRCELES A LA VEZ'), ov=[lambda i, u: G.capitulo(i, u, 4, 'MAYO DE 2006')])],
+    124: [C('DOCUMENTOS', g='e', ov=[sel('ESTATUTO', G.AM)])], 125: [C('DOCUMENTOS', g='e')], 126: [C('PRISION', g='e', R=True)],
+    127: [C('DOCUMENTOS', g='e')], 128: [C('PRISION', g='e')],
+    130: [Gx(lambda u: G.mapa(u, MAPA_SP, MAPA_SP, ola=[(-48.6 + 2.6 * math.cos(j * 2.4) * (j % 7) / 7, -22.2 + 1.2 * math.sin(j * 2.4) * (j % 5) / 5) for j in range(29)], titulo='2001 · 29 CÁRCELES A LA VEZ'), ov=[lambda i, u: G.capitulo(i, u, 4, 'MAYO DE 2006')])],
     131: [Gx(lambda u: ficha_unica(u, 'MARCOLA', 'Marcos Willians Herbas Camacho · al mando desde 2002', 'CONDENADO'))],
     132: [Gx(lambda u: ficha_unica(1, 'MARCOLA', 'Marcos Willians Herbas Camacho · al mando desde 2002', 'CONDENADO'))],
-    133: [Gx(lambda u: ficha_unica(1, 'MARCOLA', 'Condenas que suman más de 200 años', 'CONDENADO'))],
+    133: [C('PRISION', g='e', R=True, ov=[chip(None, 'Condenas que suman más de 200 años')])],
     134: [Gx(lambda u: G.calendario(G.fondo_expediente().copy(), u, '11', 'MAYO', '2006', 'JUEVES'))],
     135: [C('AUTOBUS'), Gx(lambda u: G.mapa(u, MAPA_SP, MAPA_SP, rutas=[(['SÃO PAULO', 'P. VENCESLAU'], G.AM, 0.1, 0.7)], pins=[('P. VENCESLAU', G.AM)]), ov=[chip('765', 'presos trasladados a más de 600 km', 'CNN Brasil / Jovem Pan')])],
     136: [Gx(lambda u: G.mapa(1, MAPA_SP, MAPA_SP, rutas=[(['SÃO PAULO', 'P. VENCESLAU'], G.AM, 0, 0)], pins=[('P. VENCESLAU', G.AM)], titulo='LA CÚPULA DEL PCC'))],
     137: [Gx(lambda u: ficha_unica(1, 'MARCOLA', 'Trasladado el 11 de mayo de 2006', 'TRASLADADO'))],
     138: [C('MOVIL', R=True)], 139: [C('MOVIL', R=True, ov=[tit('«SALVE GERAL»', 'Una orden general', size=140)])], 140: [C('MOVIL', R=True)],
-    141: [Gx(lambda u: G.mapa(u, MAPA_SP, MAPA_SP, ola=[(-46.6 + 3.0 * math.cos(j * 2.4) * ((j * 3) % 11) / 11, -22.3 + 2.0 * math.sin(j * 2.4) * ((j * 5) % 9) / 9) for j in range(74)]), ov=[chip('74', 'cárceles amotinadas en dos días', 'Prensa brasileña (CNN Brasil, Jovem Pan)')])],
+    141: [Gx(lambda u: G.mapa(u, MAPA_SP, MAPA_SP, ola=[(-48.6 + 3.0 * math.cos(j * 2.4) * ((j * 3) % 11) / 11, -22.2 + 1.5 * math.sin(j * 2.4) * ((j * 5) % 9) / 9) for j in range(74)]), ov=[chip('74', 'cárceles amotinadas en dos días', 'Prensa brasileña (CNN Brasil, Jovem Pan)')])],
     142: [Gx(lambda u: G.mapa(1, MAPA_SP, MAPA_SP), ov=[chip('+50 %', 'de los presos del estado estaban en esas cárceles', 'Prensa brasileña')])],
     143: [C('POLICIA_N')], 144: [C('POLICIA_N', ov=[chip(None, 'Comisarías')])], 145: [C('POLICIA_N', ov=[chip(None, 'Bases de policía')])], 146: [C('POLICIA_N', ov=[chip(None, 'Agentes fuera de servicio')])],
     147: [C('AUTOBUS', R=True, ov=[chip(None, 'Decenas de autobuses quemados')])],
@@ -332,10 +332,10 @@ PLAN = {
     173: [C('PUERTO', ov=[chip(None, 'Ni la mafia calabresa')])], 174: [C('PUERTO')], 175: [C('PUERTO', ov=[sel('LA PUERTA DE SALIDA', G.AM)])],
     176: [Gx(lambda u: G.mapa(u, MAPA_SA, MAPA_BO), ov=[lambda i, u: G.capitulo(i, u, 6, 'POR QUÉ BOLIVIA')])],
     177: [Gx(lambda u: G.mapa(u, MAPA_BO, MAPA_BO, etiquetas=[('BOLIVIA', -64.5, -16.5, G.AM)]))],
-    178: [Gx(lambda u: G.mapa(u, MAPA_BO, MAPA_BO, frontera=([(-69.5, -11), (-65.4, -9.8), (-61.5, -13.5), (-60.2, -15.1), (-58.2, -16.3), (-57.7, -19.0)], 0.1, 0.8), etiquetas=[('+3.000 KM DE FRONTERA', -58.5, -12.5, G.AM)])), C('SELVA')],
+    178: [Gx(lambda u: G.mapa(u, MAPA_BO, MAPA_BO, frontera=([(-69.5, -11), (-65.4, -9.8), (-61.5, -13.5), (-60.2, -15.1), (-58.2, -16.3), (-57.7, -19.0)], 0.1, 0.8), etiquetas=[('+3.000 KM DE FRONTERA', -60.5, -14.2, G.AM)])), C('SELVA')],
     179: [C('COCHES', ov=[chip(None, 'Droga a cambio de coches robados', 'Investigadores de crimen organizado (GI-TOC)')])],
     180: [C('PISTA')],
-    'N3': [Gx(lambda u: G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], tapada=['ENGRI', 'ADE', 'MARSET']), ov=[lambda i, u: G.con_logo(i, min(1, u * 3), 300), chip(None, 'Suscríbete: aquí contamos el mecanismo')])],
+    'N3': [Gx(lambda u: G.oscurecer(G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], tapada=['ENGRI', 'ADE', 'MARSET']), 0.65), ov=[lambda i, u: G.con_logo(i, min(1, u * 3), 300), chip(None, 'Suscríbete: aquí contamos el mecanismo')])],
     'N4': [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, mirar='cama'), ov=[tit('¿RESCATARLO O CALLARLO?', 'Te leo en los comentarios', y=820, size=90, color=G.AM)])],
     'N2': [Gx(lambda u: G.red(u, ['ENGRI', 'PCC', 'ADE'], [('ENGRI', 'ADE')], nueva='ADE', titulo='LA PIEZA QUE FALTABA'))],
     67: [Gx(lambda u: G.red(u, ['ENGRI', 'ADE', 'PCC'], [('ENGRI', 'ADE'), ('ADE', 'PCC')], foco=['ADE'], titulo='MINISTERIO PÚBLICO DE GOIÁS'))],
@@ -373,17 +373,17 @@ PLAN = {
     203: [C('PASILLO_HOSP', R=True)], 204: [C('PASILLO_HOSP', R=True, ov=[tit('¿QUIÉN MANDA A 30 HOMBRES?', size=110)])],
     205: [Gx(lambda u: G.red(u, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4]))],
     206: [Gx(lambda u: G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], titulo='LA LÓGICA DE UNA RED'))],
-    207: [Gx(lambda u: G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ADE', 'PCC', 'MARSET']))],
+    207: [C('SANTACRUZ', ov=[chip(None, 'Amigos do Estado · PCC · red de Marset', 'Según las autoridades')])],
     208: [Gx(lambda u: G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI']))],
     209: [Gx(lambda u: G.sello(G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI']), u, 'RECUPERAR', G.AM))],
     210: [Gx(lambda u: G.sello(G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI']), u, '¿O CALLAR? · HIPÓTESIS', G.ROJO))],
     211: [Gx(lambda u: G.linea_tiempo(G.fondo_expediente().copy(), u, [('1993', 'Nace en una celda'), ('2006', 'Para São Paulo'), ('2026', 'Asalto en Bolivia')], foco=2))],
     212: [C('MOVIL', R=True, ov=[tit('LA CÁRCEL COMO OFICINA', size=110)])],
     213: [C('PRISION', g='e', ov=[sel('PRESO EN BRASIL', G.AM)])],
-    214: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1), ov=[chip('23', 'capturados de los más de 30', 'Comandante de la Policía boliviana (Infobae, 21/12/2026)')])],
+    214: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1), ov=[chip('23', 'capturados de los más de 30', 'Comandante de la Policía boliviana (Infobae, 21/12/2026)', y=880)])],
     215: [C('PRISION', g='e', ov=[chip('8', 'en prisión preventiva, a la espera de juicio', 'Fiscalía de Santa Cruz (Infobae)')])],
     216: [C('PASILLO_HOSP', R=True, mov='out')], 217: [C('PUERTO', ov=[tit('EL NEGOCIO, NO.', size=140, color=G.AM)])],
-    218: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1))], 219: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, fade=u * 0.8))],
+    218: [C('POLICIA_N', ov=[tit('7 CONTRA 30', size=130, color=G.AM)])], 219: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, fade=u * 0.8))],
     220: [Gx(lambda u: G.mapa(u, (-15, 30, 50), (-3.7, 40.4, 14), etiquetas=[('?', -3.7, 40.4, G.ROJO)]))],
     221: [Gx(lambda u: G.mapa(1, (-15, 30, 50), (-3.7, 40.4, 14), etiquetas=[('?', -3.7, 40.4, G.ROJO)]), ov=[tit('TE LEO EN LOS COMENTARIOS', size=90, y=780, color=G.AM)])],
     222: [C('PUERTO', mov='out')],
@@ -427,11 +427,13 @@ def render_fila(k):
             u = q / max(1, nj - 1)
             img = grade(next(src), s['g']) if s['t'] == 'c' else s['fn'](u)
             if img.size != (W, H): img = img.resize((W, H))
-            for ov in s['ov']: img = ov(img, u)
+            stg = o in CAPS and k_frame < int(0.7 * FPS)
+            if not stg:
+                for ov in s['ov']: img = ov(img, u)
             if s.get('R'): img = G.recreacion(img)
             if s.get('ilus'): img = G.ilustrativo(img)
             # stinger del logo al empezar capítulo y tarjeta del logo tras la apuesta
-            if o in CAPS and k_frame < int(0.7 * FPS): img = G.con_logo(img, min(1, k_frame / 6), 360)
+            if stg: img = G.con_logo(img, min(1, k_frame / 6), 360)
             if logo_n and k_frame >= n - logo_n: img = G.con_logo(img, min(1, (k_frame - (n - logo_n)) / 8), 520)
             if o == 60 and j == 0 and q < 2: img = Image.new('RGB', (W, H), (255, 245, 230))   # fogonazo de 2 fotogramas, sin sangre
             enc.stdin.write(img.convert('RGB').tobytes()); k_frame += 1
@@ -508,7 +510,7 @@ def srt():
         for c in trozos:
             if not c: continue
             d = x['d'] * len(' '.join(c)) / max(1, tot); bloques.append((t, t + d, partir(' '.join(c)))); t += d
-    out = os.path.join(VID, 'SUBTITULOS_v4.srt')
+    out = os.path.join(VID, 'SUBTITULOS_v5.srt')
     with open(out, 'w') as fh:
         for i, (a, b, tx) in enumerate(bloques):
             fh.write(f"{i + 1}\n{ts(a)} --> {ts(b + 0.15)}\n{tx}\n\n")
@@ -540,7 +542,7 @@ def audio():
     dur = VOZ_FIN + FINAL_DUR; SR = A.SR; N = int(dur * SR)
     res, usados, cortes, pl = F4.planificar()
     # música: temas por capítulo según el orden v3 (por frase de origen)
-    temas = [(1, 'gancho'), (26, 'tension'), (43, 'revelacion'), (47, 'relato'), ('N1', 'tension_b'), (98, 'carcel'), (115, 'gancho_suave'),
+    temas = [(1, 'gancho'), (26, 'tension'), (43, 'revelacion'), (47, 'relato'), ('N1', 'tension_b'), (98, 'carcel'), (116, 'gancho_suave'),
              (130, 'revelacion_b'), (160, 'tension_c'), (176, 'gancho_suave_var'), ('N2', 'revelacion'), (191, 'tension'), (89, 'suave'), (203, 'final')]
     cues = [(max(0, t3[o] - 0.25), m) for o, m in temas]
     for o in (43, 217): cues.append((t3[o] - 0.8, 'silencio_corto')); cues.append((t3[o] + 0.05, [m for oo, m in sorted(temas, key=lambda z: t3[z[0]]) if t3[oo] <= t3[o]][-1]))
@@ -581,7 +583,7 @@ def audio():
     print('mezcla', round(dur, 1), 's · SFX', len(ev), '· auditoría', au.returncode, au.stdout.strip().splitlines()[-1:])
 
 
-def final(nombre='pcc_bolivia_v1.mp4'):
+def final(nombre='pcc_bolivia_v6.mp4'):
     lst = os.path.join(FIL, 'lista.txt')
     open(lst, 'w').write(''.join(f"file '{os.path.join(FIL, f'r_{k:03d}.mp4')}'\n" for k in range(len(R3))) + f"file '{os.path.join(FIL, 'r_final.mp4')}'\n")
     crudo = os.path.join(FIL, 'crudo.mp4')
