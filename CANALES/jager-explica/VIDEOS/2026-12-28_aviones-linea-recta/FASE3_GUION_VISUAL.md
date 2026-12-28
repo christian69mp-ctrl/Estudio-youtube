@@ -9,6 +9,21 @@
 > - **PROPIO:** gráfico o animación nuestra, con datos de `calculos.py`;
 > - **REC:** recreación.
 
+## ⚠ Reordenado por D-ESTUDIO-073 (28/12/2026): «no revelar el dato clave hasta pasar la mitad»
+Nuevo orden de capítulos (los planos de cada capítulo de la tabla C no cambian; solo cambian el orden y la numeración de las frases):
+1. Gancho.
+2. Madrid-Tokio.
+3. El truco del hilo: hilo, antípoda.
+4. Lo que el mapa esconde: Groenlandia, Rusia, España.
+5. En tu bolsillo.
+6. Desde España.
+7. **Re-gancho de la mitad.**
+8. **Mercator 1569, el estiramiento, Tissot y la regla del ecuador y los meridianos: la explicación, desde las 6:52 (54 %).**
+9. ¿Mapa perfecto?
+10. Cierre.
+
+La numeración exacta de las frases se rehace en el montaje con `guion_fase2.py`.
+
 ## A. Piezas propias (todas sin coste)
 
 | Pieza | Qué es | Datos |
