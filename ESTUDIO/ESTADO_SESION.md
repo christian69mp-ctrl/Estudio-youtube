@@ -891,3 +891,4 @@ Reparto asignado:
   - Aviación: cuenta atrás «IMPACTO EN…» en pantalla, porque la evacuación prometida empieza en el 6:50.
   - Archivos: la estela de Mesha se mueve después de presentar a Shapira, y falta «Moisés» en el gancho (1 frase de voz, unos 100 créditos, pendiente de Christian).
 - **28/12 · D-076:** sin caídas tras el minuto 1, re-gancho cada 45-60 s, petición de suscripción a mitad del vídeo y pregunta de comentario. Enviado a los 6 chats.
+- **28/12 · D-077:** objetivos de la segunda tanda: CTR ≥ 8 %, ≥ 70 % a los 30 s y duración media ≥ 40 %. Seguimiento a las 2 h y a las 24 h.

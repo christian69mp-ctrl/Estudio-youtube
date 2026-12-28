@@ -633,3 +633,16 @@
   4. **Suscripción:** una sola petición, natural y ligada a la promesa del canal, después de entregar un dato fuerte (hacia el 40-60 %, nunca en el primer minuto) y en la pantalla final.
   5. **Comentarios:** una pregunta de opinión concreta y fácil de contestar (dos opciones, o «¿tú qué harías?»), dicha en voz al final y fijada como comentario. Opcional: una pregunta intermedia que haga «votar».
   6. **Antes de entregar:** prueba del espectador sobre el montaje (D-075) marcando en la hoja de contactos el segundo exacto de cada posible caída y cómo se ha arreglado.
+
+## D-ESTUDIO-077 · 28/12/2026 · Pasar con holgura la «primera fase» de YouTube (impresiones de prueba)
+- **Qué (Christian):** «YouTube empieza mostrando poco… si más de la mitad lo quieren ver, sigue ampliando las impresiones… nuestros vídeos se quedan con muy pocas impresiones: no pasan ni la primera fase. Asegúrate de que todos pasen hasta la tercera fase o más. La primera la tienen que superar todos sobrados.» La responsabilidad es de Operaciones (vídeo, miniatura y título).
+- **Modelo de trabajo** [INTERPRETACIÓN; YouTube no publica la fórmula]: YouTube prueba el vídeo con un grupo pequeño y amplía si el grupo pulsa (CTR) y se queda (retención de los primeros 30 s y duración media). Hay que ganar las dos cosas desde la primera tanda de impresiones.
+- **Objetivos de la segunda tanda** (medidos en Studio):
+  - CTR ≥ 8 % en las primeras 24 h (nuestra mejor referencia es Alcasec, con un 5,8 %);
+  - retención a los 30 s ≥ 70 % (Alcasec: 74 %);
+  - duración media ≥ 40 %.
+- **Cómo se asegura:**
+  1. Prueba del clic de D-075 con el tablero de competencia: nuestra miniatura tiene que ser la que antes se ve y antes se entiende de las 4 en el móvil.
+  2. Gancho de 0-30 s comparado con el de los ganadores (transcripciones de vidIQ).
+  3. Mapa de retención de D-076.
+- **Seguimiento:** a las 2 h y a las 24 h, Christian comparte impresiones, CTR y la curva de los 30 s. Si a las 24 h el CTR va por debajo del 5 %, se cambia la miniatura o se activa la B. Si es la retención a los 30 s la que cae por debajo del 60 %, se anota el patrón para el siguiente vídeo.
