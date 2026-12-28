@@ -563,3 +563,14 @@
   - «La otra el viernes a las 7»: la segunda tanda, un vídeo nuevo por canal.
   - «Que no se haga nada sin mi permiso»: ningún tema de la segunda tanda se produce ni gasta créditos hasta su OK, tema a tema. «Primero hacemos la segunda y ya veremos la tercera»: no se planifica una tercera tanda.
 - **Sustituye a:** la fecha 01/01 de D-ESTUDIO-065 para los pilotos. El encargo de CM (D-068) queda como **propuesta** para la segunda tanda, pendiente de su OK.
+
+## D-ESTUDIO-070 · 28/12/2026 · Segunda tanda aprobada (viernes 01/01 a las 19:00)
+- **Qué:** Christian: «Aprobados los 6, empezad ya».
+  - CM: asalto a la clínica de Bolivia.
+  - HP: Helena Jubany, «el juicio que viene».
+  - Archivos: el pergamino de Shapira.
+  - Aviación: Haneda JAL 516.
+  - Explica: «Por qué los aviones no vuelan en línea recta».
+  - Stickman: «Lo vendían en la FARMACIA».
+- **Voz autorizada** para estos 6 una vez que Operaciones apruebe cada guion.
+- **Plazo:** definitivos a Operaciones el 31/12 antes de las 12:00 y a Christian antes de las 14:00. El que no pase la puerta B+, no sale.
