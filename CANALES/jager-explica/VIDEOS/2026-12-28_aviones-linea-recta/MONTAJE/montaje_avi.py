@@ -62,7 +62,7 @@ PLANOS = {
  ix('Ahora haz lo que'): (('seq', [('mp4', C('mapa_asia'), 2, 22), ('3d', 'regla', 0, 8)], [1, 3]), dict()),
  ix('Pero mide 12.595'): (('3d', 'despliegue', 9.5, 10), dict(cont=(10794, 12595, '{} km'), g=1)),
  ix('Ojo: esto es geometría'): (('3d', 'despliegue', 0, 2), dict(rot='GEOMETRÍA')),
- ix('Los vuelos reales'): (('mp4', C('despegue_atardecer'), 4, 41), dict()),
+ ix('Los vuelos reales'): (('mp4', C('despegue_atardecer'), 4, 41), dict(aviso='HOY, ESTOS VUELOS RODEAN RUSIA (DESDE 2022)')),   # Operaciones 28/12: sin voz nueva, solo en pantalla
  ix('¿Cómo puede ser'): (('seq', [('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.68, 1.3, 2.0)), ('3d', 'despliegue', 10, 10)]), dict(rot='¿?')),
  ix('Puedes comprobarlo en casa'): (('mp4', C('globo_giro'), 0, 33), dict(cap=(2, 'El truco del hilo'))),
  ix('Pon un extremo en Madrid'): (('3d', 'despliegue', 0, 1), dict(rec=1)),
@@ -311,6 +311,9 @@ def frame(t):
     if op.get('etq'):
         s, tr, x, y = op['etq']
         if tr <= tt <= tr + 2.0: chip(d, s, int(W * x) - 200, int(H * y), 72, ROJO, BL)
+    if op.get('aviso'):
+        f = FB(58); w = d.textlength(op['aviso'], font=f); x = (W - w) / 2 - 36
+        d.rounded_rectangle((x, H - 230, x + w + 72, H - 140), 22, fill=(235, 50, 50, int(235 * pop))); d.text((x + 36, H - 222), op['aviso'], font=f, fill=(255, 255, 255, int(255 * pop)))
     if op.get('fuente'): d.text((72, H - 70), 'Fuente: ' + op['fuente'], font=FB(30), fill=(255, 255, 255, 235), stroke_width=4, stroke_fill=NEG)
     if op.get('rec') or (v[0] == 'seq' and 'pantallita' in str(vv_actual(v, t - t0, t1 - t0))) or 'pantallita' in str(v if v[0] != 'seq' else ''): d.text((40, H - 60), 'RECREACIÓN', font=FB(30), fill=(255, 255, 255, 200), stroke_width=3, stroke_fill=NEG)
     if op.get('exag'):
