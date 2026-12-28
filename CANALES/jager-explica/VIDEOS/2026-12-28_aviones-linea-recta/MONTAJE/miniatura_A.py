@@ -40,7 +40,8 @@ for q in (MAD, NRT): chincheta(*px(*q), (230, 40, 40))
 im = im.resize((W, H), Image.LANCZOS); d = ImageDraw.Draw(im)
 def texto(s, xy, tam, col, ancla='la'):
     f = ImageFont.truetype(FUENTE, tam); d.text(xy, s, font=f, fill=col, anchor=ancla, stroke_width=max(6, tam // 11), stroke_fill=(10, 10, 10))
-texto('¿RECTO?', (W * 0.5, H * 0.95), 186, (255, 212, 0), 'ms')
+import os
+if os.environ.get('SIN_TEXTO') != '1': texto('¿RECTO?', (W * 0.5, H * 0.95), 186, (255, 212, 0), 'ms')   # SIN_TEXTO=1: primer fotograma del vídeo (D-078)
 texto('MADRID', (px(*MAD)[0] / S, px(*MAD)[1] / S + 10), 44, (255, 255, 255), 'ma')
 texto('TOKIO', (px(*NRT)[0] / S, px(*NRT)[1] / S + 10), 44, (255, 255, 255), 'ma')
 im.save(sys.argv[2], quality=92); print('ok', sys.argv[2])

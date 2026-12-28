@@ -5,7 +5,7 @@
 // Jager Explica · «Por qué los aviones no vuelan en línea recta» · el globo que se DESPLIEGA en el mapa de Mercator.
 // Cada vértice de la superficie tiene dos posiciones: sobre la esfera y sobre el plano de Mercator (web, ±85,06°). U = 0 globo, U = 1 mapa.
 // Las rutas (geodésica = línea más corta; loxodrómica = «recta» del mapa) se interpolan igual, así la recta del globo se curva en directo.
-// ESCENAS: gancho, despliegue, viaje, regla, antipoda, rutas, tissot, tubo (globo → tubo tangente → se desenrolla), naranja (8 gajos que se abren y se rompen; luego con la Tierra), elipsoide (achatamiento EXAGERADO y radios), gnomonica_no (reservada). La geometría es esférica (visual);
+// ESCENAS: gancho, despliegue, viaje, regla, antipoda, rutas, tissot, tubo (globo → tubo tangente → se desenrolla), excepciones (meridiano y ecuador: rectas en el globo y en el mapa), naranja (8 gajos que se abren y se rompen; luego con la Tierra), elipsoide (achatamiento EXAGERADO y radios), gnomonica_no (reservada). La geometría es esférica (visual);
 // las cifras del vídeo salen de MONTAJE/calculos.py (elipsoide WGS84).
 const W=window.W||1920,H=window.H||1080,E=window.ESCENA||'despliegue',DUR=window.DUR||8;
 const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setPixelRatio(1);R.outputColorSpace=THREE.SRGBColorSpace;document.body.appendChild(R.domElement);
@@ -77,6 +77,9 @@ function setup(){
  if(E==='tubo'){MODO='tubo';LON0=0;rejilla(0xffffff,0.4);
    tubo=new THREE.Mesh(new THREE.CylinderGeometry(RT*1.003,RT*1.003,2*merc(80,0).y,96,1,true),new THREE.MeshBasicMaterial({color:0xfff3d6,transparent:true,opacity:0,side:THREE.DoubleSide,depthWrite:false}));tubo.renderOrder=3;S.add(tubo);}
 
+ if(E==='excepciones'){LON0=20;rejilla(0xffffff,0.25);   // las dos excepciones (Snyder p.39): por un meridiano (Madrid → ecuador, justo al sur) y por el ecuador
+   const mer=[...Array(101)].map((_,k)=>[40.4934*(1-k/100),-3.5722]),ecu=[...Array(101)].map((_,k)=>[0,-3.5722+60*k/100]);
+   extra.push(...gruesa(mer,0x6dff8a),...gruesa(ecu,0x6dff8a));marcas.push(marca(MAD,0xffffff));}
  if(E==='naranja'){ // 8 gajos: la piel se abre en plano con HUECOS (no encaja); los huecos se iluminan; después la misma piel con la Tierra
    sup.visible=false;S.children.filter(o=>o.isAmbientLight).forEach(a=>a.intensity=0.8);{const dl=new THREE.DirectionalLight(0xffffff,1.1);dl.position.set(-220,260,320);S.add(dl);}
    const cv=document.createElement('canvas');cv.width=1024;cv.height=512;const cx=cv.getContext('2d');cx.fillStyle='#ff8c1a';cx.fillRect(0,0,1024,512);   // piel con poros
@@ -116,6 +119,7 @@ window.renderAt=function(t){const u=t/DUR;
    {const tf=Math.tan(16*D2R),d0=merc(80,0).y*1.12/tf,d1=Math.PI*RT*1.08/(tf*W/H),d=lp(d0,d1,U2),i=lp(12,0,U2)*D2R;cam.position.set(0,d*Math.sin(i),d*Math.cos(i));cam.lookAt(0,0,0);}
    for(const L of lineas)L.m.material.depthTest=U2<0.5;}
 
+ else if(E==='excepciones'){U=sm((t-DUR*0.4)/(DUR*0.4));for(const L of extra)L.vis=cl(t/(DUR*0.35),0.01,1);punto.visible=halo.visible=false;camara(U,1.1,25);}
  else if(E==='naranja'){ // 0-1 la naranja gira; 1-4 se abre en plano con huecos; 4-5 los huecos se iluminan (no encaja); 5,5-6,5 la piel pasa a ser la Tierra; luego quieta
    const ab=sm((t-1)/3),tt=sm((t-5.5)/1),giro=(1-ab)*t*14,SEP=1.22;U=ab;
    for(const G of gajos){const a=G.gg.attributes.position;for(let k=0;k<G.ll.length;k++){const [lat,lon]=G.ll[k];const sp=esf(lat,lon+giro,RT);
