@@ -53,3 +53,19 @@ m=Image.new('RGB',(2*262,150),(15,15,15))
 for i,f in enumerate(['BOLIVIA_A_7_policias.jpg','BOLIVIA_B_rescate.jpg']):
     t=Image.open(f); t.thumbnail((246,138)); m.paste(t,(8+i*262,6))
 m.save('/tmp/claude-0/s/598501019953/scratchpad/movil.png')
+
+# ---- v2 (feedback de Operaciones del 28/12): acción en la A, una sola línea en la B
+# A2 · hombres armados con equipo táctico (foto real de airsoft, caras cubiertas) en noche azul con destello policial + «7 CONTRA 30»
+a=base('fotos/C_3774826.jpg',0.5,0.35)
+a=difuminar(a,[(0.10,0.58,0.16,0.70),(0.29,0.60,0.36,0.72),(0.13,0.19,0.18,0.25),(0.72,0.28,0.84,0.40)])
+a=grade(a,(0.5,0.7,1.2),0.55,(0.35,0.4),0.6)
+a=luz(a,int(W*0.97),int(H*0.25),(255,40,40),260,0.9); a=luz(a,int(W*0.02),int(H*0.15),(50,100,255),300,0.9)
+a=ImageEnhance.Contrast(a).enhance(1.2)
+a=texto(a,['7','CONTRA 30'],W-40,40,[330,150],[AM,AM])
+a.save('BOLIVIA_A2_7_contra_30.jpg',quality=92)
+# B2 · monitor + «¿RESCATE?» en una sola línea a todo el ancho abajo
+b=base('fotos/B_3089883.jpg',0.35,0.45,1.6,(0.10,0.245)); b=grade(b,(1.15,0.7,0.65),0.75,(0.40,0.35),0.55)
+b=ImageEnhance.Contrast(b).enhance(1.2)
+f=ImageFont.truetype(F,300); d=ImageDraw.Draw(b); bb=d.textbbox((0,0),'¿RESCATE?',font=f); s=int(300*(W-80)/(bb[2]-bb[0]))
+b=texto(b,['¿RESCATE?'],40,H-int(s*1.12),[s],[AM])
+b.save('BOLIVIA_B2_rescate.jpg',quality=92)
