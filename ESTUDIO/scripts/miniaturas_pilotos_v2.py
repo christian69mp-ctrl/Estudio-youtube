@@ -34,11 +34,11 @@ im=loadp(FR+"av_2.png",1.25,1.25,1.15); im=shade(im,(560,0,1280,720),120)
 im=ring(im,(497,330),75,(255,60,50),12)
 im=text(im,["NADIE","ABRE"],1240,160,BARLOW,250,600,[WHITE,(255,70,60)],9,align="right")
 sv(vignette(im,0.7),"03_Aviacion_A_NADIE_ABRE")
-# AVIACION B: cabina (Gemini) con flecha al copiloto
+# AVIACION B: cabina (Gemini) con círculo en el asiento vacío del comandante
 im=load("cf774005-image.png",1.15,1.15); im=shade(im,(0,0,1280,250),160)
-im=text(im,["SE DESMAYÓ"],640,30,BARLOW,200,1150,[WHITE],9,align="center")
-im=arrow(im,(820,330),(930,420))
-sv(vignette(im,0.65),"04_Aviacion_B_SE_DESMAYO")
+im=text(im,["¿Y EL COMANDANTE?"],640,30,BARLOW,170,1200,[WHITE],9,align="center")
+im=ring(im,(330,470),170,(255,214,0),12)
+sv(vignette(im,0.65),"04_Aviacion_B_Y_EL_COMANDANTE")
 # CM A: móvil en la celda + nombre
 im=load("a90646a1-image.png",1.1,1.25); im=shade(im,(0,0,760,720),170)
 im=text(im,["ALCASEC"],50,110,ANTON,230,700,[WHITE],9)
