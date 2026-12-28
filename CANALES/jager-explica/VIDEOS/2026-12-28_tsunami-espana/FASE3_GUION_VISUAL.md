@@ -1,6 +1,6 @@
 # Tsunami en España · FASE 3: guion visual plano a plano
 
-> La fase 2 la aprobó Operaciones (0e9ea33, 12:19). **No gasta créditos.** Solo usa mapa y gráficos propios y material real con licencia comprobable. **Sin voz ni render hasta el 03/01.**
+> **La fase 3 tiene el OK de Operaciones (28/12/2026) con 3 apuntes, ya aplicados abajo.** La fase 2 la aprobó Operaciones (0e9ea33, 12:19). **No gasta créditos.** Solo usa mapa y gráficos propios y material real con licencia comprobable. **Sin voz ni render hasta el 03/01.**
 > - **Numeración:** los números de la columna «Frases» son los de las frases de `FASE2_GUION_CRONOMETRADO.md` (0-135), contadas en orden.
 > - **Tipos de plano:** **REAL** (documento o imagen del suceso o del lugar), **STOCK** (Pixabay, licencia Pixabay, lugar real), **PROPIO** (gráfico o mapa nuestro, con datos citados), **REC** (recreación; lleva el rótulo «RECREACIÓN»).
 > - **Créditos:** sin pies por plano (regla de créditos); van al final y en la descripción.
@@ -18,7 +18,7 @@
 | **MED-2003** | Mapa del Mediterráneo occidental. Una onda sale de Boumerdès y llegan las cifras: Baleares ~1 m, Alicante 45 cm, Valencia 32 cm, Barcelona 22 cm | H18 | 5:07-5:30 |
 | **SEMÁFORO** | El MAPA-RELOJ con los tramos de aviso coloreados en verde, amarillo y rojo, con los umbrales escritos. Al final llega un «CANCELACIÓN» | H10, H12, H33 | 6:37-7:11 |
 | **RITMO** | Barras de recurrencia: Gorringe, 1.000-2.000 años; fallas del Mediterráneo, «decenas de miles». Al lado, iconos de incendio e inundación como riesgos más frecuentes, sin cifras inventadas | H8, H20 | 9:47-10:04 |
-| **GUÍA** | Lista de la guía oficial con iconos propios: antes, durante, después y equipo de emergencia. Es la alternativa a los paneles si el stock no sirve (condición 4) | H21, H30 | 10:14-10:59 |
+| **GUÍA** | Lista de la guía oficial con iconos propios: antes, durante, después y equipo de emergencia. Sustituye a los paneles de evacuación: la foto de stock se descartó (condición 4 y apunte 2) | H21, H30 | 10:14-10:59 |
 | **BOE** | Páginas reales del BOE-A-2021-8361, renderizadas del PDF oficial. Se resalta la frase citada (pág. 61429: los 55 min, los 20 min y «su llegada sería instantánea») | Documento oficial (los textos legales no tienen propiedad intelectual) | 0:17, 7:38, 9:17 y 9:43 |
 
 ## B. Material real localizado (sin descargar aún; todo gratis)
@@ -27,7 +27,7 @@
 |---|---|---|---|
 | NASA PIA04373 | Las primeras olas del tsunami de 2004 en mar abierto, frente a Sri Lanka (satélite Terra, MISR) | NASA, dominio público | 1:34 «casi no se nota» |
 | NASA PIA07219 | Altura del mar medida por el satélite Jason dos horas después del terremoto de 2004 | NASA, dominio público | 1:28-1:34 |
-| NASA PIA06671 | Costa al norte de Phuket antes y después de la inundación de 2004 (ASTER). Sin personas | NASA, dominio público | 0:45 y 2:36 |
+| NASA PIA06671 | Costa al norte de Phuket antes y después de la inundación de 2004 (ASTER). Sin personas | NASA, dominio público | 0:45 y 2:36. **Siempre con el rótulo en pantalla «Tailandia, 2004 · NASA»** (apunte 3), para que no se confunda con España |
 | NASA PIA26652 | El satélite SWOT mide el frente de un tsunami del Pacífico (30/07/2025) | NASA, dominio público | 1:34 (alternativa) |
 | NASA iss071e414110 / PIA11167 | Estrecho de Gibraltar desde el espacio | NASA, dominio público | 4:12, 8:25 |
 | NASA ISS (iss030e030290, iss063e031610) | Baleares desde la ISS | NASA, dominio público | 5:14, 8:43 |
@@ -40,7 +40,7 @@
 | Pixabay 13864 | Mar abierto desde arriba | Pixabay | 1:22 |
 | Pixabay 23462 y 214403 | Orilla: el agua que se retira sobre la arena | Pixabay | 2:26 |
 | Pixabay 14324 y 26080 | Inundación con escombros (no es un tsunami; va como «la corriente arrastra») | Pixabay | 2:36 con REC |
-| Pixabay foto 1768799 | Señal real de «ruta de evacuación por tsunami» | Pixabay | 10:22. **[PENDIENTE]** Ver en la página de dónde es. Si no es española, el rótulo dirá «señal de evacuación (fuera de España)». Si no queda claro, se usa GUÍA (condición 4) |
+| ~~Pixabay foto 1768799~~ | ~~Señal de «ruta de evacuación por tsunami»~~ | — | **Descartada** (apunte 2 de Operaciones): no se sabe de qué país es y el texto no está en español. Se usa el gráfico propio GUÍA |
 | Grabado de 1755 | «1755 Lisbon earthquake.jpg», Kozak KZ128 | **[PENDIENTE]** Lo descarga Christian y comprueba la licencia | 3:01-3:07 |
 | BOE | PDF oficial | Texto legal | Ver «BOE» en A |
 
@@ -59,7 +59,7 @@
 | 5-6 | 0:24 | MED-2003, versión corta: la onda de Argelia llega a Baleares, «≈1 m · 2003» | PROPIO | «Es raro, pero ya ha pasado», y además hace poco |
 | 7 | 0:33 | El MAPA-RELOJ con el resto de costas en gris «¿?» | PROPIO | Deja abierto lo que se va a pagar |
 | — | 0:38 | Logo (1,5 s) | marca | Norma de marca |
-| 8-9 | 0:40 | NASA PIA07219 (altura del mar medida desde el satélite en 2004). Luego PIA06671 antes/después, con las cifras «M 9,1 · 50,9 m · 227.899» | REAL | El tsunami de referencia, con datos de la NOAA y sin imágenes morbosas |
+| 8-9 | 0:40 | NASA PIA07219 (altura del mar medida desde el satélite en 2004). Luego PIA06671 antes/después, rotulado «Tailandia, 2004 · NASA», con las cifras «M 9,1 · 50,9 m · 227.899» | REAL | El tsunami de referencia, con datos de la NOAA y sin imágenes morbosas |
 | 10-11 | 0:49 | Tarjeta del capítulo 1 «Qué es un tsunami» y, después, olas normales de playa (Pixabay 4988) | marca + STOCK | Lo que la gente cree que es un tsunami… |
 | 12 | 0:58 | COLUMNA: el fondo se levanta y empuja toda el agua | PROPIO | …y lo que de verdad es |
 | 13-14 | 1:05 | Globo propio con chinchetas: «Lituya, Alaska, 1958 · 530 m» (deslizamiento) | PROPIO | Otras causas, con un dato espectacular y verificable |
@@ -70,7 +70,7 @@
 | 22-24 | 1:59 | AVIÓN→BICI segunda fase: «30 km/h», un icono de corredor (la ola puede ganarle) y la ola creciendo de 1 m a «decenas de m» | PROPIO | Por qué la costa es el problema |
 | 25 | 2:20 | TREN DE OLAS «5-60 min» | PROPIO | Hay varias olas: hay que quitarse la idea de una sola |
 | 26-27 | 2:26 | La orilla se retira (Pixabay 23462), con el rótulo «A VECES… NO SIEMPRE» | STOCK | La señal natural que no hay que esperar |
-| 28-29 | 2:36 | PIA06671 (inundación real, sin personas) y un río en el mapa: la flecha sube tierra adentro | REAL + PROPIO | Los tres peligros y la subida por los ríos |
+| 28-29 | 2:36 | PIA06671 con «Tailandia, 2004 · NASA» (inundación real, sin personas) y un río en el mapa: la flecha sube tierra adentro | REAL + PROPIO | Los tres peligros y la subida por los ríos |
 | 30-31 | 2:48 | **RE-GANCHO:** vuelve el MAPA-RELOJ: «Málaga ≈20» frente a «Cádiz ≈55», la flecha de profundidad entre las dos | PROPIO | Ata la física a la promesa (condición de Operaciones) |
 | 32-33 | 2:57 | Tarjeta del capítulo 2 «Ya pasó: 1755». Grabado de 1755 (si se confirma la licencia); si no, PLACAS con el epicentro «M 8,5 (estimada)» | REAL o PROPIO | El suceso, con su documento de época |
 | 34 | 3:07 | Del grabado (Lisboa) sale una onda hacia el golfo de Cádiz, sobre GOLFO-1755 | PROPIO | «El tsunami siguió su camino» |
@@ -94,14 +94,15 @@
 | 106-109 | 9:03 | El mapa hace zoom a las fallas con traza en tierra (Rosas, Barcelona-Tarragona, Crevillente, Santa Pola, La Marina) y aparece «INSTANTÁNEO · >1 m». BOE resaltado | PROPIO + REAL | El clímax, con el matiz literal del BOE (condición 1) |
 | 110-111 | 9:23 | Cita del IGN-EC en pantalla («poco tiempo… desde que se siente el terremoto») y luego el mapa quieto, con una pausa | PROPIO (cita) | Es la fuente literal (condición 3); la conclusión va en voz |
 | 112-119 | 9:35 | Tarjeta del capítulo 8. RITMO; el BOE en 9:43 («no da probabilidades»); «BAJA PROBABILIDAD · ALTO IMPACTO» | PROPIO + REAL | Contexto para no ser alarmista (condición 2) |
-| 120-130 | 10:14 | Tarjeta del capítulo 9 y GUÍA, que se va marcando. En 10:22, la señal real (foto 1768799) si se confirma; si no, el icono propio. En 10:52, TREN DE OLAS («no vuelvas tras la primera»). En 10:59, un barco en alta mar (Pixabay 237249) | PROPIO + STOCK | La guía oficial literal, visual y memorizable |
+| 120-130 | 10:14 | Tarjeta del capítulo 9 y GUÍA, que se va marcando. En 10:22, el icono propio de ruta de evacuación (la foto de Pixabay está descartada). En 10:52, TREN DE OLAS («no vuelvas tras la primera»). En 10:59, un barco en alta mar (Pixabay 237249) | PROPIO + STOCK | La guía oficial literal, visual y memorizable |
 | 131-132 | 11:07 | Un guiño: el bólido 3D del piloto sobre el mar (reutilizado, RECREACIÓN) y el texto «otro vídeo» | REC | Puente al piloto (IGN-EC pág. 10) |
 | 133-135 | 11:17 | El MAPA-RELOJ completo con todas las costas pintadas y la pregunta «¿Y TÚ, DÓNDE ESTARÍAS?». La Caleta de nuevo (cierra el círculo del gancho) | PROPIO + STOCK | Cierre y llamada a comentar |
 | — | 11:35 | Pantalla final de 18 s: logo grande animado y créditos en los últimos 4,5 s | marca | Norma de marca |
 
 ## D. Comprobaciones de la fase 3
 - **Material real (D-055, al menos 40 %):** por tiempo en pantalla, la suma de REAL y STOCK de lugar real da en torno al 35-40 %. El MAPA-RELOJ es un gráfico de datos oficiales, pero no cuenta como imagen real.
-  - **[PENDIENTE]** Para asegurar el 40 %, en cada tramo del mapa (fase de montaje) se mete un inserto real de 2-3 s de esa costa: Galicia, Canarias, Murcia, Barcelona y Alicante. Hay que buscar en Pixabay clips con el lugar en las etiquetas (búsqueda gratuita).
+  - **Aprobado (apunte 1):** en cada costa del mapa entra un inserto real de 2-3 s de esa costa (Galicia, Canarias, Murcia, Barcelona, Alicante y Ceuta), con eso se llega al 40 %.
+  - El lugar tiene que **reconocerse**: un paseo, un puerto o una playa con nombre en las etiquetas de Pixabay. Nada de mar genérico intercambiable. Si una costa no tiene clip reconocible, se busca una foto NASA de la ISS de esa costa.
 - **Ningún plano de relleno:** cada plano está atado a su frase. No se reutiliza material del piloto, salvo el guiño del bólido, que lo pide la frase.
 - **Repeticiones:**
   - el MAPA-RELOJ vuelve 7 veces, a propósito, porque es el hilo del vídeo;
