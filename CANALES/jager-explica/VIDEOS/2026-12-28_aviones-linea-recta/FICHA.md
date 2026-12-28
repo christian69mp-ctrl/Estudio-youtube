@@ -15,3 +15,5 @@
 - **Documentos:** `FASE1_INVESTIGACION.md` y `MONTAJE/calculos.py`, que reproduce las cifras con datos abiertos.
 - **Fases:** la 1 y la 2 tienen el OK de Operaciones (28/12/2026); la 3 y la 4 están entregadas para revisión. `FASE2_GUION_CRONOMETRADO.md` se genera con `guion_fase2.py`.
 - **D-ESTUDIO-073 (dato clave después de la mitad):** el porqué (Mercator y la esfera) empieza en el **minuto 6:52**, el 54 % de un total de unos 12:49. Antes solo se enseña el efecto: el viaje, el hilo, los tamaños y las cifras desde España. Hay un re-gancho de la mitad en el 6:45.
+
+- **28/12 · D-ESTUDIO-074** (Christian, por medio de Operaciones): «el doble y el triple de calidad» y un canal «más alegre y más contento». Propuesta en `PROPUESTA_TONO_ALEGRE.md`, pendiente del OK de Operaciones. La voz sigue esperando el OK de Christian en este chat.
