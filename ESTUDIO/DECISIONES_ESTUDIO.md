@@ -692,3 +692,9 @@
 - **Qué (Christian):** «No importa cuando estén listos, si no llegan a tiempo se publicarán cuando estén, no hay más.»
 - **Aplicación:** el 01/01/2027 deja de ser una fecha obligatoria. Cada vídeo se publica cuando pase todas las pruebas (D-075, D-078, D-082, veracidad y B+). Nadie recorta la calidad por llegar a tiempo. Se mantiene «uno por canal a la vez y a la misma hora» (D-078) en el sentido de que cada vídeo sale a la hora acordada el día que esté listo; [PENDIENTE] confirmar con Christian si quiere que esperen y salgan todos juntos.
 - **Sustituye a:** la fecha objetivo del 01/01 de D-069/D-070.
+
+## D-ESTUDIO-084 · 28/12/2026 · Stickman: solo 2D y nueva tanda de 10 reels/shorts
+- **Qué (Christian):** «En Stickman no vamos a usar el motor 3D, ya que no queda bien y hay muchos fallos. Seguiremos con el 2D.» y «vamos a mejorarlos y hacer otra tanda de 10 reels o shorts de Jager Stickman». Aporta capturas de Instagram @jagerstickman (28/12 21:25): 13 publicaciones, 4 seguidores, 13,9 mil visualizaciones en 30 días; los reels están entre ~1.000 y ~1.660 vistas cada uno [DATO CHRISTIAN].
+- **Aplicación:** Stickman abandona el motor 3D (también en el vídeo largo de la farmacia: decorados y escenas en 2D). Se prepara una tanda de 10 piezas verticales (Reels de Instagram y Shorts de YouTube) con portada diseñada y gancho para viralizar.
+- **Sustituye a:** para Jager Stickman, la regla «solo vídeos largos, no se hacen Shorts» (D-ESTUDIO-005, CLAUDE.md §9). El resto de canales sigue sin Shorts.
+- **Límites que siguen:** D-080/081 (solo créditos de Claude; la voz, con el OK de Christian).
