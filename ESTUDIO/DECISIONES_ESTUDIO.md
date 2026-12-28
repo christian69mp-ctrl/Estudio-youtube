@@ -677,3 +677,8 @@
 - **Aplicación:** prohibido gastar créditos de ElevenLabs (voces, imágenes, vídeo, SFX), vidIQ (incluidos los créditos diarios), Gemini u otro servicio de pago, y cualquier dinero. Las voces quedan paradas hasta que Christian, en persona, dé el OK en el chat de cada canal. Todo lo demás se resuelve con trabajo de Claude: investigación profunda, montaje propio, 3D/animación propia y material real con licencia libre.
 - **Objetivo:** triple de calidad que la primera tanda (28/12).
 - **Sustituye a:** matiza D-079 (que ya limitaba a créditos de Claude).
+
+## D-ESTUDIO-081 · 28/12/2026 · Gastar sin límite, pero solo de Claude
+- **Qué:** Christian: «Usa todo lo que te haga falta… No te preocupes por los límites y créditos. Tú haz un trabajo increíble, épico y profesional.» Preguntado si eso incluía los créditos de ElevenLabs para las voces, respondió: **«No, solo Claude»**.
+- **Aplicación:** uso intensivo de Claude (agentes expertos en paralelo, investigación profunda, más iteraciones). ElevenLabs, vidIQ y Gemini siguen sin usarse; las voces esperan a su OK en cada chat.
+- **Sustituye a:** confirma D-080.
