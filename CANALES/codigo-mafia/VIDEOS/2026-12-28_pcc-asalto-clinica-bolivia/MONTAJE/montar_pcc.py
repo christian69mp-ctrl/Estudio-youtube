@@ -122,6 +122,27 @@ def frames_clip(f, n, seed, mov='push'):
     pr.stdout.close(); pr.wait()
 
 
+LUT_CM = os.path.abspath(os.path.join(VID, '../../../../ESTUDIO/herramientas/acabado/luts/codigo-mafia.cube'))
+
+
+@functools.lru_cache(maxsize=1)
+def tabla_lut():
+    """LUT del canal (biblia cinematográfica) como tabla 64³ uint8 para aplicarla plano a plano SOLO al material real."""
+    v = [l.split() for l in open(LUT_CM) if l.strip() and l.strip()[0] in '0123456789.-']
+    n = round(len(v) ** (1 / 3)); c = np.array(v, np.float32).reshape(n, n, n, 3)   # [b][g][r]
+    x = np.linspace(0, n - 1, 64); i0 = np.floor(x).astype(int); i1 = np.minimum(i0 + 1, n - 1); f = (x - i0)
+    def interp(c, ax):
+        a = np.take(c, i0, axis=ax); b = np.take(c, i1, axis=ax); sh = [1, 1, 1, 1]; sh[ax] = 64
+        return a + (b - a) * f.reshape(sh)
+    c = interp(interp(interp(c, 0), 1), 2)                     # 64x64x64x3 indexado [b][g][r]
+    return np.clip(c * 255, 0, 255).astype(np.uint8).reshape(-1, 3)
+
+
+def aplicar_lut(a):
+    q = (np.clip(a, 0, 255).astype(np.uint8) >> 2).astype(np.int32)
+    return tabla_lut()[(q[..., 2] << 12) | (q[..., 1] << 6) | q[..., 0]]
+
+
 def grade(fr, g):
     a = fr.astype(np.float32)
     m = float(a[::8, ::8].mean())
@@ -132,7 +153,7 @@ def grade(fr, g):
         a = a * np.array([1.08, 0.98, 0.84]) + np.array([8, 4, 0])
     if g == 'x': return Image.fromarray(np.clip(fr, 0, 255).astype(np.uint8))
     a = (a - 128) * 1.08 + 124
-    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    return Image.fromarray(aplicar_lut(a))
 
 
 # ------------------------------------------------------------------ gráficos propios del montaje
@@ -265,7 +286,7 @@ MAPA_SA = (-60, -18, 42); MAPA_BO = (-62, -18, 20); MAPA_SP = (-48.5, -22.5, 10)
 
 PLAN = {
     0: [C('CLINICA_N', R=True, ov=[lambda i, u: G.ultima_hora(i, u, 'Asalto armado a una clínica de Santa Cruz (Bolivia)')])],
-    1: [C('TACTICO', g='x', R=True, mov='push', file='TACTICO_FCA3.jpg'), Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), u, policias=0))],
+    1: [C('PASILLO_HOSP', g='x', R=True, mov='push', file='PASILLO_HOSP_FCA4.jpg'), Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), u, policias=0))],
     2: [C('PASILLO_HOSP', R=True)], 3: [C('HABITACION_HOSP', R=True, ov=[lambda i, u: G.chip_dato(i, u, None, '«EL PABLO ESCOBAR DE GOIÁS»', 'Apodo que le da la prensa (Infobae, 11/12/2026)', y=860)])],
     4: [Gx(lambda u: G.calendario(G.fondo_noche().copy(), u, '07', 'DICIEMBRE', '2026', 'LUNES'), ov=[lambda i, u: G.chip_dato(i, 1, None, '«EL PABLO ESCOBAR DE GOIÁS»', 'Apodo que le da la prensa (Infobae, 11/12/2026)', y=860) if u < 0.55 else i])],
     5: [C('PASILLO_HOSP', R=True, ov=[chip('02:30', 'de la madrugada', 'Hora según las cámaras de la clínica (Latin Times)')])],
@@ -383,6 +404,7 @@ PLAN = {
     179: [Gx(lambda u: G.mapa(u, MAPA_BO, (-61, -16.5, 14), etiquetas=[('BOLIVIA', -64.5, -16.5, G.AM), ('BRASIL', -56.5, -13.5, G.BL)]), ov=[chip(None, 'Droga a cambio de coches robados', 'Investigadores de crimen organizado (GI-TOC)')])],
     180: [C('PISTA')],
     'N3': [Gx(lambda u: G.oscurecer(G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], tapada=['ENGRI', 'ADE', 'MARSET']), 0.65), ov=[lambda i, u: G.con_logo(i, min(1, u * 3), 300), chip(None, 'Suscríbete: aquí contamos el mecanismo')])],
+    'N4b': [C('HABITACION_HOSP', R=True, ov=[tit('¿RESCATARLO O CALLARLO?', size=110, color=G.AM)])],
     'N4': [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, mirar='cama'), ov=[tit('¿RESCATARLO O CALLARLO?', 'Te leo en los comentarios', y=820, size=90, color=G.AM)])],
     'N2': [Gx(lambda u: G.red(u, ['ENGRI', 'PCC', 'ADE'], [('ENGRI', 'ADE')], nueva='ADE', titulo='LA PIEZA QUE FALTABA'), ov=[chip(None, 'Según el MP de Goiás: fundador de Amigos do Estado, aliada del PCC', 'Ministerio Público de Goiás (O Hoje, Mais Goiás)', y=880)])],
     67: [Gx(lambda u: G.red(u, ['ENGRI', 'ADE', 'PCC'], [('ENGRI', 'ADE'), ('ADE', 'PCC')], foco=['ADE'], titulo='MINISTERIO PÚBLICO DE GOIÁS'))],
@@ -465,7 +487,7 @@ def render_fila(k):
     if os.path.exists(out) and os.path.getsize(out) > 1000: return out
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                             '-c:v', 'libx264', '-crf', '19', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', out + '.tmp.mp4'], stdin=subprocess.PIPE)
-    k_frame = 0; logo_n = int(1.5 * FPS) if o == 17 else 0
+    k_frame = 0; logo_n = int(1.5 * FPS) if o == 'N4b' else 0
     for j, (s, nj) in enumerate(planos_de(o, n)):
         if s['t'] == 'c':
             f = s.get('file') or elegir(s['cat'], k, j)
@@ -641,7 +663,7 @@ def final(nombre='pcc_bolivia_v8.mp4'):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', crudo], check=True)
     pre = os.path.join(FIL, 'pre.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', crudo, '-i', os.path.join(SAL, 'mezcla.wav'),
-                    '-vf', f"lut3d={LUT},eq=gamma=1.04:saturation=0.96:contrast=1.05,vignette=PI/5,noise=alls=5:allf=t+u",
+                    '-vf', "vignette=PI/5,noise=alls=5:allf=t+u",
                     '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', '-ar', '48000', '-shortest', pre], check=True)
     m = subprocess.run(['ffmpeg', '-hide_banner', '-i', pre, '-vn', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
     js = json.loads(m[m.rindex('{'):m.rindex('}') + 1])

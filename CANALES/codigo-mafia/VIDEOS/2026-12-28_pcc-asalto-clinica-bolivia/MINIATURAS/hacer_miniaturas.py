@@ -106,6 +106,7 @@ a=base('fotos/PASILLO_20837.jpg',0.5,0.5)
 a=grade(a,(0.75,0.85,1.25),0.75,(0.5,0.45),0.65)
 a=luz(a,int(W*0.52),int(H*0.40),(255,50,40),170,0.8); a=luz(a,int(W*0.05),int(H*0.2),(50,100,255),260,0.7)
 a=ImageEnhance.Contrast(a).enhance(1.2)
+a.save('BOLIVIA_A4_sin_texto.jpg',quality=95)   # primer fotograma del vídeo
 a=texto(a,['30'],40,10,[560],[(255,60,50)])
 a=texto(a,['CONTRA','7'],W-50,150,[130,300],[(240,240,240),(120,170,255)])
 a.save('BOLIVIA_A4_30_contra_7.jpg',quality=92)

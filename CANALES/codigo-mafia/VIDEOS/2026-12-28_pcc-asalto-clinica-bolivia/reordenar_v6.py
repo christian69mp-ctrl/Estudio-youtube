@@ -12,7 +12,7 @@ NUEVAS = {'N1': ('AUDIO/n1_pregunta_abierta.mp3', 'Pero hay una pregunta que, de
           'N2': ('AUDIO/n2_pieza_faltaba.mp3', 'Y aquí está la pieza que faltaba: él no es del PCC.', '9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (REVELACIÓN)'),
           'N3': ('AUDIO/n3_suscripcion.mp3', 'Si te gusta entender cómo funcionan estas redes por dentro, suscríbete: aquí no contamos titulares, contamos el mecanismo.', '4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)'),
           'N4': ('AUDIO/n4_pregunta_final.mp3', 'Y ahora te pregunto a ti: ¿fueron a rescatarlo… o a callarlo? Te leo en los comentarios.', '13:00 · CIERRE (≤20 s)')}
-ORDEN = list(range(1, 18)) + list(range(26, 66)) + ['N1'] + list(range(72, 89)) + [98] + list(range(99, 129)) + ['N3'] + list(range(129, 181)) + ['N2'] + list(range(67, 72)) + list(range(181, 203)) + list(range(89, 98)) + list(range(203, 220)) + ['N4']
+ORDEN = list(range(1, 18)) + ['N4b'] + list(range(26, 66)) + ['N1'] + list(range(72, 89)) + [98] + list(range(99, 129)) + ['N3'] + list(range(129, 181)) + ['N2'] + list(range(67, 72)) + list(range(181, 203)) + list(range(89, 98)) + list(range(203, 220)) + ['N4']
 FUERA = {5, 115, 129, 151, 152, 153, 154, 155, 156, 157, 158, 159, 171, 172, 173, 181, 199, 200, 201}
 ORDEN = [o for o in ORDEN if o not in FUERA]
 RECORTE = {186: (1.47, 'Hasta el trece de marzo.')}
@@ -20,6 +20,8 @@ INICIO = {83: (1.61, 'Bolivia no se arriesga.')}   # recorte del principio: segu
 PAUSA_LARGA = {'N2', 89, 203, 'N4'}
 def seg(i):
     if isinstance(i, str):
+        if i == 'N4b':   # bucle abierto hacia el 0:35 (panel de espectadores, 28/12): fragmento ya grabado de la N4
+            a = dec(NUEVAS['N4'][0]); return a[int(1.96 * SR):int(4.56 * SR)].copy(), '¿Fueron a rescatarlo… o a callarlo?', '0:30 · BUCLE ABIERTO'
         a = dec(NUEVAS[i][0]); return a, NUEVAS[i][1], NUEVAS[i][2]
     x = R[i]; d, voz = RECORTE.get(i, (x['d'], x['voz'])); s = int(max(0, x['t'] - 0.02) * SR); e = int((x['t'] + d + 0.06) * SR)
     if i in INICIO: s = int((x['t'] + INICIO[i][0]) * SR); voz = INICIO[i][1]
@@ -34,7 +36,7 @@ for k, i in enumerate(ORDEN):
         if isinstance(p, int) and isinstance(i, int) and i == p + 1:
             gap = R[i]['t'] - (R[p]['t'] + R[p]['d']) - 0.04   # pausa original (incluye la tarjeta del logo)
         else:
-            gap = 2.4 if p == 17 else (1.0 if i in PAUSA_LARGA else 0.6)   # tras la 17: tarjeta del logo (después del 0:30)
+            gap = 2.4 if p == 'N4b' else (1.0 if i in PAUSA_LARGA else 0.6)   # tras la 17: tarjeta del logo (después del 0:30)
         gap = max(0.12, gap); pista.append(np.zeros(int(gap * SR), np.float32)); t += gap
     a, voz, b = seg(i); filas.append(dict(b=b, t=round(t + 0.02, 2), d=round(len(a) / SR - 0.08, 2), voz=voz, origen=i)); pista.append(a); t += len(a) / SR
 voz = np.concatenate(pista)

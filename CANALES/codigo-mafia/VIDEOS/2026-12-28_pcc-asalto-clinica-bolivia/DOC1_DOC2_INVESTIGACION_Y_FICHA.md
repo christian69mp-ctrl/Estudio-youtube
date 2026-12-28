@@ -353,3 +353,8 @@ Huecos > 60 s: se rellenan con rótulo de dato o cambio de imagen motivado; est�
   - `MINIATURAS/BOLIVIA_B3_rescate.jpg`: el monitor de la B2 con los rótulos en noruego y el «63» difuminados y oscurecidos.
 - **Veracidad (EL DEBER: el plan se detectó antes del asalto):** la voz no dice «nadie lo vio venir». Dice «llegaron los primeros indicios de que se preparaba algo grande» (fila 30), con la etiqueta «AVISO PREVIO» y la custodia que pasa de 2 a 7 policías. Encaja. EL DEBER [PENDIENTE de leer por mí]: no se cita en pantalla hasta verificarlo.
 - **Hora:** el monitor del gancho dice «madrugada · ≈02:30 según Latin Times», bajo el título «HORA (LAS FUENTES NO COINCIDEN)».
+
+## Panel de espectadores y elección de miniaturas (28/12, vía Operaciones)
+- **Miniaturas elegidas por Operaciones (D-053):** A = `BOLIVIA_A4_30_contra_7.jpg` · B = `BOLIVIA_B3_rescate.jpg`. El primer fotograma del vídeo es ahora `BOLIVIA_A4_sin_texto.jpg` (la misma escena, con «IMAGEN ILUSTRATIVA»).
+- **Título propuesto por el panel** (para Christian): «Fueron 30 a por el "Pablo Escobar de Goiás". ¿Para rescatarlo?» = **62 caracteres**, pasa del máximo de 60. Variantes que caben: «Fueron 30 a por el «Pablo Escobar de Goiás»: ¿rescatarlo?» (57) · «30 a por el "Pablo Escobar de Goiás". ¿Para rescatarlo?» (55). Recomiendo la de 57.
+- **Bucle abierto:** el fragmento ya grabado de la N4, «¿Fueron a rescatarlo… o a callarlo?», entra en el 0:39, después de la promesa triple (filas 15-17) y justo antes del logo. Se pone ahí para no partir la promesa; el logo pasa al 0:42.
