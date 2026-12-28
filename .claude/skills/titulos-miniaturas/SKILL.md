@@ -68,6 +68,7 @@ A las 24 h y a las 48 h, apunta el CTR y el % de los primeros 30 s en `APRENDIZA
 
 ## 7. Lo que ha decidido Christian (28/12/2026, D-ESTUDIO-072 y 073). MANDA sobre lo anterior
 - **APROBADO como modelo:** Redsys «¿LA TUYA?». Es una foto realista con un único foco (la mano con la tarjeta y el CVV en rojo), luz de pantalla en la oscuridad y texto enorme en 2 líneas (blanco y amarillo, Anton, contorno negro) que ocupa la mitad derecha.
+- **Stickman · el personaje Jager NO va en las miniaturas** salvo que ayude de verdad. Christian (chat de Stickman): «No es necesario utilizar a jager en las miniaturas solo si ayuda pero yo creo que entorpece ya que la gente no lo conoce aun hay que llamar la atención visualmente con algo que se reconozca y atraiga y incite al clik». Se confirmó el 28/12: a 168 px, Jager resta lectura al objeto.
 - **RECHAZADO («basura», «muy mala»):**
   - render 3D de un objeto aislado (la puerta de Aviación);
   - grabado o retrato pequeño sin contexto (Washington);
