@@ -215,3 +215,8 @@ Pipeline: `bloques_v1_aprobado` → `tono_alegre.py` → `revision_final.py` →
 - **(f) Pósits:** no salen cuando el plano es una pieza con texto propio (ficha de Mercator, Snyder, proyecciones, mapa de 1569). Tampoco salen junto al rótulo de capítulo.
 - **(g) Paquete:** en TITULOS_Y_MINIATURAS.md, como propuesta pendiente de Christian.
 - Tabla v6: 10:45 · D-073 en 5:28 = 52,3 % · 0-30 s 13 cortes (hueco máx. 3,4 s) · material real 26,3 % estricto.
+
+## Acabado (Operaciones, 28/12) · preparado en el motor
+- LUT de Jager Explica (`ESTUDIO/herramientas/acabado/luts.py`, receta «jager-explica») al **0,80**, aplicada **solo** a las fotos NASA (antes del inserto gráfico) y a los clips de stock de `MATERIAL/clips/`. El 3D, las piezas propias, los insertos y los rótulos no se tocan. Sin grano ni viñeta (ESTILO).
+- En `montaje_avi.py`: función `acabado()`, activada por defecto (`ACABADO=0` la apaga para comparar). Usa una tabla 256³ calculada una sola vez (`MONTAJE/.lut_explica_080.npy`, 50 MB, fuera del repo por .gitignore). Coste de render: inapreciable.
+- Arreglo de paso: en los insertos NASA salía un «▯» delante de «dónde es la foto» (Fredoka no tiene «●»). Ahora el punto se dibuja; insertos regenerados.

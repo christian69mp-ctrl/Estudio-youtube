@@ -219,9 +219,23 @@ def kb(ruta, u, mov):
         _, fx, fy, z0, z1 = mov; z = z0 + (z1 - z0) * u; cw, ch = bw / z, bh / z
         cx = min(max(fx * bw, cw / 2), bw - cw / 2); cy = min(max(fy * bh, ch / 2), bh - ch / 2)
     return im.transform((W, H), Image.EXTENT, (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2), Image.BILINEAR)
+# ---------------- acabado (Operaciones 28/12): LUT de Jager Explica al 0,80 SOLO sobre material real (fotos NASA y clips de stock),
+# nunca sobre el gráfico (3D, piezas, insertos, rótulos). Sin grano ni viñeta (ESTILO). Herramienta: ESTUDIO/herramientas/acabado/luts.py
+ACABADO = os.environ.get('ACABADO', '1') == '1'; LUT_I = 0.80; _LUT = []
+def acabado(im):
+    if not ACABADO: return im
+    if not _LUT:
+        cache = os.path.join(AQUI, '.lut_explica_080.npy')               # tabla completa 256³ (se calcula una vez, ~15 s; no va al repo)
+        if os.path.exists(cache): _LUT.append(np.load(cache))
+        else:
+            sys.path.insert(0, '/home/user/Estudio-youtube/ESTUDIO/herramientas/acabado'); import luts as _L
+            v = np.arange(256, dtype=np.uint8); r, g, b = np.meshgrid(v, v, v, indexing='ij')
+            rej = np.stack([r, g, b], -1).reshape(-1, 1, 3); out = np.concatenate([_L.aplicar_a_imagen(rej[k:k + 2 ** 21], 'jager-explica', LUT_I) for k in range(0, len(rej), 2 ** 21)])
+            _LUT.append(out.reshape(256, 256, 256, 3)); np.save(cache, _LUT[0])
+    a = np.asarray(im.convert('RGB')); return Image.fromarray(_LUT[0][a[..., 0], a[..., 1], a[..., 2]])
 _CAPA = {}
 def nasa(clave, u, mov):
-    base = kb(os.path.join(NASA, clave + '.jpg'), u, mov).convert('RGBA')
+    base = acabado(kb(os.path.join(NASA, clave + '.jpg'), u, mov)).convert('RGBA')    # la LUT va a la foto, ANTES del inserto gráfico
     f = os.path.join(PZ, 'insertos', f'inserto_{clave}.png')
     if f not in _CAPA: _CAPA[f] = Image.open(f).convert('RGBA')
     base.alpha_composite(_CAPA[f]); return base.convert('RGB')
@@ -264,7 +278,8 @@ def visual(v, tt, dur):
         ts = a + (tt if dur >= L else tt * L / dur)                     # velocidad real y se congela al final; si el plano es más corto, se acelera
         ts = min(ts, b)
         if v[0] == '3d': return tres_d(v[1], ts)
-        return VID_.fot(v[1], ts)
+        f_ = VID_.fot(v[1], ts)
+        return acabado(f_) if '/MATERIAL/clips/' in v[1] else f_        # solo stock real; las piezas propias (mp4 de PIEZAS) no
     if v[0] == 'color': return Image.new('RGB', (W, H), v[1])
     raise ValueError(v)
 

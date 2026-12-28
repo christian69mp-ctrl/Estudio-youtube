@@ -57,7 +57,8 @@ for nombre, que, cred, pos in FOTOS:
         x, y = mp(*pos); r = 9 * S; dd.ellipse((x - r - 4, y - r - 4, x + r + 4, y + r + 4), fill=NEG); dd.ellipse((x - r, y - r, x + r, y + r), fill=BL)
     m = m.resize((MW, MH), Image.LANCZOS); marco = Image.new('RGBA', (MW + 12, MH + 12), (15, 15, 15, 255)); marco.paste(m, (6, 6))
     mx, my = W - MW - 52, H - MH - 52; capa.alpha_composite(marco, (mx, my))
-    if pos: d.text((mx + 14, my + 10), '● dónde es la foto', font=F(24), fill=BL, stroke_width=3, stroke_fill=NEG)
+    if pos:                                                            # Fredoka no tiene «●»: el punto se dibuja
+        d.ellipse((mx + 15, my + 17, mx + 31, my + 33), fill=BL, outline=NEG, width=2); d.text((mx + 40, my + 10), 'dónde es la foto', font=F(24), fill=BL, stroke_width=3, stroke_fill=NEG)
     capa.save(os.path.join(out, f'inserto_{nombre}.png'))
     # vista previa con la foto a sangre
     foto = ImageOps.fit(Image.open(os.path.join(src, nombre + '.jpg')).convert('RGB'), (W, H), Image.LANCZOS)
