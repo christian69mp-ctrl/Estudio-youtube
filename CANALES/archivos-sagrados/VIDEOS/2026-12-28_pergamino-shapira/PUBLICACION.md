@@ -1,6 +1,6 @@
 # PUBLICACIÓN · El pergamino de MOISÉS que nadie creyó (y ha desaparecido)
 
-Estado: **v2 (tipo película) en revisión de Operaciones; v3 pendiente de 3 frases de voz** · salida: viernes 01/01/2027 a las 19:00 (Europe/Madrid), D-ESTUDIO-069. La subida y la programación las hace **Christian**; desde aquí no se publica ni se programa nada.
+Estado: **v4 de revisión (10:15, con huecos para las 3 frases pendientes) en Drive: carpeta «Shapira v4 revisión · carpeta», 6 partes de 480p. Pendiente: OK de Christian para la voz (D-080)** · salida: viernes 01/01/2027 a las 19:00 (Europe/Madrid), D-ESTUDIO-069. La subida y la programación las hace **Christian**; desde aquí no se publica ni se programa nada.
 
 ## Archivo
 - Vídeo v1: 11:49 · 1920×1080, 30 fps · −14,1 LUFS · pico real −0,8 dBTP · **sin subtítulos grabados** ni marca de agua (la marca la pone Christian en Studio).

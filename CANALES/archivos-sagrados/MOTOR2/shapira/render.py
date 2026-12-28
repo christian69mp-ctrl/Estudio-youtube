@@ -123,7 +123,7 @@ def fuente(nombre):
         c = Image.composite(c, ImageEnhance.Brightness(c).enhance(0.35), luz.filter(ImageFilter.GaussianBlur(300)))
         _CACHE[nombre] = (c, None); return _CACHE[nombre]
     if nombre != 'EXP_SILUETA' and not (im.width >= 1900 and im.height >= 1000):   # foto de archivo pequeña: foto del expediente con marco; las de alta resolución, a pantalla completa (variedad, aspecto de cine)   # fotos de archivo de poca resolución: foto del expediente, con marco, sobre papel
-        fondo = EX.papel_grande().resize((BW, BH)); ph = im.convert('RGB'); k = min(1150 / ph.height, 1560 / ph.width); ph = ph.resize((int(ph.width * k), int(ph.height * k)), Image.LANCZOS)
+        fondo = EX.papel_grande().resize((BW, BH)); ph = im.convert('RGB'); k = min(1320 / ph.height, 1900 / ph.width); ph = ph.resize((int(ph.width * k), int(ph.height * k)), Image.LANCZOS)
         mar = Image.new('RGB', (ph.width + 36, ph.height + 36), (236, 226, 204)); mar.paste(ph, (18, 18))
         capa = mar.convert('RGBA').rotate(((sum(map(ord, nombre)) % 7) - 3) * 0.8, expand=True, resample=Image.BICUBIC)
         sh = Image.new('L', (BW, BH), 0); x0, y0 = (BW - capa.width) // 2, (BH - capa.height) // 2
@@ -152,9 +152,9 @@ MOV = {   # (z0, z1, (cx0, cy0), (cx1, cy1))
     'kb_in': (1.0, 1.12, (0.5, 0.5), (0.5, 0.47)), 'kb_out': (1.14, 1.0, (0.5, 0.48), (0.5, 0.5)),
     'pan_r': (1.12, 1.14, (0.38, 0.5), (0.62, 0.5)), 'pan_l': (1.12, 1.14, (0.62, 0.5), (0.38, 0.5)),
     'tilt_d': (1.14, 1.16, (0.5, 0.36), (0.5, 0.62)), 'plx': (1.04, 1.1, (0.48, 0.5), (0.52, 0.5)),
-    'punch': (1.0, 1.0, (0.5, 0.5), (0.5, 0.5)), 'fundido': (1.0, 1.08, (0.5, 0.5), (0.5, 0.5)), 'flash': (1.1, 1.14, (0.5, 0.5), (0.5, 0.5)), 'freeze': (1.0, 1.06, (0.5, 0.5), (0.5, 0.5)), 'shake': (1.08, 1.12, (0.5, 0.5), (0.5, 0.5)),
+    'punch': (1.0, 1.0, (0.5, 0.5), (0.5, 0.5)), 'fundido': (1.0, 1.08, (0.5, 0.5), (0.5, 0.5)), 'penumbra': (1.0, 1.06, (0.5, 0.5), (0.5, 0.5)), 'flash': (1.1, 1.14, (0.5, 0.5), (0.5, 0.5)), 'freeze': (1.0, 1.06, (0.5, 0.5), (0.5, 0.5)), 'shake': (1.08, 1.12, (0.5, 0.5), (0.5, 0.5)),
 }
-ALTERNA = {'kb_in': 'pan_r', 'kb_out': 'pan_l', 'pan_r': 'kb_in', 'pan_l': 'kb_out', 'tilt_d': 'kb_in', 'plx': 'kb_out', 'punch': 'kb_in',
+ALTERNA = {'penumbra': 'penumbra', 'kb_in': 'pan_r', 'kb_out': 'pan_l', 'pan_r': 'kb_in', 'pan_l': 'kb_out', 'tilt_d': 'kb_in', 'plx': 'kb_out', 'punch': 'kb_in',
            'freeze': 'kb_out', 'shake': 'kb_in', 'map': 'map', 'doc': 'doc', 'none': 'none', 'card': 'card'}
 
 
@@ -182,6 +182,8 @@ def plano_imagen(nombre, mov, u, t, dur):
         if k2 > 0: fr = Image.blend(fr, Image.new('RGB', fr.size, (255, 236, 200)), 0.85 * k2)
         polvo = min(1.0, max(0.0, (t - 0.4) / 1.2)) * 0.35
         if polvo > 0: fr = Image.blend(fr, fr.filter(ImageFilter.GaussianBlur(6)), polvo)
+    if mov == 'penumbra':   # pausa dramática: el objeto en penumbra, nunca negro
+        fr = ImageEnhance.Brightness(fr).enhance(0.38)
     if mov == 'fundido':
         fr = ImageEnhance.Brightness(fr).enhance(max(0.0, 1 - ease(u * 1.15)))
     if mov == 'freeze' and t > 0.25:

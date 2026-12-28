@@ -1,6 +1,6 @@
 # Auditoría de SFX · Shapira
 
-Cortes: 157 · con SFX: 70 (45 %) · en seco: 87
+Cortes: 160 · con SFX: 70 (44 %) · en seco: 90
 Archivos distintos usados: 62 de 189 · familias: 6
 
 | archivo | usos | marcas de tiempo | intervalo mínimo |
@@ -27,7 +27,7 @@ Archivos distintos usados: 62 de 189 · familias: 6
 | est_impacto_metal_01 | 1 | 7:43 | — |
 | est_impacto_metal_02 | 1 | 8:22 | — |
 | est_impacto_metal_03 | 1 | 8:46 | — |
-| est_impacto_metal_04 | 1 | 8:57 | — |
+| est_impacto_metal_04 | 1 | 8:56 | — |
 | est_impacto_metal_05 | 1 | 9:59 | — |
 | est_riser_shepard_01 | 1 | 0:00 | — |
 | est_riser_shepard_02 | 1 | 0:17 | — |
@@ -59,13 +59,13 @@ Archivos distintos usados: 62 de 189 · familias: 6
 | foley_papel_est_foley_papel_hoja_05 | 1 | 7:50 | — |
 | foley_papel_est_foley_papel_hoja_06 | 1 | 8:16 | — |
 | foley_viento_01 | 1 | 0:03 | — |
-| foley_viento_02 | 1 | 2:26 | — |
+| foley_viento_02 | 1 | 2:25 | — |
 | foley_viento_03 | 1 | 6:18 | — |
 | reverse_01 | 2 | 0:40, 6:10 | 330 s |
-| reverse_02 | 2 | 0:48, 7:27 | 399 s |
+| reverse_02 | 2 | 0:47, 7:27 | 399 s |
 | reverse_03 | 2 | 2:04, 8:27 | 382 s |
-| reverse_04 | 2 | 2:59, 8:51 | 351 s |
-| reverse_05 | 2 | 4:02, 9:33 | 330 s |
+| reverse_04 | 2 | 2:59, 8:50 | 351 s |
+| reverse_05 | 2 | 4:02, 9:32 | 330 s |
 | reverse_06 | 1 | 5:26 | — |
 
 Regla 2 (≥ 90 s, ≤ 3 usos): CUMPLE · Regla 3 (≥ 50 % en seco): CUMPLE
