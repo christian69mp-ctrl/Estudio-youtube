@@ -829,7 +829,7 @@ def g_plano(clave, txt):
                 ks = [('L', '2'), ('R', '2')]
             if 'L4' in txt:
                 ks = list(rojo5) + [('L', '4')]
-            nvis = len(ks) if clave == 'PL1' and txt not in ('5',) else int(len(ks) * min(1, u * 1.6) + 0.999)
+            nvis = len(ks) if clave == 'PL1' and not txt.startswith('5') else int(len(ks) * min(1, u * 1.6) + 0.999)
             for k_ in ks[:nvis]:
                 est[k_] = 'rojo'
         if clave in ('PL3', 'PL4', 'PL5', 'PL6', 'PL7'):
@@ -904,9 +904,13 @@ def g_reloj(txt):
             s = 600 * ease(min(1, u * 1.3)); lab = 'DESDE QUE EL AVIÓN SE PARA'
         elif txt == '17:48:14':
             s = None; lab = 'HORA DE TOKIO'
+        elif txt == 'FF':                                   # flash-forward: el reloj de evacuación espera en 00:00
+            s = 0.0; lab = 'RELOJ DE EVACUACIÓN'
         else:
             s = t; lab = 'RELOJ DE EVACUACIÓN'
         val = '17:48:14' if s is None else f'{int(s // 60):02d}:{int(s % 60):02d}'
+        if txt == 'FF' and int(t * 3) % 2 == 1:
+            val = ''
         if s is None and u > 0.6:
             val = '00:00'
         glow_texto(im, (W / 2, 330), val, 260, BL, FM, blur=16)
@@ -1177,7 +1181,7 @@ def cuenta_atras(n, t):
         _CA = (ff, anc, ini, fin)
     ff, anc, ini, fin = _CA
     tv = ff[n]['t'] + t
-    if not (ini <= tv < fin) or ff[n]['img'] in ('CAP', 'PLR', 'NEGRO'):
+    if not (ini <= tv < fin) or ff[n]['img'] in ('CAP', 'PLR', 'NEGRO') or ff[n]['txt'] == 'FF':
         return None
     if tv < anc[0][0]:
         return 'fija'
@@ -1214,8 +1218,16 @@ def efecto(n, img, t, d):
         cl, g = CAPA_FUEGO[n]; cap = capa_video(cl, t + 2)
         img = 255 - (255 - img) * (255 - cap * g) / 255
     if n in CAPA_HUMO:
-        cap = capa_video('HUMO2', t + 1)
-        img = 255 - (255 - img) * (255 - cap * 0.55) / 255
+        ff_ = FILA_IMG.get(n) == 'RELOJ'
+        cap = capa_video('HUMO2', t + 1) if not ff_ else capa_video('HUMO', t + 3)
+        img = 255 - (255 - img) * (255 - cap * (0.9 if ff_ else 0.55)) / 255
+        if ff_:                                             # flash-forward: resplandor naranja que late
+            img = img + GLOW_NARANJA * (0.6 + 0.4 * math.sin(t * 9))
+    if n in RELOJ_GRANDE and t < T_RELOJ:
+        im = Image.fromarray(np.clip(img * 0.28, 0, 255).astype(np.uint8)).convert('RGBA')
+        glow_texto(im, (W / 2, H / 2 - 150), RELOJ_GRANDE[n], 230, BL, FM, blur=14)
+        glow_texto(im, (W / 2, H / 2 + 150), 'HORA DE TOKIO', 44, AMB, blur=5)
+        img = np.asarray(im.convert('RGB')).astype(np.float32)
     if n in IMPACTO and t < 0.5:
         k_ = 1 - t / 0.5; img = img + 200 * k_ ** 2
         dx = int(18 * k_ * math.sin(t * 90)); img = np.roll(img, dx, axis=1)
@@ -1227,19 +1239,30 @@ def efecto(n, img, t, d):
 FILA_IMG = {i: r[2] for i, r in enumerate(PL.P, 1)}
 IMPACTO = {i for i, r in enumerate(PL.P, 1) if r[1].startswith('Un segundo después choca')}
 CONGELA = {i for i, r in enumerate(PL.P, 1) if r[1].startswith('Nadie se lo ordena')}
-CAPA_HUMO = {i for i, r in enumerate(PL.P, 1) if r[1].startswith(('Empieza justo al pararse', 'Los pasajeros de atrás esperan'))}
+CAPA_HUMO = {i for i, r in enumerate(PL.P, 1) if r[1].startswith(('Empieza justo al pararse', 'Los pasajeros de atrás esperan'))} | \
+            {i for i, r in enumerate(PL.P, 1) if r[2] == 'RELOJ' and r[3] == 'FF'}
+# cada hora dicha en voz: reloj grande a pantalla completa durante 1,4 s, con corte seco (Operaciones, 28/12)
+RELOJ_GRANDE = {i: re.search(r'\d\d:\d\d:\d\d', r[3]).group(0) for i, r in enumerate(PL.P, 1)
+                if r[2] != 'NEGRO' and re.search(r'\d\d:\d\d:\d\d', r[3] or '')
+                and r[1].startswith(('A las cinco', 'Y a las cinco', 'Catorce segundos después', 'Siete segundos después'))}
+T_RELOJ = 1.4
+PORTADA = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'MATERIAL', 'primer_fotograma.jpg')
 
 
 def fuente_fila(f, tomas_previas, n_toma_ini, t_en_toma, dur_toma):
     k, n, txt = f['img'], f['n'], f['txt']
     if k in FOTOS:
         return src_foto(k, n_toma_ini), False
+    if k == 'PORT':                                         # primer fotograma = miniatura A (hueco hasta que llegue la imagen)
+        if os.path.exists(PORTADA):
+            return E.foto(PORTADA, (0.5, 0.5, 1.0), (0.5, 0.5, 1.12), tono=(0.9, 0.9, 0.95)), False
+        return src_video('FUEGO2', n_toma_ini, dur_toma), False
     if k in VIDEOS:
         return src_video(k, n_toma_ini, dur_toma), False
     if k.startswith('J_'):
         return src_jtsb(k, n_toma_ini), False
     if k == 'PLR':
-        return g_plano('PL1', '5'), True
+        return g_plano('PL1', '5 INUTILIZABLES POR EL FUEGO'), True
     if k.startswith('PL'):
         return g_plano(k, txt), True
     if k == 'RELOJ':
@@ -1356,6 +1379,8 @@ def render_plano(arg):
             else:
                 ug = (t_base + t) / max(dt, 1e-3); img = fuente_(min(1, ug), t_base + t)
             tx, rt = txt, rot
+            if n in RELOJ_GRANDE and t < T_RELOJ:
+                tx = None
         img = efecto(n, img, t, d)
         img = E.pintar_capas(img, k / max(1, nfr - 1), t, d, tx, rt, subs)
         pr.stdin.write(E.acabado(img, n * 1000 + k).tobytes())

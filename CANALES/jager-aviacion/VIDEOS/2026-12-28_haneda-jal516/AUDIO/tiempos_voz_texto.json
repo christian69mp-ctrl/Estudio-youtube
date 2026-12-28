@@ -1,0 +1,572 @@
+{
+ "El avión acaba de pararse.": {
+  "bloque": "H00",
+  "a0": 0.0,
+  "a1": 2.58
+ },
+ "Por varias ventanillas se ve fuego.": {
+  "bloque": "H00",
+  "a0": 2.58,
+  "a1": 5.22
+ },
+ "Dentro hay trescientas setenta y nueve personas. Cuarenta y dos son niños. Ocho son bebés que van en brazos.": {
+  "bloque": "H00",
+  "a0": 5.22,
+  "a1": 13.16
+ },
+ "Hay ocho puertas.": {
+  "bloque": "H00",
+  "a0": 13.16,
+  "a1": 14.24
+ },
+ "Y cinco de ellas no se pueden abrir.": {
+  "bloque": "H00",
+  "a0": 14.24,
+  "a1": 17.48
+ },
+ "Dentro no funciona la megafonía. Tampoco el interfono. La tripulación de atrás no puede hablar con los pilotos.": {
+  "bloque": "H00",
+  "a0": 17.48,
+  "a1": 24.44
+ },
+ "Y aun así, unos diez minutos después, no quedaba nadie dentro.": {
+  "bloque": "H00",
+  "a0": 24.44,
+  "a1": 30.08
+ },
+ "Esta es la evacuación del vuelo 516 de Japan Airlines, en Tokio, segundo a segundo.": {
+  "bloque": "H00",
+  "a0": 30.08,
+  "a1": 36.24
+ },
+ "La cuento con el borrador del informe oficial que la comisión japonesa de investigación de accidentes publicó hace solo dos semanas.": {
+  "bloque": "H00",
+  "a0": 36.24,
+  "a1": 43.5
+ },
+ "Y para entender esos diez minutos hay que empezar un poco antes. Con una frase por radio.": {
+  "bloque": "H00",
+  "a0": 43.5,
+  "a1": 49.006
+ },
+ "Dos de enero de 2024. Aeropuerto de Haneda, Tokio. Son casi las seis de la tarde y ya es de noche.": {
+  "bloque": "H01",
+  "a0": 0.0,
+  "a1": 8.04
+ },
+ "El día anterior, un terremoto ha sacudido la península de Noto, en la costa oeste de Japón.": {
+  "bloque": "H01",
+  "a0": 8.04,
+  "a1": 13.68
+ },
+ "En una plataforma de Haneda espera un avión pequeño de la Guardia Costera japonesa, un turbohélice Dash 8. Seis tripulantes.": {
+  "bloque": "H01",
+  "a0": 13.68,
+  "a1": 21.9
+ },
+ "Su misión: llevar ayuda para los damnificados del terremoto al aeropuerto de Niigata.": {
+  "bloque": "H01",
+  "a0": 21.9,
+  "a1": 27.1
+ },
+ "Va con retraso. Una avería en el generador auxiliar lo ha retrasado cuarenta minutos.": {
+  "bloque": "H01",
+  "a0": 27.1,
+  "a1": 32.72
+ },
+ "Mientras tanto, desde el norte, se acerca un Airbus A350 de Japan Airlines. Viene de Sapporo.": {
+  "bloque": "H01",
+  "a0": 38.46,
+  "a1": 45.26
+ },
+ "A bordo, trescientos sesenta y siete pasajeros y doce tripulantes.": {
+  "bloque": "H01",
+  "a0": 45.26,
+  "a1": 49.52
+ },
+ "En la cabina van tres pilotos: el comandante, que es instructor; un copiloto en formación, que es quien vuela el avión esa tarde; y un tercer piloto de seguridad en el asiento de observador.": {
+  "bloque": "H01",
+  "a0": 49.52,
+  "a1": 60.54
+ },
+ "En la torre, una controladora lleva cinco aviones a la vez en esa pista.": {
+  "bloque": "H01",
+  "a0": 60.54,
+  "a1": 64.68
+ },
+ "Tiene un plan: primero aterriza el Airbus y, en el hueco antes del siguiente, despega el avión de Guardacostas desde una calle de rodaje intermedia que se llama C5.": {
+  "bloque": "H01",
+  "a0": 64.68,
+  "a1": 74.44
+ },
+ "Para que el plan funcione, el Dash 8 tiene que esperar en C5, antes de la pista, hasta que pase el Airbus.": {
+  "bloque": "H01",
+  "a0": 74.44,
+  "a1": 81.084
+ },
+ "A las cinco, cuarenta y cuatro y cincuenta y seis segundos, la torre autoriza al Airbus a aterrizar en la pista treinta y cuatro derecha.": {
+  "bloque": "H02a",
+  "a0": 0.0,
+  "a1": 7.78
+ },
+ "Catorce segundos después, el Dash 8 llama por primera vez a la torre.": {
+  "bloque": "H02a",
+  "a0": 7.78,
+  "a1": 12.12
+ },
+ "Y a las cinco, cuarenta y cinco y catorce segundos, la torre le contesta:": {
+  "bloque": "H02a",
+  "a0": 12.12,
+  "a1": 16.68
+ },
+ "«Buenas noches. Número uno. Ruede hasta el punto de espera de C5.»": {
+  "bloque": "H02a",
+  "a0": 16.68,
+  "a1": 21.38
+ },
+ "«Número uno» quiere decir que es el primero de la cola para despegar. «Punto de espera» quiere decir que se pare antes de la pista.": {
+  "bloque": "H02a",
+  "a0": 21.38,
+  "a1": 28.66
+ },
+ "Cuatro segundos después, el copiloto del Dash 8 lo repite bien: «Hasta el punto de espera de C5, número uno».": {
+  "bloque": "H02a",
+  "a0": 28.66,
+  "a1": 36.5
+ },
+ "Pero en esa cabina, según el borrador, la instrucción se entendió de otra manera.": {
+  "bloque": "H02a",
+  "a0": 36.5,
+  "a1": 41.48
+ },
+ "Los dos pilotos de Guardacostas la tomaron como una autorización para entrar en la pista.": {
+  "bloque": "H02a",
+  "a0": 41.48,
+  "a1": 46.2
+ },
+ "Lo da por probado: es uno de los tres hechos que el informe considera establecidos.": {
+  "bloque": "H02a",
+  "a0": 46.2,
+  "a1": 51.12
+ },
+ "Su comandante declaró después que había oído «alinee y espere» e incluso «autorizado a despegar».": {
+  "bloque": "H02a",
+  "a0": 51.12,
+  "a1": 57.3
+ },
+ "Ninguna de esas dos frases aparece ni en la grabadora de cabina ni en la grabación del control aéreo.": {
+  "bloque": "H02a",
+  "a0": 57.3,
+  "a1": 63.5
+ },
+ "A las cinco, cuarenta y seis y trece, el Dash 8 pasa el punto de espera de C5 sin detenerse.": {
+  "bloque": "H02a",
+  "a0": 63.5,
+  "a1": 69.66
+ },
+ "El Airbus está a dos millas y media, a unos ochocientos pies de altura.": {
+  "bloque": "H02a",
+  "a0": 69.66,
+  "a1": 73.88
+ },
+ "Siete segundos después, en la pantalla de la controladora, la pista se pone amarilla.": {
+  "bloque": "H02a",
+  "a0": 73.88,
+  "a1": 78.9
+ },
+ "Es un aviso automático: hay un avión dentro y otro a punto de aterrizar. No suena ninguna alarma; solo cambia el color.": {
+  "bloque": "H02a",
+  "a0": 78.9,
+  "a1": 86.6
+ },
+ "Funciona perfectamente. Y se queda encendido durante sesenta y ocho segundos.": {
+  "bloque": "H02a",
+  "a0": 86.6,
+  "a1": 91.64
+ },
+ "La controladora no lo ve. Había mirado esa pantalla justo antes, para contestar a otro controlador, y luego estaba pendiente de otros aviones.": {
+  "bloque": "H02a",
+  "a0": 91.64,
+  "a1": 99.971
+ },
+ "Había visto al Dash 8 girar hacia C5 y no volvió a seguirlo.": {
+  "bloque": "H02b",
+  "a0": 0.0,
+  "a1": 5.34
+ },
+ "Ese aviso, en Haneda, se activa muchas veces al día sin que pase nada: un solo día de septiembre de 2024 se encendió ciento siete veces.": {
+  "bloque": "H02b",
+  "a0": 5.34,
+  "a1": 15.3
+ },
+ "A las cinco, cuarenta y seis y cuarenta y seis, el Dash 8 se detiene justo en el centro de la pista, alineado para despegar.": {
+  "bloque": "H02b",
+  "a0": 15.3,
+  "a1": 23.08
+ },
+ "Esperando una autorización que nadie le iba a dar.": {
+  "bloque": "H02b",
+  "a0": 23.08,
+  "a1": 26.5
+ },
+ "Desde el Airbus, los tres pilotos miran la pista. Y no ven nada.": {
+  "bloque": "H02b",
+  "a0": 26.5,
+  "a1": 32.06
+ },
+ "De noche, la luz anticolisión del Dash 8 se confunde con la fila de luces del centro de la pista.": {
+  "bloque": "H02b",
+  "a0": 32.06,
+  "a1": 37.9
+ },
+ "En una prueba que hizo la comisión con un avión igual, esa luz parecía «fundida» con las luces de la pista y el avión no se distinguía.": {
+  "bloque": "H02b",
+  "a0": 37.9,
+  "a1": 45.88
+ },
+ "La comisión midió además la lámpara de otro Dash 8 de Guardacostas, con menos uso que la del avión accidentado: daba nueve coma siete candelas, cuando el mínimo de referencia es cuatrocientas.": {
+  "bloque": "H02b",
+  "a0": 45.88,
+  "a1": 57.36
+ },
+ "A las cinco, cuarenta y siete y doce, en otra sala, un controlador del área terminal ve en su pantalla algo que no le cuadra.": {
+  "bloque": "H02b",
+  "a0": 57.36,
+  "a1": 65.48
+ },
+ "Hay un avión dentro de la pista y otro en la final. Por la línea interna, pregunta a la torre:": {
+  "bloque": "H02b",
+  "a0": 65.48,
+  "a1": 72.28
+ },
+ "«¿JAL 516, qué pasa?»": {
+  "bloque": "H02b",
+  "a0": 72.28,
+  "a1": 74.26
+ },
+ "Nadie contesta. En la torre no entienden a qué se refiere: el Airbus parece aproximarse con normalidad.": {
+  "bloque": "H02b",
+  "a0": 74.26,
+  "a1": 80.34
+ },
+ "El Dash 8 lleva cuarenta y un segundos parado en la pista.": {
+  "bloque": "H02b",
+  "a0": 80.34,
+  "a1": 84.767
+ },
+ "A las cinco, cuarenta y siete y veintisiete segundos, el Airbus toca la pista.": {
+  "bloque": "H03",
+  "a0": 0.0,
+  "a1": 5.74
+ },
+ "Un segundo después choca con el Dash 8, a unos doscientos veinte kilómetros por hora.": {
+  "bloque": "H03",
+  "a0": 5.74,
+  "a1": 11.4
+ },
+ "En la cabina del Airbus, los pilotos solo vieron aparecer de golpe, delante, un avión pequeño iluminado por sus propias luces.": {
+  "bloque": "H03",
+  "a0": 11.4,
+  "a1": 19.4
+ },
+ "En el Dash 8 mueren cinco de los seis tripulantes. El comandante sale por la escotilla superior, con quemaduras graves.": {
+  "bloque": "H03",
+  "a0": 19.4,
+  "a1": 26.22
+ },
+ "El Airbus sigue rodando, envuelto en llamas, casi kilómetro y medio más. Se sale de la pista y se para en la hierba.": {
+  "bloque": "H03",
+  "a0": 26.22,
+  "a1": 34.52
+ },
+ "Son las cinco, cuarenta y ocho y catorce.": {
+  "bloque": "H03",
+  "a0": 34.52,
+  "a1": 37.6
+ },
+ "Y aquí empieza el reloj.": {
+  "bloque": "H03",
+  "a0": 37.6,
+  "a1": 39.967
+ },
+ "Si te está gustando cómo lo reconstruimos con el informe oficial, suscríbete: el próximo caso también lo contamos segundo a segundo.": {
+  "bloque": "H07",
+  "a0": 0.0,
+  "a1": 8.78
+ },
+ "Cero minutos. El avión se ha parado.": {
+  "bloque": "H04a",
+  "a0": 0.0,
+  "a1": 2.9
+ },
+ "En la cabina de pilotos no hay luz. Las pantallas no responden.": {
+  "bloque": "H04a",
+  "a0": 2.9,
+  "a1": 7.02
+ },
+ "El comandante tiene que leer la lista de emergencia en papel, con una linterna.": {
+  "bloque": "H04a",
+  "a0": 7.02,
+  "a1": 11.64
+ },
+ "Intenta apagar los dos motores. El izquierdo se para. El derecho, no: sigue en marcha, soltando chispas.": {
+  "bloque": "H04a",
+  "a0": 11.64,
+  "a1": 18.88
+ },
+ "El informe dice que no se sabe cuándo se detuvo.": {
+  "bloque": "H04a",
+  "a0": 18.88,
+  "a1": 21.9
+ },
+ "En la cabina de pasajeros, desde el suelo, por delante de las puertas del medio, sube una columna de humo blanco con un olor que irrita la garganta.": {
+  "bloque": "H04a",
+  "a0": 21.9,
+  "a1": 30.12
+ },
+ "Empieza justo al pararse el avión.": {
+  "bloque": "H04a",
+  "a0": 30.12,
+  "a1": 32.54
+ },
+ "La comisión ha comprobado que la resina de la fibra de carbono del fuselaje y el líquido hidráulico desprenden ese humo blanco y ese olor al calentarse.": {
+  "bloque": "H04a",
+  "a0": 32.54,
+  "a1": 41.06
+ },
+ "Y ahora, el problema que lo cambia todo. En un avión, la orden de evacuar llega por megafonía o con una alarma especial que suena en toda la cabina. Y la tripulación se coordina por interfono.": {
+  "bloque": "H04a",
+  "a0": 41.06,
+  "a1": 52.24
+ },
+ "Esa noche no funcionaba ninguna de las tres cosas.": {
+  "bloque": "H04a",
+  "a0": 52.24,
+  "a1": 55.86
+ },
+ "Nueve tripulantes de cabina, repartidos en ocho puertas, a oscuras, sin poder hablar entre ellos ni con los pilotos.": {
+  "bloque": "H04a",
+  "a0": 55.86,
+  "a1": 63.04
+ },
+ "Delante, dos tripulantes van hasta la cabina de pilotos a pedir la orden. Su puerta ha quedado arrancada en el choque.": {
+  "bloque": "H04a",
+  "a0": 63.04,
+  "a1": 69.74
+ },
+ "El comandante grita: «¡Evacuación! ¡Evacuación!».": {
+  "bloque": "H04a",
+  "a0": 69.74,
+  "a1": 73.2
+ },
+ "Mientras tanto, cada tripulante mira por su ventanilla antes de abrir.": {
+  "bloque": "H04a",
+  "a0": 73.2,
+  "a1": 77.26
+ },
+ "Una puerta solo se abre si fuera no hay fuego: si hay llamas, el tobogán se convierte en una trampa.": {
+  "bloque": "H04a",
+  "a0": 77.26,
+  "a1": 83.52
+ },
+ "Puertas dos, delante del ala: fuego en los motores. Cerradas.": {
+  "bloque": "H04a",
+  "a0": 83.52,
+  "a1": 88.02
+ },
+ "Puertas tres y cuatro, detrás del ala: un incendio enorme y chispas en el lado derecho. Cerradas.": {
+  "bloque": "H04a",
+  "a0": 88.02,
+  "a1": 94.36
+ },
+ "Quedan las dos de delante.": {
+  "bloque": "H04a",
+  "a0": 94.36,
+  "a1": 96.18
+ },
+ "Tres minutos y dieciséis segundos. Se abre la puerta delantera izquierda y se infla el tobogán.": {
+  "bloque": "H04a",
+  "a0": 96.18,
+  "a1": 101.7
+ },
+ "Luego la derecha. Normalmente esto lleva unos dos minutos.": {
+  "bloque": "H04a",
+  "a0": 101.7,
+  "a1": 105.54
+ },
+ "Como el morro se ha hundido en el suelo, los toboganes quedan casi planos. Mucha gente se queda parada a mitad y tiene que arrastrarse para bajar.": {
+  "bloque": "H04a",
+  "a0": 105.54,
+  "a1": 113.789
+ },
+ "Por esas dos puertas salen unas trescientas cuarenta personas.": {
+  "bloque": "H04b",
+  "a0": 0.0,
+  "a1": 3.72
+ },
+ "La mayoría, según el informe, con calma, siguiendo las instrucciones.": {
+  "bloque": "H04b",
+  "a0": 3.72,
+  "a1": 8.22
+ },
+ "Algunos se levantan a abrir los compartimentos de equipaje y la tripulación los vuelve a cerrar. Casi nadie se lleva la maleta.": {
+  "bloque": "H04b",
+  "a0": 8.22,
+  "a1": 15.64
+ },
+ "Pero al fondo del avión nadie sabe que delante ya se está evacuando.": {
+  "bloque": "H04b",
+  "a0": 15.64,
+  "a1": 19.8
+ },
+ "La tripulación de atrás intenta usar los megáfonos. No llegan: la voz de una puerta no se oye en la siguiente.": {
+  "bloque": "H04b",
+  "a0": 19.8,
+  "a1": 26.4
+ },
+ "Los pasajeros de atrás esperan agachados entre los asientos, con la cara cerca del suelo, porque les han dicho que esperen.": {
+  "bloque": "H04b",
+  "a0": 26.4,
+  "a1": 33.42
+ },
+ "Algunos extranjeros no entienden las instrucciones.": {
+  "bloque": "H04b",
+  "a0": 33.42,
+  "a1": 36.74
+ },
+ "Seis minutos. La sobrecargo jefe ha cruzado la cabina hacia atrás con un megáfono y una linterna.": {
+  "bloque": "H04b",
+  "a0": 36.74,
+  "a1": 42.78
+ },
+ "Llega a las puertas del medio y avisa: delante hay salida.": {
+  "bloque": "H04b",
+  "a0": 42.78,
+  "a1": 46.6
+ },
+ "Empiezan a moverse hacia delante unos ciento cuarenta pasajeros que estaban atrás.": {
+  "bloque": "H04b",
+  "a0": 46.6,
+  "a1": 51.28
+ },
+ "Siete minutos y medio. En la última puerta de la izquierda, la tripulante vuelve a mirar por la ventanilla.": {
+  "bloque": "H04b",
+  "a0": 51.28,
+  "a1": 57.48
+ },
+ "Los bomberos han bajado el fuego de ese lado. No hay llamas donde caería el tobogán.": {
+  "bloque": "H04b",
+  "a0": 57.48,
+  "a1": 62.3
+ },
+ "Nadie se lo ordena. Lo decide ella. Abre la puerta.": {
+  "bloque": "H04b",
+  "a0": 62.3,
+  "a1": 66.26
+ },
+ "El tobogán queda muy empinado y mucha gente se cae al llegar abajo.": {
+  "bloque": "H04b",
+  "a0": 66.26,
+  "a1": 70.18
+ },
+ "Ahí se produce el único herido grave de la evacuación: un pasajero que se rompe una costilla.": {
+  "bloque": "H04b",
+  "a0": 70.18,
+  "a1": 75.56
+ },
+ "Por esa puerta salen unas treinta personas.": {
+  "bloque": "H04b",
+  "a0": 75.56,
+  "a1": 78.38
+ },
+ "Diez minutos y dieciséis segundos. El comandante recorre el avión hasta el fondo. Ya hay fuego en el suelo, cerca de las puertas del medio. No queda nadie.": {
+  "bloque": "H04b",
+  "a0": 78.38,
+  "a1": 88.1
+ },
+ "Sale el último, por la puerta de atrás.": {
+  "bloque": "H04b",
+  "a0": 88.1,
+  "a1": 90.68
+ },
+ "Trescientas setenta y nueve personas fuera. Un herido grave y cuatro leves.": {
+  "bloque": "H04b",
+  "a0": 90.68,
+  "a1": 95.713
+ },
+ "Los bomberos del aeropuerto empezaron a echar agua entre cuatro y cinco minutos después de recibir la orden.": {
+  "bloque": "H05",
+  "a0": 0.0,
+  "a1": 6.22
+ },
+ "Cuando llegaron por el lado oeste, ya había más de cien pasajeros fuera.": {
+  "bloque": "H05",
+  "a0": 6.22,
+  "a1": 10.92
+ },
+ "El fuego entra en la cabina pasadas las seis. A las seis y diez sale por el techo. Unos cincuenta minutos después de pararse, la cola se rompe.": {
+  "bloque": "H05",
+  "a0": 10.92,
+  "a1": 19.46
+ },
+ "Del A350 no queda casi nada.": {
+  "bloque": "H05",
+  "a0": 19.46,
+  "a1": 23.56
+ },
+ "Fuera, el problema es otro: saber quién ha salido. El punto de reunión no se fija hasta unos treinta y cinco minutos después del choque.": {
+  "bloque": "H05",
+  "a0": 23.56,
+  "a1": 32.18
+ },
+ "Un grupo de dieciocho personas que había salido por la puerta de atrás se queda aislado detrás del avión. Lo guían dos empleados de la aerolínea que viajaban como pasajeros.": {
+  "bloque": "H05",
+  "a0": 32.18,
+  "a1": 42.02
+ },
+ "Y la confirmación de que las trescientas setenta y nueve personas están vivas y localizadas llega a las nueve menos cuarto de la noche. Tres horas después.": {
+  "bloque": "H05",
+  "a0": 42.02,
+  "a1": 51.487
+ },
+ "Lo que he contado sale de un borrador. La comisión japonesa no busca culpables: su trabajo es entender qué pasó para que no se repita.": {
+  "bloque": "H06",
+  "a0": 0.0,
+  "a1": 8.7
+ },
+ "Este borrador recoge los hechos. El análisis y las causas llegarán en el informe final, después de una audiencia pública el veinte de enero.": {
+  "bloque": "H06",
+  "a0": 8.7,
+  "a1": 16.82
+ },
+ "Pero hay algo que ya ha cambiado. En abril de 2026, la comisión avisó a la autoridad de aviación de que esos megáfonos no tenían alcance suficiente.": {
+  "bloque": "H06",
+  "a0": 16.82,
+  "a1": 25.72
+ },
+ "Ese mismo día, la autoridad pidió a las aerolíneas megáfonos más potentes y otras formas de comunicarse dentro del avión.": {
+  "bloque": "H06",
+  "a0": 25.72,
+  "a1": 33.6
+ },
+ "Ocho puertas. Tres abiertas. Una de ellas, abierta porque una tripulante decidió por su cuenta que ya se podía.": {
+  "bloque": "H06",
+  "a0": 33.6,
+  "a1": 41.0
+ },
+ "Y trescientas setenta y nueve personas que salieron sin poder escuchar a nadie.": {
+  "bloque": "H06",
+  "a0": 41.0,
+  "a1": 45.86
+ },
+ "¿Y tú? ¿Habrías esperado a la orden de evacuar o habrías ido directo a la puerta? Te leo en los comentarios.": {
+  "bloque": "H07",
+  "a0": 8.78,
+  "a1": 15.804
+ },
+ "Si quieres ver otra noche en la que la información no llegó a quien la necesitaba, te dejo aquí otra historia del canal.": {
+  "bloque": "H06",
+  "a0": 45.86,
+  "a1": 52.193
+ }
+}
