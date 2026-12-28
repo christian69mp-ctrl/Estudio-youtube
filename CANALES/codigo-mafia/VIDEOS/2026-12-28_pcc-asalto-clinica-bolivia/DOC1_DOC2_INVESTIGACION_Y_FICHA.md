@@ -1,0 +1,215 @@
+# Asalto a la Clínica Las Américas (PCC) · Documentos 1 y 2 · Investigación y ficha
+Código Mafia · 28/12/2026 · encargo de Operaciones del 28/12 (D-ESTUDIO-068) · estado: **pendiente de aprobación**.
+
+## 0. Acceso a fuentes (limitación importante)
+
+**Se pudo leer completo:** Infobae, 2 notas:
+- 21/12/2026: https://www.infobae.com/america/america-latina/2026/12/21/bolivia-prision-preventiva-para-ocho-implicados-en-el-ataque-armado-a-una-clinica-de-santa-cruz/
+- 11/12/2026: https://www.infobae.com/america/america-latina/2026/12/11/bolivia-detuvo-y-deporto-a-siete-brasilenos-vinculados-al-presunto-narcotraficante-conocido-como-el-pablo-escobar-de-goias/
+
+**Se pudo leer en parte:** Wikipedia EN «Primeiro Comando da Capital». Solo sirve como índice; los datos que vienen de ahí se citan por su fuente original.
+
+**No resuelven por DNS desde este entorno:**
+- Bolivia: Correo del Sur, opinion.com.bo, reduno.com.bo, asuntoscentrales.com;
+- internacionales: SCMP, Primicias, MDZ, Excélsior;
+- Brasil: boletimrj.com.br;
+- análisis: insightcrime.org.
+
+De esas, tengo lo que devuelve el buscador (título y extracto), así que van marcadas «vía buscador».
+
+**Nota oficial boliviana [PENDIENTE]:** no he encontrado ningún comunicado escrito del Ministerio de Gobierno ni de la Fiscalía. Lo oficial que hay son **declaraciones en rueda de prensa**:
+- el ministro Oviedo;
+- el comandante de la Policía, Álvarez;
+- la fiscal Rose María Barrientos.
+
+Esas declaraciones llegan a través de AFP (France 24, swissinfo, Unitel) y de Infobae.
+
+**Petición a Operaciones:** si tienes acceso a mingobierno.gob.bo, policia.bo o fiscalia.gob.bo, pásame el enlace de la nota y la contrasto antes de la voz.
+
+---
+
+## 1. Cronología del asalto
+
+### Lunes 07/12/2026, madrugada · Clínica Las Américas, Santa Cruz de la Sierra
+**Hora** (no coinciden):
+- hacia las 02:30, según una nota;
+- después de las 03:00, según otra (vía buscador).
+
+→ **Guion:** «de madrugada».
+
+**Cuántos atacantes** (tres cifras distintas):
+- **32 «venidos de Brasil»:** ministro de Gobierno, Marco Antonio Oviedo, que habló de un «comando narcoterrorista» (AFP en France 24, swissinfo y Unitel, 08/12);
+- **unos 26:** fiscal Rose María Barrientos, «según las cámaras de seguridad» (vía buscador: Asuntos Centrales, RC Bolivia);
+- **«más de 30 que participaron»:** comandante de la Policía, Adrián Álvarez (Infobae, 21/12). El nombre de pila aparece como Adrián en unas notas y Javier en otras [PENDIENTE].
+
+→ **Guion:** «entre veintiséis y treinta y dos, según quién lo cuente».
+
+**Cómo iban:**
+- vestidos de negro, encapuchados y con chalecos antibalas;
+- llegaron en vehículos de alta gama (fiscalía, vía buscador);
+- con armas largas.
+
+**Vehículos y armas** [PENDIENTE]:
+- Asuntos Centrales titula «Cuatro vehículos, armas largas y munición de grueso calibre» (no leído);
+- el encargo cita a El Deber con «seis vehículos».
+
+→ **Guion:** «varios vehículos».
+
+**Defensa:**
+- según el ministro, **siete policías** contuvieron el asalto (Sim Notícias / CNN Brasil, vía buscador);
+- **Policías retenidos:** tres (dos mujeres y un hombre), que los atacantes se llevaron en la huida y liberaron después. Fuente: la fiscal Barrientos (vía buscador) y el informe de la Fiscalía Departamental (Infobae, 21/12).
+
+**Heridos** (no coinciden):
+- **dos trabajadores de seguridad**, según la propia clínica (AFP);
+- «tres personas heridas», según Infobae 11/12, sin atribuir.
+- No hubo muertos ni pacientes heridos (Gobierno y clínica, vía AFP).
+
+→ **Guion:** «hubo heridos; ningún muerto».
+
+**Resultado:** fracasa. Huyen y dejan un arma (vía buscador).
+
+### Respuesta del Estado
+**07/12:**
+- el Gobierno declara la **emergencia en los organismos de seguridad** y lanza una búsqueda nacional (La Patria, El Día, Opinión, RTP; vía buscador, coinciden);
+- esa tarde hay 2 detenidos.
+
+**Martes 08/12:**
+- **expulsión a Brasil y entrega a la Policía Federal** (Infobae 11/12: «El martes, las autoridades de Bolivia entregaron a De Almeida a Brasil»);
+- vuela en un avión de la PF a Goiânia (O Popular, vía buscador).
+- Discrepancia: CNN Brasil, vía buscador, da el «2 de diciembre», lo que no cuadra con un ataque del 7. Lo tomo como errata y sigo la fecha de Infobae y AFP.
+
+**Dónde queda preso:**
+- Infobae 21/12: «Penitenciaría Federal de Brasilia»;
+- O Popular: complejo de Aparecida de Goiânia, con el traslado al sistema federal pendiente.
+
+→ **Guion:** «hoy está preso en Brasil».
+
+**Jueves 10/12:**
+- detenciones presentadas por Oviedo y Álvarez;
+- **14 armas largas, 11 vehículos y 19 chalecos antibalas** incautados en registros posteriores (Infobae 11/12; Metrópoles da 14 armas y 11 coches);
+- según Álvarez, **«al menos tres de los detenidos pertenecen al PCC»**, y uno es un **exmilitar brasileño** (Infobae 11/12).
+
+**Vídeos de ensayo:** en móviles de los detenidos aparecen **vídeos del grupo entrenando el rescate**, con tácticas de combate (O Popular y Metrópoles, vía buscador). [PENDIENTE leer la nota]
+
+**Hasta el 21/12:**
+- **23 capturados «de los más de 30 que participaron»** (Álvarez, Infobae 21/12);
+- los últimos 8 (6 brasileños y 2 bolivianos) quedan en **detención preventiva de 180 días** por organización criminal, tráfico de armas y atentado;
+- cárceles: Palmasola, El Abra y Chonchocoro.
+
+**Discrepancia:** Infobae 11/12 habla de 7 brasileños + 2 bolivianos, y el titular de «deportó a siete» no lo confirma el cuerpo de la noticia.
+
+### Citas literales verificadas (Infobae)
+- **Oviedo:**
+  - «Debo decir que esto ha ingresado a otro nivel.»
+  - «las estructuras narcoterroristas que estamos combatiendo en el país son más grandes de lo que inicialmente estaba previsto».
+  - Califica el ataque de «proporciones gigantescas».
+- **Álvarez:** los detenidos «forman parte de esta estructura criminal», que «realizó un operativo fallido de rescate al líder de la organización Amigos del Estado (ADE)».
+
+## 2. El objetivo: Engri Junior de Almeida Maia, «Pablo Escobar de Goiás»
+Es una persona **acusada**: tiene órdenes de captura y condenas en Brasil según la prensa, y todo se atribuye.
+
+**Edad:** 38 años (Infobae).
+
+**Facción [CORRECCIÓN AL ENCARGO]:** según el **Ministerio Público de Goiás**, es **fundador y líder de Amigos do Estado (ADE)**, una facción **vinculada** al PCC. No consta que sea miembro del PCC (Portal GO, Agenda do Poder, NSC; vía buscador; Infobae 21/12).
+- Infobae 11/12 también lo vincula con la «fundación del Terceiro Comando Puro de Goiás». La contradicción no está resuelta [PENDIENTE] y no sale en el guion.
+
+**Fuga y llegada a Bolivia:**
+- se fuga en **2017** de la cárcel de **Aparecida de Goiânia** (Infobae 11/12);
+- entra en Bolivia en **2021** y usa **identidades falsas** (Infobae 11/12).
+
+**Captura:**
+- en **octubre de 2026**, en un enfrentamiento con la FELCN (antinarcóticos): recibe **un disparo en la cabeza** (Infobae 11/12);
+- desde entonces estaba ingresado bajo custodia policial (Infobae 11/12);
+- lugar: **Concepción** (Santa Cruz) según medios locales vía buscador. El encargo dice San Ignacio de Velasco [PENDIENTE].
+- La fecha del 24/10 aparece en un medio local [PENDIENTE].
+- La Policía Federal brasileña dice que se le detuvo con inteligencia compartida desde Goiás (Red Uno, vía buscador).
+
+**Cargos en Brasil:**
+- **dos órdenes de captura** por tráfico internacional de drogas, de tribunales federales y de Goiás (Policía Federal, en Infobae 11/12);
+- condenas por tráfico, según la prensa brasileña;
+- [PENDIENTE] las cifras de «50 años» (una nota vía buscador) no las uso.
+
+**Muertes que se le atribuyen:**
+- Oviedo lo vincula a **«40 asesinatos»** en Brasil (AFP, vía buscador);
+- un medio boliviano añade 15 en Bolivia [PENDIENTE].
+
+→ **Guion:** «el ministro lo vincula con cuarenta asesinatos en Brasil», atribuido y sin más.
+
+**Vínculo con Marset:** según la policía boliviana, su organización **daba seguridad y cobertura al traslado de cargamentos de la red de Sebastián Marset** (Infobae 21/12, atribuido al jefe policial).
+- Marset, narco uruguayo: capturado en Bolivia en marzo de 2026 y hoy en EE. UU. (AFP vía buscador) [PENDIENTE confirmar].
+- La policía lo pone «al mismo nivel» que Marset (AFP, vía buscador).
+
+**Apodo:** «Pablo Escobar de Goiás» es un **apodo de la prensa**, y así se dice en el guion.
+
+## 3. El PCC (Primeiro Comando da Capital)
+Las fuentes primarias están en Wikipedia como índice; todo va atribuido.
+
+**Fundación** [HECHO, ampliamente documentado]:
+- **31/08/1993**, anexo de la Casa de Custodia de **Taubaté** («Piranhão»), estado de São Paulo;
+- **ocho presos**, durante un **partido de fútbol**; nombre inicial, «Comando Capital»;
+- contexto: la **masacre de Carandiru** (02/10/1992, **111 presos muertos** por la policía);
+- lema **«Paz, Justiça e Liberdade»**; también se le llama «15.3.3» (la P es la letra 15 del alfabeto y la C la 3).
+
+**Funcionamiento:**
+- **cuota mensual** de los miembros para pagar abogados, ayudar a las familias y pagar cosas a los presos;
+- departamentos llamados **«sintonías»**: general final, financiera, de los «gravatas» (abogados), del registro, de la ayuda…;
+- **estatuto** escrito, que castiga la traición con la muerte (Estatuto do PCC, documento incautado en 2006) [verificar texto antes de citar].
+
+**Líder:**
+- **Marcos Willians Herbas Camacho, «Marcola»**, al mando desde **2002**;
+- condenas que suman **más de 200 años** (232, según Wikipedia) [PENDIENTE fuente primaria] → **Guion:** «más de doscientos años».
+
+**Demostraciones de fuerza:**
+- **2001:** rebeliones **simultáneas en 29 cárceles** de São Paulo;
+- **mayo de 2006:** ataques contra policías, comisarías y autobuses en São Paulo, con **cientos de muertos** en pocos días. Las cifras varían según el estudio (Wikipedia: 564).
+
+→ **Guion:** «cientos de muertos en una semana», sin número exacto.
+
+**Tamaño:**
+- **unos 40.000 miembros «bautizados» y unos 60.000 colaboradores** (The Economist, 2023, «Latin America's biggest drug gang»);
+- presencia en **más de 20 países** (O Globo 2024: 24 países) [PENDIENTE leer el original].
+
+**Dinero:**
+- ingresos de **al menos 4.900 millones de reales al año** desde 2020, según autoridades de São Paulo (UOL 2023), unos 876 M$;
+- en 2025, Receita Federal: **al menos 30.000 millones de reales** invertidos en inmuebles y fondos [PENDIENTE].
+
+→ **Guion:** solo la cifra anual, atribuida.
+
+**Exportación a Europa:**
+- según The Economist (2023), controla **más de la mitad** de la cocaína que sale de Brasil hacia Europa;
+- un portavoz de Europol, citado por The Conversation: **«ningún grupo, ni la 'Ndrangheta ni los clanes balcánicos, puede sacar cocaína de Brasil sin el PCC»**. Es una cita indirecta [PENDIENTE confirmar en una publicación de Europol].
+- Puerto clave: **Santos**.
+
+**Bolivia y Paraguay:**
+- presencia en la frontera de Paraguay (Pedro Juan Caballero) desde 2016;
+- según GI-TOC, coches robados en Brasil se cambian por droga en Bolivia y Paraguay [PENDIENTE leer].
+- Bolivia es productor de cocaína y país de tránsito [HECHO general, UNODC].
+
+**Europa, Portugal y España** (sin forzar, según el encargo):
+- **Portugal:** fiscales brasileños identifican **87 miembros** del PCC en Portugal, 29 de ellos presos (vía buscador, Diário Criminal) [PENDIENTE];
+- el director antidroga portugués dice que **no hay pruebas de una presencia significativa** en el tráfico, aunque sí de blanqueo. → Se cuenta con los dos lados.
+- **España:** InSight Crime describe un desplazamiento de rutas hacia puertos de **Portugal y España**. Un caso de **440 kg de cocaína vinculada al PCC** salió de Itajaí en un contenedor con destino a **Málaga** (vía buscador) [PENDIENTE: fecha y fuente primaria].
+- **Mientras no se confirme, el guion no da el caso de Málaga como hecho**: va en una frase condicional que se puede quitar.
+- **Europol 2026:** según Observador, el informe sobre las redes más peligrosas de la UE señala que el PCC **intenta montar células** en varios países europeos [PENDIENTE leer el informe].
+
+## 4. Ficha (documento 2)
+- **Promesa:** cómo una banda nacida en una cárcel de São Paulo acaba detrás de un comando de treinta hombres armados que asalta una clínica en otro país.
+- **Pregunta del gancho:** ¿quién puede mandar a treinta hombres a sacar a un preso de una clínica, y por qué él?
+- **Respuesta (clímax):** no es la banda de un hombre. Es una red de facciones aliadas a una mafia con estatuto, cuotas y departamentos, que ya no cabe en Brasil.
+- **Giro a ~1:30:** el objetivo no es del PCC; es el jefe de **otra facción aliada**, y la policía lo relaciona con la red de **Marset**.
+- **Re-ganchos:**
+  - ~3:00, los vídeos del ensayo;
+  - ~6:30, «nadie saca cocaína de Brasil sin el PCC»;
+  - ~9:30, Europa.
+- **Límites:**
+  - presunción de inocencia: la mitad de lo que se cuenta son acusaciones;
+  - sin caras reales, sin rótulo legible de la clínica, sin clips de TV ni de cámaras;
+  - recreaciones rotuladas;
+  - sin épica.
+- **Referencias para la puerta B+:**
+  - piezas de noticias: Latina Noticias 684 K, MIRROR NOW 381 K, DNews 306 K;
+  - largo en portugués: UOL sobre el PCC, 1,9 M / 5,9 M.
+  - Se compara en la fase 5.
+- **Paquete:** lo decide Operaciones (D-053).
+  - Si el título usa «32», va tal cual porque es la cifra del ministro.
+  - **Aviso:** «sicarios» y «hospital» los usa el encargo, pero las fuentes dicen «hombres armados» y «clínica». Recomiendo **«COMANDO»** y **«clínica»** para no exagerar.
