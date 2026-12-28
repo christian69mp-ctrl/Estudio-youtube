@@ -1,0 +1,1167 @@
+1
+00:00:00,000 --> 00:00:01,700
+Llamó a la puerta.
+
+2
+00:00:02,300 --> 00:00:04,140
+Y nadie abrió.
+
+3
+00:00:04,720 --> 00:00:07,800
+Doscientas cinco personas
+volaban hacia Sevilla.
+
+4
+00:00:09,280 --> 00:00:11,640
+Al otro lado de esa
+puerta, el único piloto
+
+5
+00:00:11,720 --> 00:00:14,720
+que quedaba en la cabina
+no podía oír nada.
+
+6
+00:00:14,800 --> 00:00:18,160
+Ni el timbre, ni el interfono,
+ni a su comandante.
+
+7
+00:00:18,240 --> 00:00:21,160
+Durante diez minutos, el avión voló solo.
+
+8
+00:00:21,240 --> 00:00:24,160
+No lo digo yo: lo dice el informe oficial.
+
+9
+00:00:24,240 --> 00:00:27,140
+Y lo peor: la puerta que
+estaba ahí para protegerles…
+
+10
+00:00:27,220 --> 00:00:30,710
+…era la que impedía entrar
+al único que podía ayudar.
+
+11
+00:00:30,790 --> 00:00:33,890
+Lo investigó la comisión
+española de accidentes aéreos,
+
+12
+00:00:33,970 --> 00:00:36,970
+y su informe lo cuenta segundo a segundo.
+
+13
+00:00:38,650 --> 00:00:42,210
+Al final vas a saber si en tu
+próximo vuelo puede pasar lo mismo.
+
+14
+00:00:42,290 --> 00:00:47,201
+Porque hace solo unos días, otro
+piloto se quedó solo en su cabina.
+
+15
+00:00:51,800 --> 00:00:55,480
+Sábado, diecisiete de febrero de 2024.
+
+16
+00:00:55,560 --> 00:00:57,080
+Aeropuerto de Fráncfort.
+
+17
+00:00:57,160 --> 00:01:01,160
+Un Airbus A321 de Lufthansa
+despega rumbo a Sevilla.
+
+18
+00:01:01,240 --> 00:01:04,680
+Ciento noventa y nueve
+pasajeros y seis tripulantes:
+
+19
+00:01:04,760 --> 00:01:07,360
+dos pilotos y cuatro
+tripulantes de cabina.
+
+20
+00:01:07,440 --> 00:01:10,780
+Para los pilotos es el último
+día de una rotación de cuatro.
+
+21
+00:01:10,860 --> 00:01:14,400
+El copiloto lleva el avión;
+el comandante se ocupa de la radio.
+
+22
+00:01:14,480 --> 00:01:16,400
+Según el comandante, en esos días su
+
+23
+00:01:16,480 --> 00:01:18,760
+compañero había trabajado
+de forma impecable.
+
+24
+00:01:18,840 --> 00:01:22,480
+Ya en crucero, a treinta y cinco
+mil pies sobre la Península,
+
+25
+00:01:22,560 --> 00:01:25,440
+los dos hablan del tiempo que
+les espera y de la operación.
+
+26
+00:01:25,520 --> 00:01:28,580
+El copiloto está bien. Alerta. Normal.
+
+27
+00:01:28,660 --> 00:01:31,340
+Y entonces el comandante hace
+algo que cualquier piloto
+
+28
+00:01:31,420 --> 00:01:34,760
+hace en un vuelo así:
+se levanta para ir al aseo.
+
+29
+00:01:34,840 --> 00:01:38,140
+A las diez, treinta y uno y
+treinta segundos, hora universal,
+
+30
+00:01:38,220 --> 00:01:40,700
+la puerta de la cabina
+se cierra detrás de él.
+
+31
+00:01:40,780 --> 00:01:43,560
+Quedan doscientas noventa y
+tres millas hasta Sevilla.
+
+32
+00:01:43,640 --> 00:01:45,440
+Madrid está a ochenta y ocho.
+
+33
+00:01:45,520 --> 00:01:48,180
+Piloto automático y gases
+automáticos conectados.
+
+34
+00:01:48,260 --> 00:01:50,620
+Dentro queda el copiloto. Solo.
+
+35
+00:01:51,420 --> 00:01:56,120
+Treinta y seis segundos después, a las
+diez, treinta y dos y seis segundos,
+
+36
+00:01:56,200 --> 00:01:59,160
+la grabadora de la cabina empieza
+a recoger sonidos compatibles
+
+37
+00:01:59,240 --> 00:02:01,740
+con una incapacitación súbita y grave.
+
+38
+00:02:01,820 --> 00:02:05,140
+El copiloto acaba de perder
+el conocimiento. De golpe.
+
+39
+00:02:05,220 --> 00:02:07,240
+Sin tiempo para avisar a nadie.
+
+40
+00:02:07,320 --> 00:02:10,080
+Y nadie, en todo el avión, lo sabe.
+
+41
+00:02:10,160 --> 00:02:15,020
+Lo que pasa en los cuarenta y seis
+segundos siguientes está en la grabadora.
+
+42
+00:02:15,100 --> 00:02:17,280
+Diez, treinta y dos y quince.
+
+43
+00:02:17,360 --> 00:02:20,280
+Un interruptor del panel
+del techo pasa a apagado:
+
+44
+00:02:20,360 --> 00:02:23,160
+uno de los ordenadores de
+mandos de vuelo se desconecta.
+
+45
+00:02:23,240 --> 00:02:25,160
+Se enciende la alarma ámbar.
+
+46
+00:02:25,240 --> 00:02:28,560
+Dos de los spoilers dejan
+de estar disponibles.
+
+47
+00:02:28,640 --> 00:02:30,780
+Diez, treinta y dos y diecinueve.
+
+48
+00:02:30,860 --> 00:02:33,440
+Una fuerza brusca sobre el
+pedal derecho del timón.
+
+49
+00:02:33,520 --> 00:02:36,000
+Llega a cuatrocientos
+ochenta y ocho newtons.
+
+50
+00:02:36,080 --> 00:02:37,640
+Como si alguien lo pisara a fondo.
+
+51
+00:02:37,720 --> 00:02:41,100
+Salta un aviso rojo: STOP RUDDER INPUT.
+
+52
+00:02:41,180 --> 00:02:43,300
+Deja de mover el timón.
+
+53
+00:02:43,380 --> 00:02:45,600
+Diez, treinta y dos y veintinueve.
+
+54
+00:02:45,680 --> 00:02:48,660
+El radar meteorológico cambia de modo.
+
+55
+00:02:48,740 --> 00:02:51,020
+Diez, treinta y dos y cuarenta y nueve.
+
+56
+00:02:51,100 --> 00:02:54,860
+En los auriculares empieza a sonar
+el código morse de una radioayuda.
+
+57
+00:02:54,940 --> 00:02:56,920
+Nadie ha decidido nada de eso.
+
+58
+00:02:57,000 --> 00:03:01,400
+Es el cuerpo del copiloto, sin control,
+golpeando mandos e interruptores.
+
+59
+00:03:01,480 --> 00:03:03,550
+No hay nadie para leer los avisos.
+
+60
+00:03:03,630 --> 00:03:05,790
+¿Y quién pilota ahora el avión?
+
+61
+00:03:05,870 --> 00:03:08,290
+Nadie. Lo lleva el piloto automático.
+
+62
+00:03:08,370 --> 00:03:13,890
+Un A321 en crucero puede mantener solo
+su altitud, su rumbo y su velocidad.
+
+63
+00:03:13,970 --> 00:03:15,070
+Para eso está.
+
+64
+00:03:15,150 --> 00:03:18,810
+El golpe en el pedal inclina el
+avión cinco grados y lo desvía dos.
+
+65
+00:03:18,890 --> 00:03:20,870
+El piloto automático lo corrige.
+
+66
+00:03:20,950 --> 00:03:23,770
+Pero aquí viene el dato que
+pone los pelos de punta.
+
+67
+00:03:23,850 --> 00:03:27,310
+Según el informe, para que el pedal
+desconecte el piloto automático hace
+
+68
+00:03:27,390 --> 00:03:31,310
+falta un esfuerzo de entre cuatrocientos
+cincuenta y quinientos newtons.
+
+69
+00:03:31,390 --> 00:03:34,250
+El pedal llegó a
+cuatrocientos ochenta y ocho.
+
+70
+00:03:34,830 --> 00:03:37,470
+El piloto automático siguió conectado.
+
+71
+00:03:37,550 --> 00:03:41,250
+El informe no dice cuánto faltó,
+así que yo tampoco lo diré.
+
+72
+00:03:41,330 --> 00:03:43,050
+Pero esa cifra está ahí.
+
+73
+00:03:43,130 --> 00:03:46,150
+A las diez, treinta y cuatro y once,
+el avión llega a un punto de
+
+74
+00:03:46,230 --> 00:03:50,290
+la ruta y gira solo, siguiendo la
+aerovía, como estaba programado.
+
+75
+00:03:50,370 --> 00:03:55,200
+Un avión con doscientas cinco personas,
+girando sin que nadie despierto lo decida.
+
+76
+00:03:55,280 --> 00:03:58,000
+Y entonces llama el control aéreo.
+
+77
+00:03:58,080 --> 00:04:00,380
+Diez, treinta y cuatro y cincuenta y uno.
+
+78
+00:04:00,460 --> 00:04:04,540
+El controlador del sector de Madrid tiene
+que pasar el avión al siguiente sector.
+
+79
+00:04:04,620 --> 00:04:07,540
+Llama una vez. Dos. Tres.
+
+80
+00:04:08,220 --> 00:04:09,400
+Nadie contesta.
+
+81
+00:04:09,480 --> 00:04:12,780
+Cuarenta segundos después
+ocurre algo que parece de guion.
+
+82
+00:04:12,860 --> 00:04:15,060
+El controlador avisa al siguiente sector…
+
+83
+00:04:15,140 --> 00:04:18,780
+y justo en ese momento llama
+otro avión de la misma aerolínea.
+
+84
+00:04:18,860 --> 00:04:22,160
+El controlador oye el indicativo
+y cree que es el que buscaba.
+
+85
+00:04:22,240 --> 00:04:24,220
+El del sector siguiente
+también se confunde:
+
+86
+00:04:24,300 --> 00:04:27,320
+llama al otro avión con
+el indicativo del nuestro.
+
+87
+00:04:27,400 --> 00:04:31,580
+En tierra, por unos minutos, nadie
+echa en falta al avión que no contesta.
+
+88
+00:04:31,660 --> 00:04:35,847
+Mientras tanto, al otro lado de la
+puerta, el comandante sale del aseo.
+
+89
+00:04:38,950 --> 00:04:43,370
+Para entender lo que viene, tienes
+que saber cómo funciona esa puerta.
+
+90
+00:04:43,450 --> 00:04:46,870
+Después de los atentados del
+once de septiembre de 2001,
+
+91
+00:04:46,950 --> 00:04:49,190
+las puertas de las cabinas se blindaron.
+
+92
+00:04:49,270 --> 00:04:51,110
+En vuelo van cerradas con llave,
+
+93
+00:04:51,190 --> 00:04:54,150
+y en condiciones normales
+solo se abren desde dentro.
+
+94
+00:04:54,230 --> 00:04:58,470
+Desde fuera, quien quiere entrar marca un
+código en un teclado junto a la puerta.
+
+95
+00:04:58,550 --> 00:05:00,170
+Suena un timbre en la cabina.
+
+96
+00:05:00,250 --> 00:05:04,150
+Y el piloto de dentro, con un
+interruptor en la consola, abre.
+
+97
+00:05:04,230 --> 00:05:07,390
+Esa es la clave: alguien
+de dentro tiene que abrir.
+
+98
+00:05:07,470 --> 00:05:12,710
+A las diez, treinta y nueve y veintisiete,
+el comandante marca el código.
+
+99
+00:05:12,790 --> 00:05:13,790
+Nada.
+
+100
+00:05:14,230 --> 00:05:16,070
+Piensa que se ha equivocado de número.
+
+101
+00:05:16,150 --> 00:05:18,650
+O que su compañero está ocupado con algo.
+
+102
+00:05:18,730 --> 00:05:20,810
+Vuelve a marcar. Nada.
+
+103
+00:05:21,490 --> 00:05:23,630
+Lo intenta hasta cinco veces.
+
+104
+00:05:23,710 --> 00:05:25,470
+Llevaba fuera unos ocho minutos.
+
+105
+00:05:25,550 --> 00:05:27,690
+Y la puerta no se abría.
+
+106
+00:05:27,770 --> 00:05:29,870
+A las diez, cuarenta y cuarenta y siete,
+
+107
+00:05:29,950 --> 00:05:34,250
+una tripulante de cabina llama a la
+cabina por el interfono. Silencio.
+
+108
+00:05:35,330 --> 00:05:38,030
+Él sabe que dentro solo hay una persona.
+
+109
+00:05:38,110 --> 00:05:40,390
+Y que esa persona no contesta.
+
+110
+00:05:40,470 --> 00:05:44,390
+Para esto existe una última
+opción: el código de emergencia.
+
+111
+00:05:44,470 --> 00:05:47,530
+El código de emergencia no
+abre la puerta al momento.
+
+112
+00:05:47,610 --> 00:05:51,750
+Suena una alarma más fuerte dentro
+de la cabina y empieza una espera.
+
+113
+00:05:51,830 --> 00:05:54,910
+Pasado ese tiempo,
+la puerta se desbloquea sola.
+
+114
+00:05:54,990 --> 00:05:56,850
+¿Por qué no se abre al instante?
+
+115
+00:05:56,930 --> 00:05:59,390
+Porque está pensada contra un secuestro.
+
+116
+00:05:59,470 --> 00:06:02,730
+Desde dentro, el piloto puede poner
+el interruptor en «bloqueado»,
+
+117
+00:06:02,810 --> 00:06:07,310
+y entonces la puerta no se abre aunque
+fuera marquen el código de emergencia.
+
+118
+00:06:07,390 --> 00:06:10,190
+Pensado para un secuestrador,
+tiene todo el sentido.
+
+119
+00:06:10,270 --> 00:06:14,390
+Pero ahora imagina ese interruptor a
+un palmo de un piloto inconsciente,
+
+120
+00:06:14,470 --> 00:06:16,310
+que mueve las manos sin control.
+
+121
+00:06:16,390 --> 00:06:19,890
+Ya había apagado un ordenador
+y cambiado el radar sin querer.
+
+122
+00:06:19,970 --> 00:06:24,050
+Aquella mañana, el problema era
+el contrario: había que entrar.
+
+123
+00:06:24,130 --> 00:06:27,490
+El informe no publica cuánto
+dura esa espera en este avión.
+
+124
+00:06:27,570 --> 00:06:30,470
+Solo dice que es «un retardo determinado».
+
+125
+00:06:30,550 --> 00:06:32,890
+A las diez, cuarenta y
+uno y cincuenta y dos,
+
+126
+00:06:32,970 --> 00:06:35,450
+el comandante marca el
+código de emergencia.
+
+127
+00:06:37,450 --> 00:06:40,150
+Doce segundos después… la puerta se abre.
+
+128
+00:06:40,230 --> 00:06:41,810
+No se abre sola.
+
+129
+00:06:41,890 --> 00:06:43,790
+La cuenta atrás no ha terminado.
+
+130
+00:06:43,870 --> 00:06:46,029
+La abre alguien desde dentro.
+
+131
+00:06:48,930 --> 00:06:50,970
+Es el copiloto.
+
+132
+00:06:51,050 --> 00:06:53,510
+Diez, cuarenta y dos y cuatro segundos.
+
+133
+00:06:53,590 --> 00:06:56,750
+El copiloto abre la puerta
+a mano, desde dentro.
+
+134
+00:06:56,830 --> 00:06:58,230
+El comandante entra.
+
+135
+00:06:58,310 --> 00:07:02,410
+Su compañero está pálido, sudando,
+y se mueve de forma extraña.
+
+136
+00:07:02,490 --> 00:07:05,290
+Habían pasado nueve minutos
+y cincuenta y ocho segundos
+
+137
+00:07:05,370 --> 00:07:07,230
+desde que perdió el conocimiento.
+
+138
+00:07:07,310 --> 00:07:12,190
+Y el comandante había pasado dos y medio
+de esos minutos al otro lado de la puerta.
+
+139
+00:07:12,270 --> 00:07:14,270
+¿Cómo llegó el copiloto a abrir?
+
+140
+00:07:14,350 --> 00:07:16,030
+El informe no lo explica.
+
+141
+00:07:16,110 --> 00:07:20,790
+Lo único que cuenta es lo que él recuerda:
+lo último, sobrevolar Zaragoza.
+
+142
+00:07:20,870 --> 00:07:23,890
+Lo siguiente, a la tripulación
+y a un médico atendiéndole.
+
+143
+00:07:23,970 --> 00:07:26,850
+Diez minutos que no existen en su memoria.
+
+144
+00:07:26,930 --> 00:07:29,530
+Ahora el comandante tiene
+que hacer el trabajo de dos.
+
+145
+00:07:29,610 --> 00:07:31,380
+Y decidir rápido.
+
+146
+00:07:31,460 --> 00:07:34,180
+A las diez y cuarenta
+y dos toma los mandos.
+
+147
+00:07:34,260 --> 00:07:36,480
+Pide ayuda a la tripulación de cabina.
+
+148
+00:07:36,560 --> 00:07:38,960
+Entre los pasajeros viaja un médico.
+
+149
+00:07:39,040 --> 00:07:42,080
+Atiende al copiloto en el office,
+junto a la tripulación.
+
+150
+00:07:42,160 --> 00:07:45,240
+Su primera impresión es un
+posible problema de corazón.
+
+151
+00:07:45,320 --> 00:07:48,000
+El copiloto ya no vuelve a la cabina.
+
+152
+00:07:48,080 --> 00:07:52,340
+A las diez, cuarenta y tres y cincuenta
+y uno, el comandante habla con control:
+
+153
+00:07:52,420 --> 00:07:54,620
+pide descender, explica
+que tiene un problema
+
+154
+00:07:54,700 --> 00:07:57,700
+médico a bordo y pide
+rumbo a Madrid-Barajas.
+
+155
+00:07:57,780 --> 00:08:00,740
+Declara emergencia médica
+y pide una ambulancia.
+
+156
+00:08:00,820 --> 00:08:04,360
+En tierra, los controladores
+lo coordinan con el aeropuerto:
+
+157
+00:08:04,440 --> 00:08:06,020
+le asignan un puesto de estacionamiento
+
+158
+00:08:06,100 --> 00:08:09,080
+cerca de la pista y una
+ambulancia esperando.
+
+159
+00:08:09,160 --> 00:08:12,420
+Unos veinte minutos
+después, el A321 aterriza
+
+160
+00:08:12,500 --> 00:08:15,060
+en la pista treinta y
+dos izquierda de Barajas.
+
+161
+00:08:15,140 --> 00:08:17,700
+Un coche «sígame» lo lleva al puesto diez.
+
+162
+00:08:17,780 --> 00:08:19,640
+Allí espera la ambulancia.
+
+163
+00:08:19,720 --> 00:08:22,280
+El copiloto pasa unas
+horas en el hospital.
+
+164
+00:08:22,360 --> 00:08:23,820
+Nadie resulta herido.
+
+165
+00:08:23,900 --> 00:08:25,664
+El avión, sin un rasguño.
+
+166
+00:08:28,560 --> 00:08:30,680
+Lo primero que pregunta todo el mundo es:
+
+167
+00:08:30,760 --> 00:08:35,060
+¿cómo puede pasarle algo así
+a un piloto de línea aérea?
+
+168
+00:08:35,140 --> 00:08:38,320
+Los pilotos pasan reconocimientos
+médicos exigentes.
+
+169
+00:08:38,400 --> 00:08:43,140
+El copiloto tenía el certificado médico
+de clase uno en vigor y sin limitaciones.
+
+170
+00:08:43,220 --> 00:08:45,820
+Había pasado el último nueve meses antes.
+
+171
+00:08:45,900 --> 00:08:49,460
+Decía encontrarse bien y no
+tomaba ninguna medicación.
+
+172
+00:08:49,540 --> 00:08:53,120
+El informe lo describe así:
+un trastorno convulsivo,
+
+173
+00:08:53,200 --> 00:08:55,080
+síntoma de una enfermedad neurológica
+
+174
+00:08:55,160 --> 00:08:59,140
+que no habían detectado ni él mismo
+ni los reconocimientos médicos.
+
+175
+00:08:59,220 --> 00:09:01,800
+Según la autoridad médica
+española, solo se habría
+
+176
+00:09:01,880 --> 00:09:04,880
+podido detectar si hubiera
+tenido síntomas antes.
+
+177
+00:09:04,960 --> 00:09:06,060
+No los tenía.
+
+178
+00:09:07,740 --> 00:09:12,540
+Y un detalle: ese mismo mes, febrero
+de 2024, el copiloto había hecho
+
+179
+00:09:12,620 --> 00:09:16,460
+su entrenamiento para actuar cuando
+el otro piloto queda incapacitado.
+
+180
+00:09:16,540 --> 00:09:18,700
+El comandante, el mes anterior.
+
+181
+00:09:18,780 --> 00:09:21,120
+Ese entrenamiento sirvió: el informe dice
+
+182
+00:09:21,200 --> 00:09:23,900
+que el comandante gestionó
+una situación compleja,
+
+183
+00:09:23,980 --> 00:09:27,260
+con mucha carga de trabajo,
+y que la formación resultó eficaz.
+
+184
+00:09:27,340 --> 00:09:28,760
+¿Es tan raro?
+
+185
+00:09:28,840 --> 00:09:32,340
+El informe hace la cuenta para el
+primer ataque de este tipo en vuelo:
+
+186
+00:09:32,420 --> 00:09:36,200
+en una población de diez mil
+pilotos, uno cada cuatro años.
+
+187
+00:09:36,280 --> 00:09:40,700
+Y como el primero no se puede prever,
+es muy difícil poner una barrera antes.
+
+188
+00:09:40,780 --> 00:09:44,900
+En España, la comisión contó treinta
+incapacitaciones en diez años.
+
+189
+00:09:44,980 --> 00:09:50,480
+En el repositorio europeo, doscientas
+ochenta y siete entre 2019 y 2024.
+
+190
+00:09:50,560 --> 00:09:55,600
+Y encontró tres casos en los que un piloto
+se desplomó y tocó los mandos sin querer.
+
+191
+00:09:55,680 --> 00:09:58,260
+En dos, se desconectó
+el piloto automático.
+
+192
+00:09:58,340 --> 00:10:02,860
+Pero en los tres había otro piloto en su
+asiento, que tomó el control al momento.
+
+193
+00:10:02,940 --> 00:10:06,860
+Con dos pilotos en la cabina,
+un desmayo es una emergencia médica.
+
+194
+00:10:06,940 --> 00:10:10,360
+Con uno solo, y la puerta
+cerrada, es otra cosa.
+
+195
+00:10:10,440 --> 00:10:13,400
+Para eso existe la regla
+de las dos personas.
+
+196
+00:10:13,480 --> 00:10:16,920
+Cuando un piloto sale, entra
+otro miembro de la tripulación,
+
+197
+00:10:17,000 --> 00:10:19,160
+normalmente un tripulante de cabina.
+
+198
+00:10:19,240 --> 00:10:20,480
+No vuela el avión.
+
+199
+00:10:20,560 --> 00:10:25,940
+Pero puede darse cuenta de que el piloto
+se ha desmayado, avisar y abrir la puerta.
+
+200
+00:10:26,020 --> 00:10:31,140
+En Europa llegó en marzo de 2015, tres
+días después del accidente de Germanwings:
+
+201
+00:10:31,220 --> 00:10:34,640
+la agencia europea de seguridad
+aérea, EASA, recomendó
+
+202
+00:10:34,720 --> 00:10:37,000
+que siempre hubiera dos
+personas en la cabina.
+
+203
+00:10:37,080 --> 00:10:41,840
+Un año después, en julio de
+2016, EASA cambió de criterio:
+
+204
+00:10:41,920 --> 00:10:45,900
+cada aerolínea haría su propia
+evaluación de riesgos y decidiría.
+
+205
+00:10:45,980 --> 00:10:48,880
+Y aquí está lo más incómodo
+de todo el informe.
+
+206
+00:10:48,960 --> 00:10:51,740
+La aerolínea de este vuelo
+había tenido esa regla.
+
+207
+00:10:51,820 --> 00:10:55,140
+Y la había quitado: tras
+su evaluación, concluyó
+
+208
+00:10:55,220 --> 00:10:57,820
+que no aumentaba la
+seguridad de su operación.
+
+209
+00:10:57,900 --> 00:10:58,820
+Era legal.
+
+210
+00:10:58,900 --> 00:11:00,920
+Las normas europeas permiten que un piloto
+
+211
+00:11:01,000 --> 00:11:03,480
+salga en crucero por
+necesidades fisiológicas.
+
+212
+00:11:04,160 --> 00:11:07,650
+Cuando el comandante salió
+aquel día, nadie entró.
+
+213
+00:11:07,730 --> 00:11:10,950
+La comisión lo escribe sin
+rodeos: si hubiera habido otra
+
+214
+00:11:11,030 --> 00:11:14,170
+persona autorizada en la cabina,
+habría detectado enseguida
+
+215
+00:11:14,250 --> 00:11:18,050
+la incapacitación, habría avisado
+al resto y habría abierto la puerta
+
+216
+00:11:18,130 --> 00:11:20,610
+para que el comandante tomara el control.
+
+217
+00:11:20,690 --> 00:11:25,150
+Su recomendación, la 02/25,
+va dirigida a EASA:
+
+218
+00:11:25,230 --> 00:11:27,230
+que informe a las aerolíneas de este caso
+
+219
+00:11:27,310 --> 00:11:31,450
+para que vuelvan a evaluar el riesgo
+de dejar a un piloto solo en la cabina.
+
+220
+00:11:31,530 --> 00:11:34,710
+Y en mayo de 2026 EASA revisó su boletín:
+
+221
+00:11:34,790 --> 00:11:37,750
+vuelve a recomendar,
+como opción preferida,
+
+222
+00:11:37,830 --> 00:11:41,750
+que haya dos personas autorizadas
+en la cabina en todo momento.
+
+223
+00:11:41,830 --> 00:11:43,850
+Recomendar. No obligar.
+
+224
+00:11:43,930 --> 00:11:46,809
+Es decir: depende de la
+aerolínea con la que vueles.
+
+225
+00:11:49,710 --> 00:11:55,520
+Y ahora, lo que pasó el pasado 23 de
+diciembre, según la prensa estadounidense.
+
+226
+00:11:55,600 --> 00:11:58,870
+23 de diciembre de 2026.
+
+227
+00:11:58,950 --> 00:12:02,379
+Un vuelo de United Airlines,
+de Boston a Denver.
+
+228
+00:12:02,460 --> 00:12:05,420
+En pleno vuelo, el copiloto
+queda incapacitado.
+
+229
+00:12:05,500 --> 00:12:10,460
+El comandante avisa a control: está solo
+en la cabina y no hay otro piloto a bordo.
+
+230
+00:12:10,540 --> 00:12:12,480
+Entonces entra alguien.
+
+231
+00:12:12,560 --> 00:12:16,200
+Una azafata, que se queda en la
+cabina para ayudar al comandante.
+
+232
+00:12:16,280 --> 00:12:19,920
+El copiloto mejora y, antes de
+aterrizar, vuelve a su puesto.
+
+233
+00:12:20,000 --> 00:12:23,240
+Aterrizan bien en Denver,
+con un equipo médico esperando.
+
+234
+00:12:23,320 --> 00:12:25,240
+Todavía no se sabe qué le pasó.
+
+235
+00:12:25,320 --> 00:12:28,180
+No hay informe, y aquí
+no vamos a especular.
+
+236
+00:12:28,260 --> 00:12:31,140
+Pero fíjate en la diferencia
+con el vuelo a Sevilla:
+
+237
+00:12:31,220 --> 00:12:33,810
+esta vez había alguien más dentro.
+
+238
+00:12:33,890 --> 00:12:37,210
+Entonces, ¿puede pasar
+en tu próximo vuelo?
+
+239
+00:12:37,290 --> 00:12:40,530
+Que un piloto se encuentre
+mal en pleno vuelo, sí.
+
+240
+00:12:40,610 --> 00:12:42,410
+Es raro, pero pasa.
+
+241
+00:12:42,490 --> 00:12:46,670
+Para eso hay dos pilotos, y cada
+uno puede volar el avión solo.
+
+242
+00:12:46,750 --> 00:12:49,170
+Lo que convirtió el vuelo
+a Sevilla en diez minutos
+
+243
+00:12:49,250 --> 00:12:51,890
+sin nadie a los mandos no fue el desmayo.
+
+244
+00:12:51,970 --> 00:12:56,470
+Fue la suma de tres cosas:
+un piloto que sale, una puerta blindada
+
+245
+00:12:56,550 --> 00:13:00,956
+que desde fuera no se abre al
+momento, y nadie más en la cabina.
+
+246
+00:13:01,040 --> 00:13:03,360
+La puerta blindada protege
+de lo que viene de fuera.
+
+247
+00:13:03,440 --> 00:13:06,000
+Aquel día el peligro estaba dentro.
+
+248
+00:13:06,080 --> 00:13:09,540
+Y la puerta hizo exactamente
+lo que tenía que hacer.
+
+249
+00:13:10,120 --> 00:13:14,540
+La próxima vez que veas a un tripulante
+de cabina entrar cuando sale un piloto…
+
+250
+00:13:14,620 --> 00:13:16,280
+ya sabes por qué está ahí.
+
+251
+00:13:16,360 --> 00:13:19,780
+Diez minutos. Doscientas cinco personas.
+
+252
+00:13:19,860 --> 00:13:24,720
+Y una puerta que, desde fuera,
+no se abría al momento.
+
+253
+00:13:24,800 --> 00:13:27,961
+Te dejo aquí otra historia del canal.
+

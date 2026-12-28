@@ -945,7 +945,8 @@ def render_plano(arg):
     txt, rot = texto_capa(f)
     if sin_txt:
         txt = None
-    subs = E.subtitulos(f['voz'], f['clip'] if f.get('clip') else d)
+    # Decisión de Christian (28/12): sin subtítulos grabados en los largos; van en .srt aparte (SUBS=1 los vuelve a pintar)
+    subs = E.subtitulos(f['voz'], f['clip'] if f.get('clip') else d) if os.environ.get('SUBS') == '1' else []
     nfr = int(round(d * FPS))
     pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)

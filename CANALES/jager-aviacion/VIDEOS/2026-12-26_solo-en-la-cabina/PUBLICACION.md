@@ -1,7 +1,7 @@
 # PUBLICACIÓN — «Solo en la cabina» (Jager Aviación)
 
 Estado: **listo (v6 aprobada por Operaciones el 27/12), NO programado** (D-058: no se publica hasta que Christian lo decida). Fecha y hora: las decide Christian.
-Vídeo: **v6** (13:49), que sustituye a la v5c. Operaciones retiró la aprobación de la v5c el 27/12 por un error de fecha: decía «Nochebuena / 24-12» y el United 800 fue el 23/12/2026. Los capítulos son los tiempos reales de la v6.
+Vídeo para programar: **v6s** (`solo_cabina_final_con_voz_v6s.mp4`, 13:49): la v6 aprobada **sin subtítulos grabados** (decisión de Christian, 28/12). Los subtítulos van aparte en `SUBTITULOS_v6.es.srt`. La v6 sustituyó a la v5c: Operaciones le retiró la aprobación el 27/12 porque decía «Nochebuena / 24-12» y el United 800 fue el 23/12/2026. Capítulos: tiempos reales de la v6/v6s (idénticos).
 
 **Título:** 10 MINUTOS sin piloto despierto rumbo a Sevilla
 
@@ -58,6 +58,7 @@ Una puerta pensada para que nadie entre sin permiso… y un piloto que se queda 
 **Pantalla final:** últimos 20 s; vídeo recomendado (el último publicado del canal) + suscripción. La locución dice «Te dejo aquí otra historia del canal», sin nombrar ninguna.
 **Tarjeta:** a las 8:25 («¿Por qué?») [PENDIENTE: el vídeo lo elige Christian].
 **Lista de reproducción:** [propuesta] «Accidentes por factor humano».
+**Subtítulos (subirlos en YouTube Studio → Subtítulos → Español → Subir archivo → «Con tiempos»):** `SUBTITULOS_v6.es.srt`. 253 bloques, castellano, el texto de la locución final (fecha: «23 de diciembre»), como máximo 2 líneas de 42 caracteres, tiempos palabra a palabra sacados de la voz final (faster-whisper). Se regenera con `python3 MONTAJE/srt_v2.py`.
 **Créditos completos:** `CREDITOS_IMAGEN.txt` (y la tarjeta final del vídeo).
 
 ## Revisión de fase

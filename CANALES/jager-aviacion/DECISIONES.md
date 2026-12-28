@@ -123,3 +123,9 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 ### D-ESTUDIO-051 (aplicación en Jager) — 2026-12-26 — Christian sube y programa todo
 - Qué: desde el 26/12 Christian sube y programa todos los vídeos; Muse/Jager ya no publica. Cada entrega va en una hoja «PARA_CHRISTIAN… USAR ESTE» en la carpeta de Drive, con aviso a Operaciones. No se dejan órdenes de programación a Jager. Control: ESTUDIO/CONTROL_SUBIDAS.md (lo lleva Operaciones). Las renovaciones de enlaces vidIQ siguen siendo de este chat.
 - Sustituye a: la línea «Solo si lo subes tú; si lo programa Jager, ignora este archivo» de las hojas PARA_CHRISTIAN (ya no aplica: siempre sube Christian).
+
+### Christian (vía Operaciones) — 2026-12-28 — Largos sin subtítulos grabados; .srt aparte
+- Qué: ningún vídeo largo lleva subtítulos grabados en la imagen. Se entrega un .srt revisado contra la voz final (castellano, ≤ 42 caracteres por línea, ≤ 2 líneas por bloque) y Christian lo sube a YouTube. Se mantienen los rótulos: citas traducidas de documentos, cifras, RECREACIÓN y marca.
+- Por qué: los subtítulos grabados chocan con los de YouTube.
+- Aplicación: en `montaje_v2.py` («Solo en la cabina») la capa se pinta solo con SUBS=1. El .srt sale de `MONTAJE/srt_v2.py`.
+- Sustituye a: los subtítulos grabados de 3 palabras, con la palabra clave en cian, del estilo v3 (DOC4).
