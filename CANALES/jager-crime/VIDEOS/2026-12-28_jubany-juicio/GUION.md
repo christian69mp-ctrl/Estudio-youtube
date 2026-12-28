@@ -75,7 +75,7 @@ Duración estimada: **~11:00** (pista guía calibrada con la voz real del piloto
 - `3:13.4` Dos estudiantes de periodismo copian el disco duro de su ordenador, con permiso de su hermano.
 - `3:20.2` Y encuentran más anónimos. ¿Escritos por quién?
 - `3:23.3` En marzo de 2020, con medio país confinado, TV3 emite un capítulo de Crims sobre Helena.
-- `3:30.1` Joan Jubany lo llama «un revulsivo brutal». A la familia empiezan a llegar informaciones nuevas.
+- `3:30.1` Su hermano lo llama «un revulsivo brutal». A la familia empiezan a llegar informaciones nuevas.
 - `3:36.5` *[silencio 0.7 s]*
 - `3:37.2` Pero queda un problema. El reloj.
 - `3:39.9` Para cualquiera que no hubiera sido investigado en su día, el crimen está a punto de prescribir.

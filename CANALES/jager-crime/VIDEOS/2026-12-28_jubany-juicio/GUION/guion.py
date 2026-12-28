@@ -52,7 +52,7 @@ G = [
   'Dos estudiantes de periodismo copian el disco duro de su ordenador, con permiso de su hermano.',
   'Y encuentran más anónimos. ¿Escritos por quién?',
   'En marzo de 2020, con medio país confinado, TV3 emite un capítulo de Crims sobre Helena.',
-  'Joan Jubany lo llama «un revulsivo brutal». A la familia empiezan a llegar informaciones nuevas.',
+  'Su hermano lo llama «un revulsivo brutal». A la familia empiezan a llegar informaciones nuevas.',
   ('S', 0.7),
   'Pero queda un problema. El reloj.',
   'Para cualquiera que no hubiera sido investigado en su día, el crimen está a punto de prescribir.',
