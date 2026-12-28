@@ -52,8 +52,15 @@ def _norm(x: np.ndarray) -> np.ndarray:
 def _desenfocar(x: np.ndarray, sigma: float) -> np.ndarray:
     if HAY_CV2:
         return cv2.GaussianBlur(x.astype(np.float32), (0, 0), sigma)
-    im = Image.fromarray(x.astype(np.float32), "F")
-    return np.asarray(im.filter(ImageFilter.GaussianBlur(sigma)))
+    # Sin OpenCV: PIL no desenfoca imágenes en modo «F» («image has wrong mode»),
+    # así que se escala a 8 bits («L»), se desenfoca y se devuelve al rango original.
+    x = x.astype(np.float32)
+    lo, hi = float(x.min()), float(x.max())
+    if hi - lo < 1e-12:
+        return x.copy()
+    u8 = np.clip((x - lo) / (hi - lo) * 255.0, 0, 255).astype(np.uint8)
+    im = Image.fromarray(u8, "L").filter(ImageFilter.GaussianBlur(sigma))
+    return np.asarray(im, dtype=np.float32) / 255.0 * (hi - lo) + lo
 
 
 def _saliencia_espectral(gris: np.ndarray) -> np.ndarray:
