@@ -1,15 +1,16 @@
 # Alcasec 2 (WAYRA) · Ficha de publicación · v15 FINAL (sin subtítulos grabados)
-Estado: **listo** (v14 aprobada por Operaciones el 27/12/2026; v15 = v14 sin la capa de subtítulos, por decisión de Christian del 28/12). **No publicar ni programar sin el OK de Christian (D-051, D-058).**
+Estado: **listo · OK de Christian (D-ESTUDIO-065, 28/12): sale el VIERNES 01/01/2027 a las 19:00; lo sube y programa Christian.** Pasa a «programado» solo cuando él lo confirme (v14 aprobada por Operaciones el 27/12/2026; v15 = v14 sin la capa de subtítulos, por decisión de Christian del 28/12). **No publicar ni programar sin el OK de Christian (D-051, D-058).**
 Archivo: `MONTAJE/SALIDA/alcasec2_CON_VOZ_v15_SIN_SUBS.mp4` · 13:21 · 1080p30 · −14,8 LUFS / −2,6 dBTP · vidIQ b26e199a-f439-4e5f-bb37-373f499f521c.
 Subtítulos: **`SUBTITULOS_v15.srt`** (castellano; para subirlo en YouTube Studio › Subtítulos › Subir archivo «con tiempos»). Generado con `srt_desde_voz.py`: texto del guion v2.1 (ortografía del guion, «Estremera») y tiempos reales de la voz palabra a palabra; 230 bloques, ≤ 42 caracteres por línea, ≤ 2 líneas, sin solapes. Los tiempos de capítulo no cambian respecto a la v14.
 
-## Título (Operaciones, D-053)
-Acusan a ALCASEC de entrar en un puerto desde prisión
+## Título DEFINITIVO (Christian, D-ESTUDIO-065)
+ALCASEC, acusado de hackear un puerto DESDE PRISIÓN
+(Sustituye a «Acusan a ALCASEC de entrar en un puerto desde prisión».)
 
-## Miniaturas (Operaciones, D-053)
-- A: «DESDE LA CELDA»
-- B: «PARA EL NARCO»
-Las genera Christian (no se han generado aquí).
+## Miniaturas DEFINITIVAS (D-ESTUDIO-065)
+- A: «ALCASEC + DESDE LA CELDA»
+- B: «¿PARA QUIÉN?»
+Las genera Christian. El aviso de presunción de inocencia se mantiene en la descripción y en el vídeo.
 
 ## Descripción (pegar tal cual)
 La Policía Nacional acusa a Alcasec, el hacker más famoso de España, de acceder desde la cárcel de Estremera a la intranet de un puerto español y de ofrecer ese acceso al narcotráfico. Te contamos, paso a paso, cómo se descubrió (28 intoxicados, folios con droga y un móvil escondido) y por qué el plan no llegó a funcionar.
