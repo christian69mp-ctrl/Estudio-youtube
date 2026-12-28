@@ -892,3 +892,4 @@ Reparto asignado:
   - Archivos: la estela de Mesha se mueve después de presentar a Shapira, y falta «Moisés» en el gancho (1 frase de voz, unos 100 créditos, pendiente de Christian).
 - **28/12 · D-076:** sin caídas tras el minuto 1, re-gancho cada 45-60 s, petición de suscripción a mitad del vídeo y pregunta de comentario. Enviado a los 6 chats.
 - **28/12 · D-077:** objetivos de la segunda tanda: CTR ≥ 8 %, ≥ 70 % a los 30 s y duración media ≥ 40 %. Seguimiento a las 2 h y a las 24 h.
+- **28/12 · D-078:** solo lo viral que pasa todas las pruebas; uno por canal a la misma hora. Objetivos: CTR ≥ 10 %, ≥ 80 % a los 30 s, duración media ≥ 50 %. Reglas del primer segundo.

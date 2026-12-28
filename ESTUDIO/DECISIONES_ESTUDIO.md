@@ -646,3 +646,22 @@
   2. Gancho de 0-30 s comparado con el de los ganadores (transcripciones de vidIQ).
   3. Mapa de retención de D-076.
 - **Seguimiento:** a las 2 h y a las 24 h, Christian comparte impresiones, CTR y la curva de los 30 s. Si a las 24 h el CTR va por debajo del 5 %, se cambia la miniatura o se activa la B. Si es la retención a los 30 s la que cae por debajo del 60 %, se anota el patrón para el siguiente vídeo.
+
+## D-ESTUDIO-078 · 28/12/2026 · Solo se publica lo viral y lo que pasa todas las pruebas; uno por canal a la misma hora; CTR y primeros 30 s muy por encima
+- **Qué (Christian):**
+  - «Solo publicaremos los vídeos que se puedan hacer virales y que pasen todas las pruebas. Y siempre los programaremos uno por canal a la vez, todos a la misma hora».
+  - «El CTR siempre ha sido bajo y en los 30 primeros segundos se ha ido mucha gente… corrígelo, pero no un poco: muchísimo».
+  - «Los mejores vídeos que se pueden hacer con Claude… pensados para todo lo que engloba la monetización: CTR y retención desde el primer segundo. Nada de cosas básicas».
+- **Sustituye a:** el ritmo de varios vídeos por semana y canal; los objetivos de D-077 suben.
+- **Objetivos nuevos** (son metas, no promesas):
+  - CTR ≥ 10 % a las 24 h;
+  - retención a los 30 s ≥ 80 %;
+  - duración media ≥ 50 %.
+- **Reglas del primer segundo** (todos los canales):
+  1. **El primer fotograma ES la escena de la miniatura** (u otra que se lea igual). Quien pulsa ve al instante que está donde esperaba.
+  2. **La primera frase (0-3 s) repite la promesa del título con otras palabras**, más fuerte. Prohibido «Hola», «Bienvenidos», «Hoy vamos a ver» y el nombre del canal antes del 0:30.
+  3. **Sonido desde el fotograma 1:** ni fundido de entrada ni silencio inicial.
+  4. **De 0 a 30 s, un cambio visual cada 2-3 s** como mucho (corte, zoom o rótulo) con sonido en el corte, y al menos 1 dato que asombre y 1 pregunta abierta.
+  5. **Antes del 0:30 se dice qué ganará el espectador al quedarse** («al final sabrás…»), sin destripar el payoff.
+  6. **Logo o stinger solo después del gancho** (como pronto en el 0:30).
+- **Publicación:** solo los vídeos que pasan todas las pruebas (D-075, D-076, D-077 y estas). Uno por canal y a la vez, todos a la misma hora. Si un canal no tiene un vídeo que pase, ese canal no publica en esa tanda.
