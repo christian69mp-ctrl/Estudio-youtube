@@ -119,7 +119,7 @@ def glow_texto(im, xy, txt, size, col, fnt=FB, a=255, centro=True, blur=10):
     size = max(36, size)
     if fnt == FB:
         txt = txt.replace('→', '›')
-    fo = fuente(fnt, size); x, y = xy
+    fo = E.fuente_para(fnt, size, txt); x, y = xy
     l, t_, r, b_ = fo.getbbox(txt)
     if centro:
         x -= (r - l) / 2 + l
@@ -737,7 +737,7 @@ def stinger(t, dur=0.7):
 
 # ------------------------------------------------------------------ HANEDA · recursos propios
 FUENTE_JTSB = 'Fuente: JTSB, borrador del informe de hechos (17/12/2026)'
-FIG = '/tmp/claude-0/s/681878284490/scratchpad/haneda/fig'
+FIG = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'JTSB', 'figuras')     # recortes guardados en el repo
 VERDE2 = (70, 220, 120); GRIS = (120, 135, 150)
 _fig = {}
 
@@ -931,7 +931,7 @@ def g_radio(txt, voz):
                  '«JAL516どうなってますか？»': 'CONTROL TERMINAL → TORRE · 17:47:12', '«No.1, taxi to…»': 'TORRE · 17:45:14'}.get(txt, '')
         corte = 0.55 if txt == '«No.1, taxi to…»' else 1.0
         n = int(len(orig) * min(corte, ease(min(1, u * 1.8))))
-        fnt = FM if 'どう' not in orig else '/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc'
+        fnt = FM if 'どう' not in orig else E.FJP
         if not os.path.exists(fnt):
             fnt = FB
         sz = 52 if len(orig) < 40 else 40

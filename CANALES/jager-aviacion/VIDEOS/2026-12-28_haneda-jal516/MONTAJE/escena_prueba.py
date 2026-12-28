@@ -1,3 +1,4 @@
+import re
 """«Solo en la cabina» · ESCENA DE PRUEBA (filas 1-35 + 52-56 del doc 4), sin voz y con subtítulos del guion.
 Material: fotos y vídeos de Pixabay (licencia de Pixabay; los generados con IA o 3D van rotulados RECREACIÓN),
 globo propio (ja9), gráfico de la puerta propio y tarjetas propias. Audio PROVISIONAL (síntesis) hasta tener ESTUDIO/SFX_BANCO.
@@ -18,6 +19,14 @@ FM = '/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf'
 CY = (63, 208, 255); AMB = (255, 176, 0); ROJO = (255, 60, 50); BL = (240, 244, 250)
 GLOBOS = json.load(open(f'{ES}/globos.json'))
 _fc = {}
+
+
+FJP = '/usr/share/fonts/opentype/ipafont-gothic/ipag.ttf'      # japonés (Barlow no tiene glifos CJK)
+_CJK = re.compile(r'[\u3000-\u9fff\uff00-\uffef]')
+
+
+def fuente_para(p, s, txt):
+    return fuente(FJP if _CJK.search(txt or '') else p, s)
 
 
 def fuente(p, s):
@@ -301,11 +310,11 @@ def pintar_capas(img, u, t, d, txt, rot, subs):
     if txt and not txt[1].startswith('reloj'):
         s, modo = txt; a = int(255 * ease(min(1, u * d / 0.35)))
         if modo == 'grande':
-            fo = fuente(FB, 170); w = dr.textlength(s, font=fo); sc = 1 + 0.08 * (1 - ease(min(1, u * d / 0.4)))
+            fo = fuente_para(FB, 170, s); w = dr.textlength(s, font=fo); sc = 1 + 0.08 * (1 - ease(min(1, u * d / 0.4)))
             dr.text(((W - w) / 2 + 5, H / 2 - 110 + 6), s, font=fo, fill=(0, 0, 0, int(a * 0.6)))
             dr.text(((W - w) / 2, H / 2 - 110), s, font=fo, fill=(*BL, a))
         else:
-            fo = fuente(FB, 54); w = dr.textlength(s, font=fo)
+            fo = fuente_para(FB, 54, s); w = dr.textlength(s, font=fo)
             caja = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(caja).rectangle([(W - w) / 2 - 24, 70, (W + w) / 2 + 24, 150], fill=(6, 14, 24, int(a * 0.75)))
             im.alpha_composite(caja); dr = ImageDraw.Draw(im)
             dr.text(((W - w) / 2, 82), s, font=fo, fill=(*CY, a))
