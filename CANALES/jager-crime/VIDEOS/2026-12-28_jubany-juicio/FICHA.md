@@ -61,7 +61,7 @@ Estilo: foto real con cámara réflex, grano fino, años 2000, sin aspecto de IA
 
 ## 4. Payoff (D-073)
 - **Contenido:** el jersey, la zona lateral izquierda inferior, el haplotipo Y, qué prueba y qué no (la línea paterna) y el único acusado.
-- **Minuto previsto:** **previsto 5:45 (52 %) la revelación; «quién va a juicio» ~6:50 (62 %); sobre ~11:00. Margen estrecho: se comprueba con la voz real y, si cae por debajo del 50 %, se alarga el tramo previo con imagen (no con texto)**. [PENDIENTE] El minuto exacto se fija con los tiempos reales de la voz (tiempos.json) y se anota aquí antes del montaje.
+- **Minuto previsto:** **previsto 6:13 (53 %) la revelación; cap. IV desde 5:41 (48 %) sobre ~11:47 (tras el script doctor)**. [PENDIENTE] El minuto exacto se fija con los tiempos reales de la voz (tiempos.json) y se anota aquí antes del montaje.
 - **Regla:** antes del 50 % no se dice que el ADN coincide ni quién va a juicio. Hasta ahí, «alguien se sentará en el banquillo en 2027».
 
 ## 5. Voz (D-071, igual que el piloto)
@@ -96,35 +96,31 @@ Estilo: foto real con cámara réflex, grano fino, años 2000, sin aspecto de IA
 [INTERPRETACIÓN] Superamos en 4-5 de 5 sobre el papel. La comparación vinculante se hace sobre la hoja de contactos final.
 
 ## 8. Mapa de retención (D-ESTUDIO-076)
-Tiempos estimados (2,45 palabras/s); se recalculan con la voz real. Regla: ningún tramo de más de 60 s sin re-gancho. **Hueco máximo: 52 s** (cap. V y VI).
+Tiempos estimados (2,45 palabras/s); se recalculan con la voz real. Regla: ningún tramo de más de 60 s sin re-gancho. **Hueco máximo: 58 s**.
 
 | t | % | hueco | re-gancho |
 |---|---|---|---|
-| 0:20 | 3 % | +20 s | Ese ADN señala algo muy concreto. Y calla algo que puede decidir el juicio. |
-| 0:31 | 5 % | +11 s | Al final sabrás qué dice ese jersey… y lo que nunca podrá decir. |
-| 1:06 | 10 % | +36 s | Y una nota sin firma: «¿Quiénes somos? Te llamaremos.» |
-| 1:24 | 13 % | +18 s | Hace analizar el zumo. Tenía somníferos. |
-| 2:06 | 19 % | +41 s | Para los investigadores, alguien quiso que pareciera un suicidio. |
-| 2:39 | 24 % | +33 s | En 2020, el juzgado revisará su coartada. |
-| 2:48 | 25 % | +9 s | ¿Cómo se queda sin culpable un crimen así? |
-| 3:08 | 28 % | +20 s | Aun así, hay gente que sigue mirando. |
-| 3:18 | 30 % | +10 s | Y encuentran más anónimos. ¿Escritos por quién? |
-| 3:35 | 33 % | +17 s | Pero queda un problema. El reloj. |
-| 4:24 | 40 % | +49 s | Escribir una nota no es matar. Y X.J. no está acusado: su causa se archivará de forma provisional. |
-| 4:32 | 41 % | +8 s | Si quieres saber cómo termina este caso cuando hable el jurado, suscríbete. Aquí lo cerraremos. |
-| 4:46 | 43 % | +14 s | ¿El motivo? En el jersey de Helena, guardado desde 2001, hay una mezcla de varios perfiles genéticos. |
-| 5:09 | 47 % | +23 s | Para entender lo que dice, primero hay que ver qué se encontró. Y dónde. |
-| 5:45 | 52 % | +36 s | En esa mezcla hay coincidencias con el perfil genético de S.L. |
-| 6:14 | 57 % | +30 s | Y esto es lo que no prueba. |
-| 7:07 | 65 % | +52 s | El jersey aún guardaba más. |
-| 7:31 | 68 % | +25 s | El 28 de noviembre, S.L. se sienta ante la jueza. Se acoge a su derecho a no declarar. |
-| 8:06 | 74 % | +35 s | Pero no durará. Seis semanas después de entrar en prisión, todo da la vuelta. |
-| 8:22 | 76 % | +16 s | Eso sí, deja escrito que el informe de ADN es incriminatorio. Su peso real se decidirá en el juicio. |
-| 8:30 | 77 % | +8 s | En marzo, otra grieta. La pericial caligráfica descarta que S.L. escribiera parte de los anónimos. |
-| 9:22 | 85 % | +52 s | ¿Puede llegar ADN a una prenda sin que nadie la toque directamente? Esa es la pregunta que tendrá que pesar el jurado. |
-| 9:44 | 89 % | +22 s | Y que pudo no ser el único. |
-| 10:10 | 93 % | +26 s | Allí, un jurado tendrá que responder a la pregunta del principio. |
-| 10:47 | 98 % | +37 s | Si estuvieras en ese jurado, ¿te bastaría el ADN del jersey? Sí o no. Te leo en los comentarios. |
+| 0:32 | 5 % | +32 s | Al final sabrás qué dice ese jersey… y lo que nunca podrá decir. |
+| 1:01 | 9 % | +29 s | Con ella, una nota sin firma: «¿Quiénes somos? Te llamaremos.» |
+| 1:34 | 13 % | +33 s | Hace analizar el zumo. Tenía somníferos. |
+| 2:28 | 21 % | +54 s | Para los investigadores, alguien quiso que pareciera un suicidio. |
+| 3:12 | 27 % | +44 s | ¿Cómo se queda sin culpable un crimen así? |
+| 3:42 | 31 % | +31 s | Y encuentran más anónimos. ¿Escritos por quién? |
+| 4:00 | 34 % | +17 s | Pero queda un problema. El reloj. |
+| 4:51 | 41 % | +51 s | Escribir una nota no es matar. Y X.J. no está acusado: su causa se archivará de forma provisional. |
+| 4:58 | 42 % | +8 s | Este caso no termina en este vídeo. Termina ante un jurado, en 2027. Si quieres saber qué decide, suscríbete: aquí lo cerraremos. |
+| 5:15 | 45 % | +17 s | ¿El motivo? En el jersey de Helena, guardado desde 2001, hay una mezcla de varios perfiles genéticos. |
+| 6:13 | 53 % | +57 s | En esa mezcla hay coincidencias con el perfil genético de S.L. |
+| 6:43 | 57 % | +30 s | Y esto es lo que no prueba. |
+| 7:41 | 65 % | +58 s | El jersey aún guardaba más. |
+| 8:05 | 69 % | +25 s | El 28 de noviembre, S.L. se sienta ante la jueza. Se acoge a su derecho a no declarar. |
+| 8:37 | 73 % | +32 s | Pero no durará. Seis semanas después de entrar en prisión, todo da la vuelta. |
+| 8:54 | 75 % | +16 s | Eso sí, deja escrito que el informe de ADN es incriminatorio. Su peso real se decidirá en el juicio. |
+| 9:02 | 77 % | +8 s | En marzo, otra grieta. La pericial caligráfica descarta que S.L. escribiera parte de los anónimos. |
+| 9:50 | 83 % | +48 s | ¿Puede llegar ADN a una prenda sin que nadie la toque directamente? Esa es la pregunta que tendrá que pesar el jurado. Guárdate tu respuesta: al final te la pido. |
+| 10:15 | 87 % | +25 s | Y, según la jueza, hay indicios de que S.L. «participó activamente». |
+| 10:37 | 90 % | +22 s | Allí, un jurado tendrá que responder a la pregunta del principio. |
+| 11:35 | 98 % | +58 s | Si estuvieras en ese jurado, ¿te bastaría el ADN del jersey? Sí o no. Te leo en los comentarios. |
 
 - **Bucles apilados:** «¿qué prueba y qué no?» (0:31 → 7:14) · «la coartada» (2:39 → 4:0x) · «¿escritos por quién?» (3:36 → 4:3x, X.J.) · «¿quién escribió el resto?» (9:35 → abierto hasta el final) · «¿cómo llegó y cuándo?» (7:2x → juicio de 2027, abierto).
 - **Minuto 1-3:** sin biografía ni aviso legal largo (el aviso es 1 frase + rótulo); el contexto de 2001 entra como respuesta a «¿qué dice este jersey?» a través de las notas.
@@ -171,3 +167,7 @@ Cambios obligatorios (presunta responsabilidad de M.C., autoría atribuida y «p
 - [HECHO] **Joan Jubany Itxart, padre de Helena, murió a los 81 años** (un lunes; la pieza es del miércoles 10/06/2026). ARA, «Mor als 81 anys Joan Jubany Itxart, el pare d'Helena Jubany, que des del 2001 buscava la veritat sobre el crim», 10/06/2026 (texto en `FUENTES/22.txt`): impulsor de la reapertura, profesor de lengua y literatura; murió «quan l'assassinat de la seva filla encara està pendent de judici, i ni tan sols té encara data». El pie de foto de ARA confirma que padre e hijo se llaman los dos Joan Jubany.
 - En el cap. VI: «Su padre, Joan Jubany Itxart, no llegará a verlo. Murió en junio de 2026, a los 81 años, cuando el juicio ni siquiera tenía fecha.» Sin foto del padre; rótulo «JUNIO · 2026»; música fuera.
 - **Fecha del juicio sin ambigüedad:** F14 (EFE, 15/12/2026): el juicio «se celebrará en la Audiencia de Barcelona entre el 20 de septiembre y el 15 de octubre de 2027». El 15/12/2026 es la fecha del anuncio (providencia), no la del juicio.
+
+## 16. Script doctor (Operaciones, 28/12) aplicado · nota 7,8 → 9,0 [estimación del informe]
+C1 «a la tercera» (F21) abierto en el cap. I y cerrado al final · C2 gancho sin tríada («ADN de varón… una de las pruebas no señala a un hombre», «si eso basta») · C3 el padre sembrado en la desaparición (F21) y pagado al final (F22) · C4 cap. I empieza en la escena (puerta de casa, «un feo») · C5 sin relleno antes del payoff, «técnicas más avanzadas», «quince páginas», «parte de abajo del jersey» · C6 la defensa con «un abrazo» (F09) · C7 cronología limpia; en vez de «volverás a oír esas iniciales», la alternativa neutra «Hoy es el único acusado. Y es inocente mientras no haya sentencia» (decisión de Operaciones) · C8 cortado el bucle de «cuántos varones» · C9 defensa para el oído + «Guárdate tu respuesta: al final te la pido» · C10 suscripción con motivo y fecha; fuera la tangente de la hermana de Careta; «Nunca fue juzgada»; cita de la Fiscalía en rótulo.
+- Corrección propia sobre C1: en F21 «A la tercera…» va en mitad de la segunda nota, no al final: «Y la misma nota prometía…», no «terminaba con».
