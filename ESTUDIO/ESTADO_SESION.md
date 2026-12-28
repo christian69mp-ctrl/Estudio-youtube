@@ -817,3 +817,5 @@ Reparto asignado:
 - 28/12 · Christian: «Utiliza las imágenes de caras reales que se puedan, la mía no». Caras reales posibles: solo figuras históricas o cargos públicos con imagen libre (no víctimas, investigados ni personas privadas del caso). Hecha: Stickman C, Washington (grabado LoC, dominio público) · «LE SACARON 2,4 LITROS DE SANGRE». Archivos: falta el retrato de Mariette por Nadar (Commons, dominio público), que debe bajar Christian. Aviación, CM y HP: no hay cara real usable.
 
 - 28/12 · Archivos C: Mariette (retrato de Nadar, dominio público, Commons, bajado por Christian) + máscara real · «¿ESTA VEZ SÍ?». Recomendada como A.
+
+- 28/12 · Christian: CM se queda con la miniatura A «ALCASEC + DESDE LA CELDA» (sin foto real: no hay ninguna con licencia libre).
