@@ -1,6 +1,7 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#05070d}canvas{display:block}</style></head><body>
 <script src="node_modules/three/build/three.min.js"></script>
 <script src="tierra_textura_nasa.js"></script>
+<script src="mapa_dibujado_textura.js"></script>
 <script>
 // Jager Explica · «Por qué los aviones no vuelan en línea recta» · el globo que se DESPLIEGA en el mapa de Mercator.
 // Cada vértice de la superficie tiene dos posiciones: sobre la esfera y sobre el plano de Mercator (web, ±85,06°). U = 0 globo, U = 1 mapa.
@@ -39,10 +40,14 @@ for(let j=0;j<NY;j++)for(let i=0;i<NX;i++){const a=j*(NX+1)+i,b=a+1,c=a+NX+1,d=c
 geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('uv',new THREE.BufferAttribute(uv,2));geo.setIndex(idx);
 const tex=new THREE.TextureLoader().load(window.TEX_TIERRA,()=>{window.ready=true;});tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;tex.wrapS=THREE.RepeatWrapping;
 const sup=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide}));S.add(sup);
+// Dos lenguajes (crítica de dirección, 28/12): GLOBO con foto de satélite = la realidad; MAPA PLANO dibujado = el mapa que te engaña.
+// Al aplanarse, la superficie pasa de la foto NASA al mapa dibujado (Natural Earth), con el mismo color que las piezas 2D.
+const texD=new THREE.TextureLoader().load(window.TEX_DIBUJO);texD.colorSpace=THREE.SRGBColorSpace;texD.anisotropy=8;texD.wrapS=THREE.RepeatWrapping;
+const supD=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:texD,side:THREE.DoubleSide,transparent:true,opacity:0,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1}));supD.renderOrder=1;S.add(supD);
 let U=0;function superficie(){for(let k=0;k<LL.length;k++){let [lat,lon]=LL[k];const v=P(lat,lon+LON0,U,RT,false);
-  if(MODO!=='tubo'&&U>0.001&&Math.abs(lat)>LMAX){/* fuera de ±85°: el mapa web no lo enseña */ v.y=Math.sign(lat)*lp(Math.abs(v.y),Math.abs(merc(Math.sign(lat)*LMAX,0).y),U);} pos.set([v.x,v.y,v.z],k*3);}
+  if(MODO!=='tubo'&&U>0.001&&Math.abs(lat)>LMAX){/* fuera de ±85°: se recoge suavemente hacia el anillo de 85° (sin «tapón» blanco al aplanar) */ const c=P(Math.sign(lat)*LMAX,lon+LON0,U,RT,false);v.lerp(c,sm(U/0.3));} pos.set([v.x,v.y,v.z],k*3);}
   // textura desplazada para que LON0 quede en el centro
-  tex.offset.x=LON0/360;geo.attributes.position.needsUpdate=true;geo.computeBoundingSphere();}
+  tex.offset.x=LON0/360;texD.offset.x=LON0/360;supD.material.opacity=sm((U-0.55)/0.4);supD.visible=sup.visible&&supD.material.opacity>0.001;geo.attributes.position.needsUpdate=true;geo.computeBoundingSphere();}
 // cuadrícula
 const rej=[];function rejilla(col=0xffffff,op=0.18){for(let lon=-180;lon<=180;lon+=30)rej.push({pts:[...Array(91)].map((_,k)=>[-85+170*k/90,lon]),col,op});for(let lat=-60;lat<=80;lat+=20)rej.push({pts:[...Array(181)].map((_,k)=>[lat,-180+360*k/180]),col,op});}
 // ---- rutas

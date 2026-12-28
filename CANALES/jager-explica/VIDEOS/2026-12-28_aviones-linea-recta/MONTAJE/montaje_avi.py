@@ -208,7 +208,7 @@ def nasa(clave, u, mov):
     base.alpha_composite(_CAPA[f]); return base.convert('RGB')
 _N3D = {}
 def tres_d(esc, ts):
-    d = os.path.join(FOT3D, 'avi2_' + esc)
+    d = os.path.join(FOT3D, 'avi3_' + esc)
     if esc not in _N3D: _N3D[esc] = len(glob.glob(os.path.join(d, '*.jpg')))
     n = _N3D[esc]
     if n == 0: return Image.new('RGB', (W, H), (40, 10, 10))
@@ -377,7 +377,7 @@ def tabla():
     print('planos fijos de más de 6 s (revisar):', len(largos)); [print(f'  {d:.1f} s · {s}') for d, s in largos]
     hook = [tr for tr in TRAMOS if tr[0] < 30]; cort = sorted({tr[0] for tr in hook} | {tr[0] + (tr[1] - tr[0]) * k / len(tr[3][0][1]) for tr in hook if tr[3][0][0] == 'seq' for k in range(len(tr[3][0][1]))})
     gaps = [b - a for a, b in zip(cort, cort[1:] + [30])]; print(f'0-30 s: {len(cort)} cortes · hueco máximo {max(gaps):.1f} s')
-    falta = sorted({v[1] for _, _, _, (v, _) in TRAMOS for v in ([v] if v[0] != 'seq' else v[1]) if v[0] == '3d' and not glob.glob(os.path.join(FOT3D, 'avi2_' + v[1], '*.jpg'))})
+    falta = sorted({v[1] for _, _, _, (v, _) in TRAMOS for v in ([v] if v[0] != 'seq' else v[1]) if v[0] == '3d' and not glob.glob(os.path.join(FOT3D, 'avi3_' + v[1], '*.jpg'))})
     print('escenas 3D sin renderizar:', falta or 'ninguna')
     e, a = real_pct(); print(f'material real: {e:.1f} % estricto (fotos NASA, clips reales, documentos) · {a:.1f} % contando el globo 3D con la foto NASA')
 
