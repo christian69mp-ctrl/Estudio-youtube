@@ -33,3 +33,15 @@ Ya fuera de la lista: narcolanchas del Guadalquivir (CM-I029), que ya está list
 - **Camorra en Marbella:** demanda baja. La nota de la Policía tiene 3,6 K y el único largo en español, 7,8 K.
 
 **Recomendación:** Kinahan. Tiene más demanda demostrada, el hueco en español es claro, es un caso con nombre buscable y reaprovecha investigación propia. Es [HIPÓTESIS] que funcione: la puerta sube el suelo, no garantiza visitas.
+
+## Contraste de las detenciones Kinahan de noviembre y diciembre de 2026 (28/12, solo búsqueda)
+Estado: **[PENDIENTE] sin leer los artículos**. Los dominios de prensa española (areacostadelsol.com, narcodiario.com) no resuelven desde este entorno, así que lo que sigue son **titulares y extractos del buscador** y no cuentan como fuente leída:
+- **Operación Bernabé (UDYCO de Marbella y Estepona, Policía Nacional):** según los extractos, el 27/10/2026 cinco hombres del entorno Kinahan fueron detenidos por la desaparición de Darren «Roy» Hoolahan en Marbella. The Olive Press (04/11) sitúa las detenciones a principios de noviembre; la fecha exacta no está confirmada.
+- **Kevin Lynch,** uno de los detenidos: Área Costa del Sol (14/12) dice que habría salido bajo fianza, citando a The Olive Press (26/11). No está confirmado.
+- **Ross Browning:** el fiscal pide 2 años, 9 meses y 1 día por una pistola de Benahavís de hace más de 16 años (Área Costa del Sol, 19/12, según el extracto).
+- **Daniel Kinahan:** las fuentes no coinciden. Hay detención en Dubái en abril de 2026 y traslado posterior; Wikipedia habla de un arresto en Irlanda en agosto de 2026. Hay que aclararlo con fuente primaria antes del guion.
+- **Detenciones nuevas en diciembre de 2026 en la Costa del Sol:** no aparecen.
+
+**Exclusión acordada:** el **caso Hoolahan** (persona desaparecida, posible víctima) **queda fuera del vídeo**. Como mucho, una mención neutra de que existe una investigación abierta, sin especular sobre su suerte ni atribuir autorías. Lo mismo vale para la Operación Bernabé, que está ligada a ese caso.
+
+**Para leerlo de verdad:** hace falta permitir esos dominios en la red del entorno, o que Christian u Operaciones aporten los textos. Fuentes alternativas que sí podrían ser accesibles: notas de Policía Nacional, El Español, El País o Diario Sur.
