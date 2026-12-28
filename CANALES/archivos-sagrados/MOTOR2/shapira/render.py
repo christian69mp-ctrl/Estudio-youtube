@@ -427,7 +427,7 @@ def linea(clave, t, dur):
         x = X(y); d.ellipse((x - 18, Y - 18, x + 18, Y + 18), fill=(150, 28, 20, int(255 * a)), outline=TIN + (int(255 * a),), width=4)
         kk = ys.index(y); anc, xx = ('ls', x - 30) if kk == 0 else (('rs', x + 30) if kk == len(ys) - 1 else ('ms', x))   # extremos hacia dentro: nada cortado
         d.text((xx, Y - 74), rot, font=F(FT, 76), fill=TIN + (int(255 * a),), anchor=anc)
-        d.text((xx, Y - 156), sub, font=F(FS, 50), fill=(120, 40, 20, int(235 * a)), anchor=anc)
+        d.text((xx, Y - 160), sub, font=F(FS, 58), fill=(120, 40, 20, int(235 * a)), anchor=anc)
     # cámara: arranca cerca del primer punto y viaja abriendo plano hasta que se ven todos
     u = ease(min(1, t / dur_v)); xa = X(pts[orden[0]][0]); xb = X(pts[orden[-1]][0])
     xs = [X(y) for y in ys]; ce = (xs[0] + xs[-1]) / 2; ze = max(W / LW, min(1.2, W / (xs[-1] - xs[0] + 480)))
@@ -591,6 +591,7 @@ def expandir(cap):
     for idx, e in enumerate(P2.PLAN2[cap]):
         if not P2.activa(e): continue
         sub, sfx, planos = e['sub'], e['sfx'], e['planos']
+        if e.get('voz', '').startswith('NUEVA') and not os.path.exists(f"{P2.VOZ_DIR}/{e['voz']}.wav"): planos = [('EXP_PAPEL', 'none', 'FRASE NUEVA PENDIENTE|' + e['voz'].replace('NUEVA_', 'frase ').lower() + ' · se graba con el OK de Christian')]; sfx = 'none'
         if cap != 'PROLOGO' and 'whoosh' in sfx:
             nw += 1
             if nw % 2 == 0: sfx = sfx.replace('whoosh', 'none')
@@ -661,6 +662,9 @@ def render_cap(cap):
             elif img.startswith('ARENA:'): fr = arena(PL.ESFINGE, t, p['d'])
             else: fr = plano_imagen(img, p['mov'], u, t, p['d'])
             fr = fr.convert('RGB')
+            if img.startswith(('DOC:', 'EXP_PAPEL', 'NEGRO_SUAVE', 'ESQ_TIRA', 'ESQ_MARGEN', 'ESQ_ESTELA', 'ESQ_ROLLO', 'ESQ_CUERO')):   # nada quieto: empuje lento de cámara también en fichas y dibujos
+                zz = 1.0 + 0.045 * ease(tsub / max(0.5, dsub)); cw, ch = W / zz, H / zz
+                fr = fr.resize((W, H), Image.BICUBIC, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
             if img.startswith(('3D:',)): fr = rotulo_recreacion(fr)
             if p['parte'][0] == 0 and not sin_texto and (not img.startswith(('DOC:', 'ESQ:4')) or p['txt'].startswith('SELLO:')): fr = texto_pantalla(fr, p['txt'], t, p['d'])   # el documento y el esquema final ya llevan su título
             if not os.environ.get('SIN_SUBS'): fr = subtitulo(fr, p['sub'], tsub, dsub)   # 28/12: los subtítulos van en .srt

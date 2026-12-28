@@ -53,7 +53,7 @@ def frame(cam, lug, u):
     im = Image.fromarray(out)
     fog = Image.new('L', (W, H), 0); ImageDraw.Draw(fog).rectangle((0, 0, W, int(H * 0.3)), fill=150); fog = fog.filter(ImageFilter.GaussianBlur(160))
     im = Image.composite(Image.new('RGB', (W, H), (236, 224, 196)), im, fog)
-    d = ImageDraw.Draw(im, 'RGBA'); fp = ImageFont.truetype(FT, 50); fs = ImageFont.truetype(FS, 38)
+    d = ImageDraw.Draw(im, 'RGBA'); fp = ImageFont.truetype(FT, 58); fs = ImageFont.truetype(FS, 46)
     for lo, la, nom, sub, ta in lug:
         a = max(0.0, min(1.0, (u - ta) / 0.12))
         if a <= 0: continue

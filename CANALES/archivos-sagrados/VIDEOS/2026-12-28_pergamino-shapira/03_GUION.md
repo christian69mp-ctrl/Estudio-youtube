@@ -333,3 +333,16 @@ Este es el texto que manda; la v2 de arriba queda como historial. Cambios: la es
 - Mientras tanto, el expediente sigue abierto.
 - Tú tienes las pruebas. ¿Falso o auténtico? Déjalo en los comentarios.
 
+
+---
+
+## Cortes de montaje de la v3 (28/12, revisión de Operaciones y del editor). Sin regrabar: esas frases no se colocan.
+- **Gancho:** fuera «Hoy hay expertos que dicen que podrían ser auténticas. Y otros, que son una falsificación.» (enfriaba y repetía «hoy»).
+- **Vendedor:**
+  - fuera «Nace en 1830…» y «En 1856 viaja…»;
+  - de la estela quedan 4 frases (Mesha, calco, rotura y «vale oro»): fuera Klein/Dibón y «recupera los trozos… Louvre». La imagen sitúa Dibón (relieve 3D con el rótulo «DIBÓN · 1868»).
+- **Prueba 2:** fuera «Para un creyente…».
+- **Prueba 4:** fuera «unos doscientos textos» y la frase de Mansoor.
+- **Cierre:** del repaso quedan 3 frases (vendedor, notas y letras). Fuera «una historia que cambia», «unos expertos que dijeron falso» y «unas cuevas que… demostraron», esta última porque exageraba.
+- **Contraprueba:** fuera los 3 argumentos atribuidos a Hendel y Richelle, «Según su artículo…» y «Y recuerdan algo que pesa…». **No se han podido contrastar con su artículo de BAR:** biblicalarchaeology.org no resuelve desde aquí, y Wikipedia solo cita el artículo, sin resumir sus argumentos. Se mantiene lo verificable: que publicaron «The Shapira Scrolls: The Case for Forgery» (BAR 47/4, 2021) y que Rollston también sostiene la falsificación. Si se abre el acceso a BAR y se confirman, se pueden reponer (el audio existe).
+- **Incendio:** rótulo «según S. Guil (2017), citado en Wikipedia "Shapira Scroll"».

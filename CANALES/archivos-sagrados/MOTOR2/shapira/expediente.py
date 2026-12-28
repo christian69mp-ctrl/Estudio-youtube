@@ -121,7 +121,10 @@ def hoja(txt, t, dur, sem=0):
     im = im.convert('RGB')
     if not txt: return im
     if txt.startswith('SELLO:'): return sello(im, txt[6:], t)
+    nota = ''
+    if '|' in txt: txt, nota = txt.split('|', 1)
     a = eout(t / 0.35); d = ImageDraw.Draw(im, 'RGBA')
+    if nota: d.text((W / 2, H / 2 + 160), nota, font=F(FS, 56), fill=(96, 44, 22, int(255 * a)), anchor='mm')
     peq = txt[0].islower()
     f = F(FS, 104) if peq else F(FT, 200 if len(txt) < 12 else (128 if len(txt) < 20 else 96))
     y = H / 2 - 30 + (1 - a) * 14

@@ -148,3 +148,11 @@ Ver `01_INVESTIGACION.md`: el suicidio sin morbo, el respeto religioso, el conte
   - relieve 3D con elevación real del mar Muerto, el Wadi Mujib y Qumrán (Terrain Tiles, SRTM);
   - reconstrucción de las 15 tiras con la textura de la foto real;
   - calco y rotura de la estela.
+
+### v3 · revisión del 28/12 por la tarde
+- Cortes del editor aplicados (ver 03_GUION.md, «Cortes de montaje de la v3»). Duración aproximada con huecos: 10:15.
+- D-080: no se gasta nada fuera de Claude. Las 3 frases nuevas van como **hueco marcado** («FRASE NUEVA PENDIENTE») en la copia de revisión y solo se graban con el OK de Christian en persona. La entrega de revisión ya no pasa por vidIQ: va como copia de 720p en Google Drive.
+- Miniaturas rehechas:
+  - A: tira más clara y más grande, ≥ 60 % del ancho;
+  - B: Moisés entero a la derecha, sin taparle la cara, y «1.000.000 LIBRAS» a la izquierda.
+- Movimiento: también las fichas y los dibujos llevan empuje de cámara. Ningún plano está quieto.

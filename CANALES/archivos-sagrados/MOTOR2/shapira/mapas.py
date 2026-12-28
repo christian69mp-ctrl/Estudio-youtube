@@ -98,7 +98,7 @@ def frame(mapas, u, lugares, cam, etiquetas=()):
     d = ImageDraw.Draw(out); scr = lambda lo, la: ((g.P(lo, la)[0] - x0) * sc, (g.P(lo, la)[1] - y0) * sc)
     for (x, y, txt, tam) in etiquetas:
         px, py = scr(x, y); d.text((px, py), txt, font=ImageFont.truetype(FS, tam), fill=(110, 84, 50, 190), anchor='mm')
-    fp = ImageFont.truetype(FT, 50); fs = ImageFont.truetype(FS, 38)
+    fp = ImageFont.truetype(FT, 56); fs = ImageFont.truetype(FS, 46)
     for lg in lugares:
         lo, la, nom, sub, ta = lg[:5]; dx, dy = (lg[5], lg[6]) if len(lg) > 6 else (0, 0); aprox = len(lg) > 7 and lg[7]
         a = max(0.0, min(1.0, (u - ta) / 0.12))
