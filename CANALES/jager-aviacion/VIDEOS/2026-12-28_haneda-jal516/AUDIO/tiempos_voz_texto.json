@@ -568,5 +568,10 @@
   "bloque": "H06",
   "a0": 45.86,
   "a1": 52.193
+ },
+ "Unos cincuenta minutos después de pararse, la cola se rompe.": {
+  "bloque": "H05",
+  "a0": 16.2,
+  "a1": 19.46
  }
 }

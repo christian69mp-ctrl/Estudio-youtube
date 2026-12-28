@@ -32,7 +32,7 @@ FUENTE_DOC = 'Fuente: Informe CIAIAC IN-001/2024'
 
 FOTOS = {'CDP': 'f2576889_noche', 'CV': 'f1669254', 'PAS': 'f3274568', 'CK': 'f5706266', 'P737': 'f562590', 'AIS': 'f2171956',
          'CAB': 'f4936557', 'GAL': 'f64383', 'BAR': 'f2872910', 'T12': 'f3482242', 'PIL2': 'f2671082', 'PAX1': 'f2594469', 'PAX2': 'f698539', 'PAX3': 'f612508', 'VEN2': 'f4252410'}
-VIDEOS = {'RWY': 'v396019', 'RWY2': 'v131432', 'APT': 'v255761', 'TOK': 'v213815', 'TOKT': 'v211067', 'VENT': 'v10834', 'FUEGO': 'v21531', 'FUEGO2': 'v200715', 'HUMO': 'v3068', 'HUMO2': 'v36098', 'CKN': 'v242'}
+VIDEOS = {'RWY': 'v396019', 'RWY2': 'v131432', 'APT': 'v255761', 'TOK': 'v213815', 'TOKT': 'v211067', 'VENT': 'v10834', 'FUEGO': 'v21531', 'FUEGO2': 'v200715', 'HUMO': 'v3068', 'HUMO2': 'v36098', 'CKN': 'v242', 'SKY': 'v256109', 'LUNA': 'v365284', 'OVH': 'v83156'}
 VID_ENC = {'RWY': ((0.5, 0.78, 1.9), (0.5, 0.74, 2.1)), 'RWY2': ((0.78, 0.62, 1.9), (0.74, 0.6, 2.05)), 'TOKT': ((0.5, 0.5, 1.0), (0.5, 0.45, 1.08))}
 # encuadres fijos para fotos que lo necesitan (BAR: recorte sin aviones con librea; CAB: vertical)
 ENC_FIJO = {'BAR': ((0.5, 0.28, 1.6), (0.55, 0.27, 1.75)), 'CAB': ((0.5, 0.62, 1.0), (0.5, 0.6, 1.15)),
@@ -1363,6 +1363,15 @@ def render_plano(arg):
     txt, rot = texto_capa(f)
     if sin_txt:
         txt = None
+    # figura de la JTSB como cita breve: a partir de t_cita, el recurso sustituto (plan › SUSTITUTO)
+    t_sus = 99
+    if f.get('img2'):
+        fk = dict(f, img=f['img2'], txt=f['txt2'])
+        src2, sin2 = fuente_fila(fk, {}, n, 0.0, d - f['t_cita'])
+        txt2, rot2 = texto_capa(fk)
+        if sin2:
+            txt2 = None
+        t_sus = f['t_cita']
     # Decisión de Christian (28/12): sin subtítulos grabados en los largos; van en .srt aparte (SUBS=1 los vuelve a pintar)
     subs = E.subtitulos(f['voz'], f['clip'] if f.get('clip') else d) if os.environ.get('SUBS') == '1' else []
     nfr = int(round(d * FPS))
@@ -1374,6 +1383,12 @@ def render_plano(arg):
         if t >= t_ins:
             ui = (t - t_ins) / 2.8; img = ins(ui, t - t_ins); tx, rt = None, ('RECREACIÓN' if INSERTOS[n] in ('D6',) else None)
         else:
+            if t >= t_sus:
+                ul = (t - t_sus) / max(1e-3, d - t_sus); img = src2(min(1, ul), t - t_sus); tx, rt = txt2, rot2
+                img = efecto(n, img, t, d)
+                img = E.pintar_capas(img, k / max(1, nfr - 1), t, d, tx, rt, subs)
+                pr.stdin.write(E.acabado(img, n * 1000 + k).tobytes())
+                continue
             if f2 is not None and t >= d / 2:
                 ul = (t - d / 2) / (d / 2); img = f2(ul, t - d / 2)
             else:

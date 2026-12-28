@@ -18,6 +18,11 @@ PPS = 160 / 60
 
 # ---------------------------------------------------------------- recursos
 RECURSOS = {
+    'SKY': 'Pixabay v256109 · Tokio con la Skytree (etalonado de noche)',
+    'OVH': 'Pixabay v83156 · panel superior de cabina en penumbra (detalle)',
+    'CV': 'Pixabay f1669254 · cabina de un Airbus en penumbra, sin pilotos',
+    'GAL': 'Pixabay f64383 · cocina (galley) de un avión de pasajeros',
+    'CDP': 'Pixabay f2576889 (versión noche) · dos pilotos de espaldas en cabina',
     'PORT': 'primer fotograma = miniatura A: A350 en llamas (hueco: imagen de Christian o foto CC de Commons en ../MATERIAL/primer_fotograma.jpg; reserva mientras tanto: Pixabay v200715, fuego exterior)',
     # --- figuras y esquemas de la JTSB (borrador del informe de hechos, 17/12/2026). Solo figuras/esquemas: NADA de fotos de pasajeros ni de terceros.
     'MAPA3': 'mapa propio (esquema dibujado, sin datos de OSM) · punto del choque y trayectoria del A350 hasta la hierba (≈1.740 m) — sustituye a la fig. 2-3-1, que lleva satélite de Google Earth',
@@ -115,10 +120,10 @@ P = [
     ('', '«Número uno» quiere decir que es el primero de la cola para despegar. «Punto de espera» quiere decir que se pare antes de la pista.', 'MAPA2', 'Nº 1 = PRIMERO · PUNTO DE ESPERA = PARAR', 'zoom a C5; línea de espera en rojo', 'zoom-mapa', [], 0),
     ('', 'Cuatro segundos después, el copiloto del Dash 8 lo repite bien: «Hasta el punto de espera de C5, número uno».', 'RADIO', '«TO HOLDING POINT C5» ✓', 'la colación aparece y se marca correcta', 'corte', [('digital/digital_radio_04.flac', 0.2, -10)], 0),
     ('', 'Pero en esa cabina, según el borrador, la instrucción se entendió de otra manera.', 'CK', '', 'rack focus a los mandos, viñeta', 'corte', [('braam_drone/drone_tenso_04.flac', 0.0, -12)], 0),
-    ('', 'Los dos pilotos de Guardacostas la tomaron como una autorización para entrar en la pista.', 'TXT', 'LO TOMARON COMO «ENTRE EN PISTA»', 'texto que se subraya en cian', 'corte', [('impacto/impacto_cine_05.flac', 0.3, -5)], 0),
+    ('', 'Los dos pilotos de Guardacostas la tomaron como una autorización para entrar en la pista.', 'CDP', 'LO TOMARON COMO «ENTRE EN PISTA»', 'texto que se subraya en cian', 'corte', [('impacto/impacto_cine_05.flac', 0.3, -5)], 0),
     ('', 'Lo da por probado: es uno de los tres hechos que el informe considera establecidos.', 'J_RES', '«誤認した»', 'marcador sobre la frase del resumen oficial', 'corte', [('foley/foley_papel_hoja_03.flac', 0.1, -9)], 0),
-    ('', 'Su comandante declaró después que había oído «alinee y espere» e incluso «autorizado a despegar».', 'TXT', '«LINE UP AND WAIT» · «CLEARED FOR TAKE-OFF»', 'dos frases que entran entrecomilladas', 'corte', [], 0),
-    ('', 'Ninguna de esas dos frases aparece ni en la grabadora de cabina ni en la grabación del control aéreo.', 'TXT', 'NO CONSTAN', 'las dos frases se tachan', 'continuo', [('digital/digital_glitch_04.flac', 0.6, -10)], 1.0),
+    ('', 'Su comandante declaró después que había oído «alinee y espere» e incluso «autorizado a despegar».', 'OVH', '«LINE UP AND WAIT» · «CLEARED FOR TAKE-OFF»', 'dos frases que entran entrecomilladas', 'corte', [], 0),
+    ('', 'Ninguna de esas dos frases aparece ni en la grabadora de cabina ni en la grabación del control aéreo.', 'OVH', 'NO CONSTAN', 'las dos frases se tachan', 'continuo', [('digital/digital_glitch_04.flac', 0.6, -10)], 1.0),
     ('', 'A las cinco, cuarenta y seis y trece, el Dash 8 pasa el punto de espera de C5 sin detenerse.', 'J_RUTA', '17:46:13', 'el recorrido de la figura se dibuja hasta cruzar la línea', 'corte', [('whoosh/whoosh_aire_04.flac', 0.4, -10)], 0),
     ('', 'El Airbus está a dos millas y media, a unos ochocientos pies de altura.', 'RWY', '2,5 MILLAS · 800 PIES', 'luces que se acercan', 'corte', [], 0),
     ('', 'Siete segundos después, en la pantalla de la controladora, la pista se pone amarilla.', 'TAPS', '17:46:20', 'la 34R pasa a amarillo; etiquetas en amarillo', 'corte', [], 0),
@@ -129,7 +134,7 @@ P = [
     ('', 'Ese aviso, en Haneda, se activa muchas veces al día sin que pase nada: un solo día de septiembre de 2024 se encendió ciento siete veces.', 'RWY2', '107 VECES EN UN DÍA', 'timelapse del aeropuerto de noche: tráfico constante; contador 107', 'corte', [('impacto/impacto_seco_04.flac', 3.6, -8)], 0),
     ('', 'A las cinco, cuarenta y seis y cuarenta y seis, el Dash 8 se detiene justo en el centro de la pista, alineado para despegar.', 'MAPA5', '17:46:46', 'el punto del Dash 8 se fija sobre el eje', 'corte', [('foley/foley_cerrojo_01.flac', 2.8, -10)], 0),
     ('', 'Esperando una autorización que nadie le iba a dar.', 'RWY2', '', 'plano casi quieto, sonido que baja', 'corte', [], 1.0),
-    ('', 'Desde el Airbus, los tres pilotos miran la pista. Y no ven nada.', 'APROX', '', 'vista desde la final: luces de eje; nada más (RECREACIÓN)', 'corte', [('ambiente/ambiente_cabina_avion_01.flac', 0.0, -8)], 0),
+    ('', 'Desde el Airbus, los tres pilotos miran la pista. Y no ven nada.', 'CV', '', 'vista desde la final: luces de eje; nada más (RECREACIÓN)', 'corte', [('ambiente/ambiente_cabina_avion_01.flac', 0.0, -8)], 0),
     ('', 'De noche, la luz anticolisión del Dash 8 se confunde con la fila de luces del centro de la pista.', 'APROX', '', 'zoom lento: un punto blanco entre las luces de eje que se funde', 'continuo', [], 0),
     ('', 'En una prueba que hizo la comisión con un avión igual, esa luz parecía «fundida» con las luces de la pista y el avión no se distinguía.', 'TXT', '«FUNDIDA» CON LAS LUCES DE PISTA', 'cita traducida del borrador sobre la página desenfocada', 'corte', [], 0),
     ('', 'La comisión midió además la lámpara de otro Dash 8 de Guardacostas, con menos uso que la del avión accidentado: daba nueve coma siete candelas, cuando el mínimo de referencia es cuatrocientas.', 'LUZC', '9,7 cd · MÍNIMO 400 cd', 'dos barras: 400 sube, 9,7 casi no se ve', 'corte', [('impacto/impacto_cine_07.flac', 5.6, -5)], 0),
@@ -137,12 +142,12 @@ P = [
     ('', 'A las cinco, cuarenta y siete y doce, en otra sala, un controlador del área terminal ve en su pantalla algo que no le cuadra.', 'LINEA', '17:47:12', 'marca nueva en la línea de tiempo', 'corte', [('digital/digital_bip_04.flac', 0.4, -12)], 0),
     ('', 'Hay un avión dentro de la pista y otro en la final. Por la línea interna, pregunta a la torre:', 'RWY', '', 'dos puntos en la figura parpadean a la vez', 'corte', [], 0),
     ('', '«¿JAL 516, qué pasa?»', 'RADIO', '«JAL516どうなってますか？»', 'la pregunta en japonés y su traducción', 'corte', [('digital/digital_radio_05.flac', 0.0, -8)], 0.8),
-    ('', 'Nadie contesta. En la torre no entienden a qué se refiere: el Airbus parece aproximarse con normalidad.', 'TXT', 'SIN RESPUESTA', 'texto que se queda solo en pantalla', 'corte', [], 0),
+    ('', 'Nadie contesta. En la torre no entienden a qué se refiere: el Airbus parece aproximarse con normalidad.', 'SKY', 'SIN RESPUESTA', 'texto que se queda solo en pantalla', 'corte', [], 0),
     ('', 'El Dash 8 lleva cuarenta y un segundos parado en la pista.', 'APROX', '41 s', 'el punto blanco, casi invisible; respiración contenida', 'corte', [('riser/riser_tension_03.flac', 0.0, -8)], 2.0),
     ('', '', 'PLR', '5 INUTILIZABLES POR EL FUEGO', 'inserto silencioso: las 8 puertas, 5 en rojo', 'corte', [], 1.2),
     ('CAPÍTULO 3 · EL IMPACTO · M3 (variación)', 'A las cinco, cuarenta y siete y veintisiete segundos, el Airbus toca la pista.', 'NEGRO', '17:47:27', 'negro con la hora en blanco', 'corte', [], 0),
     ('', 'Un segundo después choca con el Dash 8, a unos doscientos veinte kilómetros por hora.', 'FUEGO2', '≈ 220 KM/H', 'destello blanco → fuego; temblor de cámara', 'corte', [('impacto/impacto_distorsion_02.flac', 0.4, -2), ('braam_drone/braam_cine_05.flac', 0.6, -6)], 0),
-    ('', 'En la cabina del Airbus, los pilotos solo vieron aparecer de golpe, delante, un avión pequeño iluminado por sus propias luces.', 'TXT', '«DE GOLPE, DELANTE»', 'cita traducida del borrador', 'corte', [], 0),
+    ('', 'En la cabina del Airbus, los pilotos solo vieron aparecer de golpe, delante, un avión pequeño iluminado por sus propias luces.', 'CV', '«DE GOLPE, DELANTE»', 'cita traducida del borrador', 'corte', [], 0),
     ('', 'En el Dash 8 mueren cinco de los seis tripulantes. El comandante sale por la escotilla superior, con quemaduras graves.', 'MAPA3', '5 † · 1 HERIDO GRAVE', 'cámara sobre la vista aérea oficial, punto del choque', 'corte', [], 1.0),
     ('', 'El Airbus sigue rodando, envuelto en llamas, casi kilómetro y medio más. Se sale de la pista y se para en la hierba.', 'MAPA3', '≈ 1.740 m', 'trayectoria del A350 dibujada sobre la figura', 'continuo', [('whoosh/whoosh_grave_02.flac', 0.2, -8)], 0),
     ('', 'Son las cinco, cuarenta y ocho y catorce.', 'RELOJ', '17:48:14', 'la hora se convierte en 00:00', 'corte', [('impacto/impacto_tambor_03.flac', 1.4, -4)], 1.0),
@@ -183,13 +188,14 @@ P = [
     ('', 'Siete minutos y medio. En la última puerta de la izquierda, la tripulante vuelve a mirar por la ventanilla.', 'VENT', '07:31', 'ventanilla; el resplandor ha bajado', 'corte', [], 0),
     ('', 'Los bomberos han bajado el fuego de ese lado. No hay llamas donde caería el tobogán.', 'J_EV7', '', 'esquema oficial con L4', 'corte', [], 1.0),
     ('', 'Nadie se lo ordena. Lo decide ella. Abre la puerta.', 'PL6', 'LO DECIDE ELLA', 'L4 pasa a verde de golpe; congelado 0,5 s', 'corte', [('braam_drone/braam_cine_08.flac', 2.4, -5)], 1.0),
-    ('', 'El tobogán queda muy empinado y mucha gente se cae al llegar abajo.', 'TXT', 'TOBOGÁN MUY EMPINADO', 'esquema lateral: cola alta (RECREACIÓN)', 'corte', [], 0),
-    ('', 'Ahí se produce el único herido grave de la evacuación: un pasajero que se rompe una costilla.', 'TXT', '1 HERIDO GRAVE', 'cifra sobria', 'corte', [], 0),
+    ('', 'El tobogán queda muy empinado y mucha gente se cae al llegar abajo.', 'HUMO2', 'TOBOGÁN MUY EMPINADO', 'esquema lateral: cola alta (RECREACIÓN)', 'corte', [], 0),
+    ('', 'Ahí se produce el único herido grave de la evacuación: un pasajero que se rompe una costilla.', 'PAS', '1 HERIDO GRAVE', 'cifra sobria', 'corte', [], 0),
     ('', 'Por esa puerta salen unas treinta personas.', 'J_EV7', '≈ 30', 'esquema oficial con L4 abierta; marcador sobre la puerta', 'corte', [], 0),
     ('', 'Diez minutos y dieciséis segundos. El comandante recorre el avión hasta el fondo. Ya hay fuego en el suelo, cerca de las puertas del medio. No queda nadie.', 'PL7', '10:16', 'un único punto recorre el pasillo vacío', 'corte', [('braam_drone/drone_agudo_05.flac', 0.0, -12)], 0),
     ('', 'Sale el último, por la puerta de atrás.', 'J_EV8', '17:58:30', 'esquema oficial final', 'corte', [('impacto/impacto_cine_12.flac', 1.2, -4)], 1.0),
     ('', 'Trescientas setenta y nueve personas fuera. Un herido grave y cuatro leves.', 'CIFRAS', '379 FUERA', 'el contador termina en 379; el reloj se para', 'corte', [], 2.0),
     ('CAPÍTULO 5 · FUERA · M5', '', 'CAP', '5 · FUERA', 'tipografía + stinger del logo', 'fundido-negro', [('whoosh/whoosh_aspiracion_03.flac', 0.0, -6), ('impacto/impacto_tambor_05.flac', 0.7, -3)], 3.4),
+    ('', 'Unos cincuenta minutos después de pararse, la cola se rompe.', 'FUEGO2', '≈ 18:38 · LA COLA SE ROMPE', 'fuego intenso; rótulo con la hora', 'corte', [('ambiente/ambiente_tormenta_02.flac', 0.0, -12)], 1.0),
     ('', 'Fuera, el problema es otro: saber quién ha salido. El punto de reunión no se fija hasta unos treinta y cinco minutos después del choque.', 'MAPA4', '+35 MIN', 'rutas de la figura oficial hasta el spot 505', 'corte', [], 0),
     ('', 'Un grupo de dieciocho personas que había salido por la puerta de atrás se queda aislado detrás del avión. Lo guían dos empleados de la aerolínea que viajaban como pasajeros.', 'MAPA4', '18', 'el grupo de atrás se marca', 'continuo', [], 0),
     ('', 'Y la confirmación de que las trescientas setenta y nueve personas están vivas y localizadas llega a las nueve menos cuarto de la noche. Tres horas después.', 'TOKT', '20:45 · ≈ 3 H', 'deriva sobre Tokio de noche', 'corte', [('foley/foley_reloj_04.flac', 0.0, -12)], 1.0),
@@ -205,6 +211,30 @@ P = [
 ]
 
 SUB = {}
+
+# Figuras originales de la JTSB: solo como cita breve (≤ CITA_MAX s por toma, con «Fuente: JTSB» en pantalla);
+# el resto de la fila pasa a este recurso (img, texto). Licencia de las figuras: [PENDIENTE] (Operaciones, 28/12).
+CITA_MAX = 2.8
+SUSTITUTO = {
+    'En una plataforma de Haneda espera': ('CKN', 'DASH 8 · 6 A BORDO'),
+    'A bordo, trescientos sesenta y siete': ('PAX1', '367 + 12'),
+    'En la torre, una controladora lleva cinco': ('TOKT', '5 AVIONES'),
+    'Y a las cinco, cuarenta y cinco y catorce': ('RWY', '17:45:14'),
+    'Lo da por probado': ('CK', '«誤認した»'),
+    'A las cinco, cuarenta y seis y trece': ('MAPA2', '17:46:13'),
+    'Es un aviso automático': ('APT', 'SIN SONIDO'),
+    'La controladora no lo ve': ('TOKT', 'NO LO VE'),
+    'Había visto al Dash 8 girar': ('TOK', ''),
+    'Nueve tripulantes de cabina': ('GAL', '9 TRIPULANTES · 8 PUERTAS'),
+    'Como el morro se ha hundido': ('VEN2', 'TOBOGANES CASI PLANOS'),
+    'La tripulación de atrás intenta usar los megáfonos': ('PL4', 'NO LLEGA A LA PUERTA DE AL LADO'),
+    'Llega a las puertas del medio': ('PAX2', ''),
+    'Los bomberos han bajado el fuego': ('HUMO', ''),
+    'Sale el último': ('AIS', '17:58:30'),
+    'Lo que he contado sale de un borrador': ('TOK', '«NO ES PARA BUSCAR RESPONSABLES»'),
+    'Este borrador recoge los hechos': ('APT', 'AUDIENCIA · 20/01/2027'),
+    'Pero hay algo que ya ha cambiado': ('PAX3', '17/04/2026'),
+}
 
 # ---------------------------------------------------------------- cálculo
 def palabras(t):
@@ -231,6 +261,17 @@ def filas():
         out.append(dict(n=i, bloque=bloque, nuevo=bool(blq), t=t, dur=dur, voz=voz, img=img, txt=txt, anim=anim, trans=trans, sfx=sfx,
                         voz_bloque=v['bloque'] if v else None, a0=v['a0'] if v else None, a1=v['a1'] if v else None, clip=clip))
         t += dur
+    # cita breve de las figuras de la JTSB: en cada toma, la figura solo los primeros CITA_MAX s
+    toma_t = 0.0
+    for k, f in enumerate(out):
+        cont = k > 0 and f['trans'] == 'continuo' and out[k - 1]['img'] == f['img']
+        toma_t = toma_t if cont else 0.0
+        if f['img'].startswith('J_'):
+            sus = next((v for p, v in SUSTITUTO.items() if f['voz'].startswith(p)), None)
+            t_c = max(0.0, CITA_MAX - toma_t)
+            if sus and f['dur'] > t_c:
+                f['img2'], f['txt2'], f['t_cita'] = sus[0], sus[1], round(t_c, 2)
+        toma_t += f['dur']
     return out, t
 
 def mmss(s):
@@ -250,6 +291,10 @@ def comprobar(F, total):
         if prev and f['trans'] == 'continuo' and prev[-1][1] == f['n'] - 1:
             prev[-1] = (prev[-1][0], f['n']); continue
         prev.append((f['t'], f['n']))
+    for f in F:
+        if f.get('img2') and f['img2'] not in libres:
+            usos[f['img2']].append((f['t'] + f['t_cita'], f['n']))
+    for k in usos: usos[k].sort()
     viol = []
     for k, lst in usos.items():
         ts = [x[0] for x in lst]

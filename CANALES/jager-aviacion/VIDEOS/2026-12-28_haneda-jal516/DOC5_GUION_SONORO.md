@@ -1,6 +1,6 @@
 # Doc 5 · Guion sonoro — Haneda, JAL 516
 Canal: Jager Aviación | Proyecto: Haneda JAL 516 | Fase: 4 · guion sonoro con el banco y auditoría · Estado: **propuesto**
-Generado desde `MONTAJE/plan_haneda.py`; eventos en `MONTAJE/eventos_sfx.csv`. Duración: 11:42 a 160 ppm.
+Generado desde `MONTAJE/plan_haneda.py`; eventos en `MONTAJE/eventos_sfx.csv`. Duración: 11:47 a 160 ppm.
 
 ## Capas y niveles
 - **Voz** Pepe García (eleven_v4), referencia 0 dB.
@@ -12,7 +12,7 @@ Generado desde `MONTAJE/plan_haneda.py`; eventos en `MONTAJE/eventos_sfx.csv`. D
 
 ## Reglas
 - Variedad: ≥ 40 archivos distintos de ≥ 6 familias, ninguno repetido antes de 90 s y como mucho 3 usos (auditoría abajo).
-- Cortes secos: 50/117 filas sin ningún SFX (42.7 %). Ningún `riser_ruido_*`. Sin tic continuo: el reloj suena solo en su plano.
+- Cortes secos: 50/118 filas sin ningún SFX (42.4 %). Ningún `riser_ruido_*`. Sin tic continuo: el reloj suena solo en su plano.
 - Foley motivado por la imagen: radio en las frases de la torre, papel sobre el informe, reloj solo en sus planos, pasos en la evacuación.
 
 ## Eventos (t = segundo del vídeo)
@@ -92,23 +92,24 @@ Generado desde `MONTAJE/plan_haneda.py`; eventos en `MONTAJE/eventos_sfx.csv`. D
 | 9:37 (577.2) | impacto/impacto_cine_12.flac | -4 | 103 |
 | 9:46 (586.6) | whoosh/whoosh_aspiracion_03.flac | -6 | 105 |
 | 9:47 (587.3) | impacto/impacto_tambor_05.flac | -3 | 105 |
-| 10:08 (608.5) | foley/foley_reloj_04.flac | -12 | 108 |
-| 10:19 (619.2) | foley/foley_papel_hoja_05.flac | -9 | 109 |
-| 10:45 (645.1) | impacto/impacto_seco_03.flac | -10 | 112 |
-| 11:00 (661.0) | braam_drone/drone_tenso_08.flac | -14 | 114 |
-| 11:14 (674.5) | riser/riser_shepard_01.flac | -14 | 116 |
+| 9:50 (590.0) | ambiente/ambiente_tormenta_02.flac | -12 | 106 |
+| 10:12 (612.8) | foley/foley_reloj_04.flac | -12 | 109 |
+| 10:23 (623.4) | foley/foley_papel_hoja_05.flac | -9 | 110 |
+| 10:49 (649.4) | impacto/impacto_seco_03.flac | -10 | 113 |
+| 11:05 (665.2) | braam_drone/drone_tenso_08.flac | -14 | 115 |
+| 11:18 (678.7) | riser/riser_shepard_01.flac | -14 | 117 |
 
 ## Auditoría (`ESTUDIO/scripts/auditoria_sfx.py MONTAJE/eventos_sfx.csv`)
 ```
 AUDITORÍA DE VARIEDAD SONORA
-Eventos: 78 · archivos distintos: 77 · familias: 7
+Eventos: 79 · archivos distintos: 78 · familias: 7
 Manifiesto: /home/user/Estudio-youtube/ESTUDIO/SFX_BANCO/MANIFIESTO.csv
 
 archivo                                              familia      usos  int. mín.  estado
 --------------------------------------------------------------------------------------------
 
 Archivos por familia:
-  ambiente       5
+  ambiente       6
   braam_drone    11
   digital        12
   foley          13

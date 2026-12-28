@@ -2,12 +2,14 @@
 
 ## Fuente documental
 - JTSB (Japan Transport Safety Board), borrador del informe de hechos del accidente de Haneda (17/12/2026), resumen (概要版) e informes intermedios. Figuras y tablas reproducidas con cita de fuente y página (lista en MONTAJE/plan_haneda.py › RECURSOS, claves J_*).
-  - [PENDIENTE] Comprobar y copiar aquí el aviso de reutilización de contenidos de MLIT/JTSB (condiciones de uso del sitio web). El sitio jtsb.mlit.go.jp está bloqueado por el proxy de esta sesión; los PDF los puso Operaciones en `JTSB/`.
+  - **[PENDIENTE de licencia]** Las figuras originales de la JTSB aparecen solo como **cita breve**: ≤ 2,8 s por toma, con «Fuente: JTSB, borrador del informe de hechos (17/12/2026)» en pantalla, y lo que muestran lo comenta la voz o un rótulo (criterio de Operaciones, 28/12). Después, cada plano pasa a material de archivo o a un esquema propio (plan_haneda.py › SUSTITUTO). En total son 52 s de citas, el 7,4 % del vídeo.
+  - No se sabe si a la web de la JTSB/MLIT se le aplica el 公共データ利用規約 1.0 (compatible con CC BY): el aviso de derechos se carga con JS y Operaciones no ha podido leerlo. Si se confirma, se actualiza aquí.
+  - Los esquemas propios (plano del A350, mapas, línea de tiempo, pantalla de la torre recreada) solo usan **datos** del informe, con «RECREACIÓN · datos JTSB».
   - Excluido a propósito: fig. 2-3-1 (satélite de Google Earth), figs. 2-16-20 y 2-12-10 (foto aérea), fotos aportadas por pasajeros (乗客提供) y fotogramas de cámaras.
   - El informe no busca culpables (prólogo: 本事案の責任を問うために行うものではない); el vídeo lo dice.
 
 ## Imagen y vídeo de archivo
-- Pixabay (Licencia de Pixabay, uso comercial sin atribución obligatoria): vídeos 396019, 131432, 255761, 213815, 211067, 10834, 21531, 200715, 3068, 36098; fotos 3274568, 2594469, 698539, 612508, 2171956, 2671082, 5706266, 4252410.
+- Pixabay (Licencia de Pixabay, uso comercial sin atribución obligatoria): vídeos 396019, 131432, 255761, 213815, 211067, 10834, 21531, 200715, 3068, 36098, 256109, 83156; fotos 3274568, 2594469, 698539, 612508, 2171956, 2671082, 5706266, 4252410, 1669254, 64383, 2576889.
 - NASA (dominio público), vía Pixabay vídeo 242: cabina en penumbra.
 - Sin libreas ni logotipos de aerolíneas; sin caras reconocibles.
 
