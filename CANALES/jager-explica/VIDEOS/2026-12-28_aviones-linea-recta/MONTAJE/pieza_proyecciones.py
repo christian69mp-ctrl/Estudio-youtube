@@ -30,13 +30,23 @@ def anillos():
         for p in ps: yield np.array(p[0])
 
 PROY = [
-    ('mercator', 'EPSG:3857', 'MERCATOR', 'Rumbos rectos · tamaños inflados', (-58, 84), None),
-    ('peters', '+proj=cea +lat_ts=45 +lon_0=10 +datum=WGS84', 'TAMAÑOS REALES', '(Gall-Peters) · formas estiradas', (-58, 84), None),
+    ('mercator', 'EPSG:3857', 'MERCATOR', 'Rumbos rectos\ntamaños inflados', (-58, 84), None),
+    ('peters', '+proj=cea +lat_ts=45 +lon_0=10 +datum=WGS84', 'TAMAÑOS REALES', 'Gall-Peters\nformas estiradas', (-58, 84), None),
     ('gnomonica', '+proj=gnom +lat_0=62 +lon_0=60 +datum=WGS84', 'GNOMÓNICA', 'Rutas más cortas rectas · menos de medio mundo', (-90, 90), (62, 60)),
 ]
 
 def F(t): return ImageFont.truetype(FB, t * S)
 def txt(d, s, xy, tam, col, anc='la'): d.text(xy, s, font=F(tam), fill=col, anchor=anc, stroke_width=max(4, tam // 10) * S, stroke_fill=NEG)
+
+def discontinua(d, pts, guion, hueco, col, ancho):
+    """Línea discontinua por longitud de arco en píxeles (no por número de puntos), igual en cualquier proyección."""
+    pts = np.array(pts); seg = np.hypot(*np.diff(pts, axis=0).T); acum = np.concatenate([[0], np.cumsum(seg)])
+    paso = guion + hueco; s0 = 0.0
+    while s0 < acum[-1]:
+        s1 = min(s0 + guion, acum[-1]); idx = (acum > s0) & (acum < s1)
+        a = (np.interp(s0, acum, pts[:, 0]), np.interp(s0, acum, pts[:, 1])); b = (np.interp(s1, acum, pts[:, 0]), np.interp(s1, acum, pts[:, 1]))
+        d.line([a] + [tuple(q) for q in pts[idx]] + [b], fill=col, width=ancho)
+        s0 += paso
 
 def visible(lon, lat, centro):                                  # gnomónica: solo el hemisferio de delante (y con margen)
     if centro is None: return np.ones_like(lon, bool)
@@ -66,17 +76,13 @@ for nombre, crs, titulo, sub, (la_min, la_max), centro in PROY:
         cx, cy = (xs.min() + xs.max()) / 2, (ys.min() + ys.max()) / 2 + (ys.max() - ys.min()) * 0.12; span = (xs.max() - xs.min()) * 1.3
         x0, x1, y0, y1 = cx - span / 2, cx + span / 2, cy - span / 2 * H / W, cy + span / 2 * H / W
     else:
-        x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max()
-        k = max((x1 - x0) / (W * 0.94), (y1 - y0) / (H * 0.80)); cx, cy = (x0 + x1) / 2, (y0 + y1) / 2 - (y1 - y0) * 0.04
-        x0, x1, y0, y1 = cx - k * W / 2, cx + k * W / 2, cy - k * H / 2, cy + k * H / 2
+        # a sangre: el ancho es la vuelta entera al mundo; arriba, 84,5°N; abajo se recorta lo que no quepa (Antártico)
+        x0, x1 = xs.min(), xs.max(); y1 = T.transform(0, la_max)[1]; y0 = y1 - (x1 - x0) * H / W
     def P(lo, la):
         x, y = T.transform(lo, la); return (np.asarray(x) - x0) / (x1 - x0) * W * S, (y1 - np.asarray(y)) / (y1 - y0) * H * S
     im = Image.new('RGB', (W * S, H * S), MAR); d = ImageDraw.Draw(im)
     # contorno del mundo (fondo de mar solo dentro del mapa) para cilíndricas
-    if centro is None:
-        im.paste((20, 70, 140), (0, 0, W * S, H * S))
-        bx = list(np.linspace(-180, 180, 200)); top = [P(lo, la_max) for lo in bx]; bot = [P(lo, la_min) for lo in bx[::-1]]
-        d.polygon([(float(a), float(b)) for a, b in top + bot], fill=MAR)
+    # cilíndricas a sangre: todo el plano es mar (antes había un fondo oscuro fuera del mapa)
     # retícula cada 15°
     for lo in range(-180, 181, 15):
         la = np.linspace(la_min, la_max, 200); lov = np.full_like(la, lo); m = visible(lov, la, centro)
@@ -115,14 +121,17 @@ for nombre, crs, titulo, sub, (la_min, la_max), centro in PROY:
     # rumbo fijo (rojo discontinuo) y ruta más corta (amarilla)
     L = [P(lo, la) for lo, la in LOX if visible(np.array([lo]), np.array([la]), centro)[0]]
     L = [(float(a), float(b)) for a, b in L]
-    for k in range(0, len(L) - 1, 10): d.line(L[k:k + 6], fill=ROJO, width=8 * S)
+    discontinua(d, L, 30 * S, 20 * S, ROJO, 8 * S)          # mismo trazo en las 3 piezas: guiones de 30 px y huecos de 20 px
     G = [(float(a), float(b)) for a, b in (P(lo, la) for lo, la in GC)]
     d.line(G, fill=NEG, width=16 * S, joint='curve'); d.line(G, fill=AMA, width=11 * S, joint='curve')
     for q in (MAD, NRT):
         x, y = P(*q); r = 13 * S; d.ellipse((x - r, y - r, x + r, y + r), fill=ROJO, outline=NEG, width=4 * S)
     etq = [(n, *[float(v) / S for v in P(*q)]) for q, n in ((MAD, 'MADRID'), (NRT, 'TOKIO'))]
     im = im.resize((W, H), Image.LANCZOS); d = ImageDraw.Draw(im); S_ = S; S = 1
-    txt(d, titulo, (60, 40), 84, AMA); txt(d, sub, (62, 140), 42, (255, 255, 255))
+    if centro is None:                                          # abajo a la izquierda: Pacífico sur, sin tierra (todo a la izquierda de ~105°O)
+        txt(d, titulo, (50, H - 230), 72, AMA)
+        for k_, linea in enumerate(sub.split('\n')): txt(d, linea, (52, H - 140 + 46 * k_), 38, (255, 255, 255))
+    else: txt(d, titulo, (60, 40), 84, AMA); txt(d, sub, (62, 140), 42, (255, 255, 255))
     for n, x, y in etq: txt(d, n, (x, y + 22), 38, (255, 255, 255), 'ma')
     S = S_
     out = os.path.join(sys.argv[2], f'proyeccion_{nombre}.png'); im.save(out); print('ok', out)
