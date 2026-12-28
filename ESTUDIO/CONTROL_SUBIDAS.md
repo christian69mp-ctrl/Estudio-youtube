@@ -7,7 +7,9 @@
 - 27/12 · **Stickman · «Los tratamientos médicos más ASQUEROSOS»** (piloto M, 8:37). Enviado por el chat. Miniatura A «TE LO COMÍAS» / B «1924». Propuesta: viernes 01/01 a las 19:00. ☐
 - 27/12 · **Aviación · «10 MINUTOS sin piloto despierto rumbo a Sevilla»** (v6, 13:49; la v5c NO vale por un error de fecha). v6 enviada por el chat. Miniatura A «NO ABRE» / B «SOLO». Propuesta: viernes 01/01 a las 19:00. ☐ Miniatura A «NO ABRE» / B «SOLO». Propuesta: viernes 01/01 a las 19:00. ☐
 - 27/12 · **Código Mafia · «Acusan a ALCASEC de entrar en un puerto desde prisión»** (v14 FINAL, 13:21; sustituye a la v13). Enviado por el chat. Miniatura A «DESDE LA CELDA» / B «PARA EL NARCO». Propuesta: viernes 01/01 a las 19:00. ☐
-- En revisión: Aviación v5 · HP v7 (falta la foto del cruce) · Archivos v3.
+- 28/12 · **Archivos · «Creyeron encontrar al hijo de RAMSÉS II… y era un toro»** (v4.1, 12:29). Enviado por el chat. Miniatura A «¿ESTA VEZ SÍ?» / B «174 AÑOS». Propuesta: viernes 01/01 a las 19:00. ☐
+- Pendiente: HP v8 (falta la foto del cruce de Christian).
+- (Histórico) En revisión: Aviación v5 · HP v7 (falta la foto del cruce) · Archivos v3.
 
 ## ⭐ RITMO NUEVO (D-ESTUDIO-056 + enmienda, 26/12): 1 LARGO POR SEMANA Y POR CANAL, TODOS EL MISMO DÍA
 - Día común: **VIERNES a las 19:00** (Christian, 26/12).

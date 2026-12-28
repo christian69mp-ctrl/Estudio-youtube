@@ -799,3 +799,5 @@ Reparto asignado:
 - 27/12 23:50 · CM v14 enviada a Christian como FINAL (sustituye a la v13: mapas con todos los puntos dentro). Ficha cerrada (commit 9e14f53).
 
 - 28/12 00:25 · Archivos v4 (12:29): casi aprobada (subtítulos legibles, tramo de las tres pruebas, audio OK). Falta: el rótulo «1850 · MARIETTE» va sobre el Louvre moderno con la pirámide → foto antigua de la LoC o rótulo «HOY». Pedida la v4.1.
+
+- 28/12 01:00 · APROBADO Y ENVIADO: Archivos v4.1 (12:29; Louvre de Baldus 1851-1870, LoC). Aprobados 5/6: Explica, Stickman, Aviación v6, CM v14, Archivos v4.1. Falta HP (foto del cruce).
