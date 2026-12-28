@@ -51,7 +51,7 @@ Mapas: © OpenStreetMap contributors (ODbL) · Natural Earth (dominio público).
 Fotografías de Wikimedia Commons:
 - «Vista de la Plaza de Canovas del Castillo, en Valencia, España», CRESPO-AZORIN, dominio público.
 - «Valencia, Spain police car», Jeffrey Beall, CC BY 4.0.
-- «Southwark view point, 2017 London Bridge memorial», [autor PENDIENTE], CC BY-SA 4.0.
+- «Southwark view point, 2017 London Bridge memorial», AndyScott, CC BY-SA 4.0.
 - «KewGardensLeffertsBlvd», Newyorker1987, CC BY 3.0.
 - «Market Square, Lancaster», Geograph, CC BY-SA 2.0.
 Fotografías y clips de Pixabay (licencia de contenido de Pixabay): lista completa en CREDITOS.md.
@@ -69,6 +69,8 @@ José Vicente Riba, Valencia, València, Cánovas, murió por defender, héroe a
 - Comentario fijado (propuesta): «¿Te habrías metido? Sí o no, y por qué. Aquí se habla con respeto: la causa está abierta y los investigados no han sido juzgados.»
 
 ## Pendiente antes de programar
-1. Autor de «Southwark view point, 2017 London Bridge memorial» para el crédito (CC BY-SA exige atribución). Lo tiene que leer quien pueda abrir Commons.
+1. Crédito del memorial: autor «AndyScott», según la búsqueda en Commons del 28/12 (resumen del buscador, no he podido leer la ficha desde aquí).
+   - Christian lo confirma en la ficha: File:Southwark_view_point,_2017_London_Bridge_memorial.jpg → https://commons.wikimedia.org/wiki/File:Southwark_view_point,_2017_London_Bridge_memorial.jpg
+   - Si el campo «Author» o «Attribution» dice otra cosa, se copia tal cual.
 2. Releer las dos piezas de prensa del 08/12 (Telecinco y El Español): este entorno no pudo abrirlas (ver INVESTIGACION.md).
 3. Visto bueno final de Operaciones sobre la v8 y OK de Christian para programar.

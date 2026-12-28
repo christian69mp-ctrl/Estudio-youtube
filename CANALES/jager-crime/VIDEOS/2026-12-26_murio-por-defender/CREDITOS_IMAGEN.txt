@@ -11,10 +11,10 @@ Mapas:
 Fotografías de Wikimedia Commons usadas en el vídeo (autor · licencia · archivo):
 - «Vista de la Plaza de Canovas del Castillo, en Valencia, España» · CRESPO-AZORIN · dominio público · https://commons.wikimedia.org/wiki/File:Vista_de_la_Plaza_de_Canovas_del_Castillo,_en_Valencia,_Espa%C3%B1a.jpg
 - «Valencia, Spain police car» · Jeffrey Beall · CC BY 4.0 · https://commons.wikimedia.org/wiki/File:Valencia,_Spain_police_car.JPG
-- «Southwark view point, 2017 London Bridge memorial» · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Southwark_view_point,_2017_London_Bridge_memorial.jpg
+- «Southwark view point, 2017 London Bridge memorial» · AndyScott (confirmar en la ficha) · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Southwark_view_point,_2017_London_Bridge_memorial.jpg
 - «KewGardensLeffertsBlvd» · Newyorker1987 · CC BY 3.0 · https://commons.wikimedia.org/wiki/File:KewGardensLeffertsBlvd.jpg
 - «Market Square, Lancaster» · Geograph · CC BY-SA 2.0 · https://commons.wikimedia.org/wiki/File:Market_Square,_Lancaster_-_geograph.org.uk_-_2547238.jpg
-(Antes de publicar: completar el nombre del autor del memorial de Southwark con su ficha de Commons.)
+(Autor del memorial: «AndyScott» según la búsqueda del 28/12; Christian lo confirma en la ficha de Commons antes de publicar.)
 
 Fotografías y clips de Pixabay (licencia de contenido de Pixabay): lista completa con autor y enlace en CREDITOS.md.
 Música y efectos de sonido: originales del canal.
