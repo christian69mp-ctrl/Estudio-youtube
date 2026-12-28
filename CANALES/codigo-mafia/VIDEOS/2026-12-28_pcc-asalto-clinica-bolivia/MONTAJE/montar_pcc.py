@@ -56,7 +56,7 @@ def dur_clip(f):
 
 ALIAS = {'SANTACRUZ': ['SELVA'], 'AMBERES': ['PUERTO'], 'LISBOA': ['PUERTO'], 'ESPANA_PUERTO': ['PUERTO'], 'COCHES': ['SUV_NOCHE'], 'PISTA': ['SELVA'],
          'FUTBOL': ['PRISION'], 'CALLE_VACIA': ['SAOPAULO'], 'ATASCO': ['SAOPAULO'], 'LINTERNA': ['PASILLO_HOSP'], 'ESPOSAS': ['POLICIA_N'],
-         'AVION': ['PUERTO'], 'COCA': ['DOCUMENTOS'], 'ARMAS': ['TACTICO'], 'MOVIL': ['DOCUMENTOS'], 'AUTOBUS': ['POLICIA_N']}
+         'AVION': ['PUERTO'], 'COCA': ['DOCUMENTOS'], 'ARMAS': ['TACTICO'], 'MOVIL': ['DOCUMENTOS'], 'AUTOBUS': ['POLICIA_N'], 'POLICIA_N': ['CLINICA_N']}
 
 
 ASIG = {}
@@ -198,6 +198,20 @@ def ficha_unica(u, nombre, sub, sello_txt):
 
 
 def G_ilus(img, u): return G.ilustrativo(img)
+
+
+FOCO_RED = {15: '¿PARA QUIÉN?', 16: 'ENGRI', 46: 'MARSET', 'N1': '¿PARA QUIÉN?', 'N2': 'ADE', 67: 'ADE', 68: 'PCC', 69: 'MARSET', 70: 'MARSET',
+            93: 'ENGRI', 181: 'ADE', 182: 'ENGRI', 183: 'ENGRI', 208: 'ENGRI', 209: 'ENGRI', 210: 'ENGRI'}
+
+
+def empuje(img, o, u):
+    """Cámara en los gráficos: en el tablero, empuje hacia la ficha que importa (1 -> 1,18); en el resto, acercamiento lento (1 -> 1,05)."""
+    if o in FOCO_RED and FOCO_RED[o] in G.NODOS:
+        fx, fy = G.NODOS[FOCO_RED[o]][:2]; z = 1 + 0.18 * G.ease_io(u)
+    else:
+        fx, fy = W / 2, H / 2; z = 1 + 0.05 * u
+    w2, h2 = W / z, H / z; x0 = min(max(fx - w2 / 2, 0), W - w2); y0 = min(max(fy - h2 / 2, 0), H - h2)
+    return img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + w2, y0 + h2))
 
 
 @functools.lru_cache(maxsize=1)
@@ -366,7 +380,7 @@ PLAN = {
     176: [Gx(lambda u: G.mapa(u, MAPA_SA, MAPA_BO), ov=[lambda i, u: G.capitulo(i, u, 6, 'POR QUÉ BOLIVIA')])],
     177: [Gx(lambda u: G.mapa(u, MAPA_BO, MAPA_BO, etiquetas=[('BOLIVIA', -64.5, -16.5, G.AM)]))],
     178: [Gx(lambda u: G.mapa(u, MAPA_BO, MAPA_BO, frontera=([(-69.5, -11), (-65.4, -9.8), (-61.5, -13.5), (-60.2, -15.1), (-58.2, -16.3), (-57.7, -19.0)], 0.1, 0.8), etiquetas=[('+3.000 KM DE FRONTERA', -60.5, -14.2, G.AM)])), C('SELVA')],
-    179: [C('COCHES', ov=[chip(None, 'Droga a cambio de coches robados', 'Investigadores de crimen organizado (GI-TOC)')])],
+    179: [Gx(lambda u: G.mapa(u, MAPA_BO, (-61, -16.5, 14), etiquetas=[('BOLIVIA', -64.5, -16.5, G.AM), ('BRASIL', -56.5, -13.5, G.BL)]), ov=[chip(None, 'Droga a cambio de coches robados', 'Investigadores de crimen organizado (GI-TOC)')])],
     180: [C('PISTA')],
     'N3': [Gx(lambda u: G.oscurecer(G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], tapada=['ENGRI', 'ADE', 'MARSET']), 0.65), ov=[lambda i, u: G.con_logo(i, min(1, u * 3), 300), chip(None, 'Suscríbete: aquí contamos el mecanismo')])],
     'N4': [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, mirar='cama'), ov=[tit('¿RESCATARLO O CALLARLO?', 'Te leo en los comentarios', y=820, size=90, color=G.AM)])],
@@ -451,14 +465,14 @@ def render_fila(k):
     if os.path.exists(out) and os.path.getsize(out) > 1000: return out
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                             '-c:v', 'libx264', '-crf', '19', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', out + '.tmp.mp4'], stdin=subprocess.PIPE)
-    k_frame = 0; logo_n = int(2.4 * FPS) if o == 17 else 0
+    k_frame = 0; logo_n = int(1.5 * FPS) if o == 17 else 0
     for j, (s, nj) in enumerate(planos_de(o, n)):
         if s['t'] == 'c':
             f = s.get('file') or elegir(s['cat'], k, j)
             src = frames_clip(f, nj, zlib.crc32(f'{k}{j}'.encode()), s['mov']) if f else (np.zeros((H, W, 3), np.uint8) for _ in range(nj))
         for q in range(nj):
             u = q / max(1, nj - 1)
-            img = grade(next(src), s['g']) if s['t'] == 'c' else s['fn'](u)
+            img = grade(next(src), s['g']) if s['t'] == 'c' else empuje(s['fn'](u), o, u)
             if img.size != (W, H): img = img.resize((W, H))
             stg = o in CAPS and k_frame < int(0.7 * FPS)
             if not stg:

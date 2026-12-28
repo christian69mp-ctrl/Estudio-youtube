@@ -240,12 +240,12 @@ def _lienzo_mapa():
         if len(pl) < 3: continue
         xs, ys = pl[:, 0], pl[:, 1]
         if xs.max() < lon0 - 5 or xs.min() > lon1 + 5 or ys.max() < lat0 - 5 or ys.min() > lat1 + 5: continue
-        dr.polygon(P(pl), fill=(30, 37, 50), outline=(70, 86, 110))
+        dr.polygon(P(pl), fill=(46, 56, 76), outline=(105, 125, 155))
     for pl in polys('fronteras_pts', 'fronteras_idx'):
         if len(pl) < 2: continue
         xs, ys = pl[:, 0], pl[:, 1]
         if xs.max() < lon0 or xs.min() > lon1 or ys.max() < lat0 or ys.min() > lat1: continue
-        dr.line(P(pl), fill=(80, 92, 115), width=2)
+        dr.line(P(pl), fill=(130, 145, 175), width=4)
     return im
 
 
