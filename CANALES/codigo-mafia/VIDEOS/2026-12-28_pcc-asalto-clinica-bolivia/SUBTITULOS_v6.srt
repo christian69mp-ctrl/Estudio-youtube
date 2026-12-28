@@ -544,542 +544,534 @@ Una mafia con contabilidad.
 Y con un sindicato dentro de la cárcel.
 
 125
-00:05:29,850 --> 00:05:33,745
-Si te gusta entender cómo
-funcionan estas redes por dentro,
-
-126
-00:05:33,595 --> 00:05:37,680
-suscríbete: aquí no contamos
-titulares, contamos el mecanismo.
-
-127
-00:05:38,210 --> 00:05:42,655
+00:05:29,850 --> 00:05:34,295
 En dos mil uno, el PCC amotina a
 la vez veintinueve cárceles de São
 
-128
-00:05:42,505 --> 00:05:43,040
+126
+00:05:34,145 --> 00:05:34,680
 Paulo.
 
-129
-00:05:43,350 --> 00:05:47,360
+127
+00:05:34,990 --> 00:05:39,000
 Quien manda desde dos mil dos es
 Marcos Willians Herbas Camacho.
 
-130
-00:05:47,510 --> 00:05:48,460
+128
+00:05:39,150 --> 00:05:40,100
 Marcola.
 
-131
-00:05:48,610 --> 00:05:51,340
+129
+00:05:40,250 --> 00:05:42,980
 Con condenas que suman
 más de doscientos años.
 
-132
-00:05:51,610 --> 00:05:54,260
+130
+00:05:43,250 --> 00:05:45,900
 Y en mayo de dos mil seis llega el choque.
 
-133
-00:05:54,570 --> 00:05:58,410
+131
+00:05:46,210 --> 00:05:50,050
 El once de mayo, el Gobierno de
 São Paulo traslada a setecientos
 
-134
-00:05:58,260 --> 00:06:02,446
+132
+00:05:49,900 --> 00:05:54,086
 sesenta y cinco presos a una cárcel
 a más de seiscientos kilómetros de
 
-135
-00:06:02,296 --> 00:06:03,080
+133
+00:05:53,936 --> 00:05:54,720
 la capital.
 
-136
-00:06:03,450 --> 00:06:05,900
+134
+00:05:55,090 --> 00:05:57,540
 Entre ellos, la cúpula del PCC.
 
-137
-00:06:06,090 --> 00:06:07,040
+135
+00:05:57,730 --> 00:05:58,680
 Y Marcola.
 
-138
-00:06:07,230 --> 00:06:09,120
+136
+00:05:58,870 --> 00:06:00,760
 La respuesta llega al día siguiente.
 
-139
-00:06:09,670 --> 00:06:13,390
+137
+00:06:01,310 --> 00:06:05,030
 Desde las celdas, con teléfonos
 móviles, sale una orden: el salve
 
-140
-00:06:13,240 --> 00:06:13,720
+138
+00:06:04,880 --> 00:06:05,360
 geral.
 
-141
-00:06:14,850 --> 00:06:16,000
+139
+00:06:06,490 --> 00:06:07,640
 Una orden general.
 
-142
-00:06:16,430 --> 00:06:20,220
+140
+00:06:08,070 --> 00:06:11,860
 En dos días, setenta y cuatro
 cárceles se amotinan a la vez.
 
-143
-00:06:20,410 --> 00:06:24,382
+141
+00:06:12,050 --> 00:06:16,022
 Según la prensa brasileña, en esas
 cárceles estaba más de la mitad de
 
-144
-00:06:24,232 --> 00:06:25,600
+142
+00:06:15,872 --> 00:06:17,240
 los presos del estado.
 
-145
-00:06:25,950 --> 00:06:27,980
+143
+00:06:17,590 --> 00:06:19,620
 Y fuera, empiezan los ataques.
 
-146
-00:06:28,270 --> 00:06:29,220
+144
+00:06:19,910 --> 00:06:20,860
 Comisarías.
 
-147
-00:06:29,350 --> 00:06:30,500
+145
+00:06:20,990 --> 00:06:22,140
 Bases de policía.
 
-148
-00:06:30,730 --> 00:06:32,220
+146
+00:06:22,370 --> 00:06:23,860
 Agentes fuera de servicio.
 
-149
-00:06:32,610 --> 00:06:34,440
+147
+00:06:24,250 --> 00:06:26,080
 Decenas de autobuses quemados.
 
-150
-00:06:34,750 --> 00:06:37,760
+148
+00:06:26,390 --> 00:06:29,400
 Y la ciudad más grande
 de Sudamérica se para.
 
-151
-00:06:38,090 --> 00:06:42,255
+149
+00:06:29,730 --> 00:06:33,895
 Tiendas cerradas, calles vacías,
 atascos de gente que solo quiere
 
-152
-00:06:42,105 --> 00:06:43,120
+150
+00:06:33,745 --> 00:06:34,760
 llegar a casa.
 
-153
-00:06:43,810 --> 00:06:47,973
+151
+00:06:35,450 --> 00:06:39,613
 Once millones de personas, paralizadas
 por una orden que salió de una
 
-154
-00:06:47,823 --> 00:06:48,380
+152
+00:06:39,463 --> 00:06:40,020
 cárcel.
 
-155
-00:06:48,910 --> 00:06:52,140
+153
+00:06:40,550 --> 00:06:43,780
 Hoy el PCC ya no es una banda de cárceles.
 
-156
-00:06:52,310 --> 00:06:56,328
+154
+00:06:43,950 --> 00:06:47,968
 Según The Economist, en dos mil
 veintitrés tenía unos cuarenta mil
 
-157
-00:06:56,178 --> 00:06:57,500
+155
+00:06:47,818 --> 00:06:49,140
 miembros bautizados.
 
-158
-00:06:57,550 --> 00:07:00,100
+156
+00:06:49,190 --> 00:06:51,740
 Y otros sesenta mil colaboradores.
 
-159
-00:07:00,490 --> 00:07:04,494
+157
+00:06:52,130 --> 00:06:56,134
 Las autoridades de São Paulo calculan
 sus ingresos en al menos cuatro
 
-160
-00:07:04,344 --> 00:07:06,840
+158
+00:06:55,984 --> 00:06:58,480
 mil novecientos millones de reales al año.
 
-161
-00:07:07,050 --> 00:07:09,800
+159
+00:06:58,690 --> 00:07:01,440
 Unos ochocientos setenta
 millones de dólares.
 
-162
-00:07:10,210 --> 00:07:11,780
+160
+00:07:01,850 --> 00:07:03,420
 ¿De dónde sale tanto dinero?
 
-163
-00:07:12,170 --> 00:07:14,040
+161
+00:07:03,810 --> 00:07:05,680
 Sobre todo de la cocaína.
 
-164
-00:07:14,290 --> 00:07:15,640
+162
+00:07:05,930 --> 00:07:07,280
 Brasil no la produce.
 
-165
-00:07:15,810 --> 00:07:19,040
+163
+00:07:07,450 --> 00:07:10,680
 Pero tiene algo que vale
 casi lo mismo: puertos.
 
-166
-00:07:19,330 --> 00:07:22,760
+164
+00:07:10,970 --> 00:07:14,400
 Y una frontera enorme con los
 países que sí la producen.
 
-167
-00:07:22,950 --> 00:07:24,620
+165
+00:07:14,590 --> 00:07:16,260
 Bolivia es uno de ellos.
 
-168
-00:07:25,150 --> 00:07:27,260
-El PCC no solo vende droga.
-
-169
-00:07:27,450 --> 00:07:29,300
-Controla la puerta de salida.
-
-170
-00:07:29,850 --> 00:07:31,520
+166
+00:07:16,790 --> 00:07:18,460
 Ahora vuelve a mirar el mapa.
 
-171
-00:07:31,890 --> 00:07:34,060
+167
+00:07:18,830 --> 00:07:20,999
 Bolivia es productor de cocaína.
 
-172
-00:07:34,290 --> 00:07:38,552
+168
+00:07:21,230 --> 00:07:25,492
 Comparte con Brasil una frontera de
 más de tres mil kilómetros, mucha
 
-173
-00:07:38,402 --> 00:07:40,340
+169
+00:07:25,342 --> 00:07:27,280
 de ella selva y campo abierto.
 
-174
-00:07:40,670 --> 00:07:44,290
+170
+00:07:27,610 --> 00:07:31,230
 Según los investigadores de crimen
 organizado, en esa frontera la
 
-175
-00:07:44,140 --> 00:07:47,120
+171
+00:07:31,080 --> 00:07:34,060
 droga se cambia incluso por
 coches robados en Brasil.
 
-176
-00:07:47,470 --> 00:07:51,880
+172
+00:07:34,410 --> 00:07:38,820
 Para mover mercancía por ahí
 necesitas rutas, pistas y protección.
 
-177
-00:07:52,810 --> 00:07:57,040
+173
+00:07:39,750 --> 00:07:43,980
 Y aquí está la pieza que
 faltaba: él no es del PCC.
 
-178
-00:07:57,570 --> 00:08:01,777
+174
+00:07:44,510 --> 00:07:48,717
 Según el Ministerio Público de
 Goiás, es fundador y líder de otra
 
-179
-00:08:01,627 --> 00:08:03,400
+175
+00:07:48,567 --> 00:07:50,340
 facción: Amigos do Estado.
 
-180
-00:08:03,810 --> 00:08:05,860
+176
+00:07:50,750 --> 00:07:52,800
 Una banda aliada del PCC.
 
-181
-00:08:06,370 --> 00:08:07,640
+177
+00:07:53,310 --> 00:07:54,580
 ¿Y la policía boliviana?
 
-182
-00:08:07,690 --> 00:08:12,026
+178
+00:07:54,630 --> 00:07:58,966
 Dice algo más: que su organización
 daba seguridad a los cargamentos de
 
-183
-00:08:11,876 --> 00:08:13,640
+179
+00:07:58,816 --> 00:08:00,580
 la red de Sebastián Marset.
 
-184
-00:08:14,410 --> 00:08:18,300
+180
+00:08:01,350 --> 00:08:05,240
 El narco uruguayo que fue uno de
 los más buscados del continente.
 
-185
-00:08:18,830 --> 00:08:21,640
+181
+00:08:05,770 --> 00:08:08,580
 Para una red así, ese
 hombre no es un amigo.
 
-186
-00:08:21,850 --> 00:08:23,540
+182
+00:08:08,790 --> 00:08:10,480
 Es una pieza del negocio.
 
-187
-00:08:23,750 --> 00:08:25,860
+183
+00:08:10,690 --> 00:08:12,800
 Y Bolivia ya conocía esa historia.
 
-188
-00:08:26,210 --> 00:08:30,204
+184
+00:08:13,150 --> 00:08:17,144
 Sebastián Marset, el narco uruguayo
 al que la policía relaciona con la
 
-189
-00:08:30,054 --> 00:08:32,840
+185
+00:08:16,994 --> 00:08:19,780
 facción de Engri, se
 escondió allí durante años.
 
-190
-00:08:32,970 --> 00:08:34,590
+186
+00:08:19,910 --> 00:08:21,530
 Hasta el trece de marzo.
 
-191
-00:08:34,760 --> 00:08:36,750
+187
+00:08:21,700 --> 00:08:23,690
 Ese día le capturan en Santa Cruz.
 
-192
-00:08:37,020 --> 00:08:38,130
+188
+00:08:23,960 --> 00:08:25,070
 La misma ciudad.
 
-193
-00:08:38,500 --> 00:08:42,451
+189
+00:08:25,440 --> 00:08:29,391
 Y según la DEA, ese mismo día le
 llevan a Estados Unidos, donde le
 
-194
-00:08:42,301 --> 00:08:44,870
+190
+00:08:29,241 --> 00:08:31,810
 acusan de blanquear el dinero de la droga.
 
-195
-00:08:45,080 --> 00:08:48,970
+191
+00:08:32,020 --> 00:08:35,910
 Nueve meses después, en Santa
 Cruz, aparece un comando de treinta
 
-196
-00:08:48,820 --> 00:08:49,430
+192
+00:08:35,760 --> 00:08:36,370
 hombres.
 
-197
-00:08:50,180 --> 00:08:52,490
+193
+00:08:36,900 --> 00:08:40,795
+Si te gusta entender cómo
+funcionan estas redes por dentro,
+
+194
+00:08:40,645 --> 00:08:44,730
+suscríbete: aquí no contamos
+titulares, contamos el mecanismo.
+
+195
+00:08:45,260 --> 00:08:47,570
 Y ahora, la parte que nos toca de cerca.
 
-198
-00:08:52,900 --> 00:08:54,870
+196
+00:08:47,980 --> 00:08:49,950
 Esa cocaína, ¿adónde va?
 
-199
-00:08:55,260 --> 00:08:57,890
+197
+00:08:50,340 --> 00:08:52,970
 El gran puerto es Santos, en São Paulo.
 
-200
-00:08:58,260 --> 00:09:02,023
+198
+00:08:53,340 --> 00:08:57,103
 Según Europol, Brasil se ha
 convertido en uno de los principales
 
-201
-00:09:01,873 --> 00:09:05,410
+199
+00:08:56,953 --> 00:09:00,490
 puntos de salida de la cocaína
 que llega a la Unión Europea.
 
-202
-00:09:05,560 --> 00:09:08,630
+200
+00:09:00,640 --> 00:09:03,710
 Y Amberes es una de las
 grandes puertas de entrada.
 
-203
-00:09:08,980 --> 00:09:10,630
+201
+00:09:04,060 --> 00:09:05,710
 Pero las rutas cambian.
 
-204
-00:09:10,840 --> 00:09:15,278
+202
+00:09:05,920 --> 00:09:10,358
 Según InSight Crime, los grupos
 latinoamericanos, incluido el PCC,
 
-205
-00:09:15,128 --> 00:09:19,630
+203
+00:09:10,208 --> 00:09:14,710
 están desplazando rutas hacia los
 puertos de Portugal… y de España.
 
-206
-00:09:20,100 --> 00:09:24,001
+204
+00:09:15,180 --> 00:09:19,081
 En Portugal, fiscales brasileños
 han identificado a decenas de
 
-207
-00:09:23,851 --> 00:09:25,030
+205
+00:09:18,931 --> 00:09:20,110
 miembros del PCC.
 
-208
-00:09:25,560 --> 00:09:29,610
+206
+00:09:20,640 --> 00:09:24,690
 Una banda que nació en una cárcel
 de São Paulo… buscando sitio en
 
-209
-00:09:29,460 --> 00:09:30,030
+207
+00:09:24,540 --> 00:09:25,110
 Europa.
 
-210
-00:09:30,960 --> 00:09:35,002
+208
+00:09:26,040 --> 00:09:30,082
 Pero dos días después del asalto,
 el Gobierno boliviano abrió otra
 
-211
-00:09:34,852 --> 00:09:35,710
+209
+00:09:29,932 --> 00:09:30,790
 posibilidad.
 
-212
-00:09:36,140 --> 00:09:40,464
+210
+00:09:31,220 --> 00:09:35,544
 El ministro Oviedo dijo que no
 descarta que el comando no fuera a
 
-213
-00:09:40,314 --> 00:09:42,390
+211
+00:09:35,394 --> 00:09:37,470
 rescatarle… sino a eliminarle.
 
-214
-00:09:42,940 --> 00:09:43,890
+212
+00:09:38,020 --> 00:09:38,970
 ¿Por qué?
 
-215
-00:09:43,940 --> 00:09:45,090
+213
+00:09:39,020 --> 00:09:40,170
 Por lo que él sabe.
 
-216
-00:09:45,500 --> 00:09:49,824
+214
+00:09:40,580 --> 00:09:44,904
 Un hombre que ha movido cargamentos
 para otros sabe nombres, rutas y
 
-217
-00:09:49,674 --> 00:09:50,990
+215
+00:09:44,754 --> 00:09:46,070
 quién paga a quién.
 
-218
-00:09:51,440 --> 00:09:54,510
+216
+00:09:46,520 --> 00:09:49,590
 Y un hombre así, detenido
 y herido, puede hablar.
 
-219
-00:09:54,560 --> 00:09:56,510
+217
+00:09:49,640 --> 00:09:51,590
 Es una hipótesis.
 
-220
-00:09:56,560 --> 00:09:57,670
+218
+00:09:51,640 --> 00:09:52,750
 No está probada.
 
-221
-00:09:57,960 --> 00:10:01,210
+219
+00:09:53,040 --> 00:09:56,290
 Pero si es cierta, el
 mensaje cambia por completo.
 
-222
-00:10:02,140 --> 00:10:04,610
+220
+00:09:57,220 --> 00:09:59,690
 Así que volvamos a la
 pregunta del principio.
 
-223
-00:10:05,140 --> 00:10:08,710
+221
+00:10:00,220 --> 00:10:03,790
 ¿Quién manda a treinta hombres a
 asaltar una clínica en otro país?
 
-224
-00:10:09,020 --> 00:10:10,690
+222
+00:10:04,100 --> 00:10:05,770
 No es la locura de un capo.
 
-225
-00:10:10,840 --> 00:10:12,950
+223
+00:10:05,920 --> 00:10:08,030
 Es la lógica de una red.
 
-226
-00:10:13,260 --> 00:10:17,395
+224
+00:10:08,340 --> 00:10:12,475
 Una facción local, Amigos do Estado,
 que según las autoridades trabaja
 
-227
-00:10:17,245 --> 00:10:19,330
+225
+00:10:12,325 --> 00:10:14,410
 con el PCC y con la red de Marset.
 
-228
-00:10:20,040 --> 00:10:24,589
+226
+00:10:15,120 --> 00:10:19,669
 Un hombre que, para esa red,
 era una pieza: rutas, contactos,
 
-229
-00:10:24,439 --> 00:10:25,310
+227
+00:10:19,519 --> 00:10:20,390
 seguridad.
 
-230
-00:10:25,760 --> 00:10:27,830
+228
+00:10:20,840 --> 00:10:22,910
 Una pieza que había que recuperar.
 
-231
-00:10:27,880 --> 00:10:32,311
+229
+00:10:22,960 --> 00:10:27,391
 O, si la hipótesis del Gobierno
 boliviano es cierta, una pieza que no
 
-232
-00:10:32,161 --> 00:10:34,110
+230
+00:10:27,241 --> 00:10:29,190
 podía caer en manos de nadie.
 
-233
-00:10:34,500 --> 00:10:38,523
+231
+00:10:29,580 --> 00:10:33,603
 Y una organización con estatuto,
 cuotas y departamentos que lleva
 
-234
-00:10:38,373 --> 00:10:40,370
+232
+00:10:33,453 --> 00:10:35,450
 treinta años haciendo lo mismo.
 
-235
-00:10:40,700 --> 00:10:43,030
+233
+00:10:35,780 --> 00:10:38,110
 Convertir la cárcel en una oficina.
 
-236
-00:10:43,560 --> 00:10:46,630
+234
+00:10:38,640 --> 00:10:41,710
 Hoy, el Pablo Escobar de
 Goiás está preso en Brasil.
 
-237
-00:10:47,080 --> 00:10:50,527
+235
+00:10:42,160 --> 00:10:45,607
 En Bolivia, según el comandante
 de la Policía, hay veintitrés
 
-238
-00:10:50,377 --> 00:10:53,230
+236
+00:10:45,457 --> 00:10:48,310
 capturados de los más de
 treinta que participaron.
 
-239
-00:10:53,540 --> 00:10:56,910
+237
+00:10:48,620 --> 00:10:51,990
 Ocho de ellos, en prisión
 preventiva, a la espera de juicio.
 
-240
-00:10:57,320 --> 00:10:58,890
+238
+00:10:52,400 --> 00:10:53,970
 El asalto fracasó.
 
-241
-00:10:59,180 --> 00:11:00,650
+239
+00:10:54,260 --> 00:10:55,730
 El negocio, no.
 
-242
-00:11:01,460 --> 00:11:04,230
+240
+00:10:56,540 --> 00:10:59,310
 Siete policías pararon a
 treinta hombres armados.
 
-243
-00:11:04,620 --> 00:11:07,530
+241
+00:10:59,700 --> 00:11:02,610
 La pregunta es cuántas
 veces más va a hacer falta.
 
-244
-00:11:08,460 --> 00:11:13,612
+242
+00:11:03,540 --> 00:11:08,692
 Y ahora te pregunto a ti: ¿fueron
 a rescatarlo… o a callarlo? Te leo
 
-245
-00:11:13,462 --> 00:11:15,010
+243
+00:11:08,542 --> 00:11:10,090
 en los comentarios.
 
