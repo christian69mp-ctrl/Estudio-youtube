@@ -63,7 +63,7 @@ function ponPunto(q){const v=P(q[0],q[1],U,RT*1.01);if(U>0.5)v.z+=1;punto.positi
 function circulo(lat,lon,rk=500){const o=[],ang=rk/6371;const C=esf(lat,lon,1);const N=new THREE.Vector3(0,1,0);let e1=new THREE.Vector3().crossVectors(N,C);if(e1.length()<1e-6)e1.set(1,0,0);e1.normalize();const e2=new THREE.Vector3().crossVectors(C,e1).normalize();
  for(let k=0;k<=72;k++){const th=2*Math.PI*k/72;const v=C.clone().multiplyScalar(Math.cos(ang)).add(e1.clone().multiplyScalar(Math.sin(ang)*Math.cos(th))).add(e2.clone().multiplyScalar(Math.sin(ang)*Math.sin(th)));o.push([Math.asin(cl(v.y,-1,1))/D2R,Math.atan2(v.x,v.z)/D2R]);}return o;}
 // ---- cámara: globo de frente o mapa entero
-function camara(u,zoom=1,inc=35){const dG=RT*4.2/zoom,dM=RT*7.2/zoom,i=inc*D2R;const g=new THREE.Vector3(0,dG*Math.sin(i),dG*Math.cos(i)),m=new THREE.Vector3(0,0,dM);cam.position.copy(g.lerp(m,sm(u)));cam.lookAt(0,lp(0,0,u),0);}
+function camara(u,zoom=1,inc=35){const dG=RT*4.2/zoom,dM=RT*6.0/zoom,i=inc*D2R;const g=new THREE.Vector3(0,dG*Math.sin(i),dG*Math.cos(i)),m=new THREE.Vector3(0,RT*0.33,dM);cam.position.copy(g.lerp(m,sm(u)));cam.lookAt(0,lp(0,RT*0.33,sm(u)),0);}   // en el mapa, centrado hacia 18°N: cabe el arco al Polo
 // ---- escenas
 const G=gc(MAD,NRT),X=lox(MAD,NRT);let lg=[],lx=[],extra=[],tubo=null,gajos=null,radios=null,fondoHuecos=null;
 function setup(){
