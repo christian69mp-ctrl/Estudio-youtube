@@ -172,11 +172,11 @@
 | 10:36 | Y hay uno, el gnomónico, en el que todas las rutas más cortas salen rectas. | S7 |
 | 10:41 | Es muy antiguo: Tales de Mileto ya lo usaba para dibujar estrellas, hace más de 2.500 años. | S11 |
 | 10:48 | Pero tiene un problema: no puede enseñar ni medio mundo de una vez. | S11 |
-| 10:53 | Pero deforma tanto lo demás que casi nunca se ha usado para los atlas. | S11 |
+| 10:53 | Y deforma tanto lo demás que casi nunca se ha usado para los atlas. | S11 |
 | 10:59 | La única forma de ver la Tierra sin engaño es esta: una bola. | S6 |
 | 11:04 | Bueno, casi. Porque la Tierra ni siquiera es una bola perfecta. | S13 |
 | 11:08 | Está un poco achatada: del centro al ecuador hay unos 21 kilómetros más que del centro al polo. | S13 |
-| 11:15 | Por eso nuestros cálculos usan la forma real de la Tierra, la misma que usan los GPS. | S13, método |
+| 11:15 | Por eso nuestros cálculos usan la forma real de la Tierra: la misma que usan los mapas web. | S13, E1, método · en pantalla: «WGS 84» |
 | 11:22 | Pero para entender por qué los aviones no vuelan en línea recta, basta con la naranja. | — |
 
 ## Cierre
@@ -185,9 +185,9 @@
 |---|---|---|
 | 11:29 | Así que la próxima vez que veas una ruta curva en una pantalla, ya sabes lo que estás viendo. | — |
 | 11:36 | No es un rodeo. Es la línea recta de una bola, dibujada en un papel plano. | C1, S3 |
-| 11:42 | Y ahora, tú: ¿cuál es el viaje más largo que has hecho? ¿Por dónde crees que pasaba la línea más corta? | — |
-| 11:50 | Cuéntamelo en los comentarios. | — |
-| 11:52 | Nos vemos en el próximo vídeo de Jager Explica. | — |
+| 11:43 | Y ahora, tú: ¿cuál es el viaje más largo que has hecho? ¿Por dónde crees que pasaba la línea más corta? | — |
+| 11:51 | Cuéntamelo en los comentarios. | — |
+| 11:53 | Nos vemos en el próximo vídeo de Jager Explica. | — |
 
 ## Resumen de tiempos
 
@@ -200,11 +200,11 @@
 | 4 · Lo que tu mapa esconde | 6:08 | 99 s |
 | 5 · Lo llevas en el bolsillo | 7:48 | 39 s |
 | 6 · Depende de adónde vayas | 8:27 | 81 s |
-| 7 · ¿Existe un mapa perfecto? | 9:49 | 99 s |
+| 7 · ¿Existe un mapa perfecto? | 9:49 | 100 s |
 | Cierre | 11:29 | 27 s |
 
-**Total con voz: 11:56** (1806 palabras, 135 frases, la más larga de 22 palabras).
-Con logo, tarjetas de capítulo (unos 3 s cada una) y pantalla final de 18 s: **unos 12:36**.
+**Total con voz: 11:56** (1807 palabras, 135 frases, la más larga de 22 palabras).
+Con logo, tarjetas de capítulo (unos 3 s cada una) y pantalla final de 18 s: **unos 12:37**.
 
 **Leído en voz alta:** cuando haya voz, se cronometra con la locución real, igual que en el piloto.
 

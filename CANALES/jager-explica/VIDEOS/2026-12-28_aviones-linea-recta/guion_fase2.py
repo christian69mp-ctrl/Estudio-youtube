@@ -144,11 +144,11 @@ B = [
   ("Y hay uno, el gnomónico, en el que todas las rutas más cortas salen rectas.", 'S7'),
   ('Es muy antiguo: Tales de Mileto ya lo usaba para dibujar estrellas, hace más de 2.500 años.', 'S11'),
   ('Pero tiene un problema: no puede enseñar ni medio mundo de una vez.', 'S11'),
-  ("Pero deforma tanto lo demás que casi nunca se ha usado para los atlas.", 'S11'),
+  ("Y deforma tanto lo demás que casi nunca se ha usado para los atlas.", 'S11'),
   ("La única forma de ver la Tierra sin engaño es esta: una bola.", 'S6'),
   ('Bueno, casi. Porque la Tierra ni siquiera es una bola perfecta.', 'S13'),
   ('Está un poco achatada: del centro al ecuador hay unos 21 kilómetros más que del centro al polo.', 'S13'),
-  ('Por eso nuestros cálculos usan la forma real de la Tierra, la misma que usan los GPS.', 'S13, método'),
+  ('Por eso nuestros cálculos usan la forma real de la Tierra: la misma que usan los mapas web.', 'S13, E1, método · en pantalla: «WGS 84»'),
   ('Pero para entender por qué los aviones no vuelan en línea recta, basta con la naranja.', '—'),
  ]),
  ('Cierre', 0.6, [
