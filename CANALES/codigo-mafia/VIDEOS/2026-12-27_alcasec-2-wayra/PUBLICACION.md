@@ -1,6 +1,7 @@
-# Alcasec 2 (WAYRA) · Ficha de publicación · v14 FINAL
-Estado: **listo** (v14 aprobada por Operaciones el 27/12/2026 y enviada a Christian). **No publicar ni programar sin el OK de Christian (D-051, D-058).**
-Archivo: `MONTAJE/SALIDA/alcasec2_CON_VOZ_v14.mp4` · 13:21 · 1080p30 · −14,8 LUFS · vidIQ 16ee890e-ac2b-48fb-8529-dd9147390c41.
+# Alcasec 2 (WAYRA) · Ficha de publicación · v15 FINAL (sin subtítulos grabados)
+Estado: **listo** (v14 aprobada por Operaciones el 27/12/2026; v15 = v14 sin la capa de subtítulos, por decisión de Christian del 28/12). **No publicar ni programar sin el OK de Christian (D-051, D-058).**
+Archivo: `MONTAJE/SALIDA/alcasec2_CON_VOZ_v15_SIN_SUBS.mp4` · 13:21 · 1080p30 · −14,8 LUFS / −2,6 dBTP · vidIQ b26e199a-f439-4e5f-bb37-373f499f521c.
+Subtítulos: **`SUBTITULOS_v15.srt`** (castellano; para subirlo en YouTube Studio › Subtítulos › Subir archivo «con tiempos»). Generado con `srt_desde_voz.py`: texto del guion v2.1 (ortografía del guion, «Estremera») y tiempos reales de la voz palabra a palabra; 230 bloques, ≤ 42 caracteres por línea, ≤ 2 líneas, sin solapes. Los tiempos de capítulo no cambian respecto a la v14.
 
 ## Título (Operaciones, D-053)
 Acusan a ALCASEC de entrar en un puerto desde prisión

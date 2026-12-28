@@ -591,14 +591,14 @@ def final():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', crudo], check=True)
     pre = os.path.join(FIL, 'pre.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', crudo, '-i', os.path.join(SAL, 'mezcla_v10.wav'),
-                    '-vf', f"lut3d={MF.LUT},eq=gamma=1.06:saturation=0.95:contrast=1.04,vignette=PI/5,noise=alls=6:allf=t+u,crop=iw-16:ih-16:x='8+3*sin(t*1.3)':y='8+3*cos(t*1.1)',scale=1920:1080,ass={os.path.join(MF.SAL, 'subs.ass')}",
+                    '-vf', f"lut3d={MF.LUT},eq=gamma=1.06:saturation=0.95:contrast=1.04,vignette=PI/5,noise=alls=6:allf=t+u,crop=iw-16:ih-16:x='8+3*sin(t*1.3)':y='8+3*cos(t*1.1)',scale=1920:1080" + ('' if os.environ.get('SIN_SUBS') else f",ass={os.path.join(MF.SAL, 'subs.ass')}"),
                     '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', '-ar', '48000', '-shortest', pre], check=True)
     # loudnorm en dos pasadas a −14 LUFS / −1,5 dBTP (vídeo copiado)
     m = subprocess.run(['ffmpeg', '-hide_banner', '-i', pre, '-vn', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
     js = json.loads(m[m.rindex('{'):m.rindex('}') + 1])
     af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,"
           "alimiter=limit=0.70:level=false:attack=0.5:release=50")
-    sal = os.path.join(SAL, 'alcasec2_CON_VOZ_v14.mp4')
+    sal = os.path.join(SAL, 'alcasec2_CON_VOZ_v15_SIN_SUBS.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', pre, '-map', '0:v', '-map', '0:a', '-c:v', 'copy', '-af', af, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-movflags', '+faststart', sal], check=True)
     m2 = subprocess.run(['ffmpeg', '-hide_banner', '-i', sal, '-vn', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
     j2 = json.loads(m2[m2.rindex('{'):m2.rindex('}') + 1]); print(sal, 'LUFS', j2['input_i'], 'TP', j2['input_tp'])

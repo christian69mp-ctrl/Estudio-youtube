@@ -371,3 +371,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
   El plano 177, cuyo clip CONT_CERCA_141044 está excluido por marcas, usa el contenedor genérico propio.
 - Por qué: las fotos de Commons no están en Drive y Wikimedia está bloqueada por IP desde aquí. El encargo es entregar el MP4 con voz.
 - Sustituye a: las fuentes ⬇W/⬇P de esas filas en FASE3_GUION_VISUAL.md. Si Christian sube las fotos, se cambian esos planos y se vuelve a renderizar solo esas filas.
+
+### 28/12/2026 · Subtítulos en .srt, no grabados (Christian, vía Operaciones)
+- Qué: los vídeos largos se entregan sin subtítulos quemados; el subtítulo va en un .srt revisado contra la voz final (≤ 42 caracteres por línea, ≤ 2 líneas por bloque) que Christian sube a YouTube.
+- Por qué: los subtítulos grabados chocan con los de YouTube.
+- Sustituye a: los subtítulos ASS grabados en el montaje (v9-v14). Herramienta: `srt_desde_voz.py` (Alcasec 2).

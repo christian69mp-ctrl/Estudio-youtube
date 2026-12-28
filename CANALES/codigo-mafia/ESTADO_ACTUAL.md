@@ -71,3 +71,4 @@ Actualizado: 2026-10-26
   - descripción de 3.411 caracteres, con 13 capítulos reales de la v14, aviso de presunción de inocencia, 6 fuentes enlazadas y créditos;
   - etiquetas y comentario fijado.
   Estado: **listo**. Pendiente: OK de Christian para publicar o programar (él sube y programa) y miniaturas (las genera Christian).
+- 28/12 12:15: Decisión de Christian (vía Operaciones): los vídeos largos van SIN subtítulos grabados, con un .srt que él sube a YouTube. Alcasec 2 **v15** = v14 sin la capa de subtítulos (vidIQ b26e199a-…). `SUBTITULOS_v15.srt`: texto del guion y tiempos reales de la voz (230 bloques, ≤ 42 caracteres, ≤ 2 líneas). PUBLICACION.md actualizada. Versión para programar.

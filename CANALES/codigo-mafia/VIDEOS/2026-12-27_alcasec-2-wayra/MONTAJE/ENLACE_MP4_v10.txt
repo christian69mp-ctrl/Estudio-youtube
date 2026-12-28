@@ -1,3 +1,3 @@
-Alcasec 2 (WAYRA) · v14 · 13:21 · 1080p30 · −14,8 LUFS / −2,6 dBTP
-vidIQ uploadId: 16ee890e-ac2b-48fb-8529-dd9147390c41 (sustituye a v10-v13). Se refresca con vidiq_video_upload uploadId.
-Controles: cruces_titulo_subtitulo.py = 0 · margenes_mapas.py = 0.
+Alcasec 2 (WAYRA) · v15 SIN SUBTÍTULOS GRABADOS · 13:21 · 1080p30 · −14,8 LUFS / −2,6 dBTP
+vidIQ uploadId: b26e199a-f439-4e5f-bb37-373f499f521c (sustituye a v10-v14). Se refresca con vidiq_video_upload uploadId.
+Subtítulos aparte: ../SUBTITULOS_v15.srt

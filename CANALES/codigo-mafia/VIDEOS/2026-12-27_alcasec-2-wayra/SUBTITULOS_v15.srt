@@ -1,0 +1,1073 @@
+1
+00:00:00,100 --> 00:00:03,190
+Desde una celda. Con un móvil escondido.
+
+2
+00:00:03,380 --> 00:00:07,270
+Dentro de un puerto. Eso es lo
+que dice la Policía Nacional.
+
+3
+00:00:07,540 --> 00:00:10,010
+Un preso de la cárcel
+de Estremera, en Madrid,
+
+4
+00:00:10,240 --> 00:00:13,020
+se metía en el sistema
+informático de un puerto español.
+
+5
+00:00:13,060 --> 00:00:17,060
+Y ofrecía ese acceso a
+organizaciones de narcotráfico.
+
+6
+00:00:17,100 --> 00:00:18,770
+No es un preso cualquiera.
+
+7
+00:00:18,860 --> 00:00:22,290
+Es Alcasec. El hacker
+más famoso de España.
+
+8
+00:00:22,560 --> 00:00:24,650
+Hoy vas a entender cómo pudo pasar.
+
+9
+00:00:24,800 --> 00:00:27,960
+Paso a paso. Desde el móvil…
+hasta el puerto.
+
+10
+00:00:28,000 --> 00:00:31,490
+Y por qué, al final, el plan no funcionó.
+
+11
+00:00:34,360 --> 00:00:36,110
+Todo empieza con un número.
+
+12
+00:00:36,520 --> 00:00:40,960
+Veintiocho. Veintiocho presos con
+intoxicación aguda y sobredosis.
+
+13
+00:00:41,000 --> 00:00:42,610
+Entre febrero y marzo.
+
+14
+00:00:42,820 --> 00:00:46,520
+En los módulos cinco y seis de
+la misma prisión: Estremera.
+
+15
+00:00:46,560 --> 00:00:50,690
+La sustancia, según la investigación,
+era un cannabinoide sintético.
+
+16
+00:00:50,900 --> 00:00:53,870
+Muy tóxico. Y muy difícil de detectar.
+
+17
+00:00:54,060 --> 00:00:56,710
+En una cárcel,
+todo lo que entra se revisa.
+
+18
+00:00:56,840 --> 00:00:58,720
+Las visitas. Los paquetes.
+
+19
+00:00:58,760 --> 00:01:02,490
+Las cartas. Y aun así,
+alguien estaba metiendo droga.
+
+20
+00:01:02,680 --> 00:01:05,710
+Según los investigadores,
+entraba en papel impregnado.
+
+21
+00:01:05,840 --> 00:01:09,140
+Folios enviados por correo
+que parecían cartas normales.
+
+22
+00:01:09,180 --> 00:01:12,790
+Y no vamos a explicar cómo se hace,
+porque esto no es un manual.
+
+23
+00:01:13,060 --> 00:01:15,110
+Aquí contamos cómo los pillan.
+
+24
+00:01:15,300 --> 00:01:18,090
+En septiembre, los agentes
+interceptan un envío:
+
+25
+00:01:18,160 --> 00:01:22,070
+cincuenta folios dirigidos a uno de
+los presuntos miembros de la trama.
+
+26
+00:01:22,320 --> 00:01:23,640
+La policía tira del hilo.
+
+27
+00:01:23,680 --> 00:01:26,070
+Y el hilo lleva a una celda.
+
+28
+00:01:26,300 --> 00:01:30,850
+Allí, los funcionarios de la prisión
+encuentran algo que no debería estar ahí.
+
+29
+00:01:31,040 --> 00:01:35,860
+Un teléfono móvil. Encerrar a un hacker y
+que tenga un móvil es como encerrar a un
+
+30
+00:01:35,900 --> 00:01:38,730
+pirómano… y dejarle un
+mechero en la mesilla.
+
+31
+00:01:39,760 --> 00:01:41,720
+Pero la droga no era lo más grave.
+
+32
+00:01:41,760 --> 00:01:45,610
+Porque cuando los agentes miraron
+qué se hacía desde ese móvil,
+
+33
+00:01:45,740 --> 00:01:49,660
+según la investigación, encontraron
+conversaciones con gente de redes de
+
+34
+00:01:49,700 --> 00:01:52,890
+narcotráfico. Y acceso a
+la intranet de un puerto.
+
+35
+00:01:53,200 --> 00:01:56,590
+Para entender cómo se llega hasta ahí,
+hay que volver al principio.
+
+36
+00:01:56,860 --> 00:02:00,510
+Al día en que un chaval de
+dieciocho años se coló en el Estado.
+
+37
+00:02:01,060 --> 00:02:02,790
+Octubre de 2022.
+
+38
+00:02:03,120 --> 00:02:05,630
+José Luis Huertas tiene dieciocho años.
+
+39
+00:02:05,840 --> 00:02:08,430
+En internet le conocen como Alcasec.
+
+40
+00:02:08,600 --> 00:02:12,660
+Según lo publicado, ese mes entra
+en el Punto Neutro Judicial:
+
+41
+00:02:12,700 --> 00:02:16,970
+el sistema que conecta a los juzgados
+con los datos de otras administraciones.
+
+42
+00:02:17,160 --> 00:02:18,810
+Datos de ciudadanos.
+
+43
+00:02:18,900 --> 00:02:23,650
+Datos fiscales. Datos que, en teoría,
+solo puede ver la justicia.
+
+44
+00:02:23,960 --> 00:02:28,240
+Imagínatelo así: es como si alguien se
+colara en la cámara acorazada del Banco de
+
+45
+00:02:28,280 --> 00:02:31,430
+España… y encima dejara
+su firma en la pared.
+
+46
+00:02:31,600 --> 00:02:34,000
+Con dieciocho años. Desde su casa.
+
+47
+00:02:34,040 --> 00:02:37,450
+Y presume. Según los
+titulares de la época,
+
+48
+00:02:37,520 --> 00:02:41,130
+decía tener datos del noventa
+por ciento de los españoles.
+
+49
+00:02:41,260 --> 00:02:45,070
+Nueve de cada diez.
+Probablemente, también los tuyos.
+
+50
+00:02:45,260 --> 00:02:47,190
+¿Y por qué valen tanto unos datos?
+
+51
+00:02:47,560 --> 00:02:52,560
+Con tu nombre, tu DNI, tu dirección y tu
+teléfono se puede pedir un préstamo a tu
+
+52
+00:02:52,600 --> 00:02:56,480
+nombre, suplantarte o mandarte un
+mensaje que parezca de tu banco.
+
+53
+00:02:56,520 --> 00:02:59,990
+En el cibercrimen,
+los datos son la materia prima.
+
+54
+00:03:00,180 --> 00:03:03,050
+Se compran y se venden
+como cualquier mercancía.
+
+55
+00:03:03,160 --> 00:03:07,610
+Y una base de datos con millones de
+personas puede valer una fortuna.
+
+56
+00:03:07,820 --> 00:03:12,020
+Ese mismo año, la prensa le relaciona
+con el ataque a la eléctrica Holaluz:
+
+57
+00:03:12,060 --> 00:03:14,850
+datos de unos treinta
+y siete mil clientes.
+
+58
+00:03:15,020 --> 00:03:17,470
+Y las detenciones empiezan a acumularse.
+
+59
+00:03:17,620 --> 00:03:19,250
+Y con ellas, los carnés.
+
+60
+00:03:19,600 --> 00:03:23,660
+Según El Independiente, la policía le
+atribuye haber registrado decenas de
+
+61
+00:03:23,700 --> 00:03:26,970
+carnés de conducir falsos
+con credenciales reales.
+
+62
+00:03:27,120 --> 00:03:29,690
+Hay gente que suspende
+el práctico tres veces.
+
+63
+00:03:29,960 --> 00:03:34,590
+Y hay gente que, según la policía,
+decide que el examen es opcional.
+
+64
+00:03:34,940 --> 00:03:38,770
+Él mismo ha contado en pódcasts
+otras historias que le dieron fama.
+
+65
+00:03:38,880 --> 00:03:42,650
+Pero lo que importa aquí es lo que
+consta en la prensa y en los juzgados.
+
+66
+00:03:42,920 --> 00:03:45,650
+Y eso estaba a punto de subir de nivel.
+
+67
+00:03:46,200 --> 00:03:49,330
+Mayo de 2025. Audiencia Nacional.
+
+68
+00:03:49,580 --> 00:03:51,280
+Operación Borraska.
+
+69
+00:03:51,320 --> 00:03:55,860
+Según la acusación, una red que robaba y
+vendía datos de organismos públicos y de
+
+70
+00:03:55,900 --> 00:03:59,430
+empresas. Y entre los detenidos,
+junto a Alcasec,
+
+71
+00:03:59,520 --> 00:04:03,130
+un nombre que nadie esperaba:
+Francisco Martínez.
+
+72
+00:04:03,480 --> 00:04:05,990
+El antiguo número dos del
+Ministerio del Interior.
+
+73
+00:04:06,460 --> 00:04:08,700
+El hacker que se coló en
+los sistemas del Estado…
+
+74
+00:04:08,740 --> 00:04:12,650
+y el que fue responsable de la
+seguridad de ese mismo Estado.
+
+75
+00:04:12,880 --> 00:04:16,050
+En la misma causa. No eran los únicos.
+
+76
+00:04:16,260 --> 00:04:20,220
+Según lo publicado, también cayeron
+un youtuber conocido como Valyrio,
+
+77
+00:04:20,260 --> 00:04:24,930
+detenido en Andorra, y otro joven, Adrián
+Molina, que acabó en prisión provisional.
+
+78
+00:04:25,400 --> 00:04:29,530
+Y lo que preocupaba a los investigadores
+no era solo lo que la trama había hecho.
+
+79
+00:04:29,720 --> 00:04:32,250
+Era lo que todavía podía tener guardado.
+
+80
+00:04:32,600 --> 00:04:36,000
+Martínez lo negó: dijo que solo dio
+asesoramiento legal y que creía que
+
+81
+00:04:37,040 --> 00:04:40,470
+Alcasec desarrollaba un buscador
+con inteligencia artificial.
+
+82
+00:04:40,880 --> 00:04:42,790
+Con el tiempo salió en libertad.
+
+83
+00:04:43,000 --> 00:04:47,170
+Según El Independiente, aquella era
+ya la novena detención de Alcasec.
+
+84
+00:04:47,460 --> 00:04:50,490
+La jueza María Tardón le
+envió a prisión provisional.
+
+85
+00:04:50,840 --> 00:04:52,590
+¿El motivo, según lo publicado?
+
+86
+00:04:52,820 --> 00:04:56,610
+Asegurar las bases de datos de la
+trama antes de que desaparecieran.
+
+87
+00:04:56,880 --> 00:04:59,350
+Prisión provisional no es una condena.
+
+88
+00:04:59,400 --> 00:05:01,520
+Es una medida mientras se investiga.
+
+89
+00:05:01,560 --> 00:05:04,770
+Y una de sus razones es evitar
+que el delito se repita.
+
+90
+00:05:05,120 --> 00:05:07,380
+Así que Alcasec entra en Estremera.
+
+91
+00:05:07,420 --> 00:05:09,850
+Sin ordenador. Vigilado.
+
+92
+00:05:10,120 --> 00:05:12,500
+Fuera de juego. Para cualquier otro,
+
+93
+00:05:12,540 --> 00:05:14,870
+la cárcel habría sido
+el final de la historia.
+
+94
+00:05:15,160 --> 00:05:18,650
+Un sitio donde no hay redes,
+ni portátiles, ni conexiones.
+
+95
+00:05:18,820 --> 00:05:21,390
+Donde todo lo que entra se mira dos veces.
+
+96
+00:05:21,820 --> 00:05:26,510
+O eso parecía. Lo que la policía
+describe después es, básicamente,
+
+97
+00:05:26,860 --> 00:05:28,930
+una oficina dentro de una celda.
+
+98
+00:05:29,100 --> 00:05:32,550
+Un móvil. Y desde ese móvil,
+según los investigadores,
+
+99
+00:05:32,840 --> 00:05:35,030
+la red que metía la droga en la prisión.
+
+100
+00:05:35,240 --> 00:05:37,630
+La misma droga que,
+según la investigación,
+
+101
+00:05:37,880 --> 00:05:40,770
+está detrás de esas
+veintiocho intoxicaciones.
+
+102
+00:05:41,260 --> 00:05:43,630
+Cuatro de diciembre de 2026.
+
+103
+00:05:43,860 --> 00:05:45,200
+Operación Wayra.
+
+104
+00:05:45,240 --> 00:05:48,390
+La Policía Nacional, con el
+propio centro penitenciario,
+
+105
+00:05:48,540 --> 00:05:51,100
+entra a detener a alguien
+que ya estaba preso.
+
+106
+00:05:51,140 --> 00:05:53,990
+Siete detenidos en Madrid y en Cantabria.
+
+107
+00:05:54,120 --> 00:05:58,300
+Según lo publicado, cuatro pasan a
+disposición judicial como presuntos
+
+108
+00:05:58,340 --> 00:06:02,350
+autores de organización criminal,
+delitos contra la salud pública,
+
+109
+00:06:02,540 --> 00:06:06,760
+blanqueo de capitales,
+daños informáticos y falsedad documental.
+
+110
+00:06:06,800 --> 00:06:10,890
+Según la prensa, entre los
+detenidos están su madre y su novia.
+
+111
+00:06:10,960 --> 00:06:13,370
+Y un colaborador de un
+programa de televisión,
+
+112
+00:06:13,440 --> 00:06:16,790
+detenido por falsedad
+documental y puesto en libertad.
+
+113
+00:06:17,060 --> 00:06:19,660
+Hasta aquí, droga y una red en la cárcel.
+
+114
+00:06:19,700 --> 00:06:24,530
+Pero la frase que hizo saltar todas
+las alarmas venía al final de la nota.
+
+115
+00:06:25,620 --> 00:06:28,960
+Según la policía, accedía a la
+intranet de un puerto español.
+
+116
+00:06:29,000 --> 00:06:32,860
+Y ofrecía sus servicios a
+organizaciones de narcotráfico.
+
+117
+00:06:32,900 --> 00:06:35,530
+Un preso. Sin salir de su celda.
+
+118
+00:06:35,580 --> 00:06:37,410
+Dentro del sistema de un puerto.
+
+119
+00:06:37,580 --> 00:06:40,330
+Y para entender por
+qué eso da tanto miedo,
+
+120
+00:06:40,480 --> 00:06:43,090
+tienes que saber cómo
+entra la cocaína en Europa.
+
+121
+00:06:43,720 --> 00:06:48,090
+Gran parte de la cocaína que llega a
+Europa viaja escondida en contenedores.
+
+122
+00:06:48,320 --> 00:06:52,430
+Millones de contenedores al año,
+y solo se puede revisar una parte.
+
+123
+00:06:52,820 --> 00:06:56,590
+Para una organización, la pregunta
+del millón es siempre la misma:
+
+124
+00:06:56,960 --> 00:06:59,630
+¿qué contenedor van a mirar… y cuál no?
+
+125
+00:07:00,200 --> 00:07:03,050
+Durante décadas,
+la respuesta costaba dinero.
+
+126
+00:07:03,240 --> 00:07:07,380
+Había que comprar a alguien de dentro:
+un estibador, un transportista,
+
+127
+00:07:07,420 --> 00:07:09,390
+un funcionario. Personas.
+
+128
+00:07:09,760 --> 00:07:12,710
+Que hablan, que se
+arrepienten, que cobran.
+
+129
+00:07:13,040 --> 00:07:15,570
+Lo que plantea este caso es otra cosa.
+
+130
+00:07:15,720 --> 00:07:17,750
+Que no haga falta comprar a nadie.
+
+131
+00:07:17,900 --> 00:07:20,030
+Que baste con entrar en el sistema.
+
+132
+00:07:20,480 --> 00:07:23,910
+Según la investigación citada
+por EFE, la idea era esta:
+
+133
+00:07:24,180 --> 00:07:28,340
+cambiar los datos del conductor encargado
+de retirar un contenedor con mercancía
+
+134
+00:07:28,380 --> 00:07:31,720
+legal. Así, alguien de
+la red podía recogerlo…
+
+135
+00:07:31,760 --> 00:07:34,610
+y sacar la droga antes
+de la entrega final.
+
+136
+00:07:34,960 --> 00:07:38,050
+Dicho de otra forma:
+no movía los contenedores.
+
+137
+00:07:38,160 --> 00:07:40,680
+Movía la información
+sobre los contenedores.
+
+138
+00:07:40,720 --> 00:07:43,990
+Y en un puerto, la información lo es todo.
+
+139
+00:07:44,260 --> 00:07:48,450
+Quién transporta qué, a qué hora,
+por qué puerta sale cada camión.
+
+140
+00:07:48,720 --> 00:07:50,670
+Si alguien puede tocar esos datos,
+
+141
+00:07:50,780 --> 00:07:54,610
+puede intentar que un contenedor
+concreto pase sin llamar la atención.
+
+142
+00:07:55,000 --> 00:07:57,130
+No hace falta un túnel ni una lancha.
+
+143
+00:07:57,280 --> 00:07:59,370
+Basta con una línea en una pantalla.
+
+144
+00:07:59,860 --> 00:08:03,510
+Por eso este caso preocupa tanto
+a los que protegen los puertos:
+
+145
+00:08:03,740 --> 00:08:06,910
+el punto débil ya no es
+solo una persona sobornable.
+
+146
+00:08:07,100 --> 00:08:08,930
+Es un sistema conectado.
+
+147
+00:08:09,420 --> 00:08:12,750
+Y entonces llega la
+pregunta obvia: ¿qué puerto?
+
+148
+00:08:13,060 --> 00:08:14,990
+La nota oficial no lo dice.
+
+149
+00:08:15,060 --> 00:08:17,370
+Solo habla de «un puerto español».
+
+150
+00:08:17,600 --> 00:08:21,780
+Pero fuentes de la investigación
+citadas por la agencia EFE apuntan al de
+
+151
+00:08:21,820 --> 00:08:24,810
+Barcelona. Uno de los
+mayores del Mediterráneo.
+
+152
+00:08:24,980 --> 00:08:28,170
+Que quede claro: eso no
+lo dice la nota oficial,
+
+153
+00:08:28,300 --> 00:08:30,780
+lo dicen fuentes citadas por la prensa.
+
+154
+00:08:30,820 --> 00:08:34,840
+Y si se confirmara, hablaríamos de una
+de las grandes puertas de entrada de
+
+155
+00:08:34,880 --> 00:08:36,690
+mercancías del sur de Europa.
+
+156
+00:08:36,840 --> 00:08:40,260
+Un lugar donde un solo dato
+cambiado, en el sitio adecuado,
+
+157
+00:08:40,300 --> 00:08:43,090
+puede valer más que cualquier soborno.
+
+158
+00:08:43,200 --> 00:08:46,330
+Y hay un episodio que los
+investigadores están analizando.
+
+159
+00:08:46,520 --> 00:08:49,580
+Un contenedor de plátanos
+que salió de Ecuador y que,
+
+160
+00:08:49,620 --> 00:08:54,120
+según la investigación, habría sido
+contaminado con cocaína en Jamaica antes
+
+161
+00:08:54,160 --> 00:08:58,920
+de llegar a Barcelona. Si se confirma,
+el puerto ya no sería una sospecha.
+
+162
+00:08:58,960 --> 00:09:00,490
+Sería una ruta.
+
+163
+00:09:00,680 --> 00:09:03,810
+Y aquí aparece la parte
+que casi nadie ha contado.
+
+164
+00:09:04,320 --> 00:09:07,870
+Según lo publicado,
+la red no solo vendía accesos.
+
+165
+00:09:07,960 --> 00:09:09,570
+También cambiaba dinero.
+
+166
+00:09:09,840 --> 00:09:13,220
+Efectivo de actividades delictivas
+a cambio de criptomonedas,
+
+167
+00:09:13,260 --> 00:09:14,830
+cobrando una comisión.
+
+168
+00:09:15,220 --> 00:09:19,780
+¿Por qué eso importa? Porque el gran
+problema de cualquier negocio ilegal no es
+
+169
+00:09:19,820 --> 00:09:22,290
+ganar dinero. Es poder usarlo.
+
+170
+00:09:22,520 --> 00:09:24,610
+Una bolsa de billetes llama la atención.
+
+171
+00:09:24,920 --> 00:09:26,990
+Una cartera digital, mucho menos.
+
+172
+00:09:27,380 --> 00:09:31,540
+Quien convierte el efectivo en algo que se
+puede mover sin preguntas tiene algo que
+
+173
+00:09:31,580 --> 00:09:33,870
+todas las organizaciones necesitan.
+
+174
+00:09:34,140 --> 00:09:37,250
+Piénsalo un segundo:
+droga dentro de la prisión,
+
+175
+00:09:37,380 --> 00:09:41,110
+acceso a un puerto fuera y un
+servicio de blanqueo en medio.
+
+176
+00:09:41,340 --> 00:09:46,350
+Según la acusación, todo gestionado desde
+una celda de unos pocos metros cuadrados.
+
+177
+00:09:46,620 --> 00:09:50,750
+Y lo que apareció en los registros no
+parece cosa de un chaval con un portátil:
+
+178
+00:09:50,880 --> 00:09:56,970
+más de tres kilos y medio de hachís,
+MDMA, máquinas de envasado, criptoactivos,
+
+179
+00:09:57,120 --> 00:10:00,820
+un coche de alta gama…
+y placas con emblemas policiales.
+
+180
+00:10:00,860 --> 00:10:05,860
+Si la policía tiene razón, Alcasec no era
+el hacker del encapuchado y la pantalla
+
+181
+00:10:05,900 --> 00:10:10,010
+verde. Era un proveedor de
+servicios para el crimen organizado.
+
+182
+00:10:10,320 --> 00:10:12,730
+Y aun así… algo salió mal.
+
+183
+00:10:13,300 --> 00:10:17,230
+Antes de llegar al final, hay que
+ser honestos con lo que no se sabe.
+
+184
+00:10:17,560 --> 00:10:21,570
+Porque esta causa es secreta y hay
+preguntas sin respuesta pública.
+
+185
+00:10:21,840 --> 00:10:26,480
+No sabemos cómo llegó ese móvil a la celda
+de uno de los presos más vigilados de
+
+186
+00:10:26,520 --> 00:10:30,730
+España. Y, según El Independiente,
+ni siquiera era el único:
+
+187
+00:10:30,900 --> 00:10:34,410
+también usaba el teléfono de otro
+recluso de la celda de al lado.
+
+188
+00:10:34,580 --> 00:10:39,290
+No sabemos qué organizaciones, si alguna,
+llegaron a pagar por ese acceso.
+
+189
+00:10:39,440 --> 00:10:42,650
+Y la nota oficial tampoco
+confirma qué puerto era.
+
+190
+00:10:42,820 --> 00:10:47,310
+Ni la investigación ha determinado aún
+si la trama completó otras operaciones.
+
+191
+00:10:47,520 --> 00:10:50,730
+Lo que sí se ha publicado
+es cómo terminó el plan.
+
+192
+00:10:50,920 --> 00:10:53,470
+Y eso es lo más sorprendente de todo.
+
+193
+00:10:54,540 --> 00:10:57,070
+Porque aquí viene el dato
+que cambia la historia.
+
+194
+00:10:57,340 --> 00:11:01,740
+Según El Independiente, los agentes
+consideran real el acceso al sistema de
+
+195
+00:11:01,780 --> 00:11:06,620
+contenedores. Pero el plan se frustró
+antes de que el sistema manipulado llegara
+
+196
+00:11:06,660 --> 00:11:11,620
+a funcionar. Por eso, todavía se desconoce
+de dónde procedía la droga que pretendían
+
+197
+00:11:11,660 --> 00:11:13,170
+introducir por el puerto.
+
+198
+00:11:13,600 --> 00:11:16,550
+El acceso existía. El plan existía.
+
+199
+00:11:16,660 --> 00:11:18,960
+Pero lo pararon antes. Primero,
+
+200
+00:11:19,000 --> 00:11:22,230
+por veintiocho intoxicaciones
+que nadie podía esconder.
+
+201
+00:11:22,480 --> 00:11:26,990
+Después, por un móvil que los funcionarios
+encontraron donde no debía estar.
+
+202
+00:11:27,360 --> 00:11:29,650
+Es la paradoja de toda esta historia.
+
+203
+00:11:29,880 --> 00:11:32,770
+El hacker que según la
+policía se metió en un puerto…
+
+204
+00:11:33,000 --> 00:11:37,770
+cayó por lo más analógico del mundo:
+unos folios y un teléfono escondido.
+
+205
+00:11:38,200 --> 00:11:41,970
+Durante años, su leyenda fue la
+del chaval imposible de pillar:
+
+206
+00:11:42,140 --> 00:11:44,950
+el que entraba donde quería
+y se reía del sistema.
+
+207
+00:11:45,320 --> 00:11:47,170
+Y al final, según la investigación,
+
+208
+00:11:47,520 --> 00:11:50,080
+lo que le delata no es un
+rastro digital perfecto.
+
+209
+00:11:50,120 --> 00:11:54,690
+Son veintiocho personas intoxicadas
+en la enfermería de una cárcel.
+
+210
+00:11:54,900 --> 00:11:59,130
+Veintiocho internos que tomaron algo
+sin saber qué llevaba ni cuánto.
+
+211
+00:11:59,280 --> 00:12:01,890
+Con la droga en papel
+nadie conoce la dosis.
+
+212
+00:12:02,140 --> 00:12:05,230
+Por eso esta investigación
+nunca empezó por un hacker.
+
+213
+00:12:05,440 --> 00:12:07,870
+Empezó porque había gente en peligro.
+
+214
+00:12:08,340 --> 00:12:12,530
+Las leyendas tienen un problema:
+con el tiempo dejan de hacer gracia.
+
+215
+00:12:12,740 --> 00:12:15,050
+Y cuando aparecen una madre detenida,
+
+216
+00:12:15,120 --> 00:12:19,110
+una causa secreta en la Audiencia
+Nacional y un puerto en el expediente,
+
+217
+00:12:19,220 --> 00:12:21,050
+ya no queda nada de leyenda.
+
+218
+00:12:21,180 --> 00:12:22,790
+Queda un caso judicial.
+
+219
+00:12:23,380 --> 00:12:28,040
+Hoy la jueza María Tardón ha abierto una
+nueva investigación por narcotráfico y
+
+220
+00:12:28,080 --> 00:12:29,550
+falsedad documental.
+
+221
+00:12:29,840 --> 00:12:32,070
+Alcasec sigue en prisión provisional.
+
+222
+00:12:32,260 --> 00:12:33,830
+La causa es secreta.
+
+223
+00:12:34,020 --> 00:12:38,670
+Y nadie ha sido juzgado: todo esto son
+acusaciones hasta que haya sentencia.
+
+224
+00:12:39,020 --> 00:12:43,290
+Pero hay una pregunta que esta historia
+deja en el aire, y no es sobre él.
+
+225
+00:12:43,540 --> 00:12:46,240
+Si alguien pudo llegar a
+un puerto desde una celda,
+
+226
+00:12:46,280 --> 00:12:49,650
+¿cuántos sistemas más
+están igual de abiertos?
+
+227
+00:12:50,160 --> 00:12:54,890
+¿Cambiarías cómo se protegen los puertos,
+o crees que esto fue un caso aislado?
+
+228
+00:12:55,200 --> 00:12:58,510
+Te leo en los comentarios.
+Y si quieres ver cómo empezó todo,
+
+229
+00:12:58,600 --> 00:13:01,610
+la droga en folios y la
+detención dentro de la cárcel,
+
+230
+00:13:01,680 --> 00:13:04,710
+tienes nuestro primer vídeo
+de Alcasec aquí mismo.
+
