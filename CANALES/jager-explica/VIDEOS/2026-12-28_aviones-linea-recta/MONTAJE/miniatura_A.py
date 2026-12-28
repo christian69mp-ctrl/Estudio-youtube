@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from pyproj import Geod
 W, H = 1280, 720; S = 3                     # superresolución ×3
 FUENTE = '/home/user/Estudio-youtube/CANALES/jager-explica/MARCA/fuentes/Fredoka-Bold.ttf'
-LON0, LON1, LAT0, LAT1 = -38, 162, 8, 76     # encuadre: de Madrid a Tokio, con el norte de Rusia
+LON0, LON1, LAT0, LAT1 = -38, 162, 9, 78     # encuadre: de Madrid a Tokio, con el norte de Rusia
 def y_m(lat): return math.log(math.tan(math.pi / 4 + math.radians(lat) / 2))
 YA, YB = y_m(LAT1), y_m(LAT0)
 def px(lat, lon): return ((lon - LON0) / (LON1 - LON0) * W * S, (YA - y_m(lat)) / (YA - YB) * H * S)
@@ -40,7 +40,7 @@ for q in (MAD, NRT): chincheta(*px(*q), (230, 40, 40))
 im = im.resize((W, H), Image.LANCZOS); d = ImageDraw.Draw(im)
 def texto(s, xy, tam, col, ancla='la'):
     f = ImageFont.truetype(FUENTE, tam); d.text(xy, s, font=f, fill=col, anchor=ancla, stroke_width=max(6, tam // 11), stroke_fill=(10, 10, 10))
-texto('¿RECTO?', (W * 0.5, H * 0.93), 200, (255, 212, 0), 'ms')
+texto('¿RECTO?', (W * 0.5, H * 0.95), 186, (255, 212, 0), 'ms')
 texto('MADRID', (px(*MAD)[0] / S, px(*MAD)[1] / S + 10), 44, (255, 255, 255), 'ma')
 texto('TOKIO', (px(*NRT)[0] / S, px(*NRT)[1] / S + 10), 44, (255, 255, 255), 'ma')
 im.save(sys.argv[2], quality=92); print('ok', sys.argv[2])

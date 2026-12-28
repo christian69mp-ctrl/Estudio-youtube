@@ -68,3 +68,5 @@ Calculo que **no pasa del 30-35 %** de los ~12 min.
 - **Comparación a tamaño móvil** con los 3 primeros del tablero: `MINIATURAS/COMPARATIVA_movil.jpg`. A se lee de un vistazo (la curva y «¿RECTO?»).
 - **Grabaciones de Christian:** fecha límite el 30/12 a las 14:00. Si no llegan, se sigue con un 30-35 % de material real y se declara en B+.
 - **Puerta B+ frente a Eze Martínez:** con lo público (16:16, presentador a cámara, miniatura «RECTO ✕ CURVO»). Operaciones la cierra con el montaje terminado.
+
+- 28/12 · **A aprobada por Operaciones** con un ajuste: más margen superior al arco. Encuadre 9–78°N (antes 8–76) y «¿RECTO?» a 186 px (antes 200), para que la línea roja siga visible encima del texto. Arco: de 155 a 198 px del borde superior; avión: de 123 a 166 px. **B**: pendiente de la foto de Christian (límite: 30/12 a las 14:00); si no llega, se sale solo con la A.
