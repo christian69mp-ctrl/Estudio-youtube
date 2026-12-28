@@ -46,14 +46,16 @@ G = [
   "En 2002, en la prisión de Wad-Ras, se quita la vida. Nunca fue juzgada.",       # F13 F20
   "Dejó escrito: «Soy inocente porque no he causado la muerte de Helena». Y: «Me voy con la conciencia tranquila».",  # F20
   "Su pareja era otro de los investigados. S.L.",                                  # F13
+  "¿Y dónde estaba él aquella noche? Esa pregunta volverá veinte años después.",     # F20 (coartada, ago 2020)
   "En 2005, el caso se archiva de forma provisional. Por falta de pruebas.",       # F14
+  "¿Cómo se queda sin culpable un crimen así?",
   "Según la familia, quedaron cosas sin hacer.",                                    # F20 atribuido
   "No se buscó ADN ni huellas en los pisos, ni en el coche de Helena.",            # F20
   "Su hermano, Joan, lo resume así:",
   "«La policía decía que no podía seguir investigando si no lo autorizaba el juez. Y el juez, que no lo podía ordenar si la policía no le aportaba nuevas pruebas».",  # F17
   "Pero hay gente que sigue mirando.",
   "Dos estudiantes de periodismo copian el disco duro de su ordenador, con permiso de su hermano.",  # F20
-  "Y encuentran más anónimos.",                                                     # F20
+  "Y encuentran más anónimos. ¿Escritos por quién?",                               # F20
   "En marzo de 2020, con medio país confinado, TV3 emite un capítulo de Crims sobre Helena.",  # F17
   "Joan Jubany lo llama «un revulsivo brutal». A la familia empiezan a llegar informaciones nuevas.",  # F17
   ('S', 0.7),
@@ -69,6 +71,7 @@ G = [
   "Una pericial caligráfica de la policía le atribuye también la letra de las notas.",  # F20
   "En abril de 2022 lo citan a declarar como investigado. Veinte años después de las notas.",  # F20 (23/04/2022)
   "Escribir una nota no es matar. Y X.J. no está acusado: su causa se archivará de forma provisional.",  # F11
+  "Si quieres saber cómo termina este expediente cuando hable el jurado, suscríbete. Aquí lo cerraremos.",  # D-ESTUDIO-076 (única petición)
   "Mientras tanto, la familia sigue empujando. Su abogado, Benet Salellas, pide nuevos análisis de lo que se guardó en 2001.",  # F14 F01
   "Porque hay algo que en 2001 no se podía leer, y que ahora sí: lo que quedó en la ropa de Helena.",  # F03 (métodos no disponibles en 2001)
   "En febrero de 2023 llega el paso decisivo. La causa se reabre contra S.L., al filo de la prescripción.",  # F14 F13
@@ -114,6 +117,7 @@ G = [
   "En noviembre llega el resultado: no es ella. A.E. no está acusada.",              # F18
   "El 28 de noviembre, S.L. se sienta ante la jueza. Se acoge a su derecho a no declarar.",  # F16
   "Sale en prisión provisional, sin fianza.",                                        # F06 F16
+  "Pero no durará. Seis semanas después, todo da la vuelta.",                       # F09 (28/11/2025 → 08/01/2026)
   "Una semana después, la Conselleria de Educación, donde trabajaba como administrativo, lo suspende de empleo y sueldo.",  # F07
   "La Fiscalía alega riesgo de fuga, y que los testigos son «un núcleo muy reducido de personas».",  # F16
   "En diciembre declaran varios testigos. Dos dicen que S.L. vivía de forma habitual en un piso de ese edificio.",  # F08
@@ -131,6 +135,7 @@ G = [
   "Dos: que el ADN pudo llegar por transferencia indirecta. Según elDiario.es, a través de su anterior abogado, que habría tocado la prenda.",  # F12 F15
   "Su abogado pide además que un organismo oficial de acreditación revise el informe de la policía. La jueza lo rechaza.",  # F12 (ENAC)
   "El abogado de la familia, Benet Salellas, lo llama «un planteamiento muy creativo».",  # F15
+  "¿Puede llegar ADN a una prenda sin que nadie la toque directamente? Esa es la pregunta que tendrá que pesar el jurado.",  # F12 F15 (tesis de la defensa)
   "La jueza no archiva. Abre juicio oral.",                                          # F11
   "La acusación sostiene que S.L. dio benzodiacepinas a Helena, la subió a la azotea del edificio donde vivía y la arrojó al vacío.",  # F15
   "Y que pudo no ser el único.",                                                     # F15

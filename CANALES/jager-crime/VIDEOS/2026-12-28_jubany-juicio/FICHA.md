@@ -61,7 +61,7 @@ Estilo: foto real con cámara réflex, grano fino, años 2000, sin aspecto de IA
 
 ## 4. Payoff (D-073)
 - **Contenido:** el jersey, la zona lateral izquierda inferior, el haplotipo Y, qué prueba y qué no (la línea paterna) y el único acusado.
-- **Minuto previsto:** **previsto 6:27 (56 %) la revelación; cap. IV desde 5:53 (51 %) sobre ~11:34**. [PENDIENTE] El minuto exacto se fija con los tiempos reales de la voz (tiempos.json) y se anota aquí antes del montaje.
+- **Minuto previsto:** **previsto 6:44 (56 %) la revelación; cap. IV desde 6:10 (51 %) sobre ~12:04**. [PENDIENTE] El minuto exacto se fija con los tiempos reales de la voz (tiempos.json) y se anota aquí antes del montaje.
 - **Regla:** antes del 50 % no se dice que el ADN coincide ni quién va a juicio. Hasta ahí, «alguien se sentará en el banquillo en 2027».
 
 ## 5. Voz (D-071, igual que el piloto)
@@ -94,3 +94,41 @@ Estilo: foto real con cámara réflex, grano fino, años 2000, sin aspecto de IA
 | Claridad de la historia | Buena, pero anterior al ADN | Buena, pero de 2019-2023 | Única con el tramo 2023-2027 completo → **superior** |
 
 [INTERPRETACIÓN] Superamos en 4-5 de 5 sobre el papel. La comparación vinculante se hace sobre la hoja de contactos final.
+
+## 8. Mapa de retención (D-ESTUDIO-076)
+Tiempos estimados (2,45 palabras/s); se recalculan con la voz real. Regla: ningún tramo de más de 60 s sin re-gancho. **Hueco máximo: 52 s** (7:14 → 8:06, que está ocupado por la explicación del árbol del cromosoma Y, con animación continua).
+
+| t | % | hueco | re-gancho |
+|---|---|---|---|
+| 0:31 | 4 % | +31 s | Y ese ADN prueba una cosa. Pero hay otra que no prueba. |
+| 0:37 | 5 % | +5 s | Al final de este expediente vas a saber exactamente cuál es cada una. |
+| 1:14 | 10 % | +38 s | Y una nota sin firma: «¿Quiénes somos? Te llamaremos.» |
+| 1:32 | 13 % | +18 s | Hace analizar el zumo. Tenía somníferos. |
+| 2:17 | 19 % | +45 s | No lo era. |
+| 2:48 | 23 % | +31 s | ¿Y dónde estaba él aquella noche? Esa pregunta volverá veinte años después. |
+| 2:59 | 25 % | +11 s | ¿Cómo se queda sin culpable un crimen así? |
+| 3:27 | 29 % | +28 s | Pero hay gente que sigue mirando. |
+| 3:36 | 30 % | +9 s | Y encuentran más anónimos. ¿Escritos por quién? |
+| 3:53 | 32 % | +17 s | Pero queda un problema. El reloj. |
+| 4:43 | 39 % | +49 s | Escribir una nota no es matar. Y X.J. no está acusado: su causa se archivará de forma provisional. |
+| 4:50 | 40 % | +8 s | Si quieres saber cómo termina este expediente cuando hable el jurado, suscríbete. Aquí lo cerraremos. |
+| 5:05 | 42 % | +15 s | Porque hay algo que en 2001 no se podía leer, y que ahora sí: lo que quedó en la ropa de Helena. |
+| 5:22 | 45 % | +17 s | ¿El motivo? En el jersey de Helena, guardado desde 2001, hay una mezcla de varios perfiles genéticos. |
+| 6:04 | 50 % | +41 s | Para entender lo que dice, primero hay que ver qué se encontró. Y dónde. |
+| 6:40 | 55 % | +37 s | Y aquí está la respuesta. |
+| 6:44 | 56 % | +3 s | En esa mezcla hay coincidencias con el perfil genético de S.L. |
+| 7:14 | 60 % | +30 s | Y esto es lo que no prueba. |
+| 8:06 | 67 % | +52 s | Pero el jersey guardaba más. |
+| 8:41 | 72 % | +35 s | Pero no durará. Seis semanas después, todo da la vuelta. |
+| 9:27 | 78 % | +46 s | Pero deja escrito que el informe de ADN es incriminatorio. Su peso real se decidirá en el juicio. |
+| 9:35 | 79 % | +8 s | En marzo, otra grieta. La pericial caligráfica descarta que S.L. escribiera parte de los anónimos. |
+| 10:25 | 86 % | +50 s | ¿Puede llegar ADN a una prenda sin que nadie la toque directamente? Esa es la pregunta que tendrá que pesar el jurado. |
+| 10:47 | 89 % | +22 s | Y que pudo no ser el único. |
+| 11:13 | 93 % | +26 s | Allí, un jurado tendrá que responder a la pregunta del principio. |
+| 11:52 | 98 % | +38 s | Si estuvieras en ese jurado, ¿te bastaría el ADN del jersey? Sí o no. Te leo en los comentarios. |
+
+- **Bucles apilados:** «¿qué prueba y qué no?» (0:31 → 7:14) · «¿dónde estaba él?» (2:48 → 4:0x, coartada) · «¿escritos por quién?» (3:36 → 4:3x, X.J.) · «¿quién escribió el resto?» (9:35 → abierto hasta el final) · «¿cómo llegó y cuándo?» (7:2x → juicio de 2027, abierto).
+- **Minuto 1-3:** sin biografía ni aviso legal largo (el aviso es 1 frase + rótulo); el contexto de 2001 entra como respuesta a «¿qué dice este jersey?» a través de las notas.
+- **Suscripción (una sola):** 4:50 (40 %), después del dato de X.J. y ligada a la promesa: «Si quieres saber cómo termina este expediente cuando hable el jurado, suscríbete. Aquí lo cerraremos.» + pantalla final.
+- **Comentarios:** pregunta final de sí/no («¿te bastaría el ADN del jersey?»), fijada como comentario.
+- **Antes de entregar:** hoja de contactos con el segundo exacto de cada posible caída y su arreglo (D-076 §6).
