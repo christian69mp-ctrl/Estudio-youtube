@@ -68,3 +68,9 @@ Demanda medida con la YouTube Data API (22/12, ES, castellano, top 10 por releva
   3. **[PENDIENTE]** Comprobar en la página en vivo las licencias del grabado de 1755 (Commons, Kozak KZ128) y del mapa de la NOAA de 2004. Necesita turno de Wikimedia.
   4. Prohibido usar vídeos de televisión o de turistas de 2004 y caras de víctimas.
   5. Recomprobar la saturación con `competencia.py` antes de abrir el proyecto.
+
+## 28/12/2026 · Dos alternativas al tsunami (regla de Christian: temas nuevos y distintos de los pilotos) · estado: propuesto
+- **A · «Por qué el mar es salado… y los ríos no».** Formato: viaje de un grano de sal. Outliers recientes: x31,9 (11/2025) y x75,2 (08/2026).
+- **B · «Por qué los aviones no vuelan en línea recta (y tu mapa te miente)».** Formato: el mapa contra el globo 3D. 3,71 M con x10,2 (05/2026); tema muy trabajado.
+- Detalle, competencia y descartes (apagón, GPS, hora de Alemania, mareas del Mediterráneo) en `PROPUESTAS_ALTERNATIVAS_2026-12-28.md`. Mi recomendación es B; A es la opción segura.
+- El tsunami (`VIDEOS/2026-12-28_tsunami-espana/`) queda parado con sus 4 fases aprobadas, pendiente de la decisión de Christian.
