@@ -390,3 +390,7 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - **Qué:** fuera los sellos de tinta y las fichas de papel. Ahora son etiquetas sólidas de noticiario y fichas policiales digitales (azul y negro, texto monoespaciado) sobre un fondo de pantalla azul oscuro. Todo el material de archivo lleva el rótulo fijo «IMAGEN ILUSTRATIVA» (30 px). En el gancho de PCC Bolivia (0:14), «reconstrucción con datos» en 4 cuadros (lugar, hora ≈02:30, 32 atacantes según el ministro, 7 policías), sin posiciones inventadas ni cámaras falsas.
 - **Por qué:** separar CM de HP y de Archivos (CLAUDE.md §4) y evitar que el material de archivo se lea como imágenes del suceso.
 - **Sustituye a:** el «expediente» con sellos de FASE3 (PCC Bolivia) y el rótulo «RECREACIÓN» discreto.
+
+## 2026-12-28 — D-ESTUDIO-083 (Christian, vía Operaciones): sin fecha obligatoria
+- **Qué:** «No importa cuando estén listos, si no llegan a tiempo se publicarán cuando estén.» PCC Bolivia deja de estar atado al 01/01 19:00. Prioridad: pasar todas las pruebas, incluido el panel de ≥ 100 espectadores (> 90 %, D-082). No se recorta calidad por plazo.
+- **Sustituye a:** la fecha obligatoria de D-070 (01/01 19:00 y entrega antes del 31/12 12:00).
