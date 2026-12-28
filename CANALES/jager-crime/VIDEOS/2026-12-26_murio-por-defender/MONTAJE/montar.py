@@ -380,6 +380,8 @@ def eventos(L):
     # ---- V · EL PRECIO
     PAL('Estos tres casos los conocemos', [('LOS CONOCEMOS', H_), ('PORQUE ACABARON MAL', R_)], dur=3.6, size=120)
     PAL('Alguien que, en el peor momento', [('NO ESTUVO SOLO', R_)], dur=3.0, size=170)
+    E('hp_calle', 'Hoy, la causa de Valencia', dur=5.0, base='valencia', zooms=[12, 13, 14, 15, 16, 17], zs=[16.2, 17.3],   # v8 final: hueco del cruce = mapa OSM exacto
+      pin='BORRIANA × JOAQUÍN COSTA', titulo='VALÈNCIA · HOY')
     ETQ('Hoy, la causa de Valencia', 'CAUSA ABIERTA · TRES INVESTIGADOS EN PRISIÓN PROVISIONAL', dur=5.0)
     DOC('José Vicente recibirá en febrero', 'val2', ['ha ratificado este viernes el reconocimiento institucional a título póstumo'], 'VALENCIA.ES · NOTA DEL AYUNTAMIENTO · 11/12/2026', hasta='Ignacio tiene su Gran Cruz')
     DOC('Ignacio tiene su Gran Cruz', 'boe', ['titulo'], 'BOE NÚM. 138 · 10/06/2017 · BOE-A-2017-6597', hasta='Y Jesús Neira tuvo', ancho=1500)
