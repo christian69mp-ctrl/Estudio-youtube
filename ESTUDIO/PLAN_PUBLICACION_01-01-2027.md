@@ -1,3 +1,5 @@
+> **28/12/2026 · CAMBIO (D-ESTUDIO-069):** esta PRIMERA TANDA se sube **HOY, LUNES 28/12, a las 19:00**, no el 01/01. Código Mafia entra con **Redsys** en lugar de Alcasec (decisión de Christian). El 01/01 a las 19:00 sale la SEGUNDA tanda.
+
 # Plan de publicación · viernes 01/01/2027 · 19:00 (Madrid)
 Aprobado por Christian el 28/12/2026 («Si con estrategia»). Christian sube y programa todo (D-ESTUDIO-051). Nada antes del 01/01 y nada el 31/12.
 

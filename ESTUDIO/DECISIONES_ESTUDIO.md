@@ -556,3 +556,10 @@
   - Tema 1: es el más reciente, tiene más de 1,5 M de visualizaciones en piezas cortas en 3 semanas, no hay ningún documental largo en español, encaja con la promesa del canal y el canal no lo tiene hecho.
   - Tema 2: el personaje tiene una demanda enorme y el ángulo de estructura (el reparto en plazas) no está hecho.
 - **Condición:** si el tema 1 no pasa la puerta B+ antes del 31/12 a las 14:00, no sale el viernes.
+
+## D-ESTUDIO-069 · 28/12/2026 · Primera tanda HOY a las 19:00 y segunda tanda el viernes 01/01 a las 19:00
+- **Qué:** Christian:
+  - «La primera tanda… la subo hoy a las 7 todos»: los 5 pilotos (Explica, Aviación, HP, Archivos y Stickman) más **Redsys** (CM) en lugar de Alcasec.
+  - «La otra el viernes a las 7»: la segunda tanda, un vídeo nuevo por canal.
+  - «Que no se haga nada sin mi permiso»: ningún tema de la segunda tanda se produce ni gasta créditos hasta su OK, tema a tema. «Primero hacemos la segunda y ya veremos la tercera»: no se planifica una tercera tanda.
+- **Sustituye a:** la fecha 01/01 de D-ESTUDIO-065 para los pilotos. El encargo de CM (D-068) queda como **propuesta** para la segunda tanda, pendiente de su OK.
