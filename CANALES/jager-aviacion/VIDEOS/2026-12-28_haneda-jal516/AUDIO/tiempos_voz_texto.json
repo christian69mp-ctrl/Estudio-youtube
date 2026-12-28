@@ -608,5 +608,15 @@
   "bloque": "H04a",
   "a0": 15.1,
   "a1": 18.88
+ },
+ "En el Dash 8 mueren cinco de los seis tripulantes.": {
+  "bloque": "H03",
+  "a0": 19.4,
+  "a1": 22.55
+ },
+ "El comandante sale por la escotilla superior, con quemaduras graves.": {
+  "bloque": "H03",
+  "a0": 22.75,
+  "a1": 26.22
  }
 }

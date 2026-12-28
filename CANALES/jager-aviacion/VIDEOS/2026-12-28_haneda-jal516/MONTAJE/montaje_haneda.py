@@ -33,7 +33,7 @@ FUENTE_DOC = 'Fuente: Informe CIAIAC IN-001/2024'
 FOTOS = {'CDP': 'f2576889_noche', 'CV': 'f1669254', 'PAS': 'f3274568', 'CK': 'f5706266', 'P737': 'f562590', 'AIS': 'f2171956',
          'CAB': 'f4936557', 'GAL': 'f64383', 'BAR': 'f2872910', 'T12': 'f3482242', 'PIL2': 'f2671082', 'PAX1': 'f2594469', 'PAX2': 'f698539', 'PAX3': 'f612508', 'VEN2': 'f4252410'}
 VIDEOS = {'RWY': 'v396019', 'RWY2': 'v131432', 'APT': 'v255761', 'TOK': 'v213815', 'TOKT': 'v211067', 'VENT': 'v10834', 'FUEGO': 'v21531', 'FUEGO2': 'v200715', 'HUMO': 'v3068', 'HUMO2': 'v36098', 'CKN': 'v242', 'SKY': 'v256109', 'LUNA': 'v365284', 'OVH': 'v83156'}
-VID_ENC = {'RWY': ((0.5, 0.78, 1.9), (0.5, 0.74, 2.1)), 'RWY2': ((0.78, 0.62, 1.9), (0.74, 0.6, 2.05)), 'TOKT': ((0.5, 0.5, 1.0), (0.5, 0.45, 1.08))}
+VID_ENC = {'RWY': ((0.5, 0.78, 1.9), (0.5, 0.74, 2.1)), 'RWY2': ((0.84, 0.62, 2.1), (0.82, 0.6, 2.2)), 'TOKT': ((0.5, 0.5, 1.0), (0.5, 0.45, 1.08))}
 # encuadres fijos para fotos que lo necesitan (BAR: recorte sin aviones con librea; CAB: vertical)
 ENC_FIJO = {'PAX3': ((0.3, 0.15, 2.0), (0.36, 0.17, 2.1)),   # solo los compartimentos: fuera la pegatina «A320-200» y la cara del tripulante
             'BAR': ((0.5, 0.28, 1.6), (0.55, 0.27, 1.75)), 'CAB': ((0.5, 0.62, 1.0), (0.5, 0.6, 1.15)),
@@ -928,6 +928,20 @@ def g_plano(clave, txt, camara=True):
     return f
 
 
+def g_plq():
+    base = g_plano('PL1', '', camara=False)
+
+    def f(u, t):
+        a = base(1.0, t)
+        im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert('RGBA'); d = ImageDraw.Draw(im)
+        x = W / 2 + (PUERTAS_X['4'] - W / 2) * 1.17; y = H / 2 + (PY1 - H * 0.52) * 1.17
+        k = 0.6 + 0.4 * math.sin(t * 9) ** 2
+        d.rectangle([x - 36, y - 18, x + 36, y + 18], fill=(int(AMB[0] * k), int(AMB[1] * k), int(AMB[2] * k), 255))
+        glow_texto(im, (x, y + 70), '?', 150, AMB, FM, blur=10)
+        return np.asarray(im.convert('RGB')).astype(np.float32)
+    return f
+
+
 def g_reloj(txt):
     def f(u, t):
         im = Image.fromarray(np.clip(E.fondo_noche(), 0, 255).astype(np.uint8)).convert('RGBA'); d = ImageDraw.Draw(im)
@@ -1286,7 +1300,7 @@ def efecto(n, img, t, d):
 
 FILA_IMG = {i: r[2] for i, r in enumerate(PL.P, 1)}
 SIN_RELOJ = {i for i, r in enumerate(PL.P, 1) if r[1].startswith('Si te está gustando')}   # la suscripción no lleva reloj del relato
-IMPACTO = {i for i, r in enumerate(PL.P, 1) if r[1].startswith('Un segundo después choca')}
+IMPACTO = set()      # v2.0: sin destello ni temblor en el choque (respeto por las 5 víctimas)
 CONGELA = {i for i, r in enumerate(PL.P, 1) if r[1].startswith('Nadie se lo ordena')}
 CAPA_HUMO = {i for i, r in enumerate(PL.P, 1) if r[1].startswith(('Empieza justo al pararse', 'Los pasajeros de atrás esperan', 'En la cabina de pasajeros, desde el suelo'))} | \
             {i for i, r in enumerate(PL.P, 1) if r[2] == 'RELOJ' and r[3] == 'FF'}
@@ -1312,6 +1326,8 @@ def fuente_fila(f, tomas_previas, n_toma_ini, t_en_toma, dur_toma):
         return src_jtsb(k, n_toma_ini), False
     if k == 'PLR':
         return g_plano('PL1', '5 INUTILIZABLES POR EL FUEGO', camara=False), True
+    if k == 'PLQ':
+        return g_plq(), True
     if k.startswith('PL'):
         return g_plano(k, txt), True
     if k == 'RELOJ':
@@ -1569,6 +1585,9 @@ def componer_audio(total, F):
                 x = x[-s0:]; s0 = 0
             e = min(n, s0 + len(x)); a[s0:e] += x[:e - s0]
     mus = musica(total, F)
+    for f in F:                                   # v2.0: 1 s de silencio (sin música ni efectos) tras «mueren cinco»
+        if f['voz'].startswith('En el Dash 8 mueren cinco'):
+            i0 = int((f['t'] + f['clip']) * SR); i1 = int((f['t'] + f['dur']) * SR); a[i0:i1] = 0; mus[i0:i1] = 0
     for f in F:                                   # biblia: 1,5 s de silencio antes del choque (la voz sigue)
         if f['voz'].startswith('Un segundo después choca'):
             i1 = int(f['t'] * SR); i0 = max(0, i1 - int(1.5 * SR)); rampa = np.linspace(1, 0, min(int(0.15 * SR), i1 - i0))

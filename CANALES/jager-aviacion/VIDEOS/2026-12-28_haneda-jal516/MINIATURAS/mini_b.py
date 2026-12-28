@@ -1,4 +1,4 @@
-"""Miniatura B de Haneda: plano propio de las 8 puertas (5 rojas con X, 3 verdes) + «5 NO SE ABRÍAN». 1280x720."""
+"""Miniatura B de Haneda: plano propio de las 8 puertas (5 rojas con X, 3 verdes) + «5 INUTILIZABLES» (JTSB: «各担当ドアを脱出に使用できないと判断», p. 135). 1280x720."""
 import math, numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 F='/home/user/Estudio-youtube/ESTUDIO/herramientas/video/fuentes/BarlowCondensed-ExtraBold.ttf'
@@ -40,10 +40,10 @@ for lado in 'LR':
             d.rectangle([x-26*S,y-12*S,x+26*S,y+12*S],fill=c)
         t=f'{lado}{n}'; w=d.textlength(t,font=fo); d.text((x-w/2,(y+22*S) if lado=='L' else (y-60*S)),t,font=fo,fill=c)
 # texto enorme
-ft=ImageFont.truetype(F,175*S); t1='5 NO SE ABRÍAN'
+ft=ImageFont.truetype(F,175*S); t1='5 INUTILIZABLES'
 w=d.textlength(t1,font=ft); x=(W*S-w)/2; y=18*S
 sh=Image.new('RGBA',im.size); ImageDraw.Draw(sh).text((x+8*S,y+10*S),t1,font=ft,fill=(0,0,0,220)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6*S))); d=ImageDraw.Draw(im)
-d.text((x,y),'5',font=ft,fill=(255,60,50)); w5=d.textlength('5 ',font=ft); d.text((x+w5,y),'NO SE ABRÍAN',font=ft,fill=(255,255,255))
+d.text((x,y),'5',font=ft,fill=(255,60,50)); w5=d.textlength('5 ',font=ft); d.text((x+w5,y),'INUTILIZABLES',font=ft,fill=(255,255,255))
 im=im.convert('RGB').resize((W,H),Image.LANCZOS); im.save('B_5_NO_SE_ABRIAN.jpg',quality=93)
 im.resize((320,180),Image.LANCZOS).save('B_movil.jpg')
 print('ok')
