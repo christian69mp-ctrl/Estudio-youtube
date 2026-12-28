@@ -412,7 +412,7 @@ PLAN = {
     170: [Gx(lambda u: G.mapa(u, MAPA_SA, MAPA_BO, etiquetas=[('BOLIVIA', -64.5, -16.5, G.AM)]))],
     171: [C('PUERTO')],
     172: [C('PUERTO', ov=[cita('Ningún grupo, ni la Ndrangheta ni los clanes balcánicos, puede sacar cocaína de Brasil sin el PCC', 'Portavoz de Europol, citado por The Conversation')])],
-    173: [C('PUERTO', ov=[chip(None, 'Ni la mafia calabresa')])], 174: [C('PUERTO')], 175: [C('PUERTO', ov=[sel('LA PUERTA DE SALIDA', G.AM), chip(None, 'Más de la mitad de la cocaína que sale de Brasil hacia Europa', 'Según The Economist (2023)', y=860)])],
+    173: [C('PUERTO', ov=[chip(None, 'Ni la mafia calabresa')])], 174: [C('PUERTO')], 175: [C('PUERTO', ov=[sel('LA PUERTA DE SALIDA', G.AM)])],
     176: [Gx(lambda u: G.mapa(u, MAPA_SA, MAPA_BO), ov=[lambda i, u: G.capitulo(i, u, 6, 'POR QUÉ BOLIVIA')])],
     177: [Gx(lambda u: G.mapa(u, MAPA_BO, MAPA_BO, etiquetas=[('BOLIVIA', -64.5, -16.5, G.AM)]))],
     178: [Gx(lambda u: G.mapa(u, MAPA_BO, MAPA_BO, frontera=([(-69.5, -11), (-65.4, -9.8), (-61.5, -13.5), (-60.2, -15.1), (-58.2, -16.3), (-57.7, -19.0)], 0.1, 0.8), etiquetas=[('+3.000 KM DE FRONTERA', -60.5, -14.2, G.AM)])), C('SELVA')],

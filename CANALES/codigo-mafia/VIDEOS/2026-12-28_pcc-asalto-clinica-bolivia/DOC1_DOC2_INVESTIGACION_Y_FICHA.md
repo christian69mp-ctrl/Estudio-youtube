@@ -176,7 +176,8 @@ Las fuentes primarias están en Wikipedia como índice; todo va atribuido.
 → **Guion:** solo la cifra anual, atribuida.
 
 **Exportación a Europa:**
-- según The Economist (2023), controla **más de la mitad** de la cocaína que sale de Brasil hacia Europa;
+- según The Economist (2023), controla **más de la mitad** de la cocaína que sale de Brasil hacia Europa [PENDIENTE · 28/12: no he podido leer el artículo (economist.com bloqueado, mercopress no resuelve). Las fuentes secundarias atribuyen la cifra al fiscal Lincoln Gakiya y no coinciden en la formulación: «more than 50% of Brazil's drug exports» o «more than 50 percent of Brazil's drug exports to Europe». No se usa como cita de The Economist];
+- **Decisión v10 (28/12):** no puedo leer la fuente (economist.com, mercopress.com y dialogo-americas.com no son accesibles desde aquí), así que se cortan de la voz las frases 174-175 («El PCC no solo vende droga. Controla la puerta de salida.») y su rótulo. «Bolivia es uno de ellos.» enlaza directamente con «Ahora vuelve a mirar el mapa.».
 - un portavoz de Europol, citado por The Conversation: **«ningún grupo, ni la 'Ndrangheta ni los clanes balcánicos, puede sacar cocaína de Brasil sin el PCC»**. Es una cita indirecta [PENDIENTE confirmar en una publicación de Europol].
 - Puerto clave: **Santos**.
 

@@ -13,7 +13,7 @@ NUEVAS = {'N1': ('AUDIO/n1_pregunta_abierta.mp3', 'Pero hay una pregunta que, de
           'N3': ('AUDIO/n3_suscripcion.mp3', 'Si te gusta entender cómo funcionan estas redes por dentro, suscríbete: aquí no contamos titulares, contamos el mecanismo.', '4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)'),
           'N4': ('AUDIO/n4_pregunta_final.mp3', 'Y ahora te pregunto a ti: ¿fueron a rescatarlo… o a callarlo? Te leo en los comentarios.', '13:00 · CIERRE (≤20 s)')}
 ORDEN = list(range(1, 18)) + ['N4b'] + list(range(26, 66)) + ['N1'] + list(range(72, 89)) + [98] + list(range(99, 129)) + list(range(129, 181)) + ['N2'] + list(range(67, 72)) + list(range(181, 191)) + ['N3'] + list(range(191, 203)) + list(range(89, 98)) + list(range(203, 220)) + ['N4']
-FUERA = {5, 115, 129, 151, 152, 153, 154, 155, 156, 157, 158, 159, 171, 172, 173, 181, 199, 200, 201}
+FUERA = {5, 115, 129, 151, 152, 153, 154, 155, 156, 157, 158, 159, 171, 172, 173, 174, 175, 181, 199, 200, 201}   # 174-175: «controla la puerta de salida», sin fuente primaria comprobada (28/12)
 ORDEN = [o for o in ORDEN if o not in FUERA]
 RECORTE = {186: (1.47, 'Hasta el trece de marzo.')}
 INICIO = {83: (1.61, 'Bolivia no se arriesga.')}   # recorte del principio: segundos que se quitan
