@@ -1,359 +1,347 @@
 {
  "0_gancho": {
   "capitulo": "GANCHO",
-  "dur": 30.38,
+  "dur": 32.43,
   "sr": 44100,
   "frases": [
    {
     "i": 0,
-    "txt": "Este jersey se guardó en diciembre de 2001.",
+    "txt": "Este jersey lleva veinticinco años guardado.",
     "ini": 0.0,
-    "fin": 2.58,
+    "fin": 2.64,
     "pausa_previa": 0.0
    },
    {
     "i": 1,
-    "txt": "Veinticinco años después, puede decidir un juicio por asesinato.",
-    "ini": 3.06,
-    "fin": 6.91,
+    "txt": "Lo llevaba Helena Jubany la noche en que la mataron.",
+    "ini": 3.12,
+    "fin": 6.25,
     "pausa_previa": 0.0
    },
    {
     "i": 2,
-    "txt": "Lo llevaba Helena Jubany la noche en que la mataron.",
-    "ini": 7.39,
-    "fin": 10.52,
+    "txt": "Y ahora puede decidir un juicio por asesinato.",
+    "ini": 6.73,
+    "fin": 9.49,
     "pausa_previa": 0.0
    },
    {
     "i": 3,
-    "txt": "Su caso se archivó. Y estuvo a punto de prescribir.",
-    "ini": 11.0,
-    "fin": 14.06,
+    "txt": "Antes de morir, recibió dos regalos anónimos. El segundo llevaba somníferos.",
+    "ini": 9.97,
+    "fin": 14.54,
     "pausa_previa": 0.0
    },
    {
     "i": 4,
-    "txt": "Pero en este jersey apareció un ADN.",
-    "ini": 14.76,
-    "fin": 16.92,
+    "txt": "En este jersey apareció ADN de varón.",
+    "ini": 15.24,
+    "fin": 17.46,
     "pausa_previa": 0.7
    },
    {
     "i": 5,
-    "txt": "Y ese ADN prueba una cosa. Pero hay otra que no prueba.",
-    "ini": 17.4,
-    "fin": 20.71,
+    "txt": "Y una de las pruebas no señala a un hombre. Señala a los varones de una misma familia.",
+    "ini": 17.94,
+    "fin": 23.11,
     "pausa_previa": 0.0
    },
    {
     "i": 6,
-    "txt": "En septiembre de 2027, un jurado tendrá que decidir cuál pesa más.",
-    "ini": 21.19,
-    "fin": 25.16,
+    "txt": "En septiembre de 2027, un jurado tendrá que decidir si eso basta.",
+    "ini": 23.59,
+    "fin": 27.5,
     "pausa_previa": 0.0
    },
    {
     "i": 7,
-    "txt": "Al final de este expediente vas a saber exactamente qué es cada cosa.",
-    "ini": 25.64,
-    "fin": 29.78,
+    "txt": "Al final sabrás qué dice ese jersey… y lo que nunca podrá decir.",
+    "ini": 27.98,
+    "fin": 31.83,
     "pausa_previa": 0.0
    }
   ],
-  "marcas": [
-   {
-    "tipo": "L",
-    "valor": 1.4,
-    "antes_de": 8
-   }
-  ],
+  "marcas": [],
   "guia": true
  },
  "1_notas": {
   "capitulo": "I · LAS NOTAS",
-  "dur": 82.18,
+  "dur": 100.24,
   "sr": 44100,
   "frases": [
    {
     "i": 8,
-    "txt": "Hay un acusado, S.L., y no hay sentencia: es inocente mientras no se demuestre lo contrario.",
+    "txt": "17 de septiembre de 2001. Sabadell. En la puerta de su casa, Helena encuentra una botella de horchata.",
     "ini": 0.0,
-    "fin": 5.53,
+    "fin": 6.13,
     "pausa_previa": 0.0
    },
    {
     "i": 9,
-    "txt": "Otoño de 2001. Helena tiene veintisiete años, es bibliotecaria y lleva pocos meses viviendo en Sabadell.",
-    "ini": 6.01,
-    "fin": 12.26,
+    "txt": "Antes de seguir: hay una persona acusada y no hay sentencia. Es inocente mientras no se demuestre lo contrario.",
+    "ini": 6.61,
+    "fin": 13.28,
     "pausa_previa": 0.0
    },
    {
     "i": 10,
-    "txt": "Le gusta la montaña. Se ha apuntado a la Unió Excursionista de Sabadell.",
-    "ini": 12.74,
-    "fin": 17.07,
+    "txt": "Le encantaba la horchata. Y en Sabadell, donde llevaba pocos meses, casi nadie lo sabía.",
+    "ini": 13.76,
+    "fin": 19.05,
     "pausa_previa": 0.0
    },
    {
     "i": 11,
-    "txt": "El 17 de septiembre recibe una botella de horchata. Le encantaba, y en Sabadell casi nadie lo sabía.",
-    "ini": 17.55,
-    "fin": 23.56,
+    "txt": "Con ella, una nota sin firma: «¿Quiénes somos? Te llamaremos.»",
+    "ini": 19.53,
+    "fin": 23.25,
     "pausa_previa": 0.0
    },
    {
     "i": 12,
-    "txt": "Y una nota sin firma: «¿Quiénes somos? Te llamaremos.»",
-    "ini": 24.04,
-    "fin": 27.28,
+    "txt": "Helena tiene veintisiete años, es bibliotecaria y se ha apuntado a un club de montaña: la Unió Excursionista de Sabadell.",
+    "ini": 23.73,
+    "fin": 31.01,
     "pausa_previa": 0.0
    },
    {
     "i": 13,
     "txt": "El 9 de octubre llega otra. Esta vez, con un zumo de melocotón.",
-    "ini": 27.76,
-    "fin": 31.55,
+    "ini": 31.49,
+    "fin": 35.27,
     "pausa_previa": 0.0
    },
    {
     "i": 14,
-    "txt": "Se lo bebe en el trabajo.",
-    "ini": 32.03,
-    "fin": 33.53,
+    "txt": "La nota le pide que no les haga «un feo». Que se lo beba.",
+    "ini": 35.75,
+    "fin": 39.18,
     "pausa_previa": 0.0
    },
    {
     "i": 15,
-    "txt": "Según contó después su hermano, se quedó atontada, dormida. Sin poder coger el coche.",
-    "ini": 34.01,
-    "fin": 39.12,
+    "txt": "Se lo bebe en el trabajo.",
+    "ini": 39.66,
+    "fin": 41.16,
     "pausa_previa": 0.0
    },
    {
     "i": 16,
-    "txt": "Hace analizar el zumo. Tenía somníferos.",
-    "ini": 39.6,
-    "fin": 42.0,
+    "txt": "Según contó después su hermano, se quedó atontada, dormida. Sin poder coger el coche.",
+    "ini": 41.64,
+    "fin": 46.75,
     "pausa_previa": 0.0
    },
    {
     "i": 17,
-    "txt": "Una de las notas decía: «Nos gustaría mucho volver a coincidir en una excursión de la UES».",
-    "ini": 42.48,
-    "fin": 47.95,
+    "txt": "Hace analizar el zumo. Tenía somníferos.",
+    "ini": 47.23,
+    "fin": 49.63,
     "pausa_previa": 0.0
    },
    {
     "i": 18,
-    "txt": "Para los investigadores, quien las escribía solo podía salir de su entorno.",
-    "ini": 48.43,
-    "fin": 52.94,
+    "txt": "Una de las notas decía: «Nos gustaría mucho volver a coincidir en una excursión de la UES».",
+    "ini": 50.11,
+    "fin": 55.58,
     "pausa_previa": 0.0
    },
    {
     "i": 19,
-    "txt": "Y más tarde las leerían como algo peor: pruebas. Para calcular la dosis.",
-    "ini": 53.42,
-    "fin": 57.74,
+    "txt": "Y la misma nota prometía: «A la tercera te destaparemos el misterio».",
+    "ini": 56.06,
+    "fin": 60.21,
     "pausa_previa": 0.0
    },
    {
     "i": 20,
-    "txt": "El viernes 30 de noviembre, Helena desaparece.",
-    "ini": 58.44,
-    "fin": 61.21,
+    "txt": "Quien las escribía conocía sus gustos. Y su club de montaña.",
+    "ini": 60.91,
+    "fin": 64.51,
     "pausa_previa": 0.7
    },
    {
     "i": 21,
-    "txt": "La madrugada del 2 de diciembre la encuentran en el patio interior de un edificio de Sabadell.",
-    "ini": 61.69,
-    "fin": 67.34,
+    "txt": "Más tarde, los investigadores leerían esos regalos como algo peor: pruebas. Para calcular la dosis.",
+    "ini": 64.99,
+    "fin": 70.94,
     "pausa_previa": 0.0
    },
    {
     "i": 22,
-    "txt": "Había caído desde la azotea.",
-    "ini": 67.82,
-    "fin": 69.5,
-    "pausa_previa": 0.0
+    "txt": "Siete semanas después, el viernes 30 de noviembre, Helena no va a trabajar.",
+    "ini": 71.64,
+    "fin": 76.15,
+    "pausa_previa": 0.7
    },
    {
     "i": 23,
-    "txt": "La autopsia encuentra benzodiacepinas en una cantidad muy alta.",
-    "ini": 69.98,
-    "fin": 73.77,
+    "txt": "Al día siguiente había quedado con su padre. No se presenta.",
+    "ini": 76.63,
+    "fin": 80.24,
     "pausa_previa": 0.0
    },
    {
     "i": 24,
-    "txt": "Estaba viva cuando cayó. Pero no podía defenderse.",
-    "ini": 74.25,
-    "fin": 77.25,
+    "txt": "El 2 de diciembre la encuentran en el patio interior de un edificio de Sabadell.",
+    "ini": 80.72,
+    "fin": 85.52,
     "pausa_previa": 0.0
    },
    {
     "i": 25,
-    "txt": "Quien lo hizo quiso que pareciera un suicidio.",
-    "ini": 77.73,
-    "fin": 80.5,
+    "txt": "Había caído desde la azotea.",
+    "ini": 86.0,
+    "fin": 87.69,
     "pausa_previa": 0.0
    },
    {
     "i": 26,
-    "txt": "No lo era.",
-    "ini": 80.98,
-    "fin": 81.58,
+    "txt": "La autopsia encuentra benzodiacepinas en una cantidad muy alta.",
+    "ini": 88.17,
+    "fin": 91.95,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 27,
+    "txt": "Estaba viva cuando cayó, y no podía defenderse.",
+    "ini": 92.43,
+    "fin": 95.26,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 28,
+    "txt": "Para los investigadores, alguien quiso que pareciera un suicidio.",
+    "ini": 95.74,
+    "fin": 99.64,
     "pausa_previa": 0.0
    }
   ],
-  "marcas": [
-   {
-    "tipo": "C",
-    "valor": "I",
-    "antes_de": 8
-   }
-  ],
+  "marcas": [],
   "guia": true
  },
  "2_muro": {
   "capitulo": "II · EL MURO",
-  "dur": 91.13,
+  "dur": 85.54,
   "sr": 44100,
   "frases": [
    {
-    "i": 27,
+    "i": 29,
     "txt": "La investigación se centra en el grupo excursionista. Hay cuatro sospechosos.",
     "ini": 0.0,
     "fin": 4.63,
     "pausa_previa": 0.0
    },
    {
-    "i": 28,
+    "i": 30,
     "txt": "Una de ellos, Montserrat Careta, amiga de Helena, ingresa en prisión preventiva.",
     "ini": 5.11,
     "fin": 9.92,
     "pausa_previa": 0.0
    },
    {
-    "i": 29,
-    "txt": "En 2002, en la prisión de Wad-Ras, se quita la vida. Nunca fue juzgada.",
-    "ini": 10.4,
-    "fin": 14.66,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 30,
-    "txt": "Dejó escrito: «Soy inocente porque no he causado la muerte de Helena». Y: «Me voy con la conciencia tranquila».",
-    "ini": 15.14,
-    "fin": 21.81,
-    "pausa_previa": 0.0
-   },
-   {
     "i": 31,
-    "txt": "Su pareja era otro de los investigados. S.L.",
-    "ini": 22.29,
-    "fin": 24.94,
+    "txt": "En 2002, en prisión, se quita la vida. Nunca fue juzgada.",
+    "ini": 10.4,
+    "fin": 13.82,
     "pausa_previa": 0.0
    },
    {
     "i": 32,
-    "txt": "¿Y dónde estaba él aquella noche? Esa pregunta volverá veinte años después.",
-    "ini": 25.42,
-    "fin": 29.92,
+    "txt": "Dejó escrito: «Soy inocente porque no he causado la muerte de Helena…». Y: «…Me voy con la conciencia tranquila».",
+    "ini": 14.3,
+    "fin": 21.09,
     "pausa_previa": 0.0
    },
    {
     "i": 33,
-    "txt": "En 2005, el caso se archiva de forma provisional. Por falta de pruebas.",
-    "ini": 30.4,
-    "fin": 34.67,
+    "txt": "Su pareja, S.L., también estaba entre los investigados.",
+    "ini": 21.57,
+    "fin": 24.88,
     "pausa_previa": 0.0
    },
    {
     "i": 34,
-    "txt": "¿Cómo se queda sin culpable un crimen así?",
-    "ini": 35.15,
-    "fin": 37.67,
+    "txt": "Hoy es el único acusado. Y es inocente mientras no haya sentencia.",
+    "ini": 25.36,
+    "fin": 29.32,
     "pausa_previa": 0.0
    },
    {
     "i": 35,
-    "txt": "Según la familia, quedaron cosas sin hacer.",
-    "ini": 38.15,
-    "fin": 40.74,
+    "txt": "En 2005, el caso se archiva de forma provisional. Por falta de pruebas.",
+    "ini": 29.8,
+    "fin": 34.07,
     "pausa_previa": 0.0
    },
    {
     "i": 36,
-    "txt": "No se buscó ADN ni huellas en los pisos, ni en el coche de Helena.",
-    "ini": 41.22,
-    "fin": 45.19,
+    "txt": "¿Cómo se queda sin culpable un crimen así?",
+    "ini": 34.55,
+    "fin": 37.07,
     "pausa_previa": 0.0
    },
    {
     "i": 37,
-    "txt": "Su hermano, Joan, lo resume así:",
-    "ini": 45.67,
-    "fin": 47.59,
+    "txt": "Según la familia, quedaron cosas sin hacer.",
+    "ini": 37.55,
+    "fin": 40.14,
     "pausa_previa": 0.0
    },
    {
     "i": 38,
-    "txt": "«La policía decía que no podía seguir investigando si no lo autorizaba el juez. Y el juez, que no lo podía ordenar si la policía no le aportaba nuevas pruebas».",
-    "ini": 48.07,
-    "fin": 57.68,
+    "txt": "No se buscó ADN ni huellas en los pisos, ni en el coche de Helena.",
+    "ini": 40.62,
+    "fin": 44.58,
     "pausa_previa": 0.0
    },
    {
     "i": 39,
-    "txt": "Pero hay gente que sigue mirando.",
-    "ini": 58.16,
-    "fin": 60.15,
+    "txt": "Su hermano, Joan, lo resume así: la policía esperaba al juez, y el juez a la policía.",
+    "ini": 45.06,
+    "fin": 50.17,
     "pausa_previa": 0.0
    },
    {
     "i": 40,
-    "txt": "Dos estudiantes de periodismo copian el disco duro de su ordenador, con permiso de su hermano.",
-    "ini": 60.63,
-    "fin": 66.28,
+    "txt": "Lo que la investigación no miró, lo miraron dos estudiantes de periodismo. Copian el disco duro del ordenador de Helena, con permiso de su hermano.",
+    "ini": 50.65,
+    "fin": 59.49,
     "pausa_previa": 0.0
    },
    {
     "i": 41,
     "txt": "Y encuentran más anónimos. ¿Escritos por quién?",
-    "ini": 66.76,
-    "fin": 69.58,
+    "ini": 59.97,
+    "fin": 62.79,
     "pausa_previa": 0.0
    },
    {
     "i": 42,
-    "txt": "En marzo de 2020, con medio país confinado, TV3 emite un capítulo de Crims sobre Helena.",
-    "ini": 70.06,
-    "fin": 75.35,
+    "txt": "En marzo de 2020, con todo el país confinado, la televisión catalana emite un capítulo de Crims sobre Helena.",
+    "ini": 63.27,
+    "fin": 69.82,
     "pausa_previa": 0.0
    },
    {
     "i": 43,
-    "txt": "Joan Jubany lo llama «un revulsivo brutal». A la familia empiezan a llegar informaciones nuevas.",
-    "ini": 75.83,
-    "fin": 81.6,
+    "txt": "Su hermano lo llama «un revulsivo brutal». A la familia empiezan a llegar informaciones nuevas.",
+    "ini": 70.3,
+    "fin": 76.01,
     "pausa_previa": 0.0
    },
    {
     "i": 44,
     "txt": "Pero queda un problema. El reloj.",
-    "ini": 82.3,
-    "fin": 84.28,
+    "ini": 76.71,
+    "fin": 78.69,
     "pausa_previa": 0.7
    },
    {
     "i": 45,
     "txt": "Para cualquiera que no hubiera sido investigado en su día, el crimen está a punto de prescribir.",
-    "ini": 84.76,
-    "fin": 90.53,
+    "ini": 79.17,
+    "fin": 84.94,
     "pausa_previa": 0.0
    }
   ],
@@ -361,14 +349,14 @@
    {
     "tipo": "C",
     "valor": "II",
-    "antes_de": 27
+    "antes_de": 29
    }
   ],
   "guia": true
  },
  "3_reapertura": {
   "capitulo": "III · LA REAPERTURA",
-  "dur": 110.04,
+  "dur": 76.03,
   "sr": 44100,
   "frases": [
    {
@@ -394,108 +382,66 @@
    },
    {
     "i": 49,
-    "txt": "En 2021 se acredita quién escribió los anónimos del ordenador: otro hombre del grupo, X.J.",
+    "txt": "En 2021, según la investigación policial, los anónimos del ordenador salieron de otro hombre del grupo, X.J.",
     "ini": 16.7,
-    "fin": 22.11,
+    "fin": 23.19,
     "pausa_previa": 0.0
    },
    {
     "i": 50,
-    "txt": "Una pericial caligráfica de la policía le atribuye también la letra de las notas.",
-    "ini": 22.59,
-    "fin": 27.46,
+    "txt": "Una pericial caligráfica de la policía le atribuye también parte de las notas escritas a mano.",
+    "ini": 23.67,
+    "fin": 29.32,
     "pausa_previa": 0.0
    },
    {
     "i": 51,
-    "txt": "En abril de 2022 lo citan a declarar como investigado. Veinte años después de las notas.",
-    "ini": 27.94,
-    "fin": 33.23,
+    "txt": "Escribir una nota no es matar. Y X.J. no está acusado: su causa se archivará de forma provisional.",
+    "ini": 29.8,
+    "fin": 35.69,
     "pausa_previa": 0.0
    },
    {
     "i": 52,
-    "txt": "Escribir una nota no es matar. Y X.J. no está acusado: su causa se archivará de forma provisional.",
-    "ini": 33.71,
-    "fin": 39.6,
+    "txt": "Este caso no termina en este vídeo. Termina ante un jurado, en 2027. Si quieres saber qué decide, suscríbete: aquí lo cerraremos.",
+    "ini": 36.17,
+    "fin": 43.93,
     "pausa_previa": 0.0
    },
    {
     "i": 53,
-    "txt": "Si quieres saber cómo termina este expediente cuando hable el jurado, suscríbete. Aquí lo cerraremos.",
-    "ini": 40.08,
-    "fin": 46.15,
+    "txt": "En febrero de 2023 llega el paso decisivo. La causa se reabre contra S.L., al filo de la prescripción.",
+    "ini": 44.41,
+    "fin": 50.54,
     "pausa_previa": 0.0
    },
    {
     "i": 54,
-    "txt": "Mientras tanto, la familia sigue empujando. Su abogado, Benet Salellas, pide nuevos análisis de lo que se guardó en 2001.",
-    "ini": 46.63,
-    "fin": 53.9,
+    "txt": "¿El motivo? En el jersey de Helena, guardado desde 2001, hay una mezcla de varios perfiles genéticos.",
+    "ini": 51.02,
+    "fin": 57.09,
     "pausa_previa": 0.0
    },
    {
     "i": 55,
-    "txt": "Porque hay algo que en 2001 no se podía leer, y que ahora sí: lo que quedó en la ropa de Helena.",
-    "ini": 54.38,
-    "fin": 60.15,
+    "txt": "En septiembre de 2023, el juez ordena analizarla con las técnicas más avanzadas. Y compararla con los dos hombres investigados.",
+    "ini": 57.57,
+    "fin": 65.2,
     "pausa_previa": 0.0
    },
    {
     "i": 56,
-    "txt": "En febrero de 2023 llega el paso decisivo. La causa se reabre contra S.L., al filo de la prescripción.",
-    "ini": 60.63,
-    "fin": 66.76,
+    "txt": "Hasta entonces, esas comparaciones habían dado negativo.",
+    "ini": 65.68,
+    "fin": 69.04,
     "pausa_previa": 0.0
    },
    {
     "i": 57,
-    "txt": "¿El motivo? En el jersey de Helena, guardado desde 2001, hay una mezcla de varios perfiles genéticos.",
-    "ini": 67.24,
-    "fin": 73.31,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 58,
-    "txt": "En septiembre de 2023, el juez pide volver a analizarla con las técnicas más avanzadas.",
-    "ini": 73.79,
-    "fin": 79.02,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 59,
-    "txt": "Y compararla con los dos hombres investigados. Hasta entonces, el resultado había sido negativo.",
-    "ini": 79.5,
-    "fin": 85.27,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 60,
-    "txt": "Pide algo más: buscar restos biológicos en las notas originales. Las que Helena recibió antes de morir.",
-    "ini": 85.75,
-    "fin": 91.94,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 61,
-    "txt": "Y que los laboratorios entreguen los datos en bruto de todos los análisis hechos desde 2001.",
-    "ini": 92.42,
-    "fin": 97.95,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 62,
-    "txt": "En noviembre de 2024, el laboratorio de la Policía Nacional en Madrid envía su informe al juzgado.",
-    "ini": 98.75,
-    "fin": 104.63,
+    "txt": "En noviembre de 2024 llega el informe del laboratorio de la Policía Nacional. Quince páginas.",
+    "ini": 69.84,
+    "fin": 75.43,
     "pausa_previa": 0.8
-   },
-   {
-    "i": 63,
-    "txt": "Para entender lo que dice, primero hay que ver qué se encontró. Y dónde.",
-    "ini": 105.11,
-    "fin": 109.44,
-    "pausa_previa": 0.0
    }
   ],
   "marcas": [
@@ -509,147 +455,140 @@
  },
  "4_jersey": {
   "capitulo": "IV · EL JERSEY",
-  "dur": 94.03,
+  "dur": 98.9,
   "sr": 44100,
   "frases": [
    {
-    "i": 64,
-    "txt": "Zona lateral izquierda inferior del jersey.",
+    "i": 58,
+    "txt": "La muestra sale de la parte de abajo del jersey.",
     "ini": 0.0,
-    "fin": 2.58,
+    "fin": 2.88,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 59,
+    "txt": "Un frotis: un hisopo que se pasa por la tela para recoger restos biológicos.",
+    "ini": 3.36,
+    "fin": 7.93,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 60,
+    "txt": "Lo que salió de ese hisopo cambió el caso.",
+    "ini": 8.41,
+    "fin": 10.94,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 61,
+    "txt": "Lo que sale es una mezcla: restos de varias personas.",
+    "ini": 11.42,
+    "fin": 14.6,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 62,
+    "txt": "El laboratorio hace dos pruebas.",
+    "ini": 15.08,
+    "fin": 17.0,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 63,
+    "txt": "Una compara marcadores del ADN que heredamos de padre y de madre.",
+    "ini": 17.48,
+    "fin": 21.39,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 64,
+    "txt": "La otra mira solo el cromosoma Y. El que pasa de padre a hijo varón.",
+    "ini": 21.87,
+    "fin": 25.96,
     "pausa_previa": 0.0
    },
    {
     "i": 65,
-    "txt": "Un frotis: un hisopo que se pasa por la tela para recoger restos biológicos.",
-    "ini": 3.06,
-    "fin": 7.63,
-    "pausa_previa": 0.0
+    "txt": "En esa mezcla hay coincidencias con el perfil genético de S.L.",
+    "ini": 26.96,
+    "fin": 30.68,
+    "pausa_previa": 1.0
    },
    {
     "i": 66,
-    "txt": "Lo que sale no es un ADN limpio. Es una mezcla. Restos de varias personas.",
-    "ini": 8.11,
-    "fin": 12.56,
+    "txt": "No con el de X.J.",
+    "ini": 31.16,
+    "fin": 32.18,
     "pausa_previa": 0.0
    },
    {
     "i": 67,
-    "txt": "El laboratorio hace dos pruebas.",
-    "ini": 13.04,
-    "fin": 14.96,
+    "txt": "En 2025, otro informe concluye que hay un haplotipo de cromosoma Y «que coincide» con el suyo.",
+    "ini": 32.66,
+    "fin": 38.31,
     "pausa_previa": 0.0
    },
    {
     "i": 68,
-    "txt": "Una compara marcadores del ADN que heredamos de padre y de madre.",
-    "ini": 15.44,
-    "fin": 19.35,
+    "txt": "Eso es lo que el ADN prueba, según la jueza: ADN de varón compatible con el de S.L. en la ropa que Helena llevaba esa noche.",
+    "ini": 38.79,
+    "fin": 46.25,
     "pausa_previa": 0.0
    },
    {
     "i": 69,
-    "txt": "La otra mira solo el cromosoma Y. El que pasa de padre a hijo varón.",
-    "ini": 19.83,
-    "fin": 23.91,
+    "txt": "Con un grado de probabilidad, escribe, «racionalmente próximo a la certeza».",
+    "ini": 46.73,
+    "fin": 51.29,
     "pausa_previa": 0.0
    },
    {
     "i": 70,
-    "txt": "Y aquí está la respuesta.",
-    "ini": 24.39,
-    "fin": 25.9,
+    "txt": "Y esto es lo que no prueba.",
+    "ini": 51.77,
+    "fin": 53.4,
     "pausa_previa": 0.0
    },
    {
     "i": 71,
-    "txt": "En esa mezcla hay coincidencias con el perfil genético de S.L.",
-    "ini": 26.9,
-    "fin": 30.62,
-    "pausa_previa": 1.0
+    "txt": "La misma jueza lo deja escrito: esta prueba «no permite una identificación personal».",
+    "ini": 54.2,
+    "fin": 59.3,
+    "pausa_previa": 0.8
    },
    {
     "i": 72,
-    "txt": "No con el de X.J.",
-    "ini": 31.1,
-    "fin": 32.12,
+    "txt": "Porque el cromosoma Y no es de una persona. Es de una línea familiar: un padre, sus hijos, sus hermanos, los hijos de sus hermanos.",
+    "ini": 59.78,
+    "fin": 67.66,
     "pausa_previa": 0.0
    },
    {
     "i": 73,
-    "txt": "En 2025, otro informe concluye que hay un haplotipo de cromosoma Y «que coincide» con el suyo.",
-    "ini": 32.6,
-    "fin": 38.25,
+    "txt": "Para la defensa, ese ADN no dice cuándo llegó a esa tela, ni cómo. Bastaría un abrazo, sostiene, en una prenda que quizá no se había lavado.",
+    "ini": 68.14,
+    "fin": 76.55,
     "pausa_previa": 0.0
    },
    {
     "i": 74,
-    "txt": "Eso es lo que el ADN prueba, según la jueza: ADN de varón compatible con el de S.L. en la ropa que Helena llevaba esa noche.",
-    "ini": 38.73,
-    "fin": 46.19,
+    "txt": "Para la jueza, ninguno de los investigados dijo haber coincidido con Helena en los días anteriores.",
+    "ini": 77.03,
+    "fin": 82.98,
     "pausa_previa": 0.0
    },
    {
     "i": 75,
-    "txt": "Con un grado de probabilidad, escribe, «racionalmente próximo a la certeza».",
-    "ini": 46.67,
-    "fin": 51.23,
+    "txt": "Por eso, escribe, el hallazgo «permite situarle en el lugar de los hechos y en el momento de producirse».",
+    "ini": 83.46,
+    "fin": 89.77,
     "pausa_previa": 0.0
    },
    {
     "i": 76,
-    "txt": "Y esto es lo que no prueba.",
-    "ini": 51.71,
-    "fin": 53.34,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 77,
-    "txt": "La misma jueza lo deja escrito: esta prueba «no permite una identificación personal».",
-    "ini": 54.14,
-    "fin": 59.24,
-    "pausa_previa": 0.8
-   },
-   {
-    "i": 78,
-    "txt": "Porque el cromosoma Y no es de una persona. Es de una línea familiar: un padre, sus hijos, sus hermanos, los hijos de sus hermanos.",
-    "ini": 59.72,
-    "fin": 67.6,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 79,
-    "txt": "Por eso la jueza quiso saber con cuántos varones de su línea paterna podría compartirlo.",
-    "ini": 68.08,
-    "fin": 73.36,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 80,
-    "txt": "Y el ADN tampoco dice cuándo llegó a esa tela. Ni cómo.",
-    "ini": 73.84,
-    "fin": 77.15,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 81,
-    "txt": "Para la jueza, ninguno de los investigados dijo haber tenido contacto con Helena en los días anteriores.",
-    "ini": 77.63,
-    "fin": 83.88,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 82,
-    "txt": "Por eso, escribe, el hallazgo «permite situarle en el lugar de los hechos».",
-    "ini": 84.36,
-    "fin": 88.87,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 83,
-    "txt": "Y esa es la prueba que llevará al banquillo a una sola persona: S.L.",
-    "ini": 89.35,
-    "fin": 93.43,
+    "txt": "Y es una de las pruebas clave que llevarán al banquillo a una sola persona: S.L. Que sigue siendo inocente mientras no haya sentencia.",
+    "ini": 90.25,
+    "fin": 98.3,
     "pausa_previa": 0.0
    }
   ],
@@ -657,119 +596,112 @@
    {
     "tipo": "C",
     "valor": "IV",
-    "antes_de": 64
+    "antes_de": 58
    }
   ],
   "guia": true
  },
  "5_grietas": {
   "capitulo": "V · LAS GRIETAS",
-  "dur": 85.02,
+  "dur": 76.97,
   "sr": 44100,
   "frases": [
    {
-    "i": 84,
-    "txt": "Pero el jersey guardaba más.",
+    "i": 77,
+    "txt": "El jersey aún guardaba más.",
     "ini": 0.0,
-    "fin": 1.68,
+    "fin": 1.62,
     "pausa_previa": 0.0
    },
    {
-    "i": 85,
+    "i": 78,
     "txt": "En septiembre de 2025 aparecen dos perfiles de mujer. No son de Helena. Ni de Montserrat. Ni del personal de los laboratorios.",
-    "ini": 2.16,
-    "fin": 9.73,
+    "ini": 2.1,
+    "fin": 9.67,
     "pausa_previa": 0.0
    },
    {
-    "i": 86,
+    "i": 79,
     "txt": "La jueza reabre la causa contra la otra mujer investigada en su día, A.E., y le pide una muestra.",
-    "ini": 10.21,
-    "fin": 16.04,
+    "ini": 10.15,
+    "fin": 15.98,
     "pausa_previa": 0.0
    },
    {
-    "i": 87,
+    "i": 80,
     "txt": "En noviembre llega el resultado: no es ella. A.E. no está acusada.",
-    "ini": 16.52,
-    "fin": 20.49,
+    "ini": 16.46,
+    "fin": 20.43,
     "pausa_previa": 0.0
    },
    {
-    "i": 88,
+    "i": 81,
     "txt": "El 28 de noviembre, S.L. se sienta ante la jueza. Se acoge a su derecho a no declarar.",
-    "ini": 20.97,
-    "fin": 26.14,
+    "ini": 20.91,
+    "fin": 26.08,
     "pausa_previa": 0.0
    },
    {
-    "i": 89,
-    "txt": "Sale en prisión provisional, sin fianza.",
-    "ini": 26.62,
+    "i": 82,
+    "txt": "Queda en prisión provisional, sin fianza.",
+    "ini": 26.56,
     "fin": 29.02,
     "pausa_previa": 0.0
    },
    {
-    "i": 90,
-    "txt": "Pero no durará. Seis semanas después, todo da la vuelta.",
+    "i": 83,
+    "txt": "La Fiscalía alega riesgo de fuga y de destrucción de pruebas.",
     "ini": 29.5,
-    "fin": 32.87,
+    "fin": 33.17,
     "pausa_previa": 0.0
    },
    {
-    "i": 91,
-    "txt": "Una semana después, la Conselleria de Educación, donde trabajaba como administrativo, lo suspende de empleo y sueldo.",
-    "ini": 33.35,
-    "fin": 40.38,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 92,
-    "txt": "La Fiscalía alega riesgo de fuga, y que los testigos son «un núcleo muy reducido de personas».",
-    "ini": 40.86,
-    "fin": 46.51,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 93,
+    "i": 84,
     "txt": "En diciembre declaran varios testigos. Dos dicen que S.L. vivía de forma habitual en un piso de ese edificio.",
-    "ini": 46.99,
-    "fin": 53.54,
+    "ini": 33.65,
+    "fin": 40.2,
     "pausa_previa": 0.0
    },
    {
-    "i": 94,
+    "i": 85,
     "txt": "Su defensa responde que el contacto dentro del grupo explicaría el ADN. Y que otros restos de la ropa no son suyos.",
-    "ini": 54.02,
-    "fin": 60.93,
+    "ini": 40.68,
+    "fin": 47.59,
     "pausa_previa": 0.0
    },
    {
-    "i": 95,
+    "i": 86,
+    "txt": "Pero no durará. Seis semanas después de entrar en prisión, todo da la vuelta.",
+    "ini": 48.07,
+    "fin": 52.7,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 87,
     "txt": "El 8 de enero de 2026, la Audiencia de Barcelona lo deja en libertad: sin pasaporte, sin salir de España, firmando una vez al mes.",
-    "ini": 61.41,
-    "fin": 69.22,
+    "ini": 53.18,
+    "fin": 60.99,
     "pausa_previa": 0.0
    },
    {
-    "i": 96,
-    "txt": "Pero deja escrito que el informe de ADN es incriminatorio. Su peso real se decidirá en el juicio.",
-    "ini": 69.7,
-    "fin": 75.53,
+    "i": 88,
+    "txt": "Eso sí, deja escrito que el informe de ADN es incriminatorio. Su peso real se decidirá en el juicio.",
+    "ini": 61.47,
+    "fin": 67.48,
     "pausa_previa": 0.0
    },
    {
-    "i": 97,
+    "i": 89,
     "txt": "En marzo, otra grieta. La pericial caligráfica descarta que S.L. escribiera parte de los anónimos.",
-    "ini": 76.01,
-    "fin": 81.9,
+    "ini": 67.96,
+    "fin": 73.85,
     "pausa_previa": 0.0
    },
    {
-    "i": 98,
+    "i": 90,
     "txt": "El resto no se ha podido atribuir.",
-    "ini": 82.38,
-    "fin": 84.42,
+    "ini": 74.33,
+    "fin": 76.37,
     "pausa_previa": 0.0
    }
   ],
@@ -777,154 +709,147 @@
    {
     "tipo": "C",
     "valor": "V",
-    "antes_de": 84
+    "antes_de": 77
    }
   ],
   "guia": true
  },
  "6_juicio": {
   "capitulo": "VI · EL JUICIO QUE VIENE",
-  "dur": 108.24,
+  "dur": 122.54,
   "sr": 44100,
   "frases": [
    {
-    "i": 99,
+    "i": 91,
     "txt": "16 de octubre de 2026. Juzgado de Sabadell.",
     "ini": 0.0,
     "fin": 2.58,
     "pausa_previa": 0.0
    },
    {
-    "i": 100,
+    "i": 92,
     "txt": "La defensa pide archivar. Y plantea dos cosas.",
     "ini": 3.06,
     "fin": 5.83,
     "pausa_previa": 0.0
    },
    {
-    "i": 101,
+    "i": 93,
     "txt": "Una: que la cadena de custodia del jersey se rompió, porque no se precintó bien tras los análisis de 2001.",
     "ini": 6.31,
     "fin": 12.68,
     "pausa_previa": 0.0
    },
    {
-    "i": 102,
-    "txt": "Dos: que el ADN pudo llegar por transferencia indirecta. Según elDiario.es, a través de su anterior abogado, que habría tocado la prenda.",
+    "i": 94,
+    "txt": "Dos: que el ADN pudo llegar de rebote, por transferencia indirecta. Según elDiario.es, la defensa apunta a su anterior abogado, que habría tocado la prenda.",
     "ini": 13.16,
-    "fin": 21.39,
+    "fin": 22.53,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 95,
+    "txt": "Pide también que un organismo externo revise el informe. La jueza lo rechaza.",
+    "ini": 23.01,
+    "fin": 27.64,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 96,
+    "txt": "El abogado de la familia, Benet Salellas, lo llama «un planteamiento muy creativo».",
+    "ini": 28.12,
+    "fin": 33.11,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 97,
+    "txt": "¿Puede llegar ADN a una prenda sin que nadie la toque directamente? Esa es la pregunta que tendrá que pesar el jurado. Guárdate tu respuesta: al final te la pido.",
+    "ini": 33.59,
+    "fin": 43.32,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 98,
+    "txt": "La jueza no archiva. Abre juicio oral.",
+    "ini": 43.8,
+    "fin": 46.09,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 99,
+    "txt": "Según el auto, «una o varias personas» drogaron a Helena con benzodiacepinas, la subieron a una azotea y la arrojaron al vacío.",
+    "ini": 46.57,
+    "fin": 54.2,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 100,
+    "txt": "Y, según la jueza, hay indicios de que S.L. «participó activamente».",
+    "ini": 54.68,
+    "fin": 58.77,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 101,
+    "txt": "La Fiscalía y la familia piden veintiséis años de prisión, por asesinato y detención ilegal.",
+    "ini": 59.25,
+    "fin": 64.78,
+    "pausa_previa": 0.0
+   },
+   {
+    "i": 102,
+    "txt": "El 15 de diciembre se fijan las fechas: del 20 de septiembre al 15 de octubre de 2027, en la Audiencia de Barcelona.",
+    "ini": 65.26,
+    "fin": 72.23,
     "pausa_previa": 0.0
    },
    {
     "i": 103,
-    "txt": "Su abogado pide además que un organismo oficial de acreditación revise el informe de la policía. La jueza lo rechaza.",
-    "ini": 21.87,
-    "fin": 28.9,
-    "pausa_previa": 0.0
+    "txt": "Allí, un jurado tendrá que responder a la pregunta del principio.",
+    "ini": 73.03,
+    "fin": 76.93,
+    "pausa_previa": 0.8
    },
    {
     "i": 104,
-    "txt": "El abogado de la familia, Benet Salellas, lo llama «un planteamiento muy creativo».",
-    "ini": 29.38,
-    "fin": 34.37,
+    "txt": "No si había ADN en el jersey. Eso ya lo sabemos.",
+    "ini": 77.41,
+    "fin": 80.3,
     "pausa_previa": 0.0
    },
    {
     "i": 105,
-    "txt": "¿Puede llegar ADN a una prenda sin que nadie la toque directamente? Esa es la pregunta que tendrá que pesar el jurado.",
-    "ini": 34.85,
-    "fin": 41.94,
+    "txt": "Sino cómo llegó. Y cuándo.",
+    "ini": 80.78,
+    "fin": 82.34,
     "pausa_previa": 0.0
    },
    {
     "i": 106,
-    "txt": "La jueza no archiva. Abre juicio oral.",
-    "ini": 42.42,
-    "fin": 44.71,
+    "txt": "Y lo que nadie ha explicado en veinticinco años: quién escribió el resto de las notas. Y qué misterio prometían destapar «a la tercera».",
+    "ini": 82.82,
+    "fin": 90.99,
     "pausa_previa": 0.0
    },
    {
     "i": 107,
-    "txt": "La acusación sostiene que S.L. dio benzodiacepinas a Helena, la subió a la azotea del edificio donde vivía y la arrojó al vacío.",
-    "ini": 45.19,
-    "fin": 52.88,
+    "txt": "Hay algo que ese juicio no podrá juzgar: lo que pasó con Montserrat. Su «presunta responsabilidad criminal», dice la Audiencia, se extinguió con su muerte. Nunca fue juzgada.",
+    "ini": 91.47,
+    "fin": 101.93,
     "pausa_previa": 0.0
    },
    {
     "i": 108,
-    "txt": "Y que pudo no ser el único.",
-    "ini": 53.36,
-    "fin": 54.98,
+    "txt": "Su padre, con el que había quedado aquel sábado, no llegará a verlo. Joan Jubany Itxart luchó para que el caso se reabriera antes de prescribir. Murió en junio de 2026, a los 81 años, cuando el juicio ni siquiera tenía fecha.",
+    "ini": 102.41,
+    "fin": 115.93,
     "pausa_previa": 0.0
    },
    {
     "i": 109,
-    "txt": "La Fiscalía y la familia piden veintiséis años de prisión, por asesinato y detención ilegal.",
-    "ini": 55.46,
-    "fin": 60.99,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 110,
-    "txt": "La hermana de Montserrat Careta quiso personarse en la causa. La Audiencia se lo negó.",
-    "ini": 61.47,
-    "fin": 66.64,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 111,
-    "txt": "El 15 de diciembre se fijan las fechas: del 20 de septiembre al 15 de octubre de 2027, en la Audiencia de Barcelona.",
-    "ini": 67.12,
-    "fin": 74.09,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 112,
-    "txt": "Allí, un jurado tendrá que responder a la pregunta del principio.",
-    "ini": 74.89,
-    "fin": 78.8,
-    "pausa_previa": 0.8
-   },
-   {
-    "i": 113,
-    "txt": "No si había ADN en el jersey. Eso ya lo sabemos.",
-    "ini": 79.28,
-    "fin": 82.16,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 114,
-    "txt": "Sino cómo llegó. Y cuándo.",
-    "ini": 82.64,
-    "fin": 84.2,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 115,
-    "txt": "Y lo que nadie ha explicado en veinticinco años: quién escribió el resto de las notas. Y por qué.",
-    "ini": 84.68,
-    "fin": 90.51,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 116,
-    "txt": "Hay otra cosa que el juicio tampoco podrá juzgar: lo que pasó con Montserrat. Su responsabilidad, dice la Audiencia, se extinguió con su muerte.",
-    "ini": 90.99,
-    "fin": 99.65,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 117,
-    "txt": "Su hermano pidió una sola cosa a la salida del juzgado: saber la verdad.",
-    "ini": 100.13,
-    "fin": 104.45,
-    "pausa_previa": 0.0
-   },
-   {
-    "i": 118,
-    "txt": "Veinticinco años después. Sin más dilaciones.",
-    "ini": 104.93,
-    "fin": 107.64,
+    "txt": "Su hermano pidió una sola cosa a la salida del juzgado: saber la verdad. Sin más dilaciones.",
+    "ini": 116.41,
+    "fin": 121.94,
     "pausa_previa": 0.0
    }
   ],
@@ -932,28 +857,28 @@
    {
     "tipo": "C",
     "valor": "VI",
-    "antes_de": 99
+    "antes_de": 91
    }
   ],
   "guia": true
  },
  "7_cierre": {
   "capitulo": "CIERRE",
-  "dur": 10.94,
+  "dur": 10.58,
   "sr": 44100,
   "frases": [
    {
-    "i": 119,
+    "i": 110,
     "txt": "Si estuvieras en ese jurado, ¿te bastaría el ADN del jersey? Sí o no. Te leo en los comentarios.",
     "ini": 0.0,
     "fin": 5.77,
     "pausa_previa": 0.0
    },
    {
-    "i": 120,
-    "txt": "Este expediente sigue abierto. Lo cerraremos cuando hable el jurado.",
+    "i": 111,
+    "txt": "Este caso sigue abierto. Lo cerraremos cuando hable el jurado.",
     "ini": 6.25,
-    "fin": 10.34,
+    "fin": 9.98,
     "pausa_previa": 0.0
    }
   ],
