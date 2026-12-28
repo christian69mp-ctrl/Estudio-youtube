@@ -40,7 +40,7 @@
 |---|---|---|
 | 0:45-1:30 | Lista de países: Francia, Bélgica, Países Bajos… | Lo cuenta el 3D del punto que viaja. Un contador de kilómetros en pantalla. Una foto NASA real en cada parada (no más de 4 s por plano). La broma de Estocolmo a mitad de la lista. |
 | **2:17** | «¿Qué es una línea recta?» suena a clase de colegio. **El punto más débil del vídeo.** | El plano del hilo tenso sobre el globo aparece ya en esta frase, no 20 s después, y la definición se dice sobre esa imagen. Si Christian no graba el clip del hilo, va el 3D del hilo. |
-| **6:45** | La biografía de Mercator (Rupelmonde, «atlas», «América del Norte»): son datos sueltos justo después del re-gancho de la mitad. | **Propuesta a Operaciones:** quitar las 2 frases sobre Rupelmonde, «atlas» y 1538 (unos 10 s) y dejar solo nombre, fecha y para quién era el mapa. Mientras no haya respuesta: una tarjeta rápida con 3 datos y un ritmo de 2 s por dato. |
+| **6:45** | La biografía de Mercator (Rupelmonde, «atlas», «América del Norte»): datos sueltos tras el re-gancho. | **HECHO:** quitadas las frases de Rupelmonde/1512 y «atlas»/1538 (OK de Operaciones, 28/12). Unos 10 s menos. |
 | 9:24 | La cita del manual del USGS tras la parte de Tissot: densa. | Tarjeta con la cita corta y un círculo de Tissot que se infla en el polo. Encadena directo con «el detalle que te pedí que guardaras», que es lo que retiene aquí. |
 | 10:28 | Peters y la gnomónica: tecnicismo al final. | Mapa real de cada proyección, generado con pyproj, en transformación 3D, más la broma del «chicle». No más de 6 s por proyección. |
 

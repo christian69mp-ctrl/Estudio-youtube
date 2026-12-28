@@ -17,6 +17,7 @@ R = [  # (bloque, texto original, texto nuevo)
  (3, 'Y ahora, la sorpresa:', '[excited] Y ahora, la sorpresa:'),
  (3, 'Prácticamente nada.', 'Prácticamente nada. Ahí sí puedes usar la regla.'),
  (4, 'El culpable tiene nombre y fecha:', '[dramatically] El culpable tiene nombre y fecha:'),
+ (4, 'Mercator nació en Rupelmonde, en Flandes, en 1512. Fue el primero en llamar «atlas» a un libro de mapas. Y fue el primero en escribir «América del Norte» en un mapa, en 1538. ', ''),   # D-075: datos sueltos tras el re-gancho de la mitad; OK de Operaciones 28/12
  (4, 'Genial para no perderse.', '[happy] Genial para no perderse.'),
  (5, 'Hay una forma muy bonita de verlo.', '[warmly] Hay una forma muy bonita de verlo.'),
  (5, 'en este mapa están en el infinito.', 'en este mapa están en el infinito. [chuckles] Literalmente.'),
