@@ -233,7 +233,7 @@ SUSTITUTO = {
     'La controladora no lo ve': ('TOKT', 'NO LO VE'),
     'Había visto al Dash 8 girar': ('TOK', ''),
     'Nueve tripulantes de cabina': ('GAL', '9 TRIPULANTES · 8 PUERTAS'),
-    'Como el morro se ha hundido': ('VEN2', 'TOBOGANES CASI PLANOS'),
+    'Como el morro se ha hundido': ('PAS', 'TOBOGANES CASI PLANOS'),
     'La tripulación de atrás intenta usar los megáfonos': ('PL4', 'NO LLEGA A LA PUERTA DE AL LADO'),
     'Llega a las puertas del medio': ('PAX2', ''),
     'Los bomberos han bajado el fuego': ('FUEGO', ''),
