@@ -1,0 +1,107 @@
+# «Por qué los aviones no vuelan en línea recta (y tu mapa te miente)» · FASE 1: investigación y sentido
+
+> **Aprobado por Christian** (D-ESTUDIO-070, 28/12/2026). Sale el viernes 01/01/2027 a las 19:00. El definitivo, sin subtítulos grabados y con su .srt, va a Operaciones antes del 31/12 a las 12:00.
+> **Separación de canales:** es un vídeo de **mapas y geometría**, no de aviación (nota de Operaciones):
+> - nada de cabinas, aerolíneas ni incidentes;
+> - el avión es solo un punto que recorre una ruta;
+> - **la palabra «ruta» se refiere siempre a la geometría (la línea más corta), nunca a cómo vuela hoy una aerolínea concreta.**
+>
+> **Fases:** D-ESTUDIO-062, 5 fases, cada una revisada por Operaciones.
+
+## 1. Enfoque y diferencia con la competencia
+
+**Promesa:** «Este avión no se ha perdido. El que se equivoca es tu mapa». El espectador entiende por qué la línea más corta entre dos ciudades parece una curva, y descubre cuánto le engaña el mapa que ve todos los días.
+
+**Competencia directa** (YouTube Data API, 28/12/2026):
+
+| Vídeo | Vistas | Veces sobre la media del canal | Qué cuenta |
+|---|---|---|---|
+| Eze Martínez, «¿Por qué los aviones no vuelan recto?» (12/2025, 16 min) | 2,69 M | x3,2 | Por su descripción, el ángulo es «¿por qué no se puede hacer un mapa perfecto?». **Es nuestro competidor más directo** |
+| Aero Curiosidades, Atlántico de día (05/2026) y Pacífico (01/2026) | 3,71 M y 1,57 M | x10,2 y x4,3 | Ángulo de **aviación**: aerolíneas, horarios, jet stream y aviones. No es nuestro terreno |
+| Un Mundo Inmenso, «¿Por qué tantos aviones evitan cruzar el Pacífico?» (06/2025) | 1,19 M | — | Geografía de rutas |
+
+[LIMITACIÓN] No puedo ver los vídeos. Leo sus títulos, descripciones y duración por la API.
+
+**Dónde podemos ser mejores, sin copiar a Eze:**
+1. **Todo medido desde España, con cifras propias:**
+   - la «recta» del mapa entre Madrid y Tokio es **1.801 km más larga** que la línea más corta;
+   - la línea más corta sube hasta el **círculo polar**;
+   - si vas a Buenos Aires, la diferencia **casi desaparece**.
+
+   Son cifras que nadie ha dado y que el espectador comprueba con su propio viaje.
+2. **El globo 3D que «se despliega» en directo sobre el mapa plano.** Es nuestra herramienta (motor three.js del piloto), así que el espectador **ve** el engaño en vez de oírlo.
+3. **Groenlandia contra África con números calculados** (no copiados de un meme). En el mapa parecen iguales, y en la realidad África es **unas 14 veces** más grande.
+
+## 2. Hechos verificados (cálculo propio con datos abiertos)
+
+**Método:**
+- Geodésicas sobre el elipsoide WGS84 con `pyproj` (GeographicLib, Karney).
+- Loxodrómica, que es la línea recta en Mercator, con la fórmula de rumbo constante en una esfera de radio medio de 6.371 km.
+- Aeropuertos: OurAirports (dominio público), https://github.com/davidmegginson/ourairports-data
+- Superficies: polígonos de Natural Earth 1:50 M (dominio público), con el área geodésica de cada polígono.
+- Superficie «aparente» en Mercator: el área plana en coordenadas de Mercator.
+- El script se guardará en `MONTAJE/calculos.py`, para que cualquiera pueda repetirlo.
+
+| # | Afirmación | Estado | Dato |
+|---|---|---|---|
+| C1 | **Madrid-Tokio (Narita):** la línea más corta mide 10.794 km, sale de Madrid hacia el **noreste** (29°) y sube hasta **68,6° N**, dentro del círculo polar ártico (66,6° N). La «recta» del mapa plano mide 12.595 km: **1.801 km más (+16,7 %)** | [CÁLCULO PROPIO] | Geodésica y loxodrómica entre MAD y NRT |
+| C2 | Esa línea más corta pasa sobre Francia, el Benelux, Alemania, Dinamarca, Suecia, Finlandia, Rusia y China antes de llegar a Japón. **No es la ruta que vuelan hoy los aviones** (eso es aviación y no entra), sino la geometría | [CÁLCULO PROPIO] | Cruce de la geodésica con los países de Natural Earth |
+| C3 | **Madrid-Los Ángeles:** 9.406 km frente a 10.183 en el mapa (+777 km, +8,3 %). La línea más corta sube hasta 54,9° N y cruza Canadá | [CÁLCULO PROPIO] | Ídem |
+| C4 | **Madrid-Nueva York:** 5.775 km frente a 5.930 (+155 km, +2,7 %) | [CÁLCULO PROPIO] | Ídem |
+| C5 | **Madrid-Buenos Aires:** 10.062 km frente a 10.099 (+38 km, +0,4 %). En rutas casi norte-sur, el engaño apenas se nota | [CÁLCULO PROPIO] | Ídem |
+| C6 | **Barcelona-Los Ángeles:** +931 km (+9,6 %); sube hasta 57,5° N | [CÁLCULO PROPIO] | Ídem |
+| C7 | **Superficies reales:** Groenlandia, 2,17 millones de km²; África (suma de sus países), 29,9 millones de km², **unas 14 veces más** | [CÁLCULO PROPIO] | Natural Earth 1:50 M. La resolución da diferencias de alrededor del 1 % con las cifras oficiales: en pantalla, «unos 2,2 millones» y «unos 30 millones» |
+| C8 | **En Mercator,** Groenlandia ocupa **más papel que toda África** (35,3 frente a 33,5 millones de km² «aparentes») | [CÁLCULO PROPIO] | Área plana en coordenadas de Mercator (latitud recortada a ±85°, como en los mapas web) |
+| C9 | **España** ocupa en Mercator 1,72 veces su superficie real (unos 507.000 km² en Natural Earth) | [CÁLCULO PROPIO] | Ídem. **[PENDIENTE]** Cifra oficial del INE o del IGN para rotular |
+| C10 | En Mercator, la superficie se infla según la latitud: a 40° N (Madrid), unas 1,7 veces; a 72° N (Groenlandia), unas 10,5 veces | [CÁLCULO] | Factor de escala de área sec²φ. **[PENDIENTE]** Citarlo en Snyder (USGS) |
+
+## 3. Pendiente de fuente
+
+| # | Afirmación | Qué falta |
+|---|---|---|
+| P1 | Mercator publicó su mapa en 1569 para navegar: en él, una línea de rumbo constante (loxodrómica) sale recta | Snyder, J. P. (1987), *Map Projections: A Working Manual*, USGS Professional Paper 1395 (dominio público). **Host bloqueado: pubs.usgs.gov** |
+| P2 | Mercator conserva los ángulos (es conforme), pero no las áreas; no puede mostrar los polos | Snyder (P1) |
+| P3 | La línea más corta sobre una esfera es un arco de círculo máximo | Snyder (P1). Nuestro cálculo C1-C6 ya lo demuestra con números |
+| P4 | No se puede aplanar una esfera sin deformarla (Gauss, *Theorema Egregium*, 1827) | Snyder o una fuente académica abierta. Si no se encuentra, **no se nombra a Gauss**: se enseña con la piel de una naranja (experimento propio) |
+| P5 | Los mapas web (Google Maps, etc.) usan la proyección Mercator web | El registro EPSG (código 3857); **host bloqueado: epsg.io**. Alternativa: la documentación oficial de OpenStreetMap |
+| P6 | Imagen real del mapa de Mercator de 1569 | La Library of Congress tiene una hoja de 1569 (loc.gov, ítem 2010592481). **[PENDIENTE]** Ver si es del mapa del mundo de Mercator y cuáles son sus derechos |
+
+**Petición a Operaciones:** que se abra **pubs.usgs.gov** (para P1-P4) y, si se puede, **epsg.io** (para P5).
+
+## 4. Qué aprende el espectador en cada minuto (12-13 min, borrador)
+
+| Min. | Qué aprende | Fuente | Imagen |
+|---|---|---|---|
+| 0:00-0:40 | **Gancho:** sobre el mapa plano, la ruta Madrid-Tokio hace una curva absurda hacia el Polo. «Este avión no se ha perdido: el que se equivoca es tu mapa». La «recta» del mapa sería 1.801 km más larga | C1 | Mapa plano con la curva; el globo 3D gira y la curva se vuelve recta |
+| 0:40-2:30 | **La recta en una esfera:** el círculo máximo, explicado con un hilo tenso sobre un globo (experimento casero) | C1, P3 | Globo 3D propio con el hilo |
+| 2:30-4:30 | **El viaje a Tokio paso a paso:** hacia el noreste, sobre Escandinavia y Siberia, hasta el círculo polar. Por qué sube tanto | C1, C2 | Globo 3D que sigue la línea. Etiqueta «línea más corta (geometría)» |
+| 4:30-6:00 | **Por qué tu mapa la dibuja curva:** Mercator, 1569, un mapa para navegar con brújula. La línea de rumbo constante sale recta en el mapa, pero no es la más corta | P1, P2 | El mapa de 1569 (si se confirma) y una animación del globo que se «desenrolla» sobre un cilindro |
+| 6:00-8:00 | **Lo que no ves:** Groenlandia contra África; España, 1,72 veces más grande; la deformación crece hacia los polos | C7-C10 | Recortes propios de los países que se deslizan a su latitud real y encogen o crecen |
+| 8:00-9:30 | **Depende de adónde vayas:** Nueva York (+2,7 %), Los Ángeles (+8,3 %), Tokio (+16,7 %), Buenos Aires (+0,4 %). La regla: cuanto más al este u oeste y más al norte, más engaña | C1-C6 | Mapa-tabla propio con las cuatro rutas desde Madrid y una desde Barcelona |
+| 9:30-11:00 | **¿Hay un mapa perfecto?** No: aplanar una esfera siempre deforma algo (piel de naranja). Otros mapas cambian una deformación por otra | P4 | Experimento con la naranja (recreación propia) y comparación de proyecciones |
+| 11:00-12:30 | **Cierre:** «La próxima vez que veas una ruta curva en una pantalla, ya sabes que es la recta». Pregunta a los comentarios: «¿Cuál es tu viaje más largo?» | — | Globo 3D con la ruta del espectador |
+
+**Por qué este orden:**
+- primero se ve el engaño;
+- después se entiende la geometría;
+- luego el «culpable» (Mercator);
+- luego lo que esconde (los tamaños);
+- y al final, una regla que el espectador se lleva.
+
+**Nada de aerolíneas, cabinas ni vientos.** Se dice una vez, sin fuentes de aviación: «En la vida real, otras cosas también cambian la ruta; eso es otra historia».
+
+## 5. Material real (D-055, al menos 40 %)
+- **NASA, dominio público:**
+  - Blue Marble para el globo (ya usada en el piloto);
+  - fotos de la ISS sobre Groenlandia, Escandinavia y Siberia (para la ruta a Tokio) y África.
+  - **[PENDIENTE]** Buscarlas en images-api.nasa.gov (gratis).
+- **Library of Congress:** el mapa de 1569 (P6).
+- **Pixabay:** una ventanilla de avión con la tierra abajo y un aeropuerto genérico (sin marcas ni aerolíneas), solo para el gancho y el cierre. Además, la naranja y el globo terráqueo real.
+- **Riesgo para el 40 %:** el vídeo es muy gráfico (mapas propios). Se compensa con fotos reales de la NASA de los lugares por los que pasa la línea y con el experimento real (hilo, globo y naranja) filmado o en stock.
+
+## 6. Siguiente paso
+1. Operaciones revisa la fase 1.
+2. Se abre pubs.usgs.gov para cerrar P1-P4.
+3. Fase 2: guion cronometrado.
+
+**Gasto:** ninguno. La voz queda autorizada por D-ESTUDIO-070 una vez que Operaciones apruebe el guion.

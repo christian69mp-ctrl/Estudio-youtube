@@ -1,7 +1,7 @@
 # FICHA · Tsunami en España
 
 - **Canal:** Jager Explica
-- **Estado:** en guion, con **las 4 fases aprobadas por Operaciones** (28/12/2026). La familia de sonido `mar/` está añadida al banco (f7c9e4e), pendiente de que alguien la escuche. Sin voz ni render hasta medir el piloto (03/01/2027); la voz necesita el OK de Christian escrito en este chat.
+- **Estado:** **en reserva** (D-ESTUDIO-070, 28/12/2026), con las 4 fases aprobadas y sin gasto. La sustituye en la segunda tanda «Por qué los aviones no vuelan en línea recta».
 - **Origen:** reserva de IDEAS.md del 27/12/2026 (`ESTUDIO/NOTICIAS/2026-12-27.md`, §4).
 - **Condición:** sale detrás del piloto del asteroide (01/01/2027) y solo si el piloto funciona.
 - **Formato:** largo de 12-15 min. Sin subtítulos grabados: van en un .srt aparte (D-064).
