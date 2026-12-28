@@ -376,3 +376,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: los vídeos largos se entregan sin subtítulos quemados; el subtítulo va en un .srt revisado contra la voz final (≤ 42 caracteres por línea, ≤ 2 líneas por bloque) que Christian sube a YouTube.
 - Por qué: los subtítulos grabados chocan con los de YouTube.
 - Sustituye a: los subtítulos ASS grabados en el montaje (v9-v14). Herramienta: `srt_desde_voz.py` (Alcasec 2).
+
+## 2026-12-28 13:31 — Alcasec 2 en alto y nueva propuesta de temas (Christian, vía Operaciones)
+- **Qué:** Alcasec 2 NO pasa a «programado»; Christian decidirá si sale. Kinahan, Mocro y Malaya descartados como propuesta. A partir de ahora, todo candidato se cruza con `VIDEOS/` y con lo publicado antes de proponerlo.
+- **Por qué:** «Hay que hacer temas que no tengamos hechos ya.» Alcasec 2 repite WAYRA (vídeo del 06/12) entre el 0:30 y el 6:20.
+- **Sustituye a:** el OK del 01/01 19:00 (D-ESTUDIO-065) y a `PROPUESTA_TEMAS_2026-12-28.md`.

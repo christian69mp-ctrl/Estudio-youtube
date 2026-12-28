@@ -1,4 +1,6 @@
 # Código Mafia · 3 temas para el largo siguiente a Alcasec 2 (28/12/2026)
+
+> **DESCARTADA ENTERA (28/12 13:31, orden de Christian vía Operaciones):** Kinahan, Mocro Maffia y Malaya ya tienen proyecto en `VIDEOS/`. «Hay que hacer temas que no tengamos hechos ya.» La sustituye `PROPUESTA_TEMAS_2026-12-28_v2.md`.
 Medición: `ESTUDIO/scripts/competencia.py` (YouTube Data API, búsqueda por número de visualizaciones, 8 primeros resultados, 28/12/2026). Criterio de «quemado»: 4 o más documentales largos parecidos con más de 200 K.
 Limitación: no he medido la media de visualizaciones de cada canal, así que el criterio de «outlier ×10» (2b) se aproxima con cifras absolutas [INTERPRETACIÓN].
 Ya fuera de la lista: narcolanchas del Guadalquivir (CM-I029), que ya está lista para el 08/01; Redsys, Lágrima y WAYRA corto, que están en reserva.
