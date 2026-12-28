@@ -603,6 +603,12 @@ def expandir(cap):
         if len(planos) == 1 and d > 4.8 and not img0.startswith(('MAPA', 'RELIEVE', 'DOC', 'ESQ', 'LINEA', 'EXPLOSION', 'ARENA', 'NEGRO', 'EXP')):
             img, mov, txt = planos[0]
             planos = [planos[0], (img, ALTERNA.get(mov, 'kb_in'), '')]
+        if cap == 'PROLOGO' and not img0.startswith(('EXP', 'LOGO', 'LINEA', 'NEGRO', 'DOC', 'MAPA', 'RELIEVE')):   # D-078: de 0 a 30 s, un cambio cada 3 s como mucho
+            nuevos = []
+            for img, mov, txt in planos:
+                if d / len(planos) > 3.0 and not img.startswith(('EXP', 'NEGRO', 'LINEA', 'DOC')): nuevos += [(img, mov, txt), (img, ALTERNA.get(mov, 'kb_in'), '')]
+                else: nuevos.append((img, mov, txt))
+            planos = nuevos
         k = len(planos)
         for i, (img, mov, txt) in enumerate(planos):
             out.append(dict(sub=sub, img=img, mov=mov, txt=txt, sfx=sfx if i == 0 else 'none', d=d / k, parte=(i, k), intencion=e.get('intencion', ''), idx=idx))
