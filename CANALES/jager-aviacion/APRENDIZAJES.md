@@ -56,3 +56,11 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Interpretación: avión de baja calidad poligonal, siluetas de cápsula, islas planas, cabina repetida y blanco vacío (Erebus). Material real: 0 %. No pasa B1 ni A5.
 - Consecuencia: veredicto DEVOLVER en los dos. Propuesta: reforzar con documentos y fotos de dominio público (NTSB AAR-89/03, descargado), fotos CC de Wikimedia y recreación cinematográfica (vidIQ) en lugar de formas primitivas. Pendiente de decisión de Operaciones/Christian.
 - Nivel: patrón repetido (AP-JA-001/002 ya apuntaban a lo mismo).
+
+### AP-JA-006 — 2026-12-28 — Miniaturas: el objeto aislado (render de la puerta) no convence; la escena de cabina, sí
+- Vídeo: «Solo en la cabina» (sale el 28/12 a las 19:00).
+- Evidencia: de las dos miniaturas finales, Christian descarta la A «NADIE ABRE» (render por código de la puerta blindada con teclado rojo: «la otra es muy mala») y se queda solo con la B «¿Y EL COMANDANTE?» (cabina con el asiento vacío marcado con un círculo amarillo; imagen generada con IA, ilustrativa).
+- Interpretación: un objeto aislado y oscuro hecho por código no cuenta una historia de un vistazo. Una escena reconocible (cabina, avión, personas), con un único elemento señalado, sí. Encaja con AP-JA-005: lo hecho por código y con aspecto de maqueta no da la talla de canal grande.
+- Consecuencia: para Haneda y los siguientes, la miniatura será una escena humana o del avión (nunca un objeto aislado), con un único foco marcado y texto corto. Sin logos de aerolíneas.
+- Limitaciones: es criterio de Christian antes de publicar, no un CTR medido. Hay que confirmarlo con el CTR de «Solo en la cabina» en sus primeras 48 h.
+- Nivel: indicio (en la misma línea que el patrón de AP-JA-005).

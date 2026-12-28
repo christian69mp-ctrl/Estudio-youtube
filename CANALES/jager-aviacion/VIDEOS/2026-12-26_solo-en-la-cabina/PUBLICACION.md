@@ -1,16 +1,15 @@
 # PUBLICACIÓN — «Solo en la cabina» (Jager Aviación)
 
-Estado: **listo; sale el viernes 01/01/2027 a las 19:00 (Europe/Madrid)**. OK de Christian (D-ESTUDIO-065, 28/12). **Lo sube y lo programa Christian**: aquí no se publica nada.
+Estado: **listo; Christian lo sube HOY, lunes 28/12/2026, a las 19:00 (Europe/Madrid)** (D-ESTUDIO-069 adelanta la primera tanda; antes estaba para el 01/01). OK de Christian: D-ESTUDIO-065. Aquí no se publica nada.
 Vídeo para programar: **v6s** (`solo_cabina_final_con_voz_v6s.mp4`, 13:49): la v6 aprobada **sin subtítulos grabados** (decisión de Christian, 28/12). Los subtítulos van aparte en `SUBTITULOS_v6.es.srt`. La v6 sustituyó a la v5c: Operaciones le retiró la aprobación el 27/12 porque decía «Nochebuena / 24-12» y el United 800 fue el 23/12/2026. Capítulos: tiempos reales de la v6/v6s (idénticos).
 
 **Título (definitivo, Operaciones, D-053; corregido el 28/12):** 205 personas y NADIE a los mandos durante 10 minutos
 (Sustituye a «205 pasajeros…», que no era exacto: 199 pasajeros + 6 tripulantes = 205 personas, informe CIAIAC, pág. 7.)
 
-**Miniaturas finales (Probar y comparar en YouTube Studio):**
-- **A · «NADIE ABRE»** (puerta, render de la puerta del vídeo): `ESTUDIO/MINIATURAS_PILOTOS/03_Aviacion_A_NADIE_ABRE.jpg`
-- **B · «¿Y EL COMANDANTE?»** (cabina, círculo amarillo en el asiento vacío; imagen generada con IA por Christian, ilustrativa): `ESTUDIO/MINIATURAS_PILOTOS/04_Aviacion_B_Y_EL_COMANDANTE.jpg` (sustituye a «SE DESMAYÓ», 28/12)
+**Miniatura (una sola, decisión de Christian del 28/12):** «¿Y EL COMANDANTE?» (cabina, círculo amarillo en el asiento vacío; imagen generada con IA, ilustrativa): `ESTUDIO/MINIATURAS_PILOTOS/04_Aviacion_B_Y_EL_COMANDANTE.jpg`
+Descartada: «NADIE ABRE» (render de la puerta). Christian: «la otra es muy mala». Sin prueba A/B.
 
-Título y miniaturas reparten la promesa: el título dice cuánta gente y cuánto tiempo sin nadie a los mandos; la A, por qué no se podía entrar («NADIE ABRE»); la B, el asiento vacío del comandante («¿Y EL COMANDANTE?»).
+Título y miniatura se reparten la promesa: el título dice cuánta gente y cuánto tiempo sin nadie a los mandos; la miniatura, el asiento vacío del comandante («¿Y EL COMANDANTE?»).
 
 **Descripción (copiar tal cual):**
 17 de febrero de 2024. Un Airbus A321 vuela de Fráncfort a Sevilla con 205 personas a bordo: 199 pasajeros y 6 tripulantes. El comandante sale de la cabina para ir al aseo y, 36 segundos después, el copiloto se desmaya en su asiento. Durante unos diez minutos no hay nadie consciente a los mandos: vuela el piloto automático. Y la puerta blindada, desde fuera, no se abre al momento.
