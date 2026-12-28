@@ -346,3 +346,15 @@ Este es el texto que manda; la v2 de arriba queda como historial. Cambios: la es
 - **Cierre:** del repaso quedan 3 frases (vendedor, notas y letras). Fuera «una historia que cambia», «unos expertos que dijeron falso» y «unas cuevas que… demostraron», esta última porque exageraba.
 - **Contraprueba:** fuera los 3 argumentos atribuidos a Hendel y Richelle, «Según su artículo…» y «Y recuerdan algo que pesa…». **No se han podido contrastar con su artículo de BAR:** biblicalarchaeology.org no resuelve desde aquí, y Wikipedia solo cita el artículo, sin resumir sus argumentos. Se mantiene lo verificable: que publicaron «The Shapira Scrolls: The Case for Forgery» (BAR 47/4, 2021) y que Rollston también sostiene la falsificación. Si se abre el acceso a BAR y se confirman, se pueden reponer (el audio existe).
 - **Incendio:** rótulo «según S. Guil (2017), citado en Wikipedia "Shapira Scroll"».
+
+## Cortes de veracidad de la v5 (28/12 por la noche, notas de Operaciones). Sin regrabar: esas frases no se colocan.
+- PRÓLOGO: «Seis semanas después, los expertos dicen que son falsas.» No tiene fuente para las «seis semanas».
+- CAP1: «Señala a un artesano de Jerusalén, Salim al-Kari.» Era pintor o guía, no artesano.
+- CAP2: «A un profesor alemán le escribe que fue en julio de 1878.»
+- CAP3:
+  - «Moisés habla en primera persona.»
+  - «Y aparece un mandamiento que no está en ninguna Biblia:» La frase está en Levítico 19,17. La ficha de la cita dice ahora «UN MANDAMIENTO QUE NO ESTÁ ENTRE LOS DIEZ · la frase sí está en Levítico 19,17».
+- CAP4: «Antes de dar su veredicto, Ginsburg copia y publica…» y «Guarda ese detalle…». Ginsburg publicó en las semanas siguientes, así que el «antes» es inexacto; se regrabarán como (e).
+- Matices en pantalla:
+  - ceniza: «solo en algunas tiras, según los testigos»;
+  - Qumrán: «Deuteronomio: entre 30 y 33 copias · el recuento varía según el estudio».

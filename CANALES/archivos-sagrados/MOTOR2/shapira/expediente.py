@@ -10,7 +10,7 @@ S = '/tmp/claude-0/s/239389360154/scratchpad'
 FT = f'{S}/fonts/Cinzel.ttf'; FS = f'{S}/fonts/CormorantGaramond.ttf'
 FG = '/home/user/Estudio-youtube/ESTUDIO/herramientas/video/fuentes/EBGaramond-Bold.ttf'
 FB = '/home/user/Estudio-youtube/ESTUDIO/herramientas/video/fuentes/BarlowCondensed-Bold.ttf'
-TINTA = (44, 30, 18); ROJO = (172, 30, 24); AMB = (242, 196, 109); PERG = (243, 230, 200)
+TINTA = (44, 30, 18); ROJO = (158, 90, 22)   # 28/12: anotaciones en ámbar oscuro (sin rojo de sello); AMB = (242, 196, 109); PERG = (243, 230, 200)
 _F = {}
 def F(p, s):
     if (p, s) not in _F: _F[(p, s)] = ImageFont.truetype(p, s)
@@ -67,71 +67,88 @@ def _capa_sello(txt):
 
 
 def sello(im, txt, t, cy=None, respaldo=False):
-    """sello rojo que golpea (escala 1,5 → 1 en 0,12 s) y se queda; ligera sacudida del fondo al impactar"""
-    if t < 0.15: return im
-    tt = t - 0.15; capa = _capa_sello(txt)
-    k = 1.5 - 0.5 * eout(tt / 0.12); a = min(1, tt / 0.06)
-    c = capa.resize((int(capa.width * k), int(capa.height * k)), Image.BILINEAR) if k > 1.002 else capa
-    if a < 1: c.putalpha(c.getchannel('A').point(lambda v: int(v * a)))
-    im = im.convert('RGBA'); cy = cy or H // 2 - 30
-    if 0.12 < tt < 0.3:   # sombra de golpe
-        sh = Image.new('L', im.size, 0); ImageDraw.Draw(sh).rectangle(((W - c.width) // 2, cy - c.height // 2, (W + c.width) // 2, cy + c.height // 2), fill=int(70 * (1 - (tt - .12) / .18)))
-        im.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(40)))
-    if respaldo:   # sobre una foto: etiqueta de papel detrás para que se lea
-        pb = Image.new('RGBA', c.size, (0, 0, 0, 0)); ImageDraw.Draw(pb).rectangle((0, 0, c.width, c.height), fill=(240, 230, 206, int(215 * a)))
-        mk = c.getchannel('A').filter(ImageFilter.MaxFilter(31)).filter(ImageFilter.GaussianBlur(8)); pb.putalpha(mk.point(lambda v: int(min(255, v * 3) * 0.85 * a)))
-        im.alpha_composite(pb, ((W - c.width) // 2, cy - c.height // 2))
-    im.alpha_composite(c, ((W - c.width) // 2, cy - c.height // 2))
-    return im.convert('RGB')
-
-
-# ------------------------------------------------------------------ carpeta de capítulo (EXP:)
-def carpeta(titulo, t, dur):
-    """carpeta de expediente que sube y se abre el título; «PRUEBA 1 · EL HALLAZGO» → antetítulo + título"""
-    im = oscuro().copy().convert('RGBA'); a = eout(t / 0.45)
-    pre, tit = (titulo.split(' · ', 1) + [''])[:2] if ' · ' in titulo else ('', titulo)
-    fw, fh = 1500, 760; x0 = (W - fw) // 2; y0 = 190 + int((1 - a) * 260)
-    capa = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(capa)
-    sh = Image.new('L', (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((x0 + 20, y0 + 30, x0 + fw + 20, y0 + fh + 30), 20, fill=int(170 * a)); im.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(30)))
-    d.rounded_rectangle((x0 + 60, y0 - 64, x0 + 520, y0 + 30), 16, fill=(184, 146, 88, int(255 * a)))   # pestaña
-    d.text((x0 + 90, y0 - 18), 'EXPEDIENTE', font=F(FT, 40), fill=TINTA + (int(230 * a),), anchor='lm')
-    n = _ruido(fh, fw, 41, 4); tex = np.stack([196 + 16 * n, 158 + 14 * n, 98 + 10 * n, np.full_like(n, 255 * a)], -1)
-    cara = Image.fromarray(np.clip(tex, 0, 255).astype(np.uint8), 'RGBA'); mk = Image.new('L', (fw, fh), 0); ImageDraw.Draw(mk).rounded_rectangle((0, 0, fw - 1, fh - 1), 20, fill=int(255 * a)); cara.putalpha(mk)
-    capa.alpha_composite(cara, (x0, y0)); d = ImageDraw.Draw(capa)
-    d.line((x0 + 60, y0 + 120, x0 + fw - 60, y0 + 120), fill=(120, 86, 46, int(200 * a)), width=3)
-    d.text((x0 + 70, y0 + 72), 'ARCHIVOS SAGRADOS · CASO SHAPIRA · 1883', font=F(FS, 40), fill=(92, 60, 28, int(235 * a)), anchor='lm')
-    k = eout((t - 0.25) / 0.4)
-    if pre: d.text((W / 2, y0 + 290), pre, font=F(FT, 72), fill=(120, 30, 20, int(255 * k)), anchor='mm')
-    ft = 132 if len(tit) < 16 else (110 if len(tit) < 24 else 88)
-    d.text((W / 2, y0 + (450 if pre else 380)), tit, font=F(FG, ft), fill=TINTA + (int(255 * k),), anchor='mm')
-    ln = int(560 * eout((t - 0.45) / 0.5)); d.line((W / 2 - ln, y0 + 570, W / 2 + ln, y0 + 570), fill=ROJO + (int(220 * k),), width=5)
+    """28/12 (separación de canales): ya no es un sello rojo. Cartela de museo: tarjeta crema, filete de tinta, letra clásica.
+    Sobre una foto (respaldo) va abajo a la izquierda, como la cartela de una vitrina; sobre el pergamino, centrada y grande."""
+    a = eout((t - 0.1) / 0.35)
+    if a <= 0: return im
+    grande = not respaldo
+    f = F(FG, (110 if len(txt) < 14 else 88) if grande else (64 if len(txt) < 18 else 52))
+    d0 = ImageDraw.Draw(Image.new('L', (1, 1))); tw = d0.textlength(txt, font=f)
+    pw, ph = int(tw + (180 if grande else 110)), (230 if grande else 150)
+    x0 = (W - pw) // 2 if grande else 110; y0 = ((cy or H // 2 - 30) - ph // 2) if grande else H - 150 - ph
+    y0 += int((1 - a) * 12)
+    im = im.convert('RGBA')
+    sh = Image.new('L', im.size, 0); ImageDraw.Draw(sh).rectangle((x0 + 10, y0 + 14, x0 + pw + 10, y0 + ph + 14), fill=int(150 * a)); im.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(16)))
+    capa = Image.new('RGBA', im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(capa)
+    d.rectangle((x0, y0, x0 + pw, y0 + ph), fill=(242, 233, 212, int(250 * a)), outline=(62, 44, 26, int(255 * a)), width=3)
+    d.rectangle((x0 + 12, y0 + 12, x0 + pw - 12, y0 + ph - 12), outline=(120, 92, 56, int(200 * a)), width=1)
+    d.text((x0 + pw / 2, y0 + ph / 2 - (8 if grande else 6)), txt, font=f, fill=TINTA + (int(255 * a),), anchor='mm')
+    ln = int((pw / 2 - 70) * eout((t - 0.3) / 0.5)); yl = y0 + ph - (44 if grande else 30)
+    d.line((x0 + pw / 2 - ln, yl, x0 + pw / 2 + ln, yl), fill=(170, 120, 52, int(230 * a)), width=2)
     im.alpha_composite(capa)
     return im.convert('RGB')
 
 
-# ------------------------------------------------------------------ hoja de papel con texto o sello (EXP_PAPEL)
+# ------------------------------------------------------------------ luz de vela que se mueve (biblia §3.5)
+_G = {}
+def vela(im, t, sem=0, fuerza=0.25):
+    """gradiente radial cálido que barre el plano despacio, en modo screen (~25 %), con parpadeo de 3-7 Hz de poca amplitud"""
+    if 'g' not in _G:
+        yy, xx = np.mgrid[0:2 * H, 0:2 * W].astype(np.float32); r = np.hypot(xx - W, yy - H) / (0.42 * W)
+        _G['g'] = np.exp(-r * r).astype(np.float32)
+    cx = W * (0.5 + 0.24 * math.sin(0.33 * t + sem * 1.3)); cy = H * (0.46 + 0.12 * math.sin(0.26 * t + sem * 0.7))
+    x0, y0 = int(W - cx), int(H - cy); m = _G['g'][y0:y0 + H, x0:x0 + W]
+    fl = 1 + 0.10 * math.sin(2 * math.pi * 4.1 * t + sem) + 0.06 * math.sin(2 * math.pi * 6.3 * t + 1 + sem) + 0.04 * math.sin(2 * math.pi * 3.2 * t + 2)
+    x = np.asarray(im.convert('RGB')).astype(np.float32) / 255
+    c = np.array([1.0, 0.70, 0.38], np.float32)
+    out = 1 - (1 - x) * (1 - (fuerza * fl * m)[..., None] * c)
+    out = out * (0.86 + 0.14 * m[..., None])   # los bordes, algo más oscuros: el centro de interés ≥ 20 % más claro
+    return Image.fromarray(np.clip(out * 255, 0, 255).astype(np.uint8))
+
+
+def pergamino(sem=0):
+    """pergamino del «archivo iluminado»: la hoja en el centro y la penumbra alrededor"""
+    k = ('perg', sem)
+    if k not in _C:
+        p = papel(sem); v = Image.new('L', (W, H), 0); ImageDraw.Draw(v).ellipse((-W * 0.12, -H * 0.25, W * 1.12, H * 1.25), fill=255)
+        _C[k] = Image.composite(p, Image.blend(p, Image.new('RGB', (W, H), (22, 14, 7)), 0.82), v.filter(ImageFilter.GaussianBlur(170)))
+    return _C[k]
+
+
+# ------------------------------------------------------------------ tarjeta de capítulo (EXP:): pergamino a la luz de la vela, sin carpeta
+def carpeta(titulo, t, dur):
+    """«PRUEBA 3 · EL VEREDICTO DE 1883» → antetítulo + título sobre pergamino, con filete y rombo ámbar. Sin pestaña ni la palabra EXPEDIENTE."""
+    im = pergamino(sum(map(ord, titulo)) % 50).copy().convert('RGBA'); a = eout(t / 0.5)
+    pre, tit = (titulo.split(' · ', 1) + [''])[:2] if ' · ' in titulo else ('', titulo)
+    capa = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(capa); dy = int((1 - a) * 16)
+    if pre:
+        fp = F(FT, 66); d.text((W / 2, 360 + dy), pre, font=fp, fill=(124, 84, 38, int(255 * a)), anchor='mm')
+    ft = 134 if len(tit) < 16 else (112 if len(tit) < 24 else 90)
+    d.text((W / 2, (520 if pre else 470) + dy), tit, font=F(FG, ft), fill=TINTA + (int(255 * a),), anchor='mm')
+    k = eout((t - 0.35) / 0.6); ln = int(520 * k); yl = (650 if pre else 600) + dy
+    d.line((W / 2 - ln, yl, W / 2 - 22, yl), fill=(176, 124, 52, int(230 * k)), width=3); d.line((W / 2 + 22, yl, W / 2 + ln, yl), fill=(176, 124, 52, int(230 * k)), width=3)
+    d.polygon([(W / 2, yl - 14), (W / 2 + 14, yl), (W / 2, yl + 14), (W / 2 - 14, yl)], fill=(176, 124, 52, int(240 * k)))
+    d.text((W / 2, yl + 70), 'ARCHIVOS SAGRADOS · EL CASO SHAPIRA', font=F(FS, 40), fill=(96, 66, 34, int(220 * k)), anchor='mm')
+    im.alpha_composite(capa)
+    return vela(im.convert('RGB'), t, sem=len(titulo))
+
+
+# ------------------------------------------------------------------ pergamino con texto o cartela (EXP_PAPEL): sin clip ni renglones
 def hoja(txt, t, dur, sem=0):
-    im = papel(sem).convert('RGBA'); d = ImageDraw.Draw(im, 'RGBA'); r = random.Random(sem * 7 + 1)
-    # renglones mecanografiados borrosos de fondo (barras grises, no texto legible) y un clip
-    for i in range(r.randint(7, 11)):
-        y = 140 + i * 82; x1 = r.randint(1100, 1750)
-        if 380 < y < 700: continue
-        d.rounded_rectangle((170, y, x1, y + 16), 6, fill=(110, 92, 70, 70))
-    cx = r.choice((260, 1560)); d.rounded_rectangle((cx, 40, cx + 70, 200), 34, outline=(130, 130, 136, 230), width=8); d.rounded_rectangle((cx + 16, 70, cx + 54, 180), 20, outline=(150, 150, 156, 210), width=6)
-    im = im.convert('RGB')
-    if not txt: return im
-    if txt.startswith('SELLO:'): return sello(im, txt[6:], t)
+    im = pergamino(sem % 50).copy()
+    if not txt: return vela(im, t, sem)
+    if txt.startswith('SELLO:'): return vela(sello(im, txt[6:], t), t, sem)
     nota = ''
     if '|' in txt: txt, nota = txt.split('|', 1)
     a = eout(t / 0.35); d = ImageDraw.Draw(im, 'RGBA')
-    if nota: d.text((W / 2, H / 2 + 160), nota, font=F(FS, 56), fill=(96, 44, 22, int(255 * a)), anchor='mm')
+    if nota: d.text((W / 2, H / 2 + 160), nota, font=F(FS, 56), fill=(120, 78, 32, int(255 * a)), anchor='mm')
     peq = txt[0].islower()
     f = F(FS, 104) if peq else F(FT, 200 if len(txt) < 12 else (128 if len(txt) < 20 else 96))
     y = H / 2 - 30 + (1 - a) * 14
-    d.text((W / 2, y), txt, font=f, fill=(TINTA if not peq else (96, 44, 22)) + (int(255 * a),), anchor='mm')
+    d.text((W / 2, y), txt, font=f, fill=(TINTA if not peq else (110, 70, 30)) + (int(255 * a),), anchor='mm')
     if not peq:
-        tw = d.textlength(txt, font=f); ln = int(tw / 2 * eout((t - 0.25) / 0.4)); d.line((W / 2 - ln, y + 100, W / 2 + ln, y + 100), fill=ROJO + (int(220 * a),), width=6)
-    return im
+        tw = d.textlength(txt, font=f); ln = int(tw / 2 * eout((t - 0.25) / 0.4)); d.line((W / 2 - ln, y + 100, W / 2 + ln, y + 100), fill=(176, 124, 52, int(220 * a)), width=4)
+    return vela(im, t, sem)
 
 
 # ------------------------------------------------------------------ fundido suave (NEGRO_SUAVE)
@@ -342,10 +359,10 @@ def ficha_papel(tit, lineas, pie, etiqueta, t, sem=0):
     """resumen sobre papel con tinta (variante de la ficha oscura). Lleva su etiqueta visible: no imita un documento real"""
     im = papel(sem).convert('RGBA'); a = eout(t / 0.35); d = ImageDraw.Draw(im, 'RGBA')
     ew = d.textlength(etiqueta, font=F(FT, 38)) + 44
-    d.rounded_rectangle((150, 120, 150 + ew, 176), 10, fill=ROJO + (int(230 * a),)); d.text((172, 148), etiqueta, font=F(FT, 38), fill=(250, 240, 220, int(255 * a)), anchor='lm')
+    d.rounded_rectangle((150, 120, 150 + ew, 176), 10, fill=(110, 76, 38, int(230 * a))); d.text((172, 148), etiqueta, font=F(FT, 38), fill=(250, 240, 220, int(255 * a)), anchor='lm')
     ft = 60
     while ft > 40 and d.textlength(tit, font=F(FT, ft)) > W - 340: ft -= 2
-    d.text((150, 250), tit, font=F(FT, ft), fill=(120, 30, 20, int(255 * a)), anchor='lm')
+    d.text((150, 250), tit, font=F(FT, ft), fill=(96, 60, 24, int(255 * a)), anchor='lm')
     d.line((150, 300, W - 150, 300), fill=(120, 86, 46, int(200 * a)), width=3)
     vis = min(len(lineas), 1 + int(t / 0.9))
     for i, l in enumerate(lineas[:vis]):

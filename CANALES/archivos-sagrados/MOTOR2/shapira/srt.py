@@ -43,12 +43,7 @@ def generar(dest):
     t0 = 0.0; n = 0; filas = []
     for c in CAPS:
         V = R.tiempos_voz(c); tl = t0
-        import json
-        T = json.load(open(f'{R.CL}/voz_tiempos.json'))
-        fines = {}
-        for key, v in T.items():
-            if key.split('|')[0] == c:
-                for i, a, b in v['frases']: fines[i] = b
+        fines = {i: b for (cc, i), b in R.FIN_VOZ.items() if cc == c}   # fin real de la frase (índices ya reasignados al plan actual)
         for p in R.expandir(c):
             nfr = int(round(p['d'] * 30))
             if p['parte'][0] == 0 and p['sub'] and p['idx'] in V:

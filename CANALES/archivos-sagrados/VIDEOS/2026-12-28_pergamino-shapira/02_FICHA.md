@@ -156,3 +156,24 @@ Ver `01_INVESTIGACION.md`: el suicidio sin morbo, el respeto religioso, el conte
   - A: tira más clara y más grande, ≥ 60 % del ancho;
   - B: Moisés entero a la derecha, sin taparle la cara, y «1.000.000 LIBRAS» a la izquierda.
 - Movimiento: también las fichas y los dibujos llevan empuje de cámara. Ningún plano está quieto.
+
+### v5 · 28/12 por la noche (notas de Operaciones de 20:11 a 20:43)
+- **Miniaturas intercambiadas.** A (recomendada): `miniaturas/A_moises_millon.png`, el Moisés de Rembrandt (1659, DP, Gemäldegalerie de Berlín) con «1.000.000 LIBRAS» y la tira un 50 % más grande, con filo ámbar. B: `miniaturas/B_falso_tira_real.png`, la tira (un 15 % más clara) con «¿FALSO?» y sin «1883». Se generan con `MOTOR2/shapira/miniaturas.py`.
+- **Título propuesto:** «¿Las últimas palabras de MOISÉS? Nadie las creyó» (48 caracteres). Para el A/B, el título actual (58 caracteres, no 55). Decide Christian.
+- **Primer fotograma:** el Moisés de Rembrandt, sin texto. Moisés aparece en el segundo 0.
+- **Procedencia de la «tira real» [HECHO]:** Commons, File:Dersh1.png, «two photos of Fragment E, cols 1–2». Reproducción de Idan Dershowitz, CC BY 4.0. La página no da la fecha ni el autor de la fotografía original. En pantalla, cada plano lleva «REPRODUCCIÓN · fragmento E · I. Dershowitz, CC BY 4.0», y no se presenta como foto de 1883.
+- **Identidad («archivo iluminado», separación de canales):**
+  - fuera la carpeta con pestaña, la palabra «EXPEDIENTE» en pantalla y los sellos rojos;
+  - las tarjetas son pergamino con filete y rombo ámbar;
+  - los veredictos van en cartela de museo;
+  - las anotaciones, en ámbar oscuro;
+  - luz de vela que barre cada manuscrito: radial, screen al 25 %, parpadeo de 3-7 Hz;
+  - las fichas de datos van sobre su foto relacionada, desenfocada.
+- **Repeticiones:** el retrato de Shapira sale 3 veces y la calle de los Cristianos 2; ESQ_CUERO queda fuera. `chk_rep`: CUMPLE.
+- **Error corregido en el prólogo:** desde que se añadió la frase (a), los tiempos de voz del prólogo iban desfasados una frase: cada plano llevaba el audio de la frase siguiente. Esa era la causa de las «pausas» que vio el panel. Ahora los tiempos se reasignan por orden y cada pausa tras una frase dura 1 s como mucho.
+- **Frase (b), texto propuesto:** «Hoy reabrimos el caso, prueba a prueba, hasta lo que apareció en Berlín en 2021: las notas del propio Shapira. Y al final, decides tú.»
+- **Pendiente de regrabar (solo con el OK de Christian en persona):**
+  - (a), (b) y (c);
+  - (d) «Y entre sus Diez Mandamientos aparece uno que no está entre los Diez de ninguna Biblia:»;
+  - (e) «Ginsburg copia el texto y, en las semanas siguientes, lo publica con dibujos de las letras. Guarda ese detalle: dentro de un rato será lo único que nos quede.»
+- **Sin hacer en la v5:** parallax 2,5D en 6-8 fotos clave.

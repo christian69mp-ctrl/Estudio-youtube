@@ -227,9 +227,9 @@ DOCS = {   # fichas del canal (resúmenes y datos marcados; sin citas inventadas
     'version1': ('VERSIÓN 1 · CARTA AL PROFESOR STRACK', ['Las tiras se encontraron', 'en julio de 1878.'], 'resumen (no es el texto de la carta) · 9/05/1883'),
     'version2': ('VERSIÓN 2 · A LA SOCIEDAD DE EXPLORACIÓN DE PALESTINA', ['El hallazgo: «hacia 1865».', 'La compra: en 1878.'], 'resumen (no es el texto de la carta) · 20/07/1883'),
     'version3': ('VERSIÓN 3 · LO QUE CUENTA A CONDER', ['Junto al rollo', 'había una momia.'], 'resumen · fuente: Wikipedia «Shapira Scroll»'),
-    'versiones': ('¿CUÁNDO APARECIERON LAS TIRAS?', ['A Strack: julio de 1878', 'A la sociedad británica: hacia 1865', 'A Conder: con una momia al lado'], 'resumen · fuente: Wikipedia «Shapira Scroll»'),
+    'versiones': ('¿CUÁNDO Y CÓMO APARECIERON LAS TIRAS?', ['A la sociedad británica: hacia 1865', 'A Conder: con una momia al lado'], 'resumen · fuente: Wikipedia «Shapira Scroll»'),
     'lemaire': ('ANDRÉ LEMAIRE · EPIGRAFISTA · 1997', ['La escritura de las tiras', 'no coincide exactamente', 'con ninguna escritura conocida.'], 'resumen · fuente: Wikipedia «Shapira Scroll»'),
-    'mandamiento': ('EL MANDAMIENTO QUE NO ESTÁ EN LA BIBLIA', ['«No odiarás a tu hermano en tu corazón:', 'yo soy Dios, tu Dios».'], 'traducción al español de la versión inglesa citada en Wikipedia «Shapira Scroll»'),
+    'mandamiento': ('UN MANDAMIENTO QUE NO ESTÁ ENTRE LOS DIEZ', ['«No odiarás a tu hermano en tu corazón:', 'yo soy Dios, tu Dios».', 'la frase sí está en Levítico 19,17'], 'traducción al español de la versión inglesa citada en Wikipedia «Shapira Scroll»'),
     'ginsburg': ('MUSEO BRITÁNICO · 27 DE AGOSTO DE 1883', ['Christian D. Ginsburg,', 'examinador del museo:', 'las tiras son una falsificación.'], 'resumen (no es el informe original)'),
     'ganneau': ('CHARLES CLERMONT-GANNEAU · ARQUEÓLOGO', ['1873: denuncia la cerámica «moabita».', '1883: declara falsas las tiras.'], 'datos · fuente: Wikipedia «Shapira Scroll»'),
     'tiras': ('LAS TIRAS DE SHAPIRA · 1883', ['15 tiras de cuero de unos 9 × 18 cm', 'en hebreo antiguo', 'una versión distinta del Deuteronomio'], 'datos · fuente: Wikipedia «Shapira Scroll»'),
@@ -243,9 +243,24 @@ DOCS = {   # fichas del canal (resúmenes y datos marcados; sin citas inventadas
     'mesha': ('ESTELA DE MESHA · HACIA 840 A. C.', ['Mesha, rey de Moab,', 'cuenta sus guerras contra Israel.', 'Hallada en Dibón en 1868 · hoy en el Louvre'], 'datos · fuente: Wikipedia «Mesha Stele»'),
     'otomanos': ('¿POR QUÉ LA ROMPIERON?', ['Según las fuentes, para desafiar', 'a las autoridades otomanas, que presionaban', 'a los beduinos para entregarla.'], 'resumen · fuente: Wikipedia «Mesha Stele»'),
     'deuteronomio': ('EL DEUTERONOMIO', ['Quinto libro de la Biblia', 'y último de la Torá.', 'Moisés repite la ley antes de morir.'], 'datos'),
-    'qumran33': ('LOS LIBROS MÁS COPIADOS EN LOS MANUSCRITOS DEL MAR MUERTO', ['Salmos: 39 copias', 'Deuteronomio: 33 copias', 'Isaías: 22 copias'], 'datos · fuente: Wikipedia «Dead Sea Scrolls»'),
+    'qumran33': ('LOS LIBROS MÁS COPIADOS EN LOS MANUSCRITOS DEL MAR MUERTO', ['Salmos: unas 39 copias', 'Deuteronomio: entre 30 y 33 copias', 'Isaías: unas 22 copias'], 'datos · el recuento varía según el estudio · fuente: Wikipedia «Dead Sea Scrolls»'),
     'rollston': ('CHRISTOPHER ROLLSTON · EPIGRAFISTA · 2021', ['También sostiene', 'que las tiras son falsas.'], 'resumen · fuente: su blog, 2021'),
 }
+FONDO_DOC = {'version2': 'graphic_wadi.jpg', 'version3': 'graphic_wadi.jpg', 'versiones': 'graphic_wadi.jpg', 'lemaire': 'Dersh_graphic.jpg',
+             'mandamiento': 'Dersh_litografia.jpg', 'moabitica': 'berlin_c.jpg', 'subasta': 'bm_c.jpg', 'reabrir': 'loc_2019704381_c.jpg',
+             'guil': 'loc_2019704383_c.jpg', 'dershowitz': 'notas1.jpg', 'valediction': 'notas2.jpg', 'hendel': 'Shapira_facsimil.jpg',
+             'rollston': 'Mesha_detalle.jpg', 'deuteronomio': 'cma_108942.jpg', 'qumran33': 'loc_2019705556_c.jpg', 'punch': 'punch_cabecera.jpg',
+             'tiras': 'foto_tira1.jpg', 'precio': 'bm_c.jpg', 'ginsburg': 'Ginsburg_retrato.jpg', 'ganneau': 'Clermont_Ganneau.jpg', 'mesha': 'Mesha_Louvre.jpg'}
+_FD = {}
+def fondo_doc(clave):
+    """28/12 (biblia): la cita o el dato van sobre su foto relacionada, desenfocada y en penumbra, no sobre un panel vacío"""
+    if clave not in _FD:
+        n = FONDO_DOC.get(clave)
+        if n is None: _FD[clave] = fondo_oscuro()
+        else:
+            b = fuente(n)[0].resize((W, H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(16))
+            _FD[clave] = ImageEnhance.Brightness(b).enhance(0.42)
+    return _FD[clave]
 CARTAS = ('version1', 'version2', 'version3', 'subasta', 'reabrir', 'moabitica')   # fichas sobre papel (variedad visual); siguen rotuladas RESUMEN / DATOS
 def documento(clave, t, dur):
     """ficha del canal (NO imita un documento de archivo): panel oscuro con filo ámbar y etiqueta visible PARÁFRASIS / RESUMEN / TRADUCCIÓN / DATOS"""
@@ -253,10 +268,10 @@ def documento(clave, t, dur):
     pl = pie.lower()
     etiqueta = 'PARÁFRASIS' if 'paráfrasis' in pl else 'RESUMEN' if ('resumen' in pl or 'nota oficial' in pl) else 'TRADUCCIÓN' if 'traducción' in pl else 'TRADICIÓN' if 'tradición' in pl else 'DATOS'
     if clave in CARTAS: return EX.ficha_papel(tit, lineas, pie, etiqueta, t, sem=sum(map(ord, clave)))
-    im = fondo_oscuro().copy().convert('RGBA'); a = eout(t / 0.35)
+    im = fondo_doc(clave).copy().convert('RGBA'); a = eout(t / 0.35)
     pw, ph = 1680, 720; px, py = (W - pw) // 2, 110 + int((1 - a) * 14)   # por encima de la banda de subtítulos
     pan = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(pan)
-    d.rounded_rectangle((px, py, px + pw, py + ph), 18, fill=(46, 34, 22, int(235 * a)), outline=AMB + (int(230 * a),), width=4)
+    d.rounded_rectangle((px, py, px + pw, py + ph), 18, fill=(30, 22, 14, int(175 * a)), outline=AMB + (int(200 * a),), width=3)
     ew = d.textlength(etiqueta, font=F(FT, 38)) + 44
     d.rounded_rectangle((px + 40, py - 26, px + 40 + ew, py + 26), 10, fill=AMB + (int(255 * a),))
     d.text((px + 62, py), etiqueta, font=F(FT, 38), fill=(20, 12, 6, int(255 * a)), anchor='lm')
@@ -549,7 +564,7 @@ def rotulo_recreacion(im, fuente_txt=None):
 
 
 # ------------------------------------------------------------------ capítulo
-_TV = {}
+_TV = {}; FIN_VOZ = {}
 def tiempos_voz(cap):
     """{índice de frase: (inicio en su audio, duración del plano, fin del segmento, audio)} a partir de la locución; {} si no hay voz.
     Las frases con voz='GRUPO' salen de su propio audio (tramos grabados aparte)."""
@@ -565,9 +580,15 @@ def tiempos_voz(cap):
             r, D = VZ.alinear(cap, grupo=g); T[key] = dict(D=D, frases=[[i, a, b] for i, a, b in r]); json.dump(T, open(f, 'w'))
         if key not in T: continue
         fr = T[key]['frases']; D = T[key]['D']
+        if g is None:   # 28/12: los índices guardados son posiciones del plan al grabar; se reasignan por orden a las frases grabadas del plan actual
+            rec = [j for j, e in enumerate(P2.PLAN2[cap]) if e['sub'] and not e.get('voz')]
+            if len(rec) == len(fr): fr = [[rec[k], a, b] for k, (_, a, b) in enumerate(fr)]
+            else: print('AVISO: desfase de frases grabadas en', cap, len(rec), len(fr), flush=True)
         for k, (i, a, b) in enumerate(fr):
             sig = fr[k + 1][1] if k + 1 < len(fr) else D + 0.9
-            out[i] = (a, max(1.0, sig - a), sig if k + 1 < len(fr) else D, src)
+            d = max(1.0, min(sig - a, (b - a) + 1.0))   # pausas tras la frase: 1 s como mucho (panel del 28/12)
+            out[i] = (a, d, min(sig if k + 1 < len(fr) else D, a + d), src)
+            FIN_VOZ[(cap, i)] = b
     _TV[cap] = out; return out
 
 
@@ -623,6 +644,8 @@ def expandir(cap):
 def es_real(img): return not img.startswith(('3D', 'MAPA', 'DOC', 'CARD', 'NEGRO', 'LOGO', 'FINAL', 'ESQ', 'LINEA', 'EXPLOSION', 'ARENA', 'CREDITOS', 'EXP', 'RELIEVE'))
 
 
+MANUSCRITOS = {'Shapira_facsimil.jpg', 'graphic_pliegue.jpg', 'graphic_tira.jpg', 'Dersh_litografia.jpg', 'Dersh_graphic.jpg', 'foto_tira1.jpg', 'foto_tira2.jpg',
+               'notas1.jpg', 'notas2.jpg', 'notas3.jpg', 'ganneau_margen.jpg', 'Mesha_detalle.jpg', 'rembrandt_moises.jpg'}
 def render_cap(cap):
     planos = expandir(cap); eventos = []; t_abs = 0.0
     sal = f'{CL}/{cap}.mp4'
@@ -669,6 +692,9 @@ def render_cap(cap):
             if img.startswith(('DOC:', 'EXP_PAPEL', 'NEGRO_SUAVE', 'ESQ_TIRA', 'ESQ_MARGEN', 'ESQ_ESTELA', 'ESQ_ROLLO', 'ESQ_CUERO')):   # nada quieto: empuje lento de cámara también en fichas y dibujos
                 zz = 1.0 + 0.045 * ease(tsub / max(0.5, dsub)); cw, ch = W / zz, H / zz
                 fr = fr.resize((W, H), Image.BICUBIC, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+            if img in MANUSCRITOS or img.startswith(('DOC:', 'ESQ_TIRA', 'ESQ_ROLLO', 'ESQ_MARGEN')):
+                if p['mov'] != 'fundido': fr = EX.vela(fr, tsub, sem=p['idx'], fuerza=0.25 if p['mov'] != 'penumbra' else 0.12)
+            if os.path.basename(img).startswith('foto_tira'): fr = rotulo_recreacion(fr, 'REPRODUCCIÓN · fragmento E · I. Dershowitz, CC BY 4.0')
             if img.startswith(('3D:',)): fr = rotulo_recreacion(fr)
             if p['parte'][0] == 0 and not sin_texto and (not img.startswith(('DOC:', 'ESQ:4')) or p['txt'].startswith('SELLO:')): fr = texto_pantalla(fr, p['txt'], t, p['d'])   # el documento y el esquema final ya llevan su título
             if p.get('pend'):   # copia de revisión: marca de la frase pendiente de grabar
