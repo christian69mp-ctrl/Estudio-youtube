@@ -45,8 +45,22 @@ Competencia: hay varios largos en YouTube de cada una, pero aún no tengo sus vi
 - **Formato distinto:** de hemeroteca. Lo que contaron los periódicos y la televisión frente a lo que consta en la sentencia, con la víctima en el centro (no el asesino). Riesgo de parecerse al giro del piloto (mito frente a realidad): aquí el mito es el eje entero, no un giro final.
 - **Riesgos:** no convertir al asesino en personaje atractivo; la familia de la víctima; menores de edad en 1994 (uno de los autores lo era).
 
+## Competencia medida por Operaciones (API de YouTube, 28/12)
+| Tema | Largos grandes | Lectura |
+|---|---|---|
+| Jubany | The Wild Project 3,63 M (43 min) y 4,7 M (pódcast con Carles Porta) · Black Mango 1,20 M (48 min) y 1,08 M (recopilatorio) | Caso MUY cubierto. Solo hay hueco con el ángulo nuevo (reapertura de 2023, ADN de 2025, juicio con jurado de 2027) |
+| Almonte | Black Mango 1,47 M (56 min) y otros | Cubierto. Solo vale el ángulo de la exhumación de 2026 |
+| Crimen del rol | Rimembah 181 K, Topento 61 K, Triun 47 K | Poca competencia, pero también menos demanda |
+
+Fechas comprobadas:
+- **The Wild Project #187** con Carles Porta: se emitió el **02/02/2023** (TheTVDB). Es anterior al nuevo ADN de 2025 y al envío a juicio de octubre de 2026, así que no cuenta el tramo nuevo.
+- **Black Mango:** la fecha no sale en la búsqueda web. **[PENDIENTE]** Comprobarla con vidIQ cuando renueven los créditos.
+
 ## Recomendación
-**1 · Helena Jubany**: hay noticia en curso (juicio con jurado) y el formato es claramente distinto del piloto. Siempre que la medición de mañana confirme que no está quemado.
+**1 · Helena Jubany, pero SOLO como «el juicio que viene», no como «el caso Jubany» contado otra vez.** Coincide con la lectura de Operaciones.
+- El caso ya lo contaron canales de millones de visitas. Lo que no tienen es el tramo de 2023 a 2027: la carrera contra la prescripción, el ADN nuevo, el envío a juicio y qué se va a juzgar.
+- El vídeo dedica el grueso (dos tercios) a ese tramo. Los hechos de 2001 van solo como contexto mínimo.
+- [INTERPRETACIÓN] Riesgo de calendario: si el juicio se celebra en 2027, el vídeo envejece. Se puede plantear como «antes del juicio» y actualizarlo después con la sentencia.
 Si se quema, la alternativa es **2 · Almonte**, con un formato forense único.
 
 ## Siguiente paso
