@@ -65,7 +65,7 @@ function circulo(lat,lon,rk=500){const o=[],ang=rk/6371;const C=esf(lat,lon,1);c
 // ---- cámara: globo de frente o mapa entero
 function camara(u,zoom=1,inc=35){const dG=RT*4.2/zoom,dM=RT*7.2/zoom,i=inc*D2R;const g=new THREE.Vector3(0,dG*Math.sin(i),dG*Math.cos(i)),m=new THREE.Vector3(0,0,dM);cam.position.copy(g.lerp(m,sm(u)));cam.lookAt(0,lp(0,0,u),0);}
 // ---- escenas
-const G=gc(MAD,NRT),X=lox(MAD,NRT);let lg=[],lx=[],extra=[],tubo=null,gajos=null,radios=null;
+const G=gc(MAD,NRT),X=lox(MAD,NRT);let lg=[],lx=[],extra=[],tubo=null,gajos=null,radios=null,fondoHuecos=null;
 function setup(){
  if(E==='gancho'||E==='despliegue'||E==='regla'){LON0=60;lg=gruesa(G,0xffd400);if(E!=='gancho')lx=gruesa(X,0xff3b3b,1);}
  if(E==='viaje'){LON0=40;lg=gruesa(G,0xffd400);}
@@ -77,17 +77,21 @@ function setup(){
  if(E==='tubo'){MODO='tubo';LON0=0;rejilla(0xffffff,0.4);
    tubo=new THREE.Mesh(new THREE.CylinderGeometry(RT*1.003,RT*1.003,2*merc(80,0).y,96,1,true),new THREE.MeshBasicMaterial({color:0xfff3d6,transparent:true,opacity:0,side:THREE.DoubleSide,depthWrite:false}));tubo.renderOrder=3;S.add(tubo);}
 
- if(E==='naranja'){ // 8 gajos: la piel de la esfera se abre en plano y se rompe; después, la misma piel con la Tierra (husos de globo)
-   sup.visible=false;{const dl=new THREE.DirectionalLight(0xffffff,1.6);dl.position.set(-200,250,300);S.add(dl);}const NG=8,NXg=24,NYg=90;gajos=[];
+ if(E==='naranja'){ // 8 gajos: la piel se abre en plano con HUECOS (no encaja); los huecos se iluminan; después la misma piel con la Tierra
+   sup.visible=false;S.children.filter(o=>o.isAmbientLight).forEach(a=>a.intensity=0.8);{const dl=new THREE.DirectionalLight(0xffffff,1.1);dl.position.set(-220,260,320);S.add(dl);}
+   const cv=document.createElement('canvas');cv.width=1024;cv.height=512;const cx=cv.getContext('2d');cx.fillStyle='#ff8c1a';cx.fillRect(0,0,1024,512);   // piel con poros
+   for(let k=0;k<9000;k++){const x=rnd()*1024,y=rnd()*512,r=0.8+rnd()*1.8;cx.fillStyle=rnd()<0.6?'rgba(190,80,0,0.55)':'rgba(255,190,90,0.5)';cx.beginPath();cx.arc(x,y,r,0,7);cx.fill();}
+   const tp=new THREE.CanvasTexture(cv);tp.colorSpace=THREE.SRGBColorSpace;
+   const NG=8,NXg=24,NYg=90;gajos=[];
+   fondoHuecos=new THREE.Mesh(new THREE.PlaneGeometry(2*Math.PI*RT*1.25,Math.PI*RT*1.02),new THREE.MeshBasicMaterial({color:0xffd400,transparent:true,opacity:0,depthWrite:false}));fondoHuecos.position.z=-2;S.add(fondoHuecos);
    for(let g=0;g<NG;g++){const lo0=-180+360*g/NG,lo1=lo0+360/NG,loc=(lo0+lo1)/2;const gg=new THREE.BufferGeometry();const n=(NXg+1)*(NYg+1);
-    const pz=new Float32Array(n*3),uvg=new Float32Array(n*2),col=new Float32Array(n*3),ix=[],ll=[];
-    for(let j=0;j<=NYg;j++)for(let i=0;i<=NXg;i++){const lat=90-180*j/NYg,lon=lo0+(lo1-lo0)*i/NXg;ll.push([lat,lon]);uvg.set([(lon+180)/360,(lat+90)/180],(j*(NXg+1)+i)*2);
-     const r_=rnd();col.set([1.0,0.62+0.06*r_,0.04+0.03*r_],(j*(NXg+1)+i)*3);}
+    const pz=new Float32Array(n*3),uvg=new Float32Array(n*2),ix=[],ll=[];
+    for(let j=0;j<=NYg;j++)for(let i=0;i<=NXg;i++){const lat=89.5-179*j/NYg,lon=lo0+(lo1-lo0)*i/NXg;ll.push([lat,lon]);uvg.set([(lon+180)/360,(lat+90)/180],(j*(NXg+1)+i)*2);}
     for(let j=0;j<NYg;j++)for(let i=0;i<NXg;i++){const a=j*(NXg+1)+i,b=a+1,c=a+NXg+1,d=c+1;ix.push(a,c,b,b,c,d);}
-    gg.setAttribute('position',new THREE.BufferAttribute(pz,3));gg.setAttribute('uv',new THREE.BufferAttribute(uvg,2));gg.setAttribute('color',new THREE.BufferAttribute(col,3));gg.setIndex(ix);
-    const mO=new THREE.Mesh(gg,new THREE.MeshBasicMaterial({color:0xff8a00,side:THREE.FrontSide,transparent:true}));   // naranja en sRGB (con vertexColors salía color oliva)
+    gg.setAttribute('position',new THREE.BufferAttribute(pz,3));gg.setAttribute('uv',new THREE.BufferAttribute(uvg,2));gg.setIndex(ix);gg.computeVertexNormals();
+    const mO=new THREE.Mesh(gg,new THREE.MeshLambertMaterial({map:tp,side:THREE.FrontSide,transparent:true}));
     const mT=new THREE.Mesh(gg,new THREE.MeshBasicMaterial({map:tex,side:THREE.FrontSide,transparent:true,opacity:0}));
-    const mB=new THREE.Mesh(gg,new THREE.MeshBasicMaterial({color:0xfff4e0,side:THREE.BackSide}));   // el blanco de dentro de la piel
+    const mB=new THREE.Mesh(gg,new THREE.MeshLambertMaterial({color:0xfff3df,side:THREE.BackSide,polygonOffset:true,polygonOffsetFactor:2,polygonOffsetUnits:2}));   // albedo: el blanco de dentro
     S.add(mO,mT,mB);gajos.push({gg,ll,loc,mO,mT});}
  }
  if(E==='elipsoide'){radios=[];for(const [c,ang] of [[0xffd400,0],[0xff3b3b,90]]){const m=new THREE.Mesh(new THREE.CylinderGeometry(2.2,2.2,RT,12),new THREE.MeshBasicMaterial({color:c,depthTest:false}));m.renderOrder=9;S.add(m);radios.push({m,ang});}}
@@ -112,17 +116,18 @@ window.renderAt=function(t){const u=t/DUR;
    {const tf=Math.tan(16*D2R),d0=merc(80,0).y*1.12/tf,d1=Math.PI*RT*1.08/(tf*W/H),d=lp(d0,d1,U2),i=lp(12,0,U2)*D2R;cam.position.set(0,d*Math.sin(i),d*Math.cos(i));cam.lookAt(0,0,0);}
    for(const L of lineas)L.m.material.depthTest=U2<0.5;}
 
- else if(E==='naranja'){ // 0-1 esfera naranja girando; 1-4 se abre en 8 gajos sobre el plano (se rompe); 4,5-5,5 la piel pasa a ser la Tierra; 5,5-fin se cierra y se vuelve a abrir
-   const ab=sm((t-1)/3)*(1-sm((t-6)/1.2))+sm((t-7.6)/1.6),tt=sm((t-4.5)/1);U=ab;const giro=(1-ab)*t*12;
+ else if(E==='naranja'){ // 0-1 la naranja gira; 1-4 se abre en plano con huecos; 4-5 los huecos se iluminan (no encaja); 5,5-6,5 la piel pasa a ser la Tierra; luego quieta
+   const ab=sm((t-1)/3),tt=sm((t-5.5)/1),giro=(1-ab)*t*14,SEP=1.22;U=ab;
    for(const G of gajos){const a=G.gg.attributes.position;for(let k=0;k<G.ll.length;k++){const [lat,lon]=G.ll[k];const sp=esf(lat,lon+giro,RT);
-     const x=RT*((G.loc)*D2R+(lon-G.loc)*D2R*Math.cos(lat*D2R)),y=RT*lat*D2R;const fl=new THREE.Vector3(x,y,0);const v=sp.lerp(fl,ab);a.setXYZ(k,v.x,v.y,v.z);}
-     a.needsUpdate=true;G.gg.computeBoundingSphere();G.mT.material.opacity=tt;G.mO.material.opacity=1-tt*0.999;}
-   {const tf=Math.tan(16*D2R),d0=RT*1.6/tf,d1=Math.PI*RT*1.12/(tf*W/H),d=lp(d0,d1,ab),i=lp(20,0,ab)*D2R;cam.position.set(0,d*Math.sin(i),d*Math.cos(i));cam.lookAt(0,0,0);}
+     const x=RT*((G.loc)*D2R*SEP+(lon-G.loc)*D2R*Math.cos(lat*D2R)),y=RT*lat*D2R;const v=sp.lerp(new THREE.Vector3(x,y,0),ab);a.setXYZ(k,v.x,v.y,v.z);}
+     a.needsUpdate=true;G.gg.computeVertexNormals();G.gg.computeBoundingSphere();G.mT.material.opacity=tt;G.mO.material.opacity=1-tt*0.999;}
+   fondoHuecos.material.opacity=0.85*Math.max(0,Math.sin(Math.PI*cl((t-4)/1,0,1)))*ab;   // pulso: los huecos vacíos se encienden un instante
+   {const tf=Math.tan(16*D2R),d0=RT*1.6/tf,d1=Math.PI*RT*SEP*1.1/(tf*W/H),d=lp(d0,d1,ab),i=lp(20,0,ab)*D2R;cam.position.set(0,d*Math.sin(i),d*Math.cos(i));cam.lookAt(0,0,0);}
    punto.visible=halo.visible=false;}
  else if(E==='elipsoide'){ // 0-1 globo; 1-3,5 se achata (EXAGERADO: el rótulo lo dice en el montaje); radios al ecuador (amarillo) y al polo (rojo)
    U=0;const f=1-0.18*sm((t-1)/2.5)*(1-sm((t-DUR+2)/1.5));sup.scale.set(1,f,1);LON0=lp(0,40,u);
-   for(const r of radios){const vis=cl((t-0.5)/0.6,0,1);r.m.visible=vis>0;if(r.ang===0){r.m.rotation.set(0,0,Math.PI/2);r.m.position.set(RT/2,0,0);r.m.scale.set(1,vis,1);}
-     else{r.m.rotation.set(0,0,0);r.m.position.set(0,RT*f/2,0);r.m.scale.set(1,f*vis,1);}}
+   for(const r of radios){const vis=cl((t-0.5)/0.6,0,1);r.m.visible=vis>0;if(r.ang===0){r.m.rotation.set(0,0,Math.PI/2);r.m.position.set(RT*vis/2,0,0);r.m.scale.set(1,Math.max(vis,1e-3),1);}   // los dos radios salen del centro
+     else{r.m.rotation.set(0,0,0);r.m.position.set(0,RT*f*vis/2,0);r.m.scale.set(1,Math.max(f*vis,1e-3),1);}}
    cam.position.set(0,0,RT*4.6);cam.lookAt(0,0,0);punto.visible=halo.visible=false;}
  else if(E==='tissot'){U=sm((t-1)/(DUR-3));for(const L of extra)L.vis=1;punto.visible=halo.visible=false;camara(U,1);}
  if(E!=='viaje'&&E!=='naranja')superficie();actLineas();if(E==='tubo')for(const L of lineas)L.m.material.depthTest=U2<0.5;actMarcas();R.render(S,cam);};
