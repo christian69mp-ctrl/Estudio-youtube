@@ -41,7 +41,10 @@ Exactamente la de «Solo en la cabina»; no se cambia sin permiso de Christian.
 - **Miniatura B:** el plano de las puertas sobre una foto real oscura, no como gráfico plano.
 - **Vídeo:** las 5 víctimas del Dash 8 aparecen en el gancho con el rótulo «EN EL OTRO AVIÓN MURIERON 5 PERSONAS» (v1.8) y en la voz a las 5:2x.
 
-## Pregunta para Christian (Operaciones): género en la voz grabada
+## ~~Pregunta para Christian~~ RESUELTA (28/12, vía Operaciones): género en la voz grabada
+**Decisión de Christian (textual): «Déjalo con una nota en la descripción».** No se regraba la voz. En el montaje no hay rótulos con género («TORRE», «TCP», «TRIPULANTE L4»). La nota de la descripción está en CREDITOS.md.
+
+Contexto original:
 El borrador de la JTSB no dice el sexo de la controladora, de la sobrecargo jefe ni de la tripulante de L4, y no hay otra fuente. La voz ya grabada los dice en femenino.
 - Opciones: aceptarlo con una nota en la descripción, o regrabar en neutro.
 - Regrabar necesita su OK en persona (D-080).

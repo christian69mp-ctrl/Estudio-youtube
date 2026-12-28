@@ -29,3 +29,6 @@
 
 ## Primer fotograma / miniatura A
 - [PENDIENTE] Hueco reservado: imagen de Christian (Gemini, cuenta propia) o foto CC de Wikimedia Commons (autor, licencia y URL aquí cuando la haya).
+
+## Nota para el final de la descripción (decisión de Christian, 28/12)
+«Nota: el informe de la JTSB no identifica el sexo de la persona controladora ni de la tripulación de cabina; en la narración usamos el femenino por estilo, sin que conste en las fuentes.»
