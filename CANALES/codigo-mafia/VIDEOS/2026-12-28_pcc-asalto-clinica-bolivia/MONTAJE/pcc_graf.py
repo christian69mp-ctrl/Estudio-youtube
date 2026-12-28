@@ -218,7 +218,7 @@ MAPA_PX = 26                              # px por grado
 SITIOS = {'SANTA CRUZ': (-63.18, -17.78), 'GOIÂNIA': (-49.25, -16.68), 'SÃO PAULO': (-46.63, -23.55), 'TAUBATÉ': (-45.56, -23.03),
           'P. VENCESLAU': (-51.85, -21.87), 'SANTOS': (-46.33, -23.96), 'AMBERES': (4.40, 51.22), 'LISBOA': (-9.14, 38.72),
           'ESPAÑA': (-3.7, 40.4), 'VIRGINIA': (-77.05, 38.80), 'BOLIVIA': (-64.7, -16.5), 'BRASIL': (-51.9, -10.5), 'GOIÁS': (-49.6, -15.9),
-          'PARAGUAY': (-58.4, -23.4), 'CONCEPCIÓN': (-62.02, -16.14), 'PERÚ': (-75.0, -9.5), 'COLOMBIA': (-73.5, 4.0), 'PORTUGAL': (-8.2, 39.6)}
+          'PARAGUAY': (-58.4, -23.4), 'CLÍNICA': (-63.18, -17.78), 'FRONTERA_E': (-58.9, -16.3), 'CONCEPCIÓN': (-62.02, -16.14), 'PERÚ': (-75.0, -9.5), 'COLOMBIA': (-73.5, 4.0), 'PORTUGAL': (-8.2, 39.6)}
 
 
 @functools.lru_cache(maxsize=1)
@@ -254,7 +254,7 @@ def _resaltar_pais(base, nombre_lonlat, col):
     return base
 
 
-def mapa(u, vista0, vista1=None, pins=(), rutas=(), etiquetas=(), titulo=None, ola=None, frontera=None):
+def mapa(u, vista0, vista1=None, pins=(), rutas=(), etiquetas=(), titulo=None, ola=None, frontera=None, coches=False):
     """vista = (lon_centro, lat_centro, ancho_grados). pins = [(nombre, color)], rutas = [(lista de nombres, color, a, b)] (dibujo entre u=a y u=b),
     etiquetas = [(texto, lon, lat, color)], ola = [(lon, lat)] puntos que estallan en secuencia."""
     big = _lienzo_mapa()
@@ -282,8 +282,13 @@ def mapa(u, vista0, vista1=None, pins=(), rutas=(), etiquetas=(), titulo=None, o
             # arco ligero
             d.line([p, e], fill=col + (90,), width=16); d.line([p, e], fill=col + (255,), width=6)
             acc += l
-        if t < 1:
+        if t < 1 and not coches:
             d.ellipse((e[0] - 10, e[1] - 10, e[0] + 10, e[1] + 10), fill=BL + (255,))
+        if coches and 0 < t < 1:   # convoy de todoterrenos como iconos
+            ang = math.atan2(e[1] - p[1], e[0] - p[0])
+            for c in range(4):
+                cx_, cy_ = e[0] - math.cos(ang) * c * 34, e[1] - math.sin(ang) * c * 34
+                d.rounded_rectangle((cx_ - 14, cy_ - 9, cx_ + 14, cy_ + 9), 4, fill=(20, 20, 24, 255), outline=ROJO + (255,), width=3)
     if ola:
         for j, (lo, la) in enumerate(ola):
             t = seg(u, 0.1 + 0.6 * j / max(1, len(ola)), 0.2 + 0.6 * j / max(1, len(ola)))
@@ -476,4 +481,32 @@ def pantalla_final(fondo, u):
     for x0, t in ((210, 'SIGUIENTE CASO'), (1110, 'SUSCRÍBETE')):
         d.rectangle((x0, 470, x0 + 600, 810), outline=BL, width=4)
         txt_sombra(img, (x0 + 300, 600), t, font(FA, 64), AM if t == 'SUSCRÍBETE' else BL, 6, 'ma')
+    return img
+
+
+def comando(u, n=5, capucha=False, movil=False):
+    """Reconstrucción: siluetas de un comando avanzando por un pasillo a contraluz (sin caras, sin insignias)."""
+    img = Image.new('RGB', (W, H), (6, 8, 14)); d = ImageDraw.Draw(img)
+    vx, vy = W // 2, int(H * 0.42)
+    for k in range(9):
+        z = (k + (u * 2) % 1) / 9; x0 = int(vx - (W * 0.55) * (1 - z) - 60); x1 = int(vx + (W * 0.55) * (1 - z) + 60)
+        y1 = int(vy + (H * 0.62) * (1 - z) + 30); g = int(18 + 30 * (1 - z))
+        d.line((x0, y1, x1, y1), fill=(g, g + 4, g + 12), width=2)
+    d.polygon([(vx - 60, vy - 40), (vx + 60, vy - 40), (vx + 60, vy + 40), (vx - 60, vy + 40)], fill=(190, 210, 255))
+    glow = Image.new('RGB', (W, H), (0, 0, 0)); ImageDraw.Draw(glow).ellipse((vx - 380, vy - 260, vx + 380, vy + 260), fill=(70, 100, 170))
+    img = Image.fromarray(np.clip(np.asarray(img).astype(np.int16) + np.asarray(glow.filter(ImageFilter.GaussianBlur(120))).astype(np.int16) // 2, 0, 255).astype(np.uint8))
+    ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dd = ImageDraw.Draw(ov)
+    for j in sorted(range(n), key=lambda j: (j / n + u * 0.35) % 1.0):
+        z = 0.25 + 0.75 * ((j / n + u * 0.35) % 1.0); s = 30 + 260 * z
+        x = vx + (j - n / 2) * 120 * z + math.sin(j * 1.7) * 40 * z; y = vy + 40 + 330 * z
+        _silueta(dd, x, y, s, (4, 5, 8), 255)
+        if capucha: dd.ellipse((x - s * 0.36, y - s * 1.42, x + s * 0.36, y - s * 0.95), fill=(4, 5, 8, 255))
+    img.paste(ov, (0, 0), ov)
+    rb = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dr = ImageDraw.Draw(rb)
+    a = int(60 + 50 * (0.5 + 0.5 * math.sin(u * 20)))
+    dr.rectangle((0, 0, W // 2, H), fill=(40, 70, 255, a // 3)); dr.rectangle((W // 2, 0, W, H), fill=(255, 30, 30, a // 3))
+    img.paste(rb, (0, 0), rb)
+    if movil:
+        f = Image.new('RGBA', (W, H), (0, 0, 0, 0)); df = ImageDraw.Draw(f); df.rectangle((120, 90, W - 120, H - 90), outline=(240, 240, 240, 200), width=4)
+        df.text((150, 110), '● REC', font=font(FI, 40), fill=(255, 60, 60, 230)); img.paste(f, (0, 0), f)
     return img

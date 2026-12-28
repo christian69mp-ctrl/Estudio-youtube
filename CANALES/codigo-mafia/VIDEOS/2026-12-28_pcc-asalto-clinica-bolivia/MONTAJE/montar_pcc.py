@@ -1,5 +1,5 @@
 """Montaje del vídeo PCC / Clínica Las Américas (guion v3, D-ESTUDIO-072/073/074).
-Sigue la FASE 3 (plano a plano, por número de frase de origen) sobre los tiempos de la voz v4 (frases_tiempos_v4.json, AUDIO/voz_v4.wav).
+Sigue la FASE 3 (plano a plano, por número de frase de origen) sobre los tiempos de la voz v5 (frases_tiempos_v5.json, AUDIO/voz_v5.wav).
 Uso:
   python3 montar_pcc.py curar            # hojas de contacto por categoría (para la curación de marcas)
   python3 montar_pcc.py filas [k0 k1]    # renderiza los planos (FILAS/r_XXX.mp4) en paralelo
@@ -18,7 +18,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__)); VID = os.path.dirname(AQUI)
 sys.path.insert(0, AQUI)
 import pcc_graf as G
 W, H, FPS = 1920, 1080, 30
-R3 = json.load(open(os.path.join(VID, 'frases_tiempos_v4.json')))
+R3 = json.load(open(os.path.join(VID, 'frases_tiempos_v5.json')))
 M = os.path.join(VID, 'MATERIAL'); CL = os.path.join(M, 'clips')
 FIL = os.path.join(AQUI, 'FILAS'); os.makedirs(FIL, exist_ok=True)
 SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
@@ -59,7 +59,27 @@ ALIAS = {'SANTACRUZ': ['SELVA'], 'AMBERES': ['PUERTO'], 'LISBOA': ['PUERTO'], 'E
          'AVION': ['PUERTO'], 'COCA': ['DOCUMENTOS'], 'ARMAS': ['TACTICO'], 'MOVIL': ['DOCUMENTOS'], 'AUTOBUS': ['POLICIA_N']}
 
 
+ASIG = {}
+
+
+def asignar():
+    """Reparte los clips en orden de aparición: el menos usado recientemente de la categoría (o alias); como mucho 2 usos en 120 s."""
+    pl = pools(); ult = {}; usos = {}
+    for sg in segmentos():
+        for j, (s, nj) in enumerate(planos_de(sg['o'], max(1, round((sg['b'] - sg['a']) * FPS)))):
+            if s['t'] != 'c' or s.get('file'): continue
+            cands = list(pl.get(s['cat']) or [])
+            for a in ALIAS.get(s['cat'], []): cands += pl.get(a, [])
+            if not cands: continue
+            t = sg['a']
+            ok = [f for f in cands if sum(1 for x in usos.get(f, []) if t - x < 120) < 2] or cands
+            f = min(ok, key=lambda f: (ult.get(f, -999), zlib.crc32(f.encode())))
+            ASIG[(sg['k'], j)] = f; ult[f] = t; usos.setdefault(f, []).append(t)
+    return ASIG
+
+
 def elegir(cat, k, sub=0):
+    if (k, sub) in ASIG: return ASIG[(k, sub)]
     """Clip de la categoría para la frase k (determinista, rota para no repetir seguido)."""
     pl = pools(); lst = pl.get(cat) or []
     if not lst:
@@ -177,6 +197,9 @@ def ficha_unica(u, nombre, sub, sello_txt):
     return G.sello(img, u, sello_txt, G.ROJO, W // 2 + 210, 560, -10, 70)
 
 
+def G_ilus(img, u): return G.ilustrativo(img)
+
+
 def sobre_noche(fn): return lambda u: fn(G.fondo_noche().copy(), u)
 def sobre_exp(fn): return lambda u: fn(G.fondo_expediente().copy(), u)
 
@@ -200,7 +223,7 @@ PLAN = {
     4: [Gx(lambda u: G.calendario(G.fondo_noche().copy(), u, '07', 'DICIEMBRE', '2026', 'LUNES'))],
     5: [C('PASILLO_HOSP', R=True, ov=[chip('02:30', 'de la madrugada', 'Hora según las cámaras de la clínica (Latin Times)')])],
     6: [Gx(lambda u: G.mapa(u, MAPA_SA, MAPA_BO, pins=[('SANTA CRUZ', G.ROJO)], etiquetas=[('BOLIVIA', -64.5, -13.5, G.BL), ('BRASIL', -53, -12, G.GR)]))],
-    7: [C('SUV_NOCHE', R=True, ov=[chip(None, 'Clínica Las Américas · Santa Cruz de la Sierra')])],
+    7: [Gx(lambda u: G.mapa(u, MAPA_BO, (-63.2, -17.8, 12), pins=[('CLÍNICA', G.ROJO)]), ov=[chip(None, 'Clínica Las Américas · Santa Cruz de la Sierra')])],
     8: [C('TACTICO', R=True)], 9: [C('TACTICO', R=True, mov='punch')], 10: [C('ARMAS', R=True)], 11: [C('HABITACION_HOSP', R=True)],
     12: [C('ESPOSAS', R=True)], 13: [C('POLICIA_N')], 14: [C('LINTERNA', R=True, mov='punch')],
     15: [Gx(lambda u: G.red(u, ['CLÍNICA', '¿PARA QUIÉN?'], [], tapada=['¿PARA QUIÉN?'], nueva='¿PARA QUIÉN?'))],
@@ -211,8 +234,8 @@ PLAN = {
     21: [Gx(lambda u: tres_cifras(u, 0), ov=[tit('DEPENDE DE A QUIÉN PREGUNTES', y=420, size=100)])],
     22: [Gx(lambda u: tres_cifras(u, 1), ov=[chip(None, 'Marco Antonio Oviedo, ministro de Gobierno', 'AFP (France 24, Unitel), 08/12/2026')])],
     23: [C('POLICIA_N', ov=[cita('Un comando narcoterrorista', 'Marco Antonio Oviedo, ministro de Gobierno de Bolivia')])],
-    24: [Gx(lambda u: tres_cifras(u, 2))], 25: [Gx(lambda u: tres_cifras(u, 3))], 26: [Gx(horquilla, ov=[lambda i, u: G.capitulo(i, u, 1, 'LA NOCHE DEL ASALTO') if u < 0.45 else G.chip_dato(i, (u - 0.45) / 0.55, None, 'Ministro: 32 · Fiscalía: ≈26 · Policía: +30', 'Declaraciones recogidas por AFP, Infobae y Correo del Sur')])],
-    27: [C('CLINICA_N', R=True)], 28: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), u))],
+    24: [Gx(lambda u: tres_cifras(u, 2))], 25: [Gx(lambda u: tres_cifras(u, 3))], 26: [Gx(lambda u: tres_cifras(1, 3), ov=[tit('¿CUÁNTOS ERAN?', y=70, size=90, color=G.AM), chip(None, 'Ministro: 32 · Fiscalía: ≈26 · Policía: +30', 'Declaraciones recogidas por AFP, Infobae y Correo del Sur')])],
+    27: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, policias=0), ov=[lambda i, u: G.capitulo(i, u, 1, 'LA NOCHE DEL ASALTO')])], 28: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), u))],
     29: [C('POLICIA_N', ov=[sel('AVISO PREVIO', G.AM)])],
     30: [C('ESPOSAS', R=True), C('DOCUMENTOS', g='e', ov=[sel('INDICIOS', G.AM)])],
     31: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, policias=2 + int(5 * G.ease(G.seg(u, 0.3, 0.8)))), ov=[chip(None, 'La custodia pasó de 2 a 7 policías', 'Ministro Oviedo (La Razón, Unitel)')])],
@@ -223,7 +246,7 @@ PLAN = {
     37: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, retenidos=0))],
     38: [C('PASILLO_HOSP', R=True, ov=[chip('2', 'heridos: personal de seguridad', 'Según la clínica (AFP)')])], 39: [C('PASILLO_HOSP', R=True)],
     40: [C('HABITACION_HOSP', ov=[chip(None, 'Ningún muerto', 'Gobierno y clínica (AFP)')])],
-    41: [C('SUV_NOCHE', R=True), C('ARMAS', R=True)],
+    41: [C('POLICIA_N'), C('ARMAS', R=True)],
     42: [C('POLICIA_N', ov=[cita('Debo decir que esto ha ingresado a otro nivel.', 'Marco Antonio Oviedo, ministro de Gobierno')])],
     43: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, fade=u))], 44: [C('PASILLO_HOSP', R=True, mov='push')],
     45: [Gx(lambda u: G.mapa(u, MAPA_BO, MAPA_BO, rutas=[(['GOIÁS', 'SANTA CRUZ'], G.ROJO, 0.1, 0.8)], etiquetas=[('BRASIL', -53, -12, G.GR), ('BOLIVIA', -64.5, -13.5, G.GR)]))],
@@ -272,8 +295,7 @@ PLAN = {
     119: [Gx(sintonias)], 120: [Gx(sintonias)], 121: [Gx(sintonias)], 122: [Gx(sintonias)], 123: [Gx(lambda u: sintonias(1))],
     124: [C('DOCUMENTOS', g='e', ov=[sel('ESTATUTO', G.AM)])], 125: [C('DOCUMENTOS', g='e')], 126: [C('DOCUMENTOS', g='e')],
     127: [C('BILLETES', g='e')], 128: [C('PRISION', g='e')],
-    129: [C('PRISION', g='e', ov=[lambda i, u: G.capitulo(i, u, 4, 'MAYO DE 2006')])],
-    130: [Gx(lambda u: G.mapa(u, MAPA_SP, MAPA_SP, ola=[(-46.6 + 2.2 * math.cos(j * 2.4) * (j % 7) / 7, -22.3 + 1.6 * math.sin(j * 2.4) * (j % 5) / 5) for j in range(29)], titulo='2001 · 29 CÁRCELES A LA VEZ'))],
+    130: [Gx(lambda u: G.mapa(u, MAPA_SP, MAPA_SP, ola=[(-46.6 + 2.2 * math.cos(j * 2.4) * (j % 7) / 7, -22.3 + 1.6 * math.sin(j * 2.4) * (j % 5) / 5) for j in range(29)], titulo='2001 · 29 CÁRCELES A LA VEZ'), ov=[lambda i, u: G.capitulo(i, u, 4, 'MAYO DE 2006')])],
     131: [Gx(lambda u: ficha_unica(u, 'MARCOLA', 'Marcos Willians Herbas Camacho · al mando desde 2002', 'CONDENADO'))],
     132: [Gx(lambda u: ficha_unica(1, 'MARCOLA', 'Marcos Willians Herbas Camacho · al mando desde 2002', 'CONDENADO'))],
     133: [Gx(lambda u: ficha_unica(1, 'MARCOLA', 'Condenas que suman más de 200 años', 'CONDENADO'))],
@@ -366,7 +388,7 @@ PLAN = {
     221: [Gx(lambda u: G.mapa(1, (-15, 30, 50), (-3.7, 40.4, 14), etiquetas=[('?', -3.7, 40.4, G.ROJO)]), ov=[tit('TE LEO EN LOS COMENTARIOS', size=90, y=780, color=G.AM)])],
     222: [C('PUERTO', mov='out')],
 }
-CAPS = {26, 72, 99, 129, 160, 176, 191}   # stinger del logo al principio de cada capítulo (0,7 s)
+CAPS = {27, 72, 99, 130, 160, 176, 191}   # stinger del logo al principio de cada capítulo (0,7 s)
 
 
 # ------------------------------------------------------------------ segmentos
@@ -399,7 +421,7 @@ def render_fila(k):
     k_frame = 0; logo_n = int(2.4 * FPS) if o == 17 else 0
     for j, (s, nj) in enumerate(planos_de(o, n)):
         if s['t'] == 'c':
-            f = s.get('file') or elegir(s['cat'], k, s.get('sub', j))
+            f = s.get('file') or elegir(s['cat'], k, j)
             src = frames_clip(f, nj, zlib.crc32(f'{k}{j}'.encode()), s['mov']) if f else (np.zeros((H, W, 3), np.uint8) for _ in range(nj))
         for q in range(nj):
             u = q / max(1, nj - 1)
@@ -432,6 +454,7 @@ def render_final():
 def filas(rango=None):
     ks = list(range(len(R3)))
     if rango: ks = [k for k in ks if rango[0] <= k <= rango[1]]
+    asignar()
     with Pool(3) as p:
         for r in p.imap_unordered(render_fila, ks): print(os.path.basename(r), flush=True)
     if not rango: render_final()
@@ -518,9 +541,9 @@ def audio():
     res, usados, cortes, pl = F4.planificar()
     # música: temas por capítulo según el orden v3 (por frase de origen)
     temas = [(1, 'gancho'), (26, 'tension'), (43, 'revelacion'), (47, 'relato'), ('N1', 'tension_b'), (98, 'carcel'), (115, 'gancho_suave'),
-             (129, 'revelacion_b'), (151, 'suave'), (160, 'tension_c'), (176, 'gancho_suave_var'), ('N2', 'revelacion'), (191, 'tension'), (89, 'suave'), (203, 'final')]
+             (130, 'revelacion_b'), (160, 'tension_c'), (176, 'gancho_suave_var'), ('N2', 'revelacion'), (191, 'tension'), (89, 'suave'), (203, 'final')]
     cues = [(max(0, t3[o] - 0.25), m) for o, m in temas]
-    for o in (43, 151, 217): cues.append((t3[o] - 0.8, 'silencio_corto')); cues.append((t3[o] + 0.05, [m for oo, m in sorted(temas, key=lambda z: t3[z[0]]) if t3[oo] <= t3[o]][-1]))
+    for o in (43, 217): cues.append((t3[o] - 0.8, 'silencio_corto')); cues.append((t3[o] + 0.05, [m for oo, m in sorted(temas, key=lambda z: t3[z[0]]) if t3[oo] <= t3[o]][-1]))
     cues.append((VOZ_FIN, 'final'))
     mus = A.componer_musica(dur, sorted(cues)) * 0.55
     fx = np.zeros((N, 2)); ev = []
@@ -541,7 +564,7 @@ def audio():
     with open(os.path.join(AQUI, 'eventos_sfx_v3.csv'), 'w', newline='') as fh:
         w_ = csv.writer(fh); w_.writerow(['t_segundos', 'archivo', 'familia'])
         for t, n_ in sorted(ev): w_.writerow([f'{t:.2f}', n_[6:] if n_.startswith('BANCO/') else f'MONTAJE/SFX/{n_}.wav', '' if n_.startswith('BANCO/') else SB.familia_de(n_)])
-    with wave.open(os.path.join(VID, 'AUDIO', 'voz_v4.wav')) as wf:
+    with wave.open(os.path.join(VID, 'AUDIO', 'voz_v5.wav')) as wf:
         vz = np.frombuffer(wf.readframes(wf.getnframes()), np.int16).astype(np.float32) / 32768; vsr = wf.getframerate()
     if vsr != SR: vz = np.interp(np.arange(int(len(vz) * SR / vsr)) * vsr / SR, np.arange(len(vz)), vz)
     voz = np.zeros(N); voz[:min(N, len(vz))] = vz[:N]
