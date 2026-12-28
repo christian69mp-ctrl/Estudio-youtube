@@ -3,13 +3,7 @@ Aprobado por Operaciones el 28/12: sustituye al guion aprobado (copia previa en 
 etiquetas de eleven_v4 (no se leen en voz alta) y unas pocas frases de humor ligero, sin datos nuevos."""
 import json, sys
 R = [  # (bloque, texto original, texto nuevo)
- (0, 'Este avión sale de Madrid', '[excited] Este avión sale de Madrid'),
  (0, 'No se ha perdido. El que se equivoca es tu mapa.', '[chuckles] No se ha perdido. [mischievously] El que se equivoca es tu mapa.'),
- (0, 'Vamos a seguir esa línea curva, paso a paso.', '[happy] Vamos a seguir esa línea curva, paso a paso.'),
- (0, 'a solo cinco kilómetros.', 'a solo cinco kilómetros. Si vives allí, saluda.'),
- (0, 'vas camino de Japón.', 'vas camino de Japón. [laughs] Sí, de Japón.'),
- (1, 'Hay un truco para verlo en casa.', '[excited] Hay un truco para verlo en casa.'),
- (1, 'Y fíjate por dónde pasa.', '[curious] Y fíjate por dónde pasa.'),
  (2, 'En este mapa, Groenlandia ocupa incluso más que toda África.', '[surprised] En este mapa, Groenlandia ocupa incluso más que toda África.'),
  (2, 'Unas 14 veces más.', 'Unas 14 veces más. [chuckles] Ni parecido.'),   # humor después del dato, nunca en medio (condición de Operaciones)
  (2, 'España tampoco se libra.', '[mischievously] España tampoco se libra.'),
@@ -24,7 +18,17 @@ R = [  # (bloque, texto original, texto nuevo)
  (6, 'Se rompe o se estira. Siempre.', 'Se rompe o se estira. Siempre. [laughs] Y encima te pringas los dedos.'),
  (6, 'Bueno, casi.', '[chuckles] Bueno, casi.'),
  (7, 'Así que la próxima vez', '[happy] Así que la próxima vez'),
- (7, 'Y ahora, tú:', '[excited] Y ahora, tú:'),
+ # --- Revisión de Operaciones «¿lo escucharía entero?» y D-ESTUDIO-076 (28/12) ---
+ (0, 'Este avión sale de Madrid hacia Tokio. Y en vez de ir hacia el este, se va hacia el norte.',
+     '[curious] Si alguna vez has mirado el mapa de la pantallita en un vuelo largo, quizá hayas pensado: ¿por qué vamos tan al norte? [excited] Mira esta línea. Sale de Madrid hacia Tokio. Y en vez de ir hacia el este, se va hacia el norte.'),
+ (0, 'Vamos a seguir esa línea curva, paso a paso. Sale de Madrid hacia el noreste. No hacia el este: hacia el noreste. Cruza Francia, a unos 70 kilómetros de París. Luego Bélgica, los Países Bajos y Alemania. Pasa junto a Copenhague y casi por encima de Estocolmo: a solo cinco kilómetros. Cruza Finlandia y entra en Rusia. A unos 4.000 kilómetros de Madrid, sobre el mar Blanco, cruza el círculo polar ártico. Y sigue subiendo hasta los 68,6 grados de latitud norte, en pleno norte de Rusia. Es el punto más al norte del viaje. Estás a unos 5.100 kilómetros de Madrid y, aun así, vas camino de Japón. Mil kilómetros después, la línea sale del círculo polar, ya en Siberia.',
+     '[happy] Vamos a seguir esa línea. Sale hacia el noreste y pasa casi por encima de Estocolmo: a solo cinco kilómetros. Si vives allí, saluda. A unos 4.000 kilómetros de Madrid, sobre el mar Blanco, cruza el círculo polar ártico. Y sigue subiendo, hasta los 68,6 grados norte, a unos 5.100 kilómetros de Madrid. [laughs] Y sí: vas camino de Japón.'),
+ (1, 'Empecemos por algo que parece obvio: ¿qué es una línea recta? En una hoja de papel, es el camino más corto entre dos puntos. Pero la Tierra no es una hoja. Es una bola. Y en una bola, el camino más corto entre dos puntos es un trozo de un círculo máximo. Un círculo máximo es el círculo más grande que puedes dibujar en una esfera, como el ecuador. Hay un truco para verlo en casa. Coge un globo terráqueo y un hilo. Pon un extremo en Madrid, el otro en Tokio, y tensa el hilo. El hilo tenso siempre busca el camino más corto. Y fíjate por dónde pasa. No va hacia el este. Sube hacia el norte, cruza Europa y baja por Asia.',
+     '[excited] Coge un globo terráqueo y un hilo. Pon un extremo en Madrid, el otro en Tokio, y tensa el hilo. [curious] Mira por dónde pasa. No va hacia el este. Sube hacia el norte, cruza Europa y baja por Asia. El hilo tenso siempre busca el camino más corto: en una bola, ese camino es un trozo de círculo máximo, el más grande que cabe en la esfera, como el ecuador.'),
+ (3, 'Luego, busca esa misma línea en un mapa plano. ',
+     'Luego, busca esa misma línea en un mapa plano. [happy] Y si te está gustando descubrir cuánto te engaña el mapa, suscríbete. Es gratis y, a diferencia de Groenlandia, no ocupa más de lo que parece. '),
+ (7, 'Y ahora, tú: ¿cuál es el viaje más largo que has hecho? ¿Por dónde crees que pasaba la línea más corta? Cuéntamelo en los comentarios.',
+     '[excited] Y ahora, tú: ¿qué país te ha sorprendido más de su tamaño real? Te leo en los comentarios.'),
 ]
 src, dst = sys.argv[1], sys.argv[2]
 b = json.load(open(src)); antes = sum(len(x['texto']) for x in b)

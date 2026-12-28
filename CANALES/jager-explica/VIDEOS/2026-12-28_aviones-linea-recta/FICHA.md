@@ -53,3 +53,44 @@
 **4. Competencia (Eze Martínez, 2,69 M, 16:16):**
 - **Lo que hace él y nosotros no:** sale el presentador a cámara y demuestra con objetos reales. Lo cubren los 8 clips de móvil de Christian, si llegan.
 - **Lo que hacemos mejor:** cifras propias desde España, un 3D que se despliega en vez de dibujos estáticos, 12 min en vez de 16 y la explicación después de la mitad.
+
+## Revisión «¿lo escucharía entero?» (Operaciones) y D-ESTUDIO-076 · 28/12 · aplicado en `AUDIO/bloques.json`
+- **Gancho:** ahora empieza por algo vivido: «Si alguna vez has mirado el mapa de la pantallita en un vuelo largo, quizá hayas pensado: ¿por qué vamos tan al norte?». Después viene la línea Madrid-Tokio.
+  - **Es genérico a propósito.** No dice que el vuelo real Madrid-Tokio vaya por el norte. [INTERPRETACIÓN] Desde 2022 las aerolíneas de la UE no pueden sobrevolar Rusia, así que la ruta real no sigue la línea más corta. El guion ya lo aclara: «Los vuelos reales se desvían de ella por otros motivos».
+- **Itinerario:** queda en 4 frases con lo sorprendente: Estocolmo a 5 km, el círculo polar sobre el mar Blanco, 68,6°N a unos 5.100 km y «Y sí: vas camino de Japón». Los países los enseña el globo en pantalla.
+- **«¿Qué es una línea recta?»:** fuera. Entra directo con el hilo, y la definición va en una sola frase después de verlo.
+- **Suscripción (una sola, 5:32 de voz, ~51 %):** «Y si te está gustando descubrir cuánto te engaña el mapa, suscríbete. Es gratis y, a diferencia de Groenlandia, no ocupa más de lo que parece.» Va después de las rutas desde España y antes del re-gancho de 1569.
+- **Pregunta final, también como comentario fijado:** «¿Qué país te ha sorprendido más de su tamaño real? Te leo en los comentarios.»
+- **Texto:** 9.549 caracteres (unos 4.800 créditos). Voz estimada de 10:52 a 160 ppm; con imagen, unos 11:30.
+- **D-073:** la explicación empieza en el **5:48 de voz, el 53 %**. Pasa. Se medirá con la voz real.
+
+### Mapa de retención (estimado a 160 ppm; se rehace con la voz real)
+| t | Re-gancho o bucle |
+|---|---|
+| 0:00 | Pregunta vivida: «¿por qué vamos tan al norte?» |
+| 0:41 | Promesa: «cuánto te engaña desde España… y, más adelante, por qué» (bucle A, se cierra en el 5:48) |
+| 1:12 | Reto: «une Madrid y Tokio con una regla» |
+| 1:49 | Pregunta: «¿cómo puede ser más corta…?» |
+| 2:26 | Experimento: «Prueba ahora otra cosa» |
+| 2:40 | Bucle B: «Guárdate ese detalle» (se cierra en el 8:27) |
+| 3:00 | Pregunta: «¿por qué el mapa dibuja otra cosa?» |
+| 3:11 | Giro visual: Groenlandia frente a África |
+| 3:54 | Pregunta: «¿por qué el mapa infla así…?» (bucle C, se cierra en el 6:39-7:18) |
+| 4:32 | Promesa personal: «la parte que de verdad te afecta» |
+| 5:06 | «Y ahora, la sorpresa»: Buenos Aires |
+| 5:32 | Suscripción |
+| 5:42 | Re-gancho de la mitad: «hay que viajar a 1569» |
+| 5:48 | Se cierra A y se abre «el culpable» |
+| 6:39 | Pregunta: «¿cómo consiguió…?» |
+| 7:12 | Imagen: «Imagina el globo envuelto en un tubo» |
+| 7:47 | Promesa: «una forma muy bonita de verlo» (Tissot) |
+| 8:11 | Giro: «los polos están en el infinito» |
+| 8:27 | Se cierra B: «el detalle que te pedí que guardaras» |
+| 8:51 | Pregunta: «¿por qué no usamos un mapa que no engañe?» |
+| 9:19 | Giro: Peters «como una revolución» |
+| 9:37 | Promesa: el mapa donde todas las rutas más cortas son rectas |
+| 10:04 | Giro: «Bueno, casi» (la Tierra achatada) |
+| 10:41 | Pregunta para comentar |
+
+**Hueco máximo entre re-ganchos: 51 s** (del 5:48 al 6:39). Ninguno pasa de 60 s.
+**Del minuto 1 al 3:** sin listas ni lección; solo el reto de la regla, el hilo y el experimento.
