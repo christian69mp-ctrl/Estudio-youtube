@@ -47,6 +47,6 @@ for code, qs in Q.items():
                 try: open(f, 'wb').write(get(s['url']).read())
                 except Exception as e: print('fallo', code, h['id'], e); continue
             cat.append(dict(code=code, q=q, id=h['id'], dur=h['duration'], tags=h['tags'], file=os.path.basename(f), pagina=h['pageURL'], autor=h['user']))
-        time.sleep(0.4)
+        time.sleep(1.2)
 json.dump(cat, open(os.path.join(D, 'catalogo.json'), 'w'), ensure_ascii=False, indent=1)
 print(len(cat))
