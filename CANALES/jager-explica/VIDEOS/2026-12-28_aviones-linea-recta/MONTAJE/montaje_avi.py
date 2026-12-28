@@ -312,6 +312,9 @@ def postits(im, t):
     for q, (a_, b_, txt) in enumerate(POSTITS):
         ta = next(x for x, y, i in SEG if i == a_); tb = next(x for x, y, i in SEG if i == b_)
         if not (ta <= t <= tb + 0.8): continue
+        caps_ = [b_c for tipo, a_c, b_c, _ in EXTRAS if tipo == 'cap' and ta < a_c < tb]
+        # discreto: se ve al abrirse (3 s), un momento tras cada capítulo (2,5 s) y al responderse; el resto del tiempo, no tapa la imagen
+        if not (t <= ta + 3 or t >= tb - 0.6 or any(c_ <= t <= c_ + 2.5 for c_ in caps_)): continue
         caida = max(0, t - tb) / 0.8; x0, y0 = W - 300, 300 + q * 250 + int(700 * caida ** 2)
         if x0 > W or y0 > H: continue
         pz = Image.new('RGBA', (230, 210), (255, 232, 90, 245)); dz = ImageDraw.Draw(pz); dz.rectangle((0, 0, 230, 26), fill=(240, 210, 60, 255))
@@ -338,7 +341,7 @@ def frame(t):
     for tipo, a, b, dato in EXTRAS:
         if a <= t < b:
             if tipo == 'logo':
-                im = Image.new('RGBA', (W, H), (8, 10, 20, 255)); logo(im, (t - a) * 25, 0.8, W / 2, H / 2, min(1, (b - t) / 0.15)); return im.convert('RGB')
+                im = pagina_cuaderno().copy(); logo(im, (t - a) * 25, 0.8, W / 2, H / 2, min(1, (b - t) / 0.15)); return im.convert('RGB')   # logo sobre la página del cuaderno
             ts = t - a; im = pagina_cuaderno().copy(); d = ImageDraw.Draw(im)      # capítulo = página del cuaderno (ESTILO: «cuaderno de laboratorio»)
             _cap_ctx.update(a=a, b=b, t=t)
             logo(im, ts / 0.7 * 29, 0.30, W - 210, 190, min(1, (b - t) / 0.3)); d = ImageDraw.Draw(im)
