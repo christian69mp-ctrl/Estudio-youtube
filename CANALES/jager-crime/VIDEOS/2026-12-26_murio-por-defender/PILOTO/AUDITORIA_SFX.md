@@ -1,9 +1,9 @@
 # Auditoría de SFX (regla de variedad sonora)
 
-- SFX distintos usados: **136** (mínimo 40) · familias: **7** (mínimo 6: whoosh, impacto, riser, reverse, braam, foley)
+- SFX distintos usados: **137** (mínimo 40) · familias: **7** (mínimo 6: whoosh, impacto, riser, reverse, braam, foley)
 - Incumplimientos de la regla 2 (≥90 s entre usos, ≤3 usos): **0**
 - Eventos que se quedaron en seco por falta de variante libre: 3
-- Cortes de plano: 288; con SFX propio: 66 (23 %) → en seco: 77 % (mínimo 50 %)
+- Cortes de plano: 288; con SFX propio: 67 (23 %) → en seco: 77 % (mínimo 50 %)
 
 | archivo | usos | intervalo mínimo | marcas de tiempo | regla |
 |---|---|---|---|---|
@@ -39,7 +39,7 @@
 | SB:foley_sello_03 | 2 | 326 s | 0:06.7, 5:33.1 | ✔ |
 | SB:foley_sello_04 | 1 | — | 3:16.0 | ✔ |
 | SB:foley_sello_05 | 2 | 400 s | 1:47.1, 8:27.3 | ✔ |
-| SB:foley_sello_06 | 1 | — | 0:53.6 | ✔ |
+| SB:foley_sello_06 | 2 | 570 s | 0:53.6, 10:24.0 | ✔ |
 | SB:impacto_cine_01 | 1 | — | 8:15.0 | ✔ |
 | SB:impacto_cine_02 | 1 | — | 11:36.0 | ✔ |
 | SB:impacto_cine_03 | 1 | — | 1:41.9 | ✔ |
@@ -82,7 +82,7 @@
 | SB:whoosh_grave_03 | 1 | — | 0:31.4 | ✔ |
 | SB:whoosh_grave_04 | 1 | — | 9:03.2 | ✔ |
 | SB:whoosh_grave_06 | 1 | — | 11:25.5 | ✔ |
-| SB:whoosh_rapido_02 | 1 | — | 0:52.0 | ✔ |
+| SB:whoosh_rapido_02 | 1 | — | 10:21.2 | ✔ |
 | SB:whoosh_rapido_05 | 1 | — | 3:23.5 | ✔ |
 | SB:whoosh_rapido_06 | 1 | — | 9:51.3 | ✔ |
 | SB:whoosh_succion_reverse_02 | 1 | — | 0:52.5 | ✔ |
@@ -141,5 +141,6 @@
 | hp_whoosh_06 | 1 | — | 8:39.1 | ✔ |
 | hp_whoosh_07 | 1 | — | 0:38.6 | ✔ |
 | hp_whoosh_08 | 1 | — | 6:15.2 | ✔ |
+| hp_whoosh_10 | 1 | — | 0:52.0 | ✔ |
 | hp_whoosh_11 | 1 | — | 0:23.3 | ✔ |
 | hp_whoosh_12 | 1 | — | 3:01.4 | ✔ |

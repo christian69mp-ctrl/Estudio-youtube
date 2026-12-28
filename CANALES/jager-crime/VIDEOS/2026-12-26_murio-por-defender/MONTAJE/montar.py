@@ -21,6 +21,7 @@ import anim_mpd  # noqa: F401  (hp_mapa, hp_siluetas, hp_curva, hp_negro)
 
 SAL = os.path.join(AQUI, 'SALIDA'); os.makedirs(SAL, exist_ok=True)
 NOMBRE = 'murio_por_defender_PILOTO_v8'
+SUBS_GRABADOS = False
 CART, FINAL, LOGO_D, CRED, STING = 3.0, 20.0, 1.5, 4.0, 0.7   # v5: norma de marca (logo ~1,5 s · stinger 0,7 s)
 BLO = ['0_gancho', '1_madrugada', '2_monopatin', '3_profesor', '4_mito38', '5_precio']
 TJ = json.load(open(os.path.join(VID, 'AUDIO', 'voz', 'tiempos.json')))
@@ -454,6 +455,8 @@ class MotorPiloto(M2.MotorHP2):
                 im = Image.fromarray(a); lg = anim_mpd.logo_circ(392).copy(); lg.putalpha(lg.split()[3].point(lambda v: int(v * k)))
                 im.paste(lg, (1334, 404), lg); a = np.asarray(im)
         # (sin marca de agua: la pone Christian desde YouTube Studio · corrección 27/12)
+        if not SUBS_GRABADOS:      # decisión de Christian (28/12): sin subtítulos grabados; van en .srt aparte
+            return a
         if any(e['t0'] <= t < e['t1'] for e in self.ev if e['tipo'] in self.SIN):
             return a
         act = None
@@ -546,15 +549,45 @@ def mezclar(mo):
     srt(mo); print(out)
 
 
-def srt(mo):
-    """Subtítulos aparte para YouTube (guía §6.19): frases de ≤ 7 palabras con los tiempos de la línea."""
-    f = lambda t: f"{int(t // 3600):02d}:{int(t % 3600 // 60):02d}:{int(t % 60):02d},{int(t % 1 * 1000):03d}"
+def srt(mo=None, L=None):
+    """Subtítulos para subir a YouTube (decisión de Christian, 28/12: sin subtítulos grabados).
+    Castellano; «València» con tilde abierta; ≤ 42 caracteres por línea; ≤ 2 líneas por bloque; cortes en puntuación;
+    tiempos de la voz real (tiempos.json por frase, palabras repartidas dentro de la frase)."""
+    import re, textwrap
+    L = L or mo.L
+    f = lambda t: f"{int(t // 3600):02d}:{int(t % 3600 // 60):02d}:{int(t % 60):02d},{int(round(t % 1 * 1000)) % 1000:03d}"
+    fix = lambda x: re.sub(r'\bValencia\b', 'València', x)
+
+    def lineas(txt):
+        if len(txt) <= 42:
+            return [txt]
+        ws = txt.split(); mejor = None
+        for k in range(1, len(ws)):
+            a_, b_ = ' '.join(ws[:k]), ' '.join(ws[k:])
+            if len(a_) <= 42 and len(b_) <= 42:
+                pen = abs(len(a_) - len(b_)) - (12 if re.search(r'[,.:;?»]$', a_) else 0)
+                if mejor is None or pen < mejor[0]:
+                    mejor = (pen, [a_, b_])
+        return mejor[1] if mejor else textwrap.wrap(txt, 42)[:2]
+
     bloques = []
-    for fr in mo.L.fs:
-        ws = fr['palabras']
-        for i in range(0, len(ws), 7):
-            g = ws[i:i + 7]; bloques.append((g[0][1], g[-1][2] + 0.25, ' '.join(w[0] for w in g)))
-    open(os.path.join(VID, NOMBRE + '.srt'), 'w').write('\n'.join(f"{k + 1}\n{f(a)} --> {f(b)}\n{t}\n" for k, (a, b, t) in enumerate(bloques)))
+    for fr in L.fs:
+        ws = fr['palabras']; cur = []
+        for j, w in enumerate(ws):
+            cur.append(w); txt = ' '.join(x[0] for x in cur)
+            fin_frase = j == len(ws) - 1
+            sig = ' '.join(x[0] for x in cur + ws[j + 1:j + 2])
+            corte = re.search(r'[,.:;?»]$', w[0]) and len(txt) >= 28
+            if fin_frase or len(sig) > 84 or corte or (cur[-1][2] - cur[0][1]) > 5.5:
+                bloques.append([cur[0][1], cur[-1][2], fix(txt)]); cur = []
+    for k, bq in enumerate(bloques):
+        nxt = bloques[k + 1][0] if k + 1 < len(bloques) else bq[1] + 2
+        bq[1] = min(max(bq[1] + 0.25, bq[0] + 1.0), nxt - 0.04)
+    out = []
+    for k, (a_, b_, t) in enumerate(bloques):
+        ls = lineas(t); assert len(ls) <= 2 and all(len(x) <= 42 for x in ls), t
+        out.append(f"{k + 1}\n{f(a_)} --> {f(b_)}\n" + '\n'.join(ls) + '\n')
+    ruta = os.path.join(VID, NOMBRE + '.srt'); open(ruta, 'w').write('\n'.join(out)); return ruta, len(out)
 
 
 if __name__ == '__main__':
@@ -644,5 +677,7 @@ if __name__ == '__main__':
         mal = ag.auditoria(os.path.join(VID, 'PILOTO', 'AUDITORIA_SFX.md'), cortes=(len(cortes), con))
         ag.eventos_csv(os.path.join(VID, 'PILOTO', 'eventos_sfx_v4.csv'))
         print('SFX distintos', len(ag.usos), '· incumplimientos', mal, '· en seco por falta de variante', len(ag.saltados))
+    elif cmd == 'srt':
+        print(srt(L=linea()))
     elif cmd == 'final':
         mo, _ = motor(); mezclar(mo)

@@ -24,7 +24,7 @@ t_segundos,archivo,familia
 40.58,foley/foley_sello_01.flac,foley
 45.84,impacto/impacto_cine_04.flac,impacto
 49.18,impacto/impacto_distorsion_02.flac,impacto
-52.05,whoosh/whoosh_rapido_02.flac,whoosh
+52.05,hp_whoosh_10.wav,whoosh
 52.50,whoosh/whoosh_succion_reverse_02.flac,reverse
 53.65,foley/foley_sello_06.flac,foley
 54.65,hp_foley_sello_05.wav,foley
@@ -152,6 +152,8 @@ t_segundos,archivo,familia
 599.92,impacto/impacto_cine_09.flac,impacto
 606.14,whoosh/whoosh_aire_04.flac,whoosh
 616.88,impacto/impacto_seco_06.flac,impacto
+621.20,whoosh/whoosh_rapido_02.flac,whoosh
+623.95,foley/foley_sello_06.flac,foley
 624.58,hp_foley_puerta_02.wav,foley
 631.06,hp_foley_papel_05.wav,foley
 631.76,hp_foley_pluma_01.wav,foley
