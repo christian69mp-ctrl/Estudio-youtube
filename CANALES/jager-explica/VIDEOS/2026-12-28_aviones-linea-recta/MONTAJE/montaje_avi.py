@@ -67,7 +67,7 @@ PLANOS = {
  ix('El que se equivoca'): (('3d', 'despliegue', 9.5, 10), dict(rot='TU MAPA', g=1)),
  ix('Su «recta»'): (('3d', 'regla', 0, 8), dict(cont=(0, 1831, '+{} km'), g=1)),
  ix('¿El culpable?'): (('mp4', C('movil_manos'), 2, 15), dict()),
- ix('Un mapa de 1569'): (('img', P('mapa_1569.png'), ('foco', 0.5, 0.45, 1.0, 1.25)), dict(rot='1569', g=1)),
+ ix('Un mapa de 1569'): (('seq', [('img', P('mapa_1569.png'), ('foco', 0.5, 0.45, 1.0, 1.2)), ('img', P('mapa_1569.png'), ('foco', 0.32, 0.4, 1.7, 2.3))]), dict(rot='1569', g=1)),   # v9 (panel v8, 3): dos planos, ≤2 s cada uno
  ix('Al final sabrás'): (('seq', [('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), ('3d', 'rutas', 0, 6)]), dict()),
  ix('Sale hacia el noreste'): (('3d', 'viaje', 0, 5), dict(caprot=(1, 'De Madrid a Tokio'), rot='ROZA ESTOCOLMO', rot_t=1.2)),   # v6 (b)(c): capítulo como rótulo, sin página; sin la aurora (muy oscura)
  ix('Sí: para ir a Japón'): (('seq', [('3d', 'viaje', 5, 7.5), ('3d', 'viaje', 7.5, 10)]), dict(rot='POR SUECIA')),   # v6: fuera la foto ISS (era Bélgica de noche, oscura)
@@ -84,14 +84,14 @@ PLANOS = {
  ix('Los vuelos reales'): (('mp4', C('despegue_atardecer'), 4, 41), dict(aviso='HOY, ESTOS VUELOS RODEAN RUSIA (DESDE 2022)')),   # Operaciones 28/12: sin voz nueva, solo en pantalla
  ix('¿Cómo puede ser'): (('seq', [('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.68, 1.3, 2.0)), ('3d', 'despliegue', 10, 10)]), dict(rot='¿?')),
  ix('Puedes comprobarlo en casa'): (('mp4', C('globo_giro'), 0, 33), dict(cap=(2, 'El truco del hilo'))),
- ix('Pon un extremo en Madrid'): (('3d', 'circulo', 0, 5), dict(rec=1)),                 # v8 (panel v7, 2): el globo gira con el hilo tenso
+ ix('Pon un extremo en Madrid'): (('3d', 'circulo', 0, 5), dict(rec=1, rot='CRUZA EL CÍRCULO POLAR', rot_t=2.2)),   # v9: el cruce del círculo polar (la imagen de la miniatura)                 # v8 (panel v7, 2): el globo gira con el hilo tenso
  ix('Mira por dónde pasa'): (('3d', 'viaje', 0, 4), dict()),                             # v8: el hilo recorre su camino (sin fotogramas a medio desenrollar)
  ix('No va hacia el este'): (('3d', 'viaje', 4, 7), dict()),
  ix('Sube hacia el norte'): (('3d', 'viaje', 7, 14), dict()),
- ix('El hilo tenso'): (('3d', 'circulo', 0, 12), dict(rot='CÍRCULO MÁXIMO', rot_t=6.3)),        # v7 (panel v6, 3): se dibuja el círculo máximo entero y luego el ecuador
- ix('Ese hilo es la línea recta'): (('3d', 'despliegue', 1.2, 1.8), dict()),            # v8 (panel v7, 3): globo → corte seco → mapa
- ix('Y en un mapa plano sale'): (('3d', 'despliegue', 9.5, 10), dict(g=1)),
- ix('Prueba ahora otra cosa'): (('3d', 'excepciones', 0, 3.1), dict()),
+ ix('El hilo tenso'): (('3d', 'circulo', 4, 15), dict(rot='CÍRCULO MÁXIMO', rot_t=0.3)),      # v9: sigue el giro del 1:37 y el anillo empieza desde el primer segundo        # v7 (panel v6, 3): se dibuja el círculo máximo entero y luego el ecuador
+ ix('Ese hilo es la línea recta'): (('3d', 'despliegue', 0, 1.5, ('foco', 0.5, 0.42, 1.0, 1.3)), dict()),   # v9 (panel v8, 1): la roja se dibuja y la cámara se acerca            # v8 (panel v7, 3): globo → corte seco → mapa
+ ix('Y en un mapa plano sale'): (('3d', 'despliegue', 9.5, 10, ('foco', 0.5, 0.4, 1.0, 1.35)), dict(g=1)),
+ ix('Prueba ahora otra cosa'): (('seq', [('3d', 'excepciones', 0, 1.6, ('foco', 0.5, 0.5, 1.0, 1.2)), ('3d', 'excepciones', 1.6, 3.1, ('foco', 0.45, 0.55, 1.15, 1.45))]), dict()),
  ix('O ponlo sobre'): (('3d', 'excepciones', 8, 8, ('foco', 0.52, 0.5, 1.0, 1.45)), dict(g=1)),
  ix('Y en esos dos casos'): (('mp4', P('regla_excepciones.mp4'), 0, 6), dict()),          # v7 (panel v6, 4): la regla se posa en el meridiano y en el ecuador
  ix('Guárdate ese detalle'): (('3d', 'excepciones', 8, 8), dict(rot='GUÁRDATELO', g=1)),
@@ -106,8 +106,8 @@ PLANOS = {
  ix('En la realidad, Groenlandia'): (('nasa', 'groenlandia_sur', 'in'), dict(rot='2,2 M km²')),
  ix('África, unos 30'): (('nasa', 'africa_apollo17', 'out'), dict(rot='30 M km²')),
  ix('Unas 14 veces'): (('mp4', P('tamano_real_groenlandia.mp4'), 1, 7.5), dict(rot='ÁFRICA = 13,8 × GROENLANDIA', g=1, fuente='29,9 y 2,17 millones de km² · áreas sobre el elipsoide WGS 84 · Natural Earth (cálculo propio, C7)')),
- ix('Para que te hagas una idea'): (('nasa', 'africa_apollo17', 'in'), dict(chip=[('EE. UU.', (127, 212, 255)), ('CHINA', (255, 212, 0)), ('INDIA', (60, 210, 120))])),   # v8: Groenlandia ya no 12 s quieta (C13)
- ix('Y aún sobra sitio'): (('nasa', 'peninsula', 'in'), dict(rot='+ UNAS 15 ESPAÑAS')),
+ ix('Para que te hagas una idea'): (('seq', [('nasa', 'africa_apollo17', 'in'), ('nasa', 'peninsula', 'in')], [1, 3]), dict(chip=[('EE. UU.', (127, 212, 255)), ('CHINA', (255, 212, 0)), ('INDIA', (60, 210, 120))], chip_fin=1.55, rot='+ UNAS 15 ESPAÑAS', rot_t=1.6)),   # v9 (panel v8, 4): EE. UU./China/India 1,5 s; lo propio del canal, antes y más rato   # v8: Groenlandia ya no 12 s quieta (C13)
+ ix('Y aún sobra sitio'): (('nasa', 'peninsula', ('foco', 0.5, 0.5, 1.15, 1.35)), dict(rot='+ UNAS 15 ESPAÑAS')),
  ix('Con Rusia pasa'): (('seq', [('img', P('proyeccion_mercator.png'), 'der'), ('img', P('proyeccion_mercator.png'), 'in2')]), dict(rot='RUSIA ×2,5')),
  ix('En la realidad, Rusia'): (('seq', [('nasa', 'siberia', 'in'), ('img', P('proyeccion_peters.png'), 'izq')]), dict(rot='RUSIA ×0,57')),
  ix('Si coges Groenlandia'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), dict()),
@@ -348,7 +348,7 @@ POSTITS = [(ix('Apuesta antes de verlo'), ix('La sorpresa'), '¿Cuál engaña\nm
 PIEZA_TXT = ('mercator_1569', 'snyder', 'proyeccion_', 'mapa_1569')
 def tapa_pieza(t):
     k = max([n for n, tr in enumerate(TRAMOS) if tr[0] <= t] or [0]); t0, t1, i, (v, op) = TRAMOS[k]; vv = vv_actual(v, t - t0, t1 - t0)
-    return vv[0] == 'nasa' or (vv[0] == 'img' and os.path.basename(vv[1]).startswith(PIEZA_TXT))   # v8: tampoco sobre el minimapa de las fotos NASA
+    return vv[0] == 'nasa' or (vv[0] == 'mp4' and '/MATERIAL/clips/' in vv[1]) or (vv[0] == 'img' and os.path.basename(vv[1]).startswith(PIEZA_TXT))   # v9: tampoco sobre el stock (ventanilla nocturna)   # v8: tampoco sobre el minimapa de las fotos NASA
 def postits(im, t):
     if tapa_pieza(t): return                                              # v6 (f): no tapan piezas con texto propio (ficha de Mercator, Snyder…)
     d = ImageDraw.Draw(im)
@@ -407,7 +407,7 @@ def frame(t):
     if op.get('cont'):
         a, b, fmt = op['cont']; v_ = a + (b - a) * min(1, tt / 1.2); s = fmt.format(f'{int(round(v_)):,}'.replace(',', '.'))
         f = FB(150); w = d.textlength(s, font=f); d.text(((W - w) / 2, H - 300), s, font=f, fill=AMA, stroke_width=10, stroke_fill=NEG)
-    for q, (s, col) in enumerate(op.get('chip', [])):
+    for q, (s, col) in enumerate(op.get('chip', []) if tt < op.get('chip_fin', 1e9) else []):
         if tt > 0.25 * q: chip(d, s, W - 760, (240 if v[0] == 'nasa' else 120) + q * 120, 64, col, NEG, min(1, (tt - 0.25 * q) / 0.25))   # bajo la etiqueta de las fotos NASA
     if op.get('etq'):
         s, tr, x, y = op['etq']

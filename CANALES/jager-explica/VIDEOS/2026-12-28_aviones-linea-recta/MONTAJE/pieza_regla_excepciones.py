@@ -46,5 +46,6 @@ for i in range(int(DUR * FPS)):
             if al > 0.05: dd.line([tuple(P0), tuple(P1)], fill=(109, 255, 138, int(255 * max(al, 0.6))), width=9 * S)
         for a, b_ in ((1.4, 2.6), (3.6, 6.0)):
             if a <= t <= b_: chip(dd, 'COINCIDEN', 1180 * S if b_ < 3 else 760 * S, (420 if b_ < 3 else 860) * S, min(1, (t - a) / 0.2))
-    pr.stdin.write(fondo.convert('RGB').resize((W, H), Image.LANCZOS).tobytes())
+    zz = 1 + 0.07 * ease((t - 3.4) / 2.6); cw2, ch2 = W * S / zz, H * S / zz; cx2, cy2 = W * S * 0.47, H * S * 0.6   # v9: empuje lento en el final
+    pr.stdin.write(fondo.convert('RGB').crop((int(cx2 - cw2 / 2), int(cy2 - ch2 / 2), int(cx2 + cw2 / 2), int(cy2 + ch2 / 2))).resize((W, H), Image.LANCZOS).tobytes())
 pr.stdin.close(); pr.wait(); print('ok', sys.argv[1])
