@@ -1,5 +1,5 @@
 # PUBLICACIÓN · «Se metió a defender a una desconocida… y no volvió» · Historias Prohibidas
-Estado: **listo**. Aprobado por Operaciones el 28/12. Christian da el OK a la salida (D-ESTUDIO-065, transmitido por Operaciones): **viernes 01/01/2027 a las 19:00 (Europe/Madrid); la sube él.** Desde este chat no se programa ni se publica nada; el estado pasa a «programado» cuando Christian confirme que lo ha programado.
+Estado: **listo**. Aprobado por Operaciones el 28/12. Salida: **HOY, lunes 28/12/2026, a las 19:00 (Europe/Madrid)**; la sube Christian (D-ESTUDIO-069, que adelanta la D-ESTUDIO-065 del viernes 01/01). Desde este chat no se programa ni se publica nada; el estado pasa a «programado»/«publicado» cuando Christian lo confirme.
 Versión: v8 final (28/12/2026). Sin subtítulos grabados (decisión de Christian, 28/12): van en el archivo .srt.
 
 ## Archivos

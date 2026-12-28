@@ -116,3 +116,10 @@ Bloqueo: Wikimedia responde 429 desde la red compartida (26/12, 20:55 UTC); rein
 - Ficha actualizada con el título y las miniaturas definitivos: `VIDEOS/2026-12-26_murio-por-defender/PUBLICACION.md`.
 - Estado: **listo**. Pasa a «programado» cuando Christian confirme que lo ha programado.
 - Pendiente: confirmar en Commons el autor del memorial de Southwark («AndyScott»).
+
+## 2026-12-28 (16:20) · Calendario (D-ESTUDIO-069) y segunda tanda (D-ESTUDIO-070/071/072)
+- «Murió por defender»: lo sube Christian **hoy, 28/12, a las 19:00** (adelanta la fecha del 01/01).
+- Segunda tanda: **Helena Jubany, «el juicio que viene»**. Sale el viernes 01/01 a las 19:00; el definitivo, con su .srt, antes del 31/12 a las 12:00.
+  - Voz: la misma que en el piloto (D-071).
+  - Listón (D-072): calidad «tipo película», al menos un 45 % de material real con licencia, B+ en al menos 3 de 5 frente a The Wild Project y Black Mango, y miniaturas con foto realista.
+- Bloqueo de la fase 1: casi todas las fuentes de 2023-2026 (El Español, ARA, 3Cat, Nació Digital, The Objective) están bloqueadas por la red de la sesión. La única leída, El Independiente de 2022, sitúa la reapertura en julio de 2020, no en 2023: hay que verificarlo.
