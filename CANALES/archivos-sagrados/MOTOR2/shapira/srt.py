@@ -3,7 +3,7 @@ Bloques de 2 líneas como máximo, 42 caracteres por línea como máximo, repart
 import os, sys, re, textwrap
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import render as R, plan2 as P2
-CAPS = ['PROLOGO', 'CAP1', 'CAP2', 'CAP3', 'CAP4', 'CAP5', 'CIERRE']
+from montar import CAPS
 MAXC, MAXL = 42, 2
 
 def ts(t):
@@ -24,8 +24,8 @@ def equilibrar(txt):
 def bloques(txt):
     """bloques de ≤2 líneas de ≤42 caracteres, de tamaño parecido (sin palabras huérfanas); cortes en puntuación si es posible"""
     import math
-    if len(txt) <= 2 * MAXC - 4: return [equilibrar(txt)]
-    pal = txt.split(); n = math.ceil(len(txt) / (2 * MAXC - 8))
+    if len(txt) <= 2 * MAXC - 4 and equilibrar(txt).count('\n') <= 1: return [equilibrar(txt)]
+    pal = txt.split(); n = max(2, math.ceil(len(txt) / (2 * MAXC - 8)))
     while True:
         objetivo = len(txt) / n; out = []; cur = []
         for k, w in enumerate(pal):

@@ -35,7 +35,7 @@ Y aquí entra nuestro vendedor. [pausa]
 ## EXPEDIENTE · EL VENDEDOR
 Se llama Moses Wilhelm Shapira. [H, F2]
 Nace en mil ochocientos treinta, en el Imperio ruso, en una familia judía. [H, F2]
-Con veinticinco años viaja a Tierra Santa. Por el camino se convierte al cristianismo y añade a su nombre el de Wilhelm. [H, F2]
+En mil ochocientos cincuenta y seis viaja a Tierra Santa. Por el camino se convierte al cristianismo y añade a su nombre el de Wilhelm. [H, F2]
 En Jerusalén abre una tienda de antigüedades. Vende a viajeros, a coleccionistas… y a museos. [H, F2]
 Y aquí aparece el primer problema del expediente.
 En mil ochocientos setenta y tres, el museo de Berlín le compra mil setecientas piezas de cerámica «moabita»: figuras, vasijas, inscripciones. [H, F2]
@@ -133,7 +133,7 @@ Sello del expediente: a favor de auténtico. [pausa]
 ## CONTRAPRUEBA · LOS CRÍTICOS
 Pero el expediente no se cierra ahí.
 Ese mismo año, dos especialistas, Ronald Hendel y Matthieu Richelle, publican la respuesta: «Las tiras de Shapira: el caso de la falsificación». [H, F5]
-Sus argumentos: [POS Hendel y Richelle, F5]
+Según su artículo en la revista Biblical Archaeology Review, estos son sus argumentos: [POS Hendel y Richelle, F5]
 Las letras no tienen la forma ni la inclinación que deberían tener en esa época. [POS, F5]
 Hay uniones entre letras… muy parecidas a las de la cerámica moabita falsa de mil ochocientos setenta y tres. [POS, F5]
 Y hay errores de ortografía y de gramática que, dicen, delatan la mano de un falsificador moderno. [POS, F5]

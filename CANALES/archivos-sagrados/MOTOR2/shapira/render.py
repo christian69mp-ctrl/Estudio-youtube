@@ -562,12 +562,15 @@ _ROTA = {}
 def rota_facsimil(cap, idx, i):
     """sin el facsímil de 1883, sus 18 apariciones rotan entre 4 sustitutos propios para no repetir el mismo plano"""
     import plan2 as P2
-    if not _ROTA:
-        k = 0
+    if not _ROTA:   # elige el sustituto usado hace más tiempo (contando también sus apariciones propias en el plan)
+        cand = ('DOC:tiras', 'ESQ_TIRAS15', 'ESQ_CUERO', 'ESQ_TIRA'); ult = {x: -99 for x in cand}; k = 0
         for c, lst in P2.PLAN2.items():
             for j, e in enumerate(lst):
                 for n, pl in enumerate(e['planos']):
-                    if pl[0] == P2.FACSIMIL: _ROTA[(c, j, n)] = ('DOC:tiras', 'ESQ_TIRAS15', 'ESQ_CUERO', 'ESQ_TIRA')[k % 4]; k += 1
+                    if pl[0] == P2.FACSIMIL:
+                        x = min(cand, key=lambda y: (ult[y], cand.index(y))); _ROTA[(c, j, n)] = x; ult[x] = k
+                    elif pl[0] in ult: ult[pl[0]] = k
+                k += 1
     return _ROTA.get((cap, idx, i), 'DOC:tiras')
 
 
