@@ -420,3 +420,52 @@ def contador(img, u, D, p):
     return pegar(img, L, fade(u, D, 0.01, 0.3))
 
 FUNCS.update(mapa=mapa, ruta=ruta, nota=nota, ficha=ficha, sello=sello, fachada=fachada, contador=contador)
+
+def transferencia(img, u, D, p):
+    """Tesis de la defensa: dos muestras de tela se tocan y unas partículas pasan de una a otra (transferencia indirecta). Rotulado como TESIS."""
+    L, d = capa(); _fondo(L, 86); r = np.random.default_rng(7)
+    k = ease(cl(u / 1.2)); gap = 260 * (1 - k) + 6
+    for i, (cx, tono) in enumerate(((W / 2 - 230 - gap / 2, (214, 206, 186)), (W / 2 + 230 + gap / 2, (226, 214, 190)))):
+        d.rounded_rectangle([cx - 230, H * 0.3, cx + 230, H * 0.72], 26, fill=tono + (255,), outline=TINTA + (255,), width=5)
+        for yy in range(int(H * 0.33), int(H * 0.70), 24):
+            for xx in range(int(cx - 210), int(cx + 210), 28): d.arc([xx, yy, xx + 16, yy + 13], 200, 340, fill=TINTA + (70,), width=2)
+        d.text((cx, H * 0.78), ('PRENDA A' if i == 0 else 'EL JERSEY'), font=F(ELI, 48), fill=TINTA + (255,), anchor='mm')
+    kp = cl((u - 1.1) / 1.4)
+    for j in range(46):
+        t = cl(kp * 1.3 - r.uniform(0, 0.3)); x = W / 2 - 300 + 600 * t + r.normal(0, 10); y = H * 0.35 + r.uniform(0, H * 0.33)
+        if kp > 0: d.ellipse([x - 7, y - 7, x + 7, y + 7], fill=LACRE_V + (int(230 * min(1, kp * 3)),))
+    _rotulo(d, 'TRANSFERENCIA INDIRECTA', cl(u / 0.5), size=60)
+    d.text((W / 2, H - 120), 'TESIS DE LA DEFENSA', font=F(ELI, 48), fill=LACRE + (255,), anchor='mm')
+    _nota(d, 'ESQUEMA · NO A ESCALA')
+    return pegar(img, L, fade(u, D, 0.01, 0.3))
+
+def calendario(img, u, D, p):
+    """Hojas de calendario que pasan de 2001 a 2027 sobre un bloc; debajo, la cifra en lacre (p['cifra'])."""
+    L, d = capa(); _fondo(L, 87); a0, a1 = p.get('desde', 2001), p.get('hasta', 2027)
+    k = ease(cl(u / max(1.6, D * 0.5))); yr = int(round(a0 + (a1 - a0) * k))
+    x0, y0, w, h = W / 2 - 330, H * 0.16, 660, 560
+    d.rectangle([x0 + 16, y0 + 22, x0 + w + 16, y0 + h + 22], fill=(30, 20, 14, 90))
+    d.rectangle([x0, y0, x0 + w, y0 + h], fill=(240, 232, 214, 255), outline=TINTA + (255,), width=4)
+    d.rectangle([x0, y0, x0 + w, y0 + 120], fill=LACRE + (255,))
+    for i in range(8): d.ellipse([x0 + 50 + i * 80, y0 - 18, x0 + 76 + i * 80, y0 + 8], outline=GRIS + (255,), width=6)
+    d.text((W / 2, y0 + 60), p.get('cabecera', 'AÑO'), font=F(ELI, 48), fill=HUESO + (255,), anchor='mm')
+    if k < 1:   # hoja que se levanta
+        fl = (u * 7) % 1; d.polygon([(x0, y0 + 120), (x0 + w, y0 + 120), (x0 + w, y0 + 120 + (h - 120) * fl * 0.3), (x0, y0 + 120 + (h - 120) * fl * 0.25)], fill=(222, 210, 186, 200))
+    d.text((W / 2, y0 + 340), str(yr), font=F(GAR, 220), fill=TINTA + (255,), anchor='mm')
+    kc = cl((u - max(1.6, D * 0.5)) / 0.4)
+    if kc > 0: d.text((W / 2, H * 0.9), p.get('cifra', ''), font=F(GAR, 84), fill=LACRE_V + (int(255 * kc),), anchor='mm')
+    return pegar(img, L, fade(u, D, 0.01, 0.3))
+
+def cita(img, u, D, p):
+    """Cita literal tecleada letra a letra, entre comillas, con la fuente debajo (máquina de escribir)."""
+    L, d = capa(); _fondo(L, 88)
+    txt = p.get('texto', ''); n = int(max(0, u - 0.2) * 18); vis = txt[:n]
+    lines = S._partir(vis, F(ELI, 84), W - 420)
+    for i, l in enumerate(lines): d.text((W / 2, H * 0.42 + (i - (len(lines) - 1) / 2) * 104), l, font=F(ELI, 84), fill=TINTA + (255,), anchor='mm')
+    if n >= len(txt):
+        kf = cl((u - len(txt) / 18 - 0.3) / 0.4)
+        d.line([(W / 2 - 300, H * 0.6), (W / 2 + 300, H * 0.6)], fill=LACRE_V + (int(255 * kf),), width=5)
+        d.text((W / 2, H * 0.68), p.get('fuente', ''), font=F(ELI, 40), fill=TINTA + (int(255 * kf),), anchor='mm')
+    return pegar(img, L, fade(u, D, 0.01, 0.3))
+
+FUNCS.update(transferencia=transferencia, calendario=calendario, cita=cita)
