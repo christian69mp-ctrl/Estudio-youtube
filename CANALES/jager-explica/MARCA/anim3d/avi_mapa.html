@@ -14,13 +14,15 @@ const S=new THREE.Scene();const cam=new THREE.PerspectiveCamera(32,W/H,1,50000);
 const sm=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);},lp=(a,b,u)=>a+(b-a)*u,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
 let sd=7;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647;};
 S.add(new THREE.AmbientLight(0xffffff,1.0));
-{ // fondo: degradado azul noche con estrellas suaves y una nebulosa tenue (el negro puro parecía un render sin terminar; revisión de Operaciones)
- const cv=document.createElement('canvas');cv.width=1024;cv.height=576;const c=cv.getContext('2d');
- const g=c.createRadialGradient(512,250,40,512,300,760);g.addColorStop(0,'#1d2f5c');g.addColorStop(0.55,'#0f1a3a');g.addColorStop(1,'#060a1c');c.fillStyle=g;c.fillRect(0,0,1024,576);
- for(let k=0;k<6;k++){const x=rnd()*1024,y=rnd()*576,r=120+rnd()*220,gg=c.createRadialGradient(x,y,0,x,y,r);gg.addColorStop(0,k%2?'rgba(90,70,160,0.16)':'rgba(40,110,170,0.14)');gg.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=gg;c.fillRect(0,0,1024,576);}
- for(let k=0;k<700;k++){const x=rnd()*1024,y=rnd()*576,a=0.25+rnd()*0.6,r=rnd()<0.92?0.6:1.3;c.fillStyle=`rgba(255,255,255,${a})`;c.beginPath();c.arc(x,y,r,0,7);c.fill();}
+{ // fondo «cuaderno de laboratorio» (ESTILO.md de Jager Explica, D-ESTILO-JE): papel crema #F6F1E4 con cuadrícula azul tenue
+ // (antes: azul noche con estrellas; la Biblia cinematográfica y la revisión de Operaciones piden ser coherentes con el ESTILO del canal)
+ const cv=document.createElement('canvas');cv.width=1920;cv.height=1080;const c=cv.getContext('2d');
+ const g=c.createRadialGradient(960,500,100,960,540,1200);g.addColorStop(0,'#FBF7EC');g.addColorStop(1,'#EDE5D0');c.fillStyle=g;c.fillRect(0,0,1920,1080);
+ c.strokeStyle='rgba(31,75,255,0.10)';c.lineWidth=2;for(let x=0;x<1920;x+=48){c.beginPath();c.moveTo(x,0);c.lineTo(x,1080);c.stroke();}for(let y=0;y<1080;y+=48){c.beginPath();c.moveTo(0,y);c.lineTo(1920,y);c.stroke();}
+ c.strokeStyle='rgba(255,90,78,0.35)';c.lineWidth=3;c.beginPath();c.moveTo(150,0);c.lineTo(150,1080);c.stroke();   // margen del cuaderno
+ for(let k=0;k<4000;k++){c.fillStyle=`rgba(120,100,60,${0.02+rnd()*0.03})`;c.fillRect(rnd()*1920,rnd()*1080,1+rnd()*2,1+rnd()*2);}   // fibra del papel
  const bt=new THREE.CanvasTexture(cv);bt.colorSpace=THREE.SRGBColorSpace;S.background=bt;}
-{const g=new THREE.BufferGeometry();const p=[];for(let i=0;i<3000;i++){const v=new THREE.Vector3(rnd()-0.5,rnd()-0.5,rnd()-0.5).normalize().multiplyScalar(20000);p.push(v.x,v.y,v.z);}g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));S.add(new THREE.Points(g,new THREE.PointsMaterial({color:0xffffff,size:1.5,sizeAttenuation:false})));}
+{const g=new THREE.BufferGeometry();const p=[];for(let i=0;i<3000;i++){const v=new THREE.Vector3(rnd()-0.5,rnd()-0.5,rnd()-0.5).normalize().multiplyScalar(20000);p.push(v.x,v.y,v.z);}g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));/* estrellas fuera: el fondo ahora es papel */}
 const RT=100,LMAX=85.06,D2R=Math.PI/180;
 // ---- proyecciones
 const esf=(lat,lon,r=RT)=>{const la=lat*D2R,lo=lon*D2R;return new THREE.Vector3(r*Math.cos(la)*Math.sin(lo),r*Math.sin(la),r*Math.cos(la)*Math.cos(lo));};
@@ -44,10 +46,11 @@ const sup=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,side:THREE.Dou
 // Al aplanarse, la superficie pasa de la foto NASA al mapa dibujado (Natural Earth), con el mismo color que las piezas 2D.
 const texD=new THREE.TextureLoader().load(window.TEX_DIBUJO);texD.colorSpace=THREE.SRGBColorSpace;texD.anisotropy=8;texD.wrapS=THREE.RepeatWrapping;
 const supD=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:texD,side:THREE.DoubleSide,transparent:true,opacity:0,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1}));supD.renderOrder=1;S.add(supD);
+const SOLO_DIBUJO=['regla','rutas','tissot','excepciones','elipsoide','tubo','peters'].includes(E);   // globo dibujado: menos apariciones de la foto NASA (de ~12 a 4)
 let U=0;function superficie(){for(let k=0;k<LL.length;k++){let [lat,lon]=LL[k];const v=P(lat,lon+LON0,U,RT,false);
   if(MODO!=='tubo'&&U>0.001&&Math.abs(lat)>LMAX){/* fuera de ±85°: se recoge suavemente hacia el anillo de 85° (sin «tapón» blanco al aplanar) */ const c=P(Math.sign(lat)*LMAX,lon+LON0,U,RT,false);v.lerp(c,sm(U/0.3));} pos.set([v.x,v.y,v.z],k*3);}
   // textura desplazada para que LON0 quede en el centro
-  tex.offset.x=LON0/360;texD.offset.x=LON0/360;supD.material.opacity=sm((U-0.55)/0.4);supD.visible=sup.visible&&supD.material.opacity>0.001;geo.attributes.position.needsUpdate=true;geo.computeBoundingSphere();}
+  tex.offset.x=LON0/360;texD.offset.x=LON0/360;supD.material.opacity=SOLO_DIBUJO?1:sm((U-0.55)/0.4);supD.visible=sup.visible&&supD.material.opacity>0.001;geo.attributes.position.needsUpdate=true;geo.computeBoundingSphere();}
 // cuadrícula
 const rej=[];function rejilla(col=0xffffff,op=0.18){for(let lon=-180;lon<=180;lon+=30)rej.push({pts:[...Array(91)].map((_,k)=>[-85+170*k/90,lon]),col,op});for(let lat=-60;lat<=80;lat+=20)rej.push({pts:[...Array(181)].map((_,k)=>[lat,-180+360*k/180]),col,op});}
 // ---- rutas

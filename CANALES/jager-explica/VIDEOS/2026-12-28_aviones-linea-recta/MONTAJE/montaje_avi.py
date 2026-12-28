@@ -24,6 +24,20 @@ FB_ = os.path.join(MARCA, 'fuentes', 'Fredoka-Bold.ttf'); _F = {}
 def FB(t):
     if t not in _F: _F[t] = ImageFont.truetype(FB_, t)
     return _F[t]
+FC_ = os.path.join(MARCA, 'fuentes', 'Caveat-Bold.ttf'); _FCc = {}
+def FC(t):
+    if t not in _FCc: _FCc[t] = ImageFont.truetype(FC_, t)
+    return _FCc[t]
+TINTA, CREMA = (31, 75, 255), (246, 241, 228)
+_PAG = []
+def pagina_cuaderno():
+    if not _PAG:
+        im = Image.new('RGBA', (W, H), CREMA + (255,)); d = ImageDraw.Draw(im)
+        for y in range(120, H, 64): d.line([(0, y), (W, y)], fill=(203, 213, 240, 255), width=2)
+        d.line([(200, 0), (200, H)], fill=(245, 170, 160, 255), width=4)
+        for y in (200, 540, 880): d.ellipse((60, y - 22, 104, y + 22), fill=(225, 216, 196, 255))     # agujeros de anillas
+        _PAG.append(im)
+    return _PAG[0]
 AMA, BL, NEG, ROJO, VERDE = (255, 212, 0), (255, 255, 255), (12, 12, 12), (235, 50, 50), (60, 210, 120)
 WPM, PAUSA = 160, 0.25
 sys.path.insert(0, AQUI)
@@ -208,7 +222,7 @@ def nasa(clave, u, mov):
     base.alpha_composite(_CAPA[f]); return base.convert('RGB')
 _N3D = {}
 def tres_d(esc, ts):
-    d = os.path.join(FOT3D, 'avi3_' + esc)
+    d = os.path.join(FOT3D, 'avi4_' + esc)
     if esc not in _N3D: _N3D[esc] = len(glob.glob(os.path.join(d, '*.jpg')))
     n = _N3D[esc]
     if n == 0: return Image.new('RGB', (W, H), (40, 10, 10))
@@ -265,6 +279,17 @@ def logo(im, kk, esc, cx, cy, alfa=1.0):
     im.alpha_composite(L, (int(cx - L.width / 2), int(cy - L.height / 2)))
 
 ANIMATICA = False
+POSTITS = [(ix('Un mapa de 1569'), ix('El culpable tiene'), '¿Por qué\nen 1569?'), (ix('Guárdate ese detalle'), ix('¿Te acuerdas del detalle'), 'Ecuador y\nmeridiano')]
+def postits(im, t):
+    d = ImageDraw.Draw(im)
+    for q, (a_, b_, txt) in enumerate(POSTITS):
+        ta = next(x for x, y, i in SEG if i == a_); tb = next(x for x, y, i in SEG if i == b_)
+        if not (ta <= t <= tb + 0.8): continue
+        caida = max(0, t - tb) / 0.8; x0, y0 = W - 300, 300 + q * 250 + int(700 * caida ** 2)
+        if x0 > W or y0 > H: continue
+        pz = Image.new('RGBA', (230, 210), (255, 232, 90, 245)); dz = ImageDraw.Draw(pz); dz.rectangle((0, 0, 230, 26), fill=(240, 210, 60, 255))
+        dz.multiline_text((18, 40), txt, font=FC(54), fill=TINTA + (255,), spacing=0)
+        pz = pz.rotate(-4 + 3 * q + 40 * caida, expand=True, resample=Image.BICUBIC); im.alpha_composite(pz, (x0, y0))
 def vv_actual(v, tt, dur):
     if v[0] != 'seq': return v
     pes = v[2] if len(v) > 2 else [1] * len(v[1]); tot = sum(pes); acc = 0.0
@@ -276,7 +301,7 @@ def frame(t):
     # pantalla final
     if t >= TOTAL - 18:
         u = (t - (TOTAL - 18)) / 18; im = ImageEnhance.Brightness(VID_.fot(C('ala_nubes'), 10 + 18 * u)).enhance(0.55).convert('RGBA')
-        logo(im, min(29, (t - (TOTAL - 18)) * 25), 0.55, W / 2, H / 2 - 60); d = ImageDraw.Draw(im); texto_c(d, 'JAGER EXPLICA', 800, 72, AMA)
+        logo(im, min(29, (t - (TOTAL - 18)) * 25), 0.55, W / 2, H / 2 - 60); d = ImageDraw.Draw(im); texto_c(d, 'SIGUIENTE EXPERIMENTO', 800, 72, AMA)
         if t >= TOTAL - 4.5:
             im.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, 190))); d = ImageDraw.Draw(im); texto_c(d, 'CRÉDITOS', 260, 56, AMA)
             for q, l in enumerate(['Fotos: NASA (dominio público) · globo: NASA Blue Marble', 'Mapas: Natural Earth (dominio público) · cálculos propios con pyproj (WGS 84)',
@@ -287,15 +312,16 @@ def frame(t):
         if a <= t < b:
             if tipo == 'logo':
                 im = Image.new('RGBA', (W, H), (8, 10, 20, 255)); logo(im, (t - a) * 25, 0.8, W / 2, H / 2, min(1, (b - t) / 0.15)); return im.convert('RGB')
-            ts = t - a; im = Image.new('RGBA', (W, H), (255, 212, 0, 255)); d = ImageDraw.Draw(im)
-            for k in range(0, W + H, 90): d.line([(k, 0), (k - H, H)], fill=(255, 225, 80), width=30)    # fondo alegre a rayas
-            logo(im, ts / 0.7 * 29, 0.42, W / 2, 330, min(1, (b - t) / 0.3)); d = ImageDraw.Draw(im)
-            al = min(1, max(0, ts - 0.55) / 0.3)
+            ts = t - a; im = pagina_cuaderno().copy(); d = ImageDraw.Draw(im)      # capítulo = página del cuaderno (ESTILO: «cuaderno de laboratorio»)
+            logo(im, ts / 0.7 * 29, 0.30, W - 210, 190, min(1, (b - t) / 0.3)); d = ImageDraw.Draw(im)
+            al = min(1, max(0, ts - 0.35) / 0.3)
             if al > 0:
-                f = FB(56); s = f'CAPÍTULO {dato[0]}'; w = d.textlength(s, font=f); d.text(((W - w) / 2, 560), s, font=f, fill=(20, 20, 20))
-                f = FB(120); s = dato[1].upper(); w = d.textlength(s, font=f)
-                while w > W - 160: f = FB(f.size - 8); w = d.textlength(s, font=f)
-                d.text(((W - w) / 2, 640), s, font=f, fill=BL, stroke_width=8, stroke_fill=NEG)
+                d.text((260, 330), f'Capítulo {dato[0]}', font=FC(80), fill=TINTA + (int(255 * al),))
+                f = FB(118); s_ = dato[1].upper(); w = d.textlength(s_, font=f)
+                while w > W - 420: f = FB(f.size - 8); w = d.textlength(s_, font=f)
+                k_ = min(1, max(0, ts - 0.55) / 0.5)                               # el subrayador pasa por debajo del título
+                d.rectangle((250, 560, 250 + (w + 30) * k_, 610), fill=(255, 212, 0, 230))
+                d.text((260, 470), s_, font=f, fill=(25, 25, 30, int(255 * al)))
             return im.convert('RGB')
     k = max([n for n, tr in enumerate(TRAMOS) if tr[0] <= t] or [0]); t0, t1, i, (v, op) = TRAMOS[k]
     im = visual(v, t - t0, t1 - t0).convert('RGBA'); d = ImageDraw.Draw(im); tt = t - t0; pop = min(1, tt / 0.25)
@@ -319,6 +345,7 @@ def frame(t):
     if op.get('rec') or (v[0] == 'seq' and 'pantallita' in str(vv_actual(v, t - t0, t1 - t0))) or 'pantallita' in str(v if v[0] != 'seq' else ''): d.text((40, H - 60), 'RECREACIÓN', font=FB(30), fill=(255, 255, 255, 200), stroke_width=3, stroke_fill=NEG)
     if op.get('exag'):
         chip(d, 'EXAGERADO', 70, 70, 72, ROJO, BL); d.text((80, H - 200), 'Real: 6.378 km al ecuador · 6.357 km al polo', font=FB(48), fill=BL, stroke_width=5, stroke_fill=NEG)
+    postits(im, t); d = ImageDraw.Draw(im)
     if ANIMATICA:                                                # texto guía: SOLO en la animática (D-064: el final va sin subtítulos grabados)
         s = FR[i][1]; f = FB(38); d.rectangle((0, H - 120, W, H), fill=(0, 0, 0, 170)); d.text((30, H - 105), f'GUÍA {i}: ' + (s if len(s) < 95 else s[:92] + '…'), font=f, fill=(255, 255, 255))
     return im.convert('RGB')
@@ -380,7 +407,7 @@ def tabla():
     print('planos fijos de más de 6 s (revisar):', len(largos)); [print(f'  {d:.1f} s · {s}') for d, s in largos]
     hook = [tr for tr in TRAMOS if tr[0] < 30]; cort = sorted({tr[0] for tr in hook} | {tr[0] + (tr[1] - tr[0]) * k / len(tr[3][0][1]) for tr in hook if tr[3][0][0] == 'seq' for k in range(len(tr[3][0][1]))})
     gaps = [b - a for a, b in zip(cort, cort[1:] + [30])]; print(f'0-30 s: {len(cort)} cortes · hueco máximo {max(gaps):.1f} s')
-    falta = sorted({v[1] for _, _, _, (v, _) in TRAMOS for v in ([v] if v[0] != 'seq' else v[1]) if v[0] == '3d' and not glob.glob(os.path.join(FOT3D, 'avi3_' + v[1], '*.jpg'))})
+    falta = sorted({v[1] for _, _, _, (v, _) in TRAMOS for v in ([v] if v[0] != 'seq' else v[1]) if v[0] == '3d' and not glob.glob(os.path.join(FOT3D, 'avi4_' + v[1], '*.jpg'))})
     print('escenas 3D sin renderizar:', falta or 'ninguna')
     e, a = real_pct(); print(f'material real: {e:.1f} % estricto (fotos NASA, clips reales, documentos) · {a:.1f} % contando el globo 3D con la foto NASA')
 
