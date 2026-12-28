@@ -1,0 +1,4 @@
+Miniaturas Bolivia (28/12/2026) · fotos de Pixabay (licencia de contenido de Pixabay), etalonadas y rotuladas por código (hacer_miniaturas.py), sin IA.
+A: fotos/A_5979689.jpg (pasillo de hospital). Rótulos de puertas difuminados.
+B: fotos/B_3089883.jpg (monitor de constantes). Encuadre cerrado: deja fuera el logo y el modelo del fabricante.
+Autores y páginas: fotos/catalogo.json.
