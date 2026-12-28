@@ -614,3 +614,12 @@
   - HP: true crime serio y humano (lo infiere Operaciones de su ESTILO).
 - **Fotos reales del caso:** solo con licencia o de fuente oficial reutilizable (dominio público, CC, informes oficiales con su crédito, notas de prensa institucionales que lo permitan). Nada de fotos de agencia ni de televisión. Nunca caras de víctimas ni de investigados.
 - **Plazo:** la calidad manda. El que no supere la puerta B+ endurecida el 31/12 no sale el 01/01; sale cuando la supere.
+
+## D-ESTUDIO-075 · 28/12/2026 · «Prueba del clic» obligatoria en CADA fase
+- **Qué (Christian):** «Antes de entregarme nada y de pasar a la siguiente fase, siempre tienes que preguntarte: ¿pulsaría yo para ver este vídeo? ¿Pulsarían otras 10 personas? ¿Pulsarían 100? Y si la respuesta no es sí, que más del 90 % lo haría, no puede pasar… ¿Lo vería entero hasta el final sin salirme? ¿Qué me ha llamado la atención?… Investigar a la competencia y lo que funciona, y utilizarlo a nuestro favor.» Y: «me da igual lo que tardes, pero que sí sea para tanto el resultado».
+- **Prueba obligatoria** (se escribe en la ficha, con su respuesta, en cada fase):
+  1. **Clic:** viendo solo la miniatura y el título en el móvil, junto a los 3 primeros de la competencia, ¿pulsaría yo? ¿10 personas del público del canal? ¿100? Pasa solo si la respuesta honesta es que más del 90 % pulsaría. Hay que decir QUÉ llama la atención, en una frase.
+  2. **Personas tipo:** se describen 2 espectadores reales del canal (quién es, qué ha visto hoy). ¿Le interesaría a cada uno? ¿Por qué?
+  3. **Retención:** ¿lo vería yo entero sin salirme? Se marca el segundo exacto en que alguien se iría y qué lo retiene: gancho, pista abierta, payoff después del 50 %.
+  4. **Competencia:** qué hace el ganador del tema que nosotros no, y qué hacemos mejor. Copiar el patrón, no las palabras.
+- Si alguna respuesta no es un SÍ claro, **la fase no pasa** y se rehace. Operaciones lo comprueba antes de aprobar.

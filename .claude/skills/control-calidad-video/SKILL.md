@@ -55,3 +55,10 @@ Y una línea de riesgos. Sin promesas de viralidad: la puerta sube el suelo, no 
 ## Puerta de AUDIO (añadida el 27/12/2026, tras la queja de Christian por SFX repetidos)
 Antes de entregar, escuchar (no solo ver una hoja de contactos) el minuto 0-2, una transición de capítulo y el cierre, y adjuntar la auditoría de SFX de ESTUDIO/REFERENCIAS/GUIA_EDICION_EPICA.md («REGLA DE VARIEDAD SONORA»). El mismo SFX en todas las transiciones = NO PASA.
 - Créditos: ningún rótulo de fuente o licencia por plano. Créditos en la descripción y en el rótulo final (GUIA_EDICION_EPICA › «REGLA DE CRÉDITOS DE IMAGEN»). Si aparece en pantalla = NO PASA.
+
+## PRUEBA DEL CLIC Y DE RETENCIÓN EN CADA FASE (D-ESTUDIO-075)
+En cada fase (tema, guion, guion visual, sonido y montaje):
+- ¿Pulsaría yo? ¿10 personas? ¿100? Tiene que ser más del 90 %.
+- ¿Lo vería entero sin salirme? Se marca el segundo en que alguien se iría y se arregla.
+- ¿Qué hace el ganador del tema que nosotros no?
+Sin un SÍ claro, la fase no pasa.

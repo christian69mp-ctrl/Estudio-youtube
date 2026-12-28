@@ -881,3 +881,4 @@ Reparto asignado:
 - **28/12 · D-072:** segunda tanda con el doble de calidad, aspecto profesional humano, experimentos de título y miniatura y puerta B+ de ≥ 3 de 5. Enviado a los 6 chats.
 - **28/12 · D-073:** el payoff principal, nunca antes de la mitad del vídeo, en ningún canal.
 - **28/12 · D-074:** la primera tanda está PROGRAMADA por Christian (hoy a las 19:00). Segunda tanda con calidad doble o triple, personalidad por canal, 3D o animación y fotos reales con licencia.
+- **28/12 · D-075:** prueba del clic (más del 90 %) y de retención en cada fase. Skills actualizadas y orden enviada a los 6 chats.

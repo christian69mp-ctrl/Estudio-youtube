@@ -79,3 +79,11 @@ A las 24 h y a las 48 h, apunta el CTR y el % de los primeros 30 s en `APRENDIZA
 - **Siempre 2 miniaturas de ideas distintas** para «Probar y comparar» y **2-3 títulos candidatos** con su hipótesis. El título se cambia a las 48 h si el CTR va por debajo del 4 % con más de 500 impresiones.
 - **El payoff** (lo que promete el título o la miniatura) se resuelve DESPUÉS de la mitad del vídeo (D-073).
 - **Caras:** nunca víctimas ni investigados. Si en el tema gana la cara de la víctima (HP), se compensa con el objeto clave (carta, prenda, prueba) con un círculo y un dato temporal («25 AÑOS DESPUÉS»).
+
+## 8. PRUEBA DEL CLIC (D-ESTUDIO-075) · obligatoria antes de proponer nada
+Con la miniatura y el título a tamaño de móvil, al lado de los 3 primeros de la competencia:
+- ¿Pulsaría YO? ¿10 personas del público del canal? ¿100? Solo pasa si es un sí honesto de más del 90 %.
+- ¿Qué me llama la atención? Una frase. Si no hay una respuesta concreta, no pasa.
+- 2 personas tipo del canal: ¿les interesa? ¿Por qué?
+- ¿El sujeto del título se entiende sin conocer el caso? («Lo llamaron falso…» → ¿el qué?). Si no, no pasa.
+Se escribe en la ficha con sus respuestas.
