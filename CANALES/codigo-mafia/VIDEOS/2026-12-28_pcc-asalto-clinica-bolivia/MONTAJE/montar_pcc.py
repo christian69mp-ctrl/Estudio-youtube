@@ -308,7 +308,7 @@ PLAN = {
     142: [Gx(lambda u: G.mapa(1, MAPA_SP, MAPA_SP), ov=[chip('+50 %', 'de los presos del estado estaban en esas cárceles', 'Prensa brasileña')])],
     143: [C('POLICIA_N')], 144: [C('POLICIA_N', ov=[chip(None, 'Comisarías')])], 145: [C('POLICIA_N', ov=[chip(None, 'Bases de policía')])], 146: [C('POLICIA_N', ov=[chip(None, 'Agentes fuera de servicio')])],
     147: [C('AUTOBUS', R=True, ov=[chip(None, 'Decenas de autobuses quemados')])],
-    148: [C('SAOPAULO')], 149: [C('CALLE_VACIA'), C('ATASCO')], 150: [C('ATASCO', ov=[tit('11 MILLONES DE PERSONAS', 'paralizadas por una orden que salió de una cárcel', size=120)])],
+    148: [C('SAOPAULO')], 149: [C('CALLE_VACIA'), C('ATASCO')], 150: [dict(C('ATASCO'), ns=True, ov=[tit('11 MILLONES DE PERSONAS', 'paralizadas por una orden que salió de una cárcel', size=120), lambda i, u: G.chip_dato(i, max(0.0, (u - 0.25) / 0.75), '564', 'muertos en 10 días · mayo de 2006', 'Recuento del LAV-Uerj, 12-21/05/2006 (Exame, Agência Brasil)', y=860)])],
     151: [Gx(fondo_negro)],
     152: [Gx(lambda u: G.barra_division(Image.new('RGB', (W, H), (0, 0, 0)), u, 564, 59, 'agentes del Estado', 505, 'civiles', 'Recuento del LAV-Uerj, 12-21/05/2006 (Exame, Agência Brasil)'))],
     153: [Gx(lambda u: G.barra_division(Image.new('RGB', (W, H), (0, 0, 0)), 1, 564, 59, 'agentes del Estado', 505, 'civiles', 'Recuento del LAV-Uerj, 12-21/05/2006 (Exame, Agência Brasil)'))],
@@ -404,7 +404,7 @@ def segmentos():
 def planos_de(o, n):
     """Lista de (spec, n_frames). Si la frase dura > 4,6 s y solo tiene un plano, se parte en dos (el segundo también motivado)."""
     specs = PLAN.get(o) or [C('PASILLO_HOSP', R=True)]
-    if len(specs) == 1 and n > 4.6 * FPS:
+    if len(specs) == 1 and n > 4.6 * FPS and not specs[0].get('ns'):
         s = specs[0]; s2 = dict(s); s2['ov'] = [] if s['t'] == 'c' else s['ov']; s2['sub'] = 1
         specs = [s, s2] if s['t'] == 'c' else [s]
     m = len(specs); out = []; rest = n
