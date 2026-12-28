@@ -98,7 +98,7 @@ def _rotulo_(im, txt): return im if _SIN_ROT[0] else _rotulo(im, txt, _U[0])
 
 BROLL = ['px349087', 'px87146', 'px216230', 'px1335', 'px262189', 'px138498', 'px1334', 'px204243', 'px50826']   # solo planos neutros: nunca un lugar que se pueda confundir con el del caso
 _ES_LAMINA = [False]
-TEMAS = [(('adn', 'autopsia', 'benzodiacep', 'somnífer', 'dosis', 'muestra', 'laboratorio', 'informe', 'haplotipo', 'perfil', 'frotis', 'cromosoma', 'mezcla', 'prueba'), ['px262189', 'px216230']),
+TEMAS = [(('adn', 'autopsia', 'benzodiacep', 'somnífer', 'dosis', 'muestra', 'laboratorio', 'informe', 'haplotipo', 'perfil', 'frotis', 'cromosoma', 'mezcla', 'prueba'), ['px216230', 'px87146', 'px262189', 'px216230']),
          (('nota', 'anónim', 'letra', 'escrib', 'pericial', 'caligr'), ['px1335', 'px50826', 'px349087']),
          (('disco', 'ordenador'), ['px19179', 'px73328']),
          (('juicio', 'jurado', 'juez', 'jueza', 'auto', 'fiscal', 'defensa', 'prisión', 'libertad', 'acusad', 'causa', 'archiv', 'testig', 'sentencia', 'investigad'), ['px204243', 'px349087', 'px87146', 'px138498']),
@@ -106,7 +106,10 @@ TEMAS = [(('adn', 'autopsia', 'benzodiacep', 'somnífer', 'dosis', 'muestra', 'l
          (('televis', 'crims', 'confin'), ['px42052'])]
 def _broll(idx, u, D, tx, k, frase=''):
     t_ = ((tx or '') + ' ' + (frase or '')).lower()
-    pool = next((c for ks, c in TEMAS if any(w in t_ for w in ks)), BROLL)
+    if re.search(r's\.l\.|a\.e\.|x\.j\.|m\.c\.|acusad|investigad|jueza|juez|fiscal|defensa|prisión|libertad|testig|audiencia|juicio|sentencia', t_):
+        pool = ['px204243', 'px349087', 'px87146', 'px138498']        # nunca una persona junto al laboratorio (no se lee «el ADN le señala»)
+    else:
+        pool = next((c for ks, c in TEMAS if any(w in t_ for w in ks)), BROLL)
     cid = pool[idx % len(pool)]; fr = _clip_frames(cid)
     base = Image.open(fr[min(len(fr) - 1, int(k * (len(fr) - 1)))]) if fr else _placa('FALTA CLIP', cid)
     return _rotulo(_sepia(_empuje(base, k)), tx, 9.0)
@@ -157,7 +160,7 @@ def plano0(fila, frase, u, D, idx):
     m = re.search(r'\b(p[xf]\d+)\b', img)
     if tp in ('BANCO',) or (m and tp == 'REC'):
         cid = m.group(1) if m else next((v for kk, v in DEF.items() if kk in img.lower()), 'px204243')
-        ALT = {'px262189': ['px262189', 'px216230'], 'px204243': ['px204243', 'px349087', 'px87146'], 'px123806': ['px123806', 'px123803']}
+        ALT = {'px262189': ['px216230', 'px87146', 'px262189'], 'px204243': ['px204243', 'px349087', 'px87146'], 'px123806': ['px123806', 'px123803']}
         if cid in ALT: cid = ALT[cid][idx % len(ALT[cid])]
         if cid.startswith('pf'):
             fs = [os.path.join(FOTOS, f) for f in os.listdir(FOTOS) if f.startswith(cid)]
@@ -168,7 +171,7 @@ def plano0(fila, frase, u, D, idx):
         if 'CAPA propia:' in img:
             capa = img.split('CAPA propia:')[-1]
             q = re.findall(r'«([^»]{6,})»', capa)
-            if cid in ('px262189', 'px216230') and _LAB.setdefault(idx, len(_LAB)) % 3 != 0:
+            if cid in ('px262189', 'px216230', 'px87146') and 'laboratorio' in img and _LAB.setdefault(idx, len(_LAB)) % 3 != 0:
                 if q and re.search(r'cita|extracto', capa, re.I):
                     return _anim('cita', u, D, {'texto': '«' + q[0] + '»', 'fuente': 'Auto de la jueza · citado por la prensa (F07)'}, idx)
                 fn = next((f for c_, f in ANIMS if c_ in capa.lower()), None)
@@ -204,7 +207,7 @@ _LAB = {}
 def _q(img):
     m = re.findall(r'«([^»]{4,})»', img); return m[0] if m else None
 def _anim(fn, u, D, p, idx):
-    off = {'ficha': 0.6, 'nota': 0.9, 'arbol_y': 1.0, 'sello': 0.4, 'mapa': 0.0, 'cita': 1.0, 'columnas': 0.8, 'calendario': 0.3}.get(fn, 0.3)
+    off = {'ficha': 0.8, 'nota': 1.6, 'arbol_y': 1.0, 'sello': 0.8, 'mapa': 0.0, 'cita': 1.6, 'columnas': 1.0, 'calendario': 0.3}.get(fn, 0.3)
     return con_acabado(A.FUNCS[fn], idx)(None, u + off, max(D, 2.0) + off, p)
 FICHAS = {'S.L.': ['ÚNICO ACUSADO', 'SIN SENTENCIA'], 'A.E.': ['NO ACUSADA', 'DESCARTADA POR ADN'], 'X.J.': ['NO ACUSADO', 'ARCHIVO PROVISIONAL'],
           'M.C.': ['FALLECIDA EN 2002', 'NUNCA JUZGADA'], 'MONTSERRAT': ['FALLECIDA EN 2002', 'NUNCA JUZGADA'], 'PERSONA ACUSADA': ['PERSONA ACUSADA', 'SIN SENTENCIA']}
@@ -248,7 +251,16 @@ def planb(tp, img, tx, frase, u, D, idx):
         return _rotulo_(_anim('mapa', u, D, {'base': 'sabadell', 'zooms': [10, 12, 14], 'zs': [12.5, 14.6], 'pin': 'SABADELL'}, idx), tx)
     return None
 
+def glifos():
+    from fontTools.ttLib import TTFont
+    cmap = TTFont(S.ELI).getBestCmap(); malos = []
+    for r in P:
+        for ch in set(r[2] or ''):
+            if ch.strip() and ord(ch) not in cmap: malos.append((r[2], ch))
+    return malos
+
 def hoja(paso=3.0):
+    m = glifos(); print('glifos sin dibujo en Special Elite:', m or 'ninguno')
     tl, tot = linea(); tw, th = 384, 216; cols = 5
     ts = list(np.arange(0, tot, paso)); partes = [ts[:len(ts) // 2 + 1], ts[len(ts) // 2 + 1:]]
     for n, ts_ in enumerate(partes):
@@ -260,7 +272,7 @@ def hoja(paso=3.0):
             x, y = (i % cols) * tw, (i // cols) * (th + 22); sh.paste(im, (x, y))
             tag = fila[0] if fila[0] != 'CARTELA' else 'CART'
             d.text((x + 4, y + th + 3), f'{int(t // 60)}:{int(t % 60):02d} · {tag}', fill=(230, 200, 190))
-        out = os.path.join(D0, f'hoja_montaje_v5_{"ab"[n]}.jpg'); sh.save(out, quality=82); print(out, len(ts_))
+        out = os.path.join(D0, f'hoja_montaje_v6_{"ab"[n]}.jpg'); sh.save(out, quality=82); print(out, len(ts_))
     print('total', f'{int(tot // 60)}:{tot % 60:04.1f}', 'planos', len(tl))
 
 if __name__ == '__main__':
