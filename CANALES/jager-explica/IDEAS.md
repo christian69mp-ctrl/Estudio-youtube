@@ -52,7 +52,7 @@ Demanda medida con la YouTube Data API (22/12, ES, castellano, top 10 por releva
 - C · MUNDO: «Por qué el MAR es salado (y otras 6 cosas que ves cada día) 🌊». Mar salado, cielo azul, trueno después del rayo, estelas de avión, Luna grande en el horizonte, nubes que flotan, atardecer rojo. Miniaturas: ola gigante «¿Y LOS RÍOS?» / rayo «¿POR QUÉ DESPUÉS?».
 - Veredicto: en largo gana «¿Qué pasaría si…?» (la Luna suma 10,9 M en su top 10; cada «porqué» suelto, 0,1–8,7 M, casi todo Shorts). Los recopilatorios largos sí funcionan («1 HORA de DATOS CURIOSOS», 33 M). Se mantiene la Luna (10/01) y se prueba UN recopilatorio, el de COCINA.
 
-## 27/12/2026 · RESERVA: «¿Qué pasaría si un tsunami como el de 2004 golpeara España?» · estado: evaluada (reserva, sin producción)
+## 27/12/2026 · RESERVA: «¿Qué pasaría si un tsunami como el de 2004 golpeara España?» · estado: ~~evaluada (reserva, sin producción)~~ → **en investigación, fase 1, desde el 28/12/2026** (lo pidió Operaciones). Proyecto: `VIDEOS/2026-12-28_tsunami-espana/`
 - Propuesto por Operaciones (detalle completo con fuentes en `ESTUDIO/NOTICIAS/2026-12-27.md` §4). Titular de trabajo: «Si un tsunami golpeara Cádiz: ya pasó en 1755 (y España tiene un plan desde 2021)».
 - Base real:
   - Maremoto de 1755 en Cádiz y Ayamonte, provocado por el terremoto de Lisboa del 1/11/1755.
