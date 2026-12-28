@@ -358,3 +358,14 @@ Huecos > 60 s: se rellenan con rótulo de dato o cambio de imagen motivado; est�
 - **Miniaturas elegidas por Operaciones (D-053):** A = `BOLIVIA_A4_30_contra_7.jpg` · B = `BOLIVIA_B3_rescate.jpg`. El primer fotograma del vídeo es ahora `BOLIVIA_A4_sin_texto.jpg` (la misma escena, con «IMAGEN ILUSTRATIVA»).
 - **Título propuesto por el panel** (para Christian): «Fueron 30 a por el "Pablo Escobar de Goiás". ¿Para rescatarlo?» = **62 caracteres**, pasa del máximo de 60. Variantes que caben: «Fueron 30 a por el «Pablo Escobar de Goiás»: ¿rescatarlo?» (57) · «30 a por el "Pablo Escobar de Goiás". ¿Para rescatarlo?» (55). Recomiendo la de 57.
 - **Bucle abierto:** el fragmento ya grabado de la N4, «¿Fueron a rescatarlo… o a callarlo?», entra en el 0:39, después de la promesa triple (filas 15-17) y justo antes del logo. Se pone ahí para no partir la promesa; el logo pasa al 0:42.
+
+## Diferenciación frente a la competencia (28/12, pedido de Operaciones)
+- **Limitación:** la API de YouTube está sin cuota (429) hasta que se reinicie. Comparo con los resultados del 28/12 que constan en `ESTUDIO/REFERENCIAS_TANDA2/GANCHOS_COMPETENCIA.md` y `PAQUETES_VIRALES_01-01.md`:
+  - Latina Noticias (684 K): «Iban por el ‘Pablo Escobar de Goias’: 30 sicarios…»;
+  - MIRROR NOW (381 K): «…Brazilian Drug Lord ‘Pablo Escobar Of Goiás’»;
+  - MILENIO (135 K): «¿Cómo lograron entrar?»;
+  - DNews (306 K).
+  Todos son piezas cortas de noticia, con imágenes de CCTV o de agencia.
+- **Problema:** «Fueron 30 a por el «Pablo Escobar de Goiás»: ¿rescatarlo?» es casi un calco del título de Latina: apodo + 30. Además, en España casi nadie conoce el apodo (PAQUETES_VIRALES, fila 6). [INTERPRETACIÓN] Así perdemos el clic que nos distingue.
+- **Recomendación:** «Asaltaron una clínica por UN detenido. ¿Quién los envió?» (56). Promete el «quién está detrás», que ninguna noticia corta cuenta y que es el payoff del vídeo. No repite el «30 contra 7» de la A4 ni el «¿RESCATE?» de la B3: título y miniatura se complementan. El apodo ya sale en pantalla en el 0:04, para quien lo busque, y puede ir en la descripción y en las etiquetas.
+- **Miniaturas frente a la competencia:** las tres usan fotogramas de CCTV o de agencia, con texto de noticia. La A4 es una cifra gigante sobre un pasillo vacío (contraste 30/7) y la B3 una pregunta en una sola palabra sobre un monitor. Ninguna se parece a las de la fila.
