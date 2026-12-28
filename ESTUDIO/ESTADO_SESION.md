@@ -821,3 +821,5 @@ Reparto asignado:
 - 28/12 · Christian: CM se queda con la miniatura A «ALCASEC + DESDE LA CELDA» (sin foto real: no hay ninguna con licencia libre).
 
 - 28/12 · OK de Christian: los 6 pilotos el VIERNES 01/01 a las 19:00 (D-ESTUDIO-065). Plan: ESTUDIO/PLAN_PUBLICACION_01-01-2027.md. Medición a las 24 y 48 h (02/01 y 03/01 a las 21:00).
+
+- 28/12 · PEDIR A CHRISTIAN (sin prisa, siguiente vídeo de Aviación): a Drive, el PDF del preliminar CIAIAC IN-017/2026, el informe BFU AX001-1-2/02 de Überlingen y el folleto de la FAA «Introduction to TCAS II Version 7.1».
