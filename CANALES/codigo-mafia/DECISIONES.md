@@ -385,3 +385,8 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 ## 2026-12-28 — D-ESTUDIO-067: Alcasec 2 retirado (Christian, vía Operaciones)
 - **Qué:** en pausa / no publicar. No se sube el 01/01 ni la v15 ni la WAYRA de 3:21 (carpeta 17). No se borra nada.
 - **Sustituye a:** el «en alto» de las 13:31 y D-ESTUDIO-065.
+
+## 2026-12-28 — Lenguaje visual de noticiario en CM (crítica de dirección del 28/12, vía Operaciones)
+- **Qué:** fuera los sellos de tinta y las fichas de papel. Ahora son etiquetas sólidas de noticiario y fichas policiales digitales (azul y negro, texto monoespaciado) sobre un fondo de pantalla azul oscuro. Todo el material de archivo lleva el rótulo fijo «IMAGEN ILUSTRATIVA» (30 px). En el gancho de PCC Bolivia (0:14), «reconstrucción con datos» en 4 cuadros (lugar, hora ≈02:30, 32 atacantes según el ministro, 7 policías), sin posiciones inventadas ni cámaras falsas.
+- **Por qué:** separar CM de HP y de Archivos (CLAUDE.md §4) y evitar que el material de archivo se lea como imágenes del suceso.
+- **Sustituye a:** el «expediente» con sellos de FASE3 (PCC Bolivia) y el rótulo «RECREACIÓN» discreto.

@@ -200,6 +200,39 @@ def ficha_unica(u, nombre, sub, sello_txt):
 def G_ilus(img, u): return G.ilustrativo(img)
 
 
+@functools.lru_cache(maxsize=1)
+def _mapa_panel():
+    return G.mapa(1, (-63.5, -17.5, 16), (-63.5, -17.5, 16), pins=[('CLÍNICA', G.ROJO)], etiquetas=[('BOLIVIA', -65.5, -14.5, G.GR), ('BRASIL', -58.5, -14.0, G.GR)])
+
+
+def monitor(u):
+    """Gancho: «reconstrucción con datos» en 4 cuadros de pantalla de control. Solo datos de fuentes: lugar, hora aproximada,
+    nº de atacantes según el ministro y custodia. Nada de posiciones inventadas ni cámaras falsas."""
+    img = G.fondo_noche().copy(); d = ImageDraw.Draw(img)
+    pw, ph, gx, y0 = 900, 430, 40, 150; xs = [(W - 2 * pw - gx) // 2, (W - 2 * pw - gx) // 2 + pw + gx]; ys = [y0, y0 + ph + gx]
+    d.rectangle((0, 0, W, 104), fill=(0, 0, 0)); d.rectangle((0, 100, W, 104), fill=G.ROJO)
+    d.text((60, 26), 'RECONSTRUCCIÓN CON DATOS · 07/12/2026', font=G.font(G.FA, 52), fill=G.BL)
+    rot = ['LUGAR', 'HORA (SEGÚN LAS CÁMARAS)', 'ATACANTES (SEGÚN EL MINISTRO)', 'CUSTODIA']
+    for j in range(4):
+        x, y = xs[j % 2], ys[j // 2]; a = G.ease(G.seg(u, j * 0.12, j * 0.12 + 0.2))
+        if a <= 0: d.rectangle((x, y, x + pw, y + ph), outline=(50, 60, 80), width=2); continue
+        if j == 0:
+            m = _mapa_panel().resize((pw, int(pw * H / W))); img.paste(m.crop((0, (m.height - ph) // 2, pw, (m.height - ph) // 2 + ph)), (x, y))
+            ImageDraw.Draw(img).text((x + 30, y + ph - 70), 'Clínica Las Américas · Santa Cruz', font=G.font(G.FI, 34), fill=G.BL)
+        elif j == 1:
+            mm = 28 + int(4 * u); d.text((x + pw // 2, y + ph // 2 - 10), f'≈ 02:{mm:02d}', font=G.font(G.FMONO, 150), fill=G.AM, anchor='mm')
+            d.text((x + pw // 2, y + ph - 60), 'de la madrugada · Latin Times', font=G.font(G.FI, 30), fill=G.GR, anchor='mm')
+        elif j == 2:
+            n = int(32 * G.ease(G.seg(u, 0.36, 0.75))); d.text((x + pw // 2, y + ph // 2 - 10), f'{n}', font=G.font(G.FA, 220), fill=G.ROJO, anchor='mm')
+            d.text((x + pw // 2, y + ph - 60), 'hombres armados · Marco Antonio Oviedo (AFP)', font=G.font(G.FI, 30), fill=G.GR, anchor='mm')
+        else:
+            d.text((x + pw // 2, y + ph // 2 - 10), '7', font=G.font(G.FA, 220), fill=(120, 170, 255), anchor='mm')
+            d.text((x + pw // 2, y + ph - 60), 'policías · según el ministro', font=G.font(G.FI, 30), fill=G.GR, anchor='mm')
+        d = ImageDraw.Draw(img); d.rectangle((x, y, x + pw, y + ph), outline=(90, 110, 140), width=3)
+        d.rectangle((x, y, x + 12 + G.ancho(rot[j], G.font(G.FI, 26)) + 24, y + 44), fill=(0, 0, 0)); d.text((x + 16, y + 8), rot[j], font=G.font(G.FI, 26), fill=G.AM)
+    return img
+
+
 def sobre_noche(fn): return lambda u: fn(G.fondo_noche().copy(), u)
 def sobre_exp(fn): return lambda u: fn(G.fondo_expediente().copy(), u)
 
@@ -224,7 +257,7 @@ PLAN = {
     5: [C('PASILLO_HOSP', R=True, ov=[chip('02:30', 'de la madrugada', 'Hora según las cámaras de la clínica (Latin Times)')])],
     6: [Gx(lambda u: G.mapa(u, MAPA_SA, MAPA_BO, pins=[('SANTA CRUZ', G.ROJO)], etiquetas=[('BOLIVIA', -64.5, -13.5, G.BL), ('BRASIL', -53, -12, G.GR)]))],
     7: [Gx(lambda u: G.mapa(u, MAPA_BO, (-63.2, -17.8, 12), pins=[('CLÍNICA', G.ROJO)]), ov=[chip(None, 'Clínica Las Américas · Santa Cruz de la Sierra')])],
-    8: [C('TACTICO', R=True)], 9: [C('TACTICO', R=True, mov='punch')], 10: [C('ARMAS', R=True)], 11: [C('HABITACION_HOSP', R=True)],
+    8: [Gx(monitor)], 9: [C('TACTICO', R=True, mov='punch')], 10: [C('ARMAS', R=True)], 11: [C('HABITACION_HOSP', R=True)],
     12: [C('ESPOSAS', R=True)], 13: [C('POLICIA_N')], 14: [C('LINTERNA', R=True, mov='punch')],
     15: [Gx(lambda u: G.red(u, ['CLÍNICA', '¿PARA QUIÉN?'], [], tapada=['¿PARA QUIÉN?'], nueva='¿PARA QUIÉN?'))],
     16: [Gx(lambda u: G.red(u, ['CLÍNICA', 'ENGRI'], [('CLÍNICA', 'ENGRI')], tapada=['ENGRI'], nueva='ENGRI'))],
@@ -430,8 +463,7 @@ def render_fila(k):
             stg = o in CAPS and k_frame < int(0.7 * FPS)
             if not stg:
                 for ov in s['ov']: img = ov(img, u)
-            if s.get('R'): img = G.recreacion(img)
-            if s.get('ilus'): img = G.ilustrativo(img)
+            if s['t'] == 'c' or s.get('R') or s.get('ilus'): img = G.recreacion(img)   # todo el material de archivo, rótulo fijo y legible
             # stinger del logo al empezar capítulo y tarjeta del logo tras la apuesta
             if stg: img = G.con_logo(img, min(1, k_frame / 6), 360)
             if logo_n and k_frame >= n - logo_n: img = G.con_logo(img, min(1, (k_frame - (n - logo_n)) / 8), 520)
@@ -583,7 +615,7 @@ def audio():
     print('mezcla', round(dur, 1), 's · SFX', len(ev), '· auditoría', au.returncode, au.stdout.strip().splitlines()[-1:])
 
 
-def final(nombre='pcc_bolivia_v6.mp4'):
+def final(nombre='pcc_bolivia_v7.mp4'):
     lst = os.path.join(FIL, 'lista.txt')
     open(lst, 'w').write(''.join(f"file '{os.path.join(FIL, f'r_{k:03d}.mp4')}'\n" for k in range(len(R3))) + f"file '{os.path.join(FIL, 'r_final.mp4')}'\n")
     crudo = os.path.join(FIL, 'crudo.mp4')

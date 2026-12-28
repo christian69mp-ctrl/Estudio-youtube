@@ -13,6 +13,7 @@ HERR = os.path.abspath(os.path.join(AQUI, '../../../../../ESTUDIO/herramientas/v
 FA = os.path.join(HERR, 'datos', 'fuentes', 'Anton-Regular.ttf')
 FI = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'
 FIB = '/usr/share/fonts/opentype/inter/Inter-Black.otf'
+FMONO = '/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf'
 FIR = '/usr/share/fonts/opentype/inter/Inter-Medium.otf' if os.path.exists('/usr/share/fonts/opentype/inter/Inter-Medium.otf') else FI
 LOGO = os.path.abspath(os.path.join(AQUI, '../../../MARCA/logo_canal_original.png'))
 AM = (255, 206, 0); ROJO = (230, 40, 40); AZUL = (60, 120, 255); BL = (245, 245, 245); GR = (150, 155, 165); FONDO = (10, 12, 18)
@@ -39,11 +40,12 @@ def _ruido(seed=1):
 def fondo_expediente(seed=3):
     """Mesa oscura cálida con viñeta (textura de papel/madera difusa), para tableros y fichas."""
     rng = np.random.default_rng(seed)
-    base = np.zeros((H, W, 3), np.float32) + np.array([24, 20, 17], np.float32)
+    base = np.zeros((H, W, 3), np.float32) + np.array([12, 18, 30], np.float32)
     n = np.asarray(Image.fromarray((rng.random((H // 8, W // 8)) * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC)).astype(np.float32) / 255
     base += (n[..., None] - 0.5) * 18
     yy, xx = np.mgrid[0:H, 0:W]; d = np.sqrt(((xx - W * 0.5) / W) ** 2 + ((yy - H * 0.42) / H) ** 2)
     base *= np.clip(1.35 - d * 1.6, 0.25, 1.2)[..., None]
+    base[::60, :, :] += 7; base[:, ::60, :] += 7; base[::3, :, :] *= 0.94   # rejilla y líneas de pantalla
     return Image.fromarray(np.clip(base, 0, 255).astype(np.uint8))
 
 
@@ -139,28 +141,30 @@ def cita(img, u, texto, autor):
 
 
 def sello(img, u, texto, col=ROJO, cx=W // 2, cy=420, ang=-8, size=110):
-    a = seg(u, 0.05, 0.2)
+    """Etiqueta de noticiario: caja sólida horizontal que entra deslizando (sustituye al sello de tinta, D-crítica 28/12)."""
+    a = ease(seg(u, 0.05, 0.2))
     if a <= 0: return img
-    s = 1.6 - 0.6 * ease(a)
-    f = font(FA, int(size * s)); tw = ancho(texto, f)
-    lay = Image.new('RGBA', (int(tw + 80), int(size * s * 1.6)), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    d.rounded_rectangle((6, 6, lay.width - 6, lay.height - 6), 12, outline=col + (230,), width=10)
-    d.text((lay.width // 2, lay.height // 2), texto, font=f, fill=col + (235,), anchor='mm')
-    lay = lay.rotate(ang, expand=True, resample=Image.BICUBIC)
-    img.paste(lay, (int(cx - lay.width / 2), int(cy - lay.height / 2)), lay)
+    f = font(FA, int(size * 0.62)); tw = ancho(texto, f); pw, ph = int(tw + 56), int(size * 0.62 * 1.45)
+    x0 = int(cx - pw / 2); y0 = int(cy - ph / 2); wv = int(pw * a)
+    ov = Image.new('RGBA', img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    d.rectangle((x0 + 8, y0 + 10, x0 + wv + 8, y0 + ph + 10), fill=(0, 0, 0, 150))
+    d.rectangle((x0, y0, x0 + wv, y0 + ph), fill=col + (255,))
+    img.paste(ov, (0, 0), ov)
+    if a > 0.6:
+        tc = (15, 15, 15) if col == AM else BL
+        ImageDraw.Draw(img).text((x0 + pw // 2, y0 + ph // 2), texto, font=f, fill=tc, anchor='mm')
     return img
 
 
 def recreacion(img):
-    f = font(FI, 24); d = ImageDraw.Draw(img); t = 'RECREACIÓN'
-    w_ = ancho(t, f); d.rectangle((W - w_ - 70, 44, W - 40, 82), fill=(0, 0, 0)); d.text((W - w_ - 55, 49), t, font=f, fill=BL)
+    f = font(FI, 30); d = ImageDraw.Draw(img); t = 'IMAGEN ILUSTRATIVA'
+    w_ = ancho(t, f); d.rectangle((W - w_ - 78, 40, W - 40, 92), fill=(0, 0, 0)); d.rectangle((W - w_ - 78, 40, W - w_ - 70, 92), fill=AM)
+    d.text((W - w_ - 56, 48), t, font=f, fill=BL)
     return img
 
 
 def ilustrativo(img):
-    f = font(FI, 24); d = ImageDraw.Draw(img); t = 'ILUSTRATIVO'
-    w_ = ancho(t, f); d.rectangle((W - w_ - 70, 44, W - 40, 82), fill=(0, 0, 0)); d.text((W - w_ - 55, 49), t, font=f, fill=GR)
-    return img
+    return recreacion(img)
 
 
 def ultima_hora(img, u, texto):
@@ -320,21 +324,21 @@ def _ficha(img, cx, cy, titulo, sub, col_borde=BL, foco=False, tapada=False, alp
     w_, h_ = 540, 210
     ov = Image.new('RGBA', img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     d.rectangle((cx - w_ // 2 + 10, cy - h_ // 2 + 12, cx + w_ // 2 + 10, cy + h_ // 2 + 12), fill=(0, 0, 0, int(140 * alpha)))
-    d.rectangle((cx - w_ // 2, cy - h_ // 2, cx + w_ // 2, cy + h_ // 2), fill=(232, 226, 210, int(255 * alpha)), outline=(AM if foco else (60, 55, 45)) + (int(255 * alpha),), width=6 if foco else 2)
-    d.rectangle((cx - w_ // 2 + 16, cy - h_ // 2 + 16, cx - w_ // 2 + 156, cy + h_ // 2 - 16), fill=(40, 40, 44, int(255 * alpha)))
-    _silueta(d, cx - w_ // 2 + 86, cy + 22, 52, (85, 85, 90), int(255 * alpha))
+    d.rectangle((cx - w_ // 2, cy - h_ // 2, cx + w_ // 2, cy + h_ // 2), fill=(14, 22, 38, int(240 * alpha)), outline=(AM if foco else (70, 110, 170)) + (int(255 * alpha),), width=6 if foco else 2)
+    d.rectangle((cx - w_ // 2, cy - h_ // 2, cx + w_ // 2, cy - h_ // 2 + 8), fill=(AM if foco else AZUL) + (int(255 * alpha),))
+    d.rectangle((cx - w_ // 2 + 16, cy - h_ // 2 + 16, cx - w_ // 2 + 156, cy + h_ // 2 - 16), fill=(24, 34, 54, int(255 * alpha)))
+    _silueta(d, cx - w_ // 2 + 86, cy + 22, 52, (70, 90, 120), int(255 * alpha))
     img.paste(ov, (0, 0), ov); dd = ImageDraw.Draw(img)
     if tapada:
         dd.rectangle((cx - w_ // 2 + 172, cy - 50, cx + w_ // 2 - 18, cy + 50), fill=(20, 20, 20)); dd.text((cx + 80, cy), '?', font=font(FA, 90), fill=AM, anchor='mm')
     else:
-        dd.text((cx - w_ // 2 + 176, cy - 74), titulo, font=font(FA, 60), fill=(20, 20, 20))
-        f = font(FI, 26); words = sub.split(); l1, l2 = '', ''
+        dd.text((cx - w_ // 2 + 176, cy - 74), titulo, font=font(FA, 60), fill=BL)
+        f = font(FMONO, 23); words = sub.split(); l1, l2 = '', ''
         for w2 in words:
             if ancho(l1 + ' ' + w2, f) < 330 and not l2: l1 = (l1 + ' ' + w2).strip()
             else: l2 = (l2 + ' ' + w2).strip()
-        dd.text((cx - w_ // 2 + 176, cy + 6), l1, font=f, fill=(70, 60, 50)); dd.text((cx - w_ // 2 + 176, cy + 40), l2, font=f, fill=(70, 60, 50))
-    dd.ellipse((cx - 10, cy - h_ // 2 - 14, cx + 10, cy - h_ // 2 + 6), fill=ROJO)
-    return img
+        dd.text((cx - w_ // 2 + 176, cy + 6), l1, font=f, fill=(160, 190, 230)); dd.text((cx - w_ // 2 + 176, cy + 40), l2, font=f, fill=(160, 190, 230))
+        return img
 
 
 def red(u, visibles, aristas, foco=(), corte=None, tapada=(), titulo=None, nueva=None):
