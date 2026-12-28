@@ -308,7 +308,7 @@ PLAN = {
     6: [Gx(lambda u: G.mapa(u, MAPA_SA, MAPA_BO, pins=[('SANTA CRUZ', G.ROJO)], etiquetas=[('BOLIVIA', -64.5, -13.5, G.BL), ('BRASIL', -53, -12, G.GR)]))],
     7: [Gx(lambda u: G.mapa(u, MAPA_BO, (-63.2, -17.8, 12), pins=[('CLÍNICA', G.ROJO)]), ov=[chip(None, 'Clínica Las Américas · Santa Cruz de la Sierra')])],
     8: [Gx(monitor)], 9: [C('TACTICO', R=True, mov='punch')], 10: [C('ARMAS', R=True)], 11: [C('HABITACION_HOSP', R=True)],
-    12: [C('ESPOSAS', R=True)], 13: [C('POLICIA_N', file='POLICIA_N_340967.mp4', ov=[chip('7', 'policías custodiaban al detenido', 'Ministro Oviedo (La Razón, Unitel)')])], 14: [C('LINTERNA', R=True, mov='punch')],
+    12: [C('ESPOSAS', R=True)], 13: [C('POLICIA_N', file='POLICIA_N_340967.mp4', ov=[chip('7', 'policías custodiaban al detenido', 'Ministro Oviedo (La Razón, Unitel)')])], 14: [C('LINTERNA', R=True, mov='punch', ov=[tit('¿QUIÉN ES ESTE HOMBRE?', 'para que vengan 30 a por él', size=120)])],
     15: [Gx(lambda u: G.red(u, ['CLÍNICA', '¿PARA QUIÉN?'], [], tapada=['¿PARA QUIÉN?'], nueva='¿PARA QUIÉN?'))],
     16: [Gx(lambda u: G.red(u, ['CLÍNICA', 'ENGRI'], [('CLÍNICA', 'ENGRI')], tapada=['ENGRI'], nueva='ENGRI'))],
     17: [C('PRISION', g='e', ov=[tit('NACIÓ DENTRO DE UNA CÁRCEL', size=110, y=420)])],
