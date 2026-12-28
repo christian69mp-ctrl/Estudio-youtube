@@ -84,4 +84,5 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
   - Sin la foto del cruce.
 - Por qué: aprobado por Operaciones el 28/12 (franja limpia, textos enteros, sin caras, .srt correcto).
 - Sustituye a: el título propuesto «Murió por defender a una desconocida en Valencia» y la miniatura A «SE QUEDÓ».
+- Sustituye también, solo para este vídeo, a D-HP-PILOTO-26DIC («nada sale sin pasar la puerta B+»). La v8 queda por debajo de la referencia en un solo punto, el material real del caso (10,7 %; objetivo de Operaciones: 20 %). Christian decide publicarla igualmente.
 - Pendiente: Christian confirma en Commons el autor del memorial de Southwark («AndyScott»).
