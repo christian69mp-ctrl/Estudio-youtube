@@ -1,5 +1,5 @@
-# PUBLICACIÓN · «Murió por defender a una desconocida en Valencia» · Historias Prohibidas
-Estado: **listo para programar, a falta del visto bueno final de Operaciones y del OK de Christian.** No se programa ni se publica sin la orden explícita de Christian.
+# PUBLICACIÓN · «Se metió a defender a una desconocida… y no volvió» · Historias Prohibidas
+Estado: **listo**. Aprobado por Operaciones el 28/12. Christian da el OK a la salida (D-ESTUDIO-065, transmitido por Operaciones): **viernes 01/01/2027 a las 19:00 (Europe/Madrid); la sube él.** Desde este chat no se programa ni se publica nada; el estado pasa a «programado» cuando Christian confirme que lo ha programado.
 Versión: v8 final (28/12/2026). Sin subtítulos grabados (decisión de Christian, 28/12): van en el archivo .srt.
 
 ## Archivos
@@ -7,14 +7,17 @@ Versión: v8 final (28/12/2026). Sin subtítulos grabados (decisión de Christia
 - Subtítulos: `murio_por_defender_PILOTO_v8.srt` (en este repo), en castellano. Se suben en YouTube Studio → Subtítulos → Español (España) → Subir archivo → «Con sincronización».
 - Créditos de imagen: `CREDITOS_IMAGEN.txt` y `CREDITOS.md`.
 
-## Título
-**Murió por defender a una desconocida en Valencia** (48 caracteres)
+## Título (definitivo, D-ESTUDIO-065)
+**Se metió a defender a una desconocida… y no volvió** (50 caracteres)
+- Sustituye a «Murió por defender a una desconocida en Valencia» (propuesta del 28/12).
 
-## Miniaturas A/B (estilo HP: sepia, Garamond hueso, palabra en lacre; SIN caras, sin sangre, sin la víctima)
-- **A · «SE QUEDÓ»** (recomendada): farolillo encendido en el suelo de una calle de ciudad de madrugada, vacía, con adoquines mojados. Texto «SE QUEDÓ» en Garamond hueso con «QUEDÓ» subrayado en lacre. Completa el título sin repetirlo: es la palabra que usa la alcaldesa.
-  Prompt (Gemini): «Cinematic documentary still, sepia toned, empty European city street at 3 a.m., wet cobblestones, a single small lantern glowing on the ground in the foreground, shallow depth of field, soft streetlight haze, no people, no faces, no text, 16:9, high detail, moody, film grain.» El texto se pone después con la plantilla del canal.
+## Miniaturas A/B (definitivas, D-ESTUDIO-065 · estilo HP: sepia, Garamond hueso, palabra en lacre; SIN caras, sin sangre, sin la víctima)
+- **A · «¿TE HABRÍAS METIDO?»**: terraza de un bar de ciudad, de madrugada, cerrada y vacía, con una silla volcada bajo una farola. Texto «¿TE HABRÍAS / METIDO?» en Garamond hueso, con «METIDO» en lacre.
+  - Interpela a quien mira y completa el título sin repetirlo; es la misma pregunta que cierra el vídeo.
+  - Prompt (Gemini): «Cinematic documentary still, sepia toned, empty outdoor café terrace of a European city at 3 a.m., chairs stacked, one chair knocked over under a single streetlight, wet pavement, no people, no faces, no text, 16:9, film grain, moody.» El texto se pone después con la plantilla del canal.
 - **B · «NO ES EL PRIMERO»**: tres carpetas de expediente de papel sobre una mesa de madera oscura, con sellos de lacre rojo y etiquetas ilegibles, luz cenital.
-  Prompt (Gemini): «Top-down cinematic photo, three old manila case folders on a dark wooden desk, red wax seals, warm overhead lamp light, sepia toned, film grain, no people, no readable text, 16:9.» Texto «NO ES EL PRIMERO» después, con «PRIMERO» en lacre.
+  - Prompt (Gemini): «Top-down cinematic photo, three old manila case folders on a dark wooden desk, red wax seals, warm overhead lamp light, sepia toned, film grain, no people, no readable text, 16:9.» Texto «NO ES EL PRIMERO» después, con «PRIMERO» en lacre.
+- Sustituyen a la propuesta A «SE QUEDÓ» (28/12).
 
 ## Descripción (lista para pegar)
 José Vicente se metió a defender a una mujer a la que no conocía, en una calle de bares de València. Y no volvió a casa. No es el primero: Ignacio Echeverría se enfrentó a tres terroristas en Londres con un monopatín, y el profesor Jesús Neira acabó en coma en Majadahonda. ¿Por qué intervenimos? ¿Y es verdad que «nadie ayuda»? Lo que dicen las cámaras de seguridad te va a sorprender.
@@ -66,7 +69,7 @@ José Vicente Riba, Valencia, València, Cánovas, murió por defender, héroe a
   - El fondo con huecos fijos va de 11:50 a 12:10 (vídeo a la izquierda, suscripción a la derecha), seguido de 4 s de créditos hasta las 12:14.
   - YouTube solo deja poner elementos en los últimos 20 s, es decir, desde las 11:54. Seguirán visibles durante los créditos.
 - Contenido alterado o sintético: **[INTERPRETACIÓN]** la narración es una voz sintética que no imita a ninguna persona real y no hay imágenes realistas fabricadas. Según la norma de YouTube, eso no obligaría a marcarlo. La decisión es de Christian.
-- Comentario fijado (propuesta): «¿Te habrías metido? Sí o no, y por qué. Aquí se habla con respeto: la causa está abierta y los investigados no han sido juzgados.»
+- Comentario fijado (D-ESTUDIO-065: la misma pregunta del final del vídeo): «¿Te habrías metido? Sí o no. Te leo en los comentarios.»
 
 ## Pendiente antes de programar
 1. Crédito del memorial: autor «AndyScott», según la búsqueda en Commons del 28/12 (resumen del buscador, no he podido leer la ficha desde aquí).

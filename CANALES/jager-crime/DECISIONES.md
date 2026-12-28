@@ -73,3 +73,15 @@ Formato: plantilla C de `ESTUDIO/PROTOCOLOS.md`. Nunca borrar: marcar como susti
 - Qué: no se publica NADA de HP hasta tener nivel de canal grande. Puerta nueva B+: comparar la hoja de contactos con un documental de crimen de más de 1 M de visualizaciones (LEMMiNO o equivalente en español) en imagen, % de material real, ritmo, gancho e historia. Solo pasa si el nivel es comparable, y después decide Christian. Arropiero v6 es el PILOTO, sin fecha. Se envía la comparación a Operaciones.
 - Sustituye a: el calendario de los viernes 01/01 y 08/01 (D-ESTUDIO-056, cambio final) para este canal.
 - Alcance: canal.
+
+## 2026-12-28 · Salida del piloto «Murió por defender» (D-ESTUDIO-065, OK de Christian transmitido por Operaciones)
+- Qué:
+  - La v8 final sale el viernes 01/01/2027 a las 19:00 (Europe/Madrid) y la sube Christian.
+  - Título definitivo: «Se metió a defender a una desconocida… y no volvió».
+  - Miniaturas A «¿TE HABRÍAS METIDO?» / B «NO ES EL PRIMERO».
+  - Comentario fijado: la pregunta del final del vídeo.
+  - Sin subtítulos grabados: va el .srt.
+  - Sin la foto del cruce.
+- Por qué: aprobado por Operaciones el 28/12 (franja limpia, textos enteros, sin caras, .srt correcto).
+- Sustituye a: el título propuesto «Murió por defender a una desconocida en Valencia» y la miniatura A «SE QUEDÓ».
+- Pendiente: Christian confirma en Commons el autor del memorial de Southwark («AndyScott»).

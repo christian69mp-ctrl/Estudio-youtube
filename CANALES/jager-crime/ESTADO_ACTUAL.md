@@ -110,3 +110,9 @@ Bloqueo: Wikimedia responde 429 desde la red compartida (26/12, 20:55 UTC); rein
   - Ficha de publicación completa: `VIDEOS/2026-12-26_murio-por-defender/PUBLICACION.md`.
 - Estado del proyecto: **listo**, a falta del visto bueno de Operaciones y del OK de Christian. No se programa sin su orden.
 - Pendiente antes de programar: autor del memorial de Southwark para el crédito; releer la prensa del 08/12.
+
+## 2026-12-28 (13:55) · Piloto aprobado; salida prevista el viernes 01/01/2027 a las 19:00
+- Operaciones aprobó la v8. Christian da el OK (D-ESTUDIO-065) y la sube él.
+- Ficha actualizada con el título y las miniaturas definitivos: `VIDEOS/2026-12-26_murio-por-defender/PUBLICACION.md`.
+- Estado: **listo**. Pasa a «programado» cuando Christian confirme que lo ha programado.
+- Pendiente: confirmar en Commons el autor del memorial de Southwark («AndyScott»).
