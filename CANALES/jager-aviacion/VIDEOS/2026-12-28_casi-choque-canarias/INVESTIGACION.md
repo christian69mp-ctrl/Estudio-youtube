@@ -1,5 +1,5 @@
 # Investigación (fase 1, en curso) — Casi choque Iberia / Air Europa sobre Canarias (10/07/2026)
-Canal: Jager Aviación | Proyecto: casi choque sobre Canarias | Fase: 1 · investigación | Estado: **en investigación** (propuesta de Operaciones del 28/12; ver `ESTUDIO/NOTICIAS/2026-12-28.md`). Prioridad: «Solo en la cabina» v6 hasta el OK de Christian.
+Canal: Jager Aviación | Proyecto: casi choque sobre Canarias | Fase: 1 · investigación | Estado: **en pausa** (28/12: a la espera de que Christian suba a Drive el PDF IN-017/2026, el informe BFU y el folleto TCAS de la FAA; después del 01/01) (propuesta de Operaciones del 28/12; ver `ESTUDIO/NOTICIAS/2026-12-28.md`). Prioridad: «Solo en la cabina» v6 hasta el OK de Christian.
 
 ## Hechos base
 - Hora: viernes 10/07/2026, 01:23 UTC (02:23 en Canarias). Lugar: sector oceánico del FIR/UIR de Canarias. Ref. **IN-017/2026**. [HECHO: título de la ficha oficial en transportes.gob.es, visto en el buscador el 28/12]
