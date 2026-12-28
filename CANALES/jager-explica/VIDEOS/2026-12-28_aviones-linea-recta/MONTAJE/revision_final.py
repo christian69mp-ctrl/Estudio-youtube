@@ -38,6 +38,11 @@ R = [
  (6, 'Es muy antiguo: Tales de Mileto ya lo usaba para dibujar estrellas, hace más de 2.500 años.',
      'Es muy antiguo: se atribuye a Tales de Mileto, que lo habría usado para dibujar estrellas hace más de 2.500 años.'),
  (7, '[excited] Y ahora, tú:', '[excited] Te pregunto:'),
+ # --- veracidad: que nada dé a entender que el VUELO real Madrid-Tokio sube al norte (desde 2022 los vuelos Europa-Japón evitan el espacio aéreo ruso);
+ #     lo que sube a 68,6° N es la LÍNEA más corta (informe de empaquetado de Operaciones, 28/12)
+ (0, '[chuckles] No se ha perdido. [mischievously] El que se equivoca es tu mapa.', '[chuckles] No es un error. [mischievously] El que se equivoca es tu mapa.'),
+ (0, 'a solo cinco kilómetros. Si vives allí, saluda. ', 'a solo cinco kilómetros. '),
+ (0, '[laughs] Y sí: vas camino de Japón.', '[laughs] Y sí: va camino de Japón.'),
 ]
 b = json.load(open(sys.argv[1])); antes = sum(len(x['texto']) for x in b)
 for i, o, n in R:

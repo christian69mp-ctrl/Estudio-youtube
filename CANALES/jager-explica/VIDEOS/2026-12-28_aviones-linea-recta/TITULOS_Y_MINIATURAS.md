@@ -70,3 +70,16 @@ Calculo que **no pasa del 30-35 %** de los ~12 min.
 - **Puerta B+ frente a Eze Martínez:** con lo público (16:16, presentador a cámara, miniatura «RECTO ✕ CURVO»). Operaciones la cierra con el montaje terminado.
 
 - 28/12 · **A aprobada por Operaciones** con un ajuste: más margen superior al arco. Encuadre 9–78°N (antes 8–76) y «¿RECTO?» a 186 px (antes 200), para que la línea roja siga visible encima del texto. Arco: de 155 a 198 px del borde superior; avión: de 123 a 166 px. **B**: pendiente de la foto de Christian (límite: 30/12 a las 14:00); si no llega, se sale solo con la A.
+
+## Propuesta del informe de empaquetado (Operaciones, 28/12) · PENDIENTE DE APROBACIÓN DE CHRISTIAN
+**Títulos** (máximo 60 caracteres; el T1 actual tiene 66):
+- **Ganador propuesto:** «Por qué los aviones no vuelan recto (y tu mapa MIENTE)» (54).
+- **Alternativa para A/B:** «Esta curva es MÁS CORTA que la línea recta» (42).
+
+**Miniaturas para la prueba A/B.** El gráfico es el mismo en las dos; solo cambia el texto, así se mide únicamente eso:
+- **A:** `MINIATURAS/A_mas1801km.jpg`, con «+1.801 KM» debajo de la recta roja y en rojo, que es la línea a la que se refiere la cifra (C1: 12.595 − 10.794 km).
+- **B:** `MINIATURAS/A_recto_grafico.jpg`, con «¿RECTO?». Es la de antes, idéntica byte a byte.
+
+Las dos salen del mismo script: `TEXTO='…' python3 MONTAJE/miniatura_A.py`.
+
+**[INTERPRETACIÓN] Riesgo de veracidad que hay que valorar.** El avión dibujado sobre la curva amarilla puede dar a entender que el vuelo real Madrid-Tokio va por ahí. Desde 2022 los vuelos Europa-Japón evitan el espacio aéreo ruso. El vídeo lo aclara («Los vuelos reales se desvían de ella por otros motivos»), pero la miniatura no. **Opción sin coste:** cambiar el avión por un punto o una flecha. La decisión es de Operaciones y Christian.
