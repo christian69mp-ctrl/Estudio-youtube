@@ -40,7 +40,7 @@ def linea():
 CLIPS = os.path.join(V, 'MATERIAL', 'clips'); FOTOS = os.path.join(V, 'MATERIAL', 'fotos'); COMMONS = os.path.join(V, 'MATERIAL', 'commons')
 DEF = {'archivo': 'px204243', 'laboratorio': 'px262189', 'pasillo': 'px138498', 'calle': 'px4371', 'patio': 'px123806', 'azotea': 'px50353',
        'disco': 'px19179', 'ordenador': 'px28320', 'confinamiento': 'px42052', 'calle vacía': 'px42052', 'mazo': 'px254922', 'biblioteca': 'px204243',
-       'escalera': 'px123803', 'portal': 'px123803', 'guantes': 'px216230', 'hisopo': 'px216230', 'cajas': 'px87146', 'máquina': 'px50826'}
+       'escalera': 'px138498', 'portal': 'px138498', 'guantes': 'px216230', 'hisopo': 'px216230', 'cajas': 'px87146', 'máquina': 'px50826'}
 _cache = {}
 def _clip_frames(cid):
     if cid not in _cache:
@@ -63,12 +63,18 @@ def _placa(titulo, detalle):
     d.multiline_text((W / 2, H / 2 + 60), detalle[:120], font=F(S.ELI, 34), fill=(230, 220, 197), anchor='mm', align='center')
     return im
 
-def _rotulo(im, txt):
+def _rotulo(im, txt, u=9.0):
+    """Rótulo HP: tira de papel hueso con texto de máquina de escribir que se teclea (22 car/s) y subrayado lacre."""
     if not txt: return im
-    im = im.convert('RGB'); d = ImageDraw.Draw(im); ft = F(S.ELI, 52)
-    w = d.textlength(txt, font=ft); x, y = 90, H - 170
-    d.rectangle([x - 24, y - 16, x + w + 24, y + 74], fill=(20, 17, 16))
-    d.text((x, y), txt, font=ft, fill=(240, 230, 210)); return im
+    im = im.convert('RGB'); d = ImageDraw.Draw(im); ft = F(S.ELI, 54)
+    n = max(0, min(len(txt), int((u - 0.15) * 22))); vis = txt[:n]
+    w = d.textlength(txt, font=ft); x, y = 96, H - 176
+    if n == 0: return im
+    d.rectangle([x - 26 + 6, y - 18 + 8, x + w + 26 + 6, y + 76 + 8], fill=(14, 10, 8))
+    d.rectangle([x - 26, y - 18, x + w + 26, y + 76], fill=(236, 226, 204))
+    d.text((x, y), vis, font=ft, fill=(38, 30, 26))
+    if n == len(txt): d.line([(x, y + 66), (x + min(w, (u - n / 22) * 900), y + 66)], fill=(150, 28, 28), width=5)
+    return im
 
 def _lamina(txt, detalle, u, D, seed):
     def f(img, u, D, p):
@@ -81,39 +87,106 @@ def _lamina(txt, detalle, u, D, seed):
         return S.pegar(img, L, 1.0)
     return con_acabado(f, seed)(None, u, D, {})
 
-ANIMS = [('árbol', 'arbol_y'), ('arbol_y', 'arbol_y'), ('pantalla partida', 'partida'), ('PRUEBA (hueso)', 'partida'), ('cadena', 'custodia'), ('reloj', 'reloj'),
-         ('barras', 'barras'), ('AUTOSÓMICO', 'dos_pruebas'), ('tres hilos', 'mezcla'), ('anim jersey', 'jersey'), ('jersey (REC) con el círculo', 'jersey')]
+ANIMS = [('árbol', 'arbol_y'), ('arbol_y', 'arbol_y'), ('línea paterna', 'arbol_y'), ('pantalla partida', 'partida'), ('no prueba', 'partida'), ('cadena', 'custodia'),
+         ('reloj', 'reloj'), ('barras', 'barras'), ('autosómico', 'dos_pruebas'), ('padre y madre', 'dos_pruebas'), ('tres hilos', 'mezcla'), ('hilos de color', 'mezcla'),
+         ('mezcla de perfiles', 'mezcla'), ('anim jersey', 'jersey'), ('círculo lacre en la zona', 'jersey'), ('hisopo', 'jersey')]
+
+_U=[0.0]
+def _rotulo_(im, txt): return _rotulo(im, txt, _U[0])
 
 def plano(fila, frase, u, D, idx):
+    _U[0] = u
     if fila[0] == 'CARTELA':
         def f(img, u, D, p):
             L, d = S.capa(); A._fondo(L)
             d.text((W / 2, H / 2), f'Expediente · {fila[1]}', font=F(S.GAR, 110), fill=A.TINTA + (255,), anchor='mm'); return S.pegar(img, L, 1.0)
         return con_acabado(f, idx)(None, u, D, {})
     tp, img, tx, an, so = fila; k = u / max(D, 0.1)
-    if tp == 'REC' and 'jersey' in img.lower() and 'bolsa' in img.lower():
-        return _rotulo(_placa('PENDIENTE · IMAGEN DE CHRISTIAN', 'Jersey en bolsa de pruebas (miniatura A) · ' + tx), tx)
+    if tp == 'REC' and 'jersey' in img.lower() and ('bolsa' in img.lower() or 'macro' in img.lower()):
+        if 'FOTOGRAMA 1' in img: return _rotulo_(_placa('PENDIENTE · IMAGEN DE CHRISTIAN', 'Jersey en bolsa de pruebas (miniatura A) · ' + tx), tx)
+        return _rotulo_(con_acabado(A.FUNCS['jersey'], idx)(None, 4.2, 5.0, {'hisopo': False, 't_circulo': 0}), tx)
+    r = planb(tp, img, tx, frase, u, D, idx)
+    if r is not None: return r
     m = re.search(r'\b(p[xf]\d+)\b', img)
     if tp in ('BANCO',) or (m and tp == 'REC'):
         cid = m.group(1) if m else next((v for kk, v in DEF.items() if kk in img.lower()), 'px204243')
+        ALT = {'px262189': ['px262189', 'px216230'], 'px204243': ['px204243', 'px349087', 'px87146'], 'px123806': ['px123806', 'px123803']}
+        if cid in ALT: cid = ALT[cid][idx % len(ALT[cid])]
         if cid.startswith('pf'):
             fs = [os.path.join(FOTOS, f) for f in os.listdir(FOTOS) if f.startswith(cid)]
             base = Image.open(fs[0]) if fs else _placa('FALTA FOTO', cid)
         else:
             fr = _clip_frames(cid); base = Image.open(fr[min(len(fr) - 1, int(k * (len(fr) - 1)))]) if fr else _placa('FALTA CLIP', cid)
-        return _rotulo(_sepia(_empuje(base, k)), tx)
+        base = _sepia(_empuje(base, k))
+        if 'CAPA propia:' in img:
+            capa = img.split('CAPA propia:')[-1]
+            ov = planb('DOC', capa, tx, frase, u, D, idx)
+            if ov is None:
+                fn = next((f for c_, f in ANIMS if c_ in capa.lower()), None)
+                ov = con_acabado(A.FUNCS[fn], idx)(None, u, max(D, 3.0), {}) if fn else _lamina(tx or '', capa, u, D, idx)
+            ov = ov.convert('RGB').resize((int(W * 0.62), int(H * 0.62)), Image.BILINEAR)
+            sh = Image.new('L', (W, H), 0); x0, y0 = int(W * 0.34), int(H * 0.12)
+            ImageDraw.Draw(sh).rectangle([x0 + 18, y0 + 24, x0 + ov.width + 18, y0 + ov.height + 24], fill=150); sh = sh.filter(ImageFilter.GaussianBlur(18))
+            base = Image.composite(Image.new('RGB', (W, H), (8, 6, 5)), base, sh); base.paste(ov, (x0, y0))
+            return base
+        return _rotulo_(base, tx)
     if tp == 'CC' or img.startswith('CC'):
         nombre = img.split('(')[0].replace('CC:', '').strip()
         fs = [f for f in os.listdir(COMMONS)] if os.path.isdir(COMMONS) else []
         hit = next((f for f in fs if any(w.lower() in f.lower() for w in nombre.split()[:2])), None)
-        if hit: return _rotulo(_sepia(_empuje(Image.open(os.path.join(COMMONS, hit)), k)), tx)
-        return _rotulo(_placa('PENDIENTE COMMONS', nombre), tx)
+        if hit: return _rotulo_(_sepia(_empuje(Image.open(os.path.join(COMMONS, hit)), k)), tx)
+        return _rotulo_(_placa('PENDIENTE COMMONS', nombre), tx)
     if tp == 'MAPA':
-        return _rotulo(_placa('MAPA OSM (por hacer)', img[:90]), tx)
+        return _rotulo_(_placa('MAPA OSM (por hacer)', img[:90]), tx)
     for clave, fn in ANIMS:
-        if clave in img:
-            return con_acabado(A.FUNCS[fn], idx)(None, min(u, D), max(D, 3.0), {})
+        if clave in img.lower():
+            return _rotulo_(con_acabado(A.FUNCS[fn], idx)(None, min(u, D), max(D, 3.0), {}), tx if fn in ('jersey', 'mezcla', 'dos_pruebas', 'contador') else '')
     return _lamina(tx or (frase or '')[:40], img, u, D, idx)
+
+_CC_N = {}
+def _q(img):
+    m = re.findall(r'«([^»]{4,})»', img); return m[0] if m else None
+def _anim(fn, u, D, p, idx): return con_acabado(A.FUNCS[fn], idx)(None, u, max(D, 2.0), p)
+FICHAS = {'S.L.': ['ÚNICO ACUSADO', 'SIN SENTENCIA'], 'A.E.': ['NO ACUSADA', 'DESCARTADA POR ADN'], 'X.J.': ['NO ACUSADO', 'ARCHIVO PROVISIONAL'],
+          'M.C.': ['FALLECIDA EN 2002', 'NUNCA JUZGADA'], 'MONTSERRAT': ['FALLECIDA EN 2002', 'NUNCA JUZGADA'], 'PERSONA ACUSADA': ['PERSONA ACUSADA', 'SIN SENTENCIA']}
+def planb(tp, img, tx, frase, u, D, idx):
+    low = img.lower(); cc_pend = (tp == 'CC' or img.startswith('CC')) and not os.listdir(COMMONS) if os.path.isdir(COMMONS) else (tp == 'CC' or img.startswith('CC'))
+    capa = img.split('CAPA propia:')[-1] if 'CAPA propia:' in img else img
+    cl_ = capa.lower()
+    if any(k in cl_ for k in ('nota manuscrita', 'segunda nota', 'carta manuscrita', 'notas recreadas', 'nota del margen')):
+        texto = _q(capa) or tx or ''
+        sub = 'un feo' if 'un feo' in texto.lower() else None
+        return _rotulo_(_anim('nota', u, D, {'texto': texto, 'subraya': sub}, idx), '' if texto.upper() == tx else tx)
+    if re.search(r'\bficha\b', cl_) and ('ficha «' in cl_ or cl_.strip().startswith('ficha')):
+        clave = next((k for k in FICHAS if k in capa.upper() or k in capa), None)
+        if clave:
+            nom = '—' if clave == 'PERSONA ACUSADA' else ('M.C.' if clave == 'MONTSERRAT' else clave)
+            sel = re.search(r'sello «([^»]+)»', capa, re.I)
+            return _anim('ficha', u, D, {'nombre': nom, 'lineas': FICHAS[clave], 'sello': sel.group(1).upper() if sel else None}, idx)
+    if re.search(r'sello «', capa, re.I) and 'ficha' not in cl_:
+        t = re.search(r'sello «([^»]+)»', capa, re.I).group(1).upper()
+        return _anim('sello', u, D, {'texto': t[:22], 'tachado': 'tachad' in cl_}, idx)
+    if 'contador' in cl_:
+        return _anim('contador', u, D, {'desde': 2001, 'hasta': 2027 if '2027' in capa else 2026}, idx)
+    if tp == 'MAPA':
+        if 'madrid' in low: return _rotulo_(_anim('ruta', u, D, {'titulo': tx}, idx), '')
+        return _anim('mapa', u, D, {'base': 'sabadell', 'zooms': [6, 8, 10, 12, 14], 'zs': [6.2, 12.5], 'pin': 'SABADELL', 'titulo': tx}, idx)
+    if cc_pend:
+        n = _CC_N.setdefault(idx, len(_CC_N))
+        if any(k in low for k in ('jutjats', 'juzgados', 'edificio de los juzgados', 'fachada de juzgados')):
+            return _rotulo_(_anim('fachada', u, D, {'titulo': 'JUZGADOS DE SABADELL', 'pisos': 4, 'cols': 11}, idx), tx) if n % 2 == 0 else \
+                   _rotulo_(_anim('mapa', u, D, {'base': 'sabadell', 'zooms': [10, 12, 14], 'zs': [12.0, 14.3], 'pin': 'SABADELL'}, idx), tx)
+        if any(k in low for k in ('palau de justícia', 'audiencia', 'ciutat de la just')):
+            return _rotulo_(_anim('fachada', u, D, {'titulo': 'AUDIENCIA DE BARCELONA', 'pisos': 3, 'cols': 9}, idx), tx) if n % 2 == 0 else \
+                   _rotulo_(_anim('mapa', u, D, {'base': 'barcelona', 'zooms': [10, 12, 14], 'zs': [10.5, 14.2], 'pin': 'BARCELONA'}, idx), tx)
+        if 'wad-ras' in low:
+            return _rotulo_(_anim('mapa', u, D, {'base': 'barcelona', 'zooms': [10, 12, 14], 'zs': [10.5, 13.5], 'pin': 'BARCELONA', 'titulo': 'PRISIÓN DE WAD-RAS · 2002'}, idx), '')
+        if 'la mola' in low:
+            return _rotulo_(_anim('mapa', u, D, {'base': 'sabadell', 'zooms': [8, 10, 12], 'zs': [9.0, 10.6], 'pin': None, 'titulo': 'SANT LLORENÇ DEL MUNT · SABADELL'}, idx), tx)
+        if 'electro' in low:
+            return None
+        return _rotulo_(_anim('mapa', u, D, {'base': 'sabadell', 'zooms': [10, 12, 14], 'zs': [12.5, 14.6], 'pin': 'SABADELL'}, idx), tx)
+    return None
 
 def hoja(paso=3.0):
     tl, tot = linea(); tw, th = 384, 216; cols = 5
@@ -127,7 +200,7 @@ def hoja(paso=3.0):
             x, y = (i % cols) * tw, (i // cols) * (th + 22); sh.paste(im, (x, y))
             tag = fila[0] if fila[0] != 'CARTELA' else 'CART'
             d.text((x + 4, y + th + 3), f'{int(t // 60)}:{int(t % 60):02d} · {tag}', fill=(230, 200, 190))
-        out = os.path.join(D0, f'hoja_montaje_v1_{"ab"[n]}.jpg'); sh.save(out, quality=82); print(out, len(ts_))
+        out = os.path.join(D0, f'hoja_montaje_v2_{"ab"[n]}.jpg'); sh.save(out, quality=82); print(out, len(ts_))
     print('total', f'{int(tot // 60)}:{tot % 60:04.1f}', 'planos', len(tl))
 
 if __name__ == '__main__':

@@ -256,3 +256,167 @@ if __name__ == '__main__':
     sh = Image.new('RGB', (640 * 3, 360 * 3))
     for i, t in enumerate(tiles): sh.paste(t, ((i % 3) * 640, (i // 3) * 360))
     sh.save(out, quality=85); print(out)
+
+# ======================================================================= piezas del plan B (Operaciones 28/12) y de la 2.ª hoja
+import json as _json
+from PIL import ImageEnhance, ImageOps
+_FD = os.path.join(os.path.dirname(S.__file__), '..', 'fuentes')
+MANO = os.path.join(_FD, 'Caveat-Variable.ttf'); MANO2 = os.path.join(_FD, 'ReenieBeanie-Regular.ttf')
+_MAT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'MATERIAL')
+_IMC = {}
+def _img(p):
+    if p not in _IMC: _IMC[p] = Image.open(p).convert('RGB')
+    return _IMC[p]
+def _sepia_osm(im):
+    g = np.asarray(ImageOps.grayscale(ImageEnhance.Contrast(im).enhance(1.15))).astype(np.float32) / 255
+    sep = np.array([24, 19, 16], np.float32) + (np.array([238, 222, 192], np.float32) - np.array([24, 19, 16], np.float32)) * g[..., None] ** 0.95
+    return Image.fromarray(np.clip(sep * 0.85 + np.asarray(im).astype(np.float32) * 0.15, 0, 255).astype(np.uint8))
+
+def mapa(img, u, D, p):
+    """Mapa real de OpenStreetMap con zoom continuo entre mosaicos; pin lacre SOLO en centros de ciudad. p: base, zooms, zs, pin, titulo."""
+    Z = p['zs'][0] + (p['zs'][1] - p['zs'][0]) * ease(cl(u / max(D * 0.75, 0.5)))
+    zm = max(z for z in p['zooms'] if z <= Z + 1e-6); s = 2 ** (Z - zm)
+    meta = _json.load(open(os.path.join(_MAT, 'osm', f"{p['base']}_z{zm}.json"))); mos = _img(os.path.join(_MAT, 'osm', f"{p['base']}_z{zm}.png"))
+    cw, ch = W / s, H / s; px, py = meta['px']
+    x0 = max(0, min(mos.width - cw, px - cw / 2)); y0 = max(0, min(mos.height - ch, py - ch / 2))
+    im = _sepia_osm(mos.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.BICUBIC))
+    L, d = capa(); X, Y = (px - x0) * s, (py - y0) * s
+    kp = ease_back(cl((u - D * 0.5) / 0.35))
+    if kp > 0 and p.get('pin'):
+        r = 22 * kp; pul = 1 + 0.25 * math.sin(u * 6)
+        d.ellipse([X - r * 2.2 * pul, Y - r * 2.2 * pul, X + r * 2.2 * pul, Y + r * 2.2 * pul], outline=LACRE_V + (200,), width=5)
+        d.ellipse([X - r, Y - r, X + r, Y + r], fill=LACRE + (255,), outline=CARBON + (255,), width=3)
+        ft = F(ELI, 48); tw_ = d.textlength(p['pin'], font=ft)
+        d.rectangle([X + 40, Y - 38, X + 64 + tw_, Y + 34], fill=HUESO + (int(235 * kp),)); d.text((X + 52, Y - 30), p['pin'], font=ft, fill=TINTA + (255,))
+    if p.get('titulo'):
+        ft = F(CPB, 48); d.rectangle([90, 70, 130 + d.textlength(p['titulo'], font=ft), 146], fill=HUESO + (235,)); d.text((110, 82), p['titulo'], font=ft, fill=TINTA + (255,))
+    d.text((W - 50, H - 36), '© OpenStreetMap contributors', font=F(CPB, 28), fill=HUESO + (235,), anchor='rs')
+    return pegar(im, L, fade(u, D, 0.01, 0.25))
+
+def ruta(img, u, D, p):
+    """Sabadell → Madrid sobre el mosaico z6: el envío de la muestra al laboratorio (línea discontinua que avanza)."""
+    meta = _json.load(open(os.path.join(_MAT, 'osm', 'ruta_z6.json'))); mos = _img(os.path.join(_MAT, 'osm', 'ruta_z6.png'))
+    def xy(lat, lon):
+        n = 2 ** 6; x = (lon + 180) / 360 * n; y = (1 - math.asinh(math.tan(math.radians(lat))) / math.pi) / 2 * n
+        return (x - meta['x0']) * 256, (y - meta['y0']) * 256
+    a, b = xy(41.5463, 2.1086), xy(40.4168, -3.7038)
+    cx, cy = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2; s = 2.2; cw, ch = W / s, H / s
+    x0, y0 = cx - cw / 2, cy - ch / 2
+    im = _sepia_osm(mos.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((W, H), Image.BICUBIC))
+    L, d = capa(); A_ = ((a[0] - x0) * s, (a[1] - y0) * s); B_ = ((b[0] - x0) * s, (b[1] - y0) * s)
+    k = ease(cl((u - 0.4) / 1.6)); n = 40
+    for i in range(int(n * k)):
+        if i % 2: continue
+        t0, t1 = i / n, (i + 1) / n
+        d.line([(A_[0] + (B_[0] - A_[0]) * t0, A_[1] + (B_[1] - A_[1]) * t0 - 120 * math.sin(math.pi * t0)), (A_[0] + (B_[0] - A_[0]) * t1, A_[1] + (B_[1] - A_[1]) * t1 - 120 * math.sin(math.pi * t1))], fill=LACRE_V + (255,), width=7)
+    for (X, Y), nom in ((A_, 'SABADELL'), (B_, 'MADRID · LABORATORIO DE LA POLICÍA')):
+        d.ellipse([X - 16, Y - 16, X + 16, Y + 16], fill=LACRE + (255,), outline=CARBON + (255,), width=3)
+        ft = F(ELI, 44); tw_ = d.textlength(nom, font=ft); xx = X - tw_ - 40 if nom.startswith('SAB') and False else X + 30
+        d.rectangle([xx - 10, Y - 34, xx + tw_ + 14, Y + 30], fill=HUESO + (235,)); d.text((xx, Y - 28), nom, font=ft, fill=TINTA + (255,))
+    if p.get('titulo'):
+        ft = F(CPB, 48); d.rectangle([90, 70, 130 + d.textlength(p['titulo'], font=ft), 146], fill=HUESO + (235,)); d.text((110, 82), p['titulo'], font=ft, fill=TINTA + (255,))
+    d.text((W - 50, H - 36), '© OpenStreetMap contributors', font=F(CPB, 28), fill=HUESO + (235,), anchor='rs')
+    return pegar(im, L, fade(u, D, 0.01, 0.25))
+
+def nota(img, u, D, p):
+    """Nota manuscrita RECREADA: papel doblado sobre la mesa, letra a mano (Caveat, OFL), la frase clave subrayada en lacre."""
+    L, d = capa(); _fondo(L, 81)
+    hoja = Image.new('RGBA', (1100, 640), (0, 0, 0, 0)); dh = ImageDraw.Draw(hoja)
+    dh.rectangle([0, 0, 1099, 639], fill=(238, 230, 212, 255)); dh.line([(0, 320), (1099, 320)], fill=(200, 188, 165, 255), width=3)   # doblez
+    for yy in range(60, 640, 58): dh.line([(30, yy), (1070, yy)], fill=(196, 206, 214, 120), width=2)                                   # pauta
+    lineas = S._partir(p.get('texto', ''), F(MANO, 70), 980); k = cl(u / max(1.6, 0.35 * D))
+    tot = sum(len(l) for l in lineas); vis = int(tot * k); y = 70
+    for l in lineas:
+        t = l[:max(0, vis)]; vis -= len(l)
+        dh.text((60, y), t, font=F(MANO, 70), fill=(36, 34, 70, 255)); y += 88
+    sub = p.get('subraya')
+    if sub and k >= 1:
+        y = 70
+        for l in lineas:
+            if sub in l:
+                x0 = 60 + dh.textlength(l[:l.index(sub)], font=F(MANO, 70)); x1 = x0 + dh.textlength(sub, font=F(MANO, 70))
+                kk = cl((u - max(1.6, 0.35 * D)) / 0.5); dh.line([(x0, y + 78), (x0 + (x1 - x0) * ease(kk), y + 74)], fill=LACRE_V + (255,), width=7)
+            y += 88
+    hoja = hoja.rotate(p.get('giro', -3), Image.BICUBIC, expand=True)
+    sh = Image.new('RGBA', hoja.size, (0, 0, 0, 0)); sh.paste((20, 12, 8, 120), (0, 0, *hoja.size), hoja.split()[3]); sh = sh.filter(ImageFilter.GaussianBlur(16))
+    ox, oy = (W - hoja.width) // 2, (H - hoja.height) // 2 + 20
+    L.alpha_composite(sh, (ox + 16, oy + 22)); L.alpha_composite(hoja, (ox, oy))
+    d = ImageDraw.Draw(L); _nota(d, 'RECREACIÓN · TEXTO LITERAL DE LA PRENSA')
+    return pegar(img, L, fade(u, D, 0.01, 0.3))
+
+def ficha(img, u, D, p):
+    """Ficha de expediente: recuadro «SIN IMAGEN» tachado, iniciales, estado (acusado / no acusado / fallecida) y sello de lacre opcional."""
+    L, d = capa(); _fondo(L, 82)
+    k = ease_back(cl(u / 0.5)); w, h = 980 * k, 620 * k; x0, y0 = W / 2 - w / 2, H / 2 - h / 2 + 30
+    if k > 0.05:
+        d.rectangle([x0 + 14, y0 + 18, x0 + w + 14, y0 + h + 18], fill=(30, 20, 14, 90))
+        d.rectangle([x0, y0, x0 + w, y0 + h], fill=(236, 226, 204, 255), outline=TINTA + (255,), width=4)
+    if k > 0.9:
+        d.rectangle([x0 + 40, y0 + 60, x0 + 330, y0 + 420], outline=TINTA + (255,), width=4)
+        d.line([(x0 + 40, y0 + 60), (x0 + 330, y0 + 420)], fill=TINTA + (150,), width=3); d.line([(x0 + 330, y0 + 60), (x0 + 40, y0 + 420)], fill=TINTA + (150,), width=3)
+        d.text((x0 + 185, y0 + 455), 'SIN IMAGEN', font=F(ELI, 36), fill=TINTA + (255,), anchor='mm')
+        d.text((x0 + 380, y0 + 90), p.get('nombre', ''), font=F(GAR, 92), fill=TINTA + (255,))
+        for i, l in enumerate(p.get('lineas', [])):
+            d.text((x0 + 380, y0 + 220 + i * 64), l, font=F(ELI, 48), fill=(LACRE if i == 0 else TINTA) + (255,))
+        d.rounded_rectangle([x0 + w / 2 - 40, y0 - 30, x0 + w / 2 + 40, y0 + 40], 12, outline=GRIS + (255,), width=8)   # clip
+    if p.get('sello') and u > p.get('t_sello', 1.2):
+        ks = cl((u - p.get('t_sello', 1.2)) / 0.25); txt = p['sello'][:20]; ft = F(GAR, 64)
+        st = Image.new('RGBA', (int(d.textlength(txt, font=ft)) + 80, 120), (0, 0, 0, 0)); ds = ImageDraw.Draw(st)
+        ds.rounded_rectangle([4, 4, st.width - 4, 116], 18, outline=LACRE_V + (int(235 * ks),), width=8)
+        ds.text((st.width / 2, 60), txt, font=ft, fill=LACRE_V + (int(235 * ks),), anchor='mm')
+        st = st.rotate(-12, Image.BICUBIC, expand=True); L.alpha_composite(st, (int(x0 + w - st.width - 30), int(y0 + h - st.height - 20)))
+    _nota(d, 'ESQUEMA · SIN DATOS PERSONALES')
+    return pegar(img, L, fade(u, D, 0.01, 0.3))
+
+def sello(img, u, D, p):
+    """Carpeta de expediente cerrada sobre la mesa; cae un sello de LACRE con el texto (ARCHIVADO, DENEGADO, JUICIO ORAL…)."""
+    L, d = capa(); _fondo(L, 83, (214, 199, 170))
+    d.rectangle([W * 0.2 + 16, H * 0.2 + 20, W * 0.8 + 16, H * 0.85 + 20], fill=(30, 20, 14, 90))
+    d.rectangle([W * 0.2, H * 0.2, W * 0.8, H * 0.85], fill=(196, 168, 120, 255), outline=(120, 92, 60, 255), width=5)
+    d.rectangle([W * 0.2, H * 0.2 - 50, W * 0.42, H * 0.2], fill=(196, 168, 120, 255), outline=(120, 92, 60, 255), width=5)
+    d.text((W * 0.31, H * 0.2 - 25), p.get('pestana', 'CASO JUBANY'), font=F(ELI, 32), fill=TINTA + (255,), anchor='mm')
+    t0 = p.get('t_sello', 0.5); ks = cl((u - t0) / 0.25)
+    if ks > 0:
+        txt = p.get('texto', 'ARCHIVADO'); sz = F(GAR, 110)
+        sx = W / 2; sy = H * 0.52 + 6 * math.sin(min(1, ks) * math.pi)
+        tw_ = d.textlength(txt, font=sz)
+        d.rounded_rectangle([sx - tw_ / 2 - 40, sy - 90, sx + tw_ / 2 + 40, sy + 90], 30, outline=LACRE_V + (int(255 * ks),), width=12)
+        d.text((sx, sy), txt, font=sz, fill=LACRE_V + (int(255 * ks),), anchor='mm')
+        if p.get('sub'): d.text((sx, sy + 140), p['sub'], font=F(ELI, 48), fill=TINTA + (int(255 * ks),), anchor='mm')
+        if p.get('tachado'):
+            kt = cl((u - t0 - 0.6) / 0.5)
+            if kt > 0: d.line([(sx - tw_ / 2 - 60, sy + 40), (sx - tw_ / 2 - 60 + (tw_ + 120) * ease(kt), sy - 40)], fill=TINTA + (255,), width=14)
+    _nota(d, 'RECREACIÓN')
+    return pegar(img, L, fade(u, D, 0.01, 0.3))
+
+def fachada(img, u, D, p):
+    """Fachada genérica dibujada a línea (plan B sin Commons). Rotulada «RECREACIÓN · FACHADA GENÉRICA»: nunca se presenta como el edificio real."""
+    L, d = capa(); _fondo(L, 84); k = ease(cl(u / 1.4))
+    x0, x1, yb = W * 0.14, W * 0.86, H * 0.86; pisos = p.get('pisos', 5); ht = H * 0.62
+    ytop = yb - ht * k
+    d.line([(x0, yb), (x1, yb)], fill=TINTA + (255,), width=6)
+    d.line([(x0, yb), (x0, ytop)], fill=TINTA + (255,), width=6); d.line([(x1, yb), (x1, ytop)], fill=TINTA + (255,), width=6)
+    if k > 0.95: d.line([(x0 - 20, ytop), (x1 + 20, ytop)], fill=TINTA + (255,), width=8)
+    cols = p.get('cols', 9)
+    for f in range(pisos):
+        yy = yb - ht * (f + 0.65) / pisos
+        if yy < ytop: break
+        for c in range(cols):
+            xx = x0 + (x1 - x0) * (c + 0.5) / cols
+            if f == 0 and c == cols // 2:
+                d.rectangle([xx - 50, yb - 160, xx + 50, yb], outline=TINTA + (255,), width=5); continue
+            d.rectangle([xx - 32, yy - 44, xx + 32, yy + 44], outline=TINTA + (220,), width=4)
+            d.line([(xx, yy - 44), (xx, yy + 44)], fill=TINTA + (120,), width=2)
+    if p.get('titulo'): _rotulo(d, p['titulo'], cl((u - 0.8) / 0.5), y=80, size=60)
+    _nota(d, 'RECREACIÓN · FACHADA GENÉRICA · NO ES EL EDIFICIO REAL')
+    return pegar(img, L, fade(u, D, 0.01, 0.3))
+
+def contador(img, u, D, p):
+    """Contador de años grande (2001 → 2026/2027) con «+N AÑOS» debajo."""
+    L, d = capa(); _fondo(L, 85); a0, a1 = p.get('desde', 2001), p.get('hasta', 2026)
+    k = ease(cl(u / max(D * 0.7, 0.5))); y = int(round(a0 + (a1 - a0) * k))
+    d.text((W / 2, H * 0.45), str(y), font=F(GAR, 300), fill=TINTA + (255,), anchor='mm')
+    d.text((W / 2, H * 0.72), f'+{y - a0} AÑOS', font=F(CPB, 80), fill=LACRE + (255,), anchor='mm')
+    return pegar(img, L, fade(u, D, 0.01, 0.3))
+
+FUNCS.update(mapa=mapa, ruta=ruta, nota=nota, ficha=ficha, sello=sello, fachada=fachada, contador=contador)
