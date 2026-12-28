@@ -825,3 +825,8 @@ Reparto asignado:
 - 28/12 · PEDIR A CHRISTIAN (sin prisa, siguiente vídeo de Aviación): a Drive, el PDF del preliminar CIAIAC IN-017/2026, el informe BFU AX001-1-2/02 de Überlingen y el folleto de la FAA «Introduction to TCAS II Version 7.1».
 
 - 28/12 · Siguientes vídeos en fase 1: Explica, tsunami en España (enfoque actual con el Plan Estatal de Maremotos; hosts IGN, CSIC y NOAA abiertos con el OK de Christian) · Stickman, «Lo vendían en la FARMACIA» · Aviación, casi choque sobre Canarias (faltan PDFs). Washington en la LoC: loc.gov/item/91711959.
+
+### 28/12/2026 · 13:00 — Respuestas a los chats
+- **Stickman:** OK para arrancar la fase 1 de «Lo vendían en la FARMACIA» con NLM/PubMed, archive.org, Commons y prensa digitalizada. Los ítems de la LoC los verifica Operaciones, porque loc.gov da 403 en su entorno.
+- **CM:** ha propuesto 3 temas (Kinahan, recomendado · Mocro Maffia · Caso Malaya) en `CANALES/codigo-mafia/PROPUESTA_TEMAS_2026-12-28.md`. **[PENDIENTE]** que Christian elija; CM no produce nada hasta entonces.
+- **Aviación (d634a3b) y Explica (0c989b4):** las fichas apuntan ya a las miniaturas B nuevas. Explica cierra los [PENDIENTE] del tsunami con los hosts abiertos.
