@@ -858,3 +858,7 @@ Reparto asignado:
 - **Explica · tsunami:** fase 4 (guion sonoro, 1997c6d) APROBADA. Las 4 fases están cerradas. OK a añadir la familia `ambiente_mar` al banco SFX compartido (solo archivos nuevos y en un commit aparte). **03/01:** tras medir el piloto, pedir a Christian el OK de la voz.
 - **SFX banco:** familia `mar/` añadida por Explica (f7c9e4e, 6 sonidos de síntesis propia; los 225 existentes intactos). **[PENDIENTE] Christian:** escuchar las 3 muestras que Explica le ha enviado en su chat (orilla, puerto, resaca). Hasta que alguien las apruebe de oído, el plan B es viento.
 - **28/12 · D-ESTUDIO-066:** solo temas nuevos y distintos de los pilotos. Orden enviada a los 6 chats. Alcasec 2 queda en ALTO (repite la mitad del vídeo del 06/12). Tsunami y Farmacia, en pausa (misma fórmula que su piloto); la voz de Stickman no se genera. Cada chat prepara propuestas nuevas.
+- **Propuestas D-066 recibidas:**
+  - Archivos (2dead27): Shapira (recomendado), Códice de Alepo y osario de Santiago.
+  - HP (c64b35e): Jubany (recomendado), Almonte y crimen del rol. Competencia medida por Operaciones con la API de YouTube: Jubany muy cubierto (The Wild Project 3,63 M, Black Mango 1,2 M), solo válido con el ángulo del juicio de 2027; Almonte cubierto (Black Mango 1,47 M); rol poco cubierto (181 K).
+  - Pendientes: CM, Aviación, Explica y Stickman.
