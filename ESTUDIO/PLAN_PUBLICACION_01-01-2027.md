@@ -4,7 +4,7 @@ Aprobado por Christian el 28/12/2026 («Si con estrategia»). Christian sube y p
 ## 1. Qué se sube (todo está en el chat de Operaciones)
 | Canal | Vídeo | .srt | Título | Miniatura A (principal) | Miniatura B (prueba A/B) |
 |---|---|---|---|---|---|
-| Jager Explica | 1_Jager_Explica_Asteroide_20h.mp4 | 1_…srt | Un asteroide va a caer en España. Tienes 20 horas | 01_Explica_A_DONDE_CAE | 02_Explica_B_PASO_EN_2008 |
+| Jager Explica | 1_Jager_Explica_Asteroide_20h.mp4 | 1_…srt | Un asteroide va a caer en España. Tienes 20 horas | 01_Explica_A_DONDE_CAE | 02_Explica_B_QUE_HARIAS |
 | Jager Stickman | 2_Jager_Stickman_Tratamientos_Asquerosos.mp4 | 2_…srt | 10 tratamientos médicos REALES que te darán asco | 13_Stickman_C_WASHINGTON | 11_Stickman_A_TE_LO_COMERIAS |
 | Jager Aviación | 3_Jager_Aviacion_Solo_en_la_cabina.mp4 (v6s) | SUBTITULOS_v6.es.srt | 205 pasajeros y NADIE a los mandos durante 10 minutos | 03_Aviacion_A_NADIE_ABRE | 04_Aviacion_B_SE_DESMAYO |
 | Código Mafia | 4_Codigo_Mafia_Alcasec_Puerto.mp4 (v15) | SUBTITULOS_v15.srt | ALCASEC, acusado de hackear un puerto DESDE PRISIÓN | 05_CM_A_ALCASEC | 06_CM_B_PARA_QUIEN |

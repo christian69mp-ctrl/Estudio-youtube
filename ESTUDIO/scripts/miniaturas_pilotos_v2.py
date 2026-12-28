@@ -20,15 +20,15 @@ def arrow(im,a,b,col=(230,30,30),w=16):
 def sv(im,n): im.save(f"{OUT2}/{n}.jpg",quality=93)
 U2=U
 # EXPLICA A: globo con la franja sobre España (frame propio)
-im=loadp(FR+"ex_325.png",1.2,1.15)
+im=loadp(FR+"ex_325.png",1.2,1.15); ImageDraw.Draw(im).rectangle((0,0,200,60),fill=(0,0,0))
 im=shade(im,(0,0,1280,250),170)
 im=text(im,["¿DÓNDE CAE?"],640,30,FRED,180,1180,[YEL],10,align="center")
 im=arrow(im,(980,560),(1255-640+40,430-20)) if False else im
 sv(vignette(im,0.75),"01_Explica_A_DONDE_CAE")
 # EXPLICA B: meteoro sobre Madrid (Gemini)
 im=load("8dc3b540-image.png",1.2,1.15); im=shade(im,(0,300,780,720),160)
-im=text(im,["PASÓ", "EN 2008"],50,330,FRED,170,700,[WHITE,YEL],10)
-sv(vignette(im,0.7),"02_Explica_B_PASO_EN_2008")
+im=text(im,["¿QUÉ", "HARÍAS?"],50,330,FRED,170,700,[WHITE,YEL],10)
+sv(vignette(im,0.7),"02_Explica_B_QUE_HARIAS")
 # AVIACION A: puerta (render propio)
 im=loadp(FR+"av_2.png",1.25,1.25,1.15); im=shade(im,(560,0,1280,720),120)
 im=ring(im,(497,330),75,(255,60,50),12)
