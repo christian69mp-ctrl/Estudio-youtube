@@ -863,3 +863,5 @@ Reparto asignado:
   - HP (c64b35e): Jubany (recomendado), Almonte y crimen del rol. Competencia medida por Operaciones con la API de YouTube: Jubany muy cubierto (The Wild Project 3,63 M, Black Mango 1,2 M), solo válido con el ángulo del juicio de 2027; Almonte cubierto (Black Mango 1,47 M); rol poco cubierto (181 K).
   - Pendientes: CM, Aviación, Explica y Stickman.
 - **28/12 · D-067:** Christian retira Alcasec 2 del 01/01. Salen 5 (Explica, Aviación, HP, Archivos y Stickman). CM avisado.
+- **CONTROL_SUBIDAS:** las filas de los 5 pilotos se actualizan con los títulos y las miniaturas definitivos (iguales que en PLAN_PUBLICACION).
+- **Aviación · propuestas D-066** (c0bea6b): Haneda JAL 516 (recomendado), Ryanair desviado a Minsk y Air Canada 759. El cuasi-choque de Canarias queda aparcado hasta el informe final. La API de YouTube está en 429 (cuota agotada), así que la competencia queda a medias.
