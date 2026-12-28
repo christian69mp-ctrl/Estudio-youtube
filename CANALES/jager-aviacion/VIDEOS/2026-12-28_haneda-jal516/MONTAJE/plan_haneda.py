@@ -135,7 +135,7 @@ P = [
     ('', 'Esperando una autorización que nadie le iba a dar.', 'RWY2', '', 'plano casi quieto, sonido que baja', 'corte', [], 1.0),
     ('', 'Desde el Airbus, los tres pilotos miran la pista. Y no ven nada.', 'CV', '', 'vista desde la final: luces de eje; nada más (RECREACIÓN)', 'corte', [('ambiente/ambiente_cabina_avion_01.flac', 0.0, -8)], 0),
     ('', 'De noche, la luz anticolisión del Dash 8 se confunde con la fila de luces del centro de la pista.', 'APROX', '', 'zoom lento: un punto blanco entre las luces de eje que se funde', 'continuo', [], 0),
-    ('', 'En una prueba que hizo la comisión con un avión igual, esa luz parecía «fundida» con las luces de la pista y el avión no se distinguía.', 'TXT', '«FUNDIDA» CON LAS LUCES DE PISTA', 'cita traducida del borrador sobre la página desenfocada', 'corte', [], 0),
+    ('', 'En una prueba que hizo la comisión con un avión igual, esa luz parecía «fundida» con las luces de la pista y el avión no se distinguía.', 'APROX', '«FUNDIDA» CON LAS LUCES DE PISTA', 'sigue la recreación de la aproximación: la luz del Dash 8 se funde con las luces de eje; rótulo', 'continuo', [], 0),
     ('', 'La comisión midió además la lámpara de otro Dash 8 de Guardacostas, con menos uso que la del avión accidentado: daba nueve coma siete candelas, cuando el mínimo de referencia es cuatrocientas.', 'LUZC', '9,7 cd · MÍNIMO 400 cd', 'dos barras: 400 sube, 9,7 casi no se ve', 'corte', [('impacto/impacto_cine_07.flac', 5.6, -5)], 0),
     ('', '', 'RELOJ', 'FF', 'flash-forward: reloj de evacuación 00:00 parpadeando entre humo (capa HUMO2)', 'corte', [('impacto/impacto_cine_11.flac', 0.0, -4), ('braam_drone/braam_cine_07.flac', 0.1, -9)], 2.4),
     ('', 'A las cinco, cuarenta y siete y doce, en otra sala, un controlador del área terminal ve en su pantalla algo que no le cuadra.', 'LINEA', '17:47:12', 'marca nueva en la línea de tiempo', 'corte', [('digital/digital_bip_04.flac', 0.4, -12)], 0),
@@ -197,7 +197,7 @@ P = [
     ('', 'Unos cincuenta minutos después de pararse, la cola se rompe.', 'FUEGO2', '≈ 18:38 · LA COLA SE ROMPE', 'fuego intenso; rótulo con la hora', 'corte', [('ambiente/ambiente_tormenta_02.flac', 0.0, -12)], 1.0),
     ('', 'Fuera, el problema es otro: saber quién ha salido. El punto de reunión no se fija hasta unos treinta y cinco minutos después del choque.', 'MAPA4', '+35 MIN', 'rutas de la figura oficial hasta el spot 505', 'corte', [], 0),
     ('', 'Un grupo de dieciocho personas que había salido por la puerta de atrás se queda aislado detrás del avión. Lo guían dos empleados de la aerolínea que viajaban como pasajeros.', 'MAPA4', '18', 'el grupo de atrás se marca', 'continuo', [], 0),
-    ('', 'Y la confirmación de que las trescientas setenta y nueve personas están vivas y localizadas llega a las nueve menos cuarto de la noche. Tres horas después.', 'TOKT', '20:45 · ≈ 3 H', 'deriva sobre Tokio de noche', 'corte', [('foley/foley_reloj_04.flac', 0.0, -12)], 1.0),
+    ('', 'Y la confirmación de que las trescientas setenta y nueve personas están vivas y localizadas llega a las nueve menos cuarto de la noche. Tres horas después.', 'PAX1', '20:45 · ≈ 3 H', 'pasaje de espaldas, deriva lenta; rótulo 20:45', 'corte', [('foley/foley_reloj_04.flac', 0.0, -12)], 1.0),
     ('CAPÍTULO 6 · LO QUE FALTA · M6', 'Lo que he contado sale de un borrador. La comisión japonesa no busca culpables: su trabajo es entender qué pasó para que no se repita.', 'J_PORT', '«NO ES PARA BUSCAR RESPONSABLES»', 'marcador sobre la frase del prólogo', 'fundido-negro', [('foley/foley_papel_hoja_05.flac', 0.2, -9)], 0),
     ('', 'Este borrador recoge los hechos. El análisis y las causas llegarán en el informe final, después de una audiencia pública el veinte de enero.', 'J_PORT', 'AUDIENCIA · 20/01/2027', 'sigue sobre el prólogo oficial; rótulo de la audiencia', 'continuo', [], 0),
     ('', 'Pero hay algo que ya ha cambiado. En abril de 2026, la comisión avisó a la autoridad de aviación de que esos megáfonos no tenían alcance suficiente.', 'J_MEGA', '17/04/2026', 'cámara sobre la figura del alcance', 'corte', [], 0),
@@ -219,6 +219,7 @@ CORTE_INTERNO = {
     'Dentro hay trescientas setenta y nueve': (3.3, 'PAX2', '379 · 42 · 8'),
     'Dentro no funciona la megafonía': (3.6, 'CK', 'SIN MEGAFONÍA · SIN INTERFONO'),
     'Y aun así, unos diez minutos después': (3.0, 'PAS', '≈ 10 MIN'),
+    'Esta es la evacuación del vuelo 516': (3.0, 'RWY2', '¿CÓMO SALEN 379 SIN ORDEN DE EVACUAR?'),
 }
 
 CITA_MAX = 2.8

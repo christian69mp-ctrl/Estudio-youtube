@@ -138,7 +138,7 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 | 43 | 4:02 | 4.4 | Esperando una autorización que nadie le iba a dar. | RWY2 | — | plano casi quieto, sonido que baja | corte | seco |
 | 44 | 4:06 | 5.6 | Desde el Airbus, los tres pilotos miran la pista. Y no ven nada. | CV | — | vista desde la final: luces de eje; nada más (RECREACIÓN) | corte | ambiente_cabina_avion_01 (+0.0 s, -8 dB) |
 | 45 | 4:12 | 5.8 | De noche, la luz anticolisión del Dash 8 se confunde con la fila de luces del centro de la pista. | APROX | — | zoom lento: un punto blanco entre las luces de eje que se funde | continuo | seco |
-| 46 | 4:18 | 8.0 | En una prueba que hizo la comisión con un avión igual, esa luz parecía «fundida» con las luces de la pista y el avión no se distinguía. | TXT | «FUNDIDA» CON LAS LUCES DE PISTA | cita traducida del borrador sobre la página desenfocada | corte | seco |
+| 46 | 4:18 | 8.0 | En una prueba que hizo la comisión con un avión igual, esa luz parecía «fundida» con las luces de la pista y el avión no se distinguía. | APROX | «FUNDIDA» CON LAS LUCES DE PISTA | sigue la recreación de la aproximación: la luz del Dash 8 se funde con las luces de eje; rótulo | continuo | seco |
 | 47 | 4:26 | 11.5 | La comisión midió además la lámpara de otro Dash 8 de Guardacostas, con menos uso que la del avión accidentado: daba nueve coma siete candelas, cuando el mínimo de referencia es cuatrocientas. | LUZC | 9,7 cd · MÍNIMO 400 cd | dos barras: 400 sube, 9,7 casi no se ve | corte | impacto_cine_07 (+5.6 s, -5 dB) |
 | 48 | 4:37 | 2.4 | — | RELOJ | FF | flash-forward: reloj de evacuación 00:00 parpadeando entre humo (capa HUMO2) | corte | impacto_cine_11 (+0.0 s, -4 dB) + braam_cine_07 (+0.1 s, -9 dB) |
 | 49 | 4:39 | 8.1 | A las cinco, cuarenta y siete y doce, en otra sala, un controlador del área terminal ve en su pantalla algo que no le cuadra. | LINEA | 17:47:12 | marca nueva en la línea de tiempo | corte | digital_bip_04 (+0.4 s, -12 dB) |
@@ -212,7 +212,7 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 | 105 | 9:48 | 4.3 | Unos cincuenta minutos después de pararse, la cola se rompe. | FUEGO2 | ≈ 18:38 · LA COLA SE ROMPE | fuego intenso; rótulo con la hora | corte | ambiente_tormenta_02 (+0.0 s, -12 dB) |
 | 106 | 9:52 | 8.6 | Fuera, el problema es otro: saber quién ha salido. El punto de reunión no se fija hasta unos treinta y cinco minutos después del choque. | MAPA4 | +35 MIN | rutas de la figura oficial hasta el spot 505 | corte | seco |
 | 107 | 10:00 | 9.8 | Un grupo de dieciocho personas que había salido por la puerta de atrás se queda aislado detrás del avión. Lo guían dos empleados de la aerolínea que viajaban como pasajeros. | MAPA4 | 18 | el grupo de atrás se marca | continuo | seco |
-| 108 | 10:10 | 10.5 | Y la confirmación de que las trescientas setenta y nueve personas están vivas y localizadas llega a las nueve menos cuarto de la noche. Tres horas después. | TOKT | 20:45 · ≈ 3 H | deriva sobre Tokio de noche | corte | foley_reloj_04 (+0.0 s, -12 dB) |
+| 108 | 10:10 | 10.5 | Y la confirmación de que las trescientas setenta y nueve personas están vivas y localizadas llega a las nueve menos cuarto de la noche. Tres horas después. | PAX1 | 20:45 · ≈ 3 H | pasaje de espaldas, deriva lenta; rótulo 20:45 | corte | foley_reloj_04 (+0.0 s, -12 dB) |
 
 ## CAPÍTULO 6 · LO QUE FALTA · M6 (10:21)
 | # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
