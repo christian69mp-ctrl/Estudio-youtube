@@ -16,9 +16,11 @@ Valores por defecto de cada efecto cuando se activa sin número: ver RECOMENDADO
 from __future__ import annotations
 
 import argparse
+import atexit
 import json
 import os
 import shlex
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -29,17 +31,17 @@ sys.path.insert(0, AQUI)
 import luts  # noqa: E402
 
 # Ajustes recomendados por canal (lo que activa --recomendado).
-# grano: fuerza del ruido de luma (0-20) · vineta: ángulo de lente en radianes (más = más oscuro)
+# grano: fuerza del ruido de luma (0-20) · vineta: oscurecimiento en las esquinas (0-1; 0.25 = −25 %)
 # halation: opacidad del brillo (0-1) · aberracion: desplazamiento radial en tanto por mil
 RECOMENDADO = {
-    "codigo-mafia": {"intensidad": 0.9, "grano": 6, "vineta": 0.50, "halation": 0.22, "aberracion": 0.0, "letterbox": None},
-    "jager-aviacion": {"intensidad": 0.85, "grano": 5, "vineta": 0.42, "halation": 0.28, "aberracion": 0.0, "letterbox": None},
-    "jager-crime": {"intensidad": 0.9, "grano": 7, "vineta": 0.48, "halation": 0.18, "aberracion": 0.0, "letterbox": None},
+    "codigo-mafia": {"intensidad": 0.9, "grano": 6, "vineta": 0.30, "halation": 0.22, "aberracion": 0.0, "letterbox": None},
+    "jager-aviacion": {"intensidad": 0.85, "grano": 5, "vineta": 0.22, "halation": 0.28, "aberracion": 0.0, "letterbox": None},
+    "jager-crime": {"intensidad": 0.9, "grano": 7, "vineta": 0.28, "halation": 0.18, "aberracion": 0.0, "letterbox": None},
     "jager-explica": {"intensidad": 0.8, "grano": 0, "vineta": 0.0, "halation": 0.0, "aberracion": 0.0, "letterbox": None},
-    "archivos-sagrados": {"intensidad": 0.9, "grano": 6, "vineta": 0.58, "halation": 0.32, "aberracion": 0.0, "letterbox": None},
-    "jager-stickman": {"intensidad": 0.75, "grano": 4, "vineta": 0.30, "halation": 0.0, "aberracion": 0.0, "letterbox": None},
+    "archivos-sagrados": {"intensidad": 0.9, "grano": 6, "vineta": 0.35, "halation": 0.32, "aberracion": 0.0, "letterbox": None},
+    "jager-stickman": {"intensidad": 0.75, "grano": 4, "vineta": 0.15, "halation": 0.0, "aberracion": 0.0, "letterbox": None},
 }
-DEF_GRANO, DEF_VINETA, DEF_HALATION, DEF_ABERRACION = 6.0, 0.45, 0.25, 1.2
+DEF_GRANO, DEF_VINETA, DEF_HALATION, DEF_ABERRACION = 6.0, 0.25, 0.25, 1.2
 
 
 def run(cmd: list[str], capturar: bool = False) -> subprocess.CompletedProcess:
@@ -88,6 +90,18 @@ def filtro_loudnorm(m: dict, I: float, TP: float, LRA: float) -> str:
 
 
 # ------------------------------------------------------------------ vídeo
+def mascara_vineta(W: int, H: int, fuerza: float):
+    """PNG gris de 16 bits: 1 en el centro, 1 − fuerza en las esquinas, transición suave y elíptica."""
+    import numpy as np
+    from PIL import Image
+
+    y, x = np.mgrid[0:H, 0:W].astype(np.float64)
+    r = np.sqrt(((x + 0.5) / W * 2 - 1) ** 2 + ((y + 0.5) / H * 2 - 1) ** 2) / np.sqrt(2)
+    t = np.clip((r - 0.30) / 0.70, 0, 1)
+    f = 1 - fuerza * (t * t * (3 - 2 * t))
+    return Image.fromarray((f * 65535 + 0.5).astype(np.uint16))
+
+
 def construir_filtro(a, info: dict, lut_path: str | None, W: int, H: int) -> str:
     v = info["v"]
     matriz, rango = matriz_entrada(v)
@@ -98,7 +112,7 @@ def construir_filtro(a, info: dict, lut_path: str | None, W: int, H: int) -> str
         pre.append(f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}")
     if matriz:
         pre.append(f"scale=in_color_matrix={matriz}:in_range={rango}:flags=accurate_rnd+full_chroma_int")
-    pre.append("format=gbrp16le")
+    pre.append("format=gbrpf32le")
     partes = [f"{ent}{','.join(pre)}"]
     if lut_path:
         partes[-1] += f",lut3d=file='{lut_path}':interp=tetrahedral"
@@ -117,7 +131,7 @@ def construir_filtro(a, info: dict, lut_path: str | None, W: int, H: int) -> str
             f"[h_src]scale={sw}:{sh}:flags=area,"
             f"colorlevels=rimin={umbral}:gimin={umbral}:bimin={umbral},"
             f"colorchannelmixer=rr=1.0:rg=0.10:gg=0.55:gb=0.05:bb=0.30,"
-            f"gblur=sigma={sigma:.2f}:steps=3,scale={W}:{H}:flags=bicubic,format=gbrp16le[h_glow]"
+            f"gblur=sigma={sigma:.2f}:steps=3,scale={W}:{H}:flags=bicubic,format=gbrpf32le[h_glow]"
         )
         n += 1
         etiqueta = f"[c{n}]"
@@ -128,7 +142,7 @@ def construir_filtro(a, info: dict, lut_path: str | None, W: int, H: int) -> str
         k = a.aberracion / 1000.0
         px, py = max(1, round(W * k / 2)), max(1, round(H * k / 2))
         gx, gy = round(px / 2), round(py / 2)
-        grafo.append(f"{etiqueta}extractplanes=g+b+r[pg][pb][pr]")
+        grafo.append(f"{etiqueta}format=gbrp16le,extractplanes=r+g+b[pr][pg][pb]")
         grafo.append(f"[pr]scale={W + 2 * px}:{H + 2 * py}:flags=bicubic,crop={W}:{H},setsar=1[pr2]")
         if gx or gy:
             grafo.append(f"[pg]scale={W + 2 * gx}:{H + 2 * gy}:flags=bicubic,crop={W}:{H},setsar=1[pg2]")
@@ -137,23 +151,43 @@ def construir_filtro(a, info: dict, lut_path: str | None, W: int, H: int) -> str
         grafo.append("[pb]setsar=1[pb2]")
         n += 1
         etiqueta = f"[c{n}]"
-        grafo.append(f"[pg2][pb2][pr2]mergeplanes=map0s=0:map0p=0:map1s=1:map1p=0:map2s=2:map2p=0:format=gbrp16le{etiqueta}")
+        grafo.append(f"[pg2][pb2][pr2]mergeplanes=map0s=0:map0p=0:map1s=1:map1p=0:map2s=2:map2p=0:format=gbrp16le,format=gbrpf32le{etiqueta}")
 
-    post = []
-    if a.vineta and a.vineta > 0:
-        post.append(f"vignette=angle={a.vineta:.3f}:aspect={W}/{H}")
-    post.append("scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int")
-    post.append("format=yuv420p")
+    if a.vineta and a.vineta > 0 and a.ruta_vineta:
+        # viñeta propia: máscara elíptica que sigue la forma del cuadro (la de ffmpeg es circular y,
+        # con aspect, ennegrece las esquinas del todo); se multiplica en RGB lineal de coma flotante
+        grafo.append(f"[1:v]format=gray16le,format=rgb48le,format=gbrpf32le,setsar=1[v_mask]")
+        n += 1
+        grafo.append(f"{etiqueta}[v_mask]blend=all_mode=multiply:shortest=1[c{n}]")
+        etiqueta = f"[c{n}]"
+    post = ["scale=out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int", "format=yuv420p"]
+    post.append("setsar=1")
+    n += 1
+    grafo.append(f"{etiqueta}{','.join(post)}[c{n}]")
+    etiqueta = f"[c{n}]"
+    if a.grano and a.grano > 0:
+        # grano: ruido gaussiano temporal en una capa gris, suavizado (grano orgánico, no píxel digital)
+        # y fundido en modo «overlay» solo sobre la luma: pesa más en medios tonos que en negros y blancos
+        fps = info["v"].get("r_frame_rate", "30/1")
+        grafo.append(
+            f"color=c=0x808080:s={W}x{H}:r={fps},format=yuv420p,"
+            f"noise=c0s={min(60.0, a.grano * 2.4):.1f}:c0f=t,gblur=sigma={0.45 * a.tam_grano:.2f}:planes=1[g_capa]"
+        )
+        n += 1
+        grafo.append(
+            f"{etiqueta}[g_capa]blend=c0_mode=overlay:c0_opacity=1:c1_mode=normal:c1_opacity=1:"
+            f"c2_mode=normal:c2_opacity=1:shortest=1[c{n}]"
+        )
+        etiqueta = f"[c{n}]"
+    fin = []
     if a.letterbox:
         alto = int(round(W / a.letterbox / 2) * 2)
         barra = max(0, (H - alto) // 2)
         if barra > 0:
-            post.append(f"drawbox=x=0:y=0:w=iw:h={barra}:color=black:t=fill")
-            post.append(f"drawbox=x=0:y=ih-{barra}:w=iw:h={barra}:color=black:t=fill")
-    if a.grano and a.grano > 0:
-        # ruido temporal solo en luma (sin ruido de color), gaussiano
-        post.append(f"noise=c0s={a.grano:.1f}:c0f=t")
-    post.append("setsar=1")
+            fin.append(f"drawbox=x=0:y=0:w=iw:h={barra}:color=black:t=fill")
+            fin.append(f"drawbox=x=0:y=ih-{barra}:w=iw:h={barra}:color=black:t=fill")
+    fin.append("setsar=1")
+    post = fin
     grafo.append(f"{etiqueta}{','.join(post)}[vout]")
     return ";".join(grafo)
 
@@ -193,7 +227,8 @@ def main(argv=None) -> int:
     ap.add_argument("--recomendado", action="store_true", help="activa los valores recomendados del canal (se pueden sobrescribir)")
     ap.add_argument("--lut", help="usar este .cube en lugar del del canal")
     ap.add_argument("--grano", nargs="?", const=True, type=float, help=f"grano temporal fino; fuerza opcional 0-20 (def. {DEF_GRANO})")
-    ap.add_argument("--vineta", nargs="?", const=True, type=float, help=f"viñeta; ángulo opcional 0.2-0.8 (def. {DEF_VINETA})")
+    ap.add_argument("--tam-grano", type=float, default=1.5, help="tamaño del grano (1 = fino, 2 = 16 mm; def. 1.5)")
+    ap.add_argument("--vineta", nargs="?", const=True, type=float, help=f"viñeta; oscurecimiento de esquinas 0-1 (def. {DEF_VINETA})")
     ap.add_argument("--halation", nargs="?", const=True, type=float, help=f"halation/bloom cálido en altas luces; opacidad 0-1 (def. {DEF_HALATION})")
     ap.add_argument("--umbral-halation", type=float, default=0.72, help="a partir de qué luminancia brilla (0-1, def. 0.72)")
     ap.add_argument("--radio-halation", type=float, default=1.0, help="multiplicador del radio del brillo (def. 1)")
@@ -218,6 +253,7 @@ def main(argv=None) -> int:
     W, H = (a.ancho, a.alto) if a.escalar else (int(info["v"]["width"]), int(info["v"]["height"]))
 
     tmpdir = tempfile.mkdtemp(prefix="acabado_")
+    atexit.register(shutil.rmtree, tmpdir, True)
     lut_path = None
     if a.lut:
         lut_path = os.path.abspath(a.lut)
@@ -227,8 +263,14 @@ def main(argv=None) -> int:
     if lut_path and ("'" in lut_path or ":" in lut_path):
         raise SystemExit("La ruta de la LUT no puede contener comillas ni dos puntos.")
 
+    a.ruta_vineta = None
+    if a.vineta and a.vineta > 0:
+        a.ruta_vineta = os.path.join(tmpdir, "vineta.png")
+        mascara_vineta(W, H, a.vineta).save(a.ruta_vineta)
     grafo = construir_filtro(a, info, lut_path, W, H)
     cmd = ["ffmpeg", "-hide_banner", "-y", "-loglevel", "error", "-stats", "-i", a.entrada]
+    if a.ruta_vineta:
+        cmd += ["-loop", "1", "-i", a.ruta_vineta]
     if a.previa:
         cmd += ["-t", str(a.previa)]
     cmd += ["-filter_complex", grafo, "-map", "[vout]"]
