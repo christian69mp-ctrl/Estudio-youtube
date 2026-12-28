@@ -469,3 +469,26 @@ def cita(img, u, D, p):
     return pegar(img, L, fade(u, D, 0.01, 0.3))
 
 FUNCS.update(transferencia=transferencia, calendario=calendario, cita=cita)
+
+def columnas(img, u, D, p):
+    """Carpeta abierta con dos columnas: ACUSACIÓN / DEFENSA, sin personas; sello SIN SENTENCIA."""
+    L, d = capa(); _fondo(L, 89, (214, 199, 170))
+    d.rectangle([W * 0.12 + 16, H * 0.16 + 20, W * 0.88 + 16, H * 0.86 + 20], fill=(30, 20, 14, 90))
+    d.rectangle([W * 0.12, H * 0.16, W * 0.88, H * 0.86], fill=(238, 230, 212, 255), outline=(120, 92, 60, 255), width=5)
+    d.line([(W / 2, H * 0.2), (W / 2, H * 0.82)], fill=TINTA + (200,), width=4)
+    k1 = cl(u / 0.5); k2 = cl((u - 0.5) / 0.5)
+    d.text((W * 0.31, H * 0.26), 'ACUSACIÓN', font=F(GAR, 76), fill=TINTA + (int(255 * k1),), anchor='mm')
+    d.text((W * 0.69, H * 0.26), 'DEFENSA', font=F(GAR, 76), fill=TINTA + (int(255 * k2),), anchor='mm')
+    for i, l in enumerate(p.get('izq', ['ADN compatible en el jersey', '«una o varias personas»', 'pide 26 años'])):
+        kk = cl((u - 0.8 - i * 0.35) / 0.3); d.text((W * 0.15, H * 0.38 + i * 90), '· ' + l, font=F(ELI, 46), fill=TINTA + (int(255 * kk),))
+    for i, l in enumerate(p.get('der', ['cadena de custodia rota', 'transferencia indirecta', 'pide el archivo'])):
+        kk = cl((u - 0.9 - i * 0.35) / 0.3); d.text((W * 0.53, H * 0.38 + i * 90), '· ' + l, font=F(ELI, 46), fill=TINTA + (int(255 * kk),))
+    ks = cl((u - 2.2) / 0.3)
+    if ks > 0:
+        txt = 'SIN SENTENCIA'; ft = F(GAR, 72); tw_ = d.textlength(txt, font=ft)
+        d.rounded_rectangle([W / 2 - tw_ / 2 - 30, H * 0.74 - 52, W / 2 + tw_ / 2 + 30, H * 0.74 + 52], 20, outline=LACRE_V + (int(255 * ks),), width=8)
+        d.text((W / 2, H * 0.74), txt, font=ft, fill=LACRE_V + (int(255 * ks),), anchor='mm')
+    _nota(d, 'ESQUEMA · TESIS DE LAS PARTES')
+    return pegar(img, L, fade(u, D, 0.01, 0.3))
+
+FUNCS.update(columnas=columnas)
