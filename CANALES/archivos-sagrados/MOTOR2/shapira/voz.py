@@ -12,6 +12,7 @@ def frases(cap, grupo=None):
     out = []
     for i, f in enumerate(plan2.PLAN2[cap]):
         if not f['sub'] or f.get('voz') != grupo: continue
+        if grupo and not plan2.activa(f): continue
         t = norm(f['sub']); pre = '[pause] ' if 'silence' in f['sfx'] and out else ''
         out.append((i, pre + t))
     return out

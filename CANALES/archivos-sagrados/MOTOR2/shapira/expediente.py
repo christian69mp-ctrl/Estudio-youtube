@@ -294,18 +294,39 @@ def esq_rollo(t, dur, sem=0):
     return out
 
 
+def _textura_real():
+    """cuero de las fotos de la tira (fragmento E, reprod. I. Dershowitz, CC BY 4.0): solo como textura de la reconstrucción"""
+    if 'tex' not in _C:
+        im = Image.open('/tmp/claude-0/s/239389360154/scratchpad/shap/img/foto_tira2.jpg').convert('RGB')
+        w, h = im.size; g = im.crop((int(w * 0.12), int(h * 0.2), int(w * 0.88), int(h * 0.8))).convert('L'); from PIL import ImageOps; _C['tex'] = ImageOps.colorize(g, (24, 14, 6), (176, 140, 98))
+    return _C['tex']
+
+
 def esq_tiras15(t, dur, sem=0):
-    """las 15 tiras dibujadas como piezas de un expediente, numeradas (sin letras: no imita el texto)"""
-    im = papel(sem + 40).convert('RGBA'); r = random.Random(sem); vis = 15 if t > 1.2 else int(1 + t / 1.2 * 14)
-    for i in range(vis):
-        c, f = i % 8, i // 8; x = 190 + c * 205 + r.randint(-10, 10); y = 250 + f * 360 + r.randint(-12, 12)
-        tira = _cuero(130, 250, 300 + i).convert('RGBA').rotate(r.uniform(-4, 4), expand=True, resample=Image.BICUBIC, fillcolor=(0, 0, 0, 0))
-        sh = Image.new('RGBA', tira.size, (30, 18, 8, 0)); sh.putalpha(tira.getchannel('A').point(lambda v: int(v * 0.5)).filter(ImageFilter.GaussianBlur(8)))
-        im.alpha_composite(sh, (x + 8, y + 10)); im.alpha_composite(tira, (x, y))
-        ImageDraw.Draw(im).text((x + tira.width / 2, y + tira.height + 26), str(i + 1), font=F(FG, 40), fill=TINTA + (255,), anchor='mm')
-    d = ImageDraw.Draw(im, 'RGBA'); _rotulo(d)
-    z = 1.0 + 0.05 * ease(t / max(0.5, dur)); cw, ch = W / z, H / z
-    return im.convert('RGB').resize((W, H), Image.LANCZOS, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+    """RECONSTRUCCIÓN de las 15 tiras: piezas de 9 × 18 cm con la textura de la foto real, luz rasante y cámara que se inclina"""
+    tex = _textura_real(); BW, BH = int(W * 1.25), int(H * 1.25)
+    key = ('t15', sem)
+    if key not in _C:
+        base = papel_grande().resize((BW, BH)).convert('RGBA'); r = random.Random(sem + 9)
+        for i in range(15):
+            c, f = i % 8, i // 8; x = 400 + c * 205 + (100 if f else 0) + r.randint(-10, 10); y = 250 + f * 470 + r.randint(-14, 14)
+            tx = r.randint(0, max(1, tex.width - 200)); pz = tex.crop((tx, 0, tx + 200, min(tex.height, 400))).resize((165, 330))
+            pz = pz.convert('RGBA'); mk = Image.new('L', pz.size, 0); dd = ImageDraw.Draw(mk)
+            dd.polygon([(r.randint(0, 8), r.randint(0, 10)), (165 - r.randint(0, 8), r.randint(0, 10)), (165 - r.randint(0, 6), 330 - r.randint(0, 10)), (r.randint(0, 6), 330 - r.randint(0, 10))], fill=255)
+            pz.putalpha(mk.filter(ImageFilter.GaussianBlur(1.2))); pz = pz.rotate(r.uniform(-5, 5), expand=True, resample=Image.BICUBIC)
+            sh = Image.new('RGBA', pz.size, (25, 14, 6, 0)); sh.putalpha(pz.getchannel('A').point(lambda v: int(v * 0.55)).filter(ImageFilter.GaussianBlur(10)))
+            base.alpha_composite(sh, (x + 12, y + 16)); base.alpha_composite(pz, (x, y))
+            ImageDraw.Draw(base).text((x + pz.width / 2, y + pz.height + 30), str(i + 1), font=F(FG, 44), fill=TINTA + (255,), anchor='mm')
+        luz = Image.new('L', (BW, BH), 0); ImageDraw.Draw(luz).ellipse((-BW * 0.3, -BH * 0.5, BW * 0.9, BH * 0.9), fill=255)
+        base = Image.composite(base, Image.blend(base, Image.new('RGBA', (BW, BH), (20, 12, 6, 255)), 0.55), luz.filter(ImageFilter.GaussianBlur(260)))
+        _C[key] = base.convert('RGB')
+    im = _C[key]; u = ease(t / max(0.5, dur))
+    # cámara: inclinación en perspectiva que se endereza + acercamiento lento
+    k = 0.05 * (1 - u); z = 1.0 + 0.08 * u; cw, ch = BW / 1.25 / z, BH / 1.25 / z; x0 = (BW - cw) / 2 + 40 * (1 - u); y0 = (BH - ch) / 2
+    src = (x0 + cw * k, y0, x0, y0 + ch, x0 + cw, y0 + ch, x0 + cw * (1 - k), y0)
+    out = im.transform((W, H), Image.QUAD, src, Image.BICUBIC)
+    _rotulo(ImageDraw.Draw(out, 'RGBA'), 'RECONSTRUCCIÓN · tamaño y número según las fuentes de 1883')
+    return out
 
 
 def ficha_papel(tit, lineas, pie, etiqueta, t, sem=0):

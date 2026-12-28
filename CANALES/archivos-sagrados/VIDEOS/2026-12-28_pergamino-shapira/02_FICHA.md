@@ -63,3 +63,88 @@ Ver `01_INVESTIGACION.md`: el suicidio sin morbo, el respeto religioso, el conte
 3. Guion visual plano a plano y lista de Commons → revisión.
 4. Guion sonoro, con auditoría de efectos de sonido → revisión.
 5. Montaje con voz (autorizada al aprobar el guion), definitivo sin subtítulos grabados, `.srt` y ficha de publicación.
+
+---
+
+## v2 «tipo película» · 28/12 (D-ESTUDIO-072 a 078)
+
+### Título y miniaturas
+- **Título A (Operaciones, D-075):** «El pergamino de MOISÉS que nadie creyó (y ha desaparecido)» (55 caracteres). *Hipótesis:* «Moisés» y «pergamino» dicen el tema en 1 s; «nadie creyó» abre el misterio; «ha desaparecido» cierra el gancho.
+- **Título B (prueba):** «¿El texto MÁS ANTIGUO de la Biblia? Lo llamaron falso» (53). *Hipótesis:* la promesa de antigüedad atrae al público bíblico amplio.
+- **Título C (reserva):** «Pidió 1 MILLÓN por las palabras de Moisés… y desapareció» (55). *Hipótesis:* la cifra funciona como en la competencia de sucesos. Ojo: «desapareció» se refiere a las tiras, así que hay que vigilar que no se lea como si fuera el dueño.
+- **Miniatura A (recomendada):** `miniaturas/A_falso_tira_real.png`. Es una **foto real** de una de las tiras (reproducción de I. Dershowitz, CC BY 4.0), con luz ámbar rasante, «¿FALSO?» enorme en Garamond y el sello rojo «1883».
+- **Miniatura B:** `miniaturas/B_moises_millon.png`. *Moisés rompe las tablas de la ley*, de Rembrandt (1659, dominio público), con la litografía de 1883 y «1.000.000 £». Sigue el patrón ganador del tablero: un rostro bíblico de obra de arte de dominio público.
+- **Reserva:** `miniaturas/B_millon_litografia.png`. Es la misma litografía que ya usan Tabor y otros dos vídeos del tablero, así que se distingue menos.
+- **Comparación en móvil:** `miniaturas/comparacion_movil.jpg`.
+
+### Prueba del clic (D-075)
+- **¿Pulsaría yo?** Sí, la A. En el tablero hay arenas rojizas, Biblias abiertas y caras; la A es la única con un objeto real oscuro, iluminado y con una pregunta de una palabra. Lo que llama la atención: «un cuero antiguo de verdad acusado de falso».
+- **¿10 o 100 personas del público del canal?** [INTERPRETACIÓN] Del público que ya ve Qumrán y manuscritos, la mayoría. Con honestidad, no puedo afirmar que sea más del 90 % de cualquier público: el tema es de nicho. Por eso Operaciones decide la combinación final.
+- **Personas tipo:**
+  - (1) Hombre de 45 años, católico practicante, que ve documentales de Qumrán y de la Sábana Santa. Le interesa: «Moisés» + «nadie lo creyó» le promete una injusticia histórica sobre su libro sagrado.
+  - (2) Estudiante de 22 años que ve misterios y falsificaciones (Voynich, vídeos de «fraude»). Le interesa: «¿FALSO?» + «ha desaparecido» le promete un caso que puede juzgar él.
+- **¿Se entiende el sujeto sin conocer el caso?** Sí: el pergamino de Moisés.
+- **Competencia:**
+  - El ganador (Qumrán, 158 K) usa el paisaje real; el de Moses Scroll (74 K), el rostro de Moisés.
+  - Hacemos mejor: un objeto REAL del caso (nadie del top usa la foto de la tira), un documental en castellano con las dos posturas y un relieve 3D real.
+  - Hacemos peor: no tenemos un rostro de presentador.
+
+### Primer segundo (D-078)
+1. **Primer fotograma** = la tira real de la miniatura A (`foto_tira1`), con el sello «¿FALSO?».
+2. **0-10 s:** frase nueva [PENDIENTE de grabar]: «Estas tiras de cuero podrían ser las últimas palabras de Moisés. Y en mil ochocientos ochenta y tres, nadie lo creyó.» Sin ella, en el gancho no se dice «Moisés» (solo «Deuteronomio», hacia el 0:12): **no cumple la regla 2**. La frase es imprescindible.
+3. **0-30 s:** cambio de plano cada 2-3 s (2 planos por frase). Dato que asombra: el millón (0:17). Pregunta abierta: «¿falso o auténtico?» (0:36).
+4. **Qué gana quien se queda** (frase nueva, pendiente): «Hoy reabrimos el expediente, prueba a prueba. Y al final, decidirás tú.»
+5. **Logo** después del gancho (~0:40).
+
+### Payoff (D-073)
+- La prueba de Berlín de 2021 (las notas reales de Shapira con tachones) empieza en **7:57 de 11:28 (69 %)**. Los críticos llegan a las **8:57 (78 %)**. Con las 3 frases nuevas, se desplaza unos +15 s.
+- Antes del 50 % solo hay pistas: «un profesor de Potsdam dice que quizá se equivocaron».
+
+### Mapa de retención (D-076)
+- **Ningún tramo de más de 60 s sin nueva promesa.** El hueco más largo es 0:43-1:31 (48 s), cubierto por la estela y su rotura.
+- **Re-ganchos principales:**
+  - 0:20 sello FALSO
+  - 0:23 desaparecen
+  - 0:36 ¿falso o auténtico?
+  - 1:31 la estela rota
+  - 1:55 primer problema
+  - 2:16 FALSO
+  - 2:30 prueba 1
+  - 3:21 sin resolver
+  - 3:25 prueba 2
+  - 4:07 un mandamiento de más
+  - 4:31 prueba 3
+  - 5:27 «guarda este detalle»
+  - 5:45 a favor de falso, con la suscripción justo después
+  - 6:32 prueba 4: «el caso parecía cerrado. Hasta que…»
+  - 7:24 ¿y si era posible?
+  - 7:57 PAYOFF
+  - 8:57 contraprueba
+  - 9:51 la prueba que falta
+  - 11:15 pregunta final, para comentarios
+- **Bucles apilados:**
+  - «Guarda este detalle» (4:51) se cierra en 10:2x.
+  - El profesor de Potsdam (0:2x) se cierra en 7:57.
+  - «¿Falso o auténtico?» (0:36) se cierra al final, abierto al espectador.
+- **Suscripción:** una sola, después del sello de 1883 (~5:50, 50 %) [frase PENDIENTE de grabar].
+- **Comentarios:** «Tú tienes las pruebas. ¿Falso o auténtico?», dicha al final y para fijarla.
+
+### Criterios de aprobación (D-077 / D-078)
+- CTR ≥ 10 % a las 24 h, ≥ 80 % de retención a los 30 s y duración media ≥ 50 % (son metas, no promesas).
+- Solo sale si pasa todas las pruebas. Si a las 24 h el CTR va por debajo del 5 %, se activa la B o se cambia el título.
+
+### Material
+- **Real con licencia:** 47,8 % del tiempo de imagen (≥ 45 %).
+- **Fuentes:**
+  - facsímiles y grabados de 1883 (The Athenaeum, The Graphic, Revue bleue);
+  - las 3 páginas reales de la transcripción de Shapira (CC BY 4.0, I. Dershowitz);
+  - la estela de Mesha en el Louvre (CC BY-SA / CC BY);
+  - el dibujo de Lidzbarski (1898);
+  - Wadi Mujib (CC BY-SA);
+  - Library of Congress: Matson, Photoglob y Bonfils;
+  - Cleveland Museum of Art (CC0);
+  - retratos de dominio público de Shapira, Ginsburg y Clermont-Ganneau.
+- **3D y animado:**
+  - relieve 3D con elevación real del mar Muerto, el Wadi Mujib y Qumrán (Terrain Tiles, SRTM);
+  - reconstrucción de las 15 tiras con la textura de la foto real;
+  - calco y rotura de la estela.
