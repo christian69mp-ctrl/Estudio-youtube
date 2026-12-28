@@ -180,8 +180,9 @@ def foto(ruta, esc=1.18):
         if len(_CI) > 24: _CI.pop(next(iter(_CI)))
     return _CI[ruta]
 def kb(ruta, u, mov):
-    im = foto(ruta); bw, bh = im.size; e = lambda x: x * x * (3 - 2 * x); u = e(min(max(u, 0), 1))
+    pieza = ruta.startswith(PZ); im = foto(ruta, 1.0 if pieza else 1.18); bw, bh = im.size; e = lambda x: x * x * (3 - 2 * x); u = e(min(max(u, 0), 1))
     z = {'in': 1 + 0.15 * u, 'in2': 1.05 + 0.14 * u, 'out': 1.16 - 0.15 * u}.get(mov, 1.08)
+    if pieza: z = 1 + (z - 1) * 0.2                                  # piezas propias: movimiento suave, sin cortar sus títulos
     cw, ch = W * (bw / W) / z, H * (bh / H) / z
     cx, cy = bw / 2, bh / 2
     if mov == 'izq': cx = bw / 2 + (bw - cw) / 2 * (1 - 2 * u)
@@ -276,7 +277,11 @@ def frame(t):
             return im.convert('RGB')
     k = max([n for n, tr in enumerate(TRAMOS) if tr[0] <= t] or [0]); t0, t1, i, (v, op) = TRAMOS[k]
     im = visual(v, t - t0, t1 - t0).convert('RGBA'); d = ImageDraw.Draw(im); tt = t - t0; pop = min(1, tt / 0.25)
-    if op.get('rot'): chip(d, op['rot'], 70, 70, 80, AMA, NEG, pop)
+    if op.get('rot'):
+        vv = v[1][min(len(v[1]) - 1, int((t - t0) / max(t1 - t0, 1e-3) * len(v[1])))] if v[0] == 'seq' else v
+        der = vv[0] == 'nasa' or (vv[0] == 'img' and os.path.basename(vv[1]).startswith(('proyeccion_', 'snyder')))
+        x = W - 70 - FB(80).getlength(op['rot']) - 56 if der else 70
+        chip(d, op['rot'], int(x), 70, 80, AMA, NEG, pop)
     if op.get('cont'):
         a, b, fmt = op['cont']; v_ = a + (b - a) * min(1, tt / 1.2); s = fmt.format(f'{int(round(v_)):,}'.replace(',', '.'))
         f = FB(150); w = d.textlength(s, font=f); d.text(((W - w) / 2, H - 300), s, font=f, fill=AMA, stroke_width=10, stroke_fill=NEG)
@@ -286,7 +291,7 @@ def frame(t):
         s, tr, x, y = op['etq']
         if tr <= tt <= tr + 2.0: chip(d, s, int(W * x) - 200, int(H * y), 72, ROJO, BL)
     if op.get('fuente'): d.text((72, 190), 'Fuente: ' + op['fuente'], font=FB(30), fill=(255, 255, 255, 235), stroke_width=4, stroke_fill=NEG)
-    if op.get('rec'): d.text((W - 260, 40), 'RECREACIÓN', font=FB(30), fill=(255, 255, 255, 200), stroke_width=3, stroke_fill=NEG)
+    if op.get('rec'): d.text((40, H - 60), 'RECREACIÓN', font=FB(30), fill=(255, 255, 255, 200), stroke_width=3, stroke_fill=NEG)
     if op.get('exag'):
         chip(d, 'EXAGERADO', 70, 70, 72, ROJO, BL); d.text((80, H - 200), 'Real: 6.378 km al ecuador · 6.357 km al polo', font=FB(48), fill=BL, stroke_width=5, stroke_fill=NEG)
     if ANIMATICA:                                                # texto guía: SOLO en la animática (D-064: el final va sin subtítulos grabados)
