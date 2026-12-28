@@ -19,7 +19,7 @@ Método: top de la competencia por tema (YouTube API, ES + EN) → patrones gana
 | Vídeo | Título v2 (car.) | A | B |
 |---|---|---|---|
 | Explica | Un asteroide va a caer en España. Tienes 20 horas (49) | globo propio con la franja sobre España · «¿DÓNDE CAE?» | meteoro sobre Madrid · «PASÓ EN 2008» |
-| Aviación | 205 pasajeros y NADIE a los mandos durante 10 minutos (53) | puerta propia con teclado en rojo y círculo · «NADIE ABRE» | cabina con flecha · «SE DESMAYÓ» |
+| Aviación | 205 personas y NADIE a los mandos durante 10 minutos (53) | puerta propia con teclado en rojo y círculo · «NADIE ABRE» | cabina con flecha · «SE DESMAYÓ» |
 | CM | ALCASEC, acusado de hackear un puerto DESDE PRISIÓN (51) | móvil entre barrotes · «ALCASEC» + «DESDE LA CELDA» | contenedor con círculo · «¿PARA QUIÉN?» |
 | HP | Se metió a defender a una desconocida… y no volvió (51) | calle con farolillo · «¿TE HABRÍAS METIDO?» | carpetas · «NO ES EL PRIMERO» |
 | Archivos | Buscaban al hijo de Ramsés II… y encontraron un TORO (52) | máscara REAL del Louvre · «¿ESTA VEZ SÍ?» | toro · «174 AÑOS» |
