@@ -1,0 +1,47 @@
+"""Guion v-final (28/12): segunda pasada sobre la salida de tono_alegre.py.
+  1. Correcciones de veracidad (OK de Operaciones, comprobadas por las dos partes; Snyder p. 39: el rumbo fijo solo
+     coincide con el círculo máximo «if it follows the Equator or a meridian»):
+     - frases del hilo: solo por un meridiano (Madrid → justo al sur) o sobre el propio ecuador;
+     - Buenos Aires: no va «de norte a sur» (rumbo 222°); se desvía poco porque nunca sube hacia el polo y cruza el ecuador.
+  2. Revisión independiente de Operaciones (editor veterano, 7/10): menos listas y muletillas, bucle de Mercator hacia el 2:40.
+Uso: python3 revision_final.py entrada.json salida.json"""
+import json, sys
+R = [
+ # --- veracidad ---
+ (1, 'Prueba ahora otra cosa: pon el hilo de Madrid a cualquier punto del ecuador. O de Madrid al Polo Norte, siguiendo un meridiano.',
+     'Prueba ahora otra cosa: pon el hilo desde Madrid justo hacia el sur, siguiendo un meridiano, hasta el ecuador. O ponlo sobre el propio ecuador, de un punto a otro.'),
+ (5, 'Por eso el viaje a Buenos Aires casi no se desviaba: va casi de norte a sur.',
+     'Por eso el viaje a Buenos Aires casi no se desviaba: nunca sube hacia el polo y cruza el ecuador, donde el mapa casi no estira.'),
+ # --- gancho ---
+ (0, 'Al final sabrás cuánto te engaña desde España… y por qué.',
+     'Al final sabrás cuántos kilómetros te esconde el mapa en tus propios viajes… y por qué Groenlandia, en realidad, cabe 14 veces en África.'),
+ (0, '[happy] Vamos a seguir esa línea. Sale hacia el noreste', '[happy] Sale hacia el noreste'),
+ (0, 'A unos 4.000 kilómetros de Madrid, sobre el mar Blanco, cruza el círculo polar ártico. Y sigue subiendo, hasta los 68,6 grados norte, a unos 5.100 kilómetros de Madrid.',
+     'Cruza el círculo polar ártico y sube hasta los 68,6 grados norte.'),
+ # --- retención ---
+ (1, 'Pasa por Italia, Grecia, Turquía, Irán, Asia central, China y Corea, y llega a Japón. ', ''),
+ (1, 'Guárdate ese detalle.', 'Guárdate ese detalle. Y el mapa que te lo dibuja torcido lo hizo así un señor, a propósito, hace más de 450 años. Llegaremos.'),
+ (3, 'Barcelona-Los Ángeles: 931 kilómetros más. Madrid-Sídney, uno de los viajes más largos que puedes hacer: 17.676 kilómetros por la línea más corta. Y la recta del mapa, 262 kilómetros más. ', ''),
+ (3, 'Y puedes comprobarlo tú. Coge un globo terráqueo y un hilo. Pon un extremo en tu ciudad y el otro en el sitio al que siempre has querido ir. Tensa el hilo y mira por dónde pasa. Luego, busca esa misma línea en un mapa plano. ', ''),
+ (4, 'No fue el primero en usar ese truco: un alemán, Erhard Etzlaub, ya lo había hecho en pequeño en 1511. Y las matemáticas exactas llegaron después, en 1599, con el inglés Edward Wright. Pero el mapa funcionó tan bien que hoy las cartas náuticas de Estados Unidos lo usan desde 1910. ', ''),
+ (5, 'El manual del Servicio Geológico lo advierte: esta distorsión lleva a ideas equivocadas. Sobre todo cuando es el mapa del mundo que se ve en el colegio. ', ''),
+ (6, 'Pero, como recuerda el manual del Servicio Geológico, era casi igual', 'Pero era casi igual'),
+ # --- plantilla y muletillas ---
+ (2, 'Y ahora mira África.', 'Mira África.'),
+ (2, ' Esa es la clave de todo.', ''),
+ (3, 'Ahora, la parte que de verdad te afecta:', 'La parte que de verdad te afecta:'),
+ (3, '[excited] Y ahora, la sorpresa:', '[excited] La sorpresa:'),
+ (5, 'Ojo: no es una simple sombra del globo.', 'Y no es una simple sombra del globo.'),
+ (5, '[warmly] Hay una forma muy bonita de verlo. La inventó un francés, Nicolas Auguste Tissot, en el siglo XIX.',
+     '[warmly] Un francés, Nicolas Auguste Tissot, encontró en el siglo XIX una forma de verlo de un vistazo.'),
+ (5, 'Y ahora, el detalle que te pedí que guardaras.', '¿Te acuerdas del detalle que te pedí que guardaras?'),
+ (6, 'Es muy antiguo: Tales de Mileto ya lo usaba para dibujar estrellas, hace más de 2.500 años.',
+     'Es muy antiguo: se atribuye a Tales de Mileto, que lo habría usado para dibujar estrellas hace más de 2.500 años.'),
+ (7, '[excited] Y ahora, tú:', '[excited] Te pregunto:'),
+]
+b = json.load(open(sys.argv[1])); antes = sum(len(x['texto']) for x in b)
+for i, o, n in R:
+    assert b[i]['texto'].count(o) == 1, (i, o[:60])
+    b[i]['texto'] = b[i]['texto'].replace(o, n)
+json.dump(b, open(sys.argv[2], 'w'), ensure_ascii=False, indent=1)
+print('caracteres', antes, '→', sum(len(x['texto']) for x in b))

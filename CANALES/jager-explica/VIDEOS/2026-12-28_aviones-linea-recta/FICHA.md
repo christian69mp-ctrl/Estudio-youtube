@@ -143,3 +143,27 @@ Son objetivos que nos ponemos, no algo que se pueda prometer (CLAUDE.md §1). Si
 - **NARANJA:** durante el pulso del 4,5 s, la etiqueta breve «NO ENCAJA» sobre un hueco.
 - **ELIPSOIDE:** el rótulo «EXAGERADO» siempre en pantalla, con los datos reales: 6.378 km al ecuador y 6.357 km al polo (S-p.12).
 - **Insertos NASA:** la capa va fija y la foto se mueve debajo con Ken Burns. El punto del minimapa marca dónde se hizo la foto, no dice que la ruta pase por ahí: Barnaúl, por ejemplo, queda al sur de la ruta.
+
+## GUION v-FINAL (28/12) · `AUDIO/bloques.json` (8.554 caracteres; unos 4.280 créditos si Christian autoriza la voz)
+Lo generan `MONTAJE/tono_alegre.py` y `MONTAJE/revision_final.py` a partir de `AUDIO/bloques_v1_aprobado.json`.
+
+**Veracidad (OK de Operaciones; comprobado por las dos partes con pyproj/esfera).** Snyder, p. 39: el rumbo fijo «is usually longer than the great circle path» y tiene la misma longitud «only if it follows the Equator or a meridian».
+- **El hilo:** antes decía «de Madrid a cualquier punto del ecuador». Era FALSO: de Madrid a (0°, 40°E), por ejemplo, el rumbo inicial es de 124° por el círculo máximo y de 135° por el rumbo fijo. Ahora dice: «justo hacia el sur, siguiendo un meridiano, hasta el ecuador», o «sobre el propio ecuador».
+- **Buenos Aires:** antes decía «va casi de norte a sur». Era FALSO: el rumbo es de 222° por el círculo máximo y de 214° por el rumbo fijo. Ahora dice: «nunca sube hacia el polo y cruza el ecuador, donde el mapa casi no estira».
+
+**Revisión independiente (editor veterano, 7/10), aplicada:**
+- Gancho con «Al final sabrás cuántos kilómetros te esconde el mapa en tus propios viajes… y por qué Groenlandia, en realidad, cabe 14 veces en África». La cifra es C7: 29,9 frente a 2,17 millones de km², 13,8 veces.
+- Fuera:
+  - «Vamos a seguir esa línea»;
+  - las cifras de 4.000 y 5.100 km;
+  - la lista de países de la «recta»;
+  - Barcelona-Los Ángeles y Sídney;
+  - el segundo experimento del hilo;
+  - Etzlaub, Wright y 1910;
+  - 2 de las 3 citas del USGS (queda la del rumbo fijo);
+  - «Esa es la clave de todo».
+- Nuevo bucle hacia el 2:40: «Y el mapa que te lo dibuja torcido lo hizo así un señor, a propósito, hace más de 450 años. Llegaremos.» Es correcto: 1569.
+- Muletillas: queda un solo «Y ahora…» («Y ahora sí: ¿por qué…?») y un solo «Ojo:».
+- Tissot: «Un francés… encontró en el siglo XIX una forma de verlo de un vistazo». Tales: «se atribuye a…».
+
+**Pista guía:** unos 10:45 de vídeo más 18 s de pantalla final. La explicación empieza en el **5:48, el 53,9 %**: pasa D-073. Hay que volver a medirlo con la voz real.
