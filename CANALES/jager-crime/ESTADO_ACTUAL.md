@@ -99,3 +99,14 @@ Bloqueo: Wikimedia responde 429 desde la red compartida (26/12, 20:55 UTC); rein
 - Revisión propia corregida antes de enviar: la ficha del art. 195 pasa de 19 s a 7,5 s; quitados los tres mazos seguidos.
 - −14,1 LUFS; auditor SFX: CUMPLE. Material real del caso: 10,7 %.
 - Siguiente paso: veredicto de Operaciones sobre la v7 y foto del cruce exacto (Christian). Con la foto, solo hay que renderizar.
+
+## 2026-12-28 (12:15) · Piloto v8 FINAL entregado para programar
+- Decisiones de Christian (vía Operaciones, 28/12):
+  - Se cierra sin la foto del cruce.
+  - Sin subtítulos grabados en ningún vídeo largo; van en .srt.
+- Hecho:
+  - MP4 v8, 12:14, sin subtítulos; enlace enviado a Operaciones.
+  - `murio_por_defender_PILOTO_v8.srt`, con líneas de 42 caracteres como máximo y 2 líneas por bloque.
+  - Ficha de publicación completa: `VIDEOS/2026-12-26_murio-por-defender/PUBLICACION.md`.
+- Estado del proyecto: **listo**, a falta del visto bueno de Operaciones y del OK de Christian. No se programa sin su orden.
+- Pendiente antes de programar: autor del memorial de Southwark para el crédito; releer la prensa del 08/12.
