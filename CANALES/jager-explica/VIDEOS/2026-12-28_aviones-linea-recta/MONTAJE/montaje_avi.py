@@ -279,6 +279,33 @@ def logo(im, kk, esc, cx, cy, alfa=1.0):
     im.alpha_composite(L, (int(cx - L.width / 2), int(cy - L.height / 2)))
 
 ANIMATICA = False
+_cap_ctx = {}; _PREV = {}
+def pasar_pagina(pag, a, b, t, d_=0.45):
+    """La página del capítulo entra desde la derecha tapando el plano anterior y sale hacia la izquierda destapando el siguiente,
+    con la sombra del borde de la hoja (transición del ESTILO: «pasar página»; nunca whip)."""
+    ts, tr = t - a, b - t
+    if ts >= d_ and tr >= d_: return pag.convert('RGB')
+    entra = ts < d_; u = (ts if entra else tr) / d_; u = u * u * (3 - 2 * u)
+    clave = round(a - 0.04, 2) if entra else round(b + 0.04, 2)
+    if clave not in _PREV:
+        _PREV.clear(); _PREV[clave] = frame(clave).convert('RGBA')
+    base = _PREV[clave].copy(); x = int(W * (1 - u)) if entra else int(-W * (1 - u))
+    sombra = Image.new('RGBA', (60, H), (0, 0, 0, 0)); ds = ImageDraw.Draw(sombra)
+    for k in range(60): ds.line([(k, 0), (k, H)], fill=(0, 0, 0, int(90 * (1 - k / 60))))
+    base.alpha_composite(pag, (x, 0))
+    if entra: base.alpha_composite(sombra.transpose(Image.FLIP_LEFT_RIGHT), (max(0, x - 60), 0))
+    else: base.alpha_composite(sombra, (min(W - 60, x + W), 0))
+    return base.convert('RGB')
+def regla(im, t):
+    """Regla graduada arriba (ESTILO): una marca por capítulo y el subrayador amarillo avanzando con el vídeo."""
+    caps = [(a, dato) for tipo, a, b, dato in EXTRAS if tipo == 'cap']
+    if not caps or t < caps[0][0] or t >= TOTAL - 18: return
+    t0, t1 = caps[0][0], TOTAL - 18; d = ImageDraw.Draw(im); y0 = 14; x0, x1 = 60, W - 60
+    d.rectangle((x0, y0, x1, y0 + 26), fill=(246, 241, 228, 225))
+    d.rectangle((x0, y0 + 4, x0 + (x1 - x0) * (t - t0) / (t1 - t0), y0 + 22), fill=(255, 212, 0, 235))
+    for k in range(0, 101): xx = x0 + (x1 - x0) * k / 100; d.line([(xx, y0), (xx, y0 + (12 if k % 10 == 0 else 6))], fill=(31, 75, 255, 180), width=2)
+    for a_, dato in caps:
+        xx = x0 + (x1 - x0) * (a_ - t0) / (t1 - t0); d.line([(xx, y0), (xx, y0 + 26)], fill=(255, 90, 78, 255), width=3)
 POSTITS = [(ix('Un mapa de 1569'), ix('El culpable tiene'), '¿Por qué\nen 1569?'), (ix('Guárdate ese detalle'), ix('¿Te acuerdas del detalle'), 'Ecuador y\nmeridiano')]
 def postits(im, t):
     d = ImageDraw.Draw(im)
@@ -313,6 +340,7 @@ def frame(t):
             if tipo == 'logo':
                 im = Image.new('RGBA', (W, H), (8, 10, 20, 255)); logo(im, (t - a) * 25, 0.8, W / 2, H / 2, min(1, (b - t) / 0.15)); return im.convert('RGB')
             ts = t - a; im = pagina_cuaderno().copy(); d = ImageDraw.Draw(im)      # capítulo = página del cuaderno (ESTILO: «cuaderno de laboratorio»)
+            _cap_ctx.update(a=a, b=b, t=t)
             logo(im, ts / 0.7 * 29, 0.30, W - 210, 190, min(1, (b - t) / 0.3)); d = ImageDraw.Draw(im)
             al = min(1, max(0, ts - 0.35) / 0.3)
             if al > 0:
@@ -322,14 +350,14 @@ def frame(t):
                 k_ = min(1, max(0, ts - 0.55) / 0.5)                               # el subrayador pasa por debajo del título
                 d.rectangle((250, 560, 250 + (w + 30) * k_, 610), fill=(255, 212, 0, 230))
                 d.text((260, 470), s_, font=f, fill=(25, 25, 30, int(255 * al)))
-            return im.convert('RGB')
+            return pasar_pagina(im, a, b, t)
     k = max([n for n, tr in enumerate(TRAMOS) if tr[0] <= t] or [0]); t0, t1, i, (v, op) = TRAMOS[k]
     im = visual(v, t - t0, t1 - t0).convert('RGBA'); d = ImageDraw.Draw(im); tt = t - t0; pop = min(1, tt / 0.25)
     if op.get('rot'):
         vv = v[1][min(len(v[1]) - 1, int((t - t0) / max(t1 - t0, 1e-3) * len(v[1])))] if v[0] == 'seq' else v
         der = vv[0] == 'nasa' or (vv[0] == 'img' and os.path.basename(vv[1]).startswith(('proyeccion_', 'snyder')))
         x = W - 70 - FB(80).getlength(op['rot']) - 56 if der else 70
-        chip(d, op['rot'], int(x), 70, 80, AMA, NEG, pop)
+        chip(d, op['rot'], int(x), 76, 80, AMA, NEG, pop)
     if op.get('cont'):
         a, b, fmt = op['cont']; v_ = a + (b - a) * min(1, tt / 1.2); s = fmt.format(f'{int(round(v_)):,}'.replace(',', '.'))
         f = FB(150); w = d.textlength(s, font=f); d.text(((W - w) / 2, H - 300), s, font=f, fill=AMA, stroke_width=10, stroke_fill=NEG)
@@ -345,7 +373,7 @@ def frame(t):
     if op.get('rec') or (v[0] == 'seq' and 'pantallita' in str(vv_actual(v, t - t0, t1 - t0))) or 'pantallita' in str(v if v[0] != 'seq' else ''): d.text((40, H - 60), 'RECREACIÓN', font=FB(30), fill=(255, 255, 255, 200), stroke_width=3, stroke_fill=NEG)
     if op.get('exag'):
         chip(d, 'EXAGERADO', 70, 70, 72, ROJO, BL); d.text((80, H - 200), 'Real: 6.378 km al ecuador · 6.357 km al polo', font=FB(48), fill=BL, stroke_width=5, stroke_fill=NEG)
-    postits(im, t); d = ImageDraw.Draw(im)
+    postits(im, t); regla(im, t); d = ImageDraw.Draw(im)
     if ANIMATICA:                                                # texto guía: SOLO en la animática (D-064: el final va sin subtítulos grabados)
         s = FR[i][1]; f = FB(38); d.rectangle((0, H - 120, W, H), fill=(0, 0, 0, 170)); d.text((30, H - 105), f'GUÍA {i}: ' + (s if len(s) < 95 else s[:92] + '…'), font=f, fill=(255, 255, 255))
     return im.convert('RGB')
