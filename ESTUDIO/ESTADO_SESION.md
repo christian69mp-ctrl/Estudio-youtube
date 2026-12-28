@@ -883,3 +883,10 @@ Reparto asignado:
 - **28/12 · D-074:** la primera tanda está PROGRAMADA por Christian (hoy a las 19:00). Segunda tanda con calidad doble o triple, personalidad por canal, 3D o animación y fotos reales con licencia.
 - **28/12 · D-075:** prueba del clic (más del 90 %) y de retención en cada fase. Skills actualizadas y orden enviada a los 6 chats.
 - **28/12 ~16:45 · Christian:** «no sé por qué me dices de generar la voz ya». ALTO a la voz de Explica, Stickman y HP hasta revisar los guiones como espectador y compararlos con los ganchos de la competencia. Revisión hecha: Explica NO pasa (lista de países y tono de clase) y HP pasa con un arreglo (20 s de aviso legal tras el gancho). Stickman, pendiente de su guion completo. Ganchos de la competencia con vidIQ a las 01:05 (aviso programado).
+- **28/12 ~17:00 · Prueba del 90 % de los 6 guiones (Operaciones):**
+  - Stickman: pasa tras arreglar el gancho (ahora el misterio es quién la fabricaba: Bayer).
+  - HP: pasa tras recortar el aviso legal.
+  - Explica: NO pasa (lista de países y tono de clase); en arreglo.
+  - CM: cortar las cifras del 0:45-1:10 y pasarlas a rótulo.
+  - Aviación: cuenta atrás «IMPACTO EN…» en pantalla, porque la evacuación prometida empieza en el 6:50.
+  - Archivos: la estela de Mesha se mueve después de presentar a Shapira, y falta «Moisés» en el gancho (1 frase de voz, unos 100 créditos, pendiente de Christian).
