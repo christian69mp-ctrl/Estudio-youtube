@@ -213,3 +213,47 @@ Las fuentes primarias están en Wikipedia como índice; todo va atribuido.
 - **Paquete:** lo decide Operaciones (D-053).
   - Si el título usa «32», va tal cual porque es la cifra del ministro.
   - **Aviso:** «sicarios» y «hospital» los usa el encargo, pero las fuentes dicen «hombres armados» y «clínica». Recomiendo **«COMANDO»** y **«clínica»** para no exagerar.
+
+---
+## 5. Añadidos v2 (28/12, tras la revisión de Operaciones)
+
+### Verificado por Operaciones
+- **Marset:**
+  - capturado en Santa Cruz el **13/03/2026** y llevado a EE. UU. ese mismo día;
+  - fuentes: DEA https://www.dea.gov/es/node/235806 y Fiscalía federal EDVA https://www.justice.gov/usao-edva/pr/uruguayan-fugitive-arrives-united-states-face-charges-laundering-proceeds-his-drug;
+  - un juez de Virginia le negó la fianza (Última Hora, 15/07);
+  - en el guion: «le llevan a Estados Unidos», nunca «extraditado».
+- **Hora:** hacia las 2:30, según las cámaras de la clínica (Latin Times, https://www.latintimes.com/bolivia-clinic-attack-brazilian-gang-leader-602374).
+- **Siete policías** «la madrugada del lunes» (Correo del Sur, https://correodelsur.com/seguridad/20261207/siete-policias-repelieron-el-ataque-con-el-que-intentaron-rescatar-al-pablo-escobar-de-goias.html).
+- **Nota oficial escrita:** no existe. Se queda como «declaraciones en rueda de prensa del ministro, la fiscal y el comandante, recogidas por AFP, Infobae y Correo del Sur».
+- **Fuera:** el choque político con el vicepresidente Lara.
+
+### Verificado por CM (vía buscador, coinciden varios medios)
+- **Hipótesis «abatir/eliminar»:** Oviedo, 09/12, «no descarta» que el comando buscara eliminar a Engri por la información que tiene. Él mismo dice que la información inicial apuntaba al rescate.
+  - Fuentes: La Razón (https://larazon.bo/nacional/2026/12/09/oviedo-no-descarta-que-ataque-a-clinica-buscaba-eliminar-a-narco-brasileno/), Unitel, Correo del Sur 09/12 y eju.tv.
+  - En el guion **siempre como hipótesis**.
+- **Avisos previos:** según Oviedo, días antes se detuvo a dos brasileños, y con ellos llegaron los primeros indicios de un operativo grande. Por eso la custodia **pasó de 2 a 7 policías** y se apostó cerca una camioneta de la unidad táctica **Delta** (resultados de La Razón, Unitel y Oxígeno).
+  - No consta que supieran la fecha ni el método.
+- **Escudos humanos:** solo lo dice un medio («usaron como escudo a trabajadores de la clínica»), más Latin Times atribuyéndolo a la Fiscalía. Va como ⟨opcional⟩ y atribuido.
+
+### São Paulo, mayo de 2006 («Crimes de Maio»)
+**Qué pasó:**
+- **11/05/2006:** traslado de **765 presos** a Presidente Venceslau (unos 620 km de la capital), entre ellos la cúpula del PCC y Marcola (CNN Brasil, mayo de 2026; Jovem Pan).
+- **12/05:** «salve geral» ordenado desde las celdas con móviles.
+- **12-13/05:** **74 cárceles** amotinadas a la vez, alrededor del 62 % de la población penitenciaria (Jovem Pan / CNN Brasil).
+- **Autobuses quemados:** «más de 90» según una fuente, sin consenso. → **Guion:** «decenas».
+
+**Muertos y heridos:**
+- **564 muertos y 110 heridos entre el 12 y el 21/05**, según el recuento del LAV-Uerj, citado por Exame, Agência Brasil y el estudio del Caaf-Unifesp: **59 agentes del Estado y 505 civiles**.
+- Informe «São Paulo sob Achaque» (Clínica de Derechos Humanos de Harvard + Justiça Global): indicios de **ejecución con participación policial en al menos 122 muertes** (hls.harvard.edu).
+- Las causas de muertes de civiles se archivaron, en su mayoría; **un solo policía condenado** (CNN Brasil).
+- En 2026, el STJ ha descartado la prescripción de una acción civil.
+
+**Lo que se queda fuera:**
+- La «negociación» del Gobierno paulista con la cúpula, que aparece en algunas fuentes y es polémica.
+- El dato de 15 agentes penitenciarios muertos (SAP), porque las fuentes no coinciden.
+
+### Paquete (decisión de Operaciones, D-053)
+- **Título:** «Un COMANDO asalta una clínica para liberar a un narco».
+- **Miniatura A:** pasillo en RECREACIÓN 3D con siluetas a contraluz y el texto «7 POLICÍAS».
+- **Miniatura B:** mapa Brasil → Bolivia y el texto «¿RESCATE… O ALGO PEOR?». La hipótesis de «eliminar» está confirmada como declaración del ministro, así que la B es viable.
