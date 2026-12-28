@@ -818,6 +818,12 @@ def avion(d):
         d.rounded_rectangle([ex - 60, ey - 24, ex + 60, ey + 24], 12, fill=(20, 40, 60, 255), outline=(*CY, 120))
 
 
+def _titulo_plano(a, txt, u):
+    im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert('RGBA')
+    glow_texto(im, (W / 2, 70), txt, 64, BL, a=int(255 * ease(min(1, u * 4))), blur=6)
+    return np.asarray(im.convert('RGB')).astype(np.float32)
+
+
 ORDEN5 = [('L', '2'), ('R', '2'), ('L', '3'), ('R', '3'), ('R', '4')]
 
 
@@ -901,8 +907,6 @@ def g_plano(clave, txt, camara=True):
                     'PL6': 'L4 ABIERTA', 'PL7': 'NO QUEDA NADIE'}.get(clave)
         if etiqueta:
             fo = fuente(FB, 56); w = d.textlength(etiqueta, font=fo); d.text(((W - w) / 2, 955), etiqueta, font=fo, fill=(*AMB, 240))
-        if txt and not re.fullmatch(r'\d\d:\d\d', txt) and clave not in ('PL2',):
-            glow_texto(im, (W / 2, 70), txt, 64, AMB if 'DECIDE' in txt else BL, a=int(255 * ease(min(1, u * 4))), blur=6)
         a = np.asarray(im.convert('RGB')).astype(np.float32)
         if gancho:                                   # cámara: zoom a cada puerta inutilizada y, al final, plano entero
             s_ = u / 0.8 * 5
@@ -919,6 +923,8 @@ def g_plano(clave, txt, camara=True):
         if clave == 'PL2' and 'SIN' in txt:
             return pie_tras(encuadre(a, 0.5, 0.68, 1.12 + 0.45 * ease(min(1, u * 1.6))), 'RECREACIÓN · datos JTSB', -1)
         return pie_tras(encuadre(a, 0.5, 0.52, 1.12 + 0.05 * ease(u)), 'RECREACIÓN · datos JTSB', -1)
+    if txt and not re.fullmatch(r'\d\d:\d\d', txt) and clave not in ('PL2',):     # título después del zoom: que no lo corte el encuadre
+        return lambda u, t: _titulo_plano(f(u, t), txt, u)
     return f
 
 
@@ -1268,6 +1274,8 @@ def efecto(n, img, t, d):
         glow_texto(im, (W / 2, H / 2 - 150), RELOJ_GRANDE[n], 230, BL, FM, blur=14)
         glow_texto(im, (W / 2, H / 2 + 150), 'HORA DE TOKIO', 44, AMB, blur=5)
         img = np.asarray(im.convert('RGB')).astype(np.float32)
+    if FILA_IMG.get(n) == 'CAP' and t < 0.35:
+        img = img + (255 - img) * (1 - t / 0.35) ** 2
     if n in IMPACTO and t < 0.5:
         k_ = 1 - t / 0.5; img = img + 200 * k_ ** 2
         dx = int(18 * k_ * math.sin(t * 90)); img = np.roll(img, dx, axis=1)
@@ -1561,6 +1569,11 @@ def componer_audio(total, F):
                 x = x[-s0:]; s0 = 0
             e = min(n, s0 + len(x)); a[s0:e] += x[:e - s0]
     mus = musica(total, F)
+    for f in F:                                   # biblia: 1,5 s de silencio antes del choque (la voz sigue)
+        if f['voz'].startswith('Un segundo después choca'):
+            i1 = int(f['t'] * SR); i0 = max(0, i1 - int(1.5 * SR)); rampa = np.linspace(1, 0, min(int(0.15 * SR), i1 - i0))
+            a[i0:i0 + len(rampa)] *= rampa; mus[i0:i0 + len(rampa)] *= rampa
+            a[i0 + len(rampa):i1] = 0; mus[i0 + len(rampa):i1] = 0
     if PL.USAR_VOZ:
         # locución: cada fila con voz coloca su tramo del bloque en su segundo; nivel común por bloque
         voz = np.zeros(n); cache = {}

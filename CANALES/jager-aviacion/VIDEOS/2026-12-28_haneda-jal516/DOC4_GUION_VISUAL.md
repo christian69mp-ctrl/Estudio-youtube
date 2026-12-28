@@ -99,7 +99,7 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 ## CAPÍTULO 1 · DOS AVIONES, UNA NOCHE · M2 (0:47)
 | # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
 |---|---|---|---|---|---|---|---|---|
-| 11 | 0:47 | 3.4 | — | CAP | 1 · DOS AVIONES, UNA NOCHE | tipografía que se escribe + stinger del logo | fundido-negro | whoosh_aspiracion_01 (+0.0 s, -6 dB) + impacto_tambor_01 (+0.7 s, -3 dB) |
+| 11 | 0:47 | 3.4 | — | CAP | 1 · DOS AVIONES, UNA NOCHE | tipografía que se escribe + stinger del logo | whiteout | whoosh_aspiracion_01 (+0.0 s, -6 dB) + impacto_tambor_01 (+0.7 s, -3 dB) |
 | 12 | 0:50 | 8.0 | Dos de enero de 2024. Aeropuerto de Haneda, Tokio. Son casi las seis de la tarde y ya es de noche. | APT | 17:44 | deriva lenta, reloj integrado | corte | seco |
 | 13 | 0:58 | 5.6 | El día anterior, un terremoto ha sacudido la península de Noto, en la costa oeste de Japón. | TXT | TERREMOTO DE NOTO · 1 ENE | tarjeta: «TERREMOTO DE NOTO · 1 ENE», a unos 300 km de Tokio | corte | braam_cine_02 (+0.1 s, -10 dB) |
 | 14 | 1:04 | 8.2 | En una plataforma de Haneda espera un avión pequeño de la Guardia Costera japonesa, un turbohélice Dash 8. Seis tripulantes. | J_LUZ | DASH 8 · 6 A BORDO | cámara recorre el esquema del DHC-8 de la JTSB | corte | seco |
@@ -114,7 +114,7 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 ## CAPÍTULO 2 · UNA FRASE POR RADIO · M3 (1:52)
 | # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
 |---|---|---|---|---|---|---|---|---|
-| 22 | 1:52 | 3.4 | — | CAP | 2 · UNA FRASE POR RADIO | tipografía + stinger del logo | fundido-negro | whoosh_grave_01 (+0.0 s, -6 dB) + impacto_tambor_02 (+0.7 s, -3 dB) |
+| 22 | 1:52 | 3.4 | — | CAP | 2 · UNA FRASE POR RADIO | tipografía + stinger del logo | whiteout | whoosh_grave_01 (+0.0 s, -6 dB) + impacto_tambor_02 (+0.7 s, -3 dB) |
 | 23 | 1:56 | 7.8 | A las cinco, cuarenta y cuatro y cincuenta y seis segundos, la torre autoriza al Airbus a aterrizar en la pista treinta y cuatro derecha. | LINEA | 17:44:56 · CLEARED TO LAND | primera marca de la línea de tiempo | corte | digital_radio_02 (+0.3 s, -10 dB) |
 | 24 | 2:04 | 4.3 | Catorce segundos después, el Dash 8 llama por primera vez a la torre. | TOKT | 17:45:10 | deriva; hora integrada | corte | digital_bip_03 (+0.5 s, -12 dB) |
 | 25 | 2:08 | 5.6 | Y a las cinco, cuarenta y cinco y catorce segundos, la torre le contesta: | J_TORRE | 17:45:14 | dolly-in a la vista nocturna desde la torre | corte | seco |
@@ -153,7 +153,7 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 |---|---|---|---|---|---|---|---|---|
 | 55 | 5:11 | 2.0 | El Airbus toca la pista. | NEGRO | ≈ 17:47:26 | negro con la hora en blanco | corte | seco |
 | 56 | 5:13 | 5.7 | Un segundo después choca con el Dash 8, a unos doscientos veinte kilómetros por hora. | FUEGO2 | ≈ 220 KM/H | destello blanco → fuego; temblor de cámara | corte | impacto_distorsion_02 (+0.4 s, -2 dB) + braam_cine_05 (+0.6 s, -6 dB) |
-| 57 | 5:19 | 5.4 | En la cabina del Airbus, los pilotos solo vieron aparecer de golpe, delante, un avión pequeño. | CV | «DE GOLPE, DELANTE» | cita traducida del borrador | corte | seco |
+| 57 | 5:19 | 5.5 | En la cabina del Airbus, los pilotos solo vieron aparecer de golpe, delante, un avión pequeño. | CV | «DE GOLPE, DELANTE» | cita traducida del borrador | corte | seco |
 | 58 | 5:24 | 7.8 | En el Dash 8 mueren cinco de los seis tripulantes. El comandante sale por la escotilla superior, con quemaduras graves. | MAPA3 | 5 † · 1 HERIDO GRAVE | cámara sobre la vista aérea oficial, punto del choque | corte | seco |
 | 59 | 5:32 | 3.5 | El Airbus sigue rodando, envuelto en llamas. | MAPA3 | ≈ 1.740 m | trayectoria del A350 dibujada sobre la figura | continuo | whoosh_grave_02 (+0.2 s, -8 dB) |
 | 60 | 5:35 | 2.7 | Se sale de la pista y se para en la hierba. | MAPA3 | ≈ 1.740 m | trayectoria del A350 dibujada sobre la figura | continuo | seco |
@@ -164,7 +164,7 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 ## CAPÍTULO 4 · DIEZ MINUTOS · M4 (5:55)
 | # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
 |---|---|---|---|---|---|---|---|---|
-| 64 | 5:55 | 3.4 | — | CAP | 4 · DIEZ MINUTOS | tipografía + stinger del logo | fundido-negro | whoosh_succion_reverse_01 (+0.0 s, -6 dB) + impacto_tambor_04 (+0.7 s, -3 dB) |
+| 64 | 5:55 | 3.4 | — | CAP | 4 · DIEZ MINUTOS | tipografía + stinger del logo | whiteout | whoosh_succion_reverse_01 (+0.0 s, -6 dB) + impacto_tambor_04 (+0.7 s, -3 dB) |
 | 65 | 5:58 | 2.9 | Cero minutos. El avión se ha parado. | PL0 | 00:00 | el plano entra con los 379 puntos quietos | corte | seco |
 | 66 | 6:01 | 2.0 | En la cabina de pilotos no hay luz. | CKN | — | imagen a casi negro; solo un haz de linterna | corte | digital_glitch_06 (+0.4 s, -10 dB) |
 | 67 | 6:03 | 4.6 | El comandante tiene que leer la lista de emergencia en papel, con una linterna. | CK | LISTA EN PAPEL | haz de linterna sobre los mandos | corte | foley_papel_hoja_04 (+0.6 s, -9 dB) |
@@ -210,7 +210,7 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 ## CAPÍTULO 5 · FUERA · M5 (9:32)
 | # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
 |---|---|---|---|---|---|---|---|---|
-| 106 | 9:32 | 3.4 | — | CAP | 5 · FUERA | tipografía + stinger del logo | fundido-negro | whoosh_aspiracion_03 (+0.0 s, -6 dB) + impacto_tambor_05 (+0.7 s, -3 dB) |
+| 106 | 9:32 | 3.4 | — | CAP | 5 · FUERA | tipografía + stinger del logo | whiteout | whoosh_aspiracion_03 (+0.0 s, -6 dB) + impacto_tambor_05 (+0.7 s, -3 dB) |
 | 107 | 9:36 | 4.3 | Unos cincuenta minutos después de pararse, la cola se rompe. | FUEGO2 | ≈ 18:38 · LA COLA SE ROMPE | fuego intenso; rótulo con la hora | corte | ambiente_tormenta_02 (+0.0 s, -12 dB) |
 | 108 | 9:40 | 8.6 | Fuera, el problema es otro: saber quién ha salido. El punto de reunión no se fija hasta unos treinta y cinco minutos después del choque. | MAPA4 | +35 MIN | rutas de la figura oficial hasta el spot 505 | corte | seco |
 | 109 | 9:48 | 9.8 | Un grupo de dieciocho personas que había salido por la puerta de atrás se queda aislado detrás del avión. Lo guían dos empleados de la aerolínea que viajaban como pasajeros. | MAPA4 | 18 | el grupo de atrás se marca | continuo | seco |
@@ -219,10 +219,10 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 ## CAPÍTULO 6 · LO QUE FALTA · M6 (10:09)
 | # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
 |---|---|---|---|---|---|---|---|---|
-| 111 | 10:09 | 8.7 | Lo que he contado sale de un borrador. La comisión japonesa no busca culpables: su trabajo es entender qué pasó para que no se repita. | J_PORT | «NO ES PARA BUSCAR RESPONSABLES» | marcador sobre la frase del prólogo | fundido-negro | foley_papel_hoja_05 (+0.2 s, -9 dB) |
+| 111 | 10:09 | 8.7 | Lo que he contado sale de un borrador. La comisión japonesa no busca culpables: su trabajo es entender qué pasó para que no se repita. | J_PORT | «NO ES PARA BUSCAR RESPONSABLES» | marcador sobre la frase del prólogo | whiteout | foley_papel_hoja_05 (+0.2 s, -9 dB) |
 | 112 | 10:17 | 8.1 | Este borrador recoge los hechos. El análisis y las causas llegarán en el informe final, después de una audiencia pública el veinte de enero. | J_PORT | AUDIENCIA · 20/01/2027 | sigue sobre el prólogo oficial; rótulo de la audiencia | continuo | seco |
 | 113 | 10:26 | 8.9 | Pero hay algo que ya ha cambiado. En abril de 2026, la comisión avisó a la autoridad de aviación de que esos megáfonos no tenían alcance suficiente. | J_MEGA | 17/04/2026 | cámara sobre la figura del alcance | corte | seco |
-| 114 | 10:34 | 7.9 | Ese mismo día, la autoridad pidió a las aerolíneas megáfonos más potentes y otras formas de comunicarse dentro del avión. | AIS | MEGÁFONOS MÁS POTENTES | pasillo de cabina, deriva lenta; rótulo | corte | impacto_seco_03 (+0.4 s, -10 dB) |
+| 114 | 10:35 | 7.9 | Ese mismo día, la autoridad pidió a las aerolíneas megáfonos más potentes y otras formas de comunicarse dentro del avión. | AIS | MEGÁFONOS MÁS POTENTES | pasillo de cabina, deriva lenta; rótulo | corte | impacto_seco_03 (+0.4 s, -10 dB) |
 
 ## CIERRE · M6 (10:42)
 | # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
@@ -230,7 +230,7 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 | 115 | 10:42 | 8.4 | Ocho puertas. Tres abiertas. Una de ellas, abierta porque una tripulante decidió por su cuenta que ya se podía. | PL6 | 8 · 3 · 1 | eco del plano del gancho; L4 brilla | match | seco |
 | 116 | 10:51 | 5.9 | Y trescientas setenta y nueve personas que salieron sin poder escuchar a nadie. | PL7 | 379 | cabina vacía; los puntos ya fuera | corte | drone_tenso_08 (+0.0 s, -14 dB) |
 | 117 | 10:57 | 7.6 | ¿Y tú? ¿Habrías esperado a la orden de evacuar o habrías ido directo a la puerta? Te leo en los comentarios. | PAX2 | ¿ESPERAR O IR A LA PUERTA? | texto con subrayado | corte | seco |
-| 118 | 11:04 | 8.3 | Si quieres ver otra noche en la que la información no llegó a quien la necesitaba, te dejo aquí otra historia del canal. | APT | — | deriva lenta | fundido-negro | riser_shepard_01 (+0.0 s, -14 dB) |
+| 118 | 11:04 | 8.3 | Si quieres ver otra noche en la que la información no llegó a quien la necesitaba, te dejo aquí otra historia del canal. | APT | — | deriva lenta | whiteout | riser_shepard_01 (+0.0 s, -14 dB) |
 | 119 | 11:13 | 20.0 | — | FIN | CRÉDITOS | pantalla final 20 s con logo animado y créditos de 3-5 s | corte | seco |
 
 ## Recuento de control
