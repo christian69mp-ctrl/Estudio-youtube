@@ -682,3 +682,8 @@
 - **Qué:** Christian: «Usa todo lo que te haga falta… No te preocupes por los límites y créditos. Tú haz un trabajo increíble, épico y profesional.» Preguntado si eso incluía los créditos de ElevenLabs para las voces, respondió: **«No, solo Claude»**.
 - **Aplicación:** uso intensivo de Claude (agentes expertos en paralelo, investigación profunda, más iteraciones). ElevenLabs, vidIQ y Gemini siguen sin usarse; las voces esperan a su OK en cada chat.
 - **Sustituye a:** confirma D-080.
+
+## D-ESTUDIO-082 · 28/12/2026 · Panel de audiencia grande con umbral del 90 %
+- **Qué (Christian):** «Simúlalo con mucha más audiencia. Y debe dar más del 90 % de resultados, si no, no pasa.»
+- **Aplicación:** cada vídeo se prueba con un panel simulado de ≥ 100 perfiles (segmentado). Solo pasa si clic, permanencia a los 30 s y permanencia al minuto superan el 90 % en su público objetivo. Es una simulación [HIPÓTESIS], no un dato de YouTube: complementa, no sustituye, las métricas reales.
+- **También (Christian):** apoyarse en Gemini (API del entorno) para investigar títulos y miniaturas virales en YouTube. Estado a las 21:10: la búsqueda con Google da 429 (sin cuota en la clave gratuita); se prueba el análisis de vídeos de YouTube por URL.
