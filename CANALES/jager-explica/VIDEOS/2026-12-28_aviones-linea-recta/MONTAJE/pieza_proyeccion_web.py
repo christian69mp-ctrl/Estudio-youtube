@@ -44,11 +44,11 @@ d.rounded_rectangle((pant[0], pant[1], pant[0] + L, pant[1] + L), 40 * S, outlin
 
 # marcas del corte a ±85°
 for lat, et in ((LATMAX, '85° N'), (-LATMAX, '85° S')):
-    _, y = px(0, lat); y = pant[1] + y + (-6 if lat > 0 else 6) * S
+    _, y = px(0, lat); y = pant[1] + y                                   # exactamente en el borde: aquí se corta
     d.line([(pant[0] + L + 10 * S, y), (pant[0] + L + 70 * S, y)], fill=AMA, width=6 * S)
 fondo = fondo.resize((W, H), Image.LANCZOS); d = ImageDraw.Draw(fondo)
 x_r = (pant[0] + L) / S + 80
-txt(d, '85° N', (x_r, pant[1] / S - 4), 48, AMA, 'lm'); txt(d, '85° S', (x_r, (pant[1] + L) / S + 4), 48, AMA, 'lm')
+txt(d, '85° N', (x_r, pant[1] / S), 48, AMA, 'lm'); txt(d, '85° S', (x_r, (pant[1] + L) / S), 48, AMA, 'lm')
 txt(d, 'PROYECCIÓN WEB', (1170, 330), 76, AMA); txt(d, 'la que usan las', (1174, 440), 56, (255, 255, 255)); txt(d, 'apps de mapas', (1174, 510), 56, (255, 255, 255))
 txt(d, 'El mundo, en un cuadrado', (1174, 640), 42, (255, 255, 255)); txt(d, 'Los polos, fuera', (1174, 698), 42, (255, 255, 255))
 fondo.save(sys.argv[2]); print('ok', sys.argv[2], f'corte a ±{LATMAX:.4f}°')
