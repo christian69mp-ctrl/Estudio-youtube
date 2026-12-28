@@ -290,7 +290,7 @@ def frame(t):
     if op.get('etq'):
         s, tr, x, y = op['etq']
         if tr <= tt <= tr + 2.0: chip(d, s, int(W * x) - 200, int(H * y), 72, ROJO, BL)
-    if op.get('fuente'): d.text((72, 190), 'Fuente: ' + op['fuente'], font=FB(30), fill=(255, 255, 255, 235), stroke_width=4, stroke_fill=NEG)
+    if op.get('fuente'): d.text((72, H - 70), 'Fuente: ' + op['fuente'], font=FB(30), fill=(255, 255, 255, 235), stroke_width=4, stroke_fill=NEG)
     if op.get('rec'): d.text((40, H - 60), 'RECREACIÓN', font=FB(30), fill=(255, 255, 255, 200), stroke_width=3, stroke_fill=NEG)
     if op.get('exag'):
         chip(d, 'EXAGERADO', 70, 70, 72, ROJO, BL); d.text((80, H - 200), 'Real: 6.378 km al ecuador · 6.357 km al polo', font=FB(48), fill=BL, stroke_width=5, stroke_fill=NEG)
