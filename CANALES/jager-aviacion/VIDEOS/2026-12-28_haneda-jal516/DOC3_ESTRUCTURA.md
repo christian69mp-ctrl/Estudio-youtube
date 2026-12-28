@@ -1,5 +1,5 @@
 # Doc 3 · Estructura (fase 2, borrador) — Haneda JAL 516
-Canal: Jager Aviación | Proyecto: Haneda JAL 516 | Fase: 2 · estructura (en paralelo a la fase 1, con OK de Operaciones del 28/12) | Estado: **borrador**. Las cifras con ⟨…⟩ esperan la página del PDF; las del resumen oficial de 4 págs. ya llevan cita.
+Canal: Jager Aviación | Proyecto: Haneda JAL 516 | Fase: 2 · estructura (en paralelo a la fase 1, con OK de Operaciones del 28/12) | Estado: **aprobada en principio por Operaciones (28/12)**. Datos según `HECHOS_JTSB.md`: parado en pista 17:46:46, choque 17:47:27, A350 parado 17:48:14, L1 17:51:30 (+3:16), L4 17:55:45, último en salir (el comandante) 17:58:30 (~10 min).
 
 ## Promesa (una sola)
 **Cómo salieron vivas 379 personas de un avión en llamas en unos 10 minutos con solo 3 de sus 8 puertas, segundo a segundo, según el borrador del informe oficial publicado el 17/12/2026.**

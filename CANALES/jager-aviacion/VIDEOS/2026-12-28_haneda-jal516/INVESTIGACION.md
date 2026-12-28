@@ -1,5 +1,5 @@
 # Investigación (fase 1) — Haneda, JAL 516 / JA722A, 02/01/2024
-Canal: Jager Aviación | Proyecto: Haneda JAL 516 | Fase: 1 · investigación | Estado: **en investigación**: v2 del 28/12, con los PDF de la JTSB en `JTSB/` (Operaciones).
+Canal: Jager Aviación | Proyecto: Haneda JAL 516 | Fase: 1 · investigación | Estado: **fase 1 CERRADA (28/12)**. Los hechos que valen, con página del PDF, están en **`HECHOS_JTSB.md`**; son los que mandan. Las tablas de abajo (prensa, [HECHO-P]) quedan solo como historial: donde no coincidan, vale HECHOS_JTSB. Comprobado por mí sobre el texto del PDF: «JAL516どうなってますか» (p. 108), 17:46:13, 17:46:46, 17:47:27, 17:51:30, 17:55:45, 17:58:30 y 3分16秒.
 
 > Cómo leer esto: **[HECHO-P]** = dato de prensa o de agregadores, coincidente en varias fuentes, que **hay que confirmar con los PDF de la JTSB** antes de que vaya a la voz. **[HECHO]** = confirmado en un documento primario. Ahora mismo no hay ningún [HECHO]: desde este entorno no llego a jtsb.mlit.go.jp (el proxy da 403) y la navegación directa a otras webs está bloqueada. Todo sale de resúmenes del buscador.
 
