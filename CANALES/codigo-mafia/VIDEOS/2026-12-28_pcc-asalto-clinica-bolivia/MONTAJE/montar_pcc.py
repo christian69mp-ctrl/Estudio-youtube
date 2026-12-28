@@ -29,6 +29,10 @@ VOZ_FIN = R3[-1]['t'] + R3[-1]['d'] + 0.9
 FINAL_DUR = 12.0
 
 # ------------------------------------------------------------------ material
+AP_ALC = {'100344', '8851', '143683', '142506', '142527', '356489', '20837', '126336', '28237', '397781', '20466', '49346', '12411', '218979', '202987',
+          '187666', '203363', '7315', '169445', '133501', '174007', '187588', '3816', '216314', '380829', '385123', '129250', '360536', '360823', '23544', '32052'}
+
+
 @functools.lru_cache(maxsize=1)
 def pools():
     p = {}
@@ -37,6 +41,7 @@ def pools():
         if not (f.endswith('.mp4') or f.endswith('.jpg')) or f.startswith('_tmp') or EXCL.get(f) == 'todo': continue
         base, ident = f.rsplit('.', 1)[0].rsplit('_', 1)
         if f.startswith('TACTICO_A'): continue                        # sombras de Alcasec: no encajan
+        if ident.startswith('A') and ident[1:] not in AP_ALC: continue          # de Alcasec, solo los que se usaron en la v15 (revisados)
         if not (ident.startswith('A') or ident.startswith('FC') or f.rsplit('.', 1)[0] in ap): continue   # lista blanca
         if os.path.getsize(os.path.realpath(os.path.join(CL, f))) < 50000: continue
         p.setdefault(base, []).append(f)

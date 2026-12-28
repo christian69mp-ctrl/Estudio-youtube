@@ -304,30 +304,30 @@ def mapa(u, vista0, vista1=None, pins=(), rutas=(), etiquetas=(), titulo=None, o
 
 
 # ------------------------------------------------------------------ red ADE-PCC-Marset (tablero que se construye)
-NODOS = {'CLÍNICA': (380, 300, 'SANTA CRUZ · 07/12'), 'ENGRI': (960, 250, 'ACUSADO · «PABLO ESCOBAR DE GOIÁS»'),
-         'ADE': (960, 560, 'AMIGOS DO ESTADO'), 'PCC': (1540, 560, 'PRIMEIRO COMANDO DA CAPITAL'), 'MARSET': (380, 790, 'RED DE SEBASTIÁN MARSET'),
-         '¿PARA QUIÉN?': (960, 560, 'PISTA ABIERTA')}
+NODOS = {'CLÍNICA': (370, 300, 'SANTA CRUZ · 07/12'), 'ENGRI': (960, 250, 'ACUSADO · «PABLO ESCOBAR DE GOIÁS»'),
+         'ADE': (960, 610, 'AMIGOS DO ESTADO'), 'PCC': (1550, 610, 'PRIMEIRO COMANDO DA CAPITAL'), 'MARSET': (370, 760, 'RED DE SEBASTIÁN MARSET'),
+         '¿PARA QUIÉN?': (960, 610, 'PISTA ABIERTA')}
 ARISTAS = {('CLÍNICA', 'ENGRI'): 'OBJETIVO', ('ENGRI', 'ADE'): 'LÍDER (MP DE GOIÁS)', ('ADE', 'PCC'): 'ALIADA', ('ADE', 'MARSET'): 'SEGURIDAD DE CARGAS',
            ('ENGRI', '¿PARA QUIÉN?'): '?'}
 
 
 def _ficha(img, cx, cy, titulo, sub, col_borde=BL, foco=False, tapada=False, alpha=1.0):
-    w_, h_ = 420, 170
+    w_, h_ = 540, 210
     ov = Image.new('RGBA', img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     d.rectangle((cx - w_ // 2 + 10, cy - h_ // 2 + 12, cx + w_ // 2 + 10, cy + h_ // 2 + 12), fill=(0, 0, 0, int(140 * alpha)))
     d.rectangle((cx - w_ // 2, cy - h_ // 2, cx + w_ // 2, cy + h_ // 2), fill=(232, 226, 210, int(255 * alpha)), outline=(AM if foco else (60, 55, 45)) + (int(255 * alpha),), width=6 if foco else 2)
-    d.rectangle((cx - w_ // 2 + 14, cy - h_ // 2 + 14, cx - w_ // 2 + 124, cy + h_ // 2 - 14), fill=(40, 40, 44, int(255 * alpha)))
-    _silueta(d, cx - w_ // 2 + 69, cy + 18, 40, (85, 85, 90), int(255 * alpha))
+    d.rectangle((cx - w_ // 2 + 16, cy - h_ // 2 + 16, cx - w_ // 2 + 156, cy + h_ // 2 - 16), fill=(40, 40, 44, int(255 * alpha)))
+    _silueta(d, cx - w_ // 2 + 86, cy + 22, 52, (85, 85, 90), int(255 * alpha))
     img.paste(ov, (0, 0), ov); dd = ImageDraw.Draw(img)
     if tapada:
-        dd.rectangle((cx - w_ // 2 + 140, cy - 40, cx + w_ // 2 - 16, cy + 40), fill=(20, 20, 20)); dd.text((cx + 70, cy), '?', font=font(FA, 70), fill=AM, anchor='mm')
+        dd.rectangle((cx - w_ // 2 + 172, cy - 50, cx + w_ // 2 - 18, cy + 50), fill=(20, 20, 20)); dd.text((cx + 80, cy), '?', font=font(FA, 90), fill=AM, anchor='mm')
     else:
-        dd.text((cx - w_ // 2 + 142, cy - 54), titulo, font=font(FA, 46), fill=(20, 20, 20))
-        f = font(FI, 20); words = sub.split(); l1, l2 = '', ''
+        dd.text((cx - w_ // 2 + 176, cy - 74), titulo, font=font(FA, 60), fill=(20, 20, 20))
+        f = font(FI, 26); words = sub.split(); l1, l2 = '', ''
         for w2 in words:
-            if ancho(l1 + ' ' + w2, f) < 250 and not l2: l1 = (l1 + ' ' + w2).strip()
+            if ancho(l1 + ' ' + w2, f) < 330 and not l2: l1 = (l1 + ' ' + w2).strip()
             else: l2 = (l2 + ' ' + w2).strip()
-        dd.text((cx - w_ // 2 + 142, cy + 6), l1, font=f, fill=(70, 60, 50)); dd.text((cx - w_ // 2 + 142, cy + 32), l2, font=f, fill=(70, 60, 50))
+        dd.text((cx - w_ // 2 + 176, cy + 6), l1, font=f, fill=(70, 60, 50)); dd.text((cx - w_ // 2 + 176, cy + 40), l2, font=f, fill=(70, 60, 50))
     dd.ellipse((cx - 10, cy - h_ // 2 - 14, cx + 10, cy - h_ // 2 + 6), fill=ROJO)
     return img
 
@@ -336,7 +336,7 @@ def red(u, visibles, aristas, foco=(), corte=None, tapada=(), titulo=None, nueva
     """Tablero de corcho oscuro: fichas visibles + hilos rojos. nueva = nodo que entra en este plano (animado);
     corte = arista que se corta (animación)."""
     img = fondo_expediente().copy()
-    d = ImageDraw.Draw(img)
+    d = ImageDraw.Draw(img); etiquetas_ = []
     for (a, b) in aristas:
         if a not in visibles or b not in visibles: continue
         pa, pb = NODOS[a][:2], NODOS[b][:2]
@@ -348,14 +348,15 @@ def red(u, visibles, aristas, foco=(), corte=None, tapada=(), titulo=None, nueva
             continue
         e = (pa[0] + (pb[0] - pa[0]) * t, pa[1] + (pb[1] - pa[1]) * t)
         d.line([pa, e], fill=(190, 25, 25), width=5)
-        lab = ARISTAS.get((a, b))
-        if lab and t >= 1:
-            m = ((pa[0] + pb[0]) / 2, (pa[1] + pb[1]) / 2); fw = ancho(lab, font(FI, 24))
-            d.rectangle((m[0] - fw / 2 - 10, m[1] - 18, m[0] + fw / 2 + 10, m[1] + 18), fill=(15, 15, 15)); d.text(m, lab, font=font(FI, 24), fill=AM, anchor='mm')
+        if t >= 1 and ARISTAS.get((a, b)): etiquetas_.append((pa, pb, ARISTAS[(a, b)]))
     for n in visibles:
         x, y, sub = NODOS[n]; al = 1.0 if n != nueva else ease(seg(u, 0.0, 0.3))
         dy = 0 if n != nueva else int((1 - al) * -60)
         _ficha(img, x, y + dy, n, sub, foco=(n in foco), tapada=(n in tapada), alpha=al)
+    d = ImageDraw.Draw(img)
+    for pa, pb, lab in etiquetas_:
+        m = ((pa[0] + pb[0]) / 2, (pa[1] + pb[1]) / 2); fw = ancho(lab, font(FI, 26))
+        d.rectangle((m[0] - fw / 2 - 12, m[1] - 20, m[0] + fw / 2 + 12, m[1] + 20), fill=(15, 15, 15), outline=AM, width=2); d.text(m, lab, font=font(FI, 26), fill=AM, anchor='mm')
     if titulo: txt_sombra(img, (W // 2, 40), titulo, font(FA, 64), AM, 6, 'ma')
     return img
 
