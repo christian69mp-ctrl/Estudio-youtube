@@ -52,7 +52,7 @@ PLANOS = {
  ix('No se ha perdido'): (('3d', 'despliegue', 0, 4), dict()),
  ix('El que se equivoca'): (('3d', 'despliegue', 4, 10), dict(rot='TU MAPA', g=1)),
  ix('Su «recta»'): (('3d', 'regla', 0, 8), dict(cont=(0, 1801, '+{} km'), g=1)),
- ix('Y ese mapa, el de tu'): (('seq', [('img', P('proyeccion_web.png'), 'in'), ('mp4', P('tamano_real_groenlandia.mp4'), 0, 2.5)]), dict()),
+ ix('Y ese mapa, el de tu'): (('seq', [('mp4', C('movil_manos'), 2, 15), ('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5)]), dict()),
  ix('Al final sabrás'): (('3d', 'rutas', 0, 6), dict(rot='DESDE ESPAÑA')),
  ix('Sale hacia el noreste'): (('seq', [('3d', 'viaje', 0, 5), ('nasa', 'escandinavia_aurora', 'in')]), dict(rot='5 km de Estocolmo', cap=(1, 'De Madrid a Tokio'))),
  ix('Si vives allí'): (('nasa', 'escandinavia_iss', 'izq'), dict()),
@@ -60,7 +60,7 @@ PLANOS = {
  ix('Y sí: vas camino'): (('mp4', C('ala_atardecer'), 4, 30), dict()),
  ix('Desde ahí, la línea'): (('seq', [('3d', 'viaje', 10, 14), ('mp4', C('tokio_skyline'), 18, 30)]), dict()),
  ix('En total, 10.794'): (('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.3, 1.0, 1.5)), dict(cont=(0, 10794, '{} km'))),
- ix('Ahora haz lo que'): (('seq', [('mp4', C('mapa_asia'), 2, 22), ('3d', 'regla', 0, 8)]), dict()),
+ ix('Ahora haz lo que'): (('seq', [('mp4', C('mapa_asia'), 2, 22), ('3d', 'regla', 0, 8)], [1, 3]), dict()),
  ix('Pero mide 12.595'): (('3d', 'despliegue', 9.5, 10), dict(cont=(10794, 12595, '{} km'), g=1)),
  ix('Ojo: esto es geometría'): (('3d', 'despliegue', 0, 2), dict(rot='GEOMETRÍA')),
  ix('Los vuelos reales'): (('mp4', C('despegue_atardecer'), 4, 41), dict()),
@@ -133,8 +133,8 @@ PLANOS = {
  ix('Con la Tierra pasa'): (('3d', 'naranja', 5.5, 9), dict()),
  ix('Cada mapa elige'): (('img', P('proyeccion_mercator.png'), 'in'), dict()),
  ix('Mercator conserva'): (('img', P('proyeccion_mercator.png'), 'in2'), dict(rot='SACRIFICA: TAMAÑOS')),
- ix('Hay mapas que conservan'): (('img', P('proyeccion_peters.png'), 'in'), dict(rot='SACRIFICA: FORMAS')),
- ix('El más famoso lo presentó'): (('img', P('proyeccion_peters.png'), 'izq'), dict(rot='PETERS · 1967')),
+ ix('Hay mapas que conservan'): (('3d', 'peters', 0, 8), dict(rot='SACRIFICA: FORMAS')),
+ ix('El más famoso lo presentó'): (('3d', 'peters', 8, 8), dict(rot='PETERS · 1967')),
  ix('Pero era casi igual'): (('img', P('proyeccion_peters.png'), 'out'), dict(rot='1855 · 1910')),
  ix('En él, África'): (('img', P('proyeccion_peters.png'), 'in2'), dict(rot='TAMAÑO REAL')),
  ix('Pero los continentes'): (('img', P('proyeccion_peters.png'), 'sube'), dict(rot='COMO CHICLE')),
@@ -231,8 +231,12 @@ VID_ = Video()
 def visual(v, tt, dur):
     """tt: segundos desde el inicio del plano; dur: duración del plano."""
     u = tt / max(dur, 1e-3)
-    if v[0] == 'seq':
-        n = len(v[1]); k = min(n - 1, int(u * n)); d = dur / n; return visual(v[1][k], tt - k * d, d)
+    if v[0] == 'seq':                                                 # ('seq', [v…], [pesos]) opcional: reparto desigual
+        pes = v[2] if len(v) > 2 else [1] * len(v[1]); tot = sum(pes); acc = 0.0
+        for k, (vk, pk) in enumerate(zip(v[1], pes)):
+            dk = dur * pk / tot
+            if tt < acc + dk or k == len(v[1]) - 1: return visual(vk, tt - acc, dk)
+            acc += dk
     if v[0] == 'img': return kb(v[1], u, v[2])
     if v[0] == 'nasa': return nasa(v[1], u, v[2])
     if v[0] in ('3d', 'mp4'):
@@ -262,7 +266,11 @@ def logo(im, kk, esc, cx, cy, alfa=1.0):
 ANIMATICA = False
 def vv_actual(v, tt, dur):
     if v[0] != 'seq': return v
-    n = len(v[1]); return v[1][min(n - 1, int(tt / max(dur, 1e-3) * n))]
+    pes = v[2] if len(v) > 2 else [1] * len(v[1]); tot = sum(pes); acc = 0.0
+    for vk, pk in zip(v[1], pes):
+        acc += dur * pk / tot
+        if tt < acc: return vk
+    return v[1][-1]
 def frame(t):
     # pantalla final
     if t >= TOTAL - 18:

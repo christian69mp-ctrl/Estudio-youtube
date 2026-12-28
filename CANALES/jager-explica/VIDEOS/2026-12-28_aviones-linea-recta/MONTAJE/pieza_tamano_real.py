@@ -88,7 +88,7 @@ for i in range(n):
     rot_txt(dd, f'{am / 1e6:,.1f} M km²'.replace('.', ','), (W * S - 60 * S, 130 * S), 96, (255, 212, 0), 'ra')
     if t > T_QUIETO + T_MOV:
         k = min(1, (t - T_QUIETO - T_MOV) / 0.4)
-        rot_txt(dd, f'Real: {A_REAL / 1e6:,.1f} M km²'.replace('.', ','), (W * S - 60 * S, 250 * S), int(60 * (0.6 + 0.4 * k)), (255, 255, 255), 'ra')
+        rot_txt(dd, f'Real: {A_REAL / 1e6:,.2f} M km²'.replace('.', ','), (W * S - 60 * S, 250 * S), int(60 * (0.6 + 0.4 * k)), (255, 255, 255), 'ra')
     pr.stdin.write(im.convert('RGB').resize((W, H), Image.LANCZOS).tobytes())
 pr.stdin.close(); pr.wait()
 print(f'ok · área en el mapa al inicio {A_INI / 1e6:.2f} M km² · real {A_REAL / 1e6:.2f} M km² · África real {A_AFR / 1e6:.1f} M km² · final {am / 1e6:.2f}')
