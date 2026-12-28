@@ -28,7 +28,7 @@ def linea():
     for clave, b in TG.items():
         if any(m['tipo'] == 'C' for m in b['marcas']):
             c = [m for m in b['marcas'] if m['tipo'] == 'C'][0]['valor']
-            out.append([t, t + 2.0, ('CARTELA', c), None]); t += 2.0
+            out.append([t, t + 1.0, ('CARTELA', c), None]); t += 1.0
         fr = b['frases']
         for i, f in enumerate(fr):
             ini = t + (f['ini'] if i else 0.0); fin = t + (fr[i + 1]['ini'] if i + 1 < len(fr) else b['dur'])
@@ -77,6 +77,7 @@ def _rotulo(im, txt, u=9.0):
     return im
 
 def _lamina(txt, detalle, u, D, seed):
+    _ES_LAMINA[0] = True
     def f(img, u, D, p):
         L, d = S.capa(); A._fondo(L)
         lines = S._partir(txt or '', F(S.GAR, 92), W - 400) if txt else []
@@ -92,9 +93,34 @@ ANIMS = [('árbol', 'arbol_y'), ('arbol_y', 'arbol_y'), ('línea paterna', 'arbo
          ('mezcla de perfiles', 'mezcla'), ('anim jersey', 'jersey'), ('círculo lacre en la zona', 'jersey'), ('hisopo', 'jersey')]
 
 _U=[0.0]
-def _rotulo_(im, txt): return _rotulo(im, txt, _U[0])
+_SIN_ROT = [False]
+def _rotulo_(im, txt): return im if _SIN_ROT[0] else _rotulo(im, txt, _U[0])
 
+BROLL = ['px349087', 'px4371', 'px87146', 'px73328', 'px216230', 'px1335', 'px262189', 'px138498', 'px1334', 'px204243', 'px50826', 'px19179']   # solo planos neutros: nunca un lugar que se pueda confundir con el del caso
+_ES_LAMINA = [False]
+def _broll(idx, u, D, tx, k):
+    cid = BROLL[idx % len(BROLL)]; fr = _clip_frames(cid)
+    base = Image.open(fr[min(len(fr) - 1, int(k * (len(fr) - 1)))]) if fr else _placa('FALTA CLIP', cid)
+    return _rotulo(_sepia(_empuje(base, k)), tx, 9.0)
+def _macro(im, seg):
+    z = 1.22; w, h = int(W / z), int(H / z); xs = [0.35, 0.65, 0.5, 0.3][seg % 4]; ys = [0.4, 0.55, 0.35, 0.6][seg % 4]
+    x0, y0 = int((W - w) * xs), int((H - h) * ys); return im.crop((x0, y0, x0 + w, y0 + h)).resize((W, H), Image.BILINEAR)
 def plano(fila, frase, u, D, idx):
+    _ES_LAMINA[0] = False
+    im = plano0(fila, frase, u, D, idx)
+    if fila[0] == 'CARTELA': return im
+    tp, img, tx = fila[0], fila[1], fila[2]
+    if (_ES_LAMINA[0] or tp == 'NEGRO') and u > 1.5:           # lámina de solo texto: ≤1,5 s, luego rótulo sobre imagen real
+        return _broll(idx, u, D, tx or (frase or '')[:38].upper(), u / max(D, 0.1))
+    seg = int(u // 3.0)
+    if D > 3.2 and seg % 2 == 1:                                 # cambio visual cada ≤3 s: plano detalle (macro) de lo mismo, con el rótulo intacto
+        _SIN_ROT[0] = True
+        try: base = plano0(fila, frase, u, D, idx)
+        finally: _SIN_ROT[0] = False
+        return _rotulo(_macro(base, seg), tx, u) if tp in ('BANCO', 'CC', 'MAPA', 'REC') and tx else _macro(base, seg)
+    return im
+
+def plano0(fila, frase, u, D, idx):
     _U[0] = u
     if fila[0] == 'CARTELA':
         def f(img, u, D, p):
@@ -103,7 +129,10 @@ def plano(fila, frase, u, D, idx):
         return con_acabado(f, idx)(None, u, D, {})
     tp, img, tx, an, so = fila; k = u / max(D, 0.1)
     if tp == 'REC' and 'jersey' in img.lower() and ('bolsa' in img.lower() or 'macro' in img.lower()):
-        if 'FOTOGRAMA 1' in img: return _rotulo_(_placa('PENDIENTE · IMAGEN DE CHRISTIAN', 'Jersey en bolsa de pruebas (miniatura A) · ' + tx), tx)
+        if 'FOTOGRAMA 1' in img:
+            im = con_acabado(A.FUNCS['jersey'], idx)(None, 4.2, 5.0, {'hisopo': False, 't_circulo': 0, 'titulo': ''})
+            ImageDraw.Draw(im).text((W - 40, 40), 'PROVISIONAL · AQUÍ VA LA IMAGEN DE LA MINIATURA A', font=F(S.ELI, 26), fill=(150, 28, 28), anchor='ra')
+            return _rotulo_(im, tx)
         return _rotulo_(con_acabado(A.FUNCS['jersey'], idx)(None, 4.2, 5.0, {'hisopo': False, 't_circulo': 0}), tx)
     r = planb(tp, img, tx, frase, u, D, idx)
     if r is not None: return r
@@ -128,6 +157,7 @@ def plano(fila, frase, u, D, idx):
             sh = Image.new('L', (W, H), 0); x0, y0 = int(W * 0.34), int(H * 0.12)
             ImageDraw.Draw(sh).rectangle([x0 + 18, y0 + 24, x0 + ov.width + 18, y0 + ov.height + 24], fill=150); sh = sh.filter(ImageFilter.GaussianBlur(18))
             base = Image.composite(Image.new('RGB', (W, H), (8, 6, 5)), base, sh); base.paste(ov, (x0, y0))
+            _ES_LAMINA[0] = False
             return base
         return _rotulo_(base, tx)
     if tp == 'CC' or img.startswith('CC'):
@@ -200,7 +230,7 @@ def hoja(paso=3.0):
             x, y = (i % cols) * tw, (i // cols) * (th + 22); sh.paste(im, (x, y))
             tag = fila[0] if fila[0] != 'CARTELA' else 'CART'
             d.text((x + 4, y + th + 3), f'{int(t // 60)}:{int(t % 60):02d} · {tag}', fill=(230, 200, 190))
-        out = os.path.join(D0, f'hoja_montaje_v2_{"ab"[n]}.jpg'); sh.save(out, quality=82); print(out, len(ts_))
+        out = os.path.join(D0, f'hoja_montaje_v3_{"ab"[n]}.jpg'); sh.save(out, quality=82); print(out, len(ts_))
     print('total', f'{int(tot // 60)}:{tot % 60:04.1f}', 'planos', len(tl))
 
 if __name__ == '__main__':
