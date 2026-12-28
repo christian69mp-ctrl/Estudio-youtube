@@ -170,9 +170,9 @@
 | 10:22 | Pero, como recuerda el manual del Servicio Geológico, era casi igual que otros mapas de 1855 y de 1910. | S12 |
 | 10:29 | En él, África y Groenlandia tienen su tamaño de verdad. Pero los continentes salen estirados, como chicle. | S12, INTERPRETACIÓN |
 | 10:36 | Y hay uno, el gnomónico, en el que todas las rutas más cortas salen rectas. | S7 |
-| 10:41 | Es muy antiguo: Tales de Mileto ya lo usaba para dibujar estrellas, hace unos 2.500 años. | S11 |
+| 10:41 | Es muy antiguo: Tales de Mileto ya lo usaba para dibujar estrellas, hace más de 2.500 años. | S11 |
 | 10:48 | Pero tiene un problema: no puede enseñar ni medio mundo de una vez. | S11 |
-| 10:53 | Pero a cambio deforma tanto lo demás que nadie lo usaría para mirar el mundo. | S7, INTERPRETACIÓN |
+| 10:53 | Pero deforma tanto lo demás que casi nunca se ha usado para los atlas. | S11 |
 | 10:59 | La única forma de ver la Tierra sin engaño es esta: una bola. | S6 |
 | 11:04 | Bueno, casi. Porque la Tierra ni siquiera es una bola perfecta. | S13 |
 | 11:08 | Está un poco achatada: del centro al ecuador hay unos 21 kilómetros más que del centro al polo. | S13 |
@@ -208,4 +208,4 @@ Con logo, tarjetas de capítulo (unos 3 s cada una) y pantalla final de 18 s: **
 
 **Leído en voz alta:** cuando haya voz, se cronometra con la locución real, igual que en el piloto.
 
-**Interpretaciones** (no son hechos; van en tono de conclusión): «tu cerebro piensa que es un rodeo»; «nadie lo usaría para mirar el mundo»; «los continentes salen estirados, como chicle».
+**Interpretaciones** (no son hechos; van en tono de conclusión): «tu cerebro piensa que es un rodeo»; «los continentes salen estirados, como chicle».
