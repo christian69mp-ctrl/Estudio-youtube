@@ -17,3 +17,4 @@
 - **D-ESTUDIO-073 (dato clave después de la mitad):** el porqué (Mercator y la esfera) empieza en el **minuto 6:52**, el 54 % de un total de unos 12:49. Antes solo se enseña el efecto: el viaje, el hilo, los tamaños y las cifras desde España. Hay un re-gancho de la mitad en el 6:45.
 
 - **28/12 · D-ESTUDIO-074** (Christian, por medio de Operaciones): «el doble y el triple de calidad» y un canal «más alegre y más contento». Propuesta en `PROPUESTA_TONO_ALEGRE.md`, pendiente del OK de Operaciones. La voz sigue esperando el OK de Christian en este chat.
+- **28/12 · Tono alegre APROBADO por Operaciones y aplicado** a `AUDIO/bloques.json` (10.136 caracteres). Condiciones: el humor va siempre después del dato; la música la escucha una persona antes del render; el momento de la explicación (≥ 50 %) se mide con la voz real.

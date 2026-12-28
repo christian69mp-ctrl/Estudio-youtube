@@ -1,5 +1,5 @@
 """D-ESTUDIO-074 · pasada de «tono alegre» sobre AUDIO/bloques.json → AUDIO/bloques_alegre.json.
-No sustituye al guion aprobado hasta que Operaciones dé el OK. Misma voz y modelo (D-071): la energía va con
+Aprobado por Operaciones el 28/12: sustituye al guion aprobado (copia previa en AUDIO/bloques_v1_aprobado.json). Misma voz y modelo (D-071): la energía va con
 etiquetas de eleven_v4 (no se leen en voz alta) y unas pocas frases de humor ligero, sin datos nuevos."""
 import json, sys
 R = [  # (bloque, texto original, texto nuevo)
@@ -10,7 +10,8 @@ R = [  # (bloque, texto original, texto nuevo)
  (0, 'vas camino de Japón.', 'vas camino de Japón. [laughs] Sí, de Japón.'),
  (1, 'Hay un truco para verlo en casa.', '[excited] Hay un truco para verlo en casa.'),
  (1, 'Y fíjate por dónde pasa.', '[curious] Y fíjate por dónde pasa.'),
- (2, 'En este mapa, Groenlandia ocupa incluso más que toda África.', '[surprised] En este mapa, Groenlandia ocupa incluso más que toda África. [chuckles] Spoiler: ni de lejos.'),
+ (2, 'En este mapa, Groenlandia ocupa incluso más que toda África.', '[surprised] En este mapa, Groenlandia ocupa incluso más que toda África.'),
+ (2, 'Unas 14 veces más.', 'Unas 14 veces más. [chuckles] Ni parecido.'),   # humor después del dato, nunca en medio (condición de Operaciones)
  (2, 'España tampoco se libra.', '[mischievously] España tampoco se libra.'),
  (3, 'Para ir de tu casa a la panadería, es perfecta.', '[warmly] Para ir de tu casa a la panadería, es perfecta.'),
  (3, 'Y ahora, la sorpresa:', '[excited] Y ahora, la sorpresa:'),

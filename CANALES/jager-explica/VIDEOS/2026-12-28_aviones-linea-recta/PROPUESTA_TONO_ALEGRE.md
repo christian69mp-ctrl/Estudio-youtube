@@ -1,15 +1,19 @@
-# Propuesta de tono alegre (D-ESTUDIO-074) · pendiente del OK de Operaciones
+# Tono alegre (D-ESTUDIO-074) · APROBADO por Operaciones el 28/12
 
 > Christian, por medio de Operaciones, 28/12: «un canal de estilo más alegre y más contento». Pide tono luminoso con humor ligero, música alegre, 3D entretenido y una voz con energía y sonrisa.
-> Esta propuesta no toca el guion aprobado: el guion sigue siendo `AUDIO/bloques.json` hasta que Operaciones dé el OK.
+> **Aprobado el 28/12 y aplicado.** `AUDIO/bloques.json` ya es la versión alegre (10.136 caracteres). La versión anterior está en `AUDIO/bloques_v1_aprobado.json`.
+> **Condiciones de Operaciones:**
+> 1. El humor va siempre después del dato, nunca en medio. Por eso «Ni parecido» va detrás de «Unas 14 veces más», y no entre la afirmación sobre Groenlandia y las cifras reales.
+> 2. La música la escucha una persona antes del render final.
+> 3. El momento de la explicación se mide con la voz real y tiene que quedar en el 50 % o más.
 
 ## 1. Voz: la misma, con más energía
 - **D-071 se mantiene.** Misma voz (Pablo, `6X3rSPfxjGvtcD9GxQcW`) y mismo modelo (`eleven_v4`), sin `voice_settings`.
 - **La energía va con etiquetas de `eleven_v4`:** `[excited]`, `[happy]`, `[chuckles]`, `[laughs]`, `[mischievously]`, `[warmly]`, `[surprised]`, `[curious]`. Hay 20 cambios en total.
   - Según la guía del modelo, las etiquetas se interpretan, no se leen en voz alta. Cada una colorea la voz hasta la siguiente etiqueta.
   - En la parte de Mercator (capítulo 6) no añado ninguna etiqueta nueva, para que la explicación se entienda con calma.
-- **Archivos:** `AUDIO/bloques_alegre.json`, generado por `MONTAJE/tono_alegre.py`.
-- **Coste:** 9.799 → 10.145 caracteres (+346), unos 5.070 créditos. Antes eran unos 4.900.
+- **Archivos:** `AUDIO/bloques.json`, generado por `MONTAJE/tono_alegre.py`.
+- **Coste:** 9.799 → 10.136 caracteres (+337), unos 5.070 créditos. Antes eran unos 4.900.
 - **[PENDIENTE] Subtítulos:** el SRT se hará con el texto sin etiquetas. Las risas no se subtitulan.
 
 ## 2. Humor ligero: 7 frases nuevas, sin datos nuevos
@@ -17,7 +21,7 @@
 |---|---|
 | Estocolmo, «a solo cinco kilómetros» | «Si vives allí, saluda.» |
 | 5.100 km de Madrid, «camino de Japón» | «[laughs] Sí, de Japón.» |
-| Groenlandia más grande que África | «[chuckles] Spoiler: ni de lejos.» |
+| Tras «Unas 14 veces más» (Groenlandia-África) | «[chuckles] Ni parecido.» |
 | Madrid-Tenerife, 2 km | «Ahí sí puedes usar la regla.» |
 | Polos en el infinito | «[chuckles] Literalmente.» |
 | La naranja | «[laughs] Y encima te pringas los dedos.» |
