@@ -1,9 +1,10 @@
 """Texto de locución por capítulo (números en letra) y reparto de tiempos de la voz por frase."""
 import json, re, plan2
-N = [('Ramsés II', 'Ramsés segundo'), ('1852', 'mil ochocientos cincuenta y dos'), ('1850', 'mil ochocientos cincuenta'),
-     ('1281', 'mil doscientos ochenta y uno'), ('1991', 'mil novecientos noventa y uno'), ('1995', 'mil novecientos noventa y cinco'),
-     ('2009', 'dos mil nueve'), ('2020', 'dos mil veinte'), ('2026', 'dos mil veintiséis'), ('21 de', 'veintiuno de'),
-     ('KV5', 'ka uve cinco')]
+N = [('1830', 'mil ochocientos treinta'), ('1873', 'mil ochocientos setenta y tres'), ('1878', 'mil ochocientos setenta y ocho'),
+     ('1865', 'mil ochocientos sesenta y cinco'), ('1883', 'mil ochocientos ochenta y tres'), ('1884', 'mil ochocientos ochenta y cuatro'),
+     ('1885', 'mil ochocientos ochenta y cinco'), ('1887', 'mil ochocientos ochenta y siete'), ('1889', 'mil ochocientos ochenta y nueve'),
+     ('1947', 'mil novecientos cuarenta y siete'), ('1965', 'mil novecientos sesenta y cinco'), ('1997', 'mil novecientos noventa y siete'),
+     ('2017', 'dos mil diecisiete'), ('2021', 'dos mil veintiuno'), ('2022', 'dos mil veintidós')]
 def norm(s):
     for a, b in N: s = s.replace(a, b)
     return s
