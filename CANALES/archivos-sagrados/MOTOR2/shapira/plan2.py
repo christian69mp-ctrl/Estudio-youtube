@@ -12,8 +12,9 @@ QUM_CUEVAS = 'loc_2019704383_c.jpg'      # cuevas de Qumrán (Matson)
 QUM_COLOR = 'loc_2019705556_c.jpg'       # cuevas de Qumrán, color (Matson)
 QUM_RUINAS = 'loc_2019704381_c.jpg'      # excavación de Qumrán (Matson)
 QUM_MAR = 'loc_2019704382_c.jpg'         # Qumrán y el mar Muerto (Matson)
-ROLLO_COLOR = 'rollo_color.jpg'          # rollo de Qumrán desplegado (Matson)
-ROLLO_BN = 'rollo_bn.jpg'                # rollo de Qumrán, BN (Matson)
+ROLLO_COLOR = 'rollo_color.jpg'          # NO SE USA: la diapositiva lleva escrito «copyright Y. Yadin»
+ROLLO_BN = 'rollo_bn.jpg'                # NO SE USA: la diapositiva lleva escrito «copyright Y. Yadin»
+QUM_CUEVA_VISTA = 'loc_2019705557_c.jpg'  # vista desde una cueva de Qumrán hacia el mar Muerto (Matson, color)
 MESHA = 'mesha_replica.jpg'              # réplica de la estela de Mesha, Jerusalén (Matson)
 MOAB = 'cma_108942.jpg'                  # «The Dead Sea looking towards Moab», 1839 (Cleveland, CC0)
 BM = 'bm_c.jpg'                          # British Museum, fotocromo c. 1890 (LoC)
@@ -37,7 +38,7 @@ ALT_FALTA = {
     GANNEAU: ('DOC:ganneau', True, 'sin retrato: ficha con su veredicto'),
     GINSBURG: ('DOC:ginsburg', True, 'sin retrato: ficha con su veredicto'),
     MOABITICA: (BERLIN, True, 'el museo de Berlín que compró la cerámica'),
-    MESHA_LOUVRE: (MESHA, True, 'réplica de la estela de Mesha (Matson, LoC)'),
+    MESHA_LOUVRE: (MESHA, False, 'réplica de la estela de Mesha (Matson, LoC)'),
     PUNCH: ('DOC:punch', True, 'sin la página: ficha con la cita del título y su contexto'),
     MUJIB: (MOAB, True, 'el mar Muerto hacia Moab, litografía de 1839'),
 }
@@ -48,7 +49,7 @@ PLAN2 = {
  dict(sub='Londres, verano de 1883.', planos=_p((BM, 'kb_in', 'LONDRES · 1883')), sfx='wind', intencion='Situar: el museo real de la época.'),
  dict(sub='Hay cola en el Museo Británico.', planos=_p((BM, 'pan_r')), sfx='none', intencion='Expectación pública.'),
  dict(sub='La gente viene a ver dos tiras de cuero oscuras, arrugadas, que huelen a asfalto.', planos=_p((FACSIMIL, 'kb_in')), sfx='paper', intencion='El objeto: lo que vio la gente (facsímil de 1883).'),
- dict(sub='Su dueño dice que son el libro del Deuteronomio… escrito siglos antes que cualquier Biblia conocida.', planos=_p((RETRATO, 'plx'), (ROLLO_BN, 'kb_in')), sfx='riser', intencion='La promesa del vendedor.'),
+ dict(sub='Su dueño dice que son el libro del Deuteronomio… escrito siglos antes que cualquier Biblia conocida.', planos=_p((RETRATO, 'plx')), sfx='riser', intencion='La promesa del vendedor.'),
  dict(sub='Y pide por ellas un millón de libras.', planos=_p(('DOC:precio', 'doc', '1.000.000 £')), sfx='silence+hit', intencion='El dato de impacto.'),
  dict(sub='Seis semanas después, los expertos dicen que son falsas.', planos=_p((FACSIMIL, 'punch', 'SELLO:FALSO')), sfx='hit', intencion='Primer sello: falso.'),
  dict(sub='Seis meses después, su dueño está muerto.', planos=_p(('NEGRO_SUAVE', 'none')), sfx='silence', intencion='Sin morbo: fundido oscuro, sin imagen del lugar.'),
@@ -76,8 +77,8 @@ PLAN2 = {
  dict(sub='', planos=_p(('EXP:PRUEBA 1 · EL HALLAZGO', 'card')), sfx='hit', intencion='Carpeta 2.'),
  dict(sub='Diez años después, Shapira vuelve con algo mucho más grande.', planos=_p(('LINEA:1873-1883', 'linea')), sfx='riser', intencion='Tiempo.'),
  dict(sub='Quince tiras de cuero, plegadas, cubiertas de una capa negra y pegajosa.', planos=_p((FACSIMIL, 'kb_in', '15 TIRAS')), sfx='paper', intencion='El objeto.'),
- dict(sub='Cada una mide unos nueve centímetros por dieciocho.', planos=_p(('ESQ_TIRA', 'none', '9 × 18 cm')), sfx='none', intencion='Escala: dibujo propio de una tira a tamaño real junto a una mano.'),
- dict(sub='Huelen a asfalto, o a especias de embalsamar. Y al limpiarlas sueltan una ceniza gris.', planos=_p((ROLLO_BN, 'kb_in')), sfx='none', intencion='Textura de cuero antiguo (rollo de Qumrán, sin rótulo que confunda).'),
+ dict(sub='Cada una mide unos nueve centímetros por dieciocho.', planos=_p(('ESQ_TIRA', 'none', '9 × 18 cm')), sfx='none', intencion='Escala: dibujo propio de una tira con reglas en centímetros (RECREACIÓN).'),
+ dict(sub='Huelen a asfalto, o a especias de embalsamar. Y al limpiarlas sueltan una ceniza gris.', planos=_p(('ESQ_CUERO', 'none')), sfx='none', intencion='Textura: cuero oscuro y ceniza dibujados (RECREACIÓN).'),
  dict(sub='Su historia: unos beduinos las encontraron en una cueva junto al Wadi Mujib, el río Arnón de la Biblia, al este del mar Muerto.', planos=_p(('MAPA:mujib', 'map'), (MUJIB, 'kb_in')), sfx='wind', intencion='Lugar en el mapa y paisaje.'),
  dict(sub='El problema es cuándo.', planos=_p(('EXP_PAPEL', 'none', '¿CUÁNDO?')), sfx='hit', intencion='Pregunta.'),
  dict(sub='A un profesor alemán le escribe que fue en julio de 1878.', planos=_p(('DOC:version1', 'doc')), sfx='paper', intencion='Versión 1.'),
@@ -91,12 +92,12 @@ PLAN2 = {
  dict(sub='¿Y qué dicen las tiras?', planos=_p((FACSIMIL, 'punch')), sfx='none', intencion='Pregunta.'),
  dict(sub='Están escritas en hebreo antiguo, con unas letras parecidas a las de la estela de Mesha, una inscripción moabita de hace casi tres mil años.', planos=_p((MESHA_LOUVRE, 'kb_in', 'ESTELA DE MESHA'), (MESHA, 'kb_in')), sfx='none', intencion='Comparar escrituras.'),
  dict(sub='Pero hay un detalle extraño: en 1997, el epigrafista francés André Lemaire señaló que esas letras no coinciden exactamente con ninguna escritura conocida.', planos=_p(('DOC:lemaire', 'doc')), sfx='paper', intencion='Matiz.'),
- dict(sub='Es un Deuteronomio… pero distinto.', planos=_p((ROLLO_COLOR, 'pan_r')), sfx='none', intencion='Un rollo bíblico real (Qumrán) como referencia visual, sin decir que es este.'),
+ dict(sub='Es un Deuteronomio… pero distinto.', planos=_p(('ESQ_ROLLO', 'none')), sfx='none', intencion='Rollo genérico dibujado (RECREACIÓN), sin decir que es este.'),
  dict(sub='Moisés habla en primera persona.', planos=_p((FACSIMIL, 'kb_in')), sfx='none', intencion='Detalle.'),
  dict(sub='No hay leyes, salvo los Diez Mandamientos.', planos=_p((FACSIMIL, 'kb_out')), sfx='none', intencion='Detalle.'),
  dict(sub='Y aparece un mandamiento que no está en ninguna Biblia:', planos=_p(('EXP_PAPEL', 'none', 'UN MANDAMIENTO DE MÁS')), sfx='silence+riser', intencion='Pausa antes de la revelación.'),
  dict(sub='«No odiarás a tu hermano en tu corazón: yo soy Dios, tu Dios».', planos=_p(('DOC:mandamiento', 'doc')), sfx='silence', intencion='La cita, en silencio y con respeto.'),
- dict(sub='Para un creyente, es un texto sagrado con una frase de más.', planos=_p((ROLLO_BN, 'kb_out')), sfx='none', intencion='Capa 1: el texto.'),
+ dict(sub='Para un creyente, es un texto sagrado con una frase de más.', planos=_p(('ESQ_ROLLO', 'none')), sfx='none', intencion='Capa 1: el texto (rollo dibujado, otro encuadre).'),
  dict(sub='Para un historiador, es una pregunta enorme: ¿existió una versión anterior del libro?', planos=_p((QUM_MAR, 'kb_in')), sfx='none', intencion='Capa 3: la historia.'),
  dict(sub='O, para un falsificador… la forma perfecta de llamar la atención.', planos=_p((FACSIMIL, 'punch', 'SELLO:¿FALSO?')), sfx='hit', intencion='Duda.'),
 ],
@@ -132,9 +133,9 @@ PLAN2 = {
  dict(sub='', planos=_p(('EXP:PRUEBA 4 · LAS CUEVAS', 'card')), sfx='hit', intencion='Carpeta 6.'),
  dict(sub='Pasan sesenta y tres años.', planos=_p(('LINEA:1884-1947', 'linea')), sfx='whoosh', intencion='Tiempo.'),
  dict(sub='1947.', planos=_p((QUM_COLOR, 'kb_in', '1947')), sfx='wind', intencion='Qumrán real.'),
- dict(sub='Junto al mar Muerto, unos beduinos entran en una cueva… y encuentran rollos antiguos con textos de la Biblia.', planos=_p((QUM_CUEVAS, 'kb_in'), (ROLLO_COLOR, 'pan_r')), sfx='none', intencion='Las cuevas y un rollo.'),
+ dict(sub='Junto al mar Muerto, unos beduinos entran en una cueva… y encuentran rollos antiguos con textos de la Biblia.', planos=_p((QUM_CUEVAS, 'kb_in'), ('ESQ_ROLLO', 'none')), sfx='none', intencion='Las cuevas y un rollo.'),
  dict(sub='Son los manuscritos de Qumrán: el mayor hallazgo bíblico del siglo veinte.', planos=_p(('MAPA:qumran', 'map', 'QUMRÁN')), sfx='hit', intencion='Lugar.'),
- dict(sub='Cuevas, beduinos, el desierto junto al mar Muerto, cuero antiguo…', planos=_p((QUM_MAR, 'pan_r'), (ROLLO_BN, 'kb_in')), sfx='none', intencion='Enumeración.'),
+ dict(sub='Cuevas, beduinos, el desierto junto al mar Muerto, cuero antiguo…', planos=_p((QUM_MAR, 'pan_r'), (QUM_CUEVA_VISTA, 'kb_in')), sfx='none', intencion='Enumeración.'),
  dict(sub='Es exactamente la historia que nadie quiso creer a Shapira.', planos=_p((FACSIMIL, 'kb_in')), sfx='riser', intencion='Giro.'),
  dict(sub='De pronto, la pregunta vuelve: ¿y si sí era posible?', planos=_p(('EXP_PAPEL', 'none', '¿Y SI ERA POSIBLE?')), sfx='silence+hit', intencion='Pregunta.'),
  dict(sub='En los años cincuenta, el profesor Menahem Mansoor pide reabrir el caso.', planos=_p(('DOC:reabrir', 'doc')), sfx='paper', intencion='Reapertura.'),
@@ -152,7 +153,7 @@ PLAN2 = {
  dict(sub='Shapira se equivoca leyendo el texto… y luego lo corrige.', planos=_p((FACSIMIL, 'kb_in')), sfx='none', intencion='—'),
  dict(sub='Para Dershowitz es una pista clave: un falsificador sabe lo que ha escrito.', planos=_p(('EXP_PAPEL', 'none', 'según I. Dershowitz')), sfx='none', intencion='Postura.'),
  dict(sub='Este hombre parece estar intentando entender un texto que no es suyo.', planos=_p((RETRATO, 'kb_in')), sfx='none', intencion='—'),
- dict(sub='Y va más allá: según él, el texto tiene rasgos de una versión del Deuteronomio anterior a la Biblia, que nadie en el siglo diecinueve sabía imitar.', planos=_p((ROLLO_COLOR, 'kb_out')), sfx='none', intencion='—'),
+ dict(sub='Y va más allá: según él, el texto tiene rasgos de una versión del Deuteronomio anterior a la Biblia, que nadie en el siglo diecinueve sabía imitar.', planos=_p(('ESQ_ROLLO', 'none')), sfx='none', intencion='Rollo dibujado (RECREACIÓN).'),
  dict(sub='Lo publica en una revista académica alemana y en un libro: «La despedida de Moisés».', planos=_p(('DOC:valediction', 'doc')), sfx='paper', intencion='Fuente.'),
  dict(sub='Sello del expediente: a favor de auténtico.', planos=_p(('EXP_PAPEL', 'none', 'SELLO:A FAVOR DE AUTÉNTICO')), sfx='silence+hit', intencion='Sello.'),
 ],
@@ -172,12 +173,12 @@ PLAN2 = {
  dict(sub='', planos=_p(('EXP:LA PRUEBA QUE FALTA', 'card')), sfx='hit', intencion='Carpeta 9.'),
  dict(sub='Entonces… ¿por qué no lo comprobamos y ya está?', planos=_p((FACSIMIL, 'kb_in')), sfx='silence', intencion='Pregunta.'),
  dict(sub='Porque las tiras no están.', planos=_p(('EXP_PAPEL', 'none', 'SELLO:DESAPARECIDAS')), sfx='hit', intencion='Golpe.'),
- dict(sub='En 1885 las compra un librero de Londres, Bernard Quaritch.', planos=_p(('LINEA:rastro', 'linea')), sfx='paper', intencion='Rastro.'),
- dict(sub='En 1887 las anuncia por veinticinco libras.', planos=_p(('LINEA:rastro', 'linea')), sfx='none', intencion='—'),
- dict(sub='En 1889, un médico las muestra en una conferencia en Inglaterra.', planos=_p(('LINEA:rastro', 'linea')), sfx='none', intencion='—'),
+ dict(sub='En 1885 las compra un librero de Londres, Bernard Quaritch.', planos=_p(('LINEA:rastro1', 'linea')), sfx='paper', intencion='Rastro.'),
+ dict(sub='En 1887 las anuncia por veinticinco libras.', planos=_p(('LINEA:rastro2', 'linea')), sfx='none', intencion='—'),
+ dict(sub='En 1889, un médico las muestra en una conferencia en Inglaterra.', planos=_p(('LINEA:rastro3', 'linea')), sfx='none', intencion='—'),
  dict(sub='Y después… nada.', planos=_p(('NEGRO_SUAVE', 'none')), sfx='silence', intencion='Vacío.'),
  dict(sub='Durante años se dijo que ardieron en un incendio. Hoy se sabe que esa historia no es cierta.', planos=_p(('EXP_PAPEL', 'none', 'NO ARDIERON')), sfx='none', intencion='Mito desmontado.'),
- dict(sub='Sin las tiras no hay carbono catorce. No hay análisis del cuero. No hay forma de cerrar el caso.', planos=_p((ROLLO_BN, 'kb_out', 'SIN CARBONO 14')), sfx='none', intencion='—'),
+ dict(sub='Sin las tiras no hay carbono catorce. No hay análisis del cuero. No hay forma de cerrar el caso.', planos=_p(('ESQ_TIRA', 'none', 'SIN CARBONO 14')), sfx='none', intencion='—'),
  dict(sub='Todo lo que tenemos son copias, dibujos y transcripciones de 1883.', planos=_p((FACSIMIL, 'kb_out')), sfx='none', intencion='Cierra el minibucle de Ginsburg.'),
 ],
 'CIERRE': [

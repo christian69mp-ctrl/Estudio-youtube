@@ -4,7 +4,7 @@
 - Acabado: LUT dorada del canal, grano fino, viñeta y deriva de cámara de ±3 px; −14 LUFS y pico ≤ −1,5 dBTP."""
 import os, re, json, subprocess, numpy as np, wave
 S = '/tmp/claude-0/s/239389360154/scratchpad'; J = f'{S}/shap'; CL = f'{J}/clips'
-CAPS = ['PROLOGO', 'CAP1', 'CAP2', 'CAP3', 'CAP4', 'CAP5', 'CIERRE']
+CAPS = ['PROLOGO'] + [f'CAP{i}' for i in range(1, 10)] + ['CIERRE']
 SR = 48000
 LUT = f'{S}/m3d/archivos_dorado.cube'
 SAL = f'{J}/shapira_CON_VOZ.mp4'
@@ -104,9 +104,9 @@ def logo_sting():
 
 
 def sting_capitulo(j):
-    """5 variantes del sonido del stinger (tono, timbre y ataque distintos) para que no se repita"""
+    """11 variantes del sonido del stinger (tono, timbre y ataque distintos) para que no se repita"""
     n = int(1.0 * SR); t = np.arange(n) / SR; rng = np.random.default_rng(100 + j)
-    f0 = [49, 55, 41, 62, 46, 52][j % 6]; arm = [(2, 3), (3, 5), (2, 5), (4, 6), (3, 4), (2, 6)][j % 6]
+    f0 = [49, 55, 41, 62, 46, 52, 58, 44, 66, 51, 47][j % 11]; arm = [(2, 3), (3, 5), (2, 5), (4, 6), (3, 4), (2, 6), (3, 7), (5, 6), (2, 4), (4, 7), (3, 6)][j % 11]
     sub = np.sin(2 * np.pi * (f0 + 30 * np.exp(-t * 18)) * t) * np.exp(-t * 5)
     bri = sum(np.sin(2 * np.pi * f0 * 8 * h * t + h) for h in arm) * np.exp(-t * (8 + 2 * j)) * 0.12
     sw = np.convolve(rng.standard_normal(n), np.ones(40) / 40, mode='same') * np.clip(t / 0.25, 0, 1) * np.exp(-np.maximum(0, t - 0.25) * 14) * 0.25
@@ -119,7 +119,7 @@ def familia(tipo, img):
     galeria = any(k in img for k in ('Serapeum', 'Sacrophag', 'Stones', 'G1856', 'ovedc', 'Pl._', 'Diagram', 'ESQ'))
     exterior = img.startswith('p') or 'Saqqara' in img or 'Sphinx' in img or 'Gizah' in img
     if tipo == 'whoosh': return 'whoosh'
-    if tipo == 'hit': return 'reverse' if img.startswith('CARD') else 'impacto'
+    if tipo == 'hit': return 'reverse' if img.startswith(('CARD', 'EXP:')) else 'impacto'
     if tipo == 'boom': return 'explosion' if img.startswith('EXPLOSION') else 'braam'
     if tipo == 'riser': return 'riser'
     if tipo == 'paper' or img.startswith('DOC'): return 'foley:papel'
@@ -170,10 +170,13 @@ def montar():
         for p in R.expandir(c):
             nfr = int(round(p['d'] * 30)); cortes += 1
             if p['parte'][0] == 0 and p['idx'] in V: voces.append((tl, V[p['idx']][3], V[p['idx']][0], V[p['idx']][2]))
-            if p['img'].startswith('CARD') and p['parte'][0] == 0: stingers.append(tl)
+            card = p['img'].startswith('CARD') or (p['img'].startswith('EXP:') and not p['sub'])
+            if card and p['parte'][0] == 0: stingers.append(tl)
+            sello = 0.27 if p['txt'].startswith('SELLO:') else 0.0   # el golpe suena cuando el sello toca el papel
             for k in p['sfx'].split('+'):
                 if k == 'silence': silencios.append(tl)
-                elif p['img'].startswith('CARD') and k not in ('none', ''): ev.append((tl + 0.7, k, p['img']))
+                elif card and k not in ('none', ''): ev.append((tl + 0.7, k, p['img']))
+                elif k == 'hit' and sello: ev.append((tl + sello, k, p['img']))
                 elif k == 'logo': ev.append((tl, 'logo', p['img']))
                 elif k and k != 'none': ev.append((tl, k, p['img']))
             tl += nfr / 30
@@ -197,7 +200,7 @@ def montar():
         x = sting_capitulo(j); i = int(t * SR); fx[i:i + len(x)] += x
     fx = fx[:len(mus)]
     # auditoría (se adjunta a la puerta B+)
-    filas = ['# Auditoría de SFX · piloto Jaemuaset', '', f'Cortes: {cortes} · con SFX: {len(auditoria)} ({100 * len(auditoria) / cortes:.0f} %) · en seco: {cortes - len(auditoria)}',
+    filas = ['# Auditoría de SFX · Shapira', '', f'Cortes: {cortes} · con SFX: {len(auditoria)} ({100 * len(auditoria) / cortes:.0f} %) · en seco: {cortes - len(auditoria)}',
              f'Archivos distintos usados: {sum(1 for v in usos.values() if v)} de {len(B)} · familias: {len(set(B[k][0] for k, v in usos.items() if v))}', '',
              '| archivo | usos | marcas de tiempo | intervalo mínimo |', '|---|---|---|---|']
     ok = True

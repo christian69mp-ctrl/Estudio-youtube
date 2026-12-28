@@ -13,7 +13,11 @@ TEMAS = {
     'CAP2':    dict(raiz=41, acordes=[[0, 4, 7], [2, 5, 9], [-3, 0, 4], [5, 9, 12]], capas=['pad', 'campana'], pulso=0.0),           # Fa mayor, noble
     'CAP3':    dict(raiz=52, acordes=[[0, 1, 7], [0, 3, 8], [-1, 3, 6], [0, 1, 5]], capas=['dron', 'susurro', 'arpa_lenta'], pulso=0.0),  # Mi frigio, misterio
     'CAP4':    dict(raiz=48, acordes=[[0, 3, 7], [0, 3, 8], [-2, 3, 7], [-4, 0, 3]], capas=['cuerdas', 'ostinato', 'pulso'], pulso=0.62),  # Do menor, tensión
-    'CAP5':    dict(raiz=43, acordes=[[0, 5, 7], [0, 3, 7], [-2, 2, 7], [0, 2, 7]], capas=['pad', 'tic', 'dron'], pulso=0.0),       # Sol, suspendido (duda)
+    'CAP5':    dict(raiz=43, acordes=[[0, 3, 7], [-4, 0, 3], [0, 5, 7], [-2, 2, 7]], capas=['pad'], pulso=0.0),                  # Sol menor, solo pad: la muerte de Shapira sin música dramática
+    'CAP6':    dict(raiz=47, acordes=[[0, 4, 7], [5, 9, 12], [2, 5, 9], [7, 11, 14]], capas=['pad', 'arpa'], pulso=0.0),            # Si mayor, apertura (Qumrán)
+    'CAP7':    dict(raiz=45, acordes=[[0, 3, 7], [-2, 2, 5], [0, 4, 7], [-4, 0, 3]], capas=['cuerdas', 'arpa_lenta'], pulso=0.0),   # La, descubrimiento
+    'CAP8':    dict(raiz=46, acordes=[[0, 3, 7], [0, 3, 8], [-2, 3, 7], [-5, -1, 2]], capas=['cuerdas', 'ostinato', 'pulso'], pulso=0.7),  # Si bemol menor, contraataque
+    'CAP9':    dict(raiz=52, acordes=[[0, 1, 7], [0, 3, 7], [-1, 3, 6]], capas=['dron', 'susurro'], pulso=0.0),                    # Mi frigio, vacío
     'CIERRE':  dict(raiz=50, acordes=[[0, 3, 7], [0, 4, 7]], capas=['pad', 'campana'], pulso=0.0),                                   # Re menor → mayor
 }
 

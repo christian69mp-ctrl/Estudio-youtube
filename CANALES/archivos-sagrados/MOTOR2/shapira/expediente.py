@@ -1,0 +1,324 @@
+"""Elementos visuales propios del formato «expediente reabierto» (Shapira).
+Todo dibujado por el canal: carpetas, papel, sellos, fundido suave y tres esquemas rotulados RECREACIÓN.
+Ningún esquema imita un documento real: las «letras» son trazos abstractos, no escritura hebrea ni la letra de Shapira."""
+import math, random
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+W, H = 1920, 1080
+S = '/tmp/claude-0/s/239389360154/scratchpad'
+FT = f'{S}/fonts/Cinzel.ttf'; FS = f'{S}/fonts/CormorantGaramond.ttf'
+FG = '/home/user/Estudio-youtube/ESTUDIO/herramientas/video/fuentes/EBGaramond-Bold.ttf'
+FB = '/home/user/Estudio-youtube/ESTUDIO/herramientas/video/fuentes/BarlowCondensed-Bold.ttf'
+TINTA = (44, 30, 18); ROJO = (172, 30, 24); AMB = (242, 196, 109); PERG = (243, 230, 200)
+_F = {}
+def F(p, s):
+    if (p, s) not in _F: _F[(p, s)] = ImageFont.truetype(p, s)
+    return _F[(p, s)]
+def ease(x): x = min(1, max(0, x)); return x * x * (3 - 2 * x)
+def eout(x): x = min(1, max(0, x)); return 1 - (1 - x) ** 3
+def _ruido(h, w, sem, esc):
+    r = np.random.default_rng(sem).random((max(2, h // esc), max(2, w // esc)))
+    return np.asarray(Image.fromarray((r * 255).astype(np.uint8)).resize((w, h), Image.BICUBIC)).astype(np.float32) / 255
+
+
+_C = {}
+def papel_grande():
+    """hoja de papel de archivo (crema, fibras, bordes tostados) a 1,25× para encuadrar distinto en cada uso"""
+    if 'p' not in _C:
+        BW, BH = int(W * 1.25), int(H * 1.25)
+        n = _ruido(BH, BW, 21, 5); g = _ruido(BH, BW, 22, 60); fib = _ruido(BH, BW, 23, 2) - 0.5
+        base = np.stack([232 + 14 * n - 18 * g + 6 * fib, 220 + 12 * n - 20 * g + 6 * fib, 192 + 10 * n - 24 * g + 5 * fib], -1)
+        im = Image.fromarray(np.clip(base, 0, 255).astype(np.uint8))
+        v = Image.new('L', (BW, BH), 0); ImageDraw.Draw(v).rectangle((90, 90, BW - 90, BH - 90), fill=255); v = v.filter(ImageFilter.GaussianBlur(140))
+        _C['p'] = Image.composite(im, Image.new('RGB', (BW, BH), (150, 112, 66)), v)
+    return _C['p']
+
+
+def papel(sem=0):
+    p = papel_grande(); r = random.Random(sem); x = r.randint(0, p.width - W); y = r.randint(0, p.height - H)
+    return p.crop((x, y, x + W, y + H))
+
+
+def oscuro():
+    if 'o' not in _C:
+        n = _ruido(H, W, 31, 6); g = _ruido(H, W, 32, 90)
+        b = np.stack([26 + 16 * n + 10 * g, 19 + 12 * n + 8 * g, 12 + 8 * n + 5 * g], -1)
+        im = Image.fromarray(np.clip(b, 0, 255).astype(np.uint8))
+        v = Image.new('L', (W, H), 0); ImageDraw.Draw(v).ellipse((-W * .15, -H * .3, W * 1.15, H * 1.3), fill=255)
+        _C['o'] = Image.composite(im, Image.new('RGB', (W, H), (6, 4, 2)), v.filter(ImageFilter.GaussianBlur(200)))
+    return _C['o']
+
+
+# ------------------------------------------------------------------ sello
+_SELLO = {}
+def _capa_sello(txt):
+    if txt in _SELLO: return _SELLO[txt]
+    f = F(FG, 124 if len(txt) < 12 else (100 if len(txt) < 20 else 84))
+    tw = int(ImageDraw.Draw(Image.new('L', (1, 1))).textlength(txt, font=f)); pw, ph = tw + 150, 230
+    m = Image.new('L', (pw, ph), 0); d = ImageDraw.Draw(m)
+    d.rounded_rectangle((8, 8, pw - 8, ph - 8), 18, outline=255, width=12); d.rounded_rectangle((30, 30, pw - 30, ph - 30), 10, outline=255, width=4)
+    d.text((pw / 2, ph / 2 + 4), txt, font=f, fill=255, anchor='mm')
+    gr = _ruido(ph, pw, len(txt) * 7 + 3, 3); gr2 = _ruido(ph, pw, len(txt) + 9, 40)   # tinta irregular: poros y zonas con menos tinta
+    a = np.asarray(m).astype(np.float32) * np.clip(1.25 - 0.55 * gr - 0.45 * gr2, 0, 1) * (gr > 0.12)
+    m = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    capa = Image.new('RGBA', (pw, ph), ROJO + (0,)); capa.putalpha(m)
+    capa = capa.rotate(7, expand=True, resample=Image.BICUBIC); _SELLO[txt] = capa; return capa
+
+
+def sello(im, txt, t, cy=None, respaldo=False):
+    """sello rojo que golpea (escala 1,5 → 1 en 0,12 s) y se queda; ligera sacudida del fondo al impactar"""
+    if t < 0.15: return im
+    tt = t - 0.15; capa = _capa_sello(txt)
+    k = 1.5 - 0.5 * eout(tt / 0.12); a = min(1, tt / 0.06)
+    c = capa.resize((int(capa.width * k), int(capa.height * k)), Image.BILINEAR) if k > 1.002 else capa
+    if a < 1: c.putalpha(c.getchannel('A').point(lambda v: int(v * a)))
+    im = im.convert('RGBA'); cy = cy or H // 2 - 30
+    if 0.12 < tt < 0.3:   # sombra de golpe
+        sh = Image.new('L', im.size, 0); ImageDraw.Draw(sh).rectangle(((W - c.width) // 2, cy - c.height // 2, (W + c.width) // 2, cy + c.height // 2), fill=int(70 * (1 - (tt - .12) / .18)))
+        im.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(40)))
+    if respaldo:   # sobre una foto: etiqueta de papel detrás para que se lea
+        pb = Image.new('RGBA', c.size, (0, 0, 0, 0)); ImageDraw.Draw(pb).rectangle((0, 0, c.width, c.height), fill=(240, 230, 206, int(215 * a)))
+        mk = c.getchannel('A').filter(ImageFilter.MaxFilter(31)).filter(ImageFilter.GaussianBlur(8)); pb.putalpha(mk.point(lambda v: int(min(255, v * 3) * 0.85 * a)))
+        im.alpha_composite(pb, ((W - c.width) // 2, cy - c.height // 2))
+    im.alpha_composite(c, ((W - c.width) // 2, cy - c.height // 2))
+    return im.convert('RGB')
+
+
+# ------------------------------------------------------------------ carpeta de capítulo (EXP:)
+def carpeta(titulo, t, dur):
+    """carpeta de expediente que sube y se abre el título; «PRUEBA 1 · EL HALLAZGO» → antetítulo + título"""
+    im = oscuro().copy().convert('RGBA'); a = eout(t / 0.45)
+    pre, tit = (titulo.split(' · ', 1) + [''])[:2] if ' · ' in titulo else ('', titulo)
+    fw, fh = 1500, 760; x0 = (W - fw) // 2; y0 = 190 + int((1 - a) * 260)
+    capa = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(capa)
+    sh = Image.new('L', (W, H), 0); ImageDraw.Draw(sh).rounded_rectangle((x0 + 20, y0 + 30, x0 + fw + 20, y0 + fh + 30), 20, fill=int(170 * a)); im.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(30)))
+    d.rounded_rectangle((x0 + 60, y0 - 64, x0 + 520, y0 + 30), 16, fill=(184, 146, 88, int(255 * a)))   # pestaña
+    d.text((x0 + 90, y0 - 18), 'EXPEDIENTE', font=F(FT, 40), fill=TINTA + (int(230 * a),), anchor='lm')
+    n = _ruido(fh, fw, 41, 4); tex = np.stack([196 + 16 * n, 158 + 14 * n, 98 + 10 * n, np.full_like(n, 255 * a)], -1)
+    cara = Image.fromarray(np.clip(tex, 0, 255).astype(np.uint8), 'RGBA'); mk = Image.new('L', (fw, fh), 0); ImageDraw.Draw(mk).rounded_rectangle((0, 0, fw - 1, fh - 1), 20, fill=int(255 * a)); cara.putalpha(mk)
+    capa.alpha_composite(cara, (x0, y0)); d = ImageDraw.Draw(capa)
+    d.line((x0 + 60, y0 + 120, x0 + fw - 60, y0 + 120), fill=(120, 86, 46, int(200 * a)), width=3)
+    d.text((x0 + 70, y0 + 72), 'ARCHIVOS SAGRADOS · CASO SHAPIRA · 1883', font=F(FS, 40), fill=(92, 60, 28, int(235 * a)), anchor='lm')
+    k = eout((t - 0.25) / 0.4)
+    if pre: d.text((W / 2, y0 + 290), pre, font=F(FT, 72), fill=(120, 30, 20, int(255 * k)), anchor='mm')
+    ft = 132 if len(tit) < 16 else (110 if len(tit) < 24 else 88)
+    d.text((W / 2, y0 + (450 if pre else 380)), tit, font=F(FG, ft), fill=TINTA + (int(255 * k),), anchor='mm')
+    ln = int(560 * eout((t - 0.45) / 0.5)); d.line((W / 2 - ln, y0 + 570, W / 2 + ln, y0 + 570), fill=ROJO + (int(220 * k),), width=5)
+    im.alpha_composite(capa)
+    return im.convert('RGB')
+
+
+# ------------------------------------------------------------------ hoja de papel con texto o sello (EXP_PAPEL)
+def hoja(txt, t, dur, sem=0):
+    im = papel(sem).convert('RGBA'); d = ImageDraw.Draw(im, 'RGBA'); r = random.Random(sem * 7 + 1)
+    # renglones mecanografiados borrosos de fondo (barras grises, no texto legible) y un clip
+    for i in range(r.randint(7, 11)):
+        y = 140 + i * 82; x1 = r.randint(1100, 1750)
+        if 380 < y < 700: continue
+        d.rounded_rectangle((170, y, x1, y + 16), 6, fill=(110, 92, 70, 70))
+    cx = r.choice((260, 1560)); d.rounded_rectangle((cx, 40, cx + 70, 200), 34, outline=(130, 130, 136, 230), width=8); d.rounded_rectangle((cx + 16, 70, cx + 54, 180), 20, outline=(150, 150, 156, 210), width=6)
+    im = im.convert('RGB')
+    if not txt: return im
+    if txt.startswith('SELLO:'): return sello(im, txt[6:], t)
+    a = eout(t / 0.35); d = ImageDraw.Draw(im, 'RGBA')
+    peq = txt[0].islower()
+    f = F(FS, 96) if peq else F(FT, 150 if len(txt) < 12 else (118 if len(txt) < 20 else 92))
+    y = H / 2 - 30 + (1 - a) * 14
+    d.text((W / 2, y), txt, font=f, fill=(TINTA if not peq else (96, 44, 22)) + (int(255 * a),), anchor='mm')
+    if not peq:
+        tw = d.textlength(txt, font=f); ln = int(tw / 2 * eout((t - 0.25) / 0.4)); d.line((W / 2 - ln, y + 100, W / 2 + ln, y + 100), fill=ROJO + (int(220 * a),), width=6)
+    return im
+
+
+# ------------------------------------------------------------------ fundido suave (NEGRO_SUAVE)
+def negro_suave(txt, t, dur):
+    im = oscuro().copy(); im = Image.blend(im, Image.new('RGB', (W, H), (4, 3, 2)), 0.55)
+    if txt:
+        a = ease((t - 0.4) / 0.8) * min(1, (dur - t) / 0.5); d = ImageDraw.Draw(im, 'RGBA')
+        d.text((W / 2, H / 2), txt, font=F(FS, 72), fill=(214, 200, 176, int(230 * max(0, a))), anchor='mm')
+    return im
+
+
+# ------------------------------------------------------------------ ficha sin foto (sustituto del retrato)
+def ficha_silueta():
+    im = papel(5).copy(); d = ImageDraw.Draw(im, 'RGBA')
+    d.rounded_rectangle((300, 200, 1620, 880), 16, fill=(236, 222, 190, 255), outline=(120, 86, 46, 255), width=4)
+    d.rectangle((370, 280, 770, 800), fill=(210, 196, 168, 255), outline=(120, 86, 46, 255), width=3)
+    d.ellipse((490, 360, 650, 520), fill=(160, 140, 112, 255)); d.pieslice((420, 540, 720, 840), 180, 360, fill=(160, 140, 112, 255))
+    d.text((570, 770), 'SIN FOTO', font=F(FS, 40), fill=(92, 60, 28, 255), anchor='mm')
+    d.text((840, 330), 'MOSES WILHELM SHAPIRA', font=F(FT, 58), fill=TINTA + (255,), anchor='lm')
+    for i, l in enumerate(('1830 – 1884', 'anticuario · Jerusalén', 'calle de los Cristianos')):
+        d.text((840, 450 + i * 90), l, font=F(FG, 56), fill=(70, 46, 24, 255), anchor='lm')
+    return im
+
+
+# ------------------------------------------------------------------ esquemas (RECREACIÓN)
+def _rotulo(d, txt='RECREACIÓN'):
+    d.text((W - 40, 40), txt, font=F(FS, 36), fill=(92, 60, 28, 210), anchor='ra')
+
+
+def _cuero(w, h, sem):
+    n = _ruido(h, w, sem, 3); g = _ruido(h, w, sem + 1, 30)
+    a = np.stack([58 + 30 * n + 20 * g, 40 + 22 * n + 14 * g, 24 + 14 * n + 8 * g], -1)
+    im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(im); r = random.Random(sem)
+    for _ in range(9):   # arrugas
+        y = r.randint(0, h); d.line((0, y, w, y + r.randint(-30, 30)), fill=(30, 20, 12), width=2)
+    return im
+
+
+def esq_tira(t, dur):
+    """una tira de 9 × 18 cm a escala con reglas en centímetros (sin letras: no imita el texto)"""
+    im = papel(3).copy(); d = ImageDraw.Draw(im, 'RGBA'); PX = 30; tw, th = 9 * PX, 18 * PX
+    x0, y0 = (W - tw) // 2 + 40, 300
+    a = eout(t / 0.4)
+    tira = _cuero(tw, th, 7).convert('RGBA'); m = Image.new('L', (tw, th), 0); ImageDraw.Draw(m).polygon([(4, 0), (tw - 6, 6), (tw, th - 4), (0, th)], fill=int(255 * a)); tira.putalpha(m)
+    sh = Image.new('L', (W, H), 0); ImageDraw.Draw(sh).rectangle((x0 + 14, y0 + 18, x0 + tw + 14, y0 + th + 18), fill=int(140 * a)); im.paste((40, 25, 10), (0, 0), sh.filter(ImageFilter.GaussianBlur(16)))
+    im = im.convert('RGBA'); im.alpha_composite(tira, (x0, y0)); d = ImageDraw.Draw(im, 'RGBA')
+    k = eout((t - 0.4) / 0.9)
+    rx = x0 - 70; d.line((rx, y0, rx, y0 + th * k), fill=TINTA + (255,), width=4)       # regla vertical
+    for c in range(0, 19):
+        if c * PX <= th * k: d.line((rx - (22 if c % 5 == 0 else 12), y0 + c * PX, rx, y0 + c * PX), fill=TINTA + (255,), width=3)
+    if k > 0.98: d.text((rx - 30, y0 + th / 2), '18 cm', font=F(FT, 48), fill=ROJO + (255,), anchor='rm')
+    ry = y0 + th + 50; d.line((x0, ry, x0 + tw * k, ry), fill=TINTA + (255,), width=4)       # regla horizontal
+    for c in range(0, 10):
+        if c * PX <= tw * k: d.line((x0 + c * PX, ry, x0 + c * PX, ry + (22 if c % 5 == 0 else 12)), fill=TINTA + (255,), width=3)
+    if k > 0.98: d.text((x0 + tw / 2, ry + 36), '9 cm', font=F(FT, 48), fill=ROJO + (255,), anchor='mt')
+    _rotulo(d, 'RECREACIÓN · tamaño aproximado')
+    return im.convert('RGB')
+
+
+def esq_margen(t, dur, modo=1):
+    """rollo de la Torá esquemático. modo 1: la teoría de Clermont-Ganneau (cortar el margen inferior);
+    modo 2 (2022): el margen, más estrecho que una tira → la teoría no encaja. Esquema sin escala real."""
+    im = papel(9).copy().convert('RGBA'); d = ImageDraw.Draw(im, 'RGBA')
+    sx0, sx1, sy0, sy1 = 420, 1500, 270, 840; mb = 70   # hoja y margen inferior
+    d.rectangle((sx0, sy0, sx1, sy1), fill=(222, 196, 150, 255), outline=(120, 86, 46, 255), width=3)
+    for x in (sx0 - 40, sx1 + 40):   # rodillos
+        d.rounded_rectangle((x - 34, sy0 - 70, x + 34, sy1 + 70), 30, fill=(110, 70, 36, 255), outline=(60, 36, 16, 255), width=4)
+    r = random.Random(4)
+    for col in range(3):   # columnas de «texto»: trazos abstractos
+        cx0 = sx0 + 70 + col * 340
+        for i in range(13):
+            y = sy0 + 50 + i * 36; d.line((cx0, y, cx0 + r.randint(220, 280), y), fill=(80, 56, 34, 200), width=7)
+    if modo == 1:
+        k = eout(t / 1.0)
+        for x in range(sx0, int(sx0 + (sx1 - sx0) * k), 34): d.line((x, sy1 - mb, x + 18, sy1 - mb), fill=ROJO + (255,), width=5)
+        if t > 1.1:   # la franja cortada se separa
+            u = eout((t - 1.1) / 0.8); dy = int(90 * u)
+            d.rectangle((sx0, sy1 - mb, sx1, sy1), fill=(236, 224, 196, 255))
+            d.rectangle((sx0 + 20, sy1 - mb + dy + 40, sx1 - 20, sy1 + dy + 40), fill=(212, 184, 140, 255), outline=ROJO + (255,), width=4)
+            d.text((W / 2, sy1 + dy + 90), '¿el cuero de las tiras?', font=F(FS, 52), fill=ROJO + (int(255 * u),), anchor='mt')
+        else:
+            d.text((W / 2, sy1 + 40), 'margen inferior', font=F(FS, 48), fill=ROJO + (int(255 * k),), anchor='mt')
+    else:
+        d.rectangle((sx0, sy1 - mb, sx1, sy1), fill=(240, 120, 90, 90))
+        u = eout(t / 0.6); tx = sx1 + 140; th = int(mb * 2.2)   # una tira, más alta que el margen
+        d.rectangle((tx, sy1 - th, tx + 90, sy1), fill=(70, 48, 28, int(255 * u)), outline=TINTA + (int(255 * u),), width=3)
+        d.line((sx0 - 120, sy1 - mb, tx + 160, sy1 - mb), fill=ROJO + (int(220 * u),), width=3)
+        d.text((tx + 45, sy1 - th - 20), 'tira', font=F(FS, 46), fill=TINTA + (int(255 * u),), anchor='mb')
+        d.text((sx0 + 20, sy1 + 30), 'margen', font=F(FS, 46), fill=ROJO + (int(255 * u),), anchor='lt')
+        k = eout((t - 0.9) / 0.5)
+        if k > 0: d.text((W / 2, 1000), 'DEMASIADO ESTRECHO', font=F(FT, 84), fill=ROJO + (int(255 * k),), anchor='mm')
+    _rotulo(d, 'RECREACIÓN · esquema sin escala')
+    return im.convert('RGB')
+
+
+def esq_notas(t, dur, sem=0):
+    """cuaderno con renglones de trazos abstractos, tachones y correcciones encima (no es el original ni su letra)"""
+    BW, BH = int(W * 1.2), int(H * 1.2)
+    key = ('notas', sem)
+    if key not in _C:
+        r = random.Random(100 + sem); pg = Image.new('RGBA', (BW, BH), (0, 0, 0, 0)); d = ImageDraw.Draw(pg)
+        base = papel_grande().resize((BW, BH)).convert('RGBA'); pg.alpha_composite(base)
+        for y in range(160, BH - 80, 64): d.line((120, y, BW - 120, y), fill=(120, 150, 190, 150), width=2)
+        d.line((300, 60, 300, BH - 60), fill=(190, 80, 70, 160), width=3)
+        trazos = []
+        for y in range(160, BH - 120, 64):
+            x = 330
+            while x < BW - 260:
+                lw = r.randint(70, 220); pts = []
+                for k in range(0, lw, 6): pts.append((x + k, y - 14 - 10 * math.sin(k * 0.35 + r.random() * 2) * r.uniform(0.4, 1)))
+                trazos.append((pts, r.random() < 0.16)); x += lw + r.randint(24, 46)
+        _C[key] = (pg, trazos)
+    pg, trazos = _C[key]; im = pg.copy(); d = ImageDraw.Draw(im)
+    n = len(trazos); vis = int(n * min(1, 0.55 + t / max(0.5, dur) * 0.6))
+    for i, (pts, tach) in enumerate(trazos[:vis]):
+        d.line(pts, fill=(36, 30, 44, 235), width=4)
+        if tach and i < vis - 6:
+            d.line((pts[0][0] - 6, pts[0][1] + 2, pts[-1][0] + 6, pts[-1][1] - 2), fill=(36, 30, 44, 255), width=5)
+            q = [(p[0], p[1] - 34) for p in pts[::2]]; d.line(q, fill=(36, 30, 44, 200), width=3)   # corrección encima
+    z = 1.0 + 0.06 * ease(t / max(0.5, dur)); r = random.Random(sem); cx, cy = r.uniform(0.35, 0.65), r.uniform(0.35, 0.6)
+    cw, ch = W * 1.15 / z, H * 1.15 / z; x0 = min(max(0, cx * BW - cw / 2), BW - cw); y0 = min(max(0, cy * BH - ch / 2), BH - ch)
+    out = im.convert('RGB').resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch)).rotate(-1.5, resample=Image.BICUBIC, fillcolor=(150, 112, 66))
+    _rotulo(ImageDraw.Draw(out, 'RGBA'), 'RECREACIÓN · no es el original')
+    return out
+
+
+def esq_cuero(t, dur):
+    """primer plano dibujado de cuero oscuro con brillo de asfalto y ceniza gris que cae (no es una foto de las tiras)"""
+    if 'cuero' not in _C:
+        BW, BH = int(W * 1.15), int(H * 1.15); c = _cuero(BW, BH, 77).convert('RGB')
+        g = _ruido(BH, BW, 78, 14); brillo = Image.fromarray((np.clip((g - 0.62) * 3, 0, 1) * 120).astype(np.uint8)).filter(ImageFilter.GaussianBlur(6))
+        c.paste((120, 104, 80), (0, 0), brillo); _C['cuero'] = c
+    c = _C['cuero']; z = 1.0 + 0.08 * ease(t / dur); cw, ch = W * 1.15 / z, H * 1.15 / z
+    im = c.resize((W, H), Image.BILINEAR, box=((c.width - cw) / 2, (c.height - ch) / 2, (c.width + cw) / 2, (c.height + ch) / 2)).convert('RGBA')
+    d = ImageDraw.Draw(im); r = random.Random(9)
+    for _ in range(140):   # ceniza gris
+        x = r.uniform(0, W); y0 = r.uniform(-H, H); v = r.uniform(40, 120); y = (y0 + v * t) % H; s = r.uniform(1.5, 4)
+        d.ellipse((x - s, y - s, x + s, y + s), fill=(170, 166, 160, int(r.uniform(90, 200))))
+    _rotulo(d)
+    return im.convert('RGB')
+
+
+def esq_rollo(t, dur, sem=0):
+    """rollo genérico dibujado (dos varillas y columnas de trazos abstractos) con luz cálida; no es ningún manuscrito real"""
+    key = ('rollo', sem)
+    if key not in _C:
+        BW, BH = int(W * 1.2), int(H * 1.2); im = oscuro().resize((BW, BH)).convert('RGBA'); d = ImageDraw.Draw(im); r = random.Random(sem + 50)
+        x0, x1, y0, y1 = 300, BW - 300, 330, BH - 330
+        n = _ruido(y1 - y0, x1 - x0, sem + 3, 6); hj = np.stack([214 + 20 * n, 186 + 18 * n, 136 + 14 * n], -1)
+        im.paste(Image.fromarray(np.clip(hj, 0, 255).astype(np.uint8)), (x0, y0))
+        for col in range((x1 - x0 - 80) // 300):
+            cx = x0 + 60 + col * 300
+            for i in range((y1 - y0 - 80) // 34):
+                y = y0 + 50 + i * 34; d.line((cx, y, cx + r.randint(200, 250), y), fill=(70, 46, 26, 210), width=6)
+        for x in (x0 - 40, x1 + 40):
+            d.rounded_rectangle((x - 46, y0 - 90, x + 46, y1 + 90), 40, fill=(102, 64, 32, 255), outline=(50, 30, 14, 255), width=5)
+        luz = Image.new('L', (BW, BH), 0); ImageDraw.Draw(luz).ellipse((BW * .2, BH * .05, BW * .8, BH * .95), fill=255)
+        im = Image.composite(im, Image.new('RGBA', (BW, BH), (10, 7, 4, 255)), luz.filter(ImageFilter.GaussianBlur(220)).point(lambda v: 60 + int(v * 0.76)))
+        _C[key] = im.convert('RGB')
+    c = _C[key]; z = 1.0 + 0.10 * ease(t / dur); r = random.Random(sem); cx = r.uniform(0.4, 0.6)
+    cw, ch = W * 1.2 / z, H * 1.2 / z; x0 = min(max(0, cx * c.width - cw / 2), c.width - cw); y0 = (c.height - ch) / 2
+    out = c.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch)); _rotulo(ImageDraw.Draw(out, 'RGBA'))
+    return out
+
+
+def esq_tiras15(t, dur, sem=0):
+    """las 15 tiras dibujadas como piezas de un expediente, numeradas (sin letras: no imita el texto)"""
+    im = papel(sem + 40).convert('RGBA'); r = random.Random(sem); vis = 15 if t > 1.2 else int(1 + t / 1.2 * 14)
+    for i in range(vis):
+        c, f = i % 8, i // 8; x = 190 + c * 205 + r.randint(-10, 10); y = 250 + f * 360 + r.randint(-12, 12)
+        tira = _cuero(130, 250, 300 + i).convert('RGBA').rotate(r.uniform(-4, 4), expand=True, resample=Image.BICUBIC, fillcolor=(0, 0, 0, 0))
+        sh = Image.new('RGBA', tira.size, (30, 18, 8, 0)); sh.putalpha(tira.getchannel('A').point(lambda v: int(v * 0.5)).filter(ImageFilter.GaussianBlur(8)))
+        im.alpha_composite(sh, (x + 8, y + 10)); im.alpha_composite(tira, (x, y))
+        ImageDraw.Draw(im).text((x + tira.width / 2, y + tira.height + 26), str(i + 1), font=F(FG, 40), fill=TINTA + (255,), anchor='mm')
+    d = ImageDraw.Draw(im, 'RGBA'); _rotulo(d)
+    z = 1.0 + 0.05 * ease(t / max(0.5, dur)); cw, ch = W / z, H / z
+    return im.convert('RGB').resize((W, H), Image.LANCZOS, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+
+
+def ficha_papel(tit, lineas, pie, etiqueta, t, sem=0):
+    """resumen sobre papel con tinta (variante de la ficha oscura). Lleva su etiqueta visible: no imita un documento real"""
+    im = papel(sem).convert('RGBA'); a = eout(t / 0.35); d = ImageDraw.Draw(im, 'RGBA')
+    ew = d.textlength(etiqueta, font=F(FT, 38)) + 44
+    d.rounded_rectangle((150, 120, 150 + ew, 176), 10, fill=ROJO + (int(230 * a),)); d.text((172, 148), etiqueta, font=F(FT, 38), fill=(250, 240, 220, int(255 * a)), anchor='lm')
+    ft = 60
+    while ft > 40 and d.textlength(tit, font=F(FT, ft)) > W - 340: ft -= 2
+    d.text((150, 250), tit, font=F(FT, ft), fill=(120, 30, 20, int(255 * a)), anchor='lm')
+    d.line((150, 300, W - 150, 300), fill=(120, 86, 46, int(200 * a)), width=3)
+    vis = min(len(lineas), 1 + int(t / 0.9))
+    for i, l in enumerate(lineas[:vis]):
+        al = eout((t - i * 0.9) / 0.4); d.text((150, 420 + i * 120), l, font=F(FG, 82), fill=TINTA + (int(255 * al * a),), anchor='lm')
+    d.text((150, H - 110), pie, font=F(FS, 44), fill=(92, 60, 28, int(235 * a)), anchor='lm')
+    return im.convert('RGB')

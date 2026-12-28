@@ -1,4 +1,4 @@
-"""Render del piloto Jaemuaset a partir de plan.py (doc 4). Sin voz: subtítulos dinámicos con el guion.
+"""Render de Shapira (formato expediente; base: motor del piloto Jaemuaset) a partir de plan.py (doc 4). Sin voz: subtítulos dinámicos con el guion.
 uso: python3 render.py CAP [CAP...]   → clips/CAP.mp4 (sin audio) y clips/CAP_eventos.json (sonidos con tiempo)
       python3 render.py montar       → une capítulos + música + sonido + logo + acabado → piloto_jaemuaset_SIN_VOZ.mp4
 Reglas: nada fijo más de 4 s (los planos largos se parten en dos encuadres); textos ≤ 5 palabras; subtítulos de 2-4 palabras
@@ -8,6 +8,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageEnhance, ImageOps, ImageChops
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import plan as PL
+import expediente as EX
 
 S = '/tmp/claude-0/s/239389360154/scratchpad'
 J = f'{S}/shap'; IMG = f'{J}/img'; CL = f'{J}/clips'; os.makedirs(CL, exist_ok=True)
@@ -17,8 +18,8 @@ FG = '/home/user/Estudio-youtube/ESTUDIO/herramientas/video/fuentes/EBGaramond-B
 LOGO = '/home/user/Estudio-youtube/ESTUDIO/MARCA/logos/archivos-sagrados_avatar_800.jpg'
 W, H, FPS = 1920, 1080, 30
 AMB = (242, 196, 109); PERG = (243, 230, 200); NEG = (8, 6, 4)
-CLAVE = ('toro', 'oro', 'jaemuaset', 'ramsés', 'sellada', 'serapeo', 'apis', 'resina', 'huesos', 'pirámides', 'nombre', 'tumba', 'pozo',
-         'isetnofret', 'granito', 'mariette', 'setne', 'thot', 'kv5', 'hermano', 'egiptólogo', 'arqueólogo', 'sarcófago', 'sarcófagos')
+CLAVE = ('shapira', 'tiras', 'falsa', 'falsas', 'auténtico', 'deuteronomio', 'moisés', 'mandamiento', 'qumrán', 'beduinos',
+         'ginsburg', 'clermont', 'dershowitz', 'berlín', 'londres', 'millón', 'expediente', 'sello', 'cuero', 'cuevas')
 _F = {}
 def F(p, s):
     if (p, s) not in _F: _F[(p, s)] = ImageFont.truetype(p, s)
@@ -94,6 +95,7 @@ def resolver(nombre, _sin_alt=False):
     if not _sin_alt:
         import plan2 as P2
         alt = P2.ALT_FALTA.get(nombre)
+        if alt and alt[0] == 'EXP_SILUETA': return EX.ficha_silueta()
         if alt: return resolver(alt[0], _sin_alt=True)
     return None
 
@@ -112,10 +114,10 @@ def fuente(nombre):
     if im is None:
         print('FALTA', nombre, flush=True); _CACHE[nombre] = (fondo_oscuro().resize((int(W * 1.3), int(H * 1.3))), None); return _CACHE[nombre]
     BW, BH = int(W * 1.3), int(H * 1.3)
-    if nombre in ('loc_step_c.jpg', 'loc_louvre_c.jpg'):   # fotos del XIX de poca resolución de poca resolución: pequeña, en un marco de foto antigua sobre papel (sin ampliarla)
-        fondo = papiro().resize((BW, BH)); ph = im.convert('RGB'); k = min(1.35, 1000 / ph.width); ph = ph.resize((int(ph.width * k), int(ph.height * k)), Image.LANCZOS)
+    if nombre != 'EXP_SILUETA':   # formato expediente: toda foto real va como foto del expediente   # fotos de archivo de poca resolución: foto del expediente, con marco, sobre papel
+        fondo = EX.papel_grande().resize((BW, BH)); ph = im.convert('RGB'); k = min(1150 / ph.height, 1560 / ph.width); ph = ph.resize((int(ph.width * k), int(ph.height * k)), Image.LANCZOS)
         mar = Image.new('RGB', (ph.width + 36, ph.height + 36), (236, 226, 204)); mar.paste(ph, (18, 18))
-        capa = mar.convert('RGBA').rotate(-2.5, expand=True, resample=Image.BICUBIC)
+        capa = mar.convert('RGBA').rotate(((sum(map(ord, nombre)) % 7) - 3) * 0.8, expand=True, resample=Image.BICUBIC)
         sh = Image.new('L', (BW, BH), 0); x0, y0 = (BW - capa.width) // 2, (BH - capa.height) // 2
         sh.paste(capa.getchannel('A').point(lambda v: int(v * 0.6)), (x0 + 14, y0 + 16)); sh = sh.filter(ImageFilter.GaussianBlur(14))
         fondo.paste((40, 25, 10), (0, 0), sh); fondo.alpha_composite if False else None
@@ -207,22 +209,34 @@ def tarjeta(txt, t, dur, fondo=None):
     return im
 
 
-DOCS = {   # tarjetas de documento (paráfrasis marcadas; sin citas inventadas)
-    'louvre1850': ('MUSEO DEL LOUVRE · MISIÓN DE 1850', ['Encargo a Auguste Mariette:', 'adquirir manuscritos coptos,', 'siríacos y etíopes en Egipto.'], 'resumen (no es el documento original)'),
-    'estrabon': ('ESTRABÓN · GEOGRAFÍA, XVII, 1, 32', ['Un templo de Serapis en un lugar muy arenoso,', 'con esfinges que el viento cubre de arena,', 'unas hasta la cabeza, otras a medias.'], 'paráfrasis (no es la traducción literal)'),
-    'unas': ('PIRÁMIDE DE UNAS · CARA SUR', ['El nombre del rey ya no se hallaba en su pirámide.', 'El príncipe Jaemuaset lo devolvió.'], 'resumen de la inscripción (no es el texto literal)'),
-    'kawab': ('ESTATUA DEL PRÍNCIPE KAWAB · INSCRIPCIÓN DE JAEMUASET', ['«…tanto amaba la antigüedad', 'y a los nobles que vivieron antes…»'], 'traducción al español de la versión inglesa citada en Wikipedia «Khaemweset»'),
-    'setne': ('CUENTO DE SETNE JAMUÁS · PAPIRO DEMÓTICO', ['Setne baja a la tumba de Naneferkaptah', 'para llevarse el libro del dios Thot.'], 'TRADICIÓN · literatura, siglos después'),
-    'kv5': ('KV5 · VALLE DE LOS REYES', ['Tumba de los hijos de Ramsés II.', 'Redescubierta en 1995 por Kent Weeks.', 'Más de 100 pasillos y cámaras.'], 'Theban Mapping Project'),
-    'equipo': ('MISIÓN ARQUEOLÓGICA · 2020-2026', ['Consejo Supremo de Antigüedades de Egipto', '+ Universidad Misr de Ciencia y Tecnología', 'Tabbet el-Geish, Saqqara Sur'], 'nota oficial, 21/12/2026'),
-    'titulos': ('TÍTULOS DE JAEMUASET EN SUS INSCRIPCIONES', ['Hijo del rey', 'Sacerdote sem de Ptah (desde el año 16 de Ramsés II)', 'Sumo sacerdote de Ptah en Menfis (hacia el año 45)'], 'datos · fuente: Wikipedia «Khaemweset» y sus referencias'),
-    'anuncio': ('21 DE DICIEMBRE DE 2026 · SAQQARA', ['Ministerio de Turismo y Antigüedades:', 'pozo de 11 m, sarcófagos de granito', 'con los nombres de Isetnofret y Jaemuaset.'], 'nota oficial'),
+DOCS = {   # fichas del canal (resúmenes y datos marcados; sin citas inventadas). Fuentes en 01_INVESTIGACION.md
+    'precio': ('LONDRES · VERANO DE 1883', ['Lo que pide Shapira', 'al Museo Británico por las tiras:', '1.000.000 £'], 'datos · fuente: Wikipedia «Shapira Scroll» y sus referencias'),
+    'moabitica': ('BERLÍN · 1873', ['El museo compra a Shapira', '1.700 piezas de cerámica «moabita»', 'por 22.000 táleros'], 'datos · fuente: Wikipedia «Moses Wilhelm Shapira»'),
+    'version1': ('VERSIÓN 1 · CARTA AL PROFESOR STRACK', ['Las tiras se encontraron', 'en julio de 1878.'], 'resumen (no es el texto de la carta) · 9/05/1883'),
+    'version2': ('VERSIÓN 2 · A LA SOCIEDAD DE EXPLORACIÓN DE PALESTINA', ['El hallazgo: «hacia 1865».', 'La compra: en 1878.'], 'resumen (no es el texto de la carta) · 20/07/1883'),
+    'version3': ('VERSIÓN 3 · LO QUE CUENTA A CONDER', ['Junto al rollo', 'había una momia.'], 'resumen · fuente: Wikipedia «Shapira Scroll»'),
+    'versiones': ('¿CUÁNDO APARECIERON LAS TIRAS?', ['A Strack: julio de 1878', 'A la sociedad británica: hacia 1865', 'A Conder: con una momia al lado'], 'resumen · fuente: Wikipedia «Shapira Scroll»'),
+    'lemaire': ('ANDRÉ LEMAIRE · EPIGRAFISTA · 1997', ['La escritura de las tiras', 'no coincide exactamente', 'con ninguna escritura conocida.'], 'resumen · fuente: Wikipedia «Shapira Scroll»'),
+    'mandamiento': ('EL MANDAMIENTO QUE NO ESTÁ EN LA BIBLIA', ['«No odiarás a tu hermano en tu corazón:', 'yo soy Dios, tu Dios».'], 'traducción al español de la versión inglesa citada en Wikipedia «Shapira Scroll»'),
+    'ginsburg': ('MUSEO BRITÁNICO · 27 DE AGOSTO DE 1883', ['Christian D. Ginsburg,', 'examinador del museo:', 'las tiras son una falsificación.'], 'resumen (no es el informe original)'),
+    'ganneau': ('CHARLES CLERMONT-GANNEAU · ARQUEÓLOGO', ['1873: denuncia la cerámica «moabita».', '1883: declara falsas las tiras.'], 'datos · fuente: Wikipedia «Shapira Scroll»'),
+    'tiras': ('LAS TIRAS DE SHAPIRA · 1883', ['15 tiras de cuero de unos 9 × 18 cm', 'en hebreo antiguo', 'una versión distinta del Deuteronomio'], 'datos · fuente: Wikipedia «Shapira Scroll»'),
+    'punch': ('PUNCH · SEPTIEMBRE DE 1883', ['Una viñeta dibuja a Shapira', 'con los estereotipos antisemitas', 'de la época.'], 'resumen · no reproducimos la caricatura'),
+    'subasta': ('SOTHEBY\'S · LONDRES · 1885', ['Se subastan las tiras.', 'Las compra el librero Bernard Quaritch', 'por unas 10 libras.'], 'datos · fuente: Wikipedia «Shapira Scroll» y «Moses Wilhelm Shapira»'),
+    'reabrir': ('AÑOS CINCUENTA · MENAHEM MANSOOR', ['Tras el hallazgo de Qumrán,', 'pide reabrir el caso Shapira.'], 'resumen · fuente: Wikipedia «Shapira Scroll» (1956 o 1958)'),
+    'guil': ('SHLOMO GUIL · REVISTA PEQ · 2017', ['«El rollo de Shapira fue un auténtico', 'manuscrito del mar Muerto»'], 'traducción del título del artículo · PEQ 149 (2017)'),
+    'dershowitz': ('BIBLIOTECA ESTATAL DE BERLÍN · 2021', ['Idan Dershowitz (Universidad de Potsdam)', 'revisa el inventario de la colección', 'de manuscritos hebreos de Shapira.'], 'resumen · fuente: Universidad de Potsdam, 18/03/2021'),
+    'valediction': ('IDAN DERSHOWITZ · 2021', ['Artículo en la revista ZAW', 'y libro «La despedida de Moisés»', '(Mohr Siebeck, Tubinga)'], 'datos · fuente: las propias publicaciones'),
+    'hendel': ('BIBLICAL ARCHAEOLOGY REVIEW · 2021', ['Ronald Hendel y Matthieu Richelle:', '«Las tiras de Shapira:', 'el caso de la falsificación»'], 'traducción del título del artículo'),
+    'rollston': ('CHRISTOPHER ROLLSTON · EPIGRAFISTA · 2021', ['También sostiene', 'que las tiras son falsas.'], 'resumen · fuente: su blog, 2021'),
 }
+CARTAS = ('version1', 'version2', 'version3', 'subasta', 'reabrir', 'moabitica')   # fichas sobre papel (variedad visual); siguen rotuladas RESUMEN / DATOS
 def documento(clave, t, dur):
     """ficha del canal (NO imita un documento de archivo): panel oscuro con filo ámbar y etiqueta visible PARÁFRASIS / RESUMEN / TRADUCCIÓN / DATOS"""
     tit, lineas, pie = DOCS[clave]
     pl = pie.lower()
     etiqueta = 'PARÁFRASIS' if 'paráfrasis' in pl else 'RESUMEN' if ('resumen' in pl or 'nota oficial' in pl) else 'TRADUCCIÓN' if 'traducción' in pl else 'TRADICIÓN' if 'tradición' in pl else 'DATOS'
+    if clave in CARTAS: return EX.ficha_papel(tit, lineas, pie, etiqueta, t, sem=sum(map(ord, clave)))
     im = fondo_oscuro().copy().convert('RGBA'); a = eout(t / 0.35)
     pw, ph = 1680, 720; px, py = (W - pw) // 2, 110 + int((1 - a) * 14)   # por encima de la banda de subtítulos
     pan = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(pan)
@@ -338,9 +352,9 @@ def logo_frame(t, dur, final=False):
 def creditos_frame(t, dur):
     """rótulo final de créditos de imagen (4,5 s): autores y licencias agrupados; el detalle completo va en la descripción"""
     im = Image.new('RGB', (W, H), NEG); d = ImageDraw.Draw(im, 'RGBA'); a = min(1, t / 0.4) * min(1, (dur - t) / 0.4)
-    lineas = ['IMÁGENES', 'Piezas del Louvre y del Serapeo: fotografías CC de Wikimedia Commons · plano de A. Rhoné (dominio público)',
-              'The Met · Art Institute of Chicago · Cleveland Museum of Art (Open Access, CC0) · Library of Congress',
-              'Pixabay (Saqqara, Menfis, Guiza) · Voz sintética (ElevenLabs)', 'Mapas, esquema y música: Archivos Sagrados', '',
+    lineas = ['IMÁGENES', 'Library of Congress: colección Matson, fotocromos Photoglob y Bonfils (sin restricciones conocidas)',
+              'Cleveland Museum of Art (Open Access, CC0) · Wikimedia Commons (autores y licencias en la descripción)',
+              'Voz sintética (ElevenLabs)', 'Mapas, fichas, esquemas y música: Archivos Sagrados', '',
               'Lista completa de autores y licencias en la descripción']
     y = 300
     for i, l in enumerate(lineas):
@@ -349,14 +363,15 @@ def creditos_frame(t, dur):
 
 
 _ARENA = {}
-LINEAS = {   # línea de tiempo propia: (año, rótulo, sub); años negativos = a. C.
-    '1852-2026': [(1852, '1852', 'Mariette · la «momia» del toro'), (2026, '2026', 'el pozo de Saqqara')],
-    '1852': [(2026, '2026', 'hoy'), (1852, '1852', 'volvemos aquí')],
-    '1281': [(-1281, 'h. 1281 a. C.', 'nace Jaemuaset'), (2026, '2026', 'hoy')],
-    'djoser': [(-2650, 'h. 2650 a. C.', 'pirámide de Djoser'), (-1250, 'h. 1250 a. C.', 'Jaemuaset la restaura'), (2026, '2026', 'hoy')],
-    'setne': [(-1225, 'h. 1225 a. C.', 'muere Jaemuaset'), (-250, 'siglos después', 'cuentos de Setne')],
-    'busqueda': [(1852, '1852', 'Serapeo'), (1991, '1991', 'Waseda'), (1995, '1995', 'KV5'), (2026, '2026', 'Saqqara Sur')],
-    '2020-2026': [(2020, '2020', 'empieza la excavación'), (2026, '2026', 'anuncio · 21 dic.')],
+LINEAS = {   # línea de tiempo propia: (año, rótulo, sub)
+    '1883-2021': [(1883, '1883', 'Londres · «falsas»'), (2021, '2021', 'Potsdam · ¿auténticas?')],
+    'shapira': [(1830, '1830', 'nace en el Imperio ruso'), (1856, '1856', 'llega a Tierra Santa'), (1869, 'h. 1869', 'tienda en Jerusalén')],
+    '1873-1883': [(1873, '1873', 'la cerámica «moabita»'), (1883, '1883', 'las tiras')],
+    'agosto1883': [(15, '15 de agosto', 'llega a Londres'), (18, '18 de agosto', 've las tiras'), (21, '21 de agosto', '«falsas»')],
+    '1884-1947': [(1884, '1884', 'muere Shapira'), (1947, '1947', 'Qumrán')],
+    'rastro1': [(1883, '1883', 'Londres'), (1885, '1885', 'las compra Quaritch')],
+    'rastro2': [(1883, '1883', 'Londres'), (1885, '1885', 'Quaritch'), (1887, '1887', 'a la venta por 25 £')],
+    'rastro3': [(1883, '1883', 'Londres'), (1885, '1885', 'Quaritch'), (1887, '1887', '25 £'), (1889, '1889', 'una conferencia')],
 }
 _PAP = {}
 def papiro():
@@ -374,9 +389,9 @@ def papiro():
 def linea(clave, t, dur):
     """línea de tiempo sobre papiro: marcas de años intermedios, cámara que viaja hasta el punto activo y destello al llegar"""
     pts = LINEAS[clave]; rev = clave == '1852'
-    LW = int(W * 1.2); LH = int(H * 1.2); im = papiro().resize((LW, LH)); d = ImageDraw.Draw(im, 'RGBA')
+    LW = int(W * 1.2); LH = int(H * 1.2); im = EX.papel_grande().resize((LW, LH)); d = ImageDraw.Draw(im, 'RGBA')
     ys = sorted(y for y, _, _ in pts); x0, x1 = 320, LW - 320; Y = LH // 2 + 30
-    if ys[0] > 0 and len(ys) == 2: X = lambda y: x0 + (x1 - x0) * (y - ys[0]) / (ys[-1] - ys[0])
+    if ys[0] > 100 and len(ys) == 2: X = lambda y: x0 + (x1 - x0) * (y - ys[0]) / (ys[-1] - ys[0])
     else: X = lambda y: x0 + (x1 - x0) * (ys.index(y) / max(1, len(ys) - 1))
     TIN = (64, 36, 14)
     d.line((x0 - 120, Y, x1 + 120, Y), fill=TIN + (255,), width=6)
@@ -385,7 +400,7 @@ def linea(clave, t, dur):
     for i in range(len(ys) - 1):
         for k in range(1, 4):
             xm = X(ys[i]) + (X(ys[i + 1]) - X(ys[i])) * k / 4; d.line((xm, Y - 12, xm, Y + 12), fill=TIN + (200,), width=3)
-    if len(ys) == 2 and ys[0] > 0:
+    if False:
         for k, (yr, txt) in enumerate(extra):
             xm = X(ys[0]) + (X(ys[1]) - X(ys[0])) * (yr - ys[0]) / (ys[1] - ys[0]); d.line((xm, Y - 22, xm, Y + 22), fill=TIN + (255,), width=4)
             al = 'rt' if k == 0 else 'lt'; xo = -10 if k == 0 else 10
@@ -473,6 +488,7 @@ def sombra(im, xy, txt, font, a=1.0, anchor='la', off=5, blur=7, fuerza=0.85, st
 def texto_pantalla(im, txt, t, dur):
     """texto en pantalla (≤5 palabras): entra con desplazamiento de 10 px en 8 fotogramas, sale con fundido"""
     if not txt: return im
+    if txt.startswith('SELLO:'): return EX.sello(im, txt[6:], t, respaldo=True)
     a = eout(t / 0.27) * min(1, (dur - t) / 0.2); a = max(0, a)
     peq = txt.islower() or txt.startswith(('según', 'HIPÓTESIS'))
     f = F(FG, 62) if peq else F(FT, 128 if len(txt) < 14 else (104 if len(txt) < 20 else 84))
@@ -538,6 +554,19 @@ def tiempos_voz(cap):
     _TV[cap] = out; return out
 
 
+_ROTA = {}
+def rota_facsimil(cap, idx, i):
+    """sin el facsímil de 1883, sus 18 apariciones rotan entre 4 sustitutos propios para no repetir el mismo plano"""
+    import plan2 as P2
+    if not _ROTA:
+        k = 0
+        for c, lst in P2.PLAN2.items():
+            for j, e in enumerate(lst):
+                for n, pl in enumerate(e['planos']):
+                    if pl[0] == P2.FACSIMIL: _ROTA[(c, j, n)] = ('DOC:tiras', 'ESQ_TIRAS15', 'ESQ_CUERO', 'ESQ_TIRA')[k % 4]; k += 1
+    return _ROTA.get((cap, idx, i), 'DOC:tiras')
+
+
 def expandir(cap):
     """plan2: cada frase → sus planos elegidos a mano (1-2). Un plano único de más de 4,8 s se parte en 2 encuadres de la MISMA
     imagen (máximo 2 encuadres por imagen). Fuera del prólogo, solo 1 de cada 2 whooshes (guía épica)."""
@@ -549,11 +578,12 @@ def expandir(cap):
             nw += 1
             if nw % 2 == 0: sfx = sfx.replace('whoosh', 'none')
         img0 = planos[0][0]
-        if img0.startswith(('CARD', 'LOGO', 'FINAL', 'CREDITOS')): d = 3.3 if img0.startswith('CARD') else (1.6 if img0 == 'LOGO' else (4.5 if img0 == 'CREDITOS' else 3.2))
+        if img0.startswith(('CARD', 'LOGO', 'FINAL', 'CREDITOS')) or (img0.startswith('EXP:') and not sub): d = 3.3 if img0.startswith(('CARD', 'EXP:')) else (1.6 if img0 == 'LOGO' else (4.5 if img0 == 'CREDITOS' else 3.2))
         elif V and idx in V: d = V[idx][1]
         else: d = PL.dur(sub, sfx)
         planos = [(img, mov, txt if not (sustituido(img) and not sustituido(img)[1]) else '') for img, mov, txt in planos]
-        if len(planos) == 1 and d > 4.8 and not img0.startswith(('MAPA', 'DOC', 'ESQ', 'LINEA', 'EXPLOSION', 'ARENA', 'NEGRO')):
+        planos = [(rota_facsimil(cap, idx, i) if img == P2.FACSIMIL and sustituido(img) else img, mov, txt) for i, (img, mov, txt) in enumerate(planos)]
+        if len(planos) == 1 and d > 4.8 and not img0.startswith(('MAPA', 'DOC', 'ESQ', 'LINEA', 'EXPLOSION', 'ARENA', 'NEGRO', 'EXP')):
             img, mov, txt = planos[0]
             planos = [planos[0], (img, ALTERNA.get(mov, 'kb_in'), '')]
         k = len(planos)
@@ -562,7 +592,7 @@ def expandir(cap):
     return out
 
 
-def es_real(img): return not img.startswith(('3D', 'MAPA', 'DOC', 'CARD', 'NEGRO', 'LOGO', 'FINAL', 'ESQ', 'LINEA', 'EXPLOSION', 'ARENA', 'CREDITOS'))
+def es_real(img): return not img.startswith(('3D', 'MAPA', 'DOC', 'CARD', 'NEGRO', 'LOGO', 'FINAL', 'ESQ', 'LINEA', 'EXPLOSION', 'ARENA', 'CREDITOS', 'EXP'))
 
 
 def render_cap(cap):
@@ -577,7 +607,21 @@ def render_cap(cap):
         for i in range(n):
             t = i / FPS; u = (i / max(1, n - 1)) if p['parte'][1] == 1 else (p['parte'][0] + i / max(1, n - 1)) / 2
             tsub = t + (p['parte'][0] * p['d']); dsub = p['d'] * p['parte'][1]
+            sus = sustituido(img)
+            if sus and sus[0].startswith('DOC:'): img = sus[0]
+            sin_texto = False
             if img.startswith('CARD'): fr = stinger_frame(t, ST) if t < ST else tarjeta(img.split(':', 1)[1], t - ST, p['d'] - ST)
+            elif img.startswith('EXP:'):
+                st = ST if not p['sub'] else 0
+                fr = stinger_frame(t, ST) if t < st else EX.carpeta(img[4:], t - st, p['d'] - st)
+            elif img == 'EXP_PAPEL': fr = EX.hoja(p['txt'], t, p['d'], sem=p['idx'] * 13 + sum(map(ord, cap)) % 97); sin_texto = True
+            elif img == 'NEGRO_SUAVE': fr = EX.negro_suave(p['txt'], t, p['d']); sin_texto = True
+            elif img == 'ESQ_TIRA': fr = EX.esq_tira(t, p['d'])
+            elif img == 'ESQ_MARGEN': fr = EX.esq_margen(t, p['d'], modo=2 if p['txt'] == '2022' else 1)
+            elif img == 'ESQ_TIRAS15': fr = EX.esq_tiras15(t, p['d'], sem=p['idx'] + len(cap))
+            elif img == 'ESQ_CUERO': fr = EX.esq_cuero(t, p['d'])
+            elif img == 'ESQ_ROLLO': fr = EX.esq_rollo(t, p['d'], sem=p['idx'] + len(cap))
+            elif img == 'ESQ_NOTAS': fr = EX.esq_notas(t, p['d'], sem=p['idx'] + len(cap))
             elif img == 'NEGRO': fr = Image.new('RGB', (W, H), NEG)
             elif img in ('LOGO', 'FINAL'): fr = logo_frame(t, p['d'], final=(img == 'FINAL'))
             elif img == 'CREDITOS': fr = creditos_frame(t, p['d'])
@@ -591,7 +635,7 @@ def render_cap(cap):
             else: fr = plano_imagen(img, p['mov'], u, t, p['d'])
             fr = fr.convert('RGB')
             if img.startswith(('3D:',)): fr = rotulo_recreacion(fr)
-            if p['parte'][0] == 0 and not img.startswith(('DOC:', 'ESQ:4')): fr = texto_pantalla(fr, p['txt'], t, p['d'])   # el documento y el esquema final ya llevan su título
+            if p['parte'][0] == 0 and not sin_texto and (not img.startswith(('DOC:', 'ESQ:4')) or p['txt'].startswith('SELLO:')): fr = texto_pantalla(fr, p['txt'], t, p['d'])   # el documento y el esquema final ya llevan su título
             if not os.environ.get('SIN_SUBS'): fr = subtitulo(fr, p['sub'], tsub, dsub)   # 28/12: los subtítulos van en .srt
             ff.stdin.write(np.asarray(fr).tobytes())
         t_abs += n / FPS
