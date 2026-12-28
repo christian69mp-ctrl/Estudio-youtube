@@ -1301,6 +1301,10 @@ def fuente_fila(f, tomas_previas, n_toma_ini, t_en_toma, dur_toma):
 
 
 INSERTOS = {}
+# stock que acompaña a frases sobre personas o el avión del suceso: rótulo discreto para que no parezca la tripulación
+# ni el JA13XJ reales (Operaciones, 28/12). Tokio, pista y fuego no lo llevan.
+ILUSTRATIVA = {'CKN', 'CK', 'CDP', 'CV', 'OVH', 'GAL', 'AIS', 'PAS', 'PAX1', 'PAX2', 'PAX3', 'VEN2', 'VENT'}
+SIN_ROTULO_ILUS = ('Ese mismo día, la autoridad pidió', '¿Y tú?')
 
 
 def texto_capa(f):
@@ -1363,12 +1367,16 @@ def render_plano(arg):
     txt, rot = texto_capa(f)
     if sin_txt:
         txt = None
+    if f['img'] in ILUSTRATIVA and not f['voz'].startswith(SIN_ROTULO_ILUS):
+        rot = 'IMAGEN ILUSTRATIVA'
     # figura de la JTSB como cita breve: a partir de t_cita, el recurso sustituto (plan › SUSTITUTO)
     t_sus = 99
     if f.get('img2'):
         fk = dict(f, img=f['img2'], txt=f['txt2'])
         src2, sin2 = fuente_fila(fk, {}, n, 0.0, d - f['t_cita'])
         txt2, rot2 = texto_capa(fk)
+        if f['img2'] in ILUSTRATIVA:
+            rot2 = 'IMAGEN ILUSTRATIVA'
         if sin2:
             txt2 = None
         t_sus = f['t_cita']

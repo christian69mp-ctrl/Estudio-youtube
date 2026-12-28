@@ -12,6 +12,7 @@
 - Pixabay (Licencia de Pixabay, uso comercial sin atribución obligatoria): vídeos 396019, 131432, 255761, 213815, 211067, 10834, 21531, 200715, 3068, 36098, 256109, 83156; fotos 3274568, 2594469, 698539, 612508, 2171956, 2671082, 5706266, 4252410, 1669254, 64383, 2576889.
 - NASA (dominio público), vía Pixabay vídeo 242: cabina en penumbra.
 - Sin libreas ni logotipos de aerolíneas; sin caras reconocibles.
+- El material de archivo que acompaña a frases sobre la tripulación, el pasaje o el avión del suceso lleva en pantalla «IMAGEN ILUSTRATIVA» (Operaciones, 28/12): no es el JA13XJ ni su tripulación.
 
 ## Material propio (Jager Aviación)
 - Plano cenital del A350 con las 8 puertas, mapas esquemáticos de Haneda y C5 (dibujados a mano, sin datos de OpenStreetMap), reloj, línea de tiempo, pantalla de la torre recreada, comparativa de luces, recreación de la aproximación y escena 3D del cruce de C5. Todo lo recreado va rotulado «RECREACIÓN».
