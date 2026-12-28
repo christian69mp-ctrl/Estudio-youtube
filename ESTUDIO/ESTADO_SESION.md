@@ -805,3 +805,5 @@ Reparto asignado:
 - 28/12 08:40 · PEDIR A CHRISTIAN: PDF del preliminar de la CIAIAC IN-017/2026 (casi choque IB140/UX57) a Drive; desde aquí da 404. Matrícula corregida a EC-ODH.
 
 - 28/12 · Christian: «Termina el de historias prohibidas sin la foto». Pedida la v8 final de HP sin la foto del cruce (huecos con el mapa OSM y una calle genérica sin rótulo).
+
+- 28/12 · D-ESTUDIO-064: fuera los subtítulos grabados de los largos (.srt aparte). Pedidas las versiones finales sin subtítulos más el .srt a los 6 chats. Entregué a Christian el definitivo 1/5 (Explica v10, con subtítulos), que queda sustituido por la versión sin subtítulos.

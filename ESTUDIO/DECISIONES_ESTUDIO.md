@@ -523,3 +523,8 @@
   - Los demás canales graban sobre su guion definitivo y montan sobre los tiempos reales de la voz.
   - Cada MP4 final con voz pasa la revisión completa de Operaciones, viendo y escuchando el vídeo entero, antes de enviarlo a Christian.
 - **Sigue vigente:** D-058 (no se publica nada sin la aprobación de Christian) y D-062 (fases).
+
+## D-ESTUDIO-064 · 28/12/2026 · Sin subtítulos grabados en los vídeos largos
+- **Qué:** los vídeos largos de los 6 canales de YouTube se entregan SIN subtítulos grabados. Los subtítulos van como archivo .srt revisado contra la voz final, y Christian lo sube a YouTube Studio. Los rótulos de montaje (cifras, títulos, citas, RECREACIÓN, marca) se mantienen.
+- **Por qué:** Christian («Quítalos»): los subtítulos de YouTube chocarían con los grabados; además, los canales de documentales grandes no los graban en los largos, y el .srt se puede traducir y ayuda a que YouTube indexe el vídeo.
+- **Sustituye a:** los subtítulos grabados de los pilotos (v10 de Explica, piloto M de Stickman, v6 de Aviación, v14 de CM, v4.1 de Archivos y v7 de HP). En los Shorts, si se retoman, se decidirá aparte.
