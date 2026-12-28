@@ -671,3 +671,9 @@
 - **Aplicación:** más revisiones independientes (agentes «editor veterano»), más iteraciones de montaje y hojas de contactos, más material real y 3D propio. El plazo del 01/01 no manda sobre la calidad.
 - **Límites que siguen:** la autorización es de créditos de **Claude**. Los créditos de ElevenLabs (quedan ~65.200 hasta el 30/12 13:33 UTC; las voces pendientes suman ~20.000) se reservan para las voces, que siguen necesitando el OK de Christian en cada chat (D-075). Nada de vídeo generado con IA para los planos (5.000-19.000 créditos por clip de 8 s, y además «no debe notarse que es IA»). vidIQ: 0 créditos hasta el 07/01.
 - **Sustituye a:** nada; amplía D-072/D-078.
+
+## D-ESTUDIO-080 · 28/12/2026 · Solo créditos de Claude; ningún otro gasto
+- **Qué (palabras de Christian):** «Solo gasta créditos de Claude. No gastes nada más ni dinero en ningún sitio. Solo créditos de Claude y investigación profunda para todo, para cumplir los requisitos. Deben ser el triple mejor que los que hemos programado para hoy.»
+- **Aplicación:** prohibido gastar créditos de ElevenLabs (voces, imágenes, vídeo, SFX), vidIQ (incluidos los créditos diarios), Gemini u otro servicio de pago, y cualquier dinero. Las voces quedan paradas hasta que Christian, en persona, dé el OK en el chat de cada canal. Todo lo demás se resuelve con trabajo de Claude: investigación profunda, montaje propio, 3D/animación propia y material real con licencia libre.
+- **Objetivo:** triple de calidad que la primera tanda (28/12).
+- **Sustituye a:** matiza D-079 (que ya limitaba a créditos de Claude).
