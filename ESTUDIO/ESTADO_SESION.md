@@ -832,3 +832,11 @@ Reparto asignado:
 - **Aviación (d634a3b) y Explica (0c989b4):** las fichas apuntan ya a las miniaturas B nuevas. Explica cierra los [PENDIENTE] del tsunami con los hosts abiertos.
 - **Explica · tsunami:** fase 1 APROBADA por Operaciones (28/12, e86b06a). Pasa a la fase 2 (guion) con 4 condiciones: matiz «>1 m» en el gancho, línea de probabilidad en el primer minuto, 1755 en un bloque de ≤1:30 y gráfico propio si no hay paneles con licencia. Nada de voz ni de render hasta medir el piloto del asteroide a las 48 h (03/01). **[PENDIENTE] Christian:** bajar de Commons «1755 Lisbon earthquake.jpg» y comprobar la licencia.
 - **CM · Kinahan:** el contraste preliminar (82cd478) está sin verificar. Si Christian lo elige, Operaciones fija las fechas con fuentes primarias.
+- **Stickman · «Lo vendían en la FARMACIA»:** fase 1 APROBADA con condiciones (28/12). Ítems de la LoC verificados por Operaciones:
+  - Puck 1900 «The age of drugs» (No known restrictions): imagen de apertura.
+  - Tacoma Times 30-05-1910 (Mrs. Winslow's con morfina; Dr. James' con heroína).
+  - Evening Star 24-06-1898 (anuncio de Mariani Wine).
+  - Life 1909 (rights not evaluated): solo como apoyo.
+  - El ítem 6 no se ha localizado.
+  - El ángulo España queda FUERA: la hemeroteca de la BNE bloquea las consultas automáticas aunque el host ya está permitido.
+- **Entorno:** añadido hemerotecadigital.bne.es (aprobado por Christian en la tarjeta). No sirve para consultas automáticas.
