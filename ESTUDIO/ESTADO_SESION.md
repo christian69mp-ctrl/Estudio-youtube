@@ -904,3 +904,9 @@ Reparto asignado:
 - 28/12 ~17:00 · Revisión independiente de 5 guiones recibida (notas 7-8/10) y repartida a cada chat. Archivo: ESTUDIO/REVISIONES/2026-12-28_revision_independiente_guiones_tanda2.md
 - 28/12 17:00 · HP aplicó la revisión entera (51b4010): ~11:00, revelación al 52 %. «Expediente»: se mantienen las cartelas visuales de HP (aprobadas por Christian el 18/12); sale de la voz de HP. En Archivos queda como metáfora (frase ya grabada). Solapamiento menor a vigilar.
 - 28/12 · CM informa: grabó N3/N4 (suscripción + pregunta final de Bolivia, ~103 créditos ElevenLabs) a las 17:10 Madrid, antes de D-080, sin OK expreso de Christian (interpretó mal mi «aplícalo»). Pendiente contárselo a Christian junto con los 132 de Aviación. CM v5: 11:55, revisión aplicada; sin inventar esquema de la clínica ni rutas.
+- 28/12 18:45 · PREGUNTAS PARA CHRISTIAN cuando vuelva (de una en una, en este orden):
+  1. Informarle de los gastos de voz hechos antes de D-080 sin su OK: Aviación 132 cr. (16:50) y CM ~103 cr. (17:10). Las frases están montadas; ¿se quedan?
+  2. Voces pendientes (ElevenLabs; solo con su OK en persona en cada chat): Explica ~4.280 · HP ~8.400 · Stickman ~3.300 · Archivos ~300 (3 frases) · regrabaciones opcionales CM (2-3 frases) y Aviación (1 frase).
+  3. Imágenes de miniatura con Gemini en su cuenta: Haneda A (A350 en llamas) y HP A/B (jersey).
+- Archivos v2 revisada: material mucho mejor, pero no pasa (negro en el gancho 0:27-0:30, planos de 4-5 s, imágenes pequeñas, tarjetas con letra pequeña). Pedida v3.
+- Explica: animática v3 aprobada; espera la voz.
