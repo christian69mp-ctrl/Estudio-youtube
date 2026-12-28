@@ -1,17 +1,19 @@
 # CONTROL DE SUBIDAS · lo sube Christian (D-ESTUDIO-051, 26/12/2026)
 
+## ✔ 28/12: Christian da el OK a los 6 pilotos para el VIERNES 01/01 a las 19:00 (plan en ESTUDIO/PLAN_PUBLICACION_01-01-2027.md). Sigue el ALTO para todo lo demás.
+
 ## ⛔ ALTO (D-ESTUDIO-058, 26/12 ~22:35; Oficina y Ruleta siguen, confirmado por Christian): NO SALE NADA de los 6 canales de YouTube (ni largos ni Shorts) hasta que una pieza esté a nivel de canal grande, comparada con una referencia de más de 1 M, y Christian la apruebe. El calendario de abajo queda en suspenso: es solo el ritmo que se usará cuando haya piezas que pasen.
 
 
 ## ✅ DEFINITIVOS SIN SUBTÍTULOS GRABADOS (28/12, D-ESTUDIO-064), enviados a Christian con su .srt
 | Canal | Archivo final | .srt | Título | Miniaturas | Estado |
 |---|---|---|---|---|---|
-| Explica | 1_Jager_Explica_Asteroide_20h.mp4 | SALIDA/PILOTO_ASTEROIDE.srt | Tienes 20 HORAS: un asteroide cae en España | A «PASÓ EN 2008» / B «ALÉJATE» | ☐ pendiente del OK y la fecha |
-| Stickman | 2_Jager_Stickman_Tratamientos_Asquerosos.mp4 | VIDEOS/PILOTO_M/SUBTITULOS_es.srt | Los tratamientos médicos más ASQUEROSOS | A «TE LO COMÍAS» / B «1924» | ☐ |
-| Aviación | 3_Jager_Aviacion_Solo_en_la_cabina.mp4 (v6s) | SUBTITULOS_v6.es.srt | 10 MINUTOS sin piloto despierto rumbo a Sevilla | A «NO ABRE» / B «SOLO» | ☐ |
-| CM | 4_Codigo_Mafia_Alcasec_Puerto.mp4 (v15) | SUBTITULOS_v15.srt | Acusan a ALCASEC de entrar en un puerto desde prisión | A «DESDE LA CELDA» / B «PARA EL NARCO» | ☐ |
-| Archivos | 5_Archivos_Sagrados_Jaemuaset.mp4 (v4.2) | SUBTITULOS_es.srt | Creyeron encontrar al hijo de RAMSÉS II… y era un toro | A «¿ESTA VEZ SÍ?» / B «174 AÑOS» | ☐ |
-| HP | 6_Historias_Prohibidas_Murio_por_defender.mp4 (v8) | murio_por_defender_PILOTO_v8.srt | Murió por defender a una desconocida en Valencia | A «SE QUEDÓ» / B «NO ES EL PRIMERO» | ☐ (confirmar el autor del memorial de Southwark) |
+| Explica | 1_Jager_Explica_Asteroide_20h.mp4 | SALIDA/PILOTO_ASTEROIDE.srt | Tienes 20 HORAS: un asteroide cae en España | A «PASÓ EN 2008» / B «ALÉJATE» | ✔ OK de Christian (28/12) · programar el VIERNES 01/01 a las 19:00 ☐ |
+| Stickman | 2_Jager_Stickman_Tratamientos_Asquerosos.mp4 | VIDEOS/PILOTO_M/SUBTITULOS_es.srt | Los tratamientos médicos más ASQUEROSOS | A «TE LO COMÍAS» / B «1924» | ✔ OK 28/12 · 01/01 a las 19:00 ☐ |
+| Aviación | 3_Jager_Aviacion_Solo_en_la_cabina.mp4 (v6s) | SUBTITULOS_v6.es.srt | 10 MINUTOS sin piloto despierto rumbo a Sevilla | A «NO ABRE» / B «SOLO» | ✔ OK 28/12 · 01/01 a las 19:00 ☐ |
+| CM | 4_Codigo_Mafia_Alcasec_Puerto.mp4 (v15) | SUBTITULOS_v15.srt | Acusan a ALCASEC de entrar en un puerto desde prisión | A «DESDE LA CELDA» / B «PARA EL NARCO» | ✔ OK 28/12 · 01/01 a las 19:00 ☐ |
+| Archivos | 5_Archivos_Sagrados_Jaemuaset.mp4 (v4.2) | SUBTITULOS_es.srt | Creyeron encontrar al hijo de RAMSÉS II… y era un toro | A «¿ESTA VEZ SÍ?» / B «174 AÑOS» | ✔ OK 28/12 · 01/01 a las 19:00 ☐ |
+| HP | 6_Historias_Prohibidas_Murio_por_defender.mp4 (v8) | murio_por_defender_PILOTO_v8.srt | Murió por defender a una desconocida en Valencia | A «SE QUEDÓ» / B «NO ES EL PRIMERO» | ✔ OK 28/12 · 01/01 a las 19:00 ☐ (confirmar el autor del memorial de Southwark) |
 
 ## ✅ PILOTOS APROBADOS POR OPERACIONES (pendientes del OK de Christian, D-058)
 - 27/12 · **Explica · «Tienes 20 HORAS: un asteroide cae en España»** (v10, 12:13). Enviado por el chat. Miniatura A «PASÓ EN 2008» / B «ALÉJATE» (ESTUDIO/PROMPTS_GEMINI_MINIATURAS_PILOTOS.md). Ficha: CANALES/jager-explica/VIDEOS/2026-12-26_piloto-asteroide-20-horas/PUBLICACION.md. Propuesta: viernes 01/01 a las 19:00. ☐

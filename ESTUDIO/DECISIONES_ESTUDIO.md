@@ -528,3 +528,8 @@
 - **Qué:** los vídeos largos de los 6 canales de YouTube se entregan SIN subtítulos grabados. Los subtítulos van como archivo .srt revisado contra la voz final, y Christian lo sube a YouTube Studio. Los rótulos de montaje (cifras, títulos, citas, RECREACIÓN, marca) se mantienen.
 - **Por qué:** Christian («Quítalos»): los subtítulos de YouTube chocarían con los grabados; además, los canales de documentales grandes no los graban en los largos, y el .srt se puede traducir y ayuda a que YouTube indexe el vídeo.
 - **Sustituye a:** los subtítulos grabados de los pilotos (v10 de Explica, piloto M de Stickman, v6 de Aviación, v14 de CM, v4.1 de Archivos y v7 de HP). En los Shorts, si se retoman, se decidirá aparte.
+
+## D-ESTUDIO-065 · 28/12/2026 · OK a los 6 pilotos
+- **Qué:** Christian aprueba publicar los 6 pilotos el viernes 01/01/2027 a las 19:00, con estrategia (plan en ESTUDIO/PLAN_PUBLICACION_01-01-2027.md). Títulos y miniaturas v2 (con caras reales donde hay licencia: Washington y Mariette).
+- **Por qué:** los 6 pasaron la revisión completa (D-062) y no llevan subtítulos grabados (D-064).
+- **Sustituye a:** levanta el ALTO de D-058 solo para estos 6 vídeos.
