@@ -319,7 +319,7 @@ def esq_tiras15(t, dur, sem=0, desaparecer=False):
             pz.putalpha(mk.filter(ImageFilter.GaussianBlur(1.2))); pz = pz.rotate(r.uniform(-5, 5), expand=True, resample=Image.BICUBIC)
             sh = Image.new('RGBA', pz.size, (25, 14, 6, 0)); sh.putalpha(pz.getchannel('A').point(lambda v: int(v * 0.55)).filter(ImageFilter.GaussianBlur(10)))
             if desaparecer:   # las tiras se desvanecen una a una
-                al = 1 - ease((t - 0.4 - i * (max(0.5, dur - 1.2) / 15)) / 0.5)
+                al = 1 - ease((t - 0.3 - i * (max(0.5, dur - 1.1) / 15)) / 0.4)
                 if al <= 0: continue
                 pz.putalpha(pz.getchannel('A').point(lambda v, al=al: int(v * al))); sh.putalpha(sh.getchannel('A').point(lambda v, al=al: int(v * al)))
             base.alpha_composite(sh, (x + 12, y + 16)); base.alpha_composite(pz, (x, y))
