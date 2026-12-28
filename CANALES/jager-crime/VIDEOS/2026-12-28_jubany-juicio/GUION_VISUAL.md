@@ -9,6 +9,7 @@ Tiempos estimados a 2,45 palabras/s; se recalculan con la voz real (tiempos.json
 - Movimiento motivado (push-in en revelaciones, dolly en lugares), cambio visual cada 2-5 s; silencios con música fuera antes de las 6 revelaciones.
 - Subtítulos: NO quemados; .srt aparte (decisión del 28/12).
 - **Animaciones de papel (Operaciones, 28/12):** cada pieza dura 3-5 s como máximo y entra y sale con la voz; acompañan, no sostienen planos. Texto que haya que leer ≥ 44 px a 1080p; pies «ESQUEMA…» ≥ 28 px con contraste alto. El dibujo del jersey solo en el «FROTIS»; el fotograma 1 es la imagen de la miniatura A.
+- **Acabado (herramienta común, Operaciones 28/12):** material real plano a plano con `ESTUDIO/herramientas/acabado/acabado.py --canal hp --recomendado` (LUT 0,90 · grano 7 · viñeta 0,28 · halation 0,18); fotos de Commons de juzgados con `parallax.py`, resto de fotos con `kenburns.py`. Las animaciones de papel ya llevan su propio acabado (`MONTAJE/acabado_papel.py`): no se les aplica la LUT encima para no duplicar grano. Probado el 28/12 sobre px123803 (0,71× tiempo real).
 - **Sala de vistas:** sustituida por la foto real del Palau de Justícia / Ciutat de la Justícia (Commons, la deja Operaciones en `MATERIAL/commons/`) con empuje lento y rótulo «JURADO».
 - **Repetición de bases:** Jutjats de Sabadell aparece en varios planos de los caps. III, V y VI. Se usan encuadres distintos (recortes y zoom de la foto de 4K) y se alternan con archivo y laboratorio; nunca dos planos seguidos con el mismo encuadre.
 
