@@ -13,6 +13,12 @@ const S=new THREE.Scene();const cam=new THREE.PerspectiveCamera(32,W/H,1,50000);
 const sm=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);},lp=(a,b,u)=>a+(b-a)*u,cl=(x,a,b)=>Math.max(a,Math.min(b,x));
 let sd=7;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647;};
 S.add(new THREE.AmbientLight(0xffffff,1.0));
+{ // fondo: degradado azul noche con estrellas suaves y una nebulosa tenue (el negro puro parecía un render sin terminar; revisión de Operaciones)
+ const cv=document.createElement('canvas');cv.width=1024;cv.height=576;const c=cv.getContext('2d');
+ const g=c.createRadialGradient(512,250,40,512,300,760);g.addColorStop(0,'#1d2f5c');g.addColorStop(0.55,'#0f1a3a');g.addColorStop(1,'#060a1c');c.fillStyle=g;c.fillRect(0,0,1024,576);
+ for(let k=0;k<6;k++){const x=rnd()*1024,y=rnd()*576,r=120+rnd()*220,gg=c.createRadialGradient(x,y,0,x,y,r);gg.addColorStop(0,k%2?'rgba(90,70,160,0.16)':'rgba(40,110,170,0.14)');gg.addColorStop(1,'rgba(0,0,0,0)');c.fillStyle=gg;c.fillRect(0,0,1024,576);}
+ for(let k=0;k<700;k++){const x=rnd()*1024,y=rnd()*576,a=0.25+rnd()*0.6,r=rnd()<0.92?0.6:1.3;c.fillStyle=`rgba(255,255,255,${a})`;c.beginPath();c.arc(x,y,r,0,7);c.fill();}
+ const bt=new THREE.CanvasTexture(cv);bt.colorSpace=THREE.SRGBColorSpace;S.background=bt;}
 {const g=new THREE.BufferGeometry();const p=[];for(let i=0;i<3000;i++){const v=new THREE.Vector3(rnd()-0.5,rnd()-0.5,rnd()-0.5).normalize().multiplyScalar(20000);p.push(v.x,v.y,v.z);}g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));S.add(new THREE.Points(g,new THREE.PointsMaterial({color:0xffffff,size:1.5,sizeAttenuation:false})));}
 const RT=100,LMAX=85.06,D2R=Math.PI/180;
 // ---- proyecciones

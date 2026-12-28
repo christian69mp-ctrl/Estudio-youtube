@@ -1,0 +1,222 @@
+{
+ "ventanilla": {
+  "pixabay_id": 995,
+  "autor": "Coverr-Free-Footage",
+  "pagina": "https://pixabay.com/videos/id-995/",
+  "licencia": "Pixabay Content License",
+  "tags": "airplane, aircraft, wing, window, cloud, sky, flight, flying, aviation, air-travel, passenger, journey, travel, transportation, aerial-view, altitude, cloudscape, daylight, view, above-clouds, airplane-window, airplane-wing",
+  "duracion": 16,
+  "ancho": 1920,
+  "estado": "en uso"
+ },
+ "ala_nubes": {
+  "pixabay_id": 6522,
+  "autor": "bookministry",
+  "pagina": "https://pixabay.com/videos/id-6522/",
+  "licencia": "Pixabay Content License",
+  "tags": "airplane, aircraft, wing, airplane-wing, flight, aviation, sky, cloud, cloudscape, above-clouds, aerial-view, passenger-view, window-view, cruising, air-travel, jet, high-altitude, horizon, blue-sky, white-cloud",
+  "duracion": 74,
+  "ancho": 1920,
+  "estado": "en uso"
+ },
+ "ala_atardecer": {
+  "pixabay_id": 32975,
+  "autor": "wserrano",
+  "pagina": "https://pixabay.com/videos/id-32975/",
+  "licencia": "Pixabay Content License",
+  "tags": "airplane, wing, flight, sky, cloud, cloudscape, aerial-view, window-view, air-travel, travel, sunset, sunlight, horizon, high-altitude, atmosphere, blue-sky, golden-hour, airplane-wing, cloud-layer, journey, winglet",
+  "duracion": 30,
+  "ancho": 1920,
+  "estado": "en uso"
+ },
+ "ventanilla_noche": {
+  "pixabay_id": 255761,
+  "autor": "luongleddata",
+  "pagina": "https://pixabay.com/videos/id-255761/",
+  "licencia": "Pixabay Content License",
+  "tags": "aerial view, city at night, city light, highway, road, urban landscape, airplane, flight, landing, Hanoi, Vietnam, nightscape, traffic, infrastructure, illumination, travel, overhead view, residential area, road network, darkness, orange light",
+  "duracion": 19,
+  "ancho": 3840,
+  "estado": "en uso"
+ },
+ "aeropuerto_siluetas": {
+  "pixabay_id": 1383,
+  "autor": "Activedia",
+  "pagina": "https://pixabay.com/videos/id-1383/",
+  "licencia": "Pixabay Content License",
+  "tags": "airport, terminal, passenger, silhouette, waiting, window, glass, runway, tarmac, travel, departure, gate, lounge, backlight, reflection, seating, journey, daylight, landscape, panorama",
+  "duracion": 7,
+  "ancho": 1920,
+  "estado": "en uso"
+ },
+ "terminal": {
+  "pixabay_id": 29806,
+  "autor": "Expatsiam",
+  "pagina": "https://pixabay.com/videos/id-29806/",
+  "licencia": "Pixabay Content License",
+  "tags": "airport, terminal, traveler, silhouette, walking, passenger, luggage cart, airplane, airport apron, window, backlight, travel, Bangkok, Thailand, Don Mueang, Asia, departure, arrival, airport interior, sunlight, carry-on luggage",
+  "duracion": 21,
+  "ancho": 1920,
+  "estado": "descartado: cola de avión con librea visible"
+ },
+ "despegue_atardecer": {
+  "pixabay_id": 176930,
+  "autor": "phgvu307",
+  "pagina": "https://pixabay.com/videos/id-176930/",
+  "licencia": "Pixabay Content License",
+  "tags": "airplane, takeoff, airport, sunset, runway, aviation, aircraft, departure, passenger jet, runway light, climb, mountain, golden hour, silhouette, travel, transportation, jet engine, flight, evening, landscape",
+  "duracion": 41,
+  "ancho": 1920,
+  "estado": "en uso"
+ },
+ "brujula": {
+  "pixabay_id": 28446,
+  "autor": "spoot",
+  "pagina": "https://pixabay.com/videos/id-28446/",
+  "licencia": "Pixabay Content License",
+  "tags": "compass, magnetic compass, navigation, direction, orientation, north, south, east, west, needle, dial, instrument, exploration, travel, wayfinding, close-up, minimalism, copy space, red needle, light background",
+  "duracion": 19,
+  "ancho": 1920,
+  "estado": "en uso"
+ },
+ "mapa_antiguo": {
+  "pixabay_id": 33237,
+  "autor": "tarlamu",
+  "pagina": "https://pixabay.com/videos/id-33237/",
+  "licencia": "Pixabay Content License",
+  "tags": "antique-map, old-map, cartography, geography, historical, vintage, parchment, paper, coastline, boundary, route, line, inscription, handwriting, sepia, brown, close-up, detail, mapmaking, exploration, navigation, camera-pan, map-texture",
+  "duracion": 12,
+  "ancho": 1920,
+  "estado": "descartado: demasiado oscuro"
+ },
+ "mapa_antiguo_africa": {
+  "pixabay_id": 29722,
+  "autor": "caelan",
+  "pagina": "https://pixabay.com/videos/id-29722/",
+  "licencia": "Pixabay Content License",
+  "tags": "Africa, map, antique, vintage, cartography, geography, continent, atlas, paper, print, South Atlantic, ocean, country, border, label, close-up, sepia, warm-light, history, exploration",
+  "duracion": 27,
+  "ancho": 1920,
+  "estado": "en uso"
+ },
+ "groenlandia_icebergs": {
+  "pixabay_id": 236897,
+  "autor": "Cristian-Manieri",
+  "pagina": "https://pixabay.com/videos/id-236897/",
+  "licencia": "Pixabay Content License",
+  "tags": "iceberg, sea ice, Greenland, Arctic, ocean, ice floe, floating ice, glacier, snow, winter, cold, drone, aerial view, landscape, nature, seascape, turquoise water, mountain, polar, iceberg field",
+  "duracion": 60,
+  "ancho": 3840,
+  "estado": "en uso"
+ },
+ "groenlandia_fiordo": {
+  "pixabay_id": 238346,
+  "autor": "Cristian-Manieri",
+  "pagina": "https://pixabay.com/videos/id-238346/",
+  "licencia": "Pixabay Content License",
+  "tags": "Greenland, glacier, iceberg, fjord, sea, Arctic, ice, mountain, landscape, bird, seabird, water, coastline, polar, cold, cloudy, wilderness, floating ice, blue, white",
+  "duracion": 15,
+  "ancho": 3840,
+  "estado": "en uso"
+ },
+ "tokio_puente": {
+  "pixabay_id": 213815,
+  "autor": "Kanenori",
+  "pagina": "https://pixabay.com/videos/id-213815/",
+  "licencia": "Pixabay Content License",
+  "tags": "Tokyo, Japan, cityscape, Tokyo-Bay, Rainbow-Bridge, suspension-bridge, waterfront, skyline, night, dusk, twilight, timelapse, boat, illuminated, reflection, urban, architecture, harbor, cloud, travel",
+  "duracion": 31,
+  "ancho": 3840,
+  "estado": "en uso"
+ },
+ "tokio_skyline": {
+  "pixabay_id": 256109,
+  "autor": "Kanenori",
+  "pagina": "https://pixabay.com/videos/id-256109/",
+  "licencia": "Pixabay Content License",
+  "tags": "Tokyo, Japan, Tokyo Skytree, cityscape, skyline, tower, broadcast tower, skyscraper, metropolis, sunset, dusk, night, twilight, cloud, illumination, light, time-lapse, panorama, architecture, urban",
+  "duracion": 30,
+  "ancho": 3840,
+  "estado": "en uso"
+ },
+ "movil_manos": {
+  "pixabay_id": 202987,
+  "autor": "Natures_Embrace",
+  "pagina": "https://pixabay.com/videos/id-202987/",
+  "licencia": "Pixabay Content License",
+  "tags": "smartphone, mobile-phone, touchscreen, typing, texting, hand, finger, communication, messaging, digital-device, technology, screen, close-up, wireless, internet, social-media, browsing, wooden-table, indoors, connection",
+  "duracion": 15,
+  "ancho": 3840,
+  "estado": "en uso"
+ },
+ "mapa_dibujo": {
+  "pixabay_id": 64654,
+  "autor": "PhamXuanThuy",
+  "pagina": "https://pixabay.com/videos/id-64654/",
+  "licencia": "Pixabay Content License",
+  "tags": "world map, hand, marker, drawing, outline, continent, geography, cartography, globe, earth, global, white background, black line, sketch, mapmaking, education, illustration, draw, close-up, mapping",
+  "duracion": 12,
+  "ancho": 1920,
+  "estado": "descartado: dibujo, no es material real"
+ },
+ "globo_mano": {
+  "pixabay_id": 16881,
+  "autor": "fxeditor",
+  "pagina": "https://pixabay.com/videos/id-16881/",
+  "licencia": "Pixabay Content License",
+  "tags": "globe, Earth, planet, rotation, hand, holding, geography, world-map, continent, ocean, blue-background, education, science, cartography, North-America, South-America, Africa, Asia, Australia, close-up",
+  "duracion": 25,
+  "ancho": 1920,
+  "estado": "descartado: globo compuesto, parece hecho por IA"
+ },
+ "globo_clase": {
+  "pixabay_id": 89066,
+  "autor": "sikomukhametalin",
+  "pagina": "https://pixabay.com/videos/id-89066/",
+  "licencia": "Pixabay Content License",
+  "tags": "student, girl, child, globe, Earth, geography, classroom, school, education, learning, study, map, world, teamwork, curiosity, pointing, rotation, school-uniform, desk, lesson, blue",
+  "duracion": 17,
+  "ancho": 1920,
+  "estado": "en uso"
+ },
+ "globo_giro": {
+  "pixabay_id": 108601,
+  "autor": "Engin_Akyurt",
+  "pagina": "https://pixabay.com/videos/id-108601/",
+  "licencia": "Pixabay Content License",
+  "tags": "globe, world map, terrestrial globe, rotation, geography, cartography, education, school, classroom, continent, country, ocean, Pacific Ocean, Atlantic Ocean, Asia, India, Africa, travel, navigation, map label, turquoise, close-up",
+  "duracion": 33,
+  "ancho": 3840,
+  "estado": "en uso"
+ },
+ "globo_antiguo": {
+  "pixabay_id": 18635,
+  "autor": "etoredeziro",
+  "pagina": "https://pixabay.com/videos/id-18635/",
+  "licencia": "Pixabay Content License",
+  "tags": "globe, Earth, world, map, geography, cartography, atlas, antique, vintage, terrestrial, navigation, education, school, wooden-base, stand, continent, country, shadow, spotlight, dark-background",
+  "duracion": 6,
+  "ancho": 1920,
+  "estado": "descartado: parece un render 3D"
+ },
+ "mapa_asia": {
+  "pixabay_id": 30091,
+  "autor": "caelan",
+  "pagina": "https://pixabay.com/videos/id-30091/",
+  "licencia": "Pixabay Content License",
+  "tags": "map, China, Asia, India, Mongolia, Pakistan, Afghanistan, Kazakhstan, Central Asia, geography, cartography, atlas, vintage, antique, paper, border, country, travel, close-up, sepia",
+  "duracion": 22,
+  "ancho": 1920,
+  "estado": "en uso"
+ },
+ "tierra_nasa": {
+  "pixabay_id": 2,
+  "autor": "NASA-Imagery",
+  "pagina": "https://pixabay.com/videos/id-2/",
+  "licencia": "Pixabay Content License",
+  "tags": "Earth, planet, globe, space, night, rotation, city lights, continent, Africa, Europe, Asia, North America, South America, Pacific Ocean, atmosphere, blue, 3D animation, digital rendering, Earth at night, outer space",
+  "duracion": 31,
+  "ancho": 1920,
+  "estado": "en uso"
+ }
+}

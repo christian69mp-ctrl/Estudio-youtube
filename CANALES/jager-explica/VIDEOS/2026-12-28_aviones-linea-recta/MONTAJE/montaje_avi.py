@@ -44,9 +44,10 @@ def ix(prefijo):
 # mov: in / out / izq / der / sube · opciones: rot='RÓTULO' · cont=(a, b, 'formato') · rec=1 · exag=1 · etq=('TEXTO', t_rel, x, y) · cap=(n, 'título') antes
 #           · s=segundos de silencio antes · g=golpe · chip=[('texto', color), …] (lista de rutas)
 P = lambda n: os.path.join(PZ, n)
+C = lambda n: os.path.join(VID, 'MATERIAL', 'clips', n + '.mp4')            # clips reales de Pixabay (MATERIAL/clips/pixabay_clips.json)
 PLANOS = {
  ix('Esta línea no es recta'): (('seq', [('img', P('primer_fotograma.jpg'), 'in'), ('3d', 'gancho', 0, 2.6)]), dict()),
- ix('Si alguna vez'): (('seq', [('img', P('pantallita.png'), 'in'), ('img', P('pantallita.png'), 'in2'), ('3d', 'gancho', 2.6, 4.5)]), dict(rec=1)),
+ ix('Si alguna vez'): (('seq', [('mp4', C('ventanilla'), 2, 4.5), ('img', P('pantallita.png'), ('foco', 0.515, 0.35, 1.0, 2.2)), ('img', P('pantallita.png'), ('foco', 0.5, 0.64, 1.6, 2.6)), ('3d', 'gancho', 2.6, 4.5)]), dict()),
  ix('Mira: de Madrid'): (('seq', [('3d', 'gancho', 4.5, 8), ('3d', 'viaje', 4, 8)]), dict()),
  ix('No se ha perdido'): (('3d', 'despliegue', 0, 4), dict()),
  ix('El que se equivoca'): (('3d', 'despliegue', 4, 10), dict(rot='TU MAPA', g=1)),
@@ -56,14 +57,15 @@ PLANOS = {
  ix('Sale hacia el noreste'): (('seq', [('3d', 'viaje', 0, 5), ('nasa', 'escandinavia_aurora', 'in')]), dict(rot='5 km de Estocolmo', cap=(1, 'De Madrid a Tokio'))),
  ix('Si vives allí'): (('nasa', 'escandinavia_iss', 'izq'), dict()),
  ix('Cruza el círculo polar'): (('seq', [('3d', 'viaje', 5, 10), ('nasa', 'mar_blanco_arcangel', 'in')]), dict(rot='68,6° N')),
- ix('Y sí: vas camino'): (('nasa', 'siberia', 'out'), dict()),
- ix('Desde ahí, la línea'): (('seq', [('3d', 'viaje', 10, 14), ('nasa', 'tokio', 'in')]), dict()),
- ix('En total, 10.794'): (('img', P('primer_fotograma.jpg'), 'in'), dict(cont=(0, 10794, '{} km'))),
- ix('Ahora haz lo que'): (('3d', 'regla', 0, 8), dict()),
+ ix('Y sí: vas camino'): (('mp4', C('ala_atardecer'), 4, 30), dict()),
+ ix('Desde ahí, la línea'): (('seq', [('3d', 'viaje', 10, 14), ('mp4', C('tokio_skyline'), 18, 30)]), dict()),
+ ix('En total, 10.794'): (('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.3, 1.0, 1.5)), dict(cont=(0, 10794, '{} km'))),
+ ix('Ahora haz lo que'): (('seq', [('mp4', C('mapa_asia'), 2, 22), ('3d', 'regla', 0, 8)]), dict()),
  ix('Pero mide 12.595'): (('3d', 'despliegue', 9.5, 10), dict(cont=(10794, 12595, '{} km'), g=1)),
  ix('Ojo: esto es geometría'): (('3d', 'despliegue', 0, 2), dict(rot='GEOMETRÍA')),
- ix('¿Cómo puede ser'): (('seq', [('img', P('primer_fotograma.jpg'), 'out'), ('3d', 'despliegue', 10, 10)]), dict(rot='¿?')),
- ix('Puedes comprobarlo en casa'): (('3d', 'viaje', 0, 2), dict(cap=(2, 'El truco del hilo'))),
+ ix('Los vuelos reales'): (('mp4', C('despegue_atardecer'), 4, 41), dict()),
+ ix('¿Cómo puede ser'): (('seq', [('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.68, 1.3, 2.0)), ('3d', 'despliegue', 10, 10)]), dict(rot='¿?')),
+ ix('Puedes comprobarlo en casa'): (('mp4', C('globo_giro'), 0, 33), dict(cap=(2, 'El truco del hilo'))),
  ix('Pon un extremo en Madrid'): (('3d', 'despliegue', 0, 1), dict(rec=1)),
  ix('Mira por dónde pasa'): (('3d', 'gancho', 4.5, 8), dict()),
  ix('El hilo tenso'): (('3d', 'antipoda', 0, 3), dict(rot='CÍRCULO MÁXIMO')),
@@ -71,57 +73,61 @@ PLANOS = {
  ix('Prueba ahora otra cosa'): (('3d', 'excepciones', 0, 8), dict()),
  ix('Guárdate ese detalle'): (('3d', 'excepciones', 8, 8), dict(rot='GUÁRDATELO', g=1)),
  ix('Y el mapa que te lo dibuja'): (('seq', [('img', P('proyeccion_mercator.png'), 'in'), ('3d', 'despliegue', 10, 10)]), dict(rot='+450 AÑOS')),
- ix('Y hay un sitio'): (('3d', 'antipoda', 0, 8), dict(rot='ANTÍPODA')),
+ ix('Y hay un sitio'): (('seq', [('mp4', C('tierra_nasa'), 2, 31), ('3d', 'antipoda', 0, 8)]), dict(rot='ANTÍPODA')),
  ix('El de Madrid está'): (('nasa', 'nueva_zelanda', 'in'), dict()),
- ix('Desde ahí, salgas'): (('3d', 'antipoda', 3, 8), dict()),
- ix('Pero si el hilo'): (('img', P('primer_fotograma.jpg'), 'in'), dict(rot='¿?')),
+ ix('Desde ahí, salgas'): (('seq', [('nasa', 'nueva_zelanda', 'out'), ('3d', 'antipoda', 3, 8)]), dict()),
+ ix('Pero si el hilo'): (('img', P('primer_fotograma.jpg'), ('foco', 0.28, 0.4, 1.2, 1.8)), dict(rot='¿?')),
  ix('Antes de responder'): (('img', P('proyeccion_mercator.png'), 'in'), dict()),
- ix('Mira Groenlandia'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 1), dict(cap=(3, 'Lo que tu mapa esconde'))),
+ ix('Mira Groenlandia'): (('seq', [('mp4', C('groenlandia_icebergs'), 5, 20), ('mp4', P('tamano_real_groenlandia.mp4'), 0, 1)]), dict(cap=(3, 'Lo que tu mapa esconde'))),
+ ix('Mira África'): (('nasa', 'africa_apollo17', 'out'), dict()),
+ ix('En este mapa, Groenlandia ocupa'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 1), dict(g=1)),
  ix('En la realidad, Groenlandia'): (('nasa', 'groenlandia_sur', 'in'), dict(rot='2,2 M km²')),
  ix('África, unos 30'): (('nasa', 'africa_apollo17', 'out'), dict(rot='30 M km²')),
  ix('Unas 14 veces'): (('mp4', P('tamano_real_groenlandia.mp4'), 1, 7.5), dict(rot='ÁFRICA = 13,8 × GROENLANDIA', g=1, fuente='29,9 y 2,17 millones de km² · áreas sobre el elipsoide WGS 84 · Natural Earth (cálculo propio, C7)')),
  ix('Con Rusia pasa'): (('seq', [('img', P('proyeccion_mercator.png'), 'der'), ('img', P('proyeccion_mercator.png'), 'in2')]), dict(rot='RUSIA ×2,5')),
- ix('En la realidad, Rusia'): (('img', P('proyeccion_peters.png'), 'izq'), dict(rot='RUSIA ×0,57')),
+ ix('En la realidad, Rusia'): (('seq', [('nasa', 'siberia', 'in'), ('img', P('proyeccion_peters.png'), 'izq')]), dict(rot='RUSIA ×0,57')),
  ix('Si coges Groenlandia'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), dict()),
  ix('España tampoco'): (('nasa', 'peninsula', 'in'), dict(rot='×1,72')),
  ix('¿Por qué el mapa infla'): (('3d', 'tissot', 0, 3), dict(rot='¿POR QUÉ?')),
- ix('Y este mapa no es solo'): (('img', P('proyeccion_web.png'), 'in'), dict(cap=(4, 'Lo llevas en el bolsillo'))),
+ ix('Y este mapa no es solo'): (('seq', [('mp4', C('globo_clase'), 1, 17), ('mp4', C('movil_manos'), 2, 15), ('img', P('proyeccion_web.png'), 'in')]), dict(cap=(4, 'Lo llevas en el bolsillo'))),
  ix('Google Maps y OpenStreetMap'): (('img', P('proyeccion_web.png'), 'out'), dict(rot='PROYECCIÓN WEB')),
  ix('Tan estirada'): (('img', P('proyeccion_web.png'), 'sube'), dict(rot='85°')),
  ix('Para ir de tu casa'): (('nasa', 'tokio_2', 'in'), dict()),
- ix('Las calles salen'): (('nasa', 'tokio', 'out'), dict()),
- ix('Para mirar el mundo entero'): (('3d', 'despliegue', 8, 10), dict()),
- ix('Por eso, cuando ves'): (('img', P('pantallita.png'), 'in'), dict(rec=1)),
+ ix('Las calles salen'): (('mp4', C('tokio_puente'), 4, 31), dict()),
+ ix('Para mirar el mundo entero'): (('seq', [('nasa', 'europa_noche', 'in'), ('3d', 'despliegue', 8, 10)]), dict()),
+ ix('Por eso, cuando ves'): (('seq', [('mp4', C('aeropuerto_siluetas'), 0, 7), ('img', P('pantallita.png'), ('foco', 0.515, 0.4, 1.0, 1.6))]), dict()),
  ix('Y es justo al revés'): (('3d', 'gancho', 4.5, 8), dict(g=1)),
- ix('La parte que de verdad'): (('3d', 'rutas', 0, 12), dict(cap=(5, 'Depende de adónde vayas'))),
+ ix('La parte que de verdad'): (('seq', [('mp4', C('ventanilla_noche'), 2, 19), ('3d', 'rutas', 0, 12)]), dict(cap=(5, 'Depende de adónde vayas'))),
  ix('Madrid-Nueva York'): (('3d', 'rutas', 4, 12), dict(chip=[('Nueva York +155 km', (127, 212, 255))])),
  ix('Madrid-Los Ángeles'): (('3d', 'rutas', 6, 12), dict(chip=[('Los Ángeles +777 km', (255, 166, 77))])),
- ix('Madrid-Tokio, ya lo'): (('img', P('primer_fotograma.jpg'), 'in'), dict(chip=[('Tokio +1.801 km', ROJO)])),
+ ix('Madrid-Tokio, ya lo'): (('img', P('primer_fotograma.jpg'), ('foco', 0.85, 0.65, 1.2, 2.0)), dict(chip=[('Tokio +1.801 km', ROJO)])),
  ix('La sorpresa'): (('3d', 'rutas', 12, 12), dict(chip=[('Buenos Aires +38 km', VERDE)], g=1)),
  ix('Y Madrid-Tenerife'): (('nasa', 'peninsula', 'out'), dict(chip=[('Tenerife +2 km', VERDE)])),
- ix('Y si te está gustando'): (('seq', [('img', P('primer_fotograma.jpg'), 'in'), ('3d', 'rutas', 12, 12)]), dict(rot='SUSCRÍBETE')),
+ ix('Y si te está gustando'): (('mp4', C('ala_atardecer'), 0, 30), dict(rot='SUSCRÍBETE')),
  ix('Es gratis y'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), dict()),
- ix('Y ahora sí: ¿por qué'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 2), dict(s=0.6, rot='1569')),
+ ix('Y ahora sí: ¿por qué'): (('mp4', C('mapa_antiguo_africa'), 14, 27), dict(s=0.6, rot='1569')),
  ix('El culpable tiene'): (('img', P('mercator_1569.png'), 'in'), dict(cap=(6, 'El culpable: un mapa de 1569'))),
  ix('Ese año presentó'): (('img', P('mercator_1569.png'), 'izq'), dict()),
  ix('Su título dice'): (('img', P('mercator_1569.png'), 'out'), dict(rot='PARA NAVEGANTES')),
- ix('Porque en el siglo XVI'): (('3d', 'despliegue', 10, 10), dict()),
+ ix('Porque en el siglo XVI'): (('mp4', C('mapa_antiguo_africa'), 0, 27), dict()),
+ ix('Y la herramienta era la brújula'): (('mp4', C('brujula'), 2, 19), dict()),
  ix('En el mapa de Mercator, si sigues'): (('3d', 'regla', 0, 8), dict(rot='RUMBO FIJO')),
+ ix('Así que el marino'): (('mp4', C('brujula'), 10, 19), dict()),
  ix('Pero esa línea de rumbo'): (('3d', 'despliegue', 0, 10), dict()),
  ix('El manual de proyecciones'): (('seq', [('img', P('snyder_rumbo.png'), 'in'), ('img', P('snyder_rumbo.png'), 'in2')]), dict()),
  ix('¿Y cómo consiguió'): (('3d', 'tissot', 0, 4), dict()),
  ix('Cuanto más al norte, más'): (('3d', 'tissot', 4, 10), dict()),
  ix('Imagina el globo envuelto'): (('3d', 'tubo', 0, 10), dict(rec=1)),
  ix('Y no es una simple'): (('3d', 'tubo', 10, 10), dict(rot='ES UN CÁLCULO')),
- ix('Y ese estiramiento'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), dict()),
+ ix('Y ese estiramiento'): (('seq', [('nasa', 'groenlandia_sur', 'in'), ('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5)]), dict()),
  ix('A la latitud de Madrid'): (('nasa', 'peninsula', 'in'), dict(rot='×1,7')),
- ix('A la de Groenlandia, más'): (('nasa', 'groenlandia_sur', 'out'), dict(rot='×10')),
+ ix('A la de Groenlandia, más'): (('mp4', C('groenlandia_fiordo'), 0, 15), dict(rot='×10')),
  ix('Un francés, Nicolas'): (('3d', 'tissot', 0, 10), dict()),
  ix('En el ecuador, el círculo'): (('3d', 'tissot', 10, 10), dict(chip=[('ecuador ×1,00', BL), ('Madrid ×1,31', AMA), ('Groenlandia ×3,24', (255, 166, 77)), ('cerca del polo ×5,76', ROJO)])),
  ix('Y los polos ni siquiera'): (('img', P('proyeccion_web.png'), 'out'), dict(rot='∞')),
  ix('¿Te acuerdas del detalle'): (('3d', 'excepciones', 0, 8), dict(rot='EL DETALLE', g=1)),
  ix('Por eso el viaje a Buenos'): (('3d', 'rutas', 12, 12), dict(chip=[('Buenos Aires +38 km', VERDE)])),
- ix('Cuanto más te alejas'): (('seq', [('img', P('primer_fotograma.jpg'), 'in'), ('3d', 'rutas', 12, 12)]), dict()),
+ ix('Cuanto más te alejas'): (('seq', [('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.25, 1.1, 1.7)), ('3d', 'rutas', 12, 12)]), dict()),
  ix('Entonces, ¿por qué no'): (('3d', 'naranja', 0, 1), dict(cap=(7, '¿Existe un mapa perfecto?'))),
  ix('Intenta aplanar'): (('3d', 'naranja', 1, 6.5), dict(etq=('NO ENCAJA', 3.0, 0.5, 0.82), rec=1)),
  ix('Con la Tierra pasa'): (('3d', 'naranja', 5.5, 9), dict()),
@@ -136,12 +142,13 @@ PLANOS = {
  ix('Es muy antiguo'): (('seq', [('img', P('proyeccion_gnomonica.png'), 'izq'), ('img', P('proyeccion_gnomonica.png'), 'in2')]), dict(rot='+2.500 AÑOS')),
  ix('Pero tiene un problema'): (('img', P('proyeccion_gnomonica.png'), 'out'), dict(rot='NI MEDIO MUNDO')),
  ix('Y deforma tanto'): (('img', P('proyeccion_gnomonica.png'), 'der'), dict()),
- ix('La única forma de ver'): (('3d', 'viaje', 0, 6), dict()),
+ ix('La única forma de ver'): (('nasa', 'africa_apollo17', 'in'), dict()),
  ix('Bueno, casi'): (('3d', 'elipsoide', 0, 8), dict(exag=1)),
  ix('Pero para entender'): (('3d', 'naranja', 5.5, 9), dict()),
- ix('Así que la próxima vez'): (('seq', [('img', P('pantallita.png'), 'in'), ('3d', 'gancho', 4.5, 8)]), dict(rec=1)),
- ix('No es un rodeo'): (('3d', 'gancho', 3, 8), dict()),
+ ix('Así que la próxima vez'): (('seq', [('mp4', C('ventanilla'), 6, 16), ('img', P('pantallita.png'), 'in')]), dict()),
+ ix('No es un rodeo'): (('seq', [('mp4', C('ala_nubes'), 30, 60), ('3d', 'gancho', 3, 8)]), dict()),
  ix('Te pregunto'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), dict(rot='¿Y TÚ?')),
+ ix('Te leo en los comentarios'): (('mp4', C('despegue_atardecer'), 20, 41), dict()),
 }
 SILENCIOS_TRAS = {ix('El que se equivoca'): 0.5, ix('Son 1.801'): 0.6, ix('En este mapa, Groenlandia ocupa'): 0.8, ix('Porque no existe'): 1.0}
 LOGO_TRAS = ix('y por qué')
@@ -180,7 +187,7 @@ def foto(ruta, esc=1.18):
         if len(_CI) > 24: _CI.pop(next(iter(_CI)))
     return _CI[ruta]
 def kb(ruta, u, mov):
-    pieza = ruta.startswith(PZ); im = foto(ruta, 1.0 if pieza else 1.18); bw, bh = im.size; e = lambda x: x * x * (3 - 2 * x); u = e(min(max(u, 0), 1))
+    pieza = ruta.startswith(PZ) and not isinstance(mov, tuple); im = foto(ruta, 1.0 if ruta.startswith(PZ) else 1.18); bw, bh = im.size; e = lambda x: x * x * (3 - 2 * x); u = e(min(max(u, 0), 1))
     z = {'in': 1 + 0.15 * u, 'in2': 1.05 + 0.14 * u, 'out': 1.16 - 0.15 * u}.get(mov, 1.08)
     if pieza: z = 1 + (z - 1) * 0.2                                  # piezas propias: movimiento suave, sin cortar sus títulos
     cw, ch = W * (bw / W) / z, H * (bh / H) / z
@@ -188,6 +195,9 @@ def kb(ruta, u, mov):
     if mov == 'izq': cx = bw / 2 + (bw - cw) / 2 * (1 - 2 * u)
     if mov == 'der': cx = bw / 2 - (bw - cw) / 2 * (1 - 2 * u)
     if mov == 'sube': cy = bh / 2 + (bh - ch) / 2 * (1 - 2 * u)
+    if isinstance(mov, tuple) and mov[0] == 'foco':                   # ('foco', fx, fy, z0, z1): acercamiento a un punto (fracción del ancho/alto)
+        _, fx, fy, z0, z1 = mov; z = z0 + (z1 - z0) * u; cw, ch = bw / z, bh / z
+        cx = min(max(fx * bw, cw / 2), bw - cw / 2); cy = min(max(fy * bh, ch / 2), bh - ch / 2)
     return im.transform((W, H), Image.EXTENT, (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2), Image.BILINEAR)
 _CAPA = {}
 def nasa(clave, u, mov):
@@ -197,7 +207,7 @@ def nasa(clave, u, mov):
     base.alpha_composite(_CAPA[f]); return base.convert('RGB')
 _N3D = {}
 def tres_d(esc, ts):
-    d = os.path.join(FOT3D, 'avi_' + esc)
+    d = os.path.join(FOT3D, 'avi2_' + esc)
     if esc not in _N3D: _N3D[esc] = len(glob.glob(os.path.join(d, '*.jpg')))
     n = _N3D[esc]
     if n == 0: return Image.new('RGB', (W, H), (40, 10, 10))
@@ -250,10 +260,13 @@ def logo(im, kk, esc, cx, cy, alfa=1.0):
     im.alpha_composite(L, (int(cx - L.width / 2), int(cy - L.height / 2)))
 
 ANIMATICA = False
+def vv_actual(v, tt, dur):
+    if v[0] != 'seq': return v
+    n = len(v[1]); return v[1][min(n - 1, int(tt / max(dur, 1e-3) * n))]
 def frame(t):
     # pantalla final
     if t >= TOTAL - 18:
-        u = (t - (TOTAL - 18)) / 18; im = ImageEnhance.Brightness(tres_d('viaje', 14 * u)).enhance(0.55).convert('RGBA')
+        u = (t - (TOTAL - 18)) / 18; im = ImageEnhance.Brightness(VID_.fot(C('ala_nubes'), 10 + 18 * u)).enhance(0.55).convert('RGBA')
         logo(im, min(29, (t - (TOTAL - 18)) * 25), 0.55, W / 2, H / 2 - 60); d = ImageDraw.Draw(im); texto_c(d, 'JAGER EXPLICA', 800, 72, AMA)
         if t >= TOTAL - 4.5:
             im.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, 190))); d = ImageDraw.Draw(im); texto_c(d, 'CRÉDITOS', 260, 56, AMA)
@@ -291,7 +304,7 @@ def frame(t):
         s, tr, x, y = op['etq']
         if tr <= tt <= tr + 2.0: chip(d, s, int(W * x) - 200, int(H * y), 72, ROJO, BL)
     if op.get('fuente'): d.text((72, H - 70), 'Fuente: ' + op['fuente'], font=FB(30), fill=(255, 255, 255, 235), stroke_width=4, stroke_fill=NEG)
-    if op.get('rec'): d.text((40, H - 60), 'RECREACIÓN', font=FB(30), fill=(255, 255, 255, 200), stroke_width=3, stroke_fill=NEG)
+    if op.get('rec') or (v[0] == 'seq' and 'pantallita' in str(vv_actual(v, t - t0, t1 - t0))) or 'pantallita' in str(v if v[0] != 'seq' else ''): d.text((40, H - 60), 'RECREACIÓN', font=FB(30), fill=(255, 255, 255, 200), stroke_width=3, stroke_fill=NEG)
     if op.get('exag'):
         chip(d, 'EXAGERADO', 70, 70, 72, ROJO, BL); d.text((80, H - 200), 'Real: 6.378 km al ecuador · 6.357 km al polo', font=FB(48), fill=BL, stroke_width=5, stroke_fill=NEG)
     if ANIMATICA:                                                # texto guía: SOLO en la animática (D-064: el final va sin subtítulos grabados)
@@ -338,6 +351,16 @@ def render(salida, fps, conaudio=True):
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', mudo, '-i', wav, '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', salida], check=True)
     print('ok', salida)
 
+def real_pct():
+    # estricto: fotos NASA, clips reales, documento de Snyder y retrato real de Mercator; ampliado: + globo 3D con la foto NASA Blue Marble
+    est = amp = 0.0
+    for t0, t1, i, (v, op) in TRAMOS:
+        partes = v[1] if v[0] == 'seq' else [v]; d = (t1 - t0) / len(partes)
+        for p_ in partes:
+            real = p_[0] == 'nasa' or (p_[0] == 'mp4' and '/MATERIAL/clips/' in p_[1]) or (p_[0] == 'img' and os.path.basename(p_[1]).startswith(('snyder', 'mercator_1569')))
+            globo = p_[0] == '3d' and p_[1] in ('gancho', 'despliegue', 'regla', 'viaje', 'excepciones', 'antipoda', 'rutas', 'tissot', 'tubo', 'elipsoide')
+            est += d * real; amp += d * (real or globo)
+    tot = TOTAL - 18 - sum(b - a for _, a, b, _ in EXTRAS); return 100 * est / tot, 100 * amp / tot
 def tabla():
     print(f'frases {len(FR)} · planos {len(PLANOS)} · total {int(TOTAL // 60)}:{TOTAL % 60:04.1f} · voz {"REAL" if VOZT else "GUÍA (160 ppm)"}')
     pay = next(t0 for t0, t1, i in SEG if FR[i][1].startswith('El culpable')); print(f'D-073: explicación en {int(pay // 60)}:{pay % 60:04.1f} = {100 * pay / (TOTAL - 18):.1f} % (sin pantalla final)')
@@ -345,8 +368,9 @@ def tabla():
     print('planos fijos de más de 6 s (revisar):', len(largos)); [print(f'  {d:.1f} s · {s}') for d, s in largos]
     hook = [tr for tr in TRAMOS if tr[0] < 30]; cort = sorted({tr[0] for tr in hook} | {tr[0] + (tr[1] - tr[0]) * k / len(tr[3][0][1]) for tr in hook if tr[3][0][0] == 'seq' for k in range(len(tr[3][0][1]))})
     gaps = [b - a for a, b in zip(cort, cort[1:] + [30])]; print(f'0-30 s: {len(cort)} cortes · hueco máximo {max(gaps):.1f} s')
-    falta = sorted({v[1] for _, _, _, (v, _) in TRAMOS for v in ([v] if v[0] != 'seq' else v[1]) if v[0] == '3d' and not glob.glob(os.path.join(FOT3D, 'avi_' + v[1], '*.jpg'))})
+    falta = sorted({v[1] for _, _, _, (v, _) in TRAMOS for v in ([v] if v[0] != 'seq' else v[1]) if v[0] == '3d' and not glob.glob(os.path.join(FOT3D, 'avi2_' + v[1], '*.jpg'))})
     print('escenas 3D sin renderizar:', falta or 'ninguna')
+    e, a = real_pct(); print(f'material real: {e:.1f} % estricto (fotos NASA, clips reales, documentos) · {a:.1f} % contando el globo 3D con la foto NASA')
 
 if __name__ == '__main__':
     modo = sys.argv[1] if len(sys.argv) > 1 else 'tabla'
