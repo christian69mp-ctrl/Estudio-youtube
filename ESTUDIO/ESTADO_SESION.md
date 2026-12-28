@@ -865,3 +865,4 @@ Reparto asignado:
 - **28/12 · D-067:** Christian retira Alcasec 2 del 01/01. Salen 5 (Explica, Aviación, HP, Archivos y Stickman). CM avisado.
 - **CONTROL_SUBIDAS:** las filas de los 5 pilotos se actualizan con los títulos y las miniaturas definitivos (iguales que en PLAN_PUBLICACION).
 - **Aviación · propuestas D-066** (c0bea6b): Haneda JAL 516 (recomendado), Ryanair desviado a Minsk y Air Canada 759. El cuasi-choque de Canarias queda aparcado hasta el informe final. La API de YouTube está en 429 (cuota agotada), así que la competencia queda a medias.
+- **Aviación · Haneda:** la JTSB no tiene informe final. Hay dos provisionales (12/2024 y 12/2025) y, según la prensa, un borrador de hechos de 327 páginas [PENDIENTE: confirmarlo]. Si Christian elige Haneda, harán falta los documentos en Drive.
