@@ -2,7 +2,7 @@
 
 > Abierta el 28/12/2026 a petición de Operaciones, con la reserva de IDEAS.md (27/12). **No se produce nada** (ni voz, ni imágenes, ni render) hasta que Operaciones apruebe esta fase. La condición 1 de la reserva sigue en pie: sale detrás del piloto del asteroide y solo si el piloto funciona.
 
-## 1. El cambio de enfoque que propongo (y por qué)
+## 1. Enfoque (**APROBADO por Operaciones el 28/12/2026**)
 
 **Datos nuevos de hoy** (`competencia.py`, YouTube Data API, 28/12/2026):
 - El ángulo **histórico** de 1755 en Cádiz **ya tiene largos en español**:
@@ -26,6 +26,8 @@ El Plan Estatal de Maremotos (BOE-A-2021-8361) publica, costa por costa, **cuán
 - sin cuenta atrás de horas;
 - la estructura es un **mapa que se recorre por costas**, de la más lenta a la más rápida, con la física explicada con el agua (por qué el mar se retira primero y por qué la ola no rompe como en el surf).
 
+**Cerrado con el OK:** presente con cifras oficiales; 1755 en un solo bloque como prueba; sin personaje ni cuenta atrás.
+
 **Titular de trabajo** (los títulos los decide Operaciones, D-053): «Si llega un tsunami a España, ¿cuánto tiempo tienes? (depende de tu playa)».
 
 ## 2. Hechos verificados hoy
@@ -48,40 +50,91 @@ El Plan Estatal de Maremotos (BOE-A-2021-8361) publica, costa por costa, **cuán
 | H12 | La costa se divide en tramos de aviso; por ejemplo, H01 Ayamonte-Palos de la Frontera y CA01 Chipiona-Conil | [HECHO] | Anexo II, Apéndice B |
 | H13 | Comunidades con más riesgo (ola de más de 0,5 m): Andalucía, Canarias, Cataluña, Comunidad Valenciana, Galicia, Baleares, Murcia, Ceuta y Melilla | [HECHO] | Plan, §1.3 |
 
-## 3. Pendiente de fuente (no entra en el guion sin ella)
+### Fuentes abiertas el 28/12/2026, cuando Christian dio acceso a los hosts
+- **IGN · Plan Estatal de Protección Civil ante el riesgo de maremotos, edición comentada** (CNIG y Ministerio del Interior, diciembre de 2021): https://www.ign.es/web/resources/acercaDe/libDigPub/Plan-Estatal-Maremotos.pdf
+  - Abreviado **IGN-EC**. Las páginas que se citan son las impresas en el documento.
+- **NOAA/NCEI**, base mundial de tsunamis históricos (API pública): https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/tsunamis/events
+  - Eventos 2439 (2004) y 456 (1755).
+- **CSIC (Digital.CSIC)**, Vázquez 2016 (capítulo del libro del IERD): descargado. Contrastado con el IGN-EC en el apartado de 1755; no lo contradice.
 
-| # | Afirmación | Estado | Qué hace falta |
+| # | Afirmación | Estado | Dónde |
 |---|---|---|---|
-| P1 | 1755: muertos en Cádiz y Ayamonte, altura de la ola, hora de llegada a Cádiz tras el terremoto de Lisboa | [PENDIENTE] | IGN o CSIC (Digital.CSIC, Vázquez 2016). **Hosts bloqueados aquí**: www.ign.es, digital.csic.es |
-| P2 | Por qué el mar se retira primero y por qué la ola acelera y crece al llegar a la costa (física) | [PENDIENTE] | NOAA o NASA (dominio público). Los hosts de la NOAA no están comprobados en este entorno |
-| P3 | ES-Alert como canal del aviso de maremoto, y el simulacro con SMS en Cádiz del 20/11/2025 | [PENDIENTE] | Fuente oficial (Protección Civil o Junta de Andalucía). La de la reserva es prensa |
-| P4 | «El riesgo es bajo y no ha aumentado» | [PENDIENTE] | Maldita Ciencia (bloqueada aquí) o el IGN. El BOE (H8) ya da el marco de recurrencia |
-| P5 | Señales y conducta: retirada del mar, ruido, «evacuación vertical», no volver hasta el fin de la alerta | [PENDIENTE] | Guía oficial de autoprotección (Protección Civil o IGN) |
-| P6 | 2004, océano Índico: cifras básicas para el gancho | [PENDIENTE] | NOAA o NASA Earth Observatory. Turno de Wikimedia solo si lo da Operaciones |
-| P7 | Licencias del grabado de 1755 (Kozak KZ128) y del mapa de la NOAA de 2004 | [PENDIENTE] | Turno de Wikimedia (lo da Operaciones) |
+| H14 | 1/11/1755: terremoto al suroeste de la península, de magnitud estimada 8,5. El tsunami dejó olas de **más de 10 m en el golfo de Cádiz**, llegó hasta Las Palmas y Santander y causó **más de 1.000 muertos solo en España** | [HECHO] | IGN-EC, pág. 34 |
+| H15 | Catálogo español: 1755 tiene la ola máxima registrada en España (**13 m**) y 38 observaciones, con fiabilidad 4 de 4 | [HECHO] | IGN-EC, tabla 2, pág. 33 |
+| H16 | Efectos de 1755 pueblo a pueblo, entre otros: | [HECHO] | IGN-EC, tabla 3, págs. 34-35 |
+| | – Ayamonte: el mar subió cinco veces y se llevó más de 300 chozas | | |
+| | – Huelva: el mar se retiró más de 1 km antes de inundar | | |
+| | – Cádiz: seis olas importantes; la primera y la segunda fueron las peores | | |
+| | – Conil: 24 ahogados | | |
+| | – San Fernando: 22 cadáveres | | |
+| | – Tarifa: las olas pasaron por encima de una isla de más de 10 m | | |
+| | – A Coruña: el mar subió y bajó cuatro veces en menos de una hora | | |
+| H17 | **Física** del tsunami: | [HECHO] | IGN-EC, §1.4-1.5, págs. 14-15 |
+| | – en alta mar va a la velocidad de un avión (unos 900 km/h); cerca de la costa, a la de una bicicleta (unos 30 km/h) | | |
+| | – al frenar crece: una ola de 1 m en alta mar puede llegar a decenas de metros en la costa; por eso los barcos en alta mar casi no la notan | | |
+| | – llega en varias olas, separadas por intervalos de 5 a 60 min | | |
+| | – a veces el mar se retira antes, pero **no siempre** | | |
+| | – avanza más rápido que una persona corriendo | | |
+| | – sube por las desembocaduras de los ríos | | |
+| | – sus tres peligros son la inundación, la corriente y los objetos que arrastra | | |
+| H18 | **El caso moderno:** 21/05/2003, terremoto de magnitud 6,8 en Boumerdès (Argelia). En Baleares hubo olas de alrededor de 1 m (Ibiza, Mallorca) y unas 150 embarcaciones dañadas en Mallorca. En la península: 45 cm en Alicante, 32 cm en Valencia y 22 cm en Barcelona | [HECHO] | IGN-EC, pág. 36; tabla 2 |
+| H19 | Otros casos españoles: Almería en 1522 (unas 1.000 víctimas por el terremoto, con un tsunami documentado) y Málaga en 1680 (barcos del puerto elevados 5 m) | [HECHO] | IGN-EC, pág. 33 |
+| H20 | **Riesgo:** «de baja probabilidad de ocurrencia, pero de alto impacto»; la probabilidad es baja en comparación con incendios o inundaciones | [HECHO] | IGN-EC, §5.1, pág. 37 |
+| H21 | **Qué hacer**, según la guía oficial: | [HECHO] | IGN-EC, pág. 43 |
+| | – antes: saber si vives en zona de riesgo y conocer las rutas de evacuación y las zonas de seguridad | | |
+| | – durante: actuar inmediatamente, alejarse de la costa, de los ríos y de las albuferas, ir a la zona segura más cercana y seguir las fuentes oficiales | | |
+| | – después: no volver hasta que las autoridades den por terminada la evacuación | | |
+| | – el IGN-EC añade que en alta mar conviene **no** volver a puerto | | |
+| H22 | Avisos a la población: el plan prevé sistemas basados en la red de telefonía móvil, con envío directo a quien esté en la zona afectada | [HECHO] | BOE-A-2021-8361, Red de Alerta Nacional |
+| H23 | 26/12/2004, océano Índico: magnitud 9,1, 227.899 muertos, altura máxima del agua 50,9 m y 2.177 observaciones de llegada a la costa | [HECHO] | NOAA/NCEI, evento 2439 |
+| H24 | 1755 en la base de la NOAA: magnitud 8,5, altura máxima 18,3 m (en todo el Atlántico), 50.000 muertos en total (sobre todo en Lisboa) | [HECHO] | NOAA/NCEI, evento 456 |
 
-**Petición a Operaciones:** abrir www.ign.es y digital.csic.es (P1, P4, P5), y un host de la NOAA para P2 y P6 (www.tsunami.noaa.gov o www.ngdc.noaa.gov, lo que prefieras). También necesito el turno de Wikimedia para P7. Sin P1 no hay bloque de 1755.
+### Discrepancias que el guion respeta
+- **Altura en Cádiz en 1755:** el IGN-EC dice «8 metros como las olas que arrasaron Cádiz» (pág. 15) y «más de 10 metros en el golfo de Cádiz» (pág. 34). Su catálogo da 13 m como máximo en España.
+  - **En el guion:** «olas de más de 10 metros en el golfo de Cádiz», sin dar una cifra única para la ciudad.
+- **Muertos:** «más de 1.000 en España» (IGN-EC) frente a 50.000 en total (NOAA, casi todos en Portugal). Se dicen las dos, separadas.
 
-## 4. Qué aprende el espectador en cada minuto (12-13 min; borrador de sentido, no de guion)
+## 3. Estado de los pendientes
+
+| # | Qué faltaba | Estado | Cómo se cerró |
+|---|---|---|---|
+| P1 | Cifras de 1755 en España | **Cerrado** | H14-H16 y H24 (IGN-EC, NOAA; contraste con el CSIC) |
+| P2 | Física del tsunami | **Cerrado** | H17 (IGN-EC) |
+| P3 | ES-Alert y el simulacro de Cádiz | **Cerrado en parte** | H22: el plan prevé avisos por la red móvil. El simulacro con SMS (20/11/2025) solo tiene fuente de prensa, así que **no entra**. «ES-Alert» se nombra solo como sistema que existe, como en el piloto |
+| P4 | Riesgo bajo | **Cerrado** | H20 (IGN-EC) y H8 (BOE) |
+| P5 | Qué hacer | **Cerrado** | H21 (guía oficial del IGN-EC). El término «evacuación vertical» no aparece en la guía y **no se usa**; se dice «ir a la zona segura más cercana» |
+| P6 | Cifras de 2004 | **Cerrado** | H23 (NOAA/NCEI) |
+| P7 | Grabado de 1755 | **Sin resolver aquí** | No está en la Library of Congress (búsquedas «lisbon 1755», «lisbon earthquake», «earthquake 1755» y «terremoto lisboa»: ningún grabado de 1755). La API del Met responde 410. **Lista para que lo baje Christian**, abajo |
+| P8 (nuevo) | Coordenadas de las fallas para el mapa propio | **Pendiente** | La figura 20 del IGN-EC sitúa las fuentes. Se puede redibujar con su posición aproximada, citando «según IGN». La alternativa es la QAFI del IGME |
+
+**Lista para Christian** (Wikimedia sigue bloqueada aquí). Descargar y comprobar la licencia en la propia página:
+1. «1755 Lisbon earthquake.jpg» (grabado en cobre de 1755, Jan Kozak Collection KZ128): https://commons.wikimedia.org/wiki/File:1755_Lisbon_earthquake.jpg
+2. Opcional: la talla de madera de 1523 sobre el tsunami de Almería que cita el IGN-EC (pág. 33), si hay una reproducción con licencia libre.
+
+**Ya no hace falta:** el mapa de tiempos de viaje de 2004 de la NOAA en Commons. Hay datos de la NOAA/NCEI y el mapa será propio.
+
+## 4. Qué aprende el espectador en cada minuto (12-13 min). **Cerrado: todas las fuentes están verificadas**
 
 | Min. | Qué aprende (una idea por tramo) | Fuente | Imagen real que lo enseña |
 |---|---|---|---|
-| 0:00-0:40 | Gancho: «En Cádiz tendrías 55 minutos. En Málaga, 20. En Barcelona, ninguno.» Lo dice el Gobierno, en el BOE | H3, H4, H5 | El mapa de España se colorea costa a costa; página real del BOE |
-| 0:40-2:30 | Qué es un tsunami y por qué no se parece a una ola de surf: mueve toda la columna de agua, y el mar se retira antes | P2 | Animaciones de la NOAA (dominio público); gráfico propio de la columna de agua |
-| 2:30-4:00 | Ya pasó: 1/11/1755, el terremoto de Lisboa y la ola en Cádiz y Ayamonte. Lo documentado frente a la leyenda | P1, P7 | Grabado de 1755 (si la licencia se confirma); mapa propio del golfo de Cádiz |
-| 4:00-5:30 | Cómo se entera España hoy: la Red Sísmica Nacional detecta, una matriz decide en segundos el color de cada tramo de costa, y el aviso va a Protección Civil | H9, H10, H11, H12 | Gráfico propio rojo/amarillo/verde sobre los tramos reales; mareógrafos REDMAR |
-| 5:30-7:30 | Costa a costa (1): el Atlántico. Huelva y Cádiz, más de 8 m en unos 55 min (Marqués de Pombal, Horseshoe). Canarias, más de 1 h. Galicia, hasta casi 2 m. Cantábrico, menos de 0,5 m | H2, H3, H6 | Mapa propio con las fallas y los frentes de ola (Natural Earth) |
-| 7:30-9:30 | Costa a costa (2): el Mediterráneo, el caso más rápido. Alborán: más de 5 m en Málaga y Melilla en unos 20 min. Fallas con traza en tierra: llegada «instantánea» | H4, H5, H7 | El mismo mapa; las fallas cercanas a la costa sobre relieve real |
-| 9:30-10:30 | Lo que el BOE no dice: probabilidad. Sus cifras son escenarios críticos, no previsiones. Gorringe, una vez cada 1.000-2.000 años | H8, P4 | Gráfico de recurrencia; la página del BOE |
-| 10:30-12:00 | Qué harías tú: señales, evacuación vertical, no volver con la primera ola | P5, P3 | Señales reales de ruta de evacuación (si existen con licencia); recreación marcada |
-| 12:00-12:30 | Cierre y puente al siguiente vídeo | — | Logo, tarjeta final |
+| 0:00-0:40 | **Gancho:** «Si estás en una playa de Cádiz y llega un tsunami, tienes unos 55 minutos. En Málaga, unos 20. En algunos puntos del Mediterráneo, ninguno.» Lo dice el Plan Estatal, publicado en el BOE. Y no es teoría: en 2003 llegó a Baleares una ola de 1 metro | H3, H4, H5, H18 | El mapa de España se colorea costa a costa; página real del BOE |
+| 0:40-2:40 | **Qué es un tsunami** y por qué no es una ola de surf. En alta mar va a 900 km/h y casi no se nota; al llegar frena a 30 km/h y crece. Llegan varias olas, con 5-60 min entre ellas. A veces el mar se retira, pero no siempre. Va más rápido que tú corriendo | H17 | Gráfico propio de la columna de agua con las cifras del IGN; datos de la NOAA |
+| 2:40-4:10 | **Ya pasó (1755):** magnitud 8,5 frente a Portugal. Más de 10 m en el golfo de Cádiz y más de 1.000 muertos en España. Pueblo a pueblo: en Huelva el mar se retiró más de 1 km; en Cádiz llegaron seis olas; Conil, Tarifa; y hasta A Coruña lo notó | H14, H15, H16, H24 | Grabado de 1755 (si Christian lo baja y la licencia se confirma); mapa propio con los pueblos de la tabla 3 |
+| 4:10-5:30 | **El caso que pocos recuerdan (2003):** un terremoto en Argelia; en Baleares, olas de 1 m y unos 150 barcos dañados; Alicante 45 cm, Valencia 32 cm, Barcelona 22 cm. Y la historia de antes: Almería 1522 y Málaga 1680 | H18, H19 | Mapa propio del Mediterráneo con las cifras; puertos reales de Baleares (stock con licencia) |
+| 5:30-6:50 | **Cómo se entera España hoy:** la Red Sísmica Nacional lo evalúa «prácticamente al instante» con miles de escenarios ya simulados. Cada tramo de costa recibe un color (rojo, amarillo o verde) y el aviso va a Protección Civil; el plan prevé avisos al móvil | H9, H10, H11, H12, H22 | Gráfico propio de los tramos reales (H01 Ayamonte… CA01 Chipiona…) con los 3 colores |
+| 6:50-8:40 | **Costa a costa (1), el Atlántico:** Huelva y Cádiz, más de 8 m en unos 55 min (Marqués de Pombal, Horseshoe). Canarias, más de 1 h. Galicia, casi 2 m en más de 1 h. Cantábrico, menos de 0,5 m | H2, H3, H6 | Mapa propio con las fuentes situadas según la figura 20 del IGN-EC (P8) |
+| 8:40-10:20 | **Costa a costa (2), el Mediterráneo, lo más rápido:** Alborán Sur, más de 5 m en Málaga y Melilla en unos 20 min; Murcia, unos 2 m en 30 min; Baleares, Ceuta. Fallas con traza en tierra: llegada «instantánea» | H4, H5, H7 | El mismo mapa; las fallas costeras sobre relieve real |
+| 10:20-11:10 | **La probabilidad, para no asustar sin contexto:** el riesgo es de baja probabilidad y alto impacto. Las cifras del BOE son escenarios críticos, no previsiones. Gorringe, una vez cada 1.000-2.000 años; otras fallas, decenas de miles de años | H8, H20 | Gráfico propio de recurrencia; página del BOE |
+| 11:10-12:20 | **Qué harías tú,** según la guía oficial: saber si tu zona es de riesgo; actuar al momento; alejarte de la costa, los ríos y las albuferas; ir a la zona segura; no volver hasta el fin oficial. Si estás en un barco en alta mar, no vuelvas a puerto | H21 | Paneles reales de rutas de evacuación (stock con licencia; [PENDIENTE] buscarlos); recreación marcada |
+| 12:20-12:40 | Cierre y puente al siguiente vídeo | — | Logo, tarjeta final |
 
-**Por qué cada bloque está donde está:**
-- El gancho usa el dato más sorprendente y comprobable (el «instantáneo» del BOE).
-- La física va pronto porque el resto no se entiende sin ella.
-- 1755 va como prueba, no como protagonista, porque ya hay competencia en ese ángulo.
-- El recorrido por costas da progresión de la más lenta a la más rápida.
-- La probabilidad va antes del consejo final, para no asustar sin contexto.
+**Por qué este orden:**
+- **El gancho** usa el dato más sorprendente y comprobable (el «instantáneo» del BOE), con la prueba moderna de 2003. Así el espectador no puede pensar «esto es ciencia ficción».
+- **La física va pronto:** sin ella no se entienden ni los 55 minutos ni por qué la ola crece.
+- **1755 y 2003 van antes del mapa:** primero la prueba de que pasa, luego cuánto tiempo tendrías.
+- **El mapa recorre de lo lento a lo rápido** para que haya progresión.
+- **La probabilidad va antes del consejo final,** para no asustar sin contexto.
+- **El consejo final es literal de la guía oficial.**
 
 ## 5. Material real previsto (D-055: al menos 40 %)
 - **Documentos:**
@@ -94,8 +147,9 @@ El Plan Estatal de Maremotos (BOE-A-2021-8361) publica, costa por costa, **cuán
   - fallas situadas según el BOE (Marqués de Pombal, Horseshoe, Gorringe, Alborán Sur, Jebha, las mediterráneas). [PENDIENTE] Necesito sus coordenadas: el BOE las nombra pero no las sitúa. La fuente sería el IGN o la base QAFI del IGME.
 
 ## 6. Siguiente paso
-1. Operaciones revisa el cambio de enfoque (§1) y la tabla de sentido (§4).
-2. Con los hosts abiertos se cierran P1-P7.
+1. Operaciones da el OK a la fase 1 (§1 y §4 cerrados).
+2. Christian baja el grabado de 1755 (lista del §3).
+3. Situar las fallas (P8) se resuelve en la fase 3, la del guion visual.
 3. Fase 2: guion cronometrado.
 
 Nada de esto gasta créditos.
