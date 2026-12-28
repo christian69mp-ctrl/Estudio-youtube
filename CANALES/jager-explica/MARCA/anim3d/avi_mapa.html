@@ -46,7 +46,7 @@ const sup=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,side:THREE.Dou
 // Al aplanarse, la superficie pasa de la foto NASA al mapa dibujado (Natural Earth), con el mismo color que las piezas 2D.
 const texD=new THREE.TextureLoader().load(window.TEX_DIBUJO);texD.colorSpace=THREE.SRGBColorSpace;texD.anisotropy=8;texD.wrapS=THREE.RepeatWrapping;
 const supD=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:texD,side:THREE.DoubleSide,transparent:true,opacity:0,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1}));supD.renderOrder=1;S.add(supD);
-const SOLO_DIBUJO=['paralelos','regla','rutas','tissot','excepciones','elipsoide','tubo','peters'].includes(E);   // globo dibujado: menos apariciones de la foto NASA (de ~12 a 4)
+const SOLO_DIBUJO=window.DIBUJO===true||['paralelos','regla','rutas','tissot','excepciones','elipsoide','tubo','peters'].includes(E);   // globo dibujado: menos apariciones de la foto NASA (de ~12 a 4)
 let U=0;function superficie(){for(let k=0;k<LL.length;k++){let [lat,lon]=LL[k];const v=P(lat,lon+LON0,U,RT,false);
   if(MODO!=='tubo'&&U>0.001&&Math.abs(lat)>LMAX){/* fuera de ±85°: se recoge suavemente hacia el anillo de 85° (sin «tapón» blanco al aplanar) */ const c=P(Math.sign(lat)*LMAX,lon+LON0,U,RT,false);v.lerp(c,sm(U/0.3));} pos.set([v.x,v.y,v.z],k*3);}
   // textura desplazada para que LON0 quede en el centro

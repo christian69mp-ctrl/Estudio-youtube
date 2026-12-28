@@ -61,19 +61,22 @@ P = lambda n: os.path.join(PZ, n)
 C = lambda n: os.path.join(VID, 'MATERIAL', 'clips', n + '.mp4')            # clips reales de Pixabay (MATERIAL/clips/pixabay_clips.json)
 PLANOS = {
  ix('Esta línea no es recta'): (('seq', [('img', P('primer_fotograma.jpg'), 'in'), ('3d', 'gancho', 0, 2.6)]), dict()),
- ix('Si alguna vez'): (('seq', [('mp4', C('ventanilla'), 2, 4.5), ('img', P('pantallita.png'), ('foco', 0.515, 0.35, 1.0, 2.2)), ('img', P('pantallita.png'), ('foco', 0.5, 0.64, 1.6, 2.6)), ('3d', 'gancho', 2.6, 4.5)]), dict()),
- ix('Mira: de Madrid'): (('seq', [('3d', 'gancho', 4.5, 8), ('3d', 'viaje', 4, 8)]), dict()),
- ix('No es un error'): (('3d', 'despliegue', 0, 4), dict()),
- ix('El que se equivoca'): (('3d', 'despliegue', 4, 10), dict(rot='TU MAPA', g=1)),
+ ix('Si alguna vez'): (('seq', [('mp4', C('ventanilla'), 2, 4.5), ('img', P('pantallita.png'), ('foco', 0.515, 0.35, 1.0, 2.2)), ('img', P('pantallita.png'), ('foco', 0.5, 0.64, 1.6, 2.6)), ('3d', 'gancho', 7.5, 8)]), dict()),   # v6 (e): corte seco al globo, sin el desenrollado
+ ix('Mira: de Madrid'): (('seq', [('3d', 'viaje', 0, 4), ('3d', 'viaje', 4, 8)]), dict()),
+ ix('No es un error'): (('3d', 'despliegue_dib', 0, 0.2), dict()),                       # v6 (e): globo DIBUJADO → corte seco → mapa dibujado (misma tierra a los dos lados)
+ ix('El que se equivoca'): (('3d', 'despliegue', 9.5, 10), dict(rot='TU MAPA', g=1)),
  ix('Su «recta»'): (('3d', 'regla', 0, 8), dict(cont=(0, 1831, '+{} km'), g=1)),
  ix('¿El culpable?'): (('mp4', C('movil_manos'), 2, 15), dict()),
  ix('Un mapa de 1569'): (('img', P('mapa_1569.png'), ('foco', 0.5, 0.45, 1.0, 1.25)), dict(rot='1569', g=1)),
  ix('Al final sabrás'): (('seq', [('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), ('3d', 'rutas', 0, 6)]), dict()),
- ix('Sale hacia el noreste'): (('seq', [('3d', 'viaje', 0, 5), ('nasa', 'escandinavia_aurora', 'in')]), dict(rot='5 km de Estocolmo', cap=(1, 'De Madrid a Tokio'))),
- ix('Sí: para ir a Japón'): (('seq', [('3d', 'viaje', 5, 10), ('nasa', 'escandinavia_iss', 'in')]), dict(rot='POR SUECIA')),
- ix('Desde ahí, la línea'): (('seq', [('3d', 'viaje', 10, 14), ('mp4', C('tokio_skyline'), 18, 30)]), dict()),
+ ix('Sale hacia el noreste'): (('3d', 'viaje', 0, 5), dict(caprot=(1, 'De Madrid a Tokio'), rot='ROZA ESTOCOLMO', rot_t=1.2)),   # v6 (b)(c): capítulo como rótulo, sin página; sin la aurora (muy oscura)
+ ix('Sí: para ir a Japón'): (('seq', [('3d', 'viaje', 5, 7.5), ('3d', 'viaje', 7.5, 10)]), dict(rot='POR SUECIA')),   # v6: fuera la foto ISS (era Bélgica de noche, oscura)
+ ix('Desde ahí, la línea'): (('seq', [('3d', 'viaje', 10, 14), ('nasa', 'mar_blanco_arcangel', 'in'), ('mp4', C('tokio_skyline'), 18, 30)]), dict()),
  ix('En total, 10.794'): (('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.3, 1.0, 1.5)), dict(cont=(0, 10794, '{} km'))),
- ix('Ahora haz lo que'): (('seq', [('mp4', C('mapa_asia'), 2, 22), ('3d', 'regla', 0, 8)], [1, 3]), dict()),
+ ix('Ahora haz lo que'): (('mp4', P('regla_madrid_tokio.mp4'), 0, 6), dict()),          # v6 (d): la regla traza la recta (pieza_regla.py); fuera el mapa sepia
+ ix('Esa línea recta del mapa'): (('seq', [('img', P('regla_fin.png'), ('foco', 0.17, 0.69, 1.0, 2.0)), ('3d', 'regla', 4, 8), ('img', P('regla_fin.png'), ('foco', 0.5, 0.72, 1.1, 1.5))]), dict(rot='RUMBO FIJO')),
+ ix('Esa línea se queda'): (('img', P('regla_fin.png'), ('foco', 0.5, 0.5, 1.0, 1.35)), dict(rot='MÁS AL SUR')),
+ ix('Parece más corta'): (('3d', 'regla', 8, 8), dict(rot='¿MÁS CORTA?')),
  ix('Pero mide 12.625'): (('3d', 'despliegue', 9.5, 10), dict(cont=(10794, 12625, '{} km'), g=1)),
  ix('Ojo: esto es geometría'): (('3d', 'despliegue', 0, 2), dict(rot='GEOMETRÍA')),
  ix('Los vuelos reales'): (('mp4', C('despegue_atardecer'), 4, 41), dict(aviso='HOY, ESTOS VUELOS RODEAN RUSIA (DESDE 2022)')),   # Operaciones 28/12: sin voz nueva, solo en pantalla
@@ -167,7 +170,7 @@ PLANOS = {
  ix('Lo mismo que hiciste tú'): (('3d', 'regla', 0, 8), dict()),
 }
 SILENCIOS_TRAS = {ix('El que se equivoca'): 0.5, ix('Son 1.831'): 0.6, ix('En este mapa, Groenlandia ocupa'): 0.8, ix('Porque no existe'): 1.0}
-LOGO_TRAS = ix('Al final sabrás')
+LOGO_TRAS = ix('Al final sabrás'); LOGO_ESQ = True   # v6 (b): el logo va 0,8 s en la esquina sobre el globo (caprot), no en página propia
 
 # ---------------- línea de tiempo ----------------
 TJ = os.path.join(VID, 'AUDIO', 'tiempos.json'); VOZT = json.load(open(TJ)) if os.path.exists(TJ) else {}
@@ -176,11 +179,12 @@ def linea():
     for i, (b, s) in enumerate(FR):
         vis, op = PLANOS.get(i, (None, {}))
         if op.get('cap'): extras.append(('cap', t, t + 2.6, op['cap'])); t += 2.6
+        if op.get('caprot'): extras.append(('cap', t, t, op['caprot'])); extras.append(('logoesq', t, t + 0.8, None))   # v6 (b): sin página ni pausa
         t += op.get('s', 0)
         d = (VOZT[str(i)][2] - VOZT[str(i)][1] + 0.12) if str(i) in VOZT else len(s.split()) * 60 / WPM + PAUSA
         seg.append([t, t + d, i]); t += d
         t += SILENCIOS_TRAS.get(i, 0)
-        if i == LOGO_TRAS: extras.append(('logo', t, t + 1.5, None)); t += 1.5
+        if i == LOGO_TRAS and not LOGO_ESQ: extras.append(('logo', t, t + 1.5, None)); t += 1.5
     return seg, extras, t + 18.0
 SEG, EXTRAS, TOTAL = linea()
 # plano vigente por frase
@@ -308,12 +312,17 @@ def regla(im, t):
     for a_, dato in caps:
         xx = x0 + (x1 - x0) * (a_ - t0) / (t1 - t0); d.line([(xx, y0), (xx, y0 + 26)], fill=(255, 90, 78, 255), width=3)
 POSTITS = [(ix('Apuesta antes de verlo'), ix('La sorpresa'), '¿Cuál engaña\nmenos?'), (ix('Un mapa de 1569'), ix('El culpable tiene'), '¿Por qué\nen 1569?'), (ix('Guárdate ese detalle'), ix('¿Te acuerdas del detalle'), 'Ecuador y\nmeridiano')]
+PIEZA_TXT = ('mercator_1569', 'snyder', 'proyeccion_', 'mapa_1569')
+def tapa_pieza(t):
+    k = max([n for n, tr in enumerate(TRAMOS) if tr[0] <= t] or [0]); t0, t1, i, (v, op) = TRAMOS[k]; vv = vv_actual(v, t - t0, t1 - t0)
+    return vv[0] == 'img' and os.path.basename(vv[1]).startswith(PIEZA_TXT)
 def postits(im, t):
+    if tapa_pieza(t): return                                              # v6 (f): no tapan piezas con texto propio (ficha de Mercator, Snyder…)
     d = ImageDraw.Draw(im)
     for q, (a_, b_, txt) in enumerate(POSTITS):
         ta = next(x for x, y, i in SEG if i == a_); tb = next(x for x, y, i in SEG if i == b_)
         if not (ta <= t <= tb + 0.8): continue
-        caps_ = [b_c for tipo, a_c, b_c, _ in EXTRAS if tipo == 'cap' and ta < a_c < tb]
+        caps_ = [b_c for tipo, a_c, b_c, _ in EXTRAS if tipo == 'cap' and ta < a_c < tb and b_c > a_c]
         # discreto: se ve al abrirse (3 s), un momento tras cada capítulo (2,5 s) y al responderse; el resto del tiempo, no tapa la imagen
         if not (t <= ta + 3 or t >= tb - 0.6 or any(c_ <= t <= c_ + 2.5 for c_ in caps_)): continue
         caida = max(0, t - tb) / 0.8; x0, y0 = W - 300, 300 + q * 250 + int(700 * caida ** 2)
@@ -340,7 +349,7 @@ def frame(t):
                 texto_c(d, l, 380 + q * 70, 34)
         return im.convert('RGB')
     for tipo, a, b, dato in EXTRAS:
-        if a <= t < b:
+        if a <= t < b and tipo != 'logoesq':
             if tipo == 'logo':
                 im = pagina_cuaderno().copy(); logo(im, (t - a) * 25, 0.8, W / 2, H / 2, min(1, (b - t) / 0.15)); return im.convert('RGB')   # logo sobre la página del cuaderno
             ts = t - a; im = pagina_cuaderno().copy(); d = ImageDraw.Draw(im)      # capítulo = página del cuaderno (ESTILO: «cuaderno de laboratorio»)
@@ -357,7 +366,7 @@ def frame(t):
             return pasar_pagina(im, a, b, t)
     k = max([n for n, tr in enumerate(TRAMOS) if tr[0] <= t] or [0]); t0, t1, i, (v, op) = TRAMOS[k]
     im = visual(v, t - t0, t1 - t0).convert('RGBA'); d = ImageDraw.Draw(im); tt = t - t0; pop = min(1, tt / 0.25)
-    if op.get('rot'):
+    if op.get('rot') and tt >= op.get('rot_t', 0):
         vv = v[1][min(len(v[1]) - 1, int((t - t0) / max(t1 - t0, 1e-3) * len(v[1])))] if v[0] == 'seq' else v
         der = vv[0] == 'nasa' or (vv[0] == 'img' and os.path.basename(vv[1]).startswith(('proyeccion_', 'snyder')))
         x = W - 70 - FB(80).getlength(op['rot']) - 56 if der else 70
@@ -377,6 +386,15 @@ def frame(t):
     if op.get('rec') or (v[0] == 'seq' and 'pantallita' in str(vv_actual(v, t - t0, t1 - t0))) or 'pantallita' in str(v if v[0] != 'seq' else ''): d.text((40, H - 60), 'RECREACIÓN', font=FB(30), fill=(255, 255, 255, 200), stroke_width=3, stroke_fill=NEG)
     if op.get('exag'):
         chip(d, 'EXAGERADO', 70, 70, 72, ROJO, BL); d.text((80, H - 200), 'Real: 6.378 km al ecuador · 6.357 km al polo', font=FB(48), fill=BL, stroke_width=5, stroke_fill=NEG)
+    for tipo, a, b, dato in EXTRAS:
+        if tipo == 'cap' and a == b and a <= t <= a + 2.8:                 # v6 (b): «Capítulo N» como rótulo de cuaderno sobre el plano
+            u_ = min(1, (t - a) / 0.3, (a + 2.8 - t) / 0.3); y_ = H - 330
+            f = FB(64); s_ = dato[1].upper(); w_ = d.textlength(s_, font=f)
+            d.rounded_rectangle((50, y_, 50 + max(w_, 300) + 70, y_ + 170), 18, fill=CREMA + (int(240 * u_),))
+            d.text((85, y_ + 8), f'Capítulo {dato[0]}', font=FC(62), fill=TINTA + (int(255 * u_),))
+            d.rectangle((80, y_ + 128, 80 + (w_ + 10) * min(1, max(0, t - a - 0.3) / 0.5), y_ + 150), fill=(255, 212, 0, int(230 * u_)))
+            d.text((85, y_ + 78), s_, font=f, fill=(25, 25, 30, int(255 * u_)))
+        if tipo == 'logoesq' and a <= t < b: logo(im, (t - a) / 0.8 * 29, 0.30, W - 190, 170, min(1, (b - t) / 0.15))
     postits(im, t); regla(im, t); d = ImageDraw.Draw(im)
     if ANIMATICA:                                                # texto guía: SOLO en la animática (D-064: el final va sin subtítulos grabados)
         s = FR[i][1]; f = FB(38); d.rectangle((0, H - 120, W, H), fill=(0, 0, 0, 170)); d.text((30, H - 105), f'GUÍA {i}: ' + (s if len(s) < 95 else s[:92] + '…'), font=f, fill=(255, 255, 255))
@@ -403,6 +421,7 @@ def audio(ruta):
         return np.frombuffer(r, np.float32).astype(float)
     wh = [flac('whoosh/whoosh_aire_0%d.flac' % k) for k in (1, 2, 3, 4)]
     for q, (tipo, a, b, _) in enumerate(EXTRAS):
+        if tipo == 'logoesq': continue
         w_ = wh[q % 4] * 0.6; i0 = int(a * SR); sfx[i0:i0 + len(w_)] += w_[:max(0, n - i0)]
     x = mus + sfx; x = x / max(1e-6, np.abs(x).max()) * 0.85
     pcm = (x * 32767).astype(np.int16)

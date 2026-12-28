@@ -10,7 +10,7 @@ G = [
  ('Al final sabrás por qué, y cuántos kilómetros te esconde.', 'Al final sabrás por qué. Y cuántos kilómetros te esconde en tus propios viajes.'),
  # E4 · sin repetir el círculo polar ni el 68,6°, con la sorpresa
  ('[happy] Sale hacia el noreste y pasa casi por encima de Estocolmo: a solo cinco kilómetros. Cruza el círculo polar ártico y sube hasta los 68,6 grados norte. [laughs] Y sí: va camino de Japón.',
-  '[happy] Sale hacia el noreste y pasa a solo cinco kilómetros de Estocolmo. Sí: para ir a Japón, el camino más corto pasa por Suecia. [chuckles]'),
+  '[happy] Sale hacia el noreste y pasa rozando Estocolmo. Sí: para ir a Japón, el camino más corto pasa por Suecia. [chuckles]'),
  # E2 · «tampoco» decía lo contrario; el bucle pasa a ser una pista
  ('En esos dos casos, la línea más corta tampoco se curva en el mapa. Guárdate ese detalle. Y el mapa de 1569, ¿recuerdas? Ahí llegaremos.',
   'Y en esos dos casos pasa algo raro: el hilo y la regla coinciden. Guárdate ese detalle. Es la pista que delata al mapa de 1569.'),

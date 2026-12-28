@@ -205,3 +205,13 @@ Pipeline: `bloques_v1_aprobado` → `tono_alegre.py` → `revision_final.py` →
   - pregunta final de dos opciones, también como comentario fijado: «¿Qué te ha sorprendido más, Groenlandia o que el camino a Japón pase por Suecia?».
 
 **Pista guía:** 10:51 en total. La explicación empieza en el **5:33,7, el 52,7 %**: pasa. Hay que volver a medirlo con la voz real; si queda por debajo del 52 %, se corta «Pero era casi igual que otros mapas de 1855 y de 1910».
+
+## v6 de la animática (28/12) · cambios del panel v4 («NO PASA»: clic 55 %, 30 s 91 %, 60 s 73 %)
+- **(a) Estocolmo:** el guion dice ahora «pasa rozando Estocolmo» (antes «a solo cinco kilómetros»). La distancia depende de los extremos: 4,7 km con los aeropuertos MAD-NRT (los de todas nuestras cifras) y 21-25 km con los centros de las ciudades (calculos.py C16b). «Rozando» es cierto en los dos casos. Rótulo: «ROZA ESTOCOLMO».
+- **(b) 0:33,5-0:38:** fuera la página del logo (1,5 s) y la página del capítulo 1 (2,6 s). El logo sale 0,8 s en la esquina sobre el globo en movimiento y «Capítulo 1 · De Madrid a Tokio» es un rótulo de cuaderno sobre ese plano. La voz no se para: la pausa desaparece (de 0:33,5 a 0:36,2 sigue hablando).
+- **(c) Aurora del 0:41:** fuera (demasiado oscura incluso aclarada). Se queda el globo. También sale la foto ISS de la frase de Suecia: era Bélgica y Países Bajos de noche, oscura y engañosa junto a «POR SUECIA». En su lugar, la foto NASA del mar Blanco (Arcángel, Rusia) en «atraviesa Rusia».
+- **(d) 0:52-1:10:** nueva pieza `PIEZAS/regla_madrid_tokio.mp4` (`MONTAJE/pieza_regla.py`): una regla graduada baja sobre el mapa de Mercator (encuadre de la miniatura) y un rotulador traza la recta roja mientras la voz dice «une Madrid y Tokio con una regla». Fuera el mapa sepia de stock (mapa_asia). Cortes nuevos: «Esa línea recta del mapa…» (3 planos: zoom a Madrid, 3D de la regla, zoom a la recta), «Esa línea se queda mucho más al sur» («MÁS AL SUR»), «Parece más corta» («¿MÁS CORTA?»).
+- **(e) Globo↔mapa (0:12-0:13 y 0:19-0:21):** sin fotogramas a medio desenrollar. Pantallita → corte seco al globo; «Mira» → el punto que viaja; «No es un error» → globo con la tierra DIBUJADA (nuevo render `avi4_despliegue_dib`, la misma textura que el mapa) → corte seco con pop → mapa dibujado.
+- **(f) Pósits:** no salen cuando el plano es una pieza con texto propio (ficha de Mercator, Snyder, proyecciones, mapa de 1569). Tampoco salen junto al rótulo de capítulo.
+- **(g) Paquete:** en TITULOS_Y_MINIATURAS.md, como propuesta pendiente de Christian.
+- Tabla v6: 10:45 · D-073 en 5:28 = 52,3 % · 0-30 s 13 cortes (hueco máx. 3,4 s) · material real 26,3 % estricto.

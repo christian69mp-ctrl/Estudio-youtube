@@ -92,3 +92,12 @@ def paralelo_km(lat):
     a = 6378137.0; f = 1 / 298.257223563; e2 = f * (2 - f); p = math.radians(lat)
     return 2 * math.pi * a / math.sqrt(1 - e2 * math.sin(p) ** 2) * math.cos(p) / 1000
 print(f"C18 vuelta al mundo: ecuador {paralelo_km(0):,.0f} km · paralelo 60° N {paralelo_km(60):,.0f} km · Helsinki (60,17° N) {paralelo_km(60.17):,.0f} km · Madrid (40,42° N) {paralelo_km(40.42):,.0f} km")
+
+# C16b (28/12, v6, revisión de Operaciones): ¿a cuánto pasa la línea de Estocolmo? Depende de los extremos que se tomen.
+#   Con los AEROPUERTOS (MAD-NRT, como todas las cifras del vídeo) la geodésica pasa a ~5 km del centro de Estocolmo;
+#   con los CENTROS de Madrid y Tokio, a ~21-25 km según qué punto se tome por «centro». Todas son correctas para sus extremos → el guion dice «pasa rozando Estocolmo».
+def dist_min(p1, p2, c, n=20000):
+    return min(g.inv(c[1], c[0], lo_, la_)[2] for lo_, la_ in g.npts(p1[1], p1[0], p2[1], p2[0], n)) / 1000
+EST = (59.33, 18.07)
+print(f"C16b Estocolmo: {dist_min(AP2['MAD'], AP2['NRT'], EST):.1f} km de la geodésica MAD-NRT (aeropuertos) · "
+      f"{dist_min((40.4168, -3.7038), (35.6812, 139.7671), EST):.1f} km de la geodésica Madrid-Tokio (centros) → «pasa rozando Estocolmo»")

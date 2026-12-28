@@ -84,3 +84,9 @@ Las dos salen del mismo script: `TEXTO='…' python3 MONTAJE/miniatura_A.py`.
 
 **[INTERPRETACIÓN] Riesgo de veracidad que hay que valorar.** El avión dibujado sobre la curva amarilla puede dar a entender que el vuelo real Madrid-Tokio va por ahí. Desde 2022 los vuelos Europa-Japón evitan el espacio aéreo ruso. El vídeo lo aclara («Los vuelos reales se desvían de ella por otros motivos»), pero la miniatura no. **Opción sin coste:** cambiar el avión por un punto o una flecha. La decisión es de Operaciones y Christian.
 - **28/12 · Título elegido por Operaciones (D-053)** tras el panel simulado de espectadores: «Por qué los aviones no vuelan recto (y tu mapa MIENTE)» (54 caracteres). Motivo: el clic sale bajo (~50 %) porque el T1 se parece demasiado al de GENIAL. Sustituye al T1. A/B: miniatura «+1.801 KM» frente a «¿RECTO?».
+
+## Paquete propuesto tras el panel v4 (Operaciones, 28/12) · PROPUESTA, PENDIENTE DEL OK DE CHRISTIAN
+- **Título propuesto:** «De Madrid a Tokio, lo más corto es por el círculo polar» (55 caracteres). Sustituiría a «Por qué los aviones no vuelan recto (y tu mapa MIENTE)» solo si Christian da el OK; hasta entonces, el título elegido sigue siendo ese.
+- **Miniatura principal:** A `MINIATURAS/A_mas1831km.jpg` («+1.831 KM» en rojo).
+- **B «¿RECTO?» (`A_recto_grafico.jpg`) queda RETIRADA** de la prueba A/B (no se borra el archivo).
+- Comprobación de veracidad: «lo más corto» = geodésica MAD-NRT 10.794 km (calculos.py C1); sube a 68,6° N y cruza el círculo polar ártico dos veces (C16). [CÁLCULO PROPIO]
