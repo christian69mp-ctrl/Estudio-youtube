@@ -23,7 +23,6 @@ B = [
   ("Casi siempre lo provoca un terremoto bajo el mar, que desplaza de golpe una enorme masa de agua.", 'H25'),
   ("También pueden provocarlo un volcán o un deslizamiento de tierra.", 'H25'),
   ("En 1958, en Alaska, un deslizamiento en la bahía de Lituya lanzó el agua a 530 metros de altura.", 'H25'),
-  ('Y en 1883, la erupción del Krakatoa provocó olas de 30 metros y 34.417 víctimas.', 'H25'),
   ("Pero lo normal es el terremoto. Y lo que viene después es física pura.", 'H25'),
   ("En alta mar, el tsunami viaja a la velocidad de un avión: unos 900 kilómetros por hora.", 'H17'),
   ("Entre una cresta y la siguiente puede haber de 20 a 300 kilómetros.", 'H17'),
@@ -39,6 +38,8 @@ B = [
   ("Pero no siempre pasa. Así que no esperes a verlo.", 'H17'),
   ("En la costa, el peligro es triple: el agua que entra de golpe, la corriente y todo lo que arrastra.", 'H17'),
   ("Y el agua puede subir por los ríos, tierra adentro.", 'H17'),
+  ("Con esto ya puedes entender por qué Málaga tendría unos 20 minutos… y Cádiz unos 55.", 'RE-GANCHO · H3, H4, H17'),
+  ("Lo veremos costa a costa.", 'RE-GANCHO'),
  ]),
  ('2 · Ya pasó: 1755', 0.6, [
   ("¿Y en España? Ya pasó. El 1 de noviembre de 1755.", 'H14'),
@@ -69,7 +70,9 @@ B = [
   ('Y en 1969, un terremoto en la misma zona mandó olas de medio metro.', 'H15'),
  ]),
  ('4 · El tsunami que casi nadie recuerda: 2003', 0.6, [
-  ("Pero 1755 queda lejos. Vamos con uno que muchos vivieron sin saberlo.", '—'),
+  ("En el mapa ya tenemos Huelva y Cádiz. Faltan Galicia, Canarias, el Mediterráneo…", 'RE-GANCHO'),
+  ("…y los sitios donde la llegada sería instantánea.", 'RE-GANCHO · H5'),
+  ("Pero antes, un tsunami mucho más reciente. Uno que muchos vivieron sin saberlo.", '—'),
   ("21 de mayo de 2003. Un terremoto de magnitud 6,8 en Boumerdès, en la costa de Argelia.", 'H18'),
   ("El tsunami cruzó el Mediterráneo. En Ibiza y en Mallorca, olas de alrededor de un metro.", 'H18'),
   ("Solo en Mallorca, unas 150 embarcaciones dañadas.", 'H18'),
@@ -79,13 +82,13 @@ B = [
   ("Y hay más. En 1522, un terremoto en Almería dejó unas mil víctimas.", 'H19'),
   ("Y los documentos de la época hablan de un tsunami.", 'H19'),
   ("En 1680, en Málaga, los barcos del puerto se elevaron cinco metros.", 'H19'),
-  ("Y en Menorca, sobre todo en verano, pasa algo parecido. Aunque no lo provoca un terremoto.", 'H29'),
-  ("Lo provocan el viento y los cambios de presión. Allí lo llaman rissaga.", 'H29'),
+  ("Pocos, pero el Mediterráneo también tiene tsunamis de terremoto. Y se nos olvidan.", 'INTERPRETACIÓN de H18, H19'),
+  ("Ojo, no hay que confundirlos con algo que en Menorca pasa sobre todo en verano: el meteotsunami.", 'H29'),
+  ("No lo provoca un terremoto, sino el viento y los cambios de presión. Allí lo llaman rissaga.", 'H29'),
   ("En la bahía de Ciutadella, el agua ha llegado a subir hasta 4 metros.", 'H29'),
-  ("El Mediterráneo también tiene tsunamis. Solo que los olvidamos.", 'INTERPRETACIÓN'),
  ]),
  ('5 · Cómo se entera España', 0.6, [
-  ("Hoy, si el fondo del mar se mueve, ¿cómo te enteras?", '—'),
+  ("Antes del mapa, una pregunta: ¿quién te avisaría?", 'RE-GANCHO'),
   ("Primero lo detecta la Red Sísmica Nacional, del Instituto Geográfico Nacional.", 'H9, H11'),
   ("Un sistema automático evalúa el terremoto prácticamente al instante.", 'H9'),
   ("Lo compara con miles de escenarios ya simulados.", 'H9'),
@@ -127,7 +130,8 @@ B = [
   ("Algunas fallas están tan cerca de la costa que parte de su trazado está en tierra.", 'H5'),
   ("El golfo de Rosas. Barcelona-Tarragona. Crevillente. Santa Pola. La Marina.", 'H5'),
   ("Ahí, dice el plan, la llegada sería instantánea. Con olas de más de un metro.", 'H5'),
-  ("No habría tiempo para un aviso. El aviso sería el propio temblor.", 'INTERPRETACIÓN de H5'),
+  ("El IGN lo explica: en los tsunamis cercanos a la costa, pasa muy poco tiempo desde que se siente el terremoto.", 'H35'),
+  ("Ahí no daría tiempo a esperar un aviso.", 'INTERPRETACIÓN de H5, H35'),
  ]),
  ('8 · Entonces, ¿me preocupo?', 0.6, [
   ("Antes de que te mudes al interior: calma.", '—'),
@@ -190,7 +194,7 @@ def main():
     out += ['', f'**Total con voz: {int(t) // 60}:{int(t) % 60:02d}** ({npal} palabras, {nfr} frases, la más larga de {mx} palabras).',
             f'Con logo, tarjetas de capítulo (unos 3 s cada una) y pantalla final de 18 s: **unos {int(total + 9 * 3 + 1.5) // 60}:{int(total + 9 * 3 + 1.5) % 60:02d}**.', '',
             '**Leído en voz alta:** cuando haya voz se cronometra con la locución real, igual que en el piloto. Hoy no se graba nada (condición de la reserva).', '',
-            '**Interpretaciones (no son hechos; van en tono de conclusión):** «Solo que los olvidamos»; «el problema no es la altura, es el tiempo»; «el aviso sería el propio temblor»; «lo que salva vidas es saber qué hacer»; «cada costa tiene su propio reloj».']
+            '**Interpretaciones (no son hechos; van en tono de conclusión):** «y se nos olvidan»; «el problema no es la altura, es el tiempo»; «ahí no daría tiempo a esperar un aviso»; «lo que salva vidas es saber qué hacer»; «cada costa tiene su propio reloj».']
     open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'FASE2_GUION_CRONOMETRADO.md'), 'w').write('\n'.join(out) + '\n')
     print('total voz', round(t, 1), 's · con extras', round(total + 28.5, 1), 's · palabras', npal, '· frases', nfr, '· máx', mx)
     for n, a, b in tabla: print(f'{n:40s} {a:6.1f} {b - a:5.1f}')
