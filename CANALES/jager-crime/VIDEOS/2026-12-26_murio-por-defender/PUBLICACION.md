@@ -11,13 +11,15 @@ Versión: v8 final (28/12/2026). Sin subtítulos grabados (decisión de Christia
 **Se metió a defender a una desconocida… y no volvió** (50 caracteres)
 - Sustituye a «Murió por defender a una desconocida en Valencia» (propuesta del 28/12).
 
-## Miniaturas A/B (definitivas, D-ESTUDIO-065 · estilo HP: sepia, Garamond hueso, palabra en lacre; SIN caras, sin sangre, sin la víctima)
-- **A · «¿TE HABRÍAS METIDO?»**: terraza de un bar de ciudad, de madrugada, cerrada y vacía, con una silla volcada bajo una farola. Texto «¿TE HABRÍAS / METIDO?» en Garamond hueso, con «METIDO» en lacre.
-  - Interpela a quien mira y completa el título sin repetirlo; es la misma pregunta que cierra el vídeo.
-  - Prompt (Gemini): «Cinematic documentary still, sepia toned, empty outdoor café terrace of a European city at 3 a.m., chairs stacked, one chair knocked over under a single streetlight, wet pavement, no people, no faces, no text, 16:9, film grain, moody.» El texto se pone después con la plantilla del canal.
-- **B · «NO ES EL PRIMERO»**: tres carpetas de expediente de papel sobre una mesa de madera oscura, con sellos de lacre rojo y etiquetas ilegibles, luz cenital.
-  - Prompt (Gemini): «Top-down cinematic photo, three old manila case folders on a dark wooden desk, red wax seals, warm overhead lamp light, sepia toned, film grain, no people, no readable text, 16:9.» Texto «NO ES EL PRIMERO» después, con «PRIMERO» en lacre.
-- Sustituyen a la propuesta A «SE QUEDÓ» (28/12).
+## Miniaturas A/B (definitivas, D-ESTUDIO-065; ya hechas)
+- **A · «¿TE HABRÍAS METIDO?»** → `ESTUDIO/MINIATURAS_PILOTOS/07_HP_A_TE_HABRIAS_METIDO.jpg`
+  - Calle mojada de noche con un farolillo rojo; Garamond hueso con «METIDO?» en lacre.
+  - Sin personas. Es la pregunta que cierra el vídeo y completa el título sin repetirlo.
+- **B · «NO ES EL PRIMERO»** → `ESTUDIO/MINIATURAS_PILOTOS/08_HP_B_NO_ES_EL_PRIMERO.jpg`
+  - Tres carpetas con las etiquetas VALÈNCIA 2026, LONDRES 2017 y MAJADAHONDA 2008, bajo un flexo.
+  - Sin personas.
+- Revisadas el 28/12: sin caras, sin sangre y sin la víctima. Ninguna se presenta como foto real del suceso.
+- Sustituyen a los prompts de la propuesta anterior.
 
 ## Descripción (lista para pegar)
 José Vicente se metió a defender a una mujer a la que no conocía, en una calle de bares de València. Y no volvió a casa. No es el primero: Ignacio Echeverría se enfrentó a tres terroristas en Londres con un monopatín, y el profesor Jesús Neira acabó en coma en Majadahonda. ¿Por qué intervenimos? ¿Y es verdad que «nadie ayuda»? Lo que dicen las cámaras de seguridad te va a sorprender.
