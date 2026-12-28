@@ -1,12 +1,22 @@
 # Investigación (fase 1) — Haneda, JAL 516 / JA722A, 02/01/2024
-Canal: Jager Aviación | Proyecto: Haneda JAL 516 | Fase: 1 · investigación | Estado: **en investigación**: borrador v1 del 28/12, sin los PDF de la JTSB.
+Canal: Jager Aviación | Proyecto: Haneda JAL 516 | Fase: 1 · investigación | Estado: **en investigación**: v2 del 28/12, con los PDF de la JTSB en `JTSB/` (Operaciones).
 
 > Cómo leer esto: **[HECHO-P]** = dato de prensa o de agregadores, coincidente en varias fuentes, que **hay que confirmar con los PDF de la JTSB** antes de que vaya a la voz. **[HECHO]** = confirmado en un documento primario. Ahora mismo no hay ningún [HECHO]: desde este entorno no llego a jtsb.mlit.go.jp (el proxy da 403) y la navegación directa a otras webs está bloqueada. Todo sale de resúmenes del buscador.
+
+## 0. CONFIRMADO con el resumen oficial de la JTSB (20261217-gaiyouban.pdf, 4 págs.; carpeta JTSB/) — 28/12
+- **[HECHO]** Choque hacia las 17:47 del 02/01/2024 en la pista C (34R). A bordo de A (Dash 8, JA722A): 6 personas. Murieron 5; el comandante, herido grave. A bordo de B (A350, JA13XJ): **379 = 12 tripulantes (comandante + 11) + 367 pasajeros**. En la evacuación hubo **1 herido grave y 4 leves** entre los pasajeros. (p. 1)
+- **[HECHO]** La JTSB no investiga para atribuir responsabilidades (p. 1, cabecera).
+- **[HECHO]** El Dash 8 llevaba ayuda para el terremoto de Noto a Niigata e iba **40 min tarde por una avería**. La torre (タワー東) decidió que despegara desde C5 después del aterrizaje del A350. La instrucción fue rodar hasta el punto de espera de C5, «número 1». A **lo entendió como permiso para entrar en pista**, entró y se paró. La torre lo vio girar hacia C5, pero luego vigilaba otros aviones y no supo que estaba en pista. B no vio a A hasta justo antes de chocar. (p. 3, puntos ① a ⑥ y «hechos importantes reconocidos»)
+- **[HECHO]** **La evacuación empezó unos 3 min 16 s después de parar el avión y terminó unos 10 min después de parar.** Se usaron **3 puertas**. (p. 3) → **CORRIGE a la prensa («18 min»).**
+- **[HECHO]** La megafonía y el interfono de B quedaron inutilizables y el motor derecho no se paró (p. 2). El 17/04/2026 se informó a la autoridad de aviación (JCAB) de que los megáfonos del mismo modelo **no alcanzaban** para transmitir órdenes (p. 2).
+- **[HECHO]** Bomberos del aeropuerto en el fuego entre 4 y 5 min después de la alarma. Punto de reunión fijado unos 35 min después del accidente. Todos los ocupantes localizados unas **3 horas después** (p. 3).
+- **[HECHO]** Luz anticolisión de un aparato gemelo de A: **9,7 cd frente a 400 cd de referencia**. Desde la aproximación, a cierta distancia, solo se veía la luz inferior de la cola, «hundida» entre las luces del eje de pista (p. 4).
+- El borrador cita sus apartados: 2.12.2 y 付表1-1 (cronología), 2.15 (fuego), 2.16.2-3 (evacuación) y 別添3 (verificaciones). El detalle con páginas está en `HECHOS_JTSB.md` (en extracción).
 
 ## 1. Documentos primarios (los pidió Operaciones a Christian para Drive, 28/12)
 | # | Documento | Estado |
 |---|---|---|
-| 1 | JTSB, 1.er informe provisional (経過報告), 25/12/2024 — `jtsb.mlit.go.jp/aircraft/rep-acci/keika20241225-JA722A_JA13XJ.pdf` + fe de erratas (正誤表) del 27/03/2025 | pendiente |
+| 1 | JTSB, 1.er informe provisional (経過報告), 25/12/2024 — `jtsb.mlit.go.jp/aircraft/rep-acci/keika20241225-JA722A_JA13XJ.pdf` + fe de erratas (正誤表) del 27/03/2025 | **en el repo** (JTSB/) |
 | 2 | JTSB, 2.º informe provisional, 25/12/2025 — `…/keika20251225-JA722A_JA13XJ-2.pdf` (12 líneas de análisis: Guardacostas, JAL, control) | pendiente |
 | 3 | JTSB, **borrador del informe de hechos** (事実調査報告書案), unas 327 págs., publicado el 17/12/2026; **audiencia pública el 20/01/2027** | pendiente · se cita siempre como BORRADOR |
 | 4 | MLIT, transcripción oficial de las comunicaciones con la torre (publicada el 03/01/2024) | pendiente (hay copias en prensa) |
