@@ -138,3 +138,8 @@ Son objetivos que nos ponemos, no algo que se pueda prometer (CLAUDE.md §1). Si
 
 **Cifras:** texto de 9.439 caracteres (unos 4.720 créditos). Voz estimada en 10:42; la explicación empieza en el 5:38, el 53 %.
 - **28/12 · Guion CERRADO por Operaciones** (pasa la prueba del espectador). Solo falta contrastarlo esta noche con los ganchos de la competencia.
+
+## Notas para el montaje, de las revisiones de piezas de Operaciones (28/12)
+- **NARANJA:** durante el pulso del 4,5 s, la etiqueta breve «NO ENCAJA» sobre un hueco.
+- **ELIPSOIDE:** el rótulo «EXAGERADO» siempre en pantalla, con los datos reales: 6.378 km al ecuador y 6.357 km al polo (S-p.12).
+- **Insertos NASA:** la capa va fija y la foto se mueve debajo con Ken Burns. El punto del minimapa marca dónde se hizo la foto, no dice que la ruta pase por ahí: Barnaúl, por ejemplo, queda al sur de la ruta.
