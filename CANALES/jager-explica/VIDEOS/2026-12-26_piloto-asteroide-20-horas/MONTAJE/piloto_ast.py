@@ -272,7 +272,8 @@ def img(clave, w=int(W * 1.3)):
 
 def kb(clave, u, mov):
     im, cr = img(clave); iw, ih = im.size; e = lambda x: x * x * (3 - 2 * x)
-    z = {'in': 1 + 0.07 * e(u), 'in2': 1.05 + 0.06 * e(u), 'out': 1.08 - 0.07 * e(u), 'izq': 1.07, 'der': 1.07, 'sube': 1.07, 'tiembla': 1.08}[mov]
+    z = {'in': 1 + 0.15 * e(u), 'in2': 1.05 + 0.14 * e(u), 'out': 1.16 - 0.15 * e(u),   # 28/12: más movimiento (sin subtítulos grabados que lo disimulen)
+          'izq': 1.07, 'der': 1.07, 'sube': 1.07, 'tiembla': 1.08}[mov]
     cw, ch = W * (iw / (W * 1.3)) / z, H * (ih / (H * 1.3)) / z; cw, ch = min(cw, iw), min(ch, ih)
     fx = {'izq': 0.75 - 0.5 * u, 'der': 0.25 + 0.5 * u}.get(mov, 0.5); fy = (0.8 - 0.6 * u) if mov == 'sube' else 0.5
     x0, y0 = (iw - cw) * fx, (ih - ch) * fy
@@ -468,7 +469,7 @@ def par(clave, u):
     def rec(src, z, fx):
         cw, ch = min(iw, W * (iw / (W * 1.3)) / z), min(ih, H * (ih / (H * 1.3)) / z); x0, y0 = (iw - cw) * fx, (ih - ch) * 0.55
         return src.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
-    zf, ff = 1.04 + 0.10 * e, 0.5 + 0.05 * e
+    zf, ff = 1.04 + 0.20 * e, 0.5 + 0.10 * e
     return Image.composite(rec(fg, zf, ff), rec(fondo, 1.04 + 0.025 * e, 0.5 - 0.03 * e), rec(m, zf, ff)), cr
 
 
