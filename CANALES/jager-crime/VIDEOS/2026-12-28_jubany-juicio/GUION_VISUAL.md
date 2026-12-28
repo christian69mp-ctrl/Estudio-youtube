@@ -8,6 +8,9 @@ Tiempos estimados a 2,45 palabras/s; se recalculan con la voz real (tiempos.json
 - **REC** (jersey, botella, brik, notas): recreaciones de OBJETO, rotuladas «RECREACIÓN». Nunca se presentan como pruebas reales del sumario.
 - Movimiento motivado (push-in en revelaciones, dolly en lugares), cambio visual cada 2-5 s; silencios con música fuera antes de las 6 revelaciones.
 - Subtítulos: NO quemados; .srt aparte (decisión del 28/12).
+- **Animaciones de papel (Operaciones, 28/12):** cada pieza dura 3-5 s como máximo y entra y sale con la voz; acompañan, no sostienen planos. Texto que haya que leer ≥ 44 px a 1080p; pies «ESQUEMA…» ≥ 28 px con contraste alto. El dibujo del jersey solo en el «FROTIS»; el fotograma 1 es la imagen de la miniatura A.
+- **Sala de vistas:** sustituida por la foto real del Palau de Justícia / Ciutat de la Justícia (Commons, la deja Operaciones en `MATERIAL/commons/`) con empuje lento y rótulo «JURADO».
+- **Repetición de bases:** Jutjats de Sabadell aparece en varios planos de los caps. III, V y VI. Se usan encuadres distintos (recortes y zoom de la foto de 4K) y se alternan con archivo y laboratorio; nunca dos planos seguidos con el mismo encuadre.
 
 ## Material real con licencia (D-072: ≥45 %)
 Reparto por tiempo de pantalla (tipo de la **base** de cada plano):
@@ -64,7 +67,7 @@ patio de luces de noche · azotea de edificio de viviendas de noche · sala de v
 | 0:16.1 | *[silencio 0.7 s (música fuera)]* | NEGRO | | | | |
 | 0:16.8 | En este jersey apareció un ADN. | **ANIM** | Doble hélice de tinta que se dibuja sobre la trama del jersey / (1,6 s) macro: la hélice se tiñe de lacre | ADN | trazo a pluma, rápido | nota grave de piano |
 | 0:19.5 | Ese ADN señala algo muy concreto. Y calla algo que puede decidir el juicio. | **ANIM** | Pantalla partida «PRUEBA» (hueso) / (1,8 s) se enciende «NO PRUEBA» (lacre) / (3,5 s) push-in al lado lacre | SEÑALA · CALLA | dos golpes de luz | dos golpes secos |
-| 0:25.5 | En septiembre de 2027, un jurado tendrá que decidir cuál pesa más. | **BANCO** | Sala de vistas vacía, rack focus a las sillas del jurado / (2,0 s) balanza de tinta que oscila sobre el jersey / (3,8 s) la balanza se detiene en el centro | SEPTIEMBRE 2027 | rack focus; cortes | sala, eco |
+| 0:25.5 | En septiembre de 2027, un jurado tendrá que decidir cuál pesa más. | **CC** | exterior del Palau de Justícia / Ciutat de la Justícia de Barcelona (Commons, crédito; lo deja Operaciones en MATERIAL/commons/), empuje lento + rótulo «JURADO · 2027» / (2,0 s) balanza de tinta que oscila sobre el jersey / (3,8 s) la balanza se detiene | SEPTIEMBRE 2027 | rack focus; cortes | sala, eco |
 | 0:30.6 | Al final sabrás qué dice ese jersey… y lo que nunca podrá decir. | **DOC** | Nota manuscrita en el margen «¿qué prueba y qué no?» que se escribe sola / (2,5 s) la cámara se aleja y la nota queda en la esquina (bucle abierto) | ¿QUÉ DICE? | escritura + dolly out | pluma sobre papel |
 | 0:36.2 | *[logo HP 1,4 s]* | NEGRO | | | | |
 
@@ -191,24 +194,24 @@ patio de luces de noche · azotea de edificio de viviendas de noche · sala de v
 |---|---|---|---|---|---|---|
 | 8:39.8 | *[cartela «Expediente · VI»]* | ANIM | | | | |
 | 8:41.8 | 16 de octubre de 2026. Juzgado de Sabadell. | **CC** | Juzgados de Sabadell (Commons) | 16·10·2026 | push-in | calle |
-| 8:45.3 | La defensa pide archivar. Y plantea dos cosas. | **BANCO** | sala de vistas vacía (banco) · CAPA propia: Rótulo «LA DEFENSA · 2 ARGUMENTOS» | 2 ARGUMENTOS | entra | papel |
+| 8:45.3 | La defensa pide archivar. Y plantea dos cosas. | **CC** | Jutjats de Sabadell, otro encuadre (Commons, Marcos Brosel, CC BY-SA 4.0) · CAPA propia: Rótulo «LA DEFENSA · 2 ARGUMENTOS» | 2 ARGUMENTOS | entra | papel |
 | 8:48.9 | Una: que la cadena de custodia del jersey se rompió, porque no se precintó bien tras los análisis de 2001. | **ANIM** | Cadena de eslabones de tinta que se rompe entre 2001 y 2023, sobre el jersey en su bolsa | CADENA DE CUSTODIA | el eslabón se parte | metal |
 | 8:57.3 | Dos: que el ADN pudo llegar por transferencia indirecta; según la defensa, recogido por elDiario.es, a través de su anterior abogado, que habría tocado la prenda. | **ANIM** | Mano de tinta → jersey: flechas de transferencia indirecta | TRANSFERENCIA | flechas que se dibujan | pluma |
-| 9:08.1 | Su abogado pide además que un organismo oficial de acreditación revise el informe de la policía. La jueza lo rechaza. | **BANCO** | sala de vistas vacía (banco) · CAPA propia: Sello «DENEGADO» sobre «PERICIA ENAC» | DENEGADO | sello | golpe de sello |
-| 9:16.5 | El abogado de la familia, Benet Salellas, lo llama «un planteamiento muy creativo». | **BANCO** | sala de vistas vacía (banco) · CAPA propia: Cita «un planteamiento muy creativo» · Benet Salellas | «MUY CREATIVO» | tecleado | máquina |
+| 9:08.1 | Su abogado pide además que un organismo oficial de acreditación revise el informe de la policía. La jueza lo rechaza. | **CC** | Jutjats de Sabadell, otro encuadre (Commons, Marcos Brosel, CC BY-SA 4.0) · CAPA propia: Sello «DENEGADO» sobre «PERICIA ENAC» | DENEGADO | sello | golpe de sello |
+| 9:16.5 | El abogado de la familia, Benet Salellas, lo llama «un planteamiento muy creativo». | **CC** | Jutjats de Sabadell, otro encuadre (Commons, Marcos Brosel, CC BY-SA 4.0) · CAPA propia: Cita «un planteamiento muy creativo» · Benet Salellas | «MUY CREATIVO» | tecleado | máquina |
 | 9:22.1 | ¿Puede llegar ADN a una prenda sin que nadie la toque directamente? Esa es la pregunta que tendrá que pesar el jurado. | **BANCO** | laboratorio forense, sin caras: guantes que manipulan una prenda en bolsa (banco) · CAPA propia: flechas de tinta «¿directo o indirecto?» | ¿SIN TOCARLA? | push-in | zumbido |
-| 9:31.3 | La jueza no archiva. Abre juicio oral. | **BANCO** | sala de vistas vacía (banco) · CAPA propia: Sello «APERTURA DE JUICIO ORAL» | JUICIO ORAL | sello | golpe grave |
+| 9:31.3 | La jueza no archiva. Abre juicio oral. | **CC** | Jutjats de Sabadell, otro encuadre (Commons, Marcos Brosel, CC BY-SA 4.0) · CAPA propia: Sello «APERTURA DE JUICIO ORAL» | JUICIO ORAL | sello | golpe grave |
 | 9:34.4 | La acusación sostiene que S.L. dio benzodiacepinas a Helena, la subió a la azotea del edificio donde vivía y la arrojó al vacío. | **BANCO** | Azotea vacía de noche (mismo plano del cap. I, invertido de color) | TESIS DE LA ACUSACIÓN | push-in | viento |
 | 9:44.1 | Y que pudo no ser el único. | **NEGRO** | Negro con interrogante | ¿NO FUE EL ÚNICO? | aparición lenta | silencio |
 | 9:47.2 | La Fiscalía y la familia piden veintiséis años de prisión, por asesinato y detención ilegal. | **GRAF** | Cifra «26 AÑOS» tecleada en lacre | 26 AÑOS | tecleado | máquina |
-| 9:53.6 | La hermana de Montserrat Careta quiso personarse en la causa. La Audiencia se lo negó. | **BANCO** | sala de vistas vacía (banco) · CAPA propia: Ficha «M.C.» con sello «NO PUEDE ACUSAR» |  | sello | golpe |
+| 9:53.6 | La hermana de Montserrat Careta quiso personarse en la causa. La Audiencia se lo negó. | **CC** | exterior del Palau de Justícia de Barcelona (Commons, Operaciones) · CAPA propia: Ficha «M.C.» con sello «NO PUEDE ACUSAR» |  | sello | golpe |
 | 9:59.9 | El 15 de diciembre se fijan las fechas: del 20 de septiembre al 15 de octubre de 2027, en la Audiencia de Barcelona. | **ANIM** | Línea temporal completa 2001→2005→2020→2023→2025→2027; se detiene en 20·09–15·10·2027 | 20·09 → 15·10·2027 | la línea entera se recorre | reloj que se detiene |
 | 10:09.6 | *[silencio 0.8 s (música fuera)]* | NEGRO | | | | |
-| 10:10.4 | Allí, un jurado tendrá que responder a la pregunta del principio. | **BANCO** | Sala de vistas vacía (como el gancho), ahora con la bancada del jurado en foco (sin número de sillas) | EL JURADO | rack focus a las sillas | silencio |
+| 10:10.4 | Allí, un jurado tendrá que responder a la pregunta del principio. | **CC** | exterior del Palau de Justícia de Barcelona (Commons), empuje lento, rótulo «EL JURADO» (sustituye a la sala dibujada, Operaciones 28/12) | EL JURADO | rack focus a las sillas | silencio |
 | 10:15.1 | No si había ADN en el jersey. Eso ya lo sabemos. | **REC** | Jersey en bolsa, macro | ADN: SÍ | push-in | golpe suave |
 | 10:19.8 | Sino cómo llegó. Y cuándo. | **ANIM** | Interrogantes ¿CÓMO? ¿CUÁNDO? sobre el jersey | ¿CÓMO? ¿CUÁNDO? | aparecen | piano |
-| 10:22.1 | Y lo que nadie ha explicado en veinticinco años: quién escribió el resto de las notas. Y por qué. | **BANCO** | sala de vistas vacía (banco) · CAPA propia: La nota del margen «¿quién lo escribió?» + «¿por qué?» vuelven al centro | ¿Y POR QUÉ? | la nota crece | pluma |
-| 10:30.1 | Hay otra cosa que el juicio tampoco podrá juzgar: lo que pasó con Montserrat. Su responsabilidad, dice la Audiencia, se extinguió con su muerte. | **BANCO** | sala de vistas vacía (banco) · CAPA propia: Ficha «M.C.» con la frase «responsabilidad extinguida» | EXTINGUIDA | tecleado | máquina |
+| 10:22.1 | Y lo que nadie ha explicado en veinticinco años: quién escribió el resto de las notas. Y por qué. | **BANCO** | archivo judicial con expedientes (banco px204243) · CAPA propia: La nota del margen «¿quién lo escribió?» + «¿por qué?» vuelven al centro | ¿Y POR QUÉ? | la nota crece | pluma |
+| 10:30.1 | Hay otra cosa que el juicio tampoco podrá juzgar: lo que pasó con Montserrat. Su responsabilidad, dice la Audiencia, se extinguió con su muerte. | **BANCO** | archivo judicial con expedientes (banco px204243) · CAPA propia: Ficha «M.C.» con la frase «responsabilidad extinguida» | EXTINGUIDA | tecleado | máquina |
 | 10:40.2 | Su hermano pidió una sola cosa a la salida del juzgado: saber la verdad. Sin más dilaciones. | **CC** | Calle de Sabadell (Commons), amanecer | «SABER LA VERDAD» | push-in lento | ciudad despertando |
 
 ### CIERRE — pregunta de dos opciones; caso abierto

@@ -21,7 +21,7 @@ def _fondo(L, seed=71, tono=PAPEL):
     h = textura_papel(W, H, tono, seed).convert('RGBA'); L.paste(h, (0, 0), h)
 
 def _nota(d, txt='ESQUEMA · NO A ESCALA'):
-    d.text((W - 60, H - 50), txt, font=F(ELI, 30), fill=TINTA + (170,), anchor='rd')
+    d.text((W - 60, H - 46), txt, font=F(ELI, 30), fill=TINTA + (235,), anchor='rd')
 
 def _rotulo(d, txt, k, y=110, col=TINTA, size=58):
     d.text((W / 2, y), txt, font=F(GAR, size), fill=col + (int(255 * k),), anchor='mm')
@@ -62,7 +62,7 @@ def jersey(img, u, D, p):
     if kc > 0:
         circ = [(zx + zr * math.cos(t) * (1 + 0.04 * math.sin(3 * t)), zy + zr * 0.8 * math.sin(t)) for t in np.linspace(-0.4, 2 * math.pi + 0.3, 60)]
         d.line(_poli_parcial(circ, ease(kc)), fill=LACRE_V + (255,), width=8, joint='curve')
-        d.text((zx + 130, zy + 60), 'LATERAL IZQUIERDO\nINFERIOR', font=F(ELI, 34), fill=LACRE + (int(255 * kc),), anchor='la', spacing=6)
+        d.multiline_text((zx - zr - 30, zy - 70), 'LATERAL\nIZQUIERDO\nINFERIOR', font=F(ELI, 46), fill=LACRE + (int(255 * kc),), anchor='ra', spacing=6, align='right')
     # hisopo que frota (frotis)
     kh = cl((u - p.get('t_hisopo', 3.0)) / 0.6)
     if kh > 0 and p.get('hisopo', True):
@@ -85,7 +85,7 @@ def mezcla(img, u, D, p):
         pts = [(x0 + (x1 - x0) * t, yc + math.sin(t * 9 + j * 2.1) * 90 * (1 - t * 0.7) + (j - 1) * 120 * (1 - t)) for t in np.linspace(0, 1, 120)]
         d.line(_poli_parcial(pts, k), fill=c + (255,), width=9, joint='curve')
     _rotulo(d, 'UNA MEZCLA', cl(u / 0.6), size=70)
-    d.text((W / 2, H - 150), 'restos de varias personas', font=F(ELI, 44), fill=TINTA + (int(255 * cl((u - 1.2) / 0.6)),), anchor='mm')
+    d.text((W / 2, H - 150), 'restos de varias personas', font=F(ELI, 46), fill=TINTA + (int(255 * cl((u - 1.2) / 0.6)),), anchor='mm')
     _nota(d)
     return pegar(img, L, a)
 
@@ -102,7 +102,7 @@ def dos_pruebas(img, u, D, p):
         d.rounded_rectangle([cx - w / 2, H * 0.55 - h / 2, cx + w / 2, H * 0.55 + h / 2], 18, fill=HUESO + (255,), outline=(LACRE if i else TINTA) + (255,), width=6)
         if k > 0.9:
             d.text((cx, H * 0.55 - 250), tit, font=F(GAR, 58), fill=(LACRE if i else TINTA) + (255,), anchor='mm')
-            d.text((cx, H * 0.55 + 250), sub, font=F(ELI, 38), fill=TINTA + (255,), anchor='mm')
+            d.text((cx, H * 0.55 + 250), sub, font=F(ELI, 46), fill=TINTA + (255,), anchor='mm')
             if i == 0:
                 _silueta(d, cx - 130, H * 0.55 - 40, 200, TINTA); _silueta(d, cx + 130, H * 0.55 - 40, 200, GRIS)
                 _silueta(d, cx, H * 0.55 + 140, 150, TINTA, 255)
@@ -150,8 +150,8 @@ def arbol_y(img, u, D, p):
     k2 = cl((u - tv - 1.8) / 0.6)
     _rotulo(d, 'EL MISMO CROMOSOMA Y', cl(u / 0.5), size=56, y=70)
     if k2 > 0:
-        d.rounded_rectangle([W / 2 - 600, H - 175, W / 2 + 600, H - 95], 12, fill=HUESO + (int(240 * k2),), outline=LACRE + (int(255 * k2),), width=4)
-        d.text((W / 2, H - 135), 'no identifica a una persona: señala una línea familiar', font=F(ELI, 36), fill=LACRE + (int(255 * k2),), anchor='mm')
+        d.rounded_rectangle([W / 2 - 780, H - 190, W / 2 + 780, H - 100], 12, fill=HUESO + (int(240 * k2),), outline=LACRE + (int(255 * k2),), width=4)
+        d.text((W / 2, H - 135), 'no identifica a una persona: señala una línea familiar', font=F(ELI, 46), fill=LACRE + (int(255 * k2),), anchor='mm')
     _nota(d, 'ESQUEMA · SILUETAS SIN RASGOS')
     return pegar(img, L, a)
 
@@ -178,7 +178,7 @@ def custodia(img, u, D, p):
     d.text((x1, y + 120), '2023', font=F(GAR, 60), fill=TINTA + (255,), anchor='mm')
     _rotulo(d, 'CADENA DE CUSTODIA', cl(u / 0.5))
     if u > tr + 0.4:
-        d.text((W / 2, H - 150), 'TESIS DE LA DEFENSA', font=F(ELI, 42), fill=LACRE + (255,), anchor='mm')
+        d.text((W / 2, H - 150), 'TESIS DE LA DEFENSA', font=F(ELI, 46), fill=LACRE + (255,), anchor='mm')
     _nota(d)
     return pegar(img, L, a)
 
@@ -202,7 +202,7 @@ def sala(img, u, D, p):
     for x0_, x1_ in ((W * 0.04, W * 0.34), (W * 0.62, W * 0.66)):
         d.line(_poli_parcial([(x0_, H * 0.98), (x1_, H * 0.40)], k), fill=TINTA + (160,), width=4)
     d.rectangle([W * 0.34, H * 0.28, W * 0.66, H * 0.40], outline=TINTA + (int(255 * k),), width=6)       # estrado
-    d.text((W / 2, H * 0.34), 'TRIBUNAL', font=F(ELI, 34), fill=TINTA + (int(200 * k),), anchor='mm')
+    d.text((W / 2, H * 0.34), 'TRIBUNAL', font=F(ELI, 46), fill=TINTA + (int(200 * k),), anchor='mm')
     kl = cl((u - p.get('t_jurado', 1.6)) / 0.6)                                                        # bancada del jurado (sin contar sillas: el número no está verificado)
     col = tuple(int(TINTA[c] + (LACRE_V[c] - TINTA[c]) * kl) for c in range(3))
     for r_ in range(2):
