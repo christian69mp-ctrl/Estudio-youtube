@@ -1,5 +1,5 @@
 # PUBLICACIÓN · «Se metió a defender a una desconocida… y no volvió» · Historias Prohibidas
-Estado: **listo**. Aprobado por Operaciones el 28/12. Salida: **HOY, lunes 28/12/2026, a las 19:00 (Europe/Madrid)**; la sube Christian (D-ESTUDIO-069, que adelanta la D-ESTUDIO-065 del viernes 01/01). Desde este chat no se programa ni se publica nada; el estado pasa a «programado»/«publicado» cuando Christian lo confirme.
+Estado: **programado** (D-ESTUDIO-074, transmitido por Operaciones el 28/12): Christian lo programó para **hoy, 28/12/2026, a las 19:00**. Pasa a «publicado» cuando Christian lo confirme.
 Versión: v8 final (28/12/2026). Sin subtítulos grabados (decisión de Christian, 28/12): van en el archivo .srt.
 
 ## Archivos
@@ -7,9 +7,9 @@ Versión: v8 final (28/12/2026). Sin subtítulos grabados (decisión de Christia
 - Subtítulos: `murio_por_defender_PILOTO_v8.srt` (en este repo), en castellano. Se suben en YouTube Studio → Subtítulos → Español (España) → Subir archivo → «Con sincronización».
 - Créditos de imagen: `CREDITOS_IMAGEN.txt` y `CREDITOS.md`.
 
-## Título (definitivo, D-ESTUDIO-065)
-**Se metió a defender a una desconocida… y no volvió** (50 caracteres)
-- Sustituye a «Murió por defender a una desconocida en Valencia» (propuesta del 28/12).
+## Título (el que usa Christian al subirlo, D-ESTUDIO-073/074)
+**Asesinado en Valencia por defender a una desconocida**
+- Sustituye a «Se metió a defender a una desconocida… y no volvió» (28/12, mañana) y a la propuesta inicial.
 
 ## Miniaturas A/B (definitivas, D-ESTUDIO-065; ya hechas)
 - **A · «¿TE HABRÍAS METIDO?»** → `ESTUDIO/MINIATURAS_PILOTOS/07_HP_A_TE_HABRIAS_METIDO.jpg`
