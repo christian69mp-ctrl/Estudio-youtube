@@ -665,3 +665,9 @@
   5. **Antes del 0:30 se dice qué ganará el espectador al quedarse** («al final sabrás…»), sin destripar el payoff.
   6. **Logo o stinger solo después del gancho** (como pronto en el 0:30).
 - **Publicación:** solo los vídeos que pasan todas las pruebas (D-075, D-076, D-077 y estas). Uno por canal y a la vez, todos a la misma hora. Si un canal no tiene un vídeo que pase, ese canal no publica en esa tanda.
+
+## D-ESTUDIO-079 · 28/12/2026 · Gastar sin miedo en calidad (créditos de Claude)
+- **Qué:** Christian: «no tengas miedo en gastar… cuando se termine me esperaré» y «Gasta todo lo que quieras de créditos de Claude para poder realizar el mejor resultado posible». Operaciones queda al cargo mientras él no está, revisando cada avance.
+- **Aplicación:** más revisiones independientes (agentes «editor veterano»), más iteraciones de montaje y hojas de contactos, más material real y 3D propio. El plazo del 01/01 no manda sobre la calidad.
+- **Límites que siguen:** la autorización es de créditos de **Claude**. Los créditos de ElevenLabs (quedan ~65.200 hasta el 30/12 13:33 UTC; las voces pendientes suman ~20.000) se reservan para las voces, que siguen necesitando el OK de Christian en cada chat (D-075). Nada de vídeo generado con IA para los planos (5.000-19.000 créditos por clip de 8 s, y además «no debe notarse que es IA»). vidIQ: 0 créditos hasta el 07/01.
+- **Sustituye a:** nada; amplía D-072/D-078.
