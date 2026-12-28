@@ -51,7 +51,7 @@ PLANOS = {
  ix('Mira: de Madrid'): (('seq', [('3d', 'gancho', 4.5, 8), ('3d', 'viaje', 4, 8)]), dict()),
  ix('No es un error'): (('3d', 'despliegue', 0, 4), dict()),
  ix('El que se equivoca'): (('3d', 'despliegue', 4, 10), dict(rot='TU MAPA', g=1)),
- ix('Su «recta»'): (('3d', 'regla', 0, 8), dict(cont=(0, 1801, '+{} km'), g=1)),
+ ix('Su «recta»'): (('3d', 'regla', 0, 8), dict(cont=(0, 1831, '+{} km'), g=1)),
  ix('¿El culpable?'): (('mp4', C('movil_manos'), 2, 15), dict()),
  ix('Un mapa de 1569'): (('img', P('mapa_1569.png'), ('foco', 0.5, 0.45, 1.0, 1.25)), dict(rot='1569', g=1)),
  ix('Al final sabrás'): (('seq', [('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), ('3d', 'rutas', 0, 6)]), dict()),
@@ -61,7 +61,7 @@ PLANOS = {
  ix('Desde ahí, la línea'): (('seq', [('3d', 'viaje', 10, 14), ('mp4', C('tokio_skyline'), 18, 30)]), dict()),
  ix('En total, 10.794'): (('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.3, 1.0, 1.5)), dict(cont=(0, 10794, '{} km'))),
  ix('Ahora haz lo que'): (('seq', [('mp4', C('mapa_asia'), 2, 22), ('3d', 'regla', 0, 8)], [1, 3]), dict()),
- ix('Pero mide 12.595'): (('3d', 'despliegue', 9.5, 10), dict(cont=(10794, 12595, '{} km'), g=1)),
+ ix('Pero mide 12.625'): (('3d', 'despliegue', 9.5, 10), dict(cont=(10794, 12625, '{} km'), g=1)),
  ix('Ojo: esto es geometría'): (('3d', 'despliegue', 0, 2), dict(rot='GEOMETRÍA')),
  ix('Los vuelos reales'): (('mp4', C('despegue_atardecer'), 4, 41), dict(aviso='HOY, ESTOS VUELOS RODEAN RUSIA (DESDE 2022)')),   # Operaciones 28/12: sin voz nueva, solo en pantalla
  ix('¿Cómo puede ser'): (('seq', [('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.68, 1.3, 2.0)), ('3d', 'despliegue', 10, 10)]), dict(rot='¿?')),
@@ -90,7 +90,7 @@ PLANOS = {
  ix('España tampoco'): (('nasa', 'peninsula', 'in'), dict(rot='×1,72')),
  ix('¿Por qué el mapa infla'): (('3d', 'tissot', 0, 3), dict(rot='¿POR QUÉ?')),
  ix('Y este mapa no es solo'): (('seq', [('mp4', C('globo_clase'), 1, 17), ('mp4', C('movil_manos'), 2, 15), ('img', P('proyeccion_web.png'), 'in')]), dict(cap=(4, 'Lo llevas en el bolsillo'))),
- ix('Google Maps y OpenStreetMap'): (('img', P('proyeccion_web.png'), 'out'), dict(rot='PROYECCIÓN WEB')),
+ ix('Los mapas del móvil usan'): (('img', P('proyeccion_web.png'), 'out'), dict(rot='PROYECCIÓN WEB')),
  ix('Tan estirada'): (('img', P('proyeccion_web.png'), 'sube'), dict(rot='85°')),
  ix('Para ir de tu casa'): (('nasa', 'tokio_2', 'in'), dict()),
  ix('Las calles salen'): (('mp4', C('tokio_puente'), 4, 31), dict()),
@@ -98,11 +98,11 @@ PLANOS = {
  ix('Por eso, cuando ves'): (('seq', [('mp4', C('aeropuerto_siluetas'), 0, 7), ('img', P('pantallita.png'), ('foco', 0.515, 0.4, 1.0, 1.6))]), dict()),
  ix('Y es justo al revés'): (('3d', 'gancho', 4.5, 8), dict(g=1)),
  ix('La parte que de verdad'): (('seq', [('mp4', C('ventanilla_noche'), 2, 19), ('3d', 'rutas', 0, 12)]), dict(cap=(5, 'Depende de adónde vayas'))),
- ix('Madrid-Nueva York'): (('3d', 'rutas', 4, 12), dict(chip=[('Nueva York +155 km', (127, 212, 255))])),
- ix('Madrid-Los Ángeles'): (('3d', 'rutas', 6, 12), dict(chip=[('Los Ángeles +777 km', (255, 166, 77))])),
- ix('Madrid-Tokio, ya lo'): (('img', P('primer_fotograma.jpg'), ('foco', 0.85, 0.65, 1.2, 2.0)), dict(chip=[('Tokio +1.801 km', ROJO)])),
- ix('La sorpresa'): (('3d', 'rutas', 12, 12), dict(chip=[('Buenos Aires +38 km', VERDE)], g=1)),
- ix('Y Madrid-Tenerife'): (('nasa', 'peninsula', 'out'), dict(chip=[('Tenerife +2 km', VERDE)])),
+ ix('Madrid-Nueva York'): (('3d', 'rutas', 4, 12), dict(chip=[('Nueva York +170 km', (127, 212, 255))])),
+ ix('Madrid-Los Ángeles'): (('3d', 'rutas', 6, 12), dict(chip=[('Los Ángeles +801 km', (255, 166, 77))])),
+ ix('Madrid-Tokio, ya lo'): (('img', P('primer_fotograma.jpg'), ('foco', 0.85, 0.65, 1.2, 2.0)), dict(chip=[('Tokio +1.831 km', ROJO)])),
+ ix('La sorpresa'): (('3d', 'rutas', 12, 12), dict(chip=[('Buenos Aires +13 km', VERDE)], g=1)),
+ ix('Y Madrid-Tenerife'): (('nasa', 'peninsula', 'out'), dict(chip=[('Tenerife +1 km', VERDE)])),
  ix('Y si te está gustando'): (('mp4', C('ala_atardecer'), 0, 30), dict(rot='SUSCRÍBETE')),
  ix('Es gratis y'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), dict()),
  ix('Y ahora sí: ¿por qué'): (('mp4', C('mapa_antiguo_africa'), 14, 27), dict(s=0.6, rot='1569')),
@@ -126,7 +126,7 @@ PLANOS = {
  ix('En el ecuador, el círculo'): (('3d', 'tissot', 10, 10), dict(chip=[('ecuador ×1,00', BL), ('Madrid ×1,31', AMA), ('Groenlandia ×3,24', (255, 166, 77)), ('cerca del polo ×5,76', ROJO)])),
  ix('Y los polos ni siquiera'): (('img', P('proyeccion_web.png'), 'out'), dict(rot='∞')),
  ix('¿Te acuerdas del detalle'): (('3d', 'excepciones', 0, 8), dict(rot='EL DETALLE', g=1)),
- ix('Por eso el viaje a Buenos'): (('3d', 'rutas', 12, 12), dict(chip=[('Buenos Aires +38 km', VERDE)])),
+ ix('Por eso el viaje a Buenos'): (('3d', 'rutas', 12, 12), dict(chip=[('Buenos Aires +13 km', VERDE)])),
  ix('Cuanto más te alejas'): (('seq', [('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.25, 1.1, 1.7)), ('3d', 'rutas', 12, 12)]), dict()),
  ix('Entonces, ¿por qué no'): (('3d', 'naranja', 0, 1), dict(cap=(7, '¿Existe un mapa perfecto?'))),
  ix('Intenta aplanar'): (('3d', 'naranja', 1, 6.5), dict(etq=('NO ENCAJA', 3.0, 0.5, 0.82), rec=1)),
@@ -134,7 +134,7 @@ PLANOS = {
  ix('Cada mapa elige'): (('img', P('proyeccion_mercator.png'), 'in'), dict()),
  ix('Mercator conserva'): (('img', P('proyeccion_mercator.png'), 'in2'), dict(rot='SACRIFICA: TAMAÑOS')),
  ix('Hay mapas que conservan'): (('3d', 'peters', 0, 8), dict(rot='SACRIFICA: FORMAS')),
- ix('El más famoso lo presentó'): (('3d', 'peters', 8, 8), dict(rot='PETERS · 1967')),
+ ix('El más famoso lo propuso'): (('3d', 'peters', 8, 8), dict(rot='PETERS · 1967')),
  ix('Pero era casi igual'): (('img', P('proyeccion_peters.png'), 'out'), dict(rot='1855 · 1910')),
  ix('En él, África'): (('img', P('proyeccion_peters.png'), 'in2'), dict(rot='TAMAÑO REAL')),
  ix('Pero los continentes'): (('img', P('proyeccion_peters.png'), 'sube'), dict(rot='COMO CHICLE')),
@@ -151,7 +151,7 @@ PLANOS = {
  ix('Te leo en los comentarios'): (('mp4', C('despegue_atardecer'), 20, 41), dict()),
  ix('Él mismo lo escribió'): (('img', P('mapa_1569.png'), ('foco', 0.5, 0.3, 1.0, 1.3)), dict()),
 }
-SILENCIOS_TRAS = {ix('El que se equivoca'): 0.5, ix('Son 1.801'): 0.6, ix('En este mapa, Groenlandia ocupa'): 0.8, ix('Porque no existe'): 1.0}
+SILENCIOS_TRAS = {ix('El que se equivoca'): 0.5, ix('Son 1.831'): 0.6, ix('En este mapa, Groenlandia ocupa'): 0.8, ix('Porque no existe'): 1.0}
 LOGO_TRAS = ix('Al final sabrás')
 
 # ---------------- línea de tiempo ----------------

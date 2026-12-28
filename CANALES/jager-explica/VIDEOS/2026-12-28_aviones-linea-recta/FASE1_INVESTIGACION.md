@@ -131,3 +131,19 @@
 3. Fase 2: guion cronometrado.
 
 **Gasto:** ninguno. La voz queda autorizada por D-ESTUDIO-070 una vez que Operaciones apruebe el guion.
+
+## CORRECCIÓN 28/12 · rumbo fijo sobre WGS 84 (verificación de hechos de Operaciones)
+**Qué estaba mal.** Antes, `calculos.py` medía la geodésica sobre el elipsoide WGS 84 y el rumbo fijo sobre una esfera (R = 6.371 km). Luego los restaba, mezclando dos modelos. Ahora los dos se miden sobre WGS 84: el rumbo fijo con la latitud isométrica elipsoidal y el arco de meridiano. Se reproducen con `python3 MONTAJE/calculos.py …`.
+
+| Ruta | Geodésica | Rumbo fijo | Diferencia |
+|---|---|---|---|
+| Madrid-Tokio | 10.794 km | 12.625 km | **+1.831 km (17,0 %)** (antes, +1.801) |
+| Madrid-Nueva York | 5.775 km | 5.945 km | **+170 km (3,0 %)** (antes, +155 y 2,7 %) |
+| Madrid-Los Ángeles | 9.406 km | 10.206 km | **+801 km (8,5 %)** (antes, +777) |
+| Madrid-Buenos Aires | 10.062 km | 10.075 km | **+13 km (0,1 %)** (antes, +38) |
+| Barcelona-Los Ángeles | 9.696 km | 10.652 km | +956 km (ya no sale en el guion) |
+| Madrid-Sídney | 17.676 km | 17.944 km | +267 km (ya no sale en el guion) |
+| Madrid-Tenerife | 1.771 km | 1.772 km | **+1 km** (antes, +2) |
+
+**Contraste.** Coincide con el cálculo independiente de Operaciones: +1.831 (12.624) todo en WGS 84, y +1.797 todo en esfera.
+**No cambian:** las áreas (geodésicas sobre WGS 84), los factores de Tissot ni el 68,6° N.

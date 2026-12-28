@@ -13,13 +13,20 @@ AP = {r['iata_code']: (float(r['latitude_deg']), float(r['longitude_deg'])) for 
 NE = json.load(open(os.path.join(D, 'ne50.geojson')))['features']
 
 
-def loxodromica(la1, lo1, la2, lo2, R=6371.0088):
-    """Línea de rumbo constante (recta en Mercator), en km, sobre una esfera de radio medio."""
-    p1, p2 = math.radians(la1), math.radians(la2); dphi = p2 - p1
-    dpsi = math.log(math.tan(math.pi / 4 + p2 / 2) / math.tan(math.pi / 4 + p1 / 2)); q = dphi / dpsi if abs(dpsi) > 1e-12 else math.cos(p1)
-    dl = math.radians(lo2 - lo1)
+def loxodromica(la1, lo1, la2, lo2, R=None):
+    """Línea de rumbo constante (recta en Mercator), en km, SOBRE EL ELIPSOIDE WGS 84, el mismo modelo que la geodésica.
+    Corrección del 28/12 (verificación de hechos de Operaciones): antes se medía sobre una esfera y se restaba a una geodésica
+    WGS 84, mezclando dos modelos. Método: rumbo α con la latitud isométrica elipsoidal ψ; distancia = Δ(arco de meridiano)/cos α;
+    por un paralelo, N·cos φ·Δλ."""
+    a = 6378137.0; f = 1 / 298.257223563; e2 = f * (2 - f); e = math.sqrt(e2)
+    psi = lambda p: math.atanh(math.sin(p)) - e * math.atanh(e * math.sin(p))
+    def arco(p, n=4000):
+        h = p / n; g = lambda x: a * (1 - e2) / (1 - e2 * math.sin(x) ** 2) ** 1.5
+        return h / 3 * (g(0) + g(p) + sum((4 if k % 2 else 2) * g(k * h) for k in range(1, n)))
+    p1, p2 = math.radians(la1), math.radians(la2); dl = math.radians(lo2 - lo1)
     if abs(dl) > math.pi: dl = -(2 * math.pi - dl) if dl > 0 else 2 * math.pi + dl
-    return math.hypot(dphi, q * dl) * R
+    if abs(p2 - p1) < 1e-12: return a / math.sqrt(1 - e2 * math.sin(p1) ** 2) * math.cos(p1) * abs(dl) / 1000
+    al = math.atan2(dl, psi(p2) - psi(p1)); return abs((arco(p2) - arco(p1)) / math.cos(al)) / 1000
 
 
 def area_geo(geom):

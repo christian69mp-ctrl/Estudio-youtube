@@ -171,3 +171,12 @@ Lo generan `MONTAJE/tono_alegre.py` y `MONTAJE/revision_final.py` a partir de `A
 - **28/12 · Rótulo «HOY, ESTOS VUELOS RODEAN RUSIA (DESDE 2022)»** (Operaciones). Va solo en pantalla, sin voz nueva, sobre el clip del despegue, con la frase «Los vuelos reales se desvían de ella por otros motivos». [PENDIENTE] Falta poner en la descripción una fuente oficial del cierre del espacio aéreo ruso a las aerolíneas de la UE (febrero de 2022). El avión de la miniatura se queda: lo ha decidido Operaciones.
 - **28/12 · Gancho con el bucle de Mercator antes del 0:30** (panel de espectadores). «¿El culpable? Un mapa de 1569, dibujado así a propósito. Al final sabrás por qué, y cuántos kilómetros te esconde.» Se ha quitado «Y ese mapa, el de tu móvil, te engaña con algo más», y el bucle del 2:40 queda como recordatorio corto: «Y el mapa de 1569, ¿recuerdas? Ahí llegaremos.» El logo entra en el 0:34. La explicación empieza en el 5:35,5, el 53,0 %.
   - **Para D-073:** el gancho dice QUIÉN (un mapa de 1569 hecho así a propósito), pero no POR QUÉ: navegar con rumbo fijo y estirar las latitudes. El porqué sigue después de la mitad. 8.396 caracteres.
+- **28/12 · VERIFICACIÓN DE HECHOS aplicada** (ver FASE1, «CORRECCIÓN 28/12»).
+  - Cifras sobre WGS 84: Tokio +1.831 (12.625), Nueva York +170 (3 %), Los Ángeles +801, Buenos Aires +13 y Tenerife +1.
+  - «21 hojas» fuera: queda «de unos 1,3 por 2 metros» (Snyder p. 38).
+  - Peters «propuso» en 1967 (Snyder p. 76).
+  - Fuera «Google Maps y OpenStreetMap»: ahora dice «Los mapas del móvil».
+  - Fuera «la misma que usan los mapas web».
+  - «Mercator calculó» pasa a «estiró… lo justo».
+  - Miniatura A: «+1.831 KM».
+  - Texto: 8.324 caracteres. La explicación empieza en el 5:35, el 53,3 %. Material real: 30,2 %.

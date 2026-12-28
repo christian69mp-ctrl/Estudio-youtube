@@ -45,9 +45,30 @@ R = [
  (0, '[laughs] Y sí: vas camino de Japón.', '[laughs] Y sí: va camino de Japón.'),
  (0, 'Y ese mapa, el de tu móvil, te engaña con algo más. ', ''),   # el bucle de 1569 lo sustituye; logo antes del ~0:33
 ]
+# --- verificación de hechos (Operaciones, 28/12): TODO sobre WGS 84 (antes: círculo máximo en WGS 84 y rumbo fijo en esfera, mezclados).
+#     calculos.py ahora mide el rumbo fijo sobre el elipsoide; cifras nuevas: Tokio +1.831 (12.625), NY +170 (3,0 %), LA +801, Buenos Aires +13, Tenerife +1.
+#     Además: «21 hojas» fuera (fuentes discrepantes), Peters «propuso» (Snyder p. 76: «offered … in 1967»), sin «Google Maps» (el escritorio enseña un globo desde 2018),
+#     sin «la misma que usan los mapas web» (Web Mercator proyecta sobre esfera) y sin «calculó» (las cuentas exactas son de Wright, 1599).
+GLOBAL = [
+ ('Su «recta» sería 1.801 kilómetros más larga.', 'Su «recta» sería 1.831 kilómetros más larga.'),
+ ('Pero mide 12.595 kilómetros. Son 1.801 kilómetros de más. Casi un 17 %.', 'Pero mide 12.625 kilómetros. Son 1.831 kilómetros de más. Un 17 %.'),
+ ('Madrid-Nueva York: la recta del mapa mide 155 kilómetros más. Un 2,7 %.', 'Madrid-Nueva York: la recta del mapa mide 170 kilómetros más. Un 3 %.'),
+ ('Madrid-Los Ángeles: 777 kilómetros más.', 'Madrid-Los Ángeles: 801 kilómetros más.'),
+ ('Madrid-Tokio, ya lo sabes: 1.801 kilómetros más.', 'Madrid-Tokio, ya lo sabes: 1.831 kilómetros más.'),
+ ('Solo 38 kilómetros de diferencia.', 'Solo 13 kilómetros de diferencia.'),
+ ('Y Madrid-Tenerife: dos kilómetros.', 'Y Madrid-Tenerife: un kilómetro.'),
+ ('Por eso nuestros cálculos usan la forma real de la Tierra: la misma que usan los mapas web.', 'Por eso nuestros cálculos usan la forma real de la Tierra.'),
+ ('Google Maps y OpenStreetMap usan una versión de este mismo mapa.', 'Los mapas del móvil usan una versión de este mismo mapa.'),
+ ('Ese año presentó un mapa del mundo enorme: 21 hojas, de unos 1,3 por 2 metros.', 'Ese año presentó un mapa del mundo enorme: de unos 1,3 por 2 metros.'),
+ ('El más famoso lo presentó en 1967 un alemán, Arno Peters,', 'El más famoso lo propuso en 1967 un alemán, Arno Peters,'),
+ ('Mercator calculó cuánto estirar en cada latitud, para que los ángulos no cambien.', 'Mercator estiró cada latitud lo justo para que los ángulos no cambien.'),
+]
 b = json.load(open(sys.argv[1])); antes = sum(len(x['texto']) for x in b)
 for i, o, n in R:
     assert b[i]['texto'].count(o) == 1, (i, o[:60])
     b[i]['texto'] = b[i]['texto'].replace(o, n)
+for o, n in GLOBAL:
+    hits = [x for x in b if o in x['texto']]; assert len(hits) == 1, o[:60]
+    hits[0]['texto'] = hits[0]['texto'].replace(o, n)
 json.dump(b, open(sys.argv[2], 'w'), ensure_ascii=False, indent=1)
 print('caracteres', antes, '→', sum(len(x['texto']) for x in b))
