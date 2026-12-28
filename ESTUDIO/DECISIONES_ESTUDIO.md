@@ -699,3 +699,8 @@
 - **Sustituye a:** para Jager Stickman, la regla «solo vídeos largos, no se hacen Shorts» (D-ESTUDIO-005, CLAUDE.md §9). El resto de canales sigue sin Shorts.
 - **Precisión (Christian, 28/12):** «se queda en 2D, pero aumentando muchísimo la calidad de producción y viralidad… se queda en el estilo de antes, pero mucho más mejorado y mucho más pensado y detallado para la viralización». Mismo estilo y personaje, con un salto de calidad: animación, fondos, texto dinámico, sonido, ritmo y portada.
 - **Límites que siguen:** D-080/081 (solo créditos de Claude; la voz, con el OK de Christian).
+
+## D-ESTUDIO-085 · 28/12/2026 · Voz autorizada para los 10 reels de Stickman (con aprobación por fases)
+- **Qué (Christian, en respuesta a la pregunta de voz):** «Si grabala solo cuando apruebes cada fase cada guion de alta retencion si tu lo verias si esta interesante y asi todo vamos hacerlo viralizar».
+- **Aplicación:** OK a gastar créditos de ElevenLabs (~4.000-5.000, plan actual, sin pago extra) SOLO para los 10 reels de Jager Stickman de la tanda 2, con la voz y el modelo de siempre. Cada guion se graba solo después de que Operaciones lo apruebe fase a fase (tema con fuente → guion de alta retención → prueba del espectador «¿lo vería yo?»). El resto de voces sigue parado (D-080/081).
+- **También:** «Empieza con los 10 de Jagger Stickman para Instagram. Esto sí que puedes terminarlo hoy.» Prioridad: terminar hoy.
