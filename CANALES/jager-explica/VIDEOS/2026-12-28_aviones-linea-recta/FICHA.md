@@ -168,4 +168,4 @@ Lo generan `MONTAJE/tono_alegre.py` y `MONTAJE/revision_final.py` a partir de `A
 
 **Pista guía:** unos 10:45 de vídeo más 18 s de pantalla final. La explicación empieza en el **5:48, el 53,9 %**: pasa D-073. Hay que volver a medirlo con la voz real.
 
-- **28/12 · Rótulo «HOY, ESTOS VUELOS RODEAN RUSIA (DESDE 2022)»** (Operaciones). Va solo en pantalla, sin voz nueva, sobre el clip del despegue, con la frase «Los vuelos reales se desvían de ella por otros motivos». [PENDIENTE] Falta poner en la descripción una fuente oficial del cierre del espacio aéreo ruso a las aerolíneas de la UE (febrero de 2022). Christian ha decidido mantener la miniatura con el avión.
+- **28/12 · Rótulo «HOY, ESTOS VUELOS RODEAN RUSIA (DESDE 2022)»** (Operaciones). Va solo en pantalla, sin voz nueva, sobre el clip del despegue, con la frase «Los vuelos reales se desvían de ella por otros motivos». [PENDIENTE] Falta poner en la descripción una fuente oficial del cierre del espacio aéreo ruso a las aerolíneas de la UE (febrero de 2022). El avión de la miniatura se queda: lo ha decidido Operaciones.
