@@ -813,3 +813,5 @@ Reparto asignado:
 - 28/12 13:10 · LOS 6 DEFINITIVOS SIN SUBTÍTULOS, ENVIADOS a Christian con su .srt (tabla en CONTROL_SUBIDAS). Pendiente: el OK y la fecha de Christian (propuesta: viernes 01/01 a las 19:00), y que él haga las miniaturas.
 
 - 28/12 · Miniaturas: Christian generó las 12 imágenes con Gemini y yo les puse el texto (tipografía de cada canal). En ESTUDIO/MINIATURAS_PILOTOS/. Textos: Explica ¿QUÉ HARÍAS? / NO MIRES · Aviación NADIE ABRE / SE DESMAYÓ · CM DESDE LA CELDA / ¿PARA QUIÉN? · HP ¿TÚ QUÉ HARÍAS? / NO ES EL PRIMERO · Archivos ¿ESTA VEZ SÍ? / 174 AÑOS (se recomienda el toro como A: la máscara parece la de Tutankamón) · Stickman ¿TE LO COMERÍAS? / ¿POR DÓNDE?
+
+- 28/12 · Christian: «Utiliza las imágenes de caras reales que se puedan, la mía no». Caras reales posibles: solo figuras históricas o cargos públicos con imagen libre (no víctimas, investigados ni personas privadas del caso). Hecha: Stickman C, Washington (grabado LoC, dominio público) · «LE SACARON 2,4 LITROS DE SANGRE». Archivos: falta el retrato de Mariette por Nadar (Commons, dominio público), que debe bajar Christian. Aviación, CM y HP: no hay cara real usable.

@@ -1,0 +1,16 @@
+src=open("mini2.py").read().split("# EXPLICA A")[0]
+exec(src)
+from PIL import ImageOps
+w=Image.open("3c02570v.jpg").convert("L").crop((215,300,630,760))
+w=ImageOps.autocontrast(w,cutoff=1)
+w=w.resize((round(w.width*720/w.height),720),Image.LANCZOS)
+w=ImageOps.colorize(w,(20,10,8),(245,225,200))
+bg=Image.new("RGB",(W,H),(25,8,8))
+bg.paste(w,(W-w.width,0))
+m=Image.new("L",(W,H),0); ImageDraw.Draw(m).rectangle((W-w.width,0,W,H),fill=255); m=m.filter(ImageFilter.GaussianBlur(40))
+im=Image.composite(bg,Image.new("RGB",(W,H),(25,8,8)),m)
+im=shade(im,(0,0,700,720),120)
+im=text(im,["LE SACARON","2,4 LITROS"],50,90,ANTON,165,660,[WHITE,(230,30,30)],9)
+im=text(im,["DE SANGRE"],55,560,ANTON,105,660,[WHITE],8)
+sv(vignette(im,0.7),"13_Stickman_C_WASHINGTON_2_4_LITROS")
+print("ok")
