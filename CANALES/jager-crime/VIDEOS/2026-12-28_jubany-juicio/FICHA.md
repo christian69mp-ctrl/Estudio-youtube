@@ -7,15 +7,25 @@ Salida: viernes 01/01/2027 a las 19:00 (D-070), solo si se cumple B+ ≥3/5. Cor
 **Qué prueba (y qué no prueba) el ADN del jersey que lleva al único acusado a juicio, 25 años después.**
 El vídeo la cumple en el payoff (§4), después de la mitad. En los primeros 30 s se plantea la pregunta, sin dar la respuesta.
 
-## 2. Títulos (2-3 candidatos con hipótesis) · **T1 APROBADO por Operaciones 28/12 (c31ae4b); T3 plan B a 48 h**
+## 2. Títulos (2-3 candidatos con hipótesis) · **orden fijado por Operaciones 28/12 (D-ESTUDIO-075)**. Sustituye al orden de c31ae4b.
 
 | # | Título | Caract. | Hipótesis |
 |---|---|---|---|
-| **T1 (recomendado)** | **Helena Jubany: lo que prueba su jersey (y lo que no)** | 52 | El nombre propio en las 3 primeras palabras recoge la demanda de búsqueda (TWP 3,6 M y 4,7 M). «Y lo que no» abre una pregunta que ningún competidor responde y es honesto con la presunción. |
-| T2 | El ADN que llevará el caso Helena Jubany a juicio | 50 | Atrae a quien sigue la actualidad («juicio», «ADN»). Es más informativo y menos intrigante. Riesgo: suena a noticia, no a documental. |
-| T3 | Una horchata, dos anónimos y un juicio: Helena Jubany | 54 | Los detalles absurdos pero ciertos [F20] atraen a quien no conoce el caso. El nombre va al final, así que pierde fuerza en búsqueda. |
+| **T1 (aprobado)** | **25 años después, el JERSEY de Helena Jubany habla** | 49 | Es el patrón del vídeo que sumó 58 K en 2 meses (TC con Francesca): tiempo + objeto. «Habla» abre la pregunta de qué dice, y el vídeo la responde en el payoff (57 %), incluyendo lo que NO dice. El objeto se entiende sin conocer el caso. |
+| T2 (prueba a las 48 h) | Helena Jubany: lo que prueba su jersey (y lo que no) | 52 | Para quien ya conoce el caso: el nombre primero y la promesa honesta. Para el resto es más frío. |
+| T3 (reserva) | Una horchata, dos anónimos y un juicio: Helena Jubany | 54 | Detalles absurdos pero ciertos [F20] para atraer a quien no conoce el caso. |
 
-Regla del 48 h: si el CTR baja del 4 % con más de 500 impresiones, se cambia a T3, que ataca otro público.
+Regla de las 48 h: si el CTR baja del 4 % con más de 500 impresiones, se cambia T1 por T2.
+
+### Prueba del clic (skill titulos-miniaturas §8, D-ESTUDIO-075) · T1 + miniatura A
+Comparamos a tamaño de móvil con los 3 primeros resultados de la competencia: TWP «LA MUERTE DE HELENA JUBANY…», Black Mango #35 y Criminalista Nocturno.
+
+- **¿Pulsaría yo?** Sí. Lo que me llama la atención es que una prenda de hace 25 años «hable». Quiero saber qué dice.
+- **¿Se entiende sin conocer el caso?** Sí. Sujeto: un jersey. Tiempo: 25 años. Acción: habla. No hace falta saber quién era Helena.
+- **Persona tipo 1** · Laura, 34 años, oye podcasts de true crime y ya vio TWP con Carles Porta. Pulsa porque lo suyo se quedó en «caso sin resolver», y esto promete la novedad: el jersey y el juicio.
+- **Persona tipo 2** · Javier, 45 años, ve documentales de sucesos y no conoce el caso. Pulsa por el objeto y el «¿QUÉ DICE?» con el círculo: es un misterio concreto que se cierra en un vídeo.
+- **¿Más del 90 %?** [INTERPRETACIÓN] Entre quien ya sigue el true crime español, sí. Entre el público general no se puede garantizar: el nombre «Helena Jubany» no dice nada a quien no lo conoce. Por eso el objeto va delante y el nombre detrás.
+- **Riesgo:** «habla» podría leerse como «demuestra quién fue». El vídeo lo equilibra en el 7:05 («y esto es lo que no prueba»). No se promete un culpable.
 
 ## 3. Miniaturas A/B
 Patrón del tema según el tablero HP_Jubany: gana la escena real o la cara de la víctima. No podemos usar caras, así que lo compensamos con el **objeto clave + un círculo rojo + un dato temporal** (skill §7). Se mantiene la identidad de HP:
@@ -25,8 +35,8 @@ Patrón del tema según el tablero HP_Jubany: gana la escena real o la cara de l
 
 Las imágenes son recreaciones de objetos. No muestran personas ni se presentan como fotos del sumario.
 
-### A · «25 AÑOS DESPUÉS» (objeto: el jersey) · va con T1
-- **Texto (Christian):** «25 AÑOS» en hueso / «DESPUÉS» en lacre, 2 líneas, en la mitad derecha. Círculo lacre en la zona lateral izquierda inferior del jersey.
+### A · «¿QUÉ DICE?» (objeto: el jersey) · va con T1 (cambio de Operaciones 28/12: «25 AÑOS DESPUÉS» repetía el título)
+- **Texto (Christian):** «¿QUÉ» en hueso / «DICE?» en lacre, 2 líneas, en la mitad derecha. Círculo lacre en la zona lateral izquierda inferior del jersey.
 - **Prompt Gemini:**
 ```
 Fotografía editorial cinematográfica horizontal 16:9, 1280x720.
@@ -37,7 +47,7 @@ Fondo: laboratorio desenfocado, casi negro.
 Estilo: foto real con cámara réflex, 50 mm, grano fino, sin aspecto de IA, sin texto legible en la etiqueta, sin logotipos, sin personas, sin manos.
 ```
 
-### B · «¿QUIÉN LO ESCRIBIÓ?» (objeto: el anónimo y la horchata) · va con T2 (cambio de Operaciones 28/12: «¿QUIÉNES SOMOS?» parecía eslogan; la cita literal se queda dentro del vídeo)
+### B · «¿QUIÉN LO ESCRIBIÓ?» (objeto: el anónimo y la horchata) · para «Probar y comparar» con T1 (cambio de Operaciones 28/12: «¿QUIÉNES SOMOS?» parecía eslogan; la cita literal se queda dentro del vídeo)
 - **Texto:** «¿QUIÉN LO» en hueso / «ESCRIBIÓ?» en lacre. Círculo lacre sobre la nota.
 - **Prompt Gemini:**
 ```
@@ -47,7 +57,7 @@ Encuadre: plano medio corto; nota y botella en el tercio izquierdo; espacio libr
 Luz: lámpara de escritorio ámbar tenue desde la izquierda, resto en azul frío; contraste alto; profundidad de campo corta, estanterías de libros desenfocadas al fondo.
 Estilo: foto real con cámara réflex, grano fino, años 2000, sin aspecto de IA, sin texto legible, sin logotipos ni marcas, sin personas.
 ```
-**Por qué gana A:** se entiende en 1 segundo (prueba + tiempo), completa a T1 sin repetirlo y es la promesa del payoff. B prueba el formato pregunta, que es el que más acumula según Muse (23/12).
+**Por qué gana A:** se entiende en 1 segundo: una prueba y una pregunta. Completa a T1 («el JERSEY… habla» → «¿QUÉ DICE?») sin repetirlo, y es la promesa del payoff. B prueba el formato pregunta, que es el que más acumula según Muse (23/12).
 
 ## 4. Payoff (D-073)
 - **Contenido:** el jersey, la zona lateral izquierda inferior, el haplotipo Y, qué prueba y qué no (la línea paterna) y el único acusado.
