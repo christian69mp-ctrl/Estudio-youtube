@@ -853,3 +853,4 @@ Reparto asignado:
   - el estuche de cocaína formulado como 🟡;
   - la etiqueta de heroína sin el logo de Bayer.
   Espera la versión corregida.
+- **Explica · tsunami:** fase 3 (guion visual, 4063d15) APROBADA con 3 apuntes: un inserto real de cada costa; la señal de evacuación, solo si es española (si no, gráfico propio); Phuket rotulado «Tailandia, 2004 · NASA». Pasa a la fase 4 (guion sonoro) sin gastar créditos.
