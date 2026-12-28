@@ -164,6 +164,12 @@ impacto/impacto_tambor_02.flac,impacto,3.57,sintetizado,propio,"Tambor grande ti
 impacto/impacto_tambor_03.flac,impacto,4.55,sintetizado,propio,"Tambor grande tipo taiko (107 Hz) con doble golpe, reverb de 2,3 s",-16.1,-1.6,558110323
 impacto/impacto_tambor_04.flac,impacto,3.33,sintetizado,propio,"Tambor grande tipo taiko (107 Hz) con doble golpe, reverb de 2,8 s",-16.1,-1.6,3214909974
 impacto/impacto_tambor_05.flac,impacto,4.43,sintetizado,propio,"Tambor grande tipo taiko (67 Hz) con doble golpe, reverb de 2,2 s",-16.0,-1.6,3399643560
+mar/ambiente_mar_abierto_01.flac,mar,20.0,sintetizado,propio,"Mar abierto en bucle: oleaje grave sin rompiente, chapoteo lejano contra el casco",-28.0,-10.7,2076329025
+mar/ambiente_mar_orilla_01.flac,mar,20.0,sintetizado,propio,"Orilla del mar en bucle: olas que rompen cada ~6,8 s, espuma que se apaga y resaca, con mar de fondo continua",-28.0,-9.6,1937228600
+mar/ambiente_mar_orilla_02.flac,mar,20.0,sintetizado,propio,"Orilla del mar en bucle: olas que rompen cada ~5,1 s, espuma que se apaga y resaca, con mar de fondo continua",-28.0,-7.8,3967873506
+mar/ambiente_puerto_01.flac,mar,20.0,sintetizado,propio,Puerto en bucle: agua que golpea el muelle y crujido de amarras,-28.0,-7.4,1024254476
+mar/foley_agua_resaca_01.flac,mar,3.31,sintetizado,propio,"Resaca: el agua se retira por la arena siseando (3,3 s)",-16.0,-3.6,3298907496
+mar/foley_agua_resaca_02.flac,mar,3.29,sintetizado,propio,"Resaca: el agua se retira por la arena siseando (3,3 s)",-16.0,-2.9,1536861106
 riser/riser_ruido_01.flac,riser,6.44,sintetizado,propio,"Riser de ruido de 6,0 s (rosado), filtro que sube hasta 11 kHz, final con caída breve",-16.0,-3.0,3905051637
 riser/riser_ruido_02.flac,riser,2.26,sintetizado,propio,"Riser de ruido de 2,3 s (blanco), filtro que sube hasta 10 kHz, final en seco",-16.3,-1.3,2142866587
 riser/riser_ruido_03.flac,riser,3.28,sintetizado,propio,"Riser de ruido de 3,3 s (blanco), filtro que sube hasta 11 kHz, final en seco",-16.0,-2.3,179862801

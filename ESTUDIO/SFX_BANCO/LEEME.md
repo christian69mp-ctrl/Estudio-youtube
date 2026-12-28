@@ -4,7 +4,7 @@ Banco compartido por todos los canales de documentales. Sirve para cumplir la **
 
 ## Qué hay
 
-225 sonidos en FLAC 48 kHz / 16 bit (sin pérdida; se abre en cualquier editor y en ffmpeg). Todo es **síntesis procedural propia** (`generar.py`): no contiene muestras de terceros, así que la licencia es **propia** y apta para uso comercial en YouTube sin atribución.
+231 sonidos en FLAC 48 kHz / 16 bit (225 originales y 6 de `mar/`, añadidos el 28/12/2026) (sin pérdida; se abre en cualquier editor y en ffmpeg). Todo es **síntesis procedural propia** (`generar.py`): no contiene muestras de terceros, así que la licencia es **propia** y apta para uso comercial en YouTube sin atribución.
 
 | Carpeta | Nº | Contenido |
 |---|---|---|
@@ -15,6 +15,7 @@ Banco compartido por todos los canales de documentales. Sirve para cumplir la **
 | `foley/` | 51 | papel (hoja, arrugar), sello, máquina de escribir, obturador, latido, reloj, pasos, puerta (chirrido, portazo), cristal, cerrojo |
 | `digital/` | 40 | glitch, teletipo, interferencia de radio, alarmas (6 patrones), bips de interfaz, Morse, escaneo de datos |
 | `ambiente/` | 14 | bucles sin costura de 20 s: viento (3), sala de máquinas, cabina de avión, ciudad de noche, celda de piedra, tormenta, campo de noche |
+| `mar/` | 6 | **Añadida el 28/12/2026** (Jager Explica, vídeo del tsunami; OK de Operaciones). Bucles de 20 s: orilla con olas (2), mar abierto y puerto. One-shots: resaca de agua en la arena (2). Solo se añadieron archivos: los 225 anteriores no cambian. **Pendiente de escucha humana:** si suena sintético, no se usa |
 
 `MANIFIESTO.csv` describe cada archivo: familia, duración, origen, licencia, descripción, sonoridad medida (LUFS), pico verdadero (dBTP) y semilla. La duración de la columna `duracion_s` es la real del archivo (con la cola de reverb); la que aparece dentro de la descripción es la del cuerpo del sonido.
 

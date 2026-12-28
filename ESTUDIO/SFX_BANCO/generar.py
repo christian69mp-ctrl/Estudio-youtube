@@ -1188,6 +1188,80 @@ def amb_campo(rng, k):
     return bucle(y, XF), "Campo de noche en bucle: grillos y brisa suave"
 
 
+# ------------------------------------------------- MAR (familia añadida el 28/12/2026; solo AÑADE archivos)
+def _ola_rompiente(rng, dur):
+    """Una ola en la orilla: rompiente brillante que se oscurece al lavar la arena y resaca que sisea al retirarse."""
+    n = n_(dur)
+    u = np.linspace(0, 1, n)
+    pico = rng.uniform(0.08, 0.14)
+    env = campana(n, pico, 1.4, 1.1)
+    fc = 700 + rng.uniform(4500, 7000) * np.exp(-u / rng.uniform(0.12, 0.2))  # brillo que cae tras romper
+    cuerpo = norm(barrido(ruido(n, rng, 1.0), fc, "lp", orden=2)) * env
+    g = np.zeros(n)
+    k = int(rng.uniform(700, 1300) * dur)
+    g[rng.integers(0, n, k)] = rng.uniform(-1, 1, k) * (0.3 + u[rng.integers(0, n, k)])
+    fizz = norm(filtro(g, lo=2500, hi=9000)) * campana(n, 0.6, 1.5, 1.3)  # burbujas al retirarse
+    grave = norm(filtro(ruido(n, rng, 2.0), hi=160)) * campana(n, pico, 1.0, 1.4)
+    return 0.8 * cuerpo + 0.3 * fizz + 0.45 * grave
+
+
+def mar_orilla(rng, k):
+    n = _amb_n()
+    cama = norm(filtro(ruido(n, rng, 2.0), lo=40, hi=900))
+    y = np.stack([cama, norm(filtro(ruido(n, rng, 2.0), lo=40, hi=900))], 1)
+    y *= (0.25 + 0.15 * suave(n, rng, 0.15))[:, None]  # la mar de fondo nunca se calla
+    t = rng.uniform(0, 1.0)
+    per = [rng.uniform(6.5, 8.0), rng.uniform(5.0, 6.2)][k % 2]
+    while t < DUR_AMB + XF:
+        d = per * rng.uniform(1.5, 1.9)  # las olas se solapan: no hay huecos de silencio
+        o = _ola_rompiente(rng, d)
+        colocar(y, paneo(o * rng.uniform(0.6, 1.0), rng.uniform(-0.4, 0.4)), t)
+        t += per * rng.uniform(0.8, 1.2)
+    y = reverb(y, rng, 0.9, 0.15, damp=6500)[:n]
+    return bucle(y, XF), f"Orilla del mar en bucle: olas que rompen cada ~{fmt(per, 1)} s, espuma que se apaga y resaca, con mar de fondo continua"
+
+
+def mar_abierto(rng, k):
+    n = _amb_n()
+    y = np.stack([norm(filtro(ruido(n, rng, 2.0), lo=30, hi=500)) for _ in range(2)], 1)
+    oleaje = 0.45 + 0.55 * (0.5 + 0.5 * np.sin(2 * np.pi * tv(n) / rng.uniform(7, 10))) * suave(n, rng, 0.2)
+    y *= oleaje[:, None]
+    y += 0.15 * np.stack([norm(filtro(ruido(n, rng, 1.0), lo=800, hi=4000)) for _ in range(2)], 1) * (suave(n, rng, 0.4) ** 2)[:, None]
+    return bucle(y, XF), "Mar abierto en bucle: oleaje grave sin rompiente, chapoteo lejano contra el casco"
+
+
+def mar_puerto(rng, k):
+    n = _amb_n()
+    y = 0.15 * np.stack([norm(filtro(ruido(n, rng, 2.0), hi=300)) for _ in range(2)], 1)
+    t = 0.05
+    while t < DUR_AMB + XF:
+        nd = n_(rng.uniform(0.15, 0.4))
+        ch = norm(barrido(ruido(nd, rng, 1.0), np.full(nd, rng.uniform(250, 900)), "bp", 0.9)) * campana(nd, 0.2, 1.5, 2.5)
+        colocar(y, paneo(ch * rng.uniform(0.25, 0.6), rng.uniform(-0.8, 0.8)), t)
+        t += rng.uniform(0.25, 0.9)
+    for _ in range(int(rng.integers(2, 4))):
+        nd = n_(rng.uniform(0.6, 1.2))
+        tt = tv(nd)
+        f0 = rng.uniform(180, 320) * (1 + 0.15 * np.sin(2 * np.pi * rng.uniform(1.5, 3) * tt))
+        cr = np.sin(2 * np.pi * np.cumsum(f0) / SR) * (np.sin(2 * np.pi * 35 * tt) > 0.2) * campana(nd, 0.4, 2, 2)
+        colocar(y, paneo(norm(filtro(cr, lo=150, hi=2500)) * 0.12, rng.uniform(-0.6, 0.6)), rng.uniform(1, DUR_AMB - 1.5))
+    y = reverb(y, rng, 1.0, 0.18, damp=5000)[:n]
+    return bucle(y, XF), "Puerto en bucle: agua que golpea el muelle y crujido de amarras"
+
+
+def agua_resaca(rng, k):
+    d = rng.uniform(3.0, 4.0)
+    n = n_(d)
+    g = np.zeros(n)
+    kk = int(rng.uniform(2500, 4000) * d)
+    g[rng.integers(0, n, kk)] = rng.uniform(-1, 1, kk)
+    fizz = norm(filtro(g, lo=2000, hi=10000)) * campana(n, 0.15, 1.2, 1.5)
+    arr = norm(barrido(ruido(n, rng, 1.0), np.linspace(2500, 500, n), "bp", 0.8)) * campana(n, 0.25, 1.0, 1.8)
+    y = 0.6 * fizz + 0.7 * arr
+    y = paneo(y, np.linspace(rng.uniform(-0.3, 0.3), rng.uniform(-0.6, 0.6), n))
+    return reverb(y, rng, 0.6, 0.1), f"Resaca: el agua se retira por la arena siseando ({fmt(d, 1)} s)"
+
+
 # ================================================================ CATÁLOGO
 # (carpeta, prefijo de archivo, descriptor, cantidad, función)
 CATALOGO = [
@@ -1235,6 +1309,11 @@ CATALOGO = [
     ("ambiente", "ambiente", "celda_piedra", 2, amb_celda),
     ("ambiente", "ambiente", "tormenta", 2, amb_tormenta),
     ("ambiente", "ambiente", "campo_noche", 1, amb_campo),
+    # carpeta propia «mar» para generarla sola (--solo mar) sin tocar ningún archivo existente
+    ("mar", "ambiente", "mar_orilla", 2, mar_orilla),
+    ("mar", "ambiente", "mar_abierto", 1, mar_abierto),
+    ("mar", "ambiente", "puerto", 1, mar_puerto),
+    ("mar", "foley", "agua_resaca", 2, agua_resaca),
 ]
 
 
@@ -1318,7 +1397,7 @@ def procesar(args):
     y = np.asarray(y, dtype=np.float64)
     if y.ndim == 1:
         y = st(y)
-    amb = carpeta == "ambiente"
+    amb = carpeta == "ambiente" or nombre.startswith("ambiente_")  # bucles de «mar» = ambientes (los existentes no cambian)
     y = y - y.mean(axis=0)
     y = y / (np.max(np.abs(y)) + 1e-12) * 0.5
     if not amb:  # los ambientes no llevan fundidos: son bucles continuos
@@ -1369,7 +1448,7 @@ def procesar(args):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--formato", choices=["flac", "wav"], default="flac")
-    ap.add_argument("--solo", help="genera solo una carpeta (whoosh, riser, impacto, braam_drone, foley, digital, ambiente)")
+    ap.add_argument("--solo", help="genera solo una carpeta (whoosh, riser, impacto, braam_drone, foley, digital, ambiente, mar)")
     ap.add_argument("--lista", action="store_true")
     ap.add_argument("--procesos", type=int, default=os.cpu_count() or 2)
     a = ap.parse_args()
