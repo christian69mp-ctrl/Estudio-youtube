@@ -7,7 +7,7 @@ Salida: viernes 01/01/2027 a las 19:00 (D-070), solo si se cumple B+ ≥3/5. Cor
 **Qué prueba (y qué no prueba) el ADN del jersey que lleva al único acusado a juicio, 25 años después.**
 El vídeo la cumple en el payoff (§4), después de la mitad. En los primeros 30 s se plantea la pregunta, sin dar la respuesta.
 
-## 2. Títulos (2-3 candidatos con hipótesis)
+## 2. Títulos (2-3 candidatos con hipótesis) · **T1 APROBADO por Operaciones 28/12 (c31ae4b); T3 plan B a 48 h**
 
 | # | Título | Caract. | Hipótesis |
 |---|---|---|---|
@@ -37,8 +37,8 @@ Fondo: laboratorio desenfocado, casi negro.
 Estilo: foto real con cámara réflex, 50 mm, grano fino, sin aspecto de IA, sin texto legible en la etiqueta, sin logotipos, sin personas, sin manos.
 ```
 
-### B · «¿QUIÉNES SOMOS?» (objeto: el anónimo y la horchata) · va con T2
-- **Texto:** «¿QUIÉNES» en hueso / «SOMOS?» en lacre. Es una cita literal del primer anónimo [F20]. Círculo lacre sobre la nota.
+### B · «¿QUIÉN LO ESCRIBIÓ?» (objeto: el anónimo y la horchata) · va con T2 (cambio de Operaciones 28/12: «¿QUIÉNES SOMOS?» parecía eslogan; la cita literal se queda dentro del vídeo)
+- **Texto:** «¿QUIÉN LO» en hueso / «ESCRIBIÓ?» en lacre. Círculo lacre sobre la nota.
 - **Prompt Gemini:**
 ```
 Fotografía editorial cinematográfica horizontal 16:9, 1280x720.
