@@ -239,4 +239,4 @@ Fecha: 28/12/2026. Estado: **propuesto** (nada aprobado por Christian).
 - **Piñas de alquiler (siglo XVIII)**, **gato espía de la CIA**, **prueba de embarazo egipcia**: tienen entre 180 y 440 k. En reserva.
 
 ## Recomendación para la tanda de 10 [HIPÓTESIS]
-Los 10 primeros salvo Wojtek (ya muy explotado en ES) y el Gran Hedor, que pasan a suplentes. Mezcla: 4 de animales absurdos (emús, cuervos, perros del asador, gato alcalde), 4 de oficios u objetos del pasado (correo de bebés, knocker-uppers, osito de peluche, misil de palomas) y 2 de guerras o deportes absurdos (whisky, maratón de 1904). En todos, el dato va en el primer segundo y en el título de portada.
+Del 1 al 11 salvo Wojtek (ya muy explotado en ES); Wojtek y el Gran Hedor (12) quedan de suplentes. Mezcla: 4 de animales absurdos (emús, cuervos, perros del asador, gato alcalde), 4 de oficios u objetos del pasado (correo de bebés, knocker-uppers, osito de peluche, misil de palomas) y 2 de guerras o deportes absurdos (whisky, maratón de 1904). En todos, el dato va en el primer segundo y en el título de portada.
