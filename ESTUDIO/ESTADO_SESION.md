@@ -895,3 +895,4 @@ Reparto asignado:
 - **28/12 · D-078:** solo lo viral que pasa todas las pruebas; uno por canal a la misma hora. Objetivos: CTR ≥ 10 %, ≥ 80 % a los 30 s, duración media ≥ 50 %. Reglas del primer segundo.
 
 - 28/12 · Explica: prueba del espectador del gancho nuevo (D-078) SUPERADA. Ajuste: primera frase → «Esta línea no es recta. Y aun así, es el camino más corto.» (veracidad: los vuelos reales no siguen la ortodrómica pura). Voz en espera hasta el contraste con ganchos de la competencia (01:05).
+- 28/12 16:10 · Archivos SHAPIRA v1 revisada (hoja 0-36 s y global): RECHAZADA por D-078 (fotograma 1 ≠ miniatura, planos fijos de 5-7 s en el gancho, silueta genérica de Shapira repetida, tarjetas ilegibles en móvil, Mesha aún en 0:45, falta «Moisés»). Pedida v2; voz Rodrigo confirmada (D-071). Explica: piezas PROYECCIONES y PROYECCIÓN WEB aprobadas.
