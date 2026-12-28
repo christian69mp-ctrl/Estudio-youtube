@@ -880,3 +880,4 @@ Reparto asignado:
 - **Aviación · Solo en la cabina:** Christian sube SOLO la miniatura «¿Y EL COMANDANTE?» («la otra es muy mala»). Sin prueba A/B. [APRENDIZAJE] Las miniaturas de render 3D propio de la puerta no le convencen; para las próximas, más imagen de cabina o persona y menos objeto.
 - **28/12 · D-072:** segunda tanda con el doble de calidad, aspecto profesional humano, experimentos de título y miniatura y puerta B+ de ≥ 3 de 5. Enviado a los 6 chats.
 - **28/12 · D-073:** el payoff principal, nunca antes de la mitad del vídeo, en ningún canal.
+- **28/12 · D-074:** la primera tanda está PROGRAMADA por Christian (hoy a las 19:00). Segunda tanda con calidad doble o triple, personalidad por canal, 3D o animación y fotos reales con licencia.

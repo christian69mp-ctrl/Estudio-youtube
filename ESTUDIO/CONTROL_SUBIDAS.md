@@ -9,12 +9,12 @@
 > Títulos y miniaturas definitivos (v2, carpeta ESTUDIO/MINIATURAS_PILOTOS/). Las filas antiguas se actualizaron el 28/12; manda el PLAN_PUBLICACION_01-01-2027.md.
 | Canal | Archivo final | .srt | Título | Miniaturas | Estado |
 |---|---|---|---|---|---|
-| Explica | 1_Jager_Explica_Asteroide_20h.mp4 | SALIDA/PILOTO_ASTEROIDE.srt | Un asteroide va a caer en España. Tienes 20 horas | A 01_Explica_A_DONDE_CAE / B 02_Explica_B_QUE_HARIAS | ✔ OK de Christian (28/12) · programar el VIERNES 01/01 a las 19:00 ☐ |
-| Stickman | 2_Jager_Stickman_Tratamientos_Asquerosos.mp4 | VIDEOS/PILOTO_M/SUBTITULOS_es.srt | 10 tratamientos médicos REALES que te darán asco | A 13_Stickman_C_WASHINGTON_2_4_LITROS / B 11_Stickman_A_TE_LO_COMERIAS | ✔ OK 28/12 · 01/01 a las 19:00 ☐ |
-| Aviación | 3_Jager_Aviacion_Solo_en_la_cabina.mp4 (v6s) | SUBTITULOS_v6.es.srt | 205 personas y NADIE a los mandos durante 10 minutos | ÚNICA: 04_Aviacion_B_Y_EL_COMANDANTE (Christian, 28/12: la A «NADIE ABRE» descartada, sin A/B) | ✔ OK 28/12 · 01/01 a las 19:00 ☐ |
+| Explica | 1_Jager_Explica_Asteroide_20h.mp4 | SALIDA/PILOTO_ASTEROIDE.srt | Un asteroide va a caer en España. Tienes 20 horas | A 01_Explica_A_DONDE_CAE / B 02_Explica_B_QUE_HARIAS | ✔ PROGRAMADO por Christian · 28/12 a las 19:00 (D-069) |
+| Stickman | 2_Jager_Stickman_Tratamientos_Asquerosos.mp4 | VIDEOS/PILOTO_M/SUBTITULOS_es.srt | 10 tratamientos médicos REALES que te darán asco | A 13_Stickman_C_WASHINGTON_2_4_LITROS / B 11_Stickman_A_TE_LO_COMERIAS | ✔ PROGRAMADO por Christian · 28/12 a las 19:00 (D-069) |
+| Aviación | 3_Jager_Aviacion_Solo_en_la_cabina.mp4 (v6s) | SUBTITULOS_v6.es.srt | 205 personas y NADIE a los mandos durante 10 minutos | ÚNICA: 04_Aviacion_B_Y_EL_COMANDANTE (Christian, 28/12: la A «NADIE ABRE» descartada, sin A/B) | ✔ PROGRAMADO por Christian · 28/12 a las 19:00 (D-069) |
 | CM | 4_Codigo_Mafia_Alcasec_Puerto.mp4 (v15) | SUBTITULOS_v15.srt | Acusan a ALCASEC de entrar en un puerto desde prisión | A «DESDE LA CELDA» / B «PARA EL NARCO» | ✖ RETIRADO 28/12 (D-ESTUDIO-067): NO se sube |
-| Archivos | 5_Archivos_Sagrados_Jaemuaset.mp4 (v4.2) | SUBTITULOS_es.srt | Buscaban al hijo de Ramsés II… y encontraron un TORO | A 14_Archivos_C_MARIETTE_ESTA_VEZ_SI / B 10_Archivos_B_174_ANOS | ✔ OK 28/12 · 01/01 a las 19:00 ☐ |
-| HP | 6_Historias_Prohibidas_Murio_por_defender.mp4 (v8) | murio_por_defender_PILOTO_v8.srt | Se metió a defender a una desconocida… y no volvió | A 07_HP_A_TE_HABRIAS_METIDO / B 08_HP_B_NO_ES_EL_PRIMERO | ✔ OK 28/12 · 01/01 a las 19:00 ☐ (confirmar el autor del memorial de Southwark) |
+| Archivos | 5_Archivos_Sagrados_Jaemuaset.mp4 (v4.2) | SUBTITULOS_es.srt | Buscaban al hijo de Ramsés II… y encontraron un TORO | A 14_Archivos_C_MARIETTE_ESTA_VEZ_SI / B 10_Archivos_B_174_ANOS | ✔ PROGRAMADO por Christian · 28/12 a las 19:00 (D-069) |
+| HP | 6_Historias_Prohibidas_Murio_por_defender.mp4 (v8) | murio_por_defender_PILOTO_v8.srt | Se metió a defender a una desconocida… y no volvió | A 07_HP_A_TE_HABRIAS_METIDO / B 08_HP_B_NO_ES_EL_PRIMERO | ✔ PROGRAMADO por Christian · 28/12 a las 19:00 (D-069) (confirmar el autor del memorial de Southwark) |
 
 ## ✅ PILOTOS APROBADOS POR OPERACIONES (pendientes del OK de Christian, D-058)
 - 27/12 · **Explica · «Tienes 20 HORAS: un asteroide cae en España»** (v10, 12:13). Enviado por el chat. Miniatura A «PASÓ EN 2008» / B «ALÉJATE» (ESTUDIO/PROMPTS_GEMINI_MINIATURAS_PILOTOS.md). Ficha: CANALES/jager-explica/VIDEOS/2026-12-26_piloto-asteroide-20-horas/PUBLICACION.md. Propuesta: viernes 01/01 a las 19:00. ☐

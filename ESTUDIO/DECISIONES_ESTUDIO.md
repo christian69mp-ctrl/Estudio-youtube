@@ -596,3 +596,21 @@
   - Antes de la mitad solo hay pistas, avances y re-ganchos.
   - Cada guion marca en la ficha el minuto exacto del payoff, y Operaciones lo comprueba en la fase 2.
 - **También (Christian):** HP sube el piloto con el título «Asesinado en Valencia por defender a una desconocida». Operaciones le avisa del matiz de «asesinado» con la causa abierta: la decisión es suya.
+
+## D-ESTUDIO-074 · 28/12/2026 · Primera tanda programada; segunda tanda «el doble o el triple», con personalidad propia por canal
+- **Hecho [DATO CHRISTIAN]:** «Ya están todos los vídeos programados para hoy a las 7»: Explica, Aviación, HP, Archivos, Stickman y CM (Redsys v5).
+- **Orden para la segunda tanda:**
+  - «el doble y el triple de calidad»;
+  - vídeos que se noten «muy currados… por una persona que entiende mucho del tema» y muy entretenidos, con un «super hook para que la gente no abandone hasta más de la mitad»;
+  - «mega miniaturas» y «mega títulos», guion de alta retención, todo mejor que en la primera tanda;
+  - «siempre que puedas, recopila fotos del caso real o del tema real» y «explicaciones en 3D o animadas, de forma muy entretenida»;
+  - «tómate el tiempo necesario».
+- **Personalidad por canal** (como si cada uno lo hiciera una persona distinta):
+  - Aviación: documental de nivel Netflix, súper interesante.
+  - CM: noticia impactante de lo que pasa.
+  - Explica: alegre y contento.
+  - Archivos: serio, sobre la Biblia.
+  - Stickman: divertido.
+  - HP: true crime serio y humano (lo infiere Operaciones de su ESTILO).
+- **Fotos reales del caso:** solo con licencia o de fuente oficial reutilizable (dominio público, CC, informes oficiales con su crédito, notas de prensa institucionales que lo permitan). Nada de fotos de agencia ni de televisión. Nunca caras de víctimas ni de investigados.
+- **Plazo:** la calidad manda. El que no supere la puerta B+ endurecida el 31/12 no sale el 01/01; sale cuando la supere.
