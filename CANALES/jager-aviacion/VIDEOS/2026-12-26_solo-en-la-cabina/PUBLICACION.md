@@ -8,9 +8,9 @@ Vídeo para programar: **v6s** (`solo_cabina_final_con_voz_v6s.mp4`, 13:49): la 
 
 **Miniaturas finales (Probar y comparar en YouTube Studio):**
 - **A · «NADIE ABRE»** (puerta, render de la puerta del vídeo): `ESTUDIO/MINIATURAS_PILOTOS/03_Aviacion_A_NADIE_ABRE.jpg`
-- **B · «SE DESMAYÓ»** (cabina): `ESTUDIO/MINIATURAS_PILOTOS/04_Aviacion_B_SE_DESMAYO.jpg`
+- **B · «¿Y EL COMANDANTE?»** (cabina, círculo amarillo en el asiento vacío; imagen generada con IA por Christian, ilustrativa): `ESTUDIO/MINIATURAS_PILOTOS/04_Aviacion_B_Y_EL_COMANDANTE.jpg` (sustituye a «SE DESMAYÓ», 28/12)
 
-Título y miniaturas reparten la promesa: el título dice cuánta gente y cuánto tiempo sin nadie a los mandos; la A, por qué no se podía entrar («NADIE ABRE»); la B, qué pasó dentro («SE DESMAYÓ»). «Se desmayó» es la forma coloquial de lo que dice el informe: pérdida de conocimiento por una incapacitación súbita.
+Título y miniaturas reparten la promesa: el título dice cuánta gente y cuánto tiempo sin nadie a los mandos; la A, por qué no se podía entrar («NADIE ABRE»); la B, el asiento vacío del comandante («¿Y EL COMANDANTE?»).
 
 **Descripción (copiar tal cual):**
 17 de febrero de 2024. Un Airbus A321 vuela de Fráncfort a Sevilla con 205 personas a bordo: 199 pasajeros y 6 tripulantes. El comandante sale de la cabina para ir al aseo y, 36 segundos después, el copiloto se desmaya en su asiento. Durante unos diez minutos no hay nadie consciente a los mandos: vuela el piloto automático. Y la puerta blindada, desde fuera, no se abre al momento.

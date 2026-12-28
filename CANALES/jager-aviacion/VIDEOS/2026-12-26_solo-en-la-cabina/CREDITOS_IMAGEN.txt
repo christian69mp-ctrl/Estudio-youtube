@@ -25,3 +25,7 @@ SONIDO
 - Efectos: banco propio ESTUDIO/SFX_BANCO (síntesis procedural propia, licencia propia), más foley propio sintetizado (teclado, timbre, logo).
 - Música: PROVISIONAL (síntesis propia) hasta que Christian decida la definitiva.
 - Sin audio real de la grabadora de cabina ni de LiveATC.
+
+MINIATURAS
+- Miniatura A («NADIE ABRE»): render propio de la puerta del vídeo (recreación por código, rotulada RECREACIÓN).
+- Miniatura B («¿Y EL COMANDANTE?»): imagen generada con IA, ilustrativa (Gemini, por Christian). No es una fotografía real del suceso.
