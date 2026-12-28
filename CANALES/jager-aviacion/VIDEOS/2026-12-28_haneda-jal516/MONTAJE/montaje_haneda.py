@@ -897,7 +897,7 @@ def g_plano(clave, txt, camara=True):
                 d.ellipse([fx - 18, fy - 18, fx + 18, fy + 18], fill=(255, 110, 30, 110))
         if clave in ('PL0', 'PL1') and txt in ('8 PUERTAS',):
             pass
-        etiqueta = {'PL0': '379 A BORDO', 'PL3': 'SALEN POR L1 Y R1', 'PL4': 'ATRÁS: ESPERAN', 'PL5': 'LA SOBRECARGO VA HACIA ATRÁS',
+        etiqueta = {'PL0': '379 A BORDO', 'PL3': 'SALEN POR L1 Y R1', 'PL4': 'ATRÁS: ESPERAN', 'PL5': 'SOBRECARGO JEFE: HACIA ATRÁS',
                     'PL6': 'L4 ABIERTA', 'PL7': 'NO QUEDA NADIE'}.get(clave)
         if etiqueta:
             fo = fuente(FB, 56); w = d.textlength(etiqueta, font=fo); d.text(((W - w) / 2, 955), etiqueta, font=fo, fill=(*AMB, 240))
@@ -1072,7 +1072,7 @@ def g_mapa(clave, txt):
             glow_texto(im, (W / 2, 820), '≈ 1.740 m HASTA LA HIERBA', 60, BL, blur=5)
         if clave == 'MAPA5':
             d.polygon([(1150, 505), (1190, 520), (1150, 535)], fill=(*AMB, 255))
-            glow_texto(im, (1170, 380), 'DASH 8 PARADO EN EL EJE', 60, AMB, blur=5)
+            glow_texto(im, (1170, 380), 'PARADO EN EL EJE · A 560 m DEL UMBRAL', 60, AMB, blur=5)
             d.ellipse([1490 - 12, 520 - 12, 1490 + 12, 520 + 12], outline=(*CY, 255), width=5)
             glow_texto(im, (1490, 600), 'TOMA DEL A350', 60, BL, blur=5)
         if clave == 'MAPA4':
@@ -1217,7 +1217,7 @@ def cuenta_atras(n, t):
              'A las cinco, cuarenta y seis y cuarenta y seis': 41, 'A las cinco, cuarenta y siete y doce': 15, 'El Dash 8 lleva cuarenta y un': 3}
         anc = sorted((f['t'], sv) for f in F_ for k_, sv in v.items() if f['voz'].startswith(k_))
         ini = [f for f in F_ if f['bloque'].startswith('CAPÍTULO 1')][0]['t']
-        fin = [f for f in F_ if f['voz'].startswith('A las cinco, cuarenta y siete y veintisiete')][0]['t']
+        fin = [f for f in F_ if f['voz'].startswith('El Airbus toca la pista')][0]['t']
         _CA = (ff, anc, ini, fin)
     ff, anc, ini, fin = _CA
     tv = ff[n]['t'] + t
@@ -1342,6 +1342,8 @@ def fuente_fila(f, tomas_previas, n_toma_ini, t_en_toma, dur_toma):
 
 
 INSERTOS = {}
+LUT_CANAL = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'aviacion_085.cube')   # luts.py --canal jager-aviacion --intensidad 0.85
+DIA_POR_NOCHE = {'PAX1', 'PAX2', 'PAX3', 'AIS', 'GAL'}      # cabina de día en el archivo → noche (Operaciones, 28/12)
 # stock que acompaña a frases sobre personas o el avión del suceso: rótulo discreto para que no parezca la tripulación
 # ni el JA13XJ reales (Operaciones, 28/12). Tokio, pista y fuego no lo llevan.
 ILUSTRATIVA = {'CKN', 'CK', 'CDP', 'CV', 'OVH', 'GAL', 'AIS', 'PAS', 'PAX1', 'PAX2', 'PAX3', 'VEN2', 'VENT'}
@@ -1436,8 +1438,24 @@ def render_plano(arg):
     # Decisión de Christian (28/12): sin subtítulos grabados en los largos; van en .srt aparte (SUBS=1 los vuelve a pintar)
     subs = E.subtitulos(f['voz'], f['clip'] if f.get('clip') else d) if os.environ.get('SUBS') == '1' else []
     nfr = int(round(d * FPS))
-    pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
-                           '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+    # etalonado (biblia, 28/12): LUT del canal solo en material real; «día por noche» en el archivo de cabina de día
+    tramos = [(0.0, min(t_sus, t_s3, d), f['img'])]
+    if f.get('img2'):
+        tramos.append((t_sus, min(t_s3, d), f['img2']))
+    if f.get('img3'):
+        tramos.append((t_s3, d, f['img3']))
+    vf = []
+    for a_, b_, k_ in tramos:
+        en = f"between(t,{a_:.3f},{b_ + 0.05:.3f})"
+        if k_ in DIA_POR_NOCHE:
+            vf += [f"eq=brightness=-0.10:contrast=1.08:saturation=0.55:gamma=0.80:enable='{en}'",
+                   f"colorbalance=rs=-0.06:gs=-0.02:bs=0.10:rm=-0.04:bm=0.06:rh=-0.03:bh=0.04:enable='{en}'",
+                   f"vignette=angle=0.55:enable='{en}'"]
+        if k_ in FOTOS or k_ in VIDEOS or k_ == 'PORT':
+            vf.append(f"lut3d=file={LUT_CANAL}:enable='{en}'")
+    filtro = ['-vf', ','.join(vf)] if vf else []
+    pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-'] + filtro +
+                          ['-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
     t_base = pl['t_en_toma']; dt = pl['dur_toma']
     for k in range(nfr):
         t = k / FPS

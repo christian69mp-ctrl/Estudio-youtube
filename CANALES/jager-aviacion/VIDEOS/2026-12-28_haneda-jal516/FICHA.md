@@ -33,3 +33,16 @@ Exactamente la de «Solo en la cabina»; no se cambia sin permiso de Christian.
   - Javi, 22 años, ve documentales de accidentes (Mentour, Mayday): conoce Haneda, pero «solo 3 puertas» y «10 minutos» son el dato que no le contaron → pulsa.
   - [HIPÓTESIS] Supera el 90 % entre quien ve la miniatura en el inicio o en sugeridos de aviación. No es una medición.
 - **Payoff (D-073):** el vídeo dura 12:12 y la mitad cae en el 6:06. El «cómo» se resuelve: L1/R1 a los 3:16 de evacuación (≈ 8:00 del vídeo), **L4 abierta por decisión propia ≈ 9:21 (77 %)** y el comandante, el último, **≈ 9:40 (79 %)**. El gancho solo promete «diez minutos después no quedaba nadie dentro».
+
+## Propuestas de título y miniatura de Operaciones (28/12, 20:21) · las decide Christian
+- **Descartado:** «379 personas en un avión en llamas. Y NADIE murió». Es falso: en el Dash 8 de Guardacostas murieron 5 de sus 6 tripulantes (HECHOS_JTSB.md). Operaciones también descarta cualquier título con «nadie murió».
+- **Alternativa propuesta:** «379 personas en un avión en llamas… Y SALIERON TODOS» [HIPÓTESIS de CTR, sin medir].
+- **Miniatura A:** foto real del avión calcinado de Commons («File:Japan Airlines 516 JA13XJ wreckage.jpg») con «10 MINUTOS». [PENDIENTE] Verificar la licencia mañana.
+- **Miniatura B:** el plano de las puertas sobre una foto real oscura, no como gráfico plano.
+- **Vídeo:** las 5 víctimas del Dash 8 aparecen en el gancho con el rótulo «EN EL OTRO AVIÓN MURIERON 5 PERSONAS» (v1.8) y en la voz a las 5:2x.
+
+## Pregunta para Christian (Operaciones): género en la voz grabada
+El borrador de la JTSB no dice el sexo de la controladora, de la sobrecargo jefe ni de la tripulante de L4, y no hay otra fuente. La voz ya grabada los dice en femenino.
+- Opciones: aceptarlo con una nota en la descripción, o regrabar en neutro.
+- Regrabar necesita su OK en persona (D-080).
+- Mientras tanto, los rótulos en pantalla ya van sin género («NADIE SE LO ORDENA», «SOBRECARGO JEFE: HACIA ATRÁS»).

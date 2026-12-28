@@ -573,5 +573,40 @@
   "bloque": "H05",
   "a0": 16.2,
   "a1": 19.46
+ },
+ "El Airbus toca la pista.": {
+  "bloque": "H03",
+  "a0": 3.7,
+  "a1": 5.74
+ },
+ "En la cabina del Airbus, los pilotos solo vieron aparecer de golpe, delante, un avión pequeño.": {
+  "bloque": "H03",
+  "a0": 11.4,
+  "a1": 16.84
+ },
+ "El Airbus sigue rodando, envuelto en llamas.": {
+  "bloque": "H03",
+  "a0": 26.22,
+  "a1": 29.77
+ },
+ "Se sale de la pista y se para en la hierba.": {
+  "bloque": "H03",
+  "a0": 31.8,
+  "a1": 34.52
+ },
+ "En la cabina de pilotos no hay luz.": {
+  "bloque": "H04a",
+  "a0": 2.9,
+  "a1": 4.9
+ },
+ "Intenta apagar los dos motores.": {
+  "bloque": "H04a",
+  "a0": 11.64,
+  "a1": 13.65
+ },
+ "El derecho, no: sigue en marcha, soltando chispas.": {
+  "bloque": "H04a",
+  "a0": 15.1,
+  "a1": 18.88
  }
 }
