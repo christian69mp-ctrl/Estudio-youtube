@@ -4,9 +4,9 @@ Estado: **aprobado por Christian (D-ESTUDIO-065, 28/12/2026)**. Sale el **vierne
 
 - **Título definitivo:** Un asteroide va a caer en España. Tienes 20 horas (49 caracteres)
 - **Miniatura A:** «¿DÓNDE CAE?», el globo con la franja roja sobre la península: `ESTUDIO/MINIATURAS_PILOTOS/01_Explica_A_DONDE_CAE.jpg`
-- **Miniatura B:** «PASÓ EN 2008», la bola de fuego sobre Madrid al atardecer: `ESTUDIO/MINIATURAS_PILOTOS/02_Explica_B_PASO_EN_2008.jpg`
+- **Miniatura B:** «¿QUÉ HARÍAS?», la bola de fuego sobre Madrid al atardecer: `ESTUDIO/MINIATURAS_PILOTOS/02_Explica_B_QUE_HARIAS.jpg`. El 28/12/2026 sustituye a «PASÓ EN 2008», que con esa imagen se podía leer como un hecho ocurrido en Madrid.
 - Las dos van en «Probar y comparar» de YouTube Studio.
-- **Observaciones de Explica sobre las miniaturas** (avisadas a Operaciones; la decisión no es de este chat):
+- **Observaciones de Explica sobre las miniaturas** (avisadas a Operaciones el 28/12/2026; **resueltas**: la A ya va sin el contador y la B pasa a «¿QUÉ HARÍAS?»):
   - La A es un fotograma del vídeo y conserva el contador «H−15:00» arriba a la izquierda. Es pequeño, pero se puede recortar.
   - La B junta «PASÓ EN 2008» con una bola de fuego sobre Madrid, cuando lo de 2008 (2008 TC3) cayó en Sudán. Puede leerse como «pasó en Madrid en 2008». Además, la imagen es sintética (D-ESTUDIO §6: no se presenta como foto real del suceso). Propuesta: «YA PASÓ» o «PASÓ EN SUDÁN», o una escena del desierto.
 
