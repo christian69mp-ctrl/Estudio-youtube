@@ -1,17 +1,17 @@
-# PUBLICACIÓN · Lo llamaron FALSO en 1883… ¿y si era auténtico?
+# PUBLICACIÓN · El pergamino de MOISÉS que nadie creyó (y ha desaparecido)
 
-Estado: **v1 lista para revisión de Operaciones** · salida: viernes 01/01/2027 a las 19:00 (Europe/Madrid), D-ESTUDIO-069. La subida y la programación las hace **Christian**; desde aquí no se publica ni se programa nada.
+Estado: **v2 (tipo película) en revisión de Operaciones; v3 pendiente de 3 frases de voz** · salida: viernes 01/01/2027 a las 19:00 (Europe/Madrid), D-ESTUDIO-069. La subida y la programación las hace **Christian**; desde aquí no se publica ni se programa nada.
 
 ## Archivo
 - Vídeo v1: 11:49 · 1920×1080, 30 fps · −14,1 LUFS · pico real −0,8 dBTP · **sin subtítulos grabados** ni marca de agua (la marca la pone Christian en Studio).
-- vidIQ, uploadId de la v1: `0278d5da-adf5-4e1c-9e54-6276b399c31e` (enlace firmado enviado a Operaciones el 28/12).
+- vidIQ, uploadId de la **v2** (28/12, 11:29, −14,1 LUFS, pico −1,0 dBTP): `8d675d11-30bd-460d-843d-cd32f4b05454`. La v1, sustituida, es `0278d5da-adf5-4e1c-9e54-6276b399c31e` (enlace firmado enviado a Operaciones el 28/12).
 - Voz: Rodrigo (ElevenLabs, `v2UIb6nJm38uahTHNpTv`, eleven_v4, una toma por capítulo), la del piloto de Jaemuaset (D-ESTUDIO-071; ver la duda abierta en 02_FICHA.md).
 - Subtítulos: `SUBTITULOS_es.srt` (castellano; 2 líneas como máximo, 42 caracteres por línea como máximo, tiempos de la locución). En Studio: «Subtítulos > Subir archivo > Con tiempos».
 - Puertas: SFX (`AUDITORIA_SFX.md`): CUMPLE · repetición (`MOTOR2/shapira/chk_rep.py`, ningún recurso más de 2 veces en 2 min): CUMPLE · −14 LUFS: CUMPLE.
 - Imágenes de Commons: [PENDIENTE] si llegan antes del 30/12 a las 20:00 (sobre todo el facsímil de 1883), se sustituyen y se saca una v2. Mientras, cada una usa su sustituto propio.
 
 ## Título
-**Lo llamaron FALSO en 1883… ¿y si era auténtico?** (47 caracteres; aprobado por Operaciones).
+**El pergamino de MOISÉS que nadie creyó (y ha desaparecido)** (55 caracteres; Operaciones, D-075). Candidatos B y C en 02_FICHA.md.
 
 ## Miniaturas
 - **A:** «¿FALSO?» con sello rojo sobre la tira (facsímil de 1883, dominio público) y «1883».

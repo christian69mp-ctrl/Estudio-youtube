@@ -114,7 +114,15 @@ def fuente(nombre):
     if im is None:
         print('FALTA', nombre, flush=True); _CACHE[nombre] = (fondo_oscuro().resize((int(W * 1.3), int(H * 1.3))), None); return _CACHE[nombre]
     BW, BH = int(W * 1.3), int(H * 1.3)
-    if nombre != 'EXP_SILUETA':   # formato expediente: toda foto real va como foto del expediente   # fotos de archivo de poca resolución: foto del expediente, con marco, sobre papel
+    if os.path.basename(nombre).startswith('foto_tira'):   # la tira real, como en la miniatura A: de cerca, a pantalla completa, luz ámbar rasante
+        g = ImageEnhance.Contrast(im.convert('L')).enhance(1.35); c = ImageOps.colorize(g, (18, 9, 3), (220, 172, 112))
+        fondo_m = im.convert('L').point(lambda v: 255 if v < 185 else 0).filter(ImageFilter.MedianFilter(9)).filter(ImageFilter.GaussianBlur(2))
+        c = Image.composite(c, Image.new('RGB', c.size, (14, 9, 5)), fondo_m)
+        c = ImageOps.fit(c, (BW, BH), Image.LANCZOS, centering=(0.5, 0.5))
+        luz = Image.new('L', (BW, BH), 0); ImageDraw.Draw(luz).ellipse((-BW * 0.2, -BH * 0.3, BW * 0.85, BH * 1.2), fill=255)
+        c = Image.composite(c, ImageEnhance.Brightness(c).enhance(0.35), luz.filter(ImageFilter.GaussianBlur(300)))
+        _CACHE[nombre] = (c, None); return _CACHE[nombre]
+    if nombre != 'EXP_SILUETA' and not (im.width >= 1900 and im.height >= 1000):   # foto de archivo pequeña: foto del expediente con marco; las de alta resolución, a pantalla completa (variedad, aspecto de cine)   # fotos de archivo de poca resolución: foto del expediente, con marco, sobre papel
         fondo = EX.papel_grande().resize((BW, BH)); ph = im.convert('RGB'); k = min(1150 / ph.height, 1560 / ph.width); ph = ph.resize((int(ph.width * k), int(ph.height * k)), Image.LANCZOS)
         mar = Image.new('RGB', (ph.width + 36, ph.height + 36), (236, 226, 204)); mar.paste(ph, (18, 18))
         capa = mar.convert('RGBA').rotate(((sum(map(ord, nombre)) % 7) - 3) * 0.8, expand=True, resample=Image.BICUBIC)
@@ -356,9 +364,10 @@ def logo_frame(t, dur, final=False):
 def creditos_frame(t, dur):
     """rótulo final de créditos de imagen (4,5 s): autores y licencias agrupados; el detalle completo va en la descripción"""
     im = Image.new('RGB', (W, H), NEG); d = ImageDraw.Draw(im, 'RGBA'); a = min(1, t / 0.4) * min(1, (dur - t) / 0.4)
-    lineas = ['IMÁGENES', 'Library of Congress: colección Matson, fotocromos Photoglob y Bonfils (sin restricciones conocidas)',
-              'Cleveland Museum of Art (Open Access, CC0) · Wikimedia Commons (autores y licencias en la descripción)',
-              'Voz sintética (ElevenLabs)', 'Mapas, fichas, esquemas y música: Archivos Sagrados', '',
+    lineas = ['IMÁGENES', 'Wikimedia Commons: The Athenaeum, The Graphic y Revue bleue (1883), Punch (cabecera), Lidzbarski (1898)',
+              'Reproducciones de I. Dershowitz (CC BY 4.0) · Mbzt, Abzeronow, Fallaner, YousefTOmar (CC BY / CC BY-SA)',
+              'Library of Congress (Matson, Photoglob, Bonfils) · Cleveland Museum of Art (CC0) · Relieve: Terrain Tiles (SRTM)',
+              'Voz sintética (ElevenLabs) · Mapas, fichas, reconstrucciones y música: Archivos Sagrados', '',
               'Lista completa de autores y licencias en la descripción']
     y = 300
     for i, l in enumerate(lineas):

@@ -123,7 +123,7 @@ def hoja(txt, t, dur, sem=0):
     if txt.startswith('SELLO:'): return sello(im, txt[6:], t)
     a = eout(t / 0.35); d = ImageDraw.Draw(im, 'RGBA')
     peq = txt[0].islower()
-    f = F(FS, 96) if peq else F(FT, 150 if len(txt) < 12 else (118 if len(txt) < 20 else 92))
+    f = F(FS, 104) if peq else F(FT, 200 if len(txt) < 12 else (128 if len(txt) < 20 else 96))
     y = H / 2 - 30 + (1 - a) * 14
     d.text((W / 2, y), txt, font=f, fill=(TINTA if not peq else (96, 44, 22)) + (int(255 * a),), anchor='mm')
     if not peq:
