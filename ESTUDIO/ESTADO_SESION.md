@@ -809,3 +809,5 @@ Reparto asignado:
 - 28/12 · D-ESTUDIO-064: fuera los subtítulos grabados de los largos (.srt aparte). Pedidas las versiones finales sin subtítulos más el .srt a los 6 chats. Entregué a Christian el definitivo 1/5 (Explica v10, con subtítulos), que queda sustituido por la versión sin subtítulos.
 
 - 28/12 12:50 · DEFINITIVOS SIN SUBTÍTULOS enviados a Christian: HP v8, CM v15 y Archivos v4.2, cada uno con su .srt. Faltan Explica, Aviación (v6s) y Stickman.
+
+- 28/12 13:10 · LOS 6 DEFINITIVOS SIN SUBTÍTULOS, ENVIADOS a Christian con su .srt (tabla en CONTROL_SUBIDAS). Pendiente: el OK y la fecha de Christian (propuesta: viernes 01/01 a las 19:00), y que él haga las miniaturas.
