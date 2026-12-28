@@ -113,3 +113,192 @@ Complementa `00_PATRONES.md` (miniatura y título) y aplica D-ESTUDIO-078 («reg
 - Capítulos y descripciones: https://youtu.be/xYnWbNf6s0A (WSJ) · https://youtu.be/78dGZ_b0GF8 (The Wild Project) · https://youtu.be/TPnu9dh4nos (Black Mango) · https://youtu.be/WcWbUIQMxXE (Bright Side) · https://youtu.be/CchAKj5_K7Q (UOL).
 - Fragmentos de la búsqueda de YouTube: https://youtu.be/00AT5h_sOQM · https://youtu.be/r7VwuN3Xl1E · https://youtu.be/Gx6pAA7ZpTg · https://youtu.be/aw9InWb59YE · https://youtu.be/P403yZhAvsU · https://youtu.be/8Yc-40xHXPg · https://youtu.be/f1HD3YoRWZQ.
 - Vistas y duraciones: los tableros de esta carpeta (`<tema>.md`).
+
+
+## Anexo · Transcripciones con Gemini (gemini-3.5-flash-lite, vídeo por URL) · 28/12/2026 ~21:40
+> Salida de modelo: puede tener errores de transcripción (nombres propios). [HECHO] solo lo que coincida con otra fuente; el resto, [INTERPRETACIÓN].
+
+**Conclusiones operativas:**
+- Bayer «Farmacia del Diablo» (3,25 M): gancho de contraste lento (farmacia segura → «esa confianza es una ilusión»), una foto de archivo cada ~17 s y sin texto en pantalla. Su fuerza es el contraste emocional, no el ritmo. Nuestro Stickman ya es más rápido.
+- Wyngx Haneda (1,7 M): abre con vídeo real de la evacuación (nosotros no podemos usarlo) y dice en el segundo 0 la muerte de las 5 personas del avión de Guardacostas. Después usa recreaciones de simulador de vuelo con rótulos en pantalla (AIRBUS A350, DEPARTURE 4:27 PM, CLEAR WEATHER): es una técnica gratuita y equivalente a nuestro 3D.
+- Latina Noticias (684 K): vídeo de CCTV del asalto y el apodo «Pablo Escobar de Goiás» al 0:42. Confirma que el apodo es el reclamo.
+- The Wild Project (Jubany): podcast con Carles Porta, que abre con una escena concreta (2/12/2001, el cuerpo en el patio de luces) en el 0:27, y con la foto de Helena. Nosotros no usamos su cara (norma del estudio).
+
+```
+######## 78dGZ_b0GF8
+Aquí tienes la información solicitada correspondiente al fragmento del vídeo de 00:00 a 01:00:
+
+**1) Transcripción literal de la narración con marcas de tiempo**
+
+*   [00:04] uno que es bastante estelar a nivel de impacto que ha tenido en la gente es el de Elena Jubany.
+*   [00:09] Sí, muy fuerte.
+*   [00:11] Muy fuerte.
+*   [00:12] Mucha gente ha hablado de él y es un caso pues lo mismo que decíamos antes, ¿no? Nos acerca y que tiene muchas aristas y muchas cositas que comentar. Yo te dejo a ti que que que expliques, ¿no? pues este caso.
+*   [00:27] Bueno, esta historia empieza creo que era el dos, creo que era el dos, tres, no, o el cuatro, no me acuerdo exactamente del día, 2 de diciembre de 2001, un vecino de un bloque de cuatro pisos sale por la ventana y ve el cuerpo de una chica desnuda muerta en el patio de luces.
+*   [00:49] Hostia, ¿qué ha pasado aquí? Llama a la policía, llega a la policía, miran y ven que esa chica desnuda tiene unas quemaduras en la zona de los pechos y en la zona de la pelvis que parece equipararse a donde llevaba la ropa interior, es decir, le han quemado la ropa interior.
+*   [01:06] Puede parecer que se ha suicidado porque van arriba a la terraza y encuentran la ropa de la chica, lo encuentran allí.
+*   [01:14] En ese primer momento la policía ya empieza a darse cuenta de que hay ahí cosas que no cuadran.
+*   [01:19] La primera cosa que no cuadra es que si se hubiese suicidado, se hubiese empujado y hubiese saltado, en cambio se cae a plomo y con cayéndose arrastra todas las agujas de tender ropa que había en los diferentes pisos.
+*   [01:34] Incluso parte de su ropa queda en un segundo piso.
+
+---
+
+**2) Lista de los planos visuales con su segundo**
+
+*   **00:00 - 00:03:** Logotipo animado del podcast "The Wild Project Quality Podcast" con efectos de fuego.
+*   **00:04 - 00:09:** Plano medio del presentador (Jordi Wild) hablando a cámara, con los tercios inferiores mostrando su nombre y redes sociales.
+*   **00:10 - 00:26:** Plano medio de Jordi Wild gesticulando mientras habla.
+*   **00:27 - 00:41:** Plano medio de su invitado (Carles Porta) hablando, con los tercios inferiores mostrando su nombre y redes sociales.
+*   **00:42 - 00:59:** Fotografía en blanco y negro de Helena Jubany sobre fondo de cortina roja, con una ventana pequeña en la esquina inferior derecha que muestra a los dos ponentes en el estudio.
+*   **01:00 - 01:34:** Plano medio de Carles Porta gesticulando y explicando el caso.
+*   **01:34 - 01:39:** Plano medio de Carles Porta continuando su relato.
+
+---
+
+**3) Técnica de gancho utilizada**
+En estos primeros 60 segundos se utiliza una combinación de **promesa** y **dato sorprendente/misterioso**. El presentador anticipa que van a tratar un caso "bastante estelar" y con un gran impacto (Elena Jubany), mientras que el invitado introduce inmediatamente un inicio intrigante y desconcertante (un vecino que descubre un cuerpo con quemaduras inusuales y detalles que no cuadran con un suicidio), generando curiosidad en el espectador para seguir viendo el resto de la historia.
+
+---
+
+**4) Texto que aparece en pantalla**
+*   "THE WILD PROJECT QUALITY PODCAST" (en el logotipo animado inicial).
+*   JORDI WILD / @JORDIWILD (en el tercio inferior del presentador).
+*   CARLES PORTA / @CARLES_PORTA (en el tercio inferior del invitado).
+*   "#THEWILDPROJECT" (en la esquina superior derecha durante la aparición de la fotografía).
+######## r7VwuN3Xl1E
+Aquí tienes la información solicitada de los primeros 60 segundos del vídeo:
+
+### 1. Transcripción literal de la narración
+
+* **00:00 - 00:17**: Si caminas por cualquier farmacia moderna, en cualquier ciudad del mundo, desde Nueva York hasta Buenos Aires, te encontrarás rodeado de una sensación de seguridad estéril. Luz blanca, estanterías ordenadas, aire acondicionado. Es un templo de la salud.
+* **00:17 - 00:35**: Y en el centro de ese templo, casi siempre, verás un logotipo que conoces desde que eras un niño. Un círculo simple, una cruz formada por cinco letras repetidas horizontal y verticalmente: B A I E R.
+* **00:35 - 00:54**: Para la mayoría de nosotros, ese logotipo es sinónimo de alivio. Es la aspirina que tomaste cuando tenías fiebre, es el jarabe que te dio tu madre, es la ciencia alemana, precisa, confiable, dedicada, como dice su famoso eslogan: «A una vida mejor».
+* **00:54 - 01:12**: Nos han enseñado a confiar en esa cruz verde o azul, nos han condicionado para creer que lo que hay dentro de esas cajas ha sido diseñado exclusivamente para nuestro bienestar. Pero esa confianza es una ilusión.
+* **01:12 - 01:30**: Una fachada de marketing construida cuidadosamente durante ciento sesenta años para ocultar una realidad mucho más oscura. Porque si pudieras raspar la pintura blanca de ese logotipo, si pudieras mirar a través del microscopio de la historia, no verías moléculas de curación.
+* **01:30 - 01:49**: Verías sangre. Verías la adicción masiva de millones de niños, verías experimentos con seres humanos y verías el nacimiento de la sustancia más destructiva que jamás haya azotado a la humanidad.
+
+---
+
+### 2. Lista de planos visuales con su segundo
+
+* **00:00**: Fotografía antigua en blanco y negro de una gran fábrica industrial con vías de tren en primer plano.
+* **00:17**: Imagen estática en blanco y negro de un coche antiguo con carteles publicitarios de aspirina Bayer.
+* **00:36**: Fotografía a color de un edificio industrial moderno de ladrillo rojo con el logotipo de Bayer y una vía elevada de tren.
+* **00:54**: Fotografía en blanco y negro de trabajadores en el interior de una fábrica farmacéutica antigua con calderos y vapor.
+* **01:12**: Imagen panorámica en blanco y negro de una gran planta industrial con múltiples chimeneas y tuberías.
+* **01:30**: Fotografía en blanco y negro de un laboratorio farmacéutico antiguo con hombres con traje y estantes llenos de frascos.
+
+---
+
+### 3. Técnica de gancho utilizada
+
+El vídeo utiliza una **pregunta abierta combinada con una promesa y un contraste emocional**: comienza describiendo la imagen familiar y segura de una farmacia moderna y el logotipo de Bayer para luego romper esa ilusión afirmando que se trata de "una fachada de marketing" que oculta "una realidad mucho más oscura", generando curiosidad inmediata en el espectador sobre qué secretos esconde la empresa.
+
+---
+
+### 4. Texto que aparece en pantalla
+
+Durante los primeros 60 segundos **no aparece ningún texto escrito** superpuesto en pantalla (excepto los logotipos y rótulos propios de las imágenes de archivo mostradas, como "Cadillac Motor Car Company" en la primera imagen y "Aspirin" en los vehículos y carteles).
+######## tZMBLy7g0ik
+Aquí tienes el análisis solicitado de los primeros 60 segundos del vídeo:
+
+### 1) Transcripción literal con marcas de tiempo (en su idioma original)
+*   **00:00:** Japan Airlines Flight 516 was a short-hop domestic flight that ended in a dramatic rescue and the unfortunate death of five people who were on a mission to deliver aid after the horrific earthquake in Japan on New Year's Day, 2024.
+*   **00:16:** This is an evolving story and the details will change as we know more.
+*   **00:20:** The Japan Airlines flight was an Airbus A350, a wide-bodied twin-engine airplane.
+*   **00:26:** The plane was a regularly scheduled flight from Sapporo's New Chitose Airport to Tokyo's Haneda Airport.
+*   **00:34:** It departed Sapporo Airport at 4:27 PM local time.
+*   **00:38:** The flight between the two cities is 1 hour and 25 minutes long.
+*   **00:42:** The reported weather at Tokyo was unremarkable at the time of the accident, with over 10 kilometers of visibility reported and with a cloud ceiling of 9,000 feet.
+*   **00:53:** At Haneda Airport, a Japan Coast Guard's Bombardier Dash-8 was preparing to take off for Niigata to assist with the ongoing rescue efforts after the Japanese earthquake a day earlier.
+*   **01:05:** The Bombardier had a crew of six on board. Unfortunately, only the pilot will survive.
+
+---
+
+### 2) Lista de planos visuales (con segundo de aparición)
+*   **00:00:** Plano general nocturno de la pista de un aeropuerto con aviones aparcados y destellos de luz al fondo.
+*   **00:05:** Primer plano de un avión de JAL accidentado mientras pasajeros descienden por la rampa de evacuación.
+*   **00:09:** Plano medio de pasajeros alejándose del avión envuelto en humo.
+*   **00:12:** Vista cenital de una zona urbana devastada por un terremoto con un río y edificios dañados.
+*   **00:13:** Vista cenital más cercana de edificios derruidos.
+*   **00:16:** Vista cenital de un edificio inclinado bloqueando una calle con una ambulancia y coches de policía.
+*   **00:20:** Recreación en simulación de vuelo de un Airbus A350 en pista al atardecer.
+*   **00:24:** Recreación en simulación de vuelo del avión volando sobre las nubes.
+*   **00:26:** Vista aérea nocturna simulada del aeropuerto de New Chitose.
+*   **00:31:** Vista aérea nocturna simulada del aeropuerto de Tokio Haneda.
+*   **00:34:** Recreación en simulación del avión despegando de pista.
+*   **00:38:** Recreación del avión volando sobre bosques al atardecer.
+*   **00:42:** Vista panorámica nocturna simulada de la ciudad y la bahía de Tokio.
+*   **00:53:** Vista exterior simulada del Bombardier Dash-8 en tierra con iluminación nocturna.
+*   **01:00:** Primer plano simulado de la cabina de pilotos del Bombardier.
+*   **01:03:** Repetición de la vista cenital del edificio derrumbado por el terremoto.
+*   **01:06:** Vista desde la cabina simulada del Bombardier en pista.
+
+---
+
+### 3) Técnica de gancho utilizada
+Utiliza una **escena *in media res*** combinada con un **dato sorprendente y dramático** (la catástrofe aérea del vuelo 516 y la trágica pérdida de vidas en medio de las labores de ayuda humanitaria tras el terremoto) para captar inmediatamente la atención del espectador en los primeros segundos.
+
+---
+
+### 4) Texto que aparece en pantalla (en los primeros 60 segundos)
+*   **00:00 - 00:05:** `TOKYO` (con subtítulos superpuestos de fecha `JAN 2, 2024`).
+*   **00:21 - 00:24:** `AIRBUS A350`.
+*   **00:24 - 00:26:** `AIRBUS A350` (en otra variante gráfica).
+*   **00:27 - 00:31:** `NEW CHITOSE AIRPORT`.
+*   **00:32 - 00:34:** `TOKYO HANEDA`.
+*   **00:35 - 00:38:** `DEPARTURE 4:27 PM`.
+*   **00:44 - 00:52:** `CLEAR WEATHER`, `10 KM VISIBILITY`.
+*   **00:55 - 00:59:** `BOMBARDIER DASH-8`.
+######## Gx6pAA7ZpTg
+¡Hola! Aquí tienes la información solicitada, correspondiente a los primeros 60 segundos del vídeo:
+
+### 1) Transcripción literal con marcas de tiempo (00:00 - 01:00)
+
+* **[00:00]** Es el momento en el que un grupo de sicarios irrumpe en la clínica Las Américas, en Bolivia.
+* **[00:08]** Totalmente armados y encapuchados, los hombres tomaron a tres de los trabajadores que estaban en el lugar y los golpearon para obligarlos a ceder a sus órdenes.
+* **[00:19]** Justo cuando se disponían a subirse, se desata una balacera con la policía.
+* **[00:30]** Un intercambio que llegó hasta la calle, despertando aterrados a los vecinos y dejando a tres uniformados heridos.
+* **[00:42]** Según dieron a conocer las autoridades bolivianas, unos 30 sicarios llegaron al lugar para intentar liberar a Enry Junior de Almeida Maya, conocido como el "Pablo Escobar de Goyas", un narcotraficante brasileño que se recupera en el centro de salud tras recibir un disparo en la cabeza hace casi dos meses durante un enfrentamiento con la policía.
+* **[00:105]** El ministro del Interior, Marco Antonio Oviedo, afirmó que este hecho fue ejecutado por un comando narcoterrorista, demostrando que la lucha contra el narcotráfico ha ingresado a otro nivel.
+
+---
+
+### 2) Lista de planos visuales y su segundo de aparición
+
+* **[00:00]** Plano general (cámara de seguridad) del interior del vestíbulo de la clínica con sicarios armados ingresando.
+* **[00:08]** Plano medio (cámara de seguridad) de las escaleras de la clínica donde los hombres armados someten a varios trabajadores.
+* **[00:26]** Plano picado nocturno (vídeo de aficionado desde un edificio) que muestra un intercambio de disparos en la calle exterior.
+* **[00:47]** Primer plano y plano medio (fotografías policiales) de Enry Junior de Almeida Maya.
+* **[00:53]** Plano detalle y plano medio (exteriores) de un vehículo policial o particular con impactos de bala en el parabrisas y ventanillas.
+* **[01:05]** Plano general (repetición de cámara de seguridad) del vestíbulo de la clínica con sicarios moviéndose.
+
+---
+
+### 3) Técnica de gancho empleada
+
+El vídeo utiliza una **escena *in media res*** (inicio en el centro de la acción) combinada con una **promesa de revelación rápida**, mostrando directamente imágenes violentas de seguridad (sicarios irrumpiendo armados) sin introducción previa, lo que capta instantáneamente la atención del espectador.
+
+---
+
+### 4) Texto que aparece en pantalla
+
+* **Logos y gráficos institucionales:**
+  * Indicador de emisión en directo ("Noticias VIVO").
+  * Código QR permanente ("LN_Central").
+  * Redes sociales y número de contacto de la cadena de noticias.
+* **Tira inferior (cintillo informativo):**
+  * `21:17` / `21:18` / `21:19` (hora mostrada en el graf principal).
+  * `MÁS DE 30 SICARIOS DESATARON BALACERA EN CLÍNICA`
+  * `BOLIVIA`
+######## ZJ1odbHDWPU
+ERROR 403: {
+  "error": {
+    "code": 403,
+    "message": "The caller does not have permission",
+    "status": "PERMISSION_DENIED"
+  }
+}
+
+
+```
