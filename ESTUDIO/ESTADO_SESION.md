@@ -910,3 +910,5 @@ Reparto asignado:
   3. Imágenes de miniatura con Gemini en su cuenta: Haneda A (A350 en llamas) y HP A/B (jersey).
 - Archivos v2 revisada: material mucho mejor, pero no pasa (negro en el gancho 0:27-0:30, planos de 4-5 s, imágenes pequeñas, tarjetas con letra pequeña). Pedida v3.
 - Explica: animática v3 aprobada; espera la voz.
+  4. [Si tras Commons sigue en 2/5] Aviación Haneda: el B+ frente a WSJ da 2/5 (falta imagen del suceso real, que no podemos usar). Opciones: (a) retrasar y hacer más 3D, (b) ajustar el criterio B+ cuando la competencia tenga imágenes del suceso que no podemos usar, (c) publicar con su OK explícito.
+- Aviación v1.5: gancho y legibilidad aprobados; v1.6 en render.
