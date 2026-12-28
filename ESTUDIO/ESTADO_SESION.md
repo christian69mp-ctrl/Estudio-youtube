@@ -862,3 +862,4 @@ Reparto asignado:
   - Archivos (2dead27): Shapira (recomendado), Códice de Alepo y osario de Santiago.
   - HP (c64b35e): Jubany (recomendado), Almonte y crimen del rol. Competencia medida por Operaciones con la API de YouTube: Jubany muy cubierto (The Wild Project 3,63 M, Black Mango 1,2 M), solo válido con el ángulo del juicio de 2027; Almonte cubierto (Black Mango 1,47 M); rol poco cubierto (181 K).
   - Pendientes: CM, Aviación, Explica y Stickman.
+- **28/12 · D-067:** Christian retira Alcasec 2 del 01/01. Salen 5 (Explica, Aviación, HP, Archivos y Stickman). CM avisado.

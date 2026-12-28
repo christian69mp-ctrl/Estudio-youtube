@@ -7,7 +7,7 @@ Aprobado por Christian el 28/12/2026 («Si con estrategia»). Christian sube y p
 | Jager Explica | 1_Jager_Explica_Asteroide_20h.mp4 | 1_…srt | Un asteroide va a caer en España. Tienes 20 horas | 01_Explica_A_DONDE_CAE | 02_Explica_B_QUE_HARIAS |
 | Jager Stickman | 2_Jager_Stickman_Tratamientos_Asquerosos.mp4 | 2_…srt | 10 tratamientos médicos REALES que te darán asco | 13_Stickman_C_WASHINGTON | 11_Stickman_A_TE_LO_COMERIAS |
 | Jager Aviación | 3_Jager_Aviacion_Solo_en_la_cabina.mp4 (v6s) | SUBTITULOS_v6.es.srt | 205 personas y NADIE a los mandos durante 10 minutos | 03_Aviacion_A_NADIE_ABRE | 04_Aviacion_B_Y_EL_COMANDANTE |
-| Código Mafia | 4_Codigo_Mafia_Alcasec_Puerto.mp4 (v15) | SUBTITULOS_v15.srt | ALCASEC, acusado de hackear un puerto DESDE PRISIÓN | 05_CM_A_ALCASEC | 06_CM_B_PARA_QUIEN |
+| ~~Código Mafia~~ | ~~4_Codigo_Mafia_Alcasec_Puerto.mp4 (v15)~~ | — | **RETIRADO 28/12 por Christian (D-ESTUDIO-067): NO se sube.** Repite la Operación Wayra del vídeo del 06/12 | — | — |
 | Archivos Sagrados | 5_Archivos_Sagrados_Jaemuaset.mp4 (v4.2) | SUBTITULOS_es.srt | Buscaban al hijo de Ramsés II… y encontraron un TORO | 14_Archivos_C_MARIETTE | 10_Archivos_B_174_ANOS |
 | Historias Prohibidas | 6_Historias_Prohibidas_Murio_por_defender.mp4 (v8) | murio_por_defender_PILOTO_v8.srt | Se metió a defender a una desconocida… y no volvió | 07_HP_A_TE_HABRIAS_METIDO | 08_HP_B_NO_ES_EL_PRIMERO |
 

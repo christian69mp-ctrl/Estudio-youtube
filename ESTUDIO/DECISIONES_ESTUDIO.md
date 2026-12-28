@@ -541,3 +541,8 @@
   - Alcasec 2: queda en ALTO a la espera de Christian, porque de 0:30 a 6:20 repite la Operación Wayra del vídeo del 06/12.
   - Tsunami (Explica) y Farmacia (Stickman): en pausa sin coste hasta que Christian decida, porque repiten la fórmula del piloto de su canal.
 - **Sustituye a:** la propuesta de temas de CM del 28/12.
+
+## D-ESTUDIO-067 · 28/12/2026 · Alcasec 2 retirado del 01/01
+- **Qué:** Christian: «Quita Alcasec, salen solo los otros 5». El 01/01/2027 a las 19:00 salen Explica, Aviación, HP, Archivos y Stickman. Alcasec 2 (v15) y la versión WAYRA de 3:21 (carpeta 17) **no se suben**.
+- **Por qué:** de 0:30 a 6:20 repite la Operación Wayra del vídeo publicado el 06/12, y la miniatura casi copia la de aquel.
+- **Sustituye a:** la parte de CM de D-ESTUDIO-065. Código Mafia propone 3 temas nuevos (D-066).

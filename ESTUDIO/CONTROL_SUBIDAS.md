@@ -11,7 +11,7 @@
 | Explica | 1_Jager_Explica_Asteroide_20h.mp4 | SALIDA/PILOTO_ASTEROIDE.srt | Tienes 20 HORAS: un asteroide cae en España | A «PASÓ EN 2008» / B «ALÉJATE» | ✔ OK de Christian (28/12) · programar el VIERNES 01/01 a las 19:00 ☐ |
 | Stickman | 2_Jager_Stickman_Tratamientos_Asquerosos.mp4 | VIDEOS/PILOTO_M/SUBTITULOS_es.srt | Los tratamientos médicos más ASQUEROSOS | A «TE LO COMÍAS» / B «1924» | ✔ OK 28/12 · 01/01 a las 19:00 ☐ |
 | Aviación | 3_Jager_Aviacion_Solo_en_la_cabina.mp4 (v6s) | SUBTITULOS_v6.es.srt | 10 MINUTOS sin piloto despierto rumbo a Sevilla | A «NO ABRE» / B «SOLO» | ✔ OK 28/12 · 01/01 a las 19:00 ☐ |
-| CM | 4_Codigo_Mafia_Alcasec_Puerto.mp4 (v15) | SUBTITULOS_v15.srt | Acusan a ALCASEC de entrar en un puerto desde prisión | A «DESDE LA CELDA» / B «PARA EL NARCO» | ✔ OK 28/12 · 01/01 a las 19:00 ☐ |
+| CM | 4_Codigo_Mafia_Alcasec_Puerto.mp4 (v15) | SUBTITULOS_v15.srt | Acusan a ALCASEC de entrar en un puerto desde prisión | A «DESDE LA CELDA» / B «PARA EL NARCO» | ✖ RETIRADO 28/12 (D-ESTUDIO-067): NO se sube |
 | Archivos | 5_Archivos_Sagrados_Jaemuaset.mp4 (v4.2) | SUBTITULOS_es.srt | Creyeron encontrar al hijo de RAMSÉS II… y era un toro | A «¿ESTA VEZ SÍ?» / B «174 AÑOS» | ✔ OK 28/12 · 01/01 a las 19:00 ☐ |
 | HP | 6_Historias_Prohibidas_Murio_por_defender.mp4 (v8) | murio_por_defender_PILOTO_v8.srt | Murió por defender a una desconocida en Valencia | A «SE QUEDÓ» / B «NO ES EL PRIMERO» | ✔ OK 28/12 · 01/01 a las 19:00 ☐ (confirmar el autor del memorial de Southwark) |
 
@@ -90,7 +90,7 @@
 | 13:00 | Oficina | C5 (A/B) | — | ☐ |
 | 19:00 | Aviación | EREBUS PELÍCULA («PARA_CHRISTIAN_SUBIR · PELÍCULA · USAR ESTE», 15SB2UZ9psviZVL9RB6jU6GzDyW3hIIWq) | [hoja] | ☐ |
 | 19:30 | Aviación | Short V07 (_v3) | [hoja] | ☐ |
-| 19:00 | CM | WAYRA v5 PELÍCULA (carpeta 17) | «Acusan a ALCASEC de entrar en un puerto desde prisión» · A «UN SOLO MÓVIL» / B «¿PARA EL NARCO?» | ☐ |
+| ~~19:00~~ ✖ RETIRADO 28/12 | CM | WAYRA v5 PELÍCULA (carpeta 17) | «Acusan a ALCASEC de entrar en un puerto desde prisión» · A «UN SOLO MÓVIL» / B «¿PARA EL NARCO?» | ☐ |
 | 19:30 | CM | Short A «wayra móvil» v5 (B y C v4, según la hoja) | [hoja] | ☐ |
 | 19:00 | Archivos | JUDAS v3b FINAL (carpeta 7, PARA_CHRISTIAN_SUBIR_judas_v3b_FINAL.txt); si llega antes del 28/12 a las 19:00, la v3c (solo con el logo) | [hoja] · M1 «UNA PALABRA» / M2 «¿NO TRAICIONÓ?» (_copto) | ☐ |
 | 19:15 | Archivos | Short Judas 01 3D (carpeta 9, FICHA_v4_3D) | [ficha] | ☐ |
