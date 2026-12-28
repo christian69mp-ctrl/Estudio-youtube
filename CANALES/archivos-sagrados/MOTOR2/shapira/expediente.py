@@ -305,11 +305,11 @@ def _textura_real():
     return _C['tex']
 
 
-def esq_tiras15(t, dur, sem=0):
+def esq_tiras15(t, dur, sem=0, desaparecer=False):
     """RECONSTRUCCIÓN de las 15 tiras: piezas de 9 × 18 cm con la textura de la foto real, luz rasante y cámara que se inclina"""
     tex = _textura_real(); BW, BH = int(W * 1.25), int(H * 1.25)
     key = ('t15', sem)
-    if key not in _C:
+    if desaparecer or key not in _C:
         base = papel_grande().resize((BW, BH)).convert('RGBA'); r = random.Random(sem + 9)
         for i in range(15):
             c, f = i % 8, i // 8; x = 400 + c * 205 + (100 if f else 0) + r.randint(-10, 10); y = 250 + f * 470 + r.randint(-14, 14)
@@ -318,12 +318,18 @@ def esq_tiras15(t, dur, sem=0):
             dd.polygon([(r.randint(0, 8), r.randint(0, 10)), (165 - r.randint(0, 8), r.randint(0, 10)), (165 - r.randint(0, 6), 330 - r.randint(0, 10)), (r.randint(0, 6), 330 - r.randint(0, 10))], fill=255)
             pz.putalpha(mk.filter(ImageFilter.GaussianBlur(1.2))); pz = pz.rotate(r.uniform(-5, 5), expand=True, resample=Image.BICUBIC)
             sh = Image.new('RGBA', pz.size, (25, 14, 6, 0)); sh.putalpha(pz.getchannel('A').point(lambda v: int(v * 0.55)).filter(ImageFilter.GaussianBlur(10)))
+            if desaparecer:   # las tiras se desvanecen una a una
+                al = 1 - ease((t - 0.4 - i * (max(0.5, dur - 1.2) / 15)) / 0.5)
+                if al <= 0: continue
+                pz.putalpha(pz.getchannel('A').point(lambda v, al=al: int(v * al))); sh.putalpha(sh.getchannel('A').point(lambda v, al=al: int(v * al)))
             base.alpha_composite(sh, (x + 12, y + 16)); base.alpha_composite(pz, (x, y))
             ImageDraw.Draw(base).text((x + pz.width / 2, y + pz.height + 30), str(i + 1), font=F(FG, 44), fill=TINTA + (255,), anchor='mm')
         luz = Image.new('L', (BW, BH), 0); ImageDraw.Draw(luz).ellipse((-BW * 0.3, -BH * 0.5, BW * 0.9, BH * 0.9), fill=255)
         base = Image.composite(base, Image.blend(base, Image.new('RGBA', (BW, BH), (20, 12, 6, 255)), 0.55), luz.filter(ImageFilter.GaussianBlur(260)))
-        _C[key] = base.convert('RGB')
-    im = _C[key]; u = ease(t / max(0.5, dur))
+        if desaparecer: im = base.convert('RGB')
+        else: _C[key] = base.convert('RGB')
+    if not desaparecer: im = _C[key]
+    u = ease(t / max(0.5, dur))
     # cámara: inclinación en perspectiva que se endereza + acercamiento lento
     k = 0.05 * (1 - u); z = 1.0 + 0.08 * u; cw, ch = BW / 1.25 / z, BH / 1.25 / z; x0 = (BW - cw) / 2 + 40 * (1 - u); y0 = (BH - ch) / 2
     src = (x0 + cw * k, y0, x0, y0 + ch, x0 + cw, y0 + ch, x0 + cw * (1 - k), y0)

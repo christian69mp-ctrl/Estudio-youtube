@@ -152,7 +152,7 @@ MOV = {   # (z0, z1, (cx0, cy0), (cx1, cy1))
     'kb_in': (1.0, 1.12, (0.5, 0.5), (0.5, 0.47)), 'kb_out': (1.14, 1.0, (0.5, 0.48), (0.5, 0.5)),
     'pan_r': (1.12, 1.14, (0.38, 0.5), (0.62, 0.5)), 'pan_l': (1.12, 1.14, (0.62, 0.5), (0.38, 0.5)),
     'tilt_d': (1.14, 1.16, (0.5, 0.36), (0.5, 0.62)), 'plx': (1.04, 1.1, (0.48, 0.5), (0.52, 0.5)),
-    'punch': (1.0, 1.0, (0.5, 0.5), (0.5, 0.5)), 'flash': (1.1, 1.14, (0.5, 0.5), (0.5, 0.5)), 'freeze': (1.0, 1.06, (0.5, 0.5), (0.5, 0.5)), 'shake': (1.08, 1.12, (0.5, 0.5), (0.5, 0.5)),
+    'punch': (1.0, 1.0, (0.5, 0.5), (0.5, 0.5)), 'fundido': (1.0, 1.08, (0.5, 0.5), (0.5, 0.5)), 'flash': (1.1, 1.14, (0.5, 0.5), (0.5, 0.5)), 'freeze': (1.0, 1.06, (0.5, 0.5), (0.5, 0.5)), 'shake': (1.08, 1.12, (0.5, 0.5), (0.5, 0.5)),
 }
 ALTERNA = {'kb_in': 'pan_r', 'kb_out': 'pan_l', 'pan_r': 'kb_in', 'pan_l': 'kb_out', 'tilt_d': 'kb_in', 'plx': 'kb_out', 'punch': 'kb_in',
            'freeze': 'kb_out', 'shake': 'kb_in', 'map': 'map', 'doc': 'doc', 'none': 'none', 'card': 'card'}
@@ -182,6 +182,8 @@ def plano_imagen(nombre, mov, u, t, dur):
         if k2 > 0: fr = Image.blend(fr, Image.new('RGB', fr.size, (255, 236, 200)), 0.85 * k2)
         polvo = min(1.0, max(0.0, (t - 0.4) / 1.2)) * 0.35
         if polvo > 0: fr = Image.blend(fr, fr.filter(ImageFilter.GaussianBlur(6)), polvo)
+    if mov == 'fundido':
+        fr = ImageEnhance.Brightness(fr).enhance(max(0.0, 1 - ease(u * 1.15)))
     if mov == 'freeze' and t > 0.25:
         fr = ImageEnhance.Color(fr).enhance(0.35)
     return fr
@@ -591,7 +593,7 @@ def expandir(cap):
     for idx, e in enumerate(P2.PLAN2[cap]):
         if not P2.activa(e): continue
         sub, sfx, planos = e['sub'], e['sfx'], e['planos']
-        if e.get('voz', '').startswith('NUEVA') and not os.path.exists(f"{P2.VOZ_DIR}/{e['voz']}.wav"): planos = [('EXP_PAPEL', 'none', 'FRASE NUEVA PENDIENTE|' + e['voz'].replace('NUEVA_', 'frase ').lower() + ' · se graba con el OK de Christian')]; sfx = 'none'
+        pend = e['voz'][-1].lower() if (e.get('voz', '').startswith('NUEVA') and not os.path.exists(f"{P2.VOZ_DIR}/{e['voz']}.wav")) else ''
         if cap != 'PROLOGO' and 'whoosh' in sfx:
             nw += 1
             if nw % 2 == 0: sfx = sfx.replace('whoosh', 'none')
@@ -607,12 +609,12 @@ def expandir(cap):
         if cap == 'PROLOGO' and not img0.startswith(('EXP', 'LOGO', 'LINEA', 'NEGRO', 'DOC', 'MAPA', 'RELIEVE')):   # D-078: de 0 a 30 s, un cambio cada 3 s como mucho
             nuevos = []
             for img, mov, txt in planos:
-                if d / len(planos) > 3.0 and not img.startswith(('EXP', 'NEGRO', 'LINEA', 'DOC')): nuevos += [(img, mov, txt), (img, ALTERNA.get(mov, 'kb_in'), '')]
+                if d / len(planos) > 3.0 and mov != 'fundido' and not img.startswith(('EXP', 'NEGRO', 'LINEA', 'DOC', 'ESQ')): nuevos += [(img, mov, txt), (img, ALTERNA.get(mov, 'kb_in'), '')]
                 else: nuevos.append((img, mov, txt))
             planos = nuevos
         k = len(planos)
         for i, (img, mov, txt) in enumerate(planos):
-            out.append(dict(sub=sub, img=img, mov=mov, txt=txt, sfx=sfx if i == 0 else 'none', d=d / k, parte=(i, k), intencion=e.get('intencion', ''), idx=idx))
+            out.append(dict(sub=sub, img=img, mov=mov, txt=txt, sfx=sfx if i == 0 else 'none', d=d / k, parte=(i, k), intencion=e.get('intencion', ''), idx=idx, pend=pend))
     return out
 
 
@@ -642,7 +644,7 @@ def render_cap(cap):
             elif img == 'NEGRO_SUAVE': fr = EX.negro_suave(p['txt'], t, p['d']); sin_texto = True
             elif img == 'ESQ_TIRA': fr = EX.esq_tira(t, p['d'])
             elif img == 'ESQ_MARGEN': fr = EX.esq_margen(t, p['d'], modo=2 if p['txt'] == '2022' else 1)
-            elif img == 'ESQ_TIRAS15': fr = EX.esq_tiras15(t, p['d'], sem=p['idx'] + len(cap))
+            elif img == 'ESQ_TIRAS15': fr = EX.esq_tiras15(t, p['d'], sem=p['idx'] + len(cap), desaparecer=(p['mov'] == 'desaparecen'))
             elif img == 'ESQ_ESTELA': fr = EX.esq_estela(t, p['d'], 'calco')
             elif img == 'ESQ_ESTELA_ROTA': fr = EX.esq_estela(t, p['d'], 'rota')
             elif img == 'ESQ_ESTELA_REC': fr = EX.esq_estela(t, p['d'], 'rec')
@@ -667,6 +669,8 @@ def render_cap(cap):
                 fr = fr.resize((W, H), Image.BICUBIC, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
             if img.startswith(('3D:',)): fr = rotulo_recreacion(fr)
             if p['parte'][0] == 0 and not sin_texto and (not img.startswith(('DOC:', 'ESQ:4')) or p['txt'].startswith('SELLO:')): fr = texto_pantalla(fr, p['txt'], t, p['d'])   # el documento y el esquema final ya llevan su título
+            if p.get('pend'):   # copia de revisión: marca de la frase pendiente de grabar
+                dd = ImageDraw.Draw(fr, 'RGBA'); dd.rounded_rectangle((30, 30, 760, 100), 12, fill=(150, 28, 20, 230)); dd.text((52, 65), f"FRASE NUEVA ({p['pend']}) PENDIENTE DE GRABAR", font=F(FB, 46), fill=(255, 245, 230, 255), anchor='lm')
             if not os.environ.get('SIN_SUBS'): fr = subtitulo(fr, p['sub'], tsub, dsub)   # 28/12: los subtítulos van en .srt
             ff.stdin.write(np.asarray(fr).tobytes())
         t_abs += n / FPS

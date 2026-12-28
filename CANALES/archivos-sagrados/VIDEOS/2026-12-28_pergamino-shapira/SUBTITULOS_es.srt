@@ -1,823 +1,716 @@
 1
-00:00:00,060 --> 00:00:01,657
-Londres, verano de 1883.
+00:00:00,060 --> 00:00:01,877
+Estas tiras de cuero podrían
+ser las últimas palabras
 
 2
-00:00:02,060 --> 00:00:07,067
-Hay cola en el Museo Británico.
+00:00:01,917 --> 00:00:03,173
+de Moisés. Y en 1883, nadie lo creyó.
 
 3
-00:00:07,460 --> 00:00:11,047
+00:00:03,727 --> 00:00:05,324
+Londres, verano de 1883.
+
+4
+00:00:05,727 --> 00:00:10,734
+Hay cola en el Museo Británico.
+
+5
+00:00:11,127 --> 00:00:14,713
 La gente viene a ver dos
 tiras de cuero oscuras,
 
-4
-00:00:11,087 --> 00:00:13,465
+6
+00:00:14,753 --> 00:00:17,131
 arrugadas, que huelen a asfalto.
 
-5
-00:00:14,193 --> 00:00:15,269
+7
+00:00:17,827 --> 00:00:18,902
 Su dueño dice que son el
 libro del Deuteronomio…
 
-6
-00:00:15,309 --> 00:00:16,454
+8
+00:00:18,942 --> 00:00:20,087
 escrito siglos antes que
 cualquier Biblia conocida.
 
-7
-00:00:17,260 --> 00:00:20,485
+9
+00:00:20,893 --> 00:00:24,118
 Y pide por ellas un millón de libras.
 
-8
-00:00:20,893 --> 00:00:22,749
+10
+00:00:24,527 --> 00:00:26,383
 Seis semanas después, los
 expertos dicen que son falsas.
 
-9
-00:00:23,627 --> 00:00:30,838
+11
+00:00:27,260 --> 00:00:34,471
 Y las tiras… desaparecen.
 
-10
-00:00:31,360 --> 00:00:34,007
+12
+00:00:34,960 --> 00:00:37,607
 Ciento treinta y ocho años más
 tarde, en 2021, un profesor de
 
-11
-00:00:34,047 --> 00:00:36,473
+13
+00:00:37,647 --> 00:00:40,073
 la Universidad de Potsdam
 dice que quizá se equivocaron.
 
-12
-00:00:37,027 --> 00:00:38,180
-Hoy hay expertos que dicen
-que podrían ser auténticas.
-
-13
-00:00:38,220 --> 00:00:39,020
-Y otros, que son una falsificación.
-
 14
-00:00:47,260 --> 00:00:49,564
+00:00:50,660 --> 00:00:52,964
 Se llama Moses Wilhelm Shapira.
 
 15
-00:00:49,993 --> 00:00:54,226
-Nace en 1830, en el Imperio
-ruso, en una familia judía.
-
-16
-00:00:54,627 --> 00:00:58,577
-En 1856 viaja a Tierra Santa.
-Por el camino se convierte
-
-17
-00:00:58,617 --> 00:01:02,139
-al cristianismo y añade a
-su nombre el de Wilhelm.
-
-18
-00:01:02,593 --> 00:01:05,616
+00:00:53,393 --> 00:00:56,416
 En Jerusalén abre una
 tienda de antigüedades.
 
-19
-00:01:05,656 --> 00:01:08,814
+16
+00:00:56,456 --> 00:00:59,614
 Vende a viajeros,
 a coleccionistas… y a museos.
 
-20
-00:01:09,260 --> 00:01:14,863
-Agosto de 1868. En Dibón, al este del
-mar Muerto, un misionero anglicano,
-
-21
-00:01:14,903 --> 00:01:19,114
-Frederick Klein, ve una gran
-piedra cubierta de letras.
-
-22
-00:01:19,493 --> 00:01:23,449
+17
+00:01:00,060 --> 00:01:04,016
 Es la estela de Mesha: un rey de
 Moab cuenta sus guerras contra
 
-23
-00:01:23,489 --> 00:01:26,875
+18
+00:01:04,056 --> 00:01:07,441
 Israel. Tiene unos dos mil
 ochocientos cincuenta años.
 
-24
-00:01:27,293 --> 00:01:31,549
+19
+00:01:07,860 --> 00:01:12,115
 Un arqueólogo del consulado francés en
 Jerusalén, Charles Clermont-Ganneau,
 
-25
-00:01:31,589 --> 00:01:35,901
+20
+00:01:12,155 --> 00:01:16,468
 consigue que le saquen un calco: un
 papel húmedo apretado contra las letras.
 
-26
-00:01:36,893 --> 00:01:40,647
+21
+00:01:17,460 --> 00:01:21,214
 Al año siguiente, los beduinos
 de la zona calientan la piedra
 
-27
-00:01:40,687 --> 00:01:43,944
+22
+00:01:21,254 --> 00:01:24,510
 al fuego, le echan agua fría…
 y la rompen en pedazos.
 
-28
-00:01:44,427 --> 00:01:47,848
-Clermont-Ganneau recupera
-los trozos. Y con su calco,
-
-29
-00:01:47,888 --> 00:01:50,722
-reconstruye el texto.
-Hoy está en el Louvre.
-
-30
-00:01:51,160 --> 00:01:55,231
+23
+00:01:24,993 --> 00:01:29,064
 Desde entonces, en Jerusalén,
 todo lo que parece moabita vale oro.
 
-31
-00:01:55,893 --> 00:01:58,525
+24
+00:01:29,727 --> 00:01:32,358
 Y aquí aparece el primer
 problema del expediente.
 
-32
-00:01:58,993 --> 00:02:03,744
+25
+00:01:32,827 --> 00:01:37,578
 En 1873, el museo de Berlín le
 compra mil setecientas piezas
 
-33
-00:02:03,784 --> 00:02:08,136
+26
+00:01:37,618 --> 00:01:41,969
 de cerámica «moabita»: figuras,
 vasijas, inscripciones.
 
-34
-00:02:08,527 --> 00:02:12,265
+27
+00:01:42,360 --> 00:01:46,098
 Paga por ellas veintidós
 mil táleros. Una fortuna.
 
-35
-00:02:12,727 --> 00:02:16,244
+28
+00:01:46,560 --> 00:01:50,077
 Y el mismo Clermont-Ganneau, el del
 calco de la estela, las examina.
 
-36
-00:02:17,060 --> 00:02:18,927
+29
+00:01:50,893 --> 00:01:52,760
 Y publica que son falsas. Todas.
 
-37
-00:02:19,427 --> 00:02:23,586
+30
+00:01:53,260 --> 00:01:57,419
 Señala a un artesano de
 Jerusalén, Salim al-Kari.
 
-38
-00:02:24,060 --> 00:02:26,294
+31
+00:01:57,893 --> 00:02:00,128
 Shapira dice que él también fue engañado.
 
-39
-00:02:26,727 --> 00:02:29,478
+32
+00:02:00,560 --> 00:02:03,312
 Pero desde ese día,
 su nombre queda marcado.
 
-40
-00:02:33,793 --> 00:02:37,339
+33
+00:02:07,627 --> 00:02:11,172
 Diez años después, Shapira
 vuelve con algo mucho más grande.
 
-41
-00:02:37,827 --> 00:02:42,574
+34
+00:02:11,660 --> 00:02:16,407
 Quince tiras de cuero, plegadas,
 cubiertas de una capa negra y pegajosa.
 
-42
-00:02:42,960 --> 00:02:45,743
+35
+00:02:16,793 --> 00:02:19,577
 Cada una mide unos nueve
 centímetros por dieciocho.
 
-43
-00:02:46,160 --> 00:02:49,085
+36
+00:02:19,993 --> 00:02:22,918
 Huelen a asfalto, o a
 especias de embalsamar.
 
-44
-00:02:49,125 --> 00:02:51,721
+37
+00:02:22,958 --> 00:02:25,554
 Y al limpiarlas sueltan una ceniza gris.
 
-45
-00:02:52,227 --> 00:02:55,979
+38
+00:02:26,060 --> 00:02:29,813
 Su historia: unos beduinos las
 encontraron en una cueva junto al
 
-46
-00:02:56,019 --> 00:02:59,653
+39
+00:02:29,853 --> 00:02:33,487
 Wadi Mujib, el río Arnón de la
 Biblia, al este del mar Muerto.
 
-47
-00:03:00,160 --> 00:03:01,654
+40
+00:02:33,993 --> 00:02:35,488
 El problema es cuándo.
 
-48
-00:03:02,127 --> 00:03:06,333
+41
+00:02:35,960 --> 00:02:40,166
 A un profesor alemán le escribe
 que fue en julio de 1878.
 
-49
-00:03:06,727 --> 00:03:11,523
+42
+00:02:40,560 --> 00:02:45,357
 A la sociedad británica de exploración
 de Palestina le dice que el hallazgo
 
-50
-00:03:11,563 --> 00:03:15,586
+43
+00:02:45,397 --> 00:02:49,419
 fue hacia 1865… y que él compró
 las tiras en el setenta y ocho.
 
-51
-00:03:16,027 --> 00:03:18,231
+44
+00:02:49,860 --> 00:02:52,064
 A otro le habla de una
 momia junto al rollo.
 
-52
-00:03:18,693 --> 00:03:20,914
+45
+00:02:52,527 --> 00:02:54,747
 Versiones distintas según
 a quién se lo cuente.
 
-53
-00:03:21,927 --> 00:03:24,413
+46
+00:02:55,760 --> 00:02:58,246
 Sello del expediente: sin resolver.
 
-54
-00:03:28,727 --> 00:03:29,945
+47
+00:03:02,560 --> 00:03:03,778
 ¿Y qué dicen las tiras?
 
-55
-00:03:30,460 --> 00:03:35,045
+48
+00:03:04,293 --> 00:03:08,879
 Primero, situémonos: el Deuteronomio
 es el quinto libro de la Biblia,
 
-56
-00:03:35,085 --> 00:03:40,341
+49
+00:03:08,919 --> 00:03:14,174
 el último de la Torá. En él, Moisés,
 antes de morir, repite la ley a su pueblo.
 
-57
-00:03:40,793 --> 00:03:44,086
+50
+00:03:14,627 --> 00:03:17,919
 Están escritas en hebreo antiguo,
 con unas letras parecidas
 
-58
-00:03:44,126 --> 00:03:47,080
+51
+00:03:17,959 --> 00:03:20,913
 a las de la estela de Mesha:
 la piedra del principio.
 
-59
-00:03:47,593 --> 00:03:51,456
+52
+00:03:21,427 --> 00:03:25,289
 Pero hay un detalle extraño:
 en 1997, el epigrafista
 
-60
-00:03:51,496 --> 00:03:55,734
+53
+00:03:25,329 --> 00:03:29,567
 francés André Lemaire señaló
 que esas letras no coinciden
 
-61
-00:03:55,774 --> 00:03:58,961
+54
+00:03:29,607 --> 00:03:32,795
 exactamente con ninguna
 escritura conocida.
 
-62
-00:03:59,427 --> 00:04:02,111
+55
+00:03:33,260 --> 00:03:35,945
 Es un Deuteronomio… pero distinto.
 
-63
-00:04:02,627 --> 00:04:04,409
+56
+00:03:36,460 --> 00:03:38,242
 Moisés habla en primera persona.
 
-64
-00:04:04,760 --> 00:04:06,992
+57
+00:03:38,593 --> 00:03:40,825
 No hay leyes, salvo los Diez Mandamientos.
 
-65
-00:04:08,027 --> 00:04:11,077
+58
+00:03:41,860 --> 00:03:44,910
 Y aparece un mandamiento que
 no está en ninguna Biblia:
 
-66
-00:04:11,893 --> 00:04:16,446
+59
+00:03:45,727 --> 00:03:50,279
 «No odiarás a tu hermano en tu
 corazón: yo soy Dios, tu Dios».
 
-67
-00:04:17,227 --> 00:04:20,330
-Para un creyente, es un texto
-sagrado con una frase de más.
-
-68
-00:04:20,727 --> 00:04:23,453
+60
+00:03:51,060 --> 00:03:53,786
 Para un historiador,
 es una pregunta enorme:
 
-69
-00:04:23,493 --> 00:04:25,967
+61
+00:03:53,826 --> 00:03:56,301
 ¿existió una versión anterior del libro?
 
-70
-00:04:26,527 --> 00:04:30,983
+62
+00:03:56,860 --> 00:04:01,317
 O, para un falsificador… la forma
 perfecta de llamar la atención.
 
-71
-00:04:35,293 --> 00:04:36,657
+63
+00:04:05,627 --> 00:04:06,990
 Primero lo intenta en Berlín.
 
-72
-00:04:37,127 --> 00:04:41,161
+64
+00:04:07,460 --> 00:04:11,494
 El diez de julio de 1883,
 un comité de expertos examina
 
-73
-00:04:41,201 --> 00:04:44,050
+65
+00:04:11,534 --> 00:04:14,383
 las tiras durante unos noventa minutos.
 
-74
-00:04:44,793 --> 00:04:47,018
+66
+00:04:15,127 --> 00:04:17,351
 Veredicto unánime: falsas.
 
-75
-00:04:47,527 --> 00:04:51,394
+67
+00:04:17,860 --> 00:04:21,727
 Shapira se va a Londres. Allí,
 el Museo Británico expone
 
-76
-00:04:51,434 --> 00:04:54,464
+68
+00:04:21,767 --> 00:04:24,797
 dos de las quince tiras…
 y llegan las colas.
 
-77
-00:04:54,860 --> 00:04:58,976
+69
+00:04:25,193 --> 00:04:29,310
 El museo encarga el examen a un
 especialista, Christian David Ginsburg.
 
-78
-00:04:59,427 --> 00:05:03,116
+70
+00:04:29,760 --> 00:04:33,450
 Y entonces llega a Londres un
 viejo conocido: Clermont-Ganneau.
 
-79
-00:05:03,660 --> 00:05:06,853
+71
+00:04:33,993 --> 00:04:37,187
 Ve las dos tiras expuestas
 el dieciocho de agosto.
 
-80
-00:05:06,893 --> 00:05:09,246
+72
+00:04:37,227 --> 00:04:39,579
 Tres días después las declara falsas.
 
-81
-00:05:09,660 --> 00:05:12,807
+73
+00:04:39,993 --> 00:04:43,140
 Su teoría: el cuero se cortó
 de los márgenes de rollos de
 
-82
-00:05:12,847 --> 00:05:15,770
+74
+00:04:43,180 --> 00:04:46,104
 la Torá que el propio Shapira
 había vendido al museo.
 
-83
-00:05:16,260 --> 00:05:20,817
+75
+00:04:46,593 --> 00:04:51,151
 El veintisiete de agosto, Ginsburg llega
 a la misma conclusión: falsificación.
 
-84
-00:05:21,327 --> 00:05:24,166
+76
+00:04:51,660 --> 00:04:54,499
 Antes de dar su veredicto,
 Ginsburg copia y publica
 
-85
-00:05:24,206 --> 00:05:26,932
+77
+00:04:54,539 --> 00:04:57,265
 el texto de las tiras,
 con dibujos de las letras.
 
-86
-00:05:27,393 --> 00:05:30,943
+78
+00:04:57,727 --> 00:05:01,277
 Guarda ese detalle: dentro de un
 rato será lo único que nos quede.
 
-87
-00:05:31,493 --> 00:05:34,824
+79
+00:05:01,827 --> 00:05:05,158
 Un dato importante para el
 expediente: la teoría de los
 
-88
-00:05:34,864 --> 00:05:38,563
+80
+00:05:05,198 --> 00:05:08,896
 márgenes no se comprobó hasta
 2022… y los márgenes resultaron
 
-89
-00:05:38,603 --> 00:05:41,444
+81
+00:05:08,936 --> 00:05:11,777
 demasiado cortos para
 sacar de ellos las tiras.
 
-90
-00:05:41,793 --> 00:05:44,756
+82
+00:05:12,127 --> 00:05:15,089
 Pero en 1883, nadie lo midió.
 
-91
-00:05:45,427 --> 00:05:48,316
+83
+00:05:15,760 --> 00:05:18,649
 Sello del expediente: a favor de falso.
 
-92
-00:05:52,627 --> 00:05:54,372
+84
+00:05:29,293 --> 00:05:31,039
 La prensa se lanza sobre él.
 
-93
-00:05:54,760 --> 00:05:57,274
+85
+00:05:31,427 --> 00:05:33,940
 Una revista satírica, Punch, lo dibuja con
 
-94
-00:05:57,314 --> 00:05:59,767
+86
+00:05:33,980 --> 00:05:36,433
 los estereotipos antisemitas de la época.
 
-95
-00:06:00,260 --> 00:06:03,568
+87
+00:05:36,927 --> 00:05:40,235
 Shapira deja Londres.
 Deja también las tiras.
 
-96
-00:06:05,060 --> 00:06:09,114
+88
+00:05:41,727 --> 00:05:45,780
 El nueve de marzo de 1884
 muere en un hotel de Rotterdam.
 
-97
-00:06:09,154 --> 00:06:12,130
+89
+00:05:45,820 --> 00:05:48,797
 Las fuentes lo describen como un suicidio.
 
-98
-00:06:12,693 --> 00:06:15,487
+90
+00:05:49,360 --> 00:05:52,154
 Lo entierran en la zona de pobres
 de un cementerio de la ciudad.
 
-99
-00:06:16,093 --> 00:06:19,462
+91
+00:05:52,760 --> 00:05:56,129
 Su mujer y sus dos hijas quedan
 en Jerusalén. Una de ellas
 
-100
-00:06:19,502 --> 00:06:22,400
+92
+00:05:56,169 --> 00:05:59,067
 firmará años después sus
 libros como Myriam Harry.
 
-101
-00:06:22,893 --> 00:06:28,006
+93
+00:05:59,560 --> 00:06:04,672
 Y las tiras… se subastan en
 1885 por unas diez libras.
 
-102
-00:06:29,560 --> 00:06:31,956
+94
+00:06:06,227 --> 00:06:08,622
 Del millón… a diez libras.
 
-103
-00:06:36,260 --> 00:06:41,783
+95
+00:06:12,927 --> 00:06:18,450
 Y aquí el caso parecía cerrado.
 Hasta que, sesenta y tres años después…
 
-104
-00:06:42,160 --> 00:06:44,018
+96
+00:06:18,827 --> 00:06:20,684
 1947.
 
-105
-00:06:44,460 --> 00:06:47,748
+97
+00:06:21,127 --> 00:06:24,414
 Junto al mar Muerto, unos
 beduinos entran en una cueva…
 
-106
-00:06:47,788 --> 00:06:50,954
+98
+00:06:24,454 --> 00:06:27,621
 y encuentran rollos antiguos
 con textos de la Biblia.
 
-107
-00:06:51,393 --> 00:06:55,909
+99
+00:06:28,060 --> 00:06:32,575
 Son los manuscritos de Qumrán: el mayor
 hallazgo bíblico del siglo veinte.
 
-108
-00:06:56,360 --> 00:06:59,368
-Entre ellos hay unos
-doscientos textos de la Biblia.
-
-109
-00:06:59,760 --> 00:07:04,344
+100
+00:06:33,027 --> 00:06:37,611
 Y uno de los libros más copiados es,
 precisamente, el Deuteronomio:
 
-110
-00:07:04,384 --> 00:07:07,794
+101
+00:06:37,651 --> 00:06:41,061
 treinta y tres copias.
 Solo los Salmos tienen más.
 
-111
-00:07:08,227 --> 00:07:11,381
+102
+00:06:41,493 --> 00:06:44,648
 Copias del Deuteronomio,
 en cuero, guardadas durante
 
-112
-00:07:11,421 --> 00:07:13,655
+103
+00:06:44,688 --> 00:06:46,921
 siglos en cuevas junto al mar Muerto.
 
-113
-00:07:14,093 --> 00:07:18,804
+104
+00:06:47,360 --> 00:06:52,071
 Cuevas, beduinos, el desierto
 junto al mar Muerto, cuero antiguo…
 
-114
-00:07:19,227 --> 00:07:23,093
+105
+00:06:52,493 --> 00:06:56,360
 Es exactamente la historia que
 nadie quiso creer a Shapira.
 
-115
-00:07:24,227 --> 00:07:27,868
+106
+00:06:57,493 --> 00:07:01,135
 De pronto, la pregunta vuelve:
 ¿y si sí era posible?
 
-116
-00:07:28,427 --> 00:07:32,470
-En los años cincuenta, el profesor
-Menahem Mansoor pide reabrir el caso.
-
-117
-00:07:32,927 --> 00:07:36,424
+107
+00:07:01,693 --> 00:07:05,191
 En 1965, John Allegro,
 uno de los investigadores de
 
-118
-00:07:36,464 --> 00:07:39,753
+108
+00:07:05,231 --> 00:07:08,520
 los rollos de Qumrán,
 le dedica un libro entero.
 
-119
-00:07:40,127 --> 00:07:44,915
+109
+00:07:08,893 --> 00:07:13,682
 Y en 2017, el investigador Shlomo Guil
 publica un artículo con un título sin
 
-120
-00:07:44,955 --> 00:07:49,553
+110
+00:07:13,722 --> 00:07:18,319
 rodeos: «El rollo de Shapira fue un
 auténtico manuscrito del mar Muerto».
 
-121
-00:07:50,627 --> 00:07:54,088
+111
+00:07:19,393 --> 00:07:22,855
 Sello del expediente:
 a favor de auténtico.
 
-122
-00:07:54,128 --> 00:07:56,694
+112
+00:07:22,895 --> 00:07:25,461
 O, al menos, ya no es imposible.
 
-123
-00:08:00,993 --> 00:08:04,123
+113
+00:07:29,760 --> 00:07:32,890
 2021. Biblioteca Estatal de Berlín.
 
-124
-00:08:04,660 --> 00:08:08,127
+114
+00:07:33,427 --> 00:07:36,894
 Idan Dershowitz, profesor de
 Biblia hebrea en la Universidad
 
-125
-00:08:08,167 --> 00:08:11,576
+115
+00:07:36,934 --> 00:07:40,342
 de Potsdam, revisa un volumen
 olvidado: el inventario de la
 
-126
-00:08:11,616 --> 00:08:14,674
+116
+00:07:40,382 --> 00:07:43,440
 colección de manuscritos
 hebreos reunida por Shapira.
 
-127
-00:08:15,227 --> 00:08:18,841
+117
+00:07:43,993 --> 00:07:47,608
 Dentro aparecen tres páginas
 escritas por el propio Shapira.
 
-128
-00:08:19,260 --> 00:08:21,381
+118
+00:07:48,027 --> 00:07:50,147
 Es su primera transcripción de las tiras.
 
-129
-00:08:21,893 --> 00:08:23,937
+119
+00:07:50,660 --> 00:07:52,704
 Con tachones. Correcciones. Dudas.
 
-130
-00:08:24,260 --> 00:08:29,065
+120
+00:07:53,027 --> 00:07:57,832
 Shapira se equivoca leyendo
 el texto… y luego lo corrige.
 
-131
-00:08:29,660 --> 00:08:34,123
+121
+00:07:58,427 --> 00:08:02,889
 Para Dershowitz es una pista clave:
 un falsificador sabe lo que ha escrito.
 
-132
-00:08:34,593 --> 00:08:38,371
+122
+00:08:03,360 --> 00:08:07,138
 Este hombre parece estar intentando
 entender un texto que no es suyo.
 
-133
-00:08:38,827 --> 00:08:43,420
+123
+00:08:07,593 --> 00:08:12,187
 Y va más allá: según él, el texto tiene
 rasgos de una versión del Deuteronomio
 
-134
-00:08:43,460 --> 00:08:47,459
+124
+00:08:12,227 --> 00:08:16,226
 anterior a la Biblia, que nadie en
 el siglo diecinueve sabía imitar.
 
-135
-00:08:48,027 --> 00:08:50,505
+125
+00:08:16,793 --> 00:08:19,272
 Lo publica en una
 revista académica alemana
 
-136
-00:08:50,545 --> 00:08:52,849
+126
+00:08:19,312 --> 00:08:21,615
 y en un libro: «La despedida de Moisés».
 
-137
-00:08:53,893 --> 00:08:56,812
+127
+00:08:22,660 --> 00:08:25,579
 Sello del expediente:
 a favor de auténtico.
 
-138
-00:09:01,127 --> 00:09:03,074
+128
+00:08:29,893 --> 00:08:31,841
 Pero el expediente no se cierra ahí.
 
-139
-00:09:03,560 --> 00:09:07,923
+129
+00:08:32,327 --> 00:08:36,689
 Ese mismo año, dos especialistas,
 Ronald Hendel y Matthieu Richelle,
 
-140
-00:09:07,963 --> 00:09:12,778
+130
+00:08:36,729 --> 00:08:41,545
 publican la respuesta: «Las tiras de
 Shapira: el caso de la falsificación».
 
-141
-00:09:13,360 --> 00:09:16,529
-Según su artículo en la
-revista Biblical Archaeology
-
-142
-00:09:16,569 --> 00:09:18,566
-Review, estos son sus argumentos:
-
-143
-00:09:19,027 --> 00:09:21,669
-Las letras no tienen la
-forma ni la inclinación
-
-144
-00:09:21,709 --> 00:09:23,495
-que deberían tener en esa época.
-
-145
-00:09:23,960 --> 00:09:27,532
-Hay uniones entre letras…
-muy parecidas a las
-
-146
-00:09:27,572 --> 00:09:30,501
-de la cerámica moabita falsa de 1873.
-
-147
-00:09:30,893 --> 00:09:33,655
-Y hay errores de ortografía
-y de gramática que,
-
-148
-00:09:33,695 --> 00:09:36,635
-dicen, delatan la mano de
-un falsificador moderno.
-
-149
-00:09:37,093 --> 00:09:41,182
+131
+00:08:42,127 --> 00:08:46,215
 Otro epigrafista, Christopher Rollston,
 mantiene también que son falsas.
 
-150
-00:09:41,593 --> 00:09:46,643
-Y recuerdan algo que pesa: el vendedor
-ya había vendido falsificaciones antes.
-
-151
-00:09:47,793 --> 00:09:50,519
+132
+00:08:46,627 --> 00:08:49,353
 Sello del expediente: a favor de falso.
 
-152
-00:09:54,827 --> 00:09:57,601
+133
+00:08:53,660 --> 00:08:56,434
 Entonces… ¿por qué no lo
 comprobamos y ya está?
 
-153
-00:09:57,960 --> 00:09:59,395
+134
+00:08:56,793 --> 00:08:58,228
 Porque las tiras no están.
 
-154
-00:09:59,860 --> 00:10:04,499
+135
+00:08:58,693 --> 00:09:03,333
 En 1885 las compra un librero
 de Londres, Bernard Quaritch.
 
-155
-00:10:04,860 --> 00:10:08,604
+136
+00:09:03,693 --> 00:09:07,438
 En 1887 las anuncia
 por veinticinco libras.
 
-156
-00:10:08,893 --> 00:10:13,293
+137
+00:09:07,727 --> 00:09:12,127
 En 1889, un médico las muestra
 en una conferencia en Inglaterra.
 
-157
-00:10:13,960 --> 00:10:14,984
+138
+00:09:12,793 --> 00:09:13,817
 Y después… nada.
 
-158
-00:10:15,293 --> 00:10:18,668
+139
+00:09:14,127 --> 00:09:17,502
 Durante años se dijo que
 ardieron en un incendio.
 
-159
-00:10:18,708 --> 00:10:21,596
+140
+00:09:17,542 --> 00:09:20,429
 Hoy se sabe que esa historia no es cierta.
 
-160
-00:10:21,927 --> 00:10:25,095
+141
+00:09:20,760 --> 00:09:23,928
 Sin las tiras no hay carbono
 catorce. No hay análisis
 
-161
-00:10:25,135 --> 00:10:27,637
+142
+00:09:23,968 --> 00:09:26,471
 del cuero. No hay forma de cerrar el caso.
 
-162
-00:10:27,960 --> 00:10:33,198
+143
+00:09:26,793 --> 00:09:32,031
 Todo lo que tenemos son copias,
 dibujos y transcripciones de 1883.
 
-163
-00:10:34,227 --> 00:10:36,053
+144
+00:09:33,060 --> 00:09:34,886
 Así que este es el expediente.
 
-164
-00:10:36,527 --> 00:10:38,235
+145
+00:09:35,360 --> 00:09:37,068
 Un vendedor con antecedentes.
 
-165
-00:10:38,560 --> 00:10:41,115
-Una historia que cambia
-según a quién se la cuenta.
-
-166
-00:10:41,527 --> 00:10:44,776
-Unos expertos que dijeron
-«falso» en pocas semanas.
-
-167
-00:10:45,193 --> 00:10:50,368
-Unas cuevas que, sesenta años después,
-demostraron que esos hallazgos existen.
-
-168
-00:10:50,860 --> 00:10:54,431
+146
+00:09:37,393 --> 00:09:40,965
 Unas notas que parecen las de
 alguien que no entendía lo que leía.
 
-169
-00:10:54,860 --> 00:10:58,666
+147
+00:09:41,393 --> 00:09:45,199
 Y unas letras que, para otros,
 delatan una falsificación.
 
-170
-00:10:59,293 --> 00:11:03,421
+148
+00:09:45,827 --> 00:09:49,954
 Si un día aparecen las tiras,
 en algún desván o en alguna colección
 
-171
-00:11:03,461 --> 00:11:07,589
+149
+00:09:49,994 --> 00:09:54,122
 privada, sabremos si Moses Shapira
 fue un falsificador… o el hombre
 
-172
-00:11:07,629 --> 00:11:11,446
+150
+00:09:54,162 --> 00:09:57,979
 que encontró el Deuteronomio más
 antiguo y al que nadie creyó.
 
-173
-00:11:12,493 --> 00:11:15,048
+151
+00:09:59,027 --> 00:10:01,581
 Mientras tanto,
 el expediente sigue abierto.
 
-174
-00:11:15,593 --> 00:11:20,264
+152
+00:10:02,127 --> 00:10:06,798
 Tú tienes las pruebas. ¿Falso o
 auténtico? Déjalo en los comentarios.
