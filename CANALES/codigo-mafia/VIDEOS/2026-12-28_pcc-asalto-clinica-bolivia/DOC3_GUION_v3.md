@@ -2,8 +2,8 @@
 Código Mafia · 28/12/2026 · voz grabada: 13:07 (más la pantalla final) · estado: **pendiente del OK de Operaciones**.
 
 **Cambio de v2 a v3** (Christian: «no revelar el dato que más se quiere escuchar hasta pasar la mitad»):
-- El giro «él no es del PCC: lidera Amigos do Estado, aliada del PCC, y trabaja para la red de Marset» pasa del 3:12 al **9:17**.
-- La hipótesis de «eliminarle en vez de rescatarle» pasa del 4:38 al **11:24**, justo antes del clímax.
+- El giro «él no es del PCC: lidera Amigos do Estado, aliada del PCC, y trabaja para la red de Marset» pasa del 3:12 al **9:16**.
+- La hipótesis de «eliminarle en vez de rescatarle» pasa del 4:38 al **11:23**, justo antes del clímax.
 - En el 3:15 queda una **pista abierta**: «Pero hay una pregunta que, de momento, vamos a dejar abierta: para quién trabajaba…».
 - Hay 2 frases nuevas con la misma voz y los mismos ajustes (D-071), unos 86 créditos. El resto es la locución v2 reordenada (`reordenar_v3.py`).
 

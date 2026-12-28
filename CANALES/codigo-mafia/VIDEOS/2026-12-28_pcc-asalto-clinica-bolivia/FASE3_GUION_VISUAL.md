@@ -287,7 +287,7 @@ Tiempos reales de la voz grabada (`frases_tiempos.json`, 223 frases; voz 12:45).
 
 ## Orden v3 (D-ESTUDIO-073)
 Las filas conservan su número de origen; el orden y los tiempos nuevos están en `frases_tiempos_v3.json` / `DOC3_GUION_v3.md`:
-- 66-71 (giro ADE / Marset) se mueven a 9:17, detrás de la 180, con la frase nueva N2 «Y aquí está la pieza que faltaba…»: la ficha de Engri se separa del PCC sobre el mapa de Bolivia.
-- 89-97 (¿rescate o eliminación?) se mueven a 11:24, delante del clímax.
+- 66-71 (giro ADE / Marset) se mueven a 9:16, detrás de la 180, con la frase nueva N2 «Y aquí está la pieza que faltaba…»: la ficha de Engri se separa del PCC sobre el mapa de Bolivia.
+- 89-97 (¿rescate o eliminación?) se mueven a 11:23, delante del clímax.
 - N1 (3:15, pista abierta): la ficha de Engri con un hilo rojo que acaba en una ficha tapada «¿PARA QUIÉN?», sin resolver.
 - La fila 98 se queda en el 4:2x como puente hacia el PCC.
