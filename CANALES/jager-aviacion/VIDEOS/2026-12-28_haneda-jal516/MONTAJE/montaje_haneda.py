@@ -1124,7 +1124,7 @@ def g_aprox(txt):
         a = cv2.GaussianBlur(a, (0, 0), 1.2)
         im2 = Image.fromarray(a.astype(np.uint8)).convert('RGBA')
         if txt:
-            glow_texto(im2, (W / 2, 120), txt, 90, BL, FM, blur=8)
+            glow_texto(im2, (W / 2, 215), txt, 90 if len(txt) <= 12 else 64, BL, FM, blur=8)   # por debajo de la cuenta atrás
         ImageDraw.Draw(im2).text((60, 990), 'RECREACIÓN', font=fuente(FB, 36), fill=(*BL, 170))
         return encuadre(np.asarray(im2.convert('RGB')).astype(np.float32), 0.5, 0.5, 1.0 + 0.12 * ease(u))
     return f
