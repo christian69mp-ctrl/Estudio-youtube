@@ -18,9 +18,7 @@ G = [
  ]),
  ('I · LAS NOTAS', '2001, contexto mínimo; las notas como hilo', [
   ('C', 'I'),
-  "Antes de seguir: aquí no vas a ver la cara de Helena, ni la de nadie investigado.",
-  "Hay un único acusado. Y no hay sentencia. Mientras un tribunal no diga lo contrario, es inocente.",
-  "Por eso lo llamaremos como lo llama la agencia EFE: S.L.",                       # F14
+  "Hay un acusado, S.L., y no hay sentencia: es inocente mientras no se demuestre lo contrario.",  # F14 (rótulo fijo en cap. I: «Sin caras de la víctima ni de investigados»)
   "Otoño de 2001. Helena lleva pocos meses viviendo en Sabadell.",                 # F20
   "Le gusta la montaña. Se ha apuntado a la Unió Excursionista de Sabadell.",      # F17
   "El 17 de septiembre recibe una botella de horchata. Le encantaba, y en Sabadell casi nadie lo sabía.",  # F20

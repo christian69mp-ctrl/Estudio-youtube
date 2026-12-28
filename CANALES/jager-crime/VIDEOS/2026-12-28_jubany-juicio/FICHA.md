@@ -61,7 +61,7 @@ Estilo: foto real con cámara réflex, grano fino, años 2000, sin aspecto de IA
 
 ## 4. Payoff (D-073)
 - **Contenido:** el jersey, la zona lateral izquierda inferior, el haplotipo Y, qué prueba y qué no (la línea paterna) y el único acusado.
-- **Minuto previsto:** **6:30-7:15 sobre ~12:00, es decir, del 54 % al 60 %**. [PENDIENTE] El minuto exacto se fija con los tiempos reales de la voz (tiempos.json) y se anota aquí antes del montaje.
+- **Minuto previsto:** **previsto 6:27 (56 %) la revelación; cap. IV desde 5:53 (51 %) sobre ~11:34**. [PENDIENTE] El minuto exacto se fija con los tiempos reales de la voz (tiempos.json) y se anota aquí antes del montaje.
 - **Regla:** antes del 50 % no se dice que el ADN coincide ni quién va a juicio. Hasta ahí, «alguien se sentará en el banquillo en 2027».
 
 ## 5. Voz (D-071, igual que el piloto)
