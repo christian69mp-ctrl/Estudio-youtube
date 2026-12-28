@@ -212,11 +212,12 @@ patio de luces de noche · azotea de edificio de viviendas de noche · sala de v
 | 10:37.4 | Sino cómo llegó. Y cuándo. | **ANIM** | Interrogantes ¿CÓMO? ¿CUÁNDO? sobre el jersey | ¿CÓMO? ¿CUÁNDO? | aparecen | piano |
 | 10:39.7 | Y lo que nadie ha explicado en veinticinco años: quién escribió el resto de las notas. Y por qué. | **BANCO** | archivo judicial con expedientes (banco px204243) · CAPA propia: La nota del margen «¿quién lo escribió?» + «¿por qué?» vuelven al centro | ¿Y POR QUÉ? | la nota crece | pluma |
 | 10:47.7 | Hay otra cosa que el juicio tampoco podrá juzgar: lo que pasó con Montserrat. Su «presunta responsabilidad criminal», dice la Audiencia, se extinguió con su muerte. | **BANCO** | archivo judicial con expedientes (banco px204243) · CAPA propia: Ficha «M.C.» con la frase «responsabilidad extinguida» | «PRESUNTA» · EXTINGUIDA | tecleado | máquina |
-| 10:58.6 | Su hermano pidió una sola cosa a la salida del juzgado: saber la verdad. Sin más dilaciones. | **CC** | Calle de Sabadell (Commons), amanecer | «SABER LA VERDAD» | push-in lento | ciudad despertando |
+| 10:58.6 | Su padre, Joan Jubany Itxart, no llegará a verlo. Murió en junio de 2026, a los 81 años, cuando el juicio ni siquiera tenía fecha. | **BANCO** | calle de ciudad de noche, farolas, sin personas (banco px4371), plano lento · CAPA propia: rótulo tecleado sobrio «JUNIO · 2026» (sin foto del padre) | JUNIO · 2026 | push-in muy lento; música fuera | silencio, ciudad lejana |
+| 11:09.0 | Su hermano pidió una sola cosa a la salida del juzgado: saber la verdad. Sin más dilaciones. | **CC** | Calle de Sabadell (Commons), amanecer | «SABER LA VERDAD» | push-in lento | ciudad despertando |
 
 ### CIERRE — pregunta de dos opciones; caso abierto
 
 | t | voz | tipo | imagen (base · capa) | texto | animación | sonido |
 |---|---|---|---|---|---|---|
-| 11:05.7 | Si estuvieras en ese jurado, ¿te bastaría el ADN del jersey? Sí o no. Te leo en los comentarios. | **CC** | Sabadell, Torre de l'Aigua de noche (Commons, Xavigivax/Paintman, CC BY-SA 3.0) · CAPA propia: Pregunta en grande: «¿TE BASTARÍA EL ADN?» · SÍ / NO | SÍ · NO | las dos palabras parpadean | piano |
-| 11:13.7 | Este caso sigue abierto. Lo cerraremos cuando hable el jurado. | **CC** | Sabadell, Torre de l'Aigua de noche (Commons, Xavigivax/Paintman, CC BY-SA 3.0) · CAPA propia: La carpeta «Expediente · Helena Jubany» se queda abierta, sello «PENDIENTE DE JURADO» | EXPEDIENTE ABIERTO | la carpeta no se cierra | papel, final |
+| 11:16.2 | Si estuvieras en ese jurado, ¿te bastaría el ADN del jersey? Sí o no. Te leo en los comentarios. | **CC** | Sabadell, Torre de l'Aigua de noche (Commons, Xavigivax/Paintman, CC BY-SA 3.0) · CAPA propia: Pregunta en grande: «¿TE BASTARÍA EL ADN?» · SÍ / NO | SÍ · NO | las dos palabras parpadean | piano |
+| 11:24.2 | Este caso sigue abierto. Lo cerraremos cuando hable el jurado. | **CC** | Sabadell, Torre de l'Aigua de noche (Commons, Xavigivax/Paintman, CC BY-SA 3.0) · CAPA propia: La carpeta «Expediente · Helena Jubany» se queda abierta, sello «PENDIENTE DE JURADO» | EXPEDIENTE ABIERTO | la carpeta no se cierra | papel, final |

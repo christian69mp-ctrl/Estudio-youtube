@@ -112,6 +112,7 @@ P = [
 ('ANIM', 'Interrogantes ¿CÓMO? ¿CUÁNDO? sobre el jersey', '¿CÓMO? ¿CUÁNDO?', 'aparecen', 'piano'),
 ('BANCO', 'archivo judicial con expedientes (banco px204243) · CAPA propia: La nota del margen «¿quién lo escribió?» + «¿por qué?» vuelven al centro', '¿Y POR QUÉ?', 'la nota crece', 'pluma'),
 ('BANCO', 'archivo judicial con expedientes (banco px204243) · CAPA propia: Ficha «M.C.» con la frase «responsabilidad extinguida»', '«PRESUNTA» · EXTINGUIDA', 'tecleado', 'máquina'),
+('BANCO', 'calle de ciudad de noche, farolas, sin personas (banco px4371), plano lento · CAPA propia: rótulo tecleado sobrio «JUNIO · 2026» (sin foto del padre)', 'JUNIO · 2026', 'push-in muy lento; música fuera', 'silencio, ciudad lejana'),
 ('CC', 'Calle de Sabadell (Commons), amanecer', '«SABER LA VERDAD»', 'push-in lento', 'ciudad despertando'),
 ('CC', "Sabadell, Torre de l'Aigua de noche (Commons, Xavigivax/Paintman, CC BY-SA 3.0) · CAPA propia: Pregunta en grande: «¿TE BASTARÍA EL ADN?» · SÍ / NO", 'SÍ · NO', 'las dos palabras parpadean', 'piano'),
 ('CC', "Sabadell, Torre de l'Aigua de noche (Commons, Xavigivax/Paintman, CC BY-SA 3.0) · CAPA propia: La carpeta «Expediente · Helena Jubany» se queda abierta, sello «PENDIENTE DE JURADO»", 'EXPEDIENTE ABIERTO', 'la carpeta no se cierra', 'papel, final'),

@@ -2,13 +2,13 @@
 Marcas: ('S', s) = silencio de s segundos · ('C', 'I') = cartela de capítulo · ('L', s) = logo tras el gancho."""
 G = [
  ('GANCHO', 'D-078: 1.er fotograma = miniatura A; voz desde el fotograma 1; dato + pregunta antes del 0:30; logo después', [
-  'Este jersey se guardó en diciembre de 2001.',  # F03 muestras conservadas
+  'Este jersey se guardó en diciembre de 2001.',
   'Veinticinco años después, puede decidir un juicio por asesinato.',
   'Lo llevaba Helena Jubany la noche en que la mataron.',
   'Notas anónimas, un zumo con somníferos, y un caso archivado que estuvo a punto de prescribir.',
   ('S', 0.7),
   'En este jersey apareció un ADN.',
-  'Ese ADN no señala a un hombre. Señala a los varones de una misma familia.',  # F07 (prueba de cromosoma Y: «no permite una identificación personal»); panel de espectadores
+  'Ese ADN no señala a un hombre. Señala a los varones de una misma familia.',
   'En septiembre de 2027, un jurado tendrá que decidir cuál pesa más.',
   'Al final sabrás qué dice ese jersey… y lo que nunca podrá decir.',
   ('L', 1.4),
@@ -16,7 +16,7 @@ G = [
  ('I · LAS NOTAS', '2001, contexto mínimo; las notas como hilo', [
   ('C', 'I'),
   'Hay una persona acusada y no hay sentencia: es inocente mientras no se demuestre lo contrario.',
-  'Septiembre de 2001. Helena tiene veintisiete años, es bibliotecaria y lleva pocos meses viviendo en Sabadell.',  # F14 F20
+  'Septiembre de 2001. Helena tiene veintisiete años, es bibliotecaria y lleva pocos meses viviendo en Sabadell.',
   'Le gusta la montaña. Se ha apuntado a la Unió Excursionista de Sabadell.',
   'El 17 de septiembre recibe una botella de horchata. Le encantaba, y en Sabadell casi nadie lo sabía.',
   'Y una nota sin firma: «¿Quiénes somos? Te llamaremos.»',
@@ -29,7 +29,7 @@ G = [
   'Y más tarde las leerían como algo peor: pruebas. Para calcular la dosis.',
   ('S', 0.7),
   'El viernes 30 de noviembre, Helena desaparece.',
-  'El 2 de diciembre la encuentran en el patio interior de un edificio de Sabadell.',  # F12
+  'El 2 de diciembre la encuentran en el patio interior de un edificio de Sabadell.',
   'Había caído desde la azotea.',
   'La autopsia encuentra benzodiacepinas en una cantidad muy alta.',
   'Estaba viva cuando cayó, y no podía defenderse.',
@@ -40,7 +40,7 @@ G = [
   'La investigación se centra en el grupo excursionista. Hay cuatro sospechosos.',
   'Una de ellos, Montserrat Careta, amiga de Helena, ingresa en prisión preventiva.',
   'En 2002, en la prisión de Wad-Ras, se quita la vida. Nunca fue juzgada.',
-  'Dejó escrito: «Soy inocente porque no he causado la muerte de Helena…». Y: «…Me voy con la conciencia tranquila».',  # F20 (cita recortada: «…» en voz y en pantalla)
+  'Dejó escrito: «Soy inocente porque no he causado la muerte de Helena…». Y: «…Me voy con la conciencia tranquila».',
   'Su pareja, S.L., también estaba entre los investigados.',
   'En 2020, el juzgado revisará su coartada.',
   'En 2005, el caso se archiva de forma provisional. Por falta de pruebas.',
@@ -51,7 +51,7 @@ G = [
   'Aun así, hay gente que sigue mirando.',
   'Dos estudiantes de periodismo copian el disco duro de su ordenador, con permiso de su hermano.',
   'Y encuentran más anónimos. ¿Escritos por quién?',
-  'En marzo de 2020, con todo el país confinado, TV3 emite un capítulo de Crims sobre Helena.',  # F17
+  'En marzo de 2020, con todo el país confinado, TV3 emite un capítulo de Crims sobre Helena.',
   'Su hermano lo llama «un revulsivo brutal». A la familia empiezan a llegar informaciones nuevas.',
   ('S', 0.7),
   'Pero queda un problema. El reloj.',
@@ -62,21 +62,21 @@ G = [
   'Julio de 2020. A pocos días de esa prescripción, el juzgado de Sabadell acepta reabrir el caso.',
   'Solo para una cosa: los anónimos. En agosto, también para revisar la coartada de S.L.',
   'Desde ahí, solo se puede seguir contra quienes ya estuvieron investigados.',
-  'En 2021, según la investigación policial, los anónimos del ordenador salieron de otro hombre del grupo, X.J.',  # F20 (atribuido a la policía)
-  'Una pericial caligráfica de la policía le atribuye también parte de las notas escritas a mano.',  # F08 («atribuyó parte de las notas») F20
+  'En 2021, según la investigación policial, los anónimos del ordenador salieron de otro hombre del grupo, X.J.',
+  'Una pericial caligráfica de la policía le atribuye también parte de las notas escritas a mano.',
   'En abril de 2022 lo citan a declarar como investigado. Veinte años después de las notas.',
   'Escribir una nota no es matar. Y X.J. no está acusado: su causa se archivará de forma provisional.',
   'Si quieres saber cómo termina este caso cuando hable el jurado, suscríbete. Aquí lo cerraremos.',
   'En febrero de 2023 llega el paso decisivo. La causa se reabre contra S.L., al filo de la prescripción.',
   '¿El motivo? En el jersey de Helena, guardado desde 2001, hay una mezcla de varios perfiles genéticos.',
-  'En septiembre de 2023, el juez ordena analizarla con técnicas que en 2001 no existían, y compararla con los dos hombres investigados. Hasta entonces, esas comparaciones habían dado negativo.',  # F01 («cuyo resultado ha sido negativo hasta el momento»)
+  'En septiembre de 2023, el juez ordena analizarla con técnicas que en 2001 no existían, y compararla con los dos hombres investigados. Hasta entonces, esas comparaciones habían dado negativo.',
   ('S', 0.8),
   'En noviembre de 2024 llega el informe del laboratorio de la Policía Nacional.',
   'Para entender lo que dice, primero hay que ver qué se encontró. Y dónde.',
  ]),
  ('IV · EL JERSEY', 'PAYOFF (después del 50 %): qué prueba y qué no; quién va a juicio', [
   ('C', 'IV'),
-  'Según el informe policial, la zona lateral izquierda inferior del jersey.',  # F02 F05 (atribuido; otra fuente habla de la parte trasera: el dibujo no marca un punto exacto)
+  'Según el informe policial, la zona lateral izquierda inferior del jersey.',
   'Un frotis: un hisopo que se pasa por la tela para recoger restos biológicos.',
   'Lo que sale es una mezcla: restos de varias personas.',
   'El laboratorio hace dos pruebas.',
@@ -93,10 +93,10 @@ G = [
   'La misma jueza lo deja escrito: esta prueba «no permite una identificación personal».',
   'Porque el cromosoma Y no es de una persona. Es de una línea familiar: un padre, sus hijos, sus hermanos, los hijos de sus hermanos.',
   'Por eso la jueza quiso saber con cuántos varones de su línea paterna podría compartirlo.',
-  'Para la defensa, ese ADN no dice cuándo llegó a esa tela, ni cómo.',  # F12 F15 (tesis de la defensa)
+  'Para la defensa, ese ADN no dice cuándo llegó a esa tela, ni cómo.',
   'Para la jueza, ninguno de los investigados dijo haber tenido contacto con Helena en los días anteriores.',
-  'Por eso, escribe, el hallazgo «permite situarle en el lugar de los hechos y en el momento de producirse».',  # F07 (cita completa)
-  'Y es una de las pruebas clave que llevarán al banquillo a una sola persona: S.L.',  # F11 F14; el auto también cita contradicciones sobre dónde estaban (F09)
+  'Por eso, escribe, el hallazgo «permite situarle en el lugar de los hechos y en el momento de producirse».',
+  'Y es una de las pruebas clave que llevarán al banquillo a una sola persona: S.L.',
  ]),
  ('V · LAS GRIETAS', '2025-2026: lo que no encaja, en las dos direcciones', [
   ('C', 'V'),
@@ -105,8 +105,8 @@ G = [
   'La jueza reabre la causa contra la otra mujer investigada en su día, A.E., y le pide una muestra.',
   'En noviembre llega el resultado: no es ella. A.E. no está acusada.',
   'El 28 de noviembre, S.L. se sienta ante la jueza. Se acoge a su derecho a no declarar.',
-  'Queda en prisión provisional, sin fianza.',  # F06 F16
-  'La Fiscalía alega riesgo de fuga y de destrucción de pruebas: «la mayoría de los testigos» forman parte de «un núcleo muy reducido de personas».',  # F16 (cita exacta)
+  'Queda en prisión provisional, sin fianza.',
+  'La Fiscalía alega riesgo de fuga y de destrucción de pruebas: «la mayoría de los testigos» forman parte de «un núcleo muy reducido de personas».',
   'En diciembre declaran varios testigos. Dos dicen que S.L. vivía de forma habitual en un piso de ese edificio.',
   'Su defensa responde que el contacto dentro del grupo explicaría el ADN. Y que otros restos de la ropa no son suyos.',
   'Pero no durará. Seis semanas después de entrar en prisión, todo da la vuelta.',
@@ -125,8 +125,8 @@ G = [
   'El abogado de la familia, Benet Salellas, lo llama «un planteamiento muy creativo».',
   '¿Puede llegar ADN a una prenda sin que nadie la toque directamente? Esa es la pregunta que tendrá que pesar el jurado.',
   'La jueza no archiva. Abre juicio oral.',
-  'Según el auto, «una o varias personas» drogaron a Helena con benzodiacepinas, la subieron a una azotea y la arrojaron al vacío.',  # F14 F12
-  'Y, según la jueza, hay indicios de que S.L. «participó activamente».',  # F14
+  'Según el auto, «una o varias personas» drogaron a Helena con benzodiacepinas, la subieron a una azotea y la arrojaron al vacío.',
+  'Y, según la jueza, hay indicios de que S.L. «participó activamente».',
   'La Fiscalía y la familia piden veintiséis años de prisión, por asesinato y detención ilegal.',
   'La hermana de Montserrat Careta quiso personarse en la causa. La Audiencia se lo negó.',
   'El 15 de diciembre se fijan las fechas: del 20 de septiembre al 15 de octubre de 2027, en la Audiencia de Barcelona.',
@@ -135,7 +135,8 @@ G = [
   'No si había ADN en el jersey. Eso ya lo sabemos.',
   'Sino cómo llegó. Y cuándo.',
   'Y lo que nadie ha explicado en veinticinco años: quién escribió el resto de las notas. Y por qué.',
-  'Hay otra cosa que el juicio tampoco podrá juzgar: lo que pasó con Montserrat. Su «presunta responsabilidad criminal», dice la Audiencia, se extinguió con su muerte.',  # F13 (cita literal)
+  'Hay otra cosa que el juicio tampoco podrá juzgar: lo que pasó con Montserrat. Su «presunta responsabilidad criminal», dice la Audiencia, se extinguió con su muerte.',
+  'Su padre, Joan Jubany Itxart, no llegará a verlo. Murió en junio de 2026, a los 81 años, cuando el juicio ni siquiera tenía fecha.',  # F22 (ARA, 10/06/2026)
   'Su hermano pidió una sola cosa a la salida del juzgado: saber la verdad. Sin más dilaciones.',
  ]),
  ('CIERRE', 'pregunta de dos opciones; caso abierto', [
