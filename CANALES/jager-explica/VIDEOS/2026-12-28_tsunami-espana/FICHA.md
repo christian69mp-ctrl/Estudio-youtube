@@ -1,10 +1,10 @@
 # FICHA · Tsunami en España
 
 - **Canal:** Jager Explica
-- **Estado:** en guion. La fase 1 tiene el OK de Operaciones (28/12/2026); la fase 2 (guion cronometrado) está entregada para revisión. Sin voz ni render hasta medir el piloto (03/01/2027).
+- **Estado:** en guion. La fase 1 tiene el OK de Operaciones (28/12/2026); la fase 2 (guion cronometrado, 12:19) también, el 28/12/2026. La fase 3 (guion visual) está entregada para revisión. Sin voz ni render hasta medir el piloto (03/01/2027).
 - **Origen:** reserva de IDEAS.md del 27/12/2026 (`ESTUDIO/NOTICIAS/2026-12-27.md`, §4).
 - **Condición:** sale detrás del piloto del asteroide (01/01/2027) y solo si el piloto funciona.
 - **Formato:** largo de 12-15 min. Sin subtítulos grabados: van en un .srt aparte (D-064).
 - **Promesa propuesta:** «¿Cuánto tiempo tendrías tú?». Recorre las costas con las cifras oficiales del Plan Estatal de Maremotos (BOE-A-2021-8361), y 1755 sirve como prueba de que ya pasó.
-- **Documentos:** `FASE1_INVESTIGACION.md` y `FASE2_GUION_CRONOMETRADO.md`, que genera `guion_fase2.py`.
+- **Documentos:** `FASE1_INVESTIGACION.md` `FASE2_GUION_CRONOMETRADO.md`, que genera `guion_fase2.py`, y `FASE3_GUION_VISUAL.md`.
 - **Gastos:** ninguno hasta que Christian lo autorice en el chat de Explica (voz).
