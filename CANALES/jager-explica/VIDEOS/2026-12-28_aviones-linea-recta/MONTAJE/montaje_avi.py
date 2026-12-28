@@ -75,18 +75,22 @@ PLANOS = {
  ix('En total, 10.794'): (('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.3, 1.0, 1.5)), dict(cont=(0, 10794, '{} km'))),
  ix('Ahora haz lo que'): (('mp4', P('regla_madrid_tokio.mp4'), 0, 6), dict()),          # v6 (d): la regla traza la recta (pieza_regla.py); fuera el mapa sepia
  ix('Esa línea recta del mapa'): (('seq', [('img', P('regla_fin.png'), ('foco', 0.17, 0.69, 1.0, 2.0)), ('3d', 'regla', 4, 8), ('img', P('regla_fin.png'), ('foco', 0.5, 0.72, 1.1, 1.5))]), dict(rot='RUMBO FIJO')),
- ix('Esa línea se queda'): (('img', P('regla_fin.png'), ('foco', 0.5, 0.5, 1.0, 1.35)), dict(rot='MÁS AL SUR')),
- ix('Parece más corta'): (('3d', 'regla', 8, 8), dict(rot='¿MÁS CORTA?')),
- ix('Pero mide 12.625'): (('3d', 'despliegue', 9.5, 10), dict(cont=(10794, 12625, '{} km'), g=1)),
- ix('Ojo: esto es geometría'): (('3d', 'despliegue', 0, 2), dict(rot='GEOMETRÍA')),
+ ix('Esa línea se queda'): (('3d', 'despliegue', 1.6, 2.1), dict(rot='MÁS AL SUR')),              # v7 (panel v6, 2): fuera del mapa plano, al globo con las dos líneas
+ ix('Parece más corta'): (('3d', 'despliegue', 2.1, 2.4), dict(rot='¿MÁS CORTA?')),
+ ix('Pero mide 12.625'): (('3d', 'despliegue', 9.5, 10), dict(cont=(10794, 12625, '{} km'), g=1)),   # «12.625 km» solo lo que dura su frase (≈1,5 s)
+ ix('Son 1.831'): (('3d', 'despliegue_dib', 0.3, 0.9), dict(rot='+1.831 KM')),
+ ix('Un 17 %'): (('3d', 'despliegue_dib', 0.9, 1.2), dict(rot='+17 %')),
+ ix('Ojo: esto es geometría'): (('3d', 'circulo', 0, 4), dict(rot='GEOMETRÍA')),
  ix('Los vuelos reales'): (('mp4', C('despegue_atardecer'), 4, 41), dict(aviso='HOY, ESTOS VUELOS RODEAN RUSIA (DESDE 2022)')),   # Operaciones 28/12: sin voz nueva, solo en pantalla
  ix('¿Cómo puede ser'): (('seq', [('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.68, 1.3, 2.0)), ('3d', 'despliegue', 10, 10)]), dict(rot='¿?')),
  ix('Puedes comprobarlo en casa'): (('mp4', C('globo_giro'), 0, 33), dict(cap=(2, 'El truco del hilo'))),
  ix('Pon un extremo en Madrid'): (('3d', 'despliegue', 0, 1), dict(rec=1)),
  ix('Mira por dónde pasa'): (('3d', 'gancho', 4.5, 8), dict()),
- ix('El hilo tenso'): (('3d', 'antipoda', 0, 3), dict(rot='CÍRCULO MÁXIMO')),
+ ix('El hilo tenso'): (('3d', 'circulo', 0, 12), dict(rot='CÍRCULO MÁXIMO', rot_t=6.3)),        # v7 (panel v6, 3): se dibuja el círculo máximo entero y luego el ecuador
  ix('Ese hilo es la línea recta'): (('3d', 'despliegue', 0, 10), dict()),
- ix('Prueba ahora otra cosa'): (('3d', 'excepciones', 0, 8), dict()),
+ ix('Prueba ahora otra cosa'): (('3d', 'excepciones', 0, 6), dict()),
+ ix('O ponlo sobre'): (('3d', 'excepciones', 6, 8), dict()),
+ ix('Y en esos dos casos'): (('mp4', P('regla_excepciones.mp4'), 0, 6), dict()),          # v7 (panel v6, 4): la regla se posa en el meridiano y en el ecuador
  ix('Guárdate ese detalle'): (('3d', 'excepciones', 8, 8), dict(rot='GUÁRDATELO', g=1)),
  ix('Es la pista que delata'): (('img', P('mapa_1569.png'), 'in'), dict(rot='1569')),
  ix('Y hay un sitio'): (('seq', [('mp4', C('tierra_nasa'), 2, 31), ('3d', 'antipoda', 0, 8)]), dict(rot='ANTÍPODA')),
@@ -120,7 +124,7 @@ PLANOS = {
  ix('Y Madrid-Tenerife'): (('nasa', 'peninsula', 'out'), dict(chip=[('Tenerife +1 km', VERDE)])),
  ix('Y si te está gustando'): (('mp4', C('ala_atardecer'), 0, 30), dict(rot='SUSCRÍBETE')),
  ix('Es gratis y'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), dict()),
- ix('Y ahora sí: ¿por qué'): (('mp4', C('mapa_antiguo_africa'), 14, 27), dict(s=0.6, rot='1569')),
+ ix('Y ahora sí: ¿por qué'): (('mp4', C('mapa_antiguo_africa'), 14, 27), dict(s=0.6)),         # v7 (panel v6, 1): SIN sello «1569»: este mapa de stock no es el de Mercator
  ix('El culpable tiene'): (('img', P('mercator_1569.png'), 'in'), dict(cap=(6, 'El culpable: un mapa de 1569'))),
  ix('Ese año presentó'): (('img', P('mapa_1569.png'), 'in'), dict(rot='1569')),
  ix('Su título dice'): (('img', P('mercator_1569.png'), 'out'), dict(rot='PARA NAVEGANTES')),

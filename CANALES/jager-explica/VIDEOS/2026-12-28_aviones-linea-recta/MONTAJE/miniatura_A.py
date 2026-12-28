@@ -1,7 +1,7 @@
 """Miniatura A (gráfico limpio, patrón ganador del tablero REFERENCIAS_TANDA2): mapa de Mercator liso, la línea más corta real
 Madrid→Tokio (amarilla, curva) frente a la «recta» del mapa (roja discontinua), chinchetas y «¿RECTO?» enorme en Fredoka.
 Las rutas son las de calculos.py (geodésica WGS84 y loxodrómica). Uso: python3 miniatura_A.py land110.geojson salida.jpg"""
-import sys, json, math
+import sys, json, math, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from pyproj import Geod
 W, H = 1280, 720; S = 3                     # superresolución ×3
@@ -25,6 +25,11 @@ def lox(n=300):
 # recta del mapa: roja discontinua
 L = [px(*q) for q in lox()]
 for k in range(0, len(L) - 1, 8): d.line(L[k:k + 5], fill=(230, 40, 40), width=18 * S // 2)
+# círculo polar ártico (v7, panel v6): fina, discontinua y blanca, para que se vea que la curva lo cruza (C16: lo cruza dos veces)
+POLAR = os.environ.get('POLAR') == '1'; LAT_POLAR = 66.5634
+if POLAR:
+    yp = px(LAT_POLAR, 0)[1]; paso = 34 * S
+    for x_ in range(0, W * S, paso): d.line([(x_, yp), (x_ + paso * 0.55, yp)], fill=(255, 255, 255), width=5 * S // 2 + 2)
 # línea más corta: amarilla gruesa con borde oscuro
 P = [px(*q) for q in gc]
 d.line(P, fill=(20, 20, 20), width=26 * S // 2 + 10, joint='curve'); d.line(P, fill=(255, 212, 0), width=26 * S // 2, joint='curve')
@@ -45,4 +50,5 @@ TXT = os.environ.get('TEXTO', '¿RECTO?')   # variante A/B del texto (Operacione
 if os.environ.get('SIN_TEXTO') != '1': texto(TXT, (W * 0.5, H * 0.95), 186 if len(TXT) <= 8 else 160, (255, 212, 0) if TXT.startswith('¿') else (235, 45, 45), 'ms')   # la cifra, en rojo como la recta a la que se refiere   # SIN_TEXTO=1: primer fotograma del vídeo (D-078)
 texto('MADRID', (px(*MAD)[0] / S, px(*MAD)[1] / S + 10), 44, (255, 255, 255), 'ma')
 texto('TOKIO', (px(*NRT)[0] / S, px(*NRT)[1] / S + 10), 44, (255, 255, 255), 'ma')
+if POLAR: texto('CÍRCULO POLAR', (W - 24, px(LAT_POLAR, 0)[1] / S - 12), 30, (255, 255, 255), 'rs')
 im.save(sys.argv[2], quality=92); print('ok', sys.argv[2])

@@ -90,3 +90,7 @@ Las dos salen del mismo script: `TEXTO='…' python3 MONTAJE/miniatura_A.py`.
 - **Miniatura principal:** A `MINIATURAS/A_mas1831km.jpg` («+1.831 KM» en rojo).
 - **B «¿RECTO?» (`A_recto_grafico.jpg`) queda RETIRADA** de la prueba A/B (no se borra el archivo).
 - Comprobación de veracidad: «lo más corto» = geodésica MAD-NRT 10.794 km (calculos.py C1); sube a 68,6° N y cruza el círculo polar ártico dos veces (C16). [CÁLCULO PROPIO]
+
+## Tras el panel v6 (Operaciones, 28/12) · PROPUESTA, PENDIENTE DEL OK DE CHRISTIAN
+- **Miniatura A con el círculo polar:** `MINIATURAS/A_mas1831km_polar.jpg` (`POLAR=1 TEXTO='+1.831 KM' python3 MONTAJE/miniatura_A.py …`). El círculo polar ártico (66,56° N) va en blanco, fino y discontinuo, con el rótulo pequeño «CÍRCULO POLAR». Así se ve que la curva amarilla lo cruza (C16: lo cruza dos veces y llega a 68,6° N) [CÁLCULO PROPIO]. `A_mas1831km.jpg` se conserva.
+- **Título alternativo:** «Lo más corto hasta Japón pasa por el círculo polar» (50 caracteres, ≤ 60). Ya no repite «Madrid» ni «Tokio», que ya salen en la miniatura. Es cierto con la geodésica MAD-NRT (C1, C16).

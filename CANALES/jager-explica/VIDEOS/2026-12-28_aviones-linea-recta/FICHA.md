@@ -220,3 +220,11 @@ Pipeline: `bloques_v1_aprobado` → `tono_alegre.py` → `revision_final.py` →
 - LUT de Jager Explica (`ESTUDIO/herramientas/acabado/luts.py`, receta «jager-explica») al **0,80**, aplicada **solo** a las fotos NASA (antes del inserto gráfico) y a los clips de stock de `MATERIAL/clips/`. El 3D, las piezas propias, los insertos y los rótulos no se tocan. Sin grano ni viñeta (ESTILO).
 - En `montaje_avi.py`: función `acabado()`, activada por defecto (`ACABADO=0` la apaga para comparar). Usa una tabla 256³ calculada una sola vez (`MONTAJE/.lut_explica_080.npy`, 50 MB, fuera del repo por .gitignore). Coste de render: inapreciable.
 - Arreglo de paso: en los insertos NASA salía un «▯» delante de «dónde es la foto» (Fredoka no tiene «●»). Ahora el punto se dibuja; insertos regenerados.
+
+## v7 de la animática (28/12) · cambios del panel v6 («NO PASA»: clic 60 %, 30 s 92 %, 60 s 83 %, hasta 5:28 58 %)
+1. **5:20, veracidad:** el clip de stock del mapa antiguo de África ya **no** lleva el sello «1569»: no es el mapa de Mercator. El sello «1569» solo aparece sobre el mapa real de 1569 (Commons).
+2. **0:50-1:16:** «Esa línea se queda mucho más al sur» y «Parece más corta» pasan al globo con las dos líneas (amarilla y roja). «12.625 km» dura lo que su frase (≈1,5 s). «Son 1.831 de más» y «Un 17 %» van sobre el globo dibujado («+1.831 KM», «+17 %»). «GEOMETRÍA» va sobre el globo nuevo, que gira.
+3. **1:51-2:02 «CÍRCULO MÁXIMO»:** escena 3D nueva `circulo`, con el globo dibujado girando. La curva Madrid-Tokio está desde el principio. Cuando la voz dice «círculo máximo», se dibuja el resto del anillo en blanco (sigue de Tokio hacia el Pacífico sur y da la vuelta). Con «como el ecuador», se dibuja el ecuador en coral.
+4. **2:14-2:26:** la escena de las excepciones se corta en dos planos. En «el hilo y la regla coinciden» entra la pieza `PIEZAS/regla_excepciones.mp4` (`MONTAJE/pieza_regla_excepciones.py`): la regla se posa sobre el meridiano y después sobre el ecuador, con el rótulo «COINCIDEN» las dos veces (Snyder 1987, p. 39).
+5. **Paquete:** miniatura con el círculo polar y título alternativo (TITULOS_Y_MINIATURAS.md, propuesta).
+- La v7 lleva también el LUT de acabado al 0,80 (solo NASA y stock) y el «●» de los insertos arreglado.

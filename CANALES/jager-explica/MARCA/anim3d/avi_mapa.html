@@ -46,7 +46,7 @@ const sup=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,side:THREE.Dou
 // Al aplanarse, la superficie pasa de la foto NASA al mapa dibujado (Natural Earth), con el mismo color que las piezas 2D.
 const texD=new THREE.TextureLoader().load(window.TEX_DIBUJO);texD.colorSpace=THREE.SRGBColorSpace;texD.anisotropy=8;texD.wrapS=THREE.RepeatWrapping;
 const supD=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:texD,side:THREE.DoubleSide,transparent:true,opacity:0,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-1}));supD.renderOrder=1;S.add(supD);
-const SOLO_DIBUJO=window.DIBUJO===true||['paralelos','regla','rutas','tissot','excepciones','elipsoide','tubo','peters'].includes(E);   // globo dibujado: menos apariciones de la foto NASA (de ~12 a 4)
+const SOLO_DIBUJO=window.DIBUJO===true||['circulo','paralelos','regla','rutas','tissot','excepciones','elipsoide','tubo','peters'].includes(E);   // globo dibujado: menos apariciones de la foto NASA (de ~12 a 4)
 let U=0;function superficie(){for(let k=0;k<LL.length;k++){let [lat,lon]=LL[k];const v=P(lat,lon+LON0,U,RT,false);
   if(MODO!=='tubo'&&U>0.001&&Math.abs(lat)>LMAX){/* fuera de ±85°: se recoge suavemente hacia el anillo de 85° (sin «tapón» blanco al aplanar) */ const c=P(Math.sign(lat)*LMAX,lon+LON0,U,RT,false);v.lerp(c,sm(U/0.3));} pos.set([v.x,v.y,v.z],k*3);}
   // textura desplazada para que LON0 quede en el centro
@@ -94,6 +94,10 @@ function setup(){
  if(E==='tubo'){MODO='tubo';LON0=0;rejilla(0xffffff,0.4);
    tubo=new THREE.Mesh(new THREE.CylinderGeometry(RT*1.003,RT*1.003,2*merc(80,0).y,96,1,true),new THREE.MeshBasicMaterial({color:0xfff3d6,transparent:true,opacity:0,side:THREE.DoubleSide,depthWrite:false}));tubo.renderOrder=3;S.add(tubo);}
 
+ if(E==='circulo'){LON0=50;rejilla(0xffffff,0.2);lg=gruesa(G,0xffd400);   // v7: el círculo máximo COMPLETO que contiene Madrid-Tokio y, después, el ecuador
+   const aM=[-MAD[0],MAD[1]+180],aN=[-NRT[0],NRT[1]-180];window._anillo=[...gc(NRT,aM),...gc(aM,aN),...gc(aN,MAD)];
+   window._ecu=[...Array(361)].map((_,k)=>[0,-180+k]);window._LA=[linea(window._anillo,0xffffff,1.006,1,1.3)];window._LE=[linea(window._ecu,0xff5a4e,1.006,1,1.1)];
+   marcas.push(marca(MAD,0xffffff),marca(NRT,0xffffff));}
  if(E==='excepciones'){LON0=20;rejilla(0xffffff,0.25);   // las dos excepciones (Snyder p.39): por un meridiano (Madrid → ecuador, justo al sur) y por el ecuador
    const mer=[...Array(101)].map((_,k)=>[40.4934*(1-k/100),-3.5722]),ecu=[...Array(101)].map((_,k)=>[0,-3.5722+60*k/100]);
    extra.push(...gruesa(mer,0x6dff8a),...gruesa(ecu,0x6dff8a));marcas.push(marca(MAD,0xffffff));}
@@ -139,6 +143,7 @@ window.renderAt=function(t){const u=t/DUR;
    {const tf=Math.tan(16*D2R),d0=merc(80,0).y*1.12/tf,d1=Math.PI*RT*1.08/(tf*W/H),d=lp(d0,d1,U2),i=lp(12,0,U2)*D2R;cam.position.set(0,d*Math.sin(i),d*Math.cos(i));cam.lookAt(0,0,0);}
    for(const L of lineas)L.m.material.depthTest=U2<0.5;}
 
+ else if(E==='circulo'){U=0;LON0=t<6?lp(35,60,sm(t/6)):lp(60,240,sm((t-6)/5.6));for(const L of lg)L.vis=1;for(const L of extra)L.vis=1;for(const L of window._LA)L.vis=cl((t-6.3)/2.0,0.01,1);for(const L of window._LE)L.vis=cl((t-9.3)/1.8,0.01,1);punto.visible=halo.visible=false;camara(0,0.95,35);}
  else if(E==='excepciones'){U=sm((t-DUR*0.4)/(DUR*0.4));for(const L of extra)L.vis=cl(t/(DUR*0.35),0.01,1);punto.visible=halo.visible=false;camara(U,1.1,25);}
  else if(E==='paralelos'){U=sm((t-DUR*0.45)/(DUR*0.4));for(const L of extra)L.vis=cl(t/(DUR*0.3),0.01,1);punto.visible=halo.visible=false;camara(U,1.0,28);}
  else if(E==='naranja'){ // 0-1 la naranja gira; 1-4 se abre en plano con huecos; 4-5 los huecos se iluminan (no encaja); 5,5-6,5 la piel pasa a ser la Tierra; luego quieta
