@@ -36,6 +36,21 @@ def _poli_parcial(pts, k):
         out.append(b); acc += s
     return out
 
+def _pluma(d, pts, col, w, seed=0):
+    """Trazo de pluma: grosor variable a lo largo del trazo (presión) y extremos finos."""
+    n = len(pts)
+    for i, (a, b) in enumerate(zip(pts, pts[1:])):
+        f = i / max(n - 2, 1); pres = 0.55 + 0.45 * math.sin(math.pi * f) + 0.18 * math.sin(i * 0.7 + seed)
+        ww = max(1, int(w * pres)); d.line([a, b], fill=col, width=ww)
+        r = ww / 2; d.ellipse([b[0] - r, b[1] - r, b[0] + r, b[1] + r], fill=col)
+
+def _densificar(pts, paso=8):
+    out = [pts[0]]
+    for a, b in zip(pts, pts[1:]):
+        n = max(1, int(math.dist(a, b) / paso))
+        out += [(a[0] + (b[0] - a[0]) * k / n, a[1] + (b[1] - a[1]) * k / n) for k in range(1, n + 1)]
+    return out
+
 def _contorno_jersey(cx, cy, s):
     # silueta de jersey de punto (vista frontal), en coordenadas relativas
     P = [(-0.30, -0.42), (-0.12, -0.46), (-0.06, -0.38), (0.06, -0.38), (0.12, -0.46), (0.30, -0.42), (0.62, -0.18), (0.70, 0.30),
@@ -47,7 +62,7 @@ def jersey(img, u, D, p):
     cx, cy, s = W * 0.46, H * 0.55, 760
     k = ease(cl(u / 1.4))
     pts = _contorno_jersey(cx, cy, s)
-    d.line(_poli_parcial(pts, k), fill=TINTA + (255,), width=6, joint='curve')
+    _pluma(d, _poli_parcial(_densificar(pts), k), TINTA + (255,), 8, 1)
     # punto (trama) que aparece después del contorno
     kt = cl((u - 1.0) / 1.0)
     if kt > 0:
@@ -83,7 +98,7 @@ def mezcla(img, u, D, p):
     k = ease(cl(u / 1.8))
     for j, c in enumerate(cols):
         pts = [(x0 + (x1 - x0) * t, yc + math.sin(t * 9 + j * 2.1) * 90 * (1 - t * 0.7) + (j - 1) * 120 * (1 - t)) for t in np.linspace(0, 1, 120)]
-        d.line(_poli_parcial(pts, k), fill=c + (255,), width=9, joint='curve')
+        _pluma(d, _poli_parcial(pts, k), c + (255,), 11, j)
     _rotulo(d, 'UNA MEZCLA', cl(u / 0.6), size=70)
     d.text((W / 2, H - 150), 'restos de varias personas', font=F(ELI, 46), fill=TINTA + (int(255 * cl((u - 1.2) / 0.6)),), anchor='mm')
     _nota(d)
@@ -130,11 +145,20 @@ def barras(img, u, D, p):
     _nota(d, 'ESQUEMA · NO SON LOS DATOS DEL INFORME')
     return pegar(img, L, a)
 
+def _silueta_m(d, x, y, s, col, al=255):
+    """Mujer: cabeza + falda trapezoidal (distinta de la silueta de hombre)."""
+    d.ellipse([x - 0.16 * s, y - 0.62 * s, x + 0.16 * s, y - 0.30 * s], fill=col + (al,))
+    d.polygon([(x - 0.14 * s, y - 0.26 * s), (x + 0.14 * s, y - 0.26 * s), (x + 0.32 * s, y + 0.30 * s), (x - 0.32 * s, y + 0.30 * s)], fill=col + (al,))
+
 def arbol_y(img, u, D, p):
-    """Abuelo → padre y tío → hijos y primos → sobrinos: el Y (lacre) baja por todos los varones de la línea paterna."""
+    """Abuelo → hijos → nietos → bisnietos. El Y (lacre) solo pasa de padre a hijo VARÓN: las mujeres y los hijos de las mujeres quedan en gris."""
     L, d = capa(); _fondo(L, 76); a = fade(u, D, 0.01, 0.3)
     niveles = [[0.5], [0.33, 0.67], [0.2, 0.4, 0.6, 0.8], [0.12, 0.28, 0.44, 0.56, 0.72, 0.88]]
-    ys = [0.22, 0.40, 0.58, 0.75]; padres = {1: [0, 0], 2: [0, 0, 1, 1], 3: [0, 1, 1, 2, 3, 3]}
+    sexo = [['H'], ['H', 'H'], ['H', 'M', 'H', 'M'], ['H', 'M', 'H', 'H', 'M', 'H']]
+    ys = [0.22, 0.40, 0.58, 0.75]; padres = {1: [0, 0], 2: [0, 0, 1, 1], 3: [0, 0, 1, 1, 2, 3]}
+    lleva = [[True]]
+    for lv in range(1, 4):
+        lleva.append([lleva[lv - 1][padres[lv][j]] and sexo[lv - 1][padres[lv][j]] == 'H' and sexo[lv][j] == 'H' for j in range(len(niveles[lv]))])
     tv = p.get('t_lacre', 1.0)
     for lv, xs in enumerate(niveles):
         for j, x in enumerate(xs):
@@ -144,14 +168,18 @@ def arbol_y(img, u, D, p):
             if lv > 0:
                 pa = niveles[lv - 1][padres[lv][j]]
                 d.line([(W * pa, H * ys[lv - 1] + 60), (X, Y - 90)], fill=TINTA + (int(200 * ke),), width=4)
-            kl = cl((u - tv - lv * 0.45) / 0.4)
-            col = tuple(int(TINTA[c] + (LACRE_V[c] - TINTA[c]) * kl) for c in range(3))
-            _silueta(d, X, Y, 150 if lv < 3 else 120, col, int(255 * ke))
+            kl = cl((u - tv - lv * 0.45) / 0.4) if lleva[lv][j] else 0
+            base = TINTA if sexo[lv][j] == 'H' else GRIS
+            col = tuple(int(base[c] + (LACRE_V[c] - base[c]) * kl) for c in range(3))
+            (_silueta if sexo[lv][j] == 'H' else _silueta_m)(d, X, Y, 150 if lv < 3 else 120, col, int(255 * ke))
     k2 = cl((u - tv - 1.8) / 0.6)
-    _rotulo(d, 'EL MISMO CROMOSOMA Y', cl(u / 0.5), size=56, y=70)
+    _rotulo(d, 'EL CROMOSOMA Y: SOLO DE PADRE A HIJO', cl(u / 0.5), size=54, y=70)
     if k2 > 0:
         d.rounded_rectangle([W / 2 - 780, H - 190, W / 2 + 780, H - 100], 12, fill=HUESO + (int(240 * k2),), outline=LACRE + (int(255 * k2),), width=4)
-        d.text((W / 2, H - 135), 'no identifica a una persona: señala una línea familiar', font=F(ELI, 46), fill=LACRE + (int(255 * k2),), anchor='mm')
+        d.text((W / 2, H - 145), 'no identifica a una persona: señala una línea de varones', font=F(ELI, 46), fill=LACRE + (int(255 * k2),), anchor='mm')
+    d.text((80, H - 60), 'hombre', font=F(ELI, 30), fill=TINTA + (235,), anchor='ld'); _silueta(d, 50, H - 78, 40, TINTA)
+    d.text((280, H - 60), 'mujer', font=F(ELI, 30), fill=TINTA + (235,), anchor='ld'); _silueta_m(d, 250, H - 78, 40, GRIS)
+    d.text((450, H - 60), 'en rojo: el mismo Y', font=F(ELI, 30), fill=LACRE + (235,), anchor='ld')
     _nota(d, 'ESQUEMA · SILUETAS SIN RASGOS')
     return pegar(img, L, a)
 
@@ -177,7 +205,7 @@ def custodia(img, u, D, p):
     d.text((x0, y + 120), '2001', font=F(GAR, 60), fill=TINTA + (255,), anchor='mm')
     d.text((x1, y + 120), '2023', font=F(GAR, 60), fill=TINTA + (255,), anchor='mm')
     _rotulo(d, 'CADENA DE CUSTODIA', cl(u / 0.5))
-    if u > tr + 0.4:
+    if u > tr - 0.5:
         d.text((W / 2, H - 150), 'TESIS DE LA DEFENSA', font=F(ELI, 46), fill=LACRE + (255,), anchor='mm')
     _nota(d)
     return pegar(img, L, a)
