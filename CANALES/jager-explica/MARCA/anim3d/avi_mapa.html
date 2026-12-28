@@ -5,7 +5,7 @@
 // Jager Explica · «Por qué los aviones no vuelan en línea recta» · el globo que se DESPLIEGA en el mapa de Mercator.
 // Cada vértice de la superficie tiene dos posiciones: sobre la esfera y sobre el plano de Mercator (web, ±85,06°). U = 0 globo, U = 1 mapa.
 // Las rutas (geodésica = línea más corta; loxodrómica = «recta» del mapa) se interpolan igual, así la recta del globo se curva en directo.
-// ESCENAS: gancho, despliegue, viaje, regla, antipoda, rutas, tissot, tubo, gnomonica_no (reservada). La geometría es esférica (visual);
+// ESCENAS: gancho, despliegue, viaje, regla, antipoda, rutas, tissot, tubo (globo → tubo tangente → se desenrolla), gnomonica_no (reservada). La geometría es esférica (visual);
 // las cifras del vídeo salen de MONTAJE/calculos.py (elipsoide WGS84).
 const W=window.W||1920,H=window.H||1080,E=window.ESCENA||'despliegue',DUR=window.DUR||8;
 const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H);R.setPixelRatio(1);R.outputColorSpace=THREE.SRGBColorSpace;document.body.appendChild(R.domElement);
@@ -19,7 +19,11 @@ const RT=100,LMAX=85.06,D2R=Math.PI/180;
 const esf=(lat,lon,r=RT)=>{const la=lat*D2R,lo=lon*D2R;return new THREE.Vector3(r*Math.cos(la)*Math.sin(lo),r*Math.sin(la),r*Math.cos(la)*Math.cos(lo));};
 const merc=(lat,lon)=>{const la=cl(lat,-LMAX,LMAX)*D2R;return new THREE.Vector3(RT*lon*D2R,RT*Math.log(Math.tan(Math.PI/4+la/2)),0);};
 let LON0=0;  // meridiano central del mapa y de cara a la cámara en el globo
-const P=(lat,lon,u,r=RT,envolver=true)=>{let l=lon-LON0;if(envolver)l=((l+540)%360)-180;const a=esf(lat,l,r),b=merc(lat,l);b.z=RT*0.0+ (r-RT);return a.lerp(b,u);};
+let MODO=null,U1=0,U2=0;   // escena «tubo»: U1 = globo → tubo tangente en el ecuador; U2 = el tubo se desenrolla en plano (radio creciente)
+const P=(lat,lon,u,r=RT,envolver=true)=>{let l=lon-LON0;if(envolver)l=((l+540)%360)-180;
+ if(MODO==='tubo'){const yM=merc(cl(lat,-80,80),l).y*(r/RT),lr=l*D2R;const s=esf(lat,l,r),c=new THREE.Vector3(r*Math.sin(lr),yM,r*Math.cos(lr));
+  if(U2<=0)return s.lerp(c,U1);const rho=r/Math.max(1-U2,1e-3),th=lr*r/rho;return new THREE.Vector3(rho*Math.sin(th),yM,rho*Math.cos(th)-(rho-r)-U2*r);}
+ const a=esf(lat,l,r),b=merc(lat,l);b.z=RT*0.0+ (r-RT);return a.lerp(b,u);};
 // ---- superficie
 const NX=360,NY=180;const geo=new THREE.BufferGeometry();const pos=new Float32Array((NX+1)*(NY+1)*3),uv=new Float32Array((NX+1)*(NY+1)*2),idx=[];
 const LL=[];for(let j=0;j<=NY;j++)for(let i=0;i<=NX;i++){const lon=-180+360*i/NX,lat=90-180*j/NY;LL.push([lat,lon]);uv.set([i/NX,1-j/NY],(j*(NX+1)+i)*2);}
@@ -28,7 +32,7 @@ geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('
 const tex=new THREE.TextureLoader().load(window.TEX_TIERRA,()=>{window.ready=true;});tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;tex.wrapS=THREE.RepeatWrapping;
 const sup=new THREE.Mesh(geo,new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide}));S.add(sup);
 let U=0;function superficie(){for(let k=0;k<LL.length;k++){let [lat,lon]=LL[k];const v=P(lat,lon+LON0,U,RT,false);
-  if(U>0.001&&Math.abs(lat)>LMAX){/* fuera de ±85°: el mapa web no lo enseña */ v.y=Math.sign(lat)*lp(Math.abs(v.y),Math.abs(merc(Math.sign(lat)*LMAX,0).y),U);} pos.set([v.x,v.y,v.z],k*3);}
+  if(MODO!=='tubo'&&U>0.001&&Math.abs(lat)>LMAX){/* fuera de ±85°: el mapa web no lo enseña */ v.y=Math.sign(lat)*lp(Math.abs(v.y),Math.abs(merc(Math.sign(lat)*LMAX,0).y),U);} pos.set([v.x,v.y,v.z],k*3);}
   // textura desplazada para que LON0 quede en el centro
   tex.offset.x=LON0/360;geo.attributes.position.needsUpdate=true;geo.computeBoundingSphere();}
 // cuadrícula
@@ -61,7 +65,7 @@ function circulo(lat,lon,rk=500){const o=[],ang=rk/6371;const C=esf(lat,lon,1);c
 // ---- cámara: globo de frente o mapa entero
 function camara(u,zoom=1,inc=35){const dG=RT*4.2/zoom,dM=RT*7.2/zoom,i=inc*D2R;const g=new THREE.Vector3(0,dG*Math.sin(i),dG*Math.cos(i)),m=new THREE.Vector3(0,0,dM);cam.position.copy(g.lerp(m,sm(u)));cam.lookAt(0,lp(0,0,u),0);}
 // ---- escenas
-const G=gc(MAD,NRT),X=lox(MAD,NRT);let lg=[],lx=[],extra=[];
+const G=gc(MAD,NRT),X=lox(MAD,NRT);let lg=[],lx=[],extra=[],tubo=null;
 function setup(){
  if(E==='gancho'||E==='despliegue'||E==='regla'){LON0=60;lg=gruesa(G,0xffd400);if(E!=='gancho')lx=gruesa(X,0xff3b3b,1);}
  if(E==='viaje'){LON0=40;lg=gruesa(G,0xffd400);}
@@ -70,6 +74,8 @@ function setup(){
    const pts=[];for(let s=0;s<=200;s++){const th=Math.PI*s/200;const v=C.clone().multiplyScalar(Math.cos(th)).add(dir.clone().multiplyScalar(Math.sin(th)));pts.push([Math.asin(cl(v.y,-1,1))/D2R,Math.atan2(v.x,v.z)/D2R]);}extra.push(linea(pts,0xffd400,1.004,0.9));}}
  if(E==='rutas'){LON0=-30;const D={JFK:[40.6394,-73.7793],LAX:[33.9425,-118.408],EZE:[-34.8222,-58.5358],SYD:[-33.9461,151.177],TFN:[28.4827,-16.3415],NRT};
    const col={JFK:0x7fd4ff,LAX:0xffa64d,EZE:0x6dff8a,SYD:0xd38cff,TFN:0x6dff8a,NRT:0xff4d4d};for(const k in D){extra.push(linea(gc(MAD,D[k]),col[k],1.004,1));extra.push(linea(lox(MAD,D[k]),col[k],1.004,0.35));}}
+ if(E==='tubo'){MODO='tubo';LON0=0;rejilla(0xffffff,0.4);
+   tubo=new THREE.Mesh(new THREE.CylinderGeometry(RT*1.003,RT*1.003,2*merc(80,0).y,96,1,true),new THREE.MeshBasicMaterial({color:0xfff3d6,transparent:true,opacity:0,side:THREE.DoubleSide,depthWrite:false}));tubo.renderOrder=3;S.add(tubo);}
  if(E==='tissot'){LON0=-20;for(const lat of [0,20,40.4,60,72,80])for(const lon of [-60,-20,20])extra.push(linea(circulo(lat,lon),0xffd400,1.004,1,0.7));rejilla();}
  if(E==='despliegue'||E==='gancho')rejilla();for(const r of rej)extra.push(linea(r.pts,r.col,1.002,r.op,0.35));
 }
@@ -85,7 +91,12 @@ window.renderAt=function(t){const u=t/DUR;
    const v=P(q[0],q[1],0,RT);cam.position.copy(v.clone().normalize().multiplyScalar(RT*2.6).add(new THREE.Vector3(0,-RT*0.6,0)));cam.lookAt(v);}
  else if(E==='antipoda'){U=0;for(const L of extra)L.vis=cl((t-0.5)/(DUR*0.6),0.01,1);LON0=lp(-3.6,90,sm(u));punto.visible=halo.visible=false;camara(0,1.05);}
  else if(E==='rutas'){U=sm((t-DUR*0.45)/(DUR*0.35));for(const L of extra)L.vis=cl(t/(DUR*0.35),0.01,1);punto.visible=halo.visible=false;camara(U,1);}
+ else if(E==='tubo'){ // 0-1,5 s globo y el tubo de papel aparece; 1,5-4,5 el globo se pinta sobre el tubo (estira arriba y abajo); 5-8,5 se desenrolla
+   U1=sm((t-1.5)/3);U2=sm((t-5)/3.5);U=Math.max(U1*0.999,U2);tubo.material.opacity=0.45*cl(t/1.2,0,1)*(1-U1);
+   for(const L of extra)L.vis=1;punto.visible=halo.visible=false;
+   {const tf=Math.tan(16*D2R),d0=merc(80,0).y*1.12/tf,d1=Math.PI*RT*1.08/(tf*W/H),d=lp(d0,d1,U2),i=lp(12,0,U2)*D2R;cam.position.set(0,d*Math.sin(i),d*Math.cos(i));cam.lookAt(0,0,0);}
+   for(const L of lineas)L.m.material.depthTest=U2<0.5;}
  else if(E==='tissot'){U=sm((t-1)/(DUR-3));for(const L of extra)L.vis=1;punto.visible=halo.visible=false;camara(U,1);}
- if(E!=='viaje')superficie();actLineas();actMarcas();R.render(S,cam);};
+ if(E!=='viaje')superficie();actLineas();if(E==='tubo')for(const L of lineas)L.m.material.depthTest=U2<0.5;actMarcas();R.render(S,cam);};
 superficie();actLineas();
 </script></body></html>
