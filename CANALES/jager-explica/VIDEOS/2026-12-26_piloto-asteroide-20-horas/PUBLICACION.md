@@ -1,6 +1,6 @@
 # PUBLICACIÓN — «Un asteroide va a caer en España. Tienes 20 horas» (piloto Jager Explica)
 
-Estado: **aprobado por Christian (D-ESTUDIO-065, 28/12/2026)**. Sale el **viernes 01/01/2027 a las 19:00 (Europe/Madrid)** y **lo sube Christian**. Desde este chat no se publica ni se programa nada.
+Estado: **aprobado por Christian (D-ESTUDIO-065, 28/12/2026)**. Sale **HOY, domingo 28/12/2026, a las 19:00 (Europe/Madrid)** (D-ESTUDIO-069 adelanta la fecha; antes era el viernes 01/01/2027) y **lo sube Christian**. Se mide el 29/12 a las 21:00 (24 h) y el 30/12 (48 h). Desde este chat no se publica ni se programa nada.
 
 - **Título definitivo:** Un asteroide va a caer en España. Tienes 20 horas (49 caracteres)
 - **Miniatura A:** «¿DÓNDE CAE?», el globo con la franja roja sobre la península: `ESTUDIO/MINIATURAS_PILOTOS/01_Explica_A_DONDE_CAE.jpg`
@@ -18,7 +18,7 @@ Estado: **aprobado por Christian (D-ESTUDIO-065, 28/12/2026)**. Sale el **vierne
 
 ## [PENDIENTE] antes de cerrar la ficha
 - ~~Título y miniaturas del 27/12/2026 («Tienes 20 HORAS: un asteroide cae en España» · A «PASÓ EN 2008» · B «ALÉJATE»)~~: **sustituidos** el 28/12/2026 por los de D-ESTUDIO-065 (arriba).
-- ~~Fecha y hora~~: viernes 01/01/2027 a las 19:00, la sube Christian (D-ESTUDIO-065).
+- ~~Fecha y hora: viernes 01/01/2027 a las 19:00 (D-ESTUDIO-065)~~ → **28/12/2026 a las 19:00** (D-ESTUDIO-069). La sube Christian.
 - **Lista de reproducción y vídeo de la pantalla final:** por confirmar. La tarjeta final dice «Próximo experimento: muy pronto».
 - **Dos fuentes que no he podido abrir desde aquí:** la red del entorno no permite neo.ssa.esa.int ni www.esa.int. El enlace de la ESA NEOCC es su portal oficial, pero no lo he vuelto a comprobar hoy. Las páginas de Wikipedia son las que se usaron en la tabla de veracidad del guion (DOC3), consultadas el 26/12/2026.
 
