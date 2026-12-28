@@ -83,3 +83,4 @@ Calculo que **no pasa del 30-35 %** de los ~12 min.
 Las dos salen del mismo script: `TEXTO='…' python3 MONTAJE/miniatura_A.py`.
 
 **[INTERPRETACIÓN] Riesgo de veracidad que hay que valorar.** El avión dibujado sobre la curva amarilla puede dar a entender que el vuelo real Madrid-Tokio va por ahí. Desde 2022 los vuelos Europa-Japón evitan el espacio aéreo ruso. El vídeo lo aclara («Los vuelos reales se desvían de ella por otros motivos»), pero la miniatura no. **Opción sin coste:** cambiar el avión por un punto o una flecha. La decisión es de Operaciones y Christian.
+- **28/12 · Título elegido por Operaciones (D-053)** tras el panel simulado de espectadores: «Por qué los aviones no vuelan recto (y tu mapa MIENTE)» (54 caracteres). Motivo: el clic sale bajo (~50 %) porque el T1 se parece demasiado al de GENIAL. Sustituye al T1. A/B: miniatura «+1.801 KM» frente a «¿RECTO?».

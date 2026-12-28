@@ -52,8 +52,9 @@ PLANOS = {
  ix('No es un error'): (('3d', 'despliegue', 0, 4), dict()),
  ix('El que se equivoca'): (('3d', 'despliegue', 4, 10), dict(rot='TU MAPA', g=1)),
  ix('Su «recta»'): (('3d', 'regla', 0, 8), dict(cont=(0, 1801, '+{} km'), g=1)),
- ix('Y ese mapa, el de tu'): (('seq', [('mp4', C('movil_manos'), 2, 15), ('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5)]), dict()),
- ix('Al final sabrás'): (('3d', 'rutas', 0, 6), dict(rot='DESDE ESPAÑA')),
+ ix('¿El culpable?'): (('mp4', C('movil_manos'), 2, 15), dict()),
+ ix('Un mapa de 1569'): (('img', P('mapa_1569.png'), ('foco', 0.5, 0.45, 1.0, 1.25)), dict(rot='1569', g=1)),
+ ix('Al final sabrás'): (('seq', [('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), ('3d', 'rutas', 0, 6)]), dict()),
  ix('Sale hacia el noreste'): (('seq', [('3d', 'viaje', 0, 5), ('nasa', 'escandinavia_aurora', 'in')]), dict(rot='5 km de Estocolmo', cap=(1, 'De Madrid a Tokio'))),
  ix('Cruza el círculo polar'): (('seq', [('3d', 'viaje', 5, 10), ('nasa', 'mar_blanco_arcangel', 'in')]), dict(rot='68,6° N')),
  ix('Y sí: va camino'): (('mp4', C('ala_atardecer'), 4, 30), dict()),
@@ -71,7 +72,7 @@ PLANOS = {
  ix('Ese hilo es la línea recta'): (('3d', 'despliegue', 0, 10), dict()),
  ix('Prueba ahora otra cosa'): (('3d', 'excepciones', 0, 8), dict()),
  ix('Guárdate ese detalle'): (('3d', 'excepciones', 8, 8), dict(rot='GUÁRDATELO', g=1)),
- ix('Y el mapa que te lo dibuja'): (('seq', [('img', P('proyeccion_mercator.png'), 'in'), ('3d', 'despliegue', 10, 10)]), dict(rot='+450 AÑOS')),
+ ix('Y el mapa de 1569'): (('img', P('mapa_1569.png'), 'in'), dict(rot='1569')),
  ix('Y hay un sitio'): (('seq', [('mp4', C('tierra_nasa'), 2, 31), ('3d', 'antipoda', 0, 8)]), dict(rot='ANTÍPODA')),
  ix('El de Madrid está'): (('nasa', 'nueva_zelanda', 'in'), dict()),
  ix('Desde ahí, salgas'): (('seq', [('nasa', 'nueva_zelanda', 'out'), ('3d', 'antipoda', 3, 8)]), dict()),
@@ -151,7 +152,7 @@ PLANOS = {
  ix('Él mismo lo escribió'): (('img', P('mapa_1569.png'), ('foco', 0.5, 0.3, 1.0, 1.3)), dict()),
 }
 SILENCIOS_TRAS = {ix('El que se equivoca'): 0.5, ix('Son 1.801'): 0.6, ix('En este mapa, Groenlandia ocupa'): 0.8, ix('Porque no existe'): 1.0}
-LOGO_TRAS = ix('y por qué')
+LOGO_TRAS = ix('Al final sabrás')
 
 # ---------------- línea de tiempo ----------------
 TJ = os.path.join(VID, 'AUDIO', 'tiempos.json'); VOZT = json.load(open(TJ)) if os.path.exists(TJ) else {}

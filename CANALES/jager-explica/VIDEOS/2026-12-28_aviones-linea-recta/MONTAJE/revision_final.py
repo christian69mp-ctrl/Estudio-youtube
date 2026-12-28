@@ -14,13 +14,13 @@ R = [
      'Por eso el viaje a Buenos Aires casi no se desviaba: nunca sube hacia el polo y cruza el ecuador, donde el mapa casi no estira.'),
  # --- gancho ---
  (0, 'Al final sabrás cuánto te engaña desde España… y por qué.',
-     'Al final sabrás cuántos kilómetros te esconde el mapa en tus propios viajes… y por qué Groenlandia, en realidad, cabe 14 veces en África.'),
+     '¿El culpable? Un mapa de 1569, dibujado así a propósito. Al final sabrás por qué, y cuántos kilómetros te esconde.'),   # panel de espectadores 28/12: bucle de Mercator antes del 0:30
  (0, '[happy] Vamos a seguir esa línea. Sale hacia el noreste', '[happy] Sale hacia el noreste'),
  (0, 'A unos 4.000 kilómetros de Madrid, sobre el mar Blanco, cruza el círculo polar ártico. Y sigue subiendo, hasta los 68,6 grados norte, a unos 5.100 kilómetros de Madrid.',
      'Cruza el círculo polar ártico y sube hasta los 68,6 grados norte.'),
  # --- retención ---
  (1, 'Pasa por Italia, Grecia, Turquía, Irán, Asia central, China y Corea, y llega a Japón. ', ''),
- (1, 'Guárdate ese detalle.', 'Guárdate ese detalle. Y el mapa que te lo dibuja torcido lo hizo así un señor, a propósito, hace más de 450 años. Llegaremos.'),
+ (1, 'Guárdate ese detalle.', 'Guárdate ese detalle. Y el mapa de 1569, ¿recuerdas? Ahí llegaremos.'),
  (3, 'Barcelona-Los Ángeles: 931 kilómetros más. Madrid-Sídney, uno de los viajes más largos que puedes hacer: 17.676 kilómetros por la línea más corta. Y la recta del mapa, 262 kilómetros más. ', ''),
  (3, 'Y puedes comprobarlo tú. Coge un globo terráqueo y un hilo. Pon un extremo en tu ciudad y el otro en el sitio al que siempre has querido ir. Tensa el hilo y mira por dónde pasa. Luego, busca esa misma línea en un mapa plano. ', ''),
  (4, 'No fue el primero en usar ese truco: un alemán, Erhard Etzlaub, ya lo había hecho en pequeño en 1511. Y las matemáticas exactas llegaron después, en 1599, con el inglés Edward Wright. Pero el mapa funcionó tan bien que hoy las cartas náuticas de Estados Unidos lo usan desde 1910. ', ''),
@@ -43,6 +43,7 @@ R = [
  (0, '[chuckles] No se ha perdido. [mischievously] El que se equivoca es tu mapa.', '[chuckles] No es un error. [mischievously] El que se equivoca es tu mapa.'),
  (0, 'a solo cinco kilómetros. Si vives allí, saluda. ', 'a solo cinco kilómetros. '),
  (0, '[laughs] Y sí: vas camino de Japón.', '[laughs] Y sí: va camino de Japón.'),
+ (0, 'Y ese mapa, el de tu móvil, te engaña con algo más. ', ''),   # el bucle de 1569 lo sustituye; logo antes del ~0:33
 ]
 b = json.load(open(sys.argv[1])); antes = sum(len(x['texto']) for x in b)
 for i, o, n in R:
