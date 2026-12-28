@@ -1,10 +1,12 @@
 # PUBLICACIÓN — Redsys
-Estado: **listo** (montado y verificado). Fecha APROBADA por Christian (19/12, D-CAL-DIC v3).
+Estado: **listo · sale HOY 28/12/2026 a las 19:00** (primera tanda, en lugar de Alcasec; lo sube y programa Christian, D-051). Versión enviada: **v5 PELÍCULA + LOGO ORIGINAL** (uploadId vidIQ afd6eee2, la de la hoja «USAR ESTE» de Drive/12), elegida por Christian vía Operaciones el 28/12. Subtítulos: `SUBTITULOS_v6.srt` (comprobado el 28/12: la voz de la v5 tiene los mismos tiempos que la de la v6, con desfase mediano de 0,0 s en tres tramos).
+> Histórico: la fecha del 21/12 (D-CAL-DIC v3) quedó sustituida.
 
 ```
 VÍDEO: Redsys (canal Código Mafia · serie «Operaciones»)
-PROGRAMAR: lunes 21/12/2026 a las 19:00 (hora de Madrid), visibilidad «Programado» → Público. [PROPUESTA de Claude: pendiente del OK de Christian]
-ARCHIVO DE VÍDEO: redsys_tarjetas_montaje.mp4 (pesa más de 7 MB: lo sube Christian a esta carpeta)
+PROGRAMAR: HOY lunes 28/12/2026 a las 19:00 (hora de Madrid). Lo sube y programa Christian.
+TÍTULO Y MINIATURAS DEFINITIVOS: D-TITULOS-2612 → «500.000 TARJETAS expuestas y 14 DÍAS sin avisar 💳» · A «¿LA TUYA?» / B «EN SILENCIO».
+ARCHIVO DE VÍDEO: redsys_tarjetas_v5_PELICULA_AUDIO_OK.mp4 (v5 PELÍCULA + LOGO ORIGINAL; enlace vidIQ enviado por Operaciones) · SRT: SUBTITULOS_v6.srt
 MINIATURAS: «redsys_G1_tu_tarjeta.jpg» («¿TU TARJETA?») y «redsys_G2_500000.jpg» («500.000»). Prueba A/B con las dos. [PENDIENTE: las genera Christian con Nano Banana; prompts en TITULOS_Y_MINIATURAS.md del repo]
 AUDIENCIA: hispanohablantes (España) interesados en crimen organizado y casos reales.
 
