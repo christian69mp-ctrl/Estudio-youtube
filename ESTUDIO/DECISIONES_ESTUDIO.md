@@ -577,3 +577,14 @@
 
 ## D-ESTUDIO-071 · 28/12/2026 · Misma voz que en el piloto de cada canal
 - **Qué:** Christian: «Las voces deben ser las mismas que en los anteriores». Cada canal usa en la segunda tanda exactamente la misma voz de ElevenLabs (voice_id, modelo y ajustes) que en su piloto. No se puede cambiar de voz sin el permiso de Christian.
+
+## D-ESTUDIO-072 · 28/12/2026 · Segunda tanda: el doble de calidad, aspecto profesional humano y experimentos de título y miniatura
+- **Qué:** Christian: «no llegamos a la altura de la competencia, ni son aptos para viralizar… en los siguientes quiero que no parezcan inteligencia artificial, que parezcan hechos por personas profesionales con largos años de experiencia en edición y montaje… documentales tipo película en los canales correspondientes y en los otros adecuarlos al estilo del canal… superar a estos por más del doble de calidad… llegar a los 12 minutos… súper épicos, súper únicos y súper profesionales». Además: «haremos experimentos en títulos y en miniaturas para llegar a la mejor combinación posible».
+- **Reglas para la segunda tanda y las siguientes:**
+  1. **Miniatura:** foto realista con un único foco, emoción u objeto que impacte, y texto enorme de 1-3 palabras en la tipografía del canal (patrón Redsys «¿LA TUYA?», aprobado por Christian). Nada de renders de objetos aislados ni de cartel plano. Se revisa a tamaño de móvil junto a los 3 primeros de la competencia antes de enseñarla.
+  2. **Experimentos:** cada vídeo sale con 2 miniaturas distintas en «Probar y comparar», y se registran 2-3 títulos candidatos con hipótesis. El título se cambia a las 48 h si el CTR va por debajo del 4 % con más de 500 impresiones. Los aprendizajes se apuntan en APRENDIZAJES con su nivel.
+  3. **Montaje «tipo película»** (CM, HP, Aviación, Archivos): etalonado coherente, movimiento de cámara motivado, diseño sonoro con silencios, ritmo de 2-3 s por plano en los tramos de acción, nada de tarjetas de texto largas, transiciones sobrias y ninguna plantilla visible. Explica y Stickman, en su estilo propio.
+  4. **Que no parezca IA:** prohibidas las imágenes con piel plástica, manos raras o texto deformado. Siempre hay material real con licencia (≥ 45 %). La voz va con pausas y énfasis revisados.
+  5. **Duración:** unos 12 min (Stickman, 9-10), sin relleno.
+  6. **Puerta B+ endurecida:** superar a la referencia en ≥ 3 de 5 puntos y no ser peor en ninguno.
+- **Sustituye a:** la puerta B+ de «≥ 2 de 5» para la segunda tanda.
