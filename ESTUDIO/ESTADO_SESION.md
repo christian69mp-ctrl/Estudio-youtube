@@ -912,3 +912,5 @@ Reparto asignado:
 - Explica: animática v3 aprobada; espera la voz.
   4. [Si tras Commons sigue en 2/5] Aviación Haneda: el B+ frente a WSJ da 2/5 (falta imagen del suceso real, que no podemos usar). Opciones: (a) retrasar y hacer más 3D, (b) ajustar el criterio B+ cuando la competencia tenga imágenes del suceso que no podemos usar, (c) publicar con su OK explícito.
 - Aviación v1.5: gancho y legibilidad aprobados; v1.6 en render.
+  5. Commons bloqueado: el entorno «Predeterminado» tiene guardado un secreto de red para commons.wikimedia.org que no es válido (da 401 «Jwt is not in the form…»). Pedir a Christian que lo borre en la configuración del entorno (secretos de red). Sin eso no hay fotos libres del JAL516 (primer fotograma de Haneda).
+- 28/12 20:57 · Commons: 401 (secreto inválido); en.wikipedia y Openverse, 429. Conseguido solo Mercator_1569.png (PD) para Explica, vía upload.wikimedia.org. Reintento programado para el 29/12 a las 08:00.
