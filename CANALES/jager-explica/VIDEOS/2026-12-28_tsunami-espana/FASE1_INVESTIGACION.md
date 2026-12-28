@@ -88,6 +88,16 @@ El Plan Estatal de Maremotos (BOE-A-2021-8361) publica, costa por costa, **cuán
 | H22 | Avisos a la población: el plan prevé sistemas basados en la red de telefonía móvil, con envío directo a quien esté en la zona afectada | [HECHO] | BOE-A-2021-8361, Red de Alerta Nacional |
 | H23 | 26/12/2004, océano Índico: magnitud 9,1, 227.899 muertos, altura máxima del agua 50,9 m y 2.177 observaciones de llegada a la costa | [HECHO] | NOAA/NCEI, evento 2439 |
 | H24 | 1755 en la base de la NOAA: magnitud 8,5, altura máxima 18,3 m (en todo el Atlántico), 50.000 muertos en total (sobre todo en Lisboa) | [HECHO] | NOAA/NCEI, evento 456 |
+| H25 | Causas: casi siempre un terremoto; también deslizamientos y volcanes. Lituya (Alaska, 1958): el agua llegó a 530 m. Krakatoa (1883): olas de 30 m y 34.417 víctimas | [HECHO] | IGN-EC §1.2, págs. 9-10 |
+| H26 | Messina (1908): en alta mar, los barcos solo notaron una sacudida; en Sicilia, 11,7 m. Sanriku (1896): 28.000 muertos | [HECHO] | IGN-EC, pág. 15 |
+| H27 | Los terremotos que han causado tsunamis en España nacen sobre todo en el borde de las placas euroasiática y nubia (africana). La costa atlántica de Cádiz es la región más afectada | [HECHO] | IGN-EC, pág. 31 |
+| H28 | Al menos 5 tsunamis afectaron al suroeste peninsular en los 7.000 años anteriores a 1755 (Lario et al., 2011) | [HECHO] | IGN-EC, pág. 32 |
+| H29 | Meteotsunamis: en Baleares se llaman rissagas; en la bahía de Ciutadella (Menorca) alcanzan hasta 4 m; son frecuentes, sobre todo en verano | [HECHO] | IGN-EC, pág. 10 |
+| H30 | Autoprotección: equipo de emergencia (agua, alimentos, radio, linterna, baterías, medicamentos, documentos) y atención a las personas más vulnerables | [HECHO] | IGN-EC, págs. 42-43 |
+| H31 | La caída de un asteroide grande al mar también podría generar un tsunami, aunque es menos probable que las otras causas | [HECHO] | IGN-EC, pág. 10 |
+| H32 | 31/03/1761: otro tsunami, de efectos pequeños en España (Ayamonte, Cádiz, Puerto de Santa María) | [HECHO] | IGN-EC, pág. 35 |
+| H33 | Hay una matriz de decisión propia para el golfo de Cádiz; los niveles siguen el sistema ICG/NEAMTWS; existe el mensaje de cancelación | [HECHO] | BOE, Anexo II §3-4 y apéndice A |
+| H34 | El de 2021 es el **primer** Plan Estatal de Maremotos | [HECHO] | IGN-EC §5.1, pág. 37 |
 
 ### Discrepancias que el guion respeta
 - **Altura en Cádiz en 1755:** el IGN-EC dice «8 metros como las olas que arrasaron Cádiz» (pág. 15) y «más de 10 metros en el golfo de Cádiz» (pág. 34). Su catálogo da 13 m como máximo en España.
