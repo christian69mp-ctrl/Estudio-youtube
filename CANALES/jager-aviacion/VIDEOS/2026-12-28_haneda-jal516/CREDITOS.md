@@ -8,6 +8,11 @@
   - Excluido a propósito: fig. 2-3-1 (satélite de Google Earth), figs. 2-16-20 y 2-12-10 (foto aérea), fotos aportadas por pasajeros (乗客提供) y fotogramas de cámaras.
   - El informe no busca culpables (prólogo: 本事案の責任を問うために行うものではない); el vídeo lo dice.
 
+- Citas en japonés que salen en pantalla, comprobadas en el texto del borrador (número de página impresa; en el PDF es +13):
+  - «緊急脱出、緊急脱出»: p. 133 (PDF 146), «機長Ｂは客室乗務員に対し、大声で「緊急脱出、緊急脱出」と直接指示した».
+  - «誤認した»: p. 97 (PDF 110), «…滑走路３４Ｒへの進入許可と誤認したものと認められる».
+  - «JAL516どうなってますか？»: p. 95 (PDF 108). El original dice «ＪＡＬ５１６（Ｂ機）どうなってますか？»; «（Ｂ機）» es una aclaración del informe y no se dijo en la llamada.
+
 ## Imagen y vídeo de archivo
 - Pixabay (Licencia de Pixabay, uso comercial sin atribución obligatoria): vídeos 396019, 131432, 255761, 213815, 211067, 10834, 21531, 200715, 3068, 36098, 256109, 83156; fotos 3274568, 2594469, 698539, 612508, 2171956, 2671082, 5706266, 4252410, 1669254, 64383, 2576889.
 - NASA (dominio público), vía Pixabay vídeo 242: cabina en penumbra.

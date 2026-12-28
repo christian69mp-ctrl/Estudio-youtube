@@ -95,14 +95,14 @@ P = [
     ('', 'Dentro hay trescientas setenta y nueve personas. Cuarenta y dos son niños. Ocho son bebés que van en brazos.', 'CIFRAS', '379 · 42 · 8', 'contadores que se detienen uno a uno', 'corte', [('impacto/impacto_seco_01.flac', 2.6, -8), ('impacto/impacto_seco_03.flac', 4.4, -9)], 0),
     ('', 'Hay ocho puertas.', 'PL0', '8 PUERTAS', 'el plano entra desde arriba; las 8 puertas se marcan', 'whip', [('whoosh/whoosh_rapido_01.flac', 0.0, -8)], 0),
     ('', 'Y cinco de ellas no se pueden abrir.', 'PL1', '5 INUTILIZABLES POR EL FUEGO', 'cámara de puerta en puerta: zoom a cada una de las 5, X grande con golpe; al final, plano entero', 'continuo', [('impacto/impacto_metal_01.flac', 0.05, -7), ('impacto/impacto_metal_03.flac', 0.72, -7), ('impacto/impacto_metal_05.flac', 1.39, -7), ('impacto/impacto_metal_06.flac', 2.06, -7), ('impacto/impacto_metal_07.flac', 2.73, -6)], 1.0),
-    ('', 'Dentro no funciona la megafonía. Tampoco el interfono. La tripulación de atrás no puede hablar con los pilotos.', 'PL2', 'SIN MEGAFONÍA · SIN INTERFONO', 'iconos tachados; el plano se oscurece', 'corte', [('digital/digital_glitch_02.flac', 0.4, -10)], 0),
+    ('', 'Dentro no funciona la megafonía. Tampoco el interfono. La tripulación de atrás no puede hablar con los pilotos.', 'PL2', 'SIN MEGAFONÍA · SIN INTERFONO', 'iconos tachados uno a uno, cada uno con su golpe; zoom a las pastillas; corte a cabina', 'corte', [('digital/digital_glitch_02.flac', 0.4, -10), ('impacto/impacto_distorsion_01.flac', 1.05, -9), ('impacto/impacto_distorsion_03.flac', 1.89, -9), ('impacto/impacto_distorsion_04.flac', 2.73, -9)], 0),
     ('', 'Y aun así, unos diez minutos después, no quedaba nadie dentro.', 'RELOJ', '≈ 10 MIN', 'el reloj corre deprisa de 00:00 a 10:00 y se para', 'corte', [('foley/foley_reloj_01.flac', 0.0, -10), ('impacto/impacto_cine_03.flac', 3.4, -4)], 1.0),
     ('', 'Esta es la evacuación del vuelo 516 de Japan Airlines, en Tokio, segundo a segundo.', 'TOK', '¿CÓMO SALEN 379 SIN ORDEN DE EVACUAR?', 'deriva sobre Tokio de noche', 'corte', [('ambiente/ambiente_ciudad_noche_01.flac', 0.0, -10)], 0),
     ('', '', 'J_RES', 'BORRADOR JTSB · 17/12/2026', 'rótulo de fuente sobre la infografía oficial (sin voz)', 'corte', [('foley/foley_papel_hoja_01.flac', 0.2, -8)], 1.6),
     ('', 'Y para entender esos diez minutos hay que empezar un poco antes. Con una frase por radio.', 'RWY', '«No.1, taxi to…»', 'aproximación nocturna; la frase de radio se escribe encima y se corta a medias', 'corte', [('digital/digital_radio_01.flac', 0.6, -10), ('riser/riser_tension_01.flac', 2.2, -10)], 1.0),
     ('CAPÍTULO 1 · DOS AVIONES, UNA NOCHE · M2', '', 'CAP', '1 · DOS AVIONES, UNA NOCHE', 'tipografía que se escribe + stinger del logo', 'fundido-negro', [('whoosh/whoosh_aspiracion_01.flac', 0.0, -6), ('impacto/impacto_tambor_01.flac', 0.7, -3)], 3.4),
     ('', 'Dos de enero de 2024. Aeropuerto de Haneda, Tokio. Son casi las seis de la tarde y ya es de noche.', 'APT', '17:44', 'deriva lenta, reloj integrado', 'corte', [], 0),
-    ('', 'El día anterior, un terremoto ha sacudido la península de Noto, en la costa oeste de Japón.', 'TOK', 'TERREMOTO DE NOTO · 1 ENE', 'Tokio de noche; rótulo y pequeño mapa de Japón con un pulso en Noto encima', 'corte', [('braam_drone/braam_cine_02.flac', 0.1, -10)], 0),
+    ('', 'El día anterior, un terremoto ha sacudido la península de Noto, en la costa oeste de Japón.', 'TXT', 'TERREMOTO DE NOTO · 1 ENE', 'tarjeta: «TERREMOTO DE NOTO · 1 ENE», a unos 300 km de Tokio', 'corte', [('braam_drone/braam_cine_02.flac', 0.1, -10)], 0),
     ('', 'En una plataforma de Haneda espera un avión pequeño de la Guardia Costera japonesa, un turbohélice Dash 8. Seis tripulantes.', 'J_LUZ', 'DASH 8 · 6 A BORDO', 'cámara recorre el esquema del DHC-8 de la JTSB', 'corte', [], 0),
     ('', 'Su misión: llevar ayuda para los damnificados del terremoto al aeropuerto de Niigata.', 'MAPA', 'HANEDA → NIIGATA', 'arco de ruta prevista', 'zoom-mapa', [('whoosh/whoosh_aire_02.flac', 0.0, -8)], 0),
     ('', 'Mientras tanto, desde el norte, se acerca un Airbus A350 de Japan Airlines. Viene de Sapporo.', 'RWY2', 'A350 · SAPPORO → TOKIO', 'luces de aterrizaje que se acercan (sin librea legible)', 'whip', [('whoosh/whoosh_doppler_01.flac', 0.0, -8)], 0),
@@ -151,7 +151,6 @@ P = [
     ('', 'El Airbus sigue rodando, envuelto en llamas, casi kilómetro y medio más. Se sale de la pista y se para en la hierba.', 'MAPA3', '≈ 1.740 m', 'trayectoria del A350 dibujada sobre la figura', 'continuo', [('whoosh/whoosh_grave_02.flac', 0.2, -8)], 0),
     ('', 'Son las cinco, cuarenta y ocho y catorce.', 'RELOJ', '17:48:14', 'la hora se convierte en 00:00', 'corte', [('impacto/impacto_tambor_03.flac', 1.4, -4)], 1.0),
     ('', 'Y aquí empieza el reloj.', 'RELOJ', '00:00', 'el reloj arranca y se queda en la esquina el resto del bloque', 'continuo', [('foley/foley_reloj_03.flac', 0.2, -10)], 1.0),
-    ('', 'Si te está gustando cómo lo reconstruimos con el informe oficial, suscríbete: el próximo caso también lo contamos segundo a segundo.', 'TOKT', 'SUSCRÍBETE', 'deriva; botón discreto', 'corte', [], 0.6),
     ('CAPÍTULO 4 · DIEZ MINUTOS · M4', '', 'CAP', '4 · DIEZ MINUTOS', 'tipografía + stinger del logo', 'fundido-negro', [('whoosh/whoosh_succion_reverse_01.flac', 0.0, -6), ('impacto/impacto_tambor_04.flac', 0.7, -3)], 3.4),
     ('', 'Cero minutos. El avión se ha parado.', 'PL0', '00:00', 'el plano entra con los 379 puntos quietos', 'corte', [], 0),
     ('', 'En la cabina de pilotos no hay luz. Las pantallas no responden.', 'CKN', '', 'imagen a casi negro; solo un haz de linterna', 'corte', [('digital/digital_glitch_06.flac', 0.4, -10)], 0),
@@ -165,7 +164,7 @@ P = [
     ('', 'Esa noche no funcionaba ninguna de las tres cosas.', 'PL2', 'NINGUNA FUNCIONA', 'los tres iconos se tachan', 'continuo', [('impacto/impacto_metal_04.flac', 0.6, -5)], 1.0),
     ('', 'Nueve tripulantes de cabina, repartidos en ocho puertas, a oscuras, sin poder hablar entre ellos ni con los pilotos.', 'J_PUERT', '9 TRIPULANTES · 8 PUERTAS', 'puestos de la figura oficial se iluminan', 'corte', [], 0),
     ('', 'Delante, dos tripulantes van hasta la cabina de pilotos a pedir la orden. Su puerta ha quedado arrancada en el choque.', 'AIS', '', 'dolly por el pasillo hacia la proa', 'corte', [], 0),
-    ('', 'El comandante grita: «¡Evacuación! ¡Evacuación!».', 'CKN', '«緊急脱出!»', 'texto que golpea; punch-in', 'corte', [('impacto/impacto_cine_09.flac', 0.2, -4)], 1.0),
+    ('', 'El comandante grita: «¡Evacuación! ¡Evacuación!».', 'CKN', '«緊急脱出、緊急脱出»', 'texto que golpea; punch-in', 'corte', [('impacto/impacto_cine_09.flac', 0.2, -4)], 1.0),
     ('', 'Mientras tanto, cada tripulante mira por su ventanilla antes de abrir.', 'VEN2', '', 'ventanilla con resplandor', 'corte', [], 0),
     ('', 'Una puerta solo se abre si fuera no hay fuego: si hay llamas, el tobogán se convierte en una trampa.', 'FUEGO', '', 'llamas desenfocadas', 'corte', [], 0),
     ('', 'Puertas dos, delante del ala: fuego en los motores. Cerradas.', 'PL1', 'L2 · R2: CERRADAS', 'L2 y R2 en rojo', 'corte', [('impacto/impacto_seco_05.flac', 2.6, -8)], 0),
@@ -175,6 +174,7 @@ P = [
     ('', 'Luego la derecha. Normalmente esto lleva unos dos minutos.', 'TXT', 'NORMAL: ≈ 2 MIN', 'comparativa 2:00 frente a 3:16', 'corte', [], 0),
     ('', 'Como el morro se ha hundido en el suelo, los toboganes quedan casi planos. Mucha gente se queda parada a mitad y tiene que arrastrarse para bajar.', 'J_EV1', 'TOBOGANES CASI PLANOS', 'esquema oficial de la evacuación por L1/R1 (17:51:30); marcador sobre los toboganes', 'corte', [], 0),
     ('', 'Por esas dos puertas salen unas trescientas cuarenta personas.', 'PL3', '≈ 340', 'los puntos de delante fluyen por L1 y R1', 'corte', [('foley/foley_pasos_01.flac', 0.0, -12)], 0),
+    ('', 'Si te está gustando cómo lo reconstruimos con el informe oficial, suscríbete: el próximo caso también lo contamos segundo a segundo.', 'RWY2', 'SUSCRÍBETE', 'aeropuerto de noche (timelapse); rótulo SUSCRÍBETE', 'corte', [], 0.6),
     ('', 'La mayoría, según el informe, con calma, siguiendo las instrucciones.', 'PAX1', '', 'deriva sobre pasaje de espaldas', 'corte', [], 0),
     ('', 'Algunos se levantan a abrir los compartimentos de equipaje y la tripulación los vuelve a cerrar. Casi nadie se lleva la maleta.', 'PAX3', 'SIN MALETAS', 'punch-in a los compartimentos', 'corte', [('foley/foley_cerrojo_02.flac', 1.8, -10)], 0),
     ('', 'Pero al fondo del avión nadie sabe que delante ya se está evacuando.', 'PL4', '', 'los puntos de atrás, quietos; los de delante, saliendo', 'corte', [('braam_drone/drone_tenso_06.flac', 0.0, -12)], 0),
@@ -216,9 +216,9 @@ SUB = {}
 # Cortes internos (Operaciones, 28/12): a partir del segundo indicado, la fila pasa a este recurso (img, texto).
 # Sirve para meter material real entre los gráficos del gancho (un cambio de verdad cada 2-3 s).
 CORTE_INTERNO = {
-    'Dentro hay trescientas setenta y nueve': (3.3, 'PAX2', '379 · 42 · 8'),
+    'Dentro hay trescientas setenta y nueve': (3.3, 'PAX2', '379 · 42 · 8', 5.5, 'PAX1', '42 NIÑOS · 8 BEBÉS'),
     'Dentro no funciona la megafonía': (3.6, 'CK', 'SIN MEGAFONÍA · SIN INTERFONO'),
-    'Y aun así, unos diez minutos después': (3.0, 'PAS', '≈ 10 MIN'),
+    'Y aun así, unos diez minutos después': (3.0, 'PAS', '≈ 10 MIN', 4.9, 'AIS', 'NADIE DENTRO'),
     'Esta es la evacuación del vuelo 516': (3.0, 'RWY2', '¿CÓMO SALEN 379 SIN ORDEN DE EVACUAR?'),
 }
 
@@ -282,7 +282,9 @@ def filas():
         toma_t += f['dur']
         ci = next((v for p, v in CORTE_INTERNO.items() if f['voz'].startswith(p)), None)
         if ci and f['dur'] > ci[0] + 0.8:
-            f['t_cita'], f['img2'], f['txt2'] = ci
+            f['t_cita'], f['img2'], f['txt2'] = ci[:3]
+            if len(ci) == 6 and f['dur'] > ci[3] + 0.8:
+                f['t3'], f['img3'], f['txt3'] = ci[3:]
     return out, t
 
 def mmss(s):
@@ -305,6 +307,8 @@ def comprobar(F, total):
     for f in F:
         if f.get('img2') and f['img2'] not in libres:
             usos[f['img2']].append((f['t'] + f['t_cita'], f['n']))
+        if f.get('img3') and f['img3'] not in libres:
+            usos[f['img3']].append((f['t'] + f['t3'], f['n']))
     for k in usos: usos[k].sort()
     viol = []
     for k, lst in usos.items():

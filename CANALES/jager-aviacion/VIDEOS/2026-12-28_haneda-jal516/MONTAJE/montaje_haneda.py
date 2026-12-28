@@ -916,6 +916,8 @@ def g_plano(clave, txt, camara=True):
                 return pie_tras(encuadre(a, cx, cy, 2.3 - 0.15 * (s_ - i_)), 'RECREACIÓN · datos JTSB', -1)
             k_ = ease(min(1, (u - 0.8) / 0.12))
             return pie_tras(encuadre(a, 0.5, 0.5, 2.0 - 0.85 * k_), 'RECREACIÓN · datos JTSB', -1)
+        if clave == 'PL2' and 'SIN' in txt:
+            return pie_tras(encuadre(a, 0.5, 0.68, 1.12 + 0.45 * ease(min(1, u * 1.6))), 'RECREACIÓN · datos JTSB', -1)
         return pie_tras(encuadre(a, 0.5, 0.52, 1.12 + 0.05 * ease(u)), 'RECREACIÓN · datos JTSB', -1)
     return f
 
@@ -1240,7 +1242,7 @@ def efecto(n, img, t, d):
             dd.text((1525, 48), f'-{int(ca // 60):02d}:{int(ca % 60):02d}', font=fuente(FM, 60), fill=(*BL, 255)); dd.text((1528, 116), 'PARA EL CHOQUE', font=fuente(FB, 36), fill=(*ROJO, 235))
         img = np.asarray(im.convert('RGB')).astype(np.float32)
     sv = reloj_historia(n, t)
-    if sv is not None and FILA_IMG.get(n) != 'CAP':
+    if sv is not None and FILA_IMG.get(n) != 'CAP' and n not in SIN_RELOJ:
         im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA')
         c = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(c).rounded_rectangle([1580, 40, 1880, 150], 16, fill=(6, 14, 24, 200), outline=(*AMB, 180), width=3)
         im.alpha_composite(c); dd = ImageDraw.Draw(im)
@@ -1275,6 +1277,7 @@ def efecto(n, img, t, d):
 
 
 FILA_IMG = {i: r[2] for i, r in enumerate(PL.P, 1)}
+SIN_RELOJ = {i for i, r in enumerate(PL.P, 1) if r[1].startswith('Si te está gustando')}   # la suscripción no lleva reloj del relato
 IMPACTO = {i for i, r in enumerate(PL.P, 1) if r[1].startswith('Un segundo después choca')}
 CONGELA = {i for i, r in enumerate(PL.P, 1) if r[1].startswith('Nadie se lo ordena')}
 CAPA_HUMO = {i for i, r in enumerate(PL.P, 1) if r[1].startswith(('Empieza justo al pararse', 'Los pasajeros de atrás esperan', 'En la cabina de pasajeros, desde el suelo'))} | \
@@ -1407,6 +1410,8 @@ def render_plano(arg):
         txt = None
     if f['img'] in ILUSTRATIVA and not f['voz'].startswith(SIN_ROTULO_ILUS):
         rot = 'IMAGEN ILUSTRATIVA'
+    if n in CAPA_FUEGO and f['img'] in ILUSTRATIVA:        # archivo + fuego compuesto = imagen sintética del suceso
+        rot = 'RECREACIÓN'
     # figura de la JTSB como cita breve: a partir de t_cita, el recurso sustituto (plan › SUSTITUTO)
     t_sus = 99
     if f.get('img2'):
@@ -1418,6 +1423,16 @@ def render_plano(arg):
         if sin2:
             txt2 = None
         t_sus = f['t_cita']
+    t_s3 = 99
+    if f.get('img3'):
+        fk3 = dict(f, img=f['img3'], txt=f['txt3'])
+        src3, sin3 = fuente_fila(fk3, {}, n + 500, 0.0, d - f['t3'])
+        txt3, rot3 = texto_capa(fk3)
+        if f['img3'] in ILUSTRATIVA:
+            rot3 = 'IMAGEN ILUSTRATIVA'
+        if sin3:
+            txt3 = None
+        t_s3 = f['t3']
     # Decisión de Christian (28/12): sin subtítulos grabados en los largos; van en .srt aparte (SUBS=1 los vuelve a pintar)
     subs = E.subtitulos(f['voz'], f['clip'] if f.get('clip') else d) if os.environ.get('SUBS') == '1' else []
     nfr = int(round(d * FPS))
@@ -1429,8 +1444,14 @@ def render_plano(arg):
         if t >= t_ins:
             ui = (t - t_ins) / 2.8; img = ins(ui, t - t_ins); tx, rt = None, ('RECREACIÓN' if INSERTOS[n] in ('D6',) else None)
         else:
+            if t >= t_s3:
+                ul = (t - t_s3) / max(1e-3, d - t_s3); img = src3(min(1, ul), t - t_s3); tx, rt = txt3, rot3
+                img = efecto(n, img, t, d)
+                img = E.pintar_capas(img, k / max(1, nfr - 1), t, d, tx, rt, subs)
+                pr.stdin.write(E.acabado(img, n * 1000 + k).tobytes())
+                continue
             if t >= t_sus:
-                ul = (t - t_sus) / max(1e-3, d - t_sus); img = src2(min(1, ul), t - t_sus); tx, rt = txt2, rot2
+                ul = (t - t_sus) / max(1e-3, min(t_s3, d) - t_sus); img = src2(min(1, ul), t - t_sus); tx, rt = txt2, rot2
                 img = efecto(n, img, t, d)
                 img = E.pintar_capas(img, k / max(1, nfr - 1), t, d, tx, rt, subs)
                 pr.stdin.write(E.acabado(img, n * 1000 + k).tobytes())

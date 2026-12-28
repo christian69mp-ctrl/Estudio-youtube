@@ -31,6 +31,9 @@ Generado desde `MONTAJE/plan_haneda.py`; eventos en `MONTAJE/eventos_sfx.csv`. D
 | 0:17 (17.3) | impacto/impacto_metal_06.flac | -7 | 5 |
 | 0:17 (18.0) | impacto/impacto_metal_07.flac | -6 | 5 |
 | 0:19 (19.9) | digital/digital_glitch_02.flac | -10 | 6 |
+| 0:20 (20.5) | impacto/impacto_distorsion_01.flac | -9 | 6 |
+| 0:21 (21.4) | impacto/impacto_distorsion_03.flac | -9 | 6 |
+| 0:22 (22.2) | impacto/impacto_distorsion_04.flac | -9 | 6 |
 | 0:26 (26.4) | foley/foley_reloj_01.flac | -10 | 7 |
 | 0:29 (29.8) | impacto/impacto_cine_03.flac | -4 | 7 |
 | 0:33 (33.1) | ambiente/ambiente_ciudad_noche_01.flac | -10 | 8 |
@@ -73,19 +76,19 @@ Generado desde `MONTAJE/plan_haneda.py`; eventos en `MONTAJE/eventos_sfx.csv`. D
 | 5:38 (338.8) | whoosh/whoosh_grave_02.flac | -8 | 59 |
 | 5:48 (348.3) | impacto/impacto_tambor_03.flac | -4 | 60 |
 | 5:51 (351.2) | foley/foley_reloj_03.flac | -10 | 61 |
-| 6:03 (363.7) | whoosh/whoosh_succion_reverse_01.flac | -6 | 63 |
-| 6:04 (364.4) | impacto/impacto_tambor_04.flac | -3 | 63 |
-| 6:10 (370.4) | digital/digital_glitch_06.flac | -10 | 65 |
-| 6:14 (374.8) | foley/foley_papel_hoja_04.flac | -9 | 66 |
-| 6:18 (378.8) | ambiente/ambiente_sala_maquinas_01.flac | -10 | 67 |
-| 6:29 (389.0) | ambiente/ambiente_viento_03.flac | -12 | 69 |
-| 6:51 (411.2) | digital/digital_alarma_02.flac | -12 | 72 |
-| 6:59 (420.0) | impacto/impacto_metal_04.flac | -5 | 73 |
-| 7:18 (438.1) | impacto/impacto_cine_09.flac | -4 | 76 |
-| 7:35 (455.3) | impacto/impacto_seco_05.flac | -8 | 79 |
-| 7:40 (460.6) | impacto/impacto_seco_06.flac | -8 | 80 |
-| 7:47 (467.9) | whoosh/whoosh_aire_06.flac | -6 | 82 |
-| 8:03 (483.9) | foley/foley_pasos_01.flac | -12 | 85 |
+| 5:54 (354.4) | whoosh/whoosh_succion_reverse_01.flac | -6 | 62 |
+| 5:55 (355.1) | impacto/impacto_tambor_04.flac | -3 | 62 |
+| 6:01 (361.1) | digital/digital_glitch_06.flac | -10 | 64 |
+| 6:05 (365.4) | foley/foley_papel_hoja_04.flac | -9 | 65 |
+| 6:09 (369.4) | ambiente/ambiente_sala_maquinas_01.flac | -10 | 66 |
+| 6:19 (379.7) | ambiente/ambiente_viento_03.flac | -12 | 68 |
+| 6:41 (401.8) | digital/digital_alarma_02.flac | -12 | 71 |
+| 6:50 (410.6) | impacto/impacto_metal_04.flac | -5 | 72 |
+| 7:08 (428.7) | impacto/impacto_cine_09.flac | -4 | 75 |
+| 7:25 (445.9) | impacto/impacto_seco_05.flac | -8 | 78 |
+| 7:31 (451.2) | impacto/impacto_seco_06.flac | -8 | 79 |
+| 7:38 (458.5) | whoosh/whoosh_aire_06.flac | -6 | 81 |
+| 7:54 (474.5) | foley/foley_pasos_01.flac | -12 | 84 |
 | 8:13 (493.9) | foley/foley_cerrojo_02.flac | -10 | 87 |
 | 8:19 (499.6) | braam_drone/drone_tenso_06.flac | -12 | 88 |
 | 8:40 (520.7) | riser/riser_tonal_03.flac | -12 | 92 |
@@ -105,7 +108,7 @@ Generado desde `MONTAJE/plan_haneda.py`; eventos en `MONTAJE/eventos_sfx.csv`. D
 ## Auditoría (`ESTUDIO/scripts/auditoria_sfx.py MONTAJE/eventos_sfx.csv`)
 ```
 AUDITORÍA DE VARIEDAD SONORA
-Eventos: 83 · archivos distintos: 82 · familias: 7
+Eventos: 86 · archivos distintos: 85 · familias: 7
 Manifiesto: /home/user/Estudio-youtube/ESTUDIO/SFX_BANCO/MANIFIESTO.csv
 
 archivo                                              familia      usos  int. mín.  estado
@@ -116,7 +119,7 @@ Archivos por familia:
   braam_drone    11
   digital        12
   foley          13
-  impacto        25
+  impacto        28
   riser          5
   whoosh         10
 
