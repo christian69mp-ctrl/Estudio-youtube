@@ -704,3 +704,7 @@
 - **Qué (Christian, en respuesta a la pregunta de voz):** «Si grabala solo cuando apruebes cada fase cada guion de alta retencion si tu lo verias si esta interesante y asi todo vamos hacerlo viralizar».
 - **Aplicación:** OK a gastar créditos de ElevenLabs (~4.000-5.000, plan actual, sin pago extra) SOLO para los 10 reels de Jager Stickman de la tanda 2, con la voz y el modelo de siempre. Cada guion se graba solo después de que Operaciones lo apruebe fase a fase (tema con fuente → guion de alta retención → prueba del espectador «¿lo vería yo?»). El resto de voces sigue parado (D-080/081).
 - **También:** «Empieza con los 10 de Jagger Stickman para Instagram. Esto sí que puedes terminarlo hoy.» Prioridad: terminar hoy.
+
+## D-ESTUDIO-086 · 28/12/2026 · Puerta de fase: «como YouTube lo quiere ver»
+- **Qué (Christian, ~21:40):** «Ve supervisando cada cosa… Nada pasa a la siguiente fase si no es como YouTube lo quiere ver. Y como YouTube lo quiere ver y lo quiere mostrar… Debe ser de los mejores guiones que has hecho en toda tu existencia… la mayor calidad, el mayor CTR de retención… Lo que no le has podido hacer a nadie, consíguelo conmigo.»
+- **Aplicación:** Operaciones supervisa y no deja pasar de fase (guion → visual → montaje → entrega) nada que no cumpla a la vez: D-075 (prueba del clic), D-076 (retención), D-078 (primer segundo), D-082 (panel ≥ 100 y > 90 %), verificación de hechos y B+ frente a la competencia. Cada fase con revisión independiente.
