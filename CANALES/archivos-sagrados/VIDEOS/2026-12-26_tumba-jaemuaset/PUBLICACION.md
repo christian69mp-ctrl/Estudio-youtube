@@ -1,0 +1,57 @@
+# PUBLICACIÓN · Creyeron encontrar al hijo de RAMSÉS II… y era un toro
+
+Estado: **listo** (v4.1 aprobada por Operaciones el 28/12/2026). **No programado ni publicado** (D-058/059: no sale nada hasta nivel de canal grande; publicar o programar solo con orden expresa de Christian).
+
+## Archivo final
+- Vídeo: v4.1 con voz · 12:29 · 1920×1080, 30 fps · −14,0 LUFS, pico real −1,0 dBTP.
+- vidIQ, uploadId `8f2314c6-ae57-4a4a-a4af-fb71cdc06c21` (enlace firmado enviado a Operaciones).
+- Código del montaje: `MOTOR2/jaemuaset/` (commit de9920d).
+
+## Título (aprobado)
+Creyeron encontrar al hijo de RAMSÉS II… y era un toro
+
+## Miniaturas (A/B)
+- **A:** «¿ESTA VEZ SÍ?»
+- **B:** «174 AÑOS»
+- Referencia visual: `ref_miniaturas.jpg`. Si YouTube Studio ofrece prueba A/B, empezar con A.
+
+## Descripción (lista para pegar)
+
+En 1852, Auguste Mariette voló con pólvora una roca en el Serapeo de Saqqara y encontró una momia con máscara de oro y el nombre del príncipe Jaemuaset, hijo de Ramsés II. Debajo de la máscara había resina… y huesos de toro.
+
+174 años después, Egipto anuncia un pozo con sarcófagos de granito rosa, el nombre de la reina Isetnofret y el de su hijo Jaemuaset, el príncipe al que llaman «el primer egiptólogo de la historia». Pero un egiptólogo veterano ya duda de la lectura del nombre. ¿Esta vez sí es él?
+
+Capítulos
+0:00 Lo encontraron con una máscara de oro
+0:58 1 · La roca
+3:40 2 · El príncipe que restauraba pirámides
+6:15 3 · La leyenda y la búsqueda
+7:48 4 · El pozo
+9:47 5 · ¿Esta vez sí es él?
+12:13 Cierre
+
+Fuentes
+- Ministerio de Turismo y Antigüedades de Egipto, nota del 21/12/2026 (recogida por Ahram Online, Dawn, Arab News, Daily News Egypt y Egyptian Streets). Misión del Consejo Supremo de Antigüedades y la Universidad Misr de Ciencia y Tecnología.
+- Egyptian Streets y Dawn, 24/12/2026: declaraciones de Mansour Boraik.
+- A. Dodson, «Canopic Equipment from the Serapeum of Memphis» (citado en Wikipedia «Khaemweset»): el Apis XIV.
+- Wikipedia: «Khaemweset», «Serapeum of Saqqara», «Auguste Mariette».
+- Heródoto, según Livius y World History Encyclopedia (marcas del toro Apis).
+- Estrabón, Geografía XVII, 1, 32 (paráfrasis).
+- M. Lichtheim, «Ancient Egyptian Literature III» (cuentos de Setne).
+- Theban Mapping Project (KV5).
+- Universidad de Waseda (Takamiya y Yoshimura), Journal of Orient 53.
+
+Imágenes: The Metropolitan Museum of Art, Art Institute of Chicago y Cleveland Museum of Art (Open Access, CC0); Library of Congress (sin restricciones conocidas); Wikimedia Commons (licencias CC y dominio público, autores en la lista completa); Pixabay. Mapas, esquemas, líneas de tiempo, música y diseño sonoro: Archivos Sagrados. Las recreaciones están rotuladas como tales en pantalla.
+Locución: voz sintética (ElevenLabs).
+
+Lista completa de imágenes, autores y licencias: [pegar aquí el contenido de CREDITOS_IMAGEN.txt, o un enlace a él]
+
+## Etiquetas
+Jaemuaset, Khaemwaset, Khaemweset, Ramsés II, Ramesses II, Saqqara, Serapeo, toro Apis, Auguste Mariette, Isetnofret, tumba de Jaemuaset, egiptología, Antiguo Egipto, arqueología, hallazgo arqueológico 2026, primer egiptólogo, Menfis, Archivos Sagrados
+
+## Antes de publicar (decide Christian)
+- **Contenido alterado o sintético (YouTube Studio):** la voz es sintética y las recreaciones (explosión, arena, esquema del pozo) son animaciones rotuladas «RECREACIÓN». No hay personas reales ni sucesos falsos presentados como reales. [PENDIENTE] Decidir si se marca la casilla; la voz ya va declarada en la descripción.
+- **Créditos completos:** en la descripción (`CREDITOS_IMAGEN.txt`, 75 entradas) y en la tarjeta final de 4,5 s.
+- **Datos que pueden cambiar:** el Consejo Supremo de Antigüedades está revisando las inscripciones. Antes de publicar, comprobar si hay novedades sobre la lectura del nombre (Boraik) o sobre si hay momias.
+- **Marca de agua:** la pone Christian desde YouTube Studio (no va en el vídeo).
+- Fecha y hora: sin decidir (las 19:00 son solo una costumbre, no una regla).
