@@ -1,0 +1,7 @@
+Voz PCC/Clínica · Santiago (E2QlXxgvzGjoBViEdH8g) · eleven_v4 · 1 toma por bloque · 13 bloques · 12:35,8 de voz · ~5.670 créditos (28/12/2026).
+Whisper "small" contra el guion: coincidencia 0,89-0,98 por bloque. Las diferencias son casi todas números (el guion los escribe en letras) y nombres extranjeros.
+Para escuchar antes del montaje (no son errores seguros, Whisper falla con nombres extranjeros):
+- b08 37,2 s · «salve geral»: Whisper oye «sao vigerao».
+- b04 70,1 s · «Marset»: Whisper oye «Marcete».
+- b04 0,4 s · «Engri»: Whisper oye «Angry»; en b10 lo oye «Engry».
+Correctos según Whisper: Oviedo (Obiedo, b/v), Goiás (Goyas), Goiânia, Carandiru, Taubaté, Marcola, Willians Herbas, Ndrangheta, Amigos do Estado.

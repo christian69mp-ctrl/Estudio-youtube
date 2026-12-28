@@ -1,5 +1,5 @@
 # Asalto a la Clínica Las Américas (PCC) · Documento 3 · Guion v2
-Código Mafia · 28/12/2026 · objetivo 12-14 min (≈1.950 palabras a ~145-150 por minuto) · estado: **v2 pendiente del OK final de Operaciones** (la voz queda autorizada al aprobarlo, D-063).
+Código Mafia · 28/12/2026 · objetivo 12-14 min (≈1.950 palabras a ~145-150 por minuto) · estado: **v2 APROBADA por Operaciones (28/12)** (la voz queda autorizada al aprobarlo, D-063).
 **Cambios de v1 a v2** (revisión de Operaciones, 28/12):
 - hora del asalto: hacia las 2:30, según las cámaras;
 - la custodia pasó de 2 a 7 policías por los avisos previos;
@@ -37,7 +37,7 @@ Entre veintiséis y treinta y dos. Para entrar en una clínica.
 Enfrente, según el ministro, había siete policías.
 Y no era casualidad. Días antes se había detenido a dos brasileños, y con ellos llegaron los primeros indicios de que se preparaba algo grande. Por eso, según el propio ministro, la custodia pasó de dos policías… a siete. Y se apostó cerca una unidad táctica.
 Siete contra treinta.
-⟨opcional⟩ Según la Fiscalía, citada por la prensa, los atacantes llegaron a usar a trabajadores de la clínica como escudo.
+Según la Fiscalía, citada por la prensa, los atacantes llegaron a usar a trabajadores de la clínica como escudo.
 Los atacantes no consiguen llegar hasta su objetivo. Pero en la huida se llevan a tres policías: dos mujeres y un hombre. Los liberan después.
 Hay heridos. La clínica habla de dos trabajadores de seguridad. Ningún muerto.
 Y el comando huye, dejando atrás un arma.
@@ -104,7 +104,7 @@ Y la ciudad más grande de Sudamérica se para. Tiendas cerradas, calles vacías
 Lo que vino después es la parte que menos se cuenta.
 Entre el doce y el veintiuno de mayo, según el recuento más citado, de la Universidad del Estado de Río de Janeiro, murieron quinientas sesenta y cuatro personas. Cincuenta y nueve eran agentes del Estado. Quinientas cinco, civiles.
 Y muchas de esas muertes no las causó el PCC. Un informe de la Clínica de Derechos Humanos de Harvard encontró indicios de ejecuciones con participación de policías en al menos ciento veintidós casos.
-Veinte años después, la mayoría de esas muertes sigue sin culpable.
+Según la prensa brasileña, veinte años después, la mayoría de esas muertes sigue sin culpable.
 Mayo de dos mil seis demostró dos cosas: que desde una celda se puede parar una ciudad. Y que la reacción puede ser casi tan oscura como el ataque.
 
 ## 8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)
@@ -134,7 +134,6 @@ Esa cocaína, ¿adónde va?
 El gran puerto es Santos, en São Paulo. Según Europol, Brasil se ha convertido en uno de los principales puntos de salida de la cocaína que llega a la Unión Europea. Y Amberes es una de las grandes puertas de entrada.
 Pero las rutas cambian.
 Según InSight Crime, los grupos latinoamericanos, incluido el PCC, están desplazando rutas hacia los puertos de Portugal… y de España.
-⟨opcional⟩ En uno de esos casos, cuatrocientos cuarenta kilos de cocaína vinculada al PCC salieron del puerto brasileño de Itajaí en un contenedor rumbo a Málaga.
 En Portugal, fiscales brasileños han identificado a decenas de miembros del PCC. Aunque la policía antidroga portuguesa dice que no hay pruebas de que controlen el tráfico allí. Sí de que mueven dinero.
 Y el último informe de Europol sobre las redes más peligrosas apunta a algo más: que el PCC intenta montar células en varios países europeos.
 Una banda que nació en una cárcel de São Paulo… buscando sitio en Europa.
@@ -146,7 +145,7 @@ Una facción local, Amigos do Estado, que según las autoridades trabaja con el 
 Una pieza que había que recuperar. O, si la hipótesis del Gobierno boliviano es cierta, una pieza que no podía caer en manos de nadie.
 Y una organización con estatuto, cuotas y departamentos que lleva treinta años haciendo lo mismo. Convertir la cárcel en una oficina.
 Hoy, el «Pablo Escobar de Goiás» está preso en Brasil.
-En Bolivia, según el comandante de la Policía, hay veintitrés capturados «de los más de treinta» que participaron. Ocho de ellos, en prisión preventiva. Ninguno juzgado todavía.
+En Bolivia, según el comandante de la Policía, hay veintitrés capturados «de los más de treinta» que participaron. Ocho de ellos, en prisión preventiva, a la espera de juicio.
 El asalto fracasó. El negocio, no.
 
 ## 13:00 · CIERRE (≤20 s)
@@ -172,7 +171,7 @@ Y si quieres entender cómo funcionan las mafias por dentro, en Código Mafia lo
 
 ## [PENDIENTES antes de la voz]
 1. La nota oficial boliviana (Ministerio de Gobierno, Policía y Fiscalía). Hoy lo oficial son declaraciones en rueda de prensa recogidas por AFP e Infobae.
-2. Las frases ⟨opcional⟩: escudos humanos (solo hay un medio) y Málaga, 440 kg. Marset queda **CONFIRMADO** (DEA y DOJ EDVA).
+2. RESUELTO (OK de Operaciones, 28/12): los escudos se quedan con la atribución dentro de la frase; Málaga (440 kg) FUERA por no tener nota oficial; Marset CONFIRMADO; «un solo policía condenado» no entra, y lo de «sin culpable» va atribuido a la prensa brasileña.
 3. La cita de Europol («nadie saca cocaína de Brasil sin el PCC»): confirmar en una publicación de Europol; si no, «según un portavoz citado en prensa».
 4. La frontera Bolivia–Brasil: más de 3.000 km.
 5. Si Engri está en una penitenciaría federal o en Aparecida (el guion dice «preso en Brasil», así que da igual).
