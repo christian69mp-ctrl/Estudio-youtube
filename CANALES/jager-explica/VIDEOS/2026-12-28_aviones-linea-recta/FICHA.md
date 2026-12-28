@@ -228,3 +228,11 @@ Pipeline: `bloques_v1_aprobado` → `tono_alegre.py` → `revision_final.py` →
 4. **2:14-2:26:** la escena de las excepciones se corta en dos planos. En «el hilo y la regla coinciden» entra la pieza `PIEZAS/regla_excepciones.mp4` (`MONTAJE/pieza_regla_excepciones.py`): la regla se posa sobre el meridiano y después sobre el ecuador, con el rótulo «COINCIDEN» las dos veces (Snyder 1987, p. 39).
 5. **Paquete:** miniatura con el círculo polar y título alternativo (TITULOS_Y_MINIATURAS.md, propuesta).
 - La v7 lleva también el LUT de acabado al 0,80 (solo NASA y stock) y el «●» de los insertos arreglado.
+
+## Preparado para la v8 (28/12, mientras corre el panel v7) · puntos que quedaron fuera de las 5
+- **2:30 antípoda:** ya no empieza en negro. Arranca con el globo 3D con luz, pasa 2 s por la Tierra nocturna real (NASA) y vuelve al 3D.
+- **3:17 Groenlandia quieta:** «ÁFRICA = 13,8 × GROENLANDIA» se queda solo en «Unas 14 veces más. Ni parecido.». Después, «en África caben EE. UU., China y la India» va sobre la foto real de África del Apolo 17 (salen tres chips) y «unas 15 Españas», sobre la foto de la península ibérica de la ISS (C13: 21,98 M km²; lo que sobra son 7,91 M km² ≈ 15,6 Españas) [CÁLCULO PROPIO].
+- **4:36 ventanilla nocturna:** de unos 7,5 s a 3 s; después, el globo con rutas.
+- **6:49 tubo:** va frase a frase. «Imagina…» con el globo y el tubo; «desenrolla»; «En el ecuador, todo encaja» («ENCAJA»); «arriba y abajo hay que estirar» («ESTIRA»); «Mercator estiró…» sobre la pieza de la proyección de Mercator. Ya no hay plano quieto.
+- **Pósits:** ya no salen sobre las fotos NASA (tapaban el minimapa). Los chips sobre las fotos NASA bajan para no tapar la etiqueta.
+- Material real: 27,6 % estricto.
