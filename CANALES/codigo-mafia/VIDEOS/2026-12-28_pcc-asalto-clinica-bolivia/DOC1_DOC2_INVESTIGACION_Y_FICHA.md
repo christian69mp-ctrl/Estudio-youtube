@@ -257,3 +257,10 @@ Las fuentes primarias están en Wikipedia como índice; todo va atribuido.
 - **Título:** «Un COMANDO asalta una clínica para liberar a un narco».
 - **Miniatura A:** pasillo en RECREACIÓN 3D con siluetas a contraluz y el texto «7 POLICÍAS».
 - **Miniatura B:** mapa Brasil → Bolivia y el texto «¿RESCATE… O ALGO PEOR?». La hipótesis de «eliminar» está confirmada como declaración del ministro, así que la B es viable.
+
+### Minuto del payoff (D-ESTUDIO-073, guion v3)
+- Mitad del vídeo: 6:34 (voz de 13:07).
+- Pista abierta: 3:15, «para quién trabajaba».
+- **PAYOFF 1 (quién está detrás): 9:17**, «él no es del PCC», y después ADE y Marset (9:32).
+- PAYOFF 2 (¿rescate o eliminación?, hipótesis del Gobierno): 11:24.
+- Clímax: 11:50.

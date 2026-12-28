@@ -1,0 +1,1570 @@
+[
+{
+"b": "0:00 · GANCHO (0-5 s)",
+"t": 0.06,
+"d": 0.82,
+"voz": "De madrugada.",
+"origen": 0
+},
+{
+"b": "0:00 · GANCHO (0-5 s)",
+"t": 1.72,
+"d": 2.32,
+"voz": "Treinta hombres armados entran en una clínica.",
+"origen": 1
+},
+{
+"b": "0:00 · GANCHO (0-5 s)",
+"t": 4.44,
+"d": 0.8,
+"voz": "No buscan dinero.",
+"origen": 2
+},
+{
+"b": "0:00 · GANCHO (0-5 s)",
+"t": 5.7,
+"d": 1.44,
+"voz": "Buscan a un paciente.",
+"origen": 3
+},
+{
+"b": "0:05 · APUESTA Y PROMESA (5-35 s)",
+"t": 7.8,
+"d": 1.62,
+"voz": "Lunes siete de diciembre.",
+"origen": 4
+},
+{
+"b": "0:05 · APUESTA Y PROMESA (5-35 s)",
+"t": 9.72,
+"d": 1.82,
+"voz": "Hacia las dos y media de la madrugada.",
+"origen": 5
+},
+{
+"b": "0:05 · APUESTA Y PROMESA (5-35 s)",
+"t": 11.88,
+"d": 1.9,
+"voz": "Santa Cruz de la Sierra, Bolivia.",
+"origen": 6
+},
+{
+"b": "0:05 · APUESTA Y PROMESA (5-35 s)",
+"t": 14.34,
+"d": 2.94,
+"voz": "Varios vehículos se paran frente a la Clínica Las Américas.",
+"origen": 7
+},
+{
+"b": "0:05 · APUESTA Y PROMESA (5-35 s)",
+"t": 17.54,
+"d": 1.62,
+"voz": "Bajan hombres vestidos de negro.",
+"origen": 8
+},
+{
+"b": "0:05 · APUESTA Y PROMESA (5-35 s)",
+"t": 19.56,
+"d": 0.8,
+"voz": "Encapuchados.",
+"origen": 9
+},
+{
+"b": "0:05 · APUESTA Y PROMESA (5-35 s)",
+"t": 20.6,
+"d": 2.14,
+"voz": "Con chalecos antibalas y armas largas.",
+"origen": 10
+},
+{
+"b": "0:05 · APUESTA Y PROMESA (5-35 s)",
+"t": 23.2,
+"d": 3.22,
+"voz": "En una habitación hay un hombre con una herida de bala en la cabeza.",
+"origen": 11
+},
+{
+"b": "0:05 · APUESTA Y PROMESA (5-35 s)",
+"t": 26.84,
+"d": 0.84,
+"voz": "Está detenido.",
+"origen": 12
+},
+{
+"b": "0:05 · APUESTA Y PROMESA (5-35 s)",
+"t": 28.02,
+"d": 1.18,
+"voz": "Le vigila la policía.",
+"origen": 13
+},
+{
+"b": "0:05 · APUESTA Y PROMESA (5-35 s)",
+"t": 29.54,
+"d": 1.48,
+"voz": "Ellos vienen a sacarlo.",
+"origen": 14
+},
+{
+"b": "0:05 · APUESTA Y PROMESA (5-35 s)",
+"t": 31.58,
+"d": 2.68,
+"voz": "Hoy vas a entender quién puede organizar algo así.",
+"origen": 15
+},
+{
+"b": "0:05 · APUESTA Y PROMESA (5-35 s)",
+"t": 34.62,
+"d": 1.64,
+"voz": "Por qué ese hombre vale tanto.",
+"origen": 16
+},
+{
+"b": "0:05 · APUESTA Y PROMESA (5-35 s)",
+"t": 36.66,
+"d": 5.2,
+"voz": "Y por qué detrás de todo aparece una organización que nació… dentro de una cárcel.",
+"origen": 17
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 45.04,
+"d": 1.5,
+"voz": "Empecemos por lo que se sabe.",
+"origen": 18
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 46.74,
+"d": 1.38,
+"voz": "Y por lo que no.",
+"origen": 19
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 48.66,
+"d": 0.8,
+"voz": "¿Cuántos eran?",
+"origen": 20
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 49.74,
+"d": 1.62,
+"voz": "Depende de a quién preguntes.",
+"origen": 21
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 51.76,
+"d": 5.44,
+"voz": "El ministro de Gobierno de Bolivia, Marco Antonio Oviedo, habló de treinta y dos hombres llegados de Brasil.",
+"origen": 22
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 57.76,
+"d": 2.2,
+"voz": "Un comando narcoterrorista, dijo.",
+"origen": 23
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 60.64,
+"d": 3.88,
+"voz": "La fiscal del caso habló de unos veintiséis, según las cámaras de seguridad.",
+"origen": 24
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 64.98,
+"d": 2.38,
+"voz": "Y el comandante de la Policía, de más de treinta.",
+"origen": 25
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 68.18,
+"d": 1.32,
+"voz": "Entre veintiséis y treinta y dos.",
+"origen": 26
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 70.64,
+"d": 1.44,
+"voz": "Para entrar en una clínica.",
+"origen": 27
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 73.12,
+"d": 2.34,
+"voz": "Enfrente, según el ministro, había siete policías.",
+"origen": 28
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 75.84,
+"d": 1.3,
+"voz": "Y no era casualidad.",
+"origen": 29
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 77.52,
+"d": 6.72,
+"voz": "Días antes se había detenido a dos brasileños, y con ellos llegaron los primeros indicios de que se preparaba algo grande.",
+"origen": 30
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 84.76,
+"d": 4.9,
+"voz": "Por eso, según el propio ministro, la custodia pasó de dos policías… a siete.",
+"origen": 31
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 90.1,
+"d": 2.24,
+"voz": "Y se apostó cerca una unidad táctica.",
+"origen": 32
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 92.86,
+"d": 1.4,
+"voz": "Siete contra treinta.",
+"origen": 33
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 94.84,
+"d": 5.96,
+"voz": "Según la Fiscalía, citada por la prensa, los atacantes llegaron a usar a trabajadores de la clínica como escudo.",
+"origen": 34
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 101.24,
+"d": 2.54,
+"voz": "Los atacantes no consiguen llegar hasta su objetivo.",
+"origen": 35
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 104.32,
+"d": 3.78,
+"voz": "Pero en la huida se llevan a tres policías: dos mujeres y un hombre.",
+"origen": 36
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 108.6,
+"d": 0.84,
+"voz": "Los liberan después.",
+"origen": 37
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 110.1,
+"d": 0.8,
+"voz": "Hay heridos.",
+"origen": 38
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 111.12,
+"d": 2.68,
+"voz": "La clínica habla de dos trabajadores de seguridad.",
+"origen": 39
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 114.16,
+"d": 0.82,
+"voz": "Ningún muerto.",
+"origen": 40
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 115.52,
+"d": 2.46,
+"voz": "Y el comando huye, dejando atrás un arma.",
+"origen": 41
+},
+{
+"b": "0:35 · BLOQUE 1 · LA NOCHE DEL ASALTO (0:35-1:40)",
+"t": 118.48,
+"d": 4.76,
+"voz": "El propio ministro lo resumió así: Debo decir que esto ha ingresado a otro nivel.",
+"origen": 42
+},
+{
+"b": "1:40 · GIRO (1:40-2:10)",
+"t": 124.54,
+"d": 2.88,
+"voz": "Pero la pregunta de verdad no es cuántos entraron.",
+"origen": 43
+},
+{
+"b": "1:40 · GIRO (1:40-2:10)",
+"t": 127.74,
+"d": 1.42,
+"voz": "Es a por quién iban.",
+"origen": 44
+},
+{
+"b": "1:40 · GIRO (1:40-2:10)",
+"t": 129.72,
+"d": 4.52,
+"voz": "Porque treinta hombres no cruzan una frontera armados hasta los dientes por cualquiera.",
+"origen": 45
+},
+{
+"b": "1:40 · GIRO (1:40-2:10)",
+"t": 134.72,
+"d": 8.08,
+"voz": "Y cuando la policía boliviana tiró del hilo, el nombre que apareció conectaba esta clínica con dos de los narcos más buscados de Sudamérica.",
+"origen": 46
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 143.52,
+"d": 2.12,
+"voz": "Se llama Engri Junior de Almeida Maia.",
+"origen": 47
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 146.78,
+"d": 0.8,
+"voz": "Treinta y ocho años.",
+"origen": 48
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 147.78,
+"d": 0.8,
+"voz": "Brasileño.",
+"origen": 49
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 148.86,
+"d": 2.38,
+"voz": "La prensa le llama el Pablo Escobar de Goiás.",
+"origen": 50
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 152.1,
+"d": 1.4,
+"voz": "Es un apodo, no un dato.",
+"origen": 51
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 153.94,
+"d": 2.3,
+"voz": "Pero dice mucho de cómo le ven en su país.",
+"origen": 52
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 156.8,
+"d": 6.12,
+"voz": "Según la Policía Federal de Brasil, tiene dos órdenes de captura pendientes por tráfico internacional de drogas.",
+"origen": 53
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 163.46,
+"d": 3.06,
+"voz": "En dos mil diecisiete se fugó de la cárcel de Aparecida de Goiânia.",
+"origen": 54
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 167.38,
+"d": 3.26,
+"voz": "En dos mil veintiuno, según la prensa, entró en Bolivia.",
+"origen": 55
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 171.0,
+"d": 1.24,
+"voz": "Con identidades falsas.",
+"origen": 56
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 172.6,
+"d": 2.26,
+"voz": "Y durante años, nadie le encontró.",
+"origen": 57
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 175.32,
+"d": 0.8,
+"voz": "Hasta octubre.",
+"origen": 58
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 176.6,
+"d": 2.52,
+"voz": "Un enfrentamiento con la policía antidroga boliviana.",
+"origen": 59
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 179.52,
+"d": 1.22,
+"voz": "Un disparo en la cabeza.",
+"origen": 60
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 181.34,
+"d": 0.8,
+"voz": "Sobrevive.",
+"origen": 61
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 182.34,
+"d": 4.32,
+"voz": "Y desde entonces está ingresado, detenido, en una clínica de Santa Cruz.",
+"origen": 62
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 187.34,
+"d": 3.6,
+"voz": "El ministro Oviedo le vincula con cuarenta asesinatos en Brasil.",
+"origen": 63
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 191.44,
+"d": 0.84,
+"voz": "Son acusaciones.",
+"origen": 64
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 192.68,
+"d": 1.84,
+"voz": "Pero explican el nivel de alarma.",
+"origen": 65
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE",
+"t": 195.2,
+"d": 8.4,
+"voz": "Pero hay una pregunta que, de momento, vamos a dejar abierta: para quién trabajaba. Primero, mira cómo se preparó el asalto.",
+"origen": "N1"
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 204.28,
+"d": 2.88,
+"voz": "Si piensas que el asalto fue improvisado, espera.",
+"origen": 72
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 207.8,
+"d": 3.94,
+"voz": "En los días siguientes, la policía detiene a los primeros sospechosos.",
+"origen": 73
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 211.94,
+"d": 3.18,
+"voz": "Y en sus móviles encuentra algo que nadie esperaba.",
+"origen": 74
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 215.64,
+"d": 0.8,
+"voz": "Vídeos.",
+"origen": 75
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 216.68,
+"d": 4.6,
+"voz": "Según la prensa brasileña, en esos vídeos se ve al grupo… entrenando.",
+"origen": 76
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 221.66,
+"d": 2.52,
+"voz": "Ensayando tácticas de combate para el rescate.",
+"origen": 77
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 224.6,
+"d": 1.12,
+"voz": "No era un arrebato.",
+"origen": 78
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 226.06,
+"d": 2.2,
+"voz": "Era una operación con ensayo previo.",
+"origen": 79
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 228.46,
+"d": 7.62,
+"voz": "En los registros posteriores, la policía incauta catorce armas largas, once vehículos y diecinueve chalecos antibalas.",
+"origen": 80
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 236.32,
+"d": 5.34,
+"voz": "Entre los detenidos, según el comandante de la Policía, hay al menos tres miembros del PCC.",
+"origen": 81
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 241.86,
+"d": 1.9,
+"voz": "Y un exmilitar brasileño.",
+"origen": 82
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 244.14,
+"d": 3.12,
+"voz": "Al día siguiente del asalto, Bolivia no se arriesga.",
+"origen": 83
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 247.5,
+"d": 2.52,
+"voz": "Declara la emergencia en sus cuerpos de seguridad.",
+"origen": 84
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 250.22,
+"d": 2.72,
+"voz": "Y el martes ocho de diciembre le expulsa.",
+"origen": 85
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 253.26,
+"d": 2.82,
+"voz": "Un avión de la Policía Federal brasileña se lo lleva a Goiás.",
+"origen": 86
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 256.92,
+"d": 1.44,
+"voz": "Hoy está preso en Brasil.",
+"origen": 87
+},
+{
+"b": "3:30 · RE-GANCHO 1 · EL ENSAYO (3:30-4:20)",
+"t": 258.6,
+"d": 7.0,
+"voz": "Y el ministro dejó otra frase: las estructuras que combaten son más grandes de lo que inicialmente estaba previsto.",
+"origen": 88
+},
+{
+"b": "4:20 · RE-GANCHO 1B · ¿RESCATE… O ALGO PEOR? (4:20-4:50)",
+"t": 266.28,
+"d": 6.68,
+"voz": "Para entender por qué una organización mandaría a treinta hombres a buscar a alguien… vamos a ver cómo de grande es.",
+"origen": 98
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 273.68,
+"d": 2.26,
+"voz": "Para entender el PCC hay que volver a mil novecientos noventa y dos.",
+"origen": 99
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 277.88,
+"d": 1.92,
+"voz": "Cárcel de Carandiru, São Paulo.",
+"origen": 100
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 280.28,
+"d": 0.8,
+"voz": "Un motín.",
+"origen": 101
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 281.38,
+"d": 2.14,
+"voz": "La policía militar entra en el pabellón.",
+"origen": 102
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 283.92,
+"d": 2.96,
+"voz": "Cuando sale, hay ciento once presos muertos.",
+"origen": 103
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 287.36,
+"d": 1.76,
+"voz": "Es la masacre de Carandiru.",
+"origen": 104
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 289.42,
+"d": 3.14,
+"voz": "Y en las cárceles de Brasil se convierte en una herida.",
+"origen": 105
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 293.42,
+"d": 7.96,
+"voz": "Un año después, el treinta y uno de agosto de mil novecientos noventa y tres, en la prisión de Taubaté, ocho presos juegan un partido de fútbol.",
+"origen": 106
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 301.58,
+"d": 2.42,
+"voz": "Su equipo se llama Comando Capital.",
+"origen": 107
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 304.42,
+"d": 5.62,
+"voz": "De ese partido sale una idea: si el Estado no protege a los presos, se protegerán ellos.",
+"origen": 108
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 310.58,
+"d": 2.3,
+"voz": "Nace el Primeiro Comando da Capital.",
+"origen": 109
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 313.32,
+"d": 0.98,
+"voz": "El PCC.",
+"origen": 110
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 314.68,
+"d": 2.96,
+"voz": "Su lema: Paz, Justicia y Libertad.",
+"origen": 111
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 317.98,
+"d": 0.8,
+"voz": "Su número: quince, tres, tres.",
+"origen": 112
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 320.6,
+"d": 2.52,
+"voz": "La P es la letra quince del alfabeto.",
+"origen": 113
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 323.38,
+"d": 1.26,
+"voz": "La C, la tercera.",
+"origen": 114
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 325.08,
+"d": 3.04,
+"voz": "Y aquí está lo que lo hace distinto de una banda cualquiera.",
+"origen": 115
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 328.48,
+"d": 1.66,
+"voz": "Funciona como una empresa.",
+"origen": 116
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 330.76,
+"d": 1.96,
+"voz": "Los miembros pagan una cuota mensual.",
+"origen": 117
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 333.12,
+"d": 5.62,
+"voz": "Con ese dinero se pagan abogados, se ayuda a las familias de los presos, se mandan cosas a las celdas.",
+"origen": 118
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 339.18,
+"d": 1.08,
+"voz": "Tiene departamentos.",
+"origen": 119
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 340.68,
+"d": 1.38,
+"voz": "Los llaman sintonías.",
+"origen": 120
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 342.58,
+"d": 1.2,
+"voz": "Una para las finanzas.",
+"origen": 121
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 344.16,
+"d": 1.7,
+"voz": "Otra para el registro de miembros.",
+"origen": 122
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 346.2,
+"d": 1.3,
+"voz": "Otra para los abogados.",
+"origen": 123
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 348.02,
+"d": 1.66,
+"voz": "Y tiene un estatuto escrito.",
+"origen": 124
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 350.08,
+"d": 0.8,
+"voz": "Con normas.",
+"origen": 125
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 351.08,
+"d": 2.08,
+"voz": "Y con castigos para quien las rompa.",
+"origen": 126
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 353.6,
+"d": 1.76,
+"voz": "Una mafia con contabilidad.",
+"origen": 127
+},
+{
+"b": "4:50 · BLOQUE 3 · UNA MAFIA NACIDA EN UNA CELDA (4:50-6:30)",
+"t": 355.56,
+"d": 2.48,
+"voz": "Y con un sindicato dentro de la cárcel.",
+"origen": 128
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 358.76,
+"d": 1.3,
+"voz": "Primero, un ensayo.",
+"origen": 129
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 360.68,
+"d": 4.68,
+"voz": "En dos mil uno, el PCC amotina a la vez veintinueve cárceles de São Paulo.",
+"origen": 130
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 365.82,
+"d": 3.86,
+"voz": "Quien manda desde dos mil dos es Marcos Willians Herbas Camacho.",
+"origen": 131
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 369.98,
+"d": 0.8,
+"voz": "Marcola.",
+"origen": 132
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 371.08,
+"d": 2.58,
+"voz": "Con condenas que suman más de doscientos años.",
+"origen": 133
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 374.08,
+"d": 2.5,
+"voz": "Y en mayo de dos mil seis llega el choque.",
+"origen": 134
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 377.04,
+"d": 8.36,
+"voz": "El once de mayo, el Gobierno de São Paulo traslada a setecientos sesenta y cinco presos a una cárcel a más de seiscientos kilómetros de la capital.",
+"origen": 135
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 385.92,
+"d": 2.3,
+"voz": "Entre ellos, la cúpula del PCC.",
+"origen": 136
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 388.56,
+"d": 0.8,
+"voz": "Y Marcola.",
+"origen": 137
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 389.7,
+"d": 1.74,
+"voz": "La respuesta llega al día siguiente.",
+"origen": 138
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 392.14,
+"d": 3.9,
+"voz": "Desde las celdas, con teléfonos móviles, sale una orden: el salve geral.",
+"origen": 139
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 397.32,
+"d": 1.0,
+"voz": "Una orden general.",
+"origen": 140
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 398.9,
+"d": 3.64,
+"voz": "En dos días, setenta y cuatro cárceles se amotinan a la vez.",
+"origen": 141
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 402.88,
+"d": 5.04,
+"voz": "Según la prensa brasileña, en esas cárceles estaba más de la mitad de los presos del estado.",
+"origen": 142
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 408.42,
+"d": 1.88,
+"voz": "Y fuera, empiezan los ataques.",
+"origen": 143
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 410.74,
+"d": 0.8,
+"voz": "Comisarías.",
+"origen": 144
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 411.82,
+"d": 1.0,
+"voz": "Bases de policía.",
+"origen": 145
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 413.2,
+"d": 1.34,
+"voz": "Agentes fuera de servicio.",
+"origen": 146
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 415.08,
+"d": 1.68,
+"voz": "Decenas de autobuses quemados.",
+"origen": 147
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 417.22,
+"d": 2.86,
+"voz": "Y la ciudad más grande de Sudamérica se para.",
+"origen": 148
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 420.56,
+"d": 4.88,
+"voz": "Tiendas cerradas, calles vacías, atascos de gente que solo quiere llegar a casa.",
+"origen": 149
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 426.28,
+"d": 4.42,
+"voz": "Once millones de personas, paralizadas por una orden que salió de una cárcel.",
+"origen": 150
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 431.32,
+"d": 2.84,
+"voz": "Lo que vino después es la parte que menos se cuenta.",
+"origen": 151
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 434.62,
+"d": 8.88,
+"voz": "Entre el doce y el veintiuno de mayo, según el recuento más citado, de la Universidad del Estado de Río de Janeiro, murieron quinientas sesenta y cuatro personas.",
+"origen": 152
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 444.44,
+"d": 1.72,
+"voz": "Cincuenta y nueve eran agentes del Estado.",
+"origen": 153
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 447.36,
+"d": 0.92,
+"voz": "Quinientas cinco, civiles.",
+"origen": 154
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 448.58,
+"d": 2.92,
+"voz": "Y muchas de esas muertes no las causó el PCC.",
+"origen": 155
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 451.9,
+"d": 8.58,
+"voz": "Un informe de la Clínica de Derechos Humanos de Harvard encontró indicios de ejecuciones con participación de policías en al menos ciento veintidós casos.",
+"origen": 156
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 460.98,
+"d": 5.7,
+"voz": "Según la prensa brasileña, veinte años después, la mayoría de esas muertes sigue sin culpable.",
+"origen": 157
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 466.88,
+"d": 5.9,
+"voz": "Mayo de dos mil seis demostró dos cosas: que desde una celda se puede parar una ciudad.",
+"origen": 158
+},
+{
+"b": "6:30 · BLOQUE 4 · LA SEMANA QUE PARÓ SÃO PAULO (6:30-8:15)",
+"t": 472.98,
+"d": 3.84,
+"voz": "Y que la reacción puede ser casi tan oscura como el ataque.",
+"origen": 159
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 477.58,
+"d": 3.08,
+"voz": "Hoy el PCC ya no es una banda de cárceles.",
+"origen": 160
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 480.98,
+"d": 5.04,
+"voz": "Según The Economist, en dos mil veintitrés tenía unos cuarenta mil miembros bautizados.",
+"origen": 161
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 486.22,
+"d": 2.4,
+"voz": "Y otros sesenta mil colaboradores.",
+"origen": 162
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 489.16,
+"d": 6.2,
+"voz": "Las autoridades de São Paulo calculan sus ingresos en al menos cuatro mil novecientos millones de reales al año.",
+"origen": 163
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 495.72,
+"d": 2.6,
+"voz": "Unos ochocientos setenta millones de dólares.",
+"origen": 164
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 498.88,
+"d": 1.42,
+"voz": "¿De dónde sale tanto dinero?",
+"origen": 165
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 500.84,
+"d": 1.72,
+"voz": "Sobre todo de la cocaína.",
+"origen": 166
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 502.96,
+"d": 1.2,
+"voz": "Brasil no la produce.",
+"origen": 167
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 504.48,
+"d": 3.08,
+"voz": "Pero tiene algo que vale casi lo mismo: puertos.",
+"origen": 168
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 508.0,
+"d": 3.28,
+"voz": "Y una frontera enorme con los países que sí la producen.",
+"origen": 169
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 511.62,
+"d": 1.52,
+"voz": "Bolivia es uno de ellos.",
+"origen": 170
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 513.56,
+"d": 2.1,
+"voz": "Y aquí está la frase que lo resume todo.",
+"origen": 171
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 516.12,
+"d": 10.86,
+"voz": "Un portavoz de Europol, citado por investigadores europeos, lo dijo así: ningún grupo, ni la Ndrangheta, ni los clanes de los Balcanes, puede sacar cocaína de Brasil sin el PCC.",
+"origen": 172
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 527.32,
+"d": 1.4,
+"voz": "Ni la mafia calabresa.",
+"origen": 173
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 529.12,
+"d": 1.96,
+"voz": "El PCC no solo vende droga.",
+"origen": 174
+},
+{
+"b": "8:15 · RE-GANCHO 2 · LA LLAVE DE BRASIL (8:15-9:30)",
+"t": 531.42,
+"d": 1.7,
+"voz": "Controla la puerta de salida.",
+"origen": 175
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 533.82,
+"d": 1.52,
+"voz": "Ahora vuelve a mirar el mapa.",
+"origen": 176
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 535.86,
+"d": 2.02,
+"voz": "Bolivia es productor de cocaína.",
+"origen": 177
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 538.26,
+"d": 5.9,
+"voz": "Comparte con Brasil una frontera de más de tres mil kilómetros, mucha de ella selva y campo abierto.",
+"origen": 178
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 544.64,
+"d": 6.3,
+"voz": "Según los investigadores de crimen organizado, en esa frontera la droga se cambia incluso por coches robados en Brasil.",
+"origen": 179
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 551.44,
+"d": 4.26,
+"voz": "Para mover mercancía por ahí necesitas rutas, pistas y protección.",
+"origen": 180
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (REVELACIÓN)",
+"t": 556.78,
+"d": 4.08,
+"voz": "Y aquí está la pieza que faltaba: él no es del PCC.",
+"origen": "N2"
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 561.54,
+"d": 5.68,
+"voz": "Según el Ministerio Público de Goiás, es fundador y líder de otra facción: Amigos do Estado.",
+"origen": 67
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 567.78,
+"d": 1.9,
+"voz": "Una banda aliada del PCC.",
+"origen": 68
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 570.34,
+"d": 1.12,
+"voz": "¿Y la policía boliviana?",
+"origen": 69
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 571.66,
+"d": 5.8,
+"voz": "Dice algo más: que su organización daba seguridad a los cargamentos de la red de Sebastián Marset.",
+"origen": 70
+},
+{
+"b": "2:10 · BLOQUE 2 · EL PACIENTE (2:10-3:30)",
+"t": 578.38,
+"d": 3.74,
+"voz": "El narco uruguayo que fue uno de los más buscados del continente.",
+"origen": 71
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 582.8,
+"d": 5.84,
+"voz": "Y eso es, según la policía boliviana, lo que hacía la facción de Engri: dar seguridad a los cargamentos.",
+"origen": 181
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 589.18,
+"d": 2.66,
+"voz": "Para una red así, ese hombre no es un amigo.",
+"origen": 182
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 592.2,
+"d": 1.54,
+"voz": "Es una pieza del negocio.",
+"origen": 183
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 594.1,
+"d": 1.96,
+"voz": "Y Bolivia ya conocía esa historia.",
+"origen": 184
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 596.56,
+"d": 6.48,
+"voz": "Sebastián Marset, el narco uruguayo al que la policía relaciona con la facción de Engri, se escondió allí durante años.",
+"origen": 185
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 603.32,
+"d": 2.16,
+"voz": "Hasta el trece de marzo de este año.",
+"origen": 186
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 605.8,
+"d": 1.84,
+"voz": "Ese día le capturan en Santa Cruz.",
+"origen": 187
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 608.06,
+"d": 0.96,
+"voz": "La misma ciudad.",
+"origen": 188
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 609.54,
+"d": 6.22,
+"voz": "Y según la DEA, ese mismo día le llevan a Estados Unidos, donde le acusan de blanquear el dinero de la droga.",
+"origen": 189
+},
+{
+"b": "9:30 · BLOQUE 5 · POR QUÉ BOLIVIA (9:30-10:40)",
+"t": 616.12,
+"d": 4.2,
+"voz": "Nueve meses después, en Santa Cruz, aparece un comando de treinta hombres.",
+"origen": 190
+},
+{
+"b": "10:40 · RE-GANCHO 3 · DESTINO: EUROPA (10:40-12:00)",
+"t": 621.22,
+"d": 2.16,
+"voz": "Y ahora, la parte que nos toca de cerca.",
+"origen": 191
+},
+{
+"b": "10:40 · RE-GANCHO 3 · DESTINO: EUROPA (10:40-12:00)",
+"t": 623.94,
+"d": 1.82,
+"voz": "Esa cocaína, ¿adónde va?",
+"origen": 192
+},
+{
+"b": "10:40 · RE-GANCHO 3 · DESTINO: EUROPA (10:40-12:00)",
+"t": 626.3,
+"d": 2.48,
+"voz": "El gran puerto es Santos, en São Paulo.",
+"origen": 193
+},
+{
+"b": "10:40 · RE-GANCHO 3 · DESTINO: EUROPA (10:40-12:00)",
+"t": 629.3,
+"d": 7.0,
+"voz": "Según Europol, Brasil se ha convertido en uno de los principales puntos de salida de la cocaína que llega a la Unión Europea.",
+"origen": 194
+},
+{
+"b": "10:40 · RE-GANCHO 3 · DESTINO: EUROPA (10:40-12:00)",
+"t": 636.6,
+"d": 2.92,
+"voz": "Y Amberes es una de las grandes puertas de entrada.",
+"origen": 195
+},
+{
+"b": "10:40 · RE-GANCHO 3 · DESTINO: EUROPA (10:40-12:00)",
+"t": 640.02,
+"d": 1.5,
+"voz": "Pero las rutas cambian.",
+"origen": 196
+},
+{
+"b": "10:40 · RE-GANCHO 3 · DESTINO: EUROPA (10:40-12:00)",
+"t": 641.88,
+"d": 8.64,
+"voz": "Según InSight Crime, los grupos latinoamericanos, incluido el PCC, están desplazando rutas hacia los puertos de Portugal… y de España.",
+"origen": 197
+},
+{
+"b": "10:40 · RE-GANCHO 3 · DESTINO: EUROPA (10:40-12:00)",
+"t": 651.14,
+"d": 4.78,
+"voz": "En Portugal, fiscales brasileños han identificado a decenas de miembros del PCC.",
+"origen": 198
+},
+{
+"b": "10:40 · RE-GANCHO 3 · DESTINO: EUROPA (10:40-12:00)",
+"t": 656.32,
+"d": 4.94,
+"voz": "Aunque la policía antidroga portuguesa dice que no hay pruebas de que controlen el tráfico allí.",
+"origen": 199
+},
+{
+"b": "10:40 · RE-GANCHO 3 · DESTINO: EUROPA (10:40-12:00)",
+"t": 661.72,
+"d": 1.5,
+"voz": "Sí de que mueven dinero.",
+"origen": 200
+},
+{
+"b": "10:40 · RE-GANCHO 3 · DESTINO: EUROPA (10:40-12:00)",
+"t": 663.66,
+"d": 9.24,
+"voz": "Y el último informe de Europol sobre las redes más peligrosas apunta a algo más: que el PCC intenta montar células en varios países europeos.",
+"origen": 201
+},
+{
+"b": "10:40 · RE-GANCHO 3 · DESTINO: EUROPA (10:40-12:00)",
+"t": 673.36,
+"d": 4.32,
+"voz": "Una banda que nació en una cárcel de São Paulo… buscando sitio en Europa.",
+"origen": 202
+},
+{
+"b": "4:20 · RE-GANCHO 1B · ¿RESCATE… O ALGO PEOR? (4:20-4:50)",
+"t": 678.76,
+"d": 4.6,
+"voz": "Pero dos días después del asalto, el Gobierno boliviano abrió otra posibilidad.",
+"origen": 89
+},
+{
+"b": "4:20 · RE-GANCHO 1B · ¿RESCATE… O ALGO PEOR? (4:20-4:50)",
+"t": 683.94,
+"d": 6.1,
+"voz": "El ministro Oviedo dijo que no descarta que el comando no fuera a rescatarle… sino a eliminarle.",
+"origen": 90
+},
+{
+"b": "4:20 · RE-GANCHO 1B · ¿RESCATE… O ALGO PEOR? (4:20-4:50)",
+"t": 690.74,
+"d": 0.8,
+"voz": "¿Por qué?",
+"origen": 91
+},
+{
+"b": "4:20 · RE-GANCHO 1B · ¿RESCATE… O ALGO PEOR? (4:20-4:50)",
+"t": 691.74,
+"d": 1.0,
+"voz": "Por lo que él sabe.",
+"origen": 92
+},
+{
+"b": "4:20 · RE-GANCHO 1B · ¿RESCATE… O ALGO PEOR? (4:20-4:50)",
+"t": 693.3,
+"d": 5.34,
+"voz": "Un hombre que ha movido cargamentos para otros sabe nombres, rutas y quién paga a quién.",
+"origen": 93
+},
+{
+"b": "4:20 · RE-GANCHO 1B · ¿RESCATE… O ALGO PEOR? (4:20-4:50)",
+"t": 699.24,
+"d": 2.92,
+"voz": "Y un hombre así, detenido y herido, puede hablar.",
+"origen": 94
+},
+{
+"b": "4:20 · RE-GANCHO 1B · ¿RESCATE… O ALGO PEOR? (4:20-4:50)",
+"t": 702.36,
+"d": 1.8,
+"voz": "Es una hipótesis.",
+"origen": 95
+},
+{
+"b": "4:20 · RE-GANCHO 1B · ¿RESCATE… O ALGO PEOR? (4:20-4:50)",
+"t": 704.36,
+"d": 0.96,
+"voz": "No está probada.",
+"origen": 96
+},
+{
+"b": "4:20 · RE-GANCHO 1B · ¿RESCATE… O ALGO PEOR? (4:20-4:50)",
+"t": 705.76,
+"d": 3.1,
+"voz": "Pero si es cierta, el mensaje cambia por completo.",
+"origen": 97
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 709.94,
+"d": 2.32,
+"voz": "Así que volvamos a la pregunta del principio.",
+"origen": 203
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 712.94,
+"d": 3.42,
+"voz": "¿Quién manda a treinta hombres a asaltar una clínica en otro país?",
+"origen": 204
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 716.82,
+"d": 1.52,
+"voz": "No es la locura de un capo.",
+"origen": 205
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 718.64,
+"d": 1.96,
+"voz": "Es la lógica de una red.",
+"origen": 206
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 721.06,
+"d": 5.92,
+"voz": "Una facción local, Amigos do Estado, que según las autoridades trabaja con el PCC y con la red de Marset.",
+"origen": 207
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 727.84,
+"d": 5.12,
+"voz": "Un hombre que, para esa red, era una pieza: rutas, contactos, seguridad.",
+"origen": 208
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 733.56,
+"d": 1.92,
+"voz": "Una pieza que había que recuperar.",
+"origen": 209
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 735.68,
+"d": 6.08,
+"voz": "O, si la hipótesis del Gobierno boliviano es cierta, una pieza que no podía caer en manos de nadie.",
+"origen": 210
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 742.3,
+"d": 5.72,
+"voz": "Y una organización con estatuto, cuotas y departamentos que lleva treinta años haciendo lo mismo.",
+"origen": 211
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 748.5,
+"d": 2.18,
+"voz": "Convertir la cárcel en una oficina.",
+"origen": 212
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 751.36,
+"d": 2.92,
+"voz": "Hoy, el Pablo Escobar de Goiás está preso en Brasil.",
+"origen": 213
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 754.88,
+"d": 6.0,
+"voz": "En Bolivia, según el comandante de la Policía, hay veintitrés capturados de los más de treinta que participaron.",
+"origen": 214
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 761.34,
+"d": 3.22,
+"voz": "Ocho de ellos, en prisión preventiva, a la espera de juicio.",
+"origen": 215
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 765.12,
+"d": 1.42,
+"voz": "El asalto fracasó.",
+"origen": 216
+},
+{
+"b": "12:00 · CLÍMAX · LA RESPUESTA (12:00-13:00)",
+"t": 766.98,
+"d": 1.32,
+"voz": "El negocio, no.",
+"origen": 217
+},
+{
+"b": "13:00 · CIERRE (≤20 s)",
+"t": 769.26,
+"d": 2.62,
+"voz": "Siete policías pararon a treinta hombres armados.",
+"origen": 218
+},
+{
+"b": "13:00 · CIERRE (≤20 s)",
+"t": 772.42,
+"d": 2.76,
+"voz": "La pregunta es cuántas veces más va a hacer falta.",
+"origen": 219
+},
+{
+"b": "13:00 · CIERRE (≤20 s)",
+"t": 775.9,
+"d": 3.3,
+"voz": "¿Crees que el PCC acabará teniendo su propia red en España?",
+"origen": 220
+},
+{
+"b": "13:00 · CIERRE (≤20 s)",
+"t": 779.78,
+"d": 1.02,
+"voz": "Te leo en los comentarios.",
+"origen": 221
+},
+{
+"b": "13:00 · CIERRE (≤20 s)",
+"t": 781.46,
+"d": 5.82,
+"voz": "Y si quieres entender cómo funcionan las mafias por dentro, en Código Mafia lo contamos sin humo.",
+"origen": 222
+}
+]
