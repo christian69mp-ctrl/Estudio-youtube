@@ -238,10 +238,14 @@ def montar():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', pre, '-af', 'loudnorm=I=-14:TP=-2.5:LRA=11:linear=false,aresample=48000', norm], check=True)
     if os.environ.get('SOLO_AUDIO'): print('solo audio', norm); return norm
     # 5) acabado de imagen + audio
-    vf = (f"lut3d={LUT},eq=contrast=1.04:saturation=0.95,vignette=PI/5,noise=alls=5:allf=t+u,"
-          f"crop=iw-16:ih-16:x='8+3*sin(t*1.3)':y='8+3*cos(t*1.1)',scale=1920:1080,format=yuv420p")
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', crudo, '-i', norm, '-map', '0:v', '-map', '1:a', '-vf', vf, '-c:v', 'libx264', '-crf', '19',
-                    '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', SAL], check=True)
+    # 28/12 (v6): el acabado de color, grano, viñeta, halation y sonoridad lo hace la herramienta común del estudio
+    # (ESTUDIO/herramientas/acabado/acabado.py --canal archivos --recomendado: LUT ámbar 0,90 · grano 6 · viñeta 0,35 · halation 0,32 · −14 LUFS)
+    bruto = f'{CL}/bruto.mp4'
+    vf = "crop=iw-16:ih-16:x='8+3*sin(t*1.3)':y='8+3*cos(t*1.1)',scale=1920:1080,format=yuv420p"   # respiración de cámara
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', crudo, '-i', norm, '-map', '0:v', '-map', '1:a', '-vf', vf, '-c:v', 'libx264', '-crf', '15',
+                    '-preset', 'fast', '-c:a', 'pcm_s16le', '-shortest', bruto.replace('.mp4', '.mov')], check=True)
+    AC = '/home/user/Estudio-youtube/ESTUDIO/herramientas/acabado/acabado.py'
+    subprocess.run(['python3', AC, bruto.replace('.mp4', '.mov'), SAL, '--canal', 'archivos', '--recomendado', '--audio'], check=True)
     print('ok', SAL, round(DUR, 1), 's')
     return SAL
 

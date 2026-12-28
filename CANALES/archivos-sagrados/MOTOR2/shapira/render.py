@@ -626,13 +626,13 @@ def expandir(cap):
         else: d = PL.dur(sub, sfx)
         planos = [(img, mov, txt if not (sustituido(img) and not sustituido(img)[1]) else '') for img, mov, txt in planos]
         planos = [(rota_facsimil(cap, idx, i) if img == P2.FACSIMIL and sustituido(img) else img, mov, txt) for i, (img, mov, txt) in enumerate(planos)]
-        if len(planos) == 1 and d > 4.8 and not img0.startswith(('MAPA', 'RELIEVE', 'DOC', 'ESQ', 'LINEA', 'EXPLOSION', 'ARENA', 'NEGRO', 'EXP')):
+        if len(planos) == 1 and d > 4.8 and not img0.startswith(('PLX', 'MAPA', 'RELIEVE', 'DOC', 'ESQ', 'LINEA', 'EXPLOSION', 'ARENA', 'NEGRO', 'EXP')):
             img, mov, txt = planos[0]
             planos = [planos[0], (img, ALTERNA.get(mov, 'kb_in'), '')]
         if cap == 'PROLOGO' and not img0.startswith(('EXP', 'LOGO', 'LINEA', 'NEGRO', 'DOC', 'MAPA', 'RELIEVE')):   # D-078: de 0 a 30 s, un cambio cada 3 s como mucho
             nuevos = []
             for img, mov, txt in planos:
-                if d / len(planos) > 3.0 and mov != 'fundido' and not img.startswith(('EXP', 'NEGRO', 'LINEA', 'DOC', 'ESQ')): nuevos += [(img, mov, txt), (img, ALTERNA.get(mov, 'kb_in'), '')]
+                if d / len(planos) > 3.0 and mov != 'fundido' and not img.startswith(('PLX', 'EXP', 'NEGRO', 'LINEA', 'DOC', 'ESQ')): nuevos += [(img, mov, txt), (img, ALTERNA.get(mov, 'kb_in'), '')]
                 else: nuevos.append((img, mov, txt))
             planos = nuevos
         k = len(planos)
@@ -645,7 +645,7 @@ def es_real(img): return not img.startswith(('3D', 'MAPA', 'DOC', 'CARD', 'NEGRO
 
 
 MANUSCRITOS = {'Shapira_facsimil.jpg', 'graphic_pliegue.jpg', 'graphic_tira.jpg', 'Dersh_litografia.jpg', 'Dersh_graphic.jpg', 'foto_tira1.jpg', 'foto_tira2.jpg',
-               'notas1.jpg', 'notas2.jpg', 'notas3.jpg', 'ganneau_margen.jpg', 'Mesha_detalle.jpg', 'rembrandt_moises.jpg'}
+               'notas1.jpg', 'notas2.jpg', 'notas3.jpg', 'ganneau_margen.jpg', 'Mesha_detalle.jpg', 'rembrandt_moises.jpg', 'PLX:rembrandt', 'PLX:mesha', 'PLX:mesha_sala'}
 def render_cap(cap):
     planos = expandir(cap); eventos = []; t_abs = 0.0
     sal = f'{CL}/{cap}.mp4'
@@ -680,6 +680,7 @@ def render_cap(cap):
             elif img in ('LOGO', 'FINAL'): fr = logo_frame(t, p['d'], final=(img == 'FINAL'))
             elif img == 'CREDITOS': fr = creditos_frame(t, p['d'])
             elif img.startswith('MAPA:'): fr = plano_clip(f'{CL}/map_{img[5:]}.mp4', u, p['d'])
+            elif img.startswith('PLX:'): fr = plano_clip(f'{J}/plx/{img[4:]}.mp4', u, p['d'])
             elif img.startswith('RELIEVE:'): fr = plano_clip(f'{CL}/rel_{img[8:]}.mp4', u, p['d'])
             elif img.startswith('3D:'): fr = plano_clip(f'{CL}/esc_{img[3:]}.mp4', u, p['d'])
             elif img.startswith('DOC:'): fr = documento(img[4:], t, p['d'])

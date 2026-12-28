@@ -177,3 +177,29 @@ Ver `01_INVESTIGACION.md`: el suicidio sin morbo, el respeto religioso, el conte
   - (d) «Y entre sus Diez Mandamientos aparece uno que no está entre los Diez de ninguna Biblia:»;
   - (e) «Ginsburg copia el texto y, en las semanas siguientes, lo publica con dibujos de las letras. Guarda ese detalle: dentro de un rato será lo único que nos quede.»
 - **Sin hacer en la v5:** parallax 2,5D en 6-8 fotos clave.
+
+### Regrabación pendiente: las 5 frases juntas, para presentarlas a Christian de una vez
+Voz: Rodrigo (D-071), ElevenLabs voice_id v2UIb6nJm38uahTHNpTv, modelo eleven_v4, una toma por bloque. **Solo se graba con el OK de Christian en persona en el chat del canal (D-080).**
+
+| # | Dónde va | Texto | Caracteres |
+|---|---|---|---|
+| a | Prólogo, la primera frase | Estas tiras de cuero podrían ser las últimas palabras de Moisés. Y en 1883, nadie lo creyó. | 91 |
+| b | Prólogo, tras la de Potsdam | Hoy reabrimos el caso, prueba a prueba, hasta lo que apareció en Berlín en 2021: las notas del propio Shapira. Y al final, decides tú. | 134 |
+| c | CAP4, tras el veredicto de 1883 | Si quieres saber cómo se reabrió este expediente, y abrir los siguientes con nosotros, suscríbete. | 98 |
+| d | CAP3, antes de la cita | Y entre sus Diez Mandamientos aparece uno que no está entre los Diez de ninguna Biblia: | 87 |
+| e | CAP4, tras el veredicto de Ginsburg | Ginsburg copia el texto y, en las semanas siguientes, lo publica con dibujos de las letras. Guarda ese detalle: dentro de un rato será lo único que nos quede. | 158 |
+| | **Total** | | **568** |
+
+**Coste estimado:** unos 570 créditos de ElevenLabs si cada bloque sale bien a la primera, y unos 1.140 si hay que repetir cada uno una vez.
+- [HIPÓTESIS] Calculado a 1 crédito por carácter, que es la tarifa habitual de ElevenLabs para voz. No lo he comprobado para eleven_v4 en esta cuenta: mirarlo en la cuenta antes de grabar.
+- No cuesta dinero adicional si cabe en la cuota del plan actual. Si no cabe, no se graba.
+
+Montaje cuando existan los audios:
+- (a), (b) y (c) entran solas, por su `voz='NUEVA_*'`.
+- (d) y (e) hay que añadirlas al plan, sustituyendo a las frases cortadas.
+
+### v6 · 28/12 por la noche
+- **Acabado con la herramienta común** (`ESTUDIO/herramientas/acabado/acabado.py --canal archivos --recomendado --audio`): LUT ámbar 0,90 · grano 6 · viñeta 0,35 · halation 0,32 · −14 LUFS en dos pasadas (resultado: −14,01 LUFS, −1,18 dBTP). `montar.py` ya no aplica su propia LUT.
+- **Paralaje 2,5D** (`parallax.py`) en 7 fotos clave: Rembrandt (primer plano), estela de Mesha (detalle y sala), Moab (Roberts, 1839), cañón del Mujib, cuevas de Qumrán y museo de Berlín. La máscara automática fallaba en Rembrandt y en la estela, así que las 7 se dibujaron a mano. Hace falta `opencv-python-headless` (gratis).
+- **Huecos (d) y (e)** marcados en la copia de revisión.
+- **Rótulo corregido:** «DE 1.000.000 £ A 10 £». La flecha no existe en la fuente Cinzel y salía un recuadro.

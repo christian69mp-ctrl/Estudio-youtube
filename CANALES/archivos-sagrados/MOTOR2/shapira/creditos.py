@@ -1,12 +1,15 @@
 """CREDITOS_IMAGEN.txt de Shapira a partir de lo que de verdad usa el plan (LoC/CMA en cc0/meta.json, Commons en commons/meta.json)."""
-import json, render as R, montar as M
+import json, render as R, montar as M, plan2 as P2
 S = '/tmp/claude-0/s/239389360154/scratchpad/shap'
 V = '/home/user/Estudio-youtube/CANALES/archivos-sagrados/VIDEOS/2026-12-28_pergamino-shapira/CREDITOS_IMAGEN.txt'
 cc = json.load(open(f'{S}/cc0/meta.json')); cm = json.load(open(f'{S}/commons/meta.json'))
 usadas = []
 for c in M.CAPS:
     for p in R.expandir(c):
-        if p['img'] not in usadas: usadas.append(p['img'])
+        img = P2.PLX_SRC[p['img'][4:]] if p['img'].startswith('PLX:') else p['img']   # paralaje: se acredita la foto de origen
+        if img not in usadas: usadas.append(img)
+    for f in R.FONDO_DOC.values():   # fotos desenfocadas detrás de las fichas
+        if f not in usadas: usadas.append(f)
 L = ['CRÉDITOS DE IMAGEN · «El pergamino de MOISÉS que nadie creyó (y ha desaparecido)» · Archivos Sagrados', '', 'DOCUMENTOS, GRABADOS, PINTURAS Y FOTOGRAFÍAS (Wikimedia Commons)']
 vistos = set()
 for f in usadas:
@@ -18,7 +21,8 @@ for f in usadas:
         m = cc[f]; vistos.add(m['url']); L.append(f"- {m['titulo']} ({m['fecha'][:4]}) · {m['credito']} · {m['url']}")
 L += ['', 'HECHO POR ARCHIVOS SAGRADOS',
       '- Relieve 3D del mar Muerto, Wadi Mujib, Dibón y Qumrán con elevación real: Terrain Tiles (AWS / Mapzen, datos SRTM y otras fuentes abiertas), con exageración vertical.',
-      '- Mapas (costas de Natural Earth, dominio público), carpetas, sellos, fichas, líneas de tiempo y música propia.',
+      '- Mapas (costas de Natural Earth, dominio público), tarjetas, cartelas, fichas, líneas de tiempo y música propia.',
+      '- Paralaje 2,5D sobre 7 fotos y pinturas reales (máscara dibujada a mano; el fondo se rellena desenfocado).',
       '- Rotulados «RECREACIÓN» o «RECONSTRUCCIÓN»: calco y rotura de la estela, tira a escala, las 15 tiras (con la textura de la foto de una tira), cuero, rollo genérico y margen. Ninguno reproduce un original.',
       '', 'VOZ', '- Voz sintética: ElevenLabs («Rodrigo», eleven_v4).', '',
       'FUENTES DEL GUION',
