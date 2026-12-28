@@ -574,3 +574,6 @@
   - Stickman: «Lo vendían en la FARMACIA».
 - **Voz autorizada** para estos 6 una vez que Operaciones apruebe cada guion.
 - **Plazo:** definitivos a Operaciones el 31/12 antes de las 12:00 y a Christian antes de las 14:00. El que no pase la puerta B+, no sale.
+
+## D-ESTUDIO-071 · 28/12/2026 · Misma voz que en el piloto de cada canal
+- **Qué:** Christian: «Las voces deben ser las mismas que en los anteriores». Cada canal usa en la segunda tanda exactamente la misma voz de ElevenLabs (voice_id, modelo y ajustes) que en su piloto. No se puede cambiar de voz sin el permiso de Christian.

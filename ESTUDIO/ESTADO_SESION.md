@@ -874,3 +874,4 @@ Reparto asignado:
   - Espera el guion v2.
 - **28/12 · D-069:** la primera tanda (5 pilotos + Redsys) la sube Christian HOY a las 19:00. Segunda tanda el 01/01 a las 19:00; los temas, pendientes de su permiso. Voz de CM (Bolivia) PARADA.
 - **28/12 · D-070:** segunda tanda APROBADA por Christian (6 temas). Arranque enviado a los 6 chats.
+- **28/12 · D-071:** misma voz que en el piloto de cada canal. Avisados los 6 chats.
