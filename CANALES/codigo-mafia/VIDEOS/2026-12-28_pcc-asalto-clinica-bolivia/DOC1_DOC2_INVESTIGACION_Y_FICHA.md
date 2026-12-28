@@ -264,3 +264,36 @@ Las fuentes primarias están en Wikipedia como índice; todo va atribuido.
 - **PAYOFF 1 (quién está detrás): 9:16**, «él no es del PCC», y después ADE y Marset (9:31).
 - PAYOFF 2 (¿rescate o eliminación?, hipótesis del Gobierno): 11:23.
 - Clímax: 11:49.
+
+---
+## Prueba del clic (D-ESTUDIO-075, skill titulos-miniaturas §8) · 28/12
+Montaje revisado: título principal + A3 «7 CONTRA 30» a 246 px, al lado de Latina (684 K), MIRROR (381 K) y DNews (306 K) (`MINIATURAS/COMPARACION_MOVIL_v3.png`).
+
+**¿Pulsaría yo? Sí.**
+- Lo que me llama: un hombre armado a contraluz de sirenas y «7 CONTRA 30». Es una pelea desigual que pide saber cómo acabó.
+- Las tres de la competencia cuentan el suceso; la nuestra cuenta la desproporción. Es lo único distinto de la fila.
+
+**¿10 / 100 personas del público del canal?** Estimación ≥ 90 % [HIPÓTESIS, sin datos de CTR propios]. El público de CM viene a por crimen organizado real y reciente: el patrón «hombres armados + texto amarillo» es el que suma 684 K en la misma noticia.
+
+**2 personas tipo del canal:**
+1. **Hombre de 28 años, Málaga, sigue noticias de narcos en el móvil.** Le interesa porque vio el clip de 30 s del asalto y quiere la historia completa: quién era el preso y por qué tanta gente.
+2. **Mujer de 45 años, Madrid, ve documentales de crimen por la noche.** Le interesa por la tensión humana: siete policías aguantando a treinta, en un hospital, de madrugada.
+
+**¿El sujeto del título se entiende sin conocer el caso?** Sí: «Un COMANDO asalta una clínica para liberar a un narco» se entiende solo; no hace falta saber nada de Bolivia ni del PCC.
+
+**Veredicto: PASA.**
+- Título principal + A3: pasa.
+- B2 «¿RESCATE?»: pasa como B de la prueba A/B. Es más intriga que acción, así que esperable menor CTR, y por eso es la B.
+
+## Prueba del clic aplicada al guion v3: ¿en qué segundo se iría alguien?
+| Tramo | Riesgo de abandono | Arreglo en el montaje |
+|---|---|---|
+| 0:00-0:07 | Bajo: frases de 1-2 s, asalto | Primer fotograma = A3 en movimiento: el cartel «7 CONTRA 30» se forma en 0,5 s |
+| 0:44-1:10 (cifras 32 / 26 / +30) | **Medio:** tres cifras seguidas pueden sonar a nota de prensa | Las tres fichas en tablero, una por golpe, con el contador 7 vs 30 a la vista; planos de 2 s |
+| 3:15 (pista abierta) | Bajo: es un enganche | Ficha tapada «¿PARA QUIÉN?» que se queda en pantalla en 3 planos más |
+| **5:15-6:38 (historia del PCC desde 1992)** | **ALTO:** salto de 30 años atrás; el espectador del asalto puede irse | 1) Frase-puente visual: la ficha tapada «¿PARA QUIÉN?» vuelve en el 5:15. 2) Carandiru y Taubaté con ritmo de informativo (rótulos de dato, planos de 2-3 s). 3) La pantalla recuerda el «7 vs 30» en la esquina durante 2 s cada minuto |
+| 6:38-8:35 (São Paulo 2006) | Bajo-medio: es lo más espectacular | Planos de 2-3 s; mapa con 74 puntos que estallan en ola |
+| 8:35-9:16 (cifras del PCC) | **Medio:** bloque de cifras antes del payoff | Rejilla de siluetas y contador en movimiento; el payoff del 9:16 se anuncia con el tablero que empieza a montarse en el 9:05 |
+| 10:31-11:23 (Europa) | Medio: puede sonar a «contexto» | La flecha va hacia España y se para con «?»; justo después, la hipótesis de «eliminar» como segundo payoff |
+| 12:27-13:07 (cierre) | Normal | Pregunta a los comentarios + pantalla final |
+Lo vuelvo a pasar sobre la hoja de contactos de cada versión del montaje.
