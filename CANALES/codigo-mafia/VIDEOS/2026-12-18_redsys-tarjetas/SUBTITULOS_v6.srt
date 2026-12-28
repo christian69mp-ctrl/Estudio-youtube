@@ -1,0 +1,636 @@
+1
+00:00:00,080 --> 00:00:02,050
+No te han robado la tarjeta.
+
+2
+00:00:02,120 --> 00:00:04,150
+Te han copiado el código de detrás.
+
+3
+00:00:04,440 --> 00:00:05,430
+El número completo.
+
+4
+00:00:05,720 --> 00:00:06,780
+La fecha de caducidad.
+
+5
+00:00:06,800 --> 00:00:09,960
+Y esos tres números que
+nunca enseñas a nadie.
+
+6
+00:00:09,980 --> 00:00:13,490
+Quinientas mil tarjetas,
+según la propia empresa.
+
+7
+00:00:13,660 --> 00:00:15,910
+Y puede que la tuya sea una de ellas…
+
+8
+00:00:15,940 --> 00:00:17,830
+sin que nadie te lo haya dicho.
+
+9
+00:00:18,220 --> 00:00:20,960
+Porque el ataque se detectó
+el treinta de noviembre.
+
+10
+00:00:20,980 --> 00:00:24,240
+Y no se hizo público hasta
+el catorce de diciembre.
+
+11
+00:00:24,260 --> 00:00:25,550
+Dos semanas.
+
+12
+00:00:26,200 --> 00:00:30,460
+Hoy te cuento qué pasó, qué se llevaron,
+por qué hay quien dice que no son
+
+13
+00:00:30,480 --> 00:00:32,830
+quinientas mil sino hasta tres millones…
+
+14
+00:00:33,360 --> 00:00:35,870
+y qué tienes que hacer
+tú esta misma noche.
+
+15
+00:00:36,320 --> 00:00:38,010
+Esto es Código Mafia.
+
+16
+00:00:38,900 --> 00:00:41,860
+Seguramente nunca has
+oído hablar de Redsys.
+
+17
+00:00:41,880 --> 00:00:44,360
+Y sin embargo, la has
+usado cientos de veces.
+
+18
+00:00:44,380 --> 00:00:49,360
+Redsys es la empresa que procesa una
+enorme parte de los pagos con tarjeta
+
+19
+00:00:49,380 --> 00:00:49,840
+en España.
+
+20
+00:00:49,860 --> 00:00:54,000
+Cuando compras en una tienda online
+española y te aparece la pantalla para
+
+21
+00:00:54,020 --> 00:00:58,920
+meter los datos de la tarjeta,
+muchas veces, detrás, está Redsys.
+
+22
+00:00:58,940 --> 00:00:59,830
+No es un banco.
+
+23
+00:01:00,140 --> 00:01:04,010
+Es la tubería por la que pasa el
+dinero entre la tienda y tu banco.
+
+24
+00:01:04,440 --> 00:01:08,360
+Y ahora imagina que alguien consigue
+mirar dentro de esa tubería.
+
+25
+00:01:08,380 --> 00:01:12,160
+Justo el día en el que más
+gente compra de todo el año.
+
+26
+00:01:12,180 --> 00:01:14,880
+Treinta de noviembre
+de dos mil veintiséis.
+
+27
+00:01:14,900 --> 00:01:16,210
+Cyber Monday.
+
+28
+00:01:16,440 --> 00:01:18,930
+El final del fin de
+semana del Black Friday.
+
+29
+00:01:19,460 --> 00:01:24,160
+Ese día, según ha reconocido la propia
+Redsys, detectó un ciberataque contra
+
+30
+00:01:24,180 --> 00:01:26,230
+su pasarela de comercio electrónico.
+
+31
+00:01:26,560 --> 00:01:30,920
+En concreto, contra determinadas
+operaciones en las que el cliente teclea
+
+32
+00:01:30,940 --> 00:01:32,810
+a mano los datos de su tarjeta.
+
+33
+00:01:33,020 --> 00:01:33,820
+¿Qué datos?
+
+34
+00:01:34,120 --> 00:01:35,810
+Según la información publicada:
+
+35
+00:01:36,120 --> 00:01:41,030
+el número completo de la tarjeta, la fecha
+de caducidad y el código de seguridad.
+
+36
+00:01:41,240 --> 00:01:43,100
+El CVV.
+
+37
+00:01:43,120 --> 00:01:44,810
+Y aquí quiero pararme un segundo.
+
+38
+00:01:45,040 --> 00:01:48,900
+Porque con esos tres datos se puede
+intentar pagar por internet como si
+
+39
+00:01:48,920 --> 00:01:49,720
+fueras tú.
+
+40
+00:01:49,940 --> 00:01:51,610
+Una buena noticia, eso sí:
+
+41
+00:01:51,900 --> 00:01:54,790
+lo que no aparece en las
+informaciones es tu PIN.
+
+42
+00:01:55,020 --> 00:01:59,790
+Y los pagos en tiendas físicas o con
+Bizum quedan al margen de este incidente.
+
+43
+00:02:00,200 --> 00:02:03,650
+Lo que no te voy a contar
+es cómo se hizo el ataque.
+
+44
+00:02:03,880 --> 00:02:05,910
+Primero, porque no se ha publicado.
+
+45
+00:02:06,140 --> 00:02:10,560
+Y segundo, porque este canal cuenta
+cómo pillan a quien lo hace, no cómo
+
+46
+00:02:10,580 --> 00:02:11,380
+se hace.
+
+47
+00:02:11,620 --> 00:02:15,090
+Si te interesan estas historias
+contadas con datos, suscríbete.
+
+48
+00:02:15,380 --> 00:02:17,990
+Es gratis y a este canal
+le ayuda muchísimo.
+
+49
+00:02:18,500 --> 00:02:21,410
+Porque lo más raro de
+este caso no es el ataque.
+
+50
+00:02:21,780 --> 00:02:23,070
+Es lo que pasó después.
+
+51
+00:02:23,600 --> 00:02:25,880
+Vamos con las fechas, porque son la clave.
+
+52
+00:02:25,900 --> 00:02:27,380
+Treinta de noviembre:
+
+53
+00:02:27,400 --> 00:02:32,460
+Redsys detecta el ataque y, según la
+empresa, lo neutraliza ese mismo día.
+
+54
+00:02:32,480 --> 00:02:34,210
+Nueve de diciembre:
+
+55
+00:02:34,440 --> 00:02:38,500
+según la información publicada, Visa
+y Mastercard empiezan a avisar a los
+
+56
+00:02:38,520 --> 00:02:39,000
+bancos.
+
+57
+00:02:39,020 --> 00:02:40,650
+Catorce de diciembre:
+
+58
+00:02:40,920 --> 00:02:42,590
+el ataque se hace público.
+
+59
+00:02:43,240 --> 00:02:46,150
+Entre el primer día y el
+último hay dos semanas.
+
+60
+00:02:46,420 --> 00:02:51,170
+Dos semanas en las que, si tu tarjeta
+estaba en esa lista, tú no lo sabías.
+
+61
+00:02:51,720 --> 00:02:52,730
+¿Por qué tanto tiempo?
+
+62
+00:02:53,180 --> 00:02:55,270
+Mira, aquí tengo que ser honesto:
+
+63
+00:02:55,460 --> 00:02:57,090
+no hay una explicación oficial.
+
+64
+00:02:57,460 --> 00:03:00,940
+Puede haber motivos técnicos o de
+investigación para no avisar el primer
+
+65
+00:03:00,960 --> 00:03:01,620
+día.
+
+66
+00:03:01,640 --> 00:03:04,030
+Pero nadie lo ha explicado públicamente.
+
+67
+00:03:04,280 --> 00:03:06,370
+Y yo no voy a inventarme una respuesta.
+
+68
+00:03:06,940 --> 00:03:09,940
+Lo que sí sabemos es a quién avisó Redsys:
+
+69
+00:03:09,960 --> 00:03:14,040
+al centro que protege las infraestructuras
+críticas, a la oficina de coordinación
+
+70
+00:03:14,060 --> 00:03:18,290
+de ciberseguridad, a la Agencia de
+Protección de Datos y al Banco de España.
+
+71
+00:03:18,660 --> 00:03:19,570
+A todos ellos.
+
+72
+00:03:19,940 --> 00:03:21,850
+Menos, de momento, a ti.
+
+73
+00:03:22,180 --> 00:03:23,310
+Y luego está el número.
+
+74
+00:03:23,540 --> 00:03:26,300
+Porque quinientas mil
+es la cifra de Redsys.
+
+75
+00:03:26,320 --> 00:03:28,290
+Pero no es la única que circula.
+
+76
+00:03:28,500 --> 00:03:29,470
+La cifra oficial:
+
+77
+00:03:29,800 --> 00:03:33,130
+unas quinientas mil tarjetas
+potencialmente comprometidas.
+
+78
+00:03:33,360 --> 00:03:37,120
+De ellas, trescientas noventa y
+siete mil son de entidades españolas.
+
+79
+00:03:37,140 --> 00:03:41,450
+Y ciento tres mil de emisores
+de fuera, sobre todo de Andorra.
+
+80
+00:03:41,720 --> 00:03:45,520
+Pero fuentes bancarias consultadas por
+El Confidencial elevan la estimación
+
+81
+00:03:45,540 --> 00:03:47,490
+a entre dos y tres millones.
+
+82
+00:03:48,080 --> 00:03:48,890
+¿Quién tiene razón?
+
+83
+00:03:49,340 --> 00:03:50,650
+Hoy no lo sabemos.
+
+84
+00:03:50,940 --> 00:03:52,970
+Lo que sí te digo es cómo leerlo:
+
+85
+00:03:53,200 --> 00:03:57,420
+la cifra de Redsys es la oficial; la
+de los bancos es una estimación de
+
+86
+00:03:57,440 --> 00:03:58,900
+fuentes no identificadas.
+
+87
+00:03:58,920 --> 00:04:01,350
+Ninguna de las dos está cerrada.
+
+88
+00:04:01,540 --> 00:04:03,980
+Y otra cosa que hay que
+decir, porque es importante:
+
+89
+00:04:04,000 --> 00:04:08,720
+Redsys asegura que, por ahora, no ha
+detectado operaciones fraudulentas
+
+90
+00:04:08,740 --> 00:04:09,990
+ligadas a este ataque.
+
+91
+00:04:10,420 --> 00:04:11,220
+Por ahora.
+
+92
+00:04:11,440 --> 00:04:13,550
+Y aquí viene lo que de verdad te afecta.
+
+93
+00:04:13,700 --> 00:04:16,920
+Porque, según en qué banco estés,
+te van a tratar de una manera…
+
+94
+00:04:16,940 --> 00:04:18,810
+o justo de la contraria.
+
+95
+00:04:19,080 --> 00:04:21,230
+Cada banco ha reaccionado a su manera.
+
+96
+00:04:21,580 --> 00:04:25,720
+Según la información publicada, BBVA
+ha bloqueado algunas tarjetas tras
+
+97
+00:04:25,740 --> 00:04:27,540
+detectar movimientos sospechosos.
+
+98
+00:04:27,560 --> 00:04:32,240
+CaixaBank mantiene operativas las
+tarjetas potencialmente afectadas, pero
+
+99
+00:04:32,260 --> 00:04:36,500
+con controles de seguridad reforzados,
+y dice no haber detectado fraude.
+
+100
+00:04:36,520 --> 00:04:41,570
+Kutxabank ha optado por sustituir todas
+las tarjetas potencialmente afectadas.
+
+101
+00:04:41,740 --> 00:04:42,540
+Por si acaso.
+
+102
+00:04:42,900 --> 00:04:44,930
+Tres bancos, tres estrategias.
+
+103
+00:04:45,200 --> 00:04:47,550
+Y tú, si eres cliente, no eliges.
+
+104
+00:04:47,980 --> 00:04:51,440
+¿Y hay algún buscador donde meter tu
+tarjeta y saber si está en la lista?
+
+105
+00:04:51,460 --> 00:04:52,410
+No.
+
+106
+00:04:52,540 --> 00:04:54,230
+No existe un listado público.
+
+107
+00:04:54,460 --> 00:04:56,970
+La única que puede
+decírtelo es tu entidad.
+
+108
+00:04:57,240 --> 00:04:58,870
+Así que vamos a lo práctico.
+
+109
+00:04:59,100 --> 00:04:59,900
+Qué hacer.
+
+110
+00:04:59,920 --> 00:05:01,660
+Y, sobre todo, qué no hacer.
+
+111
+00:05:01,680 --> 00:05:03,100
+Uno.
+
+112
+00:05:03,120 --> 00:05:06,980
+Revisa los movimientos de tus tarjetas,
+sobre todo los pagos por internet
+
+113
+00:05:07,000 --> 00:05:08,530
+desde finales de noviembre.
+
+114
+00:05:08,820 --> 00:05:10,990
+Cualquier cargo pequeño que no reconozcas:
+
+115
+00:05:11,220 --> 00:05:12,020
+avísalo.
+
+116
+00:05:12,180 --> 00:05:14,080
+Los cargos pequeños a veces son pruebas.
+
+117
+00:05:14,100 --> 00:05:15,920
+Dos.
+
+118
+00:05:15,940 --> 00:05:17,850
+Si tienes dudas, llama a tu banco.
+
+119
+00:05:18,080 --> 00:05:20,910
+Al número que viene en tu
+tarjeta o en su aplicación.
+
+120
+00:05:21,120 --> 00:05:21,900
+No a otro.
+
+121
+00:05:21,920 --> 00:05:23,580
+Tres.
+
+122
+00:05:23,600 --> 00:05:25,150
+Y este es el importante.
+
+123
+00:05:25,640 --> 00:05:30,060
+Desconfía de cualquier mensaje, correo
+o llamada que te hable de «Redsys»
+
+124
+00:05:30,080 --> 00:05:34,010
+o del «ciberataque» y te pida
+datos o que pulses un enlace.
+
+125
+00:05:34,200 --> 00:05:38,610
+Porque cuando una noticia así sale en
+todas partes, aparecen los oportunistas.
+
+126
+00:05:38,940 --> 00:05:41,830
+Ya lo hemos visto en este canal
+con las fábricas de estafas:
+
+127
+00:05:42,020 --> 00:05:45,300
+usan el miedo de la noticia para
+pescar a quien está preocupado.
+
+128
+00:05:45,320 --> 00:05:50,670
+Ni Redsys ni tu banco te van a
+pedir el CVV ni las claves por SMS.
+
+129
+00:05:52,240 --> 00:05:53,040
+Recapitulemos.
+
+130
+00:05:53,080 --> 00:05:55,690
+Un ataque en el día de
+más compras del año.
+
+131
+00:05:55,980 --> 00:06:00,340
+Medio millón de tarjetas según la
+empresa, hasta tres millones según fuentes
+
+132
+00:06:00,360 --> 00:06:01,160
+bancarias.
+
+133
+00:06:01,400 --> 00:06:03,890
+Ningún fraude detectado, de momento.
+
+134
+00:06:04,220 --> 00:06:07,330
+Y dos semanas entre que se
+detectó y que lo supimos.
+
+135
+00:06:07,760 --> 00:06:11,460
+Y esa es la pregunta que te
+dejo, porque aquí hay dos bandos.
+
+136
+00:06:11,480 --> 00:06:12,690
+Unos dicen:
+
+137
+00:06:12,860 --> 00:06:17,050
+avisaron cuando tocaba; primero había
+que investigar y no sembrar el pánico.
+
+138
+00:06:17,520 --> 00:06:18,320
+Otros dicen:
+
+139
+00:06:18,520 --> 00:06:22,230
+si mis datos están en riesgo, tengo
+derecho a saberlo el primer día.
+
+140
+00:06:22,660 --> 00:06:24,030
+¿Tú en qué bando estás?
+
+141
+00:06:24,420 --> 00:06:25,570
+Te leo en los comentarios.
+
+142
+00:06:26,000 --> 00:06:29,700
+Y si quieres ver cómo funciona por
+dentro una de esas fábricas de estafas
+
+143
+00:06:29,720 --> 00:06:33,210
+que aprovechan noticias como
+esta, tienes el vídeo aquí.
