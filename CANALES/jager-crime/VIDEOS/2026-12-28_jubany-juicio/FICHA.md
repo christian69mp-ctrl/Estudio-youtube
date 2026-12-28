@@ -36,7 +36,7 @@ Patrón del tema según el tablero HP_Jubany: gana la escena real o la cara de l
 Las imágenes son recreaciones de objetos. No muestran personas ni se presentan como fotos del sumario.
 
 ### A · «¿QUÉ DICE?» (objeto: el jersey) · va con T1 (cambio de Operaciones 28/12: «25 AÑOS DESPUÉS» repetía el título)
-- **Texto (Christian):** «¿QUÉ» en hueso / «DICE?» en lacre, 2 líneas, en la mitad derecha. Círculo lacre en la zona lateral izquierda inferior del jersey.
+- **Texto (Christian):** «¿QUÉ» en hueso / «DICE?» en lacre, 2 líneas, en la mitad derecha. Círculo lacre sobre el jersey, sin pretender marcar el punto exacto del informe (las fuentes no coinciden: lateral izquierdo inferior / parte trasera); la imagen es RECREACIÓN.
 - **Prompt Gemini:**
 ```
 Fotografía editorial cinematográfica horizontal 16:9, 1280x720.
@@ -160,3 +160,7 @@ Tiempos estimados (2,45 palabras/s); se recalculan con la voz real. Regla: ning�
 - **Rarezas en el gancho (0:12):** «Notas anónimas, un zumo con somníferos, y un caso archivado que estuvo a punto de prescribir.» → anónimos y somníferos: [HECHO] F20 (17/09 y 09/10/2001, análisis del zumo); archivo 2005 y prescripción: [HECHO] F14. Imagen: nota manuscrita y brik **recreados y rotulados RECREACIÓN** (1,5 s cada uno). Se deja fuera del gancho a Montserrat Careta (murió sin ser juzgada; en el gancho no se insinúa a nadie).
 - **Segunda fuente del zumo con somníferos (pedida por Operaciones):** [HECHO] The Objective, 13/06/2023 (F21): «mandó a analizar el zumo y los resultados mostraron que contenía somníferos». Coincide con El Independiente (F20). Dato del gancho con 2 medios.
 - **Aviso de nombres:** el PADRE de Helena también se llamaba Joan Jubany (Joan Jubany Itxart; según un titular de ARA en inglés, murió a los 81 años; la pieza no se ha podido abrir desde aquí: en.ara.cat y es.ara.cat bloqueados) [PENDIENTE de verificar fecha]. Eso explica que la competencia diga «padre». Nuestras citas son las que la prensa atribuye expresamente al HERMANO (F12, F15, F17, F20): «saber la verdad», «el círculo vicioso», «un revulsivo brutal», «atontada, dormida». En la locución se dice siempre «su hermano», nunca solo «Joan Jubany», para no confundir. The Objective (F21) cuenta que fue el padre quien fue a buscarla al piso y avisó a la policía.
+
+## 14. Verificación frase a frase de Operaciones (28/12) aplicada
+Cambios obligatorios (presunta responsabilidad de M.C., autoría atribuida y «parte de» las notas para X.J.), de equilibrio (comparaciones negativas hasta 2023, cita completa del auto, «una de las pruebas clave», tesis de la defensa atribuida, «una o varias personas» + «participó activamente» según la jueza, cita exacta de la Fiscalía) y menores (septiembre de 2001, sin «madrugada», «queda en prisión», «todo el país confinado»). El punto del ADN en el jersey no se marca como exacto en la miniatura ni en la animación («ZONA DEL FROTIS (APROX.)»). Primera aparición en pantalla: «JERSEY (SUÉTER)».
+- No incorporado: «doble capítulo de Crims emitido el 23/03/2020»: no consta en nuestras fuentes (F17 dice «marzo de 2020»); se mantiene «en marzo de 2020» hasta verificarlo.

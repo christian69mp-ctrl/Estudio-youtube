@@ -77,7 +77,7 @@ def jersey(img, u, D, p):
     if kc > 0:
         circ = [(zx + zr * math.cos(t) * (1 + 0.04 * math.sin(3 * t)), zy + zr * 0.8 * math.sin(t)) for t in np.linspace(-0.4, 2 * math.pi + 0.3, 60)]
         d.line(_poli_parcial(circ, ease(kc)), fill=LACRE_V + (255,), width=8, joint='curve')
-        d.multiline_text((zx - zr - 30, zy - 70), 'LATERAL\nIZQUIERDO\nINFERIOR', font=F(ELI, 46), fill=LACRE + (int(255 * kc),), anchor='ra', spacing=6, align='right')
+        d.multiline_text((zx - zr - 30, zy - 70), 'ZONA DEL\nFROTIS\n(APROX.)', font=F(ELI, 46), fill=LACRE + (int(255 * kc),), anchor='ra', spacing=6, align='right')
     # hisopo que frota (frotis)
     kh = cl((u - p.get('t_hisopo', 3.0)) / 0.6)
     if kh > 0 and p.get('hisopo', True):
