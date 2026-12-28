@@ -86,3 +86,4 @@ Actualizado: 2026-10-26
   - miniaturas A3 «7 CONTRA 30» y B2 «¿RESCATE?» APROBADAS para la prueba A/B (la A4 de Pexels las sustituirá si sale mejor);
   - títulos: principal «Un COMANDO asalta una clínica para liberar a un narco» y prueba «30 hombres armados contra 7 policías: el asalto a la clínica».
   BLOQUEO: disco al 99 % (192 clips vacíos, lista en MATERIAL/CLIPS_PENDIENTES_DE_BAJAR.txt). Falta el permiso de Christian en el chat de CM para borrar los renders viejos de Alcasec 2, y falta la key de Pexels. Plazo: definitivo el 31/12 a las 12:00.
+- 28/12 16:35: **Redsys PROGRAMADO hoy a las 19:00** (D-ESTUDIO-074, Christian). Bolivia: «el doble y el triple de calidad», estilo informativo de investigación, con datos en pantalla, mapas animados y la red ADE-PCC-Marset animada. «Tómate el tiempo necesario»: si no supera la B+, no sale el 01/01.

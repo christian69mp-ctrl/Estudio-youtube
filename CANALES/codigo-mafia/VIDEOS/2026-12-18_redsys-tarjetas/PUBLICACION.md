@@ -1,5 +1,5 @@
 # PUBLICACIÓN — Redsys
-Estado: **listo · sale HOY 28/12/2026 a las 19:00** (primera tanda, en lugar de Alcasec; lo sube y programa Christian, D-051). Versión enviada: **v5 PELÍCULA + LOGO ORIGINAL** (uploadId vidIQ afd6eee2, la de la hoja «USAR ESTE» de Drive/12), elegida por Christian vía Operaciones el 28/12. Subtítulos: `SUBTITULOS_v6.srt` (comprobado el 28/12: la voz de la v5 tiene los mismos tiempos que la de la v6, con desfase mediano de 0,0 s en tres tramos).
+Estado: **programado · 28/12/2026 a las 19:00** (confirmado por Christian vía Operaciones, D-ESTUDIO-074) (primera tanda, en lugar de Alcasec; lo sube y programa Christian, D-051). Versión enviada: **v5 PELÍCULA + LOGO ORIGINAL** (uploadId vidIQ afd6eee2, la de la hoja «USAR ESTE» de Drive/12), elegida por Christian vía Operaciones el 28/12. Subtítulos: `SUBTITULOS_v6.srt` (comprobado el 28/12: la voz de la v5 tiene los mismos tiempos que la de la v6, con desfase mediano de 0,0 s en tres tramos).
 > Histórico: la fecha del 21/12 (D-CAL-DIC v3) quedó sustituida.
 
 ```

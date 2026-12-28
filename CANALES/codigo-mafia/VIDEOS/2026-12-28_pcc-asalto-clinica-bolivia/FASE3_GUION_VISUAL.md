@@ -291,3 +291,12 @@ Las filas conservan su número de origen; el orden y los tiempos nuevos están e
 - 89-97 (¿rescate o eliminación?) se mueven a 11:23, delante del clímax.
 - N1 (3:15, pista abierta): la ficha de Engri con un hilo rojo que acaba en una ficha tapada «¿PARA QUIÉN?», sin resolver.
 - La fila 98 se queda en el 4:2x como puente hacia el PCC.
+
+## D-ESTUDIO-074 (28/12): «noticia impactante de las cosas que pasan»
+- **Ritmo de informativo de investigación**, urgente y directo:
+  - rótulos de dato en pantalla (cifra + fuente) en cada dato clave;
+  - una «cinta» de última hora solo en el gancho.
+- **Mapas animados:** rutas que se encienden en Brasil → Bolivia, Santa Cruz y Santos → Europa.
+- **Red ADE-PCC-Marset animada:** un tablero que se construye nodo a nodo en la revelación del 9:16, con hilos que se tensan y la ficha de Engri que salta del PCC a ADE. Se repasa en el clímax.
+- **Fotos:** solo con licencia o de fuente oficial reutilizable.
+- **Calidad sobre fecha:** si el 31/12 no supera la B+ endurecida, no sale el 01/01.
