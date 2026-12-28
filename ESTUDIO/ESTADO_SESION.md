@@ -845,3 +845,4 @@ Reparto asignado:
   - la rissaga, como «meteotsunami» o fuera;
   - «el aviso sería el propio temblor», solo con cita literal de la guía.
   Sin voz ni render hasta el 03/01. **[PENDIENTE] Christian:** bajar «1755 Lisbon earthquake.jpg» de Commons.
+- **Explica · tsunami:** fase 2 APROBADA (0e9ea33, ≈12:19). Re-ganchos a 2:48, 4:54 y 6:16; la rissaga queda como «meteotsunami» (IGN-EC p. 10); fuera «el aviso sería el propio temblor». Fase 3 (guion visual) solo sin gastar créditos; nada de voz ni render hasta el 03/01.
