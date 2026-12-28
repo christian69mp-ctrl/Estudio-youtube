@@ -855,3 +855,4 @@ Reparto asignado:
   Espera la versión corregida.
 - **Explica · tsunami:** fase 3 (guion visual, 4063d15) APROBADA con 3 apuntes: un inserto real de cada costa; la señal de evacuación, solo si es española (si no, gráfico propio); Phuket rotulado «Tailandia, 2004 · NASA». Pasa a la fase 4 (guion sonoro) sin gastar créditos.
 - **Stickman · farmacia:** guion v2 APROBADO (unos 9:05, con versiones prudentes en los 3 datos sin verificar). Pasa a las fases 3 y 4 sin gastar créditos; nada de voz ni render hasta el OK de Operaciones.
+- **Explica · tsunami:** fase 4 (guion sonoro, 1997c6d) APROBADA. Las 4 fases están cerradas. OK a añadir la familia `ambiente_mar` al banco SFX compartido (solo archivos nuevos y en un commit aparte). **03/01:** tras medir el piloto, pedir a Christian el OK de la voz.
