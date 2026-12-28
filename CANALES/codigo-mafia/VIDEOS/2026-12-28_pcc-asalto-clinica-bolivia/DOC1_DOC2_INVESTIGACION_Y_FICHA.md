@@ -297,3 +297,50 @@ Montaje revisado: título principal + A3 «7 CONTRA 30» a 246 px, al lado de La
 | 10:31-11:23 (Europa) | Medio: puede sonar a «contexto» | La flecha va hacia España y se para con «?»; justo después, la hipótesis de «eliminar» como segundo payoff |
 | 12:27-13:07 (cierre) | Normal | Pregunta a los comentarios + pantalla final |
 Lo vuelvo a pasar sobre la hoja de contactos de cada versión del montaje.
+
+---
+## Mapa de retención v4 (D-ESTUDIO-076) · voz 12:46 · mitad 6:22
+| Minuto | Re-gancho / promesa nueva | Hueco desde el anterior |
+|---|---|---|
+| 0:00 | Gancho: «Treinta hombres armados entran en una clínica» | — |
+| 0:27 | «Ellos vienen a sacarlo» | 28 s |
+| 0:42 | Horquilla 26-32 + «7 contra 30» (0:4x) | 15 s |
+| 1:07 | «Siete contra treinta» | 25 s |
+| 1:39 | GIRO: «Es a por quién iban» | 32 s |
+| 1:58 | Se llama Engri… «Pablo Escobar de Goiás» | 19 s |
+| 2:49 | Pista abierta: ¿para quién trabajaba? | 52 s |
+| 2:58 | «Si piensas que fue improvisado, espera»: los vídeos del ensayo | 9 s |
+| 3:44 | Expulsado en 24 h | 46 s |
+| 4:00 | Puente: «vamos a ver cómo de grande es» | 16 s |
+| 4:18 | 111 muertos en Carandiru | 18 s |
+| 4:52 | Acertijo 15.3.3 | 34 s |
+| 5:33 | Petición de suscripción (44 %) | 41 s |
+| 5:41 | Mayo de 2006: el día que paró São Paulo | 8 s |
+| 6:57 | 564 muertos… y no todos del PCC | 76 s |
+| 7:40 | «Nadie saca cocaína de Brasil sin el PCC» | 43 s |
+| 8:36 | Por qué Bolivia | 56 s |
+| 8:59 | PAYOFF 1: «él no es del PCC» | 23 s |
+| 9:13 | Marset | 14 s |
+| 9:46 | 13 de marzo: la misma ciudad | 33 s |
+| 10:04 | Destino Europa: España | 18 s |
+| 11:01 | PAYOFF 2: ¿rescate o eliminación? | 58 s |
+| 11:32 | Clímax: la lógica de una red | 31 s |
+| 12:27 | «El asalto fracasó. El negocio, no» | 55 s |
+| 12:39 | Pregunta final de dos opciones | 11 s |
+
+Huecos > 60 s: se rellenan con rótulo de dato o cambio de imagen motivado; están marcados en la hoja de contactos.
+
+## Criterios de aprobación (D-ESTUDIO-077 y 078)
+- **Objetivos:** CTR ≥ 10 %, ≥ 80 % de retención a los 30 s, duración media ≥ 50 %. Son objetivos, no promesas; se miden a las 24 h y a los 7 días.
+- **Miniatura:** de las 4 en el móvil (A3 frente a Latina, MIRROR y DNews), la que ANTES se ve y se entiende.
+- **Reglas del primer segundo:**
+  1. Primer fotograma = escena de la miniatura A3, sin texto.
+  2. Primera frase = la promesa: «Treinta hombres armados entran en una clínica», desde el fotograma 1; «De madrugada» queda fuera.
+  3. Del 0 al 30 s: un cambio cada 2-3 s con SFX en los cortes, el dato «siete contra treinta» y la pregunta abierta «¿para quién?».
+  4. Logo después del 0:30: tarjeta en el 0:35.
+- **Cambios v3 → v4:**
+  - fuera las frases 0 y 18-25: las tres atribuciones pasan a un rótulo de 3 s;
+  - frase nueva N3, la suscripción al 44 %;
+  - frase nueva N4, la pregunta final «¿fueron a rescatarlo… o a callarlo?», que va también como comentario fijado;
+  - fuera la frase 222, para que haya una sola petición.
+- **Comentario fijado propuesto:** «¿Fueron a rescatarlo… o a callarlo? Te leo 👇»
