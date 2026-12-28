@@ -13,3 +13,4 @@
   - el texto, en bloques de ~1.000-1.500 caracteres, como `AUDIO/bloques.json` del piloto.
   - Flujo del piloto en ElevenLabs: `aV3W3RwV8pBDIkltSbQz`. No se cambia de voz sin permiso de Christian.
 - **Documentos:** `FASE1_INVESTIGACION.md` y `MONTAJE/calculos.py`, que reproduce las cifras con datos abiertos.
+- **Fase 1:** con el OK de Operaciones (28/12/2026). **Fase 2:** entregada para revisión. `FASE2_GUION_CRONOMETRADO.md` se genera con `guion_fase2.py`.

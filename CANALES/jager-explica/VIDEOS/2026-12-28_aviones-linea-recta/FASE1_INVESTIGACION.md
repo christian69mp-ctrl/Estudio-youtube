@@ -6,7 +6,7 @@
 > - el avión es solo un punto que recorre una ruta;
 > - **la palabra «ruta» se refiere siempre a la geometría (la línea más corta), nunca a cómo vuela hoy una aerolínea concreta.**
 >
-> **Fases:** D-ESTUDIO-062, 5 fases, cada una revisada por Operaciones.
+> **Fases:** D-ESTUDIO-062, 5 fases, cada una revisada por Operaciones. **Fase 1 con el OK de Operaciones (28/12/2026)** y 4 notas para el guion, aplicadas en la fase 2.
 
 ## 1. Enfoque y diferencia con la competencia
 
@@ -54,19 +54,45 @@
 | C8 | **En Mercator,** Groenlandia ocupa **más papel que toda África** (35,3 frente a 33,5 millones de km² «aparentes») | [CÁLCULO PROPIO] | Área plana en coordenadas de Mercator (latitud recortada a ±85°, como en los mapas web) |
 | C9 | **España** ocupa en Mercator 1,72 veces su superficie real (unos 507.000 km² en Natural Earth) | [CÁLCULO PROPIO] | Ídem. **[PENDIENTE]** Cifra oficial del INE o del IGN para rotular |
 | C10 | En Mercator, la superficie se infla según la latitud: a 40° N (Madrid), unas 1,7 veces; a 72° N (Groenlandia), unas 10,5 veces | [CÁLCULO] | Factor de escala de área sec²φ. **[PENDIENTE]** Citarlo en Snyder (USGS) |
+| C11 | La antípoda de Madrid cae en Nueva Zelanda (40,4° S, 176,3° E). Hacia la antípoda, cualquier dirección es un camino más corto: todos los círculos máximos que pasan por un punto pasan también por su antípoda | [CÁLCULO PROPIO] + [GEOMETRÍA] | Natural Earth |
+| C12 | Un círculo de Tissot se ensancha en Mercator 1,00 veces en el ecuador, 1,31 en Madrid, 3,24 a 72° N y 5,76 a 80° N | [CÁLCULO] | Factor de escala lineal sec φ (S10: Tissot, 1859 y 1881, pág. 20) |
+| C13 | EE. UU. + China + India suman 22,0 millones de km² en superficie. El resto de África (7,9 millones de km²) equivale a unas 15 Españas | [CÁLCULO PROPIO] | Natural Earth. En pantalla, siempre «en superficie», no «en forma» |
+| C14 | Madrid-Sídney: 17.676 km por la línea más corta, y la del mapa mide 262 km más. Madrid-Tenerife: solo 2 km más | [CÁLCULO PROPIO] | Ídem C1 |
+| C15 | Rusia: en la realidad, 0,57 veces África. En Mercator, 2,47 veces África | [CÁLCULO PROPIO] | Ídem C8 |
+| C16 | La línea Madrid-Tokio: | [CÁLCULO PROPIO] | Natural Earth (`ne_50m_geography_marine_polys` para el mar Blanco) |
+| | – pasa a 71 km de París, a 33 km de Copenhague y a 5 km de Estocolmo | | |
+| | – cruza el círculo polar a unos 4.000 km de Madrid, **sobre el mar Blanco** | | |
+| | – llega a su punto más al norte (68,6° N, Rusia) a unos 5.100 km | | |
+| | – sale del círculo polar a unos 6.200 km, en Siberia | | |
+| C17 | La «recta» del mapa (loxodrómica) Madrid-Tokio sale con rumbo de 92° (casi exactamente al este) y pasa por Italia, Grecia, Albania, Turquía, Irán, Azerbaiyán, Turkmenistán, Uzbekistán, Tayikistán, Afganistán, China y Corea del Sur | [CÁLCULO PROPIO] | Natural Earth |
 
-## 3. Pendiente de fuente
+## 3. Pendientes cerrados (28/12/2026, con pubs.usgs.gov y epsg.io abiertos)
 
-| # | Afirmación | Qué falta |
-|---|---|---|
-| P1 | Mercator publicó su mapa en 1569 para navegar: en él, una línea de rumbo constante (loxodrómica) sale recta | Snyder, J. P. (1987), *Map Projections: A Working Manual*, USGS Professional Paper 1395 (dominio público). **Host bloqueado: pubs.usgs.gov** |
-| P2 | Mercator conserva los ángulos (es conforme), pero no las áreas; no puede mostrar los polos | Snyder (P1) |
-| P3 | La línea más corta sobre una esfera es un arco de círculo máximo | Snyder (P1). Nuestro cálculo C1-C6 ya lo demuestra con números |
-| P4 | No se puede aplanar una esfera sin deformarla (Gauss, *Theorema Egregium*, 1827) | Snyder o una fuente académica abierta. Si no se encuentra, **no se nombra a Gauss**: se enseña con la piel de una naranja (experimento propio) |
-| P5 | Los mapas web (Google Maps, etc.) usan la proyección Mercator web | El registro EPSG (código 3857); **host bloqueado: epsg.io**. Alternativa: la documentación oficial de OpenStreetMap |
-| P6 | Imagen real del mapa de Mercator de 1569 | La Library of Congress tiene una hoja de 1569 (loc.gov, ítem 2010592481). **[PENDIENTE]** Ver si es del mapa del mundo de Mercator y cuáles son sus derechos |
+**Fuente S:** Snyder, J. P. (1987), *Map Projections: A Working Manual*, USGS Professional Paper 1395 (dominio público), https://pubs.usgs.gov/pp/1395/report.pdf. Páginas impresas:
 
-**Petición a Operaciones:** que se abra **pubs.usgs.gov** (para P1-P4) y, si se puede, **epsg.io** (para P5).
+| # | Afirmación | Estado | Dónde |
+|---|---|---|---|
+| S1 | Mercator presentó su proyección **en 1569**, en un gran mapa del mundo de **21 hojas de unos 1,3 por 2 m**, titulado «*Nova et Aucta Orbis Terrae Descriptio ad Usum Navigantium…*» («… para uso de navegantes»). La desarrolló **para ayudar a navegar** | [HECHO] | S, pág. 38 |
+| S2 | Cita del propio Mercator en el mapa: «hemos aumentado algo los grados de latitud hacia cada polo» | [HECHO] | S, pág. 38 |
+| S3 | En Mercator, una ruta de **rumbo constante** (loxodrómica) sale **recta**, y «suele ser más larga que la del círculo máximo, que es la ruta más corta posible en la esfera». **Solo mide lo mismo si va por el ecuador o por un meridiano** (de ahí que la de Buenos Aires casi no se desvíe, C5) | [HECHO] | S, pág. 39 |
+| S4 | Mercator es conforme (conserva los ángulos); **los polos están en el infinito**, con gran distorsión de las áreas en las zonas polares | [HECHO] | S, pág. 38 |
+| S5 | Esa distorsión «lleva a ideas equivocadas cuando es la base principal de los mapas del mundo que ven los estudiantes» | [HECHO] | S, pág. 39 |
+| S6 | No se puede representar la Tierra en un plano **sin distorsión**: el cartógrafo elige qué conserva a costa de lo demás | [HECHO] | S, pág. 3 |
+| S7 | En la proyección **gnomónica**, todas las rutas de círculo máximo, las más cortas, salen **rectas** (pero deforma lo demás) | [HECHO] | S, pág. 4 |
+| S8 | Antes de Mercator, Erhard Etzlaub ya había usado esta proyección en mapas pequeños de 1511 y 1513. Edward Wright publicó sus matemáticas en 1599 | [HECHO] | S, pág. 38 |
+| E1 | Los mapas web (Google Maps, OpenStreetMap, Bing…) usan la «WGS 84 / Pseudo-Mercator» (EPSG:3857), **solo entre 85,06° S y 85,06° N** | [HECHO] | https://epsg.io/3857 |
+| S9 | La proyección de Mercator es la estándar desde 1910 en las cartas náuticas del antiguo U.S. Coast and Geodetic Survey (hoy National Ocean Service) | [HECHO] | S, pág. 39 |
+| S10 | Nicolas Auguste Tissot publicó en 1859 y en 1881 su análisis de la distorsión: un círculo pequeño en la Tierra se ve como una elipse en el mapa (la «indicatriz»). En un mapa conforme sigue siendo un círculo, pero cambia de tamaño | [HECHO] | S, pág. 20 |
+| S11 | La gnomónica es conocida desde hace unos 2.000 años: Tales de Mileto (¿636?-¿546? a. C.) la usó para mapas de estrellas. Con ella no se puede mostrar ni un hemisferio entero | [HECHO] | S, págs. 164-165. **Ojo:** Snyder da 636-546 a. C.; en el guion va «hace más de 2.500 años» (la vida de Tales), no «2.000» |
+| S12 | Arno Peters (Alemania, 1967) presentó como revolucionaria una proyección cilíndrica de áreas iguales muy parecida a las de Gall (1855) y Behrmann (1910) | [HECHO] | S, pág. 76 |
+| S13 | Elipsoide GRS 80 / WGS 84: radio ecuatorial de 6.378.137 m y radio polar de 6.356.752,3 m, es decir, unos 21 km de diferencia | [HECHO] | S, pág. 12, tabla 1 |
+| S14 | Mercator nació en Rupelmonde (Flandes), fue el primero en llamar «atlas» a una colección de mapas y el primero en nombrar «América del Norte» en un mapa (1538) | [HECHO] | S, pág. 38 |
+
+**Cifra C8 rehecha con el recorte exacto de EPSG:3857 (±85,06°):** no cambia, porque Groenlandia no pasa de 83,6° N. **En pantalla irá: «en este mapa (Mercator web, hasta 85° de latitud)».**
+
+**Gauss:** Snyder no cita el *Theorema Egregium*, así que **no se nombra a Gauss**. La idea de S6 se enseña con la piel de una naranja.
+
+**Mapa de 1569 en la Library of Congress** (ítem 2010592481): la ficha aún no la he podido leer, porque la LoC respondió 429 por exceso de peticiones. **[PENDIENTE]** Si dice «No known restrictions», se usa; si no, se pasa la URL a Operaciones.
 
 ## 4. Qué aprende el espectador en cada minuto (12-13 min, borrador)
 

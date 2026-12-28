@@ -33,7 +33,7 @@ def area_geo(geom):
 def area_mercator(geom, R=6371.0):
     polys = geom['coordinates'] if geom['type'] == 'MultiPolygon' else [geom['coordinates']]; tot = 0
     for p in polys:
-        xs = [math.radians(x) * R for x, y in p[0]]; ys = [R * math.log(math.tan(math.pi / 4 + math.radians(max(min(y, 85), -85)) / 2)) for x, y in p[0]]
+        xs = [math.radians(x) * R for x, y in p[0]]; ys = [R * math.log(math.tan(math.pi / 4 + math.radians(max(min(y, 85.06), -85.06)) / 2)) for x, y in p[0]]
         tot += abs(sum(xs[i] * ys[i + 1] - xs[i + 1] * ys[i] for i in range(len(xs) - 1))) / 2
     return tot
 
@@ -54,3 +54,28 @@ print(f"Groenlandia real {A['Greenland'][0]:,.0f} km² · Mercator {A['Greenland
 print(f"África real {sum(v[0] for v in afr):,.0f} km² · Mercator {sum(v[1] for v in afr):,.0f} · ratio real {sum(v[0] for v in afr) / A['Greenland'][0]:.1f}")
 print(f"España real {A['Spain'][0]:,.0f} km² · Mercator ×{A['Spain'][1] / A['Spain'][0]:.2f}")
 for lat in (40, 72): print(f'factor de área Mercator a {lat}°: {1 / math.cos(math.radians(lat)) ** 2:.2f}')
+
+# ---- cifras añadidas en la fase 2 (C11-C17)
+psi = lambda la: math.log(math.tan(math.pi / 4 + math.radians(la) / 2))
+la, lo = 40.4168, -3.7038
+ant = Point(lo + 180, -la); print('C11 antípoda de Madrid:', -la, lo + 180, '→', min((s.distance(ant), c) for c, s in paises)[1])
+for lat in (0, 40.4, 72, 80): print(f'C12 círculo de Tissot a {lat}°: {1 / math.cos(math.radians(lat)):.2f} veces más ancho en Mercator')
+AR = {f['properties']['ADMIN']: area_geo(f['geometry']) for f in NE}; afr_r = sum(v[0] for v in afr)
+print(f"C13 EE. UU. + China + India = {AR['United States of America'] + AR['China'] + AR['India']:,.0f} km²; resto de África = {afr_r - AR['United States of America'] - AR['China'] - AR['India']:,.0f} km² ≈ {(afr_r - AR['United States of America'] - AR['China'] - AR['India']) / AR['Spain']:.1f} Españas")
+AP2 = {r['iata_code']: (float(r['latitude_deg']), float(r['longitude_deg'])) for r in csv.DictReader(open(os.path.join(D, 'airports.csv'))) if r['iata_code'] in ('MAD', 'SYD', 'TFN', 'NRT')}
+for b in ('SYD', 'TFN'):
+    (a1, o1), (a2, o2) = AP2['MAD'], AP2[b]; _, _, dd = g.inv(o1, a1, o2, a2); print(f'C14 MAD-{b}: {dd / 1000:.0f} km · loxodrómica +{loxodromica(a1, o1, a2, o2) - dd / 1000:.0f} km')
+print(f"C15 Rusia/África real {AR['Russia'] / afr_r:.2f} · en Mercator {A['Russia'][1] / sum(v[1] for v in afr):.2f}")
+(a1, o1), (a2, o2) = AP2['MAD'], AP2['NRT']; pts = g.npts(o1, a1, o2, a2, 3000); prev = None
+for lo_, la_ in pts:
+    if prev and ((prev < 66.5634 <= la_) or (prev >= 66.5634 > la_)): print(f'C16 cruza el círculo polar en {lo_:.1f}° E a {g.inv(o1, a1, lo_, la_)[2] / 1000:.0f} km de Madrid')
+    prev = la_
+m = max(pts, key=lambda p: p[1]); print(f'C16 punto más al norte {m[1]:.2f}° a {g.inv(o1, a1, m[0], m[1])[2] / 1000:.0f} km de Madrid')
+for n, (cla, clo) in {'París': (48.86, 2.35), 'Copenhague': (55.68, 12.57), 'Estocolmo': (59.33, 18.07)}.items():
+    print(f'C16 {n} a {min(g.inv(clo, cla, p[0], p[1])[2] for p in pts) / 1000:.0f} km de la línea')
+az = math.degrees(math.atan2(math.radians(o2 - o1), psi(a2) - psi(a1))); seq = []
+for i in range(601):
+    t = i / 600; lo_ = o1 + (o2 - o1) * t; la_ = math.degrees(2 * math.atan(math.exp(psi(a1) + (psi(a2) - psi(a1)) * t)) - math.pi / 2)
+    n = next((c for c, s in paises if s.contains(Point(lo_, la_))), None)
+    if n and (not seq or seq[-1] != n): seq.append(n)
+print(f'C17 loxodrómica MAD-NRT: rumbo {az:.1f}° · ' + ' → '.join(dict.fromkeys(seq)))
