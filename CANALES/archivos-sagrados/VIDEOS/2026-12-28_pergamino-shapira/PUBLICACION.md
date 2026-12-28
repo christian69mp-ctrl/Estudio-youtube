@@ -4,6 +4,7 @@ Estado: **v1 lista para revisión de Operaciones** · salida: viernes 01/01/2027
 
 ## Archivo
 - Vídeo v1: 11:49 · 1920×1080, 30 fps · −14,1 LUFS · pico real −0,8 dBTP · **sin subtítulos grabados** ni marca de agua (la marca la pone Christian en Studio).
+- vidIQ, uploadId de la v1: `0278d5da-adf5-4e1c-9e54-6276b399c31e` (enlace firmado enviado a Operaciones el 28/12).
 - Voz: Rodrigo (ElevenLabs, `v2UIb6nJm38uahTHNpTv`, eleven_v4, una toma por capítulo), la del piloto de Jaemuaset (D-ESTUDIO-071; ver la duda abierta en 02_FICHA.md).
 - Subtítulos: `SUBTITULOS_es.srt` (castellano; 2 líneas como máximo, 42 caracteres por línea como máximo, tiempos de la locución). En Studio: «Subtítulos > Subir archivo > Con tiempos».
 - Puertas: SFX (`AUDITORIA_SFX.md`): CUMPLE · repetición (`MOTOR2/shapira/chk_rep.py`, ningún recurso más de 2 veces en 2 min): CUMPLE · −14 LUFS: CUMPLE.
