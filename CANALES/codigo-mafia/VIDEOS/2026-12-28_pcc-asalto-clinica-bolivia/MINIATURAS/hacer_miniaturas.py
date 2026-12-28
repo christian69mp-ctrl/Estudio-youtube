@@ -69,3 +69,22 @@ b=ImageEnhance.Contrast(b).enhance(1.2)
 f=ImageFont.truetype(F,300); d=ImageDraw.Draw(b); bb=d.textbbox((0,0),'¿RESCATE?',font=f); s=int(300*(W-80)/(bb[2]-bb[0]))
 b=texto(b,['¿RESCATE?'],40,H-int(s*1.12),[s],[AM])
 b.save('BOLIVIA_B2_rescate.jpg',quality=92)
+
+# ---- v3 (Operaciones 28/12): A más expuesta, con contorno de luz azul/rojo y la figura al ~60 % del alto
+def rim(im, col_izq, col_der, k=1.0):
+    g=np.asarray(im.convert('L').filter(ImageFilter.FIND_EDGES).filter(ImageFilter.GaussianBlur(3))).astype(np.float32)/255
+    g=np.clip(g*3.0,0,1)[...,None]; xx=np.linspace(0,1,W)[None,:,None]
+    col=np.array(col_izq)*(1-xx)+np.array(col_der)*xx
+    a=np.asarray(im).astype(np.float32)+g*col*k
+    return Image.fromarray(np.clip(a,0,255).astype(np.uint8))
+a=base('fotos/C_3774826.jpg',0.5,0.35,1.3,(0.02,0.08))
+a=difuminar(a,[(0.08,0.62,0.18,0.80),(0.33,0.66,0.42,0.80),(0.12,0.16,0.19,0.24)])
+a=grade(a,(0.62,0.8,1.25),0.95,(0.33,0.42),0.75)
+a=rim(a,(70,130,255),(255,50,50),1.6)
+a=luz(a,int(W*0.98),int(H*0.30),(255,40,40),230,0.8); a=luz(a,0,int(H*0.10),(50,100,255),280,0.8)
+a=ImageEnhance.Brightness(a).enhance(1.15); a=ImageEnhance.Contrast(a).enhance(1.15)
+a=texto(a,['7','CONTRA 30'],W-35,30,[330,150],[AM,AM])
+for (x0,y0,x1,y1),k in [((0.10,0.76,0.19,0.88),0.25),((0.33,0.78,0.43,0.92),0.25),((0.14,0.12,0.20,0.18),0.6)]:
+    b_=(int(x0*W),int(y0*H),int(x1*W),int(y1*H)); r_=a.crop(b_).filter(ImageFilter.GaussianBlur(10)); r_=ImageEnhance.Brightness(r_).enhance(k)
+    m_=Image.new('L',r_.size,0); ImageDraw.Draw(m_).ellipse((0,0,r_.size[0],r_.size[1]),fill=255); a.paste(r_,b_[:2],m_.filter(ImageFilter.GaussianBlur(8)))
+a.save('BOLIVIA_A3_7_contra_30.jpg',quality=92)
