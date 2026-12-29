@@ -132,12 +132,15 @@ pL.new(wv.outputs['Fac'], bpp.inputs['Height']); pL.new(bpp.outputs['Normal'], p
 
 # ---------------- pared de cabina (eje x = eje del avión; la pared en y = 0, la cabina en y < 0)
 pared = cubo('pared', (0, 0.03, 1.2), (4.0, 0.06, 2.0), PANEL, bisel=0)
-VENT = [-0.53, 0.0, 0.53]                      # paso entre ventanillas ≈ 0,53 m
+VENT = [-0.53, 0.0, 0.53]
+VW, VH, VR = 0.44, 0.5, 0.11                  # hueco: rectángulo redondeado casi cuadrado (1:1,14 real; en pantalla, oblicuo, ≈1:1,6)                      # paso entre ventanillas ≈ 0,53 m
 for vx in VENT:
     bpy.ops.mesh.primitive_cube_add(size=1, location=(vx, 0.03, 1.12)); h = bpy.context.object
-    h.scale = (0.33, 0.4, 0.48); bpy.ops.object.transform_apply(scale=True)
-    bm = h.modifiers.new('r', 'BEVEL'); bm.width = 0.13; bm.segments = 16; bm.affect = 'EDGES'
-    bpy.context.view_layer.objects.active = h; bpy.ops.object.modifier_apply(modifier='r')
+    h.scale = (VW, 0.4, VH); bpy.ops.object.transform_apply(scale=True)
+    # rectángulo redondeado: solo se redondean las 4 aristas paralelas a Y (sin labio de arco en las caras)
+    bmc = bmesh.new(); bmc.from_mesh(h.data)
+    ed = [e for e in bmc.edges if abs((e.verts[0].co - e.verts[1].co).normalized().y) > 0.99]
+    bmesh.ops.bevel(bmc, geom=ed, offset=VR, segments=12, affect='EDGES', profile=0.5); bmc.to_mesh(h.data); bmc.free()
     bo = pared.modifiers.new('h', 'BOOLEAN'); bo.object = h; bo.operation = 'DIFFERENCE'
     bpy.context.view_layer.objects.active = pared; bpy.ops.object.modifier_apply(modifier='h')
     e = h.copy(); e.data = h.data.copy(); bpy.context.collection.objects.link(e); e.location = (vx, 0.13, 1.12); e.scale = (1, 0.4, 1)
@@ -149,8 +152,9 @@ for vx in VENT:
         g = h.copy(); g.data = h.data.copy(); bpy.context.collection.objects.link(g); g.location = (vx, yy, 1.12); g.scale = (0.94, 0.01, 0.95)
         g.data.materials.append(CRIST)
     # persiana medio subida (la de la ventanilla central, a un tercio)
-    baja = 0.12 if vx == 0.0 else 0.04
-    cubo(f'persiana_{vx}', (vx, 0.095, 1.12 + 0.24 - baja / 2), (0.29, 0.008, baja), PERSIANA, bisel=0.003)
+    # persiana bajando por dentro del marco (queda recortada por el túnel del hueco)
+    baja = 0.14 if vx == 0.0 else 0.05
+    cubo(f'persiana_{vx}', (vx, 0.075, 1.12 + VH / 2 - baja / 2 + 0.05), (VW + 0.08, 0.006, baja + 0.1), PERSIANA, bisel=0)
     h.hide_render = True
 # juntas de panel y moldura inferior (marco de ventanillas)
 for jx in (-0.265, 0.265, 0.795, -0.795):
@@ -173,17 +177,17 @@ def respaldo(nombre, loc, dim, mat, estrecha=0.86, incl=8):
     o.data.materials.append(mat); bpy.ops.object.shade_smooth()
     return o
 FUNDA = tela('funda', (0.55, 0.56, 0.58))
-for i, sy in enumerate((-0.56, -1.04)):
+for i, sy in enumerate((-0.68, -1.16)):
     respaldo(f'respaldo_{i}', (FX, sy, 0.72), (0.14, 0.46, 0.78), TELA)
     respaldo(f'reposacab_{i}', (FX + 0.05, sy, 1.17), (0.14, 0.34, 0.2), TELA2, estrecha=0.92, incl=10)
     respaldo(f'funda_{i}', (FX + 0.1, sy, 1.2), (0.025, 0.28, 0.13), FUNDA, estrecha=0.95, incl=10)
     cubo(f'pantalla_{i}', (FX + 0.075, sy, 0.88), (0.006, 0.24, 0.15), NEGRO_BRILLO, bisel=0.004)
     cubo(f'bandeja_{i}', (FX + 0.058, sy, 0.64), (0.01, 0.34, 0.2), PLASTICO_OSC, bisel=0.008)
-cubo('reposabrazos_0', (FX - 0.2, -0.8, 0.55), (0.42, 0.05, 0.06), PLASTICO_OSC, bisel=0.02)
+cubo('reposabrazos_0', (FX - 0.2, -0.92, 0.55), (0.42, 0.05, 0.06), PLASTICO_OSC, bisel=0.02)
 # luz de recorte: el fuego dibuja el borde de los respaldos (no se ve en cámara)
 bpy.ops.object.light_add(type='SPOT', location=(FX - 0.3, 0.0, 1.3)); lc = bpy.context.object
 lc.data.color = (1.0, 0.42, 0.1); lc.data.energy = 15; lc.data.spot_size = math.radians(45); lc.data.shadow_soft_size = 0.04
-bpy.ops.object.empty_add(location=(FX, -0.59, 1.05)); obj_rec = bpy.context.object
+bpy.ops.object.empty_add(location=(FX, -0.71, 1.05)); obj_rec = bpy.context.object
 tr = lc.constraints.new('TRACK_TO'); tr.target = obj_rec; tr.track_axis = 'TRACK_NEGATIVE_Z'; tr.up_axis = 'UP_Y'
 lc.visible_camera = False
 # luz rasante desde la ventanilla de la fila de la cámara: deja ver la tela del respaldo y le dibuja el borde derecho
@@ -200,7 +204,7 @@ bpy.ops.mesh.primitive_plane_add(size=1, location=(0.25, 0.4, 1.12), rotation=(m
 fu.scale = (1.0, 1.0, 1); fu.data.materials.append(mat_llamas(16.0))
 # ventanilla de la izquierda: otro tramo de llamas, más tenue y desfasado (se lee «hay fuego en varias ventanillas»)
 bpy.ops.mesh.primitive_plane_add(size=1, location=(-0.42, 0.4, 1.08), rotation=(math.pi / 2, 0, 0)); fu2 = bpy.context.object
-fu2.scale = (1.0, 1.0, 1); fu2.data.materials.append(mat_llamas(5.0, 60))
+fu2.scale = (1.0, 1.0, 1); fu2.data.materials.append(mat_llamas(3.5, 60))
 bpy.ops.mesh.primitive_plane_add(size=1, location=(-0.1, 0.3, 1.35), rotation=(math.pi / 2, 0, 0)); hu = bpy.context.object
 hu.scale = (1.8, 0.8, 1); hu.data.materials.append(mat_humo_oscuro())
 bpy.ops.mesh.primitive_cube_add(size=1, location=(0.1, -0.6, 1.35)); vol = bpy.context.object
@@ -228,7 +232,7 @@ w = bpy.data.worlds.new('noche'); sc.world = w; w.use_nodes = True
 w.node_tree.nodes['Background'].inputs['Color'].default_value = (0.002, 0.003, 0.006, 1)
 
 # ---------------- cámara: asiento de pasillo, oblicua hacia la ventanilla; 32 mm; foco en la ventanilla central
-CAMP = tuple(map(float, os.environ.get('CAM', '1.75,-1.0,1.26').split(',')))
+CAMP = tuple(map(float, os.environ.get('CAM', '1.62,-1.05,1.26').split(',')))
 FOCP = tuple(map(float, os.environ.get('FOCO', '0.22,0.15,1.08').split(',')))
 bpy.ops.object.camera_add(location=CAMP); cam = bpy.context.object; sc.camera = cam; cam.data.lens = float(os.environ.get('LENTE', '50'))
 bpy.ops.object.empty_add(location=FOCP); foco = bpy.context.object
