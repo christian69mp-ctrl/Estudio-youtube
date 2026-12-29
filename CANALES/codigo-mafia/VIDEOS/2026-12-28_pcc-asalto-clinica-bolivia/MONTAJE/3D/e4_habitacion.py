@@ -97,17 +97,19 @@ bpy.ops.object.light_add(type='AREA', location=(-0.3, 2.35, 1.9), rotation=(math
 l.data.size = 0.6; l.data.energy = 10; l.data.color = (1, 0.8, 0.6)
 w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; w.node_tree.nodes['Background'].inputs['Strength'].default_value = 0.0
 # cámara desde la puerta (esquina opuesta), travelling lento hacia la cama; ve al paciente de espaldas
-bpy.ops.object.camera_add(location=(1.4, -2.2, 1.55)); cam = bpy.context.object; sc.camera = cam; cam.data.lens = 30
+# v2 (29/12): la vista general delataba la cabeza (esfera) y la manta (losa) -> plano cerrado al monitor, cama desenfocada en primer término
+bpy.ops.object.camera_add(location=(1.35, -0.3, 1.5)); cam = bpy.context.object; sc.camera = cam; cam.data.lens = 50
 def apuntar(c, t): c.rotation_euler = (Vector(t) - c.location).to_track_quat('-Z', 'Y').to_euler()
-objetivo = (-0.2, 1.1, 1.0); apuntar(cam, objetivo)
+objetivo = (0.62, 1.5, 1.42); apuntar(cam, objetivo)
 sc.frame_start = 1; sc.frame_end = NF; sc.render.fps = 30
 if NF > 1:
     cam.keyframe_insert('location', frame=1); cam.keyframe_insert('rotation_euler', frame=1)
-    cam.location = (1.05, -1.35, 1.48); apuntar(cam, objetivo); cam.keyframe_insert('location', frame=NF); cam.keyframe_insert('rotation_euler', frame=NF)
+    cam.location = (1.15, 0.2, 1.5); apuntar(cam, objetivo); cam.keyframe_insert('location', frame=NF); cam.keyframe_insert('rotation_euler', frame=NF)
 for ob in bpy.data.objects:
     if ob.type == 'LIGHT': ob.visible_camera = False   # las luces de área no se ven en cámara
 C.cine(sc, niebla_fuerza=0.0, glare=0.4, umbral=1.5, look='AgX - Medium High Contrast', exposicion=0.2, mblur=True)
-cam.data.dof.use_dof = True; cam.data.dof.focus_object = cab; cam.data.dof.aperture_fstop = 2.0
+cam.data.dof.use_dof = True; bpy.ops.object.empty_add(location=Vector((0.55, 1.5, 1.55)) + pl.location); foco = bpy.context.object
+cam.data.dof.focus_object = foco; cam.data.dof.aperture_fstop = 2.2
 r = sc.render; r.engine = 'CYCLES'; r.resolution_x = 1920; r.resolution_y = 1080; r.resolution_percentage = PCT
 sc.cycles.samples = SPP; sc.cycles.device = 'CPU'; r.image_settings.file_format = 'PNG'
 if NF > 1:
