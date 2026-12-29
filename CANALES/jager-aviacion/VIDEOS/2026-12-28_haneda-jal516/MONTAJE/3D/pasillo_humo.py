@@ -68,8 +68,12 @@ def respaldo(nombre, loc, dim, mat, estrecha=0.88, incl=8):
 
 
 PANEL = principled('panel', (0.5, 0.49, 0.46), 0.5)
-TELA = tela('tela', (0.03, 0.035, 0.05)); TELA2 = tela('tela2', (0.05, 0.055, 0.065)); FUNDA = tela('funda', (0.5, 0.5, 0.52))
-SILUETA = principled('silueta', (0.015, 0.014, 0.014), 0.8)
+TELA = tela('tela', (0.03, 0.035, 0.05)); TELA2 = tela('tela2', (0.05, 0.055, 0.065)); FUNDA = tela('funda', (0.22, 0.22, 0.24))
+SILUETA = principled('silueta', (0.01, 0.009, 0.009), 0.9)    # cabezas en contraluz, sin rasgos
+_n = SILUETA.node_tree.nodes; _l = SILUETA.node_tree.links
+_nz = _n.new('ShaderNodeTexNoise'); _nz.inputs['Scale'].default_value = 90; _nz.inputs['Detail'].default_value = 8
+_bp = _n.new('ShaderNodeBump'); _bp.inputs['Strength'].default_value = 0.6
+_l.new(_nz.outputs['Fac'], _bp.inputs['Height']); _l.new(_bp.outputs['Normal'], _n['Principled BSDF'].inputs['Normal'])
 MOQUETA = principled('moqueta', (0.035, 0.04, 0.055), 0.95)
 
 # ---------------- cabina (x = eje del avión, se mira hacia -x; y = ancho; z = altura)
@@ -126,8 +130,8 @@ for r, fx in enumerate(filas):
         if r < 6:
             cubo(f'funda_{r}_{j}', (fx + 0.11, sy, 1.2), (0.02, 0.26, 0.12), FUNDA, bisel=0.008)
         cubo(f'asiento_{r}_{j}', (fx - 0.25, sy, 0.45), (0.45, 0.44, 0.12), TELA, bisel=0.04)
-        if random.random() < 0.7:                          # pasajero sentado (de espaldas): cabeza, cuello y hombros
-            ox = fx - 0.2 + random.uniform(-0.03, 0.03); oy = sy + random.uniform(-0.06, 0.06); hz = random.uniform(1.2, 1.28)
+        if random.random() < 0.9:                          # pasajero sentado (vuelo casi lleno) (de espaldas): cabeza, cuello y hombros
+            ox = fx - 0.2 + random.uniform(-0.03, 0.03); oy = sy + random.uniform(-0.06, 0.06) + (0.07 * (1 if sy > -0.95 else -1) if j in (2, 3) else 0); hz = random.uniform(1.29, 1.37)   # los de pasillo se inclinan hacia él
             k = random.uniform(0.92, 1.08)
             for nom, loc, esc in (('cabeza', (ox, oy, hz), (0.1 * k, 0.082 * k, 0.115 * k)),
                                   ('cuello', (ox + 0.01, oy, hz - 0.13), (0.055, 0.055, 0.07)),
@@ -159,14 +163,14 @@ def humo(nombre, loc, dim, color, dens, escala, z_peso, vel):
     L.new(pv.outputs['Volume'], N['Material Output'].inputs['Volume']); v.data.materials.append(m)
     return v
 
-humo('humo_cabina', (XM, 0, 1.3), (L_, 5.6, 2.3), (0.5, 0.47, 0.45), float(os.environ.get('DENS', '0.35')), 1.2, 0.85, 0.006)
+humo('humo_cabina', (XM, 0, 1.3), (L_, 5.6, 2.3), (0.5, 0.47, 0.45), float(os.environ.get('DENS', '0.22')), 1.2, 0.85, 0.006)
 if not os.environ.get('DBG'): humo('humo_suelo', (XM, 0, 0.18), (L_, 5.6, 0.36), (0.75, 0.73, 0.7), 1.4, 2.5, -0.9, 0.012)
 
 # resplandor del fuego que cruza el pasillo y dibuja los respaldos y cabezas del bloque central (rasante desde la izquierda)
 for k, gx in enumerate((0.0, -2.5, -5.0, -7.5)):
     bpy.ops.object.light_add(type='AREA', location=(gx, -0.95, 1.9)); lg = bpy.context.object
     lg.rotation_euler = (math.radians(-35), 0, 0)   # desde el pasillo izquierdo, hacia abajo y hacia el bloque central; lg.data.shape = 'RECTANGLE'; lg.data.size = 2.4; lg.data.size_y = 0.5
-    lg.data.color = (1.0, 0.4, 0.1); eg = 25 - 4 * k; lg.data.energy = eg; lg.visible_camera = False; lg.visible_glossy = False
+    lg.data.color = (1.0, 0.4, 0.1); eg = 14 - 2 * k; lg.data.energy = eg; lg.visible_camera = False; lg.visible_glossy = False
     dg = lg.data.driver_add('energy'); dg.driver.expression = f'{eg} * (1 + 0.3*sin(frame*0.7+{k*1.7:.1f})*sin(frame*0.29+{k}))'
 # relleno frío muy bajo (noche por las ventanillas de la derecha)
 bpy.ops.object.light_add(type='AREA', location=(0, 2.4, 1.3)); lr = bpy.context.object
@@ -175,17 +179,17 @@ w = bpy.data.worlds.new('noche'); sc.world = w; w.use_nodes = True
 w.node_tree.nodes['Background'].inputs['Color'].default_value = (0.3, 0.3, 0.3, 1) if os.environ.get('DBG') else (0.001, 0.0015, 0.003, 1)
 
 # ---------------- cámara: de pie en el pasillo izquierdo, al fondo, mirando hacia delante; avance lento con algo de mano
-bpy.ops.object.camera_add(location=(1.6, -0.95, 1.72)); cam = bpy.context.object; sc.camera = cam; cam.data.lens = 28
-bpy.ops.object.empty_add(location=(-9.0, -0.8, 0.95)); foco = bpy.context.object
+bpy.ops.object.camera_add(location=(1.6, -0.95, 1.45)); cam = bpy.context.object; sc.camera = cam; cam.data.lens = 28
+bpy.ops.object.empty_add(location=(-9.0, -0.8, 1.3)); foco = bpy.context.object
 t = cam.constraints.new('TRACK_TO'); t.target = foco; t.track_axis = 'TRACK_NEGATIVE_Z'; t.up_axis = 'UP_Y'
-cam.keyframe_insert('location', frame=1); cam.location = (1.15, -0.95, 1.7); cam.keyframe_insert('location', frame=90)
+cam.keyframe_insert('location', frame=1); cam.location = (1.15, -0.95, 1.43); cam.keyframe_insert('location', frame=90)
 # temblor de cámara en mano: se mueve el punto al que apunta
 for i in (1, 2):
     dv = foco.driver_add('location', i); dv.driver.expression = f'{foco.location[i]} + 0.025*sin(frame*0.21+{i})*sin(frame*0.13)'
 bpy.ops.object.empty_add(location=(-3.5, -1.0, 1.2)); pf = bpy.context.object
 
 C.cine(sc, niebla=(0.08, 0.05, 0.04), niebla_ini=1.0, niebla_prof=14.0, niebla_fuerza=0.2, glare=0.5, umbral=0.9,
-       dispersion=0.004, cam_foco=[(cam, pf, 4.0)], exposicion=float(os.environ.get('EXPO', '0.7')))
+       dispersion=0.004, cam_foco=[(cam, pf, 4.0)], exposicion=float(os.environ.get('EXPO', '0.2')))
 sc.cycles.samples = SPP
 sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 94
 os.makedirs(OUT, exist_ok=True); sc.render.filepath = os.path.join(OUT, 'p_')
