@@ -49,3 +49,11 @@ El borrador de la JTSB no dice el sexo de la controladora, de la sobrecargo jefe
 - Opciones: aceptarlo con una nota en la descripción, o regrabar en neutro.
 - Regrabar necesita su OK en persona (D-080).
 - Mientras tanto, los rótulos en pantalla ya van sin género («NADIE SE LO ORDENA», «SOBRECARGO JEFE: HACIA ATRÁS»).
+
+## Paquete del laboratorio (29/12, propuesta para Christian) · comprobado en el borrador de la JTSB
+- **Título:** «Ardía con 379 dentro y la megafonía no funcionaba».
+  - 379 a bordo: p. 84 (PDF 97), «客室乗務員９名及び乗客３６７名» + 3 pilotos.
+  - Megafonía: p. 133 (PDF 146), «ＥＶＡＣ ＣＭＤ及び機内アナウンスを用いて…いずれのシステムも作動していなかった».
+- **A:** «10 MINUTOS». p. 132 (PDF 145): «機体停止から約１０分後…１７時５８分３０秒頃にＬ４ドアから脱出». Se cuenta desde que el avión se para; desde el choque son 11 min. Si es una ventanilla con fuego compuesto, lleva «RECREACIÓN».
+- **B:** «3 DE 8». p. 131 (PDF 144): «Ｌ１、Ｒ１及びＬ４ドアの計３か所».
+- Si llega la foto de Commons: foto real + «10 MINUTOS».
