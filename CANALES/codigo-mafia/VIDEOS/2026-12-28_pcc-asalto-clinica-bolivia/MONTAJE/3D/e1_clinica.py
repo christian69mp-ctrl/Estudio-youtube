@@ -151,11 +151,12 @@ vm.node_tree.links.new(pv.outputs[0], vn['Material Output'].inputs['Volume']); v
 # ---------- cámara: plano bajo desde la acera de enfrente, 32 mm, leve travelling lateral; los coches entran y frenan
 bpy.ops.object.camera_add(location=(-26, -15.5, 1.1)); cam = bpy.context.object; sc.camera = cam; cam.data.lens = 32
 foco = bpy.data.objects.new('foco', None); sc.collection.objects.link(foco); foco.location = (-4, -3.6, 1.2)
-tr = cam.constraints.new('TRACK_TO'); tr.target = foco; tr.track_axis = 'TRACK_NEGATIVE_Z'; tr.up_axis = 'UP_Y'
+def apuntar(c, t): c.rotation_euler = (Vector(t) - c.location).to_track_quat('-Z', 'Y').to_euler()   # sin balanceo: horizonte recto
+apuntar(cam, foco.location)
 sc.frame_start = 1; sc.frame_end = NF; sc.render.fps = 30
 if NF > 1:
-    cam.location = (-26, -15.5, 1.1); cam.keyframe_insert('location', frame=1)
-    cam.location = (-19, -15.0, 1.25); cam.keyframe_insert('location', frame=NF)
+    cam.location = (-26, -15.5, 1.1); apuntar(cam, foco.location); cam.keyframe_insert('location', frame=1); cam.keyframe_insert('rotation_euler', frame=1)
+    cam.location = (-19, -15.0, 1.25); apuntar(cam, foco.location); cam.keyframe_insert('location', frame=NF); cam.keyframe_insert('rotation_euler', frame=NF)
     for c, (x, y), k in zip(coches, destinos, range(3)):
         c.keyframe_insert('location', frame=1)
         c.location = (x, y, 0); c.keyframe_insert('location', frame=int(NF * (0.70 + 0.08 * k)))
