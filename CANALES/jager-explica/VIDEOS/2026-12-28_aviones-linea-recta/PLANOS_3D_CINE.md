@@ -88,3 +88,9 @@ Canal: Jager Explica | Proyecto: Por qué los aviones no vuelan en línea recta 
   - grano fino en zonas oscuras pese al denoise;
   - el hilo del n.º 3 queda en la parte alta del globo.
 - **Re-render del 29/12 por la tarde con `pip install bpy`:** Blender 5.3.1, el `cine()` nativo de cine3d con OIDN, todos los fotogramas sin interpolar, 1280×720 escalado a 1080p y 12 muestras. Hacen falta `apt-get install -y libegl1 libgl1`. Las escenas corren con `python3 pX.py salida` y `comun.py` elige el acabado según la versión de Blender. La naranja ya sale naranja (AgX Punchy y albedo más oscuro) y el pergamino tiene más tono. Ya no hay grano. Clips sustituidos en `PIEZAS/cine/` y hoja nueva.
+- **29/12 por la noche · montados los 4 planos.** El n.º 3 y el n.º 6 estaban aprobados. El n.º 5b y el n.º 7 llevan hechos los retoques que pidió Operaciones:
+  - **5b:** brújula con rosa de los vientos, aguja de dos colores y cristal sin sombra negra; trazo de grafito más grueso y oscuro.
+  - **7:** naranja intensa con poros y brillo; albedo blanco en el canto y por dentro; la piel se aplasta boca arriba desde el polo norte; al pasar a la Tierra, el centro es el casquete ártico.
+- Animática **v11** con los planos de cine: `SALIDA/ANIMATICA_GUIA_v11_540p.mp4` y `HOJA_v11_cada10s.jpg`.
+  - freezedetect: solo los créditos (2,8 s) y 2,5 s justos en el 9:55, al límite.
+  - Material real: **26,0 %** estricto.
