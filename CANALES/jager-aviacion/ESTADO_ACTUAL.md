@@ -253,3 +253,13 @@ Actualizado: 2026-10-23
   - repetir el B+ con WSJ (hoy 2/5; `CONTROL_BPLUS.md`);
   - panel de ≥ 100 espectadores (D-082).
 - Fecha: ya no es el 01/01 (D-083). Sale cuando pase todas las pruebas. No está listo.
+
+## Haneda JAL 516 · 29/12/2026, 09:20 (Madrid) · v2.2 montada; espera el OK de Christian al paquete
+- Vídeo: `MONTAJE/SALIDA/haneda_jal516_v1.mp4`. Dura 11:28 y está a −14,6 LUFS.
+- Panel v2.1: la retención pasa (30 s 100 %, 60 s 91 %, payoff 73 %); el clic se queda en 73 %. La v2.2 aplica las correcciones de ese panel.
+- Primer fotograma: plan B (Commons sigue bloqueado), con fuego real por la ventanilla, «10 MINUTOS» y «RECREACIÓN».
+- Paquete PROPUESTO para Christian (en la FICHA):
+  - título «Ardía con 379 dentro y la megafonía no funcionaba»;
+  - miniatura A «10 MINUTOS» (guía + prompt para Gemini);
+  - miniatura B «3 DE 8».
+- Pendiente: OK de Christian al paquete; panel final; B+ con WSJ; licencia de las figuras de la JTSB. No está listo.
