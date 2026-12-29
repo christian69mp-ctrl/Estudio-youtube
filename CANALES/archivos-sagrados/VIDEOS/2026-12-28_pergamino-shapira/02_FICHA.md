@@ -203,3 +203,16 @@ Montaje cuando existan los audios:
 - **Paralaje 2,5D** (`parallax.py`) en 7 fotos clave: Rembrandt (primer plano), estela de Mesha (detalle y sala), Moab (Roberts, 1839), cañón del Mujib, cuevas de Qumrán y museo de Berlín. La máscara automática fallaba en Rembrandt y en la estela, así que las 7 se dibujaron a mano. Hace falta `opencv-python-headless` (gratis).
 - **Huecos (d) y (e)** marcados en la copia de revisión.
 - **Rótulo corregido:** «DE 1.000.000 £ A 10 £». La flecha no existe en la fuente Cinzel y salía un recuadro.
+
+### v6.1 · 29/12 (panel v5: NO PASA · clic 85 %, 30 s 94 %, 60 s 88 %, hasta el payoff 76 %; se mantiene el título vigente)
+1. **8:35, veracidad:** se corta «Hoy se sabe que esa historia no es cierta» recortando la toma (`hasta=3.62`). Titular nuevo: «¿ARDIERON?», con la nota «S. Guil (2017) dice que no · citado en Wikipedia "Shapira Scroll"».
+2. **0:27:** vuelve la toma grabada, recortada a «los expertos dicen que son falsas» (`desde=1.36`, sin «seis semanas»), con la cartela «FALSAS · 1883».
+3. **1:00:** cartela puente sobre la estela: «POR QUÉ IMPORTA: lo "moabita" pasa a valer oro».
+4. **Créditos en pantalla, sobre un fondo que se lee:**
+   - litografía de Dangerfield (1883, reprod. I. Dershowitz, CC BY 4.0);
+   - notas de M. W. Shapira (reprod. I. Dershowitz, CC BY 4.0);
+   - The Graphic, 1883;
+   - Rembrandt (1659, Gemäldegalerie de Berlín), a partir del segundo 1, para que el primer fotograma no lleve texto.
+5. **2:28:** «OTRA VERSIÓN»; la siguiente ficha, «Y OTRA MÁS».
+- **Corrección de motor:** los rótulos en el 2.º y 3.º plano de una frase no se dibujaban (por ejemplo, la nota de la ceniza). Ya se dibujan.
+- **SRT del máster** regenerado con los recortes. No lleva las frases (a)-(e): esas se añaden cuando estén grabadas.

@@ -225,8 +225,8 @@ DOCS = {   # fichas del canal (resúmenes y datos marcados; sin citas inventadas
     'precio': ('LONDRES · VERANO DE 1883', ['Lo que pide Shapira', 'al Museo Británico por las tiras:', '1.000.000 £'], 'datos · fuente: Wikipedia «Shapira Scroll» y sus referencias'),
     'moabitica': ('BERLÍN · 1873', ['El museo compra a Shapira', '1.700 piezas de cerámica «moabita»', 'por 22.000 táleros'], 'datos · fuente: Wikipedia «Moses Wilhelm Shapira»'),
     'version1': ('VERSIÓN 1 · CARTA AL PROFESOR STRACK', ['Las tiras se encontraron', 'en julio de 1878.'], 'resumen (no es el texto de la carta) · 9/05/1883'),
-    'version2': ('VERSIÓN 2 · A LA SOCIEDAD DE EXPLORACIÓN DE PALESTINA', ['El hallazgo: «hacia 1865».', 'La compra: en 1878.'], 'resumen (no es el texto de la carta) · 20/07/1883'),
-    'version3': ('VERSIÓN 3 · LO QUE CUENTA A CONDER', ['Junto al rollo', 'había una momia.'], 'resumen · fuente: Wikipedia «Shapira Scroll»'),
+    'version2': ('OTRA VERSIÓN · A LA SOCIEDAD DE EXPLORACIÓN DE PALESTINA', ['El hallazgo: «hacia 1865».', 'La compra: en 1878.'], 'resumen (no es el texto de la carta) · 20/07/1883'),
+    'version3': ('Y OTRA MÁS · LO QUE CUENTA A CONDER', ['Junto al rollo', 'había una momia.'], 'resumen · fuente: Wikipedia «Shapira Scroll»'),
     'versiones': ('¿CUÁNDO Y CÓMO APARECIERON LAS TIRAS?', ['A la sociedad británica: hacia 1865', 'A Conder: con una momia al lado'], 'resumen · fuente: Wikipedia «Shapira Scroll»'),
     'lemaire': ('ANDRÉ LEMAIRE · EPIGRAFISTA · 1997', ['La escritura de las tiras', 'no coincide exactamente', 'con ninguna escritura conocida.'], 'resumen · fuente: Wikipedia «Shapira Scroll»'),
     'mandamiento': ('UN MANDAMIENTO QUE NO ESTÁ ENTRE LOS DIEZ', ['«No odiarás a tu hermano en tu corazón:', 'yo soy Dios, tu Dios».', 'la frase sí está en Levítico 19,17'], 'traducción al español de la versión inglesa citada en Wikipedia «Shapira Scroll»'),
@@ -558,8 +558,9 @@ def subtitulo(im, sub, t, dur):
 
 
 def rotulo_recreacion(im, fuente_txt=None):
-    d = ImageDraw.Draw(im, 'RGBA'); txt = fuente_txt or 'RECREACIÓN'
-    d.text((W - 40, 40), txt, font=F(FS, 36), fill=(240, 230, 210, 170), anchor='ra')
+    d = ImageDraw.Draw(im, 'RGBA'); txt = fuente_txt or 'RECREACIÓN'; f = F(FS, 36)
+    tw = d.textlength(txt, font=f); d.rounded_rectangle((W - 40 - tw - 18, 30, W - 22, 82), 8, fill=(12, 8, 4, 150))   # se lee también sobre papel claro
+    d.text((W - 40, 40), txt, font=f, fill=(245, 236, 216, 235), anchor='ra')
     return im
 
 
@@ -586,8 +587,11 @@ def tiempos_voz(cap):
             else: print('AVISO: desfase de frases grabadas en', cap, len(rec), len(fr), flush=True)
         for k, (i, a, b) in enumerate(fr):
             sig = fr[k + 1][1] if k + 1 < len(fr) else D + 0.9
+            e_ = P2.PLAN2[cap][i]   # recortes dentro de una frase grabada (v6.1): 'desde' y 'hasta', en segundos desde su inicio
+            if e_.get('hasta'): b = a + e_['hasta']; sig = min(sig, b + 0.9)
+            if e_.get('desde'): a = a + e_['desde']
             d = max(1.0, min(sig - a, (b - a) + 1.0))   # pausas tras la frase: 1 s como mucho (panel del 28/12)
-            out[i] = (a, d, min(sig if k + 1 < len(fr) else D, a + d), src)
+            out[i] = (a, d, min(sig if k + 1 < len(fr) else D, a + d, (b + 0.12) if e_.get('hasta') else 1e9), src)
             FIN_VOZ[(cap, i)] = b
     _TV[cap] = out; return out
 
@@ -615,7 +619,7 @@ def expandir(cap):
     out = []; nw = 0; V = tiempos_voz(cap)
     for idx, e in enumerate(P2.PLAN2[cap]):
         if not P2.activa(e): continue
-        sub, sfx, planos = e['sub'], e['sfx'], e['planos']
+        sub, sfx, planos = e.get('texto', e['sub']), e['sfx'], e['planos']
         pend = e['voz'][-1].lower() if (e.get('voz', '').startswith('NUEVA') and not os.path.exists(f"{P2.VOZ_DIR}/{e['voz']}.wav")) else ''
         if cap != 'PROLOGO' and 'whoosh' in sfx:
             nw += 1
@@ -644,6 +648,10 @@ def expandir(cap):
 def es_real(img): return not img.startswith(('3D', 'MAPA', 'DOC', 'CARD', 'NEGRO', 'LOGO', 'FINAL', 'ESQ', 'LINEA', 'EXPLOSION', 'ARENA', 'CREDITOS', 'EXP', 'RELIEVE'))
 
 
+ROTULO_CREDITO = {'Dersh_litografia.jpg': 'Litografía de Dangerfield, 1883 · reprod. I. Dershowitz, CC BY 4.0',
+                  'notas1.jpg': 'Notas de M. W. Shapira · reprod. I. Dershowitz, CC BY 4.0', 'notas2.jpg': 'Notas de M. W. Shapira · reprod. I. Dershowitz, CC BY 4.0',
+                  'notas3.jpg': 'Notas de M. W. Shapira · reprod. I. Dershowitz, CC BY 4.0', 'Dersh_graphic.jpg': 'The Graphic, 1883',
+                  'PLX:rembrandt': 'Rembrandt, «Moisés con las tablas de la ley», 1659 · Gemäldegalerie de Berlín'}
 MANUSCRITOS = {'Shapira_facsimil.jpg', 'graphic_pliegue.jpg', 'graphic_tira.jpg', 'Dersh_litografia.jpg', 'Dersh_graphic.jpg', 'foto_tira1.jpg', 'foto_tira2.jpg',
                'notas1.jpg', 'notas2.jpg', 'notas3.jpg', 'ganneau_margen.jpg', 'Mesha_detalle.jpg', 'rembrandt_moises.jpg', 'PLX:rembrandt', 'PLX:mesha', 'PLX:mesha_sala'}
 def render_cap(cap):
@@ -696,8 +704,9 @@ def render_cap(cap):
             if img in MANUSCRITOS or img.startswith(('DOC:', 'ESQ_TIRA', 'ESQ_ROLLO', 'ESQ_MARGEN')):
                 if p['mov'] != 'fundido': fr = EX.vela(fr, tsub, sem=p['idx'], fuerza=0.25 if p['mov'] != 'penumbra' else 0.12)
             if os.path.basename(img).startswith('foto_tira'): fr = rotulo_recreacion(fr, 'REPRODUCCIÓN · fragmento E · I. Dershowitz, CC BY 4.0')
+            elif img in ROTULO_CREDITO and not (img == 'PLX:rembrandt' and tsub < 1.0): fr = rotulo_recreacion(fr, ROTULO_CREDITO[img])   # el primer fotograma, sin texto
             if img.startswith(('3D:',)): fr = rotulo_recreacion(fr)
-            if p['parte'][0] == 0 and not sin_texto and (not img.startswith(('DOC:', 'ESQ:4')) or p['txt'].startswith('SELLO:')): fr = texto_pantalla(fr, p['txt'], t, p['d'])   # el documento y el esquema final ya llevan su título
+            if p['txt'] and not sin_texto and (not img.startswith(('DOC:', 'ESQ:4')) or p['txt'].startswith('SELLO:')): fr = texto_pantalla(fr, p['txt'], t, p['d'])   # el documento y el esquema final ya llevan su título
             if p.get('pend'):   # copia de revisión: marca de la frase pendiente de grabar
                 dd = ImageDraw.Draw(fr, 'RGBA'); dd.rounded_rectangle((30, 30, 760, 100), 12, fill=(150, 28, 20, 230)); dd.text((52, 65), f"FRASE NUEVA ({p['pend']}) PENDIENTE DE GRABAR", font=F(FB, 46), fill=(255, 245, 230, 255), anchor='lm')
             if not os.environ.get('SIN_SUBS'): fr = subtitulo(fr, p['sub'], tsub, dsub)   # 28/12: los subtítulos van en .srt
