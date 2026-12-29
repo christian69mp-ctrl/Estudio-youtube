@@ -50,3 +50,8 @@ Maquetas en `ESTUDIO/REVISIONES/paquetes_2026-12-29/`.
 - **CM:** fuera la cifra atribuida a The Economist, que no se podía comprobar.
 - **Archivos:** «NO ARDIERON» → «¿ARDIERON?», presentado como hipótesis de S. Guil; además, la tira se rotula como «REPRODUCCIÓN».
 - **Aviación:** se ha bajado el sonido del choque y la suscripción ya no aparece después de las muertes.
+
+## 5. URGENTE: enlaces de vidIQ que caducan entre el 30/12 y el 02/01
+- **Archivos Sagrados, vídeos largos:** Sábana v3b, Judas v3b, Papa v3b, Biblia y Burgos solo existen como enlace de vidIQ y como copia en el contenedor de Archivos, que se puede borrar. **Descárgalos hoy** desde los enlaces de vidIQ que ya tienes, o súbelos a YouTube como borrador.
+- **Shorts:** están en Drive, salvo la versión buena de Papa 03.
+- No se han renovado los enlaces porque D-080 prohíbe usar vidIQ. Si quieres renovarlos, dilo.
