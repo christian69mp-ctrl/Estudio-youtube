@@ -3,120 +3,124 @@ Canal: Archivos Sagrados | Proyecto: El pergamino de Shapira (v6.1 de revisión)
 
 > **Todo el documento es [INTERPRETACIÓN].** Es un panel **simulado** por Claude como evaluador independiente. No hay personas reales ni datos de YouTube Studio. Los porcentajes son recuentos de respuestas simuladas; no predicen el CTR ni la retención reales (D-ESTUDIO-082). No he gastado nada en vidIQ, ElevenLabs ni Gemini (D-080/081).
 
-## Límite importante: qué copia se ha medido
-- **El máster `shapira_v61rev.mp4` no está en este entorno.** No está en el scratchpad ni en ninguna otra ruta del disco, y el proyecto no da otra ruta. El ESTADO_SESION del 29/12 a las 01:05 lo describe como «en render».
-- He medido sobre lo último que hay en git: `hoja_contactos_0a36s.jpg` y `hoja_contactos_global_10s.jpg` (commit 2b97322, v6, 28/12 a las 23:58), `SUBTITULOS_es.srt` (v5), `03_GUION.md` y `02_FICHA.md`.
-- No he podido sacar fotogramas con ffmpeg. He recortado y ampliado las hojas (0:00, 0:22, 0:31, 2:30, 9:10).
-- Si la v6.1 ya aplica alguna de las correcciones del §5, la cifra buena es la columna «tras corregir» del §1. [PENDIENTE] Repetir la comprobación visual sobre el máster v6.1 cuando exista.
-- Las etiquetas rojas «GRABAR» (frases a-e) no se penalizan. La nota del 9:12, «citado en Wikipedia», ya está pedida y tampoco se penaliza (ver corrección 4).
+## Qué copia se ha medido (límite importante)
+- **El máster `shapira_v61rev.mp4` no está en este entorno.** No está en el scratchpad ni en ninguna otra ruta del disco. No he podido sacar fotogramas con ffmpeg.
+- **Imagen:** las hojas de contactos del proyecto (`hoja_contactos_0a36s.jpg` y `hoja_contactos_global_10s.jpg`), que son de la **v6** (commit 2b97322). Las he recortado y ampliado.
+- **Cambios de la v6.1:** los he leído en el código y en la ficha (commit 4f0df26: `MOTOR2/shapira/plan2.py` y `02_FICHA.md` §v6.1). **No los he visto en pantalla.** Esos cambios son:
+  - «FALSAS · 1883» en el 0:27;
+  - cartela-puente de Mesha (1:00);
+  - «OTRA VERSIÓN» / «Y OTRA MÁS» (2:28);
+  - «¿ARDIERON?» con el corte de «Hoy se sabe…» (en la copia, hacia el 9:12);
+  - créditos en pantalla;
+  - arreglo del motor para los rótulos del 2.º y 3.º plano.
+- Las cifras de la v6.1 suponen que esos cambios se renderizan como dice el plan. [PENDIENTE] Hoja de contactos nueva del máster v6.1 para confirmarlo.
+- Las etiquetas rojas de frase pendiente (a-e) no se penalizan. La nota del 9:12, «citado en Wikipedia», ya está pedida y tampoco se penaliza.
 
 ## 0. Resultado y veredicto
 
 **Paquete principal** (el del laboratorio del 29/12): título vigente «El pergamino de MOISÉS que nadie creyó (y ha desaparecido)» + miniatura **AS-B «1.000.000 £ → 10 £»**.
 
-| Medida (público objetivo · general) | Con (a)-(e) grabadas | Sin (a)-(e), huecos cortados | Con (a)-(e) y las 5 correcciones del §5 |
-|---|---|---|---|
-| Clic | **90 %** (18/20) · 26 % | 90 % · 26 % | 90 % · 26 % |
-| Sigue a los 30 s | **94 %** (17/18) · 92 % (24/26) | 83 % (15/18) · 81 % (21/26) | 94 % (17/18) · 92 % |
-| Sigue al minuto | **89 %** (16/18) · 85 % (22/26) | 72 % (13/18) · 69 % (18/26) | 94 % (17/18) · 88 % (23/26) |
-| Llega al payoff (Berlín 2021, ~7:20 de la copia) | **83 %** (15/18) · 69 % (18/26) | 56 % (10/18) · 46 % (12/26) | 89 % (16/18) · 73 % (19/26) |
+| Medida (objetivo · general) | **Con (a)-(e) grabadas** | Sin (a)-(e), huecos cortados |
+|---|---|---|
+| Clic | **90 %** (18/20) · 26 % | 90 % · 26 % |
+| Sigue a los 30 s | **94 %** (17/18) · 92 % (24/26) | 83 % (15/18) · 81 % (21/26) |
+| Sigue al minuto | **94 %** (17/18) · 88 % (23/26) | 78 % (14/18) · 73 % (19/26) |
+| Llega al payoff (Berlín 2021, ~7:20 de la copia) | **89 %** (16/18) · 73 % (19/26) | 67 % (12/18) · 54 % (14/26) |
 
 Todas las cifras son [INTERPRETACIÓN]. El 30 s, el 60 s y el payoff se calculan sobre quienes hacen clic. Una persona del objetivo vale 5 puntos en el clic y unos 5,6 en la retención.
 
-**Veredicto D-082: NO PASA.**
-- Con las frases grabadas fallan el **clic** (90 %, que no supera el 90 %) y el **minuto** (89 %). El 30 s pasa (94 %).
-- Sin las frases falla todo, salvo un clic que no depende del montaje.
-- **Con las 5 correcciones del §5, solo fallaría el clic** (90 %): el 30 s y el 60 s quedarían en el 94 %.
+**Veredicto D-082: NO PASA, y solo por el clic** (con las frases grabadas).
+- 30 s y 60 s: 94 %, por encima del 90 %.
+- Clic: 90 % (18/20). El criterio pide **superar** el 90 %, así que falta una persona (19/20).
+- El payoff (89 %) no es una de las tres medidas del criterio. Se da como referencia.
+- **Sin las frases (a)-(e) no pasa ni el 30 s ni el 60 s.** No se puede publicar así. Si los huecos se dejaran en silencio en lugar de cortarlos, serían unos 7 s muertos en el 0:00 y el resultado sería aún peor que esa columna.
 
-**Miniatura AS-A «¿FALSO?»** (mismo título, medida aparte): clic **85 %** (17/20) · 24 % [INTERPRETACIÓN]. Doy un punto menos que el laboratorio (90 %) por dos motivos:
-1. El círculo rojo rodea una zona de cuero sin nada visible. Adrián (S14): «¿qué hay en el círculo? Nada». Le suena a recurso de clickbait.
-2. Pierde al espectador de S11 que entra por la cifra.
-
-La retención con AS-A es la misma salvo esa persona de S11: 30 s 94 % (16/17), 60 s 88 % (15/17), payoff 82 % (14/17). **Recomendación:** AS-B como A y AS-A como B, igual que el laboratorio. Si se usa AS-A, que el círculo rodee algo legible (un pliegue con letras), no cuero liso.
+**Miniatura AS-A «¿FALSO?»** (mismo título, medida aparte): clic **85 %** (17/20) · 24 %; 30 s 94 % (16/17) · 92 %; 60 s 94 % (16/17) · 88 %; payoff 88 % (15/17) · 75 % [INTERPRETACIÓN].
+- Doy 5 puntos menos de clic que el laboratorio (90 %) por dos motivos:
+  1. El círculo rojo rodea cuero liso, sin nada visible. Adrián (S14): «¿qué hay en el círculo? Nada». Le suena a recurso de clickbait.
+  2. Pierde al espectador de S11 que entra por la cifra.
+- **Recomendación:** AS-B como A y AS-A como B, igual que el laboratorio. Si se usa AS-A, que el círculo rodee algo legible (un pliegue con letras).
 
 ## 1. Comparación con la v4 y la v5 (público objetivo · general)
 
-| Versión y paquete | Clic | 30 s | 60 s | Payoff |
-|---|---|---|---|---|
-| v4 · miniatura B antigua (`panel_espectadores.md` §3.5) | 65 % · 20 % | 92 % · 95 % | 85 % · 85 % | no medido |
-| v5 · vigente + A «1.000.000 LIBRAS» (`panel_Archivos_v5.md`) | 85 % · 24 % | 94 % · 92 % | 88 % · 83 % | 76 % · 67 % |
-| **v6.1 · vigente + AS-B, con (a)-(e)** | **90 % · 26 %** | **94 % · 92 %** | **89 % · 85 %** | **83 % · 69 %** |
-| v6.1 · vigente + AS-A, con (a)-(e) | 85 % · 24 % | 94 % · 92 % | 88 % · 83 % | 82 % · 71 % |
+| Versión y paquete | Clic | 30 s | 60 s | Payoff | D-082 |
+|---|---|---|---|---|---|
+| v4 · miniatura B antigua (`panel_espectadores.md` §3.5) | 65 % · 20 % | 92 % · 95 % | 85 % · 85 % | no medido | No pasa (clic, 60 s) |
+| v5 · vigente + A «1.000.000 LIBRAS» (`panel_Archivos_v5.md`) | 85 % · 24 % | 94 % · 92 % | 88 % · 83 % | 76 % · 67 % | No pasa (clic, 60 s) |
+| **v6.1 · vigente + AS-B, con (a)-(e)** | **90 % · 26 %** | **94 % · 92 %** | **94 % · 88 %** | **89 % · 73 %** | **No pasa (solo clic)** |
+| v6.1 · vigente + AS-A, con (a)-(e) | 85 % · 24 % | 94 % · 92 % | 94 % · 88 % | 88 % · 75 % | No pasa (solo clic) |
 
-[INTERPRETACIÓN] Qué ha cambiado y por qué:
-- **Clic +5 frente a la v5.** Lo gana la miniatura, no el montaje. «¿Cómo pasa de un millón a diez libras?» atrae a uno más de S11 (Joaquín) y a Pol (S15, público general).
-- **El 60 s apenas se mueve (88 → 89 %), y no por el montaje.** El arreglo no se ve en la hoja v6: en el 1:00 hay «DIBÓN · 1868» sobre el relieve, que dice dónde y cuándo, pero no **por qué** la piedra importa. Mercedes (S12) se sigue yendo ahí.
-- **El payoff sube 76 → 83 %.** Se debe a medir con (d) grabada, que el panel v5 daba ausente: Daniel (S13) ya no se va en la cartela del Levítico. Ayuda también el bucle «guarda ese detalle» de (e).
-- El acabado de la v6 (LUT, grano, paralaje 2,5D en Rembrandt, la estela y Qumrán) lo valoran Elena (S11) y Rosa (S12) como «más de documental», pero no retiene a nadie que se fuera por la historia.
+[INTERPRETACIÓN] De dónde sale cada mejora:
+- **Clic +5:** de la miniatura AS-B, no del montaje. «¿Cómo pasa de un millón a diez libras?» atrae a uno más de S11 (Joaquín) y a Pol (S15, general).
+- **60 s +6:** de la cartela-puente de Mesha. Mercedes (S12) ya no se va con un «¿y esta piedra?».
+- **Payoff +13:**
+  - «OTRA VERSIÓN» recupera a Nico (S14), que se perdía con una «VERSIÓN 2» sin versión 1.
+  - Esta vez (d) se mide grabada: Daniel (S13) no se va en la cartela del Levítico.
+  - (e) añade el bucle «guarda ese detalle».
+- **30 s igual:** el único que se va es Kevin (S14), que ya vio a Kedem, y eso no lo arregla ningún montaje. «FALSAS · 1883» en el 0:27 da por fin sujeto a «quizá se equivocaron», pero no cambia a nadie de grupo: los que se quedaban ya se quedaban.
+- El acabado de la v6 (LUT, grano, paralaje en Rembrandt, la estela y Qumrán) lo valoran Elena (S11) y Rosa (S12) como «más de documental». No retiene a nadie que se fuera por la historia.
 
-## 2. Tablas por segmento (paquete principal, con (a)-(e))
+## 2. Tabla por segmento (AS-B, con (a)-(e))
 
 | | S05 | S06 | S09 | S10 | **S11** | **S12** | **S13** | **S14** | S15 | S19 | Resto | Obj. | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | clic | 1 | 1 | 1 | 1 | 5 | 5 | 4 | 4 | 3 | 1 | 0 | 18/20 | 26 |
 | 30 s | 1 | 1 | 1 | 1 | 5 | 5 | 4 | 3 | 2 | 1 | 0 | 17/18 | 24/26 |
-| 60 s | 1 | 0 | 1 | 1 | 5 | 4 | 4 | 3 | 2 | 1 | 0 | 16/18 | 22/26 |
-| payoff | 0 | 0 | 1 | 1 | 5 | 4 | 4 | 2 | 1 | 0 | 0 | 15/18 | 18/26 |
+| 60 s | 1 | 0 | 1 | 1 | 5 | 5 | 4 | 3 | 2 | 1 | 0 | 17/18 | 23/26 |
+| payoff | 0 | 0 | 1 | 1 | 5 | 5 | 4 | 2 | 1 | 0 | 0 | 16/18 | 19/26 |
 
-«Resto» son S01-S04, S07, S08, S16-S18 y S20: 0 en todas las filas.
+«Resto» son S01-S04, S07, S08, S16-S18 y S20: 0 en todas las filas. Para pasar el clic haría falta otra persona de S13 o de S14. Las que quedan fuera son Kevin (ya vio a Kedem) y Daniel o Esteban (buscan tono de predicación).
 
-**Sin (a)-(e):** S12 −1 y S13 −1 a los 30 s, porque nadie dice «Moisés» en la voz hasta el 2:50 (corrección de la v5). A los 60 s se va uno más de S11 por la falta de (b): no hay promesa de Berlín 2021 ni «decides tú». Hasta el payoff se van además Daniel (S13), por (d), y uno de S14, porque sin (e) se pierde el bucle. Si los huecos se dejaran **en silencio** en vez de cortarlos, serían 7 s muertos en el 0:00 y el resultado sería peor que esta columna.
+**Sin (a)-(e):**
+- A los 30 s se van S12 −1 y S13 −1: la voz no dice «Moisés» hasta el 2:50, y el Rembrandt del 0:00 queda sin explicar.
+- A los 60 s, S11 −1, por la falta de (b): sin promesa de Berlín 2021 ni «decides tú».
+- Hasta el payoff, Daniel (S13), por la falta de (d), y uno de S14, porque sin (e) no hay bucle.
 
-## 3. Dónde se va la gente (paquete principal, público objetivo, 18 que entran)
+## 3. Dónde se va la gente (AS-B, público objetivo, 18 que entran)
 
-| Tramo (copia v6) | Qué pasa | Se van | Quién |
+| Tramo (copia) | Qué pasa | Se van | Quién |
 |---|---|---|---|
-| 0:00-0:30 | Moisés → cola en el Museo Británico → «1.000.000 £» (0:25) → las tiras desaparecen (0:28-0:30). Buen ritmo. Falta lo de la miniatura: «10 £» no sale en el gancho, y «quizá se equivocaron» sigue sin un «las declararon falsas» delante (no hay cartela «FALSAS · 1883»). Quien entró por la cifra aguanta por curiosidad, pero sin ancla. | 1 | Kevin (S14): ya vio a Kedem. No se puede recuperar. |
-| 0:30-1:05 | (b) → «EL CASO SHAPIRA» (0:40) → Shapira (0:50) → «DIBÓN · 1868» y la estela, sin decir por qué importa. | 1 | Mercedes (S12, 65): «¿y esta piedra qué tiene que ver?» |
-| 1:05-2:50 | Cerámica moabita, «FALSO» (1:50), las 15 tiras. En el 2:30 sale la cartela «VERSIÓN 2 · A LA SOCIEDAD DE EXPLORACIÓN DE PALESTINA» y en el 2:40 «VERSIÓN 3 · LO QUE CUENTA A CONDER», sin ninguna versión 1. | 1 | Nico (S14): «¿me he perdido la versión 1?» |
-| 2:50-5:20 | El texto, con (d) grabada: la cartela del Levítico ya no destripa la sorpresa. Berlín 1883, «90 MINUTOS», Ginsburg, (e), «A FAVOR DE FALSO». | 0 | — |
-| 5:20-7:20 | La caída. «DE 1.000.000 £ A 10 £» (6:00) paga la miniatura antes del 50 % del payoff (D-073 se cumple, porque el payoff es Berlín). Qumrán, «¿Y SI ERA POSIBLE?», Guil. | 0 objetivo | Pol (S15, general) se va hacia el 6:10: ya tiene su «timo». |
-| **Llegan al payoff (~7:20)** | | **15/18 = 83 %** | |
+| 0:00-0:30 | (a) + Moisés → cola en el Museo Británico → «1.000.000 £» (0:25) → «FALSAS · 1883» (0:27) → las tiras desaparecen (0:28-0:30). Ritmo bueno. **Falta:** el «→ 10 £» de la miniatura no se reconoce en el gancho. Quien entró por la cifra aguanta por curiosidad, pero sin ancla. | 1 | Kevin (S14): ya conocía el caso |
+| 0:30-1:05 | 2021 → (b) → «EL CASO SHAPIRA» → Shapira → «DIBÓN · 1868» → la estela. La cartela-puente va en el **tercer** plano de la frase de Mesha, hacia el 1:03, cuando la piedra ya lleva unos 5 s en pantalla. Llega a tiempo para Mercedes, pero justo. | 0 | — |
+| 1:05-2:50 | Cerámica moabita, «FALSO», las 15 tiras, «OTRA VERSIÓN» / «Y OTRA MÁS». | 0 | — |
+| 2:50-5:20 | El texto con (d), Berlín 1883, «90 MINUTOS», Ginsburg con (e), «A FAVOR DE FALSO» y (c). Es el tramo más largo sin dato nuevo de 2021. | 1 | Adrián (S14), hacia el 4:30: «mucho 1883» |
+| 5:20-7:20 | La caída. «DE 1.000.000 £ A 10 £» (6:00) paga la miniatura; el payoff es Berlín, así que D-073 se cumple. Qumrán, «¿Y SI ERA POSIBLE?», Guil. | 0 objetivo | Pol (S15, general) se va hacia el 6:10: ya tiene su «timo» |
+| **Llegan al payoff (~7:20)** | | **16/18 = 89 %** | |
 
-## 4. Revisión de las 5 correcciones del panel v5 (sobre la hoja v6)
+## 4. Las 5 correcciones del panel v5: comprobación
 
-| # (v5) | Corrección | ¿Se ve aplicada en la hoja v6? |
-|---|---|---|
-| 1 | Cartela-puente «por qué esta piedra importa» antes de la estela | ❌ Hay «DIBÓN · 1868», que sitúa pero no explica. |
-| 2 | «FALSAS · 1883» en el gancho | ❌ Entre el 0:25 y el 0:30 solo están el millón y las tiras que desaparecen. |
-| 3 | «NO ARDIERON» → «¿ARDIERON?» y fuera «Hoy se sabe que esa historia no es cierta» | ❌ El titular sigue siendo categórico (ahora en el 9:12). La frase sigue en el .srt (8:33). La nota «citado en Wikipedia» ya está pedida y no se penaliza. |
-| 4 | Créditos en pantalla: Rembrandt, litografía de Dangerfield, notas de Shapira | ❌ El 0:00 sale sin «Rembrandt, 1659». El 0:22-0:24 (litografía) y el 0:31 (notas) salen sin «REPRODUCCIÓN · I. Dershowitz, CC BY 4.0». Solo lo lleva la tira (0:02, 0:15, 0:25). |
-| 5 | «VERSIÓN 2» huérfana | ❌ Sigue en el 2:30 y ahora hay también «VERSIÓN 3» en el 2:40. |
+| # (v5) | Corrección | v6.1 (según plan2.py y la ficha) | Vista en pantalla |
+|---|---|---|---|
+| 1 | Cartela-puente de Mesha | ✅ «POR QUÉ IMPORTA: lo "moabita" pasa a valer oro». Va en el 3.er plano, no antes de la piedra (ver corrección 2). | [PENDIENTE] |
+| 2 | «FALSAS · 1883» en el gancho | ✅ Toma recortada a «Los expertos dicen que son falsas» (`desde=1.36`), sin «seis semanas». | [PENDIENTE] Comprobar que el recorte suena limpio |
+| 3 | «¿ARDIERON?» y fuera «Hoy se sabe…» | ✅ Titular «¿ARDIERON?» y `hasta=3.62`. La nota sigue diciendo «citado en Wikipedia»: ya está pedido que la cambien, no se penaliza. | [PENDIENTE] |
+| 4 | Créditos en pantalla | ✅ Litografía, notas, The Graphic, y Rembrandt desde el segundo 1. | [PENDIENTE] En la hoja v6 aún no salen (0:00, 0:22, 0:31) |
+| 5 | «VERSIÓN 2» huérfana | ✅ «OTRA VERSIÓN» / «Y OTRA MÁS». | [PENDIENTE] |
 
-[PENDIENTE] Puede que la v6.1 ya traiga alguna. No lo puedo comprobar sin el máster.
-
-## 5. Correcciones (máximo 5, por orden de impacto; ninguna gasta créditos)
-1. **~0:58-1:00, entrada de la estela («DIBÓN · 1868»). Retención al minuto.**
-   - Añadir 2 s de cartela-puente antes de la piedra: «1868 · LA PIEDRA QUE HIZO VALER ORO TODO LO "MOABITA"».
-   - Recupera a Mercedes (S12) → 60 s: 17/18 = 94 %.
-2. **0:25-0:30, gancho. Coherencia con la miniatura AS-B y con «quizá se equivocaron».**
-   - En el 0:27, cartela «FALSAS · 1883».
-   - En el 0:28-0:30, sobre las tiras que se desvanecen, cartela «1885 · SUBASTADAS POR UNAS 10 £».
-   - Es cierto y está en el guion (F1/F2), y no adelanta el payoff (Berlín 2021).
-   - Quien entra por «→ 10 £» ve la promesa reconocida en los primeros 30 s. Asegura a Joaquín (S11) y a Pol (S15). No sube el clic.
-3. **2:30 y 2:40. Coherencia.**
-   - «VERSIÓN 2 · …» → «UNA VERSIÓN · a la sociedad británica de exploración de Palestina».
-   - «VERSIÓN 3 · LO QUE CUENTA A CONDER» → «OTRA VERSIÓN · lo que cuenta a Conder».
-   - Recupera a Nico (S14) → payoff 16/18 = 89 %.
-4. **9:12 (y el 8:33 del .srt). Veracidad.**
-   - Titular «NO ARDIERON» → «¿ARDIERON? · S. Guil (2017) dice que no».
-   - Quitar la toma «Hoy se sabe que esa historia no es cierta» (recorte, sin regrabar).
-   - Si el cambio que ya está pedido solo toca la nota «citado en Wikipedia», esto sigue pendiente. No mueve la retención, pero es una afirmación de una sola fuente presentada como hecho.
-5. **0:00/0:07, 0:22-0:24, 0:31-0:38 y 7:40. Créditos.**
-   - «Rembrandt, 1659 · Gemäldegalerie de Berlín» en cada aparición del cuadro.
-   - «REPRODUCCIÓN · I. Dershowitz, CC BY 4.0» en la litografía y en las notas, igual que en la tira.
-   - Sin efecto en las cifras. Evita que S14 tome el cuadro por una imagen del caso.
+## 5. Correcciones (máximo 5; ninguna gasta créditos)
+1. **0:28-0:30, tiras que desaparecen. Coherencia con la miniatura AS-B (retención a los 30 s de quien entra por la cifra).**
+   - Añadir la cartela «1885 · SUBASTADAS POR UNAS 10 £» mientras las tiras se desvanecen.
+   - Es cierto y está en el guion: la voz lo dice en el 6:00 («del millón… a diez libras»). No adelanta el payoff (Berlín 2021).
+   - Asegura a Joaquín (S11) y a Pol (S15). No cambia el clic.
+2. **~0:58-1:00, frase de Dibón. Cartela-puente antes de la piedra.**
+   - Pasar «POR QUÉ IMPORTA: lo "moabita" pasa a valer oro» del tercer plano de la frase de Mesha (~1:03) al relieve de «DIBÓN · 1868», o al primer plano de la estela.
+   - Hoy el *porqué* llega unos 5 s después de que aparezca la piedra. Mercedes (S12) está en el límite.
+3. **2:50-5:20, tramo de 1883. Re-gancho hacia 2021.**
+   - [HIPÓTESIS] Hacia el 4:30 («90 MINUTOS» / Ginsburg), cartela de 2 s: «2021 · LAS NOTAS DE SHAPIRA DIRÁN OTRA COSA».
+   - Recuerda la promesa de (b) sin adelantar el contenido.
+   - Podría retener a Adrián (S14) → payoff 17/18. Solo con montaje.
 
 **Fuera de pantalla** (no cuenta como corrección):
-- Regenerar el .srt con los huecos de (a)-(e): sigue siendo el v5.
-- En la miniatura final AS-B, hacer el «1.000.000 £» un 20 % más grande y el tachón más grueso (laboratorio §3.3).
+- En la miniatura final AS-B, «1.000.000 £» un 20 % más grande y el tachón más grueso (laboratorio §3.3).
+- Hacer una hoja de contactos nueva del máster v6.1.
+- La nota del 9:12 («citado en Wikipedia»), ya pedida.
 
-**Estimación tras corregir** [INTERPRETACIÓN], AS-B, público objetivo, con (a)-(e): clic **90 %**, 30 s **94 %**, 60 s **94 %**, payoff **89 %**. → **Solo fallaría el clic**, y por una persona: hace falta *superar* el 90 %, es decir, 19/20.
+**Estimación con las correcciones 1-3** [INTERPRETACIÓN], AS-B, público objetivo, con (a)-(e): clic **90 %**, 30 s **94 %**, 60 s **94 %**, payoff **≈ 94 %**. → **Sigue fallando solo el clic.**
 
-[INTERPRETACIÓN] El techo del clic es el mismo que señalaron el panel v5 y el laboratorio: Kevin (S14) ya vio a Kedem, y Daniel o Esteban (S13) buscan tono de predicación. No veo una variante honesta de paquete que gane a uno de ellos. Aceptar ese techo o cambiar el criterio es decisión de Christian; yo no lo cambio.
+[INTERPRETACIÓN] El techo del clic es el mismo que señalaron el panel v5 y el laboratorio. No veo ninguna variante honesta de paquete que gane a Kevin (S14) ni a Daniel o Esteban (S13). Aceptar ese techo (90 %) o cambiar el criterio de D-082 para este tema es decisión de Christian; yo no lo cambio.
 
 ## 6. Siguiente paso
-1. Operaciones localiza el máster v6.1 y comprueba qué correcciones del §4 trae.
-2. Aplicar las correcciones 1-5 (montaje, coste 0).
-3. Grabar (a)-(e) solo con el OK de Christian en persona (D-080; unos 570 créditos según la FICHA).
-4. Christian decide sobre el clic al 90 % (AS-B como A y AS-A como B).
+1. Operaciones localiza el máster v6.1 y saca su hoja de contactos para confirmar el §4.
+2. Aplicar las correcciones 1-2, y la 3 si se quiere (montaje, coste 0).
+3. Grabar (a)-(e) solo con el OK de Christian en persona (D-080; unos 570 créditos según la ficha). Sin ellas, el vídeo no pasa.
+4. Christian decide sobre el clic al 90 %: AS-B como A y AS-A como B.
