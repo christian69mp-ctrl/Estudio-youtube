@@ -32,3 +32,8 @@ Prioridad: **A** = dentro del primer minuto o pegado a un dato clave · **B** = 
 - `PASILLO_HOSP_A142527` (1:10, 3:20) es el ecógrafo con un emblema en el monitor.
 Ambos los cubren E3 y E4.
 **Coste:** cero (Blender local). Por planos: A = 4 escenas, unos 30 planos; B = 5; C = 5.
+
+## Estado de los planos
+- **E1 clínica · APROBADA para montaje** (Operaciones, 29/12/2026 15:15). Definitiva 1280×720 → 1920×1080 con acabado CM, 105 fotogramas (3,5 s), «RECREACIÓN». Uso: arranque y minutos de la lista, siempre con rótulo. Archivo local `MONTAJE/3D/out/E1_clinica.mp4` (no está en git; copia comprimida en Drive, carpeta «PCC Bolivia · 3D · E1 clínica genérica (29-12)»).
+- E3 pasillo y E4 habitación: renderizándose en definitiva; pendientes de hoja y aprobación.
+- E2 comando: en ajuste (sombras no legibles); alternativa autorizada: siluetas a contraluz, lejos y <1 s.
