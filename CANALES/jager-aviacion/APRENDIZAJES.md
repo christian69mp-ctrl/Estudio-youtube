@@ -64,3 +64,10 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Consecuencia: para Haneda y los siguientes, la miniatura será una escena humana o del avión (nunca un objeto aislado), con un único foco marcado y texto corto. Sin logos de aerolíneas.
 - Limitaciones: es criterio de Christian antes de publicar, no un CTR medido. Hay que confirmarlo con el CTR de «Solo en la cabina» en sus primeras 48 h.
 - Nivel: indicio (en la misma línea que el patrón de AP-JA-005).
+
+### AP-JA-007 — 2026-12-29 — «Solo en la cabina»: mejor primer día de los largos recientes del canal
+- Canal / vídeo: Jager Aviación · `2026-12-26_solo-en-la-cabina` («205 personas y NADIE a los mandos durante 10 minutos», publicado el 28/12 a las 19:00, con la miniatura B «¿Y EL COMANDANTE?»).
+- Evidencia [DATO de Operaciones Muse, medición pública a las 24 h, 29/12]: 41 vistas públicas. Referencia: easyJet, 4 vistas el primer día.
+- Interpretación: el caso con una pregunta humana y concreta en el título («NADIE a los mandos») y una escena de cabina en la miniatura arranca mejor que los largos anteriores. Va en la línea de AP-JA-003/004 (los casos superan a los «porqués») y de AP-JA-006 (escena con un foco > objeto aislado).
+- Limitaciones: contador público a las 24 h, sin Studio (sin impresiones, CTR, retención ni fuentes de tráfico). Cifras muy pequeñas: la diferencia puede deberse a la hora, al día o a la distribución, no solo al paquete. Una sola pieza.
+- Nivel: indicio. Confirmar con Studio a las 48 h (CTR, % a los 0:30 y al 1:30, mayor caída) antes de aplicarlo a Haneda como criterio.
