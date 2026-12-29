@@ -24,7 +24,7 @@ RECURSOS = {
     'CV': 'Pixabay f1669254 · cabina de un Airbus en penumbra, sin pilotos',
     'GAL': 'Pixabay f64383 · cocina (galley) de un avión de pasajeros',
     'CDP': 'Pixabay f2576889 (versión noche) · dos pilotos de espaldas en cabina',
-    'PORT': 'primer fotograma = miniatura A: A350 en llamas (hueco: imagen de Christian o foto CC de Commons en ../MATERIAL/primer_fotograma.jpg; reserva mientras tanto: Pixabay v200715, fuego exterior)',
+    'PORT_SIN_USO': 'primer fotograma = miniatura A: A350 en llamas (hueco: imagen de Christian o foto CC de Commons en ../MATERIAL/primer_fotograma.jpg; reserva mientras tanto: Pixabay v200715, fuego exterior)',
     # --- figuras y esquemas de la JTSB (borrador del informe de hechos, 17/12/2026). Solo figuras/esquemas: NADA de fotos de pasajeros ni de terceros.
     'MAPA3': 'mapa propio (esquema dibujado, sin datos de OSM) · punto del choque y trayectoria del A350 hasta la hierba (≈1.740 m) — sustituye a la fig. 2-3-1, que lleva satélite de Google Earth',
     'J_RUTA': 'JTSB fig. 2-12-2 (p. 82) · recorrido de rodaje del Dash 8 hasta C5 y la pista',
@@ -91,8 +91,8 @@ W = 'whoosh/'; R = 'riser/'; I = 'impacto/'; B = 'braam_drone/'; F = 'foley/'; D
 
 # ---------------------------------------------------------------- plan
 P = [
-    ('GANCHO · M1', 'El avión acaba de pararse.', 'PORT', '', 'A350 en llamas (miniatura A; hueco: imagen de Christian o foto CC de Commons; reserva: fuego exterior)', 'corte (sin fundido: imagen y sonido desde el fotograma 1)', [('impacto/impacto_seco_02.flac', 0.0, -8), ('ambiente/ambiente_viento_02.flac', 0.0, -8), ('braam_drone/drone_tenso_02.flac', 0.2, -10)], 1.0),
-    ('', 'Por varias ventanillas se ve fuego.', 'VENT', '', 'ventanilla con llamas reflejadas (capa FUEGO2), temblor leve', 'corte', [('foley/foley_cristal_01.flac', 0.3, -12)], 0),
+    ('GANCHO · M1', 'El avión acaba de pararse.', 'VENT', '10 MINUTOS', 'fuego visto por la ventanilla (composición, RECREACIÓN) y «10 MINUTOS» = miniatura A (plan B)', 'corte (sin fundido: imagen y sonido desde el fotograma 1)', [('impacto/impacto_seco_02.flac', 0.0, -8), ('ambiente/ambiente_viento_02.flac', 0.0, -8), ('braam_drone/drone_tenso_02.flac', 0.2, -10)], 1.0),
+    ('', 'Por varias ventanillas se ve fuego.', 'PAS', '', 'pasillo en penumbra con resplandor naranja que entra por las ventanillas (RECREACIÓN)', 'corte', [('foley/foley_cristal_01.flac', 0.3, -12)], 0),
     ('', 'Dentro hay trescientas setenta y nueve personas. Cuarenta y dos son niños. Ocho son bebés que van en brazos.', 'CIFRAS', '379 · 42 · 8', 'contadores que se detienen uno a uno', 'corte', [('impacto/impacto_seco_01.flac', 2.6, -8), ('impacto/impacto_seco_03.flac', 4.4, -9)], 0),
     ('', 'Hay ocho puertas.', 'PL0', '8 PUERTAS', 'el plano entra desde arriba; las 8 puertas se marcan', 'whip', [('whoosh/whoosh_rapido_01.flac', 0.0, -8)], 0),
     ('', 'Y cinco de ellas no se pueden abrir.', 'PL1', '5 INUTILIZABLES POR EL FUEGO', 'cámara de puerta en puerta: zoom a cada una de las 5, X grande con golpe; al final, plano entero', 'continuo', [('impacto/impacto_metal_01.flac', 0.05, -10), ('impacto/impacto_metal_07.flac', 2.73, -10)], 1.0),

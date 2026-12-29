@@ -1197,7 +1197,7 @@ def capa_video(clave, t, dur_ok=8.0):
     return cv2.resize(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB), (W, H)).astype(np.float32)
 
 
-CAPA_FUEGO = {1: ('GLOW', 0), 2: ('FUEGO2', 0.8)}
+CAPA_FUEGO = {1: ('VENTANA', 0), 2: ('GLOW', 0)}      # plan B (29/12): 1 = fuego visto POR la ventanilla (miniatura A); 2 = resplandor en la cabina
 _gy, _gx = np.mgrid[0:H, 0:W]
 GLOW_NARANJA = (np.clip(1 - np.abs(_gx - W * 0.82) / (W * 0.35), 0, 1) * np.clip(1 - np.abs(_gy - H * 0.38) / (H * 0.5), 0, 1))[..., None] * np.array((120, 55, 10), np.float32)          # gancho: resplandor por las ventanillas
 
@@ -1271,9 +1271,18 @@ def efecto(n, img, t, d):
         img = np.asarray(im.convert('RGB')).astype(np.float32)
     f = PL.filas()[0][n - 1] if False else None
     k = FILA_IMG.get(n)
-    if n in CAPA_FUEGO and CAPA_FUEGO[n][0] == 'GLOW':
+    if n in CAPA_FUEGO and CAPA_FUEGO[n][0] == 'VENTANA':
+        # el cristal (lo más claro del plano) se sustituye por fuego de noche; el marco y la cabina quedan
+        lum = img.mean(axis=2)
+        mask = cv2.GaussianBlur((lum > np.percentile(lum, 82)).astype(np.float32), (0, 0), 6)[..., None]
+        fuego = 255 - (255 - capa_video('FUEGO', t + 0.5)) * (255 - capa_video('FUEGO2', t + 1.0) * 0.5) / 255
+        fuego = np.clip(fuego * 1.1 + np.array((22, 8, 0), np.float32), 0, 255)
+        img = img * (1 - mask) + fuego * mask
         fl = 0.75 + 0.25 * math.sin(t * 7.3) * math.sin(t * 3.1 + 1)
-        img = img + GLOW_NARANJA * fl
+        img = img + GLOW_NARANJA * 0.6 * fl
+    elif n in CAPA_FUEGO and CAPA_FUEGO[n][0] == 'GLOW':
+        fl = 0.75 + 0.25 * math.sin(t * 7.3) * math.sin(t * 3.1 + 1)
+        img = img + GLOW_NARANJA * fl * 1.8
     elif n in CAPA_FUEGO:
         cl, g = CAPA_FUEGO[n]; cap = capa_video(cl, t + 2)
         img = 255 - (255 - img) * (255 - cap * g) / 255

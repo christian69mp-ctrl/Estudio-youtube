@@ -57,3 +57,10 @@ El borrador de la JTSB no dice el sexo de la controladora, de la sobrecargo jefe
 - **A:** «10 MINUTOS». p. 132 (PDF 145): «機体停止から約１０分後…１７時５８分３０秒頃にＬ４ドアから脱出». Se cuenta desde que el avión se para; desde el choque son 11 min. Si es una ventanilla con fuego compuesto, lleva «RECREACIÓN».
 - **B:** «3 DE 8». p. 131 (PDF 144): «Ｌ１、Ｒ１及びＬ４ドアの計３か所».
 - Si llega la foto de Commons: foto real + «10 MINUTOS».
+
+## Plan B del primer fotograma y las miniaturas (29/12, Commons sigue bloqueado) · PROPUESTA hasta el OK de Christian
+- **Primer fotograma (v2.1):** ventanilla de archivo (Pixabay v10834) vista desde dentro. Lo más claro del plano (el cristal) se sustituye por fuego (Pixabay v21531 + v200715). Lleva «10 MINUTOS» y «RECREACIÓN». Plano 2: pasillo en penumbra con resplandor naranja, también con «RECREACIÓN».
+- **Miniatura A:** `MINIATURAS/A_10_MINUTOS.jpg` (`mini_a.py`), la misma composición con «10 MINUTOS» grande y «RECREACIÓN».
+- **Miniatura B:** `MINIATURAS/B_3_DE_8.jpg` (`mini_b3.py`). Se guarda también «5 INUTILIZABLES» (`B_5_NO_SE_ABRIAN.jpg`).
+- **Título propuesto:** «Ardía con 379 dentro y la megafonía no funcionaba».
+- Si Christian arregla el acceso a Commons, el primer fotograma y la A pasan a la foto real.

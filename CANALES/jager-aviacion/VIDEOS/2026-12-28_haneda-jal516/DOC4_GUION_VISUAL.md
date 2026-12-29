@@ -62,7 +62,6 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 | PL7 | plano propio · el último punto (comandante) recorre el pasillo y sale por L4; cabina vacía |
 | PLQ | plano propio · inserto de 1,4 s: las 5 puertas tachadas y L4 en ámbar con «?» |
 | PLR | plano propio · inserto silencioso de 1-2 s: las 8 puertas, 5 en rojo (recordatorio de la promesa) |
-| PORT | primer fotograma = miniatura A: A350 en llamas (hueco: imagen de Christian o foto CC de Commons en ../MATERIAL/primer_fotograma.jpg; reserva mientras tanto: Pixabay v200715, fuego exterior) |
 | RADIO | gráfico propio · transcripción tipográfica de la frase de la torre, palabra a palabra, con onda |
 | RELOJ | gráfico propio · reloj de evacuación 00:00 → 10:16 (se integra sobre otros planos) |
 | RWY | Pixabay v396019 · aproximación al atardecer: encuadre cerrado sobre luces de pista y tren (sin librea visible) |
@@ -86,8 +85,8 @@ Generado desde `MONTAJE/plan_haneda.py` (fuente única del montaje). Tiempos a 1
 ## GANCHO · M1 (0:00)
 | # | t | dur | voz | imagen | texto en pantalla | animación | transición | sonido |
 |---|---|---|---|---|---|---|---|---|
-| 1 | 0:00 | 3.6 | El avión acaba de pararse. | PORT | — | A350 en llamas (miniatura A; hueco: imagen de Christian o foto CC de Commons; reserva: fuego exterior) | corte (sin fundido: imagen y sonido desde el fotograma 1) | impacto_seco_02 (+0.0 s, -8 dB) + ambiente_viento_02 (+0.0 s, -8 dB) + drone_tenso_02 (+0.2 s, -10 dB) |
-| 2 | 0:03 | 2.6 | Por varias ventanillas se ve fuego. | VENT | — | ventanilla con llamas reflejadas (capa FUEGO2), temblor leve | corte | foley_cristal_01 (+0.3 s, -12 dB) |
+| 1 | 0:00 | 3.6 | El avión acaba de pararse. | VENT | 10 MINUTOS | fuego visto por la ventanilla (composición, RECREACIÓN) y «10 MINUTOS» = miniatura A (plan B) | corte (sin fundido: imagen y sonido desde el fotograma 1) | impacto_seco_02 (+0.0 s, -8 dB) + ambiente_viento_02 (+0.0 s, -8 dB) + drone_tenso_02 (+0.2 s, -10 dB) |
+| 2 | 0:03 | 2.6 | Por varias ventanillas se ve fuego. | PAS | — | pasillo en penumbra con resplandor naranja que entra por las ventanillas (RECREACIÓN) | corte | foley_cristal_01 (+0.3 s, -12 dB) |
 | 3 | 0:06 | 7.9 | Dentro hay trescientas setenta y nueve personas. Cuarenta y dos son niños. Ocho son bebés que van en brazos. | CIFRAS | 379 · 42 · 8 | contadores que se detienen uno a uno | corte | impacto_seco_01 (+2.6 s, -8 dB) + impacto_seco_03 (+4.4 s, -9 dB) |
 | 4 | 0:14 | 1.1 | Hay ocho puertas. | PL0 | 8 PUERTAS | el plano entra desde arriba; las 8 puertas se marcan | whip | whoosh_rapido_01 (+0.0 s, -8 dB) |
 | 5 | 0:15 | 4.2 | Y cinco de ellas no se pueden abrir. | PL1 | 5 INUTILIZABLES POR EL FUEGO | cámara de puerta en puerta: zoom a cada una de las 5, X grande con golpe; al final, plano entero | continuo | impacto_metal_01 (+0.1 s, -10 dB) + impacto_metal_07 (+2.7 s, -10 dB) |
