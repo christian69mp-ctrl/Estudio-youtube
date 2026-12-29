@@ -24,3 +24,11 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Interpretación: YouTube sí lo enseña (sugeridos), pero no se hace clic y quien entra se va pronto. Fallan el empaquetado y el arranque, no la distribución.
 - Aplicado: títulos de Puerto Hurraco, Fago y El Arropiero reescritos como crimen + secreto + pregunta; miniaturas con lugar u objeto, ≤ 3 palabras, sin repetir el título; sospechoso antes del 0:30 (en Fago, etiqueta a los 0:28).
 - Limitaciones: un solo vídeo, de otro editor y otro estilo; 1.200 impresiones bastan para leer el CTR, pero 19 vistas no bastan para la retención (umbral de 20). Nivel: indicio.
+
+## AP-HP-02 · 29/12/2026 · Piloto «Asesinado en VALENCIA por DEFENDER a una desconocida» a las 24 h
+- Canal / vídeo: Historias Prohibidas · piloto programado para el 28/12 19:00 (el estado «publicado» se marca solo cuando Christian lo confirme).
+- Evidencia [DATO OPERACIONES, medición pública a las 24 h]: 0 vistas públicas. Sin datos de Studio (impresiones, CTR, fuentes de tráfico).
+- Interpretación [HIPÓTESIS]: con 0 vistas no se distingue entre falta de impresiones y falta de clic. Si fueran pocas impresiones, un canal sin suscriptores activos depende de la búsqueda: el paquete tiene que competir por un término buscable (nombre propio del caso).
+- Aplicado (propuesta, no aprobada): en Jubany, Operaciones ve más fuerte la miniatura de la nota con «HELENA JUBANY» en grande (nombre buscable) que la propuesta A en 3D (jersey + «ADN: ¿BASTA?»). La elección es de Christian (FICHA §18).
+- Limitaciones: un solo vídeo, 24 h, sin Studio; una fecha cercana a festivos. No permite concluir nada sobre el formato. Nivel: hipótesis.
+- Qué lo confirmaría o refutaría: los datos de Studio del piloto (impresiones y fuentes) y la comparación de Jubany según la miniatura elegida.
