@@ -53,6 +53,7 @@ RECURSOS = {
     'CKN': 'NASA (dominio público, vía Pixabay v242) · cabina en penumbra, siluetas de pilotos y pantallas',
     'VENT': 'Pixabay v10834 · ventanilla en penumbra',
     'H3D_PAS': 'Blender propio (MONTAJE/3D/pasillo_humo.py) · pasillo de cabina 3-3-3 con humo y resplandor de fuego, pasajeros en silueta, RECREACIÓN',
+    'H3D_PUE': 'Blender propio (MONTAJE/3D/puerta_fuego.py) · puerta de pasaje vista desde dentro con fuego por el ojo de buey, RECREACIÓN; llamas: Pixabay v21531',
     'H3D_VENT': 'Blender propio (MONTAJE/3D/ventanilla_fuego_v3.py) · ventanilla de cabina con fuego fuera, RECREACIÓN; llamas: Pixabay v21531',
     'FUEGO': 'Pixabay v21531 · llamas (textura, por las ventanillas de la recreación)',
     'FUEGO2': 'Pixabay v200715 · fuego intenso (textura)',
@@ -173,7 +174,7 @@ P = [
     ('', 'Delante, dos tripulantes van hasta la cabina de pilotos a pedir la orden. Su puerta ha quedado arrancada en el choque.', 'AIS', '', 'dolly por el pasillo hacia la proa', 'corte', [], 0),
     ('', 'El comandante grita: «¡Evacuación! ¡Evacuación!».', 'CKN', '«緊急脱出、緊急脱出»', 'texto que golpea; punch-in', 'corte', [('impacto/impacto_cine_09.flac', 0.2, -4)], 1.0),
     ('', 'Mientras tanto, cada tripulante mira por su ventanilla antes de abrir.', 'VEN2', '', 'ventanilla con resplandor', 'corte', [], 0),
-    ('', 'Una puerta solo se abre si fuera no hay fuego: si hay llamas, el tobogán se convierte en una trampa.', 'FUEGO', '', 'llamas desenfocadas', 'corte', [], 0),
+    ('', 'Una puerta solo se abre si fuera no hay fuego: si hay llamas, el tobogán se convierte en una trampa.', 'H3D_PUE', '', 'plano 3D n.º 6: puerta vista desde dentro, fuego por el ojo de buey (Blender, RECREACIÓN) → corte a llamas de archivo', 'corte', [], 0),
     ('', 'Puertas dos, delante del ala: fuego en los motores. Cerradas.', 'PL1', 'L2 · R2: CERRADAS', 'L2 y R2 en rojo', 'corte', [('impacto/impacto_seco_05.flac', 2.6, -8)], 0),
     ('', 'Puertas tres y cuatro, detrás del ala: un incendio enorme y chispas en el lado derecho. Cerradas.', 'PL1', 'L3 · R3 · L4 · R4: CERRADAS', 'cuatro puertas más en rojo', 'continuo', [('impacto/impacto_seco_06.flac', 3.4, -8)], 0),
     ('', 'Quedan las dos de delante.', 'PL3', 'L1 · R1', 'L1 y R1 parpadean', 'continuo', [], 1.0),
@@ -226,6 +227,7 @@ CORTE_INTERNO = {
     'Dentro hay trescientas setenta y nueve': (3.3, 'PAX2', '379 · 42 · 8', 5.5, 'PAX1', '42 NIÑOS · 8 BEBÉS'),
     'Dentro no funciona la megafonía': (3.6, 'CK', 'SIN MEGAFONÍA · SIN INTERFONO'),
     'Y aun así, unos diez minutos después': (3.0, 'PAS', '≈ 10 MIN', 4.9, 'AIS', 'NADIE DENTRO'),
+    'Una puerta solo se abre si fuera no hay fuego': (3.2, 'FUEGO', ''),     # 3D de la puerta (3,2 s) y después las llamas de archivo
     'Esta es la evacuación del vuelo 516': (3.0, 'RWY2', '¿CÓMO SALEN 379 SIN ORDEN DE EVACUAR?'),
 }
 

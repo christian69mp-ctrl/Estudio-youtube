@@ -1210,7 +1210,8 @@ def fuego_denso(t):
 
 
 H3D = {'H3D_VENT': os.path.join(os.path.dirname(os.path.abspath(__file__)), '3D', 'H3D_ventanilla_fuego.mp4'),
-       'H3D_PAS': os.path.join(os.path.dirname(os.path.abspath(__file__)), '3D', 'H3D_pasillo_humo.mp4')}   # D-087: planos 3D de cine
+       'H3D_PAS': os.path.join(os.path.dirname(os.path.abspath(__file__)), '3D', 'H3D_pasillo_humo.mp4'),
+       'H3D_PUE': os.path.join(os.path.dirname(os.path.abspath(__file__)), '3D', 'H3D_puerta_fuego.mp4')}   # D-087: planos 3D de cine
 CAPA_FUEGO = {}      # v2.3: las filas 1 y 2 pasan a los planos 3D H3D_VENT y H3D_PAS (ya traen el fuego)      # plan B (29/12): 1 = fuego visto POR la ventanilla (miniatura A); 2 = resplandor en la cabina
 _gy, _gx = np.mgrid[0:H, 0:W]
 GLOW_NARANJA = (np.clip(1 - np.abs(_gx - W * 0.82) / (W * 0.35), 0, 1) * np.clip(1 - np.abs(_gy - H * 0.38) / (H * 0.5), 0, 1))[..., None] * np.array((120, 55, 10), np.float32)          # gancho: resplandor por las ventanillas

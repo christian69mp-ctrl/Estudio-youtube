@@ -1,6 +1,20 @@
 # Haneda JAL 516 · Planos 3D calidad cine (D-ESTUDIO-087, 29/12/2026)
 Canal: Jager Aviación | Proyecto: Haneda JAL 516 | Fase: 5 · lista de planos para el módulo Blender de Oficina 3D
 
+## CIERRE de los planos 3D de Haneda (Operaciones, 29/12/2026)
+| # | Estado | Archivo | Fila |
+|---|---|---|---|
+| 1 | **hecho**: ventanilla con fuego (y miniatura A) | `MONTAJE/3D/H3D_ventanilla_fuego.mp4` (4,2 s) · `ventanilla_fuego_v3.py` | 1 (`H3D_VENT`) |
+| 2 | **hecho**: pasillo 3-3-3 con humo y cabezas en contraluz | `MONTAJE/3D/H3D_pasillo_humo.mp4` (2,8 s) · `pasillo_humo.py` | 2 (`H3D_PAS`) |
+| 3 | **descartado**: se queda el corte a blanco (respeto) | — | — |
+| 4 | **descartado**: en la prueba no parecía real (`prueba_avion_lejos_f60.jpg`); se queda el material actual | `avion_llamas_lejos.py` (solo prueba) | — |
+| 6 | **hecho**: puerta desde dentro, fuego por el ojo de buey | `MONTAJE/3D/H3D_puerta_fuego.mp4` (3,3 s) · `puerta_fuego.py` | 81 (`H3D_PUE` 3,2 s → llamas de archivo) |
+| 5, 7-21 | no se hacen en Haneda (Operaciones: cerrar aquí) | — | — |
+
+Blender 5.3 como módulo de Python (`pip install bpy==5.3.1`; se reinstala en cada sesión nueva) + acabado `ESTUDIO/herramientas/cine3d`. Todos llevan «RECREACIÓN».
+
+---
+
 Sobre la v2.2 (11:28). Los minutos son de esa versión: si el montaje cambia, se mueven las filas, no los planos.
 
 **Reglas para todos los planos:**

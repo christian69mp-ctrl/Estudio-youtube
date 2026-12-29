@@ -263,3 +263,9 @@ Actualizado: 2026-10-23
   - miniatura A «10 MINUTOS» (guía + prompt para Gemini);
   - miniatura B «3 DE 8».
 - Pendiente: OK de Christian al paquete; panel final; B+ con WSJ; licencia de las figuras de la JTSB. No está listo.
+
+## Haneda JAL 516 · 29/12/2026, 21:45 (Madrid) · v2.3 montada con 3 planos 3D; espera la voz y el OK de Christian
+- Planos 3D (D-087), aprobados por Operaciones: fila 1 ventanilla con fuego (= miniatura A), fila 2 pasillo con humo, fila 81 puerta con fuego por el ojo de buey. N.º 3 y n.º 4 descartados. Se cierran aquí los planos 3D de Haneda (PLANOS_3D.md).
+- PROPUESTA A (Operaciones): miniatura `MINIATURAS/A_10_MINUTOS_3D.jpg` + título «Ardía con 379 dentro y la megafonía no funcionaba». Lo elige Christian.
+- Vídeo: `MONTAJE/SALIDA/haneda_jal516_v1.mp4` (11:28, sin git; se regenera con `SALIDA/final.sh`). **No está listo** hasta el OK de Christian.
+- Siguiente paso: la voz y el OK de Christian; después, el panel final y la comparación B+.
