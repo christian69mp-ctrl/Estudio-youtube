@@ -65,5 +65,5 @@ B.luz_area('recorte', (0.5, 0.45, 0.35), (math.radians(75), 0, math.radians(140)
 foco_obj = bpy.data.objects['botella'] if modo != 'brik' else brik
 lookx = {'botella': X1 + 0.03, 'brik': X2}.get(modo, 0.02)
 cam, _ = B.camara((lookx + 0.10, -0.86, 0.36), (lookx, 0.02, 0.13), lente=50 if modo == '' or modo == 'previa' else 65)
-B.acabado(sc, cam, foco=foco_obj, fstop=2.8, exposicion=-0.7, muestras=64 if modo == 'previa' else 320, res=(640, 360) if modo == 'previa' else (1920, 1080))
+B.acabado(sc, cam, foco=foco_obj, fstop=2.8, exposicion=-0.7, muestras=64 if modo == 'previa' else 160, res=(640, 360) if modo == 'previa' else (1920, 1080))
 B.render(sc, args[0])

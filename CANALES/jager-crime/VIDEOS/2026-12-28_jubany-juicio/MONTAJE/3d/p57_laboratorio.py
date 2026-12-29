@@ -62,5 +62,5 @@ if modo.startswith('detalle'):     # v2: contraluz cálido bajo detrás de la gr
     cam, _ = B.camara((-0.12, -0.32, 0.16), (-0.28, 0.05, 0.08), lente=70); foco = bpy.data.objects.get('Cylinder')
 else:
     cam, _ = B.camara((0.30, -0.95, 0.42), (0.0, 0.08, 0.12), lente=40); foco = bpy.data.objects['termo']
-B.acabado(sc, cam, foco=foco, fstop=3.2, exposicion=-0.4, muestras=64 if modo in ('previa', 'detallep') else 320, res=(640, 360) if modo in ('previa', 'detallep') else (1920, 1080))
+B.acabado(sc, cam, foco=foco, fstop=3.2, exposicion=-0.4, muestras=64 if modo in ('previa', 'detallep') else 128, res=(640, 360) if modo in ('previa', 'detallep') else (1920, 1080))
 B.render(sc, args[0])
