@@ -1209,8 +1209,9 @@ def fuego_denso(t):
     return cv2.resize(cv2.cvtColor(fr[y0:y0 + ch, x0:x0 + cw], cv2.COLOR_BGR2RGB), (W, H)).astype(np.float32) * 1.25
 
 
-H3D = {'H3D_VENT': os.path.join(os.path.dirname(os.path.abspath(__file__)), '3D', 'H3D_ventanilla_fuego.mp4')}   # D-087: planos 3D de cine
-CAPA_FUEGO = {2: ('GLOW', 0)}      # v2.3: la fila 1 pasa al plano 3D H3D_VENT (ya trae el fuego)      # plan B (29/12): 1 = fuego visto POR la ventanilla (miniatura A); 2 = resplandor en la cabina
+H3D = {'H3D_VENT': os.path.join(os.path.dirname(os.path.abspath(__file__)), '3D', 'H3D_ventanilla_fuego.mp4'),
+       'H3D_PAS': os.path.join(os.path.dirname(os.path.abspath(__file__)), '3D', 'H3D_pasillo_humo.mp4')}   # D-087: planos 3D de cine
+CAPA_FUEGO = {}      # v2.3: las filas 1 y 2 pasan a los planos 3D H3D_VENT y H3D_PAS (ya traen el fuego)      # plan B (29/12): 1 = fuego visto POR la ventanilla (miniatura A); 2 = resplandor en la cabina
 _gy, _gx = np.mgrid[0:H, 0:W]
 GLOW_NARANJA = (np.clip(1 - np.abs(_gx - W * 0.82) / (W * 0.35), 0, 1) * np.clip(1 - np.abs(_gy - H * 0.38) / (H * 0.5), 0, 1))[..., None] * np.array((120, 55, 10), np.float32)          # gancho: resplandor por las ventanillas
 
@@ -1337,7 +1338,9 @@ PORTADA = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'MATERI
 def fuente_fila(f, tomas_previas, n_toma_ini, t_en_toma, dur_toma):
     k, n, txt = f['img'], f['n'], f['txt']
     if k in H3D:                                            # planos 3D propios (Blender) · RECREACIÓN
-        return E.video(H3D[k], 0.0, (0.55, 0.5, 1.11), (0.55, 0.5, 1.15)), False   # mismo encuadre que la miniatura A
+        if k == 'H3D_VENT':
+            return E.video(H3D[k], 0.0, (0.55, 0.5, 1.11), (0.55, 0.5, 1.15)), False   # mismo encuadre que la miniatura A
+        return E.video(H3D[k], 0.0, (0.5, 0.5, 1.0), (0.5, 0.5, 1.03)), False
     if k in FOTOS:
         return src_foto(k, n_toma_ini), False
     if k == 'PORT':                                         # primer fotograma = miniatura A (hueco hasta que llegue la imagen)
