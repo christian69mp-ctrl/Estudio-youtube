@@ -167,6 +167,8 @@ if NF > 1:
         for kp in fc.keyframe_points: kp.interpolation = 'SINE'
 else:
     for c, (x, y) in zip(coches, destinos): c.location = (x, y, 0)
+for ob in bpy.data.objects:
+    if ob.type == 'LIGHT': ob.visible_camera = False
 C.cine(sc, niebla_fuerza=0.0, glare=0.35, umbral=2.0, look='AgX - Medium High Contrast', exposicion=0.0, mblur=True,
        cam_foco=[(cam, coches[0], 2.8)])
 r = sc.render; r.engine = 'CYCLES'; r.resolution_x = 1920; r.resolution_y = 1080; r.resolution_percentage = PCT
