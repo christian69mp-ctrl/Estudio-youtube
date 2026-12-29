@@ -131,7 +131,7 @@ cam.data.dof.focus_object = foco; cam.data.dof.aperture_fstop = 1.6
 r = sc.render; r.engine = 'CYCLES'; r.resolution_x = 1920; r.resolution_y = 1080; r.resolution_percentage = PCT
 sc.cycles.samples = SPP; sc.cycles.device = 'CPU'; r.image_settings.file_format = 'PNG'
 if NF > 1:
-    os.makedirs(OUT, exist_ok=True); r.filepath = os.path.join(OUT, 'f_'); bpy.ops.render.render(animation=True)
+    os.makedirs(OUT, exist_ok=True); r.filepath = os.path.join(OUT, 'f_'); r.use_overwrite = False; bpy.ops.render.render(animation=True)
 else:
     r.filepath = OUT; bpy.ops.render.render(write_still=True)
 print('RENDER OK', OUT)
