@@ -80,3 +80,14 @@ def cristal_hueco(nombre, color=(0.94, 0.96, 0.95), rough=0.03):
     lp = N.new('ShaderNodeLightPath'); tr = N.new('ShaderNodeBsdfTransparent'); mx = N.new('ShaderNodeMixShader')
     L.new(lp.outputs['Is Shadow Ray'], mx.inputs['Fac']); L.new(bsdf.outputs[0], mx.inputs[1]); L.new(tr.outputs[0], mx.inputs[2])
     L.new(mx.outputs[0], out.inputs['Surface']); return m
+
+def mat_imagen(nombre, ruta, rough=0.7, alpha=False, sss=0.0):
+    """Material con textura de imagen (UV). Para etiquetas, caras de brik y papel."""
+    m = bpy.data.materials.new(nombre); m.use_nodes = True; N = m.node_tree.nodes; L = m.node_tree.links; b = N['Principled BSDF']
+    ti = N.new('ShaderNodeTexImage'); ti.image = bpy.data.images.load(ruta); L.new(ti.outputs['Color'], b.inputs['Base Color'])
+    b.inputs['Roughness'].default_value = rough
+    if sss: b.inputs['Subsurface Weight'].default_value = sss
+    return m
+
+def suavizar(o):
+    for p in o.data.polygons: p.use_smooth = True
