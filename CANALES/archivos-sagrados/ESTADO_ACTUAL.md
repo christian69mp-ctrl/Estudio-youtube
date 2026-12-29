@@ -99,3 +99,19 @@ Actualizado: 2026-12-20
 - Sábana y Judas: QUEMADOS (competencia.py: 8 largos de 0,8-4,8 M cada uno). Arca v3d (gancho película con maniquíes): ARCHIVADA, figuras primitivas prohibidas (D-055). Arca, Papa y Grial en reserva.
 - Candidatos enviados a Muse: (1★) tumba de Jaemuaset, hijo de Ramsés II, en Saqqara (21/12; 627 K, 284 K y 87 K en 5 días); (2) tumba intacta de Teti-Nefer en Luxor (12-15/12); (3) papiro del Apocalipsis (SBL, 18/12). Esperando elección.
 - Motor película propio: MOTOR2/pelicula (arca_pelicula.py, preview.py). Lecciones: el motor carga las texturas como sRGB (el relieve se linealiza) y la 1.ª clave sin «rot» hace desaparecer el objeto.
+
+## 29/12/2026 · Copias locales de los largos finales (los enlaces de vidIQ caducan entre el 30/12 y el 02/01)
+Están solo en el scratchpad de la sesión del canal (efímero). **No borrarlas.** Tampoco están en git ni en Drive: un largo no cabe entero en Drive por el conector, que admite unos 7 MB por archivo.
+
+| Largo | Archivo local FINAL | Datos | uploadId de vidIQ |
+|---|---|---|---|
+| Sábana | `/tmp/claude-0/s/239389360154/scratchpad/m2l/sabana/sabana_v3b_MOTOR2_AUDIO-OK.mp4` | 24/12 · 166 MB. **La final es la v3b** (entrega del 24/12 16:30). La v3c «CORTES» del 23/12 era la red de seguridad: NO_USAR. | ce25a588 |
+| Judas | `/tmp/claude-0/s/239389360154/scratchpad/m2l/judas/judas_v3b_MOTOR2_AUDIO-OK.mp4` | 26/12 · 101 MB | bfdbeae6 |
+| Papa | `/tmp/claude-0/s/239389360154/scratchpad/m2l/papa/papa_v3b_MOTOR2_AUDIO-OK.mp4` | 26/12 · 113 MB · 4:56 | 21bf89bb |
+| Burgos | `/tmp/claude-0/s/239389360154/scratchpad/audiook/burgos_final_AUDIO-OK.mp4` | 23/12 · 132 MB · 9:12 · −14,5 LUFS. Coincide con PARA_CHRISTIAN_SUBIR_HOY_burgos. No usar burgos/burgos_final.mp4 del 20/12, que es anterior al arreglo de audio. | e0f6d38a |
+| Biblia del Diablo | `/tmp/claude-0/s/239389360154/scratchpad/audiook/objetos_sagrados_montaje_v2_AUDIO-OK.mp4` | 23/12 · 93 MB · 5:03 · −14,1 LUFS. Coincide con PARA_CHRISTIAN_SUBIR_HOY_biblia. | feb180fb |
+
+- Comprobado por nombre, fecha, duración y tamaño frente a las fichas PARA_CHRISTIAN. No he comparado byte a byte con los archivos de vidIQ.
+- Para regenerarlos hace falta este scratchpad: los motores están en git (MOTOR2/largo), pero la voz y el material no.
+- Shorts: tienen copia «AUDIO OK · USAR ESTE» en Drive, salvo Papa 03 (en Drive solo está la versión NO_USAR).
+- Propuesta de Operaciones a Christian: descargar hoy los largos desde los enlaces de vidIQ que ya tiene.
