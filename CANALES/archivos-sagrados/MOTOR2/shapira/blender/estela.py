@@ -63,17 +63,20 @@ def pbr_uv(nombre, base, rep=(1, 1), bump=0.5, tinte=(1, 1, 1), extra_bump=None)
 # --- inscripción ABSTRACTA (líneas de trazos cortos, no escritura real) como mapa de relieve
 from PIL import Image as PI, ImageDraw as PD, ImageFilter as PF
 TW, TH = 1400, 2400; im = PI.new('L', (TW, TH), 0); d = PD.Draw(im); rr = random.Random(5)
-for fila in range(34):
-    y = 260 + fila * 60; x = 120
-    while x < TW - 140:
-        k = rr.choice((0, 1, 2, 3)); s = rr.randint(18, 30)
-        if k == 0: d.line((x, y - s, x, y + s), fill=255, width=5)
-        elif k == 1: d.line((x - s // 2, y - s, x + s // 2, y + s), fill=255, width=5)
+def glifo(x, y, s):
+    for _ in range(rr.choice((2, 2, 3))):
+        k = rr.choice((0, 1, 2, 3, 4))
+        if k == 0: d.line((x + rr.randint(-s // 3, s // 3), y - s, x + rr.randint(-s // 3, s // 3), y + s), fill=255, width=5)
+        elif k == 1: d.line((x - s // 2, y + rr.randint(-s, s), x + s // 2, y + rr.randint(-s, s)), fill=255, width=5)
         elif k == 2: d.arc((x - s // 2, y - s // 2, x + s // 2, y + s // 2), rr.randint(0, 180), rr.randint(200, 360), fill=255, width=5)
-        else: d.line((x - s // 2, y, x + s // 2, y), fill=255, width=5); d.line((x, y - s, x, y), fill=255, width=5)
-        x += s + rr.randint(14, 30)
-        if rr.random() < 0.06: d.ellipse((x - 5, y - 5, x + 5, y + 5), fill=255); x += 26   # separador de palabras
-im = im.filter(PF.GaussianBlur(2)); RUTA_INS = os.path.join(OUT, '_inscripcion_abstracta.png'); im.save(RUTA_INS)
+        elif k == 3: d.line((x - s // 2, y - s, x + s // 2, y), fill=255, width=5); d.line((x + s // 2, y, x - s // 2, y + s // 2), fill=255, width=5)
+        else: d.polygon([(x, y - s), (x - s // 2, y + s // 3), (x + s // 2, y + s // 3)], outline=255, width=5)
+for fila in range(34):
+    y0 = 240 + fila * 62 + rr.randint(-6, 6); x = 110 + rr.randint(0, 30); incl = rr.uniform(-0.012, 0.012)
+    while x < TW - 120 - rr.randint(0, 120):
+        s_ = rr.randint(11, 22); glifo(x, int(y0 + incl * x + rr.randint(-4, 4)), s_); x += s_ + rr.randint(12, 30)
+        if rr.random() < 0.12: d.ellipse((x - 4, y0 - 4, x + 4, y0 + 4), fill=255); x += 20   # separador de palabras
+im = im.filter(PF.GaussianBlur(1.2)); RUTA_INS = os.path.join(OUT, '_inscripcion_abstracta.png'); im.save(RUTA_INS)
 
 # --- la estela: losa de basalto con la parte de arriba redondeada, ~1,24 × 0,71 × 0,36 m
 def contorno(n=40):
@@ -95,45 +98,67 @@ def losa(pts, grosor, nombre, mat):
 piedra = pbr_uv('basalto', 'dark_rock_02', rep=(2.2, 2.2), bump=0.5, tinte=(0.5, 0.48, 0.46), extra_bump=RUTA_INS)
 
 if MODO == 'calco':
-    est = losa(contorno(), 0.36, 'estela', piedra)
-    # suelo de desierto
-    bpy.ops.mesh.primitive_plane_add(size=40); suelo = bpy.context.object
+    # detalle, no la estela entera: placa de basalto negro pulido con la inscripción INCISA en geometría real (desplazamiento),
+    # y encima un papel húmedo, oscuro y arrugado que toma la forma del relieve. Cámara baja y rasante. Sin suelo.
+    def placa(nombre, ancho, alto, cortes, z0=0.0):
+        bpy.ops.mesh.primitive_grid_add(x_subdivisions=cortes, y_subdivisions=int(cortes * alto / ancho), size=1, location=(0, 0, z0))
+        o = bpy.context.object; o.name = nombre; o.scale = (ancho, alto, 1); bpy.ops.object.transform_apply(scale=True)
+        o.data.polygons.foreach_set('use_smooth', [True] * len(o.data.polygons)); return o
+    tx_ins = bpy.data.textures.new('ins', 'IMAGE'); tx_ins.image = bpy.data.images.load(RUTA_INS); tx_ins.extension = 'EXTEND'
+    est = placa('estela_frente', 0.70, 0.95, 640)
+    d1 = est.modifiers.new('incision', 'DISPLACE'); d1.texture = tx_ins; d1.texture_coords = 'UV'; d1.strength = -0.0045; d1.mid_level = 0.0
+    tx_r = bpy.data.textures.new('rugos', 'CLOUDS'); tx_r.noise_scale = 0.25
+    d2 = est.modifiers.new('rugosidad', 'DISPLACE'); d2.texture = tx_r; d2.strength = 0.004
+    mb = bpy.data.materials.new('basalto_pulido'); mb.use_nodes = True; nb_ = mb.node_tree; bb = nb_.nodes['Principled BSDF']
+    tcb = nb_.nodes.new('ShaderNodeTexCoord'); tib = nb_.nodes.new('ShaderNodeTexImage'); tib.image = bpy.data.images.load(f'{C.PH}dark_rock_02_diff_2k.jpg')
+    mpb = nb_.nodes.new('ShaderNodeMapping'); mpb.inputs['Scale'].default_value = (2.5, 4.0, 1); nb_.links.new(tcb.outputs['UV'], mpb.inputs['Vector']); nb_.links.new(mpb.outputs['Vector'], tib.inputs['Vector'])
+    osc = nb_.nodes.new('ShaderNodeMixRGB'); osc.blend_type = 'MULTIPLY'; osc.inputs['Fac'].default_value = 1; osc.inputs['Color2'].default_value = (0.16, 0.155, 0.15, 1)
+    nb_.links.new(tib.outputs['Color'], osc.inputs['Color1'])
+    tii = nb_.nodes.new('ShaderNodeTexImage'); tii.image = bpy.data.images.load(RUTA_INS); tii.image.colorspace_settings.name = 'Non-Color'; nb_.links.new(tcb.outputs['UV'], tii.inputs['Vector'])
+    surco = nb_.nodes.new('ShaderNodeMixRGB'); surco.inputs['Color2'].default_value = (0.02, 0.018, 0.016, 1)
+    nb_.links.new(tii.outputs['Color'], surco.inputs['Fac']); nb_.links.new(osc.outputs['Color'], surco.inputs['Color1']); nb_.links.new(surco.outputs['Color'], bb.inputs['Base Color'])
+    rgh = nb_.nodes.new('ShaderNodeMapRange'); rgh.inputs['To Min'].default_value = 0.28; rgh.inputs['To Max'].default_value = 0.75
+    nb_.links.new(tii.outputs['Color'], rgh.inputs['Value']); nb_.links.new(rgh.outputs['Result'], bb.inputs['Roughness'])   # pulido por el uso; el surco, mate
+    est.data.materials.append(mb)
+    est.rotation_euler[0] = math.radians(90); est.location = (0, 0, 0.475)
+    cuerpo = losa(contorno(), 0.36, 'estela_cuerpo', mb); cuerpo.location.y = 0.183   # el bloque de piedra detrás de la cara inscrita
+    bpy.ops.mesh.primitive_plane_add(size=30); suelo = bpy.context.object
     bpy.ops.object.mode_set(mode='EDIT'); bpy.ops.uv.unwrap(); bpy.ops.object.mode_set(mode='OBJECT')
-    suelo.data.materials.append(pbr_uv('suelo', 'dry_ground_rocks', rep=(14, 14), bump=1.0, tinte=(1.0, 0.85, 0.7)))
-    # papel húmedo apretado contra la mitad de abajo: hoja algo translúcida con el mismo relieve de la inscripción
-    bpy.ops.mesh.primitive_plane_add(size=1, location=(0.0, -0.183, 0.52)); pap = bpy.context.object
-    pap.rotation_euler[0] = math.radians(90); pap.scale = (0.44, 0.40, 1)
-    sub = pap.modifiers.new('sub', 'SUBSURF'); sub.levels = sub.render_levels = 3; sub.subdivision_type = 'SIMPLE'
-    txp = bpy.data.textures.new('arrugas', 'CLOUDS'); txp.noise_scale = 0.08
-    dpp = pap.modifiers.new('arrugas', 'DISPLACE'); dpp.texture = txp; dpp.strength = 0.012; dpp.direction = 'Z'
-    mpp = bpy.data.materials.new('papel'); mpp.use_nodes = True; ntp = mpp.node_tree; bp = ntp.nodes['Principled BSDF']
-    bp.inputs['Base Color'].default_value = (0.55, 0.50, 0.42, 1); bp.inputs['Roughness'].default_value = 0.5
-    try: bp.inputs['Subsurface Weight'].default_value = 0.25; bp.inputs['Transmission Weight'].default_value = 0.08
+    suelo.data.materials.append(pbr_uv('suelo', 'dry_ground_rocks', rep=(10, 10), bump=1.0, tinte=(0.9, 0.75, 0.6)))
+    # papel húmedo: la mitad de abajo, 2 mm por delante, con la misma incisión (algo suavizada) + arrugas; oscuro y brillante de agua
+    pap = placa('papel', 0.46, 0.50, 300)
+    pap.rotation_euler[2] = 0.0
+    # sus UV deben coincidir con la zona de la piedra que cubre: zona u ∈ [0,177; 0,823], v ∈ [0,10; 0,50]
+    uvl = pap.data.uv_layers.active.data
+    for lp in pap.data.loops:
+        u, v = uvl[lp.index].uv; uvl[lp.index].uv = (0.177 + u * 0.646, 0.10 + v * 0.40)
+    import bmesh as _bm
+    bmp = _bm.new(); bmp.from_mesh(pap.data); rr2 = random.Random(3)
+    fuera = [v for v in bmp.verts if (abs(v.co.x) > 0.23 - 0.005 * (1 + math.sin(v.co.y * 90 + 6 * rr2.random()) + math.sin(v.co.y * 31))) or (abs(v.co.y) > 0.25 - 0.005 * (1 + math.sin(v.co.x * 83) + math.sin(v.co.x * 27)))]
+    _bm.ops.delete(bmp, geom=fuera, context='VERTS'); bmp.to_mesh(pap.data); bmp.free()
+    d3 = pap.modifiers.new('relieve', 'DISPLACE'); d3.texture = tx_ins; d3.texture_coords = 'UV'; d3.strength = -0.0035; d3.mid_level = 0.0
+    tx_a = bpy.data.textures.new('arrugas', 'CLOUDS'); tx_a.noise_scale = 0.05; tx_a.noise_depth = 3
+    d4 = pap.modifiers.new('arrugas', 'DISPLACE'); d4.texture = tx_a; d4.strength = 0.006
+    sm = pap.modifiers.new('suave', 'SMOOTH'); sm.factor = 0.5; sm.iterations = 2
+    mp_ = bpy.data.materials.new('papel_mojado'); mp_.use_nodes = True; bp = mp_.node_tree.nodes['Principled BSDF']
+    bp.inputs['Base Color'].default_value = (0.075, 0.068, 0.058, 1); bp.inputs['Roughness'].default_value = 0.4
+    try: bp.inputs['Subsurface Weight'].default_value = 0.15; bp.inputs['Coat Weight'].default_value = 0.25; bp.inputs['Coat Roughness'].default_value = 0.2
     except Exception: pass
-    tcp = ntp.nodes.new('ShaderNodeTexCoord'); tcp.object = est   # mismas coordenadas que la piedra: el calco coincide con las letras
-    sxp = ntp.nodes.new('ShaderNodeSeparateXYZ'); ntp.links.new(tcp.outputs['Object'], sxp.inputs[0])
-    mup = ntp.nodes.new('ShaderNodeMath'); mup.operation = 'MULTIPLY_ADD'; mup.inputs[1].default_value = 1 / 0.71; mup.inputs[2].default_value = 0.5
-    mvp = ntp.nodes.new('ShaderNodeMath'); mvp.operation = 'MULTIPLY'; mvp.inputs[1].default_value = 1 / 1.26
-    ntp.links.new(sxp.outputs['X'], mup.inputs[0]); ntp.links.new(sxp.outputs['Z'], mvp.inputs[0])
-    mpn = ntp.nodes.new('ShaderNodeCombineXYZ'); ntp.links.new(mup.outputs[0], mpn.inputs['X']); ntp.links.new(mvp.outputs[0], mpn.inputs['Y'])
-    tip = ntp.nodes.new('ShaderNodeTexImage'); tip.image = bpy.data.images.load(RUTA_INS); tip.image.colorspace_settings.name = 'Non-Color'
-    ntp.links.new(mpn.outputs[0], tip.inputs['Vector'])
-    bup = ntp.nodes.new('ShaderNodeBump'); bup.inputs['Strength'].default_value = 1.2; bup.invert = True
-    dkp = ntp.nodes.new('ShaderNodeMixRGB'); dkp.inputs['Color1'].default_value = (0.24, 0.22, 0.19, 1); dkp.inputs['Color2'].default_value = (0.10, 0.095, 0.085, 1)
-    ntp.links.new(tip.outputs['Color'], dkp.inputs['Fac']); ntp.links.new(dkp.outputs['Color'], bp.inputs['Base Color'])
-    ntp.links.new(tip.outputs['Color'], bup.inputs['Height']); ntp.links.new(bup.outputs['Normal'], bp.inputs['Normal'])
-    pap.data.materials.append(mpp); pap['vis'] = 1.0
-    # el papel se va pegando: entra desde un poco separado (0 → apretado)
-    for f in (1, int(NF * 0.45)):
-        pap.location.y = -0.23 if f == 1 else -0.183; pap.keyframe_insert('location', frame=f)
-    # luz: sol bajo de atardecer + HDRI
+    pap.data.materials.append(mp_)
+    pap.rotation_euler = (math.radians(90), math.radians(-2.5), 0); pap.location = (0.02, -0.0035, 0.62 - 0.62 + 0.10 * 1.24 + 0.25 * 1.24 - 0.0)
+    pap.location.z = (0.10 + 0.20) * 0.95   # centro vertical de la zona cubierta
+    # el papel se pega: llega separado 4 cm y se aprieta contra la piedra en el primer 40 %
+    for f, y in ((1, -0.04), (int(NF * 0.4), -0.0035)):
+        pap.location.y = y; pap.keyframe_insert('location', frame=f)
+    # luz: sol rasante de atardecer desde la izquierda (realza el relieve) + cielo de atardecer muy tenue
     w = bpy.data.worlds.new('mundo'); sc.world = w; w.use_nodes = True
     env = w.node_tree.nodes.new('ShaderNodeTexEnvironment'); env.image = bpy.data.images.load(C.PH + 'industrial_sunset_02_puresky_2k.hdr')
-    w.node_tree.links.new(env.outputs['Color'], w.node_tree.nodes['Background'].inputs['Color']); w.node_tree.nodes['Background'].inputs['Strength'].default_value = 0.6
-    bpy.ops.object.light_add(type='SUN'); sol = bpy.context.object; sol.data.energy = 3.5; sol.data.color = (1.0, 0.62, 0.32)
-    sol.rotation_euler = (math.radians(80), 0, math.radians(-35)); sol.data.angle = math.radians(1.5)
-    foco_pt, f_stop = (0.0, 0.0, 0.62), 3.2
-    def camino(u): return (1.05 - 0.55 * u, -2.3 + 0.55 * u, 0.85 + 0.05 * u)
+    w.node_tree.links.new(env.outputs['Color'], w.node_tree.nodes['Background'].inputs['Color']); w.node_tree.nodes['Background'].inputs['Strength'].default_value = 0.18
+    bpy.ops.object.light_add(type='SUN'); sol = bpy.context.object; sol.data.energy = 11.0; sol.data.color = (1.0, 0.58, 0.28)
+    sol.rotation_euler = (math.radians(87), 0, math.radians(-82)); sol.data.angle = math.radians(0.8)
+    foco_pt, f_stop = (0.0, 0.0, 0.40), 2.8
+    def camino(u): return (-0.66 + 0.22 * u, -0.70 + 0.04 * u, 0.80 - 0.12 * u)   # baja la vista desde las letras al papel, de lado (luz rasante)   # baja y rasante, recorre las letras hacia el papel
+
 else:
     # piezas: el contorno partido en 8 fragmentos (cortes rectos), juntos al principio
     cortes = [[(-0.355, 0.0), (0.02, 0.0), (-0.03, 0.42), (-0.355, 0.38)], [(0.02, 0.0), (0.355, 0.0), (0.355, 0.33), (-0.03, 0.42)],
@@ -187,7 +212,7 @@ else:
 
 bpy.ops.object.empty_add(location=foco_pt); foco = bpy.context.object
 bpy.ops.object.camera_add(); cam = bpy.context.object; sc.camera = cam
-cam.data.lens = 40; cam.data.dof.use_dof = True; cam.data.dof.focus_object = foco; cam.data.dof.aperture_fstop = f_stop
+cam.data.lens = 50 if MODO == 'calco' else 40; cam.data.dof.use_dof = True; cam.data.dof.focus_object = foco; cam.data.dof.aperture_fstop = f_stop
 ct = cam.constraints.new('TRACK_TO'); ct.target = foco; ct.track_axis = 'TRACK_NEGATIVE_Z'; ct.up_axis = 'UP_Y'
 def ease(x): return x * x * (3 - 2 * x)
 for f in range(1, NF + 1):

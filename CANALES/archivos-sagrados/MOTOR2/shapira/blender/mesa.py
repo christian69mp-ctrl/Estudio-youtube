@@ -39,7 +39,7 @@ L.new(env.outputs['Color'], bg.inputs['Color'])
 def mat_cuero(nombre, tono=(0.30, 0.20, 0.12), rough=1.35):
     m = pbr_uv(nombre, 'brown_leather', rep=(0.35, 0.7), bump=1.6, tinte=tuple(c * 1.3 for c in tono))
     b = m.node_tree.nodes['Principled BSDF']
-    try: b.inputs['Coat Weight'].default_value = 0.0 if MODO == 'regla' else 0.12; b.inputs['Coat Roughness'].default_value = 0.55   # capa negra y pegajosa (betún)
+    try: b.inputs['Coat Weight'].default_value = 0.0 if MODO == 'regla' else 0.22; b.inputs['Coat Roughness'].default_value = 0.3   # capa negra y pegajosa (betún)
     except Exception: pass
     # desvanecer: propiedad del objeto «vis» (1 → visible, 0 → transparente)
     nt = m.node_tree; Nn = nt.nodes; Ln = nt.links
@@ -47,7 +47,7 @@ def mat_cuero(nombre, tono=(0.30, 0.20, 0.12), rough=1.35):
     tcn = Nn.new('ShaderNodeTexCoord'); nz = Nn.new('ShaderNodeTexNoise'); nz.inputs['Scale'].default_value = 3.5; nz.inputs['Detail'].default_value = 8
     Ln.new(tcn.outputs['Generated'], nz.inputs['Vector'])
     rp = Nn.new('ShaderNodeValToRGB'); rp.color_ramp.elements[0].position = 0.42; rp.color_ramp.elements[1].position = 0.62
-    rp.color_ramp.elements[0].color = (0.25, 0.25, 0.25, 1); rp.color_ramp.elements[1].color = (1, 1, 1, 1); Ln.new(nz.outputs['Fac'], rp.inputs['Fac'])
+    rp.color_ramp.elements[0].color = (0.35, 0.35, 0.35, 1); rp.color_ramp.elements[1].color = (1, 1, 1, 1); Ln.new(nz.outputs['Fac'], rp.inputs['Fac'])
     oscu = Nn.new('ShaderNodeMixRGB'); oscu.blend_type = 'MULTIPLY'; oscu.inputs['Fac'].default_value = 1.0
     src = b.inputs['Base Color'].links[0].from_socket; Ln.new(src, oscu.inputs['Color1']); Ln.new(rp.outputs['Color'], oscu.inputs['Color2']); Ln.new(oscu.outputs['Color'], b.inputs['Base Color'])
     sxy = Nn.new('ShaderNodeSeparateXYZ'); Ln.new(tcn.outputs['Generated'], sxy.inputs[0])
@@ -56,8 +56,8 @@ def mat_cuero(nombre, tono=(0.30, 0.20, 0.12), rough=1.35):
         b_ = Nn.new('ShaderNodeMath'); b_.operation = 'ABSOLUTE'; Ln.new(a_.outputs[0], b_.inputs[0]); return b_.outputs[0]
     mxb = Nn.new('ShaderNodeMath'); mxb.operation = 'MAXIMUM'; Ln.new(borde(sxy.outputs['X']), mxb.inputs[0]); Ln.new(borde(sxy.outputs['Y']), mxb.inputs[1])
     nz2 = Nn.new('ShaderNodeTexNoise'); nz2.inputs['Scale'].default_value = 14; Ln.new(tcn.outputs['Generated'], nz2.inputs['Vector'])
-    ad = Nn.new('ShaderNodeMath'); ad.operation = 'MULTIPLY_ADD'; ad.inputs[1].default_value = 0.06; Ln.new(nz2.outputs['Fac'], ad.inputs[0]); Ln.new(mxb.outputs[0], ad.inputs[2])
-    corte = Nn.new('ShaderNodeMath'); corte.operation = 'LESS_THAN'; corte.inputs[1].default_value = 0.52; Ln.new(ad.outputs[0], corte.inputs[0])
+    ad = Nn.new('ShaderNodeMath'); ad.operation = 'MULTIPLY_ADD'; ad.inputs[1].default_value = 0.09; Ln.new(nz2.outputs['Fac'], ad.inputs[0]); Ln.new(mxb.outputs[0], ad.inputs[2])
+    corte = Nn.new('ShaderNodeMath'); corte.operation = 'LESS_THAN'; corte.inputs[1].default_value = 0.505; Ln.new(ad.outputs[0], corte.inputs[0])
     at = Nn.new('ShaderNodeAttribute'); at.attribute_type = 'OBJECT'; at.attribute_name = 'vis'
     tr = Nn.new('ShaderNodeBsdfTransparent'); mx = Nn.new('ShaderNodeMixShader')
     outn = Nn['Material Output']; vism = Nn.new('ShaderNodeMath'); vism.operation = 'MULTIPLY'; Ln.new(at.outputs['Fac'], vism.inputs[0]); Ln.new(corte.outputs[0], vism.inputs[1]); Ln.new(vism.outputs[0], mx.inputs[0]); Ln.new(tr.outputs[0], mx.inputs[1]); Ln.new(b.outputs[0], mx.inputs[2]); Ln.new(mx.outputs[0], outn.inputs['Surface'])
@@ -100,12 +100,17 @@ def tira(x, y, rz, nombre, mat):
 
 tiras = []
 if MODO in ('tiras15', 'desaparecen'):
-    i = 0
-    for fila in range(3):
-        for col in range(5):
-            x = -0.30 + col * 0.15 + R.uniform(-0.015, 0.015); y = -0.12 + fila * 0.23 + R.uniform(-0.02, 0.02)
-            m = mat_cuero(f'cuero{i}', tono=(0.26 + R.uniform(-0.04, 0.04), 0.17 + R.uniform(-0.03, 0.03), 0.10))
-            tiras.append(tira(x, y, math.radians(R.uniform(-6, 6)), f'tira{i}', m)); i += 1
+    pos = []
+    while len(pos) < 15:   # al azar en la mesa, sin solaparse del todo
+        x, y = R.uniform(-0.36, 0.36), R.uniform(-0.12, 0.36)
+        if all((x - a) ** 2 + (y - b) ** 2 > 0.11 ** 2 for a, b in pos): pos.append((x, y))
+    for i, (x, y) in enumerate(pos):
+        m = mat_cuero(f'cuero{i}', tono=(0.10 + R.uniform(-0.02, 0.02), 0.07, 0.05))
+        o = tira(x, y, math.radians(R.uniform(-40, 40)), f'tira{i}', m)
+        if i % 4 == 1:   # bordes levantados por la humedad (curvatura suave, la tira sigue apoyada)
+            bd = o.modifiers.new('curva', 'SIMPLE_DEFORM'); bd.deform_method = 'BEND'; bd.angle = math.radians(R.uniform(-35, -18)); bd.deform_axis = 'Y'
+            o.location.z += 0.004
+        tiras.append(o)
 elif MODO == 'regla':
     t = tira(0.0, 0.0, math.radians(-4), 'tira', mat_cuero('cuero'))
     tiras.append(t)
@@ -144,6 +149,14 @@ elif MODO == 'vacia':
             ntp.links.new(cr.outputs['Color'], mx.inputs[0]); ntp.links.new(tr.outputs[0], mx.inputs[1]); ntp.links.new(bp.outputs[0], mx.inputs[2])
             ntp.links.new(mx.outputs[0], ntp.nodes['Material Output'].inputs['Surface']); o.data.materials.append(mp_)
 
+# --- lupa de latón en primer término (A2)
+if MODO == 'tiras15':
+    lat = bpy.data.materials.new('laton_lupa'); lat.use_nodes = True; bl_ = lat.node_tree.nodes['Principled BSDF']
+    bl_.inputs['Base Color'].default_value = (0.62, 0.44, 0.2, 1); bl_.inputs['Metallic'].default_value = 1; bl_.inputs['Roughness'].default_value = 0.3
+    bpy.ops.mesh.primitive_torus_add(major_radius=0.045, minor_radius=0.005, location=(-0.32, -0.30, 0.006)); aro = bpy.context.object; aro.data.materials.append(lat)
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.043, depth=0.004, location=(-0.32, -0.30, 0.006)); lente = bpy.context.object; lente.data.materials.append(C.cristal('lente'))
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.007, depth=0.11, location=(-0.32 + 0.095, -0.30 - 0.03, 0.007)); mango = bpy.context.object
+    mango.rotation_euler = (0, math.radians(90), math.radians(-18)); mango.data.materials.append(lat)
 # --- vela con candelero de latón: llama emisiva + luz puntual que parpadea (3-7 Hz, poca amplitud)
 VX, VY = (0.05, 0.62) if MODO == 'tiras15' else (-0.42, 0.30)
 bpy.ops.mesh.primitive_cylinder_add(radius=0.045, depth=0.012, location=(VX, VY, 0.006)); pl = bpy.context.object
