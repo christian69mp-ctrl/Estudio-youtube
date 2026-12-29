@@ -1209,7 +1209,8 @@ def fuego_denso(t):
     return cv2.resize(cv2.cvtColor(fr[y0:y0 + ch, x0:x0 + cw], cv2.COLOR_BGR2RGB), (W, H)).astype(np.float32) * 1.25
 
 
-CAPA_FUEGO = {1: ('VENTANA', 0), 2: ('GLOW', 0)}      # plan B (29/12): 1 = fuego visto POR la ventanilla (miniatura A); 2 = resplandor en la cabina
+H3D = {'H3D_VENT': os.path.join(os.path.dirname(os.path.abspath(__file__)), '3D', 'H3D_ventanilla_fuego.mp4')}   # D-087: planos 3D de cine
+CAPA_FUEGO = {2: ('GLOW', 0)}      # v2.3: la fila 1 pasa al plano 3D H3D_VENT (ya trae el fuego)      # plan B (29/12): 1 = fuego visto POR la ventanilla (miniatura A); 2 = resplandor en la cabina
 _gy, _gx = np.mgrid[0:H, 0:W]
 GLOW_NARANJA = (np.clip(1 - np.abs(_gx - W * 0.82) / (W * 0.35), 0, 1) * np.clip(1 - np.abs(_gy - H * 0.38) / (H * 0.5), 0, 1))[..., None] * np.array((120, 55, 10), np.float32)          # gancho: resplandor por las ventanillas
 
@@ -1335,6 +1336,8 @@ PORTADA = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'MATERI
 
 def fuente_fila(f, tomas_previas, n_toma_ini, t_en_toma, dur_toma):
     k, n, txt = f['img'], f['n'], f['txt']
+    if k in H3D:                                            # planos 3D propios (Blender) · RECREACIÓN
+        return E.video(H3D[k], 0.0, (0.55, 0.5, 1.11), (0.55, 0.5, 1.15)), False   # mismo encuadre que la miniatura A
     if k in FOTOS:
         return src_foto(k, n_toma_ini), False
     if k == 'PORT':                                         # primer fotograma = miniatura A (hueco hasta que llegue la imagen)
@@ -1401,6 +1404,8 @@ def texto_capa(f):
         return ((txt, 'arriba') if txt else None), None
     if not txt or k in ('NEGRO',):
         return None, None
+    if k == 'H3D_VENT' and txt == '10 MINUTOS':
+        return (txt, 'mini_a'), None
     if len(txt) <= 12 and (k in FOTOS or k in VIDEOS):
         return (txt.replace('→', '›'), 'grande'), None
     return (txt.replace('→', '›'), 'arriba'), None
@@ -1458,6 +1463,8 @@ def render_plano(arg):
     if f['img'] in ILUSTRATIVA and not f['voz'].startswith(SIN_ROTULO_ILUS):
         rot = 'IMAGEN ILUSTRATIVA'
     if n in CAPA_FUEGO and f['img'] in ILUSTRATIVA:        # archivo + fuego compuesto = imagen sintética del suceso
+        rot = 'RECREACIÓN'
+    if f['img'] in H3D:
         rot = 'RECREACIÓN'
     # figura de la JTSB como cita breve: a partir de t_cita, el recurso sustituto (plan › SUSTITUTO)
     t_sus = 99

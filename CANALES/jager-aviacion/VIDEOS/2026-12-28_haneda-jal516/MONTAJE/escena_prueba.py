@@ -309,7 +309,14 @@ def pintar_capas(img, u, t, d, txt, rot, subs):
     im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA'); dr = ImageDraw.Draw(im)
     if txt and not txt[1].startswith('reloj'):
         s, modo = txt; a = int(255 * ease(min(1, u * d / 0.35)))
-        if modo == 'grande':
+        if modo == 'mini_a':                               # primer plano = miniatura A: «10» blanco y «MINUTOS» ámbar en el tercio derecho
+            n_, pal_ = s.split(' ', 1); sc_ = W / 1920; a = 255   # visible desde el fotograma 1
+            for tx_, tam_, col_, y_ in ((n_, 330, BL, 190), (pal_, 185, (255, 176, 30), 575)):
+                fo = fuente_para(FB, int(tam_ * sc_), tx_); w = dr.textlength(tx_, font=fo); x_ = W - 40 * sc_ - w
+                sh_ = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh_).text((x_ + 10 * sc_, y_ * sc_ + 12 * sc_), tx_, font=fo, fill=(0, 0, 0, int(a * 0.92)))
+                im.alpha_composite(Image.fromarray(cv2.GaussianBlur(np.asarray(sh_), (0, 0), 9 * sc_))); dr = ImageDraw.Draw(im)
+                dr.text((x_, y_ * sc_), tx_, font=fo, fill=(*col_, a))
+        elif modo == 'grande':
             fo = fuente_para(FB, 170, s); w = dr.textlength(s, font=fo); sc = 1 + 0.08 * (1 - ease(min(1, u * d / 0.4)))
             dr.text(((W - w) / 2 + 5, H / 2 - 110 + 6), s, font=fo, fill=(0, 0, 0, int(a * 0.6)))
             dr.text(((W - w) / 2, H / 2 - 110), s, font=fo, fill=(*BL, a))

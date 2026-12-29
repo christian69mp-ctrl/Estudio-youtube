@@ -58,6 +58,12 @@ El borrador de la JTSB no dice el sexo de la controladora, de la sobrecargo jefe
 - **B:** «3 DE 8». p. 131 (PDF 144): «Ｌ１、Ｒ１及びＬ４ドアの計３か所».
 - Si llega la foto de Commons: foto real + «10 MINUTOS».
 
+## PROPUESTA A vigente (29/12, aprobada por Operaciones; la elección final es de Christian)
+- **Miniatura A:** `MINIATURAS/A_10_MINUTOS_3D.jpg` (+ `_movil.jpg`), fotograma 50 del plano 3D n.º 1 (`MONTAJE/3D/H3D_ventanilla_fuego.mp4`, Blender): ventanilla de cabina con fuego fuera, «10» blanco y «MINUTOS» ámbar en el tercio derecho, «RECREACIÓN». Script: `MINIATURAS/mini_a3d.py`.
+- **Título:** «Ardía con 379 dentro y la megafonía no funcionaba».
+- **Primer fotograma del vídeo** (fila 1, `H3D_VENT`): el mismo plano, el mismo encuadre y el mismo texto que la miniatura, visible desde el fotograma 1.
+- Sustituye como propuesta A al plan B de abajo (`A_10_MINUTOS.jpg`), que queda como alternativa.
+
 ## Plan B del primer fotograma y las miniaturas (29/12, Commons sigue bloqueado) · PROPUESTA hasta el OK de Christian
 - **Primer fotograma (v2.1):** ventanilla de archivo (Pixabay v10834) vista desde dentro. Lo más claro del plano (el cristal) se sustituye por fuego (Pixabay v21531 + v200715). Lleva «10 MINUTOS» y «RECREACIÓN». Plano 2: pasillo en penumbra con resplandor naranja, también con «RECREACIÓN».
 - **Miniatura A:** `MINIATURAS/A_10_MINUTOS.jpg` (`mini_a.py`), la misma composición con «10 MINUTOS» grande y «RECREACIÓN».

@@ -20,6 +20,7 @@
 - El material de archivo que acompaña a frases sobre la tripulación, el pasaje o el avión del suceso lleva en pantalla «IMAGEN ILUSTRATIVA» (Operaciones, 28/12): no es el JA13XJ ni su tripulación.
 
 ## Material propio (Jager Aviación)
+- Planos 3D propios hechos en Blender (`MONTAJE/3D/`), rotulados «RECREACIÓN». La ventanilla con fuego usa llamas del vídeo de Pixabay 21531. Sin librea ni logos.
 - Plano cenital del A350 con las 8 puertas, mapas esquemáticos de Haneda y C5 (dibujados a mano, sin datos de OpenStreetMap), reloj, línea de tiempo, pantalla de la torre recreada, comparativa de luces, recreación de la aproximación y escena 3D del cruce de C5. Todo lo recreado va rotulado «RECREACIÓN».
 - Las frases de radio son texto sobre pantalla; no se usa audio real de control ni de cabina.
 

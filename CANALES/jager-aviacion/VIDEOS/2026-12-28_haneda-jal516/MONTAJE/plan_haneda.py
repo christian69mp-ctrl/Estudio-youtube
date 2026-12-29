@@ -52,6 +52,7 @@ RECURSOS = {
     'TOKT': 'Pixabay v211067 · torre de Tokio iluminada (vertical, reencuadre)',
     'CKN': 'NASA (dominio público, vía Pixabay v242) · cabina en penumbra, siluetas de pilotos y pantallas',
     'VENT': 'Pixabay v10834 · ventanilla en penumbra',
+    'H3D_VENT': 'Blender propio (MONTAJE/3D/ventanilla_fuego_v3.py) · ventanilla de cabina con fuego fuera, RECREACIÓN; llamas: Pixabay v21531',
     'FUEGO': 'Pixabay v21531 · llamas (textura, por las ventanillas de la recreación)',
     'FUEGO2': 'Pixabay v200715 · fuego intenso (textura)',
     'HUMO': 'Pixabay v3068 · humo que sube en la oscuridad',
@@ -91,7 +92,7 @@ W = 'whoosh/'; R = 'riser/'; I = 'impacto/'; B = 'braam_drone/'; F = 'foley/'; D
 
 # ---------------------------------------------------------------- plan
 P = [
-    ('GANCHO · M1', 'El avión acaba de pararse.', 'VENT', '10 MINUTOS', 'fuego visto por la ventanilla (composición, RECREACIÓN) y «10 MINUTOS» = miniatura A (plan B)', 'corte (sin fundido: imagen y sonido desde el fotograma 1)', [('impacto/impacto_seco_02.flac', 0.0, -8), ('ambiente/ambiente_viento_02.flac', 0.0, -8), ('braam_drone/drone_tenso_02.flac', 0.2, -10)], 1.0),
+    ('GANCHO · M1', 'El avión acaba de pararse.', 'H3D_VENT', '10 MINUTOS', 'plano 3D n.º 1: ventanilla con fuego fuera (Blender, RECREACIÓN) y «10 MINUTOS» = miniatura A (aprobado por Operaciones 29/12)', 'corte (sin fundido: imagen y sonido desde el fotograma 1)', [('impacto/impacto_seco_02.flac', 0.0, -8), ('ambiente/ambiente_viento_02.flac', 0.0, -8), ('braam_drone/drone_tenso_02.flac', 0.2, -10)], 1.0),
     ('', 'Por varias ventanillas se ve fuego.', 'PAS', '', 'pasillo en penumbra con resplandor naranja que entra por las ventanillas (RECREACIÓN)', 'corte', [('foley/foley_cristal_01.flac', 0.3, -12)], 0),
     ('', 'Dentro hay trescientas setenta y nueve personas. Cuarenta y dos son niños. Ocho son bebés que van en brazos.', 'CIFRAS', '379 · 42 · 8', 'contadores que se detienen uno a uno', 'corte', [('impacto/impacto_seco_01.flac', 2.6, -8), ('impacto/impacto_seco_03.flac', 4.4, -9)], 0),
     ('', 'Hay ocho puertas.', 'PL0', '8 PUERTAS', 'el plano entra desde arriba; las 8 puertas se marcan', 'whip', [('whoosh/whoosh_rapido_01.flac', 0.0, -8)], 0),
