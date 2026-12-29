@@ -102,3 +102,11 @@ Niveles: hipótesis · indicio · patrón repetido.
 ### A-PROD-STOCK-01 · 23/12/2026 · Las etiquetas de lugar del stock no son fiables (patrón repetido)
 Evidencia: en Camorra y Lágrima salían Tokio, puertos asiáticos y Barcelona etiquetados como Madrid, Barcelona o Valencia, además de policías de otros cuerpos o países. El porcentaje de stock cumplía D-047 y aun así el contenido era falso.
 Regla de trabajo: antes de entregar, revisar una hoja de contactos de todo el vídeo (1 fotograma cada 2–3 s). Todo stock que represente un lugar concreto se veta salvo que se reconozca el lugar real. Ante la duda, 3D propio.
+
+## A-LARGO-04 (29/12/2026) — Redsys: 11 vistas a las 24 h (el empaquetado con cifra + «sin avisarte» no despega)
+- Canal/vídeo: Código Mafia · largo «500.000 TARJETAS expuestas y 14 DÍAS sin avisarte» (`VIDEOS/2026-12-18_redsys-tarjetas/`).
+- Evidencia [DATO Operaciones, 29/12/2026, medición a las 24 h]: **11 vistas públicas**. En esos mismos días, los Shorts del canal tienen entre 500 y 1.200 vistas y los largos recientes, entre 15 y 94. Todavía no hay datos de Studio (impresiones, CTR, retención).
+- Interpretación [HIPÓTESIS]: sin impresiones ni CTR no se puede separar la causa. Hay tres posibles: poca distribución, un título o una miniatura que no ganan el clic, o un tema de ciberseguridad bancaria que la audiencia del canal no asocia a «mafia». El volumen de los Shorts no se traslada al largo, en línea con A-SHORT-01.
+- Limitaciones: una sola medición a las 24 h, sin Studio y con un solo vídeo.
+- Nivel: **hipótesis**.
+- Siguiente paso: cuando lleguen los datos de Studio, mirar las impresiones y el CTR frente a Narcopuertos (4,7 %) y Vulchan (1,4 %). Si las impresiones son normales y el CTR es menor del 2 %, el problema es el empaquetado; si las impresiones son muy bajas, el problema es la distribución o el tema.
