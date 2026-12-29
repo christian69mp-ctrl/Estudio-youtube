@@ -3,7 +3,7 @@ RECREACIÓN 3D: las tiras son cuero genérico (textura CC0 de Poly Haven), sin e
 Uso: blender -b --python mesa.py -- <modo> <carpeta_salida> [ini fin]
 modos: tiras15 (A2, pasada rasante) · desaparecen (A1) · regla (A3, una tira y regla de latón, 9 × 18 cm) · vacia (A4, la huella de polvo)
 Texturas en ~/polyhaven (CINE3D_PH): wood_table_worn, brown_leather; HDRI castle_zavelstein_cellar."""
-import bpy, sys, math, random, os
+import zlib, bpy, sys, math, random, os
 from mathutils import Vector
 sys.path.insert(0, '/home/user/Estudio-youtube/ESTUDIO/herramientas/cine3d')
 import cine3d as C
@@ -116,13 +116,14 @@ mesa.data.materials.append(pbr_uv('mesa', 'wood_table_worn', rep=(1.4, 0.9), bum
 bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, -0.0315)); canto = bpy.context.object; canto.scale = (1.4, 0.9, 0.06); canto.data.materials.append(mesa.data.materials[0])
 
 # --- tiras: 9 × 18 cm (escala real), ondulación suave
-def tira(x, y, rz, nombre, mat):
-    bpy.ops.mesh.primitive_grid_add(x_subdivisions=45, y_subdivisions=90, size=1, location=(x, y, 0.002)); o = bpy.context.object; o.name = nombre
+def silueta(x, y, rz, nombre, z=0.002):
+    """rejilla de 9 × 18 cm con el borde roto propio de cada tira (semilla fija por nombre: la huella de A4 copia la silueta)"""
+    bpy.ops.mesh.primitive_grid_add(x_subdivisions=45, y_subdivisions=90, size=1, location=(x, y, z)); o = bpy.context.object; o.name = nombre
     o.scale = (0.09, 0.18, 1); o.rotation_euler[2] = rz
     bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
     # borde roto: se quitan vértices del contorno según un ruido propio de cada tira, y alguna esquina comida
     import bmesh as _bm
-    bm_ = _bm.new(); bm_.from_mesh(o.data); r_ = random.Random(hash(nombre) % 1000); ph1, ph2 = r_.uniform(0, 6), r_.uniform(0, 6)
+    bm_ = _bm.new(); bm_.from_mesh(o.data); r_ = random.Random(zlib.crc32(nombre.encode()) % 1000); ph1, ph2 = r_.uniform(0, 6), r_.uniform(0, 6)
     esq = [(r_.choice((-1, 1)) * 0.045, r_.choice((-1, 1)) * 0.09, r_.uniform(0.008, 0.02)) for _ in range(r_.randint(0, 2))]
     def roto(v):
         bx = 0.045 - 0.0026 * (1 + math.sin(v.co.y * 160 + ph1) * 0.6 + math.sin(v.co.y * 47 + ph2))
@@ -130,6 +131,10 @@ def tira(x, y, rz, nombre, mat):
         if abs(v.co.x) > bx or abs(v.co.y) > by: return True
         return any((v.co.x - ex) ** 2 + (v.co.y - ey) ** 2 < er ** 2 for ex, ey, er in esq)
     _bm.ops.delete(bm_, geom=[v for v in bm_.verts if roto(v)], context='VERTS'); bm_.to_mesh(o.data); bm_.free()
+    return o
+
+def tira(x, y, rz, nombre, mat):
+    o = silueta(x, y, rz, nombre)
     sub = o.modifiers.new('sub', 'SUBSURF'); sub.subdivision_type = 'CATMULL_CLARK'; sub.levels = sub.render_levels = 1
     tx = bpy.data.textures.new(nombre + '_ond', 'CLOUDS'); tx.noise_scale = 0.22
     dp = o.modifiers.new('ond', 'DISPLACE'); dp.texture = tx; dp.strength = 0.016; dp.mid_level = 0.3
@@ -161,14 +166,14 @@ elif MODO == 'regla':
     bpy.ops.mesh.primitive_cube_add(size=1, location=(0.105, 0.0, 0.003)); rg = bpy.context.object; rg.name = 'regla'
     rg.scale = (0.025, 0.22, 0.004); rg.rotation_euler[2] = math.radians(-4); C.bisel(rg, 0.0015, 2)
     mr = bpy.data.materials.new('laton'); mr.use_nodes = True; nt = mr.node_tree; b = nt.nodes['Principled BSDF']
-    b.inputs['Base Color'].default_value = (0.55, 0.38, 0.18, 1); b.inputs['Metallic'].default_value = 1.0; b.inputs['Roughness'].default_value = 0.45
+    b.inputs['Base Color'].default_value = (0.36, 0.25, 0.12, 1); b.inputs['Metallic'].default_value = 1.0; b.inputs['Roughness'].default_value = 0.6   # A3 v2: el latón se quemaba
     tc = nt.nodes.new('ShaderNodeTexCoord'); ti = nt.nodes.new('ShaderNodeTexImage'); ti.image = bpy.data.images.load(ruta); ti.image.colorspace_settings.name = 'Non-Color'
     mp = nt.nodes.new('ShaderNodeMapping'); mp.inputs['Rotation'].default_value[2] = math.radians(90)
     nt.links.new(tc.outputs['Generated'], mp.inputs['Vector']); nt.links.new(mp.outputs['Vector'], ti.inputs['Vector'])
     bu = nt.nodes.new('ShaderNodeBump'); bu.inputs['Strength'].default_value = 1.0; bu.invert = True
     nt.links.new(ti.outputs['Color'], bu.inputs['Height']); nt.links.new(bu.outputs['Normal'], b.inputs['Normal'])
     dk = nt.nodes.new('ShaderNodeMix'); dk.data_type = 'RGBA'; dk.inputs[7].default_value = (0.08, 0.05, 0.02, 1)
-    nt.links.new(ti.outputs['Color'], dk.inputs[0]); dk.inputs[6].default_value = (0.55, 0.38, 0.18, 1); nt.links.new(dk.outputs[2], b.inputs['Base Color'])
+    nt.links.new(ti.outputs['Color'], dk.inputs[0]); dk.inputs[6].default_value = (0.36, 0.25, 0.12, 1); nt.links.new(dk.outputs[2], b.inputs['Base Color'])
     rg.data.materials.append(mr)
 elif MODO == 'vacia':
     # huella de polvo: rectángulos algo más claros donde estuvieron las tiras (sin tiras)
@@ -179,12 +184,11 @@ elif MODO == 'vacia':
     for k_, (x, y) in enumerate(pos):
         fila, col = divmod(k_, 5); R.uniform(-0.02, 0.02)
         if True:
-            bpy.ops.mesh.primitive_plane_add(size=1, location=(x, y, 0.0006)); o = bpy.context.object
-            o.scale = (0.088, 0.176, 1); o.rotation_euler[2] = math.radians(R.uniform(-40, 40))
+            o = silueta(x, y, math.radians(R.uniform(-40, 40)), f'tira{k_}', z=0.0006)   # misma silueta rota que la tira k
             mp_ = bpy.data.materials.new(f'polvo{fila}{col}'); mp_.use_nodes = True; ntp = mp_.node_tree; bp = ntp.nodes['Principled BSDF']
-            bp.inputs['Base Color'].default_value = (0.46, 0.40, 0.33, 1); bp.inputs['Roughness'].default_value = 0.95
+            bp.inputs['Base Color'].default_value = (0.34, 0.29, 0.24, 1); bp.inputs['Roughness'].default_value = 0.95   # más tenue
             no = ntp.nodes.new('ShaderNodeTexNoise'); no.inputs['Scale'].default_value = 60; cr = ntp.nodes.new('ShaderNodeValToRGB')
-            cr.color_ramp.elements[0].position = 0.48; cr.color_ramp.elements[1].position = 0.8
+            cr.color_ramp.elements[0].position = 0.48; cr.color_ramp.elements[1].position = 0.8; cr.color_ramp.elements[1].color = (0.6, 0.6, 0.6, 1)
             ntp.links.new(no.outputs['Fac'], cr.inputs['Fac'])
             tr = ntp.nodes.new('ShaderNodeBsdfTransparent'); mx = ntp.nodes.new('ShaderNodeMixShader')
             ntp.links.new(cr.outputs['Color'], mx.inputs[0]); ntp.links.new(tr.outputs[0], mx.inputs[1]); ntp.links.new(bp.outputs[0], mx.inputs[2])
