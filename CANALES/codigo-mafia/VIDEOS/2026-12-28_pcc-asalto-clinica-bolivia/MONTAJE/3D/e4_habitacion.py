@@ -81,7 +81,14 @@ tv = bpy.data.textures.new('venda_t', 'STUCCI'); tv.noise_scale = 0.03; dm = cab
 bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=0.02, depth=1.5, location=(0.55, 1.55, 0.75)); bpy.context.object.data.materials.append(metal)
 caja('monitor', (0.42, 0.12, 0.32), (0.55, 1.5, 1.55), mat('carcasa', (0.18, 0.19, 0.2), 0.4), 0.02, rot=(0, 0, math.radians(18)))
 pm = bpy.data.materials.new('pantalla'); pm.use_nodes = True; pn = pm.node_tree.nodes; pb = pn['Principled BSDF']
-ti = pn.new('ShaderNodeTexImage'); ti.image = bpy.data.images.load(os.path.join(HERE, 'monitor_pantalla.png'))
+ti = pn.new('ShaderNodeTexImage')
+SEQ = os.path.join(HERE, 'pantalla_seq', 'pant_0001.png')      # secuencia animada (pantalla_ecg.py): barrido + 72 -> 73
+if os.path.exists(SEQ):
+    ti.image = bpy.data.images.load(SEQ); ti.image.source = 'SEQUENCE'
+    ti.image_user.frame_duration = max(NF, 1); ti.image_user.frame_start = 1; ti.image_user.frame_offset = 0; ti.image_user.use_auto_refresh = True
+    if NF == 1: ti.image_user.frame_offset = 39
+else:
+    ti.image = bpy.data.images.load(os.path.join(HERE, 'monitor_pantalla.png'))
 pm.node_tree.links.new(ti.outputs['Color'], pb.inputs['Emission Color']); pb.inputs['Emission Strength'].default_value = 2.0; pb.inputs['Base Color'].default_value = (0, 0, 0, 1)
 bpy.ops.mesh.primitive_plane_add(size=1, location=(0.55, 1.5, 1.55), rotation=(math.radians(90), 0, math.radians(18))); pl = bpy.context.object
 pl.scale = (0.36, 0.25, 1); bpy.ops.object.transform_apply(scale=True)
@@ -92,6 +99,17 @@ lm.data.size = 0.35; lm.data.energy = 6; lm.data.color = (0.4, 1.0, 0.6)
 # gotero
 bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=0.015, depth=1.9, location=(-1.0, 1.3, 0.95)); bpy.context.object.data.materials.append(metal)
 caja('bolsa', (0.12, 0.04, 0.2), (-1.0, 1.3, 1.75), mat('bolsa', (0.85, 0.9, 0.92), 0.1, coat=1.0), 0.02)
+# gotero en primer término (desenfocado): bolsa de suero, cámara de goteo y vía que cae fuera de cuadro
+bolsa_m = mat('bolsa_fg', (0.9, 0.93, 0.95), 0.08, coat=1.0)
+bpy.ops.mesh.primitive_uv_sphere_add(radius=1, location=(0.72, 0.62, 1.78)); bg = bpy.context.object; bg.scale = (0.07, 0.025, 0.13)
+bpy.ops.object.transform_apply(scale=True); bpy.ops.object.shade_smooth(); bg.data.materials.append(bolsa_m)
+bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=0.012, depth=0.09, location=(0.72, 0.62, 1.6)); bpy.context.object.data.materials.append(bolsa_m)
+cv = bpy.data.curves.new('via', 'CURVE'); cv.dimensions = '3D'; cv.bevel_depth = 0.0035; sp = cv.splines.new('BEZIER'); sp.bezier_points.add(2)
+for bp, co in zip(sp.bezier_points, [(0.72, 0.62, 1.55), (0.66, 0.6, 1.15), (0.78, 0.5, 0.7)]):
+    bp.co = co; bp.handle_left_type = bp.handle_right_type = 'AUTO'
+via = bpy.data.objects.new('via', cv); sc.collection.objects.link(via); via.data.materials.append(bolsa_m)
+bpy.ops.mesh.primitive_cylinder_add(vertices=16, radius=0.012, depth=2.0, location=(0.62, 0.66, 1.0)); bpy.context.object.data.materials.append(metal)
+caja('gancho', (0.12, 0.015, 0.015), (0.67, 0.64, 1.93), metal)
 # luz tenue de pared sobre el cabecero (cálida, muy baja)
 bpy.ops.object.light_add(type='AREA', location=(-0.3, 2.35, 1.9), rotation=(math.radians(-60), 0, 0)); l = bpy.context.object
 l.data.size = 0.6; l.data.energy = 10; l.data.color = (1, 0.8, 0.6)
@@ -109,7 +127,7 @@ for ob in bpy.data.objects:
     if ob.type == 'LIGHT': ob.visible_camera = False   # las luces de área no se ven en cámara
 C.cine(sc, niebla_fuerza=0.0, glare=0.4, umbral=1.5, look='AgX - Medium High Contrast', exposicion=0.2, mblur=True)
 cam.data.dof.use_dof = True; bpy.ops.object.empty_add(location=Vector((0.55, 1.5, 1.55)) + pl.location); foco = bpy.context.object
-cam.data.dof.focus_object = foco; cam.data.dof.aperture_fstop = 2.2
+cam.data.dof.focus_object = foco; cam.data.dof.aperture_fstop = 1.6
 r = sc.render; r.engine = 'CYCLES'; r.resolution_x = 1920; r.resolution_y = 1080; r.resolution_percentage = PCT
 sc.cycles.samples = SPP; sc.cycles.device = 'CPU'; r.image_settings.file_format = 'PNG'
 if NF > 1:
