@@ -64,18 +64,28 @@ def pbr_uv(nombre, base, rep=(1, 1), bump=0.5, tinte=(1, 1, 1), extra_bump=None)
 from PIL import Image as PI, ImageDraw as PD, ImageFilter as PF
 TW, TH = 1400, 2400; im = PI.new('L', (TW, TH), 0); d = PD.Draw(im); rr = random.Random(5)
 def glifo(x, y, s):
+    """glifo abstracto: 2-3 trazos con grosor, profundidad (gris) y desgaste propios; nunca dos iguales"""
+    prof = rr.randint(150, 255)
     for _ in range(rr.choice((2, 2, 3))):
-        k = rr.choice((0, 1, 2, 3, 4))
-        if k == 0: d.line((x + rr.randint(-s // 3, s // 3), y - s, x + rr.randint(-s // 3, s // 3), y + s), fill=255, width=5)
-        elif k == 1: d.line((x - s // 2, y + rr.randint(-s, s), x + s // 2, y + rr.randint(-s, s)), fill=255, width=5)
-        elif k == 2: d.arc((x - s // 2, y - s // 2, x + s // 2, y + s // 2), rr.randint(0, 180), rr.randint(200, 360), fill=255, width=5)
-        elif k == 3: d.line((x - s // 2, y - s, x + s // 2, y), fill=255, width=5); d.line((x + s // 2, y, x - s // 2, y + s // 2), fill=255, width=5)
-        else: d.polygon([(x, y - s), (x - s // 2, y + s // 3), (x + s // 2, y + s // 3)], outline=255, width=5)
+        wd = rr.randint(3, 7); k = rr.choice((0, 1, 2, 3, 4, 5))
+        j = lambda: rr.randint(-s // 3, s // 3)
+        if k == 0: d.line((x + j(), y - s + j() // 2, x + j(), y + s + j() // 2), fill=prof, width=wd)
+        elif k == 1: d.line((x - s // 2 + j() // 2, y + j(), x + s // 2 + j() // 2, y + j()), fill=prof, width=wd)
+        elif k == 2: d.arc((x - s // 2, y - s // 2, x + s // 2 + j() // 2, y + s // 2 + j() // 2), rr.randint(0, 180), rr.randint(200, 360), fill=prof, width=wd)
+        elif k == 3: d.line((x - s // 2, y - s + j() // 2, x + s // 2, y + j() // 2), fill=prof, width=wd); d.line((x + s // 2, y, x - s // 2 + j() // 2, y + s // 2), fill=prof, width=wd)
+        elif k == 4: d.polygon([(x + j() // 2, y - s), (x - s // 2, y + s // 3 + j() // 3), (x + s // 2, y + s // 3)], outline=prof, width=wd)
+        else: d.line((x, y - s, x, y + s), fill=prof, width=wd); d.line((x, y - s // 3, x + s // 2 + j() // 2, y - s // 2), fill=prof, width=wd)
 for fila in range(34):
-    y0 = 240 + fila * 62 + rr.randint(-6, 6); x = 110 + rr.randint(0, 30); incl = rr.uniform(-0.012, 0.012)
-    while x < TW - 120 - rr.randint(0, 120):
-        s_ = rr.randint(11, 22); glifo(x, int(y0 + incl * x + rr.randint(-4, 4)), s_); x += s_ + rr.randint(12, 30)
-        if rr.random() < 0.12: d.ellipse((x - 4, y0 - 4, x + 4, y0 + 4), fill=255); x += 20   # separador de palabras
+    y0 = 240 + fila * 62 + rr.randint(-8, 8); x = 100 + rr.randint(0, 40); incl = rr.uniform(-0.02, 0.02)
+    while x < TW - 110 - rr.randint(0, 150):
+        s_ = rr.randint(10, 24); glifo(x, int(y0 + incl * x + rr.randint(-5, 5)), s_); x += s_ + rr.randint(10, 34)
+        if rr.random() < 0.12: d.ellipse((x - 4, y0 - 4, x + 4, y0 + 4), fill=200); x += 20   # separador de palabras
+# desgaste: la piedra se ha comido parte de los surcos, a manchas (ruido grande)
+import numpy as _np
+_a = _np.asarray(im).astype(_np.float32)
+_r = _np.random.default_rng(4).random((TH // 40 + 1, TW // 40 + 1)).astype(_np.float32)
+_g = _np.asarray(PI.fromarray((_r * 255).astype(_np.uint8)).resize((TW, TH), PI.BICUBIC)).astype(_np.float32) / 255
+_a *= _np.clip(0.35 + 1.1 * _g, 0, 1); im = PI.fromarray(_a.clip(0, 255).astype(_np.uint8))
 im = im.filter(PF.GaussianBlur(1.2)); RUTA_INS = os.path.join(OUT, '_inscripcion_abstracta.png'); im.save(RUTA_INS)
 
 # --- la estela: losa de basalto con la parte de arriba redondeada, ~1,24 × 0,71 × 0,36 m
@@ -102,7 +112,7 @@ if MODO == 'calco':
     # y encima un papel húmedo, oscuro y arrugado que toma la forma del relieve. Cámara baja y rasante. Sin suelo.
     def placa(nombre, ancho, alto, cortes, z0=0.0):
         bpy.ops.mesh.primitive_grid_add(x_subdivisions=cortes, y_subdivisions=int(cortes * alto / ancho), size=1, location=(0, 0, z0))
-        o = bpy.context.object; o.name = nombre; o.scale = (ancho, alto, 1); bpy.ops.object.transform_apply(scale=True)
+        o = bpy.context.object; o.name = nombre; o.scale = (ancho, alto, 1); bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
         o.data.polygons.foreach_set('use_smooth', [True] * len(o.data.polygons)); return o
     tx_ins = bpy.data.textures.new('ins', 'IMAGE'); tx_ins.image = bpy.data.images.load(RUTA_INS); tx_ins.extension = 'EXTEND'
     est = placa('estela_frente', 0.70, 0.95, 640)
@@ -112,7 +122,7 @@ if MODO == 'calco':
     mb = bpy.data.materials.new('basalto_pulido'); mb.use_nodes = True; nb_ = mb.node_tree; bb = nb_.nodes['Principled BSDF']
     tcb = nb_.nodes.new('ShaderNodeTexCoord'); tib = nb_.nodes.new('ShaderNodeTexImage'); tib.image = bpy.data.images.load(f'{C.PH}dark_rock_02_diff_2k.jpg')
     mpb = nb_.nodes.new('ShaderNodeMapping'); mpb.inputs['Scale'].default_value = (2.5, 4.0, 1); nb_.links.new(tcb.outputs['UV'], mpb.inputs['Vector']); nb_.links.new(mpb.outputs['Vector'], tib.inputs['Vector'])
-    osc = nb_.nodes.new('ShaderNodeMixRGB'); osc.blend_type = 'MULTIPLY'; osc.inputs['Fac'].default_value = 1; osc.inputs['Color2'].default_value = (0.16, 0.155, 0.15, 1)
+    osc = nb_.nodes.new('ShaderNodeMixRGB'); osc.blend_type = 'MULTIPLY'; osc.inputs['Fac'].default_value = 1; osc.inputs['Color2'].default_value = (0.085, 0.083, 0.08, 1)
     nb_.links.new(tib.outputs['Color'], osc.inputs['Color1'])
     tii = nb_.nodes.new('ShaderNodeTexImage'); tii.image = bpy.data.images.load(RUTA_INS); tii.image.colorspace_settings.name = 'Non-Color'; nb_.links.new(tcb.outputs['UV'], tii.inputs['Vector'])
     surco = nb_.nodes.new('ShaderNodeMixRGB'); surco.inputs['Color2'].default_value = (0.02, 0.018, 0.016, 1)
@@ -141,7 +151,7 @@ if MODO == 'calco':
     d4 = pap.modifiers.new('arrugas', 'DISPLACE'); d4.texture = tx_a; d4.strength = 0.006
     sm = pap.modifiers.new('suave', 'SMOOTH'); sm.factor = 0.5; sm.iterations = 2
     mp_ = bpy.data.materials.new('papel_mojado'); mp_.use_nodes = True; bp = mp_.node_tree.nodes['Principled BSDF']
-    bp.inputs['Base Color'].default_value = (0.075, 0.068, 0.058, 1); bp.inputs['Roughness'].default_value = 0.4
+    bp.inputs['Base Color'].default_value = (0.035, 0.032, 0.028, 1); bp.inputs['Roughness'].default_value = 0.4
     try: bp.inputs['Subsurface Weight'].default_value = 0.15; bp.inputs['Coat Weight'].default_value = 0.25; bp.inputs['Coat Roughness'].default_value = 0.2
     except Exception: pass
     pap.data.materials.append(mp_)
@@ -154,8 +164,12 @@ if MODO == 'calco':
     w = bpy.data.worlds.new('mundo'); sc.world = w; w.use_nodes = True
     env = w.node_tree.nodes.new('ShaderNodeTexEnvironment'); env.image = bpy.data.images.load(C.PH + 'industrial_sunset_02_puresky_2k.hdr')
     w.node_tree.links.new(env.outputs['Color'], w.node_tree.nodes['Background'].inputs['Color']); w.node_tree.nodes['Background'].inputs['Strength'].default_value = 0.18
-    bpy.ops.object.light_add(type='SUN'); sol = bpy.context.object; sol.data.energy = 11.0; sol.data.color = (1.0, 0.58, 0.28)
+    bpy.ops.object.light_add(type='SUN'); sol = bpy.context.object; sol.data.energy = 7.0; sol.data.color = (1.0, 0.58, 0.28)
     sol.rotation_euler = (math.radians(87), 0, math.radians(-82)); sol.data.angle = math.radians(0.8)
+    # luz de recorte cálida, rasante desde el otro lado: dibuja los bordes de los surcos
+    bpy.ops.object.light_add(type='AREA', location=(0.9, 0.25, 0.55)); rec = bpy.context.object; rec.data.energy = 60; rec.data.size = 0.3
+    rec.data.color = (1.0, 0.55, 0.25); bpy.ops.object.empty_add(location=(0, 0, 0.35)); tgt = bpy.context.object
+    ctr = rec.constraints.new('TRACK_TO'); ctr.target = tgt; ctr.track_axis = 'TRACK_NEGATIVE_Z'; ctr.up_axis = 'UP_Y'
     foco_pt, f_stop = (0.0, 0.0, 0.40), 2.8
     def camino(u): return (-0.66 + 0.22 * u, -0.70 + 0.04 * u, 0.80 - 0.12 * u)   # baja la vista desde las letras al papel, de lado (luz rasante)   # baja y rasante, recorre las letras hacia el papel
 
@@ -218,7 +232,7 @@ def ease(x): return x * x * (3 - 2 * x)
 for f in range(1, NF + 1):
     cam.location = camino(ease((f - 1) / max(1, NF - 1))); cam.keyframe_insert('location', frame=f)
 
-C.cine(sc, niebla_fuerza=0.0, glare=0.5, umbral=1.2, dispersion=0.004, cam_foco=[(cam, foco, cam.data.dof.aperture_fstop)], bounces=(4, 2, 2, 2))   # acabado cine3d (bloom y lente)
+C.cine(sc, exposicion=1.0 if MODO == 'calco' else 0.0, niebla_fuerza=0.0, glare=0.5, umbral=1.2, dispersion=0.004, cam_foco=[(cam, foco, cam.data.dof.aperture_fstop)], bounces=(4, 2, 2, 2))   # acabado cine3d (bloom y lente)
 sc.render.image_settings.file_format = 'PNG'
 sc.render.use_persistent_data = True; sc.render.use_overwrite = False; sc.render.use_placeholder = True   # no recalcula la escena en cada fotograma
 sc.frame_start, sc.frame_end = INI, FIN

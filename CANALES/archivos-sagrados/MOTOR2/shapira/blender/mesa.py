@@ -39,7 +39,7 @@ L.new(env.outputs['Color'], bg.inputs['Color'])
 def mat_cuero(nombre, tono=(0.30, 0.20, 0.12), rough=1.35):
     m = pbr_uv(nombre, 'brown_leather', rep=(0.35, 0.7), bump=1.6, tinte=tuple(c * 1.3 for c in tono))
     b = m.node_tree.nodes['Principled BSDF']
-    try: b.inputs['Coat Weight'].default_value = 0.0 if MODO == 'regla' else 0.22; b.inputs['Coat Roughness'].default_value = 0.3   # capa negra y pegajosa (betún)
+    try: b.inputs['Coat Weight'].default_value = 0.0   # capa negra y pegajosa (betún)
     except Exception: pass
     # desvanecer: propiedad del objeto «vis» (1 → visible, 0 → transparente)
     nt = m.node_tree; Nn = nt.nodes; Ln = nt.links
@@ -55,12 +55,41 @@ def mat_cuero(nombre, tono=(0.30, 0.20, 0.12), rough=1.35):
         a_ = Nn.new('ShaderNodeMath'); a_.operation = 'SUBTRACT'; a_.inputs[0].default_value = 0.5; Ln.new(c, a_.inputs[1])
         b_ = Nn.new('ShaderNodeMath'); b_.operation = 'ABSOLUTE'; Ln.new(a_.outputs[0], b_.inputs[0]); return b_.outputs[0]
     mxb = Nn.new('ShaderNodeMath'); mxb.operation = 'MAXIMUM'; Ln.new(borde(sxy.outputs['X']), mxb.inputs[0]); Ln.new(borde(sxy.outputs['Y']), mxb.inputs[1])
-    nz2 = Nn.new('ShaderNodeTexNoise'); nz2.inputs['Scale'].default_value = 14; Ln.new(tcn.outputs['Generated'], nz2.inputs['Vector'])
-    ad = Nn.new('ShaderNodeMath'); ad.operation = 'MULTIPLY_ADD'; ad.inputs[1].default_value = 0.09; Ln.new(nz2.outputs['Fac'], ad.inputs[0]); Ln.new(mxb.outputs[0], ad.inputs[2])
-    corte = Nn.new('ShaderNodeMath'); corte.operation = 'LESS_THAN'; corte.inputs[1].default_value = 0.505; Ln.new(ad.outputs[0], corte.inputs[0])
+    nz2 = Nn.new('ShaderNodeTexNoise'); nz2.inputs['Scale'].default_value = 22; nz2.inputs['Detail'].default_value = 10; Ln.new(tcn.outputs['Generated'], nz2.inputs['Vector'])
+    ad = Nn.new('ShaderNodeMath'); ad.operation = 'MULTIPLY_ADD'; ad.inputs[1].default_value = 0.26; Ln.new(nz2.outputs['Fac'], ad.inputs[0]); Ln.new(mxb.outputs[0], ad.inputs[2])
+    corte = Nn.new('ShaderNodeMath'); corte.operation = 'LESS_THAN'; corte.inputs[1].default_value = 0.6; Ln.new(ad.outputs[0], corte.inputs[0])
+    rlink = b.inputs['Roughness'].links[0].from_socket
+    mr_ = Nn.new('ShaderNodeMapRange'); mr_.inputs['To Min'].default_value = 0.7; mr_.inputs['To Max'].default_value = 0.85
+    Ln.new(rlink, mr_.inputs['Value']); Ln.new(mr_.outputs['Result'], b.inputs['Roughness'])
+    try: b.inputs['Specular IOR Level'].default_value = 0.15
+    except Exception: pass
+    vo = Nn.new('ShaderNodeTexVoronoi'); vo.feature = 'DISTANCE_TO_EDGE'; vo.inputs['Scale'].default_value = 40; Ln.new(tcn.outputs['Generated'], vo.inputs['Vector'])
+    gr = Nn.new('ShaderNodeMapRange'); gr.inputs['From Max'].default_value = 0.04; Ln.new(vo.outputs['Distance'], gr.inputs['Value'])
+    bug = Nn.new('ShaderNodeBump'); bug.inputs['Strength'].default_value = 0.35; Ln.new(gr.outputs['Result'], bug.inputs['Height'])
+    nlink = b.inputs['Normal'].links[0].from_socket; Ln.new(nlink, bug.inputs['Normal']); Ln.new(bug.outputs['Normal'], b.inputs['Normal'])
+    nzp = Nn.new('ShaderNodeTexNoise'); nzp.inputs['Scale'].default_value = 9; Ln.new(tcn.outputs['Generated'], nzp.inputs['Vector'])
+    rpp = Nn.new('ShaderNodeValToRGB'); rpp.color_ramp.elements[0].position = 0.58; rpp.color_ramp.elements[1].position = 0.9; rpp.color_ramp.elements[1].color = (0.6, 0.6, 0.6, 1); Ln.new(nzp.outputs['Fac'], rpp.inputs['Fac'])
+    polvo = Nn.new('ShaderNodeMixRGB'); polvo.inputs['Color2'].default_value = (0.17, 0.15, 0.13, 1)
+    Ln.new(rpp.outputs['Color'], polvo.inputs['Fac']); Ln.new(oscu.outputs['Color'], polvo.inputs['Color1']); Ln.new(polvo.outputs['Color'], b.inputs['Base Color'])
+    from PIL import Image as _PI, ImageDraw as _PD, ImageFilter as _PF
+    _ruta = '/tmp/claude-0/s/239389360154/scratchpad/shap/blender/_trazos_tiras.png'
+    if not os.path.exists(_ruta):
+        _im = _PI.new('L', (450, 900), 0); _d = _PD.Draw(_im); _r = random.Random(21)
+        for _f in range(22):
+            _y = 60 + _f * 36; _x = 40 + _r.randint(0, 20)
+            while _x < 410:
+                _s = _r.randint(6, 11); _d.line((_x, _y - _s, _x + _r.randint(-4, 4), _y + _s // 2), fill=255, width=3)
+                if _r.random() < 0.5: _d.line((_x, _y - _s, _x + _s, _y - _s + _r.randint(-3, 3)), fill=255, width=3)
+                _x += _s + _r.randint(6, 14)
+        _im.filter(_PF.GaussianBlur(2.2)).save(_ruta)
+    tt = Nn.new('ShaderNodeTexImage'); tt.image = bpy.data.images.load(_ruta, check_existing=True); tt.image.colorspace_settings.name = 'Non-Color'
+    tcu = Nn.new('ShaderNodeTexCoord'); Ln.new(tcu.outputs['UV'], tt.inputs['Vector'])
+    tfac = Nn.new('ShaderNodeMath'); tfac.operation = 'MULTIPLY'; tfac.inputs[1].default_value = 0.55; Ln.new(tt.outputs['Color'], tfac.inputs[0])
+    rmix = Nn.new('ShaderNodeMix'); rmix.data_type = 'FLOAT'; Ln.new(tfac.outputs[0], rmix.inputs[0]); Ln.new(mr_.outputs['Result'], rmix.inputs[2]); rmix.inputs[3].default_value = 0.35
+    Ln.new(rmix.outputs[0], b.inputs['Roughness'])
     at = Nn.new('ShaderNodeAttribute'); at.attribute_type = 'OBJECT'; at.attribute_name = 'vis'
     tr = Nn.new('ShaderNodeBsdfTransparent'); mx = Nn.new('ShaderNodeMixShader')
-    outn = Nn['Material Output']; vism = Nn.new('ShaderNodeMath'); vism.operation = 'MULTIPLY'; Ln.new(at.outputs['Fac'], vism.inputs[0]); Ln.new(corte.outputs[0], vism.inputs[1]); Ln.new(vism.outputs[0], mx.inputs[0]); Ln.new(tr.outputs[0], mx.inputs[1]); Ln.new(b.outputs[0], mx.inputs[2]); Ln.new(mx.outputs[0], outn.inputs['Surface'])
+    outn = Nn['Material Output']; Ln.new(at.outputs['Fac'], mx.inputs[0]);   # el borde roto ya está en la geometría Ln.new(tr.outputs[0], mx.inputs[1]); Ln.new(b.outputs[0], mx.inputs[2]); Ln.new(mx.outputs[0], outn.inputs['Surface'])
     m.blend_method = 'HASHED' if hasattr(m, 'blend_method') else None
     return m
 
@@ -87,12 +116,22 @@ bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 0, -0.0315)); canto = bpy.c
 
 # --- tiras: 9 × 18 cm (escala real), ondulación suave
 def tira(x, y, rz, nombre, mat):
-    bpy.ops.mesh.primitive_plane_add(size=1, location=(x, y, 0.002)); o = bpy.context.object; o.name = nombre
+    bpy.ops.mesh.primitive_grid_add(x_subdivisions=45, y_subdivisions=90, size=1, location=(x, y, 0.002)); o = bpy.context.object; o.name = nombre
     o.scale = (0.09, 0.18, 1); o.rotation_euler[2] = rz
-    bpy.ops.object.transform_apply(scale=True)
-    sub = o.modifiers.new('sub', 'SUBSURF'); sub.subdivision_type = 'SIMPLE'; sub.levels = sub.render_levels = 5
-    tx = bpy.data.textures.new(nombre + '_ond', 'CLOUDS'); tx.noise_scale = 0.14
-    dp = o.modifiers.new('ond', 'DISPLACE'); dp.texture = tx; dp.strength = 0.011; dp.mid_level = 0.3
+    bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+    # borde roto: se quitan vértices del contorno según un ruido propio de cada tira, y alguna esquina comida
+    import bmesh as _bm
+    bm_ = _bm.new(); bm_.from_mesh(o.data); r_ = random.Random(hash(nombre) % 1000); ph1, ph2 = r_.uniform(0, 6), r_.uniform(0, 6)
+    esq = [(r_.choice((-1, 1)) * 0.045, r_.choice((-1, 1)) * 0.09, r_.uniform(0.008, 0.02)) for _ in range(r_.randint(0, 2))]
+    def roto(v):
+        bx = 0.045 - 0.0026 * (1 + math.sin(v.co.y * 160 + ph1) * 0.6 + math.sin(v.co.y * 47 + ph2))
+        by = 0.09 - 0.0026 * (1 + math.sin(v.co.x * 170 + ph2) * 0.6 + math.sin(v.co.x * 53 + ph1))
+        if abs(v.co.x) > bx or abs(v.co.y) > by: return True
+        return any((v.co.x - ex) ** 2 + (v.co.y - ey) ** 2 < er ** 2 for ex, ey, er in esq)
+    _bm.ops.delete(bm_, geom=[v for v in bm_.verts if roto(v)], context='VERTS'); bm_.to_mesh(o.data); bm_.free()
+    sub = o.modifiers.new('sub', 'SUBSURF'); sub.subdivision_type = 'CATMULL_CLARK'; sub.levels = sub.render_levels = 1
+    tx = bpy.data.textures.new(nombre + '_ond', 'CLOUDS'); tx.noise_scale = 0.22
+    dp = o.modifiers.new('ond', 'DISPLACE'); dp.texture = tx; dp.strength = 0.016; dp.mid_level = 0.3
     so = o.modifiers.new('grosor', 'SOLIDIFY'); so.thickness = 0.0025
     o.data.polygons.foreach_set('use_smooth', [True] * len(o.data.polygons))
     o.data.materials.append(mat); o['vis'] = 1.0
@@ -103,13 +142,10 @@ if MODO in ('tiras15', 'desaparecen'):
     pos = []
     while len(pos) < 15:   # al azar en la mesa, sin solaparse del todo
         x, y = R.uniform(-0.36, 0.36), R.uniform(-0.12, 0.36)
-        if all((x - a) ** 2 + (y - b) ** 2 > 0.11 ** 2 for a, b in pos): pos.append((x, y))
+        if all((x - a) ** 2 + (y - b) ** 2 > 0.135 ** 2 for a, b in pos): pos.append((x, y))
     for i, (x, y) in enumerate(pos):
         m = mat_cuero(f'cuero{i}', tono=(0.10 + R.uniform(-0.02, 0.02), 0.07, 0.05))
         o = tira(x, y, math.radians(R.uniform(-40, 40)), f'tira{i}', m)
-        if i % 4 == 1:   # bordes levantados por la humedad (curvatura suave, la tira sigue apoyada)
-            bd = o.modifiers.new('curva', 'SIMPLE_DEFORM'); bd.deform_method = 'BEND'; bd.angle = math.radians(R.uniform(-35, -18)); bd.deform_axis = 'Y'
-            o.location.z += 0.004
         tiras.append(o)
 elif MODO == 'regla':
     t = tira(0.0, 0.0, math.radians(-4), 'tira', mat_cuero('cuero'))
