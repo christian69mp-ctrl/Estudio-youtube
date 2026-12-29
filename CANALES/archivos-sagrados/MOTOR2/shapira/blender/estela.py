@@ -105,20 +105,9 @@ def losa(pts, grosor, nombre, mat):
     bv = o.modifiers.new('bisel', 'BEVEL'); bv.width = 0.02; bv.segments = 3
     o.data.materials.append(mat); return o
 
-piedra = pbr_uv('basalto', 'dark_rock_02', rep=(2.2, 2.2), bump=0.5, tinte=(0.5, 0.48, 0.46), extra_bump=RUTA_INS)
-
-if MODO == 'calco':
-    # detalle, no la estela entera: placa de basalto negro pulido con la inscripción INCISA en geometría real (desplazamiento),
-    # y encima un papel húmedo, oscuro y arrugado que toma la forma del relieve. Cámara baja y rasante. Sin suelo.
-    def placa(nombre, ancho, alto, cortes, z0=0.0):
-        bpy.ops.mesh.primitive_grid_add(x_subdivisions=cortes, y_subdivisions=int(cortes * alto / ancho), size=1, location=(0, 0, z0))
-        o = bpy.context.object; o.name = nombre; o.scale = (ancho, alto, 1); bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
-        o.data.polygons.foreach_set('use_smooth', [True] * len(o.data.polygons)); return o
-    tx_ins = bpy.data.textures.new('ins', 'IMAGE'); tx_ins.image = bpy.data.images.load(RUTA_INS); tx_ins.extension = 'EXTEND'
-    est = placa('estela_frente', 0.70, 0.95, 640)
-    d1 = est.modifiers.new('incision', 'DISPLACE'); d1.texture = tx_ins; d1.texture_coords = 'UV'; d1.strength = -0.004; d1.mid_level = 0.0
-    tx_r = bpy.data.textures.new('rugos', 'CLOUDS'); tx_r.noise_scale = 0.25
-    d2 = est.modifiers.new('rugosidad', 'DISPLACE'); d2.texture = tx_r; d2.strength = 0.004
+PIEDRA_VIEJA = None
+def basalto(uv_frente=True):
+    """basalto negro mate, con grano y vesículas, y la inscripción incisa (A5 aprobado)"""
     mb = bpy.data.materials.new('basalto_pulido'); mb.use_nodes = True; nb_ = mb.node_tree; bb = nb_.nodes['Principled BSDF']
     tcb = nb_.nodes.new('ShaderNodeTexCoord'); tib = nb_.nodes.new('ShaderNodeTexImage'); tib.image = bpy.data.images.load(f'{C.PH}dark_rock_02_diff_2k.jpg')
     mpb = nb_.nodes.new('ShaderNodeMapping'); mpb.inputs['Scale'].default_value = (2.5, 4.0, 1); nb_.links.new(tcb.outputs['UV'], mpb.inputs['Vector']); nb_.links.new(mpb.outputs['Vector'], tib.inputs['Vector'])
@@ -137,6 +126,23 @@ if MODO == 'calco':
     nb_.links.new(gz.outputs['Fac'], hb.inputs[0]); nb_.links.new(vr.outputs['Result'], hb.inputs[2])
     bvz = nb_.nodes.new('ShaderNodeBump'); bvz.inputs['Strength'].default_value = 0.5; bvz.inputs['Distance'].default_value = 0.0006
     nb_.links.new(hb.outputs[0], bvz.inputs['Height']); nb_.links.new(bvz.outputs['Normal'], bb.inputs['Normal'])   # grano y vesículas pequeñas
+    return mb
+
+piedra = pbr_uv('basalto', 'dark_rock_02', rep=(2.2, 2.2), bump=0.5, tinte=(0.5, 0.48, 0.46), extra_bump=RUTA_INS)
+
+if MODO == 'calco':
+    # detalle, no la estela entera: placa de basalto negro pulido con la inscripción INCISA en geometría real (desplazamiento),
+    # y encima un papel húmedo, oscuro y arrugado que toma la forma del relieve. Cámara baja y rasante. Sin suelo.
+    def placa(nombre, ancho, alto, cortes, z0=0.0):
+        bpy.ops.mesh.primitive_grid_add(x_subdivisions=cortes, y_subdivisions=int(cortes * alto / ancho), size=1, location=(0, 0, z0))
+        o = bpy.context.object; o.name = nombre; o.scale = (ancho, alto, 1); bpy.ops.object.transform_apply(location=False, rotation=False, scale=True)
+        o.data.polygons.foreach_set('use_smooth', [True] * len(o.data.polygons)); return o
+    tx_ins = bpy.data.textures.new('ins', 'IMAGE'); tx_ins.image = bpy.data.images.load(RUTA_INS); tx_ins.extension = 'EXTEND'
+    est = placa('estela_frente', 0.70, 0.95, 640)
+    d1 = est.modifiers.new('incision', 'DISPLACE'); d1.texture = tx_ins; d1.texture_coords = 'UV'; d1.strength = -0.004; d1.mid_level = 0.0
+    tx_r = bpy.data.textures.new('rugos', 'CLOUDS'); tx_r.noise_scale = 0.25
+    d2 = est.modifiers.new('rugosidad', 'DISPLACE'); d2.texture = tx_r; d2.strength = 0.004
+    mb = basalto(uv_frente=True)
     est.data.materials.append(mb)
     est.rotation_euler[0] = math.radians(90); est.location = (0, 0, 0.475)
     cuerpo = losa(contorno(), 0.36, 'estela_cuerpo', mb); cuerpo.location.y = 0.183   # el bloque de piedra detrás de la cara inscrita
@@ -154,7 +160,7 @@ if MODO == 'calco':
     bmp = _bm.new(); bmp.from_mesh(pap.data); rr2 = random.Random(3)
     fuera = [v for v in bmp.verts if (abs(v.co.x) > 0.23 - 0.005 * (1 + math.sin(v.co.y * 90 + 6 * rr2.random()) + math.sin(v.co.y * 31))) or (abs(v.co.y) > 0.25 - 0.005 * (1 + math.sin(v.co.x * 83) + math.sin(v.co.x * 27)))]
     _bm.ops.delete(bmp, geom=fuera, context='VERTS'); bmp.to_mesh(pap.data); bmp.free()
-    d3 = pap.modifiers.new('relieve', 'DISPLACE'); d3.texture = tx_ins; d3.texture_coords = 'UV'; d3.strength = -0.0024; d3.mid_level = 0.0
+    d3 = pap.modifiers.new('relieve', 'DISPLACE'); d3.texture = tx_ins; d3.texture_coords = 'UV'; d3.strength = 0.0024; d3.mid_level = 0.0   # el calco saca las letras en relieve (crestas)
     tx_a = bpy.data.textures.new('arrugas', 'CLOUDS'); tx_a.noise_scale = 0.05; tx_a.noise_depth = 3
     d4 = pap.modifiers.new('arrugas', 'DISPLACE'); d4.texture = tx_a; d4.strength = 0.006
     sm = pap.modifiers.new('suave', 'SMOOTH'); sm.factor = 0.6; sm.iterations = 4
@@ -191,21 +197,21 @@ else:
     izq = [(-0.355, 0.95), (0.0, 1.05)] + [p for p in sorted(arco, key=lambda q: -q[0]) if p[0] <= 0.0 and p[1] > 0.95]
     der = [(0.0, 1.05), (0.355, 0.95)] + [p for p in sorted(arco, key=lambda q: -q[0]) if p[0] >= 0.0 and p[1] > 0.95]
     cortes += [izq, der]
-    piezas = [losa(pc, 0.36, f'pieza{i}', piedra) for i, pc in enumerate(cortes)]
+    piezas = [losa(pc, 0.36, f'pieza{i}', basalto()) for i, pc in enumerate(cortes)]
     bpy.ops.mesh.primitive_plane_add(size=40); suelo = bpy.context.object
     bpy.ops.object.mode_set(mode='EDIT'); bpy.ops.uv.unwrap(); bpy.ops.object.mode_set(mode='OBJECT')
     suelo.data.materials.append(pbr_uv('suelo', 'burned_ground_01', rep=(16, 16), bump=1.0, tinte=(0.8, 0.7, 0.6)))
     # brasas: esferitas emisivas alrededor de la base, con brillo que respira
     me_ = bpy.data.materials.new('brasa'); me_.use_nodes = True; nb = me_.node_tree.nodes; nb.remove(nb['Principled BSDF'])
-    eb = nb.new('ShaderNodeEmission'); eb.inputs['Color'].default_value = (1.0, 0.32, 0.06, 1); eb.inputs['Strength'].default_value = 18
+    eb = nb.new('ShaderNodeEmission'); eb.inputs['Color'].default_value = (1.0, 0.25, 0.04, 1); eb.inputs['Strength'].default_value = 3.5
     me_.node_tree.links.new(eb.outputs[0], nb['Material Output'].inputs['Surface'])
-    for i in range(70):
-        a = R.uniform(0, 2 * math.pi); rad = R.uniform(0.3, 0.75)
-        bpy.ops.mesh.primitive_ico_sphere_add(radius=R.uniform(0.012, 0.035), subdivisions=1, location=(rad * math.cos(a), rad * math.sin(a) * 0.8, 0.01))
+    for i in range(260):
+        a = R.uniform(0, 2 * math.pi); rad = R.uniform(0.28, 0.9)
+        bpy.ops.mesh.primitive_ico_sphere_add(radius=R.uniform(0.002, 0.008), subdivisions=1, location=(rad * math.cos(a), rad * math.sin(a) * 0.8, 0.01))
         bpy.context.object.data.materials.append(me_)
     luces = []
     for i, (x, y) in enumerate(((-0.45, -0.35), (0.45, -0.3), (0.0, 0.5))):
-        bpy.ops.object.light_add(type='POINT', location=(x, y, 0.15)); l = bpy.context.object; l.data.energy = 120; l.data.color = (1.0, 0.45, 0.15); l.data.shadow_soft_size = 0.15; luces.append(l)
+        bpy.ops.object.light_add(type='POINT', location=(x, y, 0.15)); l = bpy.context.object; l.data.energy = 30; l.data.color = (1.0, 0.45, 0.15); l.data.shadow_soft_size = 0.15; luces.append(l)
     w = bpy.data.worlds.new('mundo'); sc.world = w; w.use_nodes = True
     env = w.node_tree.nodes.new('ShaderNodeTexEnvironment'); env.image = bpy.data.images.load(C.PH + 'kiara_9_dusk_2k.hdr')
     w.node_tree.links.new(env.outputs['Color'], w.node_tree.nodes['Background'].inputs['Color']); w.node_tree.nodes['Background'].inputs['Strength'].default_value = 0.08
@@ -214,8 +220,8 @@ else:
     for f in range(1, NF + 1):
         t = f / FPS
         fl = 1 + 0.18 * math.sin(2 * math.pi * 5.3 * t) + 0.1 * math.sin(2 * math.pi * 3.1 * t + 1)
-        for i, l in enumerate(luces): l.data.energy = 120 * fl * (1 + 0.1 * i); l.data.keyframe_insert('energy', frame=f)
-        eb.inputs['Strength'].default_value = 18 * fl; eb.inputs['Strength'].keyframe_insert('default_value', frame=f)
+        for i, l in enumerate(luces): l.data.energy = 30 * fl * (1 + 0.1 * i); l.data.keyframe_insert('energy', frame=f)
+        eb.inputs['Strength'].default_value = 3.5 * fl; eb.inputs['Strength'].keyframe_insert('default_value', frame=f)
     for i, o in enumerate(piezas):
         cx = sum(p[0] for p in cortes[i]) / len(cortes[i]); cz = sum(p[1] for p in cortes[i]) / len(cortes[i])
         o.keyframe_insert('location', frame=1); o.keyframe_insert('rotation_euler', frame=1)
