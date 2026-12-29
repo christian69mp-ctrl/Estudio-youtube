@@ -1,0 +1,175 @@
+"""E1 · Clínica privada GENÉRICA de noche (no es la Clínica Las Américas: sin letrero ni rasgos reales).
+Lluvia fina, niebla, asfalto mojado y todoterrenos oscuros sin marca que se paran delante.
+Uso: python3 e1_clinica.py PCT SPP SALIDA(.png o carpeta para secuencia) [FRAMES]
+"""
+import bpy, math, random, sys, os, bmesh
+from mathutils import Vector
+A = sys.argv[1:]
+PCT = int(A[0]) if A else 50; SPP = int(A[1]) if len(A) > 1 else 16
+OUT = A[2] if len(A) > 2 else 'e1.png'; NF = int(A[3]) if len(A) > 3 else 1
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.abspath(os.path.join(HERE, '../../../../../../ESTUDIO/herramientas/cine3d')))
+import cine3d as C
+PH = C.PH
+random.seed(11)
+bpy.ops.wm.read_factory_settings(use_empty=True)
+sc = bpy.context.scene
+
+def mat(n, col, rough=0.5, metal=0.0, emis=None, es=0.0, coat=0.0, alpha=1.0):
+    m = bpy.data.materials.new(n); m.use_nodes = True; b = m.node_tree.nodes['Principled BSDF']
+    b.inputs['Base Color'].default_value = (*col, 1); b.inputs['Roughness'].default_value = rough; b.inputs['Metallic'].default_value = metal
+    if emis: b.inputs['Emission Color'].default_value = (*emis, 1); b.inputs['Emission Strength'].default_value = es
+    if coat: b.inputs['Coat Weight'].default_value = coat; b.inputs['Coat Roughness'].default_value = 0.03
+    if alpha < 1: b.inputs['Alpha'].default_value = alpha
+    return m
+def caja(n, size, loc, m, bev=0.0, rot=(0, 0, 0)):
+    bpy.ops.mesh.primitive_cube_add(size=1, location=loc, rotation=rot); o = bpy.context.object; o.name = n
+    o.scale = size; bpy.ops.object.transform_apply(scale=True)
+    if bev: C.bisel(o, bev, 3)
+    o.data.materials.append(m); return o
+
+# ---------- materiales
+asf = C.asfalto_mojado('asfalto', 0.25, 0.42)
+acera = C.pbr('acera', 'concrete_pavement', 0.45)
+fach = C.pbr('fachada', 'concrete_wall_008', 0.35, tinte=(0.85, 0.86, 0.88))
+piedra = mat('piedra', (0.5, 0.5, 0.52), 0.6)
+vidrio_osc = mat('vidrio_osc', (0.01, 0.012, 0.016), 0.03, coat=1.0)
+vent_fria = mat('vent_fria', (0.8, 0.9, 1), 0.4, emis=(0.75, 0.88, 1.0), es=2.2)
+vent_calida = mat('vent_calida', (1, 0.85, 0.6), 0.4, emis=(1, 0.82, 0.6), es=1.6)
+hall = mat('hall', (1, 0.95, 0.85), 0.4, emis=(1, 0.93, 0.82), es=5.0)
+marco = mat('marco', (0.08, 0.08, 0.09), 0.35, 0.8)
+cruz = mat('cruz', (0.1, 0.8, 0.4), 0.3, emis=(0.15, 1.0, 0.45), es=12)
+pint = C.pintura('suv', (0.008, 0.009, 0.011), metal=0.15)
+goma = mat('goma', (0.012, 0.012, 0.012), 0.7); llanta = mat('llanta', (0.25, 0.25, 0.27), 0.3, 1.0)
+luna = mat('luna', (0, 0, 0), 0.02, coat=1.0)
+faro = mat('faro', (1, 1, 1), 0.1, emis=(1, 0.96, 0.9), es=60); piloto = mat('piloto', (0.5, 0, 0), 0.2, emis=(1, 0.03, 0.02), es=30)
+lamp = mat('lamp', (0.9, 0.95, 1), 0.3, emis=(0.85, 0.92, 1), es=80)
+lluvia_m = mat('lluvia', (0.8, 0.85, 0.9), 0.0, emis=(0.7, 0.8, 0.92), es=0.3, alpha=0.18)
+
+# ---------- calle (eje X) y acera; la clínica mira hacia -Y
+caja('asfalto', (160, 16, 0.2), (0, -8, -0.1), asf)
+caja('acera', (160, 6, 0.18), (0, 3, 0.09), acera, 0.01)
+caja('bordillo', (160, 0.25, 0.2), (0, 0, 0.1), piedra, 0.03)
+linea = mat('linea', (0.8, 0.78, 0.68), 0.45)
+for x in range(-70, 70, 6): caja('raya', (3.0, 0.14, 0.004), (x, -8, 0.002), linea)
+
+# ---------- clínica genérica: bloque de 4 plantas con muro cortina en la entrada, marquesina y cruz verde genérica (sin nombre)
+X0, ANCHO, PROF, ALTO = 0.0, 36.0, 18.0, 15.0
+y_fach = 6.0
+caja('bloque', (ANCHO, PROF, ALTO), (X0, y_fach + PROF / 2, ALTO / 2), fach, 0.05)
+caja('ala', (14, 14, 9), (X0 + ANCHO / 2 + 7, y_fach + 9, 4.5), fach, 0.05)
+for p in range(4):
+    z = 1.9 + p * 3.5 if p else 1.6
+    if p: caja('imposta', (ANCHO + 0.2, 0.3, 0.18), (X0, y_fach - 0.1, 1.0 + p * 3.5), piedra, 0.02)
+    for k in range(12):
+        x = X0 - ANCHO / 2 + 1.5 + k * 3.0
+        if abs(x - X0) < 4.5 and p == 0: continue          # hueco de la entrada
+        h = 2.0 if p else 1.6
+        on = random.random() < (0.45 if p else 0.6)
+        caja('marco_v', (2.2, 0.08, h + 0.18), (x, y_fach - 0.03, z + 0.4), marco, 0.01)
+        caja('vidrio', (2.0, 0.06, h), (x, y_fach - 0.06, z + 0.4), random.choice([vent_fria, vent_fria, vent_calida]) if on else vidrio_osc)
+# entrada: muro cortina iluminado + marquesina
+caja('hall', (8.0, 0.05, 3.2), (X0, y_fach - 0.05, 1.6), hall)
+for i in range(9): caja('montante', (0.08, 0.12, 3.4), (X0 - 4 + i, y_fach - 0.1, 1.7), marco)
+caja('marquesina', (11.0, 4.2, 0.35), (X0, y_fach - 2.1, 3.7), mat('marq', (0.85, 0.86, 0.88), 0.35), 0.04)
+for sx in (-1, 1): caja('pilar', (0.3, 0.3, 3.6), (X0 + sx * 5.0, y_fach - 3.9, 1.8), marco, 0.02)
+for i in range(4):
+    bpy.ops.object.light_add(type='SPOT', location=(X0 - 3.6 + i * 2.4, y_fach - 2.2, 3.45), rotation=(0, 0, 0)); l = bpy.context.object
+    l.data.energy = 500; l.data.spot_size = math.radians(80); l.data.spot_blend = 0.7; l.data.color = (1, 0.92, 0.8)
+bpy.ops.object.light_add(type='AREA', location=(X0, y_fach + 0.6, 1.8), rotation=(math.radians(90), 0, 0)); l = bpy.context.object
+l.data.size = 7.5; l.data.energy = 1800; l.data.color = (1, 0.93, 0.82)
+# cruz verde genérica de farmacia/clínica en la fachada (sin texto)
+caja('cruz_v', (0.6, 0.15, 1.8), (X0 + ANCHO / 2 - 3, y_fach - 0.12, 11.5), cruz); caja('cruz_h', (1.8, 0.15, 0.6), (X0 + ANCHO / 2 - 3, y_fach - 0.12, 11.5), cruz)
+bpy.ops.object.light_add(type='POINT', location=(X0 + ANCHO / 2 - 3, y_fach - 1.2, 11.5)); bpy.context.object.data.energy = 300; bpy.context.object.data.color = (0.2, 1, 0.5)
+
+# ---------- farolas
+def farola(x):
+    bpy.ops.mesh.primitive_cylinder_add(vertices=20, radius=0.09, depth=7, location=(x, 0.6, 3.5)); bpy.context.object.data.materials.append(marco)
+    caja('brazo', (0.08, 1.4, 0.08), (x, -0.1, 6.95), marco); caja('cab', (0.35, 0.6, 0.12), (x, -0.8, 6.88), marco, 0.03)
+    caja('bomb', (0.28, 0.5, 0.03), (x, -0.8, 6.8), lamp)
+    bpy.ops.object.light_add(type='SPOT', location=(x, -0.8, 6.75)); l = bpy.context.object
+    l.data.energy = 2200; l.data.spot_size = math.radians(100); l.data.spot_blend = 0.6; l.data.color = (0.85, 0.9, 1.0); l.data.shadow_soft_size = 0.2
+for x in (-22, -6, 12, 28): farola(x)
+
+# ---------- todoterrenos oscuros SIN MARCA (formas genéricas, sin logos ni matrículas legibles)
+def perfil(n, pts, ancho, m, bev=0.06, sub=2):
+    """Sólido por extrusión de un perfil lateral (x, z) a lo ancho (eje Y), con bisel y subdivisión: carrocería con forma real."""
+    me = bpy.data.meshes.new(n); bm = bmesh.new()
+    f0 = [bm.verts.new((x, -ancho / 2, z)) for x, z in pts]; f1 = [bm.verts.new((x, ancho / 2, z)) for x, z in pts]
+    bm.faces.new(f0[::-1]); bm.faces.new(f1)
+    for i in range(len(pts)):
+        j = (i + 1) % len(pts); bm.faces.new((f0[i], f0[j], f1[j], f1[i]))
+    bm.normal_update(); bm.to_mesh(me); bm.free()
+    o = bpy.data.objects.new(n, me); sc.collection.objects.link(o); o.data.materials.append(m)
+    bv = o.modifiers.new('bv', 'BEVEL'); bv.width = bev; bv.segments = 3; bv.limit_method = 'ANGLE'
+    ss = o.modifiers.new('ss', 'SUBSURF'); ss.levels = 1; ss.render_levels = sub
+    for poly in o.data.polygons: poly.use_smooth = True
+    return o
+def suv(loc, rotz=0.0, frenando=True):
+    bpy.ops.object.empty_add(location=loc, rotation=(0, 0, rotz)); r = bpy.context.object
+    # carrocería: morro, capó, parabrisas inclinado, techo largo, portón casi vertical
+    cuerpo = [(2.42, 0.38), (2.48, 0.95), (2.30, 1.12), (1.15, 1.22), (0.55, 1.88), (-1.85, 1.92), (-2.30, 1.80), (-2.42, 1.05), (-2.40, 0.38)]
+    o = perfil('carroceria', cuerpo, 1.92, pint, 0.08); o.parent = r
+    # lunas: mismo perfil algo menor, un poco más ancho (sobresale del costado = cristal oscuro)
+    vid = [(0.50, 1.25), (0.62, 1.80), (-1.80, 1.84), (-2.20, 1.74), (-2.25, 1.27)]
+    g = perfil('lunas', vid, 1.95, luna, 0.03); g.parent = r
+    # pasos de rueda oscuros y parachoques
+    for sx in (-1.55, 1.55):
+        for sy in (-0.93, 0.93):
+            bpy.ops.mesh.primitive_torus_add(major_radius=0.30, minor_radius=0.13, location=(sx, sy, 0.43), rotation=(math.radians(90), 0, 0))
+            t = bpy.context.object; t.scale = (1, 1, 1.3); bpy.ops.object.shade_smooth(); t.data.materials.append(goma); t.parent = r
+            bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.22, depth=0.16, location=(sx, sy * 1.03, 0.43), rotation=(math.radians(90), 0, 0))
+            w = bpy.context.object; w.data.materials.append(llanta); w.parent = r
+    pc = caja('paragolpes', (0.25, 1.96, 0.3), (2.40, 0, 0.5), goma, 0.06); pc.parent = r
+    pt = caja('paragolpes_t', (0.25, 1.96, 0.3), (-2.40, 0, 0.5), goma, 0.06); pt.parent = r
+    for sy in (-0.68, 0.68):
+        f = caja('faro', (0.06, 0.40, 0.10), (2.47, sy, 0.98), faro, 0.02); f.parent = r
+        p = caja('piloto', (0.06, 0.22, 0.30), (-2.43, sy * 1.1, 1.25), piloto, 0.02); p.parent = r
+        bpy.ops.object.light_add(type='SPOT', location=(2.55, sy, 0.98), rotation=(0, math.radians(95), 0)); l = bpy.context.object
+        l.data.energy = 1500; l.data.spot_size = math.radians(45); l.data.spot_blend = 0.5; l.data.color = (1, 0.96, 0.9); l.parent = r
+    return r
+coches = [suv((-30, -4.2, 0), 0), suv((-38, -4.2, 0), 0), suv((-46, -4.2, 0), 0)]
+destinos = [(-2.0, -3.6), (-9.5, -3.7), (-17.0, -3.8)]   # se paran delante de la entrada
+
+# ---------- lluvia (gotas instanciadas)
+bpy.ops.mesh.primitive_cylinder_add(vertices=6, radius=0.003, depth=0.3, location=(0, 0, -50)); gota = bpy.context.object; gota.data.materials.append(lluvia_m)
+gota.rotation_euler = (math.radians(6), 0, 0)
+me = bpy.data.meshes.new('lluvia_pts'); bm = bmesh.new()
+for _ in range(6000): bm.verts.new((random.uniform(-40, 30), random.uniform(-20, 6), random.uniform(0, 14)))
+bm.to_mesh(me); bm.free(); pts = bpy.data.objects.new('lluvia', me); sc.collection.objects.link(pts)
+gota.parent = pts; gota.location = (0, 0, 0); pts.instance_type = 'VERTS'; gota.visible_shadow = False; gota.visible_diffuse = False
+
+# ---------- cielo nocturno y niebla volumétrica local
+w = bpy.data.worlds.new('noche'); sc.world = w; w.use_nodes = True; N = w.node_tree.nodes
+env = N.new('ShaderNodeTexEnvironment'); env.image = bpy.data.images.load(PH + 'satara_night_2k.hdr')
+w.node_tree.links.new(env.outputs['Color'], N['Background'].inputs['Color']); N['Background'].inputs['Strength'].default_value = 0.12
+v = caja('niebla', (90, 40, 18), (-5, -5, 9), mat('tmp', (1, 1, 1)))
+vm = bpy.data.materials.new('niebla_m'); vm.use_nodes = True; vn = vm.node_tree.nodes; vn.remove(vn['Principled BSDF'])
+pv = vn.new('ShaderNodeVolumePrincipled'); pv.inputs['Density'].default_value = 0.006; pv.inputs['Color'].default_value = (0.75, 0.82, 0.95, 1); pv.inputs['Anisotropy'].default_value = 0.5
+vm.node_tree.links.new(pv.outputs[0], vn['Material Output'].inputs['Volume']); v.data.materials[0] = vm
+
+# ---------- cámara: plano bajo desde la acera de enfrente, 32 mm, leve travelling lateral; los coches entran y frenan
+bpy.ops.object.camera_add(location=(-26, -15.5, 1.1)); cam = bpy.context.object; sc.camera = cam; cam.data.lens = 32
+foco = bpy.data.objects.new('foco', None); sc.collection.objects.link(foco); foco.location = (-4, -3.6, 1.2)
+tr = cam.constraints.new('TRACK_TO'); tr.target = foco; tr.track_axis = 'TRACK_NEGATIVE_Z'; tr.up_axis = 'UP_Y'
+sc.frame_start = 1; sc.frame_end = NF; sc.render.fps = 30
+if NF > 1:
+    cam.location = (-26, -15.5, 1.1); cam.keyframe_insert('location', frame=1)
+    cam.location = (-19, -15.0, 1.25); cam.keyframe_insert('location', frame=NF)
+    for c, (x, y), k in zip(coches, destinos, range(3)):
+        c.keyframe_insert('location', frame=1)
+        c.location = (x, y, 0); c.keyframe_insert('location', frame=int(NF * (0.70 + 0.08 * k)))
+    for fc in (cam.animation_data.action.fcurves if cam.animation_data and hasattr(cam.animation_data.action, 'fcurves') else []):
+        for kp in fc.keyframe_points: kp.interpolation = 'SINE'
+else:
+    for c, (x, y) in zip(coches, destinos): c.location = (x, y, 0)
+C.cine(sc, niebla_fuerza=0.0, glare=0.8, umbral=0.8, look='AgX - Medium High Contrast', exposicion=0.0, mblur=True,
+       cam_foco=[(cam, coches[0], 2.8)])
+r = sc.render; r.engine = 'CYCLES'; r.resolution_x = 1920; r.resolution_y = 1080; r.resolution_percentage = PCT
+sc.cycles.samples = SPP; sc.cycles.device = 'CPU'; sc.cycles.volume_step_rate = 4.0; sc.cycles.transparent_max_bounces = 16
+r.image_settings.file_format = 'PNG'
+if NF > 1:
+    os.makedirs(OUT, exist_ok=True); r.filepath = os.path.join(OUT, 'f_'); bpy.ops.render.render(animation=True)
+else:
+    r.filepath = OUT; bpy.ops.render.render(write_still=True)
+print('RENDER OK', OUT)
