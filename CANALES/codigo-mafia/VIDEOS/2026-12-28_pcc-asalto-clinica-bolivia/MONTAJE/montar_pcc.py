@@ -671,7 +671,7 @@ def audio():
     print('mezcla', round(dur, 1), 's · SFX', len(ev), '· auditoría', au.returncode, au.stdout.strip().splitlines()[-1:])
 
 
-def final(nombre='pcc_bolivia_v10.mp4'):
+def final(nombre='pcc_bolivia_v10_1.mp4'):
     lst = os.path.join(FIL, 'lista.txt')
     open(lst, 'w').write(''.join(f"file '{os.path.join(FIL, f'r_{k:03d}.mp4')}'\n" for k in range(len(R3))) + f"file '{os.path.join(FIL, 'r_final.mp4')}'\n")
     crudo = os.path.join(FIL, 'crudo.mp4')
