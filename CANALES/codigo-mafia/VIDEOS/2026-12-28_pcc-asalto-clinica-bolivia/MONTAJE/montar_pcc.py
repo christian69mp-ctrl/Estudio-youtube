@@ -293,6 +293,21 @@ def fondo_negro(u): return Image.new('RGB', (W, H), (0, 0, 0))
 # ------------------------------------------------------------------ plan plano a plano (clave = frase de origen)
 def C(cat, g='n', mov='push', R=False, ov=None, ilus=False, file=None): return dict(t='c', cat=cat, g=g, mov=mov, R=R, ov=ov or [], ilus=ilus, file=file)
 def Gx(fn, ov=None, R=False): return dict(t='g', fn=fn, ov=ov or [], R=R)
+# v11 (D-ESTUDIO-087): planos 3D de cine ya acabados (LUT, «RECREACIÓN», viñeta y grano incluidos en MONTAJE/3D/out)
+D3DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), '3D', 'out')
+def D3(file, ov=None, ini=0.0, nf=None): return dict(t='3d', file=file, ov=ov or [], ini=ini, nf=nf, ns=True)
+def frames_3d(f, n, ini=0.0):
+    p = os.path.join(D3DIR, f); d = dur_clip_abs(p); disp = max(0.1, d - ini)
+    fac = max(1.0, (n / FPS) / disp)            # si la frase es más larga que el plano, se ralentiza (nunca se congela)
+    cmd = ['ffmpeg', '-v', 'error', '-ss', f'{ini:.2f}', '-i', p, '-vf', f'setpts={fac:.4f}*PTS,fps={FPS},scale={W}:{H}', '-frames:v', str(n), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-']
+    pr = subprocess.Popen(cmd, stdout=subprocess.PIPE); last = None
+    for _ in range(n):
+        b = pr.stdout.read(W * H * 3)
+        if len(b) < W * H * 3: b = last if last is not None else bytes(W * H * 3)
+        last = b; yield np.frombuffer(b, np.uint8).reshape(H, W, 3)
+    pr.stdout.close(); pr.wait()
+def dur_clip_abs(p):
+    return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p], capture_output=True, text=True).stdout.strip() or 3.0)
 def chip(cifra, texto, fuente=None, y=690): return lambda img, u: G.chip_dato(img, u, cifra, texto, fuente, y=y)
 def sel(t, col=G.ROJO): return lambda img, u: G.sello(img, u, t, col)
 def tit(t, sub=None, y=380, size=150, color=G.BL): return lambda img, u: G.titular(img, u, t, sub, y, color, size)
@@ -301,13 +316,13 @@ MAPA_SA = (-60, -18, 42); MAPA_BO = (-62, -18, 20); MAPA_SP = (-48.5, -22.5, 10)
 
 PLAN = {
     0: [C('CLINICA_N', R=True, ov=[lambda i, u: G.ultima_hora(i, u, 'Asalto armado a una clínica de Santa Cruz (Bolivia)')])],
-    1: [C('PASILLO_HOSP', g='x', R=True, mov='push', file='PASILLO_HOSP_FCA4.jpg'), Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), u, policias=0))],
+    1: [dict(C('PASILLO_HOSP', g='x', R=True, mov='push', file='PASILLO_HOSP_FCA4.jpg'), nf=12), D3('E1_clinica.mp4', ini=1.0)],   # v11: 1.er fotograma = miniatura A4; luego E1
     2: [C('PASILLO_HOSP', R=True)], 3: [C('HABITACION_HOSP', R=True, ov=[lambda i, u: G.chip_dato(i, u, None, '«EL PABLO ESCOBAR DE GOIÁS»', 'Apodo que le da la prensa (Infobae, 11/12/2026)', y=860)])],
     4: [Gx(lambda u: G.calendario(G.fondo_noche().copy(), u, '07', 'DICIEMBRE', '2026', 'LUNES'), ov=[lambda i, u: G.chip_dato(i, 1, None, '«EL PABLO ESCOBAR DE GOIÁS»', 'Apodo que le da la prensa (Infobae, 11/12/2026)', y=860) if u < 0.55 else i])],
     5: [C('PASILLO_HOSP', R=True, ov=[chip('02:30', 'de la madrugada', 'Hora según las cámaras de la clínica (Latin Times)')])],
     6: [Gx(lambda u: G.mapa(u, MAPA_SA, MAPA_BO, pins=[('SANTA CRUZ', G.ROJO)], etiquetas=[('BOLIVIA', -64.5, -13.5, G.BL), ('BRASIL', -53, -12, G.GR)]))],
     7: [Gx(lambda u: G.mapa(u, MAPA_BO, (-63.2, -17.8, 12), pins=[('CLÍNICA', G.ROJO)]), ov=[chip(None, 'Clínica Las Américas · Santa Cruz de la Sierra')])],
-    8: [Gx(monitor)], 9: [C('TACTICO', R=True, mov='punch')], 10: [C('ARMAS', R=True)], 11: [C('HABITACION_HOSP', R=True)],
+    8: [Gx(monitor)], 9: [C('TACTICO', R=True, mov='punch')], 10: [C('ARMAS', R=True)], 11: [D3('E4_habitacion.mp4')],
     12: [C('ESPOSAS', R=True)], 13: [C('POLICIA_N', file='POLICIA_N_340967.mp4', ov=[chip('7', 'policías custodiaban al detenido', 'Ministro Oviedo (La Razón, Unitel)')])], 14: [C('LINTERNA', R=True, mov='punch', ov=[tit('¿QUIÉN ES ESTE HOMBRE?', 'para que vengan 30 a por él', size=120)])],
     15: [Gx(lambda u: G.red(u, ['CLÍNICA', '¿PARA QUIÉN?'], [], tapada=['¿PARA QUIÉN?'], nueva='¿PARA QUIÉN?'))],
     16: [Gx(lambda u: G.red(u, ['CLÍNICA', 'ENGRI'], [('CLÍNICA', 'ENGRI')], tapada=['ENGRI'], nueva='ENGRI'))],
@@ -318,17 +333,17 @@ PLAN = {
     22: [Gx(lambda u: tres_cifras(u, 1), ov=[chip(None, 'Marco Antonio Oviedo, ministro de Gobierno', 'AFP (France 24, Unitel), 08/12/2026')])],
     23: [C('POLICIA_N', ov=[cita('Un comando narcoterrorista', 'Marco Antonio Oviedo, ministro de Gobierno de Bolivia')])],
     24: [Gx(lambda u: tres_cifras(u, 2))], 25: [Gx(lambda u: tres_cifras(u, 3))], 26: [Gx(lambda u: tres_cifras(1, 3), ov=[tit('¿CUÁNTOS ERAN?', y=70, size=90, color=G.AM), chip(None, 'Ministro: 32 · Fiscalía: ≈26 · Policía: +30', 'Declaraciones recogidas por AFP, Infobae y Correo del Sur')])],
-    27: [C('CLINICA_N', R=True, ov=[lambda i, u: G.capitulo(i, u, 1, 'LA NOCHE DEL ASALTO')])], 28: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), u))],
+    27: [D3('E1_clinica.mp4', ini=0.2, ov=[lambda i, u: G.capitulo(i, u, 1, 'LA NOCHE DEL ASALTO')])], 28: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), u))],
     29: [C('POLICIA_N', ov=[sel('AVISO PREVIO', G.AM)])],
     30: [C('ESPOSAS', R=True), C('DOCUMENTOS', g='e', ov=[sel('INDICIOS', G.AM)])],
     31: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, policias=2 + int(5 * G.ease(G.seg(u, 0.3, 0.8)))), ov=[chip(None, 'La custodia pasó de 2 a 7 policías', 'Ministro Oviedo (La Razón, Unitel)', y=880)])],
     32: [C('POLICIA_N')], 33: [C('PASILLO_HOSP', R=True, ov=[tit('7 CONTRA 30', size=130, color=G.AM)])],
     34: [C('PASILLO_HOSP', R=True, ov=[chip(None, 'Usaron a trabajadores de la clínica como escudo', 'Según la Fiscalía, citada por la prensa')])],
-    35: [C('PASILLO_HOSP', R=True, ov=[sel('NO LLEGAN')])],
+    35: [D3('E3_pasillo.mp4', ov=[sel('NO LLEGAN')])],
     36: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, retenidos=3), ov=[chip('3', 'policías retenidos en la huida, según la Fiscalía', 'Fiscalía departamental (Infobae) · el ministro lo negó', y=880)])],
     37: [C('TACTICO', R=True)],
     38: [C('PASILLO_HOSP', R=True, ov=[chip('2', 'heridos: personal de seguridad', 'Según la clínica (AFP)')])], 39: [C('PASILLO_HOSP', R=True)],
-    40: [C('HABITACION_HOSP', ov=[chip(None, 'Ningún muerto', 'Gobierno y clínica (AFP)')])],
+    40: [D3('E4_habitacion.mp4', ini=1.6, ov=[chip(None, 'Ningún muerto', 'Gobierno y clínica (AFP)')])],
     41: [C('POLICIA_N'), C('ARMAS', R=True)],
     42: [C('POLICIA_N', ov=[cita('Debo decir que esto ha ingresado a otro nivel.', 'Marco Antonio Oviedo, ministro de Gobierno')])],
     43: [C('PASILLO_HOSP', R=True, mov='out')], 44: [C('PASILLO_HOSP', R=True, mov='push')],
@@ -452,9 +467,9 @@ PLAN = {
     91: [C('HABITACION_HOSP', R=True)], 92: [C('HABITACION_HOSP', R=True)],
     93: [Gx(lambda u: G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], foco=['ENGRI'], titulo='NOMBRES · RUTAS · QUIÉN PAGA'), ov=[chip(None, 'Según la policía boliviana: su grupo daba seguridad a cargamentos', 'Comandante de la Policía (Infobae, 21/12/2026)', y=880)])],
     94: [C('DOCUMENTOS', g='e', R=True)],
-    95: [C('HABITACION_HOSP', R=True, ov=[sel('HIPÓTESIS', G.AM)])], 96: [C('HABITACION_HOSP', R=True, ov=[sel('NO PROBADA')])],
+    95: [D3('E4_habitacion.mp4', ini=1.2, ov=[sel('HIPÓTESIS', G.AM)])], 96: [C('HABITACION_HOSP', R=True, ov=[sel('NO PROBADA')])],
     97: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, mirar='cama'), ov=[chip('10/12', 'La Policía halla una silla de ruedas en una vagoneta: el plan era sacarlo en ella', 'Cmdte. Álvarez (Correo del Sur)', y=880)])],
-    203: [C('PASILLO_HOSP', R=True)], 204: [C('PASILLO_HOSP', R=True, ov=[tit('¿QUIÉN MANDA A 30 HOMBRES?', size=110)])],
+    203: [D3('E3_pasillo.mp4', ini=0.6)], 204: [D3('E1_clinica.mp4', ini=1.6, ov=[tit('¿QUIÉN MANDA A 30 HOMBRES?', size=110)])],
     205: [Gx(lambda u: G.red(u, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4]))],
     206: [Gx(lambda u: G.red(1, ['CLÍNICA', 'ENGRI', 'ADE', 'PCC', 'MARSET'], list(G.ARISTAS)[:4], titulo='LA LÓGICA DE UNA RED'))],
     207: [Gx(lambda u: G.mapa(u, MAPA_SA, (-56, -16.5, 26), pins=[('GOIÂNIA', G.AM), ('SANTA CRUZ', G.ROJO)], etiquetas=[('GOIÁS (BRASIL)', -49.6, -13.6, G.AM), ('BOLIVIA', -64.5, -13.5, G.GR)]), ov=[chip(None, 'Amigos do Estado: facción de Goiás (Brasil)', 'Aliada del PCC y de la red de Marset, según las autoridades')])],
@@ -466,7 +481,7 @@ PLAN = {
     213: [C('PRISION', g='e', ov=[sel('PRESO EN BRASIL', G.AM)])],
     214: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1), ov=[chip('23', 'capturados de los más de 30', 'Comandante de la Policía boliviana (Infobae, 21/12/2026)', y=880)])],
     215: [C('PRISION', g='e', ov=[chip('8', 'en prisión preventiva, a la espera de juicio', 'Fiscalía de Santa Cruz (Infobae)')])],
-    216: [C('PASILLO_HOSP', R=True, mov='out')], 217: [C('PUERTO', ov=[tit('EL NEGOCIO, NO.', size=140, color=G.AM)])],
+    216: [D3('E3_pasillo.mp4', ini=1.4)], 217: [C('PUERTO', ov=[tit('EL NEGOCIO, NO.', size=140, color=G.AM)])],
     218: [C('POLICIA_N', ov=[tit('7 CONTRA 30', size=130, color=G.AM)])], 219: [Gx(lambda u: G.siete_contra_30(G.fondo_noche().copy(), 1, fade=u * 0.8))],
     220: [Gx(lambda u: G.mapa(u, (-15, 30, 50), (-3.7, 40.4, 14), etiquetas=[('?', -3.7, 40.4, G.ROJO)]))],
     221: [Gx(lambda u: G.mapa(1, (-15, 30, 50), (-3.7, 40.4, 14), etiquetas=[('?', -3.7, 40.4, G.ROJO)]), ov=[tit('TE LEO EN LOS COMENTARIOS', size=90, y=780, color=G.AM)])],
@@ -491,9 +506,11 @@ def planos_de(o, n):
     if len(specs) == 1 and n > 4.6 * FPS and not specs[0].get('ns'):
         s = specs[0]; s2 = dict(s); s2['ov'] = [] if s['t'] == 'c' else s['ov']; s2['sub'] = 1
         specs = [s, s2] if s['t'] == 'c' else [s]
-    m = len(specs); out = []; rest = n
-    for j, s in enumerate(specs):
-        nj = rest if j == m - 1 else n // m; out.append((s, nj)); rest -= nj
+    fijos = sum(min(s.get('nf') or 0, n) for s in specs); libres = [s for s in specs if not s.get('nf')]
+    m = len(libres); out = []; rest = n - fijos; quedan = rest; i = 0
+    for s in specs:
+        if s.get('nf'): out.append((s, min(s['nf'], n))); continue
+        i += 1; nj = quedan if i == m else rest // m; out.append((s, nj)); quedan -= nj
     return out
 
 
@@ -507,9 +524,11 @@ def render_fila(k):
         if s['t'] == 'c':
             f = s.get('file') or elegir(s['cat'], k, j)
             src = frames_clip(f, nj, zlib.crc32(f'{k}{j}'.encode()), s['mov']) if f else (np.zeros((H, W, 3), np.uint8) for _ in range(nj))
+        elif s['t'] == '3d':
+            src = frames_3d(s['file'], nj, s.get('ini', 0.0))
         for q in range(nj):
             u = q / max(1, nj - 1)
-            img = grade(next(src), s['g']) if s['t'] == 'c' else empuje(s['fn'](u), o, u)
+            img = grade(next(src), s['g']) if s['t'] == 'c' else (Image.fromarray(next(src)) if s['t'] == '3d' else empuje(s['fn'](u), o, u))
             if img.size != (W, H): img = img.resize((W, H))
             stg = o in CAPS and k_frame < int(0.7 * FPS)
             if not stg:
@@ -519,7 +538,9 @@ def render_fila(k):
             if stg: img = G.con_logo(img, min(1, k_frame / 6), 360)
             if logo_n and k_frame >= n - logo_n: img = G.con_logo(img, min(1, (k_frame - (n - logo_n)) / 8), 520)
             if o == 60 and j == 0 and q < 2: img = Image.new('RGB', (W, H), (255, 245, 230))   # fogonazo de 2 fotogramas, sin sangre
-            enc.stdin.write((np.asarray(img.convert('RGB'), np.float32) * mascara_vineta()).astype(np.uint8).tobytes()); k_frame += 1
+            a_ = np.asarray(img.convert('RGB'))
+            if s['t'] != '3d': a_ = (a_.astype(np.float32) * mascara_vineta()).astype(np.uint8)   # el 3D ya trae su viñeta
+            enc.stdin.write(a_.tobytes()); k_frame += 1
     enc.stdin.close(); enc.wait(); os.replace(out + '.tmp.mp4', out)
     return out
 
@@ -671,7 +692,7 @@ def audio():
     print('mezcla', round(dur, 1), 's · SFX', len(ev), '· auditoría', au.returncode, au.stdout.strip().splitlines()[-1:])
 
 
-def final(nombre='pcc_bolivia_v10_1.mp4'):
+def final(nombre='pcc_bolivia_v11.mp4'):
     lst = os.path.join(FIL, 'lista.txt')
     open(lst, 'w').write(''.join(f"file '{os.path.join(FIL, f'r_{k:03d}.mp4')}'\n" for k in range(len(R3))) + f"file '{os.path.join(FIL, 'r_final.mp4')}'\n")
     crudo = os.path.join(FIL, 'crudo.mp4')
