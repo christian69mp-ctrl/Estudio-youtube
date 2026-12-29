@@ -26,3 +26,4 @@ Copia del módulo de la sesión Oficina 3D (repo `christian69mp-ctrl/oficina-de-
   - El acabado se aplica con `ESTUDIO/herramientas/acabado/acabado.py`.
 - **download.blender.org está bloqueado** desde las sesiones, así que no se puede bajar el portable por esa vía. **Solución recomendada:** `pip install bpy` (PyPI sí está permitido). Instala Blender 5.3.1 como módulo de Python (necesita Python 3.13, que es el de estas sesiones). Trae Cycles con OIDN y la API que usa `cine()`. Las escenas se lanzan con `python3 escena.py`, en lugar de `blender -b --python`. Es la versión que usa Stickman. Antes de usarla hay que instalar `apt-get install -y libegl1 libgl1`; si no, aborta con «Couldn't open libEGL.so.1».
 - **Caras coplanarias:** dan sombras negras. Sepáralas al menos 1 mm.
+- **bpy 5.x:** `transform_apply()` aplica por defecto también la posición y la rotación. Llama a `transform_apply(location=False, rotation=False, scale=True)` si solo quieres aplicar la escala.
