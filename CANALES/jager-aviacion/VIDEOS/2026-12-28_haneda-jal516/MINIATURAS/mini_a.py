@@ -13,13 +13,8 @@ BRILLO = float(sys.argv[2]) if len(sys.argv) > 2 else 1.25
 img = M.efecto(1, src(0.15, 0.5), T_FUEGO, f['dur']) * BRILLO
 im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert('RGBA')
 FB = '/home/user/Estudio-youtube/ESTUDIO/herramientas/video/fuentes/BarlowCondensed-ExtraBold.ttf'
-# silueta de pasajero en primer plano (abajo a la izquierda), con borde de luz del fuego
-sil = Image.new('RGBA', im.size, (0, 0, 0, 0)); ds = ImageDraw.Draw(sil)
-ds.ellipse([170, 560, 470, 900], fill=(4, 4, 6, 255))                     # cabeza
-ds.rounded_rectangle([40, 820, 640, 1180], 160, fill=(4, 4, 6, 255))      # hombros
-borde = sil.filter(ImageFilter.GaussianBlur(14)); rim = Image.new('RGBA', im.size, (255, 140, 40, 0))
-rim.putalpha(borde.split()[3].point(lambda v: int(v * 0.55)))
-im.alpha_composite(rim.transform(im.size, Image.AFFINE, (1, 0, -10, 0, 1, 6))); im.alpha_composite(sil)
+# v2.2b: sin silueta (parecía hecha a mano); la ventanilla se amplía para ocupar ~2/3 del plano
+im = im.crop((470, 0, 470 + 1300, 731)).resize((1920, 1080), Image.LANCZOS)
 d = ImageDraw.Draw(im); ft = ImageFont.truetype(FB, 330); ft2 = ImageFont.truetype(FB, 230)
 x0 = 1880
 for txt, fo, col, y in (('10', ft, (255, 255, 255), 170), ('MINUTOS', ft2, (255, 176, 30), 560)):

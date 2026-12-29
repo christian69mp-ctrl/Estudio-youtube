@@ -64,3 +64,15 @@ El borrador de la JTSB no dice el sexo de la controladora, de la sobrecargo jefe
 - **Miniatura B:** `MINIATURAS/B_3_DE_8.jpg` (`mini_b3.py`). Se guarda también «5 INUTILIZABLES» (`B_5_NO_SE_ABRIAN.jpg`).
 - **Título propuesto:** «Ardía con 379 dentro y la megafonía no funcionaba».
 - Si Christian arregla el acceso a Commons, el primer fotograma y la A pasan a la foto real.
+
+## Miniatura A · prompt para Gemini (lo hace Christian; `A_10_MINUTOS.jpg` es solo la guía) · 29/12
+```
+Fotografía cinematográfica en formato horizontal 16:9, 1280x720.
+Sujeto único: la ventanilla ovalada de un avión de pasajeros de fuselaje ancho, vista desde dentro de la cabina a oscuras, de noche; al otro lado del cristal, llamas reales y densas con humo, muy cerca del fuselaje.
+Encuadre: plano medio cerrado; la ventanilla ocupa los dos tercios izquierdos del encuadre. Opcional: un pasajero de espaldas en primer plano, a contraluz, sin cara visible y con el borde iluminado por el fuego. Deja libre el tercio derecho (pared de cabina en penumbra) para texto.
+Luz: solo la del fuego, naranja intensa, que entra por la ventanilla y baña el marco y la pared; sombras profundas; contraste alto; paleta noche azul y naranja.
+Fondo: interior de cabina sencillo y desenfocado, sin elementos que distraigan.
+Estilo: foto real con cámara réflex, grano fino, sin aspecto de IA, sin texto, sin logotipos ni libreas, sin marcas, sin caras reconocibles.
+```
+- Texto que pone Christian encima: «10» en blanco, grande, y «MINUTOS» en ámbar, en dos líneas en el tercio derecho.
+- Rótulo «RECREACIÓN» (o «IMAGEN GENERADA») arriba a la izquierda. Es una imagen sintética del suceso, así que no puede presentarse como foto real (CLAUDE.md §6).

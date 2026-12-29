@@ -1197,6 +1197,18 @@ def capa_video(clave, t, dur_ok=8.0):
     return cv2.resize(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB), (W, H)).astype(np.float32)
 
 
+def fuego_denso(t):
+    """Llamas reales de v21531 en su tramo más denso (≈ 10,5-15,5 s), recortadas a la zona con más fuego y ampliadas."""
+    c = cv2.VideoCapture(f'{PX}/{VIDEOS["FUEGO"]}.mp4'); fps = c.get(5) or 24
+    c.set(1, int((10.5 + (t % 5.0)) * fps)); ok, fr = c.read(); c.release()
+    if not ok:
+        return np.zeros((H, W, 3), np.float32)
+    g = cv2.GaussianBlur(fr.mean(axis=2), (0, 0), 25); y, x = np.unravel_index(np.argmax(g), g.shape)
+    h, w = fr.shape[:2]; cw, ch = int(w / 2.2), int(h / 2.2)
+    x0 = int(min(max(x - cw / 2, 0), w - cw)); y0 = int(min(max(y - ch * 0.4, 0), h - ch))
+    return cv2.resize(cv2.cvtColor(fr[y0:y0 + ch, x0:x0 + cw], cv2.COLOR_BGR2RGB), (W, H)).astype(np.float32) * 1.25
+
+
 CAPA_FUEGO = {1: ('VENTANA', 0), 2: ('GLOW', 0)}      # plan B (29/12): 1 = fuego visto POR la ventanilla (miniatura A); 2 = resplandor en la cabina
 _gy, _gx = np.mgrid[0:H, 0:W]
 GLOW_NARANJA = (np.clip(1 - np.abs(_gx - W * 0.82) / (W * 0.35), 0, 1) * np.clip(1 - np.abs(_gy - H * 0.38) / (H * 0.5), 0, 1))[..., None] * np.array((120, 55, 10), np.float32)          # gancho: resplandor por las ventanillas
@@ -1275,7 +1287,7 @@ def efecto(n, img, t, d):
         # el cristal (lo más claro del plano) se sustituye por fuego de noche; el marco y la cabina quedan
         lum = img.mean(axis=2)
         mask = cv2.GaussianBlur((lum > np.percentile(lum, 82)).astype(np.float32), (0, 0), 6)[..., None]
-        fuego = 255 - (255 - capa_video('FUEGO', t + 0.5)) * (255 - capa_video('FUEGO2', t + 1.0) * 0.5) / 255
+        fuego = 255 - (255 - fuego_denso(t)) * (255 - capa_video('HUMO', t + 2.0) * 0.12) / 255   # llamas reales (zona densa) + algo de humo, sin chispas
         fuego = np.clip(fuego * 1.1 + np.array((22, 8, 0), np.float32), 0, 255)
         img = img * (1 - mask) + fuego * mask
         fl = 0.75 + 0.25 * math.sin(t * 7.3) * math.sin(t * 3.1 + 1)
