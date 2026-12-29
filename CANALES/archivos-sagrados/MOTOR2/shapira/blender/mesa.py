@@ -89,7 +89,8 @@ def mat_cuero(nombre, tono=(0.30, 0.20, 0.12), rough=1.35):
     Ln.new(rmix.outputs[0], b.inputs['Roughness'])
     at = Nn.new('ShaderNodeAttribute'); at.attribute_type = 'OBJECT'; at.attribute_name = 'vis'
     tr = Nn.new('ShaderNodeBsdfTransparent'); mx = Nn.new('ShaderNodeMixShader')
-    outn = Nn['Material Output']; Ln.new(at.outputs['Fac'], mx.inputs[0]);   # el borde roto ya está en la geometría Ln.new(tr.outputs[0], mx.inputs[1]); Ln.new(b.outputs[0], mx.inputs[2]); Ln.new(mx.outputs[0], outn.inputs['Surface'])
+    outn = Nn['Material Output']; Ln.new(at.outputs['Fac'], mx.inputs[0])   # el borde roto ya está en la geometría
+    Ln.new(tr.outputs[0], mx.inputs[1]); Ln.new(b.outputs[0], mx.inputs[2]); Ln.new(mx.outputs[0], outn.inputs['Surface'])
     m.blend_method = 'HASHED' if hasattr(m, 'blend_method') else None
     return m
 
