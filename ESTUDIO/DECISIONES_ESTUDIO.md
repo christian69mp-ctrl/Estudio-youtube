@@ -708,3 +708,12 @@
 ## D-ESTUDIO-086 · 28/12/2026 · Puerta de fase: «como YouTube lo quiere ver»
 - **Qué (Christian, ~21:40):** «Ve supervisando cada cosa… Nada pasa a la siguiente fase si no es como YouTube lo quiere ver. Y como YouTube lo quiere ver y lo quiere mostrar… Debe ser de los mejores guiones que has hecho en toda tu existencia… la mayor calidad, el mayor CTR de retención… Lo que no le has podido hacer a nadie, consíguelo conmigo.»
 - **Aplicación:** Operaciones supervisa y no deja pasar de fase (guion → visual → montaje → entrega) nada que no cumpla a la vez: D-075 (prueba del clic), D-076 (retención), D-078 (primer segundo), D-082 (panel ≥ 100 y > 90 %), verificación de hechos y B+ frente a la competencia. Cada fase con revisión independiente.
+
+## D-ESTUDIO-087 · 29/12/2026 · Planos 3D «calidad cine» como apoyo en los largos; Stickman híbrido
+- **Qué (Christian, en este chat, confirmando la propuesta de la sesión Oficina 3D):** «Sí, exactamente. Le pasé las referencias. Y por ejemplo, en Jagger Stickman lo que haremos es utilizar al personaje que diseñamos tal cual en 2D Jagger Stickman, el personaje oficial, nada de diferente ni nada de 3D. Con los fondos, con el nuevo modelo de cine, más realista y todo, pero siendo Jagger Stickman interactuando con el contenido realista. Y así generaremos vídeos más modernos.»
+- **Aplicación:**
+  - **Largos de YouTube:** la base sigue siendo la de cada canal. Los planos 3D de calidad cine (Blender, Cycles, HDRI, PBR CC0, volumétricos, AgX; módulo de la sesión Oficina 3D) se usan como **apoyo**: clips cortos que muestran exactamente lo que se cuenta y que sustituyen el stock genérico o elegido al azar. Pueden tardar lo que haga falta.
+  - **Canales de sucesos reales (CM, HP, Aviación):** todo plano 3D lleva «RECREACIÓN». Nada de caras reales ni de logos. Nunca se presenta como imagen real del suceso.
+  - **Jager Stickman:** el personaje oficial en 2D, sin ningún cambio y nunca en 3D, interactúa con fondos y contenido realistas hechos con el modelo de cine.
+  - Todo es gratis, sin créditos (D-080/081).
+- **Sustituye a:** en Stickman, la parte de D-084 que obligaba a hacer también los decorados en 2D. El personaje sigue siendo 2D. En Aviación, la conclusión del 28/12 de que «el 3D no es creíble» queda revisada para los planos de apoyo con calidad cine.
