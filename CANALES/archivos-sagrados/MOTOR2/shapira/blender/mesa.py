@@ -171,11 +171,15 @@ elif MODO == 'regla':
     rg.data.materials.append(mr)
 elif MODO == 'vacia':
     # huella de polvo: rectángulos algo más claros donde estuvieron las tiras (sin tiras)
-    for fila in range(3):
-        for col in range(5):
-            x = -0.30 + col * 0.15 + R.uniform(-0.015, 0.015); y = -0.12 + fila * 0.23 + R.uniform(-0.02, 0.02)
+    pos = []   # misma disposición que en A1/A2 (mismo generador): la huella queda donde estaban
+    while len(pos) < 15:
+        x, y = R.uniform(-0.36, 0.36), R.uniform(-0.12, 0.36)
+        if all((x - a) ** 2 + (y - b) ** 2 > 0.135 ** 2 for a, b in pos): pos.append((x, y))
+    for k_, (x, y) in enumerate(pos):
+        fila, col = divmod(k_, 5); R.uniform(-0.02, 0.02)
+        if True:
             bpy.ops.mesh.primitive_plane_add(size=1, location=(x, y, 0.0006)); o = bpy.context.object
-            o.scale = (0.092, 0.182, 1); o.rotation_euler[2] = math.radians(R.uniform(-6, 6))
+            o.scale = (0.088, 0.176, 1); o.rotation_euler[2] = math.radians(R.uniform(-40, 40))
             mp_ = bpy.data.materials.new(f'polvo{fila}{col}'); mp_.use_nodes = True; ntp = mp_.node_tree; bp = ntp.nodes['Principled BSDF']
             bp.inputs['Base Color'].default_value = (0.46, 0.40, 0.33, 1); bp.inputs['Roughness'].default_value = 0.95
             no = ntp.nodes.new('ShaderNodeTexNoise'); no.inputs['Scale'].default_value = 60; cr = ntp.nodes.new('ShaderNodeValToRGB')
@@ -186,12 +190,12 @@ elif MODO == 'vacia':
             ntp.links.new(mx.outputs[0], ntp.nodes['Material Output'].inputs['Surface']); o.data.materials.append(mp_)
 
 # --- lupa de latón en primer término (A2)
-if MODO == 'tiras15':
+if MODO in ('tiras15', 'desaparecen', 'vacia'):
     lat = bpy.data.materials.new('laton_lupa'); lat.use_nodes = True; bl_ = lat.node_tree.nodes['Principled BSDF']
     bl_.inputs['Base Color'].default_value = (0.62, 0.44, 0.2, 1); bl_.inputs['Metallic'].default_value = 1; bl_.inputs['Roughness'].default_value = 0.3
-    bpy.ops.mesh.primitive_torus_add(major_radius=0.045, minor_radius=0.005, location=(-0.32, -0.30, 0.006)); aro = bpy.context.object; aro.data.materials.append(lat)
-    bpy.ops.mesh.primitive_cylinder_add(radius=0.043, depth=0.004, location=(-0.32, -0.30, 0.006)); lente = bpy.context.object; lente.data.materials.append(C.cristal('lente'))
-    bpy.ops.mesh.primitive_cylinder_add(radius=0.007, depth=0.11, location=(-0.32 + 0.095, -0.30 - 0.03, 0.007)); mango = bpy.context.object
+    bpy.ops.mesh.primitive_torus_add(major_radius=0.045, minor_radius=0.005, location=(-0.12, -0.36, 0.006)); aro = bpy.context.object; aro.data.materials.append(lat)
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.043, depth=0.004, location=(-0.12, -0.36, 0.006)); lente = bpy.context.object; lente.data.materials.append(C.cristal('lente'))
+    bpy.ops.mesh.primitive_cylinder_add(radius=0.007, depth=0.11, location=(-0.12 + 0.095, -0.36 - 0.03, 0.007)); mango = bpy.context.object
     mango.rotation_euler = (0, math.radians(90), math.radians(-18)); mango.data.materials.append(lat)
 # --- vela con candelero de latón: llama emisiva + luz puntual que parpadea (3-7 Hz, poca amplitud)
 VX, VY = (0.05, 0.62) if MODO == 'tiras15' else (-0.42, 0.30)

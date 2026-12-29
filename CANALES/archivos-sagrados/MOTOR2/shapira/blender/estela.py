@@ -64,28 +64,28 @@ def pbr_uv(nombre, base, rep=(1, 1), bump=0.5, tinte=(1, 1, 1), extra_bump=None)
 from PIL import Image as PI, ImageDraw as PD, ImageFilter as PF
 TW, TH = 1400, 2400; im = PI.new('L', (TW, TH), 0); d = PD.Draw(im); rr = random.Random(5)
 def glifo(x, y, s):
-    """glifo abstracto: 2-3 trazos con grosor, profundidad (gris) y desgaste propios; nunca dos iguales"""
-    prof = rr.randint(150, 255)
+    """glifo ABSTRACTO al modo de una escritura lineal incisa: rayas, ángulos y algún círculo pequeño, misma anchura y profundidad"""
     for _ in range(rr.choice((2, 2, 3))):
-        wd = rr.randint(3, 7); k = rr.choice((0, 1, 2, 3, 4, 5))
-        j = lambda: rr.randint(-s // 3, s // 3)
-        if k == 0: d.line((x + j(), y - s + j() // 2, x + j(), y + s + j() // 2), fill=prof, width=wd)
-        elif k == 1: d.line((x - s // 2 + j() // 2, y + j(), x + s // 2 + j() // 2, y + j()), fill=prof, width=wd)
-        elif k == 2: d.arc((x - s // 2, y - s // 2, x + s // 2 + j() // 2, y + s // 2 + j() // 2), rr.randint(0, 180), rr.randint(200, 360), fill=prof, width=wd)
-        elif k == 3: d.line((x - s // 2, y - s + j() // 2, x + s // 2, y + j() // 2), fill=prof, width=wd); d.line((x + s // 2, y, x - s // 2 + j() // 2, y + s // 2), fill=prof, width=wd)
-        elif k == 4: d.polygon([(x + j() // 2, y - s), (x - s // 2, y + s // 3 + j() // 3), (x + s // 2, y + s // 3)], outline=prof, width=wd)
-        else: d.line((x, y - s, x, y + s), fill=prof, width=wd); d.line((x, y - s // 3, x + s // 2 + j() // 2, y - s // 2), fill=prof, width=wd)
+        k = rr.choice((0, 0, 1, 1, 2, 3)); j = lambda: rr.randint(-s // 2, s // 2)
+        if k == 0: d.line((x + j() // 2, y - s, x + j() // 2, y + s), fill=255, width=4)                  # raya
+        elif k == 1:                                                                                     # ángulo
+            px, py = x + j(), y + j(); d.line((px, py, x + j(), y - s), fill=255, width=4); d.line((px, py, x + j(), y + s), fill=255, width=4)
+        elif k == 2: r_ = rr.randint(4, 7); d.ellipse((x - r_, y - r_ + j() // 2, x + r_, y + r_ + j() // 2), outline=255, width=4)   # círculo pequeño
+        else: d.line((x - s // 2, y + j() // 2, x + s // 2, y + j() // 2), fill=255, width=4)               # travesaño
 for fila in range(34):
-    y0 = 240 + fila * 62 + rr.randint(-8, 8); x = 100 + rr.randint(0, 40); incl = rr.uniform(-0.02, 0.02)
+    y0 = 240 + fila * 62 + rr.randint(-4, 4); incl = rr.uniform(-0.008, 0.008)
+    d.line((90, y0 + 30, TW - 90, y0 + 30 + int(incl * TW)), fill=34, width=2)   # línea guía muy tenue
+    x = 100 + rr.randint(0, 40)
     while x < TW - 110 - rr.randint(0, 150):
-        s_ = rr.randint(10, 24); glifo(x, int(y0 + incl * x + rr.randint(-5, 5)), s_); x += s_ + rr.randint(10, 34)
-        if rr.random() < 0.12: d.ellipse((x - 4, y0 - 4, x + 4, y0 + 4), fill=200); x += 20   # separador de palabras
-# desgaste: la piedra se ha comido parte de los surcos, a manchas (ruido grande)
-import numpy as _np
-_a = _np.asarray(im).astype(_np.float32)
-_r = _np.random.default_rng(4).random((TH // 40 + 1, TW // 40 + 1)).astype(_np.float32)
-_g = _np.asarray(PI.fromarray((_r * 255).astype(_np.uint8)).resize((TW, TH), PI.BICUBIC)).astype(_np.float32) / 255
-_a *= _np.clip(0.35 + 1.1 * _g, 0, 1); im = PI.fromarray(_a.clip(0, 255).astype(_np.uint8))
+        s_ = rr.randint(12, 20); glifo(x, int(y0 + incl * x), s_); x += s_ + rr.randint(12, 26)
+        if rr.random() < 0.12: d.ellipse((x - 3, y0 - 3, x + 3, y0 + 3), fill=255); x += 18   # separador de palabras
+# perfil en V: profundidad = distancia al borde del trazo (bordes nítidos, fondo en punta)
+import numpy as _np, cv2 as _cv
+_m = (_np.asarray(im) > 128).astype(_np.uint8)
+_dt = _cv.distanceTransform(_m, _cv.DIST_L2, 3); _v = _np.clip(_dt / 2.2, 0, 1)
+_guia = (_np.asarray(im) > 20) & (_m == 0)
+_out = _v * 255 + _guia * 18
+im = PI.fromarray(_out.clip(0, 255).astype(_np.uint8))
 im = im.filter(PF.GaussianBlur(1.2)); RUTA_INS = os.path.join(OUT, '_inscripcion_abstracta.png'); im.save(RUTA_INS)
 
 # --- la estela: losa de basalto con la parte de arriba redondeada, ~1,24 × 0,71 × 0,36 m
@@ -116,7 +116,7 @@ if MODO == 'calco':
         o.data.polygons.foreach_set('use_smooth', [True] * len(o.data.polygons)); return o
     tx_ins = bpy.data.textures.new('ins', 'IMAGE'); tx_ins.image = bpy.data.images.load(RUTA_INS); tx_ins.extension = 'EXTEND'
     est = placa('estela_frente', 0.70, 0.95, 640)
-    d1 = est.modifiers.new('incision', 'DISPLACE'); d1.texture = tx_ins; d1.texture_coords = 'UV'; d1.strength = -0.0045; d1.mid_level = 0.0
+    d1 = est.modifiers.new('incision', 'DISPLACE'); d1.texture = tx_ins; d1.texture_coords = 'UV'; d1.strength = -0.004; d1.mid_level = 0.0
     tx_r = bpy.data.textures.new('rugos', 'CLOUDS'); tx_r.noise_scale = 0.25
     d2 = est.modifiers.new('rugosidad', 'DISPLACE'); d2.texture = tx_r; d2.strength = 0.004
     mb = bpy.data.materials.new('basalto_pulido'); mb.use_nodes = True; nb_ = mb.node_tree; bb = nb_.nodes['Principled BSDF']
@@ -127,8 +127,16 @@ if MODO == 'calco':
     tii = nb_.nodes.new('ShaderNodeTexImage'); tii.image = bpy.data.images.load(RUTA_INS); tii.image.colorspace_settings.name = 'Non-Color'; nb_.links.new(tcb.outputs['UV'], tii.inputs['Vector'])
     surco = nb_.nodes.new('ShaderNodeMixRGB'); surco.inputs['Color2'].default_value = (0.02, 0.018, 0.016, 1)
     nb_.links.new(tii.outputs['Color'], surco.inputs['Fac']); nb_.links.new(osc.outputs['Color'], surco.inputs['Color1']); nb_.links.new(surco.outputs['Color'], bb.inputs['Base Color'])
-    rgh = nb_.nodes.new('ShaderNodeMapRange'); rgh.inputs['To Min'].default_value = 0.28; rgh.inputs['To Max'].default_value = 0.75
+    rgh = nb_.nodes.new('ShaderNodeMapRange'); rgh.inputs['To Min'].default_value = 0.72; rgh.inputs['To Max'].default_value = 0.88
     nb_.links.new(tii.outputs['Color'], rgh.inputs['Value']); nb_.links.new(rgh.outputs['Result'], bb.inputs['Roughness'])   # pulido por el uso; el surco, mate
+    vz = nb_.nodes.new('ShaderNodeTexVoronoi'); vz.inputs['Scale'].default_value = 260; nb_.links.new(tcb.outputs['UV'], vz.inputs['Vector'])
+    vr = nb_.nodes.new('ShaderNodeMapRange'); vr.inputs['From Min'].default_value = 0.0; vr.inputs['From Max'].default_value = 0.18; vr.clamp = True
+    nb_.links.new(vz.outputs['Distance'], vr.inputs['Value'])
+    gz = nb_.nodes.new('ShaderNodeTexNoise'); gz.inputs['Scale'].default_value = 900; nb_.links.new(tcb.outputs['UV'], gz.inputs['Vector'])
+    hb = nb_.nodes.new('ShaderNodeMath'); hb.operation = 'MULTIPLY_ADD'; hb.inputs[1].default_value = 0.25
+    nb_.links.new(gz.outputs['Fac'], hb.inputs[0]); nb_.links.new(vr.outputs['Result'], hb.inputs[2])
+    bvz = nb_.nodes.new('ShaderNodeBump'); bvz.inputs['Strength'].default_value = 0.5; bvz.inputs['Distance'].default_value = 0.0006
+    nb_.links.new(hb.outputs[0], bvz.inputs['Height']); nb_.links.new(bvz.outputs['Normal'], bb.inputs['Normal'])   # grano y vesículas pequeñas
     est.data.materials.append(mb)
     est.rotation_euler[0] = math.radians(90); est.location = (0, 0, 0.475)
     cuerpo = losa(contorno(), 0.36, 'estela_cuerpo', mb); cuerpo.location.y = 0.183   # el bloque de piedra detrás de la cara inscrita
@@ -146,12 +154,12 @@ if MODO == 'calco':
     bmp = _bm.new(); bmp.from_mesh(pap.data); rr2 = random.Random(3)
     fuera = [v for v in bmp.verts if (abs(v.co.x) > 0.23 - 0.005 * (1 + math.sin(v.co.y * 90 + 6 * rr2.random()) + math.sin(v.co.y * 31))) or (abs(v.co.y) > 0.25 - 0.005 * (1 + math.sin(v.co.x * 83) + math.sin(v.co.x * 27)))]
     _bm.ops.delete(bmp, geom=fuera, context='VERTS'); bmp.to_mesh(pap.data); bmp.free()
-    d3 = pap.modifiers.new('relieve', 'DISPLACE'); d3.texture = tx_ins; d3.texture_coords = 'UV'; d3.strength = -0.0035; d3.mid_level = 0.0
+    d3 = pap.modifiers.new('relieve', 'DISPLACE'); d3.texture = tx_ins; d3.texture_coords = 'UV'; d3.strength = -0.0024; d3.mid_level = 0.0
     tx_a = bpy.data.textures.new('arrugas', 'CLOUDS'); tx_a.noise_scale = 0.05; tx_a.noise_depth = 3
     d4 = pap.modifiers.new('arrugas', 'DISPLACE'); d4.texture = tx_a; d4.strength = 0.006
-    sm = pap.modifiers.new('suave', 'SMOOTH'); sm.factor = 0.5; sm.iterations = 2
+    sm = pap.modifiers.new('suave', 'SMOOTH'); sm.factor = 0.6; sm.iterations = 4
     mp_ = bpy.data.materials.new('papel_mojado'); mp_.use_nodes = True; bp = mp_.node_tree.nodes['Principled BSDF']
-    bp.inputs['Base Color'].default_value = (0.035, 0.032, 0.028, 1); bp.inputs['Roughness'].default_value = 0.4
+    bp.inputs['Base Color'].default_value = (0.06, 0.058, 0.054, 1); bp.inputs['Roughness'].default_value = 0.4
     try: bp.inputs['Subsurface Weight'].default_value = 0.15; bp.inputs['Coat Weight'].default_value = 0.25; bp.inputs['Coat Roughness'].default_value = 0.2
     except Exception: pass
     pap.data.materials.append(mp_)
