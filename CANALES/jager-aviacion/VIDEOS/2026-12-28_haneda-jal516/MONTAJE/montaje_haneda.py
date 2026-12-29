@@ -1379,7 +1379,7 @@ LUT_CANAL = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'aviacion_0
 DIA_POR_NOCHE = {'PAX1', 'PAX2', 'PAX3', 'AIS', 'GAL'}      # cabina de día en el archivo → noche (Operaciones, 28/12)
 # stock que acompaña a frases sobre personas o el avión del suceso: rótulo discreto para que no parezca la tripulación
 # ni el JA13XJ reales (Operaciones, 28/12). Tokio, pista y fuego no lo llevan.
-ILUSTRATIVA = {'CKN', 'CK', 'CDP', 'CV', 'OVH', 'GAL', 'AIS', 'PAS', 'PAX1', 'PAX2', 'PAX3', 'VEN2', 'VENT'}
+ILUSTRATIVA = {'CKN', 'CK', 'CDP', 'CV', 'OVH', 'GAL', 'AIS', 'PAS', 'PAX1', 'PAX2', 'PAX3', 'VEN2', 'VENT', 'FUEGO', 'FUEGO2', 'HUMO', 'HUMO2'}   # v2.2: también el fuego de archivo
 SIN_ROTULO_ILUS = ('Ese mismo día, la autoridad pidió', '¿Y tú?')
 
 
