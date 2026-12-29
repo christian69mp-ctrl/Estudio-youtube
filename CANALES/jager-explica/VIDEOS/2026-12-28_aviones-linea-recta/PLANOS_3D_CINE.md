@@ -94,3 +94,4 @@ Canal: Jager Explica | Proyecto: Por qué los aviones no vuelan en línea recta 
 - Animática **v11** con los planos de cine: `SALIDA/ANIMATICA_GUIA_v11_540p.mp4` y `HOJA_v11_cada10s.jpg`.
   - freezedetect: solo los créditos (2,8 s) y 2,5 s justos en el 9:55, al límite.
   - Material real: **26,0 %** estricto.
+- **Naranja, último retoque (notas de Operaciones de las 16:39):** mientras está entera ya no tiene costuras. Hasta 1,6 s se ve una esfera continua con poros y brillo ceroso; los gajos aparecen cuando la piel empieza a cortarse y abrirse. Solo se han re-renderizado los fotogramas 1-40. Los demás puntos ya estaban hechos: poros con normal de hoyuelos (Voronoi y bump), coat ceroso, albedo blanco por dentro y en el reverso, brújula con rosa, aguja de dos colores con eje y cristal con reflejo.

@@ -75,9 +75,16 @@ for gidx in range(NG):
     kp.value = 0.0; kp.keyframe_insert('value', frame=F(1.6)); kp.value = 1.0; kp.keyframe_insert('value', frame=F(6.2))
     so = o.modifiers.new('grosor', 'SOLIDIFY'); so.thickness = 0.035; so.offset = -1; so.material_offset = 1; so.material_offset_rim = 1   # cara interior y canto: albedo blanco
     o.data.materials.append(mp); o.data.materials.append(albedo); gajos.append(o)
+# naranja ENTERA sin costuras hasta que empieza a pelarse (los gajos solo aparecen al abrirse)
+bpy.ops.mesh.primitive_uv_sphere_add(segments=128, ring_count=64, radius=R + 0.002, location=(0, 0, Z0 + R)); entera = bpy.context.object; bpy.ops.object.shade_smooth()
+entera.data.materials.append(mp)
+FC = F(1.6)
+for o, vis_antes in [(entera, True)] + [(g_, False) for g_ in gajos]:
+    o.hide_render = not vis_antes; o.keyframe_insert('hide_render', frame=FC - 1)
+    o.hide_render = vis_antes; o.keyframe_insert('hide_render', frame=FC)
 # la naranja entera gira despacio al principio (empty padre)
 pa = bpy.data.objects.new('naranja', None); sc.collection.objects.link(pa)
-for o in gajos: o.parent = pa
+for o in gajos + [entera]: o.parent = pa
 K.key(pa, 'rotation_euler', [(1, (0, 0, 0)), (F(1.6), (0, 0, 0.5)), (F(6.2), (0, 0, 0.9)), (F(14), (0, 0, 1.15))])
 cam, mira = K.camara((0, -4.2, 1.2), (0, 0, Z0 + 0.8), lente=40)
 K.key(cam, 'location', [(1, (0.8, -4.0, 0.9)), (F(6.2), (0.3, -5.8, 4.6)), (F(14), (-0.6, -4.6, 6.6))])
