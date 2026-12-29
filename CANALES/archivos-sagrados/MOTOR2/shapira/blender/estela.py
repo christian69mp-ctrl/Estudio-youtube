@@ -209,10 +209,19 @@ elif MODO == 'rota2':
     dist = np.stack([np.hypot(X - sx, Z - sz) + ruido(X, Z, k) for k, (sx, sz) in enumerate(semillas)])
     etiqueta = np.argmin(dist, axis=0); etiqueta[fuera] = -1
     mb = basalto()
+    # A6 v2 (Operaciones): gris negruzco, no pardo, y grano fino que se note al acercarse
+    nt_ = mb.node_tree
+    tib_ = next(n for n in nt_.nodes if n.type == 'TEX_IMAGE' and 'dark_rock' in n.image.name)
+    osc_ = next(n for n in nt_.nodes if n.type == 'MIX_RGB' and n.blend_type == 'MULTIPLY')
+    hs_ = nt_.nodes.new('ShaderNodeHueSaturation'); hs_.inputs['Saturation'].default_value = 0.15
+    nt_.links.new(tib_.outputs['Color'], hs_.inputs['Color']); nt_.links.new(hs_.outputs['Color'], osc_.inputs['Color1'])
+    osc_.inputs['Color2'].default_value = (0.06, 0.06, 0.062, 1)
+    for n in nt_.nodes:
+        if n.type == 'BUMP': n.inputs['Strength'].default_value = 1.0; n.inputs['Distance'].default_value = 0.0012
     mfr = bpy.data.materials.new('fractura'); mfr.use_nodes = True; bf = mfr.node_tree.nodes['Principled BSDF']
-    bf.inputs['Base Color'].default_value = (0.05, 0.048, 0.045, 1); bf.inputs['Roughness'].default_value = 0.95
+    bf.inputs['Base Color'].default_value = (0.085, 0.085, 0.088, 1)   # rotura fresca: gris, más clara que la cara; bf.inputs['Roughness'].default_value = 0.95
     nzf = mfr.node_tree.nodes.new('ShaderNodeTexNoise'); nzf.inputs['Scale'].default_value = 140; nzf.inputs['Detail'].default_value = 10
-    bmpf = mfr.node_tree.nodes.new('ShaderNodeBump'); bmpf.inputs['Strength'].default_value = 0.9
+    bmpf = mfr.node_tree.nodes.new('ShaderNodeBump'); bmpf.inputs['Strength'].default_value = 1.0; bmpf.inputs['Distance'].default_value = 0.004
     mfr.node_tree.links.new(nzf.outputs['Fac'], bmpf.inputs['Height']); mfr.node_tree.links.new(bmpf.outputs['Normal'], bf.inputs['Normal'])
     tx_ins = bpy.data.textures.new('ins', 'IMAGE'); tx_ins.image = bpy.data.images.load(RUTA_INS); tx_ins.extension = 'EXTEND'
     tx_r = bpy.data.textures.new('rugos', 'CLOUDS'); tx_r.noise_scale = 0.25
@@ -236,17 +245,10 @@ elif MODO == 'rota2':
     bpy.ops.mesh.primitive_plane_add(size=40); suelo = bpy.context.object
     bpy.ops.object.mode_set(mode='EDIT'); bpy.ops.uv.unwrap(); bpy.ops.object.mode_set(mode='OBJECT')
     suelo.data.materials.append(pbr_uv('suelo', 'burned_ground_01', rep=(16, 16), bump=1.0, tinte=(0.8, 0.7, 0.6)))
-    # pocas brasas sueltas, delante y a un lado
-    me_ = bpy.data.materials.new('brasa'); me_.use_nodes = True; nb = me_.node_tree.nodes; nb.remove(nb['Principled BSDF'])
-    eb = nb.new('ShaderNodeEmission'); eb.inputs['Color'].default_value = (1.0, 0.28, 0.05, 1); eb.inputs['Strength'].default_value = 2.5
-    me_.node_tree.links.new(eb.outputs[0], nb['Material Output'].inputs['Surface'])
-    for i in range(28):
-        x, y = R.uniform(-0.7, 0.5), R.uniform(-0.55, -0.12)
-        bpy.ops.mesh.primitive_ico_sphere_add(radius=R.uniform(0.003, 0.009), subdivisions=2, location=(x, y, 0.004)); bpy.context.object.data.materials.append(me_)
     # luz: fuego bajo a la izquierda, rasante sobre la cara (saca el relieve) + relleno frío muy tenue
-    bpy.ops.object.light_add(type='POINT', location=(-0.62, -0.40, 0.16)); fuego = bpy.context.object; fuego.data.color = (1.0, 0.45, 0.15); fuego.data.shadow_soft_size = 0.08
+    bpy.ops.object.light_add(type='POINT', location=(-0.62, -0.40, 0.16)); fuego = bpy.context.object; fuego.data.color = (1.0, 0.55, 0.28); fuego.data.shadow_soft_size = 0.08
     bpy.ops.object.light_add(type='POINT', location=(-0.35, -0.6, 0.06)); brasa_l = bpy.context.object; brasa_l.data.color = (1.0, 0.35, 0.1); brasa_l.data.shadow_soft_size = 0.2
-    bpy.ops.object.light_add(type='AREA', location=(0.9, -0.4, 1.4)); luna = bpy.context.object; luna.data.energy = 6; luna.data.size = 1.5; luna.data.color = (0.6, 0.7, 1.0)
+    bpy.ops.object.light_add(type='AREA', location=(0.9, -0.4, 1.4)); luna = bpy.context.object; luna.data.energy = 14; luna.data.size = 1.5; luna.data.color = (0.6, 0.7, 1.0)
     bpy.ops.object.empty_add(location=(0, 0, 0.6)); tgt = bpy.context.object
     ctr = luna.constraints.new('TRACK_TO'); ctr.target = tgt; ctr.track_axis = 'TRACK_NEGATIVE_Z'; ctr.up_axis = 'UP_Y'
     w = bpy.data.worlds.new('mundo'); sc.world = w; w.use_nodes = True
@@ -254,8 +256,8 @@ elif MODO == 'rota2':
     w.node_tree.links.new(env.outputs['Color'], w.node_tree.nodes['Background'].inputs['Color']); w.node_tree.nodes['Background'].inputs['Strength'].default_value = 0.05
     for f in range(1, NF + 1):
         t = f / FPS; fl = 1 + 0.16 * math.sin(2 * math.pi * 4.7 * t) + 0.08 * math.sin(2 * math.pi * 2.9 * t + 1)
-        fuego.data.energy = 55 * fl; fuego.data.keyframe_insert('energy', frame=f)
-        brasa_l.data.energy = 20 * (2 - fl); brasa_l.data.keyframe_insert('energy', frame=f)
+        fuego.data.energy = 40 * fl; fuego.data.keyframe_insert('energy', frame=f)
+        brasa_l.data.energy = 6 * (2 - fl); brasa_l.data.keyframe_insert('energy', frame=f)
     # rotura: intacta hasta el 50 %; chasquido (3 mm) y, del 58 % al 75 %, se abre 1-3 cm y se asienta
     f_raja, f_abre, f_fin = int(NF * 0.50), int(NF * 0.58), int(NF * 0.75)
     cm = Vector((0, 0.18, ALTO * 0.45))
@@ -266,8 +268,8 @@ elif MODO == 'rota2':
         o.location = base + dirv * 0.003; o.keyframe_insert('location', frame=f_raja + 2)
         o.keyframe_insert('location', frame=f_abre); o.keyframe_insert('rotation_euler', frame=f_abre)
         hueco = R.uniform(0.010, 0.028); cae = 0.004 + 0.012 * (c.z / ALTO)
-        o.location = base + dirv * hueco + Vector((0, R.uniform(-0.006, 0.006), -cae))
-        o.rotation_euler = (R.uniform(-0.02, 0.02), R.uniform(-0.035, 0.035), R.uniform(-0.015, 0.015))
+        o.location = base + dirv * hueco + Vector((0, R.uniform(0.0, 0.002), -cae))   # nunca hacia la cámara: sin «láminas»
+        o.rotation_euler = (R.uniform(-0.008, 0.008), R.uniform(-0.03, 0.03), R.uniform(-0.006, 0.006))
         o.keyframe_insert('location', frame=f_fin); o.keyframe_insert('rotation_euler', frame=f_fin)
     foco_pt, f_stop = (0.0, 0.0, 0.62), 4.0
     def camino(u): return (-0.55 + 0.25 * u, -2.05 + 0.35 * u, 0.70 - 0.03 * u)   # plano cerrado a la altura de la piedra, se acerca despacio
