@@ -520,6 +520,9 @@ def sombra(im, xy, txt, font, a=1.0, anchor='la', off=5, blur=7, fuerza=0.85, st
 def texto_pantalla(im, txt, t, dur):
     """texto en pantalla (≤5 palabras): entra con desplazamiento de 10 px en 8 fotogramas, sale con fundido"""
     if not txt: return im
+    if '§' in txt:   # dos rótulos en el mismo plano (título arriba + cartela abajo)
+        for x in txt.split('§'): im = texto_pantalla(im, x, t, dur)
+        return im
     if txt.startswith('SELLO:'): return EX.sello(im, txt[6:], t, respaldo=True)
     a = eout(t / 0.27) * min(1, (dur - t) / 0.2); a = max(0, a)
     peq = txt.islower() or txt.startswith(('según', 'HIPÓTESIS'))

@@ -224,3 +224,9 @@ Montaje cuando existan los audios:
   - A = `miniaturas/PROPUESTA_A_moises_millon_a_10.png`: Moisés de Rembrandt + tira + «DE 1.000.000 £ / A 10 £», con el título vigente. Lleva «DE … A» porque la flecha no existe en la fuente.
   - B = `B_falso_tira_real.png`: «¿FALSO?».
   - Sigue disponible `A_moises_millon.png` («1.000.000 LIBRAS»).
+
+### v6.3 · 29/12 (panel v6.1)
+- **Resultado del panel v6.1, en el público objetivo, contando con que (a)-(e) estén grabadas:** clic 90 %, 30 s 94 %, 60 s 94 %, payoff 89 %. Sin esas frases, los 30 s caen al 83 %: **no se publica sin regrabarlas**.
+- **0:28-0:30:** tras «FALSAS · 1883», un plano de 2 s con la cartela «1885 · SUBASTADAS POR UNAS 10 £». Fuente: 01_INVESTIGACION, que dice Sotheby's 1885 y comprador Quaritch, con [DISCREPANCIA] F1 «10 £ 5 s» / F2 «10 guineas». Por eso pone «unas 10 £».
+- **~1:00:** la cartela «POR QUÉ IMPORTA» entra con el primer plano de la piedra, junto al título «ESTELA DE MESHA».
+- **~4:20:** re-gancho en pantalla en el tramo de 1883: «2021 · LAS NOTAS DE SHAPIRA LO CUESTIONARÁN». Encaja con lo que se cuenta después: en el CAP7, Dershowitz lee sus notas como una pista a favor de la autenticidad.
