@@ -18,7 +18,9 @@ os.makedirs(OUT, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 sc.render.engine = 'CYCLES'; sc.cycles.device = 'CPU'
-sc.cycles.samples = int(os.environ.get('MUESTRAS', 24)); sc.cycles.use_denoising = False
+sc.cycles.samples = int(os.environ.get('MUESTRAS', 24)); sc.cycles.use_denoising = True   # bpy 5.3.1 de PyPI: con OpenImageDenoise
+try: sc.cycles.denoiser = 'OPENIMAGEDENOISE'
+except Exception: pass
 sc.render.resolution_x, sc.render.resolution_y = (640, 360) if os.environ.get('PREVIA') else (1280, 720)
 sc.render.fps = FPS
 sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = 0.5
@@ -121,6 +123,7 @@ for f in range(1, NF + 1):
     else: cam.location = (0.25 - 0.1 * u, -0.75 + 0.15 * u, 0.42 - 0.12 * u); foco.location = (0.0, -0.18, 0.0)
     cam.keyframe_insert('location', frame=f); foco.keyframe_insert('location', frame=f)
 
+C.cine(sc, niebla_fuerza=0.0, glare=0.5, umbral=1.2, dispersion=0.004, cam_foco=[(cam, foco, cam.data.dof.aperture_fstop)], bounces=(4, 2, 2, 2))   # acabado cine3d (bloom y lente)
 sc.render.image_settings.file_format = 'PNG'
 sc.render.use_persistent_data = True; sc.render.use_overwrite = False; sc.render.use_placeholder = True
 sc.frame_start, sc.frame_end = INI, FIN

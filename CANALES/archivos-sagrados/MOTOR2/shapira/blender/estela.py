@@ -20,7 +20,9 @@ os.makedirs(OUT, exist_ok=True)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
 sc.render.engine = 'CYCLES'; sc.cycles.device = 'CPU'
-sc.cycles.samples = int(os.environ.get('MUESTRAS', 24)); sc.cycles.use_denoising = False
+sc.cycles.samples = int(os.environ.get('MUESTRAS', 24)); sc.cycles.use_denoising = True   # bpy 5.3.1 de PyPI: con OpenImageDenoise
+try: sc.cycles.denoiser = 'OPENIMAGEDENOISE'
+except Exception: pass
 sc.render.resolution_x, sc.render.resolution_y = (640, 360) if os.environ.get('PREVIA') else (1280, 720)
 sc.render.fps = FPS; sc.frame_start, sc.frame_end = 1, NF
 sc.render.use_motion_blur = True; sc.render.motion_blur_shutter = 0.5
@@ -42,10 +44,17 @@ def pbr_uv(nombre, base, rep=(1, 1), bump=0.5, tinte=(1, 1, 1), extra_bump=None)
     nm = Nn.new('ShaderNodeNormalMap'); nm.inputs['Strength'].default_value = bump; Ln.new(n.outputs['Color'], nm.inputs['Color'])
     if extra_bump:   # letras grabadas: relieve propio encima del mapa de normales
         ti = Nn.new('ShaderNodeTexImage'); ti.image = bpy.data.images.load(extra_bump, check_existing=True); ti.image.colorspace_settings.name = 'Non-Color'
-        Ln.new(tc.outputs['UV'], ti.inputs['Vector'])
-        bu = Nn.new('ShaderNodeBump'); bu.inputs['Strength'].default_value = 0.55; bu.invert = True
+        ti.extension = 'CLIP'
+        # coordenadas de la cara frontal: u = (x + 0,355) / 0,71 · v = z / 1,26 (objeto), sin depender del desplegado UV
+        sx = Nn.new('ShaderNodeSeparateXYZ'); Ln.new(tc.outputs['Object'], sx.inputs[0])
+        mu = Nn.new('ShaderNodeMath'); mu.operation = 'MULTIPLY_ADD'; mu.inputs[1].default_value = 1 / 0.71; mu.inputs[2].default_value = 0.5
+        mv_ = Nn.new('ShaderNodeMath'); mv_.operation = 'MULTIPLY'; mv_.inputs[1].default_value = 1 / 1.26
+        Ln.new(sx.outputs['X'], mu.inputs[0]); Ln.new(sx.outputs['Z'], mv_.inputs[0])
+        cb = Nn.new('ShaderNodeCombineXYZ'); Ln.new(mu.outputs[0], cb.inputs['X']); Ln.new(mv_.outputs[0], cb.inputs['Y'])
+        Ln.new(cb.outputs[0], ti.inputs['Vector'])
+        bu = Nn.new('ShaderNodeBump'); bu.inputs['Strength'].default_value = 1.0; bu.invert = True
         Ln.new(ti.outputs['Color'], bu.inputs['Height']); Ln.new(nm.outputs['Normal'], bu.inputs['Normal']); Ln.new(bu.outputs['Normal'], b.inputs['Normal'])
-        dk = Nn.new('ShaderNodeMixRGB'); dk.blend_type = 'MULTIPLY'; dk.inputs['Color2'].default_value = (0.72, 0.72, 0.72, 1)
+        dk = Nn.new('ShaderNodeMixRGB'); dk.blend_type = 'MULTIPLY'; dk.inputs['Color2'].default_value = (0.3, 0.3, 0.3, 1)
         Ln.new(ti.outputs['Color'], dk.inputs['Fac']); Ln.new(mul.outputs['Color'], dk.inputs['Color1']); Ln.new(dk.outputs['Color'], b.inputs['Base Color'])
     else:
         Ln.new(nm.outputs['Normal'], b.inputs['Normal'])
@@ -83,7 +92,7 @@ def losa(pts, grosor, nombre, mat):
     bv = o.modifiers.new('bisel', 'BEVEL'); bv.width = 0.02; bv.segments = 3
     o.data.materials.append(mat); return o
 
-piedra = pbr_uv('basalto', 'dark_rock_02', rep=(1.2, 1.2), bump=1.0, tinte=(0.55, 0.52, 0.5), extra_bump=RUTA_INS)
+piedra = pbr_uv('basalto', 'dark_rock_02', rep=(2.2, 2.2), bump=0.5, tinte=(0.5, 0.48, 0.46), extra_bump=RUTA_INS)
 
 if MODO == 'calco':
     est = losa(contorno(), 0.36, 'estela', piedra)
@@ -96,17 +105,22 @@ if MODO == 'calco':
     pap.rotation_euler[0] = math.radians(90); pap.scale = (0.44, 0.40, 1)
     sub = pap.modifiers.new('sub', 'SUBSURF'); sub.levels = sub.render_levels = 3; sub.subdivision_type = 'SIMPLE'
     txp = bpy.data.textures.new('arrugas', 'CLOUDS'); txp.noise_scale = 0.08
-    dpp = pap.modifiers.new('arrugas', 'DISPLACE'); dpp.texture = txp; dpp.strength = 0.008; dpp.direction = 'Z'
+    dpp = pap.modifiers.new('arrugas', 'DISPLACE'); dpp.texture = txp; dpp.strength = 0.012; dpp.direction = 'Z'
     mpp = bpy.data.materials.new('papel'); mpp.use_nodes = True; ntp = mpp.node_tree; bp = ntp.nodes['Principled BSDF']
-    bp.inputs['Base Color'].default_value = (0.62, 0.58, 0.50, 1); bp.inputs['Roughness'].default_value = 0.75
+    bp.inputs['Base Color'].default_value = (0.55, 0.50, 0.42, 1); bp.inputs['Roughness'].default_value = 0.5
     try: bp.inputs['Subsurface Weight'].default_value = 0.25; bp.inputs['Transmission Weight'].default_value = 0.08
     except Exception: pass
-    tcp = ntp.nodes.new('ShaderNodeTexCoord'); mpn = ntp.nodes.new('ShaderNodeMapping')
-    mpn.inputs['Scale'].default_value = (0.78, 0.43, 1); mpn.inputs['Location'].default_value = (0.11, 0.08, 0)
-    ntp.links.new(tcp.outputs['UV'], mpn.inputs['Vector'])
+    tcp = ntp.nodes.new('ShaderNodeTexCoord'); tcp.object = est   # mismas coordenadas que la piedra: el calco coincide con las letras
+    sxp = ntp.nodes.new('ShaderNodeSeparateXYZ'); ntp.links.new(tcp.outputs['Object'], sxp.inputs[0])
+    mup = ntp.nodes.new('ShaderNodeMath'); mup.operation = 'MULTIPLY_ADD'; mup.inputs[1].default_value = 1 / 0.71; mup.inputs[2].default_value = 0.5
+    mvp = ntp.nodes.new('ShaderNodeMath'); mvp.operation = 'MULTIPLY'; mvp.inputs[1].default_value = 1 / 1.26
+    ntp.links.new(sxp.outputs['X'], mup.inputs[0]); ntp.links.new(sxp.outputs['Z'], mvp.inputs[0])
+    mpn = ntp.nodes.new('ShaderNodeCombineXYZ'); ntp.links.new(mup.outputs[0], mpn.inputs['X']); ntp.links.new(mvp.outputs[0], mpn.inputs['Y'])
     tip = ntp.nodes.new('ShaderNodeTexImage'); tip.image = bpy.data.images.load(RUTA_INS); tip.image.colorspace_settings.name = 'Non-Color'
-    ntp.links.new(mpn.outputs['Vector'], tip.inputs['Vector'])
-    bup = ntp.nodes.new('ShaderNodeBump'); bup.inputs['Strength'].default_value = 0.7; bup.invert = True
+    ntp.links.new(mpn.outputs[0], tip.inputs['Vector'])
+    bup = ntp.nodes.new('ShaderNodeBump'); bup.inputs['Strength'].default_value = 1.2; bup.invert = True
+    dkp = ntp.nodes.new('ShaderNodeMixRGB'); dkp.inputs['Color1'].default_value = (0.24, 0.22, 0.19, 1); dkp.inputs['Color2'].default_value = (0.10, 0.095, 0.085, 1)
+    ntp.links.new(tip.outputs['Color'], dkp.inputs['Fac']); ntp.links.new(dkp.outputs['Color'], bp.inputs['Base Color'])
     ntp.links.new(tip.outputs['Color'], bup.inputs['Height']); ntp.links.new(bup.outputs['Normal'], bp.inputs['Normal'])
     pap.data.materials.append(mpp); pap['vis'] = 1.0
     # el papel se va pegando: entra desde un poco separado (0 → apretado)
@@ -114,7 +128,7 @@ if MODO == 'calco':
         pap.location.y = -0.23 if f == 1 else -0.183; pap.keyframe_insert('location', frame=f)
     # luz: sol bajo de atardecer + HDRI
     w = bpy.data.worlds.new('mundo'); sc.world = w; w.use_nodes = True
-    env = w.node_tree.nodes.new('ShaderNodeTexEnvironment'); env.image = bpy.data.images.load(C.PH + 'dikhololo_sunset_2k.hdr')
+    env = w.node_tree.nodes.new('ShaderNodeTexEnvironment'); env.image = bpy.data.images.load(C.PH + 'industrial_sunset_02_puresky_2k.hdr')
     w.node_tree.links.new(env.outputs['Color'], w.node_tree.nodes['Background'].inputs['Color']); w.node_tree.nodes['Background'].inputs['Strength'].default_value = 0.6
     bpy.ops.object.light_add(type='SUN'); sol = bpy.context.object; sol.data.energy = 3.5; sol.data.color = (1.0, 0.62, 0.32)
     sol.rotation_euler = (math.radians(80), 0, math.radians(-35)); sol.data.angle = math.radians(1.5)
@@ -179,6 +193,7 @@ def ease(x): return x * x * (3 - 2 * x)
 for f in range(1, NF + 1):
     cam.location = camino(ease((f - 1) / max(1, NF - 1))); cam.keyframe_insert('location', frame=f)
 
+C.cine(sc, niebla_fuerza=0.0, glare=0.5, umbral=1.2, dispersion=0.004, cam_foco=[(cam, foco, cam.data.dof.aperture_fstop)], bounces=(4, 2, 2, 2))   # acabado cine3d (bloom y lente)
 sc.render.image_settings.file_format = 'PNG'
 sc.render.use_persistent_data = True; sc.render.use_overwrite = False; sc.render.use_placeholder = True   # no recalcula la escena en cada fotograma
 sc.frame_start, sc.frame_end = INI, FIN
