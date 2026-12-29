@@ -149,7 +149,7 @@ def humo(nombre, loc, dim, color, dens, escala, z_peso, vel):
     N = m.node_tree.nodes; L = m.node_tree.links; N.remove(N['Principled BSDF'])
     pv = N.new('ShaderNodeVolumePrincipled'); pv.inputs['Color'].default_value = (*color, 1)
     tc = N.new('ShaderNodeTexCoord'); mp = N.new('ShaderNodeMapping'); nz = N.new('ShaderNodeTexNoise')
-    nz.inputs['Scale'].default_value = escala; nz.inputs['Detail'].default_value = 5
+    nz.inputs['Scale'].default_value = escala; nz.inputs['Detail'].default_value = 2
     L.new(tc.outputs['Object'], mp.inputs['Vector']); L.new(mp.outputs['Vector'], nz.inputs['Vector'])
     d = mp.inputs['Location'].driver_add('default_value', 0); d.driver.expression = f'frame*{vel}'
     sx = N.new('ShaderNodeSeparateXYZ'); L.new(tc.outputs['Object'], sx.inputs['Vector'])
@@ -163,8 +163,8 @@ def humo(nombre, loc, dim, color, dens, escala, z_peso, vel):
     L.new(pv.outputs['Volume'], N['Material Output'].inputs['Volume']); v.data.materials.append(m)
     return v
 
-humo('humo_cabina', (XM, 0, 1.3), (L_, 5.6, 2.3), (0.5, 0.47, 0.45), float(os.environ.get('DENS', '0.22')), 1.2, 0.85, 0.006)
-if not os.environ.get('DBG'): humo('humo_suelo', (XM, 0, 0.18), (L_, 5.6, 0.36), (0.75, 0.73, 0.7), 1.4, 2.5, -0.9, 0.012)
+humo('humo_cabina', (XM, 0, 1.3), (L_, 5.6, 2.3), (0.5, 0.47, 0.45), float(os.environ.get('DENS', '0.22')), 0.6, 0.85, 0.006)
+if not os.environ.get('DBG'): humo('humo_suelo', (XM, 0, 0.2), (L_, 5.6, 0.4), (0.75, 0.73, 0.7), 3.2, 2.5, -0.9, 0.012)
 
 # resplandor del fuego que cruza el pasillo y dibuja los respaldos y cabezas del bloque central (rasante desde la izquierda)
 for k, gx in enumerate((0.0, -2.5, -5.0, -7.5)):
@@ -172,6 +172,22 @@ for k, gx in enumerate((0.0, -2.5, -5.0, -7.5)):
     lg.rotation_euler = (math.radians(-35), 0, 0)   # desde el pasillo izquierdo, hacia abajo y hacia el bloque central; lg.data.shape = 'RECTANGLE'; lg.data.size = 2.4; lg.data.size_y = 0.5
     lg.data.color = (1.0, 0.4, 0.1); eg = 14 - 2 * k; lg.data.energy = eg; lg.visible_camera = False; lg.visible_glossy = False
     dg = lg.data.driver_add('energy'); dg.driver.expression = f'{eg} * (1 + 0.3*sin(frame*0.7+{k*1.7:.1f})*sin(frame*0.29+{k}))'
+# luz de emergencia fría y débil desde el techo sobre el bloque central (separa algunas cabezas)
+bpy.ops.object.light_add(type='AREA', location=(XM, 0.0, 1.78)); le = bpy.context.object
+le.data.shape = 'RECTANGLE'; le.data.size = L_; le.data.size_y = 0.5; le.data.color = (0.6, 0.75, 1.0); le.data.energy = 13
+le.visible_camera = False; le.visible_glossy = False
+# naranja rasante a ras de suelo desde las ventanillas: hace visible la capa de humo bajo
+bpy.ops.object.light_add(type='AREA', location=(XA + 0.5, -0.95, 0.25)); ls_ = bpy.context.object
+ls_.rotation_euler = (0, math.radians(-90), 0); ls_.data.shape = 'RECTANGLE'; ls_.data.size = 0.5; ls_.data.size_y = 0.3   # desde el fondo del pasillo hacia la cámara
+ls_.data.color = (1.0, 0.4, 0.1); ls_.data.energy = 50; ls_.visible_camera = False; ls_.visible_glossy = False
+dls = ls_.data.driver_add('energy'); dls.driver.expression = '50 * (1 + 0.3*sin(frame*0.6)*sin(frame*0.23+1))'
+# tiras de luz del pasillo (genéricas, muy tenues)
+TIRA = bpy.data.materials.new('tira'); TIRA.use_nodes = True
+_tn = TIRA.node_tree.nodes; _tn.remove(_tn['Principled BSDF']); _te = _tn.new('ShaderNodeEmission')
+_te.inputs['Color'].default_value = (1.0, 0.85, 0.6, 1); _te.inputs['Strength'].default_value = 0.6
+TIRA.node_tree.links.new(_te.outputs['Emission'], _tn['Material Output'].inputs['Surface'])
+for ty in (-1.19, -0.71):
+    cubo(f'tira_{ty}', (XM, ty, 0.006), (L_, 0.012, 0.006), TIRA, bisel=0)
 # relleno frío muy bajo (noche por las ventanillas de la derecha)
 bpy.ops.object.light_add(type='AREA', location=(0, 2.4, 1.3)); lr = bpy.context.object
 lr.data.color = (0.35, 0.5, 0.9); lr.data.energy = 6; lr.data.size = 3.0; lr.rotation_euler = (math.radians(90), 0, 0)
@@ -190,7 +206,7 @@ bpy.ops.object.empty_add(location=(-3.5, -1.0, 1.2)); pf = bpy.context.object
 
 C.cine(sc, niebla=(0.08, 0.05, 0.04), niebla_ini=1.0, niebla_prof=14.0, niebla_fuerza=0.2, glare=0.5, umbral=0.9,
        dispersion=0.004, cam_foco=[(cam, pf, 4.0)], exposicion=float(os.environ.get('EXPO', '0.2')))
-sc.cycles.samples = SPP
+sc.cycles.samples = SPP; sc.cycles.volume_step_rate = 1.0   # el grano se quita con menos detalle en el ruido del humo + OIDN
 sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 94
 os.makedirs(OUT, exist_ok=True); sc.render.filepath = os.path.join(OUT, 'p_')
 bpy.ops.render.render(animation=True)
