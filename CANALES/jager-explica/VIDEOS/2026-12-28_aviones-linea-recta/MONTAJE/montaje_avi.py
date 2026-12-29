@@ -83,7 +83,7 @@ PLANOS = {
  ix('Ojo: esto es geometría'): (('3d', 'circulo', 0, 4), dict(rot='GEOMETRÍA')),
  ix('Los vuelos reales'): (('mp4', C('despegue_atardecer'), 4, 41), dict(aviso='HOY, ESTOS VUELOS RODEAN RUSIA (DESDE 2022)')),   # Operaciones 28/12: sin voz nueva, solo en pantalla
  ix('¿Cómo puede ser'): (('seq', [('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.68, 1.3, 2.0)), ('3d', 'despliegue', 10, 10)]), dict(rot='¿?')),
- ix('Puedes comprobarlo en casa'): (('mp4', C('globo_giro'), 0, 33), dict(cap=(2, 'El truco del hilo'))),
+ ix('Puedes comprobarlo en casa'): (('mp4', P('cine/p3_globo_hilo.mp4'), 0, 5.2), dict(cap=(2, 'El truco del hilo'))),   # D-087 n.º 3 (aprobado por Operaciones): globo real con el hilo
  ix('Pon un extremo en Madrid'): (('3d', 'circulo', 0, 5), dict(rec=1, rot='CRUZA EL CÍRCULO POLAR', rot_t=2.2)),   # v9: el cruce del círculo polar (la imagen de la miniatura)                 # v8 (panel v7, 2): el globo gira con el hilo tenso
  ix('Mira por dónde pasa'): (('3d', 'viaje', 0, 4), dict()),                             # v8: el hilo recorre su camino (sin fotogramas a medio desenrollar)
  ix('No va hacia el este'): (('3d', 'viaje', 4, 7), dict()),
@@ -141,10 +141,10 @@ PLANOS = {
  ix('Lo dice el manual'): (('seq', [('img', P('snyder_rumbo.png'), 'in'), ('img', P('snyder_rumbo.png'), 'in2')]), dict()),
  ix('¿Y cómo consiguió'): (('3d', 'tissot', 0, 4), dict()),
  ix('Cuanto más al norte, más'): (('3d', 'tissot', 4, 10), dict()),
- ix('Imagina el globo envuelto'): (('3d', 'tubo', 0, 4.5), dict(rec=1)),          # v8: el tubo va frase a frase
- ix('Ahora desenrolla el papel'): (('3d', 'tubo', 4.5, 7), dict()),
- ix('En el ecuador, todo encaja'): (('3d', 'tubo', 7, 8.5), dict(rot='ENCAJA')),
- ix('Pero arriba y abajo'): (('3d', 'tubo', 8.5, 10), dict(rot='ESTIRA')),
+ ix('Imagina el globo envuelto'): (('mp4', P('cine/p6_tubo.mp4'), 0, 5.9), dict()),   # D-087 n.º 6 (aprobado): tubo de papel en Blender, frase a frase
+ ix('Ahora desenrolla el papel'): (('mp4', P('cine/p6_tubo.mp4'), 5.9, 7.6), dict()),
+ ix('En el ecuador, todo encaja'): (('mp4', P('cine/p6_tubo.mp4'), 7.6, 9.7), dict(rot='ENCAJA')),
+ ix('Pero arriba y abajo'): (('mp4', P('cine/p6_tubo.mp4'), 9.7, 14.5), dict(rot='ESTIRA')),
  ix('Un francés, Nicolas'): (('3d', 'tissot', 0, 10), dict()),
  ix('En el ecuador, el círculo'): (('3d', 'tissot', 10, 10), dict(chip=[('ecuador ×1,00', BL), ('Madrid ×1,31', AMA), ('Groenlandia ×3,24', (255, 166, 77)), ('cerca del polo ×5,76', ROJO)])),
  ix('Y los polos ni siquiera'): (('img', P('proyeccion_web.png'), 'out'), dict(rot='EN EL INFINITO')),
@@ -354,7 +354,7 @@ POSTITS = [(ix('Apuesta antes de verlo'), ix('La sorpresa'), '¿Cuál engaña\nm
 PIEZA_TXT = ('mercator_1569', 'snyder', 'proyeccion_', 'mapa_1569')
 def tapa_pieza(t):
     k = max([n for n, tr in enumerate(TRAMOS) if tr[0] <= t] or [0]); t0, t1, i, (v, op) = TRAMOS[k]; vv = vv_actual(v, t - t0, t1 - t0)
-    return vv[0] == 'nasa' or (vv[0] == 'mp4' and '/MATERIAL/clips/' in vv[1]) or (vv[0] == 'img' and os.path.basename(vv[1]).startswith(PIEZA_TXT))   # v9: tampoco sobre el stock (ventanilla nocturna)   # v8: tampoco sobre el minimapa de las fotos NASA
+    return vv[0] == 'nasa' or (vv[0] == 'mp4' and ('/MATERIAL/clips/' in vv[1] or '/PIEZAS/cine/' in vv[1])) or (vv[0] == 'img' and os.path.basename(vv[1]).startswith(PIEZA_TXT))   # v9: tampoco sobre el stock (ventanilla nocturna)   # v8: tampoco sobre el minimapa de las fotos NASA
 def postits(im, t):
     if tapa_pieza(t): return                                              # v6 (f): no tapan piezas con texto propio (ficha de Mercator, Snyder…)
     d = ImageDraw.Draw(im)

@@ -40,10 +40,10 @@ K.key(reg, 'location', [(1, P0 + dirv * 0.75 + nrm * 0.62 + Vector((0, 0, 0.006)
 # línea de rumbo (lápiz): curva que crece pegada al canto de la regla
 cu = bpy.data.curves.new('rumbo', 'CURVE'); cu.dimensions = '3D'; sp = cu.splines.new('POLY'); sp.points.add(1)
 A = P0 - nrm * 0.006 + Vector((0, 0, 0.002)); B = P0 + dirv * 1.5 - nrm * 0.006 + Vector((0, 0, 0.002))
-sp.points[0].co = (*A, 1); sp.points[1].co = (*B, 1); cu.bevel_depth = 0.0045
+sp.points[0].co = (*A, 1); sp.points[1].co = (*B, 1); cu.bevel_depth = 0.0065
 cu.bevel_factor_end = 0.0; cu.keyframe_insert('bevel_factor_end', frame=F(1.5)); cu.bevel_factor_end = 1.0; cu.keyframe_insert('bevel_factor_end', frame=F(5.0))
 li = bpy.data.objects.new('rumbo', cu); sc.collection.objects.link(li)
-ml = bpy.data.materials.new('grafito'); ml.use_nodes = True; bl = ml.node_tree.nodes['Principled BSDF']; bl.inputs['Base Color'].default_value = (0.04, 0.04, 0.05, 1); bl.inputs['Roughness'].default_value = 0.4
+ml = bpy.data.materials.new('grafito'); ml.use_nodes = True; bl = ml.node_tree.nodes['Principled BSDF']; bl.inputs['Base Color'].default_value = (0.015, 0.015, 0.02, 1); bl.inputs['Roughness'].default_value = 0.3; bl.inputs['Metallic'].default_value = 0.3   # grafito: más oscuro y con brillo
 cu.materials.append(ml)
 # lápiz hexagonal de madera que recorre la línea
 bpy.ops.mesh.primitive_cylinder_add(vertices=6, radius=0.018, depth=0.42); lap = bpy.context.object
@@ -59,9 +59,22 @@ K.key(piv, 'location', [(1, A + Vector((0, -0.1, 0.25))), (F(1.4), A + Vector((0
 C0 = Vector((0.72, -0.48, 0))
 bpy.ops.mesh.primitive_cylinder_add(radius=0.2, depth=0.05, location=C0 + Vector((0, 0, 0.025))); caja = bpy.context.object; caja.data.materials.append(lat); K.C.bisel(caja, 0.006)
 bpy.ops.mesh.primitive_cylinder_add(radius=0.175, depth=0.004, location=C0 + Vector((0, 0, 0.051))); esf = bpy.context.object
-me_ = bpy.data.materials.new('esfera'); me_.use_nodes = True; me_.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value = (0.66, 0.6, 0.48, 1); esf.data.materials.append(me_)
-bpy.ops.mesh.primitive_cube_add(size=1, location=C0 + Vector((0, 0, 0.058))); ag = bpy.context.object; ag.scale = (0.16, 0.016, 0.006)
-mag = bpy.data.materials.new('aguja'); mag.use_nodes = True; mag.node_tree.nodes['Principled BSDF'].inputs['Base Color'].default_value = (0.7, 0.05, 0.03, 1); ag.data.materials.append(mag)
+me_, _ = K.mat_img('esfera', K.TEX + 'rosa_brujula.png', rough=0.6); esf.data.materials.append(me_)   # rosa de los vientos impresa
+bpy.ops.object.mode_set(mode='EDIT'); bpy.ops.mesh.select_all(action='SELECT'); bpy.ops.uv.cylinder_project(direction='ALIGN_TO_OBJECT') if False else None; bpy.ops.object.mode_set(mode='OBJECT')
+uvl = esf.data.uv_layers.active.data
+for poly in esf.data.polygons:
+    for li in poly.loop_indices:
+        co = esf.data.vertices[esf.data.loops[li].vertex_index].co; uvl[li].uv = (0.5 + co.x / 0.35, 0.5 + co.y / 0.35)
+bpy.ops.mesh.primitive_cylinder_add(radius=0.18, depth=0.006, location=C0 + Vector((0, 0, 0.072))); vid = bpy.context.object
+mv = bpy.data.materials.new('vidrio_brujula'); bv = mv.node_tree.nodes['Principled BSDF']; bv.inputs['Transmission Weight'].default_value = 1.0; bv.inputs['Roughness'].default_value = 0.02; bv.inputs['IOR'].default_value = 1.5
+vid.data.materials.append(mv); vid.visible_shadow = False   # sin sombra de cristal (Cycles no hace cáusticas): la esfera se ve
+ag = bpy.data.objects.new('aguja', None); sc.collection.objects.link(ag); ag.location = C0 + Vector((0, 0, 0.06))
+for signo, col in ((1, (0.75, 0.04, 0.03, 1)), (-1, (0.08, 0.10, 0.16, 1))):            # aguja de dos colores: norte rojo, sur oscuro
+    bpy.ops.mesh.primitive_cone_add(vertices=4, radius1=0.016, depth=0.15, location=(0, 0, 0), rotation=(0, signo * math.pi / 2, 0)); mt = bpy.context.object
+    mt.scale = (1, 1, 1); mt.location = (signo * 0.075, 0, 0); mt.parent = ag
+    mm = bpy.data.materials.new('aguja%d' % signo); bn = mm.node_tree.nodes['Principled BSDF']; bn.inputs['Base Color'].default_value = col; bn.inputs['Roughness'].default_value = 0.3; bn.inputs['Metallic'].default_value = 0.4
+    mt.data.materials.append(mm)
+bpy.ops.mesh.primitive_cylinder_add(radius=0.012, depth=0.01, location=(0, 0, 0.004)); eje_ = bpy.context.object; eje_.parent = ag; eje_.data.materials.append(lat)
 for k, (f, a) in enumerate([(1, 0.9), (F(0.8), -0.5), (F(1.6), 0.35), (F(2.4), 0.15), (F(3.2), 0.24), (F(4.0), 0.20)]):
     ag.rotation_euler = (0, 0, a); ag.keyframe_insert('rotation_euler', frame=f)
 cam, mira = K.camara((0.2, -1.7, 0.9), (0.0, 0.0, 0.0), lente=50)

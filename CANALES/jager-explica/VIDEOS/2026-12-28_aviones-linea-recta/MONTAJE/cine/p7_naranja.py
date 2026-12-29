@@ -24,18 +24,25 @@ mp = bpy.data.materials.new('piel'); mp.use_nodes = True; N = mp.node_tree.nodes
 uv = N.new('ShaderNodeUVMap'); ti = N.new('ShaderNodeTexImage'); ti.image = bpy.data.images.load(K.TEX + 'tierra_nasa.jpg'); ti.interpolation = 'Cubic'
 L.new(uv.outputs['UV'], ti.inputs['Vector'])
 nar = N.new('ShaderNodeRGB'); nar.outputs[0].default_value = (0.55, 0.075, 0.0, 1)
-vo = N.new('ShaderNodeTexVoronoi'); vo.inputs['Scale'].default_value = 220; tc = N.new('ShaderNodeTexCoord'); L.new(tc.outputs['Object'], vo.inputs['Vector'])
-bp = N.new('ShaderNodeBump'); bp.inputs['Strength'].default_value = 0.5; bp.invert = True; L.new(vo.outputs['Distance'], bp.inputs['Height'])
+vo = N.new('ShaderNodeTexVoronoi'); vo.inputs['Scale'].default_value = 120; tc = N.new('ShaderNodeTexCoord'); L.new(tc.outputs['Object'], vo.inputs['Vector'])
+bp = N.new('ShaderNodeBump'); bp.inputs['Strength'].default_value = 0.6; bp.inputs['Distance'].default_value = 0.02; bp.invert = True; L.new(vo.outputs['Distance'], bp.inputs['Height'])
 mx = N.new('ShaderNodeMix'); mx.data_type = 'RGBA'; L.new(nar.outputs[0], mx.inputs[6]); L.new(ti.outputs['Color'], mx.inputs[7])
 mx.inputs[0].default_value = 0.0; mx.inputs[0].keyframe_insert('default_value', frame=F(8.3)); mx.inputs[0].default_value = 1.0; mx.inputs[0].keyframe_insert('default_value', frame=F(10.3))
 bfm = N.new('ShaderNodeMath'); bfm.operation = 'MULTIPLY'; L.new(bp.outputs['Normal'], b.inputs['Normal'])
 blanco = N.new('ShaderNodeRGB'); blanco.outputs[0].default_value = (0.93, 0.90, 0.80, 1)
 gm = N.new('ShaderNodeNewGeometry'); cara = N.new('ShaderNodeMix'); cara.data_type = 'RGBA'
 L.new(gm.outputs['Backfacing'], cara.inputs[0]); L.new(mx.outputs[2], cara.inputs[6]); L.new(blanco.outputs[0], cara.inputs[7]); L.new(cara.outputs[2], b.inputs['Base Color'])
-b.inputs['Roughness'].default_value = 0.33
+b.inputs['Roughness'].default_value = 0.3
+try: b.inputs['Coat Weight'].default_value = 0.35; b.inputs['Coat Roughness'].default_value = 0.22   # brillo de piel encerada
+except Exception: pass
 try: b.inputs['Subsurface Weight'].default_value = 0.05; b.inputs['Subsurface Radius'].default_value = (0.3, 0.12, 0.05)
 except Exception: pass
 # 8 gajos de piel (malla θ × Δλ); shape key «plana» = pétalo que conserva longitudes de paralelos
+albedo = bpy.data.materials.new('albedo'); ba_ = albedo.node_tree.nodes['Principled BSDF']; ba_.inputs['Base Color'].default_value = (0.92, 0.88, 0.74, 1); ba_.inputs['Roughness'].default_value = 0.7
+try: ba_.inputs['Subsurface Weight'].default_value = 0.3
+except Exception: pass
+nzA = albedo.node_tree.nodes.new('ShaderNodeTexNoise'); nzA.inputs['Scale'].default_value = 40; bpA = albedo.node_tree.nodes.new('ShaderNodeBump'); bpA.inputs['Strength'].default_value = 0.3
+albedo.node_tree.links.new(nzA.outputs['Fac'], bpA.inputs['Height']); albedo.node_tree.links.new(bpA.outputs['Normal'], ba_.inputs['Normal'])
 NG = 8; NT, NL = 64, 10; gajos = []
 for gidx in range(NG):
     c = 2 * math.pi * gidx / NG; half = math.pi / NG
@@ -62,11 +69,12 @@ for gidx in range(NG):
     for idx, vtx in enumerate(me.vertices):
         x, y, z = vtx.co; th = math.acos(max(-1, min(1, (Z0 + R - z) / R)))
         lon = math.atan2(y, x); d = (lon - c + math.pi) % (2 * math.pi) - math.pi
-        rr = R * th; ang = c + (d * math.sin(th) / th if th > 1e-6 else 0)
+        thn = math.pi - th                                       # el pétalo se aplasta desde el polo NORTE: la piel queda boca arriba y el albedo, en el reverso
+        rr = R * thn; ang = c + (d * math.sin(thn) / thn if thn > 1e-6 else 0)
         kp.data[idx].co = (rr * math.cos(ang), rr * math.sin(ang), Z0 + 0.004)
     kp.value = 0.0; kp.keyframe_insert('value', frame=F(1.6)); kp.value = 1.0; kp.keyframe_insert('value', frame=F(6.2))
-    so = o.modifiers.new('grosor', 'SOLIDIFY'); so.thickness = 0.035; so.offset = -1
-    o.data.materials.append(mp); gajos.append(o)
+    so = o.modifiers.new('grosor', 'SOLIDIFY'); so.thickness = 0.035; so.offset = -1; so.material_offset = 1; so.material_offset_rim = 1   # cara interior y canto: albedo blanco
+    o.data.materials.append(mp); o.data.materials.append(albedo); gajos.append(o)
 # la naranja entera gira despacio al principio (empty padre)
 pa = bpy.data.objects.new('naranja', None); sc.collection.objects.link(pa)
 for o in gajos: o.parent = pa
