@@ -698,8 +698,17 @@ def final(nombre='pcc_bolivia_v11.mp4'):
     crudo = os.path.join(FIL, 'crudo.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', crudo], check=True)
     pre = os.path.join(FIL, 'pre.mp4')
+    # el 3D ya trae su grano: el del máster se salta esos tramos (evita el doble grano)
+    tramos = []; f0 = 0
+    for sg in segmentos():
+        n = max(1, round((sg['b'] - sg['a']) * FPS)); g = f0
+        for s_, nj in planos_de(sg['o'], n):
+            if s_['t'] == '3d': tramos.append((g / FPS, (g + nj) / FPS))
+            g += nj
+        f0 += n
+    sin3d = ('noise=alls=6:allf=t+u:enable=' + "'not(" + '+'.join(f'between(t,{a:.3f},{b:.3f})' for a, b in tramos) + ")'") if tramos else 'noise=alls=6:allf=t+u'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', crudo, '-i', os.path.join(SAL, 'mezcla.wav'),
-                    '-vf', "noise=alls=6:allf=t+u",
+                    '-vf', sin3d,
                     '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'pcm_s16le', '-ar', '48000', '-shortest', pre], check=True)
     m = subprocess.run(['ffmpeg', '-hide_banner', '-i', pre, '-vn', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
     js = json.loads(m[m.rindex('{'):m.rindex('}') + 1])
