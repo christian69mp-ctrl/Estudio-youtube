@@ -1,8 +1,7 @@
-"""E2 · El comando, SIN CUERPOS (Operaciones 29/12): todoterrenos parados ante la clínica genérica, una puerta que se abre bajo la lluvia
-y las sombras alargadas de figuras armadas sobre el asfalto mojado (las figuras no se ven en cámara; solo su sombra).
-Base: escena E1.  (no es la Clínica Las Américas: sin letrero ni rasgos reales).
-Lluvia fina, niebla, asfalto mojado y todoterrenos oscuros sin marca que se paran delante.
-Uso: python3 e1_clinica.py PCT SPP SALIDA(.png o carpeta para secuencia) [FRAMES]
+"""E2 v3 · El comando, SIN FIGURAS (Operaciones 29/12, tras descartar sombras): primer plano a ras de suelo de la puerta trasera
+de un todoterreno negro que se abre bajo la lluvia; el charco refleja los faros y se enciende la luz de cortesía; detrás, desenfocadas,
+se abren otras dos puertas. La tensión la pone el sonido. Base: escena E1 (clínica genérica, sin letreros ni rasgos reales).
+Uso: python3 e2_comando.py PCT SPP SALIDA(.png o carpeta para secuencia) [FRAMES]
 """
 import bpy, math, random, sys, os, bmesh
 from mathutils import Vector
@@ -68,7 +67,6 @@ for p in range(4):
     for k in range(12):
         x = X0 - ANCHO / 2 + 1.5 + k * 3.0
         if abs(x - X0) < 4.5 and p == 0: continue          # hueco de la entrada
-        if p == 0 and -17.0 < x < -5.0: continue             # E2 v2: muro liso = pantalla de sombras
         h = 2.0 if p else 1.6
         on = random.random() < (0.45 if p else 0.6)
         caja('marco_v', (2.2, 0.08, h + 0.18), (x, y_fach - 0.03, z + 0.4), marco, 0.01)
@@ -158,72 +156,50 @@ vm.node_tree.links.new(pv.outputs[0], vn['Material Output'].inputs['Volume']); v
 # ---------- coches ya parados delante de la entrada
 for c, (x, y) in zip(coches, destinos): c.location = (x, y, 0)
 # puerta trasera izquierda del primer coche (lado de cámara, -Y) que se abre
-c0 = coches[0]
-bpy.ops.object.empty_add(location=(0, 0, 0)); bis = bpy.context.object; bis.parent = c0; bis.location = (0.1, 0.99, 0)   # bisagra
-pu = perfil('puerta', [(0.0, 0.55), (0.0, 1.36), (-0.15, 1.95), (-1.25, 1.95), (-1.25, 0.55)], 0.06, pint, 0.02); pu.parent = bis; pu.location = (0, 0.01, 0)
-vp = perfil('luna_puerta', [(-0.05, 1.40), (-0.18, 1.90), (-1.18, 1.90), (-1.18, 1.40)], 0.07, luna, 0.01); vp.parent = bis; vp.location = (0, 0.012, 0)
-bpy.ops.object.light_add(type='POINT', location=(0, 0, 1.5)); li = bpy.context.object; li.parent = c0; li.location = (-0.6, 0, 1.4); li.data.energy = 25; li.data.color = (1, 0.85, 0.65)
-# E2 v2 (29/12): las sombras sobre asfalto mojado no se leían (superficie especular). Ahora se proyectan en el MURO liso de la
-# fachada, iluminado bajo por los faros de un coche: siluetas grandes de un grupo armado que camina hacia la entrada. Las figuras
-# NO se ven en cámara; solo su sombra.
-def hijo(o, padre):
-    bpy.context.view_layer.update(); o.parent = padre; o.matrix_parent_inverse = padre.matrix_world.inverted()
-def palo(a, b, r, padre):
-    a, b = Vector(a), Vector(b); d = b - a
-    bpy.ops.mesh.primitive_cylinder_add(vertices=12, radius=r, depth=d.length, location=(a + b) / 2)
-    o = bpy.context.object; o.rotation_euler = d.to_track_quat('Z', 'Y').to_euler(); hijo(o, padre); return o
-def bola(c, esc, padre):
-    bpy.ops.mesh.primitive_uv_sphere_add(radius=1, location=c); o = bpy.context.object; o.scale = esc; hijo(o, padre); return o
-def figura(n, fase):
-    bpy.ops.object.empty_add(location=(0, 0, 0)); r = bpy.context.object; r.name = n
-    partes = []
-    piernas = []
-    for dy in (-0.11, 0.11):
-        bpy.ops.object.empty_add(location=(0, dy, 0.92)); pv = bpy.context.object; hijo(pv, r); piernas.append(pv)
-        partes.append(palo((0, dy, 0.92), (0, dy, 0.08), 0.085, pv)); partes.append(bola((0.06, dy, 0.05), (0.14, 0.06, 0.05), pv))
-    partes.append(bola((0, 0, 1.22), (0.15, 0.22, 0.33), r))            # torso con chaleco
-    partes.append(bola((0, 0, 1.47), (0.14, 0.27, 0.09), r))            # hombros
-    partes.append(palo((0, 0, 1.5), (0, 0, 1.6), 0.05, r))              # cuello
-    partes.append(bola((0.01, 0, 1.69), (0.12, 0.11, 0.12), r))         # cabeza
-    partes.append(bola((0, 0, 1.74), (0.14, 0.13, 0.09), r))            # casco
-    partes.append(palo((0.0, -0.26, 1.45), (0.22, -0.12, 1.18), 0.05, r)); partes.append(palo((0.22, -0.12, 1.18), (0.42, -0.02, 1.26), 0.045, r))
-    partes.append(palo((0.0, 0.26, 1.45), (0.12, 0.18, 1.2), 0.05, r)); partes.append(palo((0.12, 0.18, 1.2), (0.2, 0.02, 1.2), 0.045, r))
-    partes.append(palo((0.05, 0.0, 1.22), (0.85, 0.0, 1.02), 0.03, r))  # fusil largo apuntando abajo
-    partes.append(palo((0.3, 0.0, 1.16), (0.32, 0.0, 0.98), 0.03, r))   # cargador
-    for o in partes:
-        o.visible_camera = False; o.visible_glossy = False; o.visible_diffuse = False; o.visible_transmission = False
-    return r, piernas, fase
-figs = [figura('f%d' % i, i * 1.3) for i in range(5)]
-# faros: foco bajo desde la calle contra el muro (sombras 1,4x más grandes que las figuras)
-bpy.ops.object.light_add(type='SPOT', location=(-11.0, -2.2, 1.1)); fl = bpy.context.object
-fl.data.energy = 3800; fl.data.spot_size = math.radians(75); fl.data.spot_blend = 0.35; fl.data.shadow_soft_size = 0.08; fl.data.color = (1, 0.96, 0.88)
-fl.rotation_euler = (Vector((-11.0, 6.0, 1.8)) - fl.location).to_track_quat('-Z', 'Y').to_euler()
-for ob in bpy.data.objects:                       # farolas más tenues para que la sombra tenga contraste
-    if ob.type == 'LIGHT' and ob.data.type == 'SPOT' and abs(ob.location.z - 6.75) < 0.01: ob.data.energy = 700
-# cámara lateral, a la altura de los ojos, mirando el muro
-bpy.ops.object.camera_add(location=(-21.0, -1.2, 1.5)); cam = bpy.context.object; sc.camera = cam; cam.data.lens = 32
+def puerta(c):
+    """Puerta trasera (lado calle) con bisagra delantera y luz de cortesía interior."""
+    bpy.ops.object.empty_add(location=(0, 0, 0)); bis = bpy.context.object; bis.parent = c; bis.location = (0.1, 0.99, 0)
+    pu = perfil('puerta', [(0.0, 0.55), (0.0, 1.36), (-0.15, 1.95), (-1.25, 1.95), (-1.25, 0.55)], 0.06, pint, 0.02); pu.parent = bis; pu.location = (0, 0.01, 0)
+    vp = perfil('luna_puerta', [(-0.05, 1.40), (-0.18, 1.90), (-1.18, 1.90), (-1.18, 1.40)], 0.07, luna, 0.01); vp.parent = bis; vp.location = (0, 0.012, 0)
+    bpy.ops.object.light_add(type='POINT', location=(0, 0, 1.5)); li = bpy.context.object; li.parent = c; li.location = (-0.6, 1.12, 1.35)
+    li.data.energy = 0.0; li.data.color = (1, 0.82, 0.6); li.data.shadow_soft_size = 0.15
+    # hueco de la puerta: habitáculo iluminado (panel emisivo cálido, tapado por la puerta mientras está cerrada)
+    bpy.ops.mesh.primitive_plane_add(size=1, location=(0, 0, 0), rotation=(math.radians(90), 0, 0)); hp = bpy.context.object
+    hp.scale = (1.15, 1.2, 1); bpy.ops.object.transform_apply(scale=True); hp.parent = c; hp.location = (-0.6, 1.0, 1.2)
+    hm = bpy.data.materials.new('habitaculo'); hm.use_nodes = True; hb = hm.node_tree.nodes['Principled BSDF']
+    hb.inputs['Base Color'].default_value = (0.05, 0.04, 0.035, 1); hb.inputs['Emission Color'].default_value = (1, 0.75, 0.5, 1)
+    hb.inputs['Emission Strength'].default_value = 0.6; hp.data.materials.append(hm)
+    nt_ = hm.node_tree; gt = nt_.nodes.new('ShaderNodeTexGradient'); gt.gradient_type = 'QUADRATIC_SPHERE'; tc_ = nt_.nodes.new('ShaderNodeTexCoord')
+    mp = nt_.nodes.new('ShaderNodeMapping'); mp.inputs['Location'].default_value = (0.1, -0.45, 0); mp.inputs['Scale'].default_value = (0.9, 0.9, 1)
+    nt_.links.new(tc_.outputs['Object'], mp.inputs['Vector']); nt_.links.new(mp.outputs['Vector'], gt.inputs['Vector'])
+    mx = nt_.nodes.new('ShaderNodeMath'); mx.operation = 'MULTIPLY'; mx.inputs[1].default_value = 0.35
+    nt_.links.new(gt.outputs['Fac'], mx.inputs[0]); nt_.links.new(mx.outputs[0], hb.inputs['Emission Strength'])   # luz de techo que cae
+    asiento = mat('asiento', (0.02, 0.02, 0.02), 0.7)
+    for (sx, sz, w_, h_) in ((-0.55, 1.05, 0.62, 0.55), (-0.62, 0.78, 0.75, 0.16)):
+        a_ = caja('asiento', (w_, 0.04, h_), (0, 0, 0), asiento, 0.05, rot=(0, 0, 0)); a_.parent = c; a_.location = (sx, 1.03, sz)
+    return bis, li
+puertas = [puerta(c) for c in coches]
+# cámara a ras de charco junto a la rueda trasera del primer coche, mirando a lo largo de la fila hacia la entrada
+bpy.ops.object.camera_add(location=(4.3, -7.4, 0.38)); cam = bpy.context.object; sc.camera = cam; cam.data.lens = 50
 def apuntar(c, t): c.rotation_euler = (Vector(t) - c.location).to_track_quat('-Z', 'Y').to_euler()
-objetivo = (-10.5, 6.0, 1.9); apuntar(cam, objetivo)
+objetivo = (-1.6, -4.5, 0.95); apuntar(cam, objetivo)
 sc.frame_start = 1; sc.frame_end = NF; sc.render.fps = 30
-def colocar(fr):
-    t = (fr - 1) / 30.0
-    for i, (f, piernas, fase) in enumerate(figs):
-        x = -14.5 - i * 1.4 + 1.6 * t; y = 3.4 + (i % 2) * 0.5
-        f.location = (x, y, 0.03 * abs(math.sin(2 * math.pi * 1.8 * t + fase))); f.keyframe_insert('location', frame=fr)
-        ang = math.radians(24) * math.sin(2 * math.pi * 0.9 * t + fase)
-        piernas[0].rotation_euler = (0, ang, 0); piernas[1].rotation_euler = (0, -ang, 0)
-        for pv in piernas: pv.keyframe_insert('rotation_euler', frame=fr)
+def abrir(bis, li, f0, dur, ang):
+    bis.rotation_euler = (0, 0, 0); bis.keyframe_insert('rotation_euler', frame=f0)
+    bis.rotation_euler = (0, 0, -math.radians(ang * 0.8)); bis.keyframe_insert('rotation_euler', frame=f0 + int(dur * 0.55))
+    bis.rotation_euler = (0, 0, -math.radians(ang)); bis.keyframe_insert('rotation_euler', frame=f0 + dur)
+    li.data.energy = 0.0; li.data.keyframe_insert('energy', frame=f0 + 1)
+    li.data.energy = 30.0; li.data.keyframe_insert('energy', frame=f0 + 4)
 if NF > 1:
-    bis.rotation_euler = (0, 0, math.radians(62))
-    for fr in range(1, NF + 1): colocar(fr)
-    cam.location = (-21.0, -1.2, 1.5); apuntar(cam, objetivo); cam.keyframe_insert('location', frame=1); cam.keyframe_insert('rotation_euler', frame=1)
-    cam.location = (-20.2, -0.6, 1.5); apuntar(cam, objetivo); cam.keyframe_insert('location', frame=NF); cam.keyframe_insert('rotation_euler', frame=NF)
+    abrir(*puertas[1], 8, 26, 64); abrir(*puertas[0], 20, 22, 58); abrir(*puertas[2], 30, 22, 60)
+    cam.location = (4.3, -7.4, 0.38); apuntar(cam, objetivo); cam.keyframe_insert('location', frame=1); cam.keyframe_insert('rotation_euler', frame=1)
+    cam.location = (3.9, -7.2, 0.4); apuntar(cam, objetivo); cam.keyframe_insert('location', frame=NF); cam.keyframe_insert('rotation_euler', frame=NF)
 else:
-    bis.rotation_euler = (0, 0, math.radians(62)); colocar(40)
+    for (bis, li), g in zip(puertas, (50, 60, 30)): bis.rotation_euler = (0, 0, -math.radians(g)); li.data.energy = 30.0
 for ob in bpy.data.objects:
     if ob.type == 'LIGHT': ob.visible_camera = False
 C.cine(sc, niebla_fuerza=0.0, glare=0.35, umbral=2.0, look='AgX - Medium High Contrast', exposicion=0.0, mblur=True)
-cam.data.dof.use_dof = True; cam.data.dof.focus_distance = (Vector(objetivo) - cam.location).length; cam.data.dof.aperture_fstop = 2.0
+cam.data.dof.use_dof = True; cam.data.dof.focus_distance = (Vector((-0.9, -4.8, 1.1)) - cam.location).length; cam.data.dof.aperture_fstop = 1.4
 r = sc.render; r.engine = 'CYCLES'; r.resolution_x = 1920; r.resolution_y = 1080; r.resolution_percentage = PCT
 sc.cycles.samples = SPP; sc.cycles.device = 'CPU'; sc.cycles.volume_step_rate = 4.0; sc.cycles.transparent_max_bounces = 16
 r.image_settings.file_format = 'PNG'
