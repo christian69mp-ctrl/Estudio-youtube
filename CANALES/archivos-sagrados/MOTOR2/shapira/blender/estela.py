@@ -11,7 +11,7 @@ import cine3d as C
 arg = sys.argv[sys.argv.index('--') + 1:]
 MODO, OUT = arg[0], arg[1]
 FPS = 24
-DUR = {'calco': 5.6, 'rota': 8.3}[MODO]
+DUR = {'calco': 5.6, 'rota': 8.3, 'rota2': 8.3}[MODO]
 NF = int(DUR * FPS)
 INI, FIN = (int(arg[2]), int(arg[3])) if len(arg) > 3 else (1, NF)
 R = random.Random(11)
@@ -187,6 +187,91 @@ if MODO == 'calco':
     foco_pt, f_stop = (0.0, 0.0, 0.40), 2.8
     def camino(u): return (-0.66 + 0.22 * u, -0.70 + 0.04 * u, 0.80 - 0.12 * u)   # baja la vista desde las letras al papel, de lado (luz rasante)   # baja y rasante, recorre las letras hacia el papel
 
+elif MODO == 'rota2':
+    # A6 v2: la estela ENTERA de basalto oscuro con la inscripción en relieve real, que se raja y se abre poco.
+    # Fractura: 9 piezas por Voronoi perturbado con ruido (bordes vivos e irregulares, sin bisel); caras de rotura más claras y rugosas.
+    import numpy as np
+    ANCHO, ALTO = 0.71, 1.24
+    bpy.ops.mesh.primitive_grid_add(x_subdivisions=470, y_subdivisions=820, size=1, location=(0, 0, 0)); g = bpy.context.object
+    g.scale = (ANCHO, ALTO, 1); g.rotation_euler[0] = math.radians(90); bpy.ops.object.transform_apply(location=False, rotation=True, scale=True)
+    g.location = (0, 0, ALTO / 2); bpy.ops.object.transform_apply(location=True, rotation=False, scale=False)   # cara en el plano y = 0, mirando a -y
+    nf = len(g.data.polygons); cen = np.zeros(nf * 3); g.data.polygons.foreach_get('center', cen); cen = cen.reshape(-1, 3)
+    X, Z = cen[:, 0], cen[:, 2]
+    fuera = (Z > 0.95) & (X ** 2 / 0.355 ** 2 + (Z - 0.95) ** 2 / 0.29 ** 2 > 1.0)   # remate en arco
+    rs = np.random.RandomState(7)
+    semillas = [(-0.20, 0.18), (0.17, 0.12), (-0.05, 0.45), (0.22, 0.52), (-0.24, 0.66), (0.05, 0.82), (-0.15, 1.02), (0.18, 1.00), (0.30, 0.30)]
+    def ruido(xx, zz, k):
+        r_ = np.random.RandomState(100 + k); out = 0
+        for fr, am in ((9, 0.035), (23, 0.014), (61, 0.006), (150, 0.0025)):
+            for _ in range(2):
+                a = r_.uniform(0, 2 * math.pi); out = out + am * np.sin(fr * (xx * math.cos(a) + zz * math.sin(a)) + r_.uniform(0, 6))
+        return out
+    dist = np.stack([np.hypot(X - sx, Z - sz) + ruido(X, Z, k) for k, (sx, sz) in enumerate(semillas)])
+    etiqueta = np.argmin(dist, axis=0); etiqueta[fuera] = -1
+    mb = basalto()
+    mfr = bpy.data.materials.new('fractura'); mfr.use_nodes = True; bf = mfr.node_tree.nodes['Principled BSDF']
+    bf.inputs['Base Color'].default_value = (0.05, 0.048, 0.045, 1); bf.inputs['Roughness'].default_value = 0.95
+    nzf = mfr.node_tree.nodes.new('ShaderNodeTexNoise'); nzf.inputs['Scale'].default_value = 140; nzf.inputs['Detail'].default_value = 10
+    bmpf = mfr.node_tree.nodes.new('ShaderNodeBump'); bmpf.inputs['Strength'].default_value = 0.9
+    mfr.node_tree.links.new(nzf.outputs['Fac'], bmpf.inputs['Height']); mfr.node_tree.links.new(bmpf.outputs['Normal'], bf.inputs['Normal'])
+    tx_ins = bpy.data.textures.new('ins', 'IMAGE'); tx_ins.image = bpy.data.images.load(RUTA_INS); tx_ins.extension = 'EXTEND'
+    tx_r = bpy.data.textures.new('rugos', 'CLOUDS'); tx_r.noise_scale = 0.25
+    tx_b = bpy.data.textures.new('borde', 'CLOUDS'); tx_b.noise_scale = 0.012; tx_b.noise_depth = 4
+    piezas, centros = [], []
+    for k in range(len(semillas)):
+        o = g.copy(); o.data = g.data.copy(); o.name = f'pieza{k}'; bpy.context.collection.objects.link(o)
+        bm = bmesh.new(); bm.from_mesh(o.data); bm.faces.ensure_lookup_table()
+        bmesh.ops.delete(bm, geom=[bm.faces[i] for i in np.nonzero(etiqueta != k)[0]], context='FACES')
+        c = sum((v.co for v in bm.verts), Vector()) / max(1, len(bm.verts))
+        for v in bm.verts: v.co -= c
+        bm.to_mesh(o.data); bm.free(); o.location = c; centros.append(c)
+        o.data.polygons.foreach_set('use_smooth', [True] * len(o.data.polygons))
+        o.data.materials.append(mb); o.data.materials.append(mfr)
+        o.vertex_groups.new(name='borde')
+        so = o.modifiers.new('grosor', 'SOLIDIFY'); so.thickness = 0.36; so.offset = -1.0; so.use_rim = True; so.material_offset_rim = 1; so.rim_vertex_group = 'borde'
+        d1 = o.modifiers.new('incision', 'DISPLACE'); d1.texture = tx_ins; d1.texture_coords = 'UV'; d1.strength = -0.004; d1.mid_level = 0.0
+        d2 = o.modifiers.new('rugosidad', 'DISPLACE'); d2.texture = tx_r; d2.texture_coords = 'UV'; d2.strength = 0.003   # UV comunes: las juntas casan antes de romperse
+        piezas.append(o)
+    bpy.data.objects.remove(g)
+    bpy.ops.mesh.primitive_plane_add(size=40); suelo = bpy.context.object
+    bpy.ops.object.mode_set(mode='EDIT'); bpy.ops.uv.unwrap(); bpy.ops.object.mode_set(mode='OBJECT')
+    suelo.data.materials.append(pbr_uv('suelo', 'burned_ground_01', rep=(16, 16), bump=1.0, tinte=(0.8, 0.7, 0.6)))
+    # pocas brasas sueltas, delante y a un lado
+    me_ = bpy.data.materials.new('brasa'); me_.use_nodes = True; nb = me_.node_tree.nodes; nb.remove(nb['Principled BSDF'])
+    eb = nb.new('ShaderNodeEmission'); eb.inputs['Color'].default_value = (1.0, 0.28, 0.05, 1); eb.inputs['Strength'].default_value = 2.5
+    me_.node_tree.links.new(eb.outputs[0], nb['Material Output'].inputs['Surface'])
+    for i in range(28):
+        x, y = R.uniform(-0.7, 0.5), R.uniform(-0.55, -0.12)
+        bpy.ops.mesh.primitive_ico_sphere_add(radius=R.uniform(0.003, 0.009), subdivisions=2, location=(x, y, 0.004)); bpy.context.object.data.materials.append(me_)
+    # luz: fuego bajo a la izquierda, rasante sobre la cara (saca el relieve) + relleno frío muy tenue
+    bpy.ops.object.light_add(type='POINT', location=(-0.62, -0.40, 0.16)); fuego = bpy.context.object; fuego.data.color = (1.0, 0.45, 0.15); fuego.data.shadow_soft_size = 0.08
+    bpy.ops.object.light_add(type='POINT', location=(-0.35, -0.6, 0.06)); brasa_l = bpy.context.object; brasa_l.data.color = (1.0, 0.35, 0.1); brasa_l.data.shadow_soft_size = 0.2
+    bpy.ops.object.light_add(type='AREA', location=(0.9, -0.4, 1.4)); luna = bpy.context.object; luna.data.energy = 6; luna.data.size = 1.5; luna.data.color = (0.6, 0.7, 1.0)
+    bpy.ops.object.empty_add(location=(0, 0, 0.6)); tgt = bpy.context.object
+    ctr = luna.constraints.new('TRACK_TO'); ctr.target = tgt; ctr.track_axis = 'TRACK_NEGATIVE_Z'; ctr.up_axis = 'UP_Y'
+    w = bpy.data.worlds.new('mundo'); sc.world = w; w.use_nodes = True
+    env = w.node_tree.nodes.new('ShaderNodeTexEnvironment'); env.image = bpy.data.images.load(C.PH + 'kiara_9_dusk_2k.hdr')
+    w.node_tree.links.new(env.outputs['Color'], w.node_tree.nodes['Background'].inputs['Color']); w.node_tree.nodes['Background'].inputs['Strength'].default_value = 0.05
+    for f in range(1, NF + 1):
+        t = f / FPS; fl = 1 + 0.16 * math.sin(2 * math.pi * 4.7 * t) + 0.08 * math.sin(2 * math.pi * 2.9 * t + 1)
+        fuego.data.energy = 55 * fl; fuego.data.keyframe_insert('energy', frame=f)
+        brasa_l.data.energy = 20 * (2 - fl); brasa_l.data.keyframe_insert('energy', frame=f)
+    # rotura: intacta hasta el 50 %; chasquido (3 mm) y, del 58 % al 75 %, se abre 1-3 cm y se asienta
+    f_raja, f_abre, f_fin = int(NF * 0.50), int(NF * 0.58), int(NF * 0.75)
+    cm = Vector((0, 0.18, ALTO * 0.45))
+    for k, o in enumerate(piezas):
+        c = centros[k]; dirv = Vector((c.x - cm.x, 0, c.z - cm.z)); dirv = dirv.normalized() if dirv.length > 1e-4 else Vector((0, 0, 1))
+        base = c.copy(); o.location = base; o.rotation_euler = (0, 0, 0)
+        for f in (1, f_raja): o.keyframe_insert('location', frame=f); o.keyframe_insert('rotation_euler', frame=f)
+        o.location = base + dirv * 0.003; o.keyframe_insert('location', frame=f_raja + 2)
+        o.keyframe_insert('location', frame=f_abre); o.keyframe_insert('rotation_euler', frame=f_abre)
+        hueco = R.uniform(0.010, 0.028); cae = 0.004 + 0.012 * (c.z / ALTO)
+        o.location = base + dirv * hueco + Vector((0, R.uniform(-0.006, 0.006), -cae))
+        o.rotation_euler = (R.uniform(-0.02, 0.02), R.uniform(-0.035, 0.035), R.uniform(-0.015, 0.015))
+        o.keyframe_insert('location', frame=f_fin); o.keyframe_insert('rotation_euler', frame=f_fin)
+    foco_pt, f_stop = (0.0, 0.0, 0.62), 4.0
+    def camino(u): return (-0.55 + 0.25 * u, -2.05 + 0.35 * u, 0.70 - 0.03 * u)   # plano cerrado a la altura de la piedra, se acerca despacio
+
 else:
     # piezas: el contorno partido en 8 fragmentos (cortes rectos), juntos al principio
     cortes = [[(-0.355, 0.0), (0.02, 0.0), (-0.03, 0.42), (-0.355, 0.38)], [(0.02, 0.0), (0.355, 0.0), (0.355, 0.33), (-0.03, 0.42)],
@@ -240,13 +325,13 @@ else:
 
 bpy.ops.object.empty_add(location=foco_pt); foco = bpy.context.object
 bpy.ops.object.camera_add(); cam = bpy.context.object; sc.camera = cam
-cam.data.lens = 50 if MODO == 'calco' else 40; cam.data.dof.use_dof = True; cam.data.dof.focus_object = foco; cam.data.dof.aperture_fstop = f_stop
+cam.data.lens = 50 if MODO in ('calco', 'rota2') else 40; cam.data.dof.use_dof = True; cam.data.dof.focus_object = foco; cam.data.dof.aperture_fstop = f_stop
 ct = cam.constraints.new('TRACK_TO'); ct.target = foco; ct.track_axis = 'TRACK_NEGATIVE_Z'; ct.up_axis = 'UP_Y'
 def ease(x): return x * x * (3 - 2 * x)
 for f in range(1, NF + 1):
     cam.location = camino(ease((f - 1) / max(1, NF - 1))); cam.keyframe_insert('location', frame=f)
 
-C.cine(sc, exposicion=1.0 if MODO == 'calco' else 0.0, niebla_fuerza=0.0, glare=0.5, umbral=1.2, dispersion=0.004, cam_foco=[(cam, foco, cam.data.dof.aperture_fstop)], bounces=(4, 2, 2, 2))   # acabado cine3d (bloom y lente)
+C.cine(sc, exposicion={'calco': 1.0, 'rota2': -0.2}.get(MODO, 0.0), niebla_fuerza=0.0, glare=0.5, umbral=1.2, dispersion=0.004, cam_foco=[(cam, foco, cam.data.dof.aperture_fstop)], bounces=(4, 2, 2, 2))   # acabado cine3d (bloom y lente)
 sc.render.image_settings.file_format = 'PNG'
 sc.render.use_persistent_data = True; sc.render.use_overwrite = False; sc.render.use_placeholder = True   # no recalcula la escena en cada fotograma
 sc.frame_start, sc.frame_end = INI, FIN
