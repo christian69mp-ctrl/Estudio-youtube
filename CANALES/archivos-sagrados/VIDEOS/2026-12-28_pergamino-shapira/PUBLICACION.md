@@ -69,5 +69,5 @@ FUENTES DEL GUION
 - Universidad de Potsdam, nota de prensa del 18/03/2021 (Idan Dershowitz).
 - I. Dershowitz, «The Valediction of Moses» (ZAW 133, 2021; Mohr Siebeck, 2021).
 - R. Hendel y M. Richelle, «The Shapira Scrolls: The Case for Forgery», Biblical Archaeology Review (2021).
-- C. Rollston (blog, 2021). S. Guil, PEQ 149 (2017). J. Allegro, «The Shapira Affair» (1965).
+- C. Rollston (blog, 2021). S. Guil, «The Shapira Scroll was an Authentic Dead Sea Scroll», Palestine Exploration Quarterly 149 (1), 2017, pp. 6-27. J. Allegro, «The Shapira Affair» (1965).
 

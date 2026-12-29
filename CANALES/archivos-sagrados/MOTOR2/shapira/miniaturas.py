@@ -17,7 +17,13 @@ def tira(brillo=1.0):
     c, _ = R.fuente('foto_tira1.jpg'); c = c.resize((int(c.width * 0.62), int(c.height * 0.62)), Image.LANCZOS)
     return ImageEnhance.Brightness(c).enhance(brillo)
 
-def mini_a():
+def etiqueta(im, x, y, anchor='la'):
+    """«REPRODUCCIÓN» sobre la tira (laboratorio de paquetes, 29/12): no es una foto verificada de 1883"""
+    f = R.F(R.FB, 30); d = ImageDraw.Draw(im, 'RGBA'); tw = d.textlength('REPRODUCCIÓN', font=f)
+    if anchor == 'ra': x -= tw + 20
+    d.rounded_rectangle((x, y, x + tw + 20, y + 40), 6, fill=(12, 8, 4, 200)); d.text((x + 10, y + 20), 'REPRODUCCIÓN', font=f, fill=(245, 236, 216), anchor='lm')
+
+def mini_a(lineas=('1.000.000', 'LIBRAS')):
     r = Image.open(f'{R.IMG}/rembrandt_moises.jpg').convert('RGB')
     im = ImageOps.fit(r, (W, H), Image.LANCZOS, centering=(0.5, 0.36))
     im = ImageEnhance.Contrast(im).enhance(1.08)
@@ -27,18 +33,20 @@ def mini_a():
     x0, y0 = 26, H - t.height - 26
     sh = Image.new('L', (W, H), 0); ImageDraw.Draw(sh).rectangle((x0 + 10, y0 + 14, x0 + tw + 10, y0 + t.height + 14), fill=210); im.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(14)))
     im.paste(t, (x0, y0)); ImageDraw.Draw(im).rectangle((x0 - 2, y0 - 2, x0 + tw + 1, y0 + t.height + 1), outline=AMB, width=6)
-    texto(im, (24, 26), '1.000.000', 118); texto(im, (24, 150), 'LIBRAS', 118)
+    etiqueta(im, x0 + tw - 10, y0 + 10, 'ra')
+    texto(im, (24, 26), lineas[0], 118); texto(im, (24, 150), lineas[1], 118)
     return im
 
 def mini_b():
     t = tira(1.15); im = ImageOps.fit(t, (W, H), Image.LANCZOS, centering=(0.42, 0.5))
-    texto(im, (W - 40, 30), '¿FALSO?', 170, anchor='ra')
+    texto(im, (W - 40, 30), '¿FALSO?', 170, anchor='ra'); etiqueta(im, 30, H - 70)
     return im
 
 if __name__ == '__main__':
     a, b = mini_a(), mini_b()
     for n in os.listdir(OUT):
         if n.endswith('.png'): os.remove(f'{OUT}/{n}')
+    mini_a(('DE 1.000.000 £', 'A 10 £')).save(f'{OUT}/PROPUESTA_A_moises_millon_a_10.png')   # propuesta del laboratorio de paquetes (decide Christian)
     a.save(f'{OUT}/A_moises_millon.png'); b.save(f'{OUT}/B_falso_tira_real.png')
     c = Image.new('RGB', (2 * 360 + 60, 240), (249, 249, 249)); c.paste(a.resize((360, 202)), (20, 20)); c.paste(b.resize((360, 202)), (400, 20))
     ImageDraw.Draw(c).text((20, 228), 'A · Moisés + 1.000.000 LIBRAS (recomendada)        B · ¿FALSO? sobre la tira real', font=R.F(R.FB, 20), fill=(30, 30, 30), anchor='ls')

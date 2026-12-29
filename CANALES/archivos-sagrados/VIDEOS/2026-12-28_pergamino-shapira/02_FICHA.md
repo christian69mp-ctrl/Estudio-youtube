@@ -72,7 +72,7 @@ Ver `01_INVESTIGACION.md`: el suicidio sin morbo, el respeto religioso, el conte
 - **Título A (Operaciones, D-075):** «El pergamino de MOISÉS que nadie creyó (y ha desaparecido)» (55 caracteres). *Hipótesis:* «Moisés» y «pergamino» dicen el tema en 1 s; «nadie creyó» abre el misterio; «ha desaparecido» cierra el gancho.
 - **Título B (prueba):** «¿El texto MÁS ANTIGUO de la Biblia? Lo llamaron falso» (53). *Hipótesis:* la promesa de antigüedad atrae al público bíblico amplio.
 - **Título C (reserva):** «Pidió 1 MILLÓN por las palabras de Moisés… y desapareció» (55). *Hipótesis:* la cifra funciona como en la competencia de sucesos. Ojo: «desapareció» se refiere a las tiras, así que hay que vigilar que no se lea como si fuera el dueño.
-- **Miniatura A (recomendada):** `miniaturas/A_falso_tira_real.png`. Es una **foto real** de una de las tiras (reproducción de I. Dershowitz, CC BY 4.0), con luz ámbar rasante, «¿FALSO?» enorme en Garamond y el sello rojo «1883».
+- **Miniatura A (recomendada):** `miniaturas/A_falso_tira_real.png`. [CORREGIDO 29/12: no es una «foto real» verificada] Es una **reproducción**: Commons Dersh1.png, «two photos of Fragment E», I. Dershowitz, CC BY 4.0, sin fecha ni autor de la fotografía original, con luz ámbar rasante, «¿FALSO?» enorme en Garamond y el sello rojo «1883».
 - **Miniatura B:** `miniaturas/B_moises_millon.png`. *Moisés rompe las tablas de la ley*, de Rembrandt (1659, dominio público), con la litografía de 1883 y «1.000.000 £». Sigue el patrón ganador del tablero: un rostro bíblico de obra de arte de dominio público.
 - **Reserva:** `miniaturas/B_millon_litografia.png`. Es la misma litografía que ya usan Tabor y otros dos vídeos del tablero, así que se distingue menos.
 - **Comparación en móvil:** `miniaturas/comparacion_movil.jpg`.
@@ -146,7 +146,7 @@ Ver `01_INVESTIGACION.md`: el suicidio sin morbo, el respeto religioso, el conte
   - retratos de dominio público de Shapira, Ginsburg y Clermont-Ganneau.
 - **3D y animado:**
   - relieve 3D con elevación real del mar Muerto, el Wadi Mujib y Qumrán (Terrain Tiles, SRTM);
-  - reconstrucción de las 15 tiras con la textura de la foto real;
+  - reconstrucción de las 15 tiras con la textura de la reproducción de la tira (Dersh1.png);
   - calco y rotura de la estela.
 
 ### v3 · revisión del 28/12 por la tarde
@@ -216,3 +216,11 @@ Montaje cuando existan los audios:
 5. **2:28:** «OTRA VERSIÓN»; la siguiente ficha, «Y OTRA MÁS».
 - **Corrección de motor:** los rótulos en el 2.º y 3.º plano de una frase no se dibujaban (por ejemplo, la nota de la ceniza). Ya se dibujan.
 - **SRT del máster** regenerado con los recortes. No lleva las frases (a)-(e): esas se añaden cuando estén grabadas.
+
+### v6.2 · 29/12
+- **9:12:** en pantalla, «¿ARDIERON? · hay quien sostiene que no», sin nombre y sin citar Wikipedia. El origen de la afirmación no está verificado: F1/F2 (Wikipedia) solo dicen que la teoría del incendio de 1899 «se considera hoy errónea», y no consta que la sostenga S. Guil. La referencia del artículo de Guil (*PEQ* 149 (1), 2017, pp. 6-27) sigue en 01_INVESTIGACION F9 y en los créditos como bibliografía, no como fuente de esa afirmación.
+- **Tira = reproducción.** Corregido en esta ficha donde decía «foto real». Las miniaturas llevan «REPRODUCCIÓN» sobre la tira.
+- **Miniaturas (PROPUESTA del laboratorio de paquetes, decide Christian):**
+  - A = `miniaturas/PROPUESTA_A_moises_millon_a_10.png`: Moisés de Rembrandt + tira + «DE 1.000.000 £ / A 10 £», con el título vigente. Lleva «DE … A» porque la flecha no existe en la fuente.
+  - B = `B_falso_tira_real.png`: «¿FALSO?».
+  - Sigue disponible `A_moises_millon.png` («1.000.000 LIBRAS»).

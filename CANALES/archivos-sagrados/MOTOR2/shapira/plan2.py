@@ -208,7 +208,7 @@ PLAN2 = {
  dict(sub='En 1887 las anuncia por veinticinco libras.', planos=_p(('LINEA:rastro2', 'linea')), sfx='none', intencion='—'),
  dict(sub='En 1889, un médico las muestra en una conferencia en Inglaterra.', planos=_p(('LINEA:rastro3', 'linea')), sfx='none', intencion='—'),
  dict(sub='Y después… nada.', planos=_p((TIRA_GRABADO, 'fundido')), sfx='silence', intencion='Vacío: la tira se apaga (no negro).'),
- dict(sub='Durante años se dijo que ardieron en un incendio. Hoy se sabe que esa historia no es cierta.', hasta=3.62, texto='Durante años se dijo que ardieron en un incendio.', planos=_p(('EXP_PAPEL', 'none', '¿ARDIERON?|S. Guil (2017) dice que no · citado en Wikipedia «Shapira Scroll»')), sfx='none', intencion='Mito desmontado.'),
+ dict(sub='Durante años se dijo que ardieron en un incendio. Hoy se sabe que esa historia no es cierta.', hasta=3.62, texto='Durante años se dijo que ardieron en un incendio.', planos=_p(('EXP_PAPEL', 'none', '¿ARDIERON?|hay quien sostiene que no')), sfx='none', intencion='Mito desmontado.'),
  dict(sub='Sin las tiras no hay carbono catorce. No hay análisis del cuero. No hay forma de cerrar el caso.', planos=_p(('ESQ_TIRA', 'none', 'SIN CARBONO 14')), sfx='none', intencion='—'),
  dict(sub='Todo lo que tenemos son copias, dibujos y transcripciones de 1883.', planos=_p((FACSIMIL, 'kb_out'), (TIRA_GRABADO, 'kb_in')), sfx='none', intencion='Cierra el bucle de Ginsburg.'),
 ],
