@@ -67,3 +67,23 @@ Canal: Jager Explica | Proyecto: Por qué los aviones no vuelan en línea recta 
     - lleva su inserto, «Escandinavia de día: Suecia y el mar Báltico», y su ficha en `nasa.json`;
     - en images.nasa.gov la ficha se titula «Lillehammer, Norway 1994», pero la descripción oficial fecha la imagen en 2002. Uso la descripción.
 - **Material real:** 27,8 % con estos cambios. Al entrar los 3D n.º 1, 3 y 5b, que sustituyen unos 13 s de stock, quedará en un **≈ 25,7 %** [CÁLCULO PROPIO, aproximado].
+
+## Render (29/12) · Blender 4.0.2 (apt), Cycles en CPU, coste 0 · PENDIENTE DE REVISIÓN DE OPERACIONES (no montados)
+- Escenas: `MONTAJE/cine/p3_globo_hilo.py`, `p6_tubo.py`, `p7_naranja.py` y `p5_regla_rumbo.py`, con la base común `comun.py`: acabado cine para la API de Blender 4.0 que reutiliza los materiales de `ESTUDIO/herramientas/cine3d/cine3d.py`.
+- Montaje de cada plano: `MONTAJE/cine/ensamblar.py`. Se renderiza 1 de cada 2 fotogramas a 960×540; el script interpola a 25 fps (minterpolate), quita ruido (hqdn3d: el Blender de apt no trae OpenImageDenoise) y escala a 1920×1080.
+- Clips en `PIEZAS/cine/`:
+  - p3_globo_hilo (5,1 s);
+  - p6_tubo (14,5 s);
+  - p7_naranja (14 s);
+  - p5_regla_rumbo (6,4 s; lleva «RECREACIÓN» en el montaje).
+  - Hoja: `SALIDA/HOJA_PLANOS_CINE_D087.jpg`.
+- Texturas:
+  - madera `wood_table_001` y HDRI `brown_photostudio_02`, de Poly Haven (CC0);
+  - Blue Marble (NASA, DP);
+  - mapa dibujado (Natural Earth, DP);
+  - la carta náutica es una red de rumbos generada por código, sin ninguna costa real.
+- **El n.º 1 (ventanilla) no se hace:** tras 4 pruebas no supera al clip real de stock (sol quemado, nubes procedurales poco creíbles). Se queda el clip real.
+- Limitaciones a la vista:
+  - la naranja sale algo pálida (AgX);
+  - grano fino en zonas oscuras pese al denoise;
+  - el hilo del n.º 3 queda en la parte alta del globo.
