@@ -92,5 +92,14 @@
   "titulo": "Apollo 17, «The Blue Marble»",
   "licencia": "NASA · dominio público",
   "descripcion": "La Tierra entera desde el Apolo 17 (1972), con África completa"
+ },
+ "escandinavia_modis": {
+  "nasa_id": "GSFC_20171208_Archive_e001243",
+  "titulo": "Scandinavia, mostly cloud-free true-color scene (MODIS, Terra)",
+  "centro": "GSFC",
+  "fecha": "2002-03-15",
+  "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001243/GSFC_20171208_Archive_e001243~large.jpg",
+  "licencia": "NASA · dominio público (NASA Earth Observatory, imagen de Jacques Descloitres, MODIS Land Rapid Response Team, NASA GSFC)",
+  "descripcion": "In this mostly cloud-free true-color scene, much of Scandinavia can be seen to be still covered by snow. From left to right across the top of this image are the countries of Norway, Sweden, Finland, and northwestern Russia. The Baltic Sea is located in the bottom center of this scene, with the Gulf of Bothnia to the north... acquired on March 15, 2002, by MODIS aboard NASA's Terra satellite. (El título de la ficha en images.nasa.gov dice «Lillehammer, Norway 1994», pero la descripción oficial fecha la imagen el 15/03/2002.)"
  }
 }

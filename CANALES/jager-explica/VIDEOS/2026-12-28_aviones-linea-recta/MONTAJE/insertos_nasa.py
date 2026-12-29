@@ -20,6 +20,7 @@ FOTOS = [
     ('europa_noche', 'Noroeste de Europa, de noche', 'ISS · 2011', (50.5, 3.0)),
     ('escandinavia_iss', 'Bélgica y Países Bajos, de noche', 'ISS · 2012', (51.5, 4.5)),
     ('escandinavia_aurora', 'Aurora boreal sobre Noruega y Suecia', 'Transbordador Discovery · 2006', (60.0, 14.0)),
+    ('escandinavia_modis', 'Escandinavia de día: Suecia y el mar Báltico', 'Satélite Terra · 2002', (59.33, 18.07)),
     ('mar_blanco_arcangel', 'Arcángel, junto al mar Blanco (Rusia)', 'Satélite Terra · 2011', (64.54, 40.54)),
     ('siberia', 'Barnaúl, en Siberia (Rusia), en invierno', 'ISS · 2026', (53.35, 83.77)),
     ('tokio', 'Tokio, de noche', 'ISS · 2025', (35.68, 139.77)),

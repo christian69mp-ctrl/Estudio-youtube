@@ -70,7 +70,7 @@ PLANOS = {
  ix('Un mapa de 1569'): (('seq', [('img', P('mapa_1569.png'), ('foco', 0.5, 0.45, 1.0, 1.2)), ('img', P('mapa_1569.png'), ('foco', 0.32, 0.4, 1.7, 2.3))]), dict(rot='1569', g=1)),   # v9 (panel v8, 3): dos planos, ≤2 s cada uno
  ix('Al final sabrás'): (('seq', [('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), ('3d', 'rutas', 0, 6)]), dict()),
  ix('Sale hacia el noreste'): (('3d', 'viaje', 0, 5), dict(caprot=(1, 'De Madrid a Tokio'), rot='ROZA ESTOCOLMO', rot_t=1.2)),   # v6 (b)(c): capítulo como rótulo, sin página; sin la aurora (muy oscura)
- ix('Sí: para ir a Japón'): (('seq', [('3d', 'viaje', 5, 7.5), ('3d', 'viaje', 7.5, 10)]), dict(rot='POR SUECIA')),   # v6: fuera la foto ISS (era Bélgica de noche, oscura)
+ ix('Sí: para ir a Japón'): (('seq', [('3d', 'viaje', 5, 7.5), ('nasa', 'escandinavia_modis', ('foco', 0.45, 0.75, 1.0, 1.45)), ('3d', 'viaje', 7.5, 10)]), dict(rot='POR SUECIA')),   # D-087 n.º 2: foto NASA real de Suecia de día (MODIS 2002)   # v6: fuera la foto ISS (era Bélgica de noche, oscura)
  ix('Desde ahí, la línea'): (('seq', [('3d', 'viaje', 10, 14), ('nasa', 'mar_blanco_arcangel', 'in'), ('mp4', C('tokio_skyline'), 18, 30)]), dict()),
  ix('En total, 10.794'): (('img', P('primer_fotograma.jpg'), ('foco', 0.5, 0.3, 1.0, 1.5)), dict(cont=(0, 10794, '{} km'))),
  ix('Ahora haz lo que'): (('mp4', P('regla_madrid_tokio.mp4'), 0, 6), dict()),          # v6 (d): la regla traza la recta (pieza_regla.py); fuera el mapa sepia
@@ -129,11 +129,11 @@ PLANOS = {
  ix('Y Madrid-Tenerife'): (('nasa', 'peninsula', 'out'), dict(chip=[('Tenerife +1 km', VERDE)])),
  ix('Y si te está gustando'): (('mp4', C('ala_atardecer'), 0, 30), dict(rot='SUSCRÍBETE')),
  ix('Es gratis y'): (('mp4', P('tamano_real_groenlandia.mp4'), 0, 7.5), dict()),
- ix('Y ahora sí: ¿por qué'): (('mp4', C('mapa_antiguo_africa'), 14, 27), dict(s=0.6)),         # v7 (panel v6, 1): SIN sello «1569»: este mapa de stock no es el de Mercator
+ ix('Y ahora sí: ¿por qué'): (('seq', [('img', P('mapa_1569.png'), ('foco', 0.5, 0.5, 1.0, 1.2)), ('img', P('mapa_1569.png'), ('foco', 0.3, 0.38, 1.7, 2.2)), ('img', P('mapa_1569.png'), ('foco', 0.68, 0.6, 1.7, 2.2))]), dict(s=0.6)),   # D-087 n.º 4: el mapa REAL de 1569 en vez del stock genérico         # v7 (panel v6, 1): SIN sello «1569»: este mapa de stock no es el de Mercator
  ix('El culpable tiene'): (('img', P('mercator_1569.png'), 'in'), dict(cap=(6, 'El culpable: un mapa de 1569'))),
  ix('Ese año presentó'): (('img', P('mapa_1569.png'), 'in'), dict(rot='1569')),
  ix('Su título dice'): (('img', P('mercator_1569.png'), 'out'), dict(rot='PARA NAVEGANTES')),
- ix('Porque en el siglo XVI'): (('mp4', C('mapa_antiguo_africa'), 0, 27), dict()),
+ ix('Porque en el siglo XVI'): (('seq', [('img', P('mapa_1569.png'), ('foco', 0.4, 0.62, 1.8, 2.4)), ('img', P('mapa_1569.png'), ('foco', 0.62, 0.42, 1.8, 2.4)), ('img', P('mapa_1569.png'), ('foco', 0.22, 0.7, 1.8, 2.3))]), dict()),
  ix('Y la herramienta era la brújula'): (('mp4', C('brujula'), 2, 19), dict()),
  ix('En el mapa de Mercator, si sigues'): (('3d', 'regla', 0, 8), dict(rot='RUMBO FIJO')),
  ix('Así que el marino'): (('mp4', C('brujula'), 10, 19), dict()),

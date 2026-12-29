@@ -52,3 +52,18 @@ Canal: Jager Explica | Proyecto: Por qué los aviones no vuelan en línea recta 
 - Color: **neutro**. El LUT de Explica (0,80) lo aplico yo, solo si el plano 3D se trata como «material de apoyo», para que case con el stock.
 - Los planos 2, 4 y 5 llevan «RECREACIÓN» en el montaje.
 - Coste: 0 (Blender, HDRI y texturas CC0).
+
+## Aprobado por Operaciones (29/12) y aplicado
+- **Aprobado** el plan recomendado:
+  - En 3D (lo hace Oficina 3D): n.º 1, 3, 5b, 6 y 7.
+  - N.º 4, con el mapa real. N.º 2, con una foto NASA real.
+  - N.º 8 y 9, en stock por ahora.
+- **«RECREACIÓN»** va solo en los planos que podrían confundirse con un lugar o un momento reales: la cabina sobre Escandinavia y la mesa del cartógrafo, si algún día se hacen. El globo, la naranja y el tubo **no** lo llevan, porque son demostraciones.
+- **Hecho en el motor:**
+  - **N.º 4:** «Y ahora sí: ¿por qué…?» y «Porque en el siglo XVI…» ya no usan el clip de stock del mapa antiguo. Van con 3 + 3 detalles del **mapa real de 1569** (Commons).
+  - **N.º 2:** en «Sí: para ir a Japón… por Suecia» entra **la foto NASA real de Escandinavia de día**:
+    - origen: MODIS, satélite Terra, 15/03/2002, `GSFC_20171208_Archive_e001243`, dominio público, NASA Earth Observatory;
+    - archivo: `MATERIAL/nasa/escandinavia_modis.jpg`;
+    - lleva su inserto, «Escandinavia de día: Suecia y el mar Báltico», y su ficha en `nasa.json`;
+    - en images.nasa.gov la ficha se titula «Lillehammer, Norway 1994», pero la descripción oficial fecha la imagen en 2002. Uso la descripción.
+- **Material real:** 27,8 % con estos cambios. Al entrar los 3D n.º 1, 3 y 5b, que sustituyen unos 13 s de stock, quedará en un **≈ 25,7 %** [CÁLCULO PROPIO, aproximado].
