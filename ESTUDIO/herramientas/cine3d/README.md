@@ -17,3 +17,12 @@ Copia del módulo de la sesión Oficina 3D (repo `christian69mp-ctrl/oficina-de-
 - **Color de canal:** la gradación final la da la LUT de cada canal (`ESTUDIO/herramientas/acabado/`). Los looks no se mezclan.
 - **Stickman:** el personaje sigue en 2D; Blender solo hace los fondos y los objetos (en capas, con pase de sombra y de profundidad).
 - **Viñeta y grano:** se añaden en el montaje, no en Blender.
+
+## Avisos de uso (29/12, de Archivos)
+- **El Blender de apt (4.0.2) se queda corto:**
+  - No trae OpenImageDenoise: hay que renderizar sin denoise y limpiar después (OpenCV nlmeans) o con más muestras.
+  - `cine()` usa `compositing_node_group`, que es API de Blender 4.2 o posterior, y no funciona en 4.0.
+  - `pbr()` con proyección BOX falla en 4.0: usa materiales por UV.
+  - El acabado se aplica con `ESTUDIO/herramientas/acabado/acabado.py`.
+- **download.blender.org está bloqueado** desde las sesiones, así que no se puede bajar el portable por esa vía. Stickman trabaja con Blender 5.3.1 (pendiente de que documente cómo lo instaló).
+- **Caras coplanarias:** dan sombras negras. Sepáralas al menos 1 mm.
