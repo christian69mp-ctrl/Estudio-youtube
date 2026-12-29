@@ -24,7 +24,7 @@ Sobre la v2.2 (11:28). Los minutos son de esa versión: si el montaje cambia, se
 |---|---|---|---|---|
 | 1 | 0:00 (1) | 3,6 s | **Ventanilla desde dentro, de noche, con llamas reales fuera** y humo; cabina a oscuras, marco iluminado por el fuego. Plano fijo con respiración. Es también la **miniatura A** (texto en el tercio derecho) | composición archivo + fuego |
 | 2 | 0:03 (2) | 2,6 s | **Pasillo de A350 de dos pasillos (3-3-3)** a oscuras, resplandor naranja que entra por las ventanillas de un lado, humo bajo en el suelo; pasajeros en silueta | pasillo de archivo de un solo pasillo |
-| 3 | 5:08 (57) | 5,7 s | **El choque, desde lejos y de forma contenida** (respeto): A350 en la carrera de aterrizaje de noche, un fogonazo naranja en la pista, sin restos detallados ni personas. Testigo a 1-2 km, teleobjetivo | fuego de archivo (partículas) |
+| 3 | 5:08 (57) | ≤ 2 s (+ corte) | **El choque: muy lejano y breve** (Operaciones, 29/12; respeto, cinco muertos). Testigo a más de 2 km: solo luces en la pista y un resplandor contenido. **Sin bola de fuego espectacular y sin mostrar el Dash 8 destrozado.** Si no queda contenido de verdad, **corte a blanco** en lugar del plano | fuego de archivo (partículas) |
 | 4 | 5:23 (59-61) | 12 s | **El A350 deslizándose envuelto en llamas por la pista hasta la hierba**: plano general nocturno lateral, rastro de fuego. Detenerse a unos 1.740 m | esquema MAPA3 (se mantiene el esquema detrás con su dato) |
 | 5 | 5:54-6:02 (69-71) | 8,8 s | **Motor derecho de A350 aún en marcha, con chispas y fuego en el ala**, de noche; plano medio desde el suelo | fuego de archivo |
 | 6 | 7:00 (81) | 6,3 s | **Puerta de A350 desde fuera: llamas justo debajo**; se entiende por qué no se puede soltar el tobogán | fuego de archivo |
