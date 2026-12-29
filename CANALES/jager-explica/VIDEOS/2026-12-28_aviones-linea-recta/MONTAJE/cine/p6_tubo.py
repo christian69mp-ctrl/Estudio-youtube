@@ -7,7 +7,7 @@ import bpy, bmesh, math, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import comun as K
 from mathutils import Vector
-arg = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
+arg = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else sys.argv[1:]   # blender -b --python … -- args  |  python3 (pip bpy) … args
 OUT = arg[0] if arg else '/tmp/p6/'; UNO = int(arg[1]) if len(arg) > 1 else None
 FPS = 25; F = lambda s: int(round(s * FPS)) + 1
 sc = K.escena(frames=F(14.5), muestras=int(os.environ.get('MUESTRAS', 32)))
@@ -90,5 +90,5 @@ K.key(mira, 'location', [(1, (0, RT, 0.1)), (F(5.6), (0, RT * 0.6, 0.05)), (F(7.
 K.cine(sc, cam_foco=[(cam, mira, 4.0)], niebla_fuerza=0.0, glare=0.3)
 if UNO: sc.frame_set(UNO); sc.render.filepath = os.path.join(OUT, 'p%05d.jpg' % UNO); bpy.ops.render.render(write_still=True)
 else:
-    sc.render.filepath = os.path.join(OUT, ''); sc.render.use_overwrite = False; sc.frame_step = int(os.environ.get('PASO', 2))   # cada 2 fotogramas; el montaje interpola
+    sc.render.filepath = os.path.join(OUT, ''); sc.render.use_overwrite = False; sc.frame_step = int(os.environ.get('PASO', 1 if bpy.app.version >= (5, 0, 0) else 2))   # cada 2 fotogramas; el montaje interpola
     bpy.ops.render.render(animation=True)

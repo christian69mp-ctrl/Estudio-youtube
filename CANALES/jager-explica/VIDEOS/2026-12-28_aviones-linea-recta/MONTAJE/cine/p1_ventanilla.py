@@ -5,7 +5,7 @@ import bpy, math, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import comun as K
 from mathutils import Vector
-arg = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
+arg = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else sys.argv[1:]   # blender -b --python … -- args  |  python3 (pip bpy) … args
 OUT = arg[0] if arg else '/tmp/p1/'; UNO = int(arg[1]) if len(arg) > 1 else None
 FPS = 25; F = lambda s: int(round(s * FPS)) + 1
 sc = K.escena(frames=F(2.4), muestras=int(os.environ.get('MUESTRAS', 28)))
@@ -56,5 +56,5 @@ foco = bpy.data.objects.new('foco', None); sc.collection.objects.link(foco); foc
 K.cine(sc, cam_foco=[(cam, foco, 2.8)], niebla=(0.78, 0.82, 0.92), niebla_ini=20000, niebla_prof=350000, niebla_fuerza=0.3, glare=0.35, umbral=1.3, exposicion=-0.8, look='AgX - High Contrast')
 if UNO: sc.frame_set(UNO); sc.render.filepath = os.path.join(OUT, 'p%05d.jpg' % UNO); bpy.ops.render.render(write_still=True)
 else:
-    sc.render.filepath = os.path.join(OUT, ''); sc.render.use_overwrite = False; sc.frame_step = int(os.environ.get('PASO', 2))
+    sc.render.filepath = os.path.join(OUT, ''); sc.render.use_overwrite = False; sc.frame_step = int(os.environ.get('PASO', 1 if bpy.app.version >= (5, 0, 0) else 2))
     bpy.ops.render.render(animation=True)

@@ -10,7 +10,8 @@ TEX = os.environ.get('CINE_TEX', '/tmp/claude-0/s/559610332127/scratchpad/cine/'
 PH = C.PH
 D2R = math.pi / 180
 
-def escena(fps=25, frames=125, res=(960, 540), muestras=16):
+def escena(fps=25, frames=125, res=None, muestras=16):
+    res = res or tuple(int(x) for x in os.environ.get('RES', '1280x720').split('x'))
     bpy.ops.wm.read_factory_settings(use_empty=True)
     sc = bpy.context.scene; sc.render.engine = 'CYCLES'; sc.cycles.device = 'CPU'; sc.cycles.samples = muestras
     sc.render.fps = fps; sc.frame_start = 1; sc.frame_end = frames
@@ -26,7 +27,17 @@ def hdri(sc, nombre, fuerza=1.0, rot=0.0):
     L.new(tc.outputs['Generated'], mp.inputs['Vector']); L.new(mp.outputs['Vector'], t.inputs['Vector'])
     L.new(t.outputs['Color'], bg.inputs['Color']); bg.inputs['Strength'].default_value = fuerza
 
-def cine(sc, cam_foco=None, niebla=(0.75, 0.72, 0.68), niebla_ini=3.0, niebla_prof=30.0, niebla_fuerza=0.12,
+def cine(sc, cam_foco=None, **kw):
+    """Blender ≥ 5 (pip install bpy): el acabado NATIVO de cine3d (con OIDN). Blender 4.0 (apt): la versión compatible de abajo."""
+    if bpy.app.version >= (5, 0, 0):
+        nf = kw.get('niebla_fuerza', 0.0)
+        C.cine(sc, cam_foco=cam_foco, niebla=kw.get('niebla', (0.75, 0.72, 0.68)), niebla_ini=kw.get('niebla_ini', 3.0), niebla_prof=kw.get('niebla_prof', 30.0),
+               niebla_fuerza=nf, glare=kw.get('glare', 0.5), umbral=kw.get('umbral', 1.0), dispersion=kw.get('dispersion', 0.004),
+               look=kw.get('look', 'AgX - Medium High Contrast'), exposicion=kw.get('exposicion', 0.0))
+        return
+    return cine40(sc, cam_foco=cam_foco, **kw)
+
+def cine40(sc, cam_foco=None, niebla=(0.75, 0.72, 0.68), niebla_ini=3.0, niebla_prof=30.0, niebla_fuerza=0.12,
          glare=0.5, umbral=1.0, dispersion=0.004, look='AgX - Medium High Contrast', exposicion=0.0, mblur=True):
     cy = sc.cycles; cy.max_bounces, cy.diffuse_bounces, cy.glossy_bounces, cy.transmission_bounces = 8, 3, 4, 8
     cy.use_denoising = False                 # el Blender de apt no trae OpenImageDenoise: más muestras + umbral adaptativo; denoise suave en el montaje

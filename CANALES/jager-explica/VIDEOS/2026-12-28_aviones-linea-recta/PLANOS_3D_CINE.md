@@ -87,3 +87,4 @@ Canal: Jager Explica | Proyecto: Por qué los aviones no vuelan en línea recta 
   - la naranja sale algo pálida (AgX);
   - grano fino en zonas oscuras pese al denoise;
   - el hilo del n.º 3 queda en la parte alta del globo.
+- **Re-render del 29/12 por la tarde con `pip install bpy`:** Blender 5.3.1, el `cine()` nativo de cine3d con OIDN, todos los fotogramas sin interpolar, 1280×720 escalado a 1080p y 12 muestras. Hacen falta `apt-get install -y libegl1 libgl1`. Las escenas corren con `python3 pX.py salida` y `comun.py` elige el acabado según la versión de Blender. La naranja ya sale naranja (AgX Punchy y albedo más oscuro) y el pergamino tiene más tono. Ya no hay grano. Clips sustituidos en `PIEZAS/cine/` y hoja nueva.

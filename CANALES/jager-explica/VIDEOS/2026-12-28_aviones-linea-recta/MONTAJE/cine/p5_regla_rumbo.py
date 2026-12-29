@@ -6,7 +6,7 @@ import bpy, math, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import comun as K
 from mathutils import Vector
-arg = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
+arg = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else sys.argv[1:]   # blender -b --python … -- args  |  python3 (pip bpy) … args
 OUT = arg[0] if arg else '/tmp/p5/'; UNO = int(arg[1]) if len(arg) > 1 else None
 FPS = 25; F = lambda s: int(round(s * FPS)) + 1
 sc = K.escena(frames=F(6.4), muestras=int(os.environ.get('MUESTRAS', 28)))
@@ -21,7 +21,7 @@ bpy.ops.mesh.primitive_plane_add(size=1, location=(0, 0, 0)); per = bpy.context.
 bpy.ops.object.transform_apply(scale=True)
 m = bpy.data.materials.new('pergamino'); m.use_nodes = True; N = m.node_tree.nodes; L = m.node_tree.links; b = N['Principled BSDF']
 nz = N.new('ShaderNodeTexNoise'); nz.inputs['Scale'].default_value = 3.5; nz.inputs['Detail'].default_value = 8
-cr = N.new('ShaderNodeValToRGB'); cr.color_ramp.elements[0].color = (0.62, 0.48, 0.30, 1); cr.color_ramp.elements[1].color = (0.90, 0.80, 0.60, 1)
+cr = N.new('ShaderNodeValToRGB'); cr.color_ramp.elements[0].color = (0.48, 0.34, 0.18, 1); cr.color_ramp.elements[1].color = (0.80, 0.66, 0.44, 1)
 L.new(nz.outputs['Fac'], cr.inputs['Fac'])
 ti = N.new('ShaderNodeTexImage'); ti.image = bpy.data.images.load(K.TEX + 'portulano.png'); ti.interpolation = 'Cubic'
 uvn = N.new('ShaderNodeTexCoord'); L.new(uvn.outputs['UV'], ti.inputs['Vector'])
@@ -70,5 +70,5 @@ K.key(mira, 'location', [(1, tuple(A + Vector((0.3, 0.05, 0)))), (F(5.0), tuple(
 K.cine(sc, cam_foco=[(cam, piv, 2.2)], niebla_fuerza=0.0, glare=0.4)
 if UNO: sc.frame_set(UNO); sc.render.filepath = os.path.join(OUT, 'p%05d.jpg' % UNO); bpy.ops.render.render(write_still=True)
 else:
-    sc.render.filepath = os.path.join(OUT, ''); sc.render.use_overwrite = False; sc.frame_step = int(os.environ.get('PASO', 2))
+    sc.render.filepath = os.path.join(OUT, ''); sc.render.use_overwrite = False; sc.frame_step = int(os.environ.get('PASO', 1 if bpy.app.version >= (5, 0, 0) else 2))
     bpy.ops.render.render(animation=True)
