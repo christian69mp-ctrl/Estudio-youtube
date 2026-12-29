@@ -36,12 +36,14 @@ piedra = mat('piedra', (0.5, 0.5, 0.52), 0.6)
 vidrio_osc = mat('vidrio_osc', (0.01, 0.012, 0.016), 0.03, coat=1.0)
 vent_fria = mat('vent_fria', (0.8, 0.9, 1), 0.4, emis=(0.75, 0.88, 1.0), es=2.2)
 vent_calida = mat('vent_calida', (1, 0.85, 0.6), 0.4, emis=(1, 0.82, 0.6), es=1.6)
-hall = mat('hall', (1, 0.95, 0.85), 0.4, emis=(1, 0.93, 0.82), es=5.0)
+hall = mat('hall', (0.95, 0.97, 1), 0.4, emis=(0.92, 0.96, 1.0), es=4.0)
 marco = mat('marco', (0.08, 0.08, 0.09), 0.35, 0.8)
+persiana = mat('persiana', (0.55, 0.55, 0.52), 0.6)
 cruz = mat('cruz', (0.1, 0.8, 0.4), 0.3, emis=(0.15, 1.0, 0.45), es=12)
-pint = C.pintura('suv', (0.008, 0.009, 0.011), metal=0.15)
-goma = mat('goma', (0.012, 0.012, 0.012), 0.7); llanta = mat('llanta', (0.25, 0.25, 0.27), 0.3, 1.0)
-luna = mat('luna', (0, 0, 0), 0.02, coat=1.0)
+pint = mat('suv', (0.004, 0.004, 0.005), 0.65, 0.0)
+pint.node_tree.nodes['Principled BSDF'].inputs['Specular IOR Level'].default_value = 0.15   # negro mate: brillo especular bajo
+goma = mat('goma', (0.012, 0.012, 0.012), 0.75); llanta = mat('llanta', (0.03, 0.03, 0.035), 0.35, 0.9)
+luna = mat('luna', (0.004, 0.005, 0.006), 0.04, 0.3, coat=1.0)
 faro = mat('faro', (1, 1, 1), 0.1, emis=(1, 0.96, 0.9), es=60); piloto = mat('piloto', (0.5, 0, 0), 0.2, emis=(1, 0.03, 0.02), es=30)
 lamp = mat('lamp', (0.9, 0.95, 1), 0.3, emis=(0.85, 0.92, 1), es=80)
 lluvia_m = mat('lluvia', (0.8, 0.85, 0.9), 0.0, emis=(0.7, 0.8, 0.92), es=0.3, alpha=0.18)
@@ -67,7 +69,12 @@ for p in range(4):
         h = 2.0 if p else 1.6
         on = random.random() < (0.45 if p else 0.6)
         caja('marco_v', (2.2, 0.08, h + 0.18), (x, y_fach - 0.03, z + 0.4), marco, 0.01)
-        caja('vidrio', (2.0, 0.06, h), (x, y_fach - 0.06, z + 0.4), random.choice([vent_fria, vent_fria, vent_calida]) if on else vidrio_osc)
+        if on:
+            t = random.random(); col = (0.75 + 0.25 * t, 0.85 + 0.05 * t, 1.0 - 0.35 * t)
+            vm_ = mat('v', col, 0.4, emis=col, es=random.uniform(0.5, 2.4))
+        caja('vidrio', (2.0, 0.06, h), (x, y_fach - 0.06, z + 0.4), vm_ if on else vidrio_osc)
+        if random.random() < 0.4:   # persiana a medio bajar
+            fr = random.uniform(0.25, 0.7); caja('persiana', (2.0, 0.07, h * fr), (x, y_fach - 0.08, z + 0.4 + h / 2 - h * fr / 2), persiana)
 # entrada: muro cortina iluminado + marquesina
 caja('hall', (8.0, 0.05, 3.2), (X0, y_fach - 0.05, 1.6), hall)
 for i in range(9): caja('montante', (0.08, 0.12, 3.4), (X0 - 4 + i, y_fach - 0.1, 1.7), marco)
@@ -77,11 +84,7 @@ for i in range(4):
     bpy.ops.object.light_add(type='SPOT', location=(X0 - 3.6 + i * 2.4, y_fach - 2.2, 3.45), rotation=(0, 0, 0)); l = bpy.context.object
     l.data.energy = 500; l.data.spot_size = math.radians(80); l.data.spot_blend = 0.7; l.data.color = (1, 0.92, 0.8)
 bpy.ops.object.light_add(type='AREA', location=(X0, y_fach + 0.6, 1.8), rotation=(math.radians(90), 0, 0)); l = bpy.context.object
-l.data.size = 7.5; l.data.energy = 1800; l.data.color = (1, 0.93, 0.82)
-# cruz verde genérica de farmacia/clínica en la fachada (sin texto)
-caja('cruz_v', (0.6, 0.15, 1.8), (X0 + ANCHO / 2 - 3, y_fach - 0.12, 11.5), cruz); caja('cruz_h', (1.8, 0.15, 0.6), (X0 + ANCHO / 2 - 3, y_fach - 0.12, 11.5), cruz)
-bpy.ops.object.light_add(type='POINT', location=(X0 + ANCHO / 2 - 3, y_fach - 1.2, 11.5)); bpy.context.object.data.energy = 300; bpy.context.object.data.color = (0.2, 1, 0.5)
-
+l.data.size = 7.5; l.data.energy = 700; l.data.color = (1, 0.93, 0.82)
 # ---------- farolas
 def farola(x):
     bpy.ops.mesh.primitive_cylinder_add(vertices=20, radius=0.09, depth=7, location=(x, 0.6, 3.5)); bpy.context.object.data.materials.append(marco)
@@ -108,28 +111,28 @@ def perfil(n, pts, ancho, m, bev=0.06, sub=2):
 def suv(loc, rotz=0.0, frenando=True):
     bpy.ops.object.empty_add(location=loc, rotation=(0, 0, rotz)); r = bpy.context.object
     # carrocería: morro, capó, parabrisas inclinado, techo largo, portón casi vertical
-    cuerpo = [(2.42, 0.38), (2.48, 0.95), (2.30, 1.12), (1.15, 1.22), (0.55, 1.88), (-1.85, 1.92), (-2.30, 1.80), (-2.42, 1.05), (-2.40, 0.38)]
+    cuerpo = [(2.42, 0.50), (2.50, 1.08), (2.32, 1.26), (1.15, 1.36), (0.55, 2.02), (-1.85, 2.06), (-2.30, 1.94), (-2.42, 1.18), (-2.40, 0.50)]
     o = perfil('carroceria', cuerpo, 1.92, pint, 0.08); o.parent = r
     # lunas: mismo perfil algo menor, un poco más ancho (sobresale del costado = cristal oscuro)
-    vid = [(0.50, 1.25), (0.62, 1.80), (-1.80, 1.84), (-2.20, 1.74), (-2.25, 1.27)]
+    vid = [(0.50, 1.39), (0.62, 1.94), (-1.80, 1.98), (-2.20, 1.88), (-2.25, 1.41)]
     g = perfil('lunas', vid, 1.95, luna, 0.03); g.parent = r
     # pasos de rueda oscuros y parachoques
     for sx in (-1.55, 1.55):
         for sy in (-0.93, 0.93):
-            bpy.ops.mesh.primitive_torus_add(major_radius=0.30, minor_radius=0.13, location=(sx, sy, 0.43), rotation=(math.radians(90), 0, 0))
+            bpy.ops.mesh.primitive_torus_add(major_radius=0.36, minor_radius=0.15, location=(sx, sy, 0.52), rotation=(math.radians(90), 0, 0))
             t = bpy.context.object; t.scale = (1, 1, 1.3); bpy.ops.object.shade_smooth(); t.data.materials.append(goma); t.parent = r
-            bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.22, depth=0.16, location=(sx, sy * 1.03, 0.43), rotation=(math.radians(90), 0, 0))
+            bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.27, depth=0.16, location=(sx, sy * 1.03, 0.52), rotation=(math.radians(90), 0, 0))
             w = bpy.context.object; w.data.materials.append(llanta); w.parent = r
-    pc = caja('paragolpes', (0.25, 1.96, 0.3), (2.40, 0, 0.5), goma, 0.06); pc.parent = r
-    pt = caja('paragolpes_t', (0.25, 1.96, 0.3), (-2.40, 0, 0.5), goma, 0.06); pt.parent = r
+    pc = caja('paragolpes', (0.25, 1.96, 0.3), (2.40, 0, 0.62), goma, 0.06); pc.parent = r
+    pt = caja('paragolpes_t', (0.25, 1.96, 0.3), (-2.40, 0, 0.62), goma, 0.06); pt.parent = r
     for sy in (-0.68, 0.68):
-        f = caja('faro', (0.06, 0.40, 0.10), (2.47, sy, 0.98), faro, 0.02); f.parent = r
-        p = caja('piloto', (0.06, 0.22, 0.30), (-2.43, sy * 1.1, 1.25), piloto, 0.02); p.parent = r
-        bpy.ops.object.light_add(type='SPOT', location=(2.55, sy, 0.98), rotation=(0, math.radians(95), 0)); l = bpy.context.object
-        l.data.energy = 1500; l.data.spot_size = math.radians(45); l.data.spot_blend = 0.5; l.data.color = (1, 0.96, 0.9); l.parent = r
+        f = caja('faro', (0.06, 0.42, 0.12), (2.49, sy, 1.12), faro, 0.02); f.parent = r
+        p = caja('piloto', (0.06, 0.22, 0.30), (-2.43, sy * 1.1, 1.38), piloto, 0.02); p.parent = r
+        bpy.ops.object.light_add(type='SPOT', location=(2.6, sy, 1.12), rotation=(0, math.radians(95), 0)); l = bpy.context.object
+        l.data.energy = 500; l.data.spot_size = math.radians(40); l.data.spot_blend = 0.5; l.data.color = (1, 0.96, 0.9); l.parent = r
     return r
-coches = [suv((-30, -4.2, 0), 0), suv((-38, -4.2, 0), 0), suv((-46, -4.2, 0), 0)]
-destinos = [(-2.0, -3.6), (-9.5, -3.7), (-17.0, -3.8)]   # se paran delante de la entrada
+coches = [suv((24, -4.2, 0), math.pi), suv((32, -4.2, 0), math.pi), suv((40, -4.2, 0), math.pi)]
+destinos = [(-9.0, -3.6), (-1.5, -3.7), (6.0, -3.8)]   # se paran delante de la entrada
 
 # ---------- lluvia (gotas instanciadas)
 bpy.ops.mesh.primitive_cylinder_add(vertices=6, radius=0.003, depth=0.3, location=(0, 0, -50)); gota = bpy.context.object; gota.data.materials.append(lluvia_m)
@@ -145,18 +148,18 @@ env = N.new('ShaderNodeTexEnvironment'); env.image = bpy.data.images.load(PH + '
 w.node_tree.links.new(env.outputs['Color'], N['Background'].inputs['Color']); N['Background'].inputs['Strength'].default_value = 0.12
 v = caja('niebla', (90, 40, 18), (-5, -5, 9), mat('tmp', (1, 1, 1)))
 vm = bpy.data.materials.new('niebla_m'); vm.use_nodes = True; vn = vm.node_tree.nodes; vn.remove(vn['Principled BSDF'])
-pv = vn.new('ShaderNodeVolumePrincipled'); pv.inputs['Density'].default_value = 0.006; pv.inputs['Color'].default_value = (0.75, 0.82, 0.95, 1); pv.inputs['Anisotropy'].default_value = 0.5
+pv = vn.new('ShaderNodeVolumePrincipled'); pv.inputs['Density'].default_value = 0.0025; pv.inputs['Color'].default_value = (0.75, 0.82, 0.95, 1); pv.inputs['Anisotropy'].default_value = 0.5
 vm.node_tree.links.new(pv.outputs[0], vn['Material Output'].inputs['Volume']); v.data.materials[0] = vm
 
 # ---------- cámara: plano bajo desde la acera de enfrente, 32 mm, leve travelling lateral; los coches entran y frenan
-bpy.ops.object.camera_add(location=(-26, -15.5, 1.1)); cam = bpy.context.object; sc.camera = cam; cam.data.lens = 32
-foco = bpy.data.objects.new('foco', None); sc.collection.objects.link(foco); foco.location = (-4, -3.6, 1.2)
+bpy.ops.object.camera_add(location=(-26, -15.5, 1.35)); cam = bpy.context.object; sc.camera = cam; cam.data.lens = 32
+foco = bpy.data.objects.new('foco', None); sc.collection.objects.link(foco); foco.location = (-4, -3.6, 1.35)
 def apuntar(c, t): c.rotation_euler = (Vector(t) - c.location).to_track_quat('-Z', 'Y').to_euler()   # sin balanceo: horizonte recto
 apuntar(cam, foco.location)
 sc.frame_start = 1; sc.frame_end = NF; sc.render.fps = 30
 if NF > 1:
-    cam.location = (-26, -15.5, 1.1); apuntar(cam, foco.location); cam.keyframe_insert('location', frame=1); cam.keyframe_insert('rotation_euler', frame=1)
-    cam.location = (-19, -15.0, 1.25); apuntar(cam, foco.location); cam.keyframe_insert('location', frame=NF); cam.keyframe_insert('rotation_euler', frame=NF)
+    cam.location = (-26, -15.5, 1.35); apuntar(cam, foco.location); cam.keyframe_insert('location', frame=1); cam.keyframe_insert('rotation_euler', frame=1)
+    cam.location = (-19, -15.0, 1.35); apuntar(cam, foco.location); cam.keyframe_insert('location', frame=NF); cam.keyframe_insert('rotation_euler', frame=NF)
     for c, (x, y), k in zip(coches, destinos, range(3)):
         c.keyframe_insert('location', frame=1)
         c.location = (x, y, 0); c.keyframe_insert('location', frame=int(NF * (0.70 + 0.08 * k)))
@@ -164,7 +167,7 @@ if NF > 1:
         for kp in fc.keyframe_points: kp.interpolation = 'SINE'
 else:
     for c, (x, y) in zip(coches, destinos): c.location = (x, y, 0)
-C.cine(sc, niebla_fuerza=0.0, glare=0.8, umbral=0.8, look='AgX - Medium High Contrast', exposicion=0.0, mblur=True,
+C.cine(sc, niebla_fuerza=0.0, glare=0.35, umbral=2.0, look='AgX - Medium High Contrast', exposicion=0.0, mblur=True,
        cam_foco=[(cam, coches[0], 2.8)])
 r = sc.render; r.engine = 'CYCLES'; r.resolution_x = 1920; r.resolution_y = 1080; r.resolution_percentage = PCT
 sc.cycles.samples = SPP; sc.cycles.device = 'CPU'; sc.cycles.volume_step_rate = 4.0; sc.cycles.transparent_max_bounces = 16
