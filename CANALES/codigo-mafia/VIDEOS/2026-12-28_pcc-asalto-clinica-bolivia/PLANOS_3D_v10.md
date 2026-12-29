@@ -35,5 +35,6 @@ Ambos los cubren E3 y E4.
 
 ## Estado de los planos
 - **E1 clínica · APROBADA para montaje** (Operaciones, 29/12/2026 15:15). Definitiva 1280×720 → 1920×1080 con acabado CM, 105 fotogramas (3,5 s), «RECREACIÓN». Uso: arranque y minutos de la lista, siempre con rótulo. Archivo local `MONTAJE/3D/out/E1_clinica.mp4` (no está en git; copia comprimida en Drive, carpeta «PCC Bolivia · 3D · E1 clínica genérica (29-12)»).
-- E3 pasillo y E4 habitación: renderizándose en definitiva; pendientes de hoja y aprobación.
+- **E3 pasillo · APROBADA para montaje** (Operaciones, 29/12/2026 16:40). 90 fotogramas (3 s), «RECREACIÓN». Local `MONTAJE/3D/out/E3_pasillo.mp4`; copia en Drive.
+- E4 habitación: v1 descartada en control (cabeza = esfera, manta = losa → forma primitiva). v2 reencuadrada: plano cerrado al monitor genérico, cama desenfocada; Operaciones aprueba el enfoque, pendiente de hoja.
 - E2 comando: en ajuste (sombras no legibles); alternativa autorizada: siluetas a contraluz, lejos y <1 s.
