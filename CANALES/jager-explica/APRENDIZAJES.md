@@ -33,3 +33,10 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Corrección: MARCA/normalizar_audio.sh (loudnorm en dos pasadas, −14 LUFS y −1,5 dBTP, sin recodificar la imagen). Todo lo pendiente se ha resubido con «AUDIO OK». vshort.py y montar.py ya normalizan al exportar.
 - Regla: medir el volumen (ebur128) de TODO MP4 antes de entregarlo.
 - Nivel: patrón comprobado.
+
+## AP-004 · 29/12/2026 · Asteroide (rdbKjmvePP0): 53 vistas públicas a las 24 h
+- Canal / vídeo: «Un asteroide va a caer en España. Tienes 20 horas», publicado el 28/12 a las 18:00 UTC.
+- Evidencia: 53 vistas públicas, 0 «me gusta» y 0 comentarios. Dato de Operaciones, comprobado por mí con la YouTube Data API el 29/12 a las 20:07 UTC (≈26 h).
+- Nivel: indicio. Es un solo dato público y todavía no hay datos de Studio (impresiones, CTR, retención).
+- Interpretación: **ninguna todavía.** No se compara con los largos anteriores, porque no tenemos sus vistas a las 24 h (Operaciones corrigió su primera comparación con «Anillos»).
+- Siguiente medición: a las 48 h (Operaciones).
