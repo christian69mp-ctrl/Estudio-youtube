@@ -114,9 +114,10 @@ TEMAS = [(('adn', 'autopsia', 'benzodiacep', 'somnífer', 'dosis', 'muestra', 'l
          (('juicio', 'jurado', 'juez', 'jueza', 'auto', 'fiscal', 'defensa', 'prisión', 'libertad', 'acusad', 'causa', 'archiv', 'testig', 'sentencia', 'investigad'), ['px204243', 'px349087', 'px87146', 'px138498']),
          (('calle', 'noche', 'junio', 'padre', 'hermano', 'familia'), ['px4371']),
          (('televis', 'crims', 'confin'), ['px42052'])]
-def _broll(idx, u, D, tx, k, frase=''):
+def _broll(idx, u, D, tx, k, frase='', pool=None):
     t_ = ((tx or '') + ' ' + (frase or '')).lower()
-    if re.search(r's\.l\.|a\.e\.|x\.j\.|m\.c\.|acusad|investigad|jueza|juez|fiscal|defensa|prisión|libertad|testig|audiencia|juicio|sentencia', t_):
+    if pool: pass
+    elif re.search(r's\.l\.|a\.e\.|x\.j\.|m\.c\.|acusad|investigad|jueza|juez|fiscal|defensa|prisión|libertad|testig|audiencia|juicio|sentencia', t_):
         pool = ['px204243', 'px349087', 'px87146', 'px138498']        # nunca una persona junto al laboratorio (no se lee «el ADN le señala»)
     else:
         pool = next((c for ks, c in TEMAS if any(w in t_ for w in ks)), BROLL)
@@ -136,6 +137,8 @@ def plano(fila, frase, u, D, idx):
     seg = int(u // 3.0)
     if D > 6.0 and seg >= 1 and seg % 2 == 1 and (re.search(r'sello «|CAPA propia', img)):
         return _broll(idx + seg, u, D, tx or (frase or '')[:38].upper(), u / max(D, 0.1), frase)
+    if D > 6.0 and seg >= 1 and seg % 2 == 1 and tp == 'BANCO' and 'laboratorio' in img.lower() and 'CAPA propia' not in img:   # v7: tubos/laboratorio largos alternan con archivo o pasillo
+        return _broll(idx + seg, u, D, tx or (frase or '')[:38].upper(), u / max(D, 0.1), frase, pool=['px204243', 'px138498', 'px349087'])
     if D > 3.2 and seg % 2 == 1:                                 # cambio visual cada ≤3 s: plano detalle (macro) de lo mismo, con el rótulo intacto
         _SIN_ROT[0] = True
         try: base = plano0(fila, frase, u, D, idx)
@@ -167,7 +170,7 @@ def plano0(fila, frase, u, D, idx):
         if 'macro' in img.lower(): base = _sepia(_recorte(r, 0.48, 0.55, 1.6 + 0.25 * k))
         else: base = _sepia(_empuje(r, k))
         if 'apaga' in img.lower():                                                    # parpadeo de fluorescente
-            f_ = 0.25 if (int(u * 7) % 5 == 2 or 0.9 < u < 1.15) else 1.0
+            f_ = 0.25 if u > 0.6 and (int(u * 7) % 5 == 2 or 0.9 < u < 1.15) else 1.0   # el arranque de la fila siempre encendido
             base = Image.eval(base, lambda c: int(c * f_))
         return _recre(_rotulo_(base, tx))
     if 'pieza transferencia' in img: return _anim('transferencia', u, D, {}, idx)
