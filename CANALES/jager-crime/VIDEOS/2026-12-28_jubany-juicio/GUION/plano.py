@@ -5,7 +5,7 @@ PROPIO: ANIM = animación propia (motor HP) · DOC = documento recreado con text
 Nunca caras de Helena, del acusado ni de investigados; nunca imágenes del sumario ni de TV3/agencias."""
 P = [
 ('REC', 'FOTOGRAMA 1 = MINIATURA A: jersey crudo en bolsa de pruebas sobre acero, foco cenital frío, círculo lacre en la zona lateral izquierda inferior / (1,8 s) macro de la etiqueta del precinto, fecha tecleada 12·2001', 'JERSEY (SUÉTER) · 25 AÑOS', 'voz desde el fotograma 1; push-in 100→108 %; corte a macro', 'golpe grave en el fotograma 1 + zumbido de laboratorio'),
-('BANCO', 'Patio de luces de noche, cenital desde la azotea, VACÍO / (2,2 s) corte a la manga del jersey en la bolsa, macro · IMAGEN ILUSTRATIVA, sin fecha', 'IMAGEN ILUSTRATIVA', 'tilt down; corte seco', 'viento de azotea'),
+('BANCO', 'calle de ciudad de noche, sin personas (banco px4371) · IMAGEN ILUSTRATIVA', 'IMAGEN ILUSTRATIVA', 'tilt down; corte seco', 'viento de azotea'),
 ('ANIM', 'Contador 2001→2026 que gira rápido sobre el jersey / (2,0 s) la línea temporal se estira hasta 2027', 'JUICIO · 2027', 'contador + barrido', 'reloj que se acelera'),
 ('REC', 'Botella de horchata sin marca con nota doblada (RECREACIÓN), 1,5 s / (1,5 s) brik de zumo sin marca con segunda nota / (3,0 s) macro: la nota y una pastilla blanca desenfocada al lado (RECREACIÓN)', '2 REGALOS ANÓNIMOS', 'cortes de 1,5 s', 'cristal; papel; latido grave'),
 ('ANIM', 'Doble hélice de tinta que se dibuja sobre la trama del jersey / (1,6 s) macro: la hélice se tiñe de lacre', 'ADN', 'trazo a pluma, rápido', 'nota grave de piano'),
@@ -28,8 +28,8 @@ P = [
 ('GRAF', 'Dos notas con flechas a una jeringa/dosis dibujada a tinta: «PRUEBA 1 · PRUEBA 2»', '¿UNA DOSIS?', 'las flechas se dibujan', 'silencio 0,7 s'),
 ('CC', 'Calle de Sabadell al anochecer (Commons)', '30·11·2001', 'push-in lento', 'ciudad apagándose'),
 ('MAPA', 'mapa Sabadell z12→14 con pin SABADELL (sin calle real con fecha)', '01·12·2001', 'push-in lento', 'ciudad, reloj lejano'),
-('BANCO', 'Patio de luces de edificio de viviendas, de noche, desde abajo, VACÍO · IMAGEN ILUSTRATIVA, sin fecha', 'IMAGEN ILUSTRATIVA', 'tilt up lento hacia el cielo', 'viento'),
-('BANCO', 'patio de luces visto desde abajo hacia el cielo, grado noche (banco px123803) · rótulo «IMAGEN ILUSTRATIVA»', 'LA AZOTEA · IMAGEN ILUSTRATIVA', 'dolly hacia el borde, se detiene', 'viento fuerte, se corta'),
+('MAPA', 'mapa Sabadell z12→14 con pin SABADELL (respeto: sin patio ni azotea)', '02·12·2001', 'tilt up lento hacia el cielo', 'viento'),
+('MAPA', 'mapa Sabadell z12→14 con pin SABADELL (respeto: sin patio ni azotea)', '02·12·2001', 'dolly hacia el borde, se detiene', 'viento fuerte, se corta'),
 ('GRAF', 'Ficha de autopsia recreada (solo el dato): «BENZODIACEPINAS · NIVEL MUY ALTO»', 'BENZODIACEPINAS', 'barra que sube hasta lacre', 'latido grave'),
 ('NEGRO', 'Negro con una sola línea', 'ESTABA VIVA', 'aparición lenta', 'silencio'),
 ('CC', 'Carrer de Sant Antoni, Sabadell (Commons, Catalaalatac, CC BY-SA 3.0) · CAPA propia: Sello «SUICIDIO» tachado a pluma en lacre', '¿SUICIDIO?', 'tachado que se dibuja', 'pluma rasgando'),
