@@ -32,3 +32,12 @@ for fila in range(4):
     if len(pts) > 1: d.line(pts, fill=(22, 26, 52), width=7)
 im.filter(ImageFilter.GaussianBlur(1.0)).save(os.path.join(D, 'tex_nota.png'))
 print('ok')
+# etiqueta impresa de la bolsa de pruebas (solo «PRUEBA» y «DIC 2001», campos vacíos: no se inventa nada más)
+im = Image.new('RGB', (1024, 512), (236, 233, 224)); d = ImageDraw.Draw(im)
+d.rectangle((0, 0, 1024, 120), fill=(150, 28, 24)); f = fuente('BarlowCondensed-ExtraBold.ttf', 104)
+d.text((40, 4), 'PRUEBA', font=f, fill=(244, 238, 228))
+f2 = fuente('CourierPrime-Bold.ttf', 70); d.text((40, 150), 'DIC 2001', font=f2, fill=(28, 26, 24))
+for k, y in enumerate((280, 360, 440)):
+    d.line((40, y + 40, 980, y + 40), fill=(120, 116, 108), width=3)
+d.rectangle((4, 4, 1019, 507), outline=(150, 28, 24), width=8)
+im.filter(ImageFilter.GaussianBlur(0.7)).save(os.path.join(D, 'tex_etiqueta_prueba.png'))

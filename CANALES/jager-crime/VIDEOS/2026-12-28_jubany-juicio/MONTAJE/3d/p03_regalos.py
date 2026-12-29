@@ -32,7 +32,7 @@ torno('botella', perfil_bot, crist, (X1, 0.05, 0.0))
 bl = liquido.node_tree.nodes['Principled BSDF']; bl.inputs['Subsurface Weight'].default_value = 0.8; bl.inputs['Subsurface Radius'].default_value = (0.02, 0.015, 0.01); bl.inputs['Roughness'].default_value = 0.15
 torno('liquido', [(0.0, 0.004), (0.0345, 0.004), (0.0358, 0.012), (0.0358, 0.146), (0.0352, 0.1495), (0.030, 0.1505), (0.0, 0.1505)], liquido, (X1, 0.05, 0.0), espesor=0)
 # etiqueta de papel sin marca (banda abierta, UV cilíndrica)
-bpy.ops.mesh.primitive_cylinder_add(vertices=128, radius=0.0408, depth=0.05, end_fill_type='NOTHING', location=(X1, 0.05, 0.085), rotation=(0, 0, math.radians(12)))
+bpy.ops.mesh.primitive_cylinder_add(vertices=128, radius=0.0408, depth=0.05, end_fill_type='NOTHING', location=(X1, 0.05, 0.085), rotation=(0, 0, math.radians(1)))
 eti = bpy.context.object; B.suavizar(eti); eti.data.materials.append(B.mat_imagen('etiqueta', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tex_etiqueta.png'), rough=0.75))
 bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=0.0172, depth=0.02, location=(X1, 0.05, 0.268)); tp = bpy.context.object; B.suavizar(tp); tp.modifiers.new('b', 'BEVEL').width = 0.0015
 tp.data.materials.append(C.metal_cepillado('tapon', (0.80, 0.79, 0.76), rough=0.3, aniso=0.6))

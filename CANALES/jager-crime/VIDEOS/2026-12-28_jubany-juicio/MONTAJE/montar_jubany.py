@@ -42,6 +42,16 @@ DEF = {'archivo': 'px204243', 'laboratorio': 'px262189', 'pasillo': 'px138498', 
        'disco': 'px19179', 'ordenador': 'px28320', 'confinamiento': 'px42052', 'calle vacía': 'px42052', 'mazo': 'px254922', 'biblioteca': 'px204243',
        'escalera': 'px138498', 'portal': 'px138498', 'guantes': 'px216230', 'hisopo': 'px216230', 'cajas': 'px87146', 'máquina': 'px50826'}
 _cache = {}
+R3D = os.path.join(V, 'MATERIAL', '3d')       # planos 3D aprobados por Operaciones (hoja 3D v2): 03 regalos y 57 detalle de tubos
+_r3dc = {}
+def _r3d(rel):
+    if rel not in _r3dc: _r3dc[rel] = Image.open(os.path.join(R3D, rel)).convert('RGB').resize((W, H), Image.LANCZOS)
+    return _r3dc[rel]
+def _recre(im):
+    ImageDraw.Draw(im).text((W - 40, H - 34), 'RECREACIÓN', font=F(S.ELI, 26), fill=(226, 214, 190), anchor='rd'); return im
+def _recorte(im, cx, cy, z):
+    w, h = int(W / z), int(H / z); x0 = int(min(max(cx * W - w / 2, 0), W - w)); y0 = int(min(max(cy * H - h / 2, 0), H - h))
+    return im.crop((x0, y0, x0 + w, y0 + h)).resize((W, H), Image.LANCZOS)
 def _clip_frames(cid):
     if cid not in _cache:
         d = os.path.join(CLIPS, cid); _cache[cid] = sorted(os.path.join(d, f) for f in os.listdir(d) if f.endswith('.jpg')) if os.path.isdir(d) else []
@@ -145,6 +155,10 @@ def plano0(fila, frase, u, D, idx):
             d.text((W / 2, H / 2), f'Expediente · {fila[1]}', font=F(S.GAR, 110), fill=A.TINTA + (255,), anchor='mm'); return S.pegar(img, L, 1.0)
         return con_acabado(f, idx)(None, u, D, {})
     tp, img, tx, an, so = fila; k = u / max(D, 0.1)
+    if tp == 'REC' and 'horchata' in img.lower() and 'brik' in img.lower():      # 3D #3: botella 1,5 s / brik 1,5 s / macro de la nota
+        r = _r3d('03_regalos/plano_1920.png')
+        base = _recorte(r, 0.31, 0.55, 1.45) if u < 1.5 else (_recorte(r, 0.71, 0.60, 1.45) if u < 3.0 else _recorte(r, 0.40, 0.84, 2.1 + 0.1 * k))
+        return _recre(_rotulo_(_sepia(base), tx))
     if tp == 'REC' and 'jersey' in img.lower() and ('bolsa' in img.lower() or 'macro' in img.lower()):
         if 'FOTOGRAMA 1' in img:
             im = con_acabado(A.FUNCS['jersey'], idx)(None, 4.2, 5.0, {'hisopo': False, 't_circulo': 0, 'titulo': ''})
@@ -160,14 +174,17 @@ def plano0(fila, frase, u, D, idx):
     m = re.search(r'\b(p[xf]\d+)\b', img)
     if tp in ('BANCO',) or (m and tp == 'REC'):
         cid = m.group(1) if m else next((v for kk, v in DEF.items() if kk in img.lower()), 'px204243')
-        ALT = {'px262189': ['px216230', 'px87146', 'px262189'], 'px204243': ['px204243', 'px349087', 'px87146'], 'px123806': ['px123806', 'px123803']}
+        ALT = {'px262189': ['px216230', 'r3d_tubos', 'px87146', 'px262189'], 'px204243': ['px204243', 'px349087', 'px87146'], 'px123806': ['px123806', 'px123803']}
         if cid in ALT: cid = ALT[cid][idx % len(ALT[cid])]
-        if cid.startswith('pf'):
+        if cid == 'r3d_tubos':
+            base = _r3d('57_laboratorio/detalle_1920.png')
+        elif cid.startswith('pf'):
             fs = [os.path.join(FOTOS, f) for f in os.listdir(FOTOS) if f.startswith(cid)]
             base = Image.open(fs[0]) if fs else _placa('FALTA FOTO', cid)
         else:
             fr = _clip_frames(cid); base = Image.open(fr[min(len(fr) - 1, int(k * (len(fr) - 1)))]) if fr else _placa('FALTA CLIP', cid)
         base = _sepia(_empuje(base, k))
+        if cid == 'r3d_tubos': base = _recre(base)
         if 'CAPA propia:' in img:
             capa = img.split('CAPA propia:')[-1]
             q = re.findall(r'«([^»]{6,})»', capa)
@@ -272,7 +289,7 @@ def hoja(paso=3.0):
             x, y = (i % cols) * tw, (i // cols) * (th + 22); sh.paste(im, (x, y))
             tag = fila[0] if fila[0] != 'CARTELA' else 'CART'
             d.text((x + 4, y + th + 3), f'{int(t // 60)}:{int(t % 60):02d} · {tag}', fill=(230, 200, 190))
-        out = os.path.join(D0, f'hoja_montaje_v6_{"ab"[n]}.jpg'); sh.save(out, quality=82); print(out, len(ts_))
+        out = os.path.join(D0, f'hoja_montaje_v7_{"ab"[n]}.jpg'); sh.save(out, quality=82); print(out, len(ts_))
     print('total', f'{int(tot // 60)}:{tot % 60:04.1f}', 'planos', len(tl))
 
 if __name__ == '__main__':

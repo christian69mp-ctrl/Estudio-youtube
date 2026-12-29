@@ -6,7 +6,7 @@ F = os.path.join(D, *(['..'] * 5), 'ESTUDIO', 'herramientas', 'video', 'fuentes'
 mini = Image.open(os.path.join(M, '00_jersey_bolsa', 'miniatura_1280.png')).convert('RGB'); d = ImageDraw.Draw(mini)
 f = ImageFont.truetype(F, 150)
 for i, (t, c) in enumerate((('ADN:', (240, 236, 228)), ('¿BASTA?', (214, 40, 30)))):
-    w = d.textlength(t, font=f); d.text((1200 - w, 170 + i * 165), t, font=f, fill=c)
+    w = d.textlength(t, font=f); d.text((1225 - w, 170 + i * 165), t, font=f, fill=c)   # v3: 20-25 px más lejos del haz
 d.text((1110, 680), 'RECREACIÓN', font=ImageFont.truetype(F, 30), fill=(170, 165, 158))
 mini.save(os.path.join(M, '00_jersey_bolsa', 'miniatura_maqueta_texto.png'))
 pan = [('00 jersey · plano', '00_jersey_bolsa/plano_1920.png'), ('00 miniatura A (maqueta con texto)', None),
