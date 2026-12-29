@@ -10,6 +10,7 @@ import hp3d_base as B
 args = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else ['p00.png']
 modo = args[1] if len(args) > 1 else ''
 MINI = modo.startswith('mini')
+GENERAL = not MINI and modo != 'macro'      # plano general: punto 1,5× (sin muaré al reducir) y haz media exposición más bajo
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sc = B.limpiar(); C = B.C
 B.mundo_oscuro(sc, (0.004, 0.0035, 0.003), 1.0)
@@ -112,13 +113,14 @@ def mat_punto():
         return n.outputs[0]
     tc = nodo('ShaderNodeTexCoord'); sx = nodo('ShaderNodeSeparateXYZ'); L.new(tc.outputs['Object'], sx.inputs[0])
     xx, yy = sx.outputs['X'], sx.outputs['Y']
-    u = mat_('MULTIPLY', xx, 1 / 0.0048); v = mat_('MULTIPLY', yy, 1 / 0.0042)
+    EP = 1.5 if GENERAL else 1.0
+    u = mat_('MULTIPLY', xx, 1 / (0.0048 * EP)); v = mat_('MULTIPLY', yy, 1 / (0.0042 * EP))
     fu = mat_('FRACT', u); a = mat_('MULTIPLY', mat_('ABSOLUTE', mat_('SUBTRACT', fu, 0.5)), 2.0)
     chev = mat_('FRACT', mat_('ADD', v, mat_('MULTIPLY', a, 0.55)))
     pierna = mat_('SINE', mat_('MULTIPLY', chev, math.pi))
     col = mat_('SUBTRACT', 1.0, mat_('POWER', a, 4.0))
     h_punto = mat_('MULTIPLY', pierna, col)
-    h_rib = mat_('MULTIPLY', mat_('ABSOLUTE', mat_('SINE', mat_('MULTIPLY', xx, math.pi / 0.0042))), mat_('ADD', 0.75, mat_('MULTIPLY', pierna, 0.25)))
+    h_rib = mat_('MULTIPLY', mat_('ABSOLUTE', mat_('SINE', mat_('MULTIPLY', xx, math.pi / (0.0042 * EP)))), mat_('ADD', 0.75, mat_('MULTIPLY', pierna, 0.25)))
     atr = nodo('ShaderNodeAttribute'); atr.attribute_name = 'canale'
     mx = nodo('ShaderNodeMix', data_type='FLOAT'); L.new(atr.outputs['Fac'], mx.inputs['Factor']); L.new(h_punto, mx.inputs['A']); L.new(h_rib, mx.inputs['B'])
     no = nodo('ShaderNodeTexNoise'); no.inputs['Scale'].default_value = 900; no.inputs['Detail'].default_value = 4; L.new(tc.outputs['Object'], no.inputs['Vector'])
@@ -195,7 +197,7 @@ sw = cin.modifiers.new('sw', 'SHRINKWRAP'); sw.target = bolsa; sw.offset = 0.000
 cin.data.materials.append(B.mat_simple('lacre', (0.24, 0.014, 0.012), rough=0.42))
 
 # ---------------------------------------------------------------- luz y cámara (tungsteno + caja de luz para los brillos del plástico)
-B.luz_foco('cenital', (0.0, -0.10, 1.9), (math.radians(4), 0, 0), 330 if not MINI else 400, color=(1.0, 0.86, 0.68),
+B.luz_foco('cenital', (0.0, -0.10, 1.9), (math.radians(4), 0, 0), (330 * 0.707 if GENERAL else 330) if not MINI else 400, color=(1.0, 0.86, 0.68),
            cono=0.5 if not MINI else 0.62, blend=0.8 if not MINI else 0.95)
 if not MINI:
     B.luz_area('recorte', (1.2, 1.0, 0.45), (math.radians(72), 0, math.radians(130)), 45, color=(1.0, 0.70, 0.42), tam=0.8)

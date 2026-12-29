@@ -159,12 +159,17 @@ def plano0(fila, frase, u, D, idx):
         r = _r3d('03_regalos/plano_1920.png')
         base = _recorte(r, 0.31, 0.55, 1.45) if u < 1.5 else (_recorte(r, 0.71, 0.60, 1.45) if u < 3.0 else _recorte(r, 0.40, 0.84, 2.1 + 0.1 * k))
         return _recre(_rotulo_(_sepia(base), tx))
-    if tp == 'REC' and 'jersey' in img.lower() and ('bolsa' in img.lower() or 'macro' in img.lower()):
+    if tp == 'REC' and 'jersey' in img.lower() and ('bolsa' in img.lower() or 'macro' in img.lower()):     # 3D #0 jersey v3 (aprobado por Operaciones)
         if 'FOTOGRAMA 1' in img:
-            im = con_acabado(A.FUNCS['jersey'], idx)(None, 4.2, 5.0, {'hisopo': False, 't_circulo': 0, 'titulo': ''})
-            ImageDraw.Draw(im).text((W - 40, 40), 'PROVISIONAL · AQUÍ VA LA IMAGEN DE LA MINIATURA A', font=F(S.ELI, 26), fill=(150, 28, 28), anchor='ra')
-            return _rotulo_(im, tx)
-        return _rotulo_(con_acabado(A.FUNCS['jersey'], idx)(None, 4.2, 5.0, {'hisopo': False, 't_circulo': 0}), tx)
+            if u < 1.8: return _recre(_rotulo_(_r3d('00_jersey_bolsa/miniatura_1280.png').copy(), tx))      # = miniatura A (propuesta), sin sepia
+            return _recre(_rotulo_(_sepia(_recorte(_r3d('00_jersey_bolsa/plano_1920.png'), 0.14, 0.70, 2.4 + 0.15 * k)), tx))   # macro de la etiqueta
+        r = _r3d('00_jersey_bolsa/plano_1920.png')
+        if 'macro' in img.lower(): base = _sepia(_recorte(r, 0.48, 0.55, 1.6 + 0.25 * k))
+        else: base = _sepia(_empuje(r, k))
+        if 'apaga' in img.lower():                                                    # parpadeo de fluorescente
+            f_ = 0.25 if (int(u * 7) % 5 == 2 or 0.9 < u < 1.15) else 1.0
+            base = Image.eval(base, lambda c: int(c * f_))
+        return _recre(_rotulo_(base, tx))
     if 'pieza transferencia' in img: return _anim('transferencia', u, D, {}, idx)
     if 'pieza calendario' in img: return _rotulo_(_anim('calendario', u, D, {'desde': 0, 'hasta': 26, 'cabecera': 'AÑOS DE PRISIÓN', 'cifra': 'PETICIÓN DE LA FISCALÍA Y DE LA FAMILIA'}, idx), '')
     if 'pieza columnas' in img: return _anim('columnas', u, D, {}, idx)

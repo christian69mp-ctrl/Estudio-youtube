@@ -178,3 +178,10 @@ C1 «a la tercera» (F21) abierto en el cap. I y cerrado al final · C2 gancho s
 - **Guion 0:31-0:56:** logo sobreimpreso sin pausa; «I · LAS NOTAS» como rótulo sobre el plano de la puerta (sin cartela); presunción como 2.ª frase del cap. I; «Le encantaba la horchata…».
 - **Siglas y trámites (3:06-6:13):** «Wad-Ras» y «TV3» fuera de la voz (en pantalla), «la televisión catalana»; cortada la citación de abril de 2022; re-gancho en el tramo técnico: «Lo que salió de ese hisopo cambió el caso.»; rótulo fijo «quién es quién» (S.L. · X.J. · A.E. · M.C., con «no acusado/a») de ~4:00 a ~9:00.
 - Pendiente fuera de mi alcance: el clic sin caras (Operaciones lo plantea a Christian).
+
+## 18. Miniatura A en 3D: PROPUESTA A (29/12/2026)
+- **Estado:** Operaciones ha aprobado el render 3D del jersey v3 (Blender, coste 0) como **PROPUESTA A**. Christian elige entre esta y la **nota «HELENA JUBANY»** del laboratorio de paquetes. [PENDIENTE: elección de Christian]
+- **Archivos:** `MATERIAL/3d/00_jersey_bolsa/miniatura_1280.png` (sin texto) y `miniatura_maqueta_texto.png` (maqueta con «ADN: ¿BASTA?», con prueba a 168 y 246 px en `MONTAJE/fotograma_jersey_v3.jpg`).
+- **Diferencias con §17 (se dicen para que no pasen por aprobadas):** el jersey va entero DENTRO de la bolsa (el punto se lee a 168 px sin sacar el cuello); la maqueta usa Barlow Condensed ExtraBold, sin contorno; no lleva círculo lacre. Son reversibles si Christian prefiere la versión de §17.
+- **Montaje:** el fotograma 1 (fila 7 de `plano.py`) usa esta miniatura sin sepia; si Christian elige la otra, se cambia allí.
+- **Etiqueta «RECREACIÓN»** en todos los planos 3D del montaje.
