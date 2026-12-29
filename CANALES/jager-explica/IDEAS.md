@@ -74,3 +74,18 @@ Demanda medida con la YouTube Data API (22/12, ES, castellano, top 10 por releva
 - **B · «Por qué los aviones no vuelan en línea recta (y tu mapa te miente)».** Formato: el mapa contra el globo 3D. 3,71 M con x10,2 (05/2026); tema muy trabajado.
 - Detalle, competencia y descartes (apagón, GPS, hora de Alemania, mareas del Mediterráneo) en `PROPUESTAS_ALTERNATIVAS_2026-12-28.md`. Mi recomendación es B; A es la opción segura.
 - El tsunami (`VIDEOS/2026-12-28_tsunami-espana/`) queda parado con sus 4 fases aprobadas, pendiente de la decisión de Christian.
+
+## 29/12/2026 · IDEA: «Un terremoto "moderado" mató a 64 personas en China. ¿Qué pasaría si ocurre en España?» · estado: idea (NO se produce)
+- Lo propone Operaciones. Detalle y fuentes en `ESTUDIO/NOTICIAS/2026-12-29.md` §4.
+- **Disparador:** Huining (Gansu), 14/12/2026. Magnitud 5,4 (USGS, 10 km) o 5,8 (CENC). Entre 62 (AP) y 64 muertos y más de 9.000 casas dañadas [HECHO según las fuentes de NOTICIAS].
+- **Traslado a España:**
+  - Lorca, 11/05/2011: 5,1 mbLg (Mw 5,2), muy superficial, 9 muertos [HECHO: informe del IGN].
+  - Norma sismorresistente NCSE-02.
+  - Andalucía, 25/12/1884.
+- **Demanda:** el formato tiene entre 1,8 y 5,6 M. Ningún largo une Gansu con España; el mayor sobre «terremoto en España» tiene 767 visitas (Moki Observa) [INTERPRETACIÓN: hueco vacío].
+- **Antes de proponerlo:**
+  1. **[PENDIENTE]** Fijar con el IGN las cifras de 1884. Según la fuente van de unos 135 a 1.200 muertos, y no se da ninguna cifra hasta leer el informe del IGN (1981).
+  2. **[PENDIENTE]** Comprobar la NCSE-02 en el BOE (qué exige y desde cuándo).
+  3. **[PENDIENTE]** Medir la competencia con `competencia.py`.
+- **Choque con otras ideas:** es el segundo «desastre en España», junto al tsunami (VIDEOS/2026-12-28_tsunami-espana, parado). No conviene publicar los dos seguidos [INTERPRETACIÓN de Operaciones]. También repite el molde «suceso trasladado a España» del piloto del asteroide.
+- Cuidado: nada de caras de víctimas. Lo hipotético va separado de lo real.
