@@ -237,4 +237,5 @@ Montaje cuando existan los audios:
 - Siguen con dibujo: ESQ_ROLLO y ESQ_MARGEN (A7/A8 sin render).
 - Copia de revisión: scratchpad shap/shapira_v7rev.mp4 (10:13,5). chk_rep CUMPLE · material real 49,2 % · −14,02 LUFS / −1,15 dBTP. SRT maestro sin cambios (mismos tiempos). Créditos actualizados.
 - Hoja: hoja_montaje_v7_3D.jpg.
+- Rótulo «RECREACIÓN 3D» ampliado (versal 29 px, placa 40 %), aprobado por Operaciones. Imagen del v7 CERRADA (30/12). Copia shap/shapira_v7rev.mp4 regenerada: 10:13,5 · chk_rep CUMPLE · real 49,2 % · −14,02 LUFS.
 - Pendiente de Christian: regrabar frases (a)-(e) y renovar enlaces de vidIQ.
