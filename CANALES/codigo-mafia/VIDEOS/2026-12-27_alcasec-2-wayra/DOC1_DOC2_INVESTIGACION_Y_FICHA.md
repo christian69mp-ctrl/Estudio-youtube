@@ -110,3 +110,7 @@ Reacción esperada: «¿Y eso cómo pasó?» ✔. Emociones: injusticia («¿có
 - Escena de prueba: 29/12.
 - Vídeo completo sin voz: 30/12.
 - Puerta B+: 31/12 antes de las 13:00.
+
+## Competencia: caso del puerto de Amberes (dato de Operaciones, Noticias 30/12/2026)
+- [DATO Operaciones] La búsqueda «hackeo puerto Amberes cocaína» solo devuelve un largo en español (28:31) con 97 vistas. La búsqueda «hacker cárcel puerto cocaína» devuelve un Short con 66 vistas. En inglés, el caso de Amberes no pasa de 4.708 vistas. Fuente: `ESTUDIO/NOTICIAS/2026-12-30.md`.
+- [INTERPRETACIÓN] Apenas hay competencia en español para el ángulo «hacker que abre el puerto a la droga». Eso es una ventaja para diferenciarse, pero no prueba que haya demanda.
