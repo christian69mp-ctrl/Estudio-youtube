@@ -137,9 +137,16 @@
 - Calendario original: R04 26/12 · R05 27/12 · R06 28/12 · R07 29/12 · R08 30/12 · R10 01/01 · R11 02/01 … R19 10/01.
 - Calendario NUEVO (sin el 24, el 25 ni el 31/12), todos a las 19:00: R05 27/12 · R06 28/12 · R07 v2 29/12 · R09 v2 30/12 · (31/12 nada) · R10 01/01 · R11 02/01 · R12 03/01 · R13 04/01 · R14 05/01 · R15 06/01 · R16 07/01 · R17 08/01 · R18 09/01 · R19 10/01 · R08 v2 11/01. Si R02 y R03 no salieron: R02 12/01 y R03 v2 13/01 (y R04 14/01 si tampoco salió). Las v2 están en tu Drive: 03 · Reels › «CORRECCIONES calendario». En R09 se cambia «Última noche del año» por «Últimos días del año».
 
+## Jager Stickman · reels de datos P01→P27 (Shorts YouTube 13:00 · Reels Instagram 20:00) — los programa Muse
+- Carpeta: Drive › Jager Stickman › 01 · Cola de publicación › «R2 · Reels de datos P01→P27 · 1 al día desde sáb 09-01 (EN ORDEN)». Fichas: «00 · LEEME · Calendario y fichas P01-P27.txt».
+- 1 al día del 09/01 al 04/02, ORDEN ESTRICTO P01→P27 (ciclo de color de la cuadrícula de IG). Nada más en el feed de IG entre medias; nunca dos a la misma hora.
+- Revisado por Operaciones (29/12): veracidad corregida en P11 (texto IG), P13 (memorias de un general) y P20 («tres desastres en el mar»); Ñ y tildes de portadas OK; P01-P10 con audio AAC (ffprobe, según Stickman).
+- Estado: ☐ todo (pendiente de la LISTA_PROGRAMADO de Muse).
+
 ## Pendiente de confirmar
 - HP PUERTO HURRACO: no han salido ni el largo (23/12) ni los Shorts S1 (23/12) y S2 (26/12). HP propone el 03/01 (largo + S1 + S2), con el S3 detrás (hoja en la carpeta 2). Decide Christian: ¿tal cual el 03/01?
 - La Ruleta: escaparate de Instagram y R02-R19, ¿hechos o programados por Jager? Hojas para comprobarlo: «PARA_CHRISTIAN · ESCAPARATE Instagram · paso a paso · 26-12» (carpeta Web/ESCAPARATE) y «PARA_CHRISTIAN · LISTA R02-R19…» (03 · Reels). R02 (24/12) y R03 (25/12) iban en días sin publicaciones (24, 25 y 31/12). Comprobar si salieron; si no, nueva fecha.
 
 ## Registro de cambios
 - 26/12 21:40 · Creado tras la decisión de Christian: «Ahora lo subo yo todo».
+- 30/12 09:20 · Añadido bloque Stickman R2 (P01-P27, 09/01-04/02) que Stickman dejó en la cola de Muse.
