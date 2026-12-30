@@ -561,8 +561,16 @@ def subtitulo(im, sub, t, dur):
     return im
 
 
-def rotulo_recreacion(im, fuente_txt=None):
-    d = ImageDraw.Draw(im, 'RGBA'); txt = fuente_txt or 'RECREACIÓN'; f = F(FS, 36)
+def rotulo_recreacion(im, fuente_txt=None, grande=False):
+    d = ImageDraw.Draw(im, 'RGBA'); txt = fuente_txt or 'RECREACIÓN'
+    if grande:   # «RECREACIÓN 3D» (Operaciones, 30/12): versal de ~29 px a 1080p, placa oscura al ~40 %, margen seguro del 5 %
+        f = F(FS, 46); mx, my, px, py = 96, 54, 20, 12
+        tw = d.textlength(txt, font=f); bb = d.textbbox((0, 0), txt, font=f)
+        x1 = W - mx; y0 = my; x0 = x1 - tw - 2 * px; y1 = y0 + (bb[3] - bb[1]) + 2 * py
+        d.rounded_rectangle((x0, y0, x1, y1), 10, fill=(10, 7, 4, 102))
+        d.text((x0 + px - bb[0], y0 + py - bb[1]), txt, font=f, fill=(245, 236, 216, 245))
+        return im
+    f = F(FS, 36)
     tw = d.textlength(txt, font=f); d.rounded_rectangle((W - 40 - tw - 18, 30, W - 22, 82), 8, fill=(12, 8, 4, 150))   # se lee también sobre papel claro
     d.text((W - 40, 40), txt, font=f, fill=(245, 236, 216, 235), anchor='ra')
     return im
@@ -709,7 +717,7 @@ def render_cap(cap):
                 if p['mov'] != 'fundido': fr = EX.vela(fr, tsub, sem=p['idx'], fuerza=0.25 if p['mov'] != 'penumbra' else 0.12)
             if os.path.basename(img).startswith('foto_tira'): fr = rotulo_recreacion(fr, 'REPRODUCCIÓN · fragmento E · I. Dershowitz, CC BY 4.0')
             elif img in ROTULO_CREDITO and not (img == 'PLX:rembrandt' and tsub < 1.0): fr = rotulo_recreacion(fr, ROTULO_CREDITO[img])   # el primer fotograma, sin texto
-            if img.startswith(('3D:',)): fr = rotulo_recreacion(fr, 'RECREACIÓN 3D')   # D-ESTUDIO-087
+            if img.startswith(('3D:',)): fr = rotulo_recreacion(fr, 'RECREACIÓN 3D', grande=True)   # D-ESTUDIO-087
             if p['txt'] and not sin_texto and (not img.startswith(('DOC:', 'ESQ:4')) or p['txt'].startswith('SELLO:')): fr = texto_pantalla(fr, p['txt'], t, p['d'])   # el documento y el esquema final ya llevan su título
             if p.get('pend'):   # copia de revisión: marca de la frase pendiente de grabar
                 dd = ImageDraw.Draw(fr, 'RGBA'); dd.rounded_rectangle((30, 30, 760, 100), 12, fill=(150, 28, 20, 230)); dd.text((52, 65), f"FRASE NUEVA ({p['pend']}) PENDIENTE DE GRABAR", font=F(FB, 46), fill=(255, 245, 230, 255), anchor='lm')
