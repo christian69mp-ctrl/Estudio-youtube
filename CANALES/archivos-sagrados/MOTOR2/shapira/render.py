@@ -633,13 +633,13 @@ def expandir(cap):
         else: d = PL.dur(sub, sfx)
         planos = [(img, mov, txt if not (sustituido(img) and not sustituido(img)[1]) else '') for img, mov, txt in planos]
         planos = [(rota_facsimil(cap, idx, i) if img == P2.FACSIMIL and sustituido(img) else img, mov, txt) for i, (img, mov, txt) in enumerate(planos)]
-        if len(planos) == 1 and d > 4.8 and not img0.startswith(('PLX', 'MAPA', 'RELIEVE', 'DOC', 'ESQ', 'LINEA', 'EXPLOSION', 'ARENA', 'NEGRO', 'EXP')):
+        if len(planos) == 1 and d > 4.8 and not img0.startswith(('PLX', '3D:', 'MAPA', 'RELIEVE', 'DOC', 'ESQ', 'LINEA', 'EXPLOSION', 'ARENA', 'NEGRO', 'EXP')):
             img, mov, txt = planos[0]
             planos = [planos[0], (img, ALTERNA.get(mov, 'kb_in'), '')]
         if cap == 'PROLOGO' and not img0.startswith(('EXP', 'LOGO', 'LINEA', 'NEGRO', 'DOC', 'MAPA', 'RELIEVE')):   # D-078: de 0 a 30 s, un cambio cada 3 s como mucho
             nuevos = []
             for img, mov, txt in planos:
-                if d / len(planos) > 3.0 and mov != 'fundido' and not img.startswith(('PLX', 'EXP', 'NEGRO', 'LINEA', 'DOC', 'ESQ')): nuevos += [(img, mov, txt), (img, ALTERNA.get(mov, 'kb_in'), '')]
+                if d / len(planos) > 3.0 and mov != 'fundido' and not img.startswith(('PLX', '3D:', 'EXP', 'NEGRO', 'LINEA', 'DOC', 'ESQ')): nuevos += [(img, mov, txt), (img, ALTERNA.get(mov, 'kb_in'), '')]
                 else: nuevos.append((img, mov, txt))
             planos = nuevos
         k = len(planos)
@@ -708,7 +708,7 @@ def render_cap(cap):
                 if p['mov'] != 'fundido': fr = EX.vela(fr, tsub, sem=p['idx'], fuerza=0.25 if p['mov'] != 'penumbra' else 0.12)
             if os.path.basename(img).startswith('foto_tira'): fr = rotulo_recreacion(fr, 'REPRODUCCIÓN · fragmento E · I. Dershowitz, CC BY 4.0')
             elif img in ROTULO_CREDITO and not (img == 'PLX:rembrandt' and tsub < 1.0): fr = rotulo_recreacion(fr, ROTULO_CREDITO[img])   # el primer fotograma, sin texto
-            if img.startswith(('3D:',)): fr = rotulo_recreacion(fr)
+            if img.startswith(('3D:',)): fr = rotulo_recreacion(fr, 'RECREACIÓN 3D')   # D-ESTUDIO-087
             if p['txt'] and not sin_texto and (not img.startswith(('DOC:', 'ESQ:4')) or p['txt'].startswith('SELLO:')): fr = texto_pantalla(fr, p['txt'], t, p['d'])   # el documento y el esquema final ya llevan su título
             if p.get('pend'):   # copia de revisión: marca de la frase pendiente de grabar
                 dd = ImageDraw.Draw(fr, 'RGBA'); dd.rounded_rectangle((30, 30, 760, 100), 12, fill=(150, 28, 20, 230)); dd.text((52, 65), f"FRASE NUEVA ({p['pend']}) PENDIENTE DE GRABAR", font=F(FB, 46), fill=(255, 245, 230, 255), anchor='lm')
