@@ -39,4 +39,8 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Evidencia: 53 vistas públicas, 0 «me gusta» y 0 comentarios. Dato de Operaciones, comprobado por mí con la YouTube Data API el 29/12 a las 20:07 UTC (≈26 h).
 - Nivel: indicio. Es un solo dato público y todavía no hay datos de Studio (impresiones, CTR, retención).
 - Interpretación: **ninguna todavía.** No se compara con los largos anteriores, porque no tenemos sus vistas a las 24 h (Operaciones corrigió su primera comparación con «Anillos»).
-- Siguiente medición: a las 48 h (Operaciones).
+- **≈ 48 h (30/12 a las 20:22 UTC, comprobado con la API):** 119 vistas públicas (53 a las 24 h), 0 «me gusta» y 0 comentarios.
+  - En total acumulado ya supera a «Anillos» (yvmPei7E2Es): 78 vistas en 12 días.
+  - No es una comparación en la misma ventana de tiempo, y siguen sin datos de Studio. Nivel: indicio.
+  - [INTERPRETACIÓN de Operaciones] Lo que diferencia al asteroide es la promesa de consecuencia concreta para ti, en España. Para Aviones se mantiene esa promesa en el título.
+  - El título propuesto, «De Madrid a Tokio, lo más corto es por el círculo polar», ya ancla en España. Está pendiente de Christian.
