@@ -954,3 +954,11 @@ Reparto asignado:
 - P01-P10: Stickman confirma con ffprobe h264+AAC en los 10. El P01 sin audio era un borrador fuera de la cola. Animales 3D en verticales: según Stickman, decisión directa de Christian en su chat («lo de las fotos reales es para los vídeos largos, no para contenido vertical») [DATO relayado, no confirmado aquí].
 - Archivos Shapira: A5 y A3 v2 aprobados; A6 v2 aprobado con ajustes (basalto, sin brasas); render A4 v2 → A6 en curso (~5-6 h).
 - Aviación Haneda: 3D cerrado (3 planos), v1 11:28 −14,6 LUFS; espera voz + OK de Christian.
+
+### 30/12 21:25 · Operaciones · datos públicos ~48 h (vistas_canales.py)
+- Primera tanda: Explica asteroide 119 (24 h: 53) · Stickman tratamientos 81 (73) · Aviación «205 personas» 57 (41) · CM Redsys 18 (11) · HP Valencia 1 (0) · Archivos Ramsés toro 0 (0) → posible incidencia de distribución en Archivos y HP: revisar en Studio.
+- Nuevos públicos 30/12: CM «La MAFIA que hizo ESCONDERSE a una PRINCESA…» (2) y Stickman «Estuve 7 DÍAS SIN DORMIR…» (0). Shorts de Stickman: 1.243-1.572.
+- [INTERPRETACIÓN] Los Shorts tienen alcance (~1-1,5 K), pero no llevan gente a los largos (<120). Mejora enviada a cada chat: Short de apoyo con «Vídeo relacionado» al largo y pregunta abierta.
+- Drive: nueva ORDEN de Christian para Oficina (10 reels con la mecánica solución→problema para @elputochriis/@elputojager), en la carpeta del perfil personal. La lleva Oficina.
+- Explica: 5 Shorts 3D revisados → NO pasan (sus largos no están publicados; figuras primitivas en S3/S6; fotograma 0 roto en S2/Atlántico).
+- Archivos Shapira v7: imagen cerrada (10:13,5), rótulo «RECREACIÓN 3D» legible. Pendiente de Christian: frases (a)-(e) y enlaces de vidIQ (caducan 30/12).
