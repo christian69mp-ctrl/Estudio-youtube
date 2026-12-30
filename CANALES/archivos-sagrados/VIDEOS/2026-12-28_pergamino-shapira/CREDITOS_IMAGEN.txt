@@ -42,7 +42,8 @@ HECHO POR ARCHIVOS SAGRADOS
 - Relieve 3D del mar Muerto, Wadi Mujib, Dibón y Qumrán con elevación real: Terrain Tiles (AWS / Mapzen, datos SRTM y otras fuentes abiertas), con exageración vertical.
 - Mapas (costas de Natural Earth, dominio público), tarjetas, cartelas, fichas, líneas de tiempo y música propia.
 - Paralaje 2,5D sobre 7 fotos y pinturas reales (máscara dibujada a mano; el fondo se rellena desenfocado).
-- Rotulados «RECREACIÓN» o «RECONSTRUCCIÓN»: calco y rotura de la estela, tira a escala, las 15 tiras (con la textura de la foto de una tira), cuero, rollo genérico y margen. Ninguno reproduce un original.
+- Rotulados «RECREACIÓN 3D»: las 15 tiras sobre la mesa, su desaparición, una tira con regla, la mesa vacía, el calco y la rotura de la estela (Blender; texturas y cielos CC0 de Poly Haven). La inscripción de la estela son trazos abstractos, no el texto moabita.
+- Rotulados «RECREACIÓN» o «RECONSTRUCCIÓN»: cuero, rollo genérico y margen. Ninguno reproduce un original.
 
 VOZ
 - Voz sintética: ElevenLabs («Rodrigo», eleven_v4).
