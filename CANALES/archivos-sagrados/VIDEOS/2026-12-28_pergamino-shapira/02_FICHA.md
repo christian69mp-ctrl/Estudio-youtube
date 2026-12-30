@@ -230,3 +230,11 @@ Montaje cuando existan los audios:
 - **0:28-0:30:** tras «FALSAS · 1883», un plano de 2 s con la cartela «1885 · SUBASTADAS POR UNAS 10 £». Fuente: 01_INVESTIGACION, que dice Sotheby's 1885 y comprador Quaritch, con [DISCREPANCIA] F1 «10 £ 5 s» / F2 «10 guineas». Por eso pone «unas 10 £».
 - **~1:00:** la cartela «POR QUÉ IMPORTA» entra con el primer plano de la piedra, junto al título «ESTELA DE MESHA».
 - **~4:20:** re-gancho en pantalla en el tramo de 1883: «2021 · LAS NOTAS DE SHAPIRA LO CUESTIONARÁN». Encaja con lo que se cuenta después: en el CAP7, Dershowitz lee sus notas como una pista a favor de la autenticidad.
+
+## v7 (30/12/2026) — planos 3D de Blender
+- Los seis planos 3D aprobados por Operaciones (A1-A6) sustituyen a los dibujos ESQ_*: A1 0:33 desaparecen · A5 1:22 calco · A6 1:28 estela rota · A2 2:15 15 tiras · A3 2:19 regla · A4 9:19 mesa vacía. Rótulo «RECREACIÓN 3D».
+- A6 aclarado con curva en medios tonos; planos de mesa con las luces altas comprimidas (vela máx. 205-227 tras el LUT, sin blanco).
+- Siguen con dibujo: ESQ_ROLLO y ESQ_MARGEN (A7/A8 sin render).
+- Copia de revisión: scratchpad shap/shapira_v7rev.mp4 (10:13,5). chk_rep CUMPLE · material real 49,2 % · −14,02 LUFS / −1,15 dBTP. SRT maestro sin cambios (mismos tiempos). Créditos actualizados.
+- Hoja: hoja_montaje_v7_3D.jpg.
+- Pendiente de Christian: regrabar frases (a)-(e) y renovar enlaces de vidIQ.
