@@ -89,3 +89,17 @@ Demanda medida con la YouTube Data API (22/12, ES, castellano, top 10 por releva
   3. **[PENDIENTE]** Medir la competencia con `competencia.py`.
 - **Choque con otras ideas:** es el segundo «desastre en España», junto al tsunami (VIDEOS/2026-12-28_tsunami-espana, parado). No conviene publicar los dos seguidos [INTERPRETACIÓN de Operaciones]. También repite el molde «suceso trasladado a España» del piloto del asteroide.
 - Cuidado: nada de caras de víctimas. Lo hipotético va separado de lo real.
+
+## 30/12/2026 · IDEA: «La Tierra superó los 2 °C por primera vez. ¿Cómo sería España si se quedara ahí?» · estado: idea (NO se produce)
+- Lo propone Operaciones. Informe completo en `ESTUDIO/NOTICIAS/2026-12-30.md`.
+- **Hechos, según las fuentes de Operaciones** (comprobarlos yo antes de proponerlo):
+  - Noviembre de 2026: +2,05 °C sobre 1850-1900 (Copernicus, ERA5, datos preliminares). Hubo 15 días por encima de 2 °C, con un pico de 2,30 °C el 28/11. En 2026 van +1,57 °C.
+  - España (MITECO/AEMET): otoño de 2026, el más cálido desde 1961; verano con 61 días de ola de calor; 2026, probable año más cálido, con 15,7 °C (estimación).
+- **Matiz obligatorio desde el principio:** un mes por encima de 2 °C no es superar el límite de París, que se mide en promedios de 20-30 años. Ese matiz es la tensión del vídeo.
+- **Lo hipotético:** solo con escenarios oficiales **[PENDIENTE]**: los regionalizados de la AEMET/Adaptecca y el capítulo de Europa del IPCC AR6. Sin cifras inventadas.
+- **Demanda:** el formato tiene entre 1,4 y 3,4 M y ningún largo cuenta «España a 2 °C», así que no está quemado [competencia.py de Operaciones, 30/12].
+- **Imágenes:**
+  - ISS (península ibérica, 2026), ECOSTRESS (PIA23148: falta comprobar qué ciudades salen) y AIRS (PIA24139), todas de la NASA y de dominio público.
+  - Gráficas de C3S y de la AEMET: licencia pendiente, así que se rehacen con sus datos y se citan.
+- **Orden:** es el tercer tema «catástrofe» pendiente, junto al tsunami y a Gansu. Hay que intercalarlo y no ponerlo detrás de otro desastre. Ventana natural: el balance anual de la AEMET, en enero.
+- **Riesgo:** tema polarizado. Tono de explicación con datos, sin alarmismo ni sermón.
