@@ -70,4 +70,5 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Evidencia [DATO de Operaciones Muse, medición pública a las 24 h, 29/12]: 41 vistas públicas. Referencia: easyJet, 4 vistas el primer día.
 - Interpretación: el caso con una pregunta humana y concreta en el título («NADIE a los mandos») y una escena de cabina en la miniatura arranca mejor que los largos anteriores. Va en la línea de AP-JA-003/004 (los casos superan a los «porqués») y de AP-JA-006 (escena con un foco > objeto aislado).
 - Limitaciones: contador público a las 24 h, sin Studio (sin impresiones, CTR, retención ni fuentes de tráfico). Cifras muy pequeñas: la diferencia puede deberse a la hora, al día o a la distribución, no solo al paquete. Una sola pieza.
-- Nivel: indicio. Confirmar con Studio a las 48 h (CTR, % a los 0:30 y al 1:30, mayor caída) antes de aplicarlo a Haneda como criterio.
+- Actualización a las ~48 h [DATO de Operaciones Muse, contador público, 30/12 21:25]: 57 vistas (41 a las 24 h); easyJet Palma, 4. El indicio se mantiene.
+- Nivel: indicio (sigue sin Studio: ni CTR ni % a los 0:30). Pendiente de confirmar con capturas de Studio antes de aplicarlo a Haneda como criterio.
