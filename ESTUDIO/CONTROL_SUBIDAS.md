@@ -144,7 +144,7 @@
 - Estado: ☐ todo (pendiente de la LISTA_PROGRAMADO de Muse).
 
 ## Pendiente de confirmar
-- Explica · Shorts 3D de enero (vidIQ, enlaces hasta el 06/01 12:00): COCINA S6 sal y S7 cava (carpeta 8), Dinosaurios S2 y S3 (carpeta 6), Tierra Atlántico (carpeta del vertical). SIN FECHA: D-058, pendientes de la puerta de Operaciones (hojas de contactos pedidas) y del OK de Christian. NO SUBIR todavía.
+- Explica · Shorts 3D de enero (vidIQ, enlaces hasta el 06/01 12:00): COCINA S6 sal y S7 cava (carpeta 8), Dinosaurios S2 y S3 (carpeta 6), Tierra Atlántico (carpeta del vertical). SIN FECHA. Revisados 30/12 15:30: NO pasan (sus largos no están publicados; S3 y S6 con figuras primitivas; S2 y Atlántico con fotograma 0 roto). NO SUBIR.
 - HP PUERTO HURRACO: no han salido ni el largo (23/12) ni los Shorts S1 (23/12) y S2 (26/12). HP propone el 03/01 (largo + S1 + S2), con el S3 detrás (hoja en la carpeta 2). Decide Christian: ¿tal cual el 03/01?
 - La Ruleta: escaparate de Instagram y R02-R19, ¿hechos o programados por Jager? Hojas para comprobarlo: «PARA_CHRISTIAN · ESCAPARATE Instagram · paso a paso · 26-12» (carpeta Web/ESCAPARATE) y «PARA_CHRISTIAN · LISTA R02-R19…» (03 · Reels). R02 (24/12) y R03 (25/12) iban en días sin publicaciones (24, 25 y 31/12). Comprobar si salieron; si no, nueva fecha.
 
