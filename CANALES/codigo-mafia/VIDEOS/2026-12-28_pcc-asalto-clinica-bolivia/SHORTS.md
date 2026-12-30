@@ -1,0 +1,15 @@
+# PCC Bolivia · Short de apoyo (pedido por Operaciones el 30/12/2026; D-ESTUDIO permite Shorts de apoyo en CM)
+
+Estado: **v1 hecha y pendiente de que la apruebe Operaciones**. No se publica hasta que salga el largo y Christian apruebe.
+
+- Archivo: `VERTICAL/SALIDA/short_pcc_bolivia_v1.mp4` (1080×1920, 33,2 s, −14,6 LUFS; no está en git). Copia comprimida en Drive, en la carpeta v10.
+- Fragmento sacado de la v11, sin voz nueva:
+  - 0:00–27,95 («Treinta hombres armados entran en una clínica… Ellos vienen a sacarlo.»);
+  - después, 39,0–41,95 («¿Fueron a rescatarlo… o a callarlo?»).
+- Texto fijo arriba: «30 HOMBRES ARMADOS / A POR UN SOLO PACIENTE».
+- Cierre de 2,3 s: «¿QUIÉN ERA? · VÍDEO COMPLETO EN EL CANAL».
+- Rótulos: se conservan los de la v11, «IMAGEN ILUSTRATIVA» en el stock y «RECREACIÓN» en el 3D.
+- Enlace: en «Vídeo relacionado», el largo, en cuanto sea público.
+- Propuesta de título (la decide Operaciones, D-053): «30 armados entran en una clínica… a por UN paciente 🏥 #shorts».
+- Comentario fijado: «¿Rescatarlo o callarlo? 👇 Lo que pasó después, en el vídeo completo [enlace]».
+- Pendiente: si Christian elige otro paquete para el largo, ajustar el cierre «¿QUIÉN ERA?» para que encaje con el título.

@@ -110,3 +110,13 @@ Regla de trabajo: antes de entregar, revisar una hoja de contactos de todo el v�
 - Limitaciones: una sola medición a las 24 h, sin Studio y con un solo vídeo.
 - Nivel: **hipótesis**.
 - Siguiente paso: cuando lleguen los datos de Studio, mirar las impresiones y el CTR frente a Narcopuertos (4,7 %) y Vulchan (1,4 %). Si las impresiones son normales y el CTR es menor del 2 %, el problema es el empaquetado; si las impresiones son muy bajas, el problema es la distribución o el tema.
+
+## A-LARGO-05 (30/12/2026) — A las 48 h, los largos se quedan en decenas de vistas y los Shorts no los arrastran
+- Evidencia [DATO Operaciones, vistas públicas el 30/12 a las 21:25, sin Studio]:
+  - Redsys: 18 vistas a ~48 h (11 a las 24 h).
+  - Largo del 30/12, «La MAFIA que hizo ESCONDERSE a una PRINCESA…»: 2 vistas en unas horas.
+  - Shorts del canal: entre 480 y 1.230 vistas. Largos: entre 16 y 97.
+- Interpretación [INDICIO]: el alcance de los Shorts no se traslada a los largos. Coincide con A-SHORT-01.
+- Limitaciones: solo vistas públicas, sin impresiones, CTR ni fuentes de tráfico. Los temas son distintos.
+- Nivel: **indicio**.
+- Acción (Operaciones): cada largo lleva un Short de apoyo con el gancho del largo, que termina en una pregunta abierta y enlaza al largo en «Vídeo relacionado». Primer caso: PCC Bolivia (`VIDEOS/2026-12-28_pcc-asalto-clinica-bolivia/SHORTS.md`). Se medirá el tráfico que el Short manda al largo en cuanto haya datos de Studio.
