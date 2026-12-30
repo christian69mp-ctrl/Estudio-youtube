@@ -32,3 +32,6 @@ Niveles: hipótesis · indicio · patrón repetido.
 - Aplicado (propuesta, no aprobada): en Jubany, Operaciones ve más fuerte la miniatura de la nota con «HELENA JUBANY» en grande (nombre buscable) que la propuesta A en 3D (jersey + «ADN: ¿BASTA?»). La elección es de Christian (FICHA §18).
 - Limitaciones: un solo vídeo, 24 h, sin Studio; una fecha cercana a festivos. No permite concluir nada sobre el formato. Nivel: hipótesis.
 - Qué lo confirmaría o refutaría: los datos de Studio del piloto (impresiones y fuentes) y la comparación de Jubany según la miniatura elegida.
+- **Actualización 30/12/2026 (~48 h, 21:25) [DATO OPERACIONES, datos públicos]:** 1 vista (0 a las 24 h). Operaciones sospecha un problema de distribución y pide a Christian que lo revise en Studio.
+- **Mejora propuesta para Jubany (Operaciones, no aprobada):** nombre propio y un dato de choque en las 3 primeras palabras del paquete. Ejemplos: título «Le dejaban notas anónimas…» y miniatura «HELENA JUBANY», por delante de un título genérico de suceso.
+- **Nivel:** Operaciones propone «indicio». Lo dejo en **hipótesis** por rigor: es un solo vídeo, con 0 y 1 vistas no se puede separar impresiones de clic, y no hay Studio. Si Studio confirma pocas impresiones, sube a indicio de que falla la distribución; si confirma impresiones con CTR bajo, sube a indicio de que falla el paquete.
