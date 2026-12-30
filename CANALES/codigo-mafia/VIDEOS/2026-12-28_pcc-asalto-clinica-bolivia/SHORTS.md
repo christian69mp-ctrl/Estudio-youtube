@@ -1,6 +1,6 @@
-# PCC Bolivia · Short de apoyo (pedido por Operaciones el 30/12/2026; D-ESTUDIO permite Shorts de apoyo en CM)
+# PCC Bolivia · Short de apoyo — **APARCADO · pendiente de D-084**
 
-Estado: **v1 hecha y pendiente de que la apruebe Operaciones**. No se publica hasta que salga el largo y Christian apruebe.
+Estado: **APARCADO · pendiente de D-084** (Operaciones, 30/12/2026 21:26). Operaciones lo pidió y lo retiró minutos después: por D-ESTUDIO-084 (28/12), solo Stickman hace Shorts. La v1 ya estaba hecha y se guarda sin publicar. Operaciones ha preguntado a Christian si los demás canales vuelven a tener Shorts de apoyo; si dice que sí, está lista.
 
 - Archivo: `VERTICAL/SALIDA/short_pcc_bolivia_v1.mp4` (1080×1920, 33,2 s, −14,6 LUFS; no está en git). Copia comprimida en Drive, en la carpeta v10.
 - Fragmento sacado de la v11, sin voz nueva:

@@ -119,4 +119,4 @@ Regla de trabajo: antes de entregar, revisar una hoja de contactos de todo el v�
 - Interpretación [INDICIO]: el alcance de los Shorts no se traslada a los largos. Coincide con A-SHORT-01.
 - Limitaciones: solo vistas públicas, sin impresiones, CTR ni fuentes de tráfico. Los temas son distintos.
 - Nivel: **indicio**.
-- Acción (Operaciones): cada largo lleva un Short de apoyo con el gancho del largo, que termina en una pregunta abierta y enlaza al largo en «Vídeo relacionado». Primer caso: PCC Bolivia (`VIDEOS/2026-12-28_pcc-asalto-clinica-bolivia/SHORTS.md`). Se medirá el tráfico que el Short manda al largo en cuanto haya datos de Studio.
+- Acción: Operaciones propuso un Short de apoyo por largo y lo retiró, porque por D-ESTUDIO-084 solo Stickman hace Shorts. El de PCC Bolivia está hecho y APARCADO hasta que Christian decida (`VIDEOS/2026-12-28_pcc-asalto-clinica-bolivia/SHORTS.md`).
