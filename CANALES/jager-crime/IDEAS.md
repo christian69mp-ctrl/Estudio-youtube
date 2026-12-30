@@ -19,3 +19,4 @@ Las valoraciones son editoriales, no predicciones de visitas.
 | JC-I012 | 2026-12-28 | El crimen del rol (Madrid, 1994): el juicio a un juego | Hemeroteca frente a sentencia; la víctima en el centro | Riesgo de parecerse al giro del piloto; no glorificar al autor | Sentencia por localizar, hemeroteca, TVE 2019 | propuesto |
 | — | 2026-12-28 | Descartados con datos: Eva Blanco (quemado, 5 largos de más de 200 K), Wanninkhof (casi quemado + Netflix), Anabel Segura (Netflix + mismo formato en 2026) | — | — | vidIQ 28/12 | descartado |
 
+| JC-I013 | 2026-12-30 | Esther López (Traspinedo, 2022): reservado hasta el veredicto del jurado (juicio desde el 2/02/2027; veredicto previsto en marzo de 2027) | Solo con final judicial | Casi quemado (565 K, 275 K, 1,64 M y cinco largos de 80-167 K); sin juicio rige la presunción de inocencia | ESTUDIO/NOTICIAS/2026-12-30.md (Operaciones) | en pausa (reservado) |
