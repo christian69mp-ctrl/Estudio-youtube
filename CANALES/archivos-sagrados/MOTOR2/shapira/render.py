@@ -195,6 +195,7 @@ _VID = {}
 def plano_clip(path, u, dur):
     """fotogramas de un clip ya renderizado (mapas, escenas 3D)"""
     if path not in _VID:
+        for k_ in [k for k, v_ in _VID.items() if v_ is not None]: del _VID[k_]   # un solo clip en memoria (los 3D a 1080p ocupan ~1 GB)
         if not os.path.exists(path): _VID[path] = None
         else:
             raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-vf', f'scale={W}:{H},fps={FPS}', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True).stdout
