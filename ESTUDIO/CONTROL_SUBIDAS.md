@@ -144,9 +144,11 @@
 - Estado: ☐ todo (pendiente de la LISTA_PROGRAMADO de Muse).
 
 ## Pendiente de confirmar
+- Explica · Shorts 3D de enero (vidIQ, enlaces hasta el 06/01 12:00): COCINA S6 sal y S7 cava (carpeta 8), Dinosaurios S2 y S3 (carpeta 6), Tierra Atlántico (carpeta del vertical). SIN FECHA: D-058, pendientes de la puerta de Operaciones (hojas de contactos pedidas) y del OK de Christian. NO SUBIR todavía.
 - HP PUERTO HURRACO: no han salido ni el largo (23/12) ni los Shorts S1 (23/12) y S2 (26/12). HP propone el 03/01 (largo + S1 + S2), con el S3 detrás (hoja en la carpeta 2). Decide Christian: ¿tal cual el 03/01?
 - La Ruleta: escaparate de Instagram y R02-R19, ¿hechos o programados por Jager? Hojas para comprobarlo: «PARA_CHRISTIAN · ESCAPARATE Instagram · paso a paso · 26-12» (carpeta Web/ESCAPARATE) y «PARA_CHRISTIAN · LISTA R02-R19…» (03 · Reels). R02 (24/12) y R03 (25/12) iban en días sin publicaciones (24, 25 y 31/12). Comprobar si salieron; si no, nueva fecha.
 
 ## Registro de cambios
 - 26/12 21:40 · Creado tras la decisión de Christian: «Ahora lo subo yo todo».
 - 30/12 09:20 · Añadido bloque Stickman R2 (P01-P27, 09/01-04/02) que Stickman dejó en la cola de Muse.
+- 30/12 12:20 · Explica: 5 Shorts 3D de enero en vidIQ, SIN FECHA (D-058).
