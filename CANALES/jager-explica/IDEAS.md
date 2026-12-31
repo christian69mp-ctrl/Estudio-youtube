@@ -103,3 +103,12 @@ Demanda medida con la YouTube Data API (22/12, ES, castellano, top 10 por releva
   - Gráficas de C3S y de la AEMET: licencia pendiente, así que se rehacen con sus datos y se citan.
 - **Orden:** es el tercer tema «catástrofe» pendiente, junto al tsunami y a Gansu. Hay que intercalarlo y no ponerlo detrás de otro desastre. Ventana natural: el balance anual de la AEMET, en enero.
 - **Riesgo:** tema polarizado. Tono de explicación con datos, sin alarmismo ni sermón.
+
+## 31/12/2026 · IDEA: «Hay un agujero negro mucho más cerca de lo que creíamos. ¿Qué pasaría si se acercara?» · estado: idea (NO se produce)
+- Lo propone Operaciones; ha pasado la puerta A. Informe completo en `ESTUDIO/NOTICIAS/2026-12-31.md`. Es un tema de curiosidad, no de catástrofe: sirve para intercalar entre el tsunami, Gansu y el clima. Sin Shorts (D-ESTUDIO-084).
+- **Hechos, según las fuentes de Operaciones** (comprobarlos yo antes de proponerlo): Gaia DR4 (ESA, diciembre de 2026) trae el primer catálogo de agujeros negros «dormidos». UCL cuenta 26 agujeros negros estelares de Gaia (antes, 3), entre ellos el dormido más masivo (~37 masas solares) y el más cercano conocido. Fuentes: UCL, DLR y arXiv 2612.04279 (**[PENDIENTE]** separar los confirmados de los candidatos). Otro artículo, arXiv 2612.06217, añade el segundo agujero negro aislado conocido, hallado por microlente.
+- **[PENDIENTE] Distancia del récord:** las fuentes no coinciden. Gaia BH27 a ~420 años luz (Notebookcheck y Wikipedia) o Gaia BH21 a ~650 (Techlicious); el récord anterior era Gaia BH1, a ~1.560. Hay que fijarla con la nota de la ESA o el artículo. Hasta entonces, el gancho usa la cifra segura.
+- **«¿Y si se acercara?»:** solo con física establecida y marcado como escenario.
+- **Demanda:** solo hay 1 largo parecido (Qué pasaría si, 2,01 M), así que no está quemado. Hay Shorts del «más cercano» de hasta 18,7 M. «Caer en un agujero negro» sí está quemado: no ir por ahí.
+- **Imágenes:** NASA (dominio público). Las ilustraciones se rotulan como ILUSTRACIÓN. Las de ESA/Gaia (CC BY-SA 3.0 IGO) hay que verificarlas una a una.
+- Encaja con el formato que mejor ha funcionado («consecuencia para ti»), pero sin ángulo de España: **[HIPÓTESIS]** buscar la distancia a escala humana desde España.
