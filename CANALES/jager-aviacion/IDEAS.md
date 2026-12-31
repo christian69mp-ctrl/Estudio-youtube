@@ -28,3 +28,10 @@ Medición: `ESTUDIO/scripts/competencia.py` (API de YouTube, relevanceLanguage=e
 - Estructura propuesta: el golpe y los heridos → el vuelo según el informe → rumor (caza) frente al BEA (TUI unas 7 NM por delante) → qué es una estela → clímax: Challenger 604 detrás de un A380 (2017).
 - Demanda [DATO Operaciones, competencia.py 30/12]: suceso Ryanair, 0 vídeos; caso de 2017, 2 largos de más de 200 K, ambos en inglés (no quemado).
 - **Bloqueo:** los hechos y el clímax [PENDIENTE] dependen del informe del BEA y del de la BFU. bea.aero y www.bfu-web.de están bloqueados en el entorno. Condición de Operaciones: no se produce sin esas fuentes oficiales. Desbloqueo: PDF oficiales, o que Christian apruebe abrir esos dos hosts.
+
+### IDEA · 31/12/2026 · «El software que apagó los motores»: A220 (TSB A21F0092) → A400M Sevilla 2015 · PENDIENTE DE DECISIÓN
+- Propuesta de Operaciones (noticias del 31/12; `ESTUDIO/NOTICIAS/2026-12-31.md`).
+- **Solapamiento:** el suceso del A220 ya tiene proyecto (`VIDEOS/2026-12-18_airbaltic-a220-software`, 6:44, listo y sin publicar) y está dentro del recopilatorio «4 decisiones».
+- Recomendación de Aviación: no abrir proyecto nuevo, sino rehacer el A220 como largo de 12-15 min con el clímax de Sevilla, sustituyendo al de 6:44. La voz nueva necesita el OK de Christian (D-ESTUDIO-080).
+- Condición: del A400M solo se presenta como [HECHO] lo confirmado por Airbus (software mal instalado) y las muertes. Lo de los parámetros de calibración borrados va como dato de prensa [PENDIENTE de fuente oficial]. Si no se encuentra documento oficial, el clímax no sostiene el vídeo y no se produce.
+- Decide Christian: (a) rehacer el A220 en largo con Sevilla, o (b) dejarlo en 6:44.
