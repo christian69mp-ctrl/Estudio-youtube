@@ -962,3 +962,8 @@ Reparto asignado:
 - Drive: nueva ORDEN de Christian para Oficina (10 reels con la mecánica solución→problema para @elputochriis/@elputojager), en la carpeta del perfil personal. La lleva Oficina.
 - Explica: 5 Shorts 3D revisados → NO pasan (sus largos no están publicados; figuras primitivas en S3/S6; fotograma 0 roto en S2/Atlántico).
 - Archivos Shapira v7: imagen cerrada (10:13,5), rótulo «RECREACIÓN 3D» legible. Pendiente de Christian: frases (a)-(e) y enlaces de vidIQ (caducan 30/12).
+
+### 31/12 21:25 · Operaciones · datos públicos (~72 h primera tanda)
+- Explica asteroide 166 · Aviación «205 personas» 107 (de 57 a 107 en 24 h) · Stickman tratamientos 84 · CM Redsys 20 · CM princesa (30/12) 17 · HP Valencia 2 · Archivos Ramsés toro 0.
+- Stickman: el largo «7 DÍAS SIN DORMIR» (30/12) sigue en 0 a las ~24 h → posible fallo de configuración, igual que el de Archivos. Hay que revisarlo en Studio. Ha salido un Short de Stickman el 31/12 («…GATITOS», 1.190), aunque la norma es no publicar ese día.
+- Drive sin novedades en todo el día. Noticias 31/12: Aviación (A220, que ya existe → se propone rehacerlo como largo, decide Christian), Explica (Gaia DR4, IDEA) y Stickman (445 días). El desajuste de Jubany en el informe ya está corregido.
