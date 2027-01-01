@@ -967,3 +967,8 @@ Reparto asignado:
 - Explica asteroide 166 · Aviación «205 personas» 107 (de 57 a 107 en 24 h) · Stickman tratamientos 84 · CM Redsys 20 · CM princesa (30/12) 17 · HP Valencia 2 · Archivos Ramsés toro 0.
 - Stickman: el largo «7 DÍAS SIN DORMIR» (30/12) sigue en 0 a las ~24 h → posible fallo de configuración, igual que el de Archivos. Hay que revisarlo en Studio. Ha salido un Short de Stickman el 31/12 («…GATITOS», 1.190), aunque la norma es no publicar ese día.
 - Drive sin novedades en todo el día. Noticias 31/12: Aviación (A220, que ya existe → se propone rehacerlo como largo, decide Christian), Explica (Gaia DR4, IDEA) y Stickman (445 días). El desajuste de Jubany en el informe ya está corregido.
+
+### 01/01 21:20 · Operaciones · datos públicos (~96 h primera tanda)
+- Explica asteroide 304 (ayer 166): se acelera · Aviación «205 personas» 137 · Stickman tratamientos 84 · CM Redsys 27 · CM princesa 21 · HP Valencia 2 · Archivos toro 0.
+- Stickman: largo «7 DÍAS SIN DORMIR» en 0 a las ~48 h con 2 Shorts del mismo tema (~2.470) → casi seguro fallo de configuración; que Christian lo revise en Studio. Nuevo Short 01/01 «17 horas sin dormir = conducir BORRACHO» (1.278).
+- Drive sin novedades en todo el día. Noticias 01/01: CM (hacker DGT → IDEA, CM desaconseja producirlo) y Explica (cohete chino sobre Galicia → IDEA).
