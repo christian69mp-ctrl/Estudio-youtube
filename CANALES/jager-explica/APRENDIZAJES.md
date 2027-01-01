@@ -44,3 +44,6 @@ Niveles: hipótesis · indicio · patrón repetido.
   - No es una comparación en la misma ventana de tiempo, y siguen sin datos de Studio. Nivel: indicio.
   - [INTERPRETACIÓN de Operaciones] Lo que diferencia al asteroide es la promesa de consecuencia concreta para ti, en España. Para Aviones se mantiene esa promesa en el título.
   - El título propuesto, «De Madrid a Tokio, lo más corto es por el círculo polar», ya ancla en España. Está pendiente de Christian.
+- **01/01/2027 a las 20:21 UTC (≈ 4 días, comprobado con la API):** 304 vistas, 2 «me gusta» y 0 comentarios. Antes: 53 a las 24 h, 119 a las 48 h y 166 el 31/12.
+  - Es el único largo de la tanda que acelera al cuarto día.
+  - [INTERPRETACIÓN de Operaciones] Apunta a tráfico de búsqueda o de sugeridos, pero sin datos de Studio no se puede confirmar. Nivel: indicio.
