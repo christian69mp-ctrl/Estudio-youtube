@@ -112,3 +112,12 @@ Demanda medida con la YouTube Data API (22/12, ES, castellano, top 10 por releva
 - **Demanda:** solo hay 1 largo parecido (Qué pasaría si, 2,01 M), así que no está quemado. Hay Shorts del «más cercano» de hasta 18,7 M. «Caer en un agujero negro» sí está quemado: no ir por ahí.
 - **Imágenes:** NASA (dominio público). Las ilustraciones se rotulan como ILUSTRACIÓN. Las de ESA/Gaia (CC BY-SA 3.0 IGO) hay que verificarlas una a una.
 - Encaja con el formato que mejor ha funcionado («consecuencia para ti»), pero sin ángulo de España: **[HIPÓTESIS]** buscar la distancia a escala humana desde España.
+
+## 01/01/2027 · IDEA: «Esa "lluvia de estrellas" sobre Galicia era un cohete chino. ¿Y si un trozo no se quema?» · estado: idea (NO se produce)
+- Lo propone Operaciones. Informe completo en `ESTUDIO/NOTICIAS/2027-01-01.md`. Solo largo (D-ESTUDIO-084).
+- **Hechos, según las fuentes de Operaciones** (comprobarlos yo antes de proponerlo): el 10/12/2026 reentró sobre el norte de Portugal y Galicia la etapa CZ-2F R/B (NORAD 101513) de la Shenzhou 24. La confirmó la Fuerza Aérea portuguesa y no hubo incidentes (Euronews, Olive Press, New Space Economy). **[PENDIENTE]** La hora (21:53 GMT o ~23:00, según el medio).
+- **Precedentes:** CZ-2F en 2022, Jielong-3 en agosto de 2025 y cierre del espacio aéreo en noviembre de 2022 (Maldita, RTVC). El Skylab cayó en 1979 entre Esperance y Rawlinna sin heridos, y Esperance multó a la NASA con 400 $ (NASA History, Guinness).
+- **[PENDIENTE]** Masa que sobrevive, probabilidad de impacto y objetos en órbita: solo con cifras de la ESA o de la NASA ODPO. **No usar el caso Lottie Williams (no está verificado).**
+- **Demanda:** de la noticia solo hay Shorts pequeños y ningún largo. En el tema en general, solo hay 1 largo de más de 200 K (SLICE Iberia, 1,19 M), así que no está quemado.
+- **Imágenes:** NASA (ATV-3, península de noche, Skylab, basura espacial), de dominio público. No usar vídeos de particulares sin permiso. ESA: licencia pendiente.
+- **Riesgo:** es otro «algo cae del cielo», después del asteroide (28/12) y del tsunami. No ponerlos seguidos. El ancla en España (Galicia) encaja con el patrón del asteroide (AP-004, indicio).
