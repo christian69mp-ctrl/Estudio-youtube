@@ -20,3 +20,4 @@ Las valoraciones son editoriales, no predicciones de visitas.
 | — | 2026-12-28 | Descartados con datos: Eva Blanco (quemado, 5 largos de más de 200 K), Wanninkhof (casi quemado + Netflix), Anabel Segura (Netflix + mismo formato en 2026) | — | — | vidIQ 28/12 | descartado |
 
 | JC-I013 | 2026-12-30 | Esther López (Traspinedo, 2022): reservado hasta el veredicto del jurado (juicio desde el 2/02/2027; veredicto previsto en marzo de 2027) | Solo con final judicial | Casi quemado (565 K, 275 K, 1,64 M y cinco largos de 80-167 K); sin juicio rige la presunción de inocencia | ESTUDIO/NOTICIAS/2026-12-30.md (Operaciones) | en pausa (reservado) |
+| JC-I014 | 2027-01-01 | «El Ruso», la bomba de Oviedo (10/11/2026): reservado hasta que detengan al sospechoso | Solo con detención o juicio | No quemado (545 K y 259 K); sospechoso prófugo: sin final y con presunción de inocencia (falla A1) | ESTUDIO/NOTICIAS/2027-01-01.md (Operaciones) | en pausa (reservado) |
