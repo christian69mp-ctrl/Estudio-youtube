@@ -255,3 +255,9 @@ Pipeline: `bloques_v1_aprobado` → `tono_alegre.py` → `revision_final.py` →
 - freezedetect (n=0,002, ≥2,5 s, sin la banda GUÍA) sobre toda la v10: **un único tramo quieto, los créditos finales (10:40,9, 2,8 s)**, que se dejan así porque hay que poder leerlos. Las dos pausas buscadas (0:02,7 y 0:20,3) ya no salen: el empuje también las mueve un poco.
 - Archivos: `SALIDA/ANIMATICA_GUIA_v10_540p.mp4`, `HOJA_v10_0-75s_1fps.jpg` y `HOJA_v10_cada10s.jpg`.
 - Queda pendiente de Christian: el OK a la voz (en persona, en este chat) y el OK al paquete (P1 + miniatura polar). Con la voz se rehacen los tiempos (AUDIO/tiempos.json), el render final, el SRT y PUBLICACION.md.
+
+## Registro de cambios · 01/01/2027 · frase 3 del gancho (aprobada por Operaciones, por AP-004)
+- Antes: «Si alguna vez has mirado la pantallita en un vuelo largo, te lo habrás preguntado: ¿por qué vamos tan al norte?»
+- Ahora: «Si alguna vez has volado lejos desde España y has mirado la pantallita, te lo habrás preguntado: ¿por qué vamos tan al norte?»
+- Motivo: reforzar la «consecuencia para ti en España» en los primeros 30 s, el patrón que comparte con el asteroide (AP-004, indicio).
+- Dónde está: `MONTAJE/revision_final_v2.py` (lista G) → `AUDIO/bloques.json` (8.352 caracteres). La pista guía se recalcula sola: 10:46,1 y D-073 en 5:28,9 (52,4 %). Voz sin grabar, así que coste 0.

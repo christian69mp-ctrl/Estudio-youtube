@@ -4,6 +4,8 @@ Datos nuevos: C18 en calculos.py (paralelo de Helsinki 19.985 km; ecuador 40.075
 Uso: python3 revision_final_v2.py entrada.json salida.json"""
 import json, sys
 G = [
+ # 01/01/2027 (Operaciones, por AP-004): la «consecuencia para ti en España» también en los primeros 30 s
+ ('Si alguna vez has mirado la pantallita en un vuelo largo,', 'Si alguna vez has volado lejos desde España y has mirado la pantallita,'),
  # E3 · gancho más directo, sin risa antes del 0:30
  ('quizá hayas pensado: ¿por qué vamos tan al norte?', 'te lo habrás preguntado: ¿por qué vamos tan al norte?'),
  ('[chuckles] No es un error.', 'No es un error.'),
