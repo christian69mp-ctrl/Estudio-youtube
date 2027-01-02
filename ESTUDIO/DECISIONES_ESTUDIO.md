@@ -724,5 +724,5 @@
 - **Aplicación:**
   1. Christian revisa en el chat de Operaciones las copias de revisión de la 2.ª tanda (CM Bolivia, Aviación Haneda, HP Jubany, Explica Aviones, Archivos Shapira) y se terminan con sus cambios.
   2. Cuando todas estén aprobadas y listas, empieza la 3.ª tanda: 1 largo nuevo por canal, con tema que Christian irá indicando. Se aplican por adelantado las mejoras aprendidas (sin datos de la 2.ª aún).
-  3. Cuando haya datos de la 2.ª tanda publicada, se aplica otra capa de mejora a la 3.ª.
+  3. ~~Cuando haya datos de la 2.ª tanda publicada, se aplica otra capa de mejora a la 3.ª.~~ **Precisión de Christian (02/01, ~15:45):** la 3.ª empieza ya, sin datos de la 2.ª, con una capa de mejora por adelantado. Los datos de la 2.ª se aplican en la **4.ª tanda**.
 - **Sustituye a:** nada. Se mantienen D-086 (puerta de fase), D-087 (3D de cine) y D-084 (Shorts solo en Stickman).
