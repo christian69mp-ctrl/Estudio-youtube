@@ -261,3 +261,7 @@ Pipeline: `bloques_v1_aprobado` → `tono_alegre.py` → `revision_final.py` →
 - Ahora: «Si alguna vez has volado lejos desde España y has mirado la pantallita, te lo habrás preguntado: ¿por qué vamos tan al norte?»
 - Motivo: reforzar la «consecuencia para ti en España» en los primeros 30 s, el patrón que comparte con el asteroide (AP-004, indicio).
 - Dónde está: `MONTAJE/revision_final_v2.py` (lista G) → `AUDIO/bloques.json` (8.352 caracteres). La pista guía se recalcula sola: 10:46,1 y D-073 en 5:28,9 (52,4 %). Voz sin grabar, así que coste 0.
+
+## Aprobación · 02/01/2027 · montaje v12 aprobado por Christian
+- [DATO OPERACIONES] Christian vio la animática v12 (`SALIDA/ANIMATICA_GUIA_v12_540p.mp4`, commit 32ade1a) en el chat de Operaciones y escribió textualmente: «Aprobado el de explica». Es el OK al montaje.
+- No cubre la voz (ElevenLabs, Pablo) ni el paquete (título P1 + miniatura `A_mas1831km_polar.jpg`): ambos siguen pendientes de su OK en persona en el chat del canal.
