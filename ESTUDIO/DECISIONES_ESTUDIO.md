@@ -718,3 +718,11 @@
   - Todo es gratis, sin créditos (D-080/081).
 - **Sustituye a:** en Stickman, la parte de D-084 que obligaba a hacer también los decorados en 2D. El personaje sigue siendo 2D. En Aviación, la conclusión del 28/12 de que «el 3D no es creíble» queda revisada para los planos de apoyo con calidad cine.
 - **Ampliación (Christian, 29/12, en este chat):** «Pero en los otros canales también. Es para todos los canales. Se tiene que hacer en todos los vídeos para conseguir un resultado más profesional y de mayor calidad. Calidad de cine.» → Se aplica a **todos los canales y todos los vídeos**, incluida la segunda tanda en curso. Cuando esté el módulo de la sesión Oficina 3D, cada chat cambia el stock genérico por planos de calidad cine que muestren lo que se cuenta, manteniendo los rótulos («RECREACIÓN» en los sucesos reales) y la identidad visual de cada canal (paleta y LUT propias; no se mezclan los looks).
+
+## D-ESTUDIO-088 · 02/01/2027 · Cerrar la 2.ª tanda y preparar ya la 3.ª con una capa más de mejora
+- **Qué (Christian, 02/01 ~15:40):** «Cuando los apruebe y estén todos listos, empezaremos una siguiente tanda, un vídeo para cada canal nuevo, un vídeo largo… los anteriores a estos tampoco han funcionado… estos que me vas a enseñar ahora los terminamos y los siguientes ya van en una capa más de mejora.»
+- **Aplicación:**
+  1. Christian revisa en el chat de Operaciones las copias de revisión de la 2.ª tanda (CM Bolivia, Aviación Haneda, HP Jubany, Explica Aviones, Archivos Shapira) y se terminan con sus cambios.
+  2. Cuando todas estén aprobadas y listas, empieza la 3.ª tanda: 1 largo nuevo por canal, con tema que Christian irá indicando. Se aplican por adelantado las mejoras aprendidas (sin datos de la 2.ª aún).
+  3. Cuando haya datos de la 2.ª tanda publicada, se aplica otra capa de mejora a la 3.ª.
+- **Sustituye a:** nada. Se mantienen D-086 (puerta de fase), D-087 (3D de cine) y D-084 (Shorts solo en Stickman).
